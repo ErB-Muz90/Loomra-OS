@@ -22,6 +22,7 @@ import Qt5Compat.GraphicalEffects
 import QtQuick.Templates as T
 import Qt.labs.folderlistmodel
 import org.kde.plasma.workspace.dbus as DBus
+import org.kde.plasma.plasma5support as P5Support
 import org.wildos.shell as WildOS
 import WildOS.UI as UI
 
@@ -244,6 +245,31 @@ Item {
         repeat: true
         running: root.containment !== null && !root.kindKnown
         onTriggered: root.updateKind()
+    }
+
+    // A display plugged in gets a taskbar of its own when "Show my taskbar
+    // on all displays" is on (Settings > Personalisation > Taskbar; the
+    // script is wildos-branding's taskbar-screens). The taskbar on the main
+    // display asks once the screens have settled, so it is asked once.
+    Connections {
+        target: Qt.application
+        function onScreensChanged() {
+            screensTimer.restart();
+        }
+    }
+    Timer {
+        id: screensTimer
+        interval: 3000
+        onTriggered: {
+            if (root.kindKnown && !root.topBar && root.containment?.plasmoid?.screen === 0) {
+                screensRunner.connectSource("/usr/libexec/wildos/taskbar-screens");
+            }
+        }
+    }
+    P5Support.DataSource {
+        id: screensRunner
+        engine: "executable"
+        onNewData: source => disconnectSource(source)
     }
 
     // Setting the thickness while the view is still being built crashes

@@ -18023,6 +18023,14 @@
             <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
             <translation>اسحب حافة شريط المهام لليسار أو لليمين وسيستقر على أقرب حجم</translation>
         </message>
+        <message>
+            <source>Show my taskbar on all displays</source>
+            <translation>إظهار شريط المهام على كل الشاشات</translation>
+        </message>
+        <message>
+            <source>Each screen gets Start, Task view, your apps and the clock</source>
+            <translation>تحصل كل شاشة على ابدأ وعرض المهام وتطبيقاتك والساعة</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

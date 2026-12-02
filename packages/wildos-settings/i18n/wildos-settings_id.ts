@@ -17958,6 +17958,14 @@
             <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
             <translation>Seret tepi bilah tugas ke kiri atau ke kanan dan bilah tugas akan menyesuaikan ke ukuran terdekat</translation>
         </message>
+        <message>
+            <source>Show my taskbar on all displays</source>
+            <translation>Tampilkan taskbar saya di semua layar</translation>
+        </message>
+        <message>
+            <source>Each screen gets Start, Task view, your apps and the clock</source>
+            <translation>Setiap layar mendapat Start, Tampilan tugas, aplikasi Anda, dan jam</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

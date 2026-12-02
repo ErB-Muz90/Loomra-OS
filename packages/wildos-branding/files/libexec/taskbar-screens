@@ -1,0 +1,10 @@
+#!/bin/sh
+# Puts a taskbar on every display, or takes the extra ones away, as
+# Settings > Personalisation > Taskbar > "Show my taskbar on all displays"
+# says (taskbar-screens.js). Run by taskbar-items at sign-in, by Settings
+# when the switch changes and by the taskbar when a screen is plugged in.
+
+all=$(kreadconfig6 --file wildosrc --group Taskbar --key AllDisplays --default true 2>/dev/null)
+[ "$all" = false ] || all=true
+script=$(cat /usr/libexec/wildos/taskbar-screens.js) || exit 0
+exec busctl --user call org.kde.plasmashell /PlasmaShell org.kde.PlasmaShell evaluateScript s "var allDisplays = $all; $script" >/dev/null 2>&1

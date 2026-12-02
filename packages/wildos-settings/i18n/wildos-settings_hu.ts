@@ -17958,6 +17958,14 @@
             <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
             <translation>Húzza balra vagy jobbra a tálca szélét, és az a legközelebbi méretre áll be</translation>
         </message>
+        <message>
+            <source>Show my taskbar on all displays</source>
+            <translation>Tálca megjelenítése minden kijelzőn</translation>
+        </message>
+        <message>
+            <source>Each screen gets Start, Task view, your apps and the clock</source>
+            <translation>Minden képernyőn ott a Start, a Feladatnézet, az alkalmazásai és az óra</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

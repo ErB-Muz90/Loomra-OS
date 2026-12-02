@@ -17971,6 +17971,14 @@
             <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
             <translation>I-drag pakaliwa o pakanan ang gilid ng taskbar at lalapat ito sa pinakamalapit na laki</translation>
         </message>
+        <message>
+            <source>Show my taskbar on all displays</source>
+            <translation>Ipakita ang aking taskbar sa lahat ng display</translation>
+        </message>
+        <message>
+            <source>Each screen gets Start, Task view, your apps and the clock</source>
+            <translation>Bawat screen ay may Start, Task view, ang iyong mga app at ang orasan</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

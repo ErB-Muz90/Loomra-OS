@@ -502,6 +502,7 @@ PlasmoidItem {
 
         onLauncherListChanged: {
             Plasmoid.configuration.launchers = launcherList;
+            Pins.share(launcherList);
         }
         onGroupingAppIdBlacklistChanged: {
             Plasmoid.configuration.groupingAppIdBlacklist = groupingAppIdBlacklist;
@@ -511,7 +512,7 @@ PlasmoidItem {
         }
 
         Component.onCompleted: {
-            launcherList = tasks.mendLaunchers(Plasmoid.configuration.launchers);
+            launcherList = Pins.launchers ?? tasks.mendLaunchers(Plasmoid.configuration.launchers);
             groupingAppIdBlacklist = Plasmoid.configuration.groupingAppIdBlacklist;
             groupingLauncherUrlBlacklist = Plasmoid.configuration.groupingLauncherUrlBlacklist;
 
@@ -547,6 +548,16 @@ PlasmoidItem {
         id: pulseAudioLoader
         active: Plasmoid.configuration.indicateAudioStreams
         Component.onCompleted: setSource("PulseAudio.qml", { backend: tasks.backend })
+    }
+
+    Connections {
+        target: Pins
+
+        function onLaunchersChanged(): void {
+            if (JSON.stringify(Pins.launchers) !== JSON.stringify(tasksModel.launcherList)) {
+                tasksModel.launcherList = Pins.launchers;
+            }
+        }
     }
 
     Connections {

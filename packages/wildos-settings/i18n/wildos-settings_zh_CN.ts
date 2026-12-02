@@ -17958,6 +17958,14 @@
             <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
             <translation>向左或向右拖动任务栏边缘，它会停在最接近的大小</translation>
         </message>
+        <message>
+            <source>Show my taskbar on all displays</source>
+            <translation>在所有显示器上显示任务栏</translation>
+        </message>
+        <message>
+            <source>Each screen gets Start, Task view, your apps and the clock</source>
+            <translation>每个屏幕都有开始、任务视图、你的应用和时钟</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

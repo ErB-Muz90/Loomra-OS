@@ -17984,6 +17984,14 @@
             <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
             <translation>Povucite rub programske trake lijevo ili desno i ona će se smjestiti na najbližu veličinu</translation>
         </message>
+        <message>
+            <source>Show my taskbar on all displays</source>
+            <translation>Prikaži programsku traku na svim zaslonima</translation>
+        </message>
+        <message>
+            <source>Each screen gets Start, Task view, your apps and the clock</source>
+            <translation>Svaki zaslon dobiva Start, Prikaz zadataka, vaše aplikacije i sat</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

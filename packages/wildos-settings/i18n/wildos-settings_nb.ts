@@ -17971,6 +17971,14 @@
             <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
             <translation>Dra kanten av oppgavelinjen til venstre eller høyre, så legger den seg på nærmeste størrelse</translation>
         </message>
+        <message>
+            <source>Show my taskbar on all displays</source>
+            <translation>Vis oppgavelinjen på alle skjermer</translation>
+        </message>
+        <message>
+            <source>Each screen gets Start, Task view, your apps and the clock</source>
+            <translation>Hver skjerm får Start, Oppgavevisning, appene dine og klokken</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

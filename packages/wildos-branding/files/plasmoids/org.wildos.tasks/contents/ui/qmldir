@@ -1,2 +1,3 @@
 singleton Style 1.0 Style.qml
 singleton Nav 1.0 Nav.qml
+singleton Pins 1.0 Pins.qml

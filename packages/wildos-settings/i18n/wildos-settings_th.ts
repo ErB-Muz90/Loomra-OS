@@ -17958,6 +17958,14 @@
             <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
             <translation>ลากขอบแถบงานไปทางซ้ายหรือขวา แล้วแถบงานจะปรับเป็นขนาดที่ใกล้ที่สุด</translation>
         </message>
+        <message>
+            <source>Show my taskbar on all displays</source>
+            <translation>แสดงแถบงานบนจอแสดงผลทั้งหมด</translation>
+        </message>
+        <message>
+            <source>Each screen gets Start, Task view, your apps and the clock</source>
+            <translation>ทุกหน้าจอจะมีเริ่ม มุมมองงาน แอปของคุณ และนาฬิกา</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

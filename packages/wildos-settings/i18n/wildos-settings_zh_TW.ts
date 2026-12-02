@@ -17958,6 +17958,14 @@
             <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
             <translation>向左或向右拖曳工作列邊緣，它會停在最接近的大小</translation>
         </message>
+        <message>
+            <source>Show my taskbar on all displays</source>
+            <translation>在所有顯示器上顯示工作列</translation>
+        </message>
+        <message>
+            <source>Each screen gets Start, Task view, your apps and the clock</source>
+            <translation>每個螢幕都有開始、工作檢視、你的應用程式和時鐘</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

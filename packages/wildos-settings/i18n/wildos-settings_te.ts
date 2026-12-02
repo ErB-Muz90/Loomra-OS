@@ -17971,6 +17971,14 @@
             <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
             <translation>టాస్క్‌బార్ అంచును ఎడమకు లేదా కుడికి లాగండి, అది దగ్గరి పరిమాణంలో స్థిరపడుతుంది</translation>
         </message>
+        <message>
+            <source>Show my taskbar on all displays</source>
+            <translation>నా టాస్క్‌బార్‌ను అన్ని డిస్‌ప్లేలలో చూపించు</translation>
+        </message>
+        <message>
+            <source>Each screen gets Start, Task view, your apps and the clock</source>
+            <translation>ప్రతి స్క్రీన్‌లో స్టార్ట్, టాస్క్ వ్యూ, మీ యాప్‌లు మరియు గడియారం ఉంటాయి</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

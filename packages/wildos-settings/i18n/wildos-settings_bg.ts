@@ -17971,6 +17971,14 @@
             <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
             <translation>Плъзнете ръба на лентата на задачите наляво или надясно и тя ще застане на най-близкия размер</translation>
         </message>
+        <message>
+            <source>Show my taskbar on all displays</source>
+            <translation>Показване на лентата на задачите на всички дисплеи</translation>
+        </message>
+        <message>
+            <source>Each screen gets Start, Task view, your apps and the clock</source>
+            <translation>Всеки екран получава „Старт“, „Изглед на задачите“, приложенията ви и часовника</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

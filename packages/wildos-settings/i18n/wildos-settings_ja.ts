@@ -17958,6 +17958,14 @@
             <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
             <translation>タスクバーの端を左右にドラッグすると、最も近いサイズに収まります</translation>
         </message>
+        <message>
+            <source>Show my taskbar on all displays</source>
+            <translation>すべてのディスプレイにタスク バーを表示する</translation>
+        </message>
+        <message>
+            <source>Each screen gets Start, Task view, your apps and the clock</source>
+            <translation>各画面にスタート、タスク ビュー、アプリ、時計が表示されます</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

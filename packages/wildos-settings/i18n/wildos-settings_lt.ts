@@ -17984,6 +17984,14 @@
             <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
             <translation>Vilkite užduočių juostos kraštą į kairę arba į dešinę ir ji nusistovės ties artimiausiu dydžiu</translation>
         </message>
+        <message>
+            <source>Show my taskbar on all displays</source>
+            <translation>Rodyti užduočių juostą visuose ekranuose</translation>
+        </message>
+        <message>
+            <source>Each screen gets Start, Task view, your apps and the clock</source>
+            <translation>Kiekviename ekrane yra Pradžia, Užduočių rodinys, jūsų programos ir laikrodis</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

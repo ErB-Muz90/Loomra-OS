@@ -1,3 +1,10 @@
+wildos-shell (0.1.78) trixie; urgency=medium
+
+  * A display plugged in gets its own taskbar when the taskbar is shown on
+    all displays.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 10:05:00 +0000
+
 wildos-shell (0.1.77) trixie; urgency=medium
 
   * Floorp, Zen and any other browser or terminal keep the middle mouse

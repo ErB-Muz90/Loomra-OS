@@ -17984,6 +17984,14 @@
             <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
             <translation>Перетягніть край панелі завдань ліворуч або праворуч, і вона стане на найближчий розмір</translation>
         </message>
+        <message>
+            <source>Show my taskbar on all displays</source>
+            <translation>Показувати панель завдань на всіх дисплеях</translation>
+        </message>
+        <message>
+            <source>Each screen gets Start, Task view, your apps and the clock</source>
+            <translation>На кожному екрані є «Пуск», «Подання завдань», ваші програми й годинник</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

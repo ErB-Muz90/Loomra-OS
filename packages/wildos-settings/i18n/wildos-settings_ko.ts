@@ -17958,6 +17958,14 @@
             <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
             <translation>작업 표시줄 가장자리를 왼쪽이나 오른쪽으로 끌면 가장 가까운 크기에 맞춰집니다</translation>
         </message>
+        <message>
+            <source>Show my taskbar on all displays</source>
+            <translation>모든 디스플레이에 작업 표시줄 표시</translation>
+        </message>
+        <message>
+            <source>Each screen gets Start, Task view, your apps and the clock</source>
+            <translation>각 화면에 시작, 작업 보기, 앱, 시계가 표시됩니다</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

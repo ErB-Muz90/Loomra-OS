@@ -1,9 +1,9 @@
 #!/bin/sh
 # Brings a taskbar made before an update up to date, each change once per
 # account, from the session's autostart, and at every sign-in makes sure the
-# taskbar is on the main display. It waits for the shell to be up and its
-# bar laid out, because changing a locked bar while Plasma is still starting
-# leaves it undrawn.
+# taskbar is on the main display, with one on each other display. It waits
+# for the shell to be up and its bar laid out, because changing a locked bar
+# while Plasma is still starting leaves it undrawn.
 
 set -u
 
@@ -24,14 +24,18 @@ sleep 5
 
 busctl --user call org.kde.plasmashell /PlasmaShell org.kde.PlasmaShell evaluateScript s "$(cat /usr/libexec/wildos/taskbar-main.js)" >/dev/null 2>&1
 
-[ -n "$pending" ] || exit 0
-mkdir -p "$state" || exit 0
-for change in $pending; do
-    # The phone scripts share the code that places the icon.
-    case $change in
-        phone-*) script=$(cat /usr/libexec/wildos/taskbar-phone-place.js "/usr/libexec/wildos/${change#*:}") || continue ;;
-        *) script=$(cat "/usr/libexec/wildos/${change#*:}") || continue ;;
-    esac
-    busctl --user call org.kde.plasmashell /PlasmaShell org.kde.PlasmaShell evaluateScript s "$script" >/dev/null 2>&1 || continue
-    : > "$state/taskbar-${change%%:*}"
-done
+if [ -n "$pending" ] && mkdir -p "$state"; then
+    for change in $pending; do
+        # The phone scripts share the code that places the icon.
+        case $change in
+            phone-*) script=$(cat /usr/libexec/wildos/taskbar-phone-place.js "/usr/libexec/wildos/${change#*:}") || continue ;;
+            *) script=$(cat "/usr/libexec/wildos/${change#*:}") || continue ;;
+        esac
+        busctl --user call org.kde.plasmashell /PlasmaShell org.kde.PlasmaShell evaluateScript s "$script" >/dev/null 2>&1 || continue
+        : > "$state/taskbar-${change%%:*}"
+    done
+fi
+
+# The other displays' taskbars are made from the main one, so they come
+# after it is brought up to date.
+exec /usr/libexec/wildos/taskbar-screens

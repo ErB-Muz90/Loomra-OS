@@ -17958,6 +17958,14 @@
             <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
             <translation>Görev çubuğunun kenarını sola veya sağa sürükleyin, en yakın boyuta oturur</translation>
         </message>
+        <message>
+            <source>Show my taskbar on all displays</source>
+            <translation>Görev çubuğumu tüm ekranlarda göster</translation>
+        </message>
+        <message>
+            <source>Each screen gets Start, Task view, your apps and the clock</source>
+            <translation>Her ekranda Başlat, Görev görünümü, uygulamalarınız ve saat bulunur</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

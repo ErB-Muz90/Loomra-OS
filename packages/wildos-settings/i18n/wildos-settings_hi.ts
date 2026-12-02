@@ -17971,6 +17971,14 @@
             <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
             <translation>टास्कबार का किनारा बाएँ या दाएँ खींचें, वह सबसे नज़दीकी आकार पर टिक जाएगा</translation>
         </message>
+        <message>
+            <source>Show my taskbar on all displays</source>
+            <translation>मेरा टास्कबार सभी डिस्प्ले पर दिखाएँ</translation>
+        </message>
+        <message>
+            <source>Each screen gets Start, Task view, your apps and the clock</source>
+            <translation>हर स्क्रीन पर स्टार्ट, टास्क व्यू, आपके ऐप और घड़ी होती है</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

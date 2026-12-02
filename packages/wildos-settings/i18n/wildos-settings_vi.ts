@@ -17958,6 +17958,14 @@
             <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
             <translation>Kéo cạnh thanh tác vụ sang trái hoặc sang phải và nó sẽ dừng ở kích thước gần nhất</translation>
         </message>
+        <message>
+            <source>Show my taskbar on all displays</source>
+            <translation>Hiển thị thanh tác vụ trên tất cả màn hình</translation>
+        </message>
+        <message>
+            <source>Each screen gets Start, Task view, your apps and the clock</source>
+            <translation>Mỗi màn hình có Start, Chế độ xem tác vụ, ứng dụng của bạn và đồng hồ</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

@@ -17971,6 +17971,14 @@
             <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
             <translation>Sleep de rand van de taakbalk naar links of rechts en hij springt naar de dichtstbijzijnde grootte</translation>
         </message>
+        <message>
+            <source>Show my taskbar on all displays</source>
+            <translation>Mijn taakbalk op alle beeldschermen weergeven</translation>
+        </message>
+        <message>
+            <source>Each screen gets Start, Task view, your apps and the clock</source>
+            <translation>Elk scherm krijgt Start, Taakweergave, je apps en de klok</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

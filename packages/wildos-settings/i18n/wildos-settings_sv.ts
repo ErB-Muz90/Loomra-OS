@@ -17971,6 +17971,14 @@
             <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
             <translation>Dra aktivitetsfältets kant åt vänster eller höger så lägger det sig på närmaste storlek</translation>
         </message>
+        <message>
+            <source>Show my taskbar on all displays</source>
+            <translation>Visa aktivitetsfältet på alla skärmar</translation>
+        </message>
+        <message>
+            <source>Each screen gets Start, Task view, your apps and the clock</source>
+            <translation>Varje skärm får Start, Aktivitetsvyn, dina appar och klockan</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

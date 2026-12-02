@@ -17971,6 +17971,14 @@
             <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
             <translation>Vedä tehtäväpalkin reunaa vasemmalle tai oikealle, niin se asettuu lähimpään kokoon</translation>
         </message>
+        <message>
+            <source>Show my taskbar on all displays</source>
+            <translation>Näytä tehtäväpalkki kaikissa näytöissä</translation>
+        </message>
+        <message>
+            <source>Each screen gets Start, Task view, your apps and the clock</source>
+            <translation>Jokaisessa näytössä on Käynnistä, Tehtävänäkymä, sovelluksesi ja kello</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

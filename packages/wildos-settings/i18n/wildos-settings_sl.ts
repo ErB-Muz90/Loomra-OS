@@ -17997,6 +17997,14 @@
             <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
             <translation>Povlecite rob opravilne vrstice levo ali desno in ustalila se bo pri najbližji velikosti</translation>
         </message>
+        <message>
+            <source>Show my taskbar on all displays</source>
+            <translation>Pokaži opravilno vrstico na vseh zaslonih</translation>
+        </message>
+        <message>
+            <source>Each screen gets Start, Task view, your apps and the clock</source>
+            <translation>Vsak zaslon dobi Start, Pogled opravil, vaše aplikacije in uro</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

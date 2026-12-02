@@ -17984,6 +17984,14 @@
             <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
             <translation>Glisați marginea barei de activități la stânga sau la dreapta și se va fixa la cea mai apropiată dimensiune</translation>
         </message>
+        <message>
+            <source>Show my taskbar on all displays</source>
+            <translation>Afișează bara de activități pe toate ecranele</translation>
+        </message>
+        <message>
+            <source>Each screen gets Start, Task view, your apps and the clock</source>
+            <translation>Fiecare ecran are Start, Vizualizare activități, aplicațiile tale și ceasul</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

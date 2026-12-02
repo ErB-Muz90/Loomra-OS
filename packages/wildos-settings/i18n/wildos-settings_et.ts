@@ -17971,6 +17971,14 @@
             <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
             <translation>Lohista tegumiriba serva vasakule või paremale ja see jääb lähima suuruse peale</translation>
         </message>
+        <message>
+            <source>Show my taskbar on all displays</source>
+            <translation>Näita tegumiriba kõigil kuvaritel</translation>
+        </message>
+        <message>
+            <source>Each screen gets Start, Task view, your apps and the clock</source>
+            <translation>Igal ekraanil on Start, tegumivaade, sinu rakendused ja kell</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

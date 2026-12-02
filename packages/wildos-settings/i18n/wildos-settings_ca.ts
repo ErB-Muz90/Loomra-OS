@@ -17971,6 +17971,14 @@
             <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
             <translation>Arrossega la vora de la barra de tasques a l'esquerra o a la dreta i s'ajustarà a la mida més propera</translation>
         </message>
+        <message>
+            <source>Show my taskbar on all displays</source>
+            <translation>Mostra la barra de tasques a totes les pantalles</translation>
+        </message>
+        <message>
+            <source>Each screen gets Start, Task view, your apps and the clock</source>
+            <translation>Cada pantalla té Inici, la Vista de tasques, les vostres aplicacions i el rellotge</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

@@ -17971,6 +17971,14 @@
             <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
             <translation>Ziehen Sie den Rand der Taskleiste nach links oder rechts, dann rastet sie bei der nächstgelegenen Größe ein</translation>
         </message>
+        <message>
+            <source>Show my taskbar on all displays</source>
+            <translation>Taskleiste auf allen Bildschirmen anzeigen</translation>
+        </message>
+        <message>
+            <source>Each screen gets Start, Task view, your apps and the clock</source>
+            <translation>Jeder Bildschirm bekommt Start, die Aufgabenansicht, Ihre Apps und die Uhr</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

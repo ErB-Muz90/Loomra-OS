@@ -17971,6 +17971,14 @@
             <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
             <translation>Træk proceslinjens kant til venstre eller højre, så lægger den sig på den nærmeste størrelse</translation>
         </message>
+        <message>
+            <source>Show my taskbar on all displays</source>
+            <translation>Vis min proceslinje på alle skærme</translation>
+        </message>
+        <message>
+            <source>Each screen gets Start, Task view, your apps and the clock</source>
+            <translation>Hver skærm får Start, Opgavevisning, dine apps og uret</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

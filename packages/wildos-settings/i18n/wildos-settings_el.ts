@@ -17971,6 +17971,14 @@
             <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
             <translation>Σύρετε το άκρο της γραμμής εργασιών αριστερά ή δεξιά και θα σταθεί στο πλησιέστερο μέγεθος</translation>
         </message>
+        <message>
+            <source>Show my taskbar on all displays</source>
+            <translation>Εμφάνιση της γραμμής εργασιών σε όλες τις οθόνες</translation>
+        </message>
+        <message>
+            <source>Each screen gets Start, Task view, your apps and the clock</source>
+            <translation>Κάθε οθόνη έχει Έναρξη, Προβολή εργασιών, τις εφαρμογές σας και το ρολόι</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

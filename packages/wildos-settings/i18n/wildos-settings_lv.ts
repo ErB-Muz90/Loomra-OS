@@ -17984,6 +17984,14 @@
             <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
             <translation>Velciet uzdevumjoslas malu pa kreisi vai pa labi, un tā nostāsies tuvākajā izmērā</translation>
         </message>
+        <message>
+            <source>Show my taskbar on all displays</source>
+            <translation>Rādīt uzdevumjoslu visos displejos</translation>
+        </message>
+        <message>
+            <source>Each screen gets Start, Task view, your apps and the clock</source>
+            <translation>Katrā ekrānā ir Sākt, Uzdevumu skats, jūsu programmas un pulkstenis</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

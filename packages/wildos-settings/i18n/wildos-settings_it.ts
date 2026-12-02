@@ -17971,6 +17971,14 @@
             <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
             <translation>Trascina il bordo della barra delle applicazioni verso sinistra o destra e si fermerà sulla dimensione più vicina</translation>
         </message>
+        <message>
+            <source>Show my taskbar on all displays</source>
+            <translation>Mostra la barra delle applicazioni su tutti gli schermi</translation>
+        </message>
+        <message>
+            <source>Each screen gets Start, Task view, your apps and the clock</source>
+            <translation>Ogni schermo ha Start, Visualizzazione attività, le tue app e l'orologio</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

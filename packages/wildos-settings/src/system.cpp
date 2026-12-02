@@ -1500,11 +1500,17 @@ void System::readTaskbarLayout()
     Q_EMIT taskbarCentredChanged();
 }
 
+// Every taskbar, the main display's and the copies on other displays.
 void System::setTaskbarCentred(bool centred)
 {
-    evaluatePlasmaScript(leftSpacerScript
-        + QStringLiteral("if (s) { s.currentConfigGroup = ['General']; s.writeConfig('expanding', %1);"
-                         " s.writeConfig('length', 1); s.reloadConfig(); }")
+    evaluatePlasmaScript(taskbarsScript
+        + QStringLiteral("taskbars.forEach(function (p) {"
+                         "  var all = p.widgets('org.kde.plasma.panelspacer');"
+                         "  all.sort(function (a, b) { return a.geometry.x - b.geometry.x; });"
+                         "  var s = all.length ? all[0] : null;"
+                         "  if (s) { s.currentConfigGroup = ['General']; s.writeConfig('expanding', %1);"
+                         "    s.writeConfig('length', 1); s.reloadConfig(); }"
+                         "});")
               .arg(centred ? QStringLiteral("true") : QStringLiteral("false")));
     m_taskbarCentred = centred;
     Q_EMIT taskbarCentredChanged();

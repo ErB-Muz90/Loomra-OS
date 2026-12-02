@@ -17971,6 +17971,14 @@
             <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
             <translation>பணிப்பட்டியின் விளிம்பை இடது அல்லது வலதுபுறம் இழுக்கவும், அது அருகிலுள்ள அளவில் அமையும்</translation>
         </message>
+        <message>
+            <source>Show my taskbar on all displays</source>
+            <translation>எனது பணிப்பட்டியை எல்லா திரைகளிலும் காட்டு</translation>
+        </message>
+        <message>
+            <source>Each screen gets Start, Task view, your apps and the clock</source>
+            <translation>ஒவ்வொரு திரையிலும் தொடக்கம், பணிக் காட்சி, உங்கள் பயன்பாடுகள் மற்றும் கடிகாரம் இருக்கும்</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

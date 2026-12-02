@@ -17984,6 +17984,14 @@
             <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
             <translation>Potiahnite okraj panela úloh doľava alebo doprava a ustáli sa na najbližšej veľkosti</translation>
         </message>
+        <message>
+            <source>Show my taskbar on all displays</source>
+            <translation>Zobraziť panel úloh na všetkých obrazovkách</translation>
+        </message>
+        <message>
+            <source>Each screen gets Start, Task view, your apps and the clock</source>
+            <translation>Každá obrazovka dostane Štart, Zobrazenie úloh, vaše aplikácie a hodiny</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

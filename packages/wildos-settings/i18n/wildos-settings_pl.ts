@@ -17984,6 +17984,14 @@
             <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
             <translation>Przeciągnij krawędź paska zadań w lewo lub w prawo, a dopasuje się do najbliższego rozmiaru</translation>
         </message>
+        <message>
+            <source>Show my taskbar on all displays</source>
+            <translation>Pokaż pasek zadań na wszystkich ekranach</translation>
+        </message>
+        <message>
+            <source>Each screen gets Start, Task view, your apps and the clock</source>
+            <translation>Każdy ekran ma Start, Widok zadań, Twoje aplikacje i zegar</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

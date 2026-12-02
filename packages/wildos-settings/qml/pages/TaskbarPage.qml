@@ -353,6 +353,29 @@ PageScroll {
             Column {
                 width: parent.width
 
+                // On unless turned off, as on Windows 11. Each other display
+                // gets Start, Task view, the apps and the clock.
+                UI.SettingRow {
+                    id: allDisplays
+                    readonly property bool on: {
+                        page.revision;
+                        return String(System.config("wildosrc", "Taskbar", "AllDisplays", true)) !== "false";
+                    }
+                    title: qsTr("Show my taskbar on all displays")
+                    description: qsTr("Each screen gets Start, Task view, your apps and the clock")
+                    status: on ? qsTr("On") : qsTr("Off")
+
+                    UI.Toggle {
+                        anchors.verticalCenter: parent.verticalCenter
+                        checked: allDisplays.on
+                        Accessible.name: qsTr("Show my taskbar on all displays")
+                        onToggled: {
+                            page.setTaskbarOption("AllDisplays", checked);
+                            System.launch("/usr/libexec/wildos/taskbar-screens");
+                        }
+                    }
+                }
+
                 UI.SettingRow {
                     title: qsTr("Show the desktop from the taskbar's far corner")
                     description: qsTr("Click the right end of the taskbar to show the desktop, and again to bring your windows back")

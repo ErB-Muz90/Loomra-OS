@@ -17984,6 +17984,14 @@
             <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
             <translation>Превуците ивицу траке задатака лево или десно и она ће се зауставити на најближој величини</translation>
         </message>
+        <message>
+            <source>Show my taskbar on all displays</source>
+            <translation>Прикажи траку задатака на свим екранима</translation>
+        </message>
+        <message>
+            <source>Each screen gets Start, Task view, your apps and the clock</source>
+            <translation>Сваки екран добија Старт, Приказ задатака, ваше апликације и сат</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>
