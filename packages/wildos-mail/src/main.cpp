@@ -15,7 +15,10 @@
 #include <QUuid>
 #include <QProcessEnvironment>
 
+#include <memory>
+
 #include "accounts.h"
+#include "dataservice.h"
 #include "googlesignin.h"
 #include "mailengine.h"
 #include "notifier.h"
@@ -309,8 +312,12 @@ void openWindow(const QStringList &arguments)
 
 // wildos-mail --background: no window; watches every account's Inbox and
 // shows the same new mail notifications as the open window, from sign-in
-// and whenever Mail's window closes, until the window opens again.
-int runBackground(int argc, char *argv[])
+// and whenever Mail's window closes, until the window opens again. It also
+// answers other programs' questions about mail, events, contacts and tasks
+// (DataService). --data starts it for those questions alone, when D-Bus is
+// asked for org.wildos.Mail.Data and no copy of Mail is running; it then
+// shows notifications only if they're wanted in the background.
+int runBackground(int argc, char *argv[], bool forData)
 {
     // Nothing is drawn; the notification server shows the notifications.
     qputenv("QT_QPA_PLATFORM", "offscreen");
@@ -319,7 +326,8 @@ int runBackground(int argc, char *argv[])
     app.setOrganizationDomain(QStringLiteral("wildos.io"));
     app.setDesktopFileName(QStringLiteral("org.wildos.mail"));
     QDBusConnection bus = QDBusConnection::sessionBus();
-    if (!bus.isConnected() || registered(serviceName) || registered(backgroundService) || !backgroundWanted()) {
+    const bool notify = backgroundWanted();
+    if (!bus.isConnected() || registered(serviceName) || registered(backgroundService) || (!notify && !forData)) {
         return 0;
     }
     bus.registerObject(backgroundPath, new BackgroundRemote(&app), QDBusConnection::ExportScriptableSlots);
@@ -329,10 +337,15 @@ int runBackground(int argc, char *argv[])
     // Mail's window started some other way: it has the accounts now.
     QDBusServiceWatcher watcher(serviceName, bus, QDBusServiceWatcher::WatchForRegistration);
     QObject::connect(&watcher, &QDBusServiceWatcher::serviceRegistered, &app, &QCoreApplication::quit);
-    Notifier notifier;
-    QObject::connect(&notifier, &Notifier::openRequested, &app, [](const QString &key) {
-        openWindow({QStringLiteral("--message"), key});
-    });
+    DataService data(&app);
+    data.publish(false);
+    std::unique_ptr<Notifier> notifier;
+    if (notify) {
+        notifier = std::make_unique<Notifier>();
+        QObject::connect(notifier.get(), &Notifier::openRequested, &app, [](const QString &key) {
+            openWindow({QStringLiteral("--message"), key});
+        });
+    }
     // New mail is noticed in the Inbox view, as in the window.
     MailEngine::instance()->openFolder({}, QStringLiteral("inbox"));
     // At sign-in the network is often still coming up and the first tries
@@ -476,8 +489,8 @@ int main(int argc, char *argv[])
         if (qstrcmp(argv[i], "--reminders") == 0) {
             return runReminders(argc, argv);
         }
-        if (qstrcmp(argv[i], "--background") == 0) {
-            return runBackground(argc, argv);
+        if (qstrcmp(argv[i], "--background") == 0 || qstrcmp(argv[i], "--data") == 0) {
+            return runBackground(argc, argv, qstrcmp(argv[i], "--data") == 0);
         }
         if (qstrcmp(argv[i], "--new-window") == 0) {
             return runCalendar(argc, argv);
@@ -581,6 +594,7 @@ int main(int argc, char *argv[])
     if (bus.isConnected()) {
         bus.registerObject(objectPath, remote, QDBusConnection::ExportScriptableSlots);
         bus.registerService(serviceName);
+        (new DataService(&engine))->publish(true);
     }
     if (!arg.isEmpty()) {
         remote->open(arg);

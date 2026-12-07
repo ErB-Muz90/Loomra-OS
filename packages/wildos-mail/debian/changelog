@@ -1,3 +1,13 @@
+wildos-mail (0.2.31) trixie; urgency=medium
+
+  * Other programs on this PC, such as an assistant, can read and search
+    mail, send it, and see and change events, contacts and tasks without
+    Mail's window open (org.wildos.Mail.Data on the session bus).
+  * Calendar's own copy for these questions never moves the days the
+    Calendar window is showing.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 07 Dec 2026 19:23:15 +0000
+
 wildos-mail (0.2.30) trixie; urgency=medium
 
   * Mail shows the folders and the mail kept on this PC the moment it opens,

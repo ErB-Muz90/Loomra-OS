@@ -14,6 +14,8 @@
 class MessageView : public QObject
 {
     Q_OBJECT
+    // Hands the same data to other programs on this PC (dataservice.cpp).
+    friend class DataService;
     QML_ELEMENT
 
     Q_PROPERTY(QString key READ key WRITE setKey NOTIFY keyChanged)

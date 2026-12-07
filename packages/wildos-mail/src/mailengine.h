@@ -51,6 +51,8 @@ struct Transfer {
 class MailEngine : public QObject
 {
     Q_OBJECT
+    // Hands the same data to other programs on this PC (dataservice.cpp).
+    friend class DataService;
     QML_ELEMENT
     QML_SINGLETON
 

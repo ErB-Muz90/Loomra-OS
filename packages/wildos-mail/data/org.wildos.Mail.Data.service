@@ -1,0 +1,3 @@
+[D-BUS Service]
+Name=org.wildos.Mail.Data
+Exec=/usr/bin/wildos-mail --data

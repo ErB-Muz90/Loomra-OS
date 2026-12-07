@@ -30,6 +30,8 @@ class QJSEngine;
 class CalendarEngine : public QObject
 {
     Q_OBJECT
+    // Hands the same data to other programs on this PC (dataservice.cpp).
+    friend class DataService;
     QML_ELEMENT
     QML_SINGLETON
 
@@ -233,6 +235,14 @@ Q_SIGNALS:
 
 private:
     explicit CalendarEngine(QObject *parent = nullptr);
+
+    // What an asynchronous call made for this engine carries to its answer:
+    // Mail's data service keeps a calendar engine of its own beside the
+    // window's (dataservice.cpp).
+    struct Pending {
+        CalendarEngine *self;
+        QString uid;
+    };
 
     struct Instance {
         QString key;

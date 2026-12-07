@@ -392,17 +392,18 @@ void CalendarEngine::connectClient(ESource *source)
 {
     const QString uid = str(e_source_get_uid(source));
     m_clients.insert(uid, nullptr);
-    auto *pending = new QString(uid);
+    auto *pending = new Pending{this, uid};
     e_cal_client_connect(source, E_CAL_CLIENT_SOURCE_TYPE_EVENTS, 30, m_cancel, &CalendarEngine::onClientConnected, pending);
 }
 
 void CalendarEngine::onClientConnected(GObject *, GAsyncResult *result, gpointer data)
 {
-    const QString uid = *static_cast<QString *>(data);
-    delete static_cast<QString *>(data);
+    const Pending pending = *static_cast<Pending *>(data);
+    delete static_cast<Pending *>(data);
+    const QString &uid = pending.uid;
     GError *error = nullptr;
     EClient *client = e_cal_client_connect_finish(result, &error);
-    CalendarEngine *self = instance();
+    CalendarEngine *self = pending.self;
     if (!client) {
         if (!g_error_matches(error, G_IO_ERROR, G_IO_ERROR_CANCELLED)) {
             qCWarning(calendarLog) << "couldn't open calendar" << uid << (error ? error->message : "");
@@ -455,21 +456,22 @@ void CalendarEngine::startView(const QString &uid)
     const QDateTime from(m_from, QTime(0, 0), m_zone);
     const QDateTime to(m_to, QTime(0, 0), m_zone);
     const QString sexp = QStringLiteral("(occur-in-time-range? (make-time \"%1\") (make-time \"%2\"))").arg(isoUtc(from), isoUtc(to));
-    auto *pending = new QString(uid);
+    auto *pending = new Pending{this, uid};
     e_cal_client_get_view(client, sexp.toUtf8().constData(), m_cancel, &CalendarEngine::onViewReady, pending);
 }
 
 void CalendarEngine::onViewReady(GObject *object, GAsyncResult *result, gpointer data)
 {
-    const QString uid = *static_cast<QString *>(data);
-    delete static_cast<QString *>(data);
+    const Pending pending = *static_cast<Pending *>(data);
+    delete static_cast<Pending *>(data);
+    const QString &uid = pending.uid;
     ECalClientView *view = nullptr;
     GError *error = nullptr;
     if (!e_cal_client_get_view_finish(E_CAL_CLIENT(object), result, &view, &error)) {
         g_clear_error(&error);
         return;
     }
-    CalendarEngine *self = instance();
+    CalendarEngine *self = pending.self;
     if (!self->m_clients.value(uid)) {
         g_object_unref(view);
         return;
@@ -1839,10 +1841,10 @@ void CalendarEngine::startRefresh(EClient *client)
         m_syncHold.start();
         Q_EMIT syncingChanged();
     }
-    e_client_refresh(client, m_cancel, &CalendarEngine::onRefreshed, nullptr);
+    e_client_refresh(client, m_cancel, &CalendarEngine::onRefreshed, this);
 }
 
-void CalendarEngine::onRefreshed(GObject *object, GAsyncResult *result, gpointer)
+void CalendarEngine::onRefreshed(GObject *object, GAsyncResult *result, gpointer data)
 {
     GError *error = nullptr;
     e_client_refresh_finish(E_CLIENT(object), result, &error);
@@ -1851,7 +1853,7 @@ void CalendarEngine::onRefreshed(GObject *object, GAsyncResult *result, gpointer
     if (cancelled) {
         return;
     }
-    CalendarEngine *self = instance();
+    auto *self = static_cast<CalendarEngine *>(data);
     if (--self->m_syncing == 0) {
         Q_EMIT self->syncingChanged();
     }
