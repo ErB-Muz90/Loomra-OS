@@ -37,7 +37,8 @@ class WakeSpy;
 // window either, games included, which do not always ask. Any key, click,
 // scroll, touch or real pointer movement stops it, and that input goes no
 // further. With "ask for my password" on, the screen locks first, so the
-// lock screen is what comes back.
+// lock screen is what comes back. It runs over the lock screen too, after
+// the same wait, as Windows' screen saver does.
 //
 // While the screens are off it draws nothing; on battery it draws fewer
 // frames. Settings' Preview button runs it on D-Bus.

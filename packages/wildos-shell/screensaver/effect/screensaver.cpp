@@ -107,10 +107,11 @@ ScreenSaverEffect::ScreenSaverEffect()
     m_lockFallback.setInterval(lockWaitMs);
     connect(&m_lockFallback, &QTimer::timeout, this, &ScreenSaverEffect::finish);
 
-    // The lock screen comes up on its own too (after its own wait, or the
-    // lid closing): it takes over from the saver.
+    // The saver goes once the lock screen its own wake asked for is up. A
+    // lock that comes up on its own (its own wait) leaves it running, as on
+    // Windows, where the screen saver's wait counts locked or not.
     connect(KWin::effects, &KWin::EffectsHandler::screenLockingChanged, this, [this](bool locked) {
-        if (locked && isRunning()) {
+        if (locked && isRunning() && m_locking) {
             finish();
         }
     });
@@ -182,12 +183,17 @@ void ScreenSaverEffect::becameIdle()
     tryStart();
 }
 
-// Not over the lock screen or a full screen window (a video, a game), and
-// not while another full screen effect such as Overview is open.
+// Not over a full screen window (a video, a game), and not while another
+// full screen effect such as Overview is open. Over the lock screen it does
+// run, after the same wait (D169); what the locked desktop holds behind it
+// doesn't count then.
 bool ScreenSaverEffect::blocked() const
 {
-    if (KWin::effects->isScreenLocked() || KWin::effects->hasActiveFullScreenEffect()) {
+    if (KWin::effects->hasActiveFullScreenEffect()) {
         return true;
+    }
+    if (KWin::effects->isScreenLocked()) {
+        return false;
     }
     const auto windows = KWin::effects->stackingOrder();
     for (KWin::EffectWindow *window : windows) {
@@ -264,7 +270,7 @@ void ScreenSaverEffect::wake()
         KWin::input()->uninstallInputEventSpy(m_spy.get());
         QMetaObject::invokeMethod(this, [spy = m_spy.release()]() { delete spy; }, Qt::QueuedConnection);
     }
-    if (m_askPassword && m_previewSaver.isEmpty()) {
+    if (m_askPassword && m_previewSaver.isEmpty() && !KWin::effects->isScreenLocked()) {
         // The lock screen comes up over the saver; it goes when the lock
         // screen is there (screenLockingChanged), so the desktop never shows.
         m_locking = true;

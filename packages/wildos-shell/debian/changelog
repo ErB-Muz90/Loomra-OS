@@ -1,3 +1,10 @@
+wildos-shell (0.1.76) trixie; urgency=medium
+
+  * The screen saver also comes on while the PC is locked, after the same
+    wait, as on Windows.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 07 Dec 2026 17:30:00 +0000
+
 wildos-shell (0.1.75) trixie; urgency=medium
 
   * Screen savers drawn with shaders (Aurora, Mist, Hive, Warp, Matrix,
