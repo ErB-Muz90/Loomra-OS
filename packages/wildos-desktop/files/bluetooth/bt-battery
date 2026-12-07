@@ -1,0 +1,224 @@
+#!/usr/bin/python3
+# Hands the battery level of Bluetooth devices that report it only to the
+# kernel (classic HID: Apple trackpads, mice and keyboards, game pads) to
+# BlueZ as a battery provider. BlueZ then shows it as Battery1 on the
+# device, so every battery readout (quick settings, Settings, Sound, apps)
+# sees it the same way as headphones. Devices with no battery report
+# nothing and are left alone. Started by udev when such a battery appears;
+# exits once none are left.
+
+import os
+import re
+import sys
+
+import dbus
+import dbus.service
+from dbus.mainloop.glib import DBusGMainLoop
+from gi.repository import GLib
+
+SUPPLIES = "/sys/class/power_supply"
+ROOT = "/org/wildos/battery"
+PROVIDER = "org.bluez.BatteryProvider1"
+POLL_SECONDS = 60
+ADDRESS = re.compile(r"^[0-9a-f]{2}(:[0-9a-f]{2}){5}$", re.I)
+
+# Some drivers give only a rough level, not a percentage.
+LEVELS = {"Full": 100, "High": 80, "Normal": 50, "Low": 20, "Critical": 5}
+
+
+def read(path):
+    try:
+        with open(path) as f:
+            return f.read().strip()
+    except OSError:
+        return None
+
+
+def bluetooth_address(supply):
+    """The address of the Bluetooth HID device a power supply belongs to."""
+    path = os.path.realpath(os.path.join(SUPPLIES, supply, "device"))
+    while path != "/":
+        fields = {}
+        for line in (read(os.path.join(path, "uevent")) or "").splitlines():
+            key, _, value = line.partition("=")
+            fields[key] = value
+        if "HID_ID" in fields:
+            if not fields["HID_ID"].startswith("0005:"):
+                return None
+            uniq = fields.get("HID_UNIQ", "")
+            return uniq.upper() if ADDRESS.match(uniq) else None
+        path = os.path.dirname(path)
+    return None
+
+
+def percentage(supply):
+    base = os.path.join(SUPPLIES, supply)
+    if read(os.path.join(base, "scope")) not in (None, "Device"):
+        return None
+    value = read(os.path.join(base, "capacity"))
+    if value is not None and value.isdigit():
+        return max(0, min(100, int(value)))
+    return LEVELS.get(read(os.path.join(base, "capacity_level")) or "")
+
+
+def kernel_batteries():
+    found = {}
+    try:
+        names = os.listdir(SUPPLIES)
+    except OSError:
+        return found
+    for supply in names:
+        address = bluetooth_address(supply)
+        if address is None:
+            continue
+        level = percentage(supply)
+        if level is not None:
+            found[address] = level
+    return found
+
+
+class Battery(dbus.service.Object):
+    def __init__(self, bus, path, device, level):
+        super().__init__(bus, path)
+        self.path = path
+        self.props = {
+            "Device": dbus.ObjectPath(device),
+            "Percentage": dbus.Byte(level),
+            "Source": dbus.String("Wild OS"),
+        }
+
+    def set_level(self, level):
+        if int(self.props["Percentage"]) == level:
+            return
+        self.props["Percentage"] = dbus.Byte(level)
+        self.PropertiesChanged(PROVIDER, {"Percentage": dbus.Byte(level)}, [])
+
+    @dbus.service.method(dbus.PROPERTIES_IFACE, in_signature="ss", out_signature="v")
+    def Get(self, interface, name):
+        return self.props[name]
+
+    @dbus.service.method(dbus.PROPERTIES_IFACE, in_signature="s", out_signature="a{sv}")
+    def GetAll(self, interface):
+        return self.props if interface == PROVIDER else {}
+
+    @dbus.service.signal(dbus.PROPERTIES_IFACE, signature="sa{sv}as")
+    def PropertiesChanged(self, interface, changed, invalidated):
+        pass
+
+
+class Provider(dbus.service.Object):
+    def __init__(self, bus):
+        super().__init__(bus, ROOT)
+        self.bus = bus
+        self.batteries = {}
+        self.registered = set()
+
+    @dbus.service.method("org.freedesktop.DBus.ObjectManager", out_signature="a{oa{sa{sv}}}")
+    def GetManagedObjects(self):
+        return {b.path: {PROVIDER: b.props} for b in self.batteries.values()}
+
+    @dbus.service.signal("org.freedesktop.DBus.ObjectManager", signature="oa{sa{sv}}")
+    def InterfacesAdded(self, path, interfaces):
+        pass
+
+    @dbus.service.signal("org.freedesktop.DBus.ObjectManager", signature="oas")
+    def InterfacesRemoved(self, path, interfaces):
+        pass
+
+    def bluez_objects(self):
+        try:
+            manager = dbus.Interface(self.bus.get_object("org.bluez", "/"),
+                                     "org.freedesktop.DBus.ObjectManager")
+            return manager.GetManagedObjects()
+        except dbus.DBusException:
+            return {}
+
+    def register(self, objects):
+        for path, interfaces in objects.items():
+            if "org.bluez.BatteryProviderManager1" in interfaces and path not in self.registered:
+                try:
+                    dbus.Interface(self.bus.get_object("org.bluez", path),
+                                   "org.bluez.BatteryProviderManager1").RegisterBatteryProvider(
+                                       dbus.ObjectPath(ROOT))
+                    self.registered.add(path)
+                except dbus.DBusException as e:
+                    print(f"{path}: {e.get_dbus_message()}", file=sys.stderr)
+
+    def refresh(self):
+        objects = self.bluez_objects()
+        self.register(objects)
+        devices = {}
+        for path, interfaces in objects.items():
+            device = interfaces.get("org.bluez.Device1")
+            # Bluetooth LE devices with a battery service already have
+            # BlueZ's own Battery1 once their services are resolved; never
+            # get in ahead of it.
+            if device and device.get("Connected") and device.get("ServicesResolved"):
+                address = str(device.get("Address", "")).upper()
+                own = "org.bluez.Battery1" in interfaces and address not in self.batteries
+                devices[address] = (path, own)
+
+        levels = kernel_batteries()
+        for address, level in levels.items():
+            if address not in devices:
+                continue
+            device, own = devices[address]
+            battery = self.batteries.get(address)
+            if battery is not None:
+                battery.set_level(level)
+            elif not own:
+                path = f"{ROOT}/dev_{address.replace(':', '_')}"
+                battery = Battery(self.bus, path, device, level)
+                self.batteries[address] = battery
+                self.InterfacesAdded(path, {PROVIDER: battery.props})
+
+        for address in list(self.batteries):
+            if address not in levels or address not in devices:
+                battery = self.batteries.pop(address)
+                self.InterfacesRemoved(battery.path, [PROVIDER])
+                battery.remove_from_connection()
+
+        return bool(levels)
+
+
+def main():
+    DBusGMainLoop(set_as_default=True)
+    bus = dbus.SystemBus()
+    provider = Provider(bus)
+    loop = GLib.MainLoop()
+
+    def tick():
+        if not provider.refresh():
+            loop.quit()
+            return False
+        return True
+
+    # bluetoothd restarting forgets every provider.
+    def owner_changed(name, old, new):
+        if new:
+            provider.registered.clear()
+            for battery in provider.batteries.values():
+                battery.remove_from_connection()
+            provider.batteries.clear()
+            GLib.timeout_add_seconds(2, lambda: provider.refresh() and False)
+
+    bus.add_signal_receiver(owner_changed, "NameOwnerChanged", "org.freedesktop.DBus",
+                            arg0="org.bluez")
+    # A device connecting while this runs shows its battery straight away
+    # rather than at the next poll; the kernel supply can land a moment
+    # after BlueZ says Connected.
+    def device_changed(interface, changed, invalidated):
+        if interface == "org.bluez.Device1" and "Connected" in changed:
+            GLib.timeout_add_seconds(3, lambda: provider.refresh() and False)
+
+    bus.add_signal_receiver(device_changed, "PropertiesChanged", dbus.PROPERTIES_IFACE,
+                            "org.bluez")
+
+    if not tick():
+        return
+    GLib.timeout_add_seconds(POLL_SECONDS, tick)
+    loop.run()
+
+
+if __name__ == "__main__":
+    main()

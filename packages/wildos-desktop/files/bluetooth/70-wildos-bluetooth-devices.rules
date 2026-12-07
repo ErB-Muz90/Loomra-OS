@@ -1,0 +1,6 @@
+# Bluetooth devices that report their battery only to the kernel: hand it
+# to BlueZ so it shows like any other Bluetooth battery.
+SUBSYSTEM=="power_supply", ACTION=="add", ENV{POWER_SUPPLY_SCOPE}=="Device", TAG+="systemd", ENV{SYSTEMD_WANTS}+="wildos-bt-battery.service"
+
+# Magic Trackpad 2: program the haptic click each time it connects.
+SUBSYSTEM=="hidraw", ACTION=="add", DRIVERS=="magicmouse", TAG+="systemd", ENV{SYSTEMD_WANTS}+="wildos-trackpad-haptics@%k.service"

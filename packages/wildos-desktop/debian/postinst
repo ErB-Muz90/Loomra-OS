@@ -44,6 +44,12 @@ if [ "$1" = "configure" ]; then
     # Brave's graphics setting for this card now, not only from the next
     # start-up.
     /usr/libexec/wildos/brave-gpu-policy || true
+    # Bluetooth batteries and the trackpad click for devices already
+    # connected, not only from the next time they connect.
+    if [ -d /run/udev ]; then
+        udevadm control --reload || true
+        udevadm trigger --action=add --subsystem-match=power_supply --subsystem-match=hidraw || true
+    fi
 fi
 
 #DEBHELPER#

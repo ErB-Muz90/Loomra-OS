@@ -77,6 +77,9 @@ Depends:
 # brought it in before). fuse3 already gives them fusermount.
  libfuse2t64,
  python3,
+# Bluetooth battery levels handed to BlueZ (files/bluetooth/bt-battery).
+ python3-dbus,
+ python3-gi,
  xdg-user-dirs,
 # Shows the PC's details in a terminal, handy when diagnosing a problem.
  fastfetch,

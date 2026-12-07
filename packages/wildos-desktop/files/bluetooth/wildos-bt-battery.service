@@ -1,0 +1,15 @@
+[Unit]
+Description=Battery level of Bluetooth mice, keyboards, trackpads and game pads
+After=bluetooth.service
+Requisite=bluetooth.service
+
+[Service]
+Type=simple
+ExecStart=/usr/libexec/wildos/bt-battery
+Restart=on-failure
+RestartSec=5
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateNetwork=yes
+NoNewPrivileges=yes

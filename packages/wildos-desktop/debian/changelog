@@ -1,3 +1,11 @@
+wildos-desktop (0.1.60) trixie; urgency=medium
+
+  * Bluetooth mice, keyboards, trackpads and game pads show their battery
+    level like headphones do.
+  * The Magic Trackpad clicks with the same haptic feel as on a Mac.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 07 Dec 2026 18:30:00 +0000
+
 wildos-desktop (0.1.59) trixie; urgency=medium
 
   * KDE Connect can be installed from the Store again.

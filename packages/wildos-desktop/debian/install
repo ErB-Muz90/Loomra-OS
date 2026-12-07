@@ -39,3 +39,8 @@ files/sddm-display usr/libexec/wildos/
 files/systemd/sddm.service.d/wildos-display.conf usr/lib/systemd/system/sddm.service.d/
 files/brave/brave-gtk-theme usr/libexec/wildos/
 files/autostart/wildos-brave-gtk-theme.desktop etc/xdg/autostart/
+files/bluetooth/bt-battery usr/libexec/wildos/
+files/bluetooth/trackpad-haptics usr/libexec/wildos/
+files/bluetooth/wildos-bt-battery.service usr/lib/systemd/system/
+files/bluetooth/wildos-trackpad-haptics@.service usr/lib/systemd/system/
+files/bluetooth/70-wildos-bluetooth-devices.rules usr/lib/udev/rules.d/

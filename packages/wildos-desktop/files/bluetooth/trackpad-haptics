@@ -1,0 +1,97 @@
+#!/usr/bin/python3
+# Gives an Apple Magic Trackpad 2 the click and release feel macOS sets on
+# it. The trackpad has no moving button: its click is a haptic pulse with a
+# strength the host programs, and with nothing programmed it can feel dead.
+# Run by udev for each magicmouse hidraw node; anything else is ignored.
+#
+# Reports and macOS values are reverse-engineered (Linux Magic Trackpad 2
+# driver issue 28; the hid-magicmouse haptic_click patch for USB).
+
+import fcntl
+import os
+import sys
+import time
+
+# macOS Trackpad > Click: click bytes, release bytes.
+STRENGTHS = {
+    "light": ((0x15, 0x04, 0x04), (0x10, 0x00, 0x00)),
+    "medium": ((0x17, 0x06, 0x06), (0x14, 0x00, 0x00)),
+    "firm": ((0x1E, 0x08, 0x08), (0x18, 0x02, 0x02)),
+}
+SETTING = "/etc/wildos/trackpad-click"
+
+TEMPLATE = [0x00, 0x01, 0x00, 0x78, 0x02, 0x00, 0x24, 0x30, 0x06, 0x01, 0x00, 0x18, 0x48, 0x13]
+CLICK, RELEASE = 0x22, 0x23
+
+BLUETOOTH_IDS = {"0000004C:00000265", "0000004C:00000324"}
+USB_IDS = {"000005AC:00000265", "000005AC:00000324"}
+
+
+def report(report_id, values):
+    buf = list(TEMPLATE)
+    buf[0] = report_id
+    buf[2], buf[5], buf[10] = values
+    return bytes(buf)
+
+
+def set_feature(fd, data):
+    # HIDIOCSFEATURE(len)
+    request = (3 << 30) | (len(data) << 16) | (ord("H") << 8) | 0x06
+    fcntl.ioctl(fd, request, bytearray(data))
+
+
+def hid_fields(node):
+    fields = {}
+    with open(f"/sys/class/hidraw/{node}/device/uevent") as f:
+        for line in f:
+            key, _, value = line.strip().partition("=")
+            fields[key] = value
+    return fields
+
+
+def main():
+    node = os.path.basename(sys.argv[1]) if len(sys.argv) > 1 else ""
+    if not node.startswith("hidraw"):
+        sys.exit("usage: trackpad-haptics hidrawN")
+
+    fields = hid_fields(node)
+    bus, _, ids = fields.get("HID_ID", "").partition(":")
+    if bus == "0005" and ids in BLUETOOTH_IDS:
+        prefix = b"\xf2"
+    elif bus == "0003" and ids in USB_IDS:
+        # Over USB only the interface that takes the haptic output report
+        # (0x53) accepts these.
+        with open(f"/sys/class/hidraw/{node}/device/report_descriptor", "rb") as f:
+            if b"\x85\x53" not in f.read():
+                return
+        prefix = b""
+    else:
+        return
+
+    try:
+        with open(SETTING) as f:
+            strength = f.read().strip().lower()
+    except OSError:
+        strength = "medium"
+    click, release = STRENGTHS.get(strength, STRENGTHS["medium"])
+
+    # The driver puts the trackpad into multitouch mode as it binds; let
+    # that land first.
+    time.sleep(1)
+    fd = os.open(f"/dev/{node}", os.O_RDWR)
+    try:
+        for attempt in range(3):
+            try:
+                set_feature(fd, prefix + report(CLICK, click))
+                set_feature(fd, prefix + report(RELEASE, release))
+                return
+            except OSError:
+                if attempt == 2:
+                    raise
+                time.sleep(1)
+    finally:
+        os.close(fd)
+
+
+if __name__ == "__main__":
+    main()
