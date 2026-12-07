@@ -18,6 +18,12 @@ New-Item -ItemType Directory -Force -Path $state | Out-Null
 Start-Transcript -Path "$state\setup.log" -Append | Out-Null
 $settings = Get-Content "$here\settings.json" -Raw | ConvertFrom-Json
 $drive = $settings.drive
+# Windows mode on the Windows that was already on this PC (winmode/existing.py):
+# setup runs as SYSTEM with nobody signed in, and changes only what Windows
+# mode needs to reach it. That Windows still starts on the PC's own hardware
+# too, so its accounts, look, start-up programs, folders and update settings
+# stay exactly as their owner left them.
+$existing = [bool]$settings.existing
 Remove-Item "$state\ready.json" -ErrorAction SilentlyContinue
 
 function Stage($name, $status, $detail) {
@@ -120,6 +126,22 @@ Step 'wild-guest' $true {
     Start-Service WildGuest
 }
 
+# The virtual PC's disk moves from SATA to virtio once setup is done
+# (Setup.finish). Windows only starts from a disk whose driver starts with
+# it, and the virtio storage driver was installed for the spare disk setup
+# adds, so it is set to start at boot. On the PC's own hardware it finds no
+# disk and does nothing.
+Step 'existing-disk' $true {
+    if (-not $existing) { return }
+    $svc = 'HKLM:\SYSTEM\CurrentControlSet\Services\viostor'
+    if (-not (Test-Path $svc)) {
+        $inf = Get-ChildItem "$(Find-Cd 'virtio-win-guest-tools.exe')viostor\w11\amd64\viostor.inf"
+        pnputil.exe /add-driver $inf.FullName /install | Out-Null
+    }
+    if (-not (Test-Path $svc)) { throw 'the virtio storage driver is not installed' }
+    Set-Value $svc 'Start' 0
+}
+
 # 3. Remote Desktop for RemoteApp: unlisted programs allowed, Network Level
 # Authentication required, and reachable only from the Wild OS host.
 Step 'remote-desktop' $true {
@@ -157,6 +179,7 @@ Step 'remote-desktop' $true {
 # The account must never expire or sign in on its own: an open console
 # session would be taken over by the first RemoteApp connection.
 Step 'account' $true {
+    if ($existing) { return }
     Set-LocalUser -Name $settings.account -PasswordNeverExpires $true
     $wl = 'HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon'
     Set-Value $wl 'AutoAdminLogon' '0' 'String'
@@ -166,6 +189,7 @@ Step 'account' $true {
 # 3. Speed and privacy, per user. The machine-wide policies, services, tasks
 # and apps are tune.ps1's, which keeps them in place after setup too.
 Step 'tuning' $false {
+    if ($existing) { return }
     Set-Value 'HKCU:\Software\Policies\Microsoft\Windows\Explorer' 'DisableSearchBoxSuggestions' 1
     Set-Value 'HKCU:\Software\Policies\Microsoft\Windows\WindowsCopilot' 'TurnOffWindowsCopilot' 1
     Set-Value 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Search' 'BingSearchEnabled' 0
@@ -197,6 +221,7 @@ Step 'tuning' $false {
 # feature updates held at the release Setup installed, so Wild OS can test
 # one before it arrives.
 Step 'updates' $false {
+    if ($existing) { return }
     $release = (Get-ItemProperty 'HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion').DisplayVersion
     $wu = 'HKLM:\SOFTWARE\Policies\Microsoft\Windows\WindowsUpdate'
     Set-Value $wu 'TargetReleaseVersion' 1
@@ -213,6 +238,7 @@ Step 'updates' $false {
 # The drive only exists while a RemoteApp connection is open (wild-guest maps
 # it on connect), and none is open during setup, so nothing here may touch it.
 Step 'known-folders' $true {
+    if ($existing) { return }
     $usf = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders'
     $map = [ordered]@{
         'Documents' = @('Personal', '{F42EE2D3-909F-4907-8871-4C22FC0BF756}')
@@ -231,6 +257,7 @@ Step 'known-folders' $true {
 # values can be set before Office exists. wild-guest makes the AutoRecover
 # folder once the drive is mapped.
 Step 'office-policies' $false {
+    if ($existing) { return }
     $autorecover = "$($drive):\Documents\.autorecover"
     $op = 'HKCU:\Software\Policies\Microsoft\Office\16.0'
     Set-Value "$op\Common\General" 'PreferCloudSaveLocations' 0
@@ -264,6 +291,7 @@ Step 'office-policies' $false {
 # that Windows mode does not need, so a cold app has the whole machine.
 # tune.ps1 does the machine-wide part and stays behind to keep it so.
 Step 'startup-trim' $false {
+    if ($existing) { return }
     foreach ($run in 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Run', 'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Run') {
         $values = Get-Item $run -ErrorAction SilentlyContinue
         if ($values) {
@@ -278,12 +306,14 @@ Step 'startup-trim' $false {
 # OpenGL past 1.1 for the programs that need it (opengl.ps1 says why). Not
 # critical: without it Windows mode works and only those programs fail.
 Step 'opengl' $false {
+    if ($existing) { return }
     & "$here\opengl.ps1"
 }
 
 # 8. Wild OS's light or dark look and accent colour (brief 5.4 step 8):
 # wild-guest applies theme.json in each session and keeps it up to date.
 Step 'theme' $false {
+    if ($existing) { return }
     if ($settings.theme) {
         $settings.theme | ConvertTo-Json -Compress | Set-Content -Encoding UTF8 "$state\theme.json"
         $p = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Themes\Personalize'
@@ -324,6 +354,11 @@ $cv = Get-ItemProperty 'HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion'
     $principal = New-ScheduledTaskPrincipal -UserId 'SYSTEM' -LogonType ServiceAccount -RunLevel Highest
     $taskSettings = New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -ExecutionTimeLimit (New-TimeSpan -Minutes 10)
     Register-ScheduledTask -TaskName 'Wild OS ready' -Action $action -Trigger $trigger -Principal $principal -Settings $taskSettings -Force | Out-Null
+}
+
+if ($existing) {
+    sc.exe delete WildOSAdopt | Out-Null
+    Remove-Item "$state\adopt.ps1" -Force -ErrorAction SilentlyContinue
 }
 
 Stage 'reboot' 'running' 'restarting to finish'

@@ -45,3 +45,5 @@ data/system/wildos-winmode-setup-resume.service usr/lib/systemd/system
 data/org.wildos.winmode.desktop usr/share/applications
 data/org.wildos.winmode.shortcut.desktop usr/share/applications
 data/kwin/org.wildos.winmode.dialogs usr/share/kwin/scripts
+winmode/existing.py usr/lib/wildos/winmode/winmode
+data/libvirt/wildos-winmode etc/libvirt/hooks/qemu.d

@@ -432,6 +432,90 @@
             <source>Back</source>
             <translation>Atgal</translation>
         </message>
+        <message>
+            <source>Windows</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The Windows on this PC is hibernated. Start it, choose Restart, then come back to use it here.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The Windows on this PC is Windows Home, which can't show its apps here. A new copy can.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>A new copy</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The Windows on this PC</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Your Windows account</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Windows apps open as this account</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Password for %1</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Windows password</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Intel built-in graphics</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>graphics card</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Graphics for Windows</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Windows draws on the processor, as without a graphics device.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Give Windows the %1</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Your Microsoft account's password, not your PIN. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The one you sign in to Windows with. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>PcCheck</name>

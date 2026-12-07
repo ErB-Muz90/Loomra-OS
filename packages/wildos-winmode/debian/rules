@@ -29,3 +29,8 @@ override_dh_auto_install:
 
 override_dh_auto_clean:
 	rm -rf build
+
+# libvirt only runs a hook that is executable.
+override_dh_fixperms:
+	dh_fixperms
+	chmod 755 debian/wildos-winmode/etc/libvirt/hooks/qemu.d/wildos-winmode

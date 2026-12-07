@@ -1,3 +1,11 @@
+wildos-winmode (0.3.40) trixie; urgency=medium
+
+  * Windows mode can use the Windows already on this PC, with its apps,
+    files and settings, instead of a new copy. Its partition is Windows'
+    own while Windows runs and goes back to Wild OS when it shuts down.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 07 Dec 2026 21:00:00 +0000
+
 wildos-winmode (0.3.39) trixie; urgency=medium
 
   * Settings > Windows mode shows Graphics for Windows, and a choice made

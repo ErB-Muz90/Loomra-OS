@@ -22,6 +22,13 @@ Page {
 
     readonly property string editionName: Setup.edition === "pro" ? "Windows 11 Pro" : Setup.edition === "home" ? qsTr("Windows 11 Home") : ""
     readonly property bool keyChosen: Setup.licenceChoice === "key"
+    // The Windows already on this PC, used as it is (winmode/existing.py).
+    readonly property var found: Setup.existingWindows.length > 0 ? Setup.existingWindows[0] : null
+    readonly property bool existingChosen: Setup.windowsSource === "existing"
+    readonly property var accounts: page.found ? page.found.accounts : []
+    // Signs in with a PIN, which Remote Desktop can't use.
+    readonly property bool microsoftAccount: page.found && page.found.microsoft
+        ? page.found.microsoft.indexOf(Setup.existingAccount) >= 0 : false
 
     // Setup.folders are the names Windows mode keeps them by; shown in
     // the language chosen in Settings.
@@ -49,6 +56,64 @@ Page {
 
             OptionRow {
                 width: parent.width
+                visible: page.found !== null
+                title: qsTr("Windows")
+                description: {
+                    if (!Setup.existingUsable) {
+                        return page.found && page.found.hibernated
+                            ? qsTr("The Windows on this PC is hibernated. Start it, choose Restart, then come back to use it here.")
+                            : qsTr("The Windows on this PC is Windows Home, which can't show its apps here. A new copy can.");
+                    }
+                    return page.existingChosen
+                        ? qsTr("Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.")
+                        : qsTr("A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.");
+                }
+
+                UI.ComboBox {
+                    Accessible.name: qsTr("Windows")
+                    model: [{ value: "new", text: qsTr("A new copy") }]
+                        .concat(Setup.existingUsable ? [{ value: "existing", text: qsTr("The Windows on this PC") }] : [])
+                    currentIndex: Math.max(0, model.findIndex(o => o.value === Setup.windowsSource))
+                    onActivated: Setup.windowsSource = currentValue
+                }
+            }
+
+            OptionRow {
+                width: parent.width
+                visible: page.existingChosen && page.accounts.length > 1
+                title: qsTr("Your Windows account")
+                description: qsTr("Windows apps open as this account")
+                leading: Item {}
+
+                UI.ComboBox {
+                    Accessible.name: qsTr("Your Windows account")
+                    model: page.accounts
+                    currentIndex: Math.max(0, page.accounts.indexOf(Setup.existingAccount))
+                    onActivated: Setup.existingAccount = currentValue
+                }
+            }
+
+            OptionRow {
+                width: parent.width
+                visible: page.existingChosen
+                title: qsTr("Password for %1").arg(Setup.existingAccount)
+                description: page.microsoftAccount
+                    ? qsTr("Your Microsoft account's password, not your PIN. Leave it empty if Windows signs you in without one. Windows mode never changes it.")
+                    : qsTr("The one you sign in to Windows with. Leave it empty if Windows signs you in without one. Windows mode never changes it.")
+                leading: Item {}
+
+                UI.TextField {
+                    implicitWidth: 260
+                    revealable: true
+                    accessibleName: qsTr("Windows password")
+                    text: Setup.existingPassword
+                    onTextChanged: if (Setup.existingPassword !== text) Setup.existingPassword = text
+                }
+            }
+
+            OptionRow {
+                width: parent.width
+                visible: !page.existingChosen
                 title: qsTr("Windows licence")
                 description: {
                     if (Setup.firmwareUsable) {
@@ -72,7 +137,7 @@ Page {
 
             OptionRow {
                 width: parent.width
-                visible: page.keyChosen
+                visible: page.keyChosen && !page.existingChosen
                 title: qsTr("Product key")
                 description: keyField.error ? qsTr("That isn't the right shape. A key has 25 letters and numbers in five groups.")
                     : qsTr("Windows 11 Pro, from a sticker or an email")
@@ -89,6 +154,7 @@ Page {
 
             OptionRow {
                 width: parent.width
+                visible: !page.existingChosen
                 interactive: true
                 onClicked: Setup.office = !Setup.office
                 title: qsTr("Install Microsoft Office")
@@ -108,7 +174,7 @@ Page {
 
             OptionRow {
                 width: parent.width
-                visible: Setup.office
+                visible: Setup.office && !page.existingChosen
                 title: qsTr("Your Office plan")
                 description: qsTr("Personal or Family, Business, Work or school, or a product key")
                 leading: Item {}
@@ -163,6 +229,9 @@ Page {
 
                 OptionRow {
                     width: parent.width
+                    // The Windows on this PC always shuts down, giving its
+                    // drive back to Wild OS.
+                    visible: !page.existingChosen
                     title: qsTr("When no Windows app is open")
                     // The board's line, with the 15 minutes the service now waits
                     // before saving to disk.
@@ -292,6 +361,8 @@ Page {
     // terms are accepted; nothing starts until they are.
     footerLeading: Item {
         anchors.fill: parent
+        // That Windows' terms were accepted when it was installed.
+        visible: !page.existingChosen
 
         MouseArea {
             x: -10

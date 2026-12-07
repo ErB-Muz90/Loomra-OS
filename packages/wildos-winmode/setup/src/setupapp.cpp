@@ -178,6 +178,13 @@ void SetupApp::chooseDefaults()
     if (m_licenceChoice != QLatin1String("key")) {
         m_licenceChoice = firmwareUsable() ? QStringLiteral("firmware") : QStringLiteral("none");
     }
+    if (!existingUsable()) {
+        m_windowsSource = QStringLiteral("new");
+    }
+    const QStringList accounts = existingChosen().value(QStringLiteral("accounts")).toStringList();
+    if (!accounts.contains(m_existingAccount)) {
+        m_existingAccount = accounts.value(0);
+    }
     const QVariantList choices = memoryChoices();
     bool fits = false;
     for (const QVariant &c : choices) {
@@ -288,6 +295,7 @@ void SetupApp::checkLicence()
         } else {
             m_edition = Licence::editionFrom(fw.value(QStringLiteral("edition")).toString(), fw.value(QStringLiteral("description")).toString());
             m_windowsFound = fw.value(QStringLiteral("windows")).toBool();
+            m_existing = fw.value(QStringLiteral("existing")).toArray().toVariantList();
             // One licence covers one copy of Windows; with Windows still on
             // this PC the built-in one is taken.
             m_licence = !fw.value(QStringLiteral("msdm")).toBool() ? QStringLiteral("none")
@@ -333,6 +341,10 @@ bool SetupApp::spaceOk() const
 
 int SetupApp::setupMinutes() const
 {
+    if (m_windowsSource == QLatin1String("existing")) {
+        // drivers 3, first start with its driver installs 10, connecting 5
+        return 18;
+    }
     // media 15, install 25, activate 1, tune 10, office 15
     return 15 + 25 + 1 + 10 + (m_office ? 15 : 0);
 }
@@ -373,8 +385,26 @@ bool SetupApp::firmwareUsable() const
     return (m_licence == QLatin1String("firmware") || m_licence == QLatin1String("inuse")) && m_edition != QLatin1String("home");
 }
 
+// The Windows on this PC that Windows mode would use: the newest one
+// (existing.candidates sorts them), as most PCs have one.
+QVariantMap SetupApp::existingChosen() const
+{
+    return m_existing.isEmpty() ? QVariantMap() : m_existing.first().toMap();
+}
+
+bool SetupApp::existingUsable() const
+{
+    const QVariantMap w = existingChosen();
+    const QString edition = Licence::editionFrom(w.value(QStringLiteral("edition")).toString());
+    return !w.isEmpty() && edition == QLatin1String("pro") && !w.value(QStringLiteral("hibernated")).toBool();
+}
+
 bool SetupApp::canStart() const
 {
+    if (m_windowsSource == QLatin1String("existing")) {
+        // That Windows' licence terms were accepted when it was installed.
+        return existingUsable() && !m_existingAccount.isEmpty();
+    }
     return m_termsAccepted && spaceOk() && (m_licenceChoice != QLatin1String("key") || Licence::keyShapeValid(Licence::normaliseKey(m_productKey)));
 }
 
@@ -499,6 +529,13 @@ QString SetupApp::setupRequest(bool background) const
                         {QStringLiteral("terms"), QJsonObject{{QStringLiteral("windows"), m_termsAccepted},
                                                               {QStringLiteral("office"), m_termsAccepted && m_office}}},
                         {QStringLiteral("background"), background}};
+    if (m_windowsSource == QLatin1String("existing")) {
+        request.insert(QStringLiteral("existing"),
+                       QJsonObject{{QStringLiteral("partuuid"), existingChosen().value(QStringLiteral("partuuid")).toString()},
+                                   {QStringLiteral("account"), m_existingAccount},
+                                   {QStringLiteral("password"), m_existingPassword}});
+        return QString::fromUtf8(QJsonDocument(request).toJson(QJsonDocument::Compact));
+    }
     // The service checks the file again itself, as this account, and copies it.
     if (m_isoState == QLatin1String("ok")) {
         request.insert(QStringLiteral("iso"), m_isoPath);

@@ -33,7 +33,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-from . import config, cpus, firewall, isocheck, msdl, qga, virsh
+from . import config, cpus, existing, firewall, isocheck, msdl, qga, virsh
 
 CACHE = os.path.join(config.STATE_DIR, "cache")
 WINDOWS_ISO = os.path.join(CACHE, "windows.iso")
@@ -81,6 +81,14 @@ VIRTIO_BASE = "https://fedorapeople.org/groups/virt/virtio-win/direct-downloads"
 # on an edition that can't work.
 GENERIC_PRO_KEY = "VK7JG-NPHTM-C97JM-9MPGT-3V66T"
 ACTIVATION_KEY = "activation-key"
+# The password of the person's own Windows account, for an existing Windows
+# (start_existing). Windows mode connects as them and never changes it.
+EXISTING_PASSWORD = "existing-password"
+# A small spare virtio disk while an existing Windows is set up, so Windows
+# installs the virtio storage driver its own disk moves to afterwards.
+# Beside windows.qcow2, where QEMU (running as libvirt-qemu) can reach it;
+# existing.DIR is root's only.
+SPARE_DISK = os.path.join(config.STATE_DIR, "spare.img")
 KEY_ALPHABET = "BCDFGHJKMNPQRTVWXY2346789"
 GUEST_MAC = "52:54:00:57:4f:01"
 OFFICE_PRODUCTS = {"personal": "O365HomePremRetail", "family": "O365HomePremRetail",
@@ -118,6 +126,35 @@ def runtime_installed():
     p = subprocess.run(["dpkg-query", "-W", "-f=${db:Status-Status}", "wildos-winmode-runtime"],
                        capture_output=True, text=True)
     return p.stdout.strip() == "installed"
+
+
+OVMF_CODE = "/usr/share/OVMF/OVMF_CODE_4M.secboot.fd"
+
+
+def rec_drives(rec):
+    return (rec or {}).get("drives") or []
+
+
+def secure_boot_vars():
+    """Firmware settings that trust Microsoft's 2023 boot certificates as
+    well as the 2011 ones Debian's OVMF_VARS_4M.ms.fd has. An up-to-date
+    Windows starts from a boot manager signed only with the 2023 one, which
+    that firmware refuses. Only read when a Windows' firmware settings are
+    first made, so a working one keeps its own. None without virt-firmware:
+    libvirt's own then."""
+    path = os.path.join(config.STATE_DIR, "OVMF_VARS_4M.windows.fd")
+    if os.path.exists(path):
+        return path
+    try:
+        subprocess.run(["virt-fw-vars", "--input", "/usr/share/OVMF/OVMF_VARS_4M.fd", "--output", path + ".new",
+                        "--enroll-generate", "Wild OS Windows mode", "--microsoft-kek", "all", "--sb"],
+                       check=True, capture_output=True, timeout=60)
+    except (OSError, subprocess.SubprocessError) as e:
+        log("couldn't make firmware settings with the 2023 certificates:", e)
+        return None
+    os.chmod(path + ".new", 0o644)
+    os.replace(path + ".new", path)
+    return path
 
 
 class Stopped(Exception):
@@ -367,6 +404,15 @@ def firmware():
             if len(parts) != 2 or parts[1] != "ntfs" or out["edition"]:
                 continue
             _read_windows(parts[0], out)
+    # Each Windows Windows mode could use as it is (existing.py): what the
+    # setup window offers and asks about. Never the password hashes or keys.
+    try:
+        out["existing"] = [{k: w[k] for k in ("partuuid", "edition", "release", "build", "windows11", "computer",
+                                              "accounts", "microsoft", "hibernated")}
+                           for w in existing.candidates() if w["partuuid"]]
+    except Exception as e:  # noqa: BLE001 (the rest of the answer still stands)
+        out["existing"] = []
+        out["existing_error"] = str(e)
     return out
 
 
@@ -510,6 +556,9 @@ def office_config(plan, lang):
 
 def stage_title(stage, licence, own=False):
     source = licence.get("source")
+    if source == "existing":
+        return {"media": "Get the drivers Windows needs", "install": "Start your Windows in Windows mode",
+                "tune": "Connect your Windows to Wild OS"}.get(stage, "")
     return {
         "media": "Copy Windows 11 from your file" if own else "Download Windows 11 from Microsoft",
         "install": "Install Windows",
@@ -521,6 +570,10 @@ def stage_title(stage, licence, own=False):
 
 
 def stage_detail(stage, licence, own=False):
+    if licence.get("source") == "existing":
+        return {"media": "About 700 MB, from Red Hat's driver download",
+                "install": "Your apps, files and settings, as they are",
+                "tune": "Nothing about how your Windows looks or works changes"}.get(stage, "")
     if stage == "media":
         # Only a download can be matched to Microsoft's signature; a file
         # someone brings is only known to hold Windows 11 Pro.
@@ -603,7 +656,7 @@ class Setup:
             return None
         licence = rec.get("licence") or {}
         own = bool(rec.get("iso"))
-        ids = [s for s in STAGES if s != "office" or (rec.get("options") or {}).get("office")]
+        ids = [s for s in self.stage_ids()]
         stages, total, done_weight, minutes_left = [], 0, 0.0, 0.0
         for sid in ids:
             s = (rec.get("stages") or {}).get(sid) or {}
@@ -638,6 +691,60 @@ class Setup:
             "finished": rec.get("finished"),
             "terms": rec.get("terms"),
         }
+
+    def existing(self):
+        """The Windows already on this PC that this setup uses, or None."""
+        return self.rec.get("existing")
+
+    def stage_ids(self):
+        if self.existing():
+            return [s for s in STAGES if s not in ("activate", "office")]
+        return [s for s in STAGES if s != "office" or (self.rec.get("options") or {}).get("office")]
+
+    def start_existing(self, request, owner_uid):
+        """Setting up on the Windows already on this PC: {existing:
+        {partuuid, account, password}, options: {memoryGb}}."""
+        ask = request.get("existing") or {}
+        found = next((w for w in existing.candidates() if w["partuuid"] and w["partuuid"] == ask.get("partuuid")), None)
+        if not found:
+            return "That Windows isn't on this PC any more."
+        if found["edition"] not in ("Professional", "ProfessionalWorkstation", "Enterprise", "Education"):
+            return "This Windows is Windows Home, which can't show its apps on Wild OS. Windows Pro can."
+        if found["hibernated"]:
+            return ("This Windows was hibernated or shut down with Fast Startup, so some of it is still in a "
+                    "memory image. Start it, choose Restart, and come back to Wild OS from there.")
+        account = ask.get("account") or ""
+        if account not in found["accounts"]:
+            return "That account isn't one of this Windows' accounts."
+        # Blank when the account has none. Never changed by Windows mode: a
+        # password set from outside the account locks it out of what Windows
+        # encrypted for it (DPAPI: browser logins, Signal and the like).
+        password = ask.get("password") or ""
+        o = request.get("options") or {}
+        options = {"office": False, "openFiles": bool(o.get("openFiles", True)), "whenIdle": "shutdown",
+                   "memoryGb": max(4, min(int(o.get("memoryGb") or 8), 32))}
+        os.makedirs(SECRETS, mode=0o700, exist_ok=True)
+        os.chmod(SECRETS, 0o700)
+        with open(os.path.join(SECRETS, EXISTING_PASSWORD), "w") as f:
+            f.write(password)
+        os.chmod(os.path.join(SECRETS, EXISTING_PASSWORD), 0o600)
+        rec = {k: found[k] for k in ("partuuid", "uuid", "start", "size", "computer", "edition", "release", "build")}
+        rec["account"] = account
+        rec["drives"] = found.get("drives") or []
+        rec["blank_password"] = password == ""
+        self.svc.state["setup"] = {}
+        self.svc.state["existing"] = rec
+        self.svc.state["computer_name"] = found["computer"]
+        self.save(running=True, started=int(time.time()), owner=owner_uid, options=options, existing=rec,
+                  licence={"source": "existing", "edition": "pro"}, iso=None, terms={"at": int(time.time())},
+                  background=bool(request.get("background")), stages={}, done=[], problem=None, failed=None,
+                  paused=False)
+        # The partition goes back to Wild OS whenever Windows is off, so it
+        # shuts down when no Windows app is open rather than staying paused.
+        self.svc.state["when_idle"] = "shutdown"
+        self.svc.save_state()
+        self.launch()
+        return ""
 
     # Control.
     def start(self, request, owner_uid):
@@ -676,6 +783,8 @@ class Setup:
             return ""
         if virsh.state(self.cfg["domain"]) != "":
             return "Windows mode is set up on this PC already."
+        if request.get("existing"):
+            return self.start_existing(request, owner_uid)
         # The answer file skips Windows' own licence screen, and the Office
         # Deployment Tool's, so the terms are accepted in Wild OS instead and
         # kept with the setup they were accepted for.
@@ -776,9 +885,18 @@ class Setup:
         if self.thread and self.thread.is_alive():
             self.thread.join(30)
         domain = self.cfg["domain"]
+        rec = self.existing() or self.svc.state.get("existing")
+        if rec and virsh.state(domain) in ("running", "paused"):
+            # Someone's own Windows shuts down properly, never switched off.
+            self.svc.stop_windows()
         if virsh.state(domain) != "":
             virsh.run("destroy", domain, check=False)
             virsh.run("undefine", domain, "--nvram", "--managed-save", check=False)
+        if rec:
+            existing.forget(rec)
+            for key in ("existing", "existing_bus"):
+                self.svc.state.pop(key, None)
+            _remove(os.path.join(SECRETS, EXISTING_PASSWORD))
         # The copy of someone's own file isn't a download to keep: they
         # still have the file.
         if self.rec.get("iso"):
@@ -903,6 +1021,12 @@ class Setup:
                 return
 
     def stages(self):
+        if self.existing():
+            self.step_media()
+            self.step_adopt()
+            self.step_tune()
+            self.finish()
+            return
         self.step_media()
         self.step_install()
         self.step_activate()
@@ -1023,6 +1147,16 @@ class Setup:
                 _remove(os.path.join(CACHE, "virtio-win.iso"))
             for name in ("key", "msdm.bin"):
                 _remove(os.path.join(SECRETS, name))
+        elif stage == "install" and self.existing():
+            # Started again from the copies: Windows itself is never redone.
+            if virsh.state(domain) in ("running", "paused"):
+                self.svc.stop_windows()
+            if virsh.state(domain) != "":
+                virsh.run("destroy", domain, check=False)
+                virsh.run("undefine", domain, "--nvram", "--managed-save", check=False)
+            existing.detach(self.existing())
+            self.unmark("existing-copy")
+            self.save(install_started=None)
         elif stage == "install":
             if virsh.state(domain) != "":
                 virsh.run("destroy", domain, check=False)
@@ -1066,6 +1200,12 @@ class Setup:
         self.check_space()
         self.runtime()
         self.check()
+        if self.existing():
+            if self.needs()[VIRTIO]:
+                self.virtio_iso()
+            self.set_stage("media", "done", 100, "")
+            self.stage_done("media")
+            return
         self.prepare_licence()
         # The drivers come from a much slower server than Windows does, and
         # fetched afterwards they added ten minutes to a 52 minute setup on
@@ -1094,6 +1234,9 @@ class Setup:
     def check_space(self):
         memory = (self.rec.get("options") or {}).get("memoryGb", 4)
         need = (30 + memory) * 1000 ** 3
+        if self.existing():
+            # The drivers and the copies of the disk around Windows.
+            need = 3 * 1000 ** 3
         if self.needs()[WINDOWS_ISO] and not os.path.exists(WINDOWS_ISO):
             # Someone's own file is copied whole, and some are bigger than
             # Microsoft's download.
@@ -1565,6 +1708,8 @@ class Setup:
         until Windows has copied itself to its disk, the drivers until
         setup.ps1 has installed them, and the setup payload (answer file,
         setup.ps1, office.xml) until setup finishes."""
+        if self.existing():
+            return {WINDOWS_ISO: False, VIRTIO: not self.done("tune"), PAYLOAD: True}
         return {WINDOWS_ISO: not self.done("install") and not self.rec.get("copied_at"),
                 VIRTIO: not self.done("tune"),
                 PAYLOAD: True}
@@ -1575,7 +1720,7 @@ class Setup:
         needs is made again: the payload here, the downloads by the media
         stage. A disc it no longer needs is left out of the definition
         instead. A virtual PC that is already running has what it needs."""
-        if self.done("install") and not os.path.exists(DISK):
+        if self.done("install") and not self.existing() and not os.path.exists(DISK):
             raise Redo("install", "the virtual PC's disk is missing")
         st = virsh.state(domain)
         if (st not in ("running", "paused") and self.rec.get("fast_disk")
@@ -1597,13 +1742,18 @@ class Setup:
         if not os.path.exists(PAYLOAD):
             if self.rec.get("install_started"):
                 log("the setup payload is missing; making it again")
-            self.prepare_licence()
+            if not self.existing():
+                self.prepare_licence()
             self.payload()
         self.network()
         if st == "saved" and any(not os.path.exists(path) for path in needs):
             # Its saved memory refers to a disc that has gone.
             virsh.run("managedsave-remove", domain, check=False)
             st = "shut off"
+        if st in ("shut off", "saved") and self.existing():
+            # Windows' partition is taken from Wild OS just before Windows
+            # starts, so that what is using it can be named.
+            existing.attach(self.existing())
         if st in ("", "shut off"):
             # Defined afresh every time, so a fix to the definition (the
             # licence table, a disc that went) reaches a virtual PC an
@@ -1630,6 +1780,18 @@ class Setup:
             time.sleep(5)
 
     def payload(self):
+        work = os.path.join(CACHE, "payload")
+        shutil.rmtree(work, ignore_errors=True)
+        os.makedirs(os.path.join(work, "wildos"), mode=0o700)
+        if self.existing():
+            # Windows is installed already: no answer file, and the account is
+            # the person's own.
+            account, lang = self.existing()["account"], host_locale()[0]
+        else:
+            account, lang = self.cfg["account"], self.answer_file(work)
+        self.payload_files(work, account, lang)
+
+    def answer_file(self, work):
         lang, keyboard, tz = host_locale()
         pw = self.svc.new_guest_password()
         with open(os.path.join(SECRETS, "key")) as f:
@@ -1638,13 +1800,13 @@ class Setup:
         computer = (re.sub(r"[^A-Z0-9-]", "", host)[:13] or "WILDOS") + "-W"
         self.svc.state["computer_name"] = computer
         self.svc.save_state()
-        work = os.path.join(CACHE, "payload")
-        shutil.rmtree(work, ignore_errors=True)
-        os.makedirs(os.path.join(work, "wildos"), mode=0o700)
         with open(os.path.join(work, "autounattend.xml"), "w", encoding="utf-8") as f:
             f.write(render("autounattend.xml.in", {
                 "LANG": lang, "INPUT_LOCALE": keyboard, "TIMEZONE": xml_escape(tz), "COMPUTER_NAME": computer,
                 "ACCOUNT": self.cfg["account"], "PASSWORD": xml_escape(pw), "PRODUCT_KEY": key, "FULL_NAME": "Wild OS"}))
+        return lang
+
+    def payload_files(self, work, account, lang):
         guest = os.path.join(config.DATA, "guest")
         shutil.copy(os.path.join(guest, "setup.ps1"), os.path.join(work, "wildos", "setup.ps1"))
         shutil.copy(os.path.join(guest, "opengl.ps1"), os.path.join(work, "wildos", "opengl.ps1"))
@@ -1655,8 +1817,8 @@ class Setup:
             f.write(office_config(plan, lang))
         with open(os.path.join(work, "wildos", "settings.json"), "w", encoding="utf-8") as f:
             json.dump({"host": self.cfg["host_address"], "guest": self.cfg["guest_address"],
-                       "account": self.cfg["account"], "folders": self.cfg["folders"], "drive": self.cfg["drive"],
-                       "transport": "rdp"}, f)
+                       "account": account, "folders": self.cfg["folders"], "drive": self.cfg["drive"],
+                       "transport": "rdp", "existing": bool(self.existing())}, f)
         out = PAYLOAD
         # Windows Setup looks for autounattend.xml at the root of every drive.
         p = subprocess.run(["xorriso", "-as", "mkisofs", "-quiet", "-J", "-joliet-long", "-r", "-V", "WILDOS_SETUP",
@@ -1683,8 +1845,8 @@ class Setup:
         if not ok:
             raise RuntimeError(f"firewall: {why}")
 
-    def define(self):
-        if not os.path.exists(DISK):
+    def define(self, setup_over=False):
+        if not self.existing() and not os.path.exists(DISK):
             # Metadata allocated up front saves the guest a lookup on every
             # first write (brief 5.5a); the data stays sparse.
             subprocess.run(["qemu-img", "create", "-q", "-f", "qcow2", "-o", "preallocation=metadata", DISK, "64G"],
@@ -1712,12 +1874,25 @@ class Setup:
             "WINDOWS_ISO": WINDOWS_ISO, "VIRTIO_ISO": VIRTIO, "PAYLOAD_ISO": PAYLOAD, "NET": self.cfg["network"], "GUEST_MAC": GUEST_MAC,
             "SHARE": self.cfg["share_root"], "VIRTIOFSD_BINARY": "", "SMBIOS_MANUFACTURER": xml_escape(vendor),
             "SMBIOS_PRODUCT": xml_escape(product), "ACPI_TABLES": acpi})
+        vars_template = secure_boot_vars()
+        if vars_template and os.path.exists(OVMF_CODE):
+            # libvirt's automatic choice only takes its own settings
+            # templates, so the firmware is named outright.
+            xml = xml.replace("<os firmware='efi'>", "<os>", 1)
+            xml = re.sub(r"\s*<firmware>.*?</firmware>", "", xml, count=1, flags=re.S)
+            xml = xml.replace("</os>", f"  <loader readonly='yes' secure='yes' type='pflash' format='raw'>{OVMF_CODE}</loader>\n"
+                              f"    <nvram template='{xml_escape(vars_template)}' templateFormat='raw' format='raw'/>\n  </os>", 1)
+        if self.existing():
+            xml = self.existing_xml(xml, shape)
         xml = cpus.shape_xml(xml, shape)
-        if installing:
+        if installing and not self.existing():
+            # Never for a Windows that is someone's own: a lost write there
+            # loses their files, not an install.
             xml = cpus.fast_disk(xml)
             self.save(fast_disk=boot_id())
         for path, needed in self.needs().items():
-            if not needed and not os.path.exists(path):
+            # setup_over: finish has taken every disc out already.
+            if setup_over or (not needed and not os.path.exists(path)):
                 # An empty drive: the disc has gone and isn't needed now.
                 xml = re.sub(r"\s*<source file='" + re.escape(path) + r"'/>", "", xml)
         if virsh.state(self.cfg["domain"]) != "":
@@ -1731,6 +1906,117 @@ class Setup:
         os.chmod(path, 0o600)
         virsh.run("define", path)
         self.svc.memory = virsh.defined_memory(self.cfg["domain"])
+
+    def existing_xml(self, xml, shape):
+        """The definition for the Windows already on this PC: its own disk,
+        put together by existing.attach, instead of an image; no installer;
+        and this PC's own identity, so Windows sees the machine it was
+        activated on."""
+        bus = self.svc.state.get("existing_bus") or "sata"
+        disk = existing.disk_xml(bus).replace("@CPUS@", str(shape["vcpus"]))
+        if bus == "sata":
+            if not os.path.exists(SPARE_DISK):
+                with open(SPARE_DISK, "wb") as f:
+                    f.truncate(64 * 2 ** 20)
+                os.chmod(SPARE_DISK, 0o600)
+            # First, so the disk thread cpus.shape_xml gives the first disk
+            # goes to a virtio one: SATA has none.
+            disk = ("<disk type='file' device='disk'>\n"
+                    "      <driver name='qemu' type='raw' cache='none' io='native'/>\n"
+                    f"      <source file='{SPARE_DISK}'/>\n"
+                    "      <target dev='vdb' bus='virtio'/>\n"
+                    "    </disk>\n    " + disk)
+        if bus == "virtio" and rec_drives(self.existing()):
+            # Windows' other drives, once it has the virtio driver for them.
+            disk += "\n    " + existing.drives_xml(rec_drives(self.existing()))
+        xml = re.sub(r"<disk type='file' device='disk'>.*?</disk>", lambda m: disk, xml, count=1, flags=re.S)
+        xml = re.sub(r"\s*<disk type='file' device='cdrom'>\s*<driver[^>]*/>\s*(<source file='"
+                     + re.escape(WINDOWS_ISO) + r"'/>\s*)?<target dev='sda'.*?</disk>", "", xml, count=1, flags=re.S)
+        ids = existing.smbios()
+        xml = re.sub(r"<sysinfo type='smbios'>.*?</sysinfo>", lambda m: existing.sysinfo_xml(ids, xml_escape), xml,
+                     count=1, flags=re.S)
+        if existing.valid_uuid(ids.get("uuid")) and virsh.state(self.cfg["domain"]) == "":
+            xml = xml.replace("</name>", f"</name>\n  <uuid>{ids['uuid']}</uuid>", 1)
+        return xml
+
+    # An existing Windows starts in the virtual PC as it is; setup.ps1 is
+    # started by the service existing.inject adds to it.
+    def step_adopt(self):
+        if self.done("install"):
+            return
+        self.set_stage("install", "active", 0)
+        domain = self.cfg["domain"]
+        rec = self.existing()
+        dev = existing.by_partuuid(rec["partuuid"])
+        if not dev:
+            raise Problem("failed", "The disk your Windows is on isn't connected.", retry=False)
+        if not self.done("existing-copy"):
+            existing.prepare(existing.partition_info(dev))
+            self.mark("existing-copy")
+        self.set_stage("install", "active", 10)
+        if not self.done("existing-inject"):
+            if existing.attached():
+                raise Problem("failed", "Windows is still using its disk. Restart the PC and try again.")
+            existing.inject(dev)
+            self.mark("existing-inject")
+        self.set_stage("install", "active", 20)
+        try:
+            st = self.prepare_start(domain)
+        except existing.Busy as e:
+            raise Problem("failed", str(e)) from None
+        self.check()
+        if st in ("shut off", "saved"):
+            firewall.apply(self.cfg, False)
+            virsh.start(domain)
+        self.weigh(domain, spare=True)
+        started = self.rec.get("install_started") or int(time.time())
+        self.save(install_started=started)
+        while not qga.ping(domain, 3):
+            self.check()
+            if time.time() - started > INSTALL_LIMIT:
+                raise Problem("failed", "Your Windows didn't start in Windows mode. Try again, and if it happens twice, restart the PC first.")
+            st = virsh.state(domain)
+            if st == "shut off":
+                # Its first start installs drivers and may restart more than
+                # once; libvirt restarts it on its own, so off means off.
+                raise Problem("failed", "Your Windows switched itself off while starting in Windows mode. Try again.")
+            if st == "paused":
+                virsh.resume(domain)
+            # Drivers install, then Windows restarts: about ten minutes.
+            self.set_stage("install", "active", 20 + min(75, int((time.time() - started) / 60 * 7)))
+            time.sleep(10)
+        if rec.get("blank_password") and not self.done("existing-blank"):
+            self.allow_blank_sign_in(domain)
+            self.mark("existing-blank")
+        self.set_stage("install", "done", 100)
+        self.stage_done("install")
+
+    def restore_letters(self, domain):
+        """While Windows ran here without its other drives, it gave their
+        letters to setup's discs, and that would follow it back to this PC.
+        The discs lose their letters and each drive gets its own back, by
+        partition ID, as MountedDevices had them before setup."""
+        drives = rec_drives(self.existing())
+        script = "$ErrorActionPreference = 'Continue'\n" + LETTERS_PS1 + "".join(
+            f"Set-Letter '{d['partuuid']}' '{d['letter']}'\n" for d in drives
+            if re.fullmatch(r"[A-Z]", d.get("letter", "")) and existing.valid_uuid(d.get("partuuid")))
+        try:
+            code, out, err = qga.powershell(domain, script, 120)
+            log("drive letters:", (out or err).strip()[-300:])
+        except (virsh.VirshError, TimeoutError) as e:
+            log("drive letters:", e)
+
+    def allow_blank_sign_in(self, domain):
+        """Remote Desktop refuses an account with no password unless
+        LimitBlankPasswordUse is off. A task at each start turns it off only
+        inside Wild OS (a virtio device is there) and back on when the PC
+        starts this Windows itself, so nothing else on a network can sign
+        in to the account."""
+        code, out, err = qga.powershell(domain, BLANK_SIGN_IN, 120)
+        if code != 0 or "ready" not in out:
+            log("allowing the account's blank password:", (err or out).strip()[-300:])
+            raise Problem("failed", "Windows mode couldn't set up signing in to your account. Try again.")
+        log("blank password sign-in allowed inside Wild OS only")
 
     # activate
     def step_activate(self):
@@ -2015,6 +2301,8 @@ Start-ScheduledTask -TaskName '{RERUN_TASK}'
         if digest:
             self.svc.state["guest_exe"] = digest
             self.svc.save_state()
+        if self.existing():
+            self.restore_letters(domain)
         self.restart_safely(domain)
         self.start_office(domain)
         self.weigh(domain, spare=False)
@@ -2024,7 +2312,12 @@ Start-ScheduledTask -TaskName '{RERUN_TASK}'
     def restart_safely(self, domain):
         """Setup's fast disk writes and its every-thread processor shape
         end here: Windows shuts down cleanly, its definition goes back to
-        safe writes on its own pinned cores, and it starts again."""
+        safe writes on its own pinned cores, and it starts again. An
+        existing Windows moves its disk to virtio here too."""
+        if self.existing():
+            self.svc.state["existing_bus"] = "virtio"
+            self.svc.save_state()
+            self.save(fast_disk=boot_id())
         if not self.rec.get("fast_disk"):
             return
         self.set_stage("office", "active", 98)
@@ -2037,11 +2330,46 @@ Start-ScheduledTask -TaskName '{RERUN_TASK}'
             # only what Windows hadn't written yet.
             log("Windows didn't shut down after setup; stopping it")
             virsh.run("destroy", domain, check=False)
+        if self.existing():
+            self.define(setup_over=True)
+            _remove(SPARE_DISK)
         self.svc.match_cpus()
         self.save(fast_disk=None)
         firewall.apply(self.cfg, self.svc.state.get("file_sharing", False))
+        if self.existing():
+            existing.attach(self.existing())
         virsh.start(domain)
 
+
+LETTERS_PS1 = r"""Get-CimInstance Win32_Volume -Filter 'DriveType=5' | Where-Object DriveLetter | ForEach-Object { & mountvol.exe $_.DriveLetter /D }
+function Set-Letter($guid, $letter) {
+    $p = Get-Partition | Where-Object { $_.Guid -eq "{$guid}" }
+    if (-not $p -or $p.DriveLetter -eq $letter) { return }
+    $taken = Get-CimInstance Win32_Volume -Filter "DriveLetter='${letter}:'"
+    if ($taken) { & mountvol.exe "${letter}:" /D }
+    $p | Set-Partition -NewDriveLetter $letter
+    "$letter restored"
+}
+"""
+
+BLANK_SIGN_IN = r"""$ErrorActionPreference = 'Stop'
+$script = @'
+# Wild OS Windows mode signs in to this PC's account, which has no password,
+# over Remote Desktop from Wild OS. Windows allows that only with
+# LimitBlankPasswordUse off, so it is off only while Windows runs inside
+# Wild OS, where a virtio device is present, and on otherwise.
+$vm = @(Get-CimInstance Win32_PnPEntity -Filter "PNPDeviceID LIKE 'PCI\\VEN_1AF4%'").Count -gt 0
+Set-ItemProperty HKLM:\SYSTEM\CurrentControlSet\Control\Lsa -Name LimitBlankPasswordUse -Value ([int](-not $vm)) -Type DWord
+'@
+New-Item -ItemType Directory -Force C:\ProgramData\WildOS | Out-Null
+Set-Content -Path C:\ProgramData\WildOS\blank-sign-in.ps1 -Value $script -Encoding UTF8
+$a = New-ScheduledTaskAction -Execute 'powershell.exe' -Argument '-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File C:\ProgramData\WildOS\blank-sign-in.ps1'
+$t = New-ScheduledTaskTrigger -AtStartup
+Register-ScheduledTask -TaskName 'Wild OS Windows mode sign-in' -Action $a -Trigger $t -User 'SYSTEM' -RunLevel Highest -Force | Out-Null
+& powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\ProgramData\WildOS\blank-sign-in.ps1
+if ((Get-ItemProperty HKLM:\SYSTEM\CurrentControlSet\Control\Lsa).LimitBlankPasswordUse -ne 0) { throw 'no virtio device found' }
+'ready'
+"""
 
 # The office stage's line once the install is left to run after setup.
 OFFICE_LATER = "Installing now. Word and the others appear in Start when it's done."

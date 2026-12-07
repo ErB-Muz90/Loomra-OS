@@ -45,6 +45,7 @@ Depends:
  nftables,
 Recommends:
  libhivex-bin,
+ libwin-hivex-perl,
  libsecret-tools,
  kdialog,
  libnotify-bin,
@@ -72,6 +73,7 @@ Depends:
  swtpm,
  swtpm-tools,
  wildos-rdp,
+ python3-virt-firmware,
  xorriso,
 Description: Wild OS Windows mode, the virtual PC it runs on
  QEMU, libvirt and wildos-rdp, which Windows mode needs only once it is set

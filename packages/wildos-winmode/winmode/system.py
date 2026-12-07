@@ -23,7 +23,7 @@ import time
 
 from gi.repository import Gio, GLib
 
-from . import activation, config, cpus, dbusutil, gpu, documents, firewall, guestlink, hostinfo, lifecycle, paths, qga, setup, usb, virsh
+from . import activation, config, cpus, dbusutil, existing, gpu, documents, firewall, guestlink, hostinfo, lifecycle, paths, qga, setup, usb, virsh
 
 XML = """
 <node>
@@ -415,6 +415,14 @@ class Service:
         memory limit or a fresh sign-in needs it. A save or shutdown the
         person chose is let finish first. A setup in progress is left to
         libvirt-guests, so setup carries on after the restart as it was."""
+        if self.state.get("existing"):
+            # The person's own Windows is never saved (save_ok): its
+            # partition may be changed by Wild OS or by that Windows started
+            # on its own before the save came back. Shut down, setup or not;
+            # setup carries on from Windows' next start.
+            log("the PC is shutting down: shutting Windows down")
+            self.stop_windows(PC_SHUTDOWN_BUDGET)
+            return
         if self.setup.thread and self.setup.thread.is_alive():
             return
         deadline = time.monotonic() + PC_SHUTDOWN_BUDGET
@@ -1085,6 +1093,10 @@ class Service:
         for name in UPKEEP_SCRIPTS:
             if name == "tune" and not self.state.get("tune"):
                 continue
+            # Mesa's OpenGL would replace the graphics card's own for every
+            # program, on the PC's own hardware too.
+            if name == "opengl" and self.state.get("existing"):
+                continue
             devices = (self.state.get("gpu") or {}).get("devices")
             if name == "gpu-driver" and not devices:
                 continue
@@ -1246,6 +1258,9 @@ class Service:
         if self.life.due(time.monotonic()) and not self.busy_action:
             action = lifecycle.idle_action(self.state["when_idle"], self.power.on_battery, *hostinfo.meminfo(),
                                            hostinfo.under_pressure())
+            if action == lifecycle.SAVE and self.state.get("existing"):
+                # Shut down instead: that gives the partition back to Wild OS.
+                action = lifecycle.SHUTDOWN
             if action == lifecycle.SHUTDOWN:
                 if virsh.state(self.domain) not in ("running", "paused"):
                     return False
@@ -1374,7 +1389,8 @@ class Service:
         """Whether Windows can go to disk now: set up, and not carrying the
         virtiofs share of Windows modes set up before 2026-11-08, which
         drop_old_share takes out at the next cold start."""
-        return virsh.state(self.domain) != "" and not self.old_share and not self.gpu_held()
+        return (virsh.state(self.domain) != "" and not self.old_share and not self.gpu_held()
+                and not self.state.get("existing"))
 
     def gpu_status(self):
         """Graphics for Windows: what the running Windows has (prepare_graphics
@@ -1482,10 +1498,20 @@ class Service:
         came_from = {"running": "running", "paused": "paused", "saved": "saved", "shut off": "stopped"}.get(st, st)
         if st == "":
             raise RuntimeError("Windows mode isn't set up on this PC")
+        if st == "saved" and self.state.get("existing"):
+            # Never made by Windows mode for the person's own Windows: its
+            # partition may have changed since, so it starts afresh.
+            log("dropping a saved copy of Windows' memory: its partition may have changed since")
+            virsh.run("managedsave-remove", self.domain, check=False)
+            st = "shut off"
         if st == "paused":
             virsh.resume(self.domain)
         elif st in ("saved", "shut off"):
             firewall.apply(self.cfg, self.state.get("file_sharing", False))
+            if self.state.get("existing"):
+                # Wild OS lets go of Windows' partition first; Busy says what
+                # is still using it.
+                existing.attach(self.state["existing"])
             if st == "shut off":
                 self.match_cpus()
                 self.drop_old_share()
@@ -1599,7 +1625,8 @@ class Service:
             "gpu": self.gpu_status(),
             "error": self.error,
             "computer_name": self.cfg["computer_name"] or self.state.get("computer_name", ""),
-            "account": self.cfg["account"],
+            "account": (self.state.get("existing") or {}).get("account") or self.cfg["account"],
+            "existing": bool(self.state.get("existing")),
             "guest_address": self.cfg["guest_address"],
             "rdp_port": self.cfg["rdp_port"],
             "drive": self.cfg["drive"],
@@ -2006,6 +2033,17 @@ class Service:
             defer.error(why)
             return defer
         account = self.cfg["account"]
+        if self.state.get("existing"):
+            # The person's own account and password, never changed.
+            try:
+                with open(os.path.join(setup.SECRETS, setup.EXISTING_PASSWORD)) as f:
+                    pw = f.read()
+            except OSError:
+                defer.error("Windows mode doesn't have your Windows password. Set Windows mode up again.")
+                return defer
+            defer.done(json.dumps({"account": self.state["existing"]["account"], "password": pw, "blank": pw == "",
+                                   "domain": self.state["existing"].get("computer", "")}))
+            return defer
 
         def work():
             if virsh.state(self.domain) != "running":
@@ -2265,6 +2303,10 @@ class Service:
             disks = [d for d in virsh.disk_files(self.domain) if d.startswith(config.STATE_DIR + os.sep)]
         except virsh.VirshError:
             disks = []
+        rec = self.state.get("existing")
+        if rec and virsh.state(self.domain) in ("running", "paused"):
+            # The person's own Windows keeps everything open in it.
+            self.stop_windows()
         # Stops a setup under way and deletes the virtual PC with its saved
         # memory and firmware settings, its disk and setup's secrets.
         self.setup.cancel()
@@ -2281,6 +2323,10 @@ class Service:
                 pass
         for folder in (setup.CACHE, setup.SECRETS):
             shutil.rmtree(folder, ignore_errors=True)
+        if rec:
+            # Windows itself stays on its partition, as it was, with the
+            # partition given back to Wild OS.
+            existing.forget(rec)
         self.usb.remembered = {}
         self.usb.save()
         self.windows = {}

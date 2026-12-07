@@ -1,0 +1,14 @@
+#!/usr/bin/python3
+# libvirt's qemu hook for Windows mode on the Windows already on this PC
+# (winmode/existing.py): puts the virtual PC's disk together before it
+# starts and gives the partition back to Wild OS after it stops. Does
+# nothing for any other virtual PC, or for a Windows mode with its own disk.
+import os
+import sys
+
+sys.path.insert(0, os.environ.get("WILDOS_WINMODE_LIB", "/usr/lib/wildos/winmode"))
+from winmode import config, existing  # noqa: E402
+
+if len(sys.argv) < 3:
+    sys.exit(0)
+sys.exit(existing.hook(sys.argv[1], sys.argv[2], config.load(), config.read_json(config.state_file(), {}) or {}))

@@ -225,6 +225,12 @@ def shareable(entry):
     return os.path.isdir(real) and os.access(real, os.R_OK)
 
 
+def signs_in(creds):
+    """Credentials a connection can use: a password, or the blank one an
+    existing Windows' account may have."""
+    return bool(creds.get("password")) or (creds.get("blank") is True and creds.get("password") == "")
+
+
 class Keyring:
     """The Windows account's password in the person's keyring (KWallet
     serves the Secret Service on Wild OS), through libsecret's secret-tool.
@@ -429,7 +435,7 @@ class Agent:
             return
 
         def go(creds):
-            if not creds.get("password") or self.conn.running:
+            if not signs_in(creds) or self.conn.running:
                 return
             args = rdp.prepare_arguments(self.host.get("guest_address"), self.host.get("rdp_port", 3389), creds["account"],
                                          creds.get("domain", ""), drive=self.drive_folder())
@@ -992,7 +998,7 @@ class Agent:
                 return
 
             def signed(creds):
-                if not creds.get("password"):
+                if not signs_in(creds):
                     defer.done("Windows mode couldn't sign in to Windows. Restart the PC, then try again.")
                     return
                 self.conn.stop_now()
@@ -1160,6 +1166,12 @@ class Agent:
         and Windows the other, and the next connection was refused."""
         account = self.host.get("account", "wild")
         self.trust_current_windows()
+        if self.host.get("existing"):
+            # The person's own Windows: its account's own password, which
+            # Windows mode never changes and keeps with the system service
+            # only. It may be blank.
+            self.call_json("Credentials", done=done, timeout=30)
+            return
         if self.credential_waiters is not None:
             self.credential_waiters.append(done)
             return
@@ -1271,7 +1283,7 @@ class Agent:
         self.waking = False
         if not pending:
             return
-        if not creds.get("password"):
+        if not signs_in(creds):
             for item in pending:
                 item[5]("Windows mode couldn't sign in to Windows. Restart the PC, then try again.")
             return
@@ -1601,7 +1613,7 @@ class Agent:
         self.reopen_until = 0
 
         def go(creds):
-            if not creds.get("password") or self.conn.running:
+            if not signs_in(creds) or self.conn.running:
                 return
             args = rdp.resume_arguments(self.host.get("guest_address"), self.host.get("rdp_port", 3389), creds["account"],
                                         creds.get("domain", ""), drive=self.drive_folder())

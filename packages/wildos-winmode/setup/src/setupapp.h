@@ -67,6 +67,18 @@ class SetupApp : public QObject
     // uses for "About N minutes left" (setup.py MINUTES).
     Q_PROPERTY(int setupMinutes READ setupMinutes NOTIFY optionsChanged)
 
+    // Each Windows installed on this PC that Windows mode could use as it
+    // is, with its apps, files and settings (winmode/existing.py):
+    // {partuuid, edition, release, computer, accounts, hibernated}.
+    Q_PROPERTY(QVariantList existingWindows READ existingWindows NOTIFY checksChanged)
+    // "new" for a fresh Windows, "existing" for the one on this PC.
+    Q_PROPERTY(QString windowsSource MEMBER m_windowsSource NOTIFY optionsChanged)
+    Q_PROPERTY(QString existingAccount MEMBER m_existingAccount NOTIFY optionsChanged)
+    // Goes to the system service with the request and nowhere else.
+    Q_PROPERTY(QString existingPassword MEMBER m_existingPassword NOTIFY optionsChanged)
+    // The Windows on this PC can be used: Pro, and fully shut down.
+    Q_PROPERTY(bool existingUsable READ existingUsable NOTIFY checksChanged)
+
     // The Windows licence drop-down of 9.4: firmware, key or none.
     Q_PROPERTY(QString licenceChoice MEMBER m_licenceChoice NOTIFY optionsChanged)
     Q_PROPERTY(QString productKey MEMBER m_productKey NOTIFY optionsChanged)
@@ -131,6 +143,9 @@ public:
     bool windowsFound() const { return m_windowsFound; }
     bool requirementsMet() const;
     bool firmwareUsable() const;
+    QVariantList existingWindows() const { return m_existing; }
+    bool existingUsable() const;
+    QVariantMap existingChosen() const;
     QString downloadsLabel() const { return m_downloadsLabel; }
     QString binLabel() const { return m_binLabel; }
     bool canRestartToFirmware() const { return m_canFirmware; }
@@ -217,6 +232,10 @@ private:
     QString m_binLabel;
     bool m_canFirmware = false;
 
+    QVariantList m_existing;
+    QString m_windowsSource = QStringLiteral("new");
+    QString m_existingAccount;
+    QString m_existingPassword;
     QString m_licenceChoice = QStringLiteral("none");
     QString m_productKey;
     bool m_office = true;
