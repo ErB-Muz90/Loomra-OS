@@ -56,6 +56,9 @@ T.ComboBox {
     hoverEnabled: true
     opacity: enabled ? 1 : Style.disabledOpacity
     Accessible.name: accessibleName.length > 0 ? qsTr("%1, %2").arg(accessibleName).arg(displayText) : displayText
+    // pages often set their own Accessible.name, which hides the choice
+    // above; the description keeps it readable to screen readers and Nora
+    Accessible.description: displayText
 
     FontMetrics {
         id: metrics
