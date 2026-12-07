@@ -46,7 +46,8 @@ private:
 // finishes within that moment shows only its Done card, and only when it
 // installed an app that can be opened. Hide sends the card to the ring on
 // the taskbar; it comes back by itself when an install is done or has
-// failed. Several installs share one card.
+// failed. Several installs share one card. Done closes by itself after a
+// few seconds; Failed waits to be closed.
 class Installs : public QObject
 {
     Q_OBJECT
@@ -126,6 +127,9 @@ private:
         bool closed = false;
         // Gone from the service; kept while its card is still up.
         bool removed = false;
+        // Which Done the close timer is for, so one from before a retry
+        // does nothing.
+        int doneTicket = 0;
     };
 
     static QVariantMap normalise(const QVariantMap &props);
@@ -139,6 +143,7 @@ private:
     void readJobs();
     void announce(const QString &id);
     void stateChanged(Job &job, const QString &before);
+    void closeWhenDone(Job &job);
     void tidy();
     void changed();
     void fetchLog(const QString &id);

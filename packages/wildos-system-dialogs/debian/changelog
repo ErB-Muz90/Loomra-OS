@@ -1,3 +1,12 @@
+wildos-system-dialogs (0.1.37) trixie; urgency=medium
+
+  * The install card no longer fills up with finished installs. Done now
+    closes by itself after a few seconds (a little longer for an app, so
+    there is time to press Open), and a new install clears the Done rows
+    before it. Failed still waits to be closed.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 07 Dec 2026 23:00:00 +0000
+
 wildos-system-dialogs (0.1.36) trixie; urgency=medium
 
   * Installing an app now shows a card with its progress, wherever the

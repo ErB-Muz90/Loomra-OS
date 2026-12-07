@@ -17,6 +17,11 @@ namespace
 {
 // A job that ends within this long is a quick one: no card while it runs.
 constexpr int quietMs = 1500;
+// How long a Done row stays before it closes by itself. Done needs nothing
+// from the person, and rows left for them to close piled up one per apt
+// run; an app gets longer so there is time to press Open.
+constexpr int doneMs = 4000;
+constexpr int doneAppMs = 8000;
 // The most of an installer's text kept per job; the oldest goes first.
 constexpr qsizetype logCap = 512 * 1024;
 
@@ -326,6 +331,12 @@ void Installs::announce(const QString &id)
         return;
     }
     job->announced = true;
+    // A new install on the card makes earlier Done rows old news.
+    for (Job &other : m_jobs) {
+        if (&other != job && str(other.props, "state") == QLatin1String("done")) {
+            other.closed = true;
+        }
+    }
     changed();
 }
 
@@ -372,8 +383,14 @@ void Installs::stateChanged(Job &job, const QString &before)
             job.closed = true;
             return;
         }
+        for (Job &other : m_jobs) {
+            if (&other != &job && str(other.props, "state") == QLatin1String("done")) {
+                other.closed = true;
+            }
+        }
         m_hidden = false;
         m_details = false;
+        closeWhenDone(job);
     } else if (state == QLatin1String("failed")) {
         job.announced = true;
         m_hidden = false;
@@ -388,6 +405,28 @@ void Installs::stateChanged(Job &job, const QString &before)
     } else if (state == QLatin1String("waiting-password")) {
         job.announced = true;
     }
+}
+
+void Installs::closeWhenDone(Job &job)
+{
+    const QString id = job.id;
+    const int ticket = ++job.doneTicket;
+    const int after = str(job.props, "desktopId").isEmpty() ? doneMs : doneAppMs;
+    QTimer::singleShot(after, this, [this, id, ticket] {
+        Job *job = find(id);
+        // Tried again since, or already closed.
+        if (!job || job->closed || job->doneTicket != ticket || str(job->props, "state") != QLatin1String("done")) {
+            return;
+        }
+        // Someone reading its text keeps it until they are done.
+        if (m_details && current() == id && !m_hidden) {
+            closeWhenDone(*job);
+            return;
+        }
+        job->closed = true;
+        tidy();
+        changed();
+    });
 }
 
 void Installs::onJobRemoved(const QString &id)
