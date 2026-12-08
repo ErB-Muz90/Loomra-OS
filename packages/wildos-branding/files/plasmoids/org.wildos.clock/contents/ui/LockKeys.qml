@@ -12,6 +12,9 @@ Item {
     id: lockKeys
 
     required property var screenInfo
+    // A full-screen window, so games that aren't Steam's (Heroic, Lutris,
+    // a launcher's own) are left alone too: game mode only sees Steam's.
+    property bool quiet: false
 
     property bool caps: true
     property bool on: true
@@ -19,6 +22,9 @@ Item {
     KeyState {
         id: keys
         onToggled: (capsLock, on) => {
+            if (lockKeys.quiet) {
+                return;
+            }
             lockKeys.caps = capsLock;
             lockKeys.on = on;
             fade.stop();

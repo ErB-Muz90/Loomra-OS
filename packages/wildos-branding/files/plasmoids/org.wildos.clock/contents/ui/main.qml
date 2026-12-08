@@ -159,6 +159,7 @@ PlasmoidItem {
     Loader {
         active: Plasmoid.formFactor === PlasmaCore.Types.Horizontal || Plasmoid.formFactor === PlasmaCore.Types.Vertical
         sourceComponent: LockKeys {
+            quiet: clock.fullScreenApp
             screenInfo: {
                 const screens = Qt.application.screens;
                 if (Plasmoid.containment) {
