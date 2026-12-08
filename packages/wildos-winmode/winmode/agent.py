@@ -1477,8 +1477,7 @@ class Agent:
         return out
 
     def m_refresh(self, sender, defer=None):
-        def got(reply):
-            apps = reply.get("apps")
+        def finish(apps):
             if not isinstance(apps, list):
                 msg = "Windows mode couldn't list its apps. Try again when Windows mode is running."
             else:
@@ -1489,8 +1488,49 @@ class Agent:
                 self.changed()
             if defer:
                 defer.done(msg)
-        self.call_json("Apps", (True,), "(b)", got, timeout=180)
+
+        def got(reply):
+            apps = reply.get("apps")
+            if isinstance(apps, list):
+                finish(apps)
+                return
+            # A Windows with many programs, each icon carrying every size,
+            # makes a list too big for one message: it never arrives. The
+            # list comes without icons instead, and each icon on its own.
+            self.apps_one_by_one = True
+            self.call_json("Apps", (False,), "(b)", got_plain, timeout=60)
+
+        def got_plain(reply):
+            apps = reply.get("apps")
+            if isinstance(apps, list):
+                self.fill_icons(apps, finish)
+            else:
+                finish(None)
+
+        if getattr(self, "apps_one_by_one", False):
+            self.call_json("Apps", (False,), "(b)", got_plain, timeout=60)
+        else:
+            self.call_json("Apps", (True,), "(b)", got, timeout=180)
         return defer
+
+    def fill_icons(self, apps, done):
+        """Asks for each program's icon in turn, then hands the list on.
+        Store apps keep the icon they were given last time (write_all)."""
+        todo = [a for a in apps if isinstance(a, dict) and not a.get("aumid")
+                and str(a.get("target", "")).lower().endswith(".exe")]
+
+        def next_one():
+            if not todo:
+                done(apps)
+                return
+            app = todo.pop(0)
+
+            def got(reply):
+                if isinstance(reply.get("icon"), str):
+                    app["icon"] = reply["icon"]
+                next_one()
+            self.call_json("ProgramIcon", (app["target"],), "(s)", got, timeout=30)
+        next_one()
 
     # Setting up (boards 9.1 to 9.7). The wizard asks here; the system
     # service does the work and owns Windows mode afterwards.

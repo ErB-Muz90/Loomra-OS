@@ -55,6 +55,10 @@ XML = """
       <arg name="icons" type="b" direction="in"/>
       <arg type="s" direction="out"/>
     </method>
+    <method name="ProgramIcon">
+      <arg name="path" type="s" direction="in"/>
+      <arg type="s" direction="out"/>
+    </method>
     <method name="Uninstall">
       <arg name="path" type="s" direction="in"/>
       <arg type="s" direction="out"/>
@@ -363,6 +367,7 @@ class Service:
             "Windows": (self.m_windows, "s", True),
             "Window": (self.m_window, "s", True),
             "Apps": (self.m_apps, "s", True),
+            "ProgramIcon": (self.m_program_icon, "s", True),
             "Uninstall": (self.m_uninstall, "s", True),
             "SetTheme": (self.m_set_theme, "s", True),
             "SetOption": (self.m_set_option, "s", True),
@@ -1964,6 +1969,11 @@ class Service:
 
     def m_apps(self, sender, icons, defer):
         return self.guest_request({"type": "apps", "icons": bool(icons)}, defer, 120)
+
+    def m_program_icon(self, sender, path, defer):
+        """One program's icon, for when the whole app list with every icon
+        is more than one message can carry."""
+        return self.guest_request({"type": "icon", "path": path}, defer, 20)
 
     def m_uninstall(self, sender, path, defer):
         """Removes a Store app in Windows, or finds another program's own

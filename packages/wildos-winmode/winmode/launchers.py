@@ -218,9 +218,13 @@ def write_all(guest_apps):
             continue
         icon_name = "wildos-windows-app"
         png = icon_png(raw.get("icon"))
+        icon_path = os.path.join(icons_dir, PREFIX + app["id"] + ".png")
         if png:
-            with open(os.path.join(icons_dir, PREFIX + app["id"] + ".png"), "wb") as f:
+            with open(icon_path, "wb") as f:
                 f.write(png)
+            icon_name = PREFIX + app["id"]
+        elif os.path.exists(icon_path):
+            # Listed without its icon this time: the one it had stands.
             icon_name = PREFIX + app["id"]
         path = os.path.join(apps_dir, PREFIX + app["id"] + ".desktop")
         with open(path + ".new", "w", encoding="utf-8") as f:
