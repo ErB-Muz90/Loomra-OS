@@ -1268,6 +1268,50 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
     fi
     cp "$cached"/*.deb "$WORK/repo/"
 )
+# KPipeWire, which encodes Capture's screen recordings, with the patch from
+# build/patches/kpipewire: a window or area with an odd width or height
+# recorded as an empty MP4 when H.264 was done in software (any PC with an
+# NVIDIA card).
+(
+    cd "$WORK"
+    version=$(apt-cache policy libkpipewirerecord6 | sed -n 's/^  Candidate: //p')
+    if [ -z "$version" ] || [ "$version" = "(none)" ]; then
+        apt-get update -qq
+        version=$(apt-cache policy libkpipewirerecord6 | sed -n 's/^  Candidate: //p')
+    fi
+    stamp=$(cat "$SRC"/build/patches/kpipewire/*.patch | sha256sum | cut -c1-12)
+    cached="$REBUILDS/kpipewire/$version$(wildos_suffix kpipewire)-$stamp"
+    if [ ! -d "$cached" ]; then
+        log "Building patched KPipeWire $version"
+        echo "deb-src http://deb.debian.org/debian $SUITE main" > /etc/apt/sources.list.d/wildos-src.list
+        apt-get update -qq
+        DEBIAN_FRONTEND=noninteractive apt-get build-dep -y -qq "kpipewire=$version" >/dev/null
+        rm -rf kpipewire-src && mkdir kpipewire-src && cd kpipewire-src
+        apt-get source -qq "kpipewire=$version" >/dev/null
+        cd kpipewire-*/
+        mkdir -p debian/patches
+        for patch in "$SRC"/build/patches/kpipewire/*.patch; do
+            cp "$patch" debian/patches/
+            basename "$patch" >> debian/patches/series
+        done
+        {
+            printf 'kpipewire (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix kpipewire)" "$SUITE"
+            printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/kpipewire" && ls *.patch | tr '\n' ' ')"
+            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
+            cat debian/changelog
+        } > debian/changelog.new
+        mv debian/changelog.new debian/changelog
+        DEB_BUILD_OPTIONS="nocheck nodoc parallel=$BUILD_THREADS" dpkg-buildpackage -us -uc -b >/dev/null
+        fill="$cached.part.$BASHPID"
+        rm -rf "$fill" && mkdir -p "$fill"
+        cp ../*+wildos[0-9]*_*.deb "$fill/"
+        rm -f "$fill"/*dbgsym*
+        cd "$WORK" && rm -rf kpipewire-src
+        # Another build may have made the same one meanwhile; either copy is good.
+        mv -T "$fill" "$cached" 2>/dev/null || rm -rf "$fill"
+    fi
+    cp "$cached"/*.deb "$WORK/repo/"
+)
 # Plasma's platform theme for Qt apps with the patch from
 # build/patches/plasma-integration: a Qt or KDE app's Open and Save dialog
 # (Wild OS's, through the desktop portal) is attached to the app's window on
