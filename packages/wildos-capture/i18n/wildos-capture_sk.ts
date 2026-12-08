@@ -859,12 +859,20 @@
             <translation>Zavrieť (Esc)</translation>
         </message>
         <message>
-            <source>Record the sound from this PC</source>
-            <translation>Nahrávať zvuk z tohto počítača</translation>
+            <source>Sound from this PC: on</source>
+            <translation>Zvuk z tohto počítača: zapnutý</translation>
         </message>
         <message>
-            <source>Record the microphone</source>
-            <translation>Nahrávať mikrofón</translation>
+            <source>Sound from this PC: off</source>
+            <translation>Zvuk z tohto počítača: vypnutý</translation>
+        </message>
+        <message>
+            <source>Microphone: on</source>
+            <translation>Mikrofón: zapnutý</translation>
+        </message>
+        <message>
+            <source>Microphone: off</source>
+            <translation>Mikrofón: vypnutý</translation>
         </message>
     </context>
 </TS>

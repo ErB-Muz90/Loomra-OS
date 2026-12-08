@@ -859,12 +859,20 @@
             <translation>Zamknij (Esc)</translation>
         </message>
         <message>
-            <source>Record the sound from this PC</source>
-            <translation>Nagrywaj dźwięk z tego komputera</translation>
+            <source>Sound from this PC: on</source>
+            <translation>Dźwięk z tego komputera: włączony</translation>
         </message>
         <message>
-            <source>Record the microphone</source>
-            <translation>Nagrywaj mikrofon</translation>
+            <source>Sound from this PC: off</source>
+            <translation>Dźwięk z tego komputera: wyłączony</translation>
+        </message>
+        <message>
+            <source>Microphone: on</source>
+            <translation>Mikrofon: włączony</translation>
+        </message>
+        <message>
+            <source>Microphone: off</source>
+            <translation>Mikrofon: wyłączony</translation>
         </message>
     </context>
 </TS>

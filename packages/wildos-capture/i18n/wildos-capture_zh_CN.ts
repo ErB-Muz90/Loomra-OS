@@ -859,12 +859,20 @@
             <translation>关闭（Esc）</translation>
         </message>
         <message>
-            <source>Record the sound from this PC</source>
-            <translation>录制此电脑的声音</translation>
+            <source>Sound from this PC: on</source>
+            <translation>此电脑的声音：开</translation>
         </message>
         <message>
-            <source>Record the microphone</source>
-            <translation>录制麦克风</translation>
+            <source>Sound from this PC: off</source>
+            <translation>此电脑的声音：关</translation>
+        </message>
+        <message>
+            <source>Microphone: on</source>
+            <translation>麦克风：开</translation>
+        </message>
+        <message>
+            <source>Microphone: off</source>
+            <translation>麦克风：关</translation>
         </message>
     </context>
 </TS>

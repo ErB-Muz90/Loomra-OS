@@ -859,12 +859,20 @@
             <translation>বন্ধ করুন (Esc)</translation>
         </message>
         <message>
-            <source>Record the sound from this PC</source>
-            <translation>এই পিসির শব্দ রেকর্ড করুন</translation>
+            <source>Sound from this PC: on</source>
+            <translation>এই পিসির শব্দ: চালু</translation>
         </message>
         <message>
-            <source>Record the microphone</source>
-            <translation>মাইক্রোফোন রেকর্ড করুন</translation>
+            <source>Sound from this PC: off</source>
+            <translation>এই পিসির শব্দ: বন্ধ</translation>
+        </message>
+        <message>
+            <source>Microphone: on</source>
+            <translation>মাইক্রোফোন: চালু</translation>
+        </message>
+        <message>
+            <source>Microphone: off</source>
+            <translation>মাইক্রোফোন: বন্ধ</translation>
         </message>
     </context>
 </TS>

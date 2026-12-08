@@ -859,12 +859,20 @@
             <translation>閉じる (Esc)</translation>
         </message>
         <message>
-            <source>Record the sound from this PC</source>
-            <translation>この PC の音を録音する</translation>
+            <source>Sound from this PC: on</source>
+            <translation>この PC の音：オン</translation>
         </message>
         <message>
-            <source>Record the microphone</source>
-            <translation>マイクを録音する</translation>
+            <source>Sound from this PC: off</source>
+            <translation>この PC の音：オフ</translation>
+        </message>
+        <message>
+            <source>Microphone: on</source>
+            <translation>マイク：オン</translation>
+        </message>
+        <message>
+            <source>Microphone: off</source>
+            <translation>マイク：オフ</translation>
         </message>
     </context>
 </TS>

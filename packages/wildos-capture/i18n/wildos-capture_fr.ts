@@ -859,12 +859,20 @@
             <translation>Fermer (Échap)</translation>
         </message>
         <message>
-            <source>Record the sound from this PC</source>
-            <translation>Enregistrer le son de ce PC</translation>
+            <source>Sound from this PC: on</source>
+            <translation>Son de ce PC: activé</translation>
         </message>
         <message>
-            <source>Record the microphone</source>
-            <translation>Enregistrer le micro</translation>
+            <source>Sound from this PC: off</source>
+            <translation>Son de ce PC: désactivé</translation>
+        </message>
+        <message>
+            <source>Microphone: on</source>
+            <translation>Micro: activé</translation>
+        </message>
+        <message>
+            <source>Microphone: off</source>
+            <translation>Micro: désactivé</translation>
         </message>
     </context>
 </TS>

@@ -859,12 +859,20 @@
             <translation>Sulje (Esc)</translation>
         </message>
         <message>
-            <source>Record the sound from this PC</source>
-            <translation>Tallenna tämän tietokoneen ääni</translation>
+            <source>Sound from this PC: on</source>
+            <translation>Tämän tietokoneen ääni: päällä</translation>
         </message>
         <message>
-            <source>Record the microphone</source>
-            <translation>Tallenna mikrofoni</translation>
+            <source>Sound from this PC: off</source>
+            <translation>Tämän tietokoneen ääni: pois</translation>
+        </message>
+        <message>
+            <source>Microphone: on</source>
+            <translation>Mikrofoni: päällä</translation>
+        </message>
+        <message>
+            <source>Microphone: off</source>
+            <translation>Mikrofoni: pois</translation>
         </message>
     </context>
 </TS>

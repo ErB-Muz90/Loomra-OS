@@ -859,12 +859,20 @@
             <translation>மூடு (Esc)</translation>
         </message>
         <message>
-            <source>Record the sound from this PC</source>
-            <translation>இந்த கணினியின் ஒலியைப் பதிவுசெய்</translation>
+            <source>Sound from this PC: on</source>
+            <translation>இந்த கணினியின் ஒலி: இயக்கத்தில்</translation>
         </message>
         <message>
-            <source>Record the microphone</source>
-            <translation>மைக்ரோஃபோனைப் பதிவுசெய்</translation>
+            <source>Sound from this PC: off</source>
+            <translation>இந்த கணினியின் ஒலி: முடக்கத்தில்</translation>
+        </message>
+        <message>
+            <source>Microphone: on</source>
+            <translation>மைக்ரோஃபோன்: இயக்கத்தில்</translation>
+        </message>
+        <message>
+            <source>Microphone: off</source>
+            <translation>மைக்ரோஃபோன்: முடக்கத்தில்</translation>
         </message>
     </context>
 </TS>

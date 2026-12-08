@@ -859,12 +859,20 @@
             <translation>Lukk (Esc)</translation>
         </message>
         <message>
-            <source>Record the sound from this PC</source>
-            <translation>Ta opp lyden fra denne PC-en</translation>
+            <source>Sound from this PC: on</source>
+            <translation>Lyd fra denne PC-en: på</translation>
         </message>
         <message>
-            <source>Record the microphone</source>
-            <translation>Ta opp mikrofonen</translation>
+            <source>Sound from this PC: off</source>
+            <translation>Lyd fra denne PC-en: av</translation>
+        </message>
+        <message>
+            <source>Microphone: on</source>
+            <translation>Mikrofon: på</translation>
+        </message>
+        <message>
+            <source>Microphone: off</source>
+            <translation>Mikrofon: av</translation>
         </message>
     </context>
 </TS>

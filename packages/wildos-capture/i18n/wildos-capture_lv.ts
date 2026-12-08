@@ -859,12 +859,20 @@
             <translation>Aizvērt (Esc)</translation>
         </message>
         <message>
-            <source>Record the sound from this PC</source>
-            <translation>Ierakstīt šī datora skaņu</translation>
+            <source>Sound from this PC: on</source>
+            <translation>Šī datora skaņa: ieslēgts</translation>
         </message>
         <message>
-            <source>Record the microphone</source>
-            <translation>Ierakstīt mikrofonu</translation>
+            <source>Sound from this PC: off</source>
+            <translation>Šī datora skaņa: izslēgts</translation>
+        </message>
+        <message>
+            <source>Microphone: on</source>
+            <translation>Mikrofons: ieslēgts</translation>
+        </message>
+        <message>
+            <source>Microphone: off</source>
+            <translation>Mikrofons: izslēgts</translation>
         </message>
     </context>
 </TS>

@@ -859,12 +859,20 @@
             <translation>Sule (Esc)</translation>
         </message>
         <message>
-            <source>Record the sound from this PC</source>
-            <translation>Salvesta selle arvuti heli</translation>
+            <source>Sound from this PC: on</source>
+            <translation>Selle arvuti heli: sees</translation>
         </message>
         <message>
-            <source>Record the microphone</source>
-            <translation>Salvesta mikrofon</translation>
+            <source>Sound from this PC: off</source>
+            <translation>Selle arvuti heli: väljas</translation>
+        </message>
+        <message>
+            <source>Microphone: on</source>
+            <translation>Mikrofon: sees</translation>
+        </message>
+        <message>
+            <source>Microphone: off</source>
+            <translation>Mikrofon: väljas</translation>
         </message>
     </context>
 </TS>

@@ -859,12 +859,20 @@
             <translation>Tutup (Esc)</translation>
         </message>
         <message>
-            <source>Record the sound from this PC</source>
-            <translation>Rakam bunyi daripada PC ini</translation>
+            <source>Sound from this PC: on</source>
+            <translation>Bunyi daripada PC ini: hidup</translation>
         </message>
         <message>
-            <source>Record the microphone</source>
-            <translation>Rakam mikrofon</translation>
+            <source>Sound from this PC: off</source>
+            <translation>Bunyi daripada PC ini: mati</translation>
+        </message>
+        <message>
+            <source>Microphone: on</source>
+            <translation>Mikrofon: hidup</translation>
+        </message>
+        <message>
+            <source>Microphone: off</source>
+            <translation>Mikrofon: mati</translation>
         </message>
     </context>
 </TS>

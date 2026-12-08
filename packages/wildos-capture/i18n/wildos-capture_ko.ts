@@ -859,12 +859,20 @@
             <translation>닫기(Esc)</translation>
         </message>
         <message>
-            <source>Record the sound from this PC</source>
-            <translation>이 PC의 소리 녹음</translation>
+            <source>Sound from this PC: on</source>
+            <translation>이 PC의 소리: 켬</translation>
         </message>
         <message>
-            <source>Record the microphone</source>
-            <translation>마이크 녹음</translation>
+            <source>Sound from this PC: off</source>
+            <translation>이 PC의 소리: 끔</translation>
+        </message>
+        <message>
+            <source>Microphone: on</source>
+            <translation>마이크: 켬</translation>
+        </message>
+        <message>
+            <source>Microphone: off</source>
+            <translation>마이크: 끔</translation>
         </message>
     </context>
 </TS>

@@ -859,12 +859,20 @@
             <translation>Isara (Esc)</translation>
         </message>
         <message>
-            <source>Record the sound from this PC</source>
-            <translation>I-record ang tunog mula sa PC na ito</translation>
+            <source>Sound from this PC: on</source>
+            <translation>Tunog mula sa PC na ito: naka-on</translation>
         </message>
         <message>
-            <source>Record the microphone</source>
-            <translation>I-record ang mikropono</translation>
+            <source>Sound from this PC: off</source>
+            <translation>Tunog mula sa PC na ito: naka-off</translation>
+        </message>
+        <message>
+            <source>Microphone: on</source>
+            <translation>Mikropono: naka-on</translation>
+        </message>
+        <message>
+            <source>Microphone: off</source>
+            <translation>Mikropono: naka-off</translation>
         </message>
     </context>
 </TS>

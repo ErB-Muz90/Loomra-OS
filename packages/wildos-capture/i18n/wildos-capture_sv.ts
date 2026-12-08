@@ -859,12 +859,20 @@
             <translation>Stäng (Esc)</translation>
         </message>
         <message>
-            <source>Record the sound from this PC</source>
-            <translation>Spela in ljudet från den här datorn</translation>
+            <source>Sound from this PC: on</source>
+            <translation>Ljud från den här datorn: på</translation>
         </message>
         <message>
-            <source>Record the microphone</source>
-            <translation>Spela in mikrofonen</translation>
+            <source>Sound from this PC: off</source>
+            <translation>Ljud från den här datorn: av</translation>
+        </message>
+        <message>
+            <source>Microphone: on</source>
+            <translation>Mikrofon: på</translation>
+        </message>
+        <message>
+            <source>Microphone: off</source>
+            <translation>Mikrofon: av</translation>
         </message>
     </context>
 </TS>

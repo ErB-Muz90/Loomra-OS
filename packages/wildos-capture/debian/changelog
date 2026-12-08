@@ -1,3 +1,11 @@
+wildos-capture (0.1.18) trixie; urgency=medium
+
+  * In Record mode the toolbar has a speaker and a microphone button, so
+    the sound from the PC and the microphone are switched on and off
+    right there, as in Snipping Tool.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 08 Dec 2026 13:31:05 +0000
+
 wildos-capture (0.1.17) trixie; urgency=medium
 
   * Screen recordings have sound: what the PC plays, and the microphone

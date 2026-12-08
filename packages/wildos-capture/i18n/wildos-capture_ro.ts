@@ -859,12 +859,20 @@
             <translation>Închidere (Esc)</translation>
         </message>
         <message>
-            <source>Record the sound from this PC</source>
-            <translation>Înregistrează sunetul de pe acest PC</translation>
+            <source>Sound from this PC: on</source>
+            <translation>Sunetul de pe acest PC: pornit</translation>
         </message>
         <message>
-            <source>Record the microphone</source>
-            <translation>Înregistrează microfonul</translation>
+            <source>Sound from this PC: off</source>
+            <translation>Sunetul de pe acest PC: oprit</translation>
+        </message>
+        <message>
+            <source>Microphone: on</source>
+            <translation>Microfon: pornit</translation>
+        </message>
+        <message>
+            <source>Microphone: off</source>
+            <translation>Microfon: oprit</translation>
         </message>
     </context>
 </TS>

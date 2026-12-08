@@ -149,6 +149,37 @@ Item {
             enabled: !CaptureApp.recordMode
         }
 
+        // What a recording hears, as Snipping Tool's record toolbar has it.
+        Divider {
+            visible: CaptureApp.recordMode
+        }
+        ToolButton {
+            anchors.verticalCenter: parent.verticalCenter
+            visible: CaptureApp.recordMode
+            width: 32
+            height: 32
+            focusPolicy: Qt.NoFocus
+            iconName: CaptureApp.systemAudio ? "sound" : "sound-off"
+            active: CaptureApp.systemAudio
+            tip: CaptureApp.systemAudio ? qsTr("Sound from this PC: on") : qsTr("Sound from this PC: off")
+            Accessible.checkable: true
+            Accessible.checked: CaptureApp.systemAudio
+            onClicked: CaptureApp.systemAudio = !CaptureApp.systemAudio
+        }
+        ToolButton {
+            anchors.verticalCenter: parent.verticalCenter
+            visible: CaptureApp.recordMode
+            width: 32
+            height: 32
+            focusPolicy: Qt.NoFocus
+            iconName: CaptureApp.microphone ? "mic" : "mic-off"
+            active: CaptureApp.microphone
+            tip: CaptureApp.microphone ? qsTr("Microphone: on") : qsTr("Microphone: off")
+            Accessible.checkable: true
+            Accessible.checked: CaptureApp.microphone
+            onClicked: CaptureApp.microphone = !CaptureApp.microphone
+        }
+
         Divider {}
 
         ToolButton {
@@ -192,9 +223,6 @@ Item {
                     { text: qsTr("Open the editor after a screenshot"), checked: CaptureApp.openEditor, run: () => CaptureApp.openEditor = !CaptureApp.openEditor },
                     { text: qsTr("Save screenshots to Pictures › Screenshots"), checked: CaptureApp.autoSave, run: () => CaptureApp.autoSave = !CaptureApp.autoSave },
                     { text: qsTr("Show the pointer"), checked: CaptureApp.includePointer, run: () => CaptureApp.includePointer = !CaptureApp.includePointer },
-                    { separator: true },
-                    { text: qsTr("Record the sound from this PC"), checked: CaptureApp.systemAudio, run: () => CaptureApp.systemAudio = !CaptureApp.systemAudio },
-                    { text: qsTr("Record the microphone"), checked: CaptureApp.microphone, run: () => CaptureApp.microphone = !CaptureApp.microphone },
                     { separator: true },
                     // The overlay covers the whole screen and would hide Report a problem.
                     { text: qsTr("Report a problem"), run: () => {

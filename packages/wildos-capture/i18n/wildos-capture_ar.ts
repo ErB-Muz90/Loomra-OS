@@ -859,12 +859,20 @@
             <translation>إغلاق (Esc)</translation>
         </message>
         <message>
-            <source>Record the sound from this PC</source>
-            <translation>تسجيل الصوت من هذا الكمبيوتر</translation>
+            <source>Sound from this PC: on</source>
+            <translation>صوت هذا الكمبيوتر: تشغيل</translation>
         </message>
         <message>
-            <source>Record the microphone</source>
-            <translation>تسجيل الميكروفون</translation>
+            <source>Sound from this PC: off</source>
+            <translation>صوت هذا الكمبيوتر: إيقاف</translation>
+        </message>
+        <message>
+            <source>Microphone: on</source>
+            <translation>الميكروفون: تشغيل</translation>
+        </message>
+        <message>
+            <source>Microphone: off</source>
+            <translation>الميكروفون: إيقاف</translation>
         </message>
     </context>
 </TS>

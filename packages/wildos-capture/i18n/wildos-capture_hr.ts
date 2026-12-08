@@ -859,12 +859,20 @@
             <translation>Zatvori (Esc)</translation>
         </message>
         <message>
-            <source>Record the sound from this PC</source>
-            <translation>Snimaj zvuk s ovog računala</translation>
+            <source>Sound from this PC: on</source>
+            <translation>Zvuk s ovog računala: uključeno</translation>
         </message>
         <message>
-            <source>Record the microphone</source>
-            <translation>Snimaj mikrofon</translation>
+            <source>Sound from this PC: off</source>
+            <translation>Zvuk s ovog računala: isključeno</translation>
+        </message>
+        <message>
+            <source>Microphone: on</source>
+            <translation>Mikrofon: uključeno</translation>
+        </message>
+        <message>
+            <source>Microphone: off</source>
+            <translation>Mikrofon: isključeno</translation>
         </message>
     </context>
 </TS>

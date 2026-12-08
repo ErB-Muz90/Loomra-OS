@@ -859,12 +859,20 @@
             <translation>Chiudi (Esc)</translation>
         </message>
         <message>
-            <source>Record the sound from this PC</source>
-            <translation>Registra l'audio di questo PC</translation>
+            <source>Sound from this PC: on</source>
+            <translation>Audio di questo PC: attivo</translation>
         </message>
         <message>
-            <source>Record the microphone</source>
-            <translation>Registra il microfono</translation>
+            <source>Sound from this PC: off</source>
+            <translation>Audio di questo PC: disattivato</translation>
+        </message>
+        <message>
+            <source>Microphone: on</source>
+            <translation>Microfono: attivo</translation>
+        </message>
+        <message>
+            <source>Microphone: off</source>
+            <translation>Microfono: disattivato</translation>
         </message>
     </context>
 </TS>

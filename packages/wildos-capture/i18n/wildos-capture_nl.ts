@@ -859,12 +859,20 @@
             <translation>Sluiten (Esc)</translation>
         </message>
         <message>
-            <source>Record the sound from this PC</source>
-            <translation>Het geluid van deze pc opnemen</translation>
+            <source>Sound from this PC: on</source>
+            <translation>Geluid van deze pc: aan</translation>
         </message>
         <message>
-            <source>Record the microphone</source>
-            <translation>De microfoon opnemen</translation>
+            <source>Sound from this PC: off</source>
+            <translation>Geluid van deze pc: uit</translation>
+        </message>
+        <message>
+            <source>Microphone: on</source>
+            <translation>Microfoon: aan</translation>
+        </message>
+        <message>
+            <source>Microphone: off</source>
+            <translation>Microfoon: uit</translation>
         </message>
     </context>
 </TS>

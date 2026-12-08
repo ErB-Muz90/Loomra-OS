@@ -859,12 +859,20 @@
             <translation>Đóng (Esc)</translation>
         </message>
         <message>
-            <source>Record the sound from this PC</source>
-            <translation>Ghi âm thanh từ máy tính này</translation>
+            <source>Sound from this PC: on</source>
+            <translation>Âm thanh từ máy tính này: bật</translation>
         </message>
         <message>
-            <source>Record the microphone</source>
-            <translation>Ghi micrô</translation>
+            <source>Sound from this PC: off</source>
+            <translation>Âm thanh từ máy tính này: tắt</translation>
+        </message>
+        <message>
+            <source>Microphone: on</source>
+            <translation>Micrô: bật</translation>
+        </message>
+        <message>
+            <source>Microphone: off</source>
+            <translation>Micrô: tắt</translation>
         </message>
     </context>
 </TS>

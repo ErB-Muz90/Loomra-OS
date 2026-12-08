@@ -859,12 +859,20 @@
             <translation>మూసివేయి (Esc)</translation>
         </message>
         <message>
-            <source>Record the sound from this PC</source>
-            <translation>ఈ పీసీ నుండి వచ్చే ధ్వనిని రికార్డ్ చేయి</translation>
+            <source>Sound from this PC: on</source>
+            <translation>ఈ పీసీ నుండి ధ్వని: ఆన్</translation>
         </message>
         <message>
-            <source>Record the microphone</source>
-            <translation>మైక్రోఫోన్‌ను రికార్డ్ చేయి</translation>
+            <source>Sound from this PC: off</source>
+            <translation>ఈ పీసీ నుండి ధ్వని: ఆఫ్</translation>
+        </message>
+        <message>
+            <source>Microphone: on</source>
+            <translation>మైక్రోఫోన్: ఆన్</translation>
+        </message>
+        <message>
+            <source>Microphone: off</source>
+            <translation>మైక్రోఫోన్: ఆఫ్</translation>
         </message>
     </context>
 </TS>

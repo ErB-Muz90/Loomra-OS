@@ -859,12 +859,20 @@
             <translation>Tanca (Esc)</translation>
         </message>
         <message>
-            <source>Record the sound from this PC</source>
-            <translation>Enregistra el so d'aquest ordinador</translation>
+            <source>Sound from this PC: on</source>
+            <translation>So d'aquest ordinador: activat</translation>
         </message>
         <message>
-            <source>Record the microphone</source>
-            <translation>Enregistra el micròfon</translation>
+            <source>Sound from this PC: off</source>
+            <translation>So d'aquest ordinador: desactivat</translation>
+        </message>
+        <message>
+            <source>Microphone: on</source>
+            <translation>Micròfon: activat</translation>
+        </message>
+        <message>
+            <source>Microphone: off</source>
+            <translation>Micròfon: desactivat</translation>
         </message>
     </context>
 </TS>

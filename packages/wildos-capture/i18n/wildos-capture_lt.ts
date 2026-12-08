@@ -859,12 +859,20 @@
             <translation>Uždaryti (Esc)</translation>
         </message>
         <message>
-            <source>Record the sound from this PC</source>
-            <translation>Įrašyti šio kompiuterio garsą</translation>
+            <source>Sound from this PC: on</source>
+            <translation>Šio kompiuterio garsas: įjungta</translation>
         </message>
         <message>
-            <source>Record the microphone</source>
-            <translation>Įrašyti mikrofoną</translation>
+            <source>Sound from this PC: off</source>
+            <translation>Šio kompiuterio garsas: išjungta</translation>
+        </message>
+        <message>
+            <source>Microphone: on</source>
+            <translation>Mikrofonas: įjungta</translation>
+        </message>
+        <message>
+            <source>Microphone: off</source>
+            <translation>Mikrofonas: išjungta</translation>
         </message>
     </context>
 </TS>

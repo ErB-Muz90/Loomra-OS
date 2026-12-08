@@ -859,12 +859,20 @@
             <translation>बंद करें (Esc)</translation>
         </message>
         <message>
-            <source>Record the sound from this PC</source>
-            <translation>इस पीसी की आवाज़ रिकॉर्ड करें</translation>
+            <source>Sound from this PC: on</source>
+            <translation>इस पीसी की आवाज़: चालू</translation>
         </message>
         <message>
-            <source>Record the microphone</source>
-            <translation>माइक्रोफ़ोन रिकॉर्ड करें</translation>
+            <source>Sound from this PC: off</source>
+            <translation>इस पीसी की आवाज़: बंद</translation>
+        </message>
+        <message>
+            <source>Microphone: on</source>
+            <translation>माइक्रोफ़ोन: चालू</translation>
+        </message>
+        <message>
+            <source>Microphone: off</source>
+            <translation>माइक्रोफ़ोन: बंद</translation>
         </message>
     </context>
 </TS>

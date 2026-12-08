@@ -859,12 +859,20 @@
             <translation>Κλείσιμο (Esc)</translation>
         </message>
         <message>
-            <source>Record the sound from this PC</source>
-            <translation>Εγγραφή του ήχου από αυτόν τον υπολογιστή</translation>
+            <source>Sound from this PC: on</source>
+            <translation>Ήχος από αυτόν τον υπολογιστή: ενεργό</translation>
         </message>
         <message>
-            <source>Record the microphone</source>
-            <translation>Εγγραφή του μικροφώνου</translation>
+            <source>Sound from this PC: off</source>
+            <translation>Ήχος από αυτόν τον υπολογιστή: ανενεργό</translation>
+        </message>
+        <message>
+            <source>Microphone: on</source>
+            <translation>Μικρόφωνο: ενεργό</translation>
+        </message>
+        <message>
+            <source>Microphone: off</source>
+            <translation>Μικρόφωνο: ανενεργό</translation>
         </message>
     </context>
 </TS>

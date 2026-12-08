@@ -859,12 +859,20 @@
             <translation>Затваряне (Esc)</translation>
         </message>
         <message>
-            <source>Record the sound from this PC</source>
-            <translation>Записване на звука от този компютър</translation>
+            <source>Sound from this PC: on</source>
+            <translation>Звук от този компютър: вкл.</translation>
         </message>
         <message>
-            <source>Record the microphone</source>
-            <translation>Записване на микрофона</translation>
+            <source>Sound from this PC: off</source>
+            <translation>Звук от този компютър: изкл.</translation>
+        </message>
+        <message>
+            <source>Microphone: on</source>
+            <translation>Микрофон: вкл.</translation>
+        </message>
+        <message>
+            <source>Microphone: off</source>
+            <translation>Микрофон: изкл.</translation>
         </message>
     </context>
 </TS>
