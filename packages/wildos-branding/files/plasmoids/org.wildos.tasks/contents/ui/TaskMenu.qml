@@ -217,6 +217,7 @@ UI.Menu {
 
         if (!isLauncher && !isStartup) {
             const group = get(atm.IsGroupParent) === true;
+            list.push(...tasksRoot.moveToEntries(menu.modelIndex, () => menu.modelIndex));
             list.push({
                 text: group ? qsTr("Close all windows") : qsTr("Close window"),
                 icon: "close",

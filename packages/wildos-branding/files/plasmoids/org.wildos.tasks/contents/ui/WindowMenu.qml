@@ -5,7 +5,7 @@
 
     The menu a right click on a window's preview opens, as on Windows 11:
     the window by name, then Restore, Minimise, Maximise and Close for that
-    one window. It opens from the app's taskbar button, in the taskbar's
+    one window, with Move to another desktop when there is more than one. It opens from the app's taskbar button, in the taskbar's
     window like the app's own menu (TaskMenu.qml), because the preview is a
     window that never takes the keyboard and a menu has to.
 */
@@ -95,6 +95,7 @@ UI.Menu {
                 enabled: !minimised && tasksModel.data(index, atm.IsMinimizable) !== false, run: () => menu.act("minimise") },
             { text: qsTr("Maximise"), icon: "win-maximise",
                 enabled: !minimised && !maximised && tasksModel.data(index, atm.IsMaximizable) !== false, run: () => menu.act("maximise") },
+            ...tasksRoot.moveToEntries(index, () => menu.windowIndex()),
             { separator: true },
             { text: qsTr("Close window"), icon: "close", shortcut: "Alt+F4",
                 enabled: tasksModel.data(index, atm.IsClosable) !== false, run: () => menu.act("close") }

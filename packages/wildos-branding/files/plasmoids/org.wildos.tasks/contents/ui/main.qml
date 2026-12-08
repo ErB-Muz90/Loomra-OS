@@ -36,6 +36,39 @@ PlasmoidItem {
     property Item menuTask: null
     readonly property Item dropHovered: dropArea.hoveredItem
     readonly property var atm: TaskManager.AbstractTasksModel
+
+    // "Move to" another desktop, as Windows 11's Task View offers it, on
+    // both of the taskbar's right-click menus whenever there is more than
+    // one desktop. `find` gives the window (or the app's button) again when
+    // the choice is made, as windows come and go while a menu is up.
+    function moveToEntries(index: var, find: var): var {
+        if (index === null || virtualDesktopInfo.numberOfDesktops < 2
+                || tasksModel.data(index, atm.IsVirtualDesktopsChangeable) === false) {
+            return [];
+        }
+        const on = (tasksModel.data(index, atm.VirtualDesktops) || []).map(String);
+        const everywhere = tasksModel.data(index, atm.IsOnAllVirtualDesktops) === true;
+        const ids = virtualDesktopInfo.desktopIds;
+        const names = virtualDesktopInfo.desktopNames;
+        const move = id => () => {
+            const at = find();
+            if (at !== null) {
+                tasksModel.requestVirtualDesktops(at, [id]);
+            }
+        };
+        const submenu = ids.map((id, i) => ({
+            text: names[i] || qsTr("Desktop %1").arg(i + 1),
+            enabled: everywhere || !(on.length === 1 && on[0] === String(id)),
+            run: move(id)
+        }));
+        submenu.push({ separator: true }, { text: qsTr("New desktop"), icon: "plus", run: () => {
+            const at = find();
+            if (at !== null) {
+                tasksModel.requestNewVirtualDesktop(at);
+            }
+        } });
+        return [{ text: qsTr("Move to"), icon: "desktops", submenu: submenu }];
+    }
     property alias taskRow: taskRow
 
     // Apps that were just started, by launcher URL and app id, with the time.
