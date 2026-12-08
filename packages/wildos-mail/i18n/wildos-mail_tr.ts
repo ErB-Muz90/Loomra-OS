@@ -932,6 +932,14 @@
             <source>Print</source>
             <translation>Yazdır</translation>
         </message>
+        <message>
+            <source>Hide the calendars</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Show the calendars</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>CalendarSettings</name>
@@ -3284,6 +3292,18 @@ Hesabı yukarı ya da aşağı taşı: Alt+Yukarı, Alt+Aşağı</translation>
             <source>Sending stopped. The message is in Drafts.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Hide the folder pane</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Show the folder pane</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>More</source>
+            <translation type="unfinished">Diğer</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -4537,6 +4557,18 @@ was read on %4.</source>
         </message>
         <message>
             <source>Don't send</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>This message hasn't been sent.</source>
+            <translation>Bu ileti gönderilmedi.</translation>
+        </message>
+        <message>
+            <source>Edit draft</source>
+            <translation>Taslağı düzenle</translation>
+        </message>
+        <message>
+            <source>Back to the list</source>
             <translation type="unfinished" />
         </message>
     </context>

@@ -278,7 +278,8 @@ void MessageView::load()
 
     struct Result {
         QString error;
-        QString subject, fromName, fromAddress, replyTo, to, cc, toAddresses, ccAddresses, messageId, references, receiptTo;
+        QString subject, fromName, fromAddress, replyTo, to, cc, toAddresses, ccAddresses, bccAddresses, messageId, references, inReplyTo, importance,
+            receiptTo;
         bool receiptAnswered = false;
         QDateTime date;
         Parsed parsed;
@@ -324,6 +325,10 @@ void MessageView::load()
         result->cc = formatList(camel_mime_message_get_recipients(message, CAMEL_RECIPIENT_TYPE_CC), &result->ccAddresses);
         result->messageId = str(camel_mime_message_get_message_id(message));
         result->references = str(camel_medium_get_header(CAMEL_MEDIUM(message), "References"));
+        formatList(camel_mime_message_get_recipients(message, CAMEL_RECIPIENT_TYPE_BCC), &result->bccAddresses);
+        result->inReplyTo = str(camel_medium_get_header(CAMEL_MEDIUM(message), "In-Reply-To")).trimmed();
+        result->inReplyTo.remove(QLatin1Char('<')).remove(QLatin1Char('>'));
+        result->importance = str(camel_medium_get_header(CAMEL_MEDIUM(message), "Importance")).trimmed().toLower();
         if (!outbox) {
             result->receiptTo = str(camel_medium_get_header(CAMEL_MEDIUM(message), "Disposition-Notification-To")).trimmed();
         }
@@ -348,6 +353,9 @@ void MessageView::load()
         m_ccAddresses = result->ccAddresses;
         m_messageId = result->messageId;
         m_references = result->references;
+        m_bccAddresses = result->bccAddresses;
+        m_inReplyTo = result->inReplyTo;
+        m_importance = result->importance;
         m_receiptTo = result->receiptTo;
         m_receiptAnswered = result->receiptAnswered;
         if (const Account *account = MailEngine::instance()->accountData(accountId)) {
@@ -536,6 +544,49 @@ QVariantMap MessageView::replyData(const QString &mode) const
     if (mode == QLatin1String("forward")) {
         data.insert(QStringLiteral("forwardKey"), m_key);
     }
+    return data;
+}
+
+QVariantMap MessageView::draftData() const
+{
+    QString accountId, folder, uid;
+    MailEngine::splitKey(m_key, &accountId, &folder, &uid);
+    QVariantMap data;
+    data.insert(QStringLiteral("accountId"), accountId);
+    data.insert(QStringLiteral("draft"), true);
+    if (MailEngine::instance()->isDraft(m_key)) {
+        data.insert(QStringLiteral("draftUid"), uid);
+    }
+    const QString from = m_fromName.isEmpty() || m_fromName == m_fromAddress ? m_fromAddress : QStringLiteral("%1 <%2>").arg(m_fromName, m_fromAddress);
+    data.insert(QStringLiteral("from"), from);
+    data.insert(QStringLiteral("to"), m_toAddresses.split(QStringLiteral(", "), Qt::SkipEmptyParts));
+    data.insert(QStringLiteral("cc"), m_ccAddresses.split(QStringLiteral(", "), Qt::SkipEmptyParts));
+    data.insert(QStringLiteral("bcc"), m_bccAddresses);
+    data.insert(QStringLiteral("replyTo"), m_replyTo);
+    data.insert(QStringLiteral("importance"), m_importance);
+    data.insert(QStringLiteral("subject"), m_subject);
+    data.insert(QStringLiteral("inReplyTo"), m_inReplyTo);
+    data.insert(QStringLiteral("references"), m_references);
+    // Pictures in the words come back as data: the composer files them as
+    // parts of their own again when it saves or sends.
+    QString html = m_html;
+    static const QRegularExpression cid(QStringLiteral(R"(src\s*=\s*["']cid:([^"']+)["'])"), QRegularExpression::CaseInsensitiveOption);
+    for (auto m = cid.match(html); m.hasMatch(); m = cid.match(html, m.capturedStart() + 1)) {
+        const QString id = QUrl::fromPercentEncoding(m.captured(1).toUtf8());
+        const QByteArray bytes = m_inline.value(id);
+        if (bytes.isEmpty()) {
+            continue;
+        }
+        const QString type = QMimeDatabase().mimeTypeForData(bytes).name();
+        html.replace(m.capturedStart(), m.capturedLength(), QStringLiteral("src=\"data:%1;base64,%2\"").arg(type, QString::fromLatin1(bytes.toBase64())));
+    }
+    data.insert(QStringLiteral("body"), html);
+    data.insert(QStringLiteral("plain"), m_plain);
+    QVariantList files;
+    for (const Attachment &a : m_attachmentData) {
+        files.append(QVariantMap{{QStringLiteral("name"), a.name}, {QStringLiteral("mimeType"), a.mimeType}, {QStringLiteral("data"), a.data}});
+    }
+    data.insert(QStringLiteral("files"), files);
     return data;
 }
 

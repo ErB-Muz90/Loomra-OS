@@ -163,7 +163,18 @@ UI.AppWindow {
         MailEngine.setFlaggedKeys(keys, anyUnflagged);
     }
     function openMessage(key) {
+        // A draft opens to be written in, as in Outlook.
+        if (MailEngine.isDraft(key) && readingPane.view.key === key && !readingPane.view.loading && readingPane.view.error.length === 0) {
+            editDraft();
+            return;
+        }
         keep(messageWindow.createObject(null, { messageKey: key, main: window }));
+    }
+    function editDraft() {
+        if (composing) {
+            composePane.close();
+        }
+        compose(readingPane.view.draftData());
     }
     function openLink(url) {
         if (url.startsWith("mailto:")) {
@@ -1044,6 +1055,7 @@ UI.AppWindow {
                             onReply: function (mode) {
                                 window.reply(mode);
                             }
+                            onEditDraft: window.editDraft()
                             onMoreMenu: function (x, y, from) {
                                 messageMenu.popup(from, x, y);
                             }

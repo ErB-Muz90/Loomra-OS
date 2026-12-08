@@ -932,6 +932,14 @@
             <source>Print</source>
             <translation>Udskriv</translation>
         </message>
+        <message>
+            <source>Hide the calendars</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Show the calendars</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>CalendarSettings</name>
@@ -3287,6 +3295,18 @@ Flyt en konto op eller ned: Alt+Op, Alt+Ned</translation>
             <source>Sending stopped. The message is in Drafts.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Hide the folder pane</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Show the folder pane</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>More</source>
+            <translation type="unfinished">Mere</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -4540,6 +4560,18 @@ was read on %4.</source>
         </message>
         <message>
             <source>Don't send</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>This message hasn't been sent.</source>
+            <translation>Denne meddelelse er ikke sendt.</translation>
+        </message>
+        <message>
+            <source>Edit draft</source>
+            <translation>Rediger kladde</translation>
+        </message>
+        <message>
+            <source>Back to the list</source>
             <translation type="unfinished" />
         </message>
     </context>

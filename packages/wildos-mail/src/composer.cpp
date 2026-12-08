@@ -161,6 +161,29 @@ void Composer::start(const QVariantMap &data)
     m_handedTo.clear();
     m_finished = std::make_shared<bool>(false);
     m_started = true;
+    if (data.value(QStringLiteral("draft")).toBool()) {
+        // A draft carried on: its own words, signature and quote already in
+        // them, and saving or sending replaces it in Drafts.
+        m_bcc = data.value(QStringLiteral("bcc")).toString();
+        m_replyTo = data.value(QStringLiteral("replyTo")).toString();
+        const QString importance = data.value(QStringLiteral("importance")).toString();
+        m_importance = importance == QLatin1String("high") || importance == QLatin1String("low") ? importance : QString();
+        m_bodyHtml = data.value(QStringLiteral("body")).toString();
+        m_bodyText = data.value(QStringLiteral("plain")).toString();
+        m_draftUid = data.value(QStringLiteral("draftUid")).toString();
+        for (const QVariant &v : data.value(QStringLiteral("files")).toList()) {
+            const QVariantMap f = v.toMap();
+            Attachment a;
+            a.name = f.value(QStringLiteral("name")).toString();
+            a.mimeType = f.value(QStringLiteral("mimeType")).toString();
+            a.data = f.value(QStringLiteral("data")).toByteArray();
+            m_attachments.append(a);
+        }
+        Q_EMIT changed();
+        Q_EMIT attachmentsChanged();
+        Q_EMIT savedAtChanged();
+        return;
+    }
     // The account's signature for a new message, or for a reply or forward.
     const bool reply = !m_inReplyTo.isEmpty() || !m_quote.isEmpty();
     const QString signature = MailEngine::instance()->signatureFor(m_accountId, reply);

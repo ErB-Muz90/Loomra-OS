@@ -932,6 +932,14 @@
             <source>Print</source>
             <translation>Natisni</translation>
         </message>
+        <message>
+            <source>Hide the calendars</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Show the calendars</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>CalendarSettings</name>
@@ -3293,6 +3301,18 @@ Premakni račun navzgor ali navzdol: Alt+Up, Alt+Down</translation>
             <source>Sending stopped. The message is in Drafts.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Hide the folder pane</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Show the folder pane</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>More</source>
+            <translation type="unfinished">Več</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -4546,6 +4566,18 @@ was read on %4.</source>
         </message>
         <message>
             <source>Don't send</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>This message hasn't been sent.</source>
+            <translation>To sporočilo ni bilo poslano.</translation>
+        </message>
+        <message>
+            <source>Edit draft</source>
+            <translation>Uredi osnutek</translation>
+        </message>
+        <message>
+            <source>Back to the list</source>
             <translation type="unfinished" />
         </message>
     </context>

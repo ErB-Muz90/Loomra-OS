@@ -2794,6 +2794,22 @@ bool MailEngine::inBinOrJunk(const QString &key) const
     return false;
 }
 
+bool MailEngine::isDraft(const QString &key) const
+{
+    QString accountId;
+    QString folder;
+    QString uid;
+    if (!splitKey(key, &accountId, &folder, &uid)) {
+        return false;
+    }
+    for (const FolderEntry &f : m_live.value(accountId).folders) {
+        if (f.fullName == folder) {
+            return f.role == QLatin1String("drafts");
+        }
+    }
+    return false;
+}
+
 namespace
 {
 QByteArray sexpString(const QString &text)

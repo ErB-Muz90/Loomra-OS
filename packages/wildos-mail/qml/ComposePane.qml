@@ -88,11 +88,11 @@ Rectangle {
         composer.start(data || {});
         to.setText(composer.to);
         cc.setText(composer.cc);
-        bcc.setText("");
-        replyToField.setText("");
+        bcc.setText(composer.bcc);
+        replyToField.setText(composer.replyTo);
         showCc = composer.cc.length > 0;
-        showBcc = false;
-        showReplyTo = false;
+        showBcc = composer.bcc.length > 0;
+        showReplyTo = composer.replyTo.length > 0;
         subject.text = composer.subject;
         editor.text = "";
         if (data && data.body) {

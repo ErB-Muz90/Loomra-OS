@@ -267,6 +267,8 @@ public:
     Q_INVOKABLE QVariantList searchFolderChoices() const;
     // Whether a message sits in Deleted items or Junk, which results name.
     Q_INVOKABLE bool inBinOrJunk(const QString &key) const;
+    // In the account's Drafts folder: opened, it carries on being written.
+    Q_INVOKABLE bool isDraft(const QString &key) const;
     // For People and Tasks, from the summaries on this PC as search is,
     // without touching the message list. Mail from or to an address,
     // newest first, answered with foundWith: [{key, subject, preview,

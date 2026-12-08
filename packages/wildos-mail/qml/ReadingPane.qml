@@ -35,6 +35,8 @@ Rectangle {
     property string messageKey: MailEngine.selected
 
     signal reply(string mode)
+    // A draft opened from Drafts: carry on writing it.
+    signal editDraft()
     signal moreMenu(real x, real y, Item from)
     signal openLink(string url)
     // An invitation's Forward: the .ics to attach to a new message.
@@ -318,6 +320,45 @@ Rectangle {
                 myEmail: {
                     const a = MailEngine.account(accountId);
                     return a && a.email ? a.email : "";
+                }
+            }
+
+            // A draft reads as Outlook shows one, with the way back into it.
+            Rectangle {
+                visible: !message.loading && message.error.length === 0 && MailEngine.isDraft(message.key)
+                Layout.fillWidth: true
+                Layout.leftMargin: 14
+                Layout.rightMargin: 14
+                Layout.topMargin: 10
+                implicitHeight: draftNotice.implicitHeight + 16
+                radius: UI.Style.radiusXs
+                color: UI.Style.accentSoft
+                border.width: 1
+                border.color: Qt.alpha(UI.Style.accent, 0.3)
+
+                RowLayout {
+                    id: draftNotice
+                    anchors.fill: parent
+                    anchors.leftMargin: 12
+                    anchors.rightMargin: 12
+                    spacing: 10
+
+                    MailIcon {
+                        name: "edit"
+                        size: 15
+                        color: UI.Style.accentText
+                    }
+                    UI.Label {
+                        Layout.fillWidth: true
+                        wrapMode: Text.WordWrap
+                        size: 12.5
+                        text: qsTr("This message hasn't been sent.")
+                    }
+                    UI.LinkButton {
+                        text: qsTr("Edit draft")
+                        size: 13
+                        onClicked: pane.editDraft()
+                    }
                 }
             }
 

@@ -119,6 +119,12 @@ UI.AppWindow {
             onReply: function (mode) {
                 window.reply(mode);
             }
+            onEditDraft: {
+                if (window.main) {
+                    window.main.composeInWindow(pane.view.draftData());
+                    window.close();
+                }
+            }
             onOpenLink: function (url) {
                 if (window.main) {
                     window.main.openLink(url);

@@ -132,6 +132,10 @@ public:
     // To, Cc, subject and the quoted text for a reply ("reply", "replyAll")
     // or a forward ("forward").
     Q_INVOKABLE QVariantMap replyData(const QString &mode) const;
+    // A message in Drafts as the composer carries it on: every field, the
+    // words with their pictures, the attachments, and which draft it
+    // replaces when saved or sent.
+    Q_INVOKABLE QVariantMap draftData() const;
     // The message body can't be selected (litehtml draws it), so its text
     // and links are copied whole.
     Q_INVOKABLE void copyText() const;
@@ -177,6 +181,9 @@ private:
     QString m_ccAddresses;
     QString m_messageId;
     QString m_references;
+    QString m_bccAddresses;
+    QString m_inReplyTo;
+    QString m_importance;
     QDateTime m_date;
     QString m_receiptTo;
     bool m_receiptAnswered = false;
