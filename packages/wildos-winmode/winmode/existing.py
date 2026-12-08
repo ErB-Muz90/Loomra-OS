@@ -383,7 +383,52 @@ def release_from_host(dev):
             who = _holders(mp)
             raise Busy(("Windows can't start while " + ", ".join(who) + f" is using files in {mp}. Close it and try again.")
                        if who else f"Windows can't start while Wild OS is using {mp}. Close anything open from it and try again.")
+    _release_elsewhere(dev)
     return points
+
+
+def _release_elsewhere(dev):
+    """A service with private mounts (Debian's jitterentropy-rngd has
+    MountFlags=private) keeps its own copy of every mount there was when it
+    started, and an unmount here never reaches it. That copy keeps the
+    partition open, and device-mapper then refuses it as busy. Those copies
+    go too; a service can't use them anyway, since its sandbox hides the
+    drives."""
+    rdev = os.stat(dev).st_rdev
+    want = f"{os.major(rdev)}:{os.minor(rdev)}"
+    own = os.readlink("/proc/self/ns/mnt")
+    done, left = set(), []
+    for pid in filter(str.isdigit, os.listdir("/proc")):
+        try:
+            ns = os.readlink(f"/proc/{pid}/ns/mnt")
+            if ns == own or ns in done:
+                continue
+            with open(f"/proc/{pid}/mountinfo") as f:
+                points = [line.split()[4].replace("\\040", " ") for line in f if line.split()[2] == want]
+        except OSError:
+            continue
+        done.add(ns)
+        # Deepest first, in case one is mounted inside another.
+        for mp in sorted(points, key=len, reverse=True):
+            p = subprocess.run(["nsenter", f"--mount=/proc/{pid}/ns/mnt", "umount", mp],
+                               capture_output=True, text=True, timeout=30)
+            if p.returncode != 0:
+                p = subprocess.run(["nsenter", f"--mount=/proc/{pid}/ns/mnt", "umount", "-l", mp],
+                                   capture_output=True, text=True, timeout=30)
+            if p.returncode == 0:
+                log(f"unmounted {mp} in {_comm(pid)}'s own view of the drives")
+            else:
+                left.append(_comm(pid))
+    if left:
+        raise Busy("Windows can't start while " + ", ".join(sorted(set(left))) + " is holding on to the drive. Restart the PC and try again.")
+
+
+def _comm(pid):
+    try:
+        with open(f"/proc/{pid}/comm") as f:
+            return f.read().strip()
+    except OSError:
+        return "a service"
 
 
 def _remember_released(points):
@@ -690,13 +735,50 @@ def smbios():
                                         ("board_manufacturer", "board_vendor"), ("board_product", "board_name"),
                                         ("board_version", "board_version"), ("board_serial", "board_serial"),
                                         ("bios_vendor", "bios_vendor"), ("bios_version", "bios_version"),
-                                        ("bios_date", "bios_date"))}
+                                        ("bios_date", "bios_date"))} | {"processor_id": processor_id()}
+
+
+def processor_id():
+    """The processor ID in this PC's firmware (SMBIOS type 4), the one
+    Windows gives as Win32_Processor's ProcessorId. Inside the virtual PC
+    Windows would otherwise see the ID of KVM's processor, which hides a few
+    of the real one's features."""
+    try:
+        with open("/sys/firmware/dmi/entries/4-0/raw", "rb") as f:
+            raw = f.read()
+    except OSError:
+        return 0
+    if len(raw) < 16 or raw[0] != 4:
+        return 0
+    return int.from_bytes(raw[8:16], "little")
+
+
+QEMU_NS = "http://libvirt.org/schemas/domain/qemu/1.0"
+
+
+def identity_xml(xml, ids, esc):
+    """The domain definition with this PC's firmware identity: SMBIOS from
+    libvirt's sysinfo, and the processor ID, which sysinfo can't carry, on
+    QEMU's own command line."""
+    xml = re.sub(r"<sysinfo type='smbios'>.*?</sysinfo>", lambda m: sysinfo_xml(ids, esc), xml, count=1, flags=re.S)
+    xml = re.sub(r"\s*<qemu:commandline>\s*<qemu:arg value='-smbios'/>\s*<qemu:arg value='type=4,[^']*'/>\s*</qemu:commandline>",
+                 "", xml, flags=re.S)
+    pid = ids.get("processor_id") or 0
+    if not pid:
+        return xml
+    if "xmlns:qemu=" not in xml:
+        xml = re.sub(r"<domain ([^>]*)>", lambda m: f"<domain {m.group(1)} xmlns:qemu='{QEMU_NS}'>", xml, count=1)
+    line = (f"  <qemu:commandline>\n    <qemu:arg value='-smbios'/>\n"
+            f"    <qemu:arg value='type=4,processor-id={int(pid)}'/>\n  </qemu:commandline>\n")
+    return xml.replace("</domain>", line + "</domain>", 1)
 
 
 def sysinfo_xml(ids, esc):
+    # Word for word, the board maker's placeholders too ("Default string"):
+    # apps key what they keep on this PC to these (Quantower's saved
+    # passwords, to the board's serial), and an empty one is another PC.
     def entries(pairs):
-        return "".join(f"\n      <entry name='{n}'>{esc(v)}</entry>" for n, v in pairs if v and v.lower() not in
-                       ("to be filled by o.e.m.", "default string", "none"))
+        return "".join(f"\n      <entry name='{n}'>{esc(v)}</entry>" for n, v in pairs if v)
     system = entries([("manufacturer", ids["manufacturer"]), ("product", ids["product"]), ("version", ids["version"]),
                       ("serial", ids["serial"]), ("uuid", ids["uuid"]), ("sku", ids["sku"]), ("family", ids["family"])])
     board = entries([("manufacturer", ids["board_manufacturer"]), ("product", ids["board_product"]),

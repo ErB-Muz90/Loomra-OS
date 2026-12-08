@@ -1933,8 +1933,7 @@ class Setup:
         xml = re.sub(r"\s*<disk type='file' device='cdrom'>\s*<driver[^>]*/>\s*(<source file='"
                      + re.escape(WINDOWS_ISO) + r"'/>\s*)?<target dev='sda'.*?</disk>", "", xml, count=1, flags=re.S)
         ids = existing.smbios()
-        xml = re.sub(r"<sysinfo type='smbios'>.*?</sysinfo>", lambda m: existing.sysinfo_xml(ids, xml_escape), xml,
-                     count=1, flags=re.S)
+        xml = existing.identity_xml(xml, ids, xml_escape)
         if existing.valid_uuid(ids.get("uuid")) and virsh.state(self.cfg["domain"]) == "":
             xml = xml.replace("</name>", f"</name>\n  <uuid>{ids['uuid']}</uuid>", 1)
         return xml

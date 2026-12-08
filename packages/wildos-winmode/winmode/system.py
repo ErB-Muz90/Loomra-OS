@@ -249,6 +249,35 @@ def drop_virtiofs(xml):
 ACTIVATION_SCRIPT = r"""$p = Get-CimInstance SoftwareLicensingProduct -Filter "ApplicationId='55c92734-d682-4d71-983e-d6ec3f16059f' and PartialProductKey is not null" | Select-Object -First 1
 if ($p) { "{0} {1}" -f $p.LicenseStatus, $p.PartialProductKey }
 """
+# sign_out_console: waits for the account's start-up sign-in on Windows' own
+# screen and signs it out. A desktop session is told by its shell processes,
+# which reads the same in every Windows language. When the sign-in screen
+# has stayed up for 10 s with no session, Windows isn't signing in by itself
+# (a second account, say) and there is nothing to wait for.
+CONSOLE_SIGN_OUT = r"""$deadline = (Get-Date).AddSeconds(45)
+$screen = $null
+while ((Get-Date) -lt $deadline) {
+    $mine = @(Get-Process explorer, sihost, userinit -IncludeUserName -ErrorAction SilentlyContinue |
+        Where-Object { $_.SessionId -ne 0 -and ($_.UserName -split '\\')[-1] -eq '@ACCOUNT@' })
+    if ($mine) {
+        $ids = @($mine | ForEach-Object SessionId | Sort-Object -Unique)
+        foreach ($id in $ids) { & logoff.exe $id }
+        $gone = (Get-Date).AddSeconds(20)
+        while ((Get-Date) -lt $gone -and @(Get-Process -IncludeUserName -ErrorAction SilentlyContinue |
+               Where-Object { $ids -contains $_.SessionId -and ($_.UserName -split '\\')[-1] -eq '@ACCOUNT@' }).Count) {
+            Start-Sleep -Milliseconds 300
+        }
+        "signed out session $($ids -join ', ')"
+        exit 0
+    }
+    if (Get-Process LogonUI -ErrorAction SilentlyContinue) {
+        if (-not $screen) { $screen = Get-Date }
+        elseif (((Get-Date) - $screen).TotalSeconds -ge 10) { 'no sign-in by itself'; exit 0 }
+    } else { $screen = $null }
+    Start-Sleep -Milliseconds 300
+}
+'none within 45 s'
+"""
 NOT_ACTIVATED_CHECK_EVERY = 600
 ACTIVATED_CHECK_EVERY = 6 * 3600
 # Windows mode's own addition to the start-up line (prepare_graphics), sorting
@@ -1457,6 +1486,25 @@ class Service:
         self.old_share = False
         log("took the old virtiofs shared folder out of Windows; saving to disk works from now on")
 
+    def match_identity(self):
+        """Your own Windows sees this PC's firmware identity word for word,
+        processor ID included, as setup now writes it; a Windows set up
+        before that gets it at its next start. Apps that tie what they keep
+        to the PC then find it in both places. Only from switched off."""
+        try:
+            xml = virsh.dumpxml(self.domain, inactive=True)
+        except virsh.VirshError as e:
+            log("the PC's identity for Windows:", e)
+            return
+        want = existing.identity_xml(xml, existing.smbios(), setup.xml_escape)
+        if "<sysinfo type='smbios'>" not in xml or re.sub(r"\s+", "", want) == re.sub(r"\s+", "", xml):
+            return
+        path = os.path.join(config.STATE_DIR, "domain.xml")
+        with open(path, "w") as f:
+            f.write(want)
+        virsh.run("define", path)
+        log("Windows sees this PC's own serial numbers and processor ID now")
+
     def reopen_guest_channel(self):
         """After a restore the guest channel has a new host end, which
         wild-guest only notices when told (its service control code 128)."""
@@ -1515,6 +1563,8 @@ class Service:
             if st == "shut off":
                 self.match_cpus()
                 self.drop_old_share()
+                if self.state.get("existing"):
+                    self.match_identity()
             try:
                 virsh.start(self.domain)
                 if background:
@@ -1558,8 +1608,35 @@ class Service:
         if not self.wait_rdp(30 if st != "shut off" else 240):
             raise RuntimeError("Windows isn't accepting the connection")
         stages["remote_desktop"] = round(time.monotonic() - t0, 2)
+        if st == "shut off" and self.state.get("existing"):
+            self.sign_out_console()
+            stages["console_signed_out"] = round(time.monotonic() - t0, 2)
         return {"ok": True, "from": came_from, "seconds": round(time.monotonic() - t0, 2), "resume_seconds": round(resumed, 2),
                 "stages": stages}
+
+    def sign_out_console(self):
+        """Windows signs a PC's only account in by itself at start-up when it
+        has no password. That desktop session sits on the virtual PC's own
+        screen, nobody sees it, and the account can have only one session:
+        the first app's RemoteApp connection then can't sign in (Windows
+        asks whether to bump the other session, and nobody can answer). So
+        the session is signed out as soon as it appears, inside Wild OS
+        only, before any app connects. Started natively, Windows still signs
+        in by itself as before."""
+        try:
+            with open(os.path.join(setup.SECRETS, setup.EXISTING_PASSWORD)) as f:
+                if f.read():
+                    return
+        except OSError:
+            return
+        account = self.state["existing"].get("account", "")
+        if not re.fullmatch(r"[^'\\\r\n]+", account):
+            return
+        try:
+            code, out, err = qga.powershell(self.domain, CONSOLE_SIGN_OUT.replace("@ACCOUNT@", account), 90)
+            log("the desktop Windows signed in to by itself:", (out or err).strip()[-200:] or code)
+        except (virsh.VirshError, TimeoutError) as e:
+            log("the desktop Windows signed in to by itself:", e)
 
     def qemu_usage(self):
         """QEMU's CPU time and memory, for Task Manager: a root process that

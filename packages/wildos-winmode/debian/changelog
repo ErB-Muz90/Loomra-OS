@@ -1,3 +1,18 @@
+wildos-winmode (0.3.41) trixie; urgency=medium
+
+  * Your own Windows starts in Windows mode even when a background service
+    kept its own view of C: or D:.
+  * The first Windows app after Windows starts opens in its own window
+    instead of failing to sign in: an account with no password, which
+    Windows signs in to by itself at start-up, is signed out of that
+    hidden desktop first.
+  * Your own Windows sees this PC's real serial numbers and processor ID,
+    so apps that lock what they save to the PC (Quantower's saved
+    connection passwords) read it the same in Wild OS and when Windows
+    starts on its own.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 08 Dec 2026 09:00:00 +0000
+
 wildos-winmode (0.3.40) trixie; urgency=medium
 
   * Windows mode can use the Windows already on this PC, with its apps,
