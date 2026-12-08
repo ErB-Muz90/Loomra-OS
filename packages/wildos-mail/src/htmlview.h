@@ -40,6 +40,9 @@ class HtmlView : public QQuickPaintedItem, private litehtml::document_container
     // Text chosen with the mouse (drag, double-click for a word, three
     // clicks for a line) or Ctrl+A, for Ctrl+C and the menu's Copy.
     Q_PROPERTY(bool hasSelection READ hasSelection NOTIFY selectionChanged)
+    // While a selection is dragged past the top or bottom: how far to
+    // scroll each frame (up is negative), so the pane can follow it.
+    Q_PROPERTY(qreal dragScroll READ dragScroll NOTIFY dragScrollChanged)
     Q_PROPERTY(QColor selectionColor READ selectionColor WRITE setSelectionColor NOTIFY coloursChanged)
 
 public:
@@ -136,6 +139,7 @@ Q_SIGNALS:
     void contentHeightChanged();
     void hoveredLinkChanged();
     void selectionChanged();
+    void dragScrollChanged();
     void linkActivated(const QString &url);
     // A right click, with the link under the pointer if there is one.
     void contextRequested(const QString &link, qreal x, qreal y);
@@ -148,6 +152,7 @@ protected:
     void mouseReleaseEvent(QMouseEvent *event) override;
     void mouseMoveEvent(QMouseEvent *event) override;
     void mouseDoubleClickEvent(QMouseEvent *event) override;
+    void mouseUngrabEvent() override;
     void keyPressEvent(QKeyEvent *event) override;
 
 private:
@@ -234,6 +239,17 @@ private:
     Caret m_anchor;
     Caret m_focus;
     bool m_selecting = false;
+    QPointF m_dragPoint;
+    qreal m_dragScroll = 0;
+    void setDragScroll(qreal speed);
+
+public:
+    qreal dragScroll() const
+    {
+        return m_dragScroll;
+    }
+
+private:
     // Three clicks in a row take the whole line.
     qint64 m_lastDoubleClick = 0;
 

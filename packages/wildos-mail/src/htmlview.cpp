@@ -1,5 +1,7 @@
 #include "htmlview.h"
 
+#include <cmath>
+
 #include <QClipboard>
 #include <QCursor>
 #include <QDateTime>
@@ -172,7 +174,20 @@ void HtmlView::setContentY(qreal y)
     if (!qFuzzyCompare(y + 1, m_contentY + 1)) {
         m_contentY = y;
         Q_EMIT contentYChanged();
+        // Scrolled while a selection is being dragged: it reaches what is
+        // under the pointer now.
+        if (m_selecting && m_document) {
+            setSelection(m_anchor, caretAt(QPointF(m_dragPoint.x(), m_dragPoint.y() + m_contentY)));
+        }
         update();
+    }
+}
+
+void HtmlView::setDragScroll(qreal speed)
+{
+    if (!qFuzzyCompare(speed + 1, m_dragScroll + 1)) {
+        m_dragScroll = speed;
+        Q_EMIT dragScrollChanged();
     }
 }
 
@@ -532,7 +547,26 @@ void HtmlView::mouseMoveEvent(QMouseEvent *event)
         return;
     }
     const QPointF p = event->position();
+    m_dragPoint = p;
     setSelection(m_anchor, caretAt(QPointF(p.x(), p.y() + m_contentY)));
+    // Faster the further past the edge, as Windows scrolls a selection. The
+    // edge counts from a few pixels inside, for a pane against the screen's
+    // bottom.
+    constexpr qreal margin = 8;
+    qreal past = 0;
+    if (p.y() < margin) {
+        past = p.y() - margin;
+    } else if (p.y() > height() - margin) {
+        past = p.y() - (height() - margin);
+    }
+    setDragScroll(past == 0 ? 0 : std::copysign(qBound(2.0, std::abs(past) / 3, 60.0), past));
+}
+
+void HtmlView::mouseUngrabEvent()
+{
+    // Another item took the mouse mid-drag: stop scrolling for it.
+    m_selecting = false;
+    setDragScroll(0);
 }
 
 void HtmlView::mouseDoubleClickEvent(QMouseEvent *event)
@@ -760,6 +794,7 @@ void HtmlView::mouseReleaseEvent(QMouseEvent *event)
     }
     if (m_selecting) {
         m_selecting = false;
+        setDragScroll(0);
         setKeepMouseGrab(false);
         // Linux's middle-click paste takes the last text chosen.
         if (hasSelection() && QGuiApplication::clipboard()->supportsSelection()) {

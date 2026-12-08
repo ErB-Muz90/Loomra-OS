@@ -4,6 +4,8 @@ wildos-mail (0.2.32) trixie; urgency=medium
     Edit draft on the bar that says it has not been sent. Its people,
     words, pictures and attachments come back, and saving or sending it
     replaces the old draft.
+  * Selecting text in a message by dragging past the top or bottom of the
+    reading pane scrolls it, as on Windows.
 
  -- Wild OS Developers <dev@wildos.io>  Tue, 08 Dec 2026 16:00:55 +0000
 

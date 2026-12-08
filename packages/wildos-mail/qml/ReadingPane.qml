@@ -579,6 +579,14 @@ Rectangle {
             }
         }
 
+        // Selecting past the top or bottom scrolls the message, as on Windows.
+        Timer {
+            interval: 16
+            repeat: true
+            running: html.dragScroll !== 0
+            onTriggered: flick.contentY = Math.max(0, Math.min(flick.contentHeight - flick.height, flick.contentY + html.dragScroll))
+        }
+
         RowLayout {
             id: footer
             y: html.bodyTop + html.contentHeight + (message.paper ? 34 : 6)
