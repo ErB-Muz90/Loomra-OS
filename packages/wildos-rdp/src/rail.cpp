@@ -1060,6 +1060,13 @@ void Rail::placed(quint64 key, const QPoint &at)
         m_placeKeys.remove(key);
         return;
     }
+    // KWin reports every change, a resize by the app included; only a new
+    // place here is news for Windows. Sending the same place again would
+    // undo a move the app made itself in Windows (Quantower docking a
+    // panel), as Windows' moves aren't followed here.
+    if (w->hasLocalPosition() && w->localPosition() == at) {
+        return;
+    }
     w->setLocalPosition(at);
     syncPosition(w);
 }
