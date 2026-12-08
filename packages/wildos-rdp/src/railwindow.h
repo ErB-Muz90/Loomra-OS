@@ -39,6 +39,20 @@ public:
     bool setRemoteFullScreen(bool full, QScreen *screen);
     // Where Windows has the window, in its desktop's pixels.
     QRect frame() const { return m_frame; }
+    Rail *rail() const { return m_rail; }
+    // Ties the window to the one the org.wildos.rdp.place KWin script sees:
+    // a Wayland client can't learn where its own window is.
+    quint64 placeKey() const { return m_placeKey; }
+    // Where it is on this desktop, in logical units, as KWin last said.
+    bool hasLocalPosition() const { return m_hasLocalPosition; }
+    QPoint localPosition() const { return m_localPosition; }
+    void setLocalPosition(const QPoint &at)
+    {
+        m_localPosition = at;
+        m_hasLocalPosition = true;
+    }
+    // In Windows' move or size loop from the app's own title bar or edge.
+    bool movingHere() const { return m_moveSize; }
     quint32 owner() const { return m_owner; }
     quint32 style() const { return m_style; }
     quint32 exStyle() const { return m_exStyle; }
@@ -172,6 +186,9 @@ private:
 
     // Loading.
     bool m_loading = false;
+    quint64 m_placeKey;
+    QPoint m_localPosition;
+    bool m_hasLocalPosition = false;
     bool m_loadingPainted = false;
     bool m_fullRepaint = true;
     bool m_wasSlow = false;

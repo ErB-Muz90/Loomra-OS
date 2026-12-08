@@ -47,6 +47,13 @@ public Q_SLOTS:
     // Doubles: the KWin script's numbers are JavaScript's, and D-Bus only
     // delivers a call whose argument types match exactly.
     void SavePlacement(const QString &appId, double x, double y);
+    // A window as KWin maps it (Rail::offerPlace): its key, and where
+    // Windows has it when it has a place.
+    QString TakePlacement(const QString &appId, double width, double height);
+    // Where the window with that key is now, after KWin placed or moved it.
+    // The key is a string: a whole number from the script's JSON goes out
+    // as an int, which a double argument would not take.
+    void Placed(const QString &key, double x, double y);
 
 Q_SIGNALS:
     void WindowAdded(qulonglong windowId, const QString &title);

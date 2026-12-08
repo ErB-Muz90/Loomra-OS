@@ -92,6 +92,21 @@ public:
     static QJsonObject placements();
     static void savePlacement(const QString &appId, const QPoint &at);
 
+    // Windows apps that lay out several windows of their own (a trading
+    // platform's bar along the screen's edge with its panels below) need
+    // each where Windows has it, and Windows needs to hear where each is
+    // moved to here, or the app saves a layout nobody sees. A window about
+    // to show is offered to the org.wildos.rdp.place KWin script, which
+    // takes it by app id and size as KWin maps it, puts it there and says
+    // where it is after every move.
+    void offerPlace(RailWindow *window, quint32 state);
+    // {"key": n, "x": n, "y": n}, x and y only when Windows has a place for
+    // it; empty when nothing waits for that app and size.
+    QString takePlace(const QString &appId, int width, int height);
+    void placed(quint64 key, const QPoint &at);
+    // Tells Windows where the window is here, if it thinks otherwise.
+    void syncPosition(RailWindow *window);
+
     // From the windows.
     void windowActivated(RailWindow *window, bool active);
     // Our close (taskbar, Alt+F4): off the screen now, Windows told after.
@@ -206,6 +221,18 @@ private:
     // Loading windows already handed to their app, still finishing, and
     // what they were waiting for, in case the window they took goes.
     QHash<quint32, QPointer<RailWindow>> m_loadingByToken;
+    struct PlaceOffer {
+        QPointer<RailWindow> window;
+        QString appId;
+        QSize size;
+        bool hasPlace = false;
+        QPoint at;
+        QElapsedTimer age;
+    };
+    QList<PlaceOffer> m_offers;
+    QHash<quint64, QPointer<RailWindow>> m_placeKeys;
+    QPoint toLocal(const QRect &frame, bool *ok) const;
+    QPoint toRemote(const QPoint &local, const QScreen *screen, bool *ok) const;
     QHash<quint32, Placeholder> m_adopted;
     // Each window's program (file name, lower case), the ones asked about,
     // the ones waiting for the answer before they are shown, and Windows'

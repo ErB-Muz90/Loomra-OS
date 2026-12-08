@@ -99,3 +99,17 @@ void Service::SavePlacement(const QString &appId, double x, double y)
 {
     Rail::savePlacement(appId, QPoint(qRound(x), qRound(y)));
 }
+
+QString Service::TakePlacement(const QString &appId, double width, double height)
+{
+    return m_rail->takePlace(appId, qRound(width), qRound(height));
+}
+
+void Service::Placed(const QString &key, double x, double y)
+{
+    bool ok = false;
+    const quint64 k = key.toULongLong(&ok);
+    if (ok && k) {
+        m_rail->placed(k, QPoint(qRound(x), qRound(y)));
+    }
+}

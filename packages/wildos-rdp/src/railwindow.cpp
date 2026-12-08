@@ -84,6 +84,8 @@ RailWindow::RailWindow(Rail *rail, Client *client, const QString &appId)
     , m_client(client)
     , m_appId(appId)
 {
+    static quint64 nextPlaceKey = 1;
+    m_placeKey = nextPlaceKey++;
     setSurfaceType(QSurface::RasterSurface);
     QSurfaceFormat format;
     format.setAlphaBufferSize(8);
@@ -270,6 +272,9 @@ void RailWindow::stopLoading()
     m_damage = QRect(QPoint(0, 0), m_hasSurface ? m_surfaceSize : m_frame.size());
     m_fullRepaint = true;
     requestUpdate();
+    // The app is where its loading window was: Windows hears so, and the
+    // app saves that place as its own.
+    m_rail->syncPosition(this);
 }
 
 QSize RailWindow::intendedSize() const

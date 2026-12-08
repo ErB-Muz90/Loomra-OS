@@ -8,6 +8,7 @@
 #include <QDBusPendingReply>
 #include <QGuiApplication>
 #include <QIcon>
+#include <QJsonDocument>
 #include <QScreen>
 #include <QSettings>
 #include <QStandardPaths>
@@ -131,6 +132,7 @@ void rememberSize(const QString &appId, const QSize &size)
 // application when the window is shown.
 void showAs(RailWindow *window, quint32 state)
 {
+    window->rail()->offerPlace(window, state);
     const QString saved = QGuiApplication::desktopFileName();
     QGuiApplication::setDesktopFileName(window->appId());
     if (window->remoteFullScreen() && state != stateMinimized) {
@@ -964,6 +966,118 @@ int Rail::fullScreenMonitor(const RailOrder &s) const
         return -1;
     }
     return monitors::covered(m_layout, QRect(s.offset, s.size));
+}
+
+QPoint Rail::toLocal(const QRect &frame, bool *ok) const
+{
+    const int i = monitors::at(m_layout, frame);
+    *ok = i >= 0 && m_layout[i].logical.isValid();
+    if (!*ok) {
+        return {};
+    }
+    const Monitor &m = m_layout[i];
+    const QPoint d = frame.topLeft() - m.rect.topLeft();
+    return m.logical.topLeft() + QPoint(int(std::lround(d.x() / m.scale)), int(std::lround(d.y() / m.scale)));
+}
+
+QPoint Rail::toRemote(const QPoint &local, const QScreen *screen, bool *ok) const
+{
+    int i = -1;
+    for (int n = 0; n < m_layout.size(); ++n) {
+        if (m_layout[n].logical.contains(local)) {
+            i = n;
+            break;
+        }
+    }
+    if (i < 0) {
+        // Its corner is off every screen (dragged partly off the left):
+        // measured from the screen it is on.
+        i = monitorFor(screen);
+    }
+    *ok = i >= 0 && m_layout[i].logical.isValid();
+    if (!*ok) {
+        return {};
+    }
+    const Monitor &m = m_layout[i];
+    const QPoint d = local - m.logical.topLeft();
+    return m.rect.topLeft() + QPoint(int(std::lround(d.x() * m.scale)), int(std::lround(d.y() * m.scale)));
+}
+
+void Rail::offerPlace(RailWindow *w, quint32 state)
+{
+    if (w->isVisible() || w->isPopup()) {
+        return;
+    }
+    m_offers.removeIf([](const PlaceOffer &o) { return !o.window || o.age.elapsed() > 10000; });
+    m_offers.removeIf([w](const PlaceOffer &o) { return o.window == w; });
+    PlaceOffer o;
+    o.window = w;
+    o.appId = w->appId();
+    o.size = w->size();
+    // A loading window, or one Windows shows maximised or full screen, has
+    // no place of Windows' own to go to; it is still offered, so moves to
+    // it are heard.
+    if (w->remoteId() && !w->loading() && w->frame().isValid() && state != 0x03 && !w->remoteFullScreen()) {
+        o.at = toLocal(w->frame(), &o.hasPlace);
+    }
+    o.age.start();
+    m_offers.append(o);
+    m_placeKeys.insert(w->placeKey(), w);
+}
+
+QString Rail::takePlace(const QString &appId, int width, int height)
+{
+    // The agent can name the window's app between the offer and KWin
+    // mapping it, so the size decides when the app id no longer matches.
+    auto near = [&](const PlaceOffer &o) {
+        return o.window && std::abs(o.size.width() - width) <= 4 && std::abs(o.size.height() - height) <= 4;
+    };
+    qsizetype found = -1;
+    for (qsizetype i = 0; i < m_offers.size(); ++i) {
+        if (near(m_offers[i]) && (found < 0 || (m_offers[i].window->appId() == appId && m_offers[found].window->appId() != appId))) {
+            found = i;
+        }
+    }
+    if (found < 0) {
+        return {};
+    }
+    const PlaceOffer o = m_offers.takeAt(found);
+    QJsonObject out{{QStringLiteral("key"), QString::number(o.window->placeKey())}};
+    if (o.hasPlace) {
+        out.insert(QStringLiteral("x"), o.at.x());
+        out.insert(QStringLiteral("y"), o.at.y());
+        if (o.window->remoteId()) {
+            log(o.window->remoteId(), QStringLiteral("placed where Windows has it, at %1,%2").arg(o.at.x()).arg(o.at.y()));
+        }
+    }
+    return QString::fromUtf8(QJsonDocument(out).toJson(QJsonDocument::Compact));
+}
+
+void Rail::placed(quint64 key, const QPoint &at)
+{
+    RailWindow *w = m_placeKeys.value(key);
+    if (!w) {
+        m_placeKeys.remove(key);
+        return;
+    }
+    w->setLocalPosition(at);
+    syncPosition(w);
+}
+
+void Rail::syncPosition(RailWindow *w)
+{
+    if (!w->remoteId() || w->loading() || w->isPopup() || !w->hasLocalPosition() || !w->frame().isValid() || w->movingHere()
+        || w->remoteFullScreen() || (w->windowStates() & (Qt::WindowMaximized | Qt::WindowMinimized | Qt::WindowFullScreen))
+        || m_closing.contains(w->remoteId())) {
+        return;
+    }
+    bool ok = false;
+    const QPoint remote = toRemote(w->localPosition(), w->screen(), &ok);
+    if (!ok || (remote - w->frame().topLeft()).manhattanLength() <= 2) {
+        return;
+    }
+    log(w->remoteId(), QStringLiteral("moved here: Windows moves it to %1,%2").arg(remote.x()).arg(remote.y()));
+    m_client->moveWindow(w->remoteId(), QRect(remote, w->frame().size()));
 }
 
 QScreen *Rail::screenOf(int monitor) const

@@ -6,12 +6,20 @@ import org.kde.kwin as KWin
 // the client keeps each app's place between sessions (Placements and
 // SavePlacement on org.wildos.RemoteApp), and this puts the app's first
 // window there as it opens and reports where it is moved to.
+//
+// Every other window goes where Windows has it, as it would on Windows: an
+// app that lays out windows of its own (a bar along the top, panels below)
+// looks as it does there. wildos-rdp offers each window as it shows
+// (TakePlacement, by app id and size), and hears where it is after every
+// move (Placed), so Windows always has it in the same place.
 Item {
     id: root
 
     property var places: ({})
     property bool loaded: false
     property var waiting: []
+    // KWin's window id to wildos-rdp's key for it.
+    property var keys: ({})
 
     function appOf(window) {
         const id = String(window.desktopFileName || window.resourceClass || "");
@@ -50,21 +58,38 @@ Item {
         c.call();
     }
 
+    function windowsApp(window) {
+        return window && !window.deleted && window.normalWindow && root.appOf(window) !== "";
+    }
+
+    function clamped(window, x, y) {
+        const g = window.frameGeometry;
+        const area = KWin.Workspace.clientArea(KWin.Workspace.PlacementArea, window);
+        if (area && area.width > 0) {
+            x = Math.max(area.x, Math.min(x, area.x + area.width - Math.min(g.width, area.width)));
+            y = Math.max(area.y, Math.min(y, area.y + area.height - Math.min(g.height, area.height)));
+        }
+        return Qt.point(x, y);
+    }
+
+    function report(window) {
+        const key = root.keys[String(window.internalId)];
+        if (key === undefined || window.deleted || window.fullScreen) {
+            return;
+        }
+        const g = window.frameGeometry;
+        root.call("Placed", [key, Math.round(g.x), Math.round(g.y)]);
+    }
+
     function place(window) {
         const p = root.places[root.appOf(window)];
         if (!p || root.openFor(root.appOf(window), window)) {
             return;
         }
         const g = window.frameGeometry;
-        let x = p.x;
-        let y = p.y;
         // Never off screen: a monitor that has gone since brings it back.
-        const area = KWin.Workspace.clientArea(KWin.Workspace.PlacementArea, window);
-        if (area && area.width > 0) {
-            x = Math.max(area.x, Math.min(x, area.x + area.width - Math.min(g.width, area.width)));
-            y = Math.max(area.y, Math.min(y, area.y + area.height - Math.min(g.height, area.height)));
-        }
-        window.frameGeometry = Qt.rect(x, y, g.width, g.height);
+        const at = root.clamped(window, p.x, p.y);
+        window.frameGeometry = Qt.rect(at.x, at.y, g.width, g.height);
     }
 
     function remember(window) {
@@ -82,39 +107,79 @@ Item {
             if (window.move || window.resize || window.deleted) {
                 return;
             }
-            Qt.callLater(() => root.remember(window));
+            Qt.callLater(() => {
+                root.remember(window);
+                root.report(window);
+            });
         });
-        window.interactiveMoveResizeFinished.connect(() => root.remember(window));
+        window.interactiveMoveResizeFinished.connect(() => {
+            root.remember(window);
+            root.report(window);
+        });
+    }
+
+    // The app's first window at its remembered place.
+    function arrive(window) {
+        if (!root.placeable(window)) {
+            return;
+        }
+        if (root.loaded) {
+            root.place(window);
+            return;
+        }
+        root.waiting.push(window);
+        root.call("Placements", [], values => {
+            try {
+                root.places = JSON.parse(values[0]);
+            } catch (e) {
+                root.places = {};
+            }
+            root.loaded = true;
+            const pending = root.waiting;
+            root.waiting = [];
+            pending.forEach(w => {
+                if (!w.deleted) {
+                    root.place(w);
+                }
+            });
+        });
     }
 
     Connections {
         target: KWin.Workspace
 
         function onWindowAdded(window) {
-            if (!root.placeable(window)) {
+            if (!root.windowsApp(window)) {
                 return;
             }
             root.track(window);
-            if (root.loaded) {
-                root.place(window);
-                return;
-            }
-            root.waiting.push(window);
-            root.call("Placements", [], values => {
+            const g = window.frameGeometry;
+            root.call("TakePlacement", [root.appOf(window), Math.round(g.width), Math.round(g.height)], values => {
+                let offer = null;
                 try {
-                    root.places = JSON.parse(values[0]);
+                    offer = values[0] ? JSON.parse(values[0]) : null;
                 } catch (e) {
-                    root.places = {};
+                    offer = null;
                 }
-                root.loaded = true;
-                const pending = root.waiting;
-                root.waiting = [];
-                pending.forEach(w => {
-                    if (!w.deleted) {
-                        root.place(w);
-                    }
-                });
+                if (window.deleted) {
+                    return;
+                }
+                if (offer && offer.key !== undefined) {
+                    root.keys[String(window.internalId)] = String(offer.key);
+                }
+                if (offer && offer.x !== undefined && !window.fullScreen) {
+                    const at = root.clamped(window, offer.x, offer.y);
+                    const now = window.frameGeometry;
+                    window.frameGeometry = Qt.rect(at.x, at.y, now.width, now.height);
+                } else {
+                    root.arrive(window);
+                }
+                Qt.callLater(() => root.report(window));
             });
+        }
+
+        function onWindowRemoved(window) {
+            delete root.keys[String(window.internalId)];
         }
     }
 }
