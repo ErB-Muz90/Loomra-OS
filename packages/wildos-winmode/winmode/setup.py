@@ -406,6 +406,9 @@ def firmware():
             _read_windows(parts[0], out)
     # Each Windows Windows mode could use as it is (existing.py): what the
     # setup window offers and asks about. Never the password hashes or keys.
+    if not config.load().get("offer_existing"):
+        out["existing"] = []
+        return out
     try:
         out["existing"] = [{k: w[k] for k in ("partuuid", "edition", "release", "build", "windows11", "computer",
                                               "accounts", "microsoft", "hibernated")}
@@ -705,6 +708,8 @@ class Setup:
         """Setting up on the Windows already on this PC: {existing:
         {partuuid, account, password}, options: {memoryGb}}."""
         ask = request.get("existing") or {}
+        if not config.load().get("offer_existing"):
+            return "Windows mode can't use the Windows on this PC."
         found = next((w for w in existing.candidates() if w["partuuid"] and w["partuuid"] == ask.get("partuuid")), None)
         if not found:
             return "That Windows isn't on this PC any more."

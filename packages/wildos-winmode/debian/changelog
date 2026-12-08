@@ -1,5 +1,10 @@
 wildos-winmode (0.3.41) trixie; urgency=medium
 
+  * A Windows app's smaller windows, such as a trading platform's bar and
+    panels, no longer stay above every other app. Only the old fallback
+    client's dialogs are still kept in front of their app.
+  * Using the Windows already on this PC is offered only when
+    offer_existing is on in /etc/wildos/winmode.json.
   * Your own Windows starts in Windows mode even when a background service
     kept its own view of C: or D:.
   * The first Windows app after Windows starts opens in its own window

@@ -38,6 +38,10 @@ DEFAULTS = {
     # keep, save or automatic
     "when_idle": "automatic",
     "guest_exe": DATA + "/guest/wild-guest.exe",
+    # Setup offers to use the Windows already on this PC (existing.py) only
+    # when this is on: it hands a whole Windows install and its drives to the
+    # virtual PC, which is for people who know they want that.
+    "offer_existing": False,
 }
 
 # The folders Settings offers to share, in the order it lists them.

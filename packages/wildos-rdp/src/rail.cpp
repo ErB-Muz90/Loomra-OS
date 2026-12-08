@@ -1066,7 +1066,9 @@ void Rail::placed(quint64 key, const QPoint &at)
 
 void Rail::syncPosition(RailWindow *w)
 {
+    // Minimised in Windows, its frame is Windows' small placeholder for it.
     if (!w->remoteId() || w->loading() || w->isPopup() || !w->hasLocalPosition() || !w->frame().isValid() || w->movingHere()
+        || w->remoteMinimized()
         || w->remoteFullScreen() || (w->windowStates() & (Qt::WindowMaximized | Qt::WindowMinimized | Qt::WindowFullScreen))
         || m_closing.contains(w->remoteId())) {
         return;
