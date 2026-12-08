@@ -71,6 +71,10 @@
             <source>PNG pictures (*.png)</source>
             <translation>Mga PNG na larawan (*.png)</translation>
         </message>
+        <message>
+            <source>Screenshot not saved</source>
+            <translation>Hindi na-save ang screenshot</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -198,10 +202,6 @@
             <translation>I-save</translation>
         </message>
         <message>
-            <source>Save (Ctrl+S). Ctrl+Shift+S lets you choose where.</source>
-            <translation>I-save (Ctrl+S). Hinahayaan kang pumili ng lokasyon ng Ctrl+Shift+S.</translation>
-        </message>
-        <message>
             <source>Text to add</source>
             <translation>Text na idaragdag</translation>
         </message>
@@ -240,6 +240,13 @@
         <message>
             <source>Cancel</source>
             <translation>Kanselahin</translation>
+        </message>
+    </context>
+    <context>
+        <name>Flash</name>
+        <message>
+            <source>Capture</source>
+            <translation>Kunan</translation>
         </message>
     </context>
     <context>
@@ -850,6 +857,14 @@
         <message>
             <source>Close (Esc)</source>
             <translation>Isara (Esc)</translation>
+        </message>
+        <message>
+            <source>Record the sound from this PC</source>
+            <translation>I-record ang tunog mula sa PC na ito</translation>
+        </message>
+        <message>
+            <source>Record the microphone</source>
+            <translation>I-record ang mikropono</translation>
         </message>
     </context>
 </TS>

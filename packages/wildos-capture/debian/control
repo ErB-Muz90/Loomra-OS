@@ -44,6 +44,8 @@ Depends:
  qml6-module-qtquick-window,
  qml6-module-qtqml-workerscript,
  libkf6purpose-bin,
+ pipewire-bin,
+ ffmpeg,
 Breaks: wildos-overlays (<< 0.1.1), wildos-pdf (<< 0.1.4)
 Replaces: wildos-overlays (<< 0.1.1)
 Description: Wild OS Capture: screenshots, screen recording and scanning
@@ -55,7 +57,8 @@ Description: Wild OS Capture: screenshots, screen recording and scanning
  Every screenshot goes to the clipboard and opens in the editor, with a
  pen, highlighter, arrow, box, text, blur and crop in five colours. It
  saves to Pictures/Screenshots; recordings go to Videos/Screen recordings.
- KWin takes the pictures and PipeWire carries the recordings.
+ KWin takes the pictures and PipeWire carries the recordings, with the
+ sound from the PC and, if chosen, the microphone.
  .
  The Scan tab scans paper from a network scanner (eSCL and WSD, through
  sane-airscan) or a USB one (SANE), from the glass or the feeder, and

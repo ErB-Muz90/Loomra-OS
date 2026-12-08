@@ -71,6 +71,10 @@
             <source>PNG pictures (*.png)</source>
             <translation>PNG-bilder (*.png)</translation>
         </message>
+        <message>
+            <source>Screenshot not saved</source>
+            <translation>Skärmbilden sparades inte</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -198,10 +202,6 @@
             <translation>Spara</translation>
         </message>
         <message>
-            <source>Save (Ctrl+S). Ctrl+Shift+S lets you choose where.</source>
-            <translation>Spara (Ctrl+S). Med Ctrl+Skift+S väljer du var.</translation>
-        </message>
-        <message>
             <source>Text to add</source>
             <translation>Text att lägga till</translation>
         </message>
@@ -240,6 +240,13 @@
         <message>
             <source>Cancel</source>
             <translation>Avbryt</translation>
+        </message>
+    </context>
+    <context>
+        <name>Flash</name>
+        <message>
+            <source>Capture</source>
+            <translation>Fånga</translation>
         </message>
     </context>
     <context>
@@ -850,6 +857,14 @@
         <message>
             <source>Close (Esc)</source>
             <translation>Stäng (Esc)</translation>
+        </message>
+        <message>
+            <source>Record the sound from this PC</source>
+            <translation>Spela in ljudet från den här datorn</translation>
+        </message>
+        <message>
+            <source>Record the microphone</source>
+            <translation>Spela in mikrofonen</translation>
         </message>
     </context>
 </TS>

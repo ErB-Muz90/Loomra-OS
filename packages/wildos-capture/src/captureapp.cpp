@@ -121,6 +121,9 @@ CaptureApp::CaptureApp(QObject *parent)
     m_openEditor = config.readEntry("OpenEditor", true);
     m_autoSave = config.readEntry("AutoSave", true);
     m_includePointer = config.readEntry("IncludePointer", false);
+    m_systemAudio = config.readEntry("SystemAudio", true);
+    m_microphone = config.readEntry("Microphone", false);
+    m_recorder->setAudio(m_systemAudio, m_microphone);
 
     connect(m_grabber, &Grabber::windowsArrived, this, [this](const QJsonArray &windows) {
         m_windows = windows.toVariantList();
@@ -257,6 +260,30 @@ void CaptureApp::setIncludePointer(bool on)
     }
     m_includePointer = on;
     settings().writeEntry("IncludePointer", on);
+    settings().sync();
+    Q_EMIT optionsChanged();
+}
+
+void CaptureApp::setSystemAudio(bool on)
+{
+    if (m_systemAudio == on) {
+        return;
+    }
+    m_systemAudio = on;
+    m_recorder->setAudio(m_systemAudio, m_microphone);
+    settings().writeEntry("SystemAudio", on);
+    settings().sync();
+    Q_EMIT optionsChanged();
+}
+
+void CaptureApp::setMicrophone(bool on)
+{
+    if (m_microphone == on) {
+        return;
+    }
+    m_microphone = on;
+    m_recorder->setAudio(m_systemAudio, m_microphone);
+    settings().writeEntry("Microphone", on);
     settings().sync();
     Q_EMIT optionsChanged();
 }

@@ -71,6 +71,10 @@
             <source>PNG pictures (*.png)</source>
             <translation>PNG-billeder (*.png)</translation>
         </message>
+        <message>
+            <source>Screenshot not saved</source>
+            <translation>Skærmbilledet blev ikke gemt</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -198,10 +202,6 @@
             <translation>Gem</translation>
         </message>
         <message>
-            <source>Save (Ctrl+S). Ctrl+Shift+S lets you choose where.</source>
-            <translation>Gem (Ctrl+S). Med Ctrl+Skift+S kan du vælge, hvor.</translation>
-        </message>
-        <message>
             <source>Text to add</source>
             <translation>Tekst, der skal tilføjes</translation>
         </message>
@@ -240,6 +240,13 @@
         <message>
             <source>Cancel</source>
             <translation>Annuller</translation>
+        </message>
+    </context>
+    <context>
+        <name>Flash</name>
+        <message>
+            <source>Capture</source>
+            <translation>Optag</translation>
         </message>
     </context>
     <context>
@@ -850,6 +857,14 @@
         <message>
             <source>Close (Esc)</source>
             <translation>Luk (Esc)</translation>
+        </message>
+        <message>
+            <source>Record the sound from this PC</source>
+            <translation>Optag lyden fra denne pc</translation>
+        </message>
+        <message>
+            <source>Record the microphone</source>
+            <translation>Optag mikrofonen</translation>
         </message>
     </context>
 </TS>

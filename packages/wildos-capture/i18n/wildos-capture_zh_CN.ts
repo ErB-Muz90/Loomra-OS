@@ -71,6 +71,10 @@
             <source>PNG pictures (*.png)</source>
             <translation>PNG 图片 (*.png)</translation>
         </message>
+        <message>
+            <source>Screenshot not saved</source>
+            <translation>屏幕截图未保存</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -198,10 +202,6 @@
             <translation>保存</translation>
         </message>
         <message>
-            <source>Save (Ctrl+S). Ctrl+Shift+S lets you choose where.</source>
-            <translation>保存（Ctrl+S）。按 Ctrl+Shift+S 可选择保存位置。</translation>
-        </message>
-        <message>
             <source>Text to add</source>
             <translation>要添加的文本</translation>
         </message>
@@ -240,6 +240,13 @@
         <message>
             <source>Cancel</source>
             <translation>取消</translation>
+        </message>
+    </context>
+    <context>
+        <name>Flash</name>
+        <message>
+            <source>Capture</source>
+            <translation>捕获</translation>
         </message>
     </context>
     <context>
@@ -850,6 +857,14 @@
         <message>
             <source>Close (Esc)</source>
             <translation>关闭（Esc）</translation>
+        </message>
+        <message>
+            <source>Record the sound from this PC</source>
+            <translation>录制此电脑的声音</translation>
+        </message>
+        <message>
+            <source>Record the microphone</source>
+            <translation>录制麦克风</translation>
         </message>
     </context>
 </TS>

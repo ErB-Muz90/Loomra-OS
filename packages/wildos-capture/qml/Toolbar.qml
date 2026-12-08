@@ -193,6 +193,9 @@ Item {
                     { text: qsTr("Save screenshots to Pictures › Screenshots"), checked: CaptureApp.autoSave, run: () => CaptureApp.autoSave = !CaptureApp.autoSave },
                     { text: qsTr("Show the pointer"), checked: CaptureApp.includePointer, run: () => CaptureApp.includePointer = !CaptureApp.includePointer },
                     { separator: true },
+                    { text: qsTr("Record the sound from this PC"), checked: CaptureApp.systemAudio, run: () => CaptureApp.systemAudio = !CaptureApp.systemAudio },
+                    { text: qsTr("Record the microphone"), checked: CaptureApp.microphone, run: () => CaptureApp.microphone = !CaptureApp.microphone },
+                    { separator: true },
                     // The overlay covers the whole screen and would hide Report a problem.
                     { text: qsTr("Report a problem"), run: () => {
                         Qt.openUrlExternally("wildos-report:capture");

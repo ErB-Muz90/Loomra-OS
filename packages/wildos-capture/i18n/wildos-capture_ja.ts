@@ -71,6 +71,10 @@
             <source>PNG pictures (*.png)</source>
             <translation>PNG 画像 (*.png)</translation>
         </message>
+        <message>
+            <source>Screenshot not saved</source>
+            <translation>スクリーンショットは保存されませんでした</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -198,10 +202,6 @@
             <translation>保存</translation>
         </message>
         <message>
-            <source>Save (Ctrl+S). Ctrl+Shift+S lets you choose where.</source>
-            <translation>保存 (Ctrl+S)。Ctrl+Shift+S で保存先を選べます。</translation>
-        </message>
-        <message>
             <source>Text to add</source>
             <translation>追加するテキスト</translation>
         </message>
@@ -240,6 +240,13 @@
         <message>
             <source>Cancel</source>
             <translation>キャンセル</translation>
+        </message>
+    </context>
+    <context>
+        <name>Flash</name>
+        <message>
+            <source>Capture</source>
+            <translation>キャプチャ</translation>
         </message>
     </context>
     <context>
@@ -850,6 +857,14 @@
         <message>
             <source>Close (Esc)</source>
             <translation>閉じる (Esc)</translation>
+        </message>
+        <message>
+            <source>Record the sound from this PC</source>
+            <translation>この PC の音を録音する</translation>
+        </message>
+        <message>
+            <source>Record the microphone</source>
+            <translation>マイクを録音する</translation>
         </message>
     </context>
 </TS>

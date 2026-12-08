@@ -71,6 +71,10 @@
             <source>PNG pictures (*.png)</source>
             <translation>Slike PNG (*.png)</translation>
         </message>
+        <message>
+            <source>Screenshot not saved</source>
+            <translation>Posnetek zaslona ni bil shranjen</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -198,10 +202,6 @@
             <translation>Shrani</translation>
         </message>
         <message>
-            <source>Save (Ctrl+S). Ctrl+Shift+S lets you choose where.</source>
-            <translation>Shrani (Ctrl+S). Z Ctrl+Shift+S izberete mesto.</translation>
-        </message>
-        <message>
             <source>Text to add</source>
             <translation>Besedilo za dodajanje</translation>
         </message>
@@ -240,6 +240,13 @@
         <message>
             <source>Cancel</source>
             <translation>Prekliči</translation>
+        </message>
+    </context>
+    <context>
+        <name>Flash</name>
+        <message>
+            <source>Capture</source>
+            <translation>Zajemi</translation>
         </message>
     </context>
     <context>
@@ -850,6 +857,14 @@
         <message>
             <source>Close (Esc)</source>
             <translation>Zapri (Esc)</translation>
+        </message>
+        <message>
+            <source>Record the sound from this PC</source>
+            <translation>Snemaj zvok iz tega računalnika</translation>
+        </message>
+        <message>
+            <source>Record the microphone</source>
+            <translation>Snemaj mikrofon</translation>
         </message>
     </context>
 </TS>

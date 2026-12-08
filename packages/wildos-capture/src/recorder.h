@@ -1,6 +1,7 @@
 #pragma once
 
 #include <QElapsedTimer>
+#include <QList>
 #include <QObject>
 #include <QQmlEngine>
 #include <QRect>
@@ -8,6 +9,7 @@
 #include <memory>
 
 class PipeWireRecord;
+class QProcess;
 class Screencasting;
 class ScreencastStream;
 class QScreen;
@@ -15,7 +17,9 @@ class QScreen;
 // Screen recording, as Snipping Tool's record button does it: KWin streams
 // the chosen area, window or screen into PipeWire (its screencast protocol,
 // offered to programs whose desktop file lists zkde_screencast_unstable_v1)
-// and KPipeWire encodes the stream to a video file.
+// and KPipeWire encodes the stream to a video file. KPipeWire has no sound,
+// so pw-record keeps what the speakers play and the microphone hears in WAV
+// files beside it, and ffmpeg adds them to the video once it is written.
 class Recorder : public QObject
 {
     Q_OBJECT
@@ -40,6 +44,9 @@ public:
     void recordScreen(QScreen *screen);
     Q_INVOKABLE void stop();
 
+    // Read when a recording starts.
+    void setAudio(bool system, bool microphone);
+
 Q_SIGNALS:
     void recordingChanged();
     void secondsChanged();
@@ -50,6 +57,10 @@ private:
     void attach(ScreencastStream *stream);
     void dropStream();
     QString nextPath(const QString &extension) const;
+    void startAudio();
+    void stopAudio();
+    void addAudio();
+    void done();
 
     std::unique_ptr<Screencasting> m_casting;
     ScreencastStream *m_stream = nullptr;
@@ -57,6 +68,10 @@ private:
     QString m_path;
     bool m_recording = false;
     bool m_finishing = false;
+    bool m_systemAudio = true;
+    bool m_microphone = false;
+    QList<QProcess *> m_audio;
+    QStringList m_audioFiles;
     QElapsedTimer m_elapsed;
     QTimer m_tick;
 };

@@ -71,6 +71,10 @@
             <source>PNG pictures (*.png)</source>
             <translation>Gambar PNG (*.png)</translation>
         </message>
+        <message>
+            <source>Screenshot not saved</source>
+            <translation>Tangkapan skrin tidak disimpan</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -198,10 +202,6 @@
             <translation>Simpan</translation>
         </message>
         <message>
-            <source>Save (Ctrl+S). Ctrl+Shift+S lets you choose where.</source>
-            <translation>Simpan (Ctrl+S). Ctrl+Shift+S membolehkan anda memilih lokasi.</translation>
-        </message>
-        <message>
             <source>Text to add</source>
             <translation>Teks untuk ditambah</translation>
         </message>
@@ -240,6 +240,13 @@
         <message>
             <source>Cancel</source>
             <translation>Batal</translation>
+        </message>
+    </context>
+    <context>
+        <name>Flash</name>
+        <message>
+            <source>Capture</source>
+            <translation>Tangkap</translation>
         </message>
     </context>
     <context>
@@ -850,6 +857,14 @@
         <message>
             <source>Close (Esc)</source>
             <translation>Tutup (Esc)</translation>
+        </message>
+        <message>
+            <source>Record the sound from this PC</source>
+            <translation>Rakam bunyi daripada PC ini</translation>
+        </message>
+        <message>
+            <source>Record the microphone</source>
+            <translation>Rakam mikrofon</translation>
         </message>
     </context>
 </TS>

@@ -71,6 +71,10 @@
             <source>PNG pictures (*.png)</source>
             <translation>PNG-képek (*.png)</translation>
         </message>
+        <message>
+            <source>Screenshot not saved</source>
+            <translation>A képernyőkép nincs mentve</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -198,10 +202,6 @@
             <translation>Mentés</translation>
         </message>
         <message>
-            <source>Save (Ctrl+S). Ctrl+Shift+S lets you choose where.</source>
-            <translation>Mentés (Ctrl+S). A Ctrl+Shift+S lehetővé teszi a hely kiválasztását.</translation>
-        </message>
-        <message>
             <source>Text to add</source>
             <translation>Hozzáadandó szöveg</translation>
         </message>
@@ -240,6 +240,13 @@
         <message>
             <source>Cancel</source>
             <translation>Mégse</translation>
+        </message>
+    </context>
+    <context>
+        <name>Flash</name>
+        <message>
+            <source>Capture</source>
+            <translation>Rögzítés</translation>
         </message>
     </context>
     <context>
@@ -850,6 +857,14 @@
         <message>
             <source>Close (Esc)</source>
             <translation>Bezárás (Esc)</translation>
+        </message>
+        <message>
+            <source>Record the sound from this PC</source>
+            <translation>A gép hangjának rögzítése</translation>
+        </message>
+        <message>
+            <source>Record the microphone</source>
+            <translation>A mikrofon rögzítése</translation>
         </message>
     </context>
 </TS>

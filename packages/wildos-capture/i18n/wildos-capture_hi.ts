@@ -71,6 +71,10 @@
             <source>PNG pictures (*.png)</source>
             <translation>PNG चित्र (*.png)</translation>
         </message>
+        <message>
+            <source>Screenshot not saved</source>
+            <translation>स्क्रीनशॉट सहेजा नहीं गया</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -198,10 +202,6 @@
             <translation>सहेजें</translation>
         </message>
         <message>
-            <source>Save (Ctrl+S). Ctrl+Shift+S lets you choose where.</source>
-            <translation>सहेजें (Ctrl+S)। जगह चुनने के लिए Ctrl+Shift+S।</translation>
-        </message>
-        <message>
             <source>Text to add</source>
             <translation>जोड़ने के लिए टेक्स्ट</translation>
         </message>
@@ -240,6 +240,13 @@
         <message>
             <source>Cancel</source>
             <translation>रद्द करें</translation>
+        </message>
+    </context>
+    <context>
+        <name>Flash</name>
+        <message>
+            <source>Capture</source>
+            <translation>कैप्चर</translation>
         </message>
     </context>
     <context>
@@ -850,6 +857,14 @@
         <message>
             <source>Close (Esc)</source>
             <translation>बंद करें (Esc)</translation>
+        </message>
+        <message>
+            <source>Record the sound from this PC</source>
+            <translation>इस पीसी की आवाज़ रिकॉर्ड करें</translation>
+        </message>
+        <message>
+            <source>Record the microphone</source>
+            <translation>माइक्रोफ़ोन रिकॉर्ड करें</translation>
         </message>
     </context>
 </TS>

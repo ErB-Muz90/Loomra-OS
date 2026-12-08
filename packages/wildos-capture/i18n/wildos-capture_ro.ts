@@ -71,6 +71,10 @@
             <source>PNG pictures (*.png)</source>
             <translation>Imagini PNG (*.png)</translation>
         </message>
+        <message>
+            <source>Screenshot not saved</source>
+            <translation>Captura de ecran nu a fost salvată</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -198,10 +202,6 @@
             <translation>Salvare</translation>
         </message>
         <message>
-            <source>Save (Ctrl+S). Ctrl+Shift+S lets you choose where.</source>
-            <translation>Salvare (Ctrl+S). Ctrl+Shift+S vă lasă să alegeți locul.</translation>
-        </message>
-        <message>
             <source>Text to add</source>
             <translation>Text de adăugat</translation>
         </message>
@@ -240,6 +240,13 @@
         <message>
             <source>Cancel</source>
             <translation>Anulare</translation>
+        </message>
+    </context>
+    <context>
+        <name>Flash</name>
+        <message>
+            <source>Capture</source>
+            <translation>Capturează</translation>
         </message>
     </context>
     <context>
@@ -850,6 +857,14 @@
         <message>
             <source>Close (Esc)</source>
             <translation>Închidere (Esc)</translation>
+        </message>
+        <message>
+            <source>Record the sound from this PC</source>
+            <translation>Înregistrează sunetul de pe acest PC</translation>
+        </message>
+        <message>
+            <source>Record the microphone</source>
+            <translation>Înregistrează microfonul</translation>
         </message>
     </context>
 </TS>

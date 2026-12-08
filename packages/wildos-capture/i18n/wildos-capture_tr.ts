@@ -71,6 +71,10 @@
             <source>PNG pictures (*.png)</source>
             <translation>PNG resimleri (*.png)</translation>
         </message>
+        <message>
+            <source>Screenshot not saved</source>
+            <translation>Ekran görüntüsü kaydedilmedi</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -198,10 +202,6 @@
             <translation>Kaydet</translation>
         </message>
         <message>
-            <source>Save (Ctrl+S). Ctrl+Shift+S lets you choose where.</source>
-            <translation>Kaydet (Ctrl+S). Ctrl+Shift+S nereye kaydedileceğini seçmenizi sağlar.</translation>
-        </message>
-        <message>
             <source>Text to add</source>
             <translation>Eklenecek metin</translation>
         </message>
@@ -240,6 +240,13 @@
         <message>
             <source>Cancel</source>
             <translation>İptal</translation>
+        </message>
+    </context>
+    <context>
+        <name>Flash</name>
+        <message>
+            <source>Capture</source>
+            <translation>Yakala</translation>
         </message>
     </context>
     <context>
@@ -850,6 +857,14 @@
         <message>
             <source>Close (Esc)</source>
             <translation>Kapat (Esc)</translation>
+        </message>
+        <message>
+            <source>Record the sound from this PC</source>
+            <translation>Bu bilgisayarın sesini kaydet</translation>
+        </message>
+        <message>
+            <source>Record the microphone</source>
+            <translation>Mikrofonu kaydet</translation>
         </message>
     </context>
 </TS>

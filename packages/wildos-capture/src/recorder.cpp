@@ -6,8 +6,10 @@
 
 #include <QDateTime>
 #include <QDir>
+#include <QFile>
 #include <QFileInfo>
 #include <QGuiApplication>
+#include <QProcess>
 #include <QScreen>
 #include <QStandardPaths>
 #include <QWaylandClientExtensionTemplate>
@@ -79,6 +81,49 @@ Recorder::~Recorder()
 {
     if (m_record) {
         m_record->stop();
+    }
+    stopAudio();
+    for (const QString &file : std::as_const(m_audioFiles)) {
+        QFile::remove(file);
+    }
+}
+
+void Recorder::setAudio(bool system, bool microphone)
+{
+    m_systemAudio = system;
+    m_microphone = microphone;
+}
+
+void Recorder::startAudio()
+{
+    const QString folder = QStandardPaths::writableLocation(QStandardPaths::CacheLocation);
+    QDir().mkpath(folder);
+    const QString stem = folder + QStringLiteral("/recording-") + QString::number(QCoreApplication::applicationPid());
+    auto start = [this](const QString &file, const QString &properties) {
+        auto *process = new QProcess(this);
+        process->setProcessChannelMode(QProcess::ForwardedChannels);
+        process->start(QStringLiteral("pw-record"),
+                       {QStringLiteral("-P"), properties, QStringLiteral("--rate"), QStringLiteral("48000"), QStringLiteral("--channels"),
+                        QStringLiteral("2"), file});
+        m_audio.append(process);
+        m_audioFiles.append(file);
+    };
+    // Shown in the volume mixer's recording list under this name.
+    if (m_systemAudio) {
+        start(stem + QStringLiteral("-system.wav"),
+              QStringLiteral("{ stream.capture.sink=true node.name=wildos-capture-system node.description=\"Screen recording\" }"));
+    }
+    if (m_microphone) {
+        start(stem + QStringLiteral("-microphone.wav"),
+              QStringLiteral("{ node.name=wildos-capture-microphone node.description=\"Screen recording\" }"));
+    }
+}
+
+void Recorder::stopAudio()
+{
+    for (QProcess *process : std::as_const(m_audio)) {
+        // pw-record finishes the WAV header on SIGTERM.
+        process->terminate();
     }
 }
 
@@ -168,8 +213,6 @@ void Recorder::attach(ScreencastStream *stream)
             if (m_record->state() != PipeWireBaseEncodedStream::Idle || !m_finishing) {
                 return;
             }
-            m_finishing = false;
-            m_recording = false;
             // The encoder has drained, so KWin can stop sending frames.
             dropStream();
             // Its destructor reports the state once more, by which time
@@ -177,13 +220,11 @@ void Recorder::attach(ScreencastStream *stream)
             disconnect(m_record, nullptr, this, nullptr);
             m_record->deleteLater();
             m_record = nullptr;
-            Q_EMIT recordingChanged();
-            if (QFileInfo(m_path).size() > 0) {
-                Q_EMIT finished(m_path);
-            } else {
-                Q_EMIT failed(tr("Nothing was recorded."));
-            }
+            addAudio();
         });
+        // The video's clock starts at KWin's first frame, which it sends
+        // as soon as KPipeWire connects, so the sound starts with it.
+        startAudio();
         m_record->start();
         m_elapsed.start();
         m_tick.start();
@@ -215,7 +256,94 @@ void Recorder::stop()
     }
     m_finishing = true;
     Q_EMIT recordingChanged();
+    stopAudio();
     m_record->stop();
+}
+
+void Recorder::addAudio()
+{
+    QStringList inputs;
+    for (int i = 0; i < m_audio.size(); ++i) {
+        m_audio[i]->waitForFinished(3000);
+        // A WAV header alone: pw-record had nothing to record from.
+        if (QFileInfo(m_audioFiles[i]).size() > 1024) {
+            inputs.append(m_audioFiles[i]);
+        }
+    }
+    qDeleteAll(m_audio);
+    m_audio.clear();
+    if (inputs.isEmpty() || QFileInfo(m_path).size() == 0) {
+        done();
+        return;
+    }
+
+    const bool webm = m_path.endsWith(QLatin1String(".webm"));
+    const QString joined = m_path + QStringLiteral(".part");
+    QStringList arguments{QStringLiteral("-nostdin"), QStringLiteral("-y"), QStringLiteral("-loglevel"), QStringLiteral("error"),
+                          QStringLiteral("-i"), m_path};
+    for (const QString &input : std::as_const(inputs)) {
+        arguments << QStringLiteral("-i") << input;
+    }
+    arguments << QStringLiteral("-map") << QStringLiteral("0:v");
+    if (inputs.size() == 2) {
+        // normalize=0 keeps each at its own level instead of halving both.
+        arguments << QStringLiteral("-filter_complex") << QStringLiteral("[1:a][2:a]amix=inputs=2:duration=longest:normalize=0[a]")
+                  << QStringLiteral("-map") << QStringLiteral("[a]");
+    } else {
+        arguments << QStringLiteral("-map") << QStringLiteral("1:a");
+    }
+    // The video is copied as it is. No -shortest: KWin sends no frames while
+    // nothing on screen changes, so the video can end before the sound does
+    // and players hold its last frame.
+    arguments << QStringLiteral("-c:v") << QStringLiteral("copy");
+    if (webm) {
+        arguments << QStringLiteral("-c:a") << QStringLiteral("libopus") << QStringLiteral("-b:a") << QStringLiteral("160k") << QStringLiteral("-f")
+                  << QStringLiteral("webm");
+    } else {
+        arguments << QStringLiteral("-c:a") << QStringLiteral("aac") << QStringLiteral("-b:a") << QStringLiteral("192k") << QStringLiteral("-movflags")
+                  << QStringLiteral("+faststart") << QStringLiteral("-f") << QStringLiteral("mp4");
+    }
+    arguments << joined;
+
+    auto *ffmpeg = new QProcess(this);
+    ffmpeg->setProcessChannelMode(QProcess::ForwardedChannels);
+    connect(ffmpeg, &QProcess::finished, this, [this, ffmpeg, joined](int code, QProcess::ExitStatus status) {
+        ffmpeg->deleteLater();
+        if (status == QProcess::NormalExit && code == 0 && QFileInfo(joined).size() > 0) {
+            QFile::remove(m_path);
+            QFile::rename(joined, m_path);
+        } else {
+            // The video without sound is better than nothing.
+            qWarning("Screen recording: ffmpeg could not add the sound (exit %d)", code);
+            QFile::remove(joined);
+        }
+        done();
+    });
+    connect(ffmpeg, &QProcess::errorOccurred, this, [this, ffmpeg](QProcess::ProcessError error) {
+        if (error != QProcess::FailedToStart) {
+            return;
+        }
+        qWarning("Screen recording: ffmpeg is missing, the recording has no sound");
+        ffmpeg->deleteLater();
+        done();
+    });
+    ffmpeg->start(QStringLiteral("ffmpeg"), arguments);
+}
+
+void Recorder::done()
+{
+    for (const QString &file : std::as_const(m_audioFiles)) {
+        QFile::remove(file);
+    }
+    m_audioFiles.clear();
+    m_finishing = false;
+    m_recording = false;
+    Q_EMIT recordingChanged();
+    if (QFileInfo(m_path).size() > 0) {
+        Q_EMIT finished(m_path);
+    } else {
+        Q_EMIT failed(tr("Nothing was recorded."));
+    }
 }
 
 #include "recorder.moc"

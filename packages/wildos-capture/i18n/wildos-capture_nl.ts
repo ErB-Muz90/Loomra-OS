@@ -71,6 +71,10 @@
             <source>PNG pictures (*.png)</source>
             <translation>PNG-afbeeldingen (*.png)</translation>
         </message>
+        <message>
+            <source>Screenshot not saved</source>
+            <translation>Schermafbeelding niet opgeslagen</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -198,10 +202,6 @@
             <translation>Opslaan</translation>
         </message>
         <message>
-            <source>Save (Ctrl+S). Ctrl+Shift+S lets you choose where.</source>
-            <translation>Opslaan (Ctrl+S). Met Ctrl+Shift+S kies je waar.</translation>
-        </message>
-        <message>
             <source>Text to add</source>
             <translation>Toe te voegen tekst</translation>
         </message>
@@ -240,6 +240,13 @@
         <message>
             <source>Cancel</source>
             <translation>Annuleren</translation>
+        </message>
+    </context>
+    <context>
+        <name>Flash</name>
+        <message>
+            <source>Capture</source>
+            <translation>Vastleggen</translation>
         </message>
     </context>
     <context>
@@ -850,6 +857,14 @@
         <message>
             <source>Close (Esc)</source>
             <translation>Sluiten (Esc)</translation>
+        </message>
+        <message>
+            <source>Record the sound from this PC</source>
+            <translation>Het geluid van deze pc opnemen</translation>
+        </message>
+        <message>
+            <source>Record the microphone</source>
+            <translation>De microfoon opnemen</translation>
         </message>
     </context>
 </TS>

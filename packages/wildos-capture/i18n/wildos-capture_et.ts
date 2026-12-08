@@ -71,6 +71,10 @@
             <source>PNG pictures (*.png)</source>
             <translation>PNG-pildid (*.png)</translation>
         </message>
+        <message>
+            <source>Screenshot not saved</source>
+            <translation>Kuvatõmmist ei salvestatud</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -198,10 +202,6 @@
             <translation>Salvesta</translation>
         </message>
         <message>
-            <source>Save (Ctrl+S). Ctrl+Shift+S lets you choose where.</source>
-            <translation>Salvesta (Ctrl+S). Ctrl+Tõstuklahv+S lubab valida asukoha.</translation>
-        </message>
-        <message>
             <source>Text to add</source>
             <translation>Lisatav tekst</translation>
         </message>
@@ -240,6 +240,13 @@
         <message>
             <source>Cancel</source>
             <translation>Loobu</translation>
+        </message>
+    </context>
+    <context>
+        <name>Flash</name>
+        <message>
+            <source>Capture</source>
+            <translation>Jäädvusta</translation>
         </message>
     </context>
     <context>
@@ -850,6 +857,14 @@
         <message>
             <source>Close (Esc)</source>
             <translation>Sule (Esc)</translation>
+        </message>
+        <message>
+            <source>Record the sound from this PC</source>
+            <translation>Salvesta selle arvuti heli</translation>
+        </message>
+        <message>
+            <source>Record the microphone</source>
+            <translation>Salvesta mikrofon</translation>
         </message>
     </context>
 </TS>

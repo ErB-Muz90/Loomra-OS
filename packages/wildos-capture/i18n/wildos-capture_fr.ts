@@ -71,6 +71,10 @@
             <source>PNG pictures (*.png)</source>
             <translation>Images PNG (*.png)</translation>
         </message>
+        <message>
+            <source>Screenshot not saved</source>
+            <translation>Capture d'écran non enregistrée</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -234,12 +238,15 @@
             <translation>Impossible d'enregistrer à cet endroit. Essayez un autre dossier, par exemple Images.</translation>
         </message>
         <message>
-            <source>Save (Ctrl+S). Ctrl+Shift+S lets you choose where.</source>
-            <translation>Enregistrer (Ctrl+S). Ctrl+Maj+S vous laisse choisir l'emplacement.</translation>
-        </message>
-        <message>
             <source>Zoom, %1</source>
             <translation>Zoom, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>Flash</name>
+        <message>
+            <source>Capture</source>
+            <translation>Capturer</translation>
         </message>
     </context>
     <context>
@@ -850,6 +857,14 @@
         <message>
             <source>Close (Esc)</source>
             <translation>Fermer (Échap)</translation>
+        </message>
+        <message>
+            <source>Record the sound from this PC</source>
+            <translation>Enregistrer le son de ce PC</translation>
+        </message>
+        <message>
+            <source>Record the microphone</source>
+            <translation>Enregistrer le micro</translation>
         </message>
     </context>
 </TS>

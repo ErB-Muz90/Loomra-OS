@@ -71,6 +71,10 @@
             <source>PNG pictures (*.png)</source>
             <translation>Εικόνες PNG (*.png)</translation>
         </message>
+        <message>
+            <source>Screenshot not saved</source>
+            <translation>Το στιγμιότυπο οθόνης δεν αποθηκεύτηκε</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -198,10 +202,6 @@
             <translation>Αποθήκευση</translation>
         </message>
         <message>
-            <source>Save (Ctrl+S). Ctrl+Shift+S lets you choose where.</source>
-            <translation>Αποθήκευση (Ctrl+S). Το Ctrl+Shift+S σας επιτρέπει να επιλέξετε πού.</translation>
-        </message>
-        <message>
             <source>Text to add</source>
             <translation>Κείμενο προς προσθήκη</translation>
         </message>
@@ -240,6 +240,13 @@
         <message>
             <source>Cancel</source>
             <translation>Άκυρο</translation>
+        </message>
+    </context>
+    <context>
+        <name>Flash</name>
+        <message>
+            <source>Capture</source>
+            <translation>Λήψη</translation>
         </message>
     </context>
     <context>
@@ -850,6 +857,14 @@
         <message>
             <source>Close (Esc)</source>
             <translation>Κλείσιμο (Esc)</translation>
+        </message>
+        <message>
+            <source>Record the sound from this PC</source>
+            <translation>Εγγραφή του ήχου από αυτόν τον υπολογιστή</translation>
+        </message>
+        <message>
+            <source>Record the microphone</source>
+            <translation>Εγγραφή του μικροφώνου</translation>
         </message>
     </context>
 </TS>

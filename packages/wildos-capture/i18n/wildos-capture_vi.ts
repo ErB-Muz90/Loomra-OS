@@ -71,6 +71,10 @@
             <source>PNG pictures (*.png)</source>
             <translation>Ảnh PNG (*.png)</translation>
         </message>
+        <message>
+            <source>Screenshot not saved</source>
+            <translation>Chưa lưu ảnh chụp màn hình</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -198,10 +202,6 @@
             <translation>Lưu</translation>
         </message>
         <message>
-            <source>Save (Ctrl+S). Ctrl+Shift+S lets you choose where.</source>
-            <translation>Lưu (Ctrl+S). Ctrl+Shift+S cho phép bạn chọn nơi lưu.</translation>
-        </message>
-        <message>
             <source>Text to add</source>
             <translation>Văn bản cần thêm</translation>
         </message>
@@ -240,6 +240,13 @@
         <message>
             <source>Cancel</source>
             <translation>Hủy</translation>
+        </message>
+    </context>
+    <context>
+        <name>Flash</name>
+        <message>
+            <source>Capture</source>
+            <translation>Chụp</translation>
         </message>
     </context>
     <context>
@@ -850,6 +857,14 @@
         <message>
             <source>Close (Esc)</source>
             <translation>Đóng (Esc)</translation>
+        </message>
+        <message>
+            <source>Record the sound from this PC</source>
+            <translation>Ghi âm thanh từ máy tính này</translation>
+        </message>
+        <message>
+            <source>Record the microphone</source>
+            <translation>Ghi micrô</translation>
         </message>
     </context>
 </TS>

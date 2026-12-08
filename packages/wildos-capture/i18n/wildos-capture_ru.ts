@@ -71,6 +71,10 @@
             <source>PNG pictures (*.png)</source>
             <translation>Изображения PNG (*.png)</translation>
         </message>
+        <message>
+            <source>Screenshot not saved</source>
+            <translation>Снимок экрана не сохранён</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -198,10 +202,6 @@
             <translation>Сохранить</translation>
         </message>
         <message>
-            <source>Save (Ctrl+S). Ctrl+Shift+S lets you choose where.</source>
-            <translation>Сохранить (Ctrl+S). Ctrl+Shift+S позволяет выбрать место.</translation>
-        </message>
-        <message>
             <source>Text to add</source>
             <translation>Добавляемый текст</translation>
         </message>
@@ -240,6 +240,13 @@
         <message>
             <source>Cancel</source>
             <translation>Отмена</translation>
+        </message>
+    </context>
+    <context>
+        <name>Flash</name>
+        <message>
+            <source>Capture</source>
+            <translation>Снимок</translation>
         </message>
     </context>
     <context>
@@ -850,6 +857,14 @@
         <message>
             <source>Close (Esc)</source>
             <translation>Закрыть (Esc)</translation>
+        </message>
+        <message>
+            <source>Record the sound from this PC</source>
+            <translation>Записывать звук этого компьютера</translation>
+        </message>
+        <message>
+            <source>Record the microphone</source>
+            <translation>Записывать микрофон</translation>
         </message>
     </context>
 </TS>

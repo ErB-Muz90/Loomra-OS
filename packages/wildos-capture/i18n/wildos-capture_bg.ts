@@ -71,6 +71,10 @@
             <source>PNG pictures (*.png)</source>
             <translation>PNG картини (*.png)</translation>
         </message>
+        <message>
+            <source>Screenshot not saved</source>
+            <translation>Екранната снимка не е запазена</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -198,10 +202,6 @@
             <translation>Запазване</translation>
         </message>
         <message>
-            <source>Save (Ctrl+S). Ctrl+Shift+S lets you choose where.</source>
-            <translation>Запазване (Ctrl+S). Ctrl+Shift+S ви позволява да изберете къде.</translation>
-        </message>
-        <message>
             <source>Text to add</source>
             <translation>Текст за добавяне</translation>
         </message>
@@ -240,6 +240,13 @@
         <message>
             <source>Cancel</source>
             <translation>Отказ</translation>
+        </message>
+    </context>
+    <context>
+        <name>Flash</name>
+        <message>
+            <source>Capture</source>
+            <translation>Заснемане</translation>
         </message>
     </context>
     <context>
@@ -850,6 +857,14 @@
         <message>
             <source>Close (Esc)</source>
             <translation>Затваряне (Esc)</translation>
+        </message>
+        <message>
+            <source>Record the sound from this PC</source>
+            <translation>Записване на звука от този компютър</translation>
+        </message>
+        <message>
+            <source>Record the microphone</source>
+            <translation>Записване на микрофона</translation>
         </message>
     </context>
 </TS>

@@ -71,6 +71,10 @@
             <source>PNG pictures (*.png)</source>
             <translation>Imatges PNG (*.png)</translation>
         </message>
+        <message>
+            <source>Screenshot not saved</source>
+            <translation>No s'ha desat la captura de pantalla</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -198,10 +202,6 @@
             <translation>Desa</translation>
         </message>
         <message>
-            <source>Save (Ctrl+S). Ctrl+Shift+S lets you choose where.</source>
-            <translation>Desa (Ctrl+S). Ctrl+Maj+S et deixa triar on.</translation>
-        </message>
-        <message>
             <source>Text to add</source>
             <translation>Text per afegir</translation>
         </message>
@@ -240,6 +240,13 @@
         <message>
             <source>Cancel</source>
             <translation>Cancel·la</translation>
+        </message>
+    </context>
+    <context>
+        <name>Flash</name>
+        <message>
+            <source>Capture</source>
+            <translation>Captura</translation>
         </message>
     </context>
     <context>
@@ -850,6 +857,14 @@
         <message>
             <source>Close (Esc)</source>
             <translation>Tanca (Esc)</translation>
+        </message>
+        <message>
+            <source>Record the sound from this PC</source>
+            <translation>Enregistra el so d'aquest ordinador</translation>
+        </message>
+        <message>
+            <source>Record the microphone</source>
+            <translation>Enregistra el micròfon</translation>
         </message>
     </context>
 </TS>

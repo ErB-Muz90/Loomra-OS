@@ -71,6 +71,10 @@
             <source>PNG pictures (*.png)</source>
             <translation>صور PNG (*.png)</translation>
         </message>
+        <message>
+            <source>Screenshot not saved</source>
+            <translation>لم تُحفظ لقطة الشاشة</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -198,10 +202,6 @@
             <translation>حفظ</translation>
         </message>
         <message>
-            <source>Save (Ctrl+S). Ctrl+Shift+S lets you choose where.</source>
-            <translation>حفظ (Ctrl+S). يتيح Ctrl+Shift+S اختيار المكان.</translation>
-        </message>
-        <message>
             <source>Text to add</source>
             <translation>النص المراد إضافته</translation>
         </message>
@@ -240,6 +240,13 @@
         <message>
             <source>Cancel</source>
             <translation>إلغاء الأمر</translation>
+        </message>
+    </context>
+    <context>
+        <name>Flash</name>
+        <message>
+            <source>Capture</source>
+            <translation>التقاط</translation>
         </message>
     </context>
     <context>
@@ -850,6 +857,14 @@
         <message>
             <source>Close (Esc)</source>
             <translation>إغلاق (Esc)</translation>
+        </message>
+        <message>
+            <source>Record the sound from this PC</source>
+            <translation>تسجيل الصوت من هذا الكمبيوتر</translation>
+        </message>
+        <message>
+            <source>Record the microphone</source>
+            <translation>تسجيل الميكروفون</translation>
         </message>
     </context>
 </TS>

@@ -71,6 +71,10 @@
             <source>PNG pictures (*.png)</source>
             <translation>PNG చిత్రాలు (*.png)</translation>
         </message>
+        <message>
+            <source>Screenshot not saved</source>
+            <translation>స్క్రీన్‌షాట్ సేవ్ కాలేదు</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -198,10 +202,6 @@
             <translation>సేవ్ చేయి</translation>
         </message>
         <message>
-            <source>Save (Ctrl+S). Ctrl+Shift+S lets you choose where.</source>
-            <translation>సేవ్ చేయి (Ctrl+S). ఎక్కడ సేవ్ చేయాలో ఎంచుకోవడానికి Ctrl+Shift+S.</translation>
-        </message>
-        <message>
             <source>Text to add</source>
             <translation>జోడించాల్సిన వచనం</translation>
         </message>
@@ -240,6 +240,13 @@
         <message>
             <source>Cancel</source>
             <translation>రద్దు చేయి</translation>
+        </message>
+    </context>
+    <context>
+        <name>Flash</name>
+        <message>
+            <source>Capture</source>
+            <translation>క్యాప్చర్</translation>
         </message>
     </context>
     <context>
@@ -850,6 +857,14 @@
         <message>
             <source>Close (Esc)</source>
             <translation>మూసివేయి (Esc)</translation>
+        </message>
+        <message>
+            <source>Record the sound from this PC</source>
+            <translation>ఈ పీసీ నుండి వచ్చే ధ్వనిని రికార్డ్ చేయి</translation>
+        </message>
+        <message>
+            <source>Record the microphone</source>
+            <translation>మైక్రోఫోన్‌ను రికార్డ్ చేయి</translation>
         </message>
     </context>
 </TS>

@@ -71,6 +71,10 @@
             <source>PNG pictures (*.png)</source>
             <translation>Зображення PNG (*.png)</translation>
         </message>
+        <message>
+            <source>Screenshot not saved</source>
+            <translation>Знімок екрана не збережено</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -198,10 +202,6 @@
             <translation>Зберегти</translation>
         </message>
         <message>
-            <source>Save (Ctrl+S). Ctrl+Shift+S lets you choose where.</source>
-            <translation>Зберегти (Ctrl+S). Ctrl+Shift+S дає змогу вибрати розташування.</translation>
-        </message>
-        <message>
             <source>Text to add</source>
             <translation>Текст для додавання</translation>
         </message>
@@ -240,6 +240,13 @@
         <message>
             <source>Cancel</source>
             <translation>Скасувати</translation>
+        </message>
+    </context>
+    <context>
+        <name>Flash</name>
+        <message>
+            <source>Capture</source>
+            <translation>Знімок</translation>
         </message>
     </context>
     <context>
@@ -850,6 +857,14 @@
         <message>
             <source>Close (Esc)</source>
             <translation>Закрити (Esc)</translation>
+        </message>
+        <message>
+            <source>Record the sound from this PC</source>
+            <translation>Записувати звук цього комп'ютера</translation>
+        </message>
+        <message>
+            <source>Record the microphone</source>
+            <translation>Записувати мікрофон</translation>
         </message>
     </context>
 </TS>

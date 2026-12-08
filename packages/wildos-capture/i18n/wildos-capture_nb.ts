@@ -71,6 +71,10 @@
             <source>PNG pictures (*.png)</source>
             <translation>PNG-bilder (*.png)</translation>
         </message>
+        <message>
+            <source>Screenshot not saved</source>
+            <translation>Skjermbildet ble ikke lagret</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -198,10 +202,6 @@
             <translation>Lagre</translation>
         </message>
         <message>
-            <source>Save (Ctrl+S). Ctrl+Shift+S lets you choose where.</source>
-            <translation>Lagre (Ctrl+S). Med Ctrl+Skift+S velger du hvor.</translation>
-        </message>
-        <message>
             <source>Text to add</source>
             <translation>Tekst som skal legges til</translation>
         </message>
@@ -240,6 +240,13 @@
         <message>
             <source>Cancel</source>
             <translation>Avbryt</translation>
+        </message>
+    </context>
+    <context>
+        <name>Flash</name>
+        <message>
+            <source>Capture</source>
+            <translation>Ta opp</translation>
         </message>
     </context>
     <context>
@@ -850,6 +857,14 @@
         <message>
             <source>Close (Esc)</source>
             <translation>Lukk (Esc)</translation>
+        </message>
+        <message>
+            <source>Record the sound from this PC</source>
+            <translation>Ta opp lyden fra denne PC-en</translation>
+        </message>
+        <message>
+            <source>Record the microphone</source>
+            <translation>Ta opp mikrofonen</translation>
         </message>
     </context>
 </TS>

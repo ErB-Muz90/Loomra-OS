@@ -71,6 +71,10 @@
             <source>PNG pictures (*.png)</source>
             <translation>PNG படங்கள் (*.png)</translation>
         </message>
+        <message>
+            <source>Screenshot not saved</source>
+            <translation>ஸ்கிரீன்ஷாட் சேமிக்கப்படவில்லை</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -198,10 +202,6 @@
             <translation>சேமி</translation>
         </message>
         <message>
-            <source>Save (Ctrl+S). Ctrl+Shift+S lets you choose where.</source>
-            <translation>சேமி (Ctrl+S). எங்கே என்பதைத் தேர்ந்தெடுக்க Ctrl+Shift+S.</translation>
-        </message>
-        <message>
             <source>Text to add</source>
             <translation>சேர்க்க வேண்டிய உரை</translation>
         </message>
@@ -240,6 +240,13 @@
         <message>
             <source>Cancel</source>
             <translation>ரத்துசெய்</translation>
+        </message>
+    </context>
+    <context>
+        <name>Flash</name>
+        <message>
+            <source>Capture</source>
+            <translation>பிடி</translation>
         </message>
     </context>
     <context>
@@ -850,6 +857,14 @@
         <message>
             <source>Close (Esc)</source>
             <translation>மூடு (Esc)</translation>
+        </message>
+        <message>
+            <source>Record the sound from this PC</source>
+            <translation>இந்த கணினியின் ஒலியைப் பதிவுசெய்</translation>
+        </message>
+        <message>
+            <source>Record the microphone</source>
+            <translation>மைக்ரோஃபோனைப் பதிவுசெய்</translation>
         </message>
     </context>
 </TS>

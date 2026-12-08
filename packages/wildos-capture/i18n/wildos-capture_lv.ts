@@ -71,6 +71,10 @@
             <source>PNG pictures (*.png)</source>
             <translation>PNG attēli (*.png)</translation>
         </message>
+        <message>
+            <source>Screenshot not saved</source>
+            <translation>Ekrānuzņēmums netika saglabāts</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -198,10 +202,6 @@
             <translation>Saglabāt</translation>
         </message>
         <message>
-            <source>Save (Ctrl+S). Ctrl+Shift+S lets you choose where.</source>
-            <translation>Saglabāt (Ctrl+S). Ar Ctrl+Shift+S varat izvēlēties, kur.</translation>
-        </message>
-        <message>
             <source>Text to add</source>
             <translation>Pievienojamais teksts</translation>
         </message>
@@ -240,6 +240,13 @@
         <message>
             <source>Cancel</source>
             <translation>Atcelt</translation>
+        </message>
+    </context>
+    <context>
+        <name>Flash</name>
+        <message>
+            <source>Capture</source>
+            <translation>Tvert</translation>
         </message>
     </context>
     <context>
@@ -850,6 +857,14 @@
         <message>
             <source>Close (Esc)</source>
             <translation>Aizvērt (Esc)</translation>
+        </message>
+        <message>
+            <source>Record the sound from this PC</source>
+            <translation>Ierakstīt šī datora skaņu</translation>
+        </message>
+        <message>
+            <source>Record the microphone</source>
+            <translation>Ierakstīt mikrofonu</translation>
         </message>
     </context>
 </TS>

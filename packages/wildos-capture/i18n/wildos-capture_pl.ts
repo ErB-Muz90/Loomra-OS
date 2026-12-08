@@ -71,6 +71,10 @@
             <source>PNG pictures (*.png)</source>
             <translation>Obrazy PNG (*.png)</translation>
         </message>
+        <message>
+            <source>Screenshot not saved</source>
+            <translation>Nie zapisano zrzutu ekranu</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -198,10 +202,6 @@
             <translation>Zapisz</translation>
         </message>
         <message>
-            <source>Save (Ctrl+S). Ctrl+Shift+S lets you choose where.</source>
-            <translation>Zapisz (Ctrl+S). Ctrl+Shift+S pozwala wybrać miejsce.</translation>
-        </message>
-        <message>
             <source>Text to add</source>
             <translation>Tekst do dodania</translation>
         </message>
@@ -240,6 +240,13 @@
         <message>
             <source>Cancel</source>
             <translation>Anuluj</translation>
+        </message>
+    </context>
+    <context>
+        <name>Flash</name>
+        <message>
+            <source>Capture</source>
+            <translation>Przechwyć</translation>
         </message>
     </context>
     <context>
@@ -850,6 +857,14 @@
         <message>
             <source>Close (Esc)</source>
             <translation>Zamknij (Esc)</translation>
+        </message>
+        <message>
+            <source>Record the sound from this PC</source>
+            <translation>Nagrywaj dźwięk z tego komputera</translation>
+        </message>
+        <message>
+            <source>Record the microphone</source>
+            <translation>Nagrywaj mikrofon</translation>
         </message>
     </context>
 </TS>

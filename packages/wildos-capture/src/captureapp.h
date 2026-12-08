@@ -57,6 +57,8 @@ class CaptureApp : public QObject
     Q_PROPERTY(bool openEditor READ openEditor WRITE setOpenEditor NOTIFY optionsChanged)
     Q_PROPERTY(bool autoSave READ autoSave WRITE setAutoSave NOTIFY optionsChanged)
     Q_PROPERTY(bool includePointer READ includePointer WRITE setIncludePointer NOTIFY optionsChanged)
+    Q_PROPERTY(bool systemAudio READ systemAudio WRITE setSystemAudio NOTIFY optionsChanged)
+    Q_PROPERTY(bool microphone READ microphone WRITE setMicrophone NOTIFY optionsChanged)
 
 public:
     explicit CaptureApp(QObject *parent = nullptr);
@@ -89,6 +91,10 @@ public:
     void setAutoSave(bool on);
     bool includePointer() const { return m_includePointer; }
     void setIncludePointer(bool on);
+    bool systemAudio() const { return m_systemAudio; }
+    void setSystemAudio(bool on);
+    bool microphone() const { return m_microphone; }
+    void setMicrophone(bool on);
 
     // From the command line, or a second launch: --record, --scan,
     // --full-screen, --mode <name>, --edit <file>.
@@ -174,6 +180,8 @@ private:
     bool m_openEditor = true;
     bool m_autoSave = true;
     bool m_includePointer = false;
+    bool m_systemAudio = true;
+    bool m_microphone = false;
     QString m_pickedScreen;
     QRectF m_pickedArea;
     QVariantMap m_pickedWindow;

@@ -71,6 +71,10 @@
             <source>PNG pictures (*.png)</source>
             <translation>รูปภาพ PNG (*.png)</translation>
         </message>
+        <message>
+            <source>Screenshot not saved</source>
+            <translation>ไม่ได้บันทึกภาพหน้าจอ</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -198,10 +202,6 @@
             <translation>บันทึก</translation>
         </message>
         <message>
-            <source>Save (Ctrl+S). Ctrl+Shift+S lets you choose where.</source>
-            <translation>บันทึก (Ctrl+S) Ctrl+Shift+S ให้คุณเลือกตำแหน่งที่จะบันทึก</translation>
-        </message>
-        <message>
             <source>Text to add</source>
             <translation>ข้อความที่จะเพิ่ม</translation>
         </message>
@@ -240,6 +240,13 @@
         <message>
             <source>Cancel</source>
             <translation>ยกเลิก</translation>
+        </message>
+    </context>
+    <context>
+        <name>Flash</name>
+        <message>
+            <source>Capture</source>
+            <translation>จับภาพ</translation>
         </message>
     </context>
     <context>
@@ -850,6 +857,14 @@
         <message>
             <source>Close (Esc)</source>
             <translation>ปิด (Esc)</translation>
+        </message>
+        <message>
+            <source>Record the sound from this PC</source>
+            <translation>บันทึกเสียงจากพีซีเครื่องนี้</translation>
+        </message>
+        <message>
+            <source>Record the microphone</source>
+            <translation>บันทึกไมโครโฟน</translation>
         </message>
     </context>
 </TS>

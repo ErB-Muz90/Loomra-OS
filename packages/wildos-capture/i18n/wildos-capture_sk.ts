@@ -71,6 +71,10 @@
             <source>PNG pictures (*.png)</source>
             <translation>Obrázky PNG (*.png)</translation>
         </message>
+        <message>
+            <source>Screenshot not saved</source>
+            <translation>Snímka obrazovky nebola uložená</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -198,10 +202,6 @@
             <translation>Uložiť</translation>
         </message>
         <message>
-            <source>Save (Ctrl+S). Ctrl+Shift+S lets you choose where.</source>
-            <translation>Uložiť (Ctrl+S). Pomocou Ctrl+Shift+S si vyberiete, kam.</translation>
-        </message>
-        <message>
             <source>Text to add</source>
             <translation>Text na pridanie</translation>
         </message>
@@ -240,6 +240,13 @@
         <message>
             <source>Cancel</source>
             <translation>Zrušiť</translation>
+        </message>
+    </context>
+    <context>
+        <name>Flash</name>
+        <message>
+            <source>Capture</source>
+            <translation>Zachytiť</translation>
         </message>
     </context>
     <context>
@@ -850,6 +857,14 @@
         <message>
             <source>Close (Esc)</source>
             <translation>Zavrieť (Esc)</translation>
+        </message>
+        <message>
+            <source>Record the sound from this PC</source>
+            <translation>Nahrávať zvuk z tohto počítača</translation>
+        </message>
+        <message>
+            <source>Record the microphone</source>
+            <translation>Nahrávať mikrofón</translation>
         </message>
     </context>
 </TS>

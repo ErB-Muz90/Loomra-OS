@@ -71,6 +71,10 @@
             <source>PNG pictures (*.png)</source>
             <translation>PNG ছবি (*.png)</translation>
         </message>
+        <message>
+            <source>Screenshot not saved</source>
+            <translation>স্ক্রিনশট সেভ হয়নি</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -198,10 +202,6 @@
             <translation>সংরক্ষণ করুন</translation>
         </message>
         <message>
-            <source>Save (Ctrl+S). Ctrl+Shift+S lets you choose where.</source>
-            <translation>সংরক্ষণ করুন (Ctrl+S)। কোথায় রাখবেন বেছে নিতে Ctrl+Shift+S।</translation>
-        </message>
-        <message>
             <source>Text to add</source>
             <translation>যোগ করার টেক্সট</translation>
         </message>
@@ -240,6 +240,13 @@
         <message>
             <source>Cancel</source>
             <translation>বাতিল</translation>
+        </message>
+    </context>
+    <context>
+        <name>Flash</name>
+        <message>
+            <source>Capture</source>
+            <translation>ক্যাপচার</translation>
         </message>
     </context>
     <context>
@@ -850,6 +857,14 @@
         <message>
             <source>Close (Esc)</source>
             <translation>বন্ধ করুন (Esc)</translation>
+        </message>
+        <message>
+            <source>Record the sound from this PC</source>
+            <translation>এই পিসির শব্দ রেকর্ড করুন</translation>
+        </message>
+        <message>
+            <source>Record the microphone</source>
+            <translation>মাইক্রোফোন রেকর্ড করুন</translation>
         </message>
     </context>
 </TS>

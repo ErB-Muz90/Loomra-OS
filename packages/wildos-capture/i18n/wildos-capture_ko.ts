@@ -71,6 +71,10 @@
             <source>PNG pictures (*.png)</source>
             <translation>PNG 사진 (*.png)</translation>
         </message>
+        <message>
+            <source>Screenshot not saved</source>
+            <translation>스크린샷이 저장되지 않았습니다</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -198,10 +202,6 @@
             <translation>저장</translation>
         </message>
         <message>
-            <source>Save (Ctrl+S). Ctrl+Shift+S lets you choose where.</source>
-            <translation>저장(Ctrl+S). Ctrl+Shift+S를 누르면 위치를 선택할 수 있습니다.</translation>
-        </message>
-        <message>
             <source>Text to add</source>
             <translation>추가할 텍스트</translation>
         </message>
@@ -240,6 +240,13 @@
         <message>
             <source>Cancel</source>
             <translation>취소</translation>
+        </message>
+    </context>
+    <context>
+        <name>Flash</name>
+        <message>
+            <source>Capture</source>
+            <translation>캡처</translation>
         </message>
     </context>
     <context>
@@ -850,6 +857,14 @@
         <message>
             <source>Close (Esc)</source>
             <translation>닫기(Esc)</translation>
+        </message>
+        <message>
+            <source>Record the sound from this PC</source>
+            <translation>이 PC의 소리 녹음</translation>
+        </message>
+        <message>
+            <source>Record the microphone</source>
+            <translation>마이크 녹음</translation>
         </message>
     </context>
 </TS>

@@ -71,6 +71,10 @@
             <source>PNG pictures (*.png)</source>
             <translation>PNG-kuvat (*.png)</translation>
         </message>
+        <message>
+            <source>Screenshot not saved</source>
+            <translation>Kuvakaappausta ei tallennettu</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -198,10 +202,6 @@
             <translation>Tallenna</translation>
         </message>
         <message>
-            <source>Save (Ctrl+S). Ctrl+Shift+S lets you choose where.</source>
-            <translation>Tallenna (Ctrl+S). Ctrl+Vaihto+S antaa valita sijainnin.</translation>
-        </message>
-        <message>
             <source>Text to add</source>
             <translation>Lisättävä teksti</translation>
         </message>
@@ -240,6 +240,13 @@
         <message>
             <source>Cancel</source>
             <translation>Peruuta</translation>
+        </message>
+    </context>
+    <context>
+        <name>Flash</name>
+        <message>
+            <source>Capture</source>
+            <translation>Kaappaa</translation>
         </message>
     </context>
     <context>
@@ -850,6 +857,14 @@
         <message>
             <source>Close (Esc)</source>
             <translation>Sulje (Esc)</translation>
+        </message>
+        <message>
+            <source>Record the sound from this PC</source>
+            <translation>Tallenna tämän tietokoneen ääni</translation>
+        </message>
+        <message>
+            <source>Record the microphone</source>
+            <translation>Tallenna mikrofoni</translation>
         </message>
     </context>
 </TS>
