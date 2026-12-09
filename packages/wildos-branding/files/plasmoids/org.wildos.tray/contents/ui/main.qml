@@ -60,10 +60,11 @@ PlasmoidItem {
             if (tray.value(allItems, row, parent, "status") === PlasmaCore.Types.HiddenStatus) {
                 return false;
             }
-            // Fcitx's icon would sit beside the taskbar's own layout
-            // indicator, which already switches typing methods. Its old X11
-            // icon comes through xembedsniproxy under its window's title.
-            if (id === "Fcitx" || title === "Fcitx5 Tray Window") {
+            // Fcitx's old X11 icon comes through xembedsniproxy under its
+            // window's title, blurred and with a menu that won't close. Its
+            // own modern icon stays: the taskbar has no other way to pick a
+            // typing method.
+            if (title === "Fcitx5 Tray Window") {
                 return false;
             }
             return !tray.hiddenItems.some(hidden => hidden.length > 0 && (id === hidden || title === hidden));
