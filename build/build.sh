@@ -784,10 +784,12 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
     fi
     cp "$cached"/*.deb "$WORK/repo/"
 )
-# libfprint with the patch from build/patches/libfprint: the open driver for
+# libfprint with the patches from build/patches/libfprint: the open driver for
 # the Goodix 27c6:533c reader in the Dell XPS 13 9300 and 9310 (only its
-# 533c family, which never writes a key or firmware to the sensor), with
-# every other reader Debian's libfprint drives unchanged. Its own test suite
+# 533c family, which never writes a key or firmware to the sensor), and Elan
+# swipe readers asking for a swipe again when a calibration slips instead of
+# ending an enrolment. Every other reader Debian's libfprint drives is
+# unchanged. Its own test suite
 # runs once, when the rebuild is made. Republished +wildos1 like KIO, since
 # its packages require each other's exact version. Cached like Calamares.
 (
