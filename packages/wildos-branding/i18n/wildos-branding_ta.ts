@@ -1093,6 +1093,10 @@
             <source>Open Updates settings</source>
             <translation>புதுப்பிப்பு அமைப்புகளைத் திற</translation>
         </message>
+        <message>
+            <source>More keyboard settings</source>
+            <translation>மேலும் விசைப்பலகை அமைப்புகள்</translation>
+        </message>
     </context>
     <context>
         <name>FolderView</name>
@@ -1283,6 +1287,13 @@
         <message>
             <source>Folder</source>
             <translation>கோப்புறை</translation>
+        </message>
+    </context>
+    <context>
+        <name>IndicatorButton</name>
+        <message>
+            <source>Input indicator</source>
+            <translation>உள்ளீட்டுக் குறிகாட்டி</translation>
         </message>
     </context>
     <context>
@@ -4496,6 +4507,18 @@
         <message>
             <source>Open file location</source>
             <translation>கோப்பு இருப்பிடத்தைத் திற</translation>
+        </message>
+        <message>
+            <source>Input indicator</source>
+            <translation>உள்ளீட்டுக் குறிகாட்டி</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>விசைப்பலகை</translation>
+        </message>
+        <message>
+            <source>To switch, press Windows key + Space</source>
+            <translation>மாற்ற, Windows விசை + Space ஐ அழுத்தவும்</translation>
         </message>
     </context>
     <context>

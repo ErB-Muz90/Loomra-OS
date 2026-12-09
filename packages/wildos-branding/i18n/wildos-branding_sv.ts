@@ -1093,6 +1093,10 @@
             <source>Open Updates settings</source>
             <translation>Öppna inställningar för Uppdateringar</translation>
         </message>
+        <message>
+            <source>More keyboard settings</source>
+            <translation>Fler tangentbordsinställningar</translation>
+        </message>
     </context>
     <context>
         <name>FolderView</name>
@@ -1283,6 +1287,13 @@
         <message>
             <source>Folder</source>
             <translation>Mapp</translation>
+        </message>
+    </context>
+    <context>
+        <name>IndicatorButton</name>
+        <message>
+            <source>Input indicator</source>
+            <translation>Indataindikator</translation>
         </message>
     </context>
     <context>
@@ -4496,6 +4507,18 @@
         <message>
             <source>Open file location</source>
             <translation>Öppna filens plats</translation>
+        </message>
+        <message>
+            <source>Input indicator</source>
+            <translation>Indataindikator</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>Tangentbord</translation>
+        </message>
+        <message>
+            <source>To switch, press Windows key + Space</source>
+            <translation>Tryck på Windows-tangenten + blanksteg för att byta</translation>
         </message>
     </context>
     <context>

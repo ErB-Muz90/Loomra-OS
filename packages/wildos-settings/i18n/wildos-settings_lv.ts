@@ -17992,6 +17992,14 @@
             <source>Each screen gets Start, Task view, your apps and the clock</source>
             <translation>Katrā ekrānā ir Sākt, Uzdevumu skats, jūsu programmas un pulkstenis</translation>
         </message>
+        <message>
+            <source>Show the input indicator</source>
+            <translation>Rādīt ievades indikatoru</translation>
+        </message>
+        <message>
+            <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
+            <translation>Tastatūras valoda blakus Wi-Fi un skaņai, ja jums ir vairāk nekā viena</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

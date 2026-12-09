@@ -1093,6 +1093,10 @@
             <source>Open Updates settings</source>
             <translation>開啟更新設定</translation>
         </message>
+        <message>
+            <source>More keyboard settings</source>
+            <translation>更多鍵盤設定</translation>
+        </message>
     </context>
     <context>
         <name>FolderView</name>
@@ -1283,6 +1287,13 @@
         <message>
             <source>Folder</source>
             <translation>資料夾</translation>
+        </message>
+    </context>
+    <context>
+        <name>IndicatorButton</name>
+        <message>
+            <source>Input indicator</source>
+            <translation>輸入指示器</translation>
         </message>
     </context>
     <context>
@@ -4494,6 +4505,18 @@
         <message>
             <source>Open file location</source>
             <translation>開啟檔案位置</translation>
+        </message>
+        <message>
+            <source>Input indicator</source>
+            <translation>輸入指示器</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>鍵盤</translation>
+        </message>
+        <message>
+            <source>To switch, press Windows key + Space</source>
+            <translation>按 Windows 鍵 + 空白鍵切換</translation>
         </message>
     </context>
     <context>

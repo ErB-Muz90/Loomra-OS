@@ -40,8 +40,8 @@ PageScroll {
         { mode: 2, title: qsTr("Hide it when a window covers it"), description: qsTr("It stays visible until a window needs the space") }
     ]
 
-    // Clock, battery and End task choices live in wildosrc [Taskbar]; the
-    // taskbar watches the file and follows straight away.
+    // Clock, battery, input indicator and End task choices live in wildosrc
+    // [Taskbar]; the taskbar watches the file and follows straight away.
     property int revision: 0
     function taskbarOption(key) {
         revision;
@@ -55,7 +55,10 @@ PageScroll {
     readonly property var clockOptions: [
         { key: "ClockSeconds", title: qsTr("Show seconds in the clock") },
         { key: "ClockLongDate", title: qsTr("Show the full date"), description: qsTr("The day of the week and the month written out") },
-        { key: "BatteryPercent", title: qsTr("Show battery percentage"), description: qsTr("Beside the battery icon, on computers with a battery") }
+        { key: "BatteryPercent", title: qsTr("Show battery percentage"), description: qsTr("Beside the battery icon, on computers with a battery") },
+        // Off unless turned on, and like on Windows 11 only there with more
+        // than one keyboard or typing method.
+        { key: "InputIndicator", title: qsTr("Show the input indicator"), description: qsTr("The keyboard language beside Wi-Fi and sound, when you have more than one") }
     ]
 
     // The icons apps put in the taskbar corner. The taskbar's app icons

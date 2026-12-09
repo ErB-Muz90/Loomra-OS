@@ -17992,6 +17992,14 @@
             <source>Each screen gets Start, Task view, your apps and the clock</source>
             <translation>Сваки екран добија Старт, Приказ задатака, ваше апликације и сат</translation>
         </message>
+        <message>
+            <source>Show the input indicator</source>
+            <translation>Прикажи индикатор уноса</translation>
+        </message>
+        <message>
+            <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
+            <translation>Језик тастатуре поред Wi-Fi мреже и звука, када их имате више</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

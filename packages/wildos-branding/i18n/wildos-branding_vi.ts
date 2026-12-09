@@ -1093,6 +1093,10 @@
             <source>Open Updates settings</source>
             <translation>Mở cài đặt Bản cập nhật</translation>
         </message>
+        <message>
+            <source>More keyboard settings</source>
+            <translation>Thêm cài đặt bàn phím</translation>
+        </message>
     </context>
     <context>
         <name>FolderView</name>
@@ -1283,6 +1287,13 @@
         <message>
             <source>Folder</source>
             <translation>Thư mục</translation>
+        </message>
+    </context>
+    <context>
+        <name>IndicatorButton</name>
+        <message>
+            <source>Input indicator</source>
+            <translation>Chỉ báo nhập liệu</translation>
         </message>
     </context>
     <context>
@@ -4494,6 +4505,18 @@
         <message>
             <source>Open file location</source>
             <translation>Mở vị trí tệp</translation>
+        </message>
+        <message>
+            <source>Input indicator</source>
+            <translation>Chỉ báo nhập liệu</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>Bàn phím</translation>
+        </message>
+        <message>
+            <source>To switch, press Windows key + Space</source>
+            <translation>Để chuyển, nhấn phím Windows + Dấu cách</translation>
         </message>
     </context>
     <context>

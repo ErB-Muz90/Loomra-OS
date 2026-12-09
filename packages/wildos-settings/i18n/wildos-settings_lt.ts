@@ -17992,6 +17992,14 @@
             <source>Each screen gets Start, Task view, your apps and the clock</source>
             <translation>Kiekviename ekrane yra Pradžia, Užduočių rodinys, jūsų programos ir laikrodis</translation>
         </message>
+        <message>
+            <source>Show the input indicator</source>
+            <translation>Rodyti įvesties indikatorių</translation>
+        </message>
+        <message>
+            <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
+            <translation>Klaviatūros kalba šalia „Wi-Fi“ ir garso, kai turite daugiau nei vieną</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

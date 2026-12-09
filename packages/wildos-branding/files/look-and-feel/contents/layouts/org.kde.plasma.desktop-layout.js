@@ -1,8 +1,8 @@
 // The Wild OS desktop: the taskbar docked along the bottom, Windows mode's
 // status at the left end (it takes no room until Windows mode is set up),
 // Start and the apps centred on the screen, and the camera and microphone
-// lights, the security chip, the Updates icon, a divider, quick settings and
-// the clock at the right end. Sizes follow the Taskbar artboard
+// lights, the security chip, the Updates icon, a divider, the input
+// indicator, quick settings and the clock at the right end. Sizes follow the Taskbar artboard
 // in the design. Settings > Personalisation can switch it to floating glass
 // pills instead.
 //
@@ -99,6 +99,9 @@ bar.addWidget("org.wildos.tray");
 // The linked phone, next to Wi-Fi, sound and battery, and only there once a
 // phone is paired (Settings > Phone).
 bar.addWidget("org.wildos.phone");
+// The keyboard language, as on Windows 11. It takes no room unless turned
+// on in Settings > Personalisation > Taskbar with more than one keyboard.
+bar.addWidget("org.wildos.inputindicator");
 bar.addWidget("org.wildos.quicksettings");
 bar.addWidget("org.wildos.clock");
 

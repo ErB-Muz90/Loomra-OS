@@ -17979,6 +17979,14 @@
             <source>Each screen gets Start, Task view, your apps and the clock</source>
             <translation>Jokaisessa näytössä on Käynnistä, Tehtävänäkymä, sovelluksesi ja kello</translation>
         </message>
+        <message>
+            <source>Show the input indicator</source>
+            <translation>Näytä syöttötavan ilmaisin</translation>
+        </message>
+        <message>
+            <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
+            <translation>Näppäimistön kieli Wi-Fin ja äänen vieressä, kun niitä on useampi kuin yksi</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

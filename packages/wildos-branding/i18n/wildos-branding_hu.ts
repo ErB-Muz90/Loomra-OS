@@ -1093,6 +1093,10 @@
             <source>Open Updates settings</source>
             <translation>Frissítések beállításainak megnyitása</translation>
         </message>
+        <message>
+            <source>More keyboard settings</source>
+            <translation>További billentyűzetbeállítások</translation>
+        </message>
     </context>
     <context>
         <name>FolderView</name>
@@ -1283,6 +1287,13 @@
         <message>
             <source>Folder</source>
             <translation>Mappa</translation>
+        </message>
+    </context>
+    <context>
+        <name>IndicatorButton</name>
+        <message>
+            <source>Input indicator</source>
+            <translation>Beviteli jelző</translation>
         </message>
     </context>
     <context>
@@ -4494,6 +4505,18 @@
         <message>
             <source>Open file location</source>
             <translation>Fájl helyének megnyitása</translation>
+        </message>
+        <message>
+            <source>Input indicator</source>
+            <translation>Beviteli jelző</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>Billentyűzet</translation>
+        </message>
+        <message>
+            <source>To switch, press Windows key + Space</source>
+            <translation>Váltáshoz nyomja meg a Windows billentyű + Szóköz kombinációt</translation>
         </message>
     </context>
     <context>

@@ -1093,6 +1093,10 @@
             <source>Open Updates settings</source>
             <translation>Отвори подешавања ажурирања</translation>
         </message>
+        <message>
+            <source>More keyboard settings</source>
+            <translation>Још подешавања тастатуре</translation>
+        </message>
     </context>
     <context>
         <name>FolderView</name>
@@ -1283,6 +1287,13 @@
         <message>
             <source>Folder</source>
             <translation>Фасцикла</translation>
+        </message>
+    </context>
+    <context>
+        <name>IndicatorButton</name>
+        <message>
+            <source>Input indicator</source>
+            <translation>Индикатор уноса</translation>
         </message>
     </context>
     <context>
@@ -4498,6 +4509,18 @@
         <message>
             <source>Open file location</source>
             <translation>Отвори локацију датотеке</translation>
+        </message>
+        <message>
+            <source>Input indicator</source>
+            <translation>Индикатор уноса</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>Тастатура</translation>
+        </message>
+        <message>
+            <source>To switch, press Windows key + Space</source>
+            <translation>За промену притисните тастер Windows + размак</translation>
         </message>
     </context>
     <context>

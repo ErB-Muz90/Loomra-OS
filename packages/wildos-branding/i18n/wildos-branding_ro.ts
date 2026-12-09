@@ -1093,6 +1093,10 @@
             <source>Open Updates settings</source>
             <translation>Deschidere setări Actualizări</translation>
         </message>
+        <message>
+            <source>More keyboard settings</source>
+            <translation>Mai multe setări pentru tastatură</translation>
+        </message>
     </context>
     <context>
         <name>FolderView</name>
@@ -1283,6 +1287,13 @@
         <message>
             <source>Folder</source>
             <translation>Folder</translation>
+        </message>
+    </context>
+    <context>
+        <name>IndicatorButton</name>
+        <message>
+            <source>Input indicator</source>
+            <translation>Indicator de intrare</translation>
         </message>
     </context>
     <context>
@@ -4498,6 +4509,18 @@
         <message>
             <source>Open file location</source>
             <translation>Deschidere locație fișier</translation>
+        </message>
+        <message>
+            <source>Input indicator</source>
+            <translation>Indicator de intrare</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>Tastatură</translation>
+        </message>
+        <message>
+            <source>To switch, press Windows key + Space</source>
+            <translation>Pentru a comuta, apăsați tasta Windows + Spațiu</translation>
         </message>
     </context>
     <context>

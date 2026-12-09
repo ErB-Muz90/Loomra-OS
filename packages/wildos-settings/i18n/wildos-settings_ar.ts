@@ -18031,6 +18031,14 @@
             <source>Each screen gets Start, Task view, your apps and the clock</source>
             <translation>تحصل كل شاشة على ابدأ وعرض المهام وتطبيقاتك والساعة</translation>
         </message>
+        <message>
+            <source>Show the input indicator</source>
+            <translation>إظهار مؤشر الإدخال</translation>
+        </message>
+        <message>
+            <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
+            <translation>لغة لوحة المفاتيح بجانب Wi-Fi والصوت، عندما يكون لديك أكثر من لغة</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

@@ -17966,6 +17966,14 @@
             <source>Each screen gets Start, Task view, your apps and the clock</source>
             <translation>每个屏幕都有开始、任务视图、你的应用和时钟</translation>
         </message>
+        <message>
+            <source>Show the input indicator</source>
+            <translation>显示输入指示器</translation>
+        </message>
+        <message>
+            <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
+            <translation>有多个键盘时，在 Wi-Fi 和声音旁显示键盘语言</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

@@ -17966,6 +17966,14 @@
             <source>Each screen gets Start, Task view, your apps and the clock</source>
             <translation>각 화면에 시작, 작업 보기, 앱, 시계가 표시됩니다</translation>
         </message>
+        <message>
+            <source>Show the input indicator</source>
+            <translation>입력 표시기 표시</translation>
+        </message>
+        <message>
+            <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
+            <translation>키보드가 두 개 이상일 때 Wi-Fi와 소리 옆에 표시되는 키보드 언어</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

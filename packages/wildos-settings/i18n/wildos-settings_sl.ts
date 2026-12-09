@@ -18005,6 +18005,14 @@
             <source>Each screen gets Start, Task view, your apps and the clock</source>
             <translation>Vsak zaslon dobi Start, Pogled opravil, vaše aplikacije in uro</translation>
         </message>
+        <message>
+            <source>Show the input indicator</source>
+            <translation>Pokaži indikator vnosa</translation>
+        </message>
+        <message>
+            <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
+            <translation>Jezik tipkovnice ob Wi-Fi in zvoku, ko jih imate več</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

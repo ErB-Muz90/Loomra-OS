@@ -17979,6 +17979,14 @@
             <source>Each screen gets Start, Task view, your apps and the clock</source>
             <translation>ప్రతి స్క్రీన్‌లో స్టార్ట్, టాస్క్ వ్యూ, మీ యాప్‌లు మరియు గడియారం ఉంటాయి</translation>
         </message>
+        <message>
+            <source>Show the input indicator</source>
+            <translation>ఇన్‌పుట్ సూచికను చూపించు</translation>
+        </message>
+        <message>
+            <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
+            <translation>ఒకటి కంటే ఎక్కువ ఉన్నప్పుడు Wi-Fi, ధ్వని పక్కన కీబోర్డ్ భాష</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

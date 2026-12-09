@@ -1093,6 +1093,10 @@
             <source>Open Updates settings</source>
             <translation>업데이트 설정 열기</translation>
         </message>
+        <message>
+            <source>More keyboard settings</source>
+            <translation>키보드 설정 더 보기</translation>
+        </message>
     </context>
     <context>
         <name>FolderView</name>
@@ -1283,6 +1287,13 @@
         <message>
             <source>Folder</source>
             <translation>폴더</translation>
+        </message>
+    </context>
+    <context>
+        <name>IndicatorButton</name>
+        <message>
+            <source>Input indicator</source>
+            <translation>입력 표시기</translation>
         </message>
     </context>
     <context>
@@ -4494,6 +4505,18 @@
         <message>
             <source>Open file location</source>
             <translation>파일 위치 열기</translation>
+        </message>
+        <message>
+            <source>Input indicator</source>
+            <translation>입력 표시기</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>키보드</translation>
+        </message>
+        <message>
+            <source>To switch, press Windows key + Space</source>
+            <translation>전환하려면 Windows 키 + Space를 누르세요</translation>
         </message>
     </context>
     <context>

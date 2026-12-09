@@ -1093,6 +1093,10 @@
             <source>Open Updates settings</source>
             <translation>打开更新设置</translation>
         </message>
+        <message>
+            <source>More keyboard settings</source>
+            <translation>更多键盘设置</translation>
+        </message>
     </context>
     <context>
         <name>FolderView</name>
@@ -1283,6 +1287,13 @@
         <message>
             <source>Folder</source>
             <translation>文件夹</translation>
+        </message>
+    </context>
+    <context>
+        <name>IndicatorButton</name>
+        <message>
+            <source>Input indicator</source>
+            <translation>输入指示器</translation>
         </message>
     </context>
     <context>
@@ -4494,6 +4505,18 @@
         <message>
             <source>Open file location</source>
             <translation>打开文件位置</translation>
+        </message>
+        <message>
+            <source>Input indicator</source>
+            <translation>输入指示器</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>键盘</translation>
+        </message>
+        <message>
+            <source>To switch, press Windows key + Space</source>
+            <translation>按 Windows 键 + 空格键切换</translation>
         </message>
     </context>
     <context>

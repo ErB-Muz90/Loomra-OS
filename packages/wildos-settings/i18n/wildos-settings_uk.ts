@@ -17992,6 +17992,14 @@
             <source>Each screen gets Start, Task view, your apps and the clock</source>
             <translation>На кожному екрані є «Пуск», «Подання завдань», ваші програми й годинник</translation>
         </message>
+        <message>
+            <source>Show the input indicator</source>
+            <translation>Показувати індикатор введення</translation>
+        </message>
+        <message>
+            <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
+            <translation>Мова клавіатури поруч із Wi-Fi і звуком, якщо їх у вас кілька</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

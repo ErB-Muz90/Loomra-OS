@@ -1093,6 +1093,10 @@
             <source>Choose the tiles to show. Drag to rearrange.</source>
             <translation>Choisissez les vignettes. Glissez pour réorganiser.</translation>
         </message>
+        <message>
+            <source>More keyboard settings</source>
+            <translation>Plus de paramètres du clavier</translation>
+        </message>
     </context>
     <context>
         <name>FolderView</name>
@@ -1283,6 +1287,13 @@
         <message>
             <source>Folder</source>
             <translation>Dossier</translation>
+        </message>
+    </context>
+    <context>
+        <name>IndicatorButton</name>
+        <message>
+            <source>Input indicator</source>
+            <translation>Indicateur de saisie</translation>
         </message>
     </context>
     <context>
@@ -4496,6 +4507,18 @@
         <message>
             <source>Open file location</source>
             <translation>Ouvrir l'emplacement du fichier</translation>
+        </message>
+        <message>
+            <source>Input indicator</source>
+            <translation>Indicateur de saisie</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>Clavier</translation>
+        </message>
+        <message>
+            <source>To switch, press Windows key + Space</source>
+            <translation>Pour changer, appuyez sur la touche Windows + Espace</translation>
         </message>
     </context>
     <context>

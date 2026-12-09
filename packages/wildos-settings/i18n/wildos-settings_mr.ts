@@ -17979,6 +17979,14 @@
             <source>Each screen gets Start, Task view, your apps and the clock</source>
             <translation>प्रत्येक स्क्रीनवर स्टार्ट, टास्क व्ह्यू, तुमची अ‍ॅप्स आणि घड्याळ असते</translation>
         </message>
+        <message>
+            <source>Show the input indicator</source>
+            <translation>इनपुट निर्देशक दाखवा</translation>
+        </message>
+        <message>
+            <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
+            <translation>एकापेक्षा जास्त असल्यास Wi-Fi आणि आवाजाशेजारी कीबोर्डची भाषा</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

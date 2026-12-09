@@ -1093,6 +1093,10 @@
             <source>Open Updates settings</source>
             <translation>Atidaryti Naujinimų nustatymus</translation>
         </message>
+        <message>
+            <source>More keyboard settings</source>
+            <translation>Daugiau klaviatūros nustatymų</translation>
+        </message>
     </context>
     <context>
         <name>FolderView</name>
@@ -1283,6 +1287,13 @@
         <message>
             <source>Folder</source>
             <translation>Aplankas</translation>
+        </message>
+    </context>
+    <context>
+        <name>IndicatorButton</name>
+        <message>
+            <source>Input indicator</source>
+            <translation>Įvesties indikatorius</translation>
         </message>
     </context>
     <context>
@@ -4498,6 +4509,18 @@
         <message>
             <source>Open file location</source>
             <translation>Atidaryti failo vietą</translation>
+        </message>
+        <message>
+            <source>Input indicator</source>
+            <translation>Įvesties indikatorius</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>Klaviatūra</translation>
+        </message>
+        <message>
+            <source>To switch, press Windows key + Space</source>
+            <translation>Norėdami perjungti, paspauskite „Windows“ klavišą + tarpą</translation>
         </message>
     </context>
     <context>

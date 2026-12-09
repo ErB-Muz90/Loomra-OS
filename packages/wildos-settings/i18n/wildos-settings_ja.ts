@@ -17966,6 +17966,14 @@
             <source>Each screen gets Start, Task view, your apps and the clock</source>
             <translation>各画面にスタート、タスク ビュー、アプリ、時計が表示されます</translation>
         </message>
+        <message>
+            <source>Show the input indicator</source>
+            <translation>入力インジケーターを表示する</translation>
+        </message>
+        <message>
+            <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
+            <translation>キーボードが複数あるとき、Wi-Fi とサウンドの横にキーボードの言語を表示します</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

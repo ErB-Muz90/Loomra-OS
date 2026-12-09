@@ -17979,6 +17979,14 @@
             <source>Each screen gets Start, Task view, your apps and the clock</source>
             <translation>Bawat screen ay may Start, Task view, ang iyong mga app at ang orasan</translation>
         </message>
+        <message>
+            <source>Show the input indicator</source>
+            <translation>Ipakita ang input indicator</translation>
+        </message>
+        <message>
+            <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
+            <translation>Ang wika ng keyboard sa tabi ng Wi-Fi at tunog, kapag higit sa isa ang mayroon ka</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

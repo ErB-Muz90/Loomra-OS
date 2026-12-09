@@ -1093,6 +1093,10 @@
             <source>Open Updates settings</source>
             <translation>更新プログラムの設定を開く</translation>
         </message>
+        <message>
+            <source>More keyboard settings</source>
+            <translation>その他のキーボード設定</translation>
+        </message>
     </context>
     <context>
         <name>FolderView</name>
@@ -1283,6 +1287,13 @@
         <message>
             <source>Folder</source>
             <translation>フォルダー</translation>
+        </message>
+    </context>
+    <context>
+        <name>IndicatorButton</name>
+        <message>
+            <source>Input indicator</source>
+            <translation>入力インジケーター</translation>
         </message>
     </context>
     <context>
@@ -4494,6 +4505,18 @@
         <message>
             <source>Open file location</source>
             <translation>ファイルの場所を開く</translation>
+        </message>
+        <message>
+            <source>Input indicator</source>
+            <translation>入力インジケーター</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>キーボード</translation>
+        </message>
+        <message>
+            <source>To switch, press Windows key + Space</source>
+            <translation>切り替えるには Windows キー + Space を押します</translation>
         </message>
     </context>
     <context>

@@ -1093,6 +1093,10 @@
             <source>Open Updates settings</source>
             <translation>Otvori postavke ažuriranja</translation>
         </message>
+        <message>
+            <source>More keyboard settings</source>
+            <translation>Više postavki tipkovnice</translation>
+        </message>
     </context>
     <context>
         <name>FolderView</name>
@@ -1283,6 +1287,13 @@
         <message>
             <source>Folder</source>
             <translation>Mapa</translation>
+        </message>
+    </context>
+    <context>
+        <name>IndicatorButton</name>
+        <message>
+            <source>Input indicator</source>
+            <translation>Pokazatelj unosa</translation>
         </message>
     </context>
     <context>
@@ -4498,6 +4509,18 @@
         <message>
             <source>Open file location</source>
             <translation>Otvori lokaciju datoteke</translation>
+        </message>
+        <message>
+            <source>Input indicator</source>
+            <translation>Pokazatelj unosa</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>Tipkovnica</translation>
+        </message>
+        <message>
+            <source>To switch, press Windows key + Space</source>
+            <translation>Za promjenu pritisnite tipku Windows + razmaknicu</translation>
         </message>
     </context>
     <context>

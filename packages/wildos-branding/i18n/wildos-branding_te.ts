@@ -1093,6 +1093,10 @@
             <source>Open Updates settings</source>
             <translation>నవీకరణల సెట్టింగ్‌లను తెరువు</translation>
         </message>
+        <message>
+            <source>More keyboard settings</source>
+            <translation>మరిన్ని కీబోర్డ్ సెట్టింగ్‌లు</translation>
+        </message>
     </context>
     <context>
         <name>FolderView</name>
@@ -1283,6 +1287,13 @@
         <message>
             <source>Folder</source>
             <translation>ఫోల్డర్</translation>
+        </message>
+    </context>
+    <context>
+        <name>IndicatorButton</name>
+        <message>
+            <source>Input indicator</source>
+            <translation>ఇన్‌పుట్ సూచిక</translation>
         </message>
     </context>
     <context>
@@ -4496,6 +4507,18 @@
         <message>
             <source>Open file location</source>
             <translation>ఫైల్ స్థానాన్ని తెరువు</translation>
+        </message>
+        <message>
+            <source>Input indicator</source>
+            <translation>ఇన్‌పుట్ సూచిక</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>కీబోర్డ్</translation>
+        </message>
+        <message>
+            <source>To switch, press Windows key + Space</source>
+            <translation>మార్చడానికి Windows కీ + Space నొక్కండి</translation>
         </message>
     </context>
     <context>

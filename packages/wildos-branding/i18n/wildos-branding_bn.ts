@@ -1093,6 +1093,10 @@
             <source>Open Updates settings</source>
             <translation>আপডেট সেটিংস খুলুন</translation>
         </message>
+        <message>
+            <source>More keyboard settings</source>
+            <translation>আরও কীবোর্ড সেটিংস</translation>
+        </message>
     </context>
     <context>
         <name>FolderView</name>
@@ -1283,6 +1287,13 @@
         <message>
             <source>Folder</source>
             <translation>ফোল্ডার</translation>
+        </message>
+    </context>
+    <context>
+        <name>IndicatorButton</name>
+        <message>
+            <source>Input indicator</source>
+            <translation>ইনপুট নির্দেশক</translation>
         </message>
     </context>
     <context>
@@ -4496,6 +4507,18 @@
         <message>
             <source>Open file location</source>
             <translation>ফাইলের অবস্থান খুলুন</translation>
+        </message>
+        <message>
+            <source>Input indicator</source>
+            <translation>ইনপুট নির্দেশক</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>কীবোর্ড</translation>
+        </message>
+        <message>
+            <source>To switch, press Windows key + Space</source>
+            <translation>বদলাতে Windows কী + Space চাপুন</translation>
         </message>
     </context>
     <context>

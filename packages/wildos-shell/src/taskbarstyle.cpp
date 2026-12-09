@@ -73,10 +73,12 @@ void TaskbarStyle::read()
     const bool seconds = taskbar.readEntry("ClockSeconds", false);
     const bool longDate = taskbar.readEntry("ClockLongDate", false);
     const bool battery = taskbar.readEntry("BatteryPercent", false);
-    if (seconds != m_clockSeconds || longDate != m_clockLongDate || battery != m_batteryPercent) {
+    const bool input = taskbar.readEntry("InputIndicator", false);
+    if (seconds != m_clockSeconds || longDate != m_clockLongDate || battery != m_batteryPercent || input != m_inputIndicator) {
         m_clockSeconds = seconds;
         m_clockLongDate = longDate;
         m_batteryPercent = battery;
+        m_inputIndicator = input;
         Q_EMIT itemsChanged();
     }
     const bool endTask = taskbar.readEntry("EndTask", false);

@@ -17992,6 +17992,14 @@
             <source>Each screen gets Start, Task view, your apps and the clock</source>
             <translation>На каждом экране есть «Пуск», «Представление задач», ваши приложения и часы</translation>
         </message>
+        <message>
+            <source>Show the input indicator</source>
+            <translation>Показывать индикатор ввода</translation>
+        </message>
+        <message>
+            <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
+            <translation>Язык клавиатуры рядом с Wi-Fi и звуком, если у вас их несколько</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

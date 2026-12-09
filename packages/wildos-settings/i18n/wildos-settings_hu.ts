@@ -17966,6 +17966,14 @@
             <source>Each screen gets Start, Task view, your apps and the clock</source>
             <translation>Minden képernyőn ott a Start, a Feladatnézet, az alkalmazásai és az óra</translation>
         </message>
+        <message>
+            <source>Show the input indicator</source>
+            <translation>A beviteli jelző megjelenítése</translation>
+        </message>
+        <message>
+            <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
+            <translation>A billentyűzet nyelve a Wi-Fi és a hang mellett, ha egynél több van</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

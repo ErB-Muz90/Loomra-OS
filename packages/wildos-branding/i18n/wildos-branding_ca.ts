@@ -1093,6 +1093,10 @@
             <source>Open Updates settings</source>
             <translation>Obre la configuració d'Actualitzacions</translation>
         </message>
+        <message>
+            <source>More keyboard settings</source>
+            <translation>Més opcions del teclat</translation>
+        </message>
     </context>
     <context>
         <name>FolderView</name>
@@ -1283,6 +1287,13 @@
         <message>
             <source>Folder</source>
             <translation>Carpeta</translation>
+        </message>
+    </context>
+    <context>
+        <name>IndicatorButton</name>
+        <message>
+            <source>Input indicator</source>
+            <translation>Indicador d'entrada</translation>
         </message>
     </context>
     <context>
@@ -4496,6 +4507,18 @@
         <message>
             <source>Open file location</source>
             <translation>Obre la ubicació del fitxer</translation>
+        </message>
+        <message>
+            <source>Input indicator</source>
+            <translation>Indicador d'entrada</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>Teclat</translation>
+        </message>
+        <message>
+            <source>To switch, press Windows key + Space</source>
+            <translation>Per canviar, premeu la tecla Windows + Espai</translation>
         </message>
     </context>
     <context>

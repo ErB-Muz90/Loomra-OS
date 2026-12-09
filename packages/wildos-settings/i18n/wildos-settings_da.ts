@@ -17979,6 +17979,14 @@
             <source>Each screen gets Start, Task view, your apps and the clock</source>
             <translation>Hver skærm får Start, Opgavevisning, dine apps og uret</translation>
         </message>
+        <message>
+            <source>Show the input indicator</source>
+            <translation>Vis inputindikatoren</translation>
+        </message>
+        <message>
+            <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
+            <translation>Tastatursproget ved siden af Wi-Fi og lyd, når du har mere end ét</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

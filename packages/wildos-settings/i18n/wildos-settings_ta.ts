@@ -17979,6 +17979,14 @@
             <source>Each screen gets Start, Task view, your apps and the clock</source>
             <translation>ஒவ்வொரு திரையிலும் தொடக்கம், பணிக் காட்சி, உங்கள் பயன்பாடுகள் மற்றும் கடிகாரம் இருக்கும்</translation>
         </message>
+        <message>
+            <source>Show the input indicator</source>
+            <translation>உள்ளீட்டுக் குறிகாட்டியைக் காட்டு</translation>
+        </message>
+        <message>
+            <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
+            <translation>ஒன்றுக்கு மேற்பட்டவை இருக்கும்போது Wi-Fi, ஒலிக்கு அருகில் விசைப்பலகை மொழி</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

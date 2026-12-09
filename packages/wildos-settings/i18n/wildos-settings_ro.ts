@@ -17992,6 +17992,14 @@
             <source>Each screen gets Start, Task view, your apps and the clock</source>
             <translation>Fiecare ecran are Start, Vizualizare activități, aplicațiile tale și ceasul</translation>
         </message>
+        <message>
+            <source>Show the input indicator</source>
+            <translation>Afișează indicatorul de intrare</translation>
+        </message>
+        <message>
+            <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
+            <translation>Limba tastaturii lângă Wi-Fi și sunet, când aveți mai multe</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

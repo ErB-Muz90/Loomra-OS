@@ -1093,6 +1093,10 @@
             <source>Open Updates settings</source>
             <translation>เปิดการตั้งค่าการอัปเดต</translation>
         </message>
+        <message>
+            <source>More keyboard settings</source>
+            <translation>การตั้งค่าแป้นพิมพ์เพิ่มเติม</translation>
+        </message>
     </context>
     <context>
         <name>FolderView</name>
@@ -1283,6 +1287,13 @@
         <message>
             <source>Folder</source>
             <translation>โฟลเดอร์</translation>
+        </message>
+    </context>
+    <context>
+        <name>IndicatorButton</name>
+        <message>
+            <source>Input indicator</source>
+            <translation>ตัวบ่งชี้การป้อนข้อมูล</translation>
         </message>
     </context>
     <context>
@@ -4494,6 +4505,18 @@
         <message>
             <source>Open file location</source>
             <translation>เปิดตำแหน่งไฟล์</translation>
+        </message>
+        <message>
+            <source>Input indicator</source>
+            <translation>ตัวบ่งชี้การป้อนข้อมูล</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>แป้นพิมพ์</translation>
+        </message>
+        <message>
+            <source>To switch, press Windows key + Space</source>
+            <translation>หากต้องการสลับ ให้กดแป้น Windows + Space</translation>
         </message>
     </context>
     <context>

@@ -17979,6 +17979,14 @@
             <source>Each screen gets Start, Task view, your apps and the clock</source>
             <translation>Κάθε οθόνη έχει Έναρξη, Προβολή εργασιών, τις εφαρμογές σας και το ρολόι</translation>
         </message>
+        <message>
+            <source>Show the input indicator</source>
+            <translation>Εμφάνιση της ένδειξης εισόδου</translation>
+        </message>
+        <message>
+            <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
+            <translation>Η γλώσσα του πληκτρολογίου δίπλα στο Wi-Fi και τον ήχο, όταν έχετε περισσότερες από μία</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

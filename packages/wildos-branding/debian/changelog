@@ -1,3 +1,12 @@
+wildos-branding (0.1.182) trixie; urgency=medium
+
+  * The taskbar can show the keyboard language, as on Windows 11: turn on
+    Show the input indicator in Settings > Personalisation > Taskbar. With
+    more than one keyboard or typing method it shows the language in use,
+    and a click lists them all to switch.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 12:00:00 +0000
+
 wildos-branding (0.1.181) trixie; urgency=medium
 
   * One running app's icon sits beside Wi-Fi and sound; with two or more,

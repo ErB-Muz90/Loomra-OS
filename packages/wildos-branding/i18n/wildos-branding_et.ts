@@ -1093,6 +1093,10 @@
             <source>Open Updates settings</source>
             <translation>Ava värskenduste sätted</translation>
         </message>
+        <message>
+            <source>More keyboard settings</source>
+            <translation>Rohkem klaviatuurisätteid</translation>
+        </message>
     </context>
     <context>
         <name>FolderView</name>
@@ -1283,6 +1287,13 @@
         <message>
             <source>Folder</source>
             <translation>Kaust</translation>
+        </message>
+    </context>
+    <context>
+        <name>IndicatorButton</name>
+        <message>
+            <source>Input indicator</source>
+            <translation>Sisestusnäidik</translation>
         </message>
     </context>
     <context>
@@ -4496,6 +4507,18 @@
         <message>
             <source>Open file location</source>
             <translation>Ava faili asukoht</translation>
+        </message>
+        <message>
+            <source>Input indicator</source>
+            <translation>Sisestusnäidik</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>Klaviatuur</translation>
+        </message>
+        <message>
+            <source>To switch, press Windows key + Space</source>
+            <translation>Vahetamiseks vajutage Windowsi klahvi + tühikut</translation>
         </message>
     </context>
     <context>

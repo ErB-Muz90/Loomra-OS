@@ -16,7 +16,8 @@
 // change straight away. The same group holds the show desktop sliver at the
 // bar's right end (ShowDesktop) and whether hovering it peeks (PeekDesktop),
 // the clock and battery choices (ClockSeconds, ClockLongDate,
-// BatteryPercent), and whether an app's taskbar menu offers End task
+// BatteryPercent), the input indicator (InputIndicator, off unless turned
+// on, as it is an option on Windows 11 too), and whether an app's taskbar menu offers End task
 // (EndTask, off by default as on Windows 11, where it sits in the developer
 // settings: ending an app loses whatever it had unsaved).
 //
@@ -35,6 +36,7 @@ class TaskbarStyle : public QObject
     Q_PROPERTY(bool clockSeconds READ clockSeconds NOTIFY itemsChanged)
     Q_PROPERTY(bool clockLongDate READ clockLongDate NOTIFY itemsChanged)
     Q_PROPERTY(bool batteryPercent READ batteryPercent NOTIFY itemsChanged)
+    Q_PROPERTY(bool inputIndicator READ inputIndicator NOTIFY itemsChanged)
     Q_PROPERTY(bool endTask READ endTask NOTIFY endTaskChanged)
     Q_PROPERTY(int size READ size NOTIFY sizeChanged)
     Q_PROPERTY(int shownSize READ shownSize NOTIFY sizeChanged)
@@ -63,6 +65,7 @@ public:
     bool clockSeconds() const { return m_clockSeconds; }
     bool clockLongDate() const { return m_clockLongDate; }
     bool batteryPercent() const { return m_batteryPercent; }
+    bool inputIndicator() const { return m_inputIndicator; }
     bool endTask() const { return m_endTask; }
     int size() const { return m_size; }
     int shownSize() const { return m_shown; }
@@ -123,6 +126,7 @@ private:
     bool m_clockSeconds = false;
     bool m_clockLongDate = false;
     bool m_batteryPercent = false;
+    bool m_inputIndicator = false;
     bool m_endTask = false;
     int m_size = Standard;
     int m_shown = Standard;

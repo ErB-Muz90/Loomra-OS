@@ -17966,6 +17966,14 @@
             <source>Each screen gets Start, Task view, your apps and the clock</source>
             <translation>Her ekranda Başlat, Görev görünümü, uygulamalarınız ve saat bulunur</translation>
         </message>
+        <message>
+            <source>Show the input indicator</source>
+            <translation>Giriş göstergesini göster</translation>
+        </message>
+        <message>
+            <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
+            <translation>Birden fazla klavyeniz olduğunda Wi-Fi ve sesin yanında klavye dili</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

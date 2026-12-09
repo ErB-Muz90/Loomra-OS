@@ -1093,6 +1093,10 @@
             <source>Open Updates settings</source>
             <translation>Update-instellingen openen</translation>
         </message>
+        <message>
+            <source>More keyboard settings</source>
+            <translation>Meer toetsenbordinstellingen</translation>
+        </message>
     </context>
     <context>
         <name>FolderView</name>
@@ -1283,6 +1287,13 @@
         <message>
             <source>Folder</source>
             <translation>Map</translation>
+        </message>
+    </context>
+    <context>
+        <name>IndicatorButton</name>
+        <message>
+            <source>Input indicator</source>
+            <translation>Invoerindicator</translation>
         </message>
     </context>
     <context>
@@ -4496,6 +4507,18 @@
         <message>
             <source>Open file location</source>
             <translation>Bestandslocatie openen</translation>
+        </message>
+        <message>
+            <source>Input indicator</source>
+            <translation>Invoerindicator</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>Toetsenbord</translation>
+        </message>
+        <message>
+            <source>To switch, press Windows key + Space</source>
+            <translation>Druk op Windows-toets + spatie om te wisselen</translation>
         </message>
     </context>
     <context>

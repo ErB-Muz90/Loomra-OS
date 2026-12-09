@@ -1093,6 +1093,10 @@
             <source>Open Updates settings</source>
             <translation>Avaa Päivitysasetukset</translation>
         </message>
+        <message>
+            <source>More keyboard settings</source>
+            <translation>Lisää näppäimistöasetuksia</translation>
+        </message>
     </context>
     <context>
         <name>FolderView</name>
@@ -1283,6 +1287,13 @@
         <message>
             <source>Folder</source>
             <translation>Kansio</translation>
+        </message>
+    </context>
+    <context>
+        <name>IndicatorButton</name>
+        <message>
+            <source>Input indicator</source>
+            <translation>Syöttötavan ilmaisin</translation>
         </message>
     </context>
     <context>
@@ -4496,6 +4507,18 @@
         <message>
             <source>Open file location</source>
             <translation>Avaa tiedoston sijainti</translation>
+        </message>
+        <message>
+            <source>Input indicator</source>
+            <translation>Syöttötavan ilmaisin</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>Näppäimistö</translation>
+        </message>
+        <message>
+            <source>To switch, press Windows key + Space</source>
+            <translation>Vaihda painamalla Windows-näppäintä + välilyöntiä</translation>
         </message>
     </context>
     <context>

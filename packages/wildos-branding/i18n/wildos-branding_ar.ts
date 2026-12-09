@@ -1093,6 +1093,10 @@
             <source>Open Updates settings</source>
             <translation>فتح إعدادات التحديثات</translation>
         </message>
+        <message>
+            <source>More keyboard settings</source>
+            <translation>المزيد من إعدادات لوحة المفاتيح</translation>
+        </message>
     </context>
     <context>
         <name>FolderView</name>
@@ -1283,6 +1287,13 @@
         <message>
             <source>Folder</source>
             <translation>مجلد</translation>
+        </message>
+    </context>
+    <context>
+        <name>IndicatorButton</name>
+        <message>
+            <source>Input indicator</source>
+            <translation>مؤشر الإدخال</translation>
         </message>
     </context>
     <context>
@@ -4504,6 +4515,18 @@
         <message>
             <source>Open file location</source>
             <translation>فتح موقع الملف</translation>
+        </message>
+        <message>
+            <source>Input indicator</source>
+            <translation>مؤشر الإدخال</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>لوحة المفاتيح</translation>
+        </message>
+        <message>
+            <source>To switch, press Windows key + Space</source>
+            <translation>للتبديل، اضغط مفتاح Windows + مسافة</translation>
         </message>
     </context>
     <context>

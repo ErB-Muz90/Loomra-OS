@@ -1093,6 +1093,10 @@
             <source>Open Updates settings</source>
             <translation>Otvoriť nastavenia aktualizácií</translation>
         </message>
+        <message>
+            <source>More keyboard settings</source>
+            <translation>Ďalšie nastavenia klávesnice</translation>
+        </message>
     </context>
     <context>
         <name>FolderView</name>
@@ -1283,6 +1287,13 @@
         <message>
             <source>Folder</source>
             <translation>Priečinok</translation>
+        </message>
+    </context>
+    <context>
+        <name>IndicatorButton</name>
+        <message>
+            <source>Input indicator</source>
+            <translation>Indikátor vstupu</translation>
         </message>
     </context>
     <context>
@@ -4498,6 +4509,18 @@
         <message>
             <source>Open file location</source>
             <translation>Otvoriť umiestnenie súboru</translation>
+        </message>
+        <message>
+            <source>Input indicator</source>
+            <translation>Indikátor vstupu</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>Klávesnica</translation>
+        </message>
+        <message>
+            <source>To switch, press Windows key + Space</source>
+            <translation>Prepnete stlačením klávesu Windows + medzerník</translation>
         </message>
     </context>
     <context>

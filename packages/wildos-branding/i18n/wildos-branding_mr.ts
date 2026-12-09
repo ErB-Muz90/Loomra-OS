@@ -1093,6 +1093,10 @@
             <source>Open Updates settings</source>
             <translation>अपडेट्स सेटिंग्ज उघडा</translation>
         </message>
+        <message>
+            <source>More keyboard settings</source>
+            <translation>कीबोर्डची आणखी सेटिंग्ज</translation>
+        </message>
     </context>
     <context>
         <name>FolderView</name>
@@ -1283,6 +1287,13 @@
         <message>
             <source>Folder</source>
             <translation>फोल्डर</translation>
+        </message>
+    </context>
+    <context>
+        <name>IndicatorButton</name>
+        <message>
+            <source>Input indicator</source>
+            <translation>इनपुट निर्देशक</translation>
         </message>
     </context>
     <context>
@@ -4496,6 +4507,18 @@
         <message>
             <source>Open file location</source>
             <translation>फाइलचे स्थान उघडा</translation>
+        </message>
+        <message>
+            <source>Input indicator</source>
+            <translation>इनपुट निर्देशक</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>कीबोर्ड</translation>
+        </message>
+        <message>
+            <source>To switch, press Windows key + Space</source>
+            <translation>बदलण्यासाठी Windows की + Space दाबा</translation>
         </message>
     </context>
     <context>

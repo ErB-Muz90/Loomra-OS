@@ -17966,6 +17966,14 @@
             <source>Each screen gets Start, Task view, your apps and the clock</source>
             <translation>Setiap skrin mendapat Mula, Paparan tugas, apl anda dan jam</translation>
         </message>
+        <message>
+            <source>Show the input indicator</source>
+            <translation>Tunjukkan penunjuk input</translation>
+        </message>
+        <message>
+            <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
+            <translation>Bahasa papan kekunci di sebelah Wi-Fi dan bunyi, apabila anda mempunyai lebih daripada satu</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

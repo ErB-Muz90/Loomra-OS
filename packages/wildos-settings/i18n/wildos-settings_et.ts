@@ -17979,6 +17979,14 @@
             <source>Each screen gets Start, Task view, your apps and the clock</source>
             <translation>Igal ekraanil on Start, tegumivaade, sinu rakendused ja kell</translation>
         </message>
+        <message>
+            <source>Show the input indicator</source>
+            <translation>Kuva sisestusnäidik</translation>
+        </message>
+        <message>
+            <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
+            <translation>Klaviatuuri keel Wi-Fi ja heli kõrval, kui teil on neid rohkem kui üks</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

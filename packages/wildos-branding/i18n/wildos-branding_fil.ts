@@ -1093,6 +1093,10 @@
             <source>Open Updates settings</source>
             <translation>Buksan ang mga setting ng Mga Update</translation>
         </message>
+        <message>
+            <source>More keyboard settings</source>
+            <translation>Higit pang setting ng keyboard</translation>
+        </message>
     </context>
     <context>
         <name>FolderView</name>
@@ -1283,6 +1287,13 @@
         <message>
             <source>Folder</source>
             <translation>Folder</translation>
+        </message>
+    </context>
+    <context>
+        <name>IndicatorButton</name>
+        <message>
+            <source>Input indicator</source>
+            <translation>Input indicator</translation>
         </message>
     </context>
     <context>
@@ -4496,6 +4507,18 @@
         <message>
             <source>Open file location</source>
             <translation>Buksan ang lokasyon ng file</translation>
+        </message>
+        <message>
+            <source>Input indicator</source>
+            <translation>Input indicator</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>Keyboard</translation>
+        </message>
+        <message>
+            <source>To switch, press Windows key + Space</source>
+            <translation>Para magpalit, pindutin ang Windows key + Space</translation>
         </message>
     </context>
     <context>

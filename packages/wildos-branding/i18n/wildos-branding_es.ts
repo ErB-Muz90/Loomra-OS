@@ -1093,6 +1093,10 @@
             <source>Open Updates settings</source>
             <translation>Abrir la configuración de Actualizaciones</translation>
         </message>
+        <message>
+            <source>More keyboard settings</source>
+            <translation>Más opciones de teclado</translation>
+        </message>
     </context>
     <context>
         <name>FolderView</name>
@@ -1283,6 +1287,13 @@
         <message>
             <source>Folder</source>
             <translation>Carpeta</translation>
+        </message>
+    </context>
+    <context>
+        <name>IndicatorButton</name>
+        <message>
+            <source>Input indicator</source>
+            <translation>Indicador de entrada</translation>
         </message>
     </context>
     <context>
@@ -4496,6 +4507,18 @@
         <message>
             <source>Open file location</source>
             <translation>Abrir ubicación del archivo</translation>
+        </message>
+        <message>
+            <source>Input indicator</source>
+            <translation>Indicador de entrada</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>Teclado</translation>
+        </message>
+        <message>
+            <source>To switch, press Windows key + Space</source>
+            <translation>Para cambiar, pulsa la tecla Windows + Espacio</translation>
         </message>
     </context>
     <context>

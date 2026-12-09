@@ -1,3 +1,10 @@
+wildos-shell (0.1.80) trixie; urgency=medium
+
+  * The keyboard and typing method list behind the taskbar's input
+    indicator, with each one's short language and country.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 12:00:00 +0000
+
 wildos-shell (0.1.78) trixie; urgency=medium
 
   * A display plugged in gets its own taskbar when the taskbar is shown on

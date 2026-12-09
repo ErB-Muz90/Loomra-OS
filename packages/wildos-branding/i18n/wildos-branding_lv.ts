@@ -1093,6 +1093,10 @@
             <source>Open Updates settings</source>
             <translation>Atvērt atjauninājumu iestatījumus</translation>
         </message>
+        <message>
+            <source>More keyboard settings</source>
+            <translation>Citi tastatūras iestatījumi</translation>
+        </message>
     </context>
     <context>
         <name>FolderView</name>
@@ -1283,6 +1287,13 @@
         <message>
             <source>Folder</source>
             <translation>Mape</translation>
+        </message>
+    </context>
+    <context>
+        <name>IndicatorButton</name>
+        <message>
+            <source>Input indicator</source>
+            <translation>Ievades indikators</translation>
         </message>
     </context>
     <context>
@@ -4498,6 +4509,18 @@
         <message>
             <source>Open file location</source>
             <translation>Atvērt faila atrašanās vietu</translation>
+        </message>
+        <message>
+            <source>Input indicator</source>
+            <translation>Ievades indikators</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>Tastatūra</translation>
+        </message>
+        <message>
+            <source>To switch, press Windows key + Space</source>
+            <translation>Lai pārslēgtu, nospiediet Windows taustiņu + atstarpi</translation>
         </message>
     </context>
     <context>

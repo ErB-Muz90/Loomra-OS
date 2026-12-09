@@ -1093,6 +1093,10 @@
             <source>Open Updates settings</source>
             <translation>Güncelleştirme ayarlarını aç</translation>
         </message>
+        <message>
+            <source>More keyboard settings</source>
+            <translation>Diğer klavye ayarları</translation>
+        </message>
     </context>
     <context>
         <name>FolderView</name>
@@ -1283,6 +1287,13 @@
         <message>
             <source>Folder</source>
             <translation>Klasör</translation>
+        </message>
+    </context>
+    <context>
+        <name>IndicatorButton</name>
+        <message>
+            <source>Input indicator</source>
+            <translation>Giriş göstergesi</translation>
         </message>
     </context>
     <context>
@@ -4494,6 +4505,18 @@
         <message>
             <source>Open file location</source>
             <translation>Dosya konumunu aç</translation>
+        </message>
+        <message>
+            <source>Input indicator</source>
+            <translation>Giriş göstergesi</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>Klavye</translation>
+        </message>
+        <message>
+            <source>To switch, press Windows key + Space</source>
+            <translation>Değiştirmek için Windows tuşu + Boşluk tuşuna basın</translation>
         </message>
     </context>
     <context>

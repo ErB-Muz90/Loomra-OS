@@ -1093,6 +1093,10 @@
             <source>Open Updates settings</source>
             <translation>Åpne Oppdateringer-innstillinger</translation>
         </message>
+        <message>
+            <source>More keyboard settings</source>
+            <translation>Flere tastaturinnstillinger</translation>
+        </message>
     </context>
     <context>
         <name>FolderView</name>
@@ -1283,6 +1287,13 @@
         <message>
             <source>Folder</source>
             <translation>Mappe</translation>
+        </message>
+    </context>
+    <context>
+        <name>IndicatorButton</name>
+        <message>
+            <source>Input indicator</source>
+            <translation>Inndataindikator</translation>
         </message>
     </context>
     <context>
@@ -4496,6 +4507,18 @@
         <message>
             <source>Open file location</source>
             <translation>Åpne filplassering</translation>
+        </message>
+        <message>
+            <source>Input indicator</source>
+            <translation>Inndataindikator</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>Tastatur</translation>
+        </message>
+        <message>
+            <source>To switch, press Windows key + Space</source>
+            <translation>Trykk Windows-tasten + mellomrom for å bytte</translation>
         </message>
     </context>
     <context>

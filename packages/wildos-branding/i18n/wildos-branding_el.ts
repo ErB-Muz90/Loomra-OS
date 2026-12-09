@@ -1093,6 +1093,10 @@
             <source>Open Updates settings</source>
             <translation>Άνοιγμα των ρυθμίσεων Ενημερώσεων</translation>
         </message>
+        <message>
+            <source>More keyboard settings</source>
+            <translation>Περισσότερες ρυθμίσεις πληκτρολογίου</translation>
+        </message>
     </context>
     <context>
         <name>FolderView</name>
@@ -1283,6 +1287,13 @@
         <message>
             <source>Folder</source>
             <translation>Φάκελος</translation>
+        </message>
+    </context>
+    <context>
+        <name>IndicatorButton</name>
+        <message>
+            <source>Input indicator</source>
+            <translation>Ένδειξη εισόδου</translation>
         </message>
     </context>
     <context>
@@ -4496,6 +4507,18 @@
         <message>
             <source>Open file location</source>
             <translation>Άνοιγμα θέσης αρχείου</translation>
+        </message>
+        <message>
+            <source>Input indicator</source>
+            <translation>Ένδειξη εισόδου</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>Πληκτρολόγιο</translation>
+        </message>
+        <message>
+            <source>To switch, press Windows key + Space</source>
+            <translation>Για εναλλαγή, πατήστε το πλήκτρο Windows + Διάστημα</translation>
         </message>
     </context>
     <context>

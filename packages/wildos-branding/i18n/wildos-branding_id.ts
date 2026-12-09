@@ -1093,6 +1093,10 @@
             <source>Open Updates settings</source>
             <translation>Buka pengaturan Pembaruan</translation>
         </message>
+        <message>
+            <source>More keyboard settings</source>
+            <translation>Pengaturan keyboard lainnya</translation>
+        </message>
     </context>
     <context>
         <name>FolderView</name>
@@ -1283,6 +1287,13 @@
         <message>
             <source>Folder</source>
             <translation>Folder</translation>
+        </message>
+    </context>
+    <context>
+        <name>IndicatorButton</name>
+        <message>
+            <source>Input indicator</source>
+            <translation>Indikator input</translation>
         </message>
     </context>
     <context>
@@ -4494,6 +4505,18 @@
         <message>
             <source>Open file location</source>
             <translation>Buka lokasi berkas</translation>
+        </message>
+        <message>
+            <source>Input indicator</source>
+            <translation>Indikator input</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>Keyboard</translation>
+        </message>
+        <message>
+            <source>To switch, press Windows key + Space</source>
+            <translation>Untuk beralih, tekan tombol Windows + Spasi</translation>
         </message>
     </context>
     <context>

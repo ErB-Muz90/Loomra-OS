@@ -1093,6 +1093,10 @@
             <source>Open Updates settings</source>
             <translation>Открыть параметры обновлений</translation>
         </message>
+        <message>
+            <source>More keyboard settings</source>
+            <translation>Другие параметры клавиатуры</translation>
+        </message>
     </context>
     <context>
         <name>FolderView</name>
@@ -1283,6 +1287,13 @@
         <message>
             <source>Folder</source>
             <translation>Папка</translation>
+        </message>
+    </context>
+    <context>
+        <name>IndicatorButton</name>
+        <message>
+            <source>Input indicator</source>
+            <translation>Индикатор ввода</translation>
         </message>
     </context>
     <context>
@@ -4498,6 +4509,18 @@
         <message>
             <source>Open file location</source>
             <translation>Открыть расположение файла</translation>
+        </message>
+        <message>
+            <source>Input indicator</source>
+            <translation>Индикатор ввода</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>Клавиатура</translation>
+        </message>
+        <message>
+            <source>To switch, press Windows key + Space</source>
+            <translation>Для переключения нажмите клавишу Windows + Пробел</translation>
         </message>
     </context>
     <context>

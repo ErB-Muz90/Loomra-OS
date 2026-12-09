@@ -1093,6 +1093,10 @@
             <source>Open Updates settings</source>
             <translation>Updateeinstellungen öffnen</translation>
         </message>
+        <message>
+            <source>More keyboard settings</source>
+            <translation>Weitere Tastatureinstellungen</translation>
+        </message>
     </context>
     <context>
         <name>FolderView</name>
@@ -1283,6 +1287,13 @@
         <message>
             <source>Folder</source>
             <translation>Ordner</translation>
+        </message>
+    </context>
+    <context>
+        <name>IndicatorButton</name>
+        <message>
+            <source>Input indicator</source>
+            <translation>Eingabeanzeige</translation>
         </message>
     </context>
     <context>
@@ -4496,6 +4507,18 @@
         <message>
             <source>Open file location</source>
             <translation>Dateispeicherort öffnen</translation>
+        </message>
+        <message>
+            <source>Input indicator</source>
+            <translation>Eingabeanzeige</translation>
+        </message>
+        <message>
+            <source>Keyboard</source>
+            <translation>Tastatur</translation>
+        </message>
+        <message>
+            <source>To switch, press Windows key + Space</source>
+            <translation>Zum Wechseln Windows-Taste + Leertaste drücken</translation>
         </message>
     </context>
     <context>
