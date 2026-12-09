@@ -46,15 +46,57 @@ Sub Speak(bToggle As Boolean)
 		Exit Sub
 	End If
 	REM Written even when empty, so the toggle can still stop a reading.
-	Dim sFile As String
+	Dim sFile As String, sArgs As String
 	sFile = SaveText(sText)
 	If sFile = &quot;&quot; Then Exit Sub
-	If bToggle Then
-		Shell(HELPER, 0, &quot;--toggle &quot; &amp; sFile, False)
-	Else
-		Shell(HELPER, 0, sFile, False)
-	End If
+	sArgs = TextLanguage(oDoc)
+	If sArgs &lt;&gt; &quot;&quot; Then sArgs = &quot;--lang &quot; &amp; sArgs &amp; &quot; &quot;
+	If bToggle Then sArgs = &quot;--toggle &quot; &amp; sArgs
+	Shell(HELPER, 0, sArgs &amp; sFile, False)
 End Sub
+
+REM The language the text being read is marked as, as it-IT, or &quot;&quot;. The
+REM helper still listens to the words, as a document&apos;s marking is often
+REM just the default it was typed with, but this settles the country
+REM (British or American English) and text too short to tell.
+Function TextLanguage(oDoc As Object) As String
+	On Error Resume Next
+	Dim oSelection, oPlace, aLocale As New com.sun.star.lang.Locale
+	oSelection = oDoc.getCurrentController().getSelection()
+	If IsObject(oSelection) Then
+		If HasUnoInterfaces(oSelection, &quot;com.sun.star.container.XIndexAccess&quot;) Then
+			If oSelection.getCount() &gt; 0 Then oPlace = oSelection.getByIndex(0)
+		Else
+			oPlace = oSelection
+		End If
+	End If
+	If oDoc.supportsService(&quot;com.sun.star.text.TextDocument&quot;) And Not IsObject(oPlace) Then
+		oPlace = oDoc.getCurrentController().getViewCursor()
+	End If
+	If IsObject(oPlace) Then aLocale = oPlace.CharLocale
+	If aLocale.Language = &quot;&quot; Then aLocale = oDoc.CharLocale
+	TextLanguage = LocaleTag(aLocale)
+End Function
+
+Function LocaleTag(aLocale) As String
+	Dim sTag As String
+	REM qlt carries a full language tag in Variant, as sr-Latn-RS.
+	If aLocale.Language = &quot;qlt&quot; Then
+		sTag = aLocale.Variant
+	ElseIf aLocale.Language &lt;&gt; &quot;&quot; And aLocale.Language &lt;&gt; &quot;zxx&quot; Then
+		sTag = aLocale.Language
+		If aLocale.Country &lt;&gt; &quot;&quot; Then sTag = sTag &amp; &quot;-&quot; &amp; aLocale.Country
+	End If
+	REM Only letters, digits and dashes reach the command line.
+	Dim i As Integer
+	For i = 1 To Len(sTag)
+		If InStr(&quot;abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789-&quot;, Mid(sTag, i, 1)) = 0 Then
+			LocaleTag = &quot;&quot;
+			Exit Function
+		End If
+	Next
+	LocaleTag = sTag
+End Function
 
 Function HasWords(sText As String) As Boolean
 	HasWords = Len(Trim(Replace(Replace(Replace(sText, Chr(10), &quot;&quot;), Chr(13), &quot;&quot;), Chr(9), &quot;&quot;))) &gt; 0

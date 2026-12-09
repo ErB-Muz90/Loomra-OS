@@ -31,6 +31,7 @@ qt_add_qml_module(wildos-pdf
     SOURCES
         src/document.cpp src/document.h
         src/history.cpp src/history.h
+        src/langdetect.cpp src/langdetect.h
         src/pageprovider.cpp src/pageprovider.h
         src/readaloud.cpp src/readaloud.h
         src/signatures.cpp src/signatures.h
@@ -44,6 +45,14 @@ target_link_libraries(wildos-pdf PRIVATE
     PkgConfig::POPPLER
     PkgConfig::SPEECHD
 )
+
+if(WILDOS_PDF_TESTS)
+    enable_testing()
+    qt_add_executable(langdetect-test tests/langdetect_test.cpp src/langdetect.cpp)
+    target_include_directories(langdetect-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
+    target_link_libraries(langdetect-test PRIVATE Qt6::Core)
+    add_test(NAME langdetect COMMAND langdetect-test)
+endif()
 
 install(TARGETS wildos-pdf RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
 install(FILES data/org.wildos.pdf.desktop DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)

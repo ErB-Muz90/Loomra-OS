@@ -2,7 +2,9 @@
 
 #include "document.h"
 
+#include <QFile>
 #include <QPointer>
+#include <QRegularExpression>
 
 #include <cstdlib>
 
@@ -18,6 +20,27 @@ QRectF toRect(const QVariant &v)
     const QVariantMap m = v.toMap();
     return QRectF(m.value(QStringLiteral("x")).toDouble(), m.value(QStringLiteral("y")).toDouble(), m.value(QStringLiteral("width")).toDouble(),
                   m.value(QStringLiteral("height")).toDouble());
+}
+
+// The language a PDF says its text is in, from the /Lang in its catalogue.
+// Poppler does not hand it out, so the file is looked through where the
+// catalogue usually is, its start and end. In compressed object streams it
+// cannot be seen; the text's own words decide then, as they mostly do.
+LangDetect::Locale pdfLanguage(const QString &path)
+{
+    QFile file(path);
+    if (!file.open(QIODevice::ReadOnly)) {
+        return {};
+    }
+    constexpr qint64 span = 256 * 1024;
+    QByteArray data = file.read(span);
+    if (file.size() > span) {
+        file.seek(std::max(file.size() - span, span));
+        data += file.read(span);
+    }
+    static const QRegularExpression lang(QStringLiteral("/Lang\\s*\\(([A-Za-z]{2,3}(?:[-_][A-Za-z0-9]{1,8})*)\\)"));
+    const QRegularExpressionMatch m = lang.match(QString::fromLatin1(data));
+    return m.hasMatch() ? LangDetect::parseLocale(m.captured(1)) : LangDetect::Locale{};
 }
 
 // Speech Dispatcher calls back on its own thread; the work is done on the
@@ -109,6 +132,12 @@ void ReadAloud::begin(const Start &start)
 {
     cancel();
     m_start = start;
+    m_previousLanguage.clear();
+    const QString path = PdfDocument::instance()->path();
+    if (path != m_languageOfPath) {
+        m_languageOfPath = path;
+        m_documentLocale = pdfLanguage(path);
+    }
     bool found = false;
     if (start.justThese) {
         m_page = start.page;
@@ -270,7 +299,13 @@ void ReadAloud::speak()
         Q_EMIT cannotSpeak();
         return;
     }
-    const QByteArray text = m_pieces.at(m_index).toMap().value(QStringLiteral("text")).toString().toUtf8();
+    const QString piece = m_pieces.at(m_index).toMap().value(QStringLiteral("text")).toString();
+    const QString language = languageOf(piece);
+    if (language != m_spokenLanguage) {
+        spd_set_language(m_speech, language.toUtf8().constData());
+        m_spokenLanguage = language;
+    }
+    const QByteArray text = piece.toUtf8();
     const int message = spd_say(m_speech, SPD_TEXT, text.constData());
     if (message < 0) {
         closeSpeech();
@@ -279,6 +314,22 @@ void ReadAloud::speak()
         return;
     }
     m_message = size_t(message);
+}
+
+QString ReadAloud::languageOf(const QString &text)
+{
+    QList<LangDetect::Locale> preferred;
+    for (const LangDetect::Locale &l : {m_documentLocale, LangDetect::uiLocale()}) {
+        if (!l.language.isEmpty()) {
+            preferred.append(l);
+        }
+    }
+    QStringList hints{m_previousLanguage};
+    for (const LangDetect::Locale &l : preferred) {
+        hints.append(l.language);
+    }
+    m_previousLanguage = LangDetect::detect(text, hints);
+    return LangDetect::speechLanguage(m_previousLanguage, text, preferred);
 }
 
 void ReadAloud::spoken(size_t message, bool finished)
@@ -324,6 +375,7 @@ bool ReadAloud::openSpeech()
     if (!m_speech) {
         return false;
     }
+    m_spokenLanguage.clear();
     m_speech->callback_end = onEnd;
     m_speech->callback_cancel = onEnd;
     spd_set_notification_on(m_speech, SPD_END);

@@ -1,3 +1,11 @@
+wildos-office (0.1.15) trixie; urgency=medium
+
+  * Read aloud in Write, Tables and Slides reads text in its own
+    language, and in British or American English as the document's
+    language says.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 18:30:00 +0000
+
 wildos-office (0.1.14) trixie; urgency=medium
 
   * Write, Tables and Slides read aloud in the voice chosen for the PC,

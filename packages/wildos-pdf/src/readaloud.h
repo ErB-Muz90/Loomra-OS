@@ -8,9 +8,13 @@
 
 #include <libspeechd.h>
 
+#include "langdetect.h"
+
 // Read aloud, as in Edge and Word: the PDF's text spoken a piece at a time
 // (PdfDocument::readingPieces) through Speech Dispatcher, so it uses the
 // voice chosen for the whole PC, with the piece being read highlighted.
+// Each piece is read in its own language (LangDetect), so Italian is read
+// by the voice picked for Italian, not the English one.
 // The connection is opened on the first Play and closed with the bar, so
 // nothing stays connected while PDF is only open.
 class ReadAloud : public QObject
@@ -85,6 +89,8 @@ private:
     void setPlaying(bool playing);
     void setActive(bool active);
     void cancel();
+    // The language to read the piece in, for Speech Dispatcher.
+    QString languageOf(const QString &text);
     bool openSpeech();
     void closeSpeech();
     void clear();
@@ -98,4 +104,10 @@ private:
     int m_index = -1;
     bool m_active = false;
     bool m_playing = false;
+    // The language the piece before was in, the PDF's own (from its /Lang,
+    // when it has one) and the one the connection was last set to.
+    QString m_previousLanguage;
+    QString m_languageOfPath;
+    LangDetect::Locale m_documentLocale;
+    QString m_spokenLanguage;
 };

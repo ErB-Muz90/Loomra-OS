@@ -1,9 +1,17 @@
 #!/usr/bin/python3
 """Read aloud, for Write, Tables and Slides and for Win+Ctrl+U in any app.
 
-    read-aloud [--toggle] FILE         read the text in FILE, then remove it
-    read-aloud [--toggle] --selection  read the text selected in any app
-    read-aloud --stop                  stop reading
+    read-aloud [--toggle] [--lang L] FILE   read the text in FILE, then remove it
+    read-aloud [--toggle] --selection       read the text selected in any app
+    read-aloud --stop                       stop reading
+    read-aloud [--lang L] --detect          print the language each piece of
+                                            the text on stdin is read in
+
+Each piece is read in its own language, so the voice picked for that
+language in Settings > Accessibility > Voice reads it. --lang is the
+language the app says the text is in (Write's character language), used
+for its country (British or American English, Brazilian or European
+Portuguese) and for pieces too short to tell.
 
 Starting stops any reading already going. With --toggle a reading already
 going is only stopped, so one button or key both starts and stops, as Read
@@ -19,8 +27,7 @@ import signal
 import subprocess
 import sys
 import threading
-
-import speechd
+import unicodedata
 
 RUN = os.environ.get('XDG_RUNTIME_DIR') or '/tmp'
 PIDFILE = os.path.join(RUN, 'wildos-read-aloud.pid')
@@ -61,6 +68,287 @@ def selection():
     return out.stdout.decode('utf-8', 'replace') if out.returncode == 0 else ''
 
 
+# Language detection. The same tables and rules are in wildos-pdf's
+# src/langdetect.h; change both together.
+
+# The commonest words of each language written in Latin letters. Words two
+# languages share count for both, so the words only one of them uses decide.
+LATIN_WORDS = {
+    'en': 'the and of to in is that it for was on are with as be this by not or have from at but they you '
+          'which his her an were has their will would there been we can all if what so about my your '
+          'our very',
+    'it': 'il di che la per un una non sono del della è ed gli le dei nel nella anche come più questo '
+          'questa alla delle ma si lo da ci essere ha hanno era molto quando perché sul degli e i grazie '
+          'vostra vostro nostra nostro mio mia questi quella quello ancora sempre poi dove',
+    'es': 'el la de que y en los las del se por un una es para con no su al lo como más pero sus le ya '
+          'este está muy también fue hay entre cuando todo esta ser son desde porque mi tu esto eso '
+          'hasta donde gracias',
+    'fr': 'le la les de des et est un une du que qui dans pour pas en sur au aux ce cette il elle sont '
+          'avec ne nous vous plus mais être ont fait été tout comme ou leur je tu mon ma son sa votre '
+          'notre très',
+    'pt': 'o a os as de do da dos das que e é em um uma para com não no na nos por se mais como ao mas '
+          'foi são também está você seu sua ele ela isso pelo pela quando muito meu minha obrigado '
+          'isto até onde',
+    'de': 'der die das und ist nicht ein eine zu den mit von sich auf für im dem des auch es ich sie '
+          'wir wird werden oder aber bei sind war hat nach wie noch nur dieser diese dieses sehr mein '
+          'dein kein',
+    'nl': 'de het een en van is dat niet op te zijn met voor in die er aan ook als bij maar om dan zo '
+          'nog wordt worden door hij we wat heeft deze naar dit heel mijn je ik zij hun niets wel '
+          'geen u',
+    'vi': 'của và là có không được những các trong này cho một người với đã để khi từ cũng như đến '
+          'tôi chúng ra về sẽ thì làm nhiều',
+    'ca': 'el la els les de del i que en un una per amb no és es al als són com però més aquest aquesta '
+          'va ha dels seu seva també fins quan',
+    'cs': 'a je se na v že to s z do o jsem jako ale by jeho jak pro které který není nebo jsou být '
+          'také už tak co jen při bylo jsme',
+    'sk': 'a je sa na v že to s z do o som ako ale by jeho pre ktoré ktorý nie alebo sú byť tiež už '
+          'tak čo len pri bolo sme aj',
+    'pl': 'i w na z że się nie to do jest jak o po co ale tak od za jego przez jako tylko dla są był '
+          'może już tym które który oraz',
+    'da': 'og i at en det er til på de som med for af ikke den har et jeg men var kan om også fra skal '
+          'vil ved efter hvor nu være vi hun meget hvad nogle blev',
+    'nb': 'og i at en det er til på de som med for av ikke den har et jeg men var kan om også fra skal '
+          'vil ved etter hvor nå være vi hun mye hva noen ble',
+    'sv': 'och i att en det är som på för med av den till inte har de ett jag om men var kan också från '
+          'ska vid efter hur nu vara eller vi hon mycket vad några blev',
+    'fi': 'ja on ei se että oli hän mutta kun niin kuin tai myös jos ovat sen hänen joka mitä vain ole '
+          'olla nyt sitä tämä ne siitä',
+    'et': 'ja on ei see et oli ta aga kui nii või ka mis kes ole olla nüüd seda selle need ning siis '
+          'veel üle oma',
+    'hu': 'a az és hogy nem egy is van meg de ez csak ki volt már mint el azt még vagy kell után most '
+          'minden nagyon pedig',
+    'ro': 'și de în la cu nu că o un pe a din care este pentru se mai sunt ca dar sau fost acest '
+          'această lui ei au fi',
+    'tr': 've bir bu da de için ile çok ne o gibi daha ama en var olan değil ben sonra kadar mi her '
+          'şey olarak ise',
+    'hr': 'i je u da se na za su od s ne koji kao to ali iz sam što ili bi bio će biti sa smo kako pa '
+          'jer još samo također dio vrijeme mjesto ovdje gdje poslije uvijek',
+    'sr': 'i je u da se na za su od sa ne koji kao to ali iz sam ili bi bio će biti smo kako pa jer '
+          'još samo šta takođe deo vreme mesto ovde gde posle uvek',
+    'sl': 'in je v da se na za so od s ne ki kot to ali iz sem kaj bi bil bo biti tudi pa ker še '
+          'samo smo zelo',
+    'lt': 'ir yra kad tai į iš su ne o bet kaip jo buvo per jau taip apie arba tik dar kai mes jie ji '
+          'savo',
+    'lv': 'un ir ka uz no ar par kas tas bet ne arī vai tā to bija kā viņš viņa es mēs jau tikai pēc '
+          'kad šo',
+    'id': 'yang dan di ini itu dengan untuk tidak dari dalam akan pada juga saya ke karena bisa ada '
+          'sudah kami adalah oleh tetapi kita bahwa seperti',
+    'ms': 'yang dan di ini itu dengan untuk tidak dari dalam akan pada juga saya ke kerana boleh ada '
+          'sudah kami adalah oleh tetapi kita bahawa seperti ialah daripada',
+    'fil': 'ang ng mga sa na at ay si ni hindi ito para kung may ko mo siya niya ako kami tayo nila '
+           'lang po',
+}
+
+CYRILLIC_WORDS = {
+    'ru': 'и в не на что я с он как а то это по но все она так его к из у же вы за бы от о мы был '
+          'было для',
+    'bg': 'и в не на че да се с за е от по са като но той тя това ще до бе ли или към след още',
+    'uk': 'і в не на що я з він як а та це по але все вона так його до із у же ви за би від ми був '
+          'для',
+    'sr': 'и у да се на за су од са не који као то али из сам што или би био ће бити смо како па јер '
+          'још само',
+}
+
+DEVANAGARI_WORDS = {
+    'hi': 'है और के में की हैं से का को नहीं यह एक पर भी था कि लिए तो हो ने',
+    'mr': 'आहे आणि च्या मध्ये हे ते नाही होते या व आहेत की तर पण ही एक केले त्या',
+}
+
+# Letters only one language, or a close few, write: each counts half a word.
+# Vietnamese's tone marks are found by range instead (vietnamese()).
+LETTERS = {
+    'es': 'ñ¿¡', 'pt': 'ãõ', 'fr': 'œûùêë', 'it': 'ìò', 'de': 'ß',
+    'pl': 'łąęśźżńć', 'cs': 'řěů', 'sk': 'ľĺŕôä', 'hu': 'őű', 'ro': 'șțşţâă',
+    'tr': 'ığş', 'lv': 'āēīūģķļņ', 'lt': 'ėįųū', 'et': 'õ', 'da': 'æø', 'nb': 'æø',
+    'hr': 'đ', 'ca': '·ŀ',
+    'ru': 'ыэё', 'uk': 'іїєґ', 'bg': 'ъ', 'sr': 'ђћџљњј',
+}
+
+# Words that tell Portugal's Portuguese from Brazil's.
+PT_PT = set('ecrã utilizador utilizadores equipa facto autocarro telemóvel ficheiro ficheiros registo '
+            'contacto casa-de-banho comboio pequeno-almoço'.split())
+PT_BR = set('você vocês usuário usuários arquivo arquivos tela ônibus celular registro contato '
+            'banheiro trem café-da-manhã equipe'.split())
+
+SCRIPTS = (
+    ('latin', ((0x41, 0x24F), (0x1E00, 0x1EFF))),
+    ('greek', ((0x370, 0x3FF), (0x1F00, 0x1FFF))),
+    ('cyrillic', ((0x400, 0x52F),)),
+    ('hebrew', ((0x590, 0x5FF),)),
+    ('arabic', ((0x600, 0x6FF), (0x750, 0x77F), (0xFB50, 0xFDFF), (0xFE70, 0xFEFF))),
+    ('devanagari', ((0x900, 0x97F),)),
+    ('bengali', ((0x980, 0x9FF),)),
+    ('tamil', ((0xB80, 0xBFF),)),
+    ('telugu', ((0xC00, 0xC7F),)),
+    ('thai', ((0xE00, 0xE7F),)),
+    ('hangul', ((0x1100, 0x11FF), (0x3130, 0x318F), (0xAC00, 0xD7AF))),
+    ('kana', ((0x3040, 0x30FF), (0x31F0, 0x31FF), (0xFF66, 0xFF9F))),
+    ('han', ((0x3400, 0x4DBF), (0x4E00, 0x9FFF), (0xF900, 0xFAFF), (0x20000, 0x2FFFF))),
+)
+
+# A script only one language here writes in.
+SCRIPT_LANGUAGE = {'greek': 'el', 'hebrew': 'he', 'arabic': 'ar', 'bengali': 'bn', 'tamil': 'ta',
+                   'telugu': 'te', 'thai': 'th', 'hangul': 'ko', 'kana': 'ja', 'han': 'zh'}
+
+WORD_TABLES = {'latin': LATIN_WORDS, 'cyrillic': CYRILLIC_WORDS, 'devanagari': DEVANAGARI_WORDS}
+WORD_SETS = {script: {lang: set(words.split()) for lang, words in table.items()}
+             for script, table in WORD_TABLES.items()}
+
+
+def words_of(text, joiners=''):
+    # Letters and the marks on them: Hindi's vowel signs are marks, and a
+    # word split at them is no word at all.
+    word = ''
+    for c in text:
+        if unicodedata.category(c)[0] in 'LM' or (c in joiners and word):
+            word += c
+        else:
+            if word:
+                yield word.strip(joiners)
+            word = ''
+    if word:
+        yield word.strip(joiners)
+
+
+def script_of_char(c):
+    o = ord(c)
+    for name, ranges in SCRIPTS:
+        for lo, hi in ranges:
+            if lo <= o <= hi:
+                return name
+    return None
+
+
+def script_of_language(lang):
+    for script, table in WORD_TABLES.items():
+        if lang in table:
+            return script
+    for script, other in SCRIPT_LANGUAGE.items():
+        if other == lang:
+            return 'han' if lang == 'ja' else script
+    return None
+
+
+def vietnamese(c):
+    # The tone-marked vowels of Latin Extended Additional and the horned
+    # o and u: no other language here writes them.
+    return 0x1EA0 <= ord(c) <= 0x1EF9 or c in 'ơưƠƯ'
+
+
+def detect(text, hints=()):
+    """The language text is in, as a code like 'it' or 'pt'.
+
+    hints are the languages to fall back on, best first (the piece before,
+    the document's, the UI's): used when the text is too short or too
+    even between languages to tell, and only if they are written in the
+    text's script. English when nothing fits."""
+    text = unicodedata.normalize('NFC', text).lower()
+    counts = {}
+    for c in text:
+        if not c.isalpha():
+            continue
+        script = script_of_char(c)
+        if script is None:
+            continue
+        # One Chinese or Japanese character carries about a word.
+        counts[script] = counts.get(script, 0) + (2 if script in ('han', 'kana', 'hangul') else 1)
+    hints = [h for h in hints if h]
+    if not counts:
+        return hints[0] if hints else 'en'
+    order = [name for name, _ in SCRIPTS]
+    script = max(counts, key=lambda s: (counts[s], -order.index(s)))
+    if script in ('han', 'kana'):
+        if counts.get('kana', 0) >= 2:
+            return 'ja'
+        # Japanese headings are often all kanji.
+        return 'ja' if hints and hints[0] == 'ja' else 'zh'
+    if script in SCRIPT_LANGUAGE:
+        return SCRIPT_LANGUAGE[script]
+
+    sets = WORD_SETS[script]
+    scores = dict.fromkeys(sets, 0.0)
+    for word in words_of(text):
+        for lang, words in sets.items():
+            if word in words:
+                scores[lang] += 1
+    for lang, chars in LETTERS.items():
+        if lang in scores:
+            scores[lang] += 0.5 * sum(text.count(ch) for ch in chars)
+    if script == 'latin':
+        scores['vi'] += sum(1 for c in text if vietnamese(c))
+    ranked = sorted(scores, key=lambda lang: (-scores[lang], lang))
+    best, second = scores[ranked[0]], scores[ranked[1]]
+    if best >= 2 and best >= 1.5 * second:
+        return ranked[0]
+    if best > 0:
+        close = [lang for lang in ranked if scores[lang] >= best * 2 / 3]
+        for h in hints:
+            if h in close:
+                return h
+        # A few words only one language uses, as in "The end" in an
+        # Italian book, are still that language.
+        if best > second:
+            return ranked[0]
+    default = {'latin': 'en', 'cyrillic': 'ru', 'devanagari': 'hi'}[script]
+    return first_in(hints, script, ranked[0] if best > 0 else default)
+
+
+def first_in(hints, script, otherwise):
+    for h in hints:
+        if script_of_language(h) == script:
+            return h
+    return otherwise
+
+
+def locale_language(value):
+    """('it', 'IT') from it_IT.UTF-8, it-IT or it; None for C, POSIX or junk."""
+    m = re.match(r'([A-Za-z]{2,3})(?:[_-]([A-Za-z]{2}|\d{3}))?(?=$|[._@:-])', value or '')
+    if not m or m.group(1).lower() in ('c', 'zxx', 'und', 'mul'):
+        return None
+    return m.group(1).lower(), (m.group(2) or '').upper()
+
+
+def ui_language():
+    for name in ('LANGUAGE', 'LC_ALL', 'LC_MESSAGES', 'LANG'):
+        for value in os.environ.get(name, '').split(':'):
+            found = locale_language(value)
+            if found:
+                return found
+    return None
+
+
+def speech_language(lang, text, preferred):
+    """What to ask Speech Dispatcher for: the detected language with the
+    country of the first preferred locale in that language, which picks
+    American or British English and Brazilian or European Portuguese."""
+    country = next((c for base, c in preferred if base == lang and c), '')
+    if lang == 'pt':
+        words = set(words_of(unicodedata.normalize('NFC', text).lower(), '-'))
+        pt, br = len(words & PT_PT), len(words & PT_BR)
+        if pt != br:
+            country = 'PT' if pt > br else 'BR'
+        # eSpeak's and Wild OS's plain pt is Portugal's.
+        return 'pt' if country == 'PT' else 'pt-BR'
+    if lang == 'en':
+        return 'en-US' if country == 'US' else 'en-GB'
+    # eSpeak has no Filipino voice; English is the fallback everywhere else.
+    if lang == 'fil':
+        return 'en-GB'
+    return lang
+
+
+def languages(texts, given=None):
+    """The language to read each text in, a piece at a time."""
+    doc = locale_language(given) if given else None
+    ui = ui_language()
+    preferred = [loc for loc in (doc, ui) if loc]
+    previous = None
+    for text in texts:
+        lang = detect(text, [previous] + [base for base, _ in preferred])
+        previous = lang
+        yield speech_language(lang, text, preferred)
+
+
 def pieces(text):
     """Paragraphs, with long ones cut after a sentence.
 
@@ -86,7 +374,9 @@ def pieces(text):
             yield paragraph.strip()
 
 
-def speak(text):
+def speak(text, given=None):
+    import speechd
+
     done = threading.Event()
     state = {'stopped': False, 'cut': False}
 
@@ -107,7 +397,12 @@ def speak(text):
         return 1
     try:
         client.set_priority(speechd.Priority.TEXT)
-        for piece in pieces(text):
+        language = None
+        chunks = list(pieces(text))
+        for piece, lang in zip(chunks, languages(chunks, given)):
+            if lang != language:
+                client.set_language(lang)
+                language = lang
             done.clear()
             client.speak(piece, callback=finished,
                          event_types=(speechd.CallbackType.END, speechd.CallbackType.CANCEL))
@@ -127,6 +422,16 @@ def speak(text):
 def main(args):
     toggle = '--toggle' in args
     args = [a for a in args if a != '--toggle']
+    given = None
+    if '--lang' in args:
+        i = args.index('--lang')
+        given = args[i + 1] if i + 1 < len(args) else None
+        args = args[:i] + args[i + 2:]
+    if args == ['--detect']:
+        chunks = list(pieces(sys.stdin.read()))
+        for piece, lang in zip(chunks, languages(chunks, given)):
+            print(f'{lang}\t{piece[:60]}')
+        return 0
     if args == ['--stop']:
         stop_reader()
         return 0
@@ -153,7 +458,7 @@ def main(args):
     with open(PIDFILE, 'w') as f:
         f.write(str(os.getpid()))
     try:
-        return speak(text)
+        return speak(text, given)
     finally:
         # A reading started after this one has the file now.
         try:

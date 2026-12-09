@@ -4,4 +4,7 @@
 	dh $@
 
 override_dh_auto_configure:
-	dh_auto_configure -- -Wno-dev -DCMAKE_BUILD_TYPE=Release
+	dh_auto_configure -- -Wno-dev -DCMAKE_BUILD_TYPE=Release -DWILDOS_PDF_TESTS=ON
+
+override_dh_auto_test:
+	cd obj-* && ./langdetect-test
