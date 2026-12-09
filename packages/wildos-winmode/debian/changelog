@@ -1,5 +1,7 @@
 wildos-winmode (0.3.41) trixie; urgency=medium
 
+  * When something on D: or another drive stops Windows starting, the
+    message names the program and its process number, not "2.1.340".
   * A Windows app's smaller windows, such as a trading platform's bar and
     panels, no longer stay above every other app. Only the old fallback
     client's dialogs are still kept in front of their app.

@@ -340,14 +340,27 @@ def attached():
 
 
 def _holders(mp):
-    """The programs keeping `mp` busy, by name, for the message."""
-    p = subprocess.run(["fuser", "-vm", mp], capture_output=True, text=True, timeout=20)
-    names = set()
-    for line in (p.stderr or "").splitlines()[1:]:
-        cols = line.split()
-        if cols and cols[-1] not in ("kernel", mp):
-            names.add(cols[-1])
-    return sorted(names)
+    """The programs keeping `mp` busy, for the message: "name (pid)".
+    fuser's stdout holds only the PIDs; its stderr table mixes in the mount
+    point and kernel lines, and its COMMAND column is /proc/PID/comm, which
+    for a helper started from a versioned binary is just "2.1.340". The
+    program's own first argument names it properly."""
+    p = subprocess.run(["fuser", "-m", mp], capture_output=True, text=True, timeout=20)
+    found = {}
+    for pid in re.findall(r"\d+", p.stdout or ""):
+        try:
+            with open(f"/proc/{pid}/cmdline", "rb") as f:
+                argv0 = f.read().split(b"\0", 1)[0].decode(errors="replace")
+            # Chromium-based apps rewrite their title into one long string
+            name = os.path.basename(argv0.split(" ", 1)[0])
+            if not name:
+                with open(f"/proc/{pid}/comm") as f:
+                    name = f.read().strip()
+        except OSError:
+            continue
+        found.setdefault(name or "a program", []).append(pid)
+    return [f"{name} ({', '.join(pids[:3])}{', ...' if len(pids) > 3 else ''})"
+            for name, pids in sorted(found.items())]
 
 
 def _unit_for(mp):
