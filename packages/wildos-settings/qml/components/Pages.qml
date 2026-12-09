@@ -254,6 +254,9 @@ QtObject {
 
         "accessibility": { title: QT_TR_NOOP("Accessibility"), icon: "accessibility", component: "AccessibilityPage", fallback: "kcm_access",
             keywords: "accessibility ease of access text size bigger larger pointer cursor mouse pointer colour shake find pointer color size magnifier magnify zoom screen reader orca narrator read aloud high contrast flash visual alerts bell deaf hearing mono audio on-screen keyboard virtual keyboard touch keyboard sticky keys slow keys bounce keys filter keys outline windows window border focus ring focused window blur background windows inactive windows dim low vision stronger text glass transparency readable contrast" },
+        "speech": { title: QT_TR_NOOP("Voice"), parent: "accessibility", icon: "sound", component: "SpeechPage",
+            description: QT_TR_NOOP("The voice that reads aloud, and how fast"),
+            keywords: "voice voices speech text to speech tts read aloud narrator voice screen reader voice speed rate speaking speed kokoro espeak natural voices web speech" },
         "osklanguages": { title: QT_TR_NOOP("Keyboard languages"), parent: "accessibility", icon: "keyboard", component: "OskLanguagesPage",
             description: QT_TR_NOOP("The languages the on-screen keyboard types in"),
             keywords: "on-screen keyboard virtual keyboard touch keyboard osk language languages arabic layout lng" },

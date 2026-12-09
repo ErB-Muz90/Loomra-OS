@@ -11965,6 +11965,14 @@
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Voice</source>
+            <translation>Φωνή</translation>
+        </message>
+        <message>
+            <source>The voice that reads aloud, and how fast</source>
+            <translation>Η φωνή που διαβάζει δυνατά, και πόσο γρήγορα</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -18161,6 +18169,99 @@
         <message>
             <source>Input volume</source>
             <translation type="unfinished" />
+        </message>
+    </context>
+    <context>
+        <name>SpeechPage</name>
+        <message>
+            <source>Normal</source>
+            <translation>Κανονική</translation>
+        </message>
+        <message>
+            <source>%1×</source>
+            <extracomment>Speaking speed as a multiple of normal, such as 1.5×</extracomment>
+            <translation>%1×</translation>
+        </message>
+        <message>
+            <source>Choose the voice that reads aloud to you in web pages, the screen reader and other apps.</source>
+            <translation>Επιλέξτε τη φωνή που σας διαβάζει δυνατά σε ιστοσελίδες, στον αναγνώστη οθόνης και σε άλλες εφαρμογές.</translation>
+        </message>
+        <message>
+            <source>Natural voices are still downloading</source>
+            <translation>Οι φυσικές φωνές κατεβαίνουν ακόμη</translation>
+        </message>
+        <message>
+            <source>Until they're ready, a robotic voice reads aloud instead. Your choice here is used as soon as they arrive.</source>
+            <translation>Μέχρι να είναι έτοιμες, διαβάζει μια ρομποτική φωνή. Η επιλογή σας εδώ θα χρησιμοποιηθεί μόλις φτάσουν.</translation>
+        </message>
+        <message>
+            <source>No natural voices on this computer</source>
+            <translation>Δεν υπάρχουν φυσικές φωνές σε αυτόν τον υπολογιστή</translation>
+        </message>
+        <message>
+            <source>Wild OS's voices aren't installed, so a robotic voice reads aloud.</source>
+            <translation>Οι φωνές του Wild OS δεν είναι εγκατεστημένες, οπότε διαβάζει μια ρομποτική φωνή.</translation>
+        </message>
+        <message>
+            <source>Speed</source>
+            <translation>Ταχύτητα</translation>
+        </message>
+        <message>
+            <source>Speaking speed</source>
+            <translation>Ταχύτητα ομιλίας</translation>
+        </message>
+        <message>
+            <source>Apps that have their own speed go faster or slower with it too</source>
+            <translation>Οι εφαρμογές με δική τους ταχύτητα γίνονται κι αυτές πιο γρήγορες ή πιο αργές</translation>
+        </message>
+        <message>
+            <source>Voices</source>
+            <translation>Φωνές</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Γλώσσα</translation>
+        </message>
+        <message>
+            <source>Male voice</source>
+            <translation>Ανδρική φωνή</translation>
+        </message>
+        <message>
+            <source>Female voice</source>
+            <translation>Γυναικεία φωνή</translation>
+        </message>
+        <message>
+            <source>Play sample</source>
+            <translation>Αναπαραγωγή δείγματος</translation>
+        </message>
+        <message>
+            <source>Play a sample of %1</source>
+            <translation>Αναπαραγωγή δείγματος της φωνής %1</translation>
+        </message>
+        <message>
+            <source>There are no natural voices for this language yet, so it's read in a standard voice.</source>
+            <translation>Δεν υπάρχουν ακόμη φυσικές φωνές για αυτή τη γλώσσα, οπότε διαβάζεται με τυπική φωνή.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SpeechVoices</name>
+        <message>
+            <source>%1, %2</source>
+            <extracomment>A voice in Settings &gt; Accessibility &gt; Voice: its name, then its language ("Emma, British English")</extracomment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>British English</source>
+            <translation>Βρετανικά αγγλικά</translation>
+        </message>
+        <message>
+            <source>American English</source>
+            <translation>Αμερικανικά αγγλικά</translation>
+        </message>
+        <message>
+            <source>Standard voice</source>
+            <extracomment>eSpeak NG's voice for a language Wild OS has no natural voices for</extracomment>
+            <translation>Τυπική φωνή</translation>
         </message>
     </context>
     <context>

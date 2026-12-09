@@ -11957,6 +11957,14 @@
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Voice</source>
+            <translation>Ses</translation>
+        </message>
+        <message>
+            <source>The voice that reads aloud, and how fast</source>
+            <translation>Sesli okuyan ses ve hızı</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -18148,6 +18156,99 @@
         <message>
             <source>Input volume</source>
             <translation type="unfinished" />
+        </message>
+    </context>
+    <context>
+        <name>SpeechPage</name>
+        <message>
+            <source>Normal</source>
+            <translation>Normal</translation>
+        </message>
+        <message>
+            <source>%1×</source>
+            <extracomment>Speaking speed as a multiple of normal, such as 1.5×</extracomment>
+            <translation>%1×</translation>
+        </message>
+        <message>
+            <source>Choose the voice that reads aloud to you in web pages, the screen reader and other apps.</source>
+            <translation>Web sayfalarında, ekran okuyucuda ve diğer uygulamalarda size sesli okuyan sesi seçin.</translation>
+        </message>
+        <message>
+            <source>Natural voices are still downloading</source>
+            <translation>Doğal sesler hâlâ indiriliyor</translation>
+        </message>
+        <message>
+            <source>Until they're ready, a robotic voice reads aloud instead. Your choice here is used as soon as they arrive.</source>
+            <translation>Hazır olana kadar onların yerine robotik bir ses okur. Buradaki seçiminiz geldikleri anda kullanılır.</translation>
+        </message>
+        <message>
+            <source>No natural voices on this computer</source>
+            <translation>Bu bilgisayarda doğal ses yok</translation>
+        </message>
+        <message>
+            <source>Wild OS's voices aren't installed, so a robotic voice reads aloud.</source>
+            <translation>Wild OS sesleri yüklü değil, bu yüzden robotik bir ses okuyor.</translation>
+        </message>
+        <message>
+            <source>Speed</source>
+            <translation>Hız</translation>
+        </message>
+        <message>
+            <source>Speaking speed</source>
+            <translation>Konuşma hızı</translation>
+        </message>
+        <message>
+            <source>Apps that have their own speed go faster or slower with it too</source>
+            <translation>Kendi hızı olan uygulamalar da bununla hızlanır veya yavaşlar</translation>
+        </message>
+        <message>
+            <source>Voices</source>
+            <translation>Sesler</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Dil</translation>
+        </message>
+        <message>
+            <source>Male voice</source>
+            <translation>Erkek sesi</translation>
+        </message>
+        <message>
+            <source>Female voice</source>
+            <translation>Kadın sesi</translation>
+        </message>
+        <message>
+            <source>Play sample</source>
+            <translation>Örnek çal</translation>
+        </message>
+        <message>
+            <source>Play a sample of %1</source>
+            <translation>%1 örneğini çal</translation>
+        </message>
+        <message>
+            <source>There are no natural voices for this language yet, so it's read in a standard voice.</source>
+            <translation>Bu dil için henüz doğal ses yok, bu yüzden standart bir sesle okunur.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SpeechVoices</name>
+        <message>
+            <source>%1, %2</source>
+            <extracomment>A voice in Settings &gt; Accessibility &gt; Voice: its name, then its language ("Emma, British English")</extracomment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>British English</source>
+            <translation>İngiliz İngilizcesi</translation>
+        </message>
+        <message>
+            <source>American English</source>
+            <translation>Amerikan İngilizcesi</translation>
+        </message>
+        <message>
+            <source>Standard voice</source>
+            <extracomment>eSpeak NG's voice for a language Wild OS has no natural voices for</extracomment>
+            <translation>Standart ses</translation>
         </message>
     </context>
     <context>

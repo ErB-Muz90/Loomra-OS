@@ -11957,6 +11957,14 @@
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Voice</source>
+            <translation>音声</translation>
+        </message>
+        <message>
+            <source>The voice that reads aloud, and how fast</source>
+            <translation>読み上げる音声と速さ</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -18148,6 +18156,99 @@
         <message>
             <source>Input volume</source>
             <translation type="unfinished" />
+        </message>
+    </context>
+    <context>
+        <name>SpeechPage</name>
+        <message>
+            <source>Normal</source>
+            <translation>標準</translation>
+        </message>
+        <message>
+            <source>%1×</source>
+            <extracomment>Speaking speed as a multiple of normal, such as 1.5×</extracomment>
+            <translation>%1×</translation>
+        </message>
+        <message>
+            <source>Choose the voice that reads aloud to you in web pages, the screen reader and other apps.</source>
+            <translation>Web ページ、スクリーン リーダー、その他のアプリで読み上げる音声を選びます。</translation>
+        </message>
+        <message>
+            <source>Natural voices are still downloading</source>
+            <translation>自然な音声はまだダウンロード中です</translation>
+        </message>
+        <message>
+            <source>Until they're ready, a robotic voice reads aloud instead. Your choice here is used as soon as they arrive.</source>
+            <translation>準備ができるまでは、機械的な音声が代わりに読み上げます。ここで選んだ音声は届きしだい使われます。</translation>
+        </message>
+        <message>
+            <source>No natural voices on this computer</source>
+            <translation>このコンピューターには自然な音声がありません</translation>
+        </message>
+        <message>
+            <source>Wild OS's voices aren't installed, so a robotic voice reads aloud.</source>
+            <translation>Wild OS の音声がインストールされていないため、機械的な音声で読み上げます。</translation>
+        </message>
+        <message>
+            <source>Speed</source>
+            <translation>速さ</translation>
+        </message>
+        <message>
+            <source>Speaking speed</source>
+            <translation>読み上げの速さ</translation>
+        </message>
+        <message>
+            <source>Apps that have their own speed go faster or slower with it too</source>
+            <translation>独自の速さを持つアプリも、これに合わせて速くまたは遅くなります</translation>
+        </message>
+        <message>
+            <source>Voices</source>
+            <translation>音声</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>言語</translation>
+        </message>
+        <message>
+            <source>Male voice</source>
+            <translation>男性の声</translation>
+        </message>
+        <message>
+            <source>Female voice</source>
+            <translation>女性の声</translation>
+        </message>
+        <message>
+            <source>Play sample</source>
+            <translation>サンプルを再生</translation>
+        </message>
+        <message>
+            <source>Play a sample of %1</source>
+            <translation>%1 のサンプルを再生</translation>
+        </message>
+        <message>
+            <source>There are no natural voices for this language yet, so it's read in a standard voice.</source>
+            <translation>この言語にはまだ自然な音声がないため、標準の音声で読み上げます。</translation>
+        </message>
+    </context>
+    <context>
+        <name>SpeechVoices</name>
+        <message>
+            <source>%1, %2</source>
+            <extracomment>A voice in Settings &gt; Accessibility &gt; Voice: its name, then its language ("Emma, British English")</extracomment>
+            <translation>%1、%2</translation>
+        </message>
+        <message>
+            <source>British English</source>
+            <translation>イギリス英語</translation>
+        </message>
+        <message>
+            <source>American English</source>
+            <translation>アメリカ英語</translation>
+        </message>
+        <message>
+            <source>Standard voice</source>
+            <extracomment>eSpeak NG's voice for a language Wild OS has no natural voices for</extracomment>
+            <translation>標準の音声</translation>
         </message>
     </context>
     <context>

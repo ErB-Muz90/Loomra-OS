@@ -11965,6 +11965,14 @@
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Voice</source>
+            <translation>స్వరం</translation>
+        </message>
+        <message>
+            <source>The voice that reads aloud, and how fast</source>
+            <translation>బిగ్గరగా చదివే స్వరం, ఎంత వేగంగా</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -18161,6 +18169,99 @@
         <message>
             <source>Input volume</source>
             <translation type="unfinished" />
+        </message>
+    </context>
+    <context>
+        <name>SpeechPage</name>
+        <message>
+            <source>Normal</source>
+            <translation>సాధారణం</translation>
+        </message>
+        <message>
+            <source>%1×</source>
+            <extracomment>Speaking speed as a multiple of normal, such as 1.5×</extracomment>
+            <translation>%1×</translation>
+        </message>
+        <message>
+            <source>Choose the voice that reads aloud to you in web pages, the screen reader and other apps.</source>
+            <translation>వెబ్ పేజీలు, స్క్రీన్ రీడర్, ఇతర యాప్‌లలో మీకు బిగ్గరగా చదివి వినిపించే స్వరాన్ని ఎంచుకోండి.</translation>
+        </message>
+        <message>
+            <source>Natural voices are still downloading</source>
+            <translation>సహజ స్వరాలు ఇంకా డౌన్‌లోడ్ అవుతున్నాయి</translation>
+        </message>
+        <message>
+            <source>Until they're ready, a robotic voice reads aloud instead. Your choice here is used as soon as they arrive.</source>
+            <translation>అవి సిద్ధమయ్యే వరకు, వాటికి బదులు ఒక యాంత్రిక స్వరం చదువుతుంది. అవి రాగానే ఇక్కడ మీ ఎంపిక ఉపయోగించబడుతుంది.</translation>
+        </message>
+        <message>
+            <source>No natural voices on this computer</source>
+            <translation>ఈ కంప్యూటర్‌లో సహజ స్వరాలు లేవు</translation>
+        </message>
+        <message>
+            <source>Wild OS's voices aren't installed, so a robotic voice reads aloud.</source>
+            <translation>Wild OS స్వరాలు ఇన్‌స్టాల్ కాలేదు, కాబట్టి ఒక యాంత్రిక స్వరం బిగ్గరగా చదువుతుంది.</translation>
+        </message>
+        <message>
+            <source>Speed</source>
+            <translation>వేగం</translation>
+        </message>
+        <message>
+            <source>Speaking speed</source>
+            <translation>మాట్లాడే వేగం</translation>
+        </message>
+        <message>
+            <source>Apps that have their own speed go faster or slower with it too</source>
+            <translation>సొంత వేగం ఉన్న యాప్‌లు కూడా దీనితో వేగంగా లేదా నెమ్మదిగా అవుతాయి</translation>
+        </message>
+        <message>
+            <source>Voices</source>
+            <translation>స్వరాలు</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>భాష</translation>
+        </message>
+        <message>
+            <source>Male voice</source>
+            <translation>పురుష స్వరం</translation>
+        </message>
+        <message>
+            <source>Female voice</source>
+            <translation>స్త్రీ స్వరం</translation>
+        </message>
+        <message>
+            <source>Play sample</source>
+            <translation>నమూనా ప్లే చేయండి</translation>
+        </message>
+        <message>
+            <source>Play a sample of %1</source>
+            <translation>%1 నమూనా ప్లే చేయండి</translation>
+        </message>
+        <message>
+            <source>There are no natural voices for this language yet, so it's read in a standard voice.</source>
+            <translation>ఈ భాషకు ఇంకా సహజ స్వరాలు లేవు, కాబట్టి దీన్ని ప్రామాణిక స్వరంలో చదువుతారు.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SpeechVoices</name>
+        <message>
+            <source>%1, %2</source>
+            <extracomment>A voice in Settings &gt; Accessibility &gt; Voice: its name, then its language ("Emma, British English")</extracomment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>British English</source>
+            <translation>బ్రిటిష్ ఇంగ్లీష్</translation>
+        </message>
+        <message>
+            <source>American English</source>
+            <translation>అమెరికన్ ఇంగ్లీష్</translation>
+        </message>
+        <message>
+            <source>Standard voice</source>
+            <extracomment>eSpeak NG's voice for a language Wild OS has no natural voices for</extracomment>
+            <translation>ప్రామాణిక స్వరం</translation>
         </message>
     </context>
     <context>

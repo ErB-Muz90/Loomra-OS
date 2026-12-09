@@ -239,6 +239,14 @@ PageScroll {
                     }
 
                     UI.SettingRow {
+                        readonly property var info: Pages.page("speech")
+                        title: info.title
+                        description: info.description
+                        chevron: true
+                        onClicked: Navigator.open("speech")
+                    }
+
+                    UI.SettingRow {
                         title: qsTr("High contrast")
                         description: qsTr("Strong colours and clear edges")
                         status: page.onOff(Accessibility.highContrast)

@@ -11965,6 +11965,14 @@
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Voice</source>
+            <translation>Boses</translation>
+        </message>
+        <message>
+            <source>The voice that reads aloud, and how fast</source>
+            <translation>Ang boses na nagbabasa nang malakas, at kung gaano kabilis</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -18161,6 +18169,99 @@
         <message>
             <source>Input volume</source>
             <translation type="unfinished" />
+        </message>
+    </context>
+    <context>
+        <name>SpeechPage</name>
+        <message>
+            <source>Normal</source>
+            <translation>Normal</translation>
+        </message>
+        <message>
+            <source>%1×</source>
+            <extracomment>Speaking speed as a multiple of normal, such as 1.5×</extracomment>
+            <translation>%1×</translation>
+        </message>
+        <message>
+            <source>Choose the voice that reads aloud to you in web pages, the screen reader and other apps.</source>
+            <translation>Piliin ang boses na nagbabasa sa iyo nang malakas sa mga web page, sa screen reader at sa iba pang app.</translation>
+        </message>
+        <message>
+            <source>Natural voices are still downloading</source>
+            <translation>Dina-download pa ang mga natural na boses</translation>
+        </message>
+        <message>
+            <source>Until they're ready, a robotic voice reads aloud instead. Your choice here is used as soon as they arrive.</source>
+            <translation>Hangga't hindi pa handa, isang robotic na boses muna ang magbabasa. Gagamitin ang pinili mo rito sa sandaling dumating ang mga ito.</translation>
+        </message>
+        <message>
+            <source>No natural voices on this computer</source>
+            <translation>Walang natural na boses sa computer na ito</translation>
+        </message>
+        <message>
+            <source>Wild OS's voices aren't installed, so a robotic voice reads aloud.</source>
+            <translation>Hindi naka-install ang mga boses ng Wild OS, kaya isang robotic na boses ang nagbabasa.</translation>
+        </message>
+        <message>
+            <source>Speed</source>
+            <translation>Bilis</translation>
+        </message>
+        <message>
+            <source>Speaking speed</source>
+            <translation>Bilis ng pagsasalita</translation>
+        </message>
+        <message>
+            <source>Apps that have their own speed go faster or slower with it too</source>
+            <translation>Bibilis o babagal din dito ang mga app na may sariling bilis</translation>
+        </message>
+        <message>
+            <source>Voices</source>
+            <translation>Mga boses</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Wika</translation>
+        </message>
+        <message>
+            <source>Male voice</source>
+            <translation>Boses ng lalaki</translation>
+        </message>
+        <message>
+            <source>Female voice</source>
+            <translation>Boses ng babae</translation>
+        </message>
+        <message>
+            <source>Play sample</source>
+            <translation>I-play ang sample</translation>
+        </message>
+        <message>
+            <source>Play a sample of %1</source>
+            <translation>I-play ang sample ni %1</translation>
+        </message>
+        <message>
+            <source>There are no natural voices for this language yet, so it's read in a standard voice.</source>
+            <translation>Wala pang natural na boses para sa wikang ito, kaya karaniwang boses ang nagbabasa nito.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SpeechVoices</name>
+        <message>
+            <source>%1, %2</source>
+            <extracomment>A voice in Settings &gt; Accessibility &gt; Voice: its name, then its language ("Emma, British English")</extracomment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>British English</source>
+            <translation>British English</translation>
+        </message>
+        <message>
+            <source>American English</source>
+            <translation>American English</translation>
+        </message>
+        <message>
+            <source>Standard voice</source>
+            <extracomment>eSpeak NG's voice for a language Wild OS has no natural voices for</extracomment>
+            <translation>Karaniwang boses</translation>
         </message>
     </context>
     <context>

@@ -11957,6 +11957,14 @@
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Voice</source>
+            <translation>เสียง</translation>
+        </message>
+        <message>
+            <source>The voice that reads aloud, and how fast</source>
+            <translation>เสียงที่อ่านออกเสียง และความเร็ว</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -18148,6 +18156,99 @@
         <message>
             <source>Input volume</source>
             <translation type="unfinished" />
+        </message>
+    </context>
+    <context>
+        <name>SpeechPage</name>
+        <message>
+            <source>Normal</source>
+            <translation>ปกติ</translation>
+        </message>
+        <message>
+            <source>%1×</source>
+            <extracomment>Speaking speed as a multiple of normal, such as 1.5×</extracomment>
+            <translation>%1×</translation>
+        </message>
+        <message>
+            <source>Choose the voice that reads aloud to you in web pages, the screen reader and other apps.</source>
+            <translation>เลือกเสียงที่อ่านออกเสียงให้คุณฟังในหน้าเว็บ โปรแกรมอ่านหน้าจอ และแอปอื่นๆ</translation>
+        </message>
+        <message>
+            <source>Natural voices are still downloading</source>
+            <translation>ยังดาวน์โหลดเสียงธรรมชาติอยู่</translation>
+        </message>
+        <message>
+            <source>Until they're ready, a robotic voice reads aloud instead. Your choice here is used as soon as they arrive.</source>
+            <translation>ระหว่างนี้จะใช้เสียงแบบหุ่นยนต์อ่านแทน เสียงที่คุณเลือกที่นี่จะถูกใช้ทันทีที่ดาวน์โหลดเสร็จ</translation>
+        </message>
+        <message>
+            <source>No natural voices on this computer</source>
+            <translation>ไม่มีเสียงธรรมชาติในคอมพิวเตอร์เครื่องนี้</translation>
+        </message>
+        <message>
+            <source>Wild OS's voices aren't installed, so a robotic voice reads aloud.</source>
+            <translation>ไม่ได้ติดตั้งเสียงของ Wild OS จึงใช้เสียงแบบหุ่นยนต์อ่านออกเสียง</translation>
+        </message>
+        <message>
+            <source>Speed</source>
+            <translation>ความเร็ว</translation>
+        </message>
+        <message>
+            <source>Speaking speed</source>
+            <translation>ความเร็วในการพูด</translation>
+        </message>
+        <message>
+            <source>Apps that have their own speed go faster or slower with it too</source>
+            <translation>แอปที่มีความเร็วของตัวเองก็จะเร็วขึ้นหรือช้าลงตามไปด้วย</translation>
+        </message>
+        <message>
+            <source>Voices</source>
+            <translation>เสียง</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>ภาษา</translation>
+        </message>
+        <message>
+            <source>Male voice</source>
+            <translation>เสียงผู้ชาย</translation>
+        </message>
+        <message>
+            <source>Female voice</source>
+            <translation>เสียงผู้หญิง</translation>
+        </message>
+        <message>
+            <source>Play sample</source>
+            <translation>เล่นตัวอย่าง</translation>
+        </message>
+        <message>
+            <source>Play a sample of %1</source>
+            <translation>เล่นตัวอย่างเสียงของ %1</translation>
+        </message>
+        <message>
+            <source>There are no natural voices for this language yet, so it's read in a standard voice.</source>
+            <translation>ยังไม่มีเสียงธรรมชาติสำหรับภาษานี้ จึงใช้เสียงมาตรฐานอ่านแทน</translation>
+        </message>
+    </context>
+    <context>
+        <name>SpeechVoices</name>
+        <message>
+            <source>%1, %2</source>
+            <extracomment>A voice in Settings &gt; Accessibility &gt; Voice: its name, then its language ("Emma, British English")</extracomment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>British English</source>
+            <translation>อังกฤษแบบบริติช</translation>
+        </message>
+        <message>
+            <source>American English</source>
+            <translation>อังกฤษแบบอเมริกัน</translation>
+        </message>
+        <message>
+            <source>Standard voice</source>
+            <extracomment>eSpeak NG's voice for a language Wild OS has no natural voices for</extracomment>
+            <translation>เสียงมาตรฐาน</translation>
         </message>
     </context>
     <context>

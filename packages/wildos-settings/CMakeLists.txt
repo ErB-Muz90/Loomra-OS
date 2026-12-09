@@ -106,6 +106,7 @@ qt_add_qml_module(wildos-settings
         src/history.cpp src/history.h
         src/devices.cpp src/devices.h
         src/accesscore.cpp src/accesscore.h
+        src/speechvoices.cpp src/speechvoices.h
 )
 
 target_include_directories(wildos-settings PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)

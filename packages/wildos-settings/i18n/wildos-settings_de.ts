@@ -11965,6 +11965,14 @@
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Voice</source>
+            <translation>Stimme</translation>
+        </message>
+        <message>
+            <source>The voice that reads aloud, and how fast</source>
+            <translation>Die Stimme, die vorliest, und wie schnell</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -18161,6 +18169,99 @@
         <message>
             <source>Input volume</source>
             <translation type="unfinished" />
+        </message>
+    </context>
+    <context>
+        <name>SpeechPage</name>
+        <message>
+            <source>Normal</source>
+            <translation>Normal</translation>
+        </message>
+        <message>
+            <source>%1×</source>
+            <extracomment>Speaking speed as a multiple of normal, such as 1.5×</extracomment>
+            <translation>%1×</translation>
+        </message>
+        <message>
+            <source>Choose the voice that reads aloud to you in web pages, the screen reader and other apps.</source>
+            <translation>Wählen Sie die Stimme, die Ihnen auf Webseiten, in der Sprachausgabe und in anderen Apps vorliest.</translation>
+        </message>
+        <message>
+            <source>Natural voices are still downloading</source>
+            <translation>Die natürlichen Stimmen werden noch heruntergeladen</translation>
+        </message>
+        <message>
+            <source>Until they're ready, a robotic voice reads aloud instead. Your choice here is used as soon as they arrive.</source>
+            <translation>Bis sie bereit sind, liest stattdessen eine Roboterstimme vor. Ihre Auswahl hier gilt, sobald sie da sind.</translation>
+        </message>
+        <message>
+            <source>No natural voices on this computer</source>
+            <translation>Keine natürlichen Stimmen auf diesem Computer</translation>
+        </message>
+        <message>
+            <source>Wild OS's voices aren't installed, so a robotic voice reads aloud.</source>
+            <translation>Die Stimmen von Wild OS sind nicht installiert, daher liest eine Roboterstimme vor.</translation>
+        </message>
+        <message>
+            <source>Speed</source>
+            <translation>Geschwindigkeit</translation>
+        </message>
+        <message>
+            <source>Speaking speed</source>
+            <translation>Sprechgeschwindigkeit</translation>
+        </message>
+        <message>
+            <source>Apps that have their own speed go faster or slower with it too</source>
+            <translation>Apps mit eigener Geschwindigkeit werden damit ebenfalls schneller oder langsamer</translation>
+        </message>
+        <message>
+            <source>Voices</source>
+            <translation>Stimmen</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Sprache</translation>
+        </message>
+        <message>
+            <source>Male voice</source>
+            <translation>Männliche Stimme</translation>
+        </message>
+        <message>
+            <source>Female voice</source>
+            <translation>Weibliche Stimme</translation>
+        </message>
+        <message>
+            <source>Play sample</source>
+            <translation>Hörprobe abspielen</translation>
+        </message>
+        <message>
+            <source>Play a sample of %1</source>
+            <translation>Hörprobe von %1 abspielen</translation>
+        </message>
+        <message>
+            <source>There are no natural voices for this language yet, so it's read in a standard voice.</source>
+            <translation>Für diese Sprache gibt es noch keine natürlichen Stimmen, daher liest eine Standardstimme vor.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SpeechVoices</name>
+        <message>
+            <source>%1, %2</source>
+            <extracomment>A voice in Settings &gt; Accessibility &gt; Voice: its name, then its language ("Emma, British English")</extracomment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>British English</source>
+            <translation>Britisches Englisch</translation>
+        </message>
+        <message>
+            <source>American English</source>
+            <translation>Amerikanisches Englisch</translation>
+        </message>
+        <message>
+            <source>Standard voice</source>
+            <extracomment>eSpeak NG's voice for a language Wild OS has no natural voices for</extracomment>
+            <translation>Standardstimme</translation>
         </message>
     </context>
     <context>

@@ -11965,6 +11965,14 @@
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Voice</source>
+            <translation>Stem</translation>
+        </message>
+        <message>
+            <source>The voice that reads aloud, and how fast</source>
+            <translation>De stem die voorleest, en hoe snel</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -18161,6 +18169,99 @@
         <message>
             <source>Input volume</source>
             <translation type="unfinished" />
+        </message>
+    </context>
+    <context>
+        <name>SpeechPage</name>
+        <message>
+            <source>Normal</source>
+            <translation>Normaal</translation>
+        </message>
+        <message>
+            <source>%1×</source>
+            <extracomment>Speaking speed as a multiple of normal, such as 1.5×</extracomment>
+            <translation>%1×</translation>
+        </message>
+        <message>
+            <source>Choose the voice that reads aloud to you in web pages, the screen reader and other apps.</source>
+            <translation>Kies de stem die je voorleest op webpagina's, in de schermlezer en in andere apps.</translation>
+        </message>
+        <message>
+            <source>Natural voices are still downloading</source>
+            <translation>Natuurlijke stemmen worden nog gedownload</translation>
+        </message>
+        <message>
+            <source>Until they're ready, a robotic voice reads aloud instead. Your choice here is used as soon as they arrive.</source>
+            <translation>Tot ze klaar zijn, leest een robotstem voor. Je keuze hier wordt gebruikt zodra ze er zijn.</translation>
+        </message>
+        <message>
+            <source>No natural voices on this computer</source>
+            <translation>Geen natuurlijke stemmen op deze computer</translation>
+        </message>
+        <message>
+            <source>Wild OS's voices aren't installed, so a robotic voice reads aloud.</source>
+            <translation>De stemmen van Wild OS zijn niet geïnstalleerd, dus een robotstem leest voor.</translation>
+        </message>
+        <message>
+            <source>Speed</source>
+            <translation>Snelheid</translation>
+        </message>
+        <message>
+            <source>Speaking speed</source>
+            <translation>Spreeksnelheid</translation>
+        </message>
+        <message>
+            <source>Apps that have their own speed go faster or slower with it too</source>
+            <translation>Apps met een eigen snelheid gaan hiermee ook sneller of langzamer</translation>
+        </message>
+        <message>
+            <source>Voices</source>
+            <translation>Stemmen</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Taal</translation>
+        </message>
+        <message>
+            <source>Male voice</source>
+            <translation>Mannenstem</translation>
+        </message>
+        <message>
+            <source>Female voice</source>
+            <translation>Vrouwenstem</translation>
+        </message>
+        <message>
+            <source>Play sample</source>
+            <translation>Voorbeeld afspelen</translation>
+        </message>
+        <message>
+            <source>Play a sample of %1</source>
+            <translation>Voorbeeld van %1 afspelen</translation>
+        </message>
+        <message>
+            <source>There are no natural voices for this language yet, so it's read in a standard voice.</source>
+            <translation>Er zijn nog geen natuurlijke stemmen voor deze taal, dus een standaardstem leest voor.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SpeechVoices</name>
+        <message>
+            <source>%1, %2</source>
+            <extracomment>A voice in Settings &gt; Accessibility &gt; Voice: its name, then its language ("Emma, British English")</extracomment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>British English</source>
+            <translation>Brits-Engels</translation>
+        </message>
+        <message>
+            <source>American English</source>
+            <translation>Amerikaans-Engels</translation>
+        </message>
+        <message>
+            <source>Standard voice</source>
+            <extracomment>eSpeak NG's voice for a language Wild OS has no natural voices for</extracomment>
+            <translation>Standaardstem</translation>
         </message>
     </context>
     <context>

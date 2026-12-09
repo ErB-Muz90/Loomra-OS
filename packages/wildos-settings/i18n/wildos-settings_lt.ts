@@ -11973,6 +11973,14 @@
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Voice</source>
+            <translation>Balsas</translation>
+        </message>
+        <message>
+            <source>The voice that reads aloud, and how fast</source>
+            <translation>Balsas, kuris skaito garsiai, ir kaip greitai</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -18174,6 +18182,99 @@
         <message>
             <source>Input volume</source>
             <translation type="unfinished" />
+        </message>
+    </context>
+    <context>
+        <name>SpeechPage</name>
+        <message>
+            <source>Normal</source>
+            <translation>Įprastas</translation>
+        </message>
+        <message>
+            <source>%1×</source>
+            <extracomment>Speaking speed as a multiple of normal, such as 1.5×</extracomment>
+            <translation>%1×</translation>
+        </message>
+        <message>
+            <source>Choose the voice that reads aloud to you in web pages, the screen reader and other apps.</source>
+            <translation>Pasirinkite balsą, kuris jums skaito garsiai tinklalapiuose, ekrano skaitytuve ir kitose programose.</translation>
+        </message>
+        <message>
+            <source>Natural voices are still downloading</source>
+            <translation>Natūralūs balsai dar atsisiunčiami</translation>
+        </message>
+        <message>
+            <source>Until they're ready, a robotic voice reads aloud instead. Your choice here is used as soon as they arrive.</source>
+            <translation>Kol jie bus paruošti, vietoj jų skaito robotiškas balsas. Jūsų pasirinkimas čia bus naudojamas vos jiems atsiradus.</translation>
+        </message>
+        <message>
+            <source>No natural voices on this computer</source>
+            <translation>Šiame kompiuteryje nėra natūralių balsų</translation>
+        </message>
+        <message>
+            <source>Wild OS's voices aren't installed, so a robotic voice reads aloud.</source>
+            <translation>Wild OS balsai neįdiegti, todėl garsiai skaito robotiškas balsas.</translation>
+        </message>
+        <message>
+            <source>Speed</source>
+            <translation>Greitis</translation>
+        </message>
+        <message>
+            <source>Speaking speed</source>
+            <translation>Kalbėjimo greitis</translation>
+        </message>
+        <message>
+            <source>Apps that have their own speed go faster or slower with it too</source>
+            <translation>Programos, turinčios savo greitį, su juo taip pat greitėja arba lėtėja</translation>
+        </message>
+        <message>
+            <source>Voices</source>
+            <translation>Balsai</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Kalba</translation>
+        </message>
+        <message>
+            <source>Male voice</source>
+            <translation>Vyriškas balsas</translation>
+        </message>
+        <message>
+            <source>Female voice</source>
+            <translation>Moteriškas balsas</translation>
+        </message>
+        <message>
+            <source>Play sample</source>
+            <translation>Paleisti pavyzdį</translation>
+        </message>
+        <message>
+            <source>Play a sample of %1</source>
+            <translation>Paleisti balso %1 pavyzdį</translation>
+        </message>
+        <message>
+            <source>There are no natural voices for this language yet, so it's read in a standard voice.</source>
+            <translation>Šiai kalbai natūralių balsų dar nėra, todėl ji skaitoma standartiniu balsu.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SpeechVoices</name>
+        <message>
+            <source>%1, %2</source>
+            <extracomment>A voice in Settings &gt; Accessibility &gt; Voice: its name, then its language ("Emma, British English")</extracomment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>British English</source>
+            <translation>Britų anglų</translation>
+        </message>
+        <message>
+            <source>American English</source>
+            <translation>Amerikiečių anglų</translation>
+        </message>
+        <message>
+            <source>Standard voice</source>
+            <extracomment>eSpeak NG's voice for a language Wild OS has no natural voices for</extracomment>
+            <translation>Standartinis balsas</translation>
         </message>
     </context>
     <context>

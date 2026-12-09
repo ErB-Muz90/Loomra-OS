@@ -11973,6 +11973,14 @@
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Voice</source>
+            <translation>Balss</translation>
+        </message>
+        <message>
+            <source>The voice that reads aloud, and how fast</source>
+            <translation>Balss, kas lasa skaļi, un cik ātri</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -18174,6 +18182,99 @@
         <message>
             <source>Input volume</source>
             <translation type="unfinished" />
+        </message>
+    </context>
+    <context>
+        <name>SpeechPage</name>
+        <message>
+            <source>Normal</source>
+            <translation>Parasts</translation>
+        </message>
+        <message>
+            <source>%1×</source>
+            <extracomment>Speaking speed as a multiple of normal, such as 1.5×</extracomment>
+            <translation>%1×</translation>
+        </message>
+        <message>
+            <source>Choose the voice that reads aloud to you in web pages, the screen reader and other apps.</source>
+            <translation>Izvēlieties balsi, kas jums lasa skaļi tīmekļa lapās, ekrāna lasītājā un citās lietotnēs.</translation>
+        </message>
+        <message>
+            <source>Natural voices are still downloading</source>
+            <translation>Dabiskās balsis vēl tiek lejupielādētas</translation>
+        </message>
+        <message>
+            <source>Until they're ready, a robotic voice reads aloud instead. Your choice here is used as soon as they arrive.</source>
+            <translation>Kamēr tās nav gatavas, to vietā lasa robotiska balss. Jūsu izvēle šeit tiks izmantota, tiklīdz tās būs klāt.</translation>
+        </message>
+        <message>
+            <source>No natural voices on this computer</source>
+            <translation>Šajā datorā nav dabisko balsu</translation>
+        </message>
+        <message>
+            <source>Wild OS's voices aren't installed, so a robotic voice reads aloud.</source>
+            <translation>Wild OS balsis nav instalētas, tāpēc skaļi lasa robotiska balss.</translation>
+        </message>
+        <message>
+            <source>Speed</source>
+            <translation>Ātrums</translation>
+        </message>
+        <message>
+            <source>Speaking speed</source>
+            <translation>Runas ātrums</translation>
+        </message>
+        <message>
+            <source>Apps that have their own speed go faster or slower with it too</source>
+            <translation>Lietotnes ar savu ātrumu arī kļūst ātrākas vai lēnākas līdz ar to</translation>
+        </message>
+        <message>
+            <source>Voices</source>
+            <translation>Balsis</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Valoda</translation>
+        </message>
+        <message>
+            <source>Male voice</source>
+            <translation>Vīrieša balss</translation>
+        </message>
+        <message>
+            <source>Female voice</source>
+            <translation>Sievietes balss</translation>
+        </message>
+        <message>
+            <source>Play sample</source>
+            <translation>Atskaņot paraugu</translation>
+        </message>
+        <message>
+            <source>Play a sample of %1</source>
+            <translation>Atskaņot balss %1 paraugu</translation>
+        </message>
+        <message>
+            <source>There are no natural voices for this language yet, so it's read in a standard voice.</source>
+            <translation>Šai valodai vēl nav dabisko balsu, tāpēc to lasa standarta balss.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SpeechVoices</name>
+        <message>
+            <source>%1, %2</source>
+            <extracomment>A voice in Settings &gt; Accessibility &gt; Voice: its name, then its language ("Emma, British English")</extracomment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>British English</source>
+            <translation>Britu angļu</translation>
+        </message>
+        <message>
+            <source>American English</source>
+            <translation>Amerikāņu angļu</translation>
+        </message>
+        <message>
+            <source>Standard voice</source>
+            <extracomment>eSpeak NG's voice for a language Wild OS has no natural voices for</extracomment>
+            <translation>Standarta balss</translation>
         </message>
     </context>
     <context>

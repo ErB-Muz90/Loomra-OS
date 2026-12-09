@@ -11957,6 +11957,14 @@
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Voice</source>
+            <translation>Hang</translation>
+        </message>
+        <message>
+            <source>The voice that reads aloud, and how fast</source>
+            <translation>A felolvasó hang, és hogy milyen gyorsan beszél</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -18148,6 +18156,99 @@
         <message>
             <source>Input volume</source>
             <translation type="unfinished" />
+        </message>
+    </context>
+    <context>
+        <name>SpeechPage</name>
+        <message>
+            <source>Normal</source>
+            <translation>Normál</translation>
+        </message>
+        <message>
+            <source>%1×</source>
+            <extracomment>Speaking speed as a multiple of normal, such as 1.5×</extracomment>
+            <translation>%1×</translation>
+        </message>
+        <message>
+            <source>Choose the voice that reads aloud to you in web pages, the screen reader and other apps.</source>
+            <translation>Válassza ki a hangot, amely felolvas a weboldalakon, a képernyőolvasóban és más alkalmazásokban.</translation>
+        </message>
+        <message>
+            <source>Natural voices are still downloading</source>
+            <translation>A természetes hangok letöltése még tart</translation>
+        </message>
+        <message>
+            <source>Until they're ready, a robotic voice reads aloud instead. Your choice here is used as soon as they arrive.</source>
+            <translation>Amíg el nem készülnek, egy gépies hang olvas helyettük. Az itteni választása rögtön érvényes lesz, amint megérkeznek.</translation>
+        </message>
+        <message>
+            <source>No natural voices on this computer</source>
+            <translation>Ezen a számítógépen nincsenek természetes hangok</translation>
+        </message>
+        <message>
+            <source>Wild OS's voices aren't installed, so a robotic voice reads aloud.</source>
+            <translation>A Wild OS hangjai nincsenek telepítve, ezért egy gépies hang olvas fel.</translation>
+        </message>
+        <message>
+            <source>Speed</source>
+            <translation>Sebesség</translation>
+        </message>
+        <message>
+            <source>Speaking speed</source>
+            <translation>Beszédsebesség</translation>
+        </message>
+        <message>
+            <source>Apps that have their own speed go faster or slower with it too</source>
+            <translation>A saját sebességgel rendelkező alkalmazások is gyorsabbak vagy lassabbak lesznek vele</translation>
+        </message>
+        <message>
+            <source>Voices</source>
+            <translation>Hangok</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Nyelv</translation>
+        </message>
+        <message>
+            <source>Male voice</source>
+            <translation>Férfihang</translation>
+        </message>
+        <message>
+            <source>Female voice</source>
+            <translation>Női hang</translation>
+        </message>
+        <message>
+            <source>Play sample</source>
+            <translation>Minta lejátszása</translation>
+        </message>
+        <message>
+            <source>Play a sample of %1</source>
+            <translation>%1 mintájának lejátszása</translation>
+        </message>
+        <message>
+            <source>There are no natural voices for this language yet, so it's read in a standard voice.</source>
+            <translation>Ehhez a nyelvhez még nincsenek természetes hangok, ezért normál hang olvassa fel.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SpeechVoices</name>
+        <message>
+            <source>%1, %2</source>
+            <extracomment>A voice in Settings &gt; Accessibility &gt; Voice: its name, then its language ("Emma, British English")</extracomment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>British English</source>
+            <translation>Brit angol</translation>
+        </message>
+        <message>
+            <source>American English</source>
+            <translation>Amerikai angol</translation>
+        </message>
+        <message>
+            <source>Standard voice</source>
+            <extracomment>eSpeak NG's voice for a language Wild OS has no natural voices for</extracomment>
+            <translation>Normál hang</translation>
         </message>
     </context>
     <context>

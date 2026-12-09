@@ -20,11 +20,13 @@ Depends:
  speech-dispatcher-espeak-ng,
  pipewire-bin,
  ca-certificates,
-Description: Kokoro voices for Wild OS's speech
- Natural-sounding English voices (British and American) for everything
+Description: Natural voices for Wild OS's speech
+ Natural-sounding voices (Kokoro) for English (British and American),
+ Italian, Spanish, French, Hindi and Brazilian Portuguese, for everything
  that speaks through Speech Dispatcher: Brave's web speech, screen readers
  and apps. Kokoro runs on the PC. After installing, the model (92 MB), its
  voices (28 MB) and Microsoft's ONNX Runtime (26 MB) are downloaded once
  from fixed addresses and checked against their SHA-256; until then, and
- for other languages, eSpeak NG speaks as before. The model is loaded only
- while something is speaking and freed after two minutes of quiet.
+ for other languages, eSpeak NG speaks, in the voice type and at the speed
+ picked in Settings. The model is loaded only while something is speaking
+ and freed after two minutes of quiet.

@@ -11965,6 +11965,14 @@
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Voice</source>
+            <translation>Hääl</translation>
+        </message>
+        <message>
+            <source>The voice that reads aloud, and how fast</source>
+            <translation>Hääl, mis ette loeb, ja kui kiiresti</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -18161,6 +18169,99 @@
         <message>
             <source>Input volume</source>
             <translation type="unfinished" />
+        </message>
+    </context>
+    <context>
+        <name>SpeechPage</name>
+        <message>
+            <source>Normal</source>
+            <translation>Tavaline</translation>
+        </message>
+        <message>
+            <source>%1×</source>
+            <extracomment>Speaking speed as a multiple of normal, such as 1.5×</extracomment>
+            <translation>%1×</translation>
+        </message>
+        <message>
+            <source>Choose the voice that reads aloud to you in web pages, the screen reader and other apps.</source>
+            <translation>Valige hääl, mis loeb teile ette veebilehtedel, ekraanilugejas ja muudes rakendustes.</translation>
+        </message>
+        <message>
+            <source>Natural voices are still downloading</source>
+            <translation>Loomulikud hääled alles laaditakse alla</translation>
+        </message>
+        <message>
+            <source>Until they're ready, a robotic voice reads aloud instead. Your choice here is used as soon as they arrive.</source>
+            <translation>Kuni need valmis on, loeb nende asemel robothääl. Teie valikut kasutatakse kohe, kui need kohal on.</translation>
+        </message>
+        <message>
+            <source>No natural voices on this computer</source>
+            <translation>Selles arvutis pole loomulikke hääli</translation>
+        </message>
+        <message>
+            <source>Wild OS's voices aren't installed, so a robotic voice reads aloud.</source>
+            <translation>Wild OS-i hääli pole installitud, seega loeb ette robothääl.</translation>
+        </message>
+        <message>
+            <source>Speed</source>
+            <translation>Kiirus</translation>
+        </message>
+        <message>
+            <source>Speaking speed</source>
+            <translation>Kõnekiirus</translation>
+        </message>
+        <message>
+            <source>Apps that have their own speed go faster or slower with it too</source>
+            <translation>Oma kiirusega rakendused muutuvad sellega samuti kiiremaks või aeglasemaks</translation>
+        </message>
+        <message>
+            <source>Voices</source>
+            <translation>Hääled</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Keel</translation>
+        </message>
+        <message>
+            <source>Male voice</source>
+            <translation>Meeshääl</translation>
+        </message>
+        <message>
+            <source>Female voice</source>
+            <translation>Naishääl</translation>
+        </message>
+        <message>
+            <source>Play sample</source>
+            <translation>Esita näidis</translation>
+        </message>
+        <message>
+            <source>Play a sample of %1</source>
+            <translation>Esita hääle %1 näidis</translation>
+        </message>
+        <message>
+            <source>There are no natural voices for this language yet, so it's read in a standard voice.</source>
+            <translation>Selle keele jaoks pole veel loomulikke hääli, seega loeb seda tavahääl.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SpeechVoices</name>
+        <message>
+            <source>%1, %2</source>
+            <extracomment>A voice in Settings &gt; Accessibility &gt; Voice: its name, then its language ("Emma, British English")</extracomment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>British English</source>
+            <translation>Briti inglise keel</translation>
+        </message>
+        <message>
+            <source>American English</source>
+            <translation>Ameerika inglise keel</translation>
+        </message>
+        <message>
+            <source>Standard voice</source>
+            <extracomment>eSpeak NG's voice for a language Wild OS has no natural voices for</extracomment>
+            <translation>Tavahääl</translation>
         </message>
     </context>
     <context>

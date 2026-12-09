@@ -11957,6 +11957,14 @@
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>Voice</source>
+            <translation>Giọng đọc</translation>
+        </message>
+        <message>
+            <source>The voice that reads aloud, and how fast</source>
+            <translation>Giọng đọc to và tốc độ đọc</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -18148,6 +18156,99 @@
         <message>
             <source>Input volume</source>
             <translation type="unfinished" />
+        </message>
+    </context>
+    <context>
+        <name>SpeechPage</name>
+        <message>
+            <source>Normal</source>
+            <translation>Bình thường</translation>
+        </message>
+        <message>
+            <source>%1×</source>
+            <extracomment>Speaking speed as a multiple of normal, such as 1.5×</extracomment>
+            <translation>%1×</translation>
+        </message>
+        <message>
+            <source>Choose the voice that reads aloud to you in web pages, the screen reader and other apps.</source>
+            <translation>Chọn giọng đọc to cho bạn trên trang web, trong trình đọc màn hình và các ứng dụng khác.</translation>
+        </message>
+        <message>
+            <source>Natural voices are still downloading</source>
+            <translation>Giọng tự nhiên vẫn đang được tải xuống</translation>
+        </message>
+        <message>
+            <source>Until they're ready, a robotic voice reads aloud instead. Your choice here is used as soon as they arrive.</source>
+            <translation>Cho đến khi sẵn sàng, một giọng máy sẽ đọc thay. Lựa chọn của bạn ở đây sẽ được dùng ngay khi chúng tải xong.</translation>
+        </message>
+        <message>
+            <source>No natural voices on this computer</source>
+            <translation>Máy tính này không có giọng tự nhiên</translation>
+        </message>
+        <message>
+            <source>Wild OS's voices aren't installed, so a robotic voice reads aloud.</source>
+            <translation>Giọng đọc của Wild OS chưa được cài đặt, nên một giọng máy sẽ đọc to.</translation>
+        </message>
+        <message>
+            <source>Speed</source>
+            <translation>Tốc độ</translation>
+        </message>
+        <message>
+            <source>Speaking speed</source>
+            <translation>Tốc độ nói</translation>
+        </message>
+        <message>
+            <source>Apps that have their own speed go faster or slower with it too</source>
+            <translation>Các ứng dụng có tốc độ riêng cũng nhanh hơn hoặc chậm hơn theo</translation>
+        </message>
+        <message>
+            <source>Voices</source>
+            <translation>Giọng đọc</translation>
+        </message>
+        <message>
+            <source>Language</source>
+            <translation>Ngôn ngữ</translation>
+        </message>
+        <message>
+            <source>Male voice</source>
+            <translation>Giọng nam</translation>
+        </message>
+        <message>
+            <source>Female voice</source>
+            <translation>Giọng nữ</translation>
+        </message>
+        <message>
+            <source>Play sample</source>
+            <translation>Phát mẫu</translation>
+        </message>
+        <message>
+            <source>Play a sample of %1</source>
+            <translation>Phát mẫu giọng %1</translation>
+        </message>
+        <message>
+            <source>There are no natural voices for this language yet, so it's read in a standard voice.</source>
+            <translation>Chưa có giọng tự nhiên cho ngôn ngữ này, nên sẽ đọc bằng giọng chuẩn.</translation>
+        </message>
+    </context>
+    <context>
+        <name>SpeechVoices</name>
+        <message>
+            <source>%1, %2</source>
+            <extracomment>A voice in Settings &gt; Accessibility &gt; Voice: its name, then its language ("Emma, British English")</extracomment>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>British English</source>
+            <translation>Tiếng Anh Anh</translation>
+        </message>
+        <message>
+            <source>American English</source>
+            <translation>Tiếng Anh Mỹ</translation>
+        </message>
+        <message>
+            <source>Standard voice</source>
+            <extracomment>eSpeak NG's voice for a language Wild OS has no natural voices for</extracomment>
+            <translation>Giọng chuẩn</translation>
         </message>
     </context>
     <context>
