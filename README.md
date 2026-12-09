@@ -52,7 +52,8 @@ Start menu in the corner, taskbar along the bottom, windows that snap to the sid
 [Windows mode](https://wildos.io/windows-mode/) runs a real copy of Windows 11 Pro out of sight. Each program gets its own window, its own taskbar icon and its place in Alt+Tab. Wild OS does not use Wine.
 
 - It [pauses a minute after you close the last program](https://help.wildos.io/windows-mode/everyday-use/) and uses no processor time while paused.
-- Windows only sees the folders you share, and only goes online if you let it.
+- Windows only sees the folders and drives you share, and only goes online if you let it.
+- Windows apps can print, use your camera and microphone, take a USB device that only has Windows drivers, and get [real graphics hardware](https://help.wildos.io/windows-mode/graphics/): a slice of Intel's built-in graphics, or a whole spare graphics card.
 
 ### Opens Word, Excel and PowerPoint files
 
@@ -297,8 +298,22 @@ Windows mode runs a real, licensed copy of Windows 11 Pro in a hidden virtual ma
 - A minute after you close your last Windows app, Windows mode pauses and uses no processor time. On battery or short of memory it saves itself to disk instead, and you can save it from the taskbar any time.
 - Click the Windows mode status in the taskbar to pause, save to disk, restart or shut it down. The same controls are in Settings.
 - Shut down with an unsaved document open and Windows is saved as it was, then reopened next time.
-- Windows only sees the folders you share. Saving in Word puts the file straight into your Documents folder.
+- Windows only sees the folders you share: your own folders, any other folder you add, and the drives you plug in if you choose. Saving in Word puts the file straight into your Documents folder.
 - Windows has its own private network and can't see your home network.
+
+### Graphics and devices
+
+Each of these is a choice in **Settings > Windows apps > Windows mode**.
+
+| What | How it works |
+| --- | --- |
+| **A slice of the graphics** (GPU slicing) | Intel's built-in graphics on newer processors can be split into hardware-separated slices (SR-IOV). Windows gets one and Wild OS keeps drawing on the rest. On by default where it's known to be safe; 11th generation Intel (Tiger Lake, Rocket Lake) is left out because its slices aren't kept apart. |
+| **A whole graphics card** (GPU passthrough) | On a PC with two graphics devices, a card with no screen plugged in can be handed to Windows through VFIO. Windows uses the maker's driver; Wild OS can't use the card meanwhile. Needs the IOMMU on, the card in its own IOMMU group and 16 GB of memory. |
+| **USB devices** | A licence dongle, label printer or scanner with Windows-only drivers is handed to Windows, device by device, and comes back when switched off or when Windows stops. |
+| **Printers** | Every printer set up in Wild OS appears in Windows apps' print dialogs. |
+| **Camera and microphone** | Reach Windows apps through the connection: ask each time, always or never. |
+
+While Windows holds graphics hardware it can't be saved to disk: it pauses in memory instead and shuts down with the PC. A device that faults is never used for Windows again on that PC. Graphics for Windows is for apps such as 3D, CAD and video tools, not games, which run better through Steam on Wild OS itself. More in the [help centre](https://help.wildos.io/windows-mode/graphics/).
 
 ### What you need
 
@@ -315,14 +330,15 @@ Everything else in Wild OS works on any PC, with or without a Windows licence.
 | Software | Status | Notes |
 | --- | :---: | --- |
 | Microsoft 365 and Office | Works | Word, Excel, PowerPoint, Outlook, OneNote |
-| Adobe Creative Cloud | Partly | Photoshop, Illustrator, Acrobat. Heavy 3D work is slower |
+| Adobe Creative Cloud | Works | Photoshop, Illustrator, Acrobat. Heavy effects and 3D need graphics for Windows |
 | Business and accounts software | Works | Accounts packages, line-of-business and industry tools |
 | Everyday Windows programs | Works | Anything that installs from an .exe or .msi |
-| Video calls | Works | Zoom and Slack install their Linux versions, and Teams runs as its web app |
+| Video calls | Works | Zoom and Slack install their Linux versions, and Teams runs as its web app. Windows apps can use the camera and microphone too |
+| Printing | Works | Every printer set up in Wild OS |
 | Windows games | Partly | Many run through Steam's Proton, without Windows mode |
 | Games with Easy Anti-Cheat | Partly | Settings gets the PC ready. The game's maker still has to allow Linux |
 | Games with kernel anti-cheat | No | Valorant and a few others refuse Linux and virtual machines |
-| Windows-only hardware drivers | No | Some dongles and scanners. Device passthrough is planned |
+| USB devices with Windows-only drivers | Works | Dongles, label printers, scanners: hand the device to Windows in Settings |
 
 Tested something? [Open an issue](https://github.com/wildorigins/wildos/issues) so others know.
 
@@ -383,6 +399,7 @@ The ISO is written to `out/`. The first build downloads about 3 GB of packages; 
 - [x] The Wild desktop: Start, taskbar, Settings, Files, Store, welcome, light and dark
 - [x] Signed update channel with stable and beta
 - [x] Windows mode for PCs with Windows 11 Pro, with pause, save to disk, restart and shut down
+- [x] Windows mode devices: printers, camera, microphone, USB devices, any folder or drive, and graphics (a slice of Intel's built-in graphics, or a whole spare card)
 - [x] Our own apps: Mail and Calendar, Write, Tables, Slides and [Remote](https://github.com/wildorigins/remote)
 - [x] More of our own apps: PDF, Capture, Notes, Music, Videos, Voice, Archive and Backup
 - [x] Restore points before updates, and a recovery screen that offers the last working version
