@@ -6,8 +6,8 @@
     <kcfgfile name=""/>
     <group name="General">
         <entry name="maxInline" type="Int">
-            <label>How many active app icons sit on the taskbar before the rest go behind the arrow.</label>
-            <default>3</default>
+            <label>How many active app icons may sit on the taskbar; with more than this, all of them go behind the arrow.</label>
+            <default>1</default>
         </entry>
         <entry name="hiddenItems" type="StringList">
             <label>Status icon ids or titles never shown: desktop plumbing that means nothing to people.</label>

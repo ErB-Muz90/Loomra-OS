@@ -104,17 +104,18 @@ PlasmoidItem {
         return String(value(items, row, undefined, "itemId") || "") + ":" + String(value(items, row, undefined, "Title") || "");
     }
 
-    // An icon the person placed stays where they put it. Of the rest,
-    // active apps sit on the taskbar, up to maxInline of them, and apps
-    // asking for attention always do; everything else waits behind the
-    // arrow. The app's own status is used, not Plasma's tray settings,
-    // which this widget does not have.
+    // An icon the person placed stays where they put it. Of the rest, an
+    // active app sits on the taskbar only while it is the one such app (up
+    // to maxInline); once there are more, they all go behind the arrow
+    // together, as Windows 11 does, so the corner never fills with icons.
+    // Apps asking for attention always show. The app's own status is used,
+    // not Plasma's tray settings, which this widget does not have.
     readonly property var inlineRows: {
         if (revision < 0 || layoutRevision < 0) {
             return [];
         }
         const rows = [];
-        let unplaced = 0;
+        const active = [];
         for (let i = 0; i < items.count; i++) {
             const place = places[keyAt(i)];
             if (place === "bar") {
@@ -127,11 +128,13 @@ PlasmoidItem {
             const status = value(items, i, undefined, "status");
             if (status === PlasmaCore.Types.NeedsAttentionStatus) {
                 rows.push(i);
-                unplaced++;
-            } else if (status === PlasmaCore.Types.ActiveStatus && unplaced < maxInline) {
-                rows.push(i);
-                unplaced++;
+            } else if (status === PlasmaCore.Types.ActiveStatus) {
+                active.push(i);
             }
+        }
+        if (active.length <= maxInline) {
+            active.forEach(row => rows.push(row));
+            rows.sort((a, b) => a - b);
         }
         return rows;
     }
