@@ -1131,10 +1131,11 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
     fi
     cp "$cached"/*.deb "$WORK/repo/"
 )
-# SDDM with the patch from build/patches/sddm: Switch user on the lock
-# screen picks a VT no session holds, counting sessions by VT number as well
-# as tty name. A Wayland session that signed in automatically has only the
-# number, so the new greeter took its VT and the PC froze (#151).
+# SDDM with the patches from build/patches/sddm: Switch user on the lock
+# screen picks a VT no session holds. SDDM 0.21 asked logind about
+# "ttySDDM_INITIAL_VT" instead of tty1, so on a PC that signs in by itself the
+# new greeter took the locked session's VT, logind paused that session for it
+# and the PC froze (#151). Choosing that account again returns to its session.
 (
     cd "$WORK"
     version=$(apt-cache policy sddm | sed -n 's/^  Candidate: //p')

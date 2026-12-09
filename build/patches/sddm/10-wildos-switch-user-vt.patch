@@ -1,10 +1,8 @@
-Description: Wild OS: don't start a second greeter on a VT a session holds
+Description: Wild OS: also count a session's VT by number
  Switch user picks a VT by asking logind which sessions use each tty, by
- name. A Wayland session that signed in automatically has no TTY name in
- logind, only its VT number, so tty1 looked free, the new greeter could not
- take it and the screen stayed on the locked session's VT with nothing
- answering (KDE bug 496959, Wild OS #151). Sessions now count by VT number
- too.
+ name. As a second guard, a session whose VT number matches counts as using
+ that VT too, in case logind has no TTY name for it. The freeze in Wild OS
+ #151 itself came from the name SDDM asked about (20-initial-vt-name.patch).
 Author: Wild OS Developers <dev@wildos.io>
 Bug-KDE: https://bugs.kde.org/show_bug.cgi?id=496959
 Forwarded: no
