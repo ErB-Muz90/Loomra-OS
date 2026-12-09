@@ -162,8 +162,10 @@
       <node oor:name="OnLoad" oor:op="replace">
         <prop oor:name="BindingURL"><value>vnd.sun.star.script:WildOSOffice.Title.Update?language=Basic&amp;location=application</value></prop>
       </node>
+      <!-- Sets the title too, then adds Read aloud to the view's right-click
+           menus. -->
       <node oor:name="OnViewCreated" oor:op="replace">
-        <prop oor:name="BindingURL"><value>vnd.sun.star.script:WildOSOffice.Title.Update?language=Basic&amp;location=application</value></prop>
+        <prop oor:name="BindingURL"><value>vnd.sun.star.script:WildOSOffice.ReadAloud.ViewCreated?language=Basic&amp;location=application</value></prop>
       </node>
       <node oor:name="OnSaveAsDone" oor:op="replace">
         <prop oor:name="BindingURL"><value>vnd.sun.star.script:WildOSOffice.Title.Update?language=Basic&amp;location=application</value></prop>

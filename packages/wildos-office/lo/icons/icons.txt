@@ -792,3 +792,9 @@ sd/res/presenterscreen-WildOSPointer.png@18   lucide/mouse-pointer-click present
 sd/res/presenterscreen-WildOSPen.png@18       lucide/pencil         presenter
 sd/res/presenterscreen-WildOSBlack.png@18     lucide/square         presenter
 sd/res/presenterscreen-WildOSEnd.png@18       lucide/x              presenter-end
+
+# Read aloud: the WildOSOffice.ReadAloud macros, by the name LibreOffice
+# looks their icons up under (the macro's name, lower-cased).
+WildOSOffice.ReadAloud.Toggle  lucide/speech
+WildOSOffice.ReadAloud.Start   lucide/speech
+WildOSOffice.ReadAloud.Halt    lucide/square

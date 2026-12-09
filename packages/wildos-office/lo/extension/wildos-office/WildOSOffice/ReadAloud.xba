@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE script:module PUBLIC "-//OpenOffice.org//DTD OfficeDocument 1.0//EN" "module.dtd">
+<script:module xmlns:script="http://openoffice.org/2000/script" script:name="ReadAloud" script:language="StarBasic">REM Read aloud in Write, Tables and Slides, as in Word: the selected text,
+REM or with nothing selected everything from the cursor on (in Slides, from
+REM the slide shown to the last). /usr/libexec/wildos/read-aloud speaks it
+REM through Speech Dispatcher in the voice chosen for the PC, and runs only
+REM while it reads. The words go to it in a file in the private run folder,
+REM not on its command line, so a long document is never cut short.
+REM LibreOffice has no read aloud of its own and Wild OS ships no Python
+REM for its macros, so this stays in Basic like the rest of the library.
+
+Const HELPER = &quot;/usr/libexec/wildos/read-aloud&quot;
+Const TOGGLE_URL = &quot;vnd.sun.star.script:WildOSOffice.ReadAloud.Toggle?language=Basic&amp;location=application&quot;
+Const START_URL = &quot;vnd.sun.star.script:WildOSOffice.ReadAloud.Start?language=Basic&amp;location=application&quot;
+Const STOP_URL = &quot;vnd.sun.star.script:WildOSOffice.ReadAloud.Halt?language=Basic&amp;location=application&quot;
+
+Global oMenus As Object
+
+REM The ribbon&apos;s Read aloud and Ctrl+Alt+Space: starts, or stops a reading
+REM already going, as Word&apos;s button does.
+Sub Toggle
+	Speak(True)
+End Sub
+
+REM The right-click menu&apos;s Read aloud: always reads what was right-clicked.
+Sub Start
+	Speak(False)
+End Sub
+
+Sub Halt
+	Shell(HELPER, 0, &quot;--stop&quot;, False)
+End Sub
+
+Sub Speak(bToggle As Boolean)
+	On Error Resume Next
+	Dim oDoc As Object, sText As String
+	oDoc = ThisComponent
+	If IsNull(oDoc) Then Exit Sub
+	If oDoc.supportsService(&quot;com.sun.star.text.TextDocument&quot;) Then
+		sText = WriteText(oDoc)
+	ElseIf oDoc.supportsService(&quot;com.sun.star.presentation.PresentationDocument&quot;) Then
+		sText = SlidesText(oDoc)
+	ElseIf oDoc.supportsService(&quot;com.sun.star.sheet.SpreadsheetDocument&quot;) Then
+		sText = TablesText(oDoc)
+	Else
+		Exit Sub
+	End If
+	REM Written even when empty, so the toggle can still stop a reading.
+	Dim sFile As String
+	sFile = SaveText(sText)
+	If sFile = &quot;&quot; Then Exit Sub
+	If bToggle Then
+		Shell(HELPER, 0, &quot;--toggle &quot; &amp; sFile, False)
+	Else
+		Shell(HELPER, 0, sFile, False)
+	End If
+End Sub
+
+Function HasWords(sText As String) As Boolean
+	HasWords = Len(Trim(Replace(Replace(Replace(sText, Chr(10), &quot;&quot;), Chr(13), &quot;&quot;), Chr(9), &quot;&quot;))) &gt; 0
+End Function
+
+REM With nothing selected a document may hand back no selection at all,
+REM which an Object variable cannot hold, hence the plain variables.
+Function WriteText(oDoc As Object) As String
+	Dim oSelection, sText As String, i As Integer
+	oSelection = oDoc.getCurrentController().getSelection()
+	If IsObject(oSelection) Then
+		If oSelection.supportsService(&quot;com.sun.star.text.TextRanges&quot;) Then
+			For i = 0 To oSelection.getCount() - 1
+				sText = sText &amp; oSelection.getByIndex(i).getString() &amp; Chr(10)
+			Next
+		End If
+	End If
+	If HasWords(sText) Then
+		WriteText = sText
+		Exit Function
+	End If
+	Dim oView As Object, oRange As Object
+	oView = oDoc.getCurrentController().getViewCursor()
+	oRange = oView.getText().createTextCursorByRange(oView.getStart())
+	oRange.gotoEnd(True)
+	WriteText = oRange.getString()
+End Function
+
+Function SlidesText(oDoc As Object) As String
+	Dim oSelection, sText As String, i As Integer
+	oSelection = oDoc.getCurrentController().getSelection()
+	If IsObject(oSelection) Then
+		If HasUnoInterfaces(oSelection, &quot;com.sun.star.drawing.XShapes&quot;) Then
+			sText = ShapesText(oSelection)
+		End If
+	End If
+	If HasWords(sText) Then
+		SlidesText = sText
+		Exit Function
+	End If
+	Dim oPages As Object, nFrom As Integer, p As Integer
+	oPages = oDoc.getDrawPages()
+	nFrom = oDoc.getCurrentController().getCurrentPage().Number - 1
+	If nFrom &lt; 0 Then nFrom = 0
+	For p = nFrom To oPages.getCount() - 1
+		sText = sText &amp; ShapesText(oPages.getByIndex(p))
+	Next
+	SlidesText = sText
+End Function
+
+REM Shapes in the order they were drawn, which puts a layout&apos;s title before
+REM its text; a group is read through.
+Function ShapesText(oShapes As Object) As String
+	Dim sText As String, i As Integer, oShape As Object
+	For i = 0 To oShapes.getCount() - 1
+		oShape = oShapes.getByIndex(i)
+		If HasUnoInterfaces(oShape, &quot;com.sun.star.drawing.XShapes&quot;) Then
+			sText = sText &amp; ShapesText(oShape)
+		ElseIf HasUnoInterfaces(oShape, &quot;com.sun.star.text.XText&quot;) Then
+			sText = sText &amp; oShape.getString() &amp; Chr(10)
+		End If
+	Next
+	ShapesText = sText
+End Function
+
+REM The selected cells, row by row.
+Function TablesText(oDoc As Object) As String
+	Dim oSelection, aRows, aRow, r As Long, c As Long, sText As String, sCell As String
+	oSelection = oDoc.getCurrentController().getSelection()
+	If Not IsObject(oSelection) Then Exit Function
+	If Not HasUnoInterfaces(oSelection, &quot;com.sun.star.sheet.XCellRangeData&quot;) Then Exit Function
+	aRows = oSelection.getDataArray()
+	For r = LBound(aRows) To UBound(aRows)
+		aRow = aRows(r)
+		For c = LBound(aRow) To UBound(aRow)
+			sCell = CStr(aRow(c))
+			If Len(sCell) &gt; 0 Then sText = sText &amp; sCell &amp; Chr(10)
+		Next
+	Next
+	TablesText = sText
+End Function
+
+Function SaveText(sText As String) As String
+	On Error GoTo Failed
+	Dim sFolder As String, sPath As String
+	sFolder = Environ(&quot;XDG_RUNTIME_DIR&quot;)
+	If sFolder = &quot;&quot; Then Exit Function
+	Randomize
+	sPath = sFolder &amp; &quot;/wildos-read-aloud-&quot; &amp; CStr(Int(Rnd() * 1000000000)) &amp; &quot;.txt&quot;
+	Dim oAccess As Object, oOut As Object
+	oAccess = CreateUnoService(&quot;com.sun.star.ucb.SimpleFileAccess&quot;)
+	oOut = CreateUnoService(&quot;com.sun.star.io.TextOutputStream&quot;)
+	oOut.setOutputStream(oAccess.openFileWrite(ConvertToURL(sPath)))
+	oOut.setEncoding(&quot;UTF-8&quot;)
+	oOut.writeString(sText)
+	oOut.closeOutput()
+	SaveText = sPath
+	Exit Function
+Failed:
+	SaveText = &quot;&quot;
+End Function
+
+Function Reading() As Boolean
+	Reading = FileExists(Environ(&quot;XDG_RUNTIME_DIR&quot;) &amp; &quot;/wildos-read-aloud.pid&quot;)
+End Function
+
+REM Bound to OnViewCreated in wildos.xcd: the window title (Title.Update),
+REM then Read aloud on the view&apos;s right-click menus.
+Sub ViewCreated(oEvent As Object)
+	Title.Update(oEvent)
+	On Error Resume Next
+	Dim oController As Object
+	oController = oEvent.ViewController
+	If IsNull(oController) Then Exit Sub
+	If Not HasUnoInterfaces(oController, &quot;com.sun.star.ui.XContextMenuInterception&quot;) Then Exit Sub
+	Dim oDoc As Object
+	oDoc = oEvent.Source
+	If Not (oDoc.supportsService(&quot;com.sun.star.text.TextDocument&quot;) _
+		Or oDoc.supportsService(&quot;com.sun.star.presentation.PresentationDocument&quot;) _
+		Or oDoc.supportsService(&quot;com.sun.star.sheet.SpreadsheetDocument&quot;)) Then Exit Sub
+	If IsNull(oMenus) Then
+		oMenus = CreateUnoListener(&quot;ReadAloudMenu_&quot;, &quot;com.sun.star.ui.XContextMenuInterceptor&quot;)
+	End If
+	oController.registerContextMenuInterceptor(oMenus)
+End Sub
+
+REM Read aloud, and Stop reading while something is being read, at the end
+REM of every right-click menu in the document, as Edge has them.
+Function ReadAloudMenu_notifyContextMenuExecute(oEvent As Object) As Variant
+	On Error GoTo Leave
+	Dim oMenu As Object, oLine As Object, oItem As Object
+	oMenu = oEvent.ActionTriggerContainer
+	oLine = oMenu.createInstance(&quot;com.sun.star.ui.ActionTriggerSeparator&quot;)
+	oLine.SeparatorType = com.sun.star.ui.ActionTriggerSeparatorType.LINE
+	oMenu.insertByIndex(oMenu.getCount(), oLine)
+	oItem = oMenu.createInstance(&quot;com.sun.star.ui.ActionTrigger&quot;)
+	oItem.CommandURL = START_URL
+	REM Basic cannot set an action trigger&apos;s Text as a property.
+	oItem.setPropertyValue(&quot;Text&quot;, CommandLabel(START_URL))
+	oMenu.insertByIndex(oMenu.getCount(), oItem)
+	If Reading() Then
+		oItem = oMenu.createInstance(&quot;com.sun.star.ui.ActionTrigger&quot;)
+		oItem.CommandURL = STOP_URL
+		oItem.setPropertyValue(&quot;Text&quot;, CommandLabel(STOP_URL))
+		oMenu.insertByIndex(oMenu.getCount(), oItem)
+	End If
+	ReadAloudMenu_notifyContextMenuExecute = com.sun.star.ui.ContextMenuInterceptorAction.EXECUTE_MODIFIED
+	Exit Function
+Leave:
+	ReadAloudMenu_notifyContextMenuExecute = com.sun.star.ui.ContextMenuInterceptorAction.IGNORED
+End Function
+
+REM The command&apos;s name in the language LibreOffice is in, from the labels
+REM in the extension&apos;s registry/ReadAloud.xcu.
+Function CommandLabel(sCommand As String) As String
+	On Error GoTo Fallback
+	Dim oCommands As Object, sModule As String, aProps, i As Integer
+	sModule = CreateUnoService(&quot;com.sun.star.frame.ModuleManager&quot;).identify(ThisComponent)
+	oCommands = GetDefaultContext().getValueByName(&quot;/singletons/com.sun.star.frame.theUICommandDescription&quot;)
+	aProps = oCommands.getByName(sModule).getByName(sCommand)
+	For i = LBound(aProps) To UBound(aProps)
+		If aProps(i).Name = &quot;Label&quot; Then
+			CommandLabel = aProps(i).Value
+			Exit Function
+		End If
+	Next
+Fallback:
+	CommandLabel = IIf(sCommand = STOP_URL, &quot;Stop reading&quot;, &quot;Read aloud&quot;)
+End Function
+</script:module>

@@ -26,7 +26,8 @@ Depends:
  hunspell-en-gb,
  hunspell-en-us,
  wildos-ui (>= 0.1.28),
- wildos-branding (>= 0.1.10),
+# 0.1.183 brings the reader behind Read aloud.
+ wildos-branding (>= 0.1.183),
  qml6-module-qtcore,
  qml6-module-qtquick,
  qml6-module-qtquick-controls,

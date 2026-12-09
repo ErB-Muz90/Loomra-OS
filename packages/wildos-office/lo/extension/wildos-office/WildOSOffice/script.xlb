@@ -4,4 +4,5 @@
  <library:element library:name="Title"/>
  <library:element library:name="Icons"/>
  <library:element library:name="Slides"/>
+ <library:element library:name="ReadAloud"/>
 </library:library>

@@ -31,6 +31,9 @@ FIND = "vnd.sun.star.findbar:FocusToFindbar"
 # Slides' Reset: LibreOffice has no command that puts a slide's placeholders
 # back where its layout has them, so the bundled extension carries one.
 RESET_SLIDE = "vnd.sun.star.script:WildOSOffice.Slides.Reset?language=Basic&location=application"
+# Read aloud, as on Word's Review tab: the bundled extension's ReadAloud
+# macros, named and given their icon in its registry/ReadAloud.xcu.
+READ_ALOUD = "vnd.sun.star.script:WildOSOffice.ReadAloud.Toggle?language=Basic&location=application"
 
 
 # Ribbon description. A tab is (id, label, groups); a group is
@@ -120,6 +123,8 @@ FILE_MENU = {
         ".uno:CloseDoc",
     ],
 }
+
+SPEECH = ("Speech", "Speech", 2, [big(READ_ALOUD)])
 
 CLIPBOARD = ("Clipboard", "Clipboard", 1, [
     big(".uno:Paste|menu"),
@@ -225,6 +230,7 @@ WRITER = [
             rows([".uno:SpellOnline|text"], [".uno:ThesaurusDialog|text"],
                  [".uno:WordCountDialog|text"]),
         ]),
+        SPEECH,
         ("Language", "Language", 2, [
             big(".uno:LanguageMenu|menu"),
         ]),
@@ -363,6 +369,7 @@ CALC = [
             big(".uno:SpellDialog"),
             rows([".uno:SpellOnline|text"], [".uno:ThesaurusDialog|text"]),
         ]),
+        SPEECH,
         ("Comments", "Comments", 1, [
             big(".uno:InsertAnnotation"),
             rows([".uno:ShowAllNotes|text"], [".uno:HideAllNotes|text"],
@@ -535,6 +542,7 @@ IMPRESS = [
             big(".uno:SpellDialog"),
             rows([".uno:SpellOnline|text"], [".uno:ThesaurusDialog|text"], [".uno:Hyphenation|text"]),
         ]),
+        SPEECH,
         ("Language", "Language", 2, [
             big(".uno:LanguageMenu|menu"),
         ]),
