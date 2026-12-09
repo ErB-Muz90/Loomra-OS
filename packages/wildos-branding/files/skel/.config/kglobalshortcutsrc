@@ -75,6 +75,10 @@ Emoji=Meta+.
 [services][org.kde.plasma.emojier.desktop]
 _launch=none
 
+# Win+Ctrl+U reads the text selected in any app aloud, and stops it.
+[services][org.wildos.readaloud.desktop]
+_launch=Meta+Ctrl+U
+
 # Ctrl+Shift+Esc opens Task Manager, as on Windows. KDE's System Monitor may
 # still be installed and its launcher claims the same keys.
 [services][org.wildos.taskmanager.desktop]

@@ -1,0 +1,169 @@
+#!/usr/bin/python3
+"""Read aloud, for Write, Tables and Slides and for Win+Ctrl+U in any app.
+
+    read-aloud [--toggle] FILE         read the text in FILE, then remove it
+    read-aloud [--toggle] --selection  read the text selected in any app
+    read-aloud --stop                  stop reading
+
+Starting stops any reading already going. With --toggle a reading already
+going is only stopped, so one button or key both starts and stops, as Read
+Aloud does in Word.
+
+Speaks through Speech Dispatcher, in the voice chosen for the PC. It runs
+only while it reads: nothing stays in memory in between.
+"""
+
+import os
+import re
+import signal
+import subprocess
+import sys
+import threading
+
+import speechd
+
+RUN = os.environ.get('XDG_RUNTIME_DIR') or '/tmp'
+PIDFILE = os.path.join(RUN, 'wildos-read-aloud.pid')
+PIECE = 400
+
+
+def reader():
+    """The process reading now, if any."""
+    try:
+        with open(PIDFILE) as f:
+            pid = int(f.read().strip())
+        with open(f'/proc/{pid}/cmdline', 'rb') as f:
+            if b'read-aloud' not in f.read():
+                return None
+    except (OSError, ValueError):
+        return None
+    return pid if pid != os.getpid() else None
+
+
+def stop_reader():
+    pid = reader()
+    if pid is None:
+        return False
+    try:
+        os.kill(pid, signal.SIGTERM)
+    except OSError:
+        return False
+    return True
+
+
+def selection():
+    # The primary selection: what is selected, without copying it.
+    try:
+        out = subprocess.run(['wl-paste', '--primary', '--no-newline', '--type', 'text'],
+                             capture_output=True, timeout=3)
+    except (OSError, subprocess.TimeoutExpired):
+        return ''
+    return out.stdout.decode('utf-8', 'replace') if out.returncode == 0 else ''
+
+
+def pieces(text):
+    """Paragraphs, with long ones cut after a sentence.
+
+    Each piece is one message to Speech Dispatcher: whole enough for the
+    voice to flow, short enough that Stop or another app speaking cuts in
+    quickly.
+    """
+    for paragraph in re.split(r'\s*\n\s*', text):
+        paragraph = ' '.join(paragraph.split())
+        while len(paragraph) > PIECE:
+            cut = None
+            for m in re.finditer(r'[.!?…]["”)]?\s', paragraph):
+                if m.end() > PIECE * 2:
+                    break
+                cut = m.end()
+                if cut >= PIECE:
+                    break
+            if cut is None:
+                break
+            yield paragraph[:cut].strip()
+            paragraph = paragraph[cut:]
+        if paragraph.strip():
+            yield paragraph.strip()
+
+
+def speak(text):
+    done = threading.Event()
+    state = {'stopped': False, 'cut': False}
+
+    def finished(kind, *_):
+        if kind == speechd.CallbackType.CANCEL:
+            state['cut'] = True
+        done.set()
+
+    def stop(*_):
+        state['stopped'] = True
+        done.set()
+
+    signal.signal(signal.SIGTERM, stop)
+    signal.signal(signal.SIGINT, stop)
+    try:
+        client = speechd.SSIPClient('wildos-read-aloud')
+    except Exception:
+        return 1
+    try:
+        client.set_priority(speechd.Priority.TEXT)
+        for piece in pieces(text):
+            done.clear()
+            client.speak(piece, callback=finished,
+                         event_types=(speechd.CallbackType.END, speechd.CallbackType.CANCEL))
+            while not done.wait(0.25):
+                pass
+            if state['stopped']:
+                client.cancel()
+                break
+            # Another app or a screen reader spoke over it: leave it be.
+            if state['cut']:
+                break
+    finally:
+        client.close()
+    return 0
+
+
+def main(args):
+    toggle = '--toggle' in args
+    args = [a for a in args if a != '--toggle']
+    if args == ['--stop']:
+        stop_reader()
+        return 0
+    if args == ['--selection']:
+        text = selection()
+    elif len(args) == 1 and not args[0].startswith('--'):
+        try:
+            with open(args[0], encoding='utf-8', errors='replace') as f:
+                text = f.read()
+        except OSError:
+            text = ''
+        try:
+            os.unlink(args[0])
+        except OSError:
+            pass
+    else:
+        print(__doc__.strip(), file=sys.stderr)
+        return 2
+
+    if stop_reader() and toggle:
+        return 0
+    if not text.strip():
+        return 0
+    with open(PIDFILE, 'w') as f:
+        f.write(str(os.getpid()))
+    try:
+        return speak(text)
+    finally:
+        # A reading started after this one has the file now.
+        try:
+            with open(PIDFILE) as f:
+                mine = f.read().strip() == str(os.getpid())
+            if mine:
+                os.unlink(PIDFILE)
+        except OSError:
+            pass
+
+
+if __name__ == '__main__':
+    sys.exit(main(sys.argv[1:]))

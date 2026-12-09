@@ -5,6 +5,7 @@ files/desktoptheme/* usr/share/plasma/desktoptheme/wildos/
 files/themes/*.json usr/share/wildos/themes/
 files/plasmoids/* usr/share/plasma/plasmoids/
 files/libexec/* usr/libexec/wildos/
+files/applications/* usr/share/applications/
 files/plymouth/wildos/* usr/share/plymouth/themes/wildos/
 files/icons/WildOS/* usr/share/icons/WildOS/
 files/icons/WildOS-dark/* usr/share/icons/WildOS-dark/

@@ -70,6 +70,11 @@ Depends:
  libkf6config-bin,
  dbus-bin,
  kde-cli-tools,
+# Read aloud (libexec/read-aloud): Write, Tables and Slides, and Win+Ctrl+U
+# for the selection in any app.
+ python3-speechd,
+ speech-dispatcher,
+ wl-clipboard,
 Recommends:
  qml6-module-qtquick-virtualkeyboard,
  qt6-virtualkeyboard-plugin,

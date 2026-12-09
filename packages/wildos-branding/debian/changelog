@@ -1,3 +1,10 @@
+wildos-branding (0.1.183) trixie; urgency=medium
+
+  * Win+Ctrl+U reads the text selected in any app aloud, in the voice
+    chosen for the PC. Press it again to stop.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 15:00:00 +0000
+
 wildos-branding (0.1.182) trixie; urgency=medium
 
   * The taskbar can show the keyboard language, as on Windows 11: turn on
