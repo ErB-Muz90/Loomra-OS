@@ -1,3 +1,15 @@
+wildos-settings (0.1.191) trixie; urgency=medium
+
+  * Setting up a fingerprint carries on when the reader stumbles part way:
+    a touch the reader asks for again keeps the ones already taken, and a
+    reader that resets itself starts the finger again on its own instead of
+    ending with an error. The messages say what happened, and swipe readers
+    are asked for swipes.
+  * A new fingerprint never goes under a finger that already has one, so an
+    existing print stays until it is removed in Manage.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 10:55:00 +0000
+
 wildos-settings (0.1.190) trixie; urgency=medium
 
   * Getting the PC ready for games from the card that comes up after

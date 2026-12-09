@@ -62,6 +62,7 @@ struct Readers {
     // row as if there were no reader at all.
     bool unsupported = false;
     QString place;
+    bool usb = false;
 };
 
 // libfprint's udev hwdb names every reader it knows, supported ones first
@@ -110,6 +111,7 @@ Readers lookAtReaders()
             QFile removable(usb.filePath(entry + QStringLiteral("/removable")));
             const QByteArray how = removable.open(QIODevice::ReadOnly) ? removable.readAll().trimmed() : QByteArray();
             if (how == "removable") {
+                readers.usb = true;
                 readers.place = QCoreApplication::translate("Fingerprint", "plugged in over USB");
             } else if (how == "fixed" || portable) {
                 readers.place = QCoreApplication::translate("Fingerprint", "built into this PC");
@@ -196,18 +198,19 @@ public Q_SLOTS:
             return;
         }
         m_result = result;
+        m_answered = false;
         m_session = new PolkitQt1::Agent::Session(me, cookie, result, this);
         connect(m_session, &PolkitQt1::Agent::Session::request, this, [this](const QString &, bool echo) {
             // One hidden answer, the password. A second question means PAM
-            // wants something this can't give.
+            // wants something this can't give. The password stays until the
+            // dialog closes: starting a finger again after the reader drops
+            // it can be asked about again once polkit's few minutes are up.
             if (echo || m_answered) {
                 m_session->cancel();
                 return;
             }
             m_answered = true;
             m_session->setResponse(m_password);
-            m_password.fill(QLatin1Char('\0'));
-            m_password.clear();
         });
         connect(m_session, &PolkitQt1::Agent::Session::completed, this, [this](bool gained) {
             m_refused = !gained;
@@ -323,22 +326,42 @@ void Fingerprint::readUse()
     }
 }
 
-void Fingerprint::readFingers()
+// False when fprintd couldn't say, leaving the list as it was: an empty
+// list read from a timeout would offer a finger that already has a print.
+bool Fingerprint::readFingers()
 {
-    m_fingers.clear();
     if (m_device.isEmpty()) {
-        return;
+        m_fingers.clear();
+        return true;
     }
     // An empty name is the caller's own account. No prints is an error
     // (NoEnrolledPrints), which is just an empty list here.
     const QDBusMessage listed = QDBusConnection::systemBus().call(deviceCall(QStringLiteral("ListEnrolledFingers"), {QString()}), QDBus::Block, 5000);
+    QStringList enrolled;
     if (listed.type() == QDBusMessage::ReplyMessage && !listed.arguments().isEmpty()) {
-        const QStringList enrolled = listed.arguments().constFirst().toStringList();
-        for (const QString &finger : fingerOrder) {
-            if (enrolled.contains(finger)) {
-                m_fingers.append(finger);
-            }
+        enrolled = listed.arguments().constFirst().toStringList();
+    } else if (listed.errorName() != errorPrefix + QLatin1String("NoEnrolledPrints")) {
+        return false;
+    }
+    m_fingers.clear();
+    for (const QString &finger : fingerOrder) {
+        if (enrolled.contains(finger)) {
+            m_fingers.append(finger);
         }
+    }
+    return true;
+}
+
+void Fingerprint::readDevice(const QString &path)
+{
+    if (path != m_device) {
+        m_windowsKey = false;
+    }
+    m_device = path;
+    if (!m_device.isEmpty()) {
+        const QVariantMap properties = deviceProperties(m_device);
+        m_stages = properties.value(QStringLiteral("num-enroll-stages"), 5).toInt();
+        m_scanType = properties.value(QStringLiteral("scan-type"), QStringLiteral("press")).toString();
     }
 }
 
@@ -356,19 +379,11 @@ void Fingerprint::reload()
         if (!m_busy.isEmpty() || m_claimed) {
             return;
         }
-        const QString device = reply.isError() ? QString() : reply.value().path();
-        if (device != m_device) {
-            m_windowsKey = false;
-        }
-        m_device = device;
+        readDevice(reply.isError() ? QString() : reply.value().path());
         const Readers readers = lookAtReaders();
         m_unsupported = m_device.isEmpty() && readers.unsupported;
         m_place = readers.place;
-        if (!m_device.isEmpty()) {
-            const QVariantMap properties = deviceProperties(m_device);
-            m_stages = properties.value(QStringLiteral("num-enroll-stages"), 5).toInt();
-            m_scanType = properties.value(QStringLiteral("scan-type"), QStringLiteral("press")).toString();
-        }
+        m_usb = readers.usb;
         readFingers();
         Q_EMIT changed();
     });
@@ -504,11 +519,29 @@ void Fingerprint::begin(const QString &password)
     });
 }
 
-void Fingerprint::startEnroll()
+// fprintd's EnrollStart deletes any print already filed under the finger
+// it is given, before the new one is taken. So the list is read afresh
+// first and a finger that has a print is never handed over: a new print
+// always goes under a free name, and an old one goes only from Manage.
+//
+// sameFinger: the reader dropped this finger part way and it starts again
+// by itself, keeping the line that says so.
+void Fingerprint::startEnroll(bool sameFinger)
 {
-    m_finger = nextFinger();
     m_passed = 0;
-    m_retry.clear();
+    if (!sameFinger) {
+        m_retry.clear();
+        m_recoveries = 0;
+    }
+    if (!readFingers()) {
+        Q_EMIT enrollChanged();
+        setBusy(QString());
+        Q_EMIT failed(QStringLiteral("enroll"), tr("Wild OS couldn't check which fingers are set up already. Try again."));
+        return;
+    }
+    if (!sameFinger || m_finger.isEmpty() || m_fingers.contains(m_finger)) {
+        m_finger = nextFinger();
+    }
     Q_EMIT enrollChanged();
     if (m_finger.isEmpty()) {
         dropAgent();
@@ -533,8 +566,8 @@ void Fingerprint::startEnroll()
             return;
         }
         const bool refused = m_agent && m_agent->refused();
-        dropAgent();
         if (reply.isError()) {
+            dropAgent();
             QDBusConnection::systemBus().disconnect(service, m_device, deviceInterface, QStringLiteral("EnrollStatus"), this,
                                                     SLOT(onEnrollStatus(QString, bool)));
             release();
@@ -560,19 +593,26 @@ void Fingerprint::onEnrollStatus(const QString &result, bool done)
     if (!m_enrolling) {
         return;
     }
-    if (result == QLatin1String("enroll-stage-passed")) {
-        // Some readers pass more stages than they announce; the ring stays
-        // short of full until the finger is saved.
-        m_passed = qMin(m_passed + 1, qMax(m_stages - 1, 0));
-        m_retry.clear();
-    } else if (result == QLatin1String("enroll-retry-scan") || result == QLatin1String("enroll-remove-and-retry")) {
-        m_retry = tr("Clean the sensor and try again");
-    } else if (result == QLatin1String("enroll-swipe-too-short")) {
-        m_retry = tr("Too quick, hold it a moment longer");
-    } else if (result == QLatin1String("enroll-finger-not-centered")) {
-        m_retry = tr("Only part of your finger touched");
-    }
+    const bool swipe = m_scanType == QLatin1String("swipe");
     if (!done) {
+        // Anything short of done is one touch: it counted, or it didn't and
+        // the reader wants it again. The enrolment carries on either way.
+        if (result == QLatin1String("enroll-stage-passed")) {
+            // Some readers pass more stages than they announce; the ring
+            // stays short of full until the finger is saved.
+            m_passed = qMin(m_passed + 1, qMax(m_stages - 1, 0));
+            m_retry.clear();
+        } else if (result == QLatin1String("enroll-remove-and-retry")) {
+            m_retry = swipe ? tr("Lift your finger off the reader, then swipe again") : tr("Lift your finger, then touch the sensor again");
+        } else if (result == QLatin1String("enroll-swipe-too-short")) {
+            m_retry = swipe ? tr("Too short. Swipe from the first joint right down to the tip") : tr("Too quick, hold it a moment longer");
+        } else if (result == QLatin1String("enroll-too-fast")) {
+            m_retry = swipe ? tr("Too fast. Swipe a little slower") : tr("Too quick, hold it a moment longer");
+        } else if (result == QLatin1String("enroll-finger-not-centered")) {
+            m_retry = swipe ? tr("Swipe down the middle of the reader") : tr("Only part of your finger touched");
+        } else {
+            m_retry = swipe ? tr("That swipe didn't read. Swipe again") : tr("That touch didn't read. Try again");
+        }
         Q_EMIT enrollChanged();
         return;
     }
@@ -581,6 +621,8 @@ void Fingerprint::onEnrollStatus(const QString &result, bool done)
     if (result == QLatin1String("enroll-completed")) {
         m_passed = m_stages;
         m_retry.clear();
+        m_recoveries = 0;
+        dropAgent();
         // A fingerprint sign-in types no password, so the system keeps the
         // key to the saved passwords for it (wildos-wallet-keys), as for a
         // PIN.
@@ -593,10 +635,11 @@ void Fingerprint::onEnrollStatus(const QString &result, bool done)
         failure = tr("That finger is already set up on this PC. Try a different one.");
     } else if (result == QLatin1String("enroll-data-full")) {
         failure = tr("The reader has no room for another finger. Remove one first.");
-    } else if (result == QLatin1String("enroll-disconnected")) {
-        failure = tr("The reader was disconnected. Plug it back in and try again.");
+    } else if (m_recoveries < maxRecoveries) {
+        recover();
+        return;
     } else {
-        failure = tr("The reader couldn't save that finger. Try again.");
+        failure = enrollFailure(result);
     }
     Q_EMIT enrollChanged();
     const bool gone = result == QLatin1String("enroll-disconnected");
@@ -613,6 +656,67 @@ void Fingerprint::onEnrollStatus(const QString &result, bool done)
             Q_EMIT failed(QStringLiteral("enroll"), failure);
         }
     });
+}
+
+// The reader dropped the enrolment part way: a calibration that wouldn't
+// settle, a reset, a USB hiccup. Nothing was saved, so no print is at risk,
+// but fprintd can't pick an enrolment up where it stopped. The same finger
+// starts again by itself on a fresh claim of the reader, looked up afresh
+// in case a reset gave it a new device, rather than ending in an error.
+void Fingerprint::recover()
+{
+    ++m_recoveries;
+    m_passed = 0;
+    m_retry = m_scanType == QLatin1String("swipe") ? tr("The reader reset itself and started this finger again. Keep swiping")
+                                                   : tr("The reader reset itself and started this finger again. Keep touching it");
+    Q_EMIT enrollChanged();
+    stopEnroll([this, attempt = m_attempt] {
+        if (attempt != m_attempt) {
+            return;
+        }
+        setBusy(QStringLiteral("auth"));
+        release();
+        // A reader that reset itself takes a moment to come back.
+        QTimer::singleShot(1000, this, [this, attempt] {
+            if (attempt != m_attempt) {
+                return;
+            }
+            auto message = QDBusMessage::createMethodCall(service, managerPath, managerInterface, QStringLiteral("GetDefaultDevice"));
+            auto watcher = new QDBusPendingCallWatcher(QDBusConnection::systemBus().asyncCall(message, 15000), this);
+            connect(watcher, &QDBusPendingCallWatcher::finished, this, [this, watcher, attempt] {
+                watcher->deleteLater();
+                const QDBusPendingReply<QDBusObjectPath> reply = *watcher;
+                if (attempt != m_attempt) {
+                    return;
+                }
+                if (reply.isError() || reply.value().path().isEmpty()) {
+                    setBusy(QString());
+                    Q_EMIT failed(QStringLiteral("enroll"), enrollFailure(QStringLiteral("enroll-disconnected")));
+                    reload();
+                    return;
+                }
+                readDevice(reply.value().path());
+                Q_EMIT changed();
+                claim([this] { startEnroll(true); }, QStringLiteral("enroll"));
+            });
+        });
+    });
+}
+
+// What to say when the reader drops the finger again after maxRecoveries
+// fresh starts. Only a print that was taken in full and then not stored is
+// "couldn't save".
+QString Fingerprint::enrollFailure(const QString &result) const
+{
+    if (result == QLatin1String("enroll-disconnected")) {
+        return m_usb ? tr("The reader was disconnected. Plug it back in and try again.")
+                     : tr("The fingerprint reader stopped answering. Try again, or restart the PC if it keeps happening.");
+    }
+    if (result == QLatin1String("enroll-failed") && m_stages > 0 && m_passed >= m_stages - 1) {
+        return tr("Your finger was read, but the print couldn't be saved. Try again.");
+    }
+    return m_usb ? tr("The fingerprint reader keeps resetting part way through. Unplug it, plug it back in, then try again.")
+                 : tr("The fingerprint reader keeps resetting part way through. Try again, or restart the PC if it keeps happening.");
 }
 
 // EnrollStop before anything else: fprintd refuses to let go of a reader,

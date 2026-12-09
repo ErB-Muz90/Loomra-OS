@@ -116,22 +116,26 @@ private Q_SLOTS:
 private:
     QDBusMessage deviceCall(const QString &method, const QVariantList &arguments = {}) const;
     void claim(const std::function<void()> &next, const QString &what);
-    void startEnroll();
+    void startEnroll(bool sameFinger = false);
     void stopEnroll(const std::function<void()> &next);
+    void recover();
+    void readDevice(const QString &path);
     void release();
-    void readFingers();
+    bool readFingers();
     void readUse();
     void watch();
     void onUdev();
     void setBusy(const QString &busy);
     void dropAgent();
     QString nextFinger() const;
+    QString enrollFailure(const QString &result) const;
     QString interrupted(const QString &what, const QString &errorName) const;
 
     QString m_device;
     bool m_unsupported = false;
     bool m_windowsKey = false;
     QString m_place;
+    bool m_usb = false;
     QStringList m_fingers;
     QString m_busy;
     QString m_finger;
@@ -140,6 +144,10 @@ private:
     // closed lets the reader go instead of carrying on.
     int m_attempt = 0;
     bool m_enrolling = false;
+    // Times this finger's enrolment was started again by itself after the
+    // reader dropped it (a calibration slip, a reset), in a row.
+    int m_recoveries = 0;
+    static constexpr int maxRecoveries = 3;
     int m_passed = 0;
     int m_stages = 0;
     QString m_scanType = QStringLiteral("press");

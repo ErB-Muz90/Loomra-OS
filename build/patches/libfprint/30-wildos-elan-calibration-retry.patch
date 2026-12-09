@@ -1,0 +1,89 @@
+diff --git a/libfprint/drivers/elan.c b/libfprint/drivers/elan.c
+index 1b5d1e7..3fe7980 100644
+--- a/libfprint/drivers/elan.c
++++ b/libfprint/drivers/elan.c
+@@ -84,6 +84,8 @@ struct _FpiDeviceElan
+   unsigned char   raw_frame_height;
+   int             num_frames;
+   GSList         *frames;
++  /* Calibration or capture slips in a row, each asked again as a retry. */
++  int             transient_retries;
+   /* end state */
+ };
+ G_DEFINE_TYPE (FpiDeviceElan, fpi_device_elan, FP_TYPE_IMAGE_DEVICE);
+@@ -577,6 +579,40 @@ capture_run_state (FpiSsm *ssm, FpDevice *dev)
+     }
+ }
+ 
++/* Wild OS: a calibration that doesn't settle, a frame darker than the
++ * background (a finger still on the sensor while it calibrated) or a reader
++ * that answers "not calibrated" are passing states on these sensors, most
++ * often a swipe finger that hadn't lifted yet. Upstream ends the whole
++ * session on them, which throws away every swipe of an enrolment. They are
++ * asked again as a retry instead (the finger is reported on, so the
++ * image device's state moves capture, await finger off, then calibrate
++ * again), up to ELAN_TRANSIENT_RETRIES in a row. USB errors, cancellation
++ * and anything during deactivation still end the session. */
++#define ELAN_TRANSIENT_RETRIES 5
++
++static gboolean
++elan_retry_transient (FpiDeviceElan *self, GError *error)
++{
++  FpImageDevice *idev = FP_IMAGE_DEVICE (self);
++
++  if (self->deactivating)
++    return FALSE;
++  if (!g_error_matches (error, FP_DEVICE_ERROR, FP_DEVICE_ERROR_GENERAL) &&
++      !g_error_matches (error, FP_DEVICE_ERROR, FP_DEVICE_ERROR_PROTO))
++    return FALSE;
++  if (self->transient_retries >= ELAN_TRANSIENT_RETRIES)
++    return FALSE;
++
++  self->transient_retries += 1;
++  fp_dbg ("transient error (%s), asking again (%d of %d)", error->message,
++          self->transient_retries, ELAN_TRANSIENT_RETRIES);
++  g_error_free (error);
++
++  fpi_image_device_report_finger_status (idev, TRUE);
++  fpi_image_device_retry_scan (idev, FP_DEVICE_RETRY_REMOVE_FINGER);
++  return TRUE;
++}
++
+ static void
+ capture_complete (FpiSsm *ssm, FpDevice *_dev, GError *error)
+ {
+@@ -590,6 +626,7 @@ capture_complete (FpiSsm *ssm, FpDevice *_dev, GError *error)
+       (g_error_matches (error, G_USB_DEVICE_ERROR, G_USB_DEVICE_ERROR_TIMED_OUT) &&
+        fpi_ssm_get_cur_state (ssm) == CAPTURE_WAIT_FINGER))
+     {
++      self->transient_retries = 0;
+       if (self->num_frames >= ELAN_MIN_FRAMES)
+         {
+           elan_submit_image (dev);
+@@ -602,7 +639,7 @@ capture_complete (FpiSsm *ssm, FpDevice *_dev, GError *error)
+         }
+       g_clear_error (&error);
+     }
+-  else
++  else if (!elan_retry_transient (self, error))
+     {
+       fpi_image_device_session_error (dev, error);
+     }
+@@ -777,7 +814,8 @@ calibrate_complete (FpiSsm *ssm, FpDevice *dev, GError *error)
+ 
+   if (error)
+     {
+-      fpi_image_device_session_error (FP_IMAGE_DEVICE (dev), error);
++      if (!elan_retry_transient (FPI_DEVICE_ELAN (dev), error))
++        fpi_image_device_session_error (FP_IMAGE_DEVICE (dev), error);
+       elan_stop_capture (FPI_DEVICE_ELAN (dev));
+     }
+   else
+@@ -949,6 +987,7 @@ static void
+ dev_activate (FpImageDevice *dev)
+ {
+   G_DEBUG_HERE ();
++  FPI_DEVICE_ELAN (dev)->transient_retries = 0;
+   elan_activate (dev);
+ }
+ 

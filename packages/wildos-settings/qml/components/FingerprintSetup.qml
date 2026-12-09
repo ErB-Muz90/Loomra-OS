@@ -13,26 +13,30 @@ import WildOS.UI as UI
 //
 //   1  Confirm it's you: the password, checked, then handed to fprintd's
 //      polkit question so nothing else asks for it.
-//   2  Touch the sensor, then lift: the first two thirds of the reader's
-//      touches (fprintd's num-enroll-stages).
-//   3  Now the edges: the rest.
+//   2  Touch the sensor, then lift (or, on a swipe reader, swipe down it):
+//      the first two thirds of the reader's touches (fprintd's
+//      num-enroll-stages and scan-type).
+//   3  Now the edges (keep swiping): the rest.
 //   4  You're all set: the ring turns green, with a tick in the middle.
 //
 // The ring and the print fill with fprintd's enroll-stage-passed count. A
 // touch that doesn't count leaves both where they are and changes only the
-// line under the heading.
+// line under the heading. When the reader drops the finger part way, it
+// starts again by itself: the ring empties and that line says why.
 T.Popup {
     id: dialog
 
     property int step: 1
     property string error
-    // The finger wasn't saved (fprintd ended the enrolment); Try again
-    // starts it over.
+    // The enrolment ended for good (a duplicate, a full reader, or a reader
+    // that kept resetting after starting again by itself); Try again starts
+    // it over.
     property string failure
     readonly property bool checking: Fingerprint.busy === "auth"
     readonly property real progress: step === 4 ? 1 : Fingerprint.stages > 0 ? Fingerprint.passed / Fingerprint.stages : 0
     readonly property int edgesFrom: Math.ceil(Fingerprint.stages * 2 / 3)
     readonly property bool moreFingers: Fingerprint.fingers.length < 10
+    readonly property bool swipe: Fingerprint.scanType === "swipe"
 
     readonly property color surface: UI.Style.glassDialog
     readonly property color hairline: UI.Style.tone(0.07)
@@ -311,8 +315,8 @@ T.Popup {
                     Layout.fillWidth: true
                     horizontalAlignment: Text.AlignHCenter
                     text: dialog.step === 1 ? qsTr("First, confirm it's you")
-                        : dialog.step === 2 ? (Fingerprint.scanType === "swipe" ? qsTr("Swipe your finger") : qsTr("Touch the sensor, then lift"))
-                        : dialog.step === 3 ? qsTr("Now the edges")
+                        : dialog.step === 2 ? (dialog.swipe ? qsTr("Swipe your finger down the reader") : qsTr("Touch the sensor, then lift"))
+                        : dialog.step === 3 ? (dialog.swipe ? qsTr("Keep swiping") : qsTr("Now the edges"))
                         : qsTr("You're all set")
                     size: 18
                     font.weight: UI.Style.weightSemiBold
@@ -330,8 +334,9 @@ T.Popup {
                         : dialog.failure.length > 0 ? dialog.failure
                         : Fingerprint.retry.length > 0 ? Fingerprint.retry
                         : dialog.step === 2
-                            ? (Fingerprint.scanType === "swipe" ? qsTr("Swipe the same finger across the reader, and repeat. Move it slightly each time.")
+                            ? (dialog.swipe ? qsTr("Swipe the same finger down the reader in one smooth move, from the first joint to the tip, and repeat.")
                                 : qsTr("Rest the same finger on the reader, lift it, and repeat. Move it slightly each time."))
+                        : dialog.swipe ? qsTr("Swipe a few more times, a little to the left or right of centre each time, so it works however you swipe.")
                         : qsTr("Tilt your finger and touch with the sides and tip, so it works however you hold it.")
                     // Two lines' room whatever it says, so a one-line retry
                     // message doesn't make the dialog jump.
