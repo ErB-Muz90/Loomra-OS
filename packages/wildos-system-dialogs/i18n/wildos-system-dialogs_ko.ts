@@ -77,74 +77,74 @@
         </message>
         <message>
             <source>Approve on your phone, touch the fingerprint reader, or type your password.</source>
-            <translation type="unfinished" />
+            <translation>휴대폰에서 승인하거나, 지문 판독기에 손가락을 대거나, 암호를 입력하세요.</translation>
         </message>
         <message>
             <source>Approve on your phone, or type your password.</source>
-            <translation type="unfinished" />
+            <translation>휴대폰에서 승인하거나 암호를 입력하세요.</translation>
         </message>
         <message>
             <source>Not approved on your phone. You can still type your password.</source>
-            <translation type="unfinished" />
+            <translation>휴대폰에서 승인되지 않았습니다. 암호를 입력해도 됩니다.</translation>
         </message>
         <message>
             <source>Approve on your phone</source>
-            <translation type="unfinished" />
+            <translation>휴대폰에서 승인</translation>
         </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
         <message>
             <source>Choose what to do with memory cards.</source>
-            <translation type="unfinished" />
+            <translation>메모리 카드에 대해 수행할 작업을 선택하세요.</translation>
         </message>
         <message>
             <source>Choose what to do with this device.</source>
-            <translation type="unfinished" />
+            <translation>이 장치에 대해 수행할 작업을 선택하세요.</translation>
         </message>
         <message>
             <source>Choose what to do with removable drives.</source>
-            <translation type="unfinished" />
+            <translation>이동식 드라이브에 대해 수행할 작업을 선택하세요.</translation>
         </message>
         <message>
             <source>Import photos and videos</source>
-            <translation type="unfinished" />
+            <translation>사진 및 동영상 가져오기</translation>
         </message>
         <message>
             <source>Copy them to your Pictures folder</source>
-            <translation type="unfinished" />
+            <translation>사진 폴더에 복사</translation>
         </message>
         <message>
             <source>Open device to view files</source>
-            <translation type="unfinished" />
+            <translation>장치를 열어 파일 보기</translation>
         </message>
         <message>
             <source>Open folder to view files</source>
-            <translation type="unfinished" />
+            <translation>폴더를 열어 파일 보기</translation>
         </message>
         <message>
             <source>Files</source>
-            <translation type="unfinished" />
+            <translation>파일</translation>
         </message>
         <message>
             <source>Take no action</source>
-            <translation type="unfinished" />
+            <translation>아무 작업도 안 함</translation>
         </message>
         <message>
             <source>Always do this for memory cards</source>
-            <translation type="unfinished" />
+            <translation>메모리 카드에 대해 항상 이 작업 수행</translation>
         </message>
         <message>
             <source>Always do this for phones and cameras</source>
-            <translation type="unfinished" />
+            <translation>휴대폰 및 카메라에 대해 항상 이 작업 수행</translation>
         </message>
         <message>
             <source>Always do this for removable drives</source>
-            <translation type="unfinished" />
+            <translation>이동식 드라이브에 대해 항상 이 작업 수행</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished">취소</translation>
+            <translation>취소</translation>
         </message>
     </context>
     <context>
@@ -207,11 +207,11 @@
         </message>
         <message>
             <source>Battery very low: %1%</source>
-            <translation type="unfinished" />
+            <translation>배터리 매우 부족: %1%</translation>
         </message>
         <message>
             <source>You're running on reserve power. Plug in now, or save your work before the battery runs out.</source>
-            <translation type="unfinished" />
+            <translation>예비 전원으로 실행 중입니다. 지금 전원을 연결하거나, 배터리가 다 떨어지기 전에 작업을 저장하세요.</translation>
         </message>
     </context>
     <context>
@@ -265,111 +265,111 @@
         <name>Devices</name>
         <message>
             <source>USB drive</source>
-            <translation type="unfinished" />
+            <translation>USB 드라이브</translation>
         </message>
         <message>
             <source>GB</source>
-            <translation type="unfinished" />
+            <translation>GB</translation>
         </message>
         <message>
             <source>TB</source>
-            <translation type="unfinished" />
+            <translation>TB</translation>
         </message>
         <message>
             <source>%1 %2 drive</source>
-            <translation type="unfinished" />
+            <translation>%1%2 드라이브</translation>
         </message>
         <message>
             <source>Phone or camera</source>
-            <translation type="unfinished" />
+            <translation>휴대폰 또는 카메라</translation>
         </message>
         <message>
             <source>Setting up a device</source>
-            <translation type="unfinished" />
+            <translation>장치 설정 중</translation>
         </message>
         <message>
             <source>Setting up %1</source>
-            <translation type="unfinished" />
+            <translation>%1 설정 중</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
-            <translation type="unfinished" />
+            <translation>몇 초 정도 걸립니다.</translation>
         </message>
         <message>
             <source>Your device is ready</source>
-            <translation type="unfinished" />
+            <translation>장치가 준비되었습니다</translation>
         </message>
         <message>
             <source>%1 is ready</source>
-            <translation type="unfinished" />
+            <translation>%1 준비 완료</translation>
         </message>
         <message>
             <source>It's set up and ready to go.</source>
-            <translation type="unfinished" />
+            <translation>설정이 완료되어 바로 사용할 수 있습니다.</translation>
         </message>
         <message>
             <source>Your device might not work</source>
-            <translation type="unfinished" />
+            <translation>장치가 작동하지 않을 수 있습니다</translation>
         </message>
         <message>
             <source>%1 might not work</source>
-            <translation type="unfinished" />
+            <translation>%1이(가) 작동하지 않을 수 있습니다</translation>
         </message>
         <message>
             <source>Wild OS couldn't find a driver for it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS에서 이 장치의 드라이버를 찾지 못했습니다.</translation>
         </message>
         <message>
             <source>Select to choose what happens with memory cards.</source>
-            <translation type="unfinished" />
+            <translation>메모리 카드에 대해 수행할 작업을 선택하려면 선택하세요.</translation>
         </message>
         <message>
             <source>Select to choose what happens with this device.</source>
-            <translation type="unfinished" />
+            <translation>이 장치에 대해 수행할 작업을 선택하려면 선택하세요.</translation>
         </message>
         <message>
             <source>Select to choose what happens with removable drives.</source>
-            <translation type="unfinished" />
+            <translation>이동식 드라이브에 대해 수행할 작업을 선택하려면 선택하세요.</translation>
         </message>
         <message>
             <source>Choose</source>
-            <translation type="unfinished" />
+            <translation>선택</translation>
         </message>
         <message>
             <source>%1 couldn't be opened</source>
-            <translation type="unfinished" />
+            <translation>%1을(를) 열 수 없습니다</translation>
         </message>
         <message>
             <source>Try unplugging it and plugging it back in.</source>
-            <translation type="unfinished" />
+            <translation>분리했다가 다시 연결해 보세요.</translation>
         </message>
         <message>
             <source>AutoPlay</source>
-            <translation type="unfinished" />
+            <translation>자동 실행</translation>
         </message>
         <message>
             <source>Getting its driver. This takes a minute or two.</source>
-            <translation type="unfinished" />
+            <translation>드라이버를 가져오는 중입니다. 1, 2분 정도 걸립니다.</translation>
         </message>
         <message>
             <source>%1 couldn't be set up</source>
-            <translation type="unfinished" />
+            <translation>%1을(를) 설정할 수 없습니다</translation>
         </message>
         <message>
             <source>Wild OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS에서 드라이버를 다운로드하지 못했습니다. 인터넷에 연결되어 있는지 확인한 다음, 프린터를 분리했다가 다시 연결하세요.</translation>
         </message>
         <message>
             <source>It's set up and ready to print.</source>
-            <translation type="unfinished" />
+            <translation>설정이 완료되어 바로 인쇄할 수 있습니다.</translation>
         </message>
         <message>
             <source>%1 has its driver</source>
-            <translation type="unfinished" />
+            <translation>%1 드라이버가 준비되었습니다</translation>
         </message>
         <message>
             <source>Finish setting it up in Settings, Printers and scanners.</source>
-            <translation type="unfinished" />
+            <translation>설정, 프린터 및 스캐너에서 설정을 마치세요.</translation>
         </message>
     </context>
     <context>
@@ -499,113 +499,113 @@
         <name>InstallCard</name>
         <message numerus="yes">
             <source>Installing %n things</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>%n개 항목 설치 중</numerusform>
             </translation>
         </message>
         <message>
             <source>Downloading %1</source>
-            <translation type="unfinished" />
+            <translation>%1 다운로드 중</translation>
         </message>
         <message>
             <source>Setting up %1</source>
-            <translation type="unfinished" />
+            <translation>%1 설정 중</translation>
         </message>
         <message>
             <source>%1's installer is asking something</source>
-            <translation type="unfinished" />
+            <translation>%1 설치 프로그램이 질문하고 있습니다</translation>
         </message>
         <message>
             <source>%1 needs your password to carry on</source>
-            <translation type="unfinished" />
+            <translation>%1을(를) 계속하려면 암호가 필요합니다</translation>
         </message>
         <message>
             <source>%1 is ready</source>
-            <translation type="unfinished" />
+            <translation>%1 준비 완료</translation>
         </message>
         <message>
             <source>%1 couldn't be installed</source>
-            <translation type="unfinished" />
+            <translation>%1을(를) 설치할 수 없습니다</translation>
         </message>
         <message>
             <source>Installing %1</source>
-            <translation type="unfinished" />
+            <translation>%1 설치 중</translation>
         </message>
         <message>
             <source>Answer in the box below. It carries on as soon as you do.</source>
-            <translation type="unfinished" />
+            <translation>아래 상자에 답하세요. 답하는 즉시 계속됩니다.</translation>
         </message>
         <message>
             <source>It has stopped until you answer.</source>
-            <translation type="unfinished" />
+            <translation>답할 때까지 멈춰 있습니다.</translation>
         </message>
         <message>
             <source>It is about to change system files.</source>
-            <translation type="unfinished" />
+            <translation>시스템 파일을 변경하려고 합니다.</translation>
         </message>
         <message>
             <source>You can find it in the Start menu.</source>
-            <translation type="unfinished" />
+            <translation>시작 메뉴에서 찾을 수 있습니다.</translation>
         </message>
         <message>
             <source>Waiting for you</source>
-            <translation type="unfinished" />
+            <translation>응답 대기 중</translation>
         </message>
         <message>
             <source>Waiting for %1 to finish</source>
-            <translation type="unfinished" />
+            <translation>%1이(가) 끝나기를 기다리는 중</translation>
         </message>
         <message>
             <source>Waiting for another install to finish</source>
-            <translation type="unfinished" />
+            <translation>다른 설치가 끝나기를 기다리는 중</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation type="unfinished" />
+            <translation>다음 차례</translation>
         </message>
         <message>
             <source>Type your answer</source>
-            <translation type="unfinished" />
+            <translation>답 입력</translation>
         </message>
         <message>
             <source>Send</source>
-            <translation type="unfinished" />
+            <translation>보내기</translation>
         </message>
         <message>
             <source>Show details</source>
-            <translation type="unfinished" />
+            <translation>세부 정보 표시</translation>
         </message>
         <message>
             <source>Hide details</source>
-            <translation type="unfinished">세부 정보 숨기기</translation>
+            <translation>세부 정보 숨기기</translation>
         </message>
         <message>
             <source>Copy</source>
-            <translation type="unfinished" />
+            <translation>복사</translation>
         </message>
         <message>
             <source>Hide</source>
-            <translation type="unfinished">숨기기</translation>
+            <translation>숨기기</translation>
         </message>
         <message>
             <source>Answer</source>
-            <translation type="unfinished" />
+            <translation>답하기</translation>
         </message>
         <message>
             <source>Enter password</source>
-            <translation type="unfinished" />
+            <translation>암호 입력</translation>
         </message>
         <message>
             <source>Close</source>
-            <translation type="unfinished" />
+            <translation>닫기</translation>
         </message>
         <message>
             <source>Open</source>
-            <translation type="unfinished">열기</translation>
+            <translation>열기</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished" />
+            <translation>다시 시도</translation>
         </message>
     </context>
     <context>

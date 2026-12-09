@@ -77,74 +77,74 @@
         </message>
         <message>
             <source>Approve on your phone, touch the fingerprint reader, or type your password.</source>
-            <translation type="unfinished" />
+            <translation>Schváľte to v telefóne, dotknite sa čítačky odtlačkov prstov alebo zadajte heslo.</translation>
         </message>
         <message>
             <source>Approve on your phone, or type your password.</source>
-            <translation type="unfinished" />
+            <translation>Schváľte to v telefóne alebo zadajte heslo.</translation>
         </message>
         <message>
             <source>Not approved on your phone. You can still type your password.</source>
-            <translation type="unfinished" />
+            <translation>V telefóne to nebolo schválené. Stále môžete zadať heslo.</translation>
         </message>
         <message>
             <source>Approve on your phone</source>
-            <translation type="unfinished" />
+            <translation>Schváľte to v telefóne</translation>
         </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
         <message>
             <source>Choose what to do with memory cards.</source>
-            <translation type="unfinished" />
+            <translation>Vyberte, čo robiť s pamäťovými kartami.</translation>
         </message>
         <message>
             <source>Choose what to do with this device.</source>
-            <translation type="unfinished" />
+            <translation>Vyberte, čo robiť s týmto zariadením.</translation>
         </message>
         <message>
             <source>Choose what to do with removable drives.</source>
-            <translation type="unfinished" />
+            <translation>Vyberte, čo robiť s vymeniteľnými jednotkami.</translation>
         </message>
         <message>
             <source>Import photos and videos</source>
-            <translation type="unfinished" />
+            <translation>Importovať fotografie a videá</translation>
         </message>
         <message>
             <source>Copy them to your Pictures folder</source>
-            <translation type="unfinished" />
+            <translation>Skopírovať ich do priečinka Obrázky</translation>
         </message>
         <message>
             <source>Open device to view files</source>
-            <translation type="unfinished" />
+            <translation>Otvoriť zariadenie a zobraziť súbory</translation>
         </message>
         <message>
             <source>Open folder to view files</source>
-            <translation type="unfinished" />
+            <translation>Otvoriť priečinok a zobraziť súbory</translation>
         </message>
         <message>
             <source>Files</source>
-            <translation type="unfinished" />
+            <translation>Súbory</translation>
         </message>
         <message>
             <source>Take no action</source>
-            <translation type="unfinished" />
+            <translation>Nevykonať žiadnu akciu</translation>
         </message>
         <message>
             <source>Always do this for memory cards</source>
-            <translation type="unfinished" />
+            <translation>Vždy to urobiť pre pamäťové karty</translation>
         </message>
         <message>
             <source>Always do this for phones and cameras</source>
-            <translation type="unfinished" />
+            <translation>Vždy to urobiť pre telefóny a fotoaparáty</translation>
         </message>
         <message>
             <source>Always do this for removable drives</source>
-            <translation type="unfinished" />
+            <translation>Vždy to urobiť pre vymeniteľné jednotky</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished">Zrušiť</translation>
+            <translation>Zrušiť</translation>
         </message>
     </context>
     <context>
@@ -207,11 +207,11 @@
         </message>
         <message>
             <source>Battery very low: %1%</source>
-            <translation type="unfinished" />
+            <translation>Veľmi slabá batéria: %1 %</translation>
         </message>
         <message>
             <source>You're running on reserve power. Plug in now, or save your work before the battery runs out.</source>
-            <translation type="unfinished" />
+            <translation>Používate rezervnú energiu. Pripojte napájanie hneď alebo si uložte prácu, kým sa batéria nevybije.</translation>
         </message>
     </context>
     <context>
@@ -265,111 +265,111 @@
         <name>Devices</name>
         <message>
             <source>USB drive</source>
-            <translation type="unfinished" />
+            <translation>Jednotka USB</translation>
         </message>
         <message>
             <source>GB</source>
-            <translation type="unfinished" />
+            <translation>GB</translation>
         </message>
         <message>
             <source>TB</source>
-            <translation type="unfinished" />
+            <translation>TB</translation>
         </message>
         <message>
             <source>%1 %2 drive</source>
-            <translation type="unfinished" />
+            <translation>Jednotka %1 %2</translation>
         </message>
         <message>
             <source>Phone or camera</source>
-            <translation type="unfinished" />
+            <translation>Telefón alebo fotoaparát</translation>
         </message>
         <message>
             <source>Setting up a device</source>
-            <translation type="unfinished" />
+            <translation>Nastavuje sa zariadenie</translation>
         </message>
         <message>
             <source>Setting up %1</source>
-            <translation type="unfinished" />
+            <translation>Nastavuje sa %1</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
-            <translation type="unfinished" />
+            <translation>Potrvá to niekoľko sekúnd.</translation>
         </message>
         <message>
             <source>Your device is ready</source>
-            <translation type="unfinished" />
+            <translation>Zariadenie je pripravené</translation>
         </message>
         <message>
             <source>%1 is ready</source>
-            <translation type="unfinished" />
+            <translation>%1 je pripravené</translation>
         </message>
         <message>
             <source>It's set up and ready to go.</source>
-            <translation type="unfinished" />
+            <translation>Je nastavené a pripravené na používanie.</translation>
         </message>
         <message>
             <source>Your device might not work</source>
-            <translation type="unfinished" />
+            <translation>Zariadenie nemusí fungovať</translation>
         </message>
         <message>
             <source>%1 might not work</source>
-            <translation type="unfinished" />
+            <translation>%1 nemusí fungovať</translation>
         </message>
         <message>
             <source>Wild OS couldn't find a driver for it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS nenašiel ovládač pre toto zariadenie.</translation>
         </message>
         <message>
             <source>Select to choose what happens with memory cards.</source>
-            <translation type="unfinished" />
+            <translation>Vyberte, čo sa má stať s pamäťovými kartami.</translation>
         </message>
         <message>
             <source>Select to choose what happens with this device.</source>
-            <translation type="unfinished" />
+            <translation>Vyberte, čo sa má stať s týmto zariadením.</translation>
         </message>
         <message>
             <source>Select to choose what happens with removable drives.</source>
-            <translation type="unfinished" />
+            <translation>Vyberte, čo sa má stať s vymeniteľnými jednotkami.</translation>
         </message>
         <message>
             <source>Choose</source>
-            <translation type="unfinished" />
+            <translation>Vybrať</translation>
         </message>
         <message>
             <source>%1 couldn't be opened</source>
-            <translation type="unfinished" />
+            <translation>%1 sa nepodarilo otvoriť</translation>
         </message>
         <message>
             <source>Try unplugging it and plugging it back in.</source>
-            <translation type="unfinished" />
+            <translation>Skúste ho odpojiť a znova pripojiť.</translation>
         </message>
         <message>
             <source>AutoPlay</source>
-            <translation type="unfinished" />
+            <translation>Automatické prehrávanie</translation>
         </message>
         <message>
             <source>Getting its driver. This takes a minute or two.</source>
-            <translation type="unfinished" />
+            <translation>Získava sa ovládač. Potrvá to minútu alebo dve.</translation>
         </message>
         <message>
             <source>%1 couldn't be set up</source>
-            <translation type="unfinished" />
+            <translation>%1 sa nepodarilo nastaviť</translation>
         </message>
         <message>
             <source>Wild OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS nedokázal stiahnuť ovládač. Skontrolujte pripojenie k internetu, potom tlačiareň odpojte a znova pripojte.</translation>
         </message>
         <message>
             <source>It's set up and ready to print.</source>
-            <translation type="unfinished" />
+            <translation>Tlačiareň je nastavená a pripravená na tlač.</translation>
         </message>
         <message>
             <source>%1 has its driver</source>
-            <translation type="unfinished" />
+            <translation>%1 má ovládač</translation>
         </message>
         <message>
             <source>Finish setting it up in Settings, Printers and scanners.</source>
-            <translation type="unfinished" />
+            <translation>Dokončite nastavenie v Nastaveniach, Tlačiarne a skenery.</translation>
         </message>
     </context>
     <context>
@@ -499,115 +499,115 @@
         <name>InstallCard</name>
         <message numerus="yes">
             <source>Installing %n things</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Inštaluje sa %n položka</numerusform>
+                <numerusform>Inštalujú sa %n položky</numerusform>
+                <numerusform>Inštaluje sa %n položiek</numerusform>
             </translation>
         </message>
         <message>
             <source>Downloading %1</source>
-            <translation type="unfinished" />
+            <translation>Sťahuje sa %1</translation>
         </message>
         <message>
             <source>Setting up %1</source>
-            <translation type="unfinished" />
+            <translation>Nastavuje sa %1</translation>
         </message>
         <message>
             <source>%1's installer is asking something</source>
-            <translation type="unfinished" />
+            <translation>Inštalátor aplikácie %1 sa niečo pýta</translation>
         </message>
         <message>
             <source>%1 needs your password to carry on</source>
-            <translation type="unfinished" />
+            <translation>%1 potrebuje na pokračovanie vaše heslo</translation>
         </message>
         <message>
             <source>%1 is ready</source>
-            <translation type="unfinished" />
+            <translation>%1 je pripravené</translation>
         </message>
         <message>
             <source>%1 couldn't be installed</source>
-            <translation type="unfinished" />
+            <translation>%1 sa nepodarilo nainštalovať</translation>
         </message>
         <message>
             <source>Installing %1</source>
-            <translation type="unfinished" />
+            <translation>Inštaluje sa %1</translation>
         </message>
         <message>
             <source>Answer in the box below. It carries on as soon as you do.</source>
-            <translation type="unfinished" />
+            <translation>Odpovedzte v poli nižšie. Inštalácia pokračuje hneď, ako odpoviete.</translation>
         </message>
         <message>
             <source>It has stopped until you answer.</source>
-            <translation type="unfinished" />
+            <translation>Inštalácia je zastavená, kým neodpoviete.</translation>
         </message>
         <message>
             <source>It is about to change system files.</source>
-            <translation type="unfinished" />
+            <translation>Chystá sa zmeniť systémové súbory.</translation>
         </message>
         <message>
             <source>You can find it in the Start menu.</source>
-            <translation type="unfinished" />
+            <translation>Nájdete ju v ponuke Štart.</translation>
         </message>
         <message>
             <source>Waiting for you</source>
-            <translation type="unfinished" />
+            <translation>Čaká sa na vás</translation>
         </message>
         <message>
             <source>Waiting for %1 to finish</source>
-            <translation type="unfinished" />
+            <translation>Čaká sa na dokončenie %1</translation>
         </message>
         <message>
             <source>Waiting for another install to finish</source>
-            <translation type="unfinished" />
+            <translation>Čaká sa na dokončenie inej inštalácie</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation type="unfinished" />
+            <translation>Ďalšie na rade</translation>
         </message>
         <message>
             <source>Type your answer</source>
-            <translation type="unfinished" />
+            <translation>Zadajte odpoveď</translation>
         </message>
         <message>
             <source>Send</source>
-            <translation type="unfinished" />
+            <translation>Odoslať</translation>
         </message>
         <message>
             <source>Show details</source>
-            <translation type="unfinished" />
+            <translation>Zobraziť podrobnosti</translation>
         </message>
         <message>
             <source>Hide details</source>
-            <translation type="unfinished">Skryť podrobnosti</translation>
+            <translation>Skryť podrobnosti</translation>
         </message>
         <message>
             <source>Copy</source>
-            <translation type="unfinished" />
+            <translation>Kopírovať</translation>
         </message>
         <message>
             <source>Hide</source>
-            <translation type="unfinished">Skryť</translation>
+            <translation>Skryť</translation>
         </message>
         <message>
             <source>Answer</source>
-            <translation type="unfinished" />
+            <translation>Odpovedať</translation>
         </message>
         <message>
             <source>Enter password</source>
-            <translation type="unfinished" />
+            <translation>Zadajte heslo</translation>
         </message>
         <message>
             <source>Close</source>
-            <translation type="unfinished" />
+            <translation>Zavrieť</translation>
         </message>
         <message>
             <source>Open</source>
-            <translation type="unfinished">Otvorená</translation>
+            <translation>Otvoriť</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished" />
+            <translation>Skúsiť znova</translation>
         </message>
     </context>
     <context>

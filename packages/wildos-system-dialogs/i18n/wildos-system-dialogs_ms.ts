@@ -77,74 +77,74 @@
         </message>
         <message>
             <source>Approve on your phone, touch the fingerprint reader, or type your password.</source>
-            <translation type="unfinished" />
+            <translation>Luluskan pada telefon anda, sentuh pembaca cap jari, atau taip kata laluan anda.</translation>
         </message>
         <message>
             <source>Approve on your phone, or type your password.</source>
-            <translation type="unfinished" />
+            <translation>Luluskan pada telefon anda, atau taip kata laluan anda.</translation>
         </message>
         <message>
             <source>Not approved on your phone. You can still type your password.</source>
-            <translation type="unfinished" />
+            <translation>Tidak diluluskan pada telefon anda. Anda masih boleh menaip kata laluan anda.</translation>
         </message>
         <message>
             <source>Approve on your phone</source>
-            <translation type="unfinished" />
+            <translation>Luluskan pada telefon anda</translation>
         </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
         <message>
             <source>Choose what to do with memory cards.</source>
-            <translation type="unfinished" />
+            <translation>Pilih tindakan untuk kad memori.</translation>
         </message>
         <message>
             <source>Choose what to do with this device.</source>
-            <translation type="unfinished" />
+            <translation>Pilih tindakan untuk peranti ini.</translation>
         </message>
         <message>
             <source>Choose what to do with removable drives.</source>
-            <translation type="unfinished" />
+            <translation>Pilih tindakan untuk pemacu boleh alih.</translation>
         </message>
         <message>
             <source>Import photos and videos</source>
-            <translation type="unfinished" />
+            <translation>Import foto dan video</translation>
         </message>
         <message>
             <source>Copy them to your Pictures folder</source>
-            <translation type="unfinished" />
+            <translation>Salin ke folder Gambar anda</translation>
         </message>
         <message>
             <source>Open device to view files</source>
-            <translation type="unfinished" />
+            <translation>Buka peranti untuk melihat fail</translation>
         </message>
         <message>
             <source>Open folder to view files</source>
-            <translation type="unfinished" />
+            <translation>Buka folder untuk melihat fail</translation>
         </message>
         <message>
             <source>Files</source>
-            <translation type="unfinished" />
+            <translation>Fail</translation>
         </message>
         <message>
             <source>Take no action</source>
-            <translation type="unfinished" />
+            <translation>Jangan ambil sebarang tindakan</translation>
         </message>
         <message>
             <source>Always do this for memory cards</source>
-            <translation type="unfinished" />
+            <translation>Sentiasa lakukan ini untuk kad memori</translation>
         </message>
         <message>
             <source>Always do this for phones and cameras</source>
-            <translation type="unfinished" />
+            <translation>Sentiasa lakukan ini untuk telefon dan kamera</translation>
         </message>
         <message>
             <source>Always do this for removable drives</source>
-            <translation type="unfinished" />
+            <translation>Sentiasa lakukan ini untuk pemacu boleh alih</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished">Batal</translation>
+            <translation>Batal</translation>
         </message>
     </context>
     <context>
@@ -207,11 +207,11 @@
         </message>
         <message>
             <source>Battery very low: %1%</source>
-            <translation type="unfinished" />
+            <translation>Bateri sangat rendah: %1%</translation>
         </message>
         <message>
             <source>You're running on reserve power. Plug in now, or save your work before the battery runs out.</source>
-            <translation type="unfinished" />
+            <translation>Anda sedang menggunakan kuasa simpanan. Palamkan sekarang, atau simpan kerja anda sebelum bateri habis.</translation>
         </message>
     </context>
     <context>
@@ -265,111 +265,111 @@
         <name>Devices</name>
         <message>
             <source>USB drive</source>
-            <translation type="unfinished" />
+            <translation>Pemacu USB</translation>
         </message>
         <message>
             <source>GB</source>
-            <translation type="unfinished" />
+            <translation>GB</translation>
         </message>
         <message>
             <source>TB</source>
-            <translation type="unfinished" />
+            <translation>TB</translation>
         </message>
         <message>
             <source>%1 %2 drive</source>
-            <translation type="unfinished" />
+            <translation>Pemacu %1 %2</translation>
         </message>
         <message>
             <source>Phone or camera</source>
-            <translation type="unfinished" />
+            <translation>Telefon atau kamera</translation>
         </message>
         <message>
             <source>Setting up a device</source>
-            <translation type="unfinished" />
+            <translation>Menyediakan peranti</translation>
         </message>
         <message>
             <source>Setting up %1</source>
-            <translation type="unfinished" />
+            <translation>Menyediakan %1</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
-            <translation type="unfinished" />
+            <translation>Ini mengambil masa beberapa saat.</translation>
         </message>
         <message>
             <source>Your device is ready</source>
-            <translation type="unfinished" />
+            <translation>Peranti anda sudah sedia</translation>
         </message>
         <message>
             <source>%1 is ready</source>
-            <translation type="unfinished" />
+            <translation>%1 sudah sedia</translation>
         </message>
         <message>
             <source>It's set up and ready to go.</source>
-            <translation type="unfinished" />
+            <translation>Peranti ini sudah disediakan dan sedia digunakan.</translation>
         </message>
         <message>
             <source>Your device might not work</source>
-            <translation type="unfinished" />
+            <translation>Peranti anda mungkin tidak berfungsi</translation>
         </message>
         <message>
             <source>%1 might not work</source>
-            <translation type="unfinished" />
+            <translation>%1 mungkin tidak berfungsi</translation>
         </message>
         <message>
             <source>Wild OS couldn't find a driver for it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS tidak dapat mencari pemacu peranti untuknya.</translation>
         </message>
         <message>
             <source>Select to choose what happens with memory cards.</source>
-            <translation type="unfinished" />
+            <translation>Pilih untuk menentukan perkara yang berlaku pada kad memori.</translation>
         </message>
         <message>
             <source>Select to choose what happens with this device.</source>
-            <translation type="unfinished" />
+            <translation>Pilih untuk menentukan perkara yang berlaku pada peranti ini.</translation>
         </message>
         <message>
             <source>Select to choose what happens with removable drives.</source>
-            <translation type="unfinished" />
+            <translation>Pilih untuk menentukan perkara yang berlaku pada pemacu boleh alih.</translation>
         </message>
         <message>
             <source>Choose</source>
-            <translation type="unfinished" />
+            <translation>Pilih</translation>
         </message>
         <message>
             <source>%1 couldn't be opened</source>
-            <translation type="unfinished" />
+            <translation>%1 tidak dapat dibuka</translation>
         </message>
         <message>
             <source>Try unplugging it and plugging it back in.</source>
-            <translation type="unfinished" />
+            <translation>Cuba cabut dan palamkan semula.</translation>
         </message>
         <message>
             <source>AutoPlay</source>
-            <translation type="unfinished" />
+            <translation>Main Automatik</translation>
         </message>
         <message>
             <source>Getting its driver. This takes a minute or two.</source>
-            <translation type="unfinished" />
+            <translation>Mendapatkan pemacu perantinya. Ini mengambil masa satu atau dua minit.</translation>
         </message>
         <message>
             <source>%1 couldn't be set up</source>
-            <translation type="unfinished" />
+            <translation>%1 tidak dapat disediakan</translation>
         </message>
         <message>
             <source>Wild OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS tidak dapat memuat turun pemacu perantinya. Pastikan anda dalam talian, kemudian cabut pencetak dan palamkan semula.</translation>
         </message>
         <message>
             <source>It's set up and ready to print.</source>
-            <translation type="unfinished" />
+            <translation>Pencetak ini sudah disediakan dan sedia untuk mencetak.</translation>
         </message>
         <message>
             <source>%1 has its driver</source>
-            <translation type="unfinished" />
+            <translation>%1 sudah mempunyai pemacu perantinya</translation>
         </message>
         <message>
             <source>Finish setting it up in Settings, Printers and scanners.</source>
-            <translation type="unfinished" />
+            <translation>Selesaikan persediaannya dalam Tetapan, Pencetak dan pengimbas.</translation>
         </message>
     </context>
     <context>
@@ -499,113 +499,113 @@
         <name>InstallCard</name>
         <message numerus="yes">
             <source>Installing %n things</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>Memasang %n perkara</numerusform>
             </translation>
         </message>
         <message>
             <source>Downloading %1</source>
-            <translation type="unfinished" />
+            <translation>Memuat turun %1</translation>
         </message>
         <message>
             <source>Setting up %1</source>
-            <translation type="unfinished" />
+            <translation>Menyediakan %1</translation>
         </message>
         <message>
             <source>%1's installer is asking something</source>
-            <translation type="unfinished" />
+            <translation>Pemasang %1 sedang bertanya sesuatu</translation>
         </message>
         <message>
             <source>%1 needs your password to carry on</source>
-            <translation type="unfinished" />
+            <translation>%1 memerlukan kata laluan anda untuk meneruskan</translation>
         </message>
         <message>
             <source>%1 is ready</source>
-            <translation type="unfinished" />
+            <translation>%1 sudah sedia</translation>
         </message>
         <message>
             <source>%1 couldn't be installed</source>
-            <translation type="unfinished" />
+            <translation>%1 tidak dapat dipasang</translation>
         </message>
         <message>
             <source>Installing %1</source>
-            <translation type="unfinished" />
+            <translation>Memasang %1</translation>
         </message>
         <message>
             <source>Answer in the box below. It carries on as soon as you do.</source>
-            <translation type="unfinished" />
+            <translation>Jawab dalam kotak di bawah. Pemasangan diteruskan sebaik sahaja anda menjawab.</translation>
         </message>
         <message>
             <source>It has stopped until you answer.</source>
-            <translation type="unfinished" />
+            <translation>Pemasangan berhenti sehingga anda menjawab.</translation>
         </message>
         <message>
             <source>It is about to change system files.</source>
-            <translation type="unfinished" />
+            <translation>Ia akan mengubah fail sistem.</translation>
         </message>
         <message>
             <source>You can find it in the Start menu.</source>
-            <translation type="unfinished" />
+            <translation>Anda boleh menemuinya dalam menu Mula.</translation>
         </message>
         <message>
             <source>Waiting for you</source>
-            <translation type="unfinished" />
+            <translation>Menunggu anda</translation>
         </message>
         <message>
             <source>Waiting for %1 to finish</source>
-            <translation type="unfinished" />
+            <translation>Menunggu %1 selesai</translation>
         </message>
         <message>
             <source>Waiting for another install to finish</source>
-            <translation type="unfinished" />
+            <translation>Menunggu pemasangan lain selesai</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation type="unfinished" />
+            <translation>Seterusnya</translation>
         </message>
         <message>
             <source>Type your answer</source>
-            <translation type="unfinished" />
+            <translation>Taip jawapan anda</translation>
         </message>
         <message>
             <source>Send</source>
-            <translation type="unfinished" />
+            <translation>Hantar</translation>
         </message>
         <message>
             <source>Show details</source>
-            <translation type="unfinished" />
+            <translation>Tunjukkan butiran</translation>
         </message>
         <message>
             <source>Hide details</source>
-            <translation type="unfinished">Sembunyikan butiran</translation>
+            <translation>Sembunyikan butiran</translation>
         </message>
         <message>
             <source>Copy</source>
-            <translation type="unfinished" />
+            <translation>Salin</translation>
         </message>
         <message>
             <source>Hide</source>
-            <translation type="unfinished">Sembunyikan</translation>
+            <translation>Sembunyikan</translation>
         </message>
         <message>
             <source>Answer</source>
-            <translation type="unfinished" />
+            <translation>Jawab</translation>
         </message>
         <message>
             <source>Enter password</source>
-            <translation type="unfinished" />
+            <translation>Masukkan kata laluan</translation>
         </message>
         <message>
             <source>Close</source>
-            <translation type="unfinished" />
+            <translation>Tutup</translation>
         </message>
         <message>
             <source>Open</source>
-            <translation type="unfinished">Buka</translation>
+            <translation>Buka</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished" />
+            <translation>Cuba lagi</translation>
         </message>
     </context>
     <context>

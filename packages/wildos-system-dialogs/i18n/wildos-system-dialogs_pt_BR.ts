@@ -77,74 +77,74 @@
         </message>
         <message>
             <source>Approve on your phone, touch the fingerprint reader, or type your password.</source>
-            <translation type="unfinished" />
+            <translation>Aprove no seu telefone, toque no leitor de impressão digital ou digite sua senha.</translation>
         </message>
         <message>
             <source>Approve on your phone, or type your password.</source>
-            <translation type="unfinished" />
+            <translation>Aprove no seu telefone ou digite sua senha.</translation>
         </message>
         <message>
             <source>Not approved on your phone. You can still type your password.</source>
-            <translation type="unfinished" />
+            <translation>Não aprovado no seu telefone. Você ainda pode digitar sua senha.</translation>
         </message>
         <message>
             <source>Approve on your phone</source>
-            <translation type="unfinished" />
+            <translation>Aprove no seu telefone</translation>
         </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
         <message>
             <source>Choose what to do with memory cards.</source>
-            <translation type="unfinished" />
+            <translation>Escolha o que fazer com cartões de memória.</translation>
         </message>
         <message>
             <source>Choose what to do with this device.</source>
-            <translation type="unfinished" />
+            <translation>Escolha o que fazer com este dispositivo.</translation>
         </message>
         <message>
             <source>Choose what to do with removable drives.</source>
-            <translation type="unfinished" />
+            <translation>Escolha o que fazer com unidades removíveis.</translation>
         </message>
         <message>
             <source>Import photos and videos</source>
-            <translation type="unfinished" />
+            <translation>Importar fotos e vídeos</translation>
         </message>
         <message>
             <source>Copy them to your Pictures folder</source>
-            <translation type="unfinished" />
+            <translation>Copiar para a sua pasta Imagens</translation>
         </message>
         <message>
             <source>Open device to view files</source>
-            <translation type="unfinished" />
+            <translation>Abrir dispositivo para exibir arquivos</translation>
         </message>
         <message>
             <source>Open folder to view files</source>
-            <translation type="unfinished" />
+            <translation>Abrir pasta para exibir arquivos</translation>
         </message>
         <message>
             <source>Files</source>
-            <translation type="unfinished" />
+            <translation>Arquivos</translation>
         </message>
         <message>
             <source>Take no action</source>
-            <translation type="unfinished" />
+            <translation>Não realizar nenhuma ação</translation>
         </message>
         <message>
             <source>Always do this for memory cards</source>
-            <translation type="unfinished" />
+            <translation>Sempre fazer isso para cartões de memória</translation>
         </message>
         <message>
             <source>Always do this for phones and cameras</source>
-            <translation type="unfinished" />
+            <translation>Sempre fazer isso para telefones e câmeras</translation>
         </message>
         <message>
             <source>Always do this for removable drives</source>
-            <translation type="unfinished" />
+            <translation>Sempre fazer isso para unidades removíveis</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished">Cancelar</translation>
+            <translation>Cancelar</translation>
         </message>
     </context>
     <context>
@@ -207,11 +207,11 @@
         </message>
         <message>
             <source>Battery very low: %1%</source>
-            <translation type="unfinished" />
+            <translation>Bateria muito fraca: %1%</translation>
         </message>
         <message>
             <source>You're running on reserve power. Plug in now, or save your work before the battery runs out.</source>
-            <translation type="unfinished" />
+            <translation>Você está usando a energia de reserva. Conecte na tomada agora ou salve seu trabalho antes que a bateria acabe.</translation>
         </message>
     </context>
     <context>
@@ -265,111 +265,111 @@
         <name>Devices</name>
         <message>
             <source>USB drive</source>
-            <translation type="unfinished" />
+            <translation>Unidade USB</translation>
         </message>
         <message>
             <source>GB</source>
-            <translation type="unfinished" />
+            <translation>GB</translation>
         </message>
         <message>
             <source>TB</source>
-            <translation type="unfinished" />
+            <translation>TB</translation>
         </message>
         <message>
             <source>%1 %2 drive</source>
-            <translation type="unfinished" />
+            <translation>Unidade de %1 %2</translation>
         </message>
         <message>
             <source>Phone or camera</source>
-            <translation type="unfinished" />
+            <translation>Telefone ou câmera</translation>
         </message>
         <message>
             <source>Setting up a device</source>
-            <translation type="unfinished" />
+            <translation>Configurando um dispositivo</translation>
         </message>
         <message>
             <source>Setting up %1</source>
-            <translation type="unfinished" />
+            <translation>Configurando %1</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
-            <translation type="unfinished" />
+            <translation>Isso leva alguns segundos.</translation>
         </message>
         <message>
             <source>Your device is ready</source>
-            <translation type="unfinished" />
+            <translation>Seu dispositivo está pronto</translation>
         </message>
         <message>
             <source>%1 is ready</source>
-            <translation type="unfinished" />
+            <translation>%1 está pronto</translation>
         </message>
         <message>
             <source>It's set up and ready to go.</source>
-            <translation type="unfinished" />
+            <translation>Ele está configurado e pronto para usar.</translation>
         </message>
         <message>
             <source>Your device might not work</source>
-            <translation type="unfinished" />
+            <translation>Seu dispositivo pode não funcionar</translation>
         </message>
         <message>
             <source>%1 might not work</source>
-            <translation type="unfinished" />
+            <translation>%1 pode não funcionar</translation>
         </message>
         <message>
             <source>Wild OS couldn't find a driver for it.</source>
-            <translation type="unfinished" />
+            <translation>O Wild OS não encontrou um driver para ele.</translation>
         </message>
         <message>
             <source>Select to choose what happens with memory cards.</source>
-            <translation type="unfinished" />
+            <translation>Selecione para escolher o que acontece com cartões de memória.</translation>
         </message>
         <message>
             <source>Select to choose what happens with this device.</source>
-            <translation type="unfinished" />
+            <translation>Selecione para escolher o que acontece com este dispositivo.</translation>
         </message>
         <message>
             <source>Select to choose what happens with removable drives.</source>
-            <translation type="unfinished" />
+            <translation>Selecione para escolher o que acontece com unidades removíveis.</translation>
         </message>
         <message>
             <source>Choose</source>
-            <translation type="unfinished" />
+            <translation>Escolher</translation>
         </message>
         <message>
             <source>%1 couldn't be opened</source>
-            <translation type="unfinished" />
+            <translation>Não foi possível abrir %1</translation>
         </message>
         <message>
             <source>Try unplugging it and plugging it back in.</source>
-            <translation type="unfinished" />
+            <translation>Tente desconectar e conectar novamente.</translation>
         </message>
         <message>
             <source>AutoPlay</source>
-            <translation type="unfinished" />
+            <translation>Reprodução Automática</translation>
         </message>
         <message>
             <source>Getting its driver. This takes a minute or two.</source>
-            <translation type="unfinished" />
+            <translation>Obtendo o driver. Isso leva um ou dois minutos.</translation>
         </message>
         <message>
             <source>%1 couldn't be set up</source>
-            <translation type="unfinished" />
+            <translation>Não foi possível configurar %1</translation>
         </message>
         <message>
             <source>Wild OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in.</source>
-            <translation type="unfinished" />
+            <translation>O Wild OS não conseguiu baixar o driver. Verifique se você está online, desconecte a impressora e conecte novamente.</translation>
         </message>
         <message>
             <source>It's set up and ready to print.</source>
-            <translation type="unfinished" />
+            <translation>A impressora está configurada e pronta para imprimir.</translation>
         </message>
         <message>
             <source>%1 has its driver</source>
-            <translation type="unfinished" />
+            <translation>%1 já tem o driver</translation>
         </message>
         <message>
             <source>Finish setting it up in Settings, Printers and scanners.</source>
-            <translation type="unfinished" />
+            <translation>Termine de configurar em Configurações, Impressoras e scanners.</translation>
         </message>
     </context>
     <context>
@@ -499,114 +499,114 @@
         <name>InstallCard</name>
         <message numerus="yes">
             <source>Installing %n things</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Instalando %n item</numerusform>
+                <numerusform>Instalando %n itens</numerusform>
             </translation>
         </message>
         <message>
             <source>Downloading %1</source>
-            <translation type="unfinished" />
+            <translation>Baixando %1</translation>
         </message>
         <message>
             <source>Setting up %1</source>
-            <translation type="unfinished" />
+            <translation>Configurando %1</translation>
         </message>
         <message>
             <source>%1's installer is asking something</source>
-            <translation type="unfinished" />
+            <translation>O instalador do %1 está perguntando algo</translation>
         </message>
         <message>
             <source>%1 needs your password to carry on</source>
-            <translation type="unfinished" />
+            <translation>%1 precisa da sua senha para continuar</translation>
         </message>
         <message>
             <source>%1 is ready</source>
-            <translation type="unfinished" />
+            <translation>%1 está pronto</translation>
         </message>
         <message>
             <source>%1 couldn't be installed</source>
-            <translation type="unfinished" />
+            <translation>Não foi possível instalar %1</translation>
         </message>
         <message>
             <source>Installing %1</source>
-            <translation type="unfinished" />
+            <translation>Instalando %1</translation>
         </message>
         <message>
             <source>Answer in the box below. It carries on as soon as you do.</source>
-            <translation type="unfinished" />
+            <translation>Responda na caixa abaixo. A instalação continua assim que você responder.</translation>
         </message>
         <message>
             <source>It has stopped until you answer.</source>
-            <translation type="unfinished" />
+            <translation>A instalação está parada até você responder.</translation>
         </message>
         <message>
             <source>It is about to change system files.</source>
-            <translation type="unfinished" />
+            <translation>Ele está prestes a alterar arquivos do sistema.</translation>
         </message>
         <message>
             <source>You can find it in the Start menu.</source>
-            <translation type="unfinished" />
+            <translation>Você pode encontrá-lo no menu Iniciar.</translation>
         </message>
         <message>
             <source>Waiting for you</source>
-            <translation type="unfinished" />
+            <translation>Aguardando você</translation>
         </message>
         <message>
             <source>Waiting for %1 to finish</source>
-            <translation type="unfinished" />
+            <translation>Aguardando %1 terminar</translation>
         </message>
         <message>
             <source>Waiting for another install to finish</source>
-            <translation type="unfinished" />
+            <translation>Aguardando outra instalação terminar</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation type="unfinished" />
+            <translation>Próximo</translation>
         </message>
         <message>
             <source>Type your answer</source>
-            <translation type="unfinished" />
+            <translation>Digite sua resposta</translation>
         </message>
         <message>
             <source>Send</source>
-            <translation type="unfinished" />
+            <translation>Enviar</translation>
         </message>
         <message>
             <source>Show details</source>
-            <translation type="unfinished" />
+            <translation>Mostrar detalhes</translation>
         </message>
         <message>
             <source>Hide details</source>
-            <translation type="unfinished">Ocultar detalhes</translation>
+            <translation>Ocultar detalhes</translation>
         </message>
         <message>
             <source>Copy</source>
-            <translation type="unfinished" />
+            <translation>Copiar</translation>
         </message>
         <message>
             <source>Hide</source>
-            <translation type="unfinished">Ocultar</translation>
+            <translation>Ocultar</translation>
         </message>
         <message>
             <source>Answer</source>
-            <translation type="unfinished" />
+            <translation>Responder</translation>
         </message>
         <message>
             <source>Enter password</source>
-            <translation type="unfinished" />
+            <translation>Digitar senha</translation>
         </message>
         <message>
             <source>Close</source>
-            <translation type="unfinished" />
+            <translation>Fechar</translation>
         </message>
         <message>
             <source>Open</source>
-            <translation type="unfinished">Aberta</translation>
+            <translation>Abrir</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished" />
+            <translation>Tentar novamente</translation>
         </message>
     </context>
     <context>

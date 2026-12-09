@@ -77,74 +77,74 @@
         </message>
         <message>
             <source>Approve on your phone, touch the fingerprint reader, or type your password.</source>
-            <translation type="unfinished" />
+            <translation>スマートフォンで承認するか、指紋リーダーに触れるか、パスワードを入力してください。</translation>
         </message>
         <message>
             <source>Approve on your phone, or type your password.</source>
-            <translation type="unfinished" />
+            <translation>スマートフォンで承認するか、パスワードを入力してください。</translation>
         </message>
         <message>
             <source>Not approved on your phone. You can still type your password.</source>
-            <translation type="unfinished" />
+            <translation>スマートフォンで承認されませんでした。パスワードを入力することもできます。</translation>
         </message>
         <message>
             <source>Approve on your phone</source>
-            <translation type="unfinished" />
+            <translation>スマートフォンで承認</translation>
         </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
         <message>
             <source>Choose what to do with memory cards.</source>
-            <translation type="unfinished" />
+            <translation>メモリ カードに対して行う操作を選んでください。</translation>
         </message>
         <message>
             <source>Choose what to do with this device.</source>
-            <translation type="unfinished" />
+            <translation>このデバイスに対して行う操作を選んでください。</translation>
         </message>
         <message>
             <source>Choose what to do with removable drives.</source>
-            <translation type="unfinished" />
+            <translation>リムーバブル ドライブに対して行う操作を選んでください。</translation>
         </message>
         <message>
             <source>Import photos and videos</source>
-            <translation type="unfinished" />
+            <translation>写真と動画をインポートする</translation>
         </message>
         <message>
             <source>Copy them to your Pictures folder</source>
-            <translation type="unfinished" />
+            <translation>[ピクチャ] フォルダーにコピーする</translation>
         </message>
         <message>
             <source>Open device to view files</source>
-            <translation type="unfinished" />
+            <translation>デバイスを開いてファイルを表示する</translation>
         </message>
         <message>
             <source>Open folder to view files</source>
-            <translation type="unfinished" />
+            <translation>フォルダーを開いてファイルを表示する</translation>
         </message>
         <message>
             <source>Files</source>
-            <translation type="unfinished" />
+            <translation>ファイル</translation>
         </message>
         <message>
             <source>Take no action</source>
-            <translation type="unfinished" />
+            <translation>何もしない</translation>
         </message>
         <message>
             <source>Always do this for memory cards</source>
-            <translation type="unfinished" />
+            <translation>メモリ カードに対して常にこれを行う</translation>
         </message>
         <message>
             <source>Always do this for phones and cameras</source>
-            <translation type="unfinished" />
+            <translation>スマートフォンとカメラに対して常にこれを行う</translation>
         </message>
         <message>
             <source>Always do this for removable drives</source>
-            <translation type="unfinished" />
+            <translation>リムーバブル ドライブに対して常にこれを行う</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished">キャンセル</translation>
+            <translation>キャンセル</translation>
         </message>
     </context>
     <context>
@@ -207,11 +207,11 @@
         </message>
         <message>
             <source>Battery very low: %1%</source>
-            <translation type="unfinished" />
+            <translation>バッテリー残量がごくわずかです: %1%</translation>
         </message>
         <message>
             <source>You're running on reserve power. Plug in now, or save your work before the battery runs out.</source>
-            <translation type="unfinished" />
+            <translation>予備電源で動作しています。今すぐ電源に接続するか、バッテリーが切れる前に作業内容を保存してください。</translation>
         </message>
     </context>
     <context>
@@ -265,111 +265,111 @@
         <name>Devices</name>
         <message>
             <source>USB drive</source>
-            <translation type="unfinished" />
+            <translation>USB ドライブ</translation>
         </message>
         <message>
             <source>GB</source>
-            <translation type="unfinished" />
+            <translation>GB</translation>
         </message>
         <message>
             <source>TB</source>
-            <translation type="unfinished" />
+            <translation>TB</translation>
         </message>
         <message>
             <source>%1 %2 drive</source>
-            <translation type="unfinished" />
+            <translation>%1 %2 ドライブ</translation>
         </message>
         <message>
             <source>Phone or camera</source>
-            <translation type="unfinished" />
+            <translation>スマートフォンまたはカメラ</translation>
         </message>
         <message>
             <source>Setting up a device</source>
-            <translation type="unfinished" />
+            <translation>デバイスをセットアップしています</translation>
         </message>
         <message>
             <source>Setting up %1</source>
-            <translation type="unfinished" />
+            <translation>%1 をセットアップしています</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
-            <translation type="unfinished" />
+            <translation>数秒かかります。</translation>
         </message>
         <message>
             <source>Your device is ready</source>
-            <translation type="unfinished" />
+            <translation>デバイスの準備ができました</translation>
         </message>
         <message>
             <source>%1 is ready</source>
-            <translation type="unfinished" />
+            <translation>%1 の準備ができました</translation>
         </message>
         <message>
             <source>It's set up and ready to go.</source>
-            <translation type="unfinished" />
+            <translation>セットアップが完了し、使用できます。</translation>
         </message>
         <message>
             <source>Your device might not work</source>
-            <translation type="unfinished" />
+            <translation>デバイスが動作しない可能性があります</translation>
         </message>
         <message>
             <source>%1 might not work</source>
-            <translation type="unfinished" />
+            <translation>%1 が動作しない可能性があります</translation>
         </message>
         <message>
             <source>Wild OS couldn't find a driver for it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS はこのデバイスのドライバーを見つけられませんでした。</translation>
         </message>
         <message>
             <source>Select to choose what happens with memory cards.</source>
-            <translation type="unfinished" />
+            <translation>選択して、メモリ カードに対して行う操作を選んでください。</translation>
         </message>
         <message>
             <source>Select to choose what happens with this device.</source>
-            <translation type="unfinished" />
+            <translation>選択して、このデバイスに対して行う操作を選んでください。</translation>
         </message>
         <message>
             <source>Select to choose what happens with removable drives.</source>
-            <translation type="unfinished" />
+            <translation>選択して、リムーバブル ドライブに対して行う操作を選んでください。</translation>
         </message>
         <message>
             <source>Choose</source>
-            <translation type="unfinished" />
+            <translation>選択</translation>
         </message>
         <message>
             <source>%1 couldn't be opened</source>
-            <translation type="unfinished" />
+            <translation>%1 を開けませんでした</translation>
         </message>
         <message>
             <source>Try unplugging it and plugging it back in.</source>
-            <translation type="unfinished" />
+            <translation>いったん取り外して、もう一度接続してみてください。</translation>
         </message>
         <message>
             <source>AutoPlay</source>
-            <translation type="unfinished" />
+            <translation>自動再生</translation>
         </message>
         <message>
             <source>Getting its driver. This takes a minute or two.</source>
-            <translation type="unfinished" />
+            <translation>ドライバーを取得しています。1、2 分かかります。</translation>
         </message>
         <message>
             <source>%1 couldn't be set up</source>
-            <translation type="unfinished" />
+            <translation>%1 をセットアップできませんでした</translation>
         </message>
         <message>
             <source>Wild OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS はドライバーをダウンロードできませんでした。インターネットに接続されていることを確認してから、プリンターを取り外してもう一度接続してください。</translation>
         </message>
         <message>
             <source>It's set up and ready to print.</source>
-            <translation type="unfinished" />
+            <translation>セットアップが完了し、印刷できます。</translation>
         </message>
         <message>
             <source>%1 has its driver</source>
-            <translation type="unfinished" />
+            <translation>%1 のドライバーを取得しました</translation>
         </message>
         <message>
             <source>Finish setting it up in Settings, Printers and scanners.</source>
-            <translation type="unfinished" />
+            <translation>設定の [プリンターとスキャナー] でセットアップを完了してください。</translation>
         </message>
     </context>
     <context>
@@ -499,113 +499,113 @@
         <name>InstallCard</name>
         <message numerus="yes">
             <source>Installing %n things</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>%n 個の項目をインストールしています</numerusform>
             </translation>
         </message>
         <message>
             <source>Downloading %1</source>
-            <translation type="unfinished" />
+            <translation>%1 をダウンロードしています</translation>
         </message>
         <message>
             <source>Setting up %1</source>
-            <translation type="unfinished" />
+            <translation>%1 をセットアップしています</translation>
         </message>
         <message>
             <source>%1's installer is asking something</source>
-            <translation type="unfinished" />
+            <translation>%1 のインストーラーが質問しています</translation>
         </message>
         <message>
             <source>%1 needs your password to carry on</source>
-            <translation type="unfinished" />
+            <translation>%1 を続行するにはパスワードが必要です</translation>
         </message>
         <message>
             <source>%1 is ready</source>
-            <translation type="unfinished" />
+            <translation>%1 の準備ができました</translation>
         </message>
         <message>
             <source>%1 couldn't be installed</source>
-            <translation type="unfinished" />
+            <translation>%1 をインストールできませんでした</translation>
         </message>
         <message>
             <source>Installing %1</source>
-            <translation type="unfinished" />
+            <translation>%1 をインストールしています</translation>
         </message>
         <message>
             <source>Answer in the box below. It carries on as soon as you do.</source>
-            <translation type="unfinished" />
+            <translation>下のボックスで回答してください。回答するとすぐに続行します。</translation>
         </message>
         <message>
             <source>It has stopped until you answer.</source>
-            <translation type="unfinished" />
+            <translation>回答するまで停止しています。</translation>
         </message>
         <message>
             <source>It is about to change system files.</source>
-            <translation type="unfinished" />
+            <translation>システム ファイルを変更しようとしています。</translation>
         </message>
         <message>
             <source>You can find it in the Start menu.</source>
-            <translation type="unfinished" />
+            <translation>スタート メニューにあります。</translation>
         </message>
         <message>
             <source>Waiting for you</source>
-            <translation type="unfinished" />
+            <translation>操作を待っています</translation>
         </message>
         <message>
             <source>Waiting for %1 to finish</source>
-            <translation type="unfinished" />
+            <translation>%1 の完了を待っています</translation>
         </message>
         <message>
             <source>Waiting for another install to finish</source>
-            <translation type="unfinished" />
+            <translation>別のインストールの完了を待っています</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation type="unfinished" />
+            <translation>次に実行</translation>
         </message>
         <message>
             <source>Type your answer</source>
-            <translation type="unfinished" />
+            <translation>回答を入力</translation>
         </message>
         <message>
             <source>Send</source>
-            <translation type="unfinished" />
+            <translation>送信</translation>
         </message>
         <message>
             <source>Show details</source>
-            <translation type="unfinished" />
+            <translation>詳細を表示</translation>
         </message>
         <message>
             <source>Hide details</source>
-            <translation type="unfinished">詳細を非表示</translation>
+            <translation>詳細を非表示</translation>
         </message>
         <message>
             <source>Copy</source>
-            <translation type="unfinished" />
+            <translation>コピー</translation>
         </message>
         <message>
             <source>Hide</source>
-            <translation type="unfinished">非表示</translation>
+            <translation>非表示</translation>
         </message>
         <message>
             <source>Answer</source>
-            <translation type="unfinished" />
+            <translation>回答</translation>
         </message>
         <message>
             <source>Enter password</source>
-            <translation type="unfinished" />
+            <translation>パスワードを入力</translation>
         </message>
         <message>
             <source>Close</source>
-            <translation type="unfinished" />
+            <translation>閉じる</translation>
         </message>
         <message>
             <source>Open</source>
-            <translation type="unfinished">オープン</translation>
+            <translation>開く</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished" />
+            <translation>再試行</translation>
         </message>
     </context>
     <context>

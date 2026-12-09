@@ -77,74 +77,74 @@
         </message>
         <message>
             <source>Approve on your phone, touch the fingerprint reader, or type your password.</source>
-            <translation type="unfinished" />
+            <translation>อนุมัติบนโทรศัพท์ แตะเครื่องอ่านลายนิ้วมือ หรือพิมพ์รหัสผ่านของคุณ</translation>
         </message>
         <message>
             <source>Approve on your phone, or type your password.</source>
-            <translation type="unfinished" />
+            <translation>อนุมัติบนโทรศัพท์ หรือพิมพ์รหัสผ่านของคุณ</translation>
         </message>
         <message>
             <source>Not approved on your phone. You can still type your password.</source>
-            <translation type="unfinished" />
+            <translation>ไม่ได้รับการอนุมัติบนโทรศัพท์ คุณยังพิมพ์รหัสผ่านได้</translation>
         </message>
         <message>
             <source>Approve on your phone</source>
-            <translation type="unfinished" />
+            <translation>อนุมัติบนโทรศัพท์</translation>
         </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
         <message>
             <source>Choose what to do with memory cards.</source>
-            <translation type="unfinished" />
+            <translation>เลือกสิ่งที่จะทำกับการ์ดหน่วยความจำ</translation>
         </message>
         <message>
             <source>Choose what to do with this device.</source>
-            <translation type="unfinished" />
+            <translation>เลือกสิ่งที่จะทำกับอุปกรณ์นี้</translation>
         </message>
         <message>
             <source>Choose what to do with removable drives.</source>
-            <translation type="unfinished" />
+            <translation>เลือกสิ่งที่จะทำกับไดรฟ์แบบถอดได้</translation>
         </message>
         <message>
             <source>Import photos and videos</source>
-            <translation type="unfinished" />
+            <translation>นำเข้ารูปภาพและวิดีโอ</translation>
         </message>
         <message>
             <source>Copy them to your Pictures folder</source>
-            <translation type="unfinished" />
+            <translation>คัดลอกไปยังโฟลเดอร์รูปภาพของคุณ</translation>
         </message>
         <message>
             <source>Open device to view files</source>
-            <translation type="unfinished" />
+            <translation>เปิดอุปกรณ์เพื่อดูไฟล์</translation>
         </message>
         <message>
             <source>Open folder to view files</source>
-            <translation type="unfinished" />
+            <translation>เปิดโฟลเดอร์เพื่อดูไฟล์</translation>
         </message>
         <message>
             <source>Files</source>
-            <translation type="unfinished" />
+            <translation>ไฟล์</translation>
         </message>
         <message>
             <source>Take no action</source>
-            <translation type="unfinished" />
+            <translation>ไม่ต้องดำเนินการใดๆ</translation>
         </message>
         <message>
             <source>Always do this for memory cards</source>
-            <translation type="unfinished" />
+            <translation>ทำสิ่งนี้เสมอสำหรับการ์ดหน่วยความจำ</translation>
         </message>
         <message>
             <source>Always do this for phones and cameras</source>
-            <translation type="unfinished" />
+            <translation>ทำสิ่งนี้เสมอสำหรับโทรศัพท์และกล้อง</translation>
         </message>
         <message>
             <source>Always do this for removable drives</source>
-            <translation type="unfinished" />
+            <translation>ทำสิ่งนี้เสมอสำหรับไดรฟ์แบบถอดได้</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished">ยกเลิก</translation>
+            <translation>ยกเลิก</translation>
         </message>
     </context>
     <context>
@@ -207,11 +207,11 @@
         </message>
         <message>
             <source>Battery very low: %1%</source>
-            <translation type="unfinished" />
+            <translation>แบตเตอรี่เหลือน้อยมาก: %1%</translation>
         </message>
         <message>
             <source>You're running on reserve power. Plug in now, or save your work before the battery runs out.</source>
-            <translation type="unfinished" />
+            <translation>คุณกำลังใช้พลังงานสำรอง เสียบปลั๊กตอนนี้ หรือบันทึกงานของคุณก่อนแบตเตอรี่หมด</translation>
         </message>
     </context>
     <context>
@@ -265,111 +265,111 @@
         <name>Devices</name>
         <message>
             <source>USB drive</source>
-            <translation type="unfinished" />
+            <translation>ไดรฟ์ USB</translation>
         </message>
         <message>
             <source>GB</source>
-            <translation type="unfinished" />
+            <translation>GB</translation>
         </message>
         <message>
             <source>TB</source>
-            <translation type="unfinished" />
+            <translation>TB</translation>
         </message>
         <message>
             <source>%1 %2 drive</source>
-            <translation type="unfinished" />
+            <translation>ไดรฟ์ %1 %2</translation>
         </message>
         <message>
             <source>Phone or camera</source>
-            <translation type="unfinished" />
+            <translation>โทรศัพท์หรือกล้อง</translation>
         </message>
         <message>
             <source>Setting up a device</source>
-            <translation type="unfinished" />
+            <translation>กำลังตั้งค่าอุปกรณ์</translation>
         </message>
         <message>
             <source>Setting up %1</source>
-            <translation type="unfinished" />
+            <translation>กำลังตั้งค่า %1</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
-            <translation type="unfinished" />
+            <translation>ใช้เวลาเพียงไม่กี่วินาที</translation>
         </message>
         <message>
             <source>Your device is ready</source>
-            <translation type="unfinished" />
+            <translation>อุปกรณ์ของคุณพร้อมใช้งานแล้ว</translation>
         </message>
         <message>
             <source>%1 is ready</source>
-            <translation type="unfinished" />
+            <translation>%1 พร้อมใช้งานแล้ว</translation>
         </message>
         <message>
             <source>It's set up and ready to go.</source>
-            <translation type="unfinished" />
+            <translation>ตั้งค่าเสร็จแล้วและพร้อมใช้งาน</translation>
         </message>
         <message>
             <source>Your device might not work</source>
-            <translation type="unfinished" />
+            <translation>อุปกรณ์ของคุณอาจไม่ทำงาน</translation>
         </message>
         <message>
             <source>%1 might not work</source>
-            <translation type="unfinished" />
+            <translation>%1 อาจไม่ทำงาน</translation>
         </message>
         <message>
             <source>Wild OS couldn't find a driver for it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS ไม่พบไดรเวอร์สำหรับอุปกรณ์นี้</translation>
         </message>
         <message>
             <source>Select to choose what happens with memory cards.</source>
-            <translation type="unfinished" />
+            <translation>เลือกเพื่อกำหนดสิ่งที่จะเกิดขึ้นกับการ์ดหน่วยความจำ</translation>
         </message>
         <message>
             <source>Select to choose what happens with this device.</source>
-            <translation type="unfinished" />
+            <translation>เลือกเพื่อกำหนดสิ่งที่จะเกิดขึ้นกับอุปกรณ์นี้</translation>
         </message>
         <message>
             <source>Select to choose what happens with removable drives.</source>
-            <translation type="unfinished" />
+            <translation>เลือกเพื่อกำหนดสิ่งที่จะเกิดขึ้นกับไดรฟ์แบบถอดได้</translation>
         </message>
         <message>
             <source>Choose</source>
-            <translation type="unfinished" />
+            <translation>เลือก</translation>
         </message>
         <message>
             <source>%1 couldn't be opened</source>
-            <translation type="unfinished" />
+            <translation>ไม่สามารถเปิด %1 ได้</translation>
         </message>
         <message>
             <source>Try unplugging it and plugging it back in.</source>
-            <translation type="unfinished" />
+            <translation>ลองถอดออกแล้วเสียบกลับเข้าไปใหม่</translation>
         </message>
         <message>
             <source>AutoPlay</source>
-            <translation type="unfinished" />
+            <translation>เล่นอัตโนมัติ</translation>
         </message>
         <message>
             <source>Getting its driver. This takes a minute or two.</source>
-            <translation type="unfinished" />
+            <translation>กำลังรับไดรเวอร์ ใช้เวลาหนึ่งถึงสองนาที</translation>
         </message>
         <message>
             <source>%1 couldn't be set up</source>
-            <translation type="unfinished" />
+            <translation>ไม่สามารถตั้งค่า %1 ได้</translation>
         </message>
         <message>
             <source>Wild OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS ดาวน์โหลดไดรเวอร์ไม่ได้ ตรวจสอบว่าคุณออนไลน์อยู่ จากนั้นถอดเครื่องพิมพ์แล้วเสียบกลับเข้าไปใหม่</translation>
         </message>
         <message>
             <source>It's set up and ready to print.</source>
-            <translation type="unfinished" />
+            <translation>ตั้งค่าเสร็จแล้วและพร้อมพิมพ์</translation>
         </message>
         <message>
             <source>%1 has its driver</source>
-            <translation type="unfinished" />
+            <translation>%1 ได้รับไดรเวอร์แล้ว</translation>
         </message>
         <message>
             <source>Finish setting it up in Settings, Printers and scanners.</source>
-            <translation type="unfinished" />
+            <translation>ตั้งค่าให้เสร็จได้ที่ การตั้งค่า &gt; เครื่องพิมพ์และสแกนเนอร์</translation>
         </message>
     </context>
     <context>
@@ -499,113 +499,113 @@
         <name>InstallCard</name>
         <message numerus="yes">
             <source>Installing %n things</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>กำลังติดตั้ง %n รายการ</numerusform>
             </translation>
         </message>
         <message>
             <source>Downloading %1</source>
-            <translation type="unfinished" />
+            <translation>กำลังดาวน์โหลด %1</translation>
         </message>
         <message>
             <source>Setting up %1</source>
-            <translation type="unfinished" />
+            <translation>กำลังตั้งค่า %1</translation>
         </message>
         <message>
             <source>%1's installer is asking something</source>
-            <translation type="unfinished" />
+            <translation>ตัวติดตั้งของ %1 มีคำถาม</translation>
         </message>
         <message>
             <source>%1 needs your password to carry on</source>
-            <translation type="unfinished" />
+            <translation>%1 ต้องใช้รหัสผ่านของคุณเพื่อดำเนินการต่อ</translation>
         </message>
         <message>
             <source>%1 is ready</source>
-            <translation type="unfinished" />
+            <translation>%1 พร้อมใช้งานแล้ว</translation>
         </message>
         <message>
             <source>%1 couldn't be installed</source>
-            <translation type="unfinished" />
+            <translation>ไม่สามารถติดตั้ง %1 ได้</translation>
         </message>
         <message>
             <source>Installing %1</source>
-            <translation type="unfinished" />
+            <translation>กำลังติดตั้ง %1</translation>
         </message>
         <message>
             <source>Answer in the box below. It carries on as soon as you do.</source>
-            <translation type="unfinished" />
+            <translation>ตอบในช่องด้านล่าง การติดตั้งจะดำเนินต่อทันทีที่คุณตอบ</translation>
         </message>
         <message>
             <source>It has stopped until you answer.</source>
-            <translation type="unfinished" />
+            <translation>หยุดไว้จนกว่าคุณจะตอบ</translation>
         </message>
         <message>
             <source>It is about to change system files.</source>
-            <translation type="unfinished" />
+            <translation>กำลังจะเปลี่ยนแปลงไฟล์ระบบ</translation>
         </message>
         <message>
             <source>You can find it in the Start menu.</source>
-            <translation type="unfinished" />
+            <translation>คุณจะพบแอปนี้ได้ในเมนูเริ่ม</translation>
         </message>
         <message>
             <source>Waiting for you</source>
-            <translation type="unfinished" />
+            <translation>รอคุณอยู่</translation>
         </message>
         <message>
             <source>Waiting for %1 to finish</source>
-            <translation type="unfinished" />
+            <translation>กำลังรอให้ %1 เสร็จ</translation>
         </message>
         <message>
             <source>Waiting for another install to finish</source>
-            <translation type="unfinished" />
+            <translation>กำลังรอให้การติดตั้งอื่นเสร็จ</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation type="unfinished" />
+            <translation>ถัดไป</translation>
         </message>
         <message>
             <source>Type your answer</source>
-            <translation type="unfinished" />
+            <translation>พิมพ์คำตอบของคุณ</translation>
         </message>
         <message>
             <source>Send</source>
-            <translation type="unfinished" />
+            <translation>ส่ง</translation>
         </message>
         <message>
             <source>Show details</source>
-            <translation type="unfinished" />
+            <translation>แสดงรายละเอียด</translation>
         </message>
         <message>
             <source>Hide details</source>
-            <translation type="unfinished">ซ่อนรายละเอียด</translation>
+            <translation>ซ่อนรายละเอียด</translation>
         </message>
         <message>
             <source>Copy</source>
-            <translation type="unfinished" />
+            <translation>คัดลอก</translation>
         </message>
         <message>
             <source>Hide</source>
-            <translation type="unfinished">ซ่อน</translation>
+            <translation>ซ่อน</translation>
         </message>
         <message>
             <source>Answer</source>
-            <translation type="unfinished" />
+            <translation>ตอบ</translation>
         </message>
         <message>
             <source>Enter password</source>
-            <translation type="unfinished" />
+            <translation>ใส่รหัสผ่าน</translation>
         </message>
         <message>
             <source>Close</source>
-            <translation type="unfinished" />
+            <translation>ปิด</translation>
         </message>
         <message>
             <source>Open</source>
-            <translation type="unfinished">เปิด</translation>
+            <translation>เปิด</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished" />
+            <translation>ลองอีกครั้ง</translation>
         </message>
     </context>
     <context>

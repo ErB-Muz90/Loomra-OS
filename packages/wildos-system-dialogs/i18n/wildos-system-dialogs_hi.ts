@@ -77,74 +77,74 @@
         </message>
         <message>
             <source>Approve on your phone, touch the fingerprint reader, or type your password.</source>
-            <translation type="unfinished" />
+            <translation>अपने फ़ोन पर स्वीकृत करें, फ़िंगरप्रिंट रीडर को छुएँ, या अपना पासवर्ड टाइप करें।</translation>
         </message>
         <message>
             <source>Approve on your phone, or type your password.</source>
-            <translation type="unfinished" />
+            <translation>अपने फ़ोन पर स्वीकृत करें, या अपना पासवर्ड टाइप करें।</translation>
         </message>
         <message>
             <source>Not approved on your phone. You can still type your password.</source>
-            <translation type="unfinished" />
+            <translation>आपके फ़ोन पर स्वीकृत नहीं हुआ। आप फिर भी अपना पासवर्ड टाइप कर सकते हैं।</translation>
         </message>
         <message>
             <source>Approve on your phone</source>
-            <translation type="unfinished" />
+            <translation>अपने फ़ोन पर स्वीकृत करें</translation>
         </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
         <message>
             <source>Choose what to do with memory cards.</source>
-            <translation type="unfinished" />
+            <translation>चुनें कि मेमोरी कार्ड के साथ क्या करना है।</translation>
         </message>
         <message>
             <source>Choose what to do with this device.</source>
-            <translation type="unfinished" />
+            <translation>चुनें कि इस डिवाइस के साथ क्या करना है।</translation>
         </message>
         <message>
             <source>Choose what to do with removable drives.</source>
-            <translation type="unfinished" />
+            <translation>चुनें कि हटाने योग्य ड्राइव के साथ क्या करना है।</translation>
         </message>
         <message>
             <source>Import photos and videos</source>
-            <translation type="unfinished" />
+            <translation>फ़ोटो और वीडियो आयात करें</translation>
         </message>
         <message>
             <source>Copy them to your Pictures folder</source>
-            <translation type="unfinished" />
+            <translation>उन्हें अपने चित्र फ़ोल्डर में कॉपी करें</translation>
         </message>
         <message>
             <source>Open device to view files</source>
-            <translation type="unfinished" />
+            <translation>फ़ाइलें देखने के लिए डिवाइस खोलें</translation>
         </message>
         <message>
             <source>Open folder to view files</source>
-            <translation type="unfinished" />
+            <translation>फ़ाइलें देखने के लिए फ़ोल्डर खोलें</translation>
         </message>
         <message>
             <source>Files</source>
-            <translation type="unfinished" />
+            <translation>फ़ाइलें</translation>
         </message>
         <message>
             <source>Take no action</source>
-            <translation type="unfinished" />
+            <translation>कोई कार्रवाई न करें</translation>
         </message>
         <message>
             <source>Always do this for memory cards</source>
-            <translation type="unfinished" />
+            <translation>मेमोरी कार्ड के लिए हमेशा यही करें</translation>
         </message>
         <message>
             <source>Always do this for phones and cameras</source>
-            <translation type="unfinished" />
+            <translation>फ़ोन और कैमरों के लिए हमेशा यही करें</translation>
         </message>
         <message>
             <source>Always do this for removable drives</source>
-            <translation type="unfinished" />
+            <translation>हटाने योग्य ड्राइव के लिए हमेशा यही करें</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished">रद्द करें</translation>
+            <translation>रद्द करें</translation>
         </message>
     </context>
     <context>
@@ -207,11 +207,11 @@
         </message>
         <message>
             <source>Battery very low: %1%</source>
-            <translation type="unfinished" />
+            <translation>बैटरी बहुत कम है: %1%</translation>
         </message>
         <message>
             <source>You're running on reserve power. Plug in now, or save your work before the battery runs out.</source>
-            <translation type="unfinished" />
+            <translation>आप रिज़र्व पावर पर चल रहे हैं। अभी प्लग इन करें, या बैटरी खत्म होने से पहले अपना काम सहेज लें।</translation>
         </message>
     </context>
     <context>
@@ -265,111 +265,111 @@
         <name>Devices</name>
         <message>
             <source>USB drive</source>
-            <translation type="unfinished" />
+            <translation>USB ड्राइव</translation>
         </message>
         <message>
             <source>GB</source>
-            <translation type="unfinished" />
+            <translation>GB</translation>
         </message>
         <message>
             <source>TB</source>
-            <translation type="unfinished" />
+            <translation>TB</translation>
         </message>
         <message>
             <source>%1 %2 drive</source>
-            <translation type="unfinished" />
+            <translation>%1 %2 ड्राइव</translation>
         </message>
         <message>
             <source>Phone or camera</source>
-            <translation type="unfinished" />
+            <translation>फ़ोन या कैमरा</translation>
         </message>
         <message>
             <source>Setting up a device</source>
-            <translation type="unfinished" />
+            <translation>एक डिवाइस सेट अप हो रहा है</translation>
         </message>
         <message>
             <source>Setting up %1</source>
-            <translation type="unfinished" />
+            <translation>%1 सेट अप हो रहा है</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
-            <translation type="unfinished" />
+            <translation>इसमें कुछ सेकंड लगते हैं।</translation>
         </message>
         <message>
             <source>Your device is ready</source>
-            <translation type="unfinished" />
+            <translation>आपका डिवाइस तैयार है</translation>
         </message>
         <message>
             <source>%1 is ready</source>
-            <translation type="unfinished" />
+            <translation>%1 तैयार है</translation>
         </message>
         <message>
             <source>It's set up and ready to go.</source>
-            <translation type="unfinished" />
+            <translation>यह सेट अप हो गया है और उपयोग के लिए तैयार है।</translation>
         </message>
         <message>
             <source>Your device might not work</source>
-            <translation type="unfinished" />
+            <translation>आपका डिवाइस शायद काम न करे</translation>
         </message>
         <message>
             <source>%1 might not work</source>
-            <translation type="unfinished" />
+            <translation>%1 शायद काम न करे</translation>
         </message>
         <message>
             <source>Wild OS couldn't find a driver for it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS को इसके लिए ड्राइवर नहीं मिला।</translation>
         </message>
         <message>
             <source>Select to choose what happens with memory cards.</source>
-            <translation type="unfinished" />
+            <translation>मेमोरी कार्ड के साथ क्या होता है, यह चुनने के लिए चुनें।</translation>
         </message>
         <message>
             <source>Select to choose what happens with this device.</source>
-            <translation type="unfinished" />
+            <translation>इस डिवाइस के साथ क्या होता है, यह चुनने के लिए चुनें।</translation>
         </message>
         <message>
             <source>Select to choose what happens with removable drives.</source>
-            <translation type="unfinished" />
+            <translation>हटाने योग्य ड्राइव के साथ क्या होता है, यह चुनने के लिए चुनें।</translation>
         </message>
         <message>
             <source>Choose</source>
-            <translation type="unfinished" />
+            <translation>चुनें</translation>
         </message>
         <message>
             <source>%1 couldn't be opened</source>
-            <translation type="unfinished" />
+            <translation>%1 नहीं खुल सका</translation>
         </message>
         <message>
             <source>Try unplugging it and plugging it back in.</source>
-            <translation type="unfinished" />
+            <translation>इसे निकालकर फिर से लगाकर देखें।</translation>
         </message>
         <message>
             <source>AutoPlay</source>
-            <translation type="unfinished" />
+            <translation>स्वतः चलाएँ</translation>
         </message>
         <message>
             <source>Getting its driver. This takes a minute or two.</source>
-            <translation type="unfinished" />
+            <translation>इसका ड्राइवर लाया जा रहा है। इसमें एक या दो मिनट लगते हैं।</translation>
         </message>
         <message>
             <source>%1 couldn't be set up</source>
-            <translation type="unfinished" />
+            <translation>%1 सेट अप नहीं हो सका</translation>
         </message>
         <message>
             <source>Wild OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS इसका ड्राइवर डाउनलोड नहीं कर सका। देखें कि आप ऑनलाइन हैं, फिर प्रिंटर निकालकर फिर से लगाएँ।</translation>
         </message>
         <message>
             <source>It's set up and ready to print.</source>
-            <translation type="unfinished" />
+            <translation>यह सेट अप हो गया है और प्रिंट करने के लिए तैयार है।</translation>
         </message>
         <message>
             <source>%1 has its driver</source>
-            <translation type="unfinished" />
+            <translation>%1 को उसका ड्राइवर मिल गया</translation>
         </message>
         <message>
             <source>Finish setting it up in Settings, Printers and scanners.</source>
-            <translation type="unfinished" />
+            <translation>सेटिंग, प्रिंटर और स्कैनर में इसे सेट अप करना पूरा करें।</translation>
         </message>
     </context>
     <context>
@@ -499,114 +499,114 @@
         <name>InstallCard</name>
         <message numerus="yes">
             <source>Installing %n things</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n चीज़ इंस्टॉल हो रही है</numerusform>
+                <numerusform>%n चीज़ें इंस्टॉल हो रही हैं</numerusform>
             </translation>
         </message>
         <message>
             <source>Downloading %1</source>
-            <translation type="unfinished" />
+            <translation>%1 डाउनलोड हो रहा है</translation>
         </message>
         <message>
             <source>Setting up %1</source>
-            <translation type="unfinished" />
+            <translation>%1 सेट अप हो रहा है</translation>
         </message>
         <message>
             <source>%1's installer is asking something</source>
-            <translation type="unfinished" />
+            <translation>%1 का इंस्टॉलर कुछ पूछ रहा है</translation>
         </message>
         <message>
             <source>%1 needs your password to carry on</source>
-            <translation type="unfinished" />
+            <translation>%1 को जारी रखने के लिए आपका पासवर्ड चाहिए</translation>
         </message>
         <message>
             <source>%1 is ready</source>
-            <translation type="unfinished" />
+            <translation>%1 तैयार है</translation>
         </message>
         <message>
             <source>%1 couldn't be installed</source>
-            <translation type="unfinished" />
+            <translation>%1 इंस्टॉल नहीं हो सका</translation>
         </message>
         <message>
             <source>Installing %1</source>
-            <translation type="unfinished" />
+            <translation>%1 इंस्टॉल हो रहा है</translation>
         </message>
         <message>
             <source>Answer in the box below. It carries on as soon as you do.</source>
-            <translation type="unfinished" />
+            <translation>नीचे दिए बॉक्स में जवाब दें। जवाब देते ही यह जारी रहेगा।</translation>
         </message>
         <message>
             <source>It has stopped until you answer.</source>
-            <translation type="unfinished" />
+            <translation>आपके जवाब देने तक यह रुका हुआ है।</translation>
         </message>
         <message>
             <source>It is about to change system files.</source>
-            <translation type="unfinished" />
+            <translation>यह सिस्टम फ़ाइलें बदलने वाला है।</translation>
         </message>
         <message>
             <source>You can find it in the Start menu.</source>
-            <translation type="unfinished" />
+            <translation>आप इसे प्रारंभ मेनू में पा सकते हैं।</translation>
         </message>
         <message>
             <source>Waiting for you</source>
-            <translation type="unfinished" />
+            <translation>आपकी प्रतीक्षा हो रही है</translation>
         </message>
         <message>
             <source>Waiting for %1 to finish</source>
-            <translation type="unfinished" />
+            <translation>%1 के पूरा होने की प्रतीक्षा हो रही है</translation>
         </message>
         <message>
             <source>Waiting for another install to finish</source>
-            <translation type="unfinished" />
+            <translation>किसी दूसरे इंस्टॉल के पूरा होने की प्रतीक्षा हो रही है</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation type="unfinished" />
+            <translation>अगला</translation>
         </message>
         <message>
             <source>Type your answer</source>
-            <translation type="unfinished" />
+            <translation>अपना जवाब टाइप करें</translation>
         </message>
         <message>
             <source>Send</source>
-            <translation type="unfinished" />
+            <translation>भेजें</translation>
         </message>
         <message>
             <source>Show details</source>
-            <translation type="unfinished" />
+            <translation>विवरण दिखाएँ</translation>
         </message>
         <message>
             <source>Hide details</source>
-            <translation type="unfinished">विवरण छिपाएँ</translation>
+            <translation>विवरण छिपाएँ</translation>
         </message>
         <message>
             <source>Copy</source>
-            <translation type="unfinished" />
+            <translation>कॉपी करें</translation>
         </message>
         <message>
             <source>Hide</source>
-            <translation type="unfinished">छिपाएँ</translation>
+            <translation>छिपाएँ</translation>
         </message>
         <message>
             <source>Answer</source>
-            <translation type="unfinished" />
+            <translation>जवाब दें</translation>
         </message>
         <message>
             <source>Enter password</source>
-            <translation type="unfinished" />
+            <translation>पासवर्ड डालें</translation>
         </message>
         <message>
             <source>Close</source>
-            <translation type="unfinished" />
+            <translation>बंद करें</translation>
         </message>
         <message>
             <source>Open</source>
-            <translation type="unfinished">खुला</translation>
+            <translation>खोलें</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished" />
+            <translation>फिर से प्रयास करें</translation>
         </message>
     </context>
     <context>

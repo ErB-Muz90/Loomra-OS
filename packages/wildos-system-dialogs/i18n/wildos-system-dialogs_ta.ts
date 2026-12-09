@@ -77,74 +77,74 @@
         </message>
         <message>
             <source>Approve on your phone, touch the fingerprint reader, or type your password.</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் தொலைபேசியில் அனுமதிக்கவும், கைரேகை ரீடரைத் தொடவும், அல்லது உங்கள் கடவுச்சொல்லைத் தட்டச்சு செய்யவும்.</translation>
         </message>
         <message>
             <source>Approve on your phone, or type your password.</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் தொலைபேசியில் அனுமதிக்கவும், அல்லது உங்கள் கடவுச்சொல்லைத் தட்டச்சு செய்யவும்.</translation>
         </message>
         <message>
             <source>Not approved on your phone. You can still type your password.</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் தொலைபேசியில் அனுமதிக்கப்படவில்லை. உங்கள் கடவுச்சொல்லை இன்னும் தட்டச்சு செய்யலாம்.</translation>
         </message>
         <message>
             <source>Approve on your phone</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் தொலைபேசியில் அனுமதிக்கவும்</translation>
         </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
         <message>
             <source>Choose what to do with memory cards.</source>
-            <translation type="unfinished" />
+            <translation>மெமரி கார்டுகளை என்ன செய்வது என்பதைத் தேர்வுசெய்யவும்.</translation>
         </message>
         <message>
             <source>Choose what to do with this device.</source>
-            <translation type="unfinished" />
+            <translation>இந்தச் சாதனத்தை என்ன செய்வது என்பதைத் தேர்வுசெய்யவும்.</translation>
         </message>
         <message>
             <source>Choose what to do with removable drives.</source>
-            <translation type="unfinished" />
+            <translation>அகற்றக்கூடிய இயக்ககங்களை என்ன செய்வது என்பதைத் தேர்வுசெய்யவும்.</translation>
         </message>
         <message>
             <source>Import photos and videos</source>
-            <translation type="unfinished" />
+            <translation>படங்களையும் வீடியோக்களையும் இறக்குமதி செய்</translation>
         </message>
         <message>
             <source>Copy them to your Pictures folder</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் படங்கள் கோப்புறைக்கு நகலெடுக்கவும்</translation>
         </message>
         <message>
             <source>Open device to view files</source>
-            <translation type="unfinished" />
+            <translation>கோப்புகளைப் பார்க்க சாதனத்தைத் திற</translation>
         </message>
         <message>
             <source>Open folder to view files</source>
-            <translation type="unfinished" />
+            <translation>கோப்புகளைப் பார்க்க கோப்புறையைத் திற</translation>
         </message>
         <message>
             <source>Files</source>
-            <translation type="unfinished" />
+            <translation>கோப்புகள்</translation>
         </message>
         <message>
             <source>Take no action</source>
-            <translation type="unfinished" />
+            <translation>எந்தச் செயலும் வேண்டாம்</translation>
         </message>
         <message>
             <source>Always do this for memory cards</source>
-            <translation type="unfinished" />
+            <translation>மெமரி கார்டுகளுக்கு எப்போதும் இதைச் செய்</translation>
         </message>
         <message>
             <source>Always do this for phones and cameras</source>
-            <translation type="unfinished" />
+            <translation>தொலைபேசிகள் மற்றும் கேமராக்களுக்கு எப்போதும் இதைச் செய்</translation>
         </message>
         <message>
             <source>Always do this for removable drives</source>
-            <translation type="unfinished" />
+            <translation>அகற்றக்கூடிய இயக்ககங்களுக்கு எப்போதும் இதைச் செய்</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished">ரத்துசெய்</translation>
+            <translation>ரத்துசெய்</translation>
         </message>
     </context>
     <context>
@@ -207,11 +207,11 @@
         </message>
         <message>
             <source>Battery very low: %1%</source>
-            <translation type="unfinished" />
+            <translation>பேட்டரி மிகக் குறைவு: %1%</translation>
         </message>
         <message>
             <source>You're running on reserve power. Plug in now, or save your work before the battery runs out.</source>
-            <translation type="unfinished" />
+            <translation>நீங்கள் இருப்பு மின்சக்தியில் இயங்குகிறீர்கள். இப்போதே செருகவும், அல்லது பேட்டரி தீரும் முன் உங்கள் வேலையைச் சேமிக்கவும்.</translation>
         </message>
     </context>
     <context>
@@ -265,111 +265,111 @@
         <name>Devices</name>
         <message>
             <source>USB drive</source>
-            <translation type="unfinished" />
+            <translation>USB இயக்ககம்</translation>
         </message>
         <message>
             <source>GB</source>
-            <translation type="unfinished" />
+            <translation>GB</translation>
         </message>
         <message>
             <source>TB</source>
-            <translation type="unfinished" />
+            <translation>TB</translation>
         </message>
         <message>
             <source>%1 %2 drive</source>
-            <translation type="unfinished" />
+            <translation>%1 %2 இயக்ககம்</translation>
         </message>
         <message>
             <source>Phone or camera</source>
-            <translation type="unfinished" />
+            <translation>தொலைபேசி அல்லது கேமரா</translation>
         </message>
         <message>
             <source>Setting up a device</source>
-            <translation type="unfinished" />
+            <translation>சாதனத்தை அமைக்கிறது</translation>
         </message>
         <message>
             <source>Setting up %1</source>
-            <translation type="unfinished" />
+            <translation>%1 ஐ அமைக்கிறது</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
-            <translation type="unfinished" />
+            <translation>இதற்குச் சில வினாடிகள் ஆகும்.</translation>
         </message>
         <message>
             <source>Your device is ready</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் சாதனம் தயார்</translation>
         </message>
         <message>
             <source>%1 is ready</source>
-            <translation type="unfinished" />
+            <translation>%1 தயார்</translation>
         </message>
         <message>
             <source>It's set up and ready to go.</source>
-            <translation type="unfinished" />
+            <translation>அமைக்கப்பட்டது, பயன்படுத்தத் தயார்.</translation>
         </message>
         <message>
             <source>Your device might not work</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் சாதனம் வேலை செய்யாமல் போகலாம்</translation>
         </message>
         <message>
             <source>%1 might not work</source>
-            <translation type="unfinished" />
+            <translation>%1 வேலை செய்யாமல் போகலாம்</translation>
         </message>
         <message>
             <source>Wild OS couldn't find a driver for it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS ஆல் இதற்கான இயக்கியைக் கண்டறிய முடியவில்லை.</translation>
         </message>
         <message>
             <source>Select to choose what happens with memory cards.</source>
-            <translation type="unfinished" />
+            <translation>மெமரி கார்டுகளுக்கு என்ன நடக்கும் என்பதைத் தேர்வுசெய்ய இதைத் தேர்ந்தெடுக்கவும்.</translation>
         </message>
         <message>
             <source>Select to choose what happens with this device.</source>
-            <translation type="unfinished" />
+            <translation>இந்தச் சாதனத்திற்கு என்ன நடக்கும் என்பதைத் தேர்வுசெய்ய இதைத் தேர்ந்தெடுக்கவும்.</translation>
         </message>
         <message>
             <source>Select to choose what happens with removable drives.</source>
-            <translation type="unfinished" />
+            <translation>அகற்றக்கூடிய இயக்ககங்களுக்கு என்ன நடக்கும் என்பதைத் தேர்வுசெய்ய இதைத் தேர்ந்தெடுக்கவும்.</translation>
         </message>
         <message>
             <source>Choose</source>
-            <translation type="unfinished" />
+            <translation>தேர்வுசெய்</translation>
         </message>
         <message>
             <source>%1 couldn't be opened</source>
-            <translation type="unfinished" />
+            <translation>%1 ஐத் திறக்க முடியவில்லை</translation>
         </message>
         <message>
             <source>Try unplugging it and plugging it back in.</source>
-            <translation type="unfinished" />
+            <translation>அதைத் துண்டித்து மீண்டும் செருகிப் பார்க்கவும்.</translation>
         </message>
         <message>
             <source>AutoPlay</source>
-            <translation type="unfinished" />
+            <translation>தானியங்கு இயக்கம்</translation>
         </message>
         <message>
             <source>Getting its driver. This takes a minute or two.</source>
-            <translation type="unfinished" />
+            <translation>இயக்கியைப் பெறுகிறது. இதற்கு ஓரிரு நிமிடங்கள் ஆகும்.</translation>
         </message>
         <message>
             <source>%1 couldn't be set up</source>
-            <translation type="unfinished" />
+            <translation>%1 ஐ அமைக்க முடியவில்லை</translation>
         </message>
         <message>
             <source>Wild OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS ஆல் இயக்கியைப் பதிவிறக்க முடியவில்லை. நீங்கள் ஆன்லைனில் உள்ளீர்களா எனச் சரிபார்த்து, பிறகு அச்சுப்பொறியைத் துண்டித்து மீண்டும் செருகவும்.</translation>
         </message>
         <message>
             <source>It's set up and ready to print.</source>
-            <translation type="unfinished" />
+            <translation>அமைக்கப்பட்டது, அச்சிடத் தயார்.</translation>
         </message>
         <message>
             <source>%1 has its driver</source>
-            <translation type="unfinished" />
+            <translation>%1 க்கு இயக்கி கிடைத்தது</translation>
         </message>
         <message>
             <source>Finish setting it up in Settings, Printers and scanners.</source>
-            <translation type="unfinished" />
+            <translation>அமைப்புகள், அச்சுப்பொறிகள் மற்றும் ஸ்கேனர்கள் என்பதில் அமைப்பை முடிக்கவும்.</translation>
         </message>
     </context>
     <context>
@@ -499,114 +499,114 @@
         <name>InstallCard</name>
         <message numerus="yes">
             <source>Installing %n things</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n பொருளை நிறுவுகிறது</numerusform>
+                <numerusform>%n பொருட்களை நிறுவுகிறது</numerusform>
             </translation>
         </message>
         <message>
             <source>Downloading %1</source>
-            <translation type="unfinished" />
+            <translation>%1 ஐப் பதிவிறக்குகிறது</translation>
         </message>
         <message>
             <source>Setting up %1</source>
-            <translation type="unfinished" />
+            <translation>%1 ஐ அமைக்கிறது</translation>
         </message>
         <message>
             <source>%1's installer is asking something</source>
-            <translation type="unfinished" />
+            <translation>%1 இன் நிறுவி ஒரு கேள்வி கேட்கிறது</translation>
         </message>
         <message>
             <source>%1 needs your password to carry on</source>
-            <translation type="unfinished" />
+            <translation>தொடர %1 க்கு உங்கள் கடவுச்சொல் தேவை</translation>
         </message>
         <message>
             <source>%1 is ready</source>
-            <translation type="unfinished" />
+            <translation>%1 தயார்</translation>
         </message>
         <message>
             <source>%1 couldn't be installed</source>
-            <translation type="unfinished" />
+            <translation>%1 ஐ நிறுவ முடியவில்லை</translation>
         </message>
         <message>
             <source>Installing %1</source>
-            <translation type="unfinished" />
+            <translation>%1 ஐ நிறுவுகிறது</translation>
         </message>
         <message>
             <source>Answer in the box below. It carries on as soon as you do.</source>
-            <translation type="unfinished" />
+            <translation>கீழே உள்ள பெட்டியில் பதிலளிக்கவும். நீங்கள் பதிலளித்ததும் அது தொடரும்.</translation>
         </message>
         <message>
             <source>It has stopped until you answer.</source>
-            <translation type="unfinished" />
+            <translation>நீங்கள் பதிலளிக்கும் வரை அது நிறுத்தப்பட்டுள்ளது.</translation>
         </message>
         <message>
             <source>It is about to change system files.</source>
-            <translation type="unfinished" />
+            <translation>அது கணினிக் கோப்புகளை மாற்றப் போகிறது.</translation>
         </message>
         <message>
             <source>You can find it in the Start menu.</source>
-            <translation type="unfinished" />
+            <translation>தொடக்க மெனுவில் இதைக் காணலாம்.</translation>
         </message>
         <message>
             <source>Waiting for you</source>
-            <translation type="unfinished" />
+            <translation>உங்களுக்காகக் காத்திருக்கிறது</translation>
         </message>
         <message>
             <source>Waiting for %1 to finish</source>
-            <translation type="unfinished" />
+            <translation>%1 முடிவதற்காகக் காத்திருக்கிறது</translation>
         </message>
         <message>
             <source>Waiting for another install to finish</source>
-            <translation type="unfinished" />
+            <translation>மற்றொரு நிறுவல் முடிவதற்காகக் காத்திருக்கிறது</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation type="unfinished" />
+            <translation>அடுத்து</translation>
         </message>
         <message>
             <source>Type your answer</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் பதிலைத் தட்டச்சு செய்யவும்</translation>
         </message>
         <message>
             <source>Send</source>
-            <translation type="unfinished" />
+            <translation>அனுப்பு</translation>
         </message>
         <message>
             <source>Show details</source>
-            <translation type="unfinished" />
+            <translation>விவரங்களைக் காட்டு</translation>
         </message>
         <message>
             <source>Hide details</source>
-            <translation type="unfinished">விவரங்களை மறை</translation>
+            <translation>விவரங்களை மறை</translation>
         </message>
         <message>
             <source>Copy</source>
-            <translation type="unfinished" />
+            <translation>நகலெடு</translation>
         </message>
         <message>
             <source>Hide</source>
-            <translation type="unfinished">மறை</translation>
+            <translation>மறை</translation>
         </message>
         <message>
             <source>Answer</source>
-            <translation type="unfinished" />
+            <translation>பதிலளி</translation>
         </message>
         <message>
             <source>Enter password</source>
-            <translation type="unfinished" />
+            <translation>கடவுச்சொல்லை உள்ளிடு</translation>
         </message>
         <message>
             <source>Close</source>
-            <translation type="unfinished" />
+            <translation>மூடு</translation>
         </message>
         <message>
             <source>Open</source>
-            <translation type="unfinished">திறந்தது</translation>
+            <translation>திற</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished" />
+            <translation>மீண்டும் முயல்</translation>
         </message>
     </context>
     <context>

@@ -77,74 +77,74 @@
         </message>
         <message>
             <source>Approve on your phone, touch the fingerprint reader, or type your password.</source>
-            <translation type="unfinished" />
+            <translation>మీ ఫోన్‌లో ఆమోదించండి, వేలిముద్ర రీడర్‌ను తాకండి, లేదా మీ పాస్‌వర్డ్‌ను టైప్ చేయండి.</translation>
         </message>
         <message>
             <source>Approve on your phone, or type your password.</source>
-            <translation type="unfinished" />
+            <translation>మీ ఫోన్‌లో ఆమోదించండి, లేదా మీ పాస్‌వర్డ్‌ను టైప్ చేయండి.</translation>
         </message>
         <message>
             <source>Not approved on your phone. You can still type your password.</source>
-            <translation type="unfinished" />
+            <translation>మీ ఫోన్‌లో ఆమోదించబడలేదు. మీరు ఇప్పటికీ మీ పాస్‌వర్డ్‌ను టైప్ చేయవచ్చు.</translation>
         </message>
         <message>
             <source>Approve on your phone</source>
-            <translation type="unfinished" />
+            <translation>మీ ఫోన్‌లో ఆమోదించండి</translation>
         </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
         <message>
             <source>Choose what to do with memory cards.</source>
-            <translation type="unfinished" />
+            <translation>మెమరీ కార్డ్‌లతో ఏమి చేయాలో ఎంచుకోండి.</translation>
         </message>
         <message>
             <source>Choose what to do with this device.</source>
-            <translation type="unfinished" />
+            <translation>ఈ పరికరంతో ఏమి చేయాలో ఎంచుకోండి.</translation>
         </message>
         <message>
             <source>Choose what to do with removable drives.</source>
-            <translation type="unfinished" />
+            <translation>తొలగించగల డ్రైవ్‌లతో ఏమి చేయాలో ఎంచుకోండి.</translation>
         </message>
         <message>
             <source>Import photos and videos</source>
-            <translation type="unfinished" />
+            <translation>ఫోటోలు మరియు వీడియోలను దిగుమతి చేయి</translation>
         </message>
         <message>
             <source>Copy them to your Pictures folder</source>
-            <translation type="unfinished" />
+            <translation>వాటిని మీ చిత్రాలు ఫోల్డర్‌కు కాపీ చేయండి</translation>
         </message>
         <message>
             <source>Open device to view files</source>
-            <translation type="unfinished" />
+            <translation>ఫైళ్లను చూడటానికి పరికరాన్ని తెరువు</translation>
         </message>
         <message>
             <source>Open folder to view files</source>
-            <translation type="unfinished" />
+            <translation>ఫైళ్లను చూడటానికి ఫోల్డర్‌ను తెరువు</translation>
         </message>
         <message>
             <source>Files</source>
-            <translation type="unfinished" />
+            <translation>ఫైళ్లు</translation>
         </message>
         <message>
             <source>Take no action</source>
-            <translation type="unfinished" />
+            <translation>ఏ చర్యా తీసుకోవద్దు</translation>
         </message>
         <message>
             <source>Always do this for memory cards</source>
-            <translation type="unfinished" />
+            <translation>మెమరీ కార్డ్‌ల కోసం ఎల్లప్పుడూ ఇలా చేయి</translation>
         </message>
         <message>
             <source>Always do this for phones and cameras</source>
-            <translation type="unfinished" />
+            <translation>ఫోన్‌లు మరియు కెమెరాల కోసం ఎల్లప్పుడూ ఇలా చేయి</translation>
         </message>
         <message>
             <source>Always do this for removable drives</source>
-            <translation type="unfinished" />
+            <translation>తొలగించగల డ్రైవ్‌ల కోసం ఎల్లప్పుడూ ఇలా చేయి</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished">రద్దు చేయి</translation>
+            <translation>రద్దు చేయి</translation>
         </message>
     </context>
     <context>
@@ -207,11 +207,11 @@
         </message>
         <message>
             <source>Battery very low: %1%</source>
-            <translation type="unfinished" />
+            <translation>బ్యాటరీ చాలా తక్కువగా ఉంది: %1%</translation>
         </message>
         <message>
             <source>You're running on reserve power. Plug in now, or save your work before the battery runs out.</source>
-            <translation type="unfinished" />
+            <translation>మీరు రిజర్వ్ పవర్‌తో నడుస్తున్నారు. ఇప్పుడే ప్లగ్ ఇన్ చేయండి, లేదా బ్యాటరీ అయిపోయేలోపు మీ పనిని సేవ్ చేయండి.</translation>
         </message>
     </context>
     <context>
@@ -265,111 +265,111 @@
         <name>Devices</name>
         <message>
             <source>USB drive</source>
-            <translation type="unfinished" />
+            <translation>USB డ్రైవ్</translation>
         </message>
         <message>
             <source>GB</source>
-            <translation type="unfinished" />
+            <translation>GB</translation>
         </message>
         <message>
             <source>TB</source>
-            <translation type="unfinished" />
+            <translation>TB</translation>
         </message>
         <message>
             <source>%1 %2 drive</source>
-            <translation type="unfinished" />
+            <translation>%1 %2 డ్రైవ్</translation>
         </message>
         <message>
             <source>Phone or camera</source>
-            <translation type="unfinished" />
+            <translation>ఫోన్ లేదా కెమెరా</translation>
         </message>
         <message>
             <source>Setting up a device</source>
-            <translation type="unfinished" />
+            <translation>పరికరాన్ని సెటప్ చేస్తోంది</translation>
         </message>
         <message>
             <source>Setting up %1</source>
-            <translation type="unfinished" />
+            <translation>%1ను సెటప్ చేస్తోంది</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
-            <translation type="unfinished" />
+            <translation>దీనికి కొన్ని సెకన్లు పడుతుంది.</translation>
         </message>
         <message>
             <source>Your device is ready</source>
-            <translation type="unfinished" />
+            <translation>మీ పరికరం సిద్ధంగా ఉంది</translation>
         </message>
         <message>
             <source>%1 is ready</source>
-            <translation type="unfinished" />
+            <translation>%1 సిద్ధంగా ఉంది</translation>
         </message>
         <message>
             <source>It's set up and ready to go.</source>
-            <translation type="unfinished" />
+            <translation>ఇది సెటప్ చేయబడింది, ఉపయోగించడానికి సిద్ధంగా ఉంది.</translation>
         </message>
         <message>
             <source>Your device might not work</source>
-            <translation type="unfinished" />
+            <translation>మీ పరికరం పని చేయకపోవచ్చు</translation>
         </message>
         <message>
             <source>%1 might not work</source>
-            <translation type="unfinished" />
+            <translation>%1 పని చేయకపోవచ్చు</translation>
         </message>
         <message>
             <source>Wild OS couldn't find a driver for it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS దీని కోసం డ్రైవర్‌ను కనుగొనలేకపోయింది.</translation>
         </message>
         <message>
             <source>Select to choose what happens with memory cards.</source>
-            <translation type="unfinished" />
+            <translation>మెమరీ కార్డ్‌లతో ఏమి జరగాలో ఎంచుకోవడానికి దీన్ని ఎంచుకోండి.</translation>
         </message>
         <message>
             <source>Select to choose what happens with this device.</source>
-            <translation type="unfinished" />
+            <translation>ఈ పరికరంతో ఏమి జరగాలో ఎంచుకోవడానికి దీన్ని ఎంచుకోండి.</translation>
         </message>
         <message>
             <source>Select to choose what happens with removable drives.</source>
-            <translation type="unfinished" />
+            <translation>తొలగించగల డ్రైవ్‌లతో ఏమి జరగాలో ఎంచుకోవడానికి దీన్ని ఎంచుకోండి.</translation>
         </message>
         <message>
             <source>Choose</source>
-            <translation type="unfinished" />
+            <translation>ఎంచుకోండి</translation>
         </message>
         <message>
             <source>%1 couldn't be opened</source>
-            <translation type="unfinished" />
+            <translation>%1ను తెరవడం సాధ్యపడలేదు</translation>
         </message>
         <message>
             <source>Try unplugging it and plugging it back in.</source>
-            <translation type="unfinished" />
+            <translation>దాన్ని తీసివేసి మళ్లీ ప్లగ్ ఇన్ చేసి చూడండి.</translation>
         </message>
         <message>
             <source>AutoPlay</source>
-            <translation type="unfinished" />
+            <translation>ఆటోప్లే</translation>
         </message>
         <message>
             <source>Getting its driver. This takes a minute or two.</source>
-            <translation type="unfinished" />
+            <translation>డ్రైవర్‌ను పొందుతోంది. దీనికి ఒకటి రెండు నిమిషాలు పడుతుంది.</translation>
         </message>
         <message>
             <source>%1 couldn't be set up</source>
-            <translation type="unfinished" />
+            <translation>%1ను సెటప్ చేయడం సాధ్యపడలేదు</translation>
         </message>
         <message>
             <source>Wild OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS దీని డ్రైవర్‌ను డౌన్‌లోడ్ చేయలేకపోయింది. మీరు ఆన్‌లైన్‌లో ఉన్నారో లేదో తనిఖీ చేసి, ఆపై ప్రింటర్‌ను తీసివేసి మళ్లీ ప్లగ్ ఇన్ చేయండి.</translation>
         </message>
         <message>
             <source>It's set up and ready to print.</source>
-            <translation type="unfinished" />
+            <translation>ఇది సెటప్ చేయబడింది, ప్రింట్ చేయడానికి సిద్ధంగా ఉంది.</translation>
         </message>
         <message>
             <source>%1 has its driver</source>
-            <translation type="unfinished" />
+            <translation>%1కు డ్రైవర్ లభించింది</translation>
         </message>
         <message>
             <source>Finish setting it up in Settings, Printers and scanners.</source>
-            <translation type="unfinished" />
+            <translation>సెట్టింగ్‌లు, ప్రింటర్‌లు మరియు స్కానర్‌లలో సెటప్‌ను పూర్తి చేయండి.</translation>
         </message>
     </context>
     <context>
@@ -499,114 +499,114 @@
         <name>InstallCard</name>
         <message numerus="yes">
             <source>Installing %n things</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n అంశాన్ని ఇన్‌స్టాల్ చేస్తోంది</numerusform>
+                <numerusform>%n అంశాలను ఇన్‌స్టాల్ చేస్తోంది</numerusform>
             </translation>
         </message>
         <message>
             <source>Downloading %1</source>
-            <translation type="unfinished" />
+            <translation>%1ను డౌన్‌లోడ్ చేస్తోంది</translation>
         </message>
         <message>
             <source>Setting up %1</source>
-            <translation type="unfinished" />
+            <translation>%1ను సెటప్ చేస్తోంది</translation>
         </message>
         <message>
             <source>%1's installer is asking something</source>
-            <translation type="unfinished" />
+            <translation>%1 ఇన్‌స్టాలర్ ఏదో అడుగుతోంది</translation>
         </message>
         <message>
             <source>%1 needs your password to carry on</source>
-            <translation type="unfinished" />
+            <translation>కొనసాగడానికి %1కు మీ పాస్‌వర్డ్ అవసరం</translation>
         </message>
         <message>
             <source>%1 is ready</source>
-            <translation type="unfinished" />
+            <translation>%1 సిద్ధంగా ఉంది</translation>
         </message>
         <message>
             <source>%1 couldn't be installed</source>
-            <translation type="unfinished" />
+            <translation>%1ను ఇన్‌స్టాల్ చేయడం సాధ్యపడలేదు</translation>
         </message>
         <message>
             <source>Installing %1</source>
-            <translation type="unfinished" />
+            <translation>%1ను ఇన్‌స్టాల్ చేస్తోంది</translation>
         </message>
         <message>
             <source>Answer in the box below. It carries on as soon as you do.</source>
-            <translation type="unfinished" />
+            <translation>కింది బాక్స్‌లో సమాధానం ఇవ్వండి. మీరు ఇవ్వగానే ఇది కొనసాగుతుంది.</translation>
         </message>
         <message>
             <source>It has stopped until you answer.</source>
-            <translation type="unfinished" />
+            <translation>మీరు సమాధానం ఇచ్చే వరకు ఇది ఆగి ఉంది.</translation>
         </message>
         <message>
             <source>It is about to change system files.</source>
-            <translation type="unfinished" />
+            <translation>ఇది సిస్టమ్ ఫైళ్లను మార్చబోతోంది.</translation>
         </message>
         <message>
             <source>You can find it in the Start menu.</source>
-            <translation type="unfinished" />
+            <translation>మీరు దీన్ని ప్రారంభ మెనూలో కనుగొనవచ్చు.</translation>
         </message>
         <message>
             <source>Waiting for you</source>
-            <translation type="unfinished" />
+            <translation>మీ కోసం వేచి ఉంది</translation>
         </message>
         <message>
             <source>Waiting for %1 to finish</source>
-            <translation type="unfinished" />
+            <translation>%1 పూర్తయ్యే వరకు వేచి ఉంది</translation>
         </message>
         <message>
             <source>Waiting for another install to finish</source>
-            <translation type="unfinished" />
+            <translation>మరొక ఇన్‌స్టాల్ పూర్తయ్యే వరకు వేచి ఉంది</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation type="unfinished" />
+            <translation>తదుపరి</translation>
         </message>
         <message>
             <source>Type your answer</source>
-            <translation type="unfinished" />
+            <translation>మీ సమాధానాన్ని టైప్ చేయండి</translation>
         </message>
         <message>
             <source>Send</source>
-            <translation type="unfinished" />
+            <translation>పంపు</translation>
         </message>
         <message>
             <source>Show details</source>
-            <translation type="unfinished" />
+            <translation>వివరాలను చూపించు</translation>
         </message>
         <message>
             <source>Hide details</source>
-            <translation type="unfinished">వివరాలను దాచు</translation>
+            <translation>వివరాలను దాచు</translation>
         </message>
         <message>
             <source>Copy</source>
-            <translation type="unfinished" />
+            <translation>కాపీ చేయి</translation>
         </message>
         <message>
             <source>Hide</source>
-            <translation type="unfinished">దాచు</translation>
+            <translation>దాచు</translation>
         </message>
         <message>
             <source>Answer</source>
-            <translation type="unfinished" />
+            <translation>సమాధానం ఇవ్వు</translation>
         </message>
         <message>
             <source>Enter password</source>
-            <translation type="unfinished" />
+            <translation>పాస్‌వర్డ్ నమోదు చేయి</translation>
         </message>
         <message>
             <source>Close</source>
-            <translation type="unfinished" />
+            <translation>మూసివేయి</translation>
         </message>
         <message>
             <source>Open</source>
-            <translation type="unfinished">తెరిచి ఉంది</translation>
+            <translation>తెరువు</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished" />
+            <translation>మళ్లీ ప్రయత్నించు</translation>
         </message>
     </context>
     <context>

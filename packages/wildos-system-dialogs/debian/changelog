@@ -1,3 +1,10 @@
+wildos-system-dialogs (0.1.39) trixie; urgency=medium
+
+  * Phone approval, AutoPlay, device and install cards and the battery
+    reserve warning are translated into all 43 languages.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 12:00:00 +0000
+
 wildos-system-dialogs (0.1.38) trixie; urgency=medium
 
   * Installing Steam, Heroic or Lutris brings up a card offering to turn on

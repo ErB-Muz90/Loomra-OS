@@ -77,74 +77,74 @@
         </message>
         <message>
             <source>Approve on your phone, touch the fingerprint reader, or type your password.</source>
-            <translation type="unfinished" />
+            <translation>Εγκρίνετε στο τηλέφωνό σας, αγγίξτε τη συσκευή ανάγνωσης δακτυλικών αποτυπωμάτων ή πληκτρολογήστε τον κωδικό πρόσβασής σας.</translation>
         </message>
         <message>
             <source>Approve on your phone, or type your password.</source>
-            <translation type="unfinished" />
+            <translation>Εγκρίνετε στο τηλέφωνό σας ή πληκτρολογήστε τον κωδικό πρόσβασής σας.</translation>
         </message>
         <message>
             <source>Not approved on your phone. You can still type your password.</source>
-            <translation type="unfinished" />
+            <translation>Δεν εγκρίθηκε στο τηλέφωνό σας. Μπορείτε ακόμα να πληκτρολογήσετε τον κωδικό πρόσβασής σας.</translation>
         </message>
         <message>
             <source>Approve on your phone</source>
-            <translation type="unfinished" />
+            <translation>Εγκρίνετε στο τηλέφωνό σας</translation>
         </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
         <message>
             <source>Choose what to do with memory cards.</source>
-            <translation type="unfinished" />
+            <translation>Επιλέξτε τι θα γίνεται με τις κάρτες μνήμης.</translation>
         </message>
         <message>
             <source>Choose what to do with this device.</source>
-            <translation type="unfinished" />
+            <translation>Επιλέξτε τι θα γίνεται με αυτήν τη συσκευή.</translation>
         </message>
         <message>
             <source>Choose what to do with removable drives.</source>
-            <translation type="unfinished" />
+            <translation>Επιλέξτε τι θα γίνεται με τις αφαιρούμενες μονάδες δίσκου.</translation>
         </message>
         <message>
             <source>Import photos and videos</source>
-            <translation type="unfinished" />
+            <translation>Εισαγωγή φωτογραφιών και βίντεο</translation>
         </message>
         <message>
             <source>Copy them to your Pictures folder</source>
-            <translation type="unfinished" />
+            <translation>Αντιγραφή τους στον φάκελο Εικόνες</translation>
         </message>
         <message>
             <source>Open device to view files</source>
-            <translation type="unfinished" />
+            <translation>Άνοιγμα συσκευής για προβολή αρχείων</translation>
         </message>
         <message>
             <source>Open folder to view files</source>
-            <translation type="unfinished" />
+            <translation>Άνοιγμα φακέλου για προβολή αρχείων</translation>
         </message>
         <message>
             <source>Files</source>
-            <translation type="unfinished" />
+            <translation>Αρχεία</translation>
         </message>
         <message>
             <source>Take no action</source>
-            <translation type="unfinished" />
+            <translation>Καμία ενέργεια</translation>
         </message>
         <message>
             <source>Always do this for memory cards</source>
-            <translation type="unfinished" />
+            <translation>Να γίνεται πάντα αυτό για τις κάρτες μνήμης</translation>
         </message>
         <message>
             <source>Always do this for phones and cameras</source>
-            <translation type="unfinished" />
+            <translation>Να γίνεται πάντα αυτό για τηλέφωνα και κάμερες</translation>
         </message>
         <message>
             <source>Always do this for removable drives</source>
-            <translation type="unfinished" />
+            <translation>Να γίνεται πάντα αυτό για τις αφαιρούμενες μονάδες δίσκου</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished">Άκυρο</translation>
+            <translation>Άκυρο</translation>
         </message>
     </context>
     <context>
@@ -207,11 +207,11 @@
         </message>
         <message>
             <source>Battery very low: %1%</source>
-            <translation type="unfinished" />
+            <translation>Πολύ χαμηλή στάθμη μπαταρίας: %1%</translation>
         </message>
         <message>
             <source>You're running on reserve power. Plug in now, or save your work before the battery runs out.</source>
-            <translation type="unfinished" />
+            <translation>Χρησιμοποιείτε το απόθεμα ενέργειας. Συνδέστε τώρα τον υπολογιστή στην πρίζα ή αποθηκεύστε την εργασία σας πριν αδειάσει η μπαταρία.</translation>
         </message>
     </context>
     <context>
@@ -265,111 +265,111 @@
         <name>Devices</name>
         <message>
             <source>USB drive</source>
-            <translation type="unfinished" />
+            <translation>Μονάδα USB</translation>
         </message>
         <message>
             <source>GB</source>
-            <translation type="unfinished" />
+            <translation>GB</translation>
         </message>
         <message>
             <source>TB</source>
-            <translation type="unfinished" />
+            <translation>TB</translation>
         </message>
         <message>
             <source>%1 %2 drive</source>
-            <translation type="unfinished" />
+            <translation>Μονάδα δίσκου %1 %2</translation>
         </message>
         <message>
             <source>Phone or camera</source>
-            <translation type="unfinished" />
+            <translation>Τηλέφωνο ή κάμερα</translation>
         </message>
         <message>
             <source>Setting up a device</source>
-            <translation type="unfinished" />
+            <translation>Ρύθμιση συσκευής</translation>
         </message>
         <message>
             <source>Setting up %1</source>
-            <translation type="unfinished" />
+            <translation>Ρύθμιση του %1</translation>
         </message>
         <message>
             <source>This takes a few seconds.</source>
-            <translation type="unfinished" />
+            <translation>Αυτό διαρκεί λίγα δευτερόλεπτα.</translation>
         </message>
         <message>
             <source>Your device is ready</source>
-            <translation type="unfinished" />
+            <translation>Η συσκευή σας είναι έτοιμη</translation>
         </message>
         <message>
             <source>%1 is ready</source>
-            <translation type="unfinished" />
+            <translation>Το %1 είναι έτοιμο</translation>
         </message>
         <message>
             <source>It's set up and ready to go.</source>
-            <translation type="unfinished" />
+            <translation>Έχει ρυθμιστεί και είναι έτοιμη για χρήση.</translation>
         </message>
         <message>
             <source>Your device might not work</source>
-            <translation type="unfinished" />
+            <translation>Η συσκευή σας μπορεί να μην λειτουργεί</translation>
         </message>
         <message>
             <source>%1 might not work</source>
-            <translation type="unfinished" />
+            <translation>Το %1 μπορεί να μην λειτουργεί</translation>
         </message>
         <message>
             <source>Wild OS couldn't find a driver for it.</source>
-            <translation type="unfinished" />
+            <translation>Το Wild OS δεν βρήκε πρόγραμμα οδήγησης για αυτήν.</translation>
         </message>
         <message>
             <source>Select to choose what happens with memory cards.</source>
-            <translation type="unfinished" />
+            <translation>Επιλέξτε για να ορίσετε τι θα γίνεται με τις κάρτες μνήμης.</translation>
         </message>
         <message>
             <source>Select to choose what happens with this device.</source>
-            <translation type="unfinished" />
+            <translation>Επιλέξτε για να ορίσετε τι θα γίνεται με αυτήν τη συσκευή.</translation>
         </message>
         <message>
             <source>Select to choose what happens with removable drives.</source>
-            <translation type="unfinished" />
+            <translation>Επιλέξτε για να ορίσετε τι θα γίνεται με τις αφαιρούμενες μονάδες δίσκου.</translation>
         </message>
         <message>
             <source>Choose</source>
-            <translation type="unfinished" />
+            <translation>Επιλογή</translation>
         </message>
         <message>
             <source>%1 couldn't be opened</source>
-            <translation type="unfinished" />
+            <translation>Δεν ήταν δυνατό το άνοιγμα του %1</translation>
         </message>
         <message>
             <source>Try unplugging it and plugging it back in.</source>
-            <translation type="unfinished" />
+            <translation>Δοκιμάστε να το αποσυνδέσετε και να το συνδέσετε ξανά.</translation>
         </message>
         <message>
             <source>AutoPlay</source>
-            <translation type="unfinished" />
+            <translation>Αυτόματη Αναπαραγωγή</translation>
         </message>
         <message>
             <source>Getting its driver. This takes a minute or two.</source>
-            <translation type="unfinished" />
+            <translation>Λήψη του προγράμματος οδήγησης. Αυτό διαρκεί ένα με δύο λεπτά.</translation>
         </message>
         <message>
             <source>%1 couldn't be set up</source>
-            <translation type="unfinished" />
+            <translation>Δεν ήταν δυνατή η ρύθμιση του %1</translation>
         </message>
         <message>
             <source>Wild OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in.</source>
-            <translation type="unfinished" />
+            <translation>Το Wild OS δεν μπόρεσε να κάνει λήψη του προγράμματος οδήγησης. Ελέγξτε ότι είστε συνδεδεμένοι στο Internet και, στη συνέχεια, αποσυνδέστε τον εκτυπωτή και συνδέστε τον ξανά.</translation>
         </message>
         <message>
             <source>It's set up and ready to print.</source>
-            <translation type="unfinished" />
+            <translation>Έχει ρυθμιστεί και είναι έτοιμος για εκτύπωση.</translation>
         </message>
         <message>
             <source>%1 has its driver</source>
-            <translation type="unfinished" />
+            <translation>Το %1 έχει πρόγραμμα οδήγησης</translation>
         </message>
         <message>
             <source>Finish setting it up in Settings, Printers and scanners.</source>
-            <translation type="unfinished" />
+            <translation>Ολοκληρώστε τη ρύθμισή του στις Ρυθμίσεις, Εκτυπωτές και σαρωτές.</translation>
         </message>
     </context>
     <context>
@@ -499,114 +499,114 @@
         <name>InstallCard</name>
         <message numerus="yes">
             <source>Installing %n things</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Εγκατάσταση %n στοιχείου</numerusform>
+                <numerusform>Εγκατάσταση %n στοιχείων</numerusform>
             </translation>
         </message>
         <message>
             <source>Downloading %1</source>
-            <translation type="unfinished" />
+            <translation>Λήψη του %1</translation>
         </message>
         <message>
             <source>Setting up %1</source>
-            <translation type="unfinished" />
+            <translation>Ρύθμιση του %1</translation>
         </message>
         <message>
             <source>%1's installer is asking something</source>
-            <translation type="unfinished" />
+            <translation>Το πρόγραμμα εγκατάστασης του %1 κάνει μια ερώτηση</translation>
         </message>
         <message>
             <source>%1 needs your password to carry on</source>
-            <translation type="unfinished" />
+            <translation>Το %1 χρειάζεται τον κωδικό πρόσβασής σας για να συνεχίσει</translation>
         </message>
         <message>
             <source>%1 is ready</source>
-            <translation type="unfinished" />
+            <translation>Το %1 είναι έτοιμο</translation>
         </message>
         <message>
             <source>%1 couldn't be installed</source>
-            <translation type="unfinished" />
+            <translation>Δεν ήταν δυνατή η εγκατάσταση του %1</translation>
         </message>
         <message>
             <source>Installing %1</source>
-            <translation type="unfinished" />
+            <translation>Εγκατάσταση του %1</translation>
         </message>
         <message>
             <source>Answer in the box below. It carries on as soon as you do.</source>
-            <translation type="unfinished" />
+            <translation>Απαντήστε στο παρακάτω πλαίσιο. Θα συνεχίσει μόλις απαντήσετε.</translation>
         </message>
         <message>
             <source>It has stopped until you answer.</source>
-            <translation type="unfinished" />
+            <translation>Έχει σταματήσει μέχρι να απαντήσετε.</translation>
         </message>
         <message>
             <source>It is about to change system files.</source>
-            <translation type="unfinished" />
+            <translation>Πρόκειται να αλλάξει αρχεία συστήματος.</translation>
         </message>
         <message>
             <source>You can find it in the Start menu.</source>
-            <translation type="unfinished" />
+            <translation>Θα το βρείτε στο μενού Έναρξη.</translation>
         </message>
         <message>
             <source>Waiting for you</source>
-            <translation type="unfinished" />
+            <translation>Αναμονή για εσάς</translation>
         </message>
         <message>
             <source>Waiting for %1 to finish</source>
-            <translation type="unfinished" />
+            <translation>Αναμονή για την ολοκλήρωση του %1</translation>
         </message>
         <message>
             <source>Waiting for another install to finish</source>
-            <translation type="unfinished" />
+            <translation>Αναμονή για την ολοκλήρωση άλλης εγκατάστασης</translation>
         </message>
         <message>
             <source>Next</source>
-            <translation type="unfinished" />
+            <translation>Επόμενο</translation>
         </message>
         <message>
             <source>Type your answer</source>
-            <translation type="unfinished" />
+            <translation>Πληκτρολογήστε την απάντησή σας</translation>
         </message>
         <message>
             <source>Send</source>
-            <translation type="unfinished" />
+            <translation>Αποστολή</translation>
         </message>
         <message>
             <source>Show details</source>
-            <translation type="unfinished" />
+            <translation>Εμφάνιση λεπτομερειών</translation>
         </message>
         <message>
             <source>Hide details</source>
-            <translation type="unfinished">Απόκρυψη λεπτομερειών</translation>
+            <translation>Απόκρυψη λεπτομερειών</translation>
         </message>
         <message>
             <source>Copy</source>
-            <translation type="unfinished" />
+            <translation>Αντιγραφή</translation>
         </message>
         <message>
             <source>Hide</source>
-            <translation type="unfinished">Απόκρυψη</translation>
+            <translation>Απόκρυψη</translation>
         </message>
         <message>
             <source>Answer</source>
-            <translation type="unfinished" />
+            <translation>Απάντηση</translation>
         </message>
         <message>
             <source>Enter password</source>
-            <translation type="unfinished" />
+            <translation>Εισαγωγή κωδικού πρόσβασης</translation>
         </message>
         <message>
             <source>Close</source>
-            <translation type="unfinished" />
+            <translation>Κλείσιμο</translation>
         </message>
         <message>
             <source>Open</source>
-            <translation type="unfinished">Ανοιχτό</translation>
+            <translation>Άνοιγμα</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished" />
+            <translation>Δοκιμάστε ξανά</translation>
         </message>
     </context>
     <context>
