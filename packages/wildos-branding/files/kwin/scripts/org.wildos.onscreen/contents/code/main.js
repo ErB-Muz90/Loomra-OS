@@ -5,9 +5,15 @@
 // placed before it had a size, Settings opened with most of it past the
 // bottom right corner. One mostly off the usable area (more than a quarter
 // of it) is centred; one only a little off is moved just far enough in.
+//
+// Only windows KWin lets people move. KWin's own windows that a script or
+// effect places itself (the taskbar underglow, Docked windows' overlay) and
+// layer-shell surfaces (banners, desktop widgets) count as normal windows
+// too, but sit where they are on purpose: the underglow's strips, half over
+// the taskbar, were centred on the screen (#89).
 
 function fit(window) {
-    if (!window || window.deleted || !window.normalWindow || window.fullScreen || window.specialWindow) {
+    if (!window || window.deleted || !window.normalWindow || window.fullScreen || window.specialWindow || !window.moveable) {
         return;
     }
     const area = workspace.clientArea(KWin.PlacementArea, window);
