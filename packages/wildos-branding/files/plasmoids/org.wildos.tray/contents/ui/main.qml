@@ -67,9 +67,18 @@ PlasmoidItem {
             if (title === "Fcitx5 Tray Window") {
                 return false;
             }
+            if (id === "Fcitx" && tray.inputIndicatorShown) {
+                return false;
+            }
             return !tray.hiddenItems.some(hidden => hidden.length > 0 && (id === hidden || title === hidden));
         }
     }
+
+    // With the taskbar's input indicator showing, Fcitx's icon would be a
+    // second one for the same thing.
+    readonly property bool inputIndicatorShown: WildOS.TaskbarStyle.inputIndicator === true
+        && WildOS.KeyboardName !== null && (WildOS.KeyboardName.layouts || []).length > 1
+    onInputIndicatorShownChanged: items.invalidateFilter()
 
     onRevisionChanged: items.invalidateFilter()
     onHiddenItemsChanged: items.invalidateFilter()
