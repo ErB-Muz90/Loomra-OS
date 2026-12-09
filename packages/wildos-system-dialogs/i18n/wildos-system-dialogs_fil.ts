@@ -75,6 +75,77 @@
             <source>Publisher</source>
             <translation>Publisher</translation>
         </message>
+        <message>
+            <source>Approve on your phone, touch the fingerprint reader, or type your password.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Approve on your phone, or type your password.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Not approved on your phone. You can still type your password.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Approve on your phone</source>
+            <translation type="unfinished" />
+        </message>
+    </context>
+    <context>
+        <name>AutoPlayCard</name>
+        <message>
+            <source>Choose what to do with memory cards.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Choose what to do with this device.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Choose what to do with removable drives.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Import photos and videos</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Copy them to your Pictures folder</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open device to view files</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open folder to view files</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Files</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Take no action</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Always do this for memory cards</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Always do this for phones and cameras</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Always do this for removable drives</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation type="unfinished">Kanselahin</translation>
+        </message>
     </context>
     <context>
         <name>BatteryCard</name>
@@ -134,6 +205,14 @@
             <source>Turn on battery saver</source>
             <translation>I-on ang battery saver</translation>
         </message>
+        <message>
+            <source>Battery very low: %1%</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>You're running on reserve power. Plug in now, or save your work before the battery runs out.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>Compat32Card</name>
@@ -180,6 +259,354 @@
         <message>
             <source>Turn on and restart</source>
             <translation>I-on at i-restart</translation>
+        </message>
+    </context>
+    <context>
+        <name>Devices</name>
+        <message>
+            <source>USB drive</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>GB</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>TB</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 %2 drive</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Phone or camera</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Setting up a device</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Setting up %1</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>This takes a few seconds.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Your device is ready</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 is ready</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>It's set up and ready to go.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Your device might not work</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 might not work</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS couldn't find a driver for it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Select to choose what happens with memory cards.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Select to choose what happens with this device.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Select to choose what happens with removable drives.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Choose</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 couldn't be opened</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Try unplugging it and plugging it back in.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>AutoPlay</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Getting its driver. This takes a minute or two.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 couldn't be set up</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>It's set up and ready to print.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 has its driver</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Finish setting it up in Settings, Printers and scanners.</source>
+            <translation type="unfinished" />
+        </message>
+    </context>
+    <context>
+        <name>GameReadyCard</name>
+        <message>
+            <source>Restart to finish</source>
+            <translation>I-restart para matapos</translation>
+        </message>
+        <message>
+            <source>Ready to play</source>
+            <translation>Handa nang maglaro</translation>
+        </message>
+        <message>
+            <source>Ready to play on %1?</source>
+            <translation>Handa ka na bang maglaro sa %1?</translation>
+        </message>
+        <message>
+            <source>Ready to play?</source>
+            <translation>Handa ka na bang maglaro?</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit games and anti-cheat support are on.</source>
+            <translation>Naka-on na ang Steam at mga 32-bit na laro at ang suporta sa anti-cheat.</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit games are on.</source>
+            <translation>Naka-on na ang Steam at mga 32-bit na laro.</translation>
+        </message>
+        <message>
+            <source>Anti-cheat support is on.</source>
+            <translation>Naka-on na ang suporta sa anti-cheat.</translation>
+        </message>
+        <message>
+            <source>It starts working after a restart. Open apps are asked to save first.</source>
+            <translation>Gagana ito pagkatapos ng restart. Hihilingin muna sa mga bukas na app na mag-save.</translation>
+        </message>
+        <message>
+            <source>They start working after a restart. Open apps are asked to save first.</source>
+            <translation>Gagana ang mga ito pagkatapos ng restart. Hihilingin muna sa mga bukas na app na mag-save.</translation>
+        </message>
+        <message>
+            <source>We noticed you installed %1. Many games need the two things below, which Wild OS keeps off for security. Turning them on lowers your protection a little.</source>
+            <translation>Napansin naming in-install mo ang %1. Maraming laro ang nangangailangan ng dalawang bagay sa ibaba, na pinananatiling naka-off ng Wild OS para sa seguridad. Bahagyang bababa ang proteksyon mo kapag in-on mo ang mga ito.</translation>
+        </message>
+        <message>
+            <source>Many games need the two things below, which Wild OS keeps off for security. Turning them on lowers your protection a little.</source>
+            <translation>Maraming laro ang nangangailangan ng dalawang bagay sa ibaba, na pinananatiling naka-off ng Wild OS para sa seguridad. Bahagyang bababa ang proteksyon mo kapag in-on mo ang mga ito.</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit games</source>
+            <translation>Steam at mga 32-bit na laro</translation>
+        </message>
+        <message>
+            <source>Strict and Maximum protection keep this off. To use it, choose Standard protection in Settings &gt; Privacy and security.</source>
+            <translation>Pinananatiling naka-off ito ng Strict at Maximum na proteksyon. Para magamit ito, piliin ang Standard na proteksyon sa Mga Setting &gt; Privacy at seguridad.</translation>
+        </message>
+        <message>
+            <source>Already on. It starts working after your next restart.</source>
+            <translation>Naka-on na. Gagana ito pagkatapos ng susunod mong restart.</translation>
+        </message>
+        <message>
+            <source>Already on.</source>
+            <translation>Naka-on na.</translation>
+        </message>
+        <message>
+            <source>Lets Steam and older games run, and turns on game controller support.</source>
+            <translation>Pinapatakbo ang Steam at mas lumang mga laro, at ino-on ang suporta sa game controller.</translation>
+        </message>
+        <message>
+            <source>Anti-cheat support</source>
+            <translation>Suporta sa anti-cheat</translation>
+        </message>
+        <message>
+            <source>Lets online games that use Easy Anti-Cheat start. Some also need steps in your PC's firmware, which Settings shows you.</source>
+            <translation>Pinapayagang magsimula ang mga online na laro na gumagamit ng Easy Anti-Cheat. Kailangan din ng ilan ng mga hakbang sa firmware ng PC mo, na ipinapakita sa iyo ng Mga Setting.</translation>
+        </message>
+        <message>
+            <source>Turning these on takes a restart. Wild OS asks before it restarts, so you can finish what you are doing first.</source>
+            <translation>Kailangan ng restart para ma-on ang mga ito. Magtatanong muna ang Wild OS bago mag-restart, para matapos mo muna ang ginagawa mo.</translation>
+        </message>
+        <message>
+            <source>Turning this on takes a restart. Wild OS asks before it restarts, so you can finish what you are doing first.</source>
+            <translation>Kailangan ng restart para ma-on ito. Magtatanong muna ang Wild OS bago mag-restart, para matapos mo muna ang ginagawa mo.</translation>
+        </message>
+        <message>
+            <source>Waiting for your password</source>
+            <translation>Hinihintay ang password mo</translation>
+        </message>
+        <message>
+            <source>Some games also need Secure Boot and other firmware settings. Anti-cheat in Settings shows what is left.</source>
+            <translation>Kailangan din ng ilang laro ang Secure Boot at iba pang setting ng firmware. Ipinapakita ng Anti-cheat sa Mga Setting kung ano pa ang kulang.</translation>
+        </message>
+        <message>
+            <source>Anti-cheat settings</source>
+            <translation>Mga setting ng anti-cheat</translation>
+        </message>
+        <message>
+            <source>More in Settings</source>
+            <translation>Higit pa sa Mga Setting</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>I-restart ngayon</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Tapos na</translation>
+        </message>
+        <message>
+            <source>Open Settings</source>
+            <translation>Buksan ang Mga Setting</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>I-on</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Mamaya</translation>
+        </message>
+        <message>
+            <source>Not now</source>
+            <translation>Hindi ngayon</translation>
+        </message>
+    </context>
+    <context>
+        <name>InstallCard</name>
+        <message numerus="yes">
+            <source>Installing %n things</source>
+            <translation type="unfinished">
+                <numerusform />
+                <numerusform />
+            </translation>
+        </message>
+        <message>
+            <source>Downloading %1</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Setting up %1</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1's installer is asking something</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 needs your password to carry on</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 is ready</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 couldn't be installed</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Installing %1</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Answer in the box below. It carries on as soon as you do.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>It has stopped until you answer.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>It is about to change system files.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>You can find it in the Start menu.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Waiting for you</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Waiting for %1 to finish</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Waiting for another install to finish</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Next</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Type your answer</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Send</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Show details</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hide details</source>
+            <translation type="unfinished">Itago ang mga detalye</translation>
+        </message>
+        <message>
+            <source>Copy</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation type="unfinished">Itago</translation>
+        </message>
+        <message>
+            <source>Answer</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Enter password</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Close</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open</source>
+            <translation type="unfinished">Bukas</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -340,6 +767,42 @@
         <message>
             <source>Press Shift five times to turn them on again.</source>
             <translation>Pindutin ang Shift nang limang beses para i-on ulit ang mga ito.</translation>
+        </message>
+        <message>
+            <source>Turning on Steam and 32-bit games. This can take a minute or two.</source>
+            <translation>Ino-on ang Steam at mga 32-bit na laro. Maaaring tumagal ito nang isa o dalawang minuto.</translation>
+        </message>
+        <message>
+            <source>Turning on anti-cheat support. This can take a minute or two.</source>
+            <translation>Ino-on ang suporta sa anti-cheat. Maaaring tumagal ito nang isa o dalawang minuto.</translation>
+        </message>
+        <message>
+            <source>Installing Easy Anti-Cheat from Epic</source>
+            <translation>Ini-install ang Easy Anti-Cheat mula sa Epic</translation>
+        </message>
+        <message>
+            <source>Strict and Maximum protection keep 32-bit games off.</source>
+            <translation>Pinananatiling naka-off ng Strict at Maximum na proteksyon ang mga 32-bit na laro.</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit games could not be turned on. Try again in Settings &gt; Gaming.</source>
+            <translation>Hindi ma-on ang Steam at mga 32-bit na laro. Subukang muli sa Mga Setting &gt; Paglalaro.</translation>
+        </message>
+        <message>
+            <source>Anti-cheat support could not be turned on. Try again in Settings &gt; Gaming &gt; Anti-cheat.</source>
+            <translation>Hindi ma-on ang suporta sa anti-cheat. Subukang muli sa Mga Setting &gt; Paglalaro &gt; Anti-cheat.</translation>
+        </message>
+        <message>
+            <source>Easy Anti-Cheat could not be downloaded from Epic. Check the internet connection and try again in Settings &gt; Gaming &gt; Anti-cheat.</source>
+            <translation>Hindi ma-download ang Easy Anti-Cheat mula sa Epic. Tingnan ang koneksyon sa internet at subukang muli sa Mga Setting &gt; Paglalaro &gt; Anti-cheat.</translation>
+        </message>
+        <message>
+            <source>Easy Anti-Cheat could not be installed. Try again in Settings &gt; Gaming &gt; Anti-cheat.</source>
+            <translation>Hindi ma-install ang Easy Anti-Cheat. Subukang muli sa Mga Setting &gt; Paglalaro &gt; Anti-cheat.</translation>
+        </message>
+        <message>
+            <source>Nothing could be turned on. Try again in Settings &gt; Gaming.</source>
+            <translation>Walang na-on. Subukang muli sa Mga Setting &gt; Paglalaro.</translation>
         </message>
     </context>
     <context>

@@ -1,0 +1,5 @@
+qt_add_executable(wildos-game-launchers main.cpp)
+target_link_libraries(wildos-game-launchers PRIVATE Qt6::Core Qt6::DBus)
+target_compile_options(wildos-game-launchers PRIVATE -Wall -Wextra)
+target_compile_definitions(wildos-game-launchers PRIVATE QT_NO_CAST_FROM_ASCII)
+install(TARGETS wildos-game-launchers RUNTIME DESTINATION ${CMAKE_INSTALL_LIBEXECDIR}/wildos)

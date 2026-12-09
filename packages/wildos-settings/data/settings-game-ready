@@ -1,0 +1,92 @@
+#!/bin/sh
+# The card that comes up when a game launcher (Steam, Heroic, Lutris) is
+# installed: turns on Steam and 32-bit apps, anti-cheat support, or both,
+# behind one password. Runs as root through pkexec
+# (org.wildos.settings.game-ready) and only calls the helpers Settings
+# itself uses, so the card and Settings can never disagree.
+#
+#   32bit       settings-32bit on
+#   anticheat   what Settings > Gaming > Anti-cheat can do without the
+#               firmware: let a program watch the programs it started, and
+#               install Easy Anti-Cheat's service from Epic. Secure Boot,
+#               the TPM, signing drivers and the start-up line stay on that
+#               page, as they take steps in the firmware or depend on them.
+#
+# Prints "step 32bit|ptrace|service" as it works, then "failed <part>
+# <code>" for each part that did not work and "restart" when what was done
+# counts from the next start-up. Exit 0 when everything asked for worked,
+# 1 when something did not.
+
+set -u
+export LC_ALL=C.UTF-8
+
+LIBEXEC=/usr/libexec/wildos
+PTRACE=/etc/sysctl.d/30_security-misc_ptrace-disable.conf
+
+want_32bit=no
+want_anticheat=no
+for part in "$@"; do
+    case $part in
+    32bit) want_32bit=yes ;;
+    anticheat) want_anticheat=yes ;;
+    *)
+        echo "usage: $0 [32bit] [anticheat]" >&2
+        exit 2
+        ;;
+    esac
+done
+if [ "$want_32bit" = no ] && [ "$want_anticheat" = no ]; then
+    echo "usage: $0 [32bit] [anticheat]" >&2
+    exit 2
+fi
+
+# Closing the card must not stop a start-up image halfway through.
+trap '' HUP PIPE
+
+failed=0
+restart=no
+
+if [ "$want_32bit" = yes ]; then
+    echo "step 32bit"
+    "$LIBEXEC/settings-32bit" on >/dev/null
+    code=$?
+    if [ "$code" = 0 ]; then
+        restart=yes
+    else
+        echo "failed 32bit $code"
+        failed=1
+    fi
+fi
+
+if [ "$want_anticheat" = yes ]; then
+    scope=$(cat /proc/sys/kernel/yama/ptrace_scope 2>/dev/null || echo 3)
+    if [ -e /etc/wildos/32bit ] && grep -Eq 'ptrace_scope[[:space:]]*=[[:space:]]*[012]\b' "$PTRACE" 2>/dev/null; then
+        # Steam and 32-bit apps has written the same ptrace setting and made
+        # the start-up image again; settings-anticheat ptrace would only
+        # repeat that minute or two. The mark it leaves is what keeps the
+        # setting if Steam and 32-bit apps is turned off later.
+        : > /etc/wildos/anticheat-ptrace
+    elif [ "$scope" = 3 ] && ! grep -Eq 'ptrace_scope[[:space:]]*=[[:space:]]*[012]\b' "$PTRACE" 2>/dev/null; then
+        echo "step ptrace"
+        if "$LIBEXEC/settings-anticheat" ptrace >/dev/null; then
+            restart=yes
+        else
+            echo "failed ptrace $?"
+            failed=1
+        fi
+    fi
+    uid=${PKEXEC_UID:-}
+    if [ ! -e /usr/local/bin/easyanticheat_eos ] || [ ! -e /usr/lib/systemd/system/easyanticheat_eos.socket ] ||
+        [ -z "$uid" ] || [ ! -e "/var/lib/easyanticheat_eos/authorizedusers/$uid" ]; then
+        echo "step service"
+        "$LIBEXEC/settings-anticheat" service >/dev/null
+        code=$?
+        if [ "$code" != 0 ]; then
+            echo "failed service $code"
+            failed=1
+        fi
+    fi
+fi
+
+[ "$restart" = no ] || echo "restart"
+exit "$failed"

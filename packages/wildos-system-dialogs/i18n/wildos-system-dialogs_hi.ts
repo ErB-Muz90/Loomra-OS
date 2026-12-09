@@ -75,6 +75,77 @@
             <source>Publisher</source>
             <translation>प्रकाशक</translation>
         </message>
+        <message>
+            <source>Approve on your phone, touch the fingerprint reader, or type your password.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Approve on your phone, or type your password.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Not approved on your phone. You can still type your password.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Approve on your phone</source>
+            <translation type="unfinished" />
+        </message>
+    </context>
+    <context>
+        <name>AutoPlayCard</name>
+        <message>
+            <source>Choose what to do with memory cards.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Choose what to do with this device.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Choose what to do with removable drives.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Import photos and videos</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Copy them to your Pictures folder</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open device to view files</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open folder to view files</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Files</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Take no action</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Always do this for memory cards</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Always do this for phones and cameras</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Always do this for removable drives</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation type="unfinished">रद्द करें</translation>
+        </message>
     </context>
     <context>
         <name>BatteryCard</name>
@@ -134,6 +205,14 @@
             <source>Turn on battery saver</source>
             <translation>बैटरी सेवर चालू करें</translation>
         </message>
+        <message>
+            <source>Battery very low: %1%</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>You're running on reserve power. Plug in now, or save your work before the battery runs out.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>Compat32Card</name>
@@ -180,6 +259,354 @@
         <message>
             <source>Turn on and restart</source>
             <translation>चालू करें और पुनः आरंभ करें</translation>
+        </message>
+    </context>
+    <context>
+        <name>Devices</name>
+        <message>
+            <source>USB drive</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>GB</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>TB</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 %2 drive</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Phone or camera</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Setting up a device</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Setting up %1</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>This takes a few seconds.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Your device is ready</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 is ready</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>It's set up and ready to go.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Your device might not work</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 might not work</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS couldn't find a driver for it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Select to choose what happens with memory cards.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Select to choose what happens with this device.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Select to choose what happens with removable drives.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Choose</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 couldn't be opened</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Try unplugging it and plugging it back in.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>AutoPlay</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Getting its driver. This takes a minute or two.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 couldn't be set up</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>It's set up and ready to print.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 has its driver</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Finish setting it up in Settings, Printers and scanners.</source>
+            <translation type="unfinished" />
+        </message>
+    </context>
+    <context>
+        <name>GameReadyCard</name>
+        <message>
+            <source>Restart to finish</source>
+            <translation>समाप्त करने के लिए पुनः आरंभ करें</translation>
+        </message>
+        <message>
+            <source>Ready to play</source>
+            <translation>खेलने के लिए तैयार</translation>
+        </message>
+        <message>
+            <source>Ready to play on %1?</source>
+            <translation>क्या आप %1 पर खेलने के लिए तैयार हैं?</translation>
+        </message>
+        <message>
+            <source>Ready to play?</source>
+            <translation>खेलने के लिए तैयार हैं?</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit games and anti-cheat support are on.</source>
+            <translation>Steam और 32-bit गेम और एंटी-चीट समर्थन चालू हैं।</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit games are on.</source>
+            <translation>Steam और 32-bit गेम चालू हैं।</translation>
+        </message>
+        <message>
+            <source>Anti-cheat support is on.</source>
+            <translation>एंटी-चीट समर्थन चालू है।</translation>
+        </message>
+        <message>
+            <source>It starts working after a restart. Open apps are asked to save first.</source>
+            <translation>यह पुनः आरंभ करने के बाद काम करना शुरू करता है। खुले ऐप्स से पहले सहेजने के लिए कहा जाता है।</translation>
+        </message>
+        <message>
+            <source>They start working after a restart. Open apps are asked to save first.</source>
+            <translation>ये पुनः आरंभ करने के बाद काम करना शुरू करते हैं। खुले ऐप्स से पहले सहेजने के लिए कहा जाता है।</translation>
+        </message>
+        <message>
+            <source>We noticed you installed %1. Many games need the two things below, which Wild OS keeps off for security. Turning them on lowers your protection a little.</source>
+            <translation>हमने देखा कि आपने %1 इंस्टॉल किया है। कई गेम को नीचे दी गई दो चीज़ों की ज़रूरत होती है, जिन्हें Wild OS सुरक्षा के लिए बंद रखता है। इन्हें चालू करने से आपकी सुरक्षा थोड़ी कम हो जाती है।</translation>
+        </message>
+        <message>
+            <source>Many games need the two things below, which Wild OS keeps off for security. Turning them on lowers your protection a little.</source>
+            <translation>कई गेम को नीचे दी गई दो चीज़ों की ज़रूरत होती है, जिन्हें Wild OS सुरक्षा के लिए बंद रखता है। इन्हें चालू करने से आपकी सुरक्षा थोड़ी कम हो जाती है।</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit games</source>
+            <translation>Steam और 32-bit गेम</translation>
+        </message>
+        <message>
+            <source>Strict and Maximum protection keep this off. To use it, choose Standard protection in Settings &gt; Privacy and security.</source>
+            <translation>सख़्त और अधिकतम सुरक्षा इसे बंद रखती हैं। इसका उपयोग करने के लिए, सेटिंग &gt; गोपनीयता और सुरक्षा में मानक सुरक्षा चुनें।</translation>
+        </message>
+        <message>
+            <source>Already on. It starts working after your next restart.</source>
+            <translation>पहले से चालू है। यह आपके अगली बार पुनः आरंभ करने के बाद काम करना शुरू करेगा।</translation>
+        </message>
+        <message>
+            <source>Already on.</source>
+            <translation>पहले से चालू है।</translation>
+        </message>
+        <message>
+            <source>Lets Steam and older games run, and turns on game controller support.</source>
+            <translation>Steam और पुराने गेम चलने देता है, और गेम कंट्रोलर समर्थन चालू करता है।</translation>
+        </message>
+        <message>
+            <source>Anti-cheat support</source>
+            <translation>एंटी-चीट समर्थन</translation>
+        </message>
+        <message>
+            <source>Lets online games that use Easy Anti-Cheat start. Some also need steps in your PC's firmware, which Settings shows you.</source>
+            <translation>Easy Anti-Cheat का उपयोग करने वाले ऑनलाइन गेम को शुरू होने देता है। कुछ गेम के लिए आपके PC के फ़र्मवेयर में भी कुछ चरण ज़रूरी हैं, जो सेटिंग आपको दिखाती है।</translation>
+        </message>
+        <message>
+            <source>Turning these on takes a restart. Wild OS asks before it restarts, so you can finish what you are doing first.</source>
+            <translation>इन्हें चालू करने के लिए पुनः आरंभ करना होता है। Wild OS पुनः आरंभ करने से पहले पूछता है, ताकि आप पहले अपना काम पूरा कर सकें।</translation>
+        </message>
+        <message>
+            <source>Turning this on takes a restart. Wild OS asks before it restarts, so you can finish what you are doing first.</source>
+            <translation>इसे चालू करने के लिए पुनः आरंभ करना होता है। Wild OS पुनः आरंभ करने से पहले पूछता है, ताकि आप पहले अपना काम पूरा कर सकें।</translation>
+        </message>
+        <message>
+            <source>Waiting for your password</source>
+            <translation>आपके पासवर्ड की प्रतीक्षा हो रही है</translation>
+        </message>
+        <message>
+            <source>Some games also need Secure Boot and other firmware settings. Anti-cheat in Settings shows what is left.</source>
+            <translation>कुछ गेम को Secure Boot और अन्य फ़र्मवेयर सेटिंग की भी ज़रूरत होती है। सेटिंग में एंटी-चीट दिखाता है कि क्या बाकी है।</translation>
+        </message>
+        <message>
+            <source>Anti-cheat settings</source>
+            <translation>एंटी-चीट सेटिंग</translation>
+        </message>
+        <message>
+            <source>More in Settings</source>
+            <translation>सेटिंग में और देखें</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>अभी पुनः आरंभ करें</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>हो गया</translation>
+        </message>
+        <message>
+            <source>Open Settings</source>
+            <translation>सेटिंग खोलें</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>चालू करें</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>बाद में</translation>
+        </message>
+        <message>
+            <source>Not now</source>
+            <translation>अभी नहीं</translation>
+        </message>
+    </context>
+    <context>
+        <name>InstallCard</name>
+        <message numerus="yes">
+            <source>Installing %n things</source>
+            <translation type="unfinished">
+                <numerusform />
+                <numerusform />
+            </translation>
+        </message>
+        <message>
+            <source>Downloading %1</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Setting up %1</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1's installer is asking something</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 needs your password to carry on</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 is ready</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 couldn't be installed</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Installing %1</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Answer in the box below. It carries on as soon as you do.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>It has stopped until you answer.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>It is about to change system files.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>You can find it in the Start menu.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Waiting for you</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Waiting for %1 to finish</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Waiting for another install to finish</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Next</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Type your answer</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Send</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Show details</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hide details</source>
+            <translation type="unfinished">विवरण छिपाएँ</translation>
+        </message>
+        <message>
+            <source>Copy</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation type="unfinished">छिपाएँ</translation>
+        </message>
+        <message>
+            <source>Answer</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Enter password</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Close</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open</source>
+            <translation type="unfinished">खुला</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -340,6 +767,42 @@
         <message>
             <source>Press Shift five times to turn them on again.</source>
             <translation>इन्हें फिर से चालू करने के लिए Shift पाँच बार दबाएँ।</translation>
+        </message>
+        <message>
+            <source>Turning on Steam and 32-bit games. This can take a minute or two.</source>
+            <translation>Steam और 32-bit गेम चालू किए जा रहे हैं। इसमें एक या दो मिनट लग सकते हैं।</translation>
+        </message>
+        <message>
+            <source>Turning on anti-cheat support. This can take a minute or two.</source>
+            <translation>एंटी-चीट समर्थन चालू किया जा रहा है। इसमें एक या दो मिनट लग सकते हैं।</translation>
+        </message>
+        <message>
+            <source>Installing Easy Anti-Cheat from Epic</source>
+            <translation>Epic से Easy Anti-Cheat इंस्टॉल किया जा रहा है</translation>
+        </message>
+        <message>
+            <source>Strict and Maximum protection keep 32-bit games off.</source>
+            <translation>सख़्त और अधिकतम सुरक्षा 32-bit गेम को बंद रखती हैं।</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit games could not be turned on. Try again in Settings &gt; Gaming.</source>
+            <translation>Steam और 32-bit गेम चालू नहीं किए जा सके। सेटिंग &gt; गेमिंग में फिर से प्रयास करें।</translation>
+        </message>
+        <message>
+            <source>Anti-cheat support could not be turned on. Try again in Settings &gt; Gaming &gt; Anti-cheat.</source>
+            <translation>एंटी-चीट समर्थन चालू नहीं किया जा सका। सेटिंग &gt; गेमिंग &gt; एंटी-चीट में फिर से प्रयास करें।</translation>
+        </message>
+        <message>
+            <source>Easy Anti-Cheat could not be downloaded from Epic. Check the internet connection and try again in Settings &gt; Gaming &gt; Anti-cheat.</source>
+            <translation>Epic से Easy Anti-Cheat डाउनलोड नहीं किया जा सका। इंटरनेट कनेक्शन जाँचें और सेटिंग &gt; गेमिंग &gt; एंटी-चीट में फिर से प्रयास करें।</translation>
+        </message>
+        <message>
+            <source>Easy Anti-Cheat could not be installed. Try again in Settings &gt; Gaming &gt; Anti-cheat.</source>
+            <translation>Easy Anti-Cheat इंस्टॉल नहीं किया जा सका। सेटिंग &gt; गेमिंग &gt; एंटी-चीट में फिर से प्रयास करें।</translation>
+        </message>
+        <message>
+            <source>Nothing could be turned on. Try again in Settings &gt; Gaming.</source>
+            <translation>कुछ भी चालू नहीं किया जा सका। सेटिंग &gt; गेमिंग में फिर से प्रयास करें।</translation>
         </message>
     </context>
     <context>

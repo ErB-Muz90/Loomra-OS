@@ -27,6 +27,7 @@
 #include <csignal>
 #include <cstddef>
 #include <cstring>
+#include <memory>
 #include <sys/socket.h>
 #include <sys/un.h>
 #include <unistd.h>
@@ -51,6 +52,7 @@ constexpr int lateMinutes = 30;
 constexpr int compat32QuietMinutes = 5;
 const QString compat32Helper = QStringLiteral("/usr/libexec/wildos/settings-32bit");
 const QString compat32Choice = QStringLiteral("/etc/wildos/32bit");
+const QString gameReadyHelper = QStringLiteral("/usr/libexec/wildos/settings-game-ready");
 
 // Windows' low and reserve battery levels. The battery saver level and
 // the critical one are powerdevil's, set in Settings.
@@ -189,6 +191,62 @@ QString describe(const QDateTime &when, const QDateTime &now)
         ? QLocale(QLocale::English, QLocale::UnitedKingdom)
         : QLocale(language);
     return QCoreApplication::translate("Prompts", "%1 at %2").arg(names.toString(when.date(), QStringLiteral("dddd")), time);
+}
+
+QByteArray readSmall(const QString &path)
+{
+    QFile file(path);
+    return file.open(QIODevice::ReadOnly) ? file.read(4096).trimmed() : QByteArray();
+}
+
+bool strictProtection()
+{
+    const QByteArray level = readSmall(QStringLiteral("/etc/wildos/protection-level"));
+    return level == "strict" || level == "maximum";
+}
+
+// Steam and 32-bit apps as the game card shows it: off, locked, pending
+// (chosen, on from the next start-up) or on. The kernel takes the last
+// ia32_emulation= it was started with, as Settings reads it.
+QString gameState32bit()
+{
+    if (strictProtection()) {
+        return QStringLiteral("locked");
+    }
+    if (!QFileInfo::exists(compat32Choice)) {
+        return QStringLiteral("off");
+    }
+    QByteArray setting;
+    for (const QByteArray &word : readSmall(QStringLiteral("/proc/cmdline")).simplified().split(' ')) {
+        if (word.startsWith("ia32_emulation=")) {
+            setting = word.mid(15);
+        }
+    }
+    static const QList<QByteArray> off{"0", "n", "N", "no", "off", "false"};
+    return off.contains(setting) ? QStringLiteral("pending") : QStringLiteral("on");
+}
+
+// What anti-cheat-check (wildos-settings) calls ptrace and service: a
+// program may watch the programs it started (now, or from the next
+// start-up), and Easy Anti-Cheat's service is installed for this account.
+bool watchingAllowedNow()
+{
+    const QByteArray scope = readSmall(QStringLiteral("/proc/sys/kernel/yama/ptrace_scope"));
+    return !scope.isEmpty() && scope != "3";
+}
+
+bool watchingSet()
+{
+    static const QRegularExpression set(QStringLiteral("ptrace_scope\\s*=\\s*[012]\\b"));
+    return watchingAllowedNow()
+        || set.match(QString::fromUtf8(readSmall(QStringLiteral("/etc/sysctl.d/30_security-misc_ptrace-disable.conf")))).hasMatch();
+}
+
+bool antiCheatServiceInstalled()
+{
+    return QFileInfo::exists(QStringLiteral("/usr/local/bin/easyanticheat_eos"))
+        && QFileInfo::exists(QStringLiteral("/usr/lib/systemd/system/easyanticheat_eos.socket"))
+        && QFileInfo::exists(QStringLiteral("/var/lib/easyanticheat_eos/authorizedusers/%1").arg(::getuid()));
 }
 
 KConfigGroup keyboardAccess()
@@ -438,6 +496,164 @@ void Prompts::turnOn32bit()
         Q_EMIT infoChanged();
     });
     process->start(QStringLiteral("pkexec"), {compat32Helper, QStringLiteral("on")});
+}
+
+void Prompts::askGameReady(const QString &launcher, const QString &desktopId, const QDBusMessage &reply)
+{
+    QString answer;
+    if (!QFileInfo::exists(gameReadyHelper)) {
+        answer = QStringLiteral("unavailable");
+    } else {
+        const QString compat = gameState32bit();
+        const bool compatDone = compat == QLatin1String("on") || compat == QLatin1String("pending");
+        if (compatDone && watchingSet() && antiCheatServiceInstalled()) {
+            answer = QStringLiteral("ready");
+        } else if (!m_showing.isEmpty()) {
+            // The launcher stays unoffered and wildos-game-launchers asks
+            // again once this prompt has gone.
+            answer = QStringLiteral("busy");
+        } else {
+            showGameReady(launcher, desktopId);
+            answer = QStringLiteral("shown");
+        }
+    }
+    QDBusConnection::sessionBus().send(reply.createReply(answer));
+}
+
+void Prompts::showGameReady(const QString &launcher, const QString &desktopId)
+{
+    // The launcher's own name and icon once Plasma's list of apps has it;
+    // a Flatpak installed a moment ago may not be in it yet.
+    static const QHash<QString, std::pair<QString, QString>> known{
+        {QStringLiteral("steam"), {QStringLiteral("Steam"), QStringLiteral("com.valvesoftware.Steam")}},
+        {QStringLiteral("heroic"), {QStringLiteral("Heroic Games Launcher"), QStringLiteral("com.heroicgameslauncher.hgl")}},
+        {QStringLiteral("lutris"), {QStringLiteral("Lutris"), QStringLiteral("net.lutris.Lutris")}},
+    };
+    auto [name, icon] = known.value(launcher);
+    if (!desktopId.isEmpty()) {
+        if (const KService::Ptr service = KService::serviceByDesktopName(desktopId)) {
+            if (!service->name().isEmpty()) {
+                name = service->name();
+            }
+            if (!service->icon().isEmpty()) {
+                icon = service->icon();
+            }
+        }
+    }
+    m_info = {
+        {QStringLiteral("launcherName"), name.left(60)},
+        {QStringLiteral("iconName"), icon},
+        {QStringLiteral("compat"), gameState32bit()},
+        {QStringLiteral("antiCheat"), watchingSet() && antiCheatServiceInstalled() ? QStringLiteral("on") : QStringLiteral("off")},
+        {QStringLiteral("antiCheatRestart"), !watchingAllowedNow()},
+        {QStringLiteral("stage"), QStringLiteral("ask")},
+    };
+    show(QStringLiteral("gameready"));
+}
+
+void Prompts::turnOnGameReady(bool compat, bool antiCheat)
+{
+    if (m_info.value(QStringLiteral("stage")).toString() != QLatin1String("ask") || (!compat && !antiCheat)) {
+        return;
+    }
+    if (m_demo) {
+        m_info.insert(QStringLiteral("stage"), QStringLiteral("done"));
+        m_info.insert(QStringLiteral("turnedOn32bit"), compat);
+        m_info.insert(QStringLiteral("turnedOnAntiCheat"), antiCheat);
+        m_info.insert(QStringLiteral("restartDue"), true);
+        Q_EMIT infoChanged();
+        return;
+    }
+    QStringList parts;
+    if (compat) {
+        parts << QStringLiteral("32bit");
+    }
+    if (antiCheat) {
+        parts << QStringLiteral("anticheat");
+    }
+    m_info.insert(QStringLiteral("stage"), QStringLiteral("working"));
+    m_info.remove(QStringLiteral("step"));
+    m_info.remove(QStringLiteral("error"));
+    Q_EMIT infoChanged();
+
+    auto *process = new QProcess(this);
+    auto failed = std::make_shared<QHash<QString, int>>();
+    auto restart = std::make_shared<bool>(false);
+    connect(process, &QProcess::readyReadStandardOutput, this, [this, process, failed, restart] {
+        while (process->canReadLine()) {
+            const QString line = QString::fromUtf8(process->readLine()).trimmed();
+            const QStringList words = line.split(QLatin1Char(' '));
+            if (words.value(0) == QLatin1String("step") && m_showing == QLatin1String("gameready")) {
+                const QString part = words.value(1);
+                QString step;
+                if (part == QLatin1String("32bit")) {
+                    step = tr("Turning on Steam and 32-bit games. This can take a minute or two.");
+                } else if (part == QLatin1String("ptrace")) {
+                    step = tr("Turning on anti-cheat support. This can take a minute or two.");
+                } else if (part == QLatin1String("service")) {
+                    step = tr("Installing Easy Anti-Cheat from Epic");
+                }
+                m_info.insert(QStringLiteral("step"), step);
+                Q_EMIT infoChanged();
+            } else if (words.value(0) == QLatin1String("failed")) {
+                failed->insert(words.value(1), words.value(2).toInt());
+            } else if (line == QLatin1String("restart")) {
+                *restart = true;
+            }
+        }
+    });
+    connect(process, &QProcess::finished, this, [this, process, compat, antiCheat, failed, restart](int code) {
+        process->deleteLater();
+        if (m_showing != QLatin1String("gameready")) {
+            return;
+        }
+        m_info.remove(QStringLiteral("step"));
+        m_info.insert(QStringLiteral("compat"), gameState32bit());
+        // A cancelled password changes nothing; the card stays as it was.
+        if (code == 126 || code == 127) {
+            m_info.insert(QStringLiteral("stage"), QStringLiteral("ask"));
+            Q_EMIT infoChanged();
+            return;
+        }
+        QStringList errors;
+        if (failed->contains(QStringLiteral("32bit"))) {
+            errors << (failed->value(QStringLiteral("32bit")) == 3 ? tr("Strict and Maximum protection keep 32-bit games off.")
+                                                                    : tr("Steam and 32-bit games could not be turned on. Try again in Settings > Gaming."));
+        }
+        if (failed->contains(QStringLiteral("ptrace"))) {
+            errors << tr("Anti-cheat support could not be turned on. Try again in Settings > Gaming > Anti-cheat.");
+        } else if (failed->value(QStringLiteral("service")) == 6) {
+            errors << tr("Easy Anti-Cheat could not be downloaded from Epic. Check the internet connection and try again in Settings > Gaming > Anti-cheat.");
+        } else if (failed->contains(QStringLiteral("service"))) {
+            errors << tr("Easy Anti-Cheat could not be installed. Try again in Settings > Gaming > Anti-cheat.");
+        }
+        if (code != 0 && failed->isEmpty()) {
+            errors << tr("Nothing could be turned on. Try again in Settings > Gaming.");
+        }
+        const bool did32bit = compat && code != 2 && !failed->contains(QStringLiteral("32bit"));
+        const bool didAntiCheat = antiCheat && code != 2 && !failed->contains(QStringLiteral("ptrace")) && !failed->contains(QStringLiteral("service"));
+        const bool watchingWaits = m_info.value(QStringLiteral("antiCheatRestart")).toBool();
+        m_info.insert(QStringLiteral("error"), errors.join(QLatin1Char(' ')));
+        if (!did32bit && !didAntiCheat) {
+            m_info.insert(QStringLiteral("antiCheat"), watchingSet() && antiCheatServiceInstalled() ? QStringLiteral("on") : QStringLiteral("off"));
+            m_info.insert(QStringLiteral("stage"), QStringLiteral("ask"));
+        } else {
+            m_info.insert(QStringLiteral("stage"), QStringLiteral("done"));
+            m_info.insert(QStringLiteral("turnedOn32bit"), did32bit);
+            m_info.insert(QStringLiteral("turnedOnAntiCheat"), didAntiCheat);
+            m_info.insert(QStringLiteral("restartDue"), *restart || did32bit || (didAntiCheat && watchingWaits));
+        }
+        Q_EMIT infoChanged();
+    });
+    process->start(QStringLiteral("pkexec"), QStringList{gameReadyHelper} + parts);
+}
+
+void Prompts::openSettings(const QString &page)
+{
+    if (!m_demo) {
+        QProcess::startDetached(QStringLiteral("wildos-settings"), {QStringLiteral("--page"), page});
+    }
+    dismiss();
 }
 
 void Prompts::stickyKeysShortcut()
@@ -1025,6 +1241,15 @@ void Prompts::demo(const QString &kind)
         m_info = {{QStringLiteral("appName"), QStringLiteral("Steam")}, {QStringLiteral("iconName"), QStringLiteral("steam")},
                   {QStringLiteral("mode"), mode.isEmpty() ? QStringLiteral("off") : mode}};
         show(QStringLiteral("compat32"));
+    } else if (kind.startsWith(QLatin1String("gameready"))) {
+        // gameready, gameready-locked, gameready-pending or gameready-done
+        const QString mode = kind.section(QLatin1Char('-'), 1);
+        m_info = {{QStringLiteral("launcherName"), QStringLiteral("Steam")}, {QStringLiteral("iconName"), QStringLiteral("steam")},
+                  {QStringLiteral("compat"), mode == QLatin1String("locked") || mode == QLatin1String("pending") ? mode : QStringLiteral("off")},
+                  {QStringLiteral("antiCheat"), QStringLiteral("off")}, {QStringLiteral("antiCheatRestart"), true},
+                  {QStringLiteral("stage"), mode == QLatin1String("done") ? QStringLiteral("done") : QStringLiteral("ask")},
+                  {QStringLiteral("turnedOn32bit"), true}, {QStringLiteral("turnedOnAntiCheat"), true}, {QStringLiteral("restartDue"), true}};
+        show(QStringLiteral("gameready"));
     } else if (kind.startsWith(QLatin1String("autoplay"))) {
         // autoplay, autoplay-card or autoplay-phone
         const QString type = kind.section(QLatin1Char('-'), 1);

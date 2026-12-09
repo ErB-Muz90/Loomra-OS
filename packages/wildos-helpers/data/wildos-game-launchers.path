@@ -1,0 +1,19 @@
+[Unit]
+Description=Offer to get the PC ready for games when a game launcher is installed
+Documentation=file:///usr/libexec/wildos/wildos-game-launchers
+PartOf=graphical-session.target
+After=graphical-session.target
+# The sign-in screen's account installs nothing.
+ConditionUser=!@system
+
+[Path]
+# The folders apps are listed from: Flatpaks for this account and for
+# everyone, and Debian packages. A folder that is not there yet is watched
+# for from its parent.
+PathChanged=%h/.local/share/flatpak/exports/share/applications
+PathChanged=/var/lib/flatpak/exports/share/applications
+PathChanged=/usr/share/applications
+Unit=wildos-game-launchers.service
+
+[Install]
+WantedBy=graphical-session.target

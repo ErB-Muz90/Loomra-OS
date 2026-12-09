@@ -75,6 +75,77 @@
             <source>Publisher</source>
             <translation>Uitgever</translation>
         </message>
+        <message>
+            <source>Approve on your phone, touch the fingerprint reader, or type your password.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Approve on your phone, or type your password.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Not approved on your phone. You can still type your password.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Approve on your phone</source>
+            <translation type="unfinished" />
+        </message>
+    </context>
+    <context>
+        <name>AutoPlayCard</name>
+        <message>
+            <source>Choose what to do with memory cards.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Choose what to do with this device.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Choose what to do with removable drives.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Import photos and videos</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Copy them to your Pictures folder</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open device to view files</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open folder to view files</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Files</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Take no action</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Always do this for memory cards</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Always do this for phones and cameras</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Always do this for removable drives</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation type="unfinished">Annuleren</translation>
+        </message>
     </context>
     <context>
         <name>BatteryCard</name>
@@ -134,6 +205,14 @@
             <source>Turn on battery saver</source>
             <translation>Batterijbesparing inschakelen</translation>
         </message>
+        <message>
+            <source>Battery very low: %1%</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>You're running on reserve power. Plug in now, or save your work before the battery runs out.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>Compat32Card</name>
@@ -180,6 +259,354 @@
         <message>
             <source>Turn on and restart</source>
             <translation>Inschakelen en opnieuw opstarten</translation>
+        </message>
+    </context>
+    <context>
+        <name>Devices</name>
+        <message>
+            <source>USB drive</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>GB</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>TB</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 %2 drive</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Phone or camera</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Setting up a device</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Setting up %1</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>This takes a few seconds.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Your device is ready</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 is ready</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>It's set up and ready to go.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Your device might not work</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 might not work</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS couldn't find a driver for it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Select to choose what happens with memory cards.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Select to choose what happens with this device.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Select to choose what happens with removable drives.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Choose</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 couldn't be opened</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Try unplugging it and plugging it back in.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>AutoPlay</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Getting its driver. This takes a minute or two.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 couldn't be set up</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>It's set up and ready to print.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 has its driver</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Finish setting it up in Settings, Printers and scanners.</source>
+            <translation type="unfinished" />
+        </message>
+    </context>
+    <context>
+        <name>GameReadyCard</name>
+        <message>
+            <source>Restart to finish</source>
+            <translation>Opnieuw opstarten om te voltooien</translation>
+        </message>
+        <message>
+            <source>Ready to play</source>
+            <translation>Klaar om te spelen</translation>
+        </message>
+        <message>
+            <source>Ready to play on %1?</source>
+            <translation>Klaar om te spelen op %1?</translation>
+        </message>
+        <message>
+            <source>Ready to play?</source>
+            <translation>Klaar om te spelen?</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit games and anti-cheat support are on.</source>
+            <translation>Steam en 32-bit games en anti-cheat-ondersteuning zijn ingeschakeld.</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit games are on.</source>
+            <translation>Steam en 32-bit games zijn ingeschakeld.</translation>
+        </message>
+        <message>
+            <source>Anti-cheat support is on.</source>
+            <translation>Anti-cheat-ondersteuning is ingeschakeld.</translation>
+        </message>
+        <message>
+            <source>It starts working after a restart. Open apps are asked to save first.</source>
+            <translation>Het werkt na opnieuw opstarten. Geopende apps wordt eerst gevraagd om op te slaan.</translation>
+        </message>
+        <message>
+            <source>They start working after a restart. Open apps are asked to save first.</source>
+            <translation>Ze werken na opnieuw opstarten. Geopende apps wordt eerst gevraagd om op te slaan.</translation>
+        </message>
+        <message>
+            <source>We noticed you installed %1. Many games need the two things below, which Wild OS keeps off for security. Turning them on lowers your protection a little.</source>
+            <translation>We zien dat je %1 hebt geïnstalleerd. Veel games hebben de twee onderdelen hieronder nodig, die Wild OS voor de veiligheid uitgeschakeld houdt. Als je ze inschakelt, wordt je beveiliging iets lager.</translation>
+        </message>
+        <message>
+            <source>Many games need the two things below, which Wild OS keeps off for security. Turning them on lowers your protection a little.</source>
+            <translation>Veel games hebben de twee onderdelen hieronder nodig, die Wild OS voor de veiligheid uitgeschakeld houdt. Als je ze inschakelt, wordt je beveiliging iets lager.</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit games</source>
+            <translation>Steam en 32-bit games</translation>
+        </message>
+        <message>
+            <source>Strict and Maximum protection keep this off. To use it, choose Standard protection in Settings &gt; Privacy and security.</source>
+            <translation>De beveiligingsniveaus Strikt en Maximaal houden dit uitgeschakeld. Kies het niveau Standaard in Instellingen &gt; Privacy en beveiliging om dit te gebruiken.</translation>
+        </message>
+        <message>
+            <source>Already on. It starts working after your next restart.</source>
+            <translation>Al ingeschakeld. Het werkt nadat je de volgende keer opnieuw opstart.</translation>
+        </message>
+        <message>
+            <source>Already on.</source>
+            <translation>Al ingeschakeld.</translation>
+        </message>
+        <message>
+            <source>Lets Steam and older games run, and turns on game controller support.</source>
+            <translation>Hiermee kunnen Steam en oudere games worden uitgevoerd en wordt ondersteuning voor gamecontrollers ingeschakeld.</translation>
+        </message>
+        <message>
+            <source>Anti-cheat support</source>
+            <translation>Anti-cheat-ondersteuning</translation>
+        </message>
+        <message>
+            <source>Lets online games that use Easy Anti-Cheat start. Some also need steps in your PC's firmware, which Settings shows you.</source>
+            <translation>Hiermee kunnen online games die Easy Anti-Cheat gebruiken, starten. Voor sommige zijn ook stappen in de firmware van je pc nodig. Instellingen laat je zien welke.</translation>
+        </message>
+        <message>
+            <source>Turning these on takes a restart. Wild OS asks before it restarts, so you can finish what you are doing first.</source>
+            <translation>Om deze in te schakelen moet je pc opnieuw opstarten. Wild OS vraagt het eerst, zodat je kunt afmaken waar je mee bezig bent.</translation>
+        </message>
+        <message>
+            <source>Turning this on takes a restart. Wild OS asks before it restarts, so you can finish what you are doing first.</source>
+            <translation>Om dit in te schakelen moet je pc opnieuw opstarten. Wild OS vraagt het eerst, zodat je kunt afmaken waar je mee bezig bent.</translation>
+        </message>
+        <message>
+            <source>Waiting for your password</source>
+            <translation>Wachten op je wachtwoord</translation>
+        </message>
+        <message>
+            <source>Some games also need Secure Boot and other firmware settings. Anti-cheat in Settings shows what is left.</source>
+            <translation>Sommige games hebben ook Secure Boot en andere firmware-instellingen nodig. Anti-cheat in Instellingen laat zien wat er nog moet gebeuren.</translation>
+        </message>
+        <message>
+            <source>Anti-cheat settings</source>
+            <translation>Anti-cheat-instellingen</translation>
+        </message>
+        <message>
+            <source>More in Settings</source>
+            <translation>Meer in Instellingen</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Nu opnieuw opstarten</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Klaar</translation>
+        </message>
+        <message>
+            <source>Open Settings</source>
+            <translation>Instellingen openen</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>Inschakelen</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Later</translation>
+        </message>
+        <message>
+            <source>Not now</source>
+            <translation>Niet nu</translation>
+        </message>
+    </context>
+    <context>
+        <name>InstallCard</name>
+        <message numerus="yes">
+            <source>Installing %n things</source>
+            <translation type="unfinished">
+                <numerusform />
+                <numerusform />
+            </translation>
+        </message>
+        <message>
+            <source>Downloading %1</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Setting up %1</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1's installer is asking something</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 needs your password to carry on</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 is ready</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 couldn't be installed</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Installing %1</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Answer in the box below. It carries on as soon as you do.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>It has stopped until you answer.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>It is about to change system files.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>You can find it in the Start menu.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Waiting for you</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Waiting for %1 to finish</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Waiting for another install to finish</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Next</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Type your answer</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Send</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Show details</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hide details</source>
+            <translation type="unfinished">Details verbergen</translation>
+        </message>
+        <message>
+            <source>Copy</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation type="unfinished">Verbergen</translation>
+        </message>
+        <message>
+            <source>Answer</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Enter password</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Close</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open</source>
+            <translation type="unfinished">Open</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -340,6 +767,42 @@
         <message>
             <source>Press Shift five times to turn them on again.</source>
             <translation>Druk vijf keer op Shift om ze weer in te schakelen.</translation>
+        </message>
+        <message>
+            <source>Turning on Steam and 32-bit games. This can take a minute or two.</source>
+            <translation>Steam en 32-bit games worden ingeschakeld. Dit kan een minuut of twee duren.</translation>
+        </message>
+        <message>
+            <source>Turning on anti-cheat support. This can take a minute or two.</source>
+            <translation>Anti-cheat-ondersteuning wordt ingeschakeld. Dit kan een minuut of twee duren.</translation>
+        </message>
+        <message>
+            <source>Installing Easy Anti-Cheat from Epic</source>
+            <translation>Easy Anti-Cheat van Epic installeren</translation>
+        </message>
+        <message>
+            <source>Strict and Maximum protection keep 32-bit games off.</source>
+            <translation>De beveiligingsniveaus Strikt en Maximaal houden 32-bit games uitgeschakeld.</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit games could not be turned on. Try again in Settings &gt; Gaming.</source>
+            <translation>Steam en 32-bit games konden niet worden ingeschakeld. Probeer het opnieuw in Instellingen &gt; Gamen.</translation>
+        </message>
+        <message>
+            <source>Anti-cheat support could not be turned on. Try again in Settings &gt; Gaming &gt; Anti-cheat.</source>
+            <translation>Anti-cheat-ondersteuning kon niet worden ingeschakeld. Probeer het opnieuw in Instellingen &gt; Gamen &gt; Anti-cheat.</translation>
+        </message>
+        <message>
+            <source>Easy Anti-Cheat could not be downloaded from Epic. Check the internet connection and try again in Settings &gt; Gaming &gt; Anti-cheat.</source>
+            <translation>Easy Anti-Cheat kon niet worden gedownload van Epic. Controleer de internetverbinding en probeer het opnieuw in Instellingen &gt; Gamen &gt; Anti-cheat.</translation>
+        </message>
+        <message>
+            <source>Easy Anti-Cheat could not be installed. Try again in Settings &gt; Gaming &gt; Anti-cheat.</source>
+            <translation>Easy Anti-Cheat kon niet worden geïnstalleerd. Probeer het opnieuw in Instellingen &gt; Gamen &gt; Anti-cheat.</translation>
+        </message>
+        <message>
+            <source>Nothing could be turned on. Try again in Settings &gt; Gaming.</source>
+            <translation>Er kon niets worden ingeschakeld. Probeer het opnieuw in Instellingen &gt; Gamen.</translation>
         </message>
     </context>
     <context>

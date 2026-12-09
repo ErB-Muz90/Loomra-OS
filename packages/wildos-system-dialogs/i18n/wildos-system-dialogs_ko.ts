@@ -75,6 +75,77 @@
             <source>Publisher</source>
             <translation>게시자</translation>
         </message>
+        <message>
+            <source>Approve on your phone, touch the fingerprint reader, or type your password.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Approve on your phone, or type your password.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Not approved on your phone. You can still type your password.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Approve on your phone</source>
+            <translation type="unfinished" />
+        </message>
+    </context>
+    <context>
+        <name>AutoPlayCard</name>
+        <message>
+            <source>Choose what to do with memory cards.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Choose what to do with this device.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Choose what to do with removable drives.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Import photos and videos</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Copy them to your Pictures folder</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open device to view files</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open folder to view files</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Files</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Take no action</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Always do this for memory cards</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Always do this for phones and cameras</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Always do this for removable drives</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation type="unfinished">취소</translation>
+        </message>
     </context>
     <context>
         <name>BatteryCard</name>
@@ -134,6 +205,14 @@
             <source>Turn on battery saver</source>
             <translation>배터리 절약 모드 켜기</translation>
         </message>
+        <message>
+            <source>Battery very low: %1%</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>You're running on reserve power. Plug in now, or save your work before the battery runs out.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>Compat32Card</name>
@@ -180,6 +259,353 @@
         <message>
             <source>Turn on and restart</source>
             <translation>켜고 다시 시작</translation>
+        </message>
+    </context>
+    <context>
+        <name>Devices</name>
+        <message>
+            <source>USB drive</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>GB</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>TB</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 %2 drive</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Phone or camera</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Setting up a device</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Setting up %1</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>This takes a few seconds.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Your device is ready</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 is ready</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>It's set up and ready to go.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Your device might not work</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 might not work</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS couldn't find a driver for it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Select to choose what happens with memory cards.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Select to choose what happens with this device.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Select to choose what happens with removable drives.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Choose</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 couldn't be opened</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Try unplugging it and plugging it back in.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>AutoPlay</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Getting its driver. This takes a minute or two.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 couldn't be set up</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>It's set up and ready to print.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 has its driver</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Finish setting it up in Settings, Printers and scanners.</source>
+            <translation type="unfinished" />
+        </message>
+    </context>
+    <context>
+        <name>GameReadyCard</name>
+        <message>
+            <source>Restart to finish</source>
+            <translation>다시 시작하여 완료</translation>
+        </message>
+        <message>
+            <source>Ready to play</source>
+            <translation>플레이 준비 완료</translation>
+        </message>
+        <message>
+            <source>Ready to play on %1?</source>
+            <translation>%1에서 플레이할 준비가 되셨나요?</translation>
+        </message>
+        <message>
+            <source>Ready to play?</source>
+            <translation>플레이할 준비가 되셨나요?</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit games and anti-cheat support are on.</source>
+            <translation>Steam 및 32비트 게임과 안티치트 지원이 켜져 있습니다.</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit games are on.</source>
+            <translation>Steam 및 32비트 게임이 켜져 있습니다.</translation>
+        </message>
+        <message>
+            <source>Anti-cheat support is on.</source>
+            <translation>안티치트 지원이 켜져 있습니다.</translation>
+        </message>
+        <message>
+            <source>It starts working after a restart. Open apps are asked to save first.</source>
+            <translation>다시 시작한 후에 작동합니다. 열려 있는 앱에는 먼저 저장하라는 메시지가 표시됩니다.</translation>
+        </message>
+        <message>
+            <source>They start working after a restart. Open apps are asked to save first.</source>
+            <translation>다시 시작한 후에 작동합니다. 열려 있는 앱에는 먼저 저장하라는 메시지가 표시됩니다.</translation>
+        </message>
+        <message>
+            <source>We noticed you installed %1. Many games need the two things below, which Wild OS keeps off for security. Turning them on lowers your protection a little.</source>
+            <translation>%1을(를) 설치하신 것을 확인했습니다. 많은 게임에 아래 두 가지가 필요하지만, Wild OS는 보안을 위해 이 기능을 꺼 둡니다. 켜면 보호 수준이 약간 낮아집니다.</translation>
+        </message>
+        <message>
+            <source>Many games need the two things below, which Wild OS keeps off for security. Turning them on lowers your protection a little.</source>
+            <translation>많은 게임에 아래 두 가지가 필요하지만, Wild OS는 보안을 위해 이 기능을 꺼 둡니다. 켜면 보호 수준이 약간 낮아집니다.</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit games</source>
+            <translation>Steam 및 32비트 게임</translation>
+        </message>
+        <message>
+            <source>Strict and Maximum protection keep this off. To use it, choose Standard protection in Settings &gt; Privacy and security.</source>
+            <translation>엄격 및 최대 보호에서는 이 기능이 꺼져 있습니다. 사용하려면 설정 &gt; 개인 정보 및 보안에서 표준 보호를 선택하세요.</translation>
+        </message>
+        <message>
+            <source>Already on. It starts working after your next restart.</source>
+            <translation>이미 켜져 있습니다. 다음에 다시 시작한 후에 작동합니다.</translation>
+        </message>
+        <message>
+            <source>Already on.</source>
+            <translation>이미 켜져 있습니다.</translation>
+        </message>
+        <message>
+            <source>Lets Steam and older games run, and turns on game controller support.</source>
+            <translation>Steam과 이전 게임을 실행할 수 있게 하고 게임 컨트롤러 지원을 켭니다.</translation>
+        </message>
+        <message>
+            <source>Anti-cheat support</source>
+            <translation>안티치트 지원</translation>
+        </message>
+        <message>
+            <source>Lets online games that use Easy Anti-Cheat start. Some also need steps in your PC's firmware, which Settings shows you.</source>
+            <translation>Easy Anti-Cheat를 사용하는 온라인 게임을 시작할 수 있게 합니다. 일부 게임은 PC 펌웨어에서 추가 단계도 필요하며, 설정에서 안내해 드립니다.</translation>
+        </message>
+        <message>
+            <source>Turning these on takes a restart. Wild OS asks before it restarts, so you can finish what you are doing first.</source>
+            <translation>이 기능들을 켜려면 다시 시작해야 합니다. Wild OS는 다시 시작하기 전에 물어보므로 하던 작업을 먼저 마칠 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Turning this on takes a restart. Wild OS asks before it restarts, so you can finish what you are doing first.</source>
+            <translation>이 기능을 켜려면 다시 시작해야 합니다. Wild OS는 다시 시작하기 전에 물어보므로 하던 작업을 먼저 마칠 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Waiting for your password</source>
+            <translation>암호를 기다리는 중</translation>
+        </message>
+        <message>
+            <source>Some games also need Secure Boot and other firmware settings. Anti-cheat in Settings shows what is left.</source>
+            <translation>일부 게임에는 보안 부팅 및 기타 펌웨어 설정도 필요합니다. 설정의 안티치트에서 남은 항목을 확인할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Anti-cheat settings</source>
+            <translation>안티치트 설정</translation>
+        </message>
+        <message>
+            <source>More in Settings</source>
+            <translation>설정에서 더 보기</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>지금 다시 시작</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>완료</translation>
+        </message>
+        <message>
+            <source>Open Settings</source>
+            <translation>설정 열기</translation>
+        </message>
+        <message>
+            <source>Turn on</source>
+            <translation>켜기</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>나중에</translation>
+        </message>
+        <message>
+            <source>Not now</source>
+            <translation>나중에 하기</translation>
+        </message>
+    </context>
+    <context>
+        <name>InstallCard</name>
+        <message numerus="yes">
+            <source>Installing %n things</source>
+            <translation type="unfinished">
+                <numerusform />
+            </translation>
+        </message>
+        <message>
+            <source>Downloading %1</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Setting up %1</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1's installer is asking something</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 needs your password to carry on</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 is ready</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 couldn't be installed</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Installing %1</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Answer in the box below. It carries on as soon as you do.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>It has stopped until you answer.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>It is about to change system files.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>You can find it in the Start menu.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Waiting for you</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Waiting for %1 to finish</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Waiting for another install to finish</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Next</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Type your answer</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Send</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Show details</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hide details</source>
+            <translation type="unfinished">세부 정보 숨기기</translation>
+        </message>
+        <message>
+            <source>Copy</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hide</source>
+            <translation type="unfinished">숨기기</translation>
+        </message>
+        <message>
+            <source>Answer</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Enter password</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Close</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open</source>
+            <translation type="unfinished">열기</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -340,6 +766,42 @@
         <message>
             <source>Press Shift five times to turn them on again.</source>
             <translation>다시 켜려면 Shift 키를 다섯 번 누르세요.</translation>
+        </message>
+        <message>
+            <source>Turning on Steam and 32-bit games. This can take a minute or two.</source>
+            <translation>Steam 및 32비트 게임을 켜는 중입니다. 1~2분 정도 걸릴 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Turning on anti-cheat support. This can take a minute or two.</source>
+            <translation>안티치트 지원을 켜는 중입니다. 1~2분 정도 걸릴 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Installing Easy Anti-Cheat from Epic</source>
+            <translation>Epic에서 Easy Anti-Cheat 설치 중</translation>
+        </message>
+        <message>
+            <source>Strict and Maximum protection keep 32-bit games off.</source>
+            <translation>엄격 및 최대 보호에서는 32비트 게임이 꺼져 있습니다.</translation>
+        </message>
+        <message>
+            <source>Steam and 32-bit games could not be turned on. Try again in Settings &gt; Gaming.</source>
+            <translation>Steam 및 32비트 게임을 켤 수 없습니다. 설정 &gt; 게임에서 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>Anti-cheat support could not be turned on. Try again in Settings &gt; Gaming &gt; Anti-cheat.</source>
+            <translation>안티치트 지원을 켤 수 없습니다. 설정 &gt; 게임 &gt; 안티치트에서 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>Easy Anti-Cheat could not be downloaded from Epic. Check the internet connection and try again in Settings &gt; Gaming &gt; Anti-cheat.</source>
+            <translation>Epic에서 Easy Anti-Cheat를 다운로드할 수 없습니다. 인터넷 연결을 확인하고 설정 &gt; 게임 &gt; 안티치트에서 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>Easy Anti-Cheat could not be installed. Try again in Settings &gt; Gaming &gt; Anti-cheat.</source>
+            <translation>Easy Anti-Cheat를 설치할 수 없습니다. 설정 &gt; 게임 &gt; 안티치트에서 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>Nothing could be turned on. Try again in Settings &gt; Gaming.</source>
+            <translation>아무것도 켤 수 없습니다. 설정 &gt; 게임에서 다시 시도하세요.</translation>
         </message>
     </context>
     <context>

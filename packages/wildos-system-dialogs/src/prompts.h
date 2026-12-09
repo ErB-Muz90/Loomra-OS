@@ -34,6 +34,11 @@
 // kernel refuses them (a datagram on an abstract socket, see listen32bit):
 //   compat32       32-bit apps are off: turn them on and restart, or not now
 //
+// Asked by wildos-game-launchers (wildos-helpers) over D-Bus, when a game
+// launcher is installed:
+//   gameready      turn on Steam and 32-bit apps and anti-cheat support,
+//                  then restart now or later
+//
 // Asked by Windows mode over D-Bus (session.h), answered when chosen:
 //   windowsshutdown  Windows apps are open as the session ends (9.9); the
 //                    safe choice, keep, is taken after 60 seconds
@@ -92,6 +97,14 @@ public:
     // 32-bit apps: Turn on and restart, Restart now or Open Settings,
     // whichever the card offers.
     Q_INVOKABLE void turnOn32bit();
+    // launcher: steam, heroic or lutris; desktopId: the desktop file it
+    // was found by. Answers shown, ready (both already on), busy (another
+    // prompt is up) or unavailable (Settings has no helper for it yet).
+    void askGameReady(const QString &launcher, const QString &desktopId, const QDBusMessage &reply);
+    Q_INVOKABLE void turnOnGameReady(bool compat, bool antiCheat);
+    // A Settings page by its id (gaming, anticheat, privacy); closes the
+    // prompt.
+    Q_INVOKABLE void openSettings(const QString &page);
     void stickyKeysShortcut();
     Q_INVOKABLE void turnOnStickyKeys();
     Q_INVOKABLE void openKeyboardSettings();
@@ -124,6 +137,7 @@ private:
     void read32bit();
     void ask32bit(const QString &program, const QString &appId);
     QString state32bit() const;
+    void showGameReady(const QString &launcher, const QString &desktopId);
     void onBatteryChanged();
     void checkRestart();
     void buildTimes();

@@ -260,6 +260,7 @@ int main(int argc, char *argv[])
         QObject::connect(service, &DialogsService::windowsStartingRequested, prompts, &Prompts::windowsStarting);
         QObject::connect(service, &DialogsService::windowsStartingDone, prompts, &Prompts::windowsStartingDone);
         QObject::connect(service, &DialogsService::stickyKeysShortcutRequested, prompts, &Prompts::stickyKeysShortcut);
+        QObject::connect(service, &DialogsService::gameReadyRequested, prompts, &Prompts::askGameReady);
         // Ctrl+Alt+Del is loaded now, so it opens at once however busy the
         // PC is. The permission prompt and the other prompts are made when
         // one is needed and dropped a minute after the last closes (OnDemand).

@@ -5,3 +5,8 @@
 
 override_dh_auto_configure:
 	dh_auto_configure -- -Wno-dev -DCMAKE_BUILD_TYPE=Release
+
+# The game launcher units are on for every account through debian/links,
+# from the next sign-in; debhelper would otherwise enable them a second way.
+override_dh_installsystemduser:
+	dh_installsystemduser --no-enable

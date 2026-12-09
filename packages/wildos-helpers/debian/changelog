@@ -1,3 +1,10 @@
+wildos-helpers (0.1.1) trixie; urgency=medium
+
+  * Notices when Steam, Heroic or Lutris is installed, so Wild OS can offer
+    to get the PC ready for games. Nothing stays running to do it.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 11:00:00 +0000
+
 wildos-helpers (0.1.0) trixie; urgency=medium
 
   * USB lock, Advanced protection in the session, shutdown guard and the

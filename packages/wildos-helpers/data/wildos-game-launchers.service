@@ -1,0 +1,15 @@
+[Unit]
+Description=Offer to get the PC ready for games when a game launcher is installed
+Documentation=file:///usr/libexec/wildos/wildos-game-launchers
+PartOf=graphical-session.target
+After=graphical-session.target wildos-dialogs.service
+ConditionUser=!@system
+
+[Service]
+Type=oneshot
+ExecStart=/usr/libexec/wildos/wildos-game-launchers
+
+# Also once at sign-in, for a launcher installed for everyone from another
+# account, or while this one was signed out.
+[Install]
+WantedBy=graphical-session.target

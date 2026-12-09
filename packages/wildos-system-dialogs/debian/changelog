@@ -1,3 +1,11 @@
+wildos-system-dialogs (0.1.38) trixie; urgency=medium
+
+  * Installing Steam, Heroic or Lutris brings up a card offering to turn on
+    Steam and 32-bit games and anti-cheat support. It says this takes a
+    restart, and asks before restarting.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 11:00:00 +0000
+
 wildos-system-dialogs (0.1.37) trixie; urgency=medium
 
   * The install card no longer fills up with finished installs. Done now

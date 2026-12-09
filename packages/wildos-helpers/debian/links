@@ -1,0 +1,2 @@
+usr/lib/systemd/user/wildos-game-launchers.path usr/lib/systemd/user/graphical-session.target.wants/wildos-game-launchers.path
+usr/lib/systemd/user/wildos-game-launchers.service usr/lib/systemd/user/graphical-session.target.wants/wildos-game-launchers.service

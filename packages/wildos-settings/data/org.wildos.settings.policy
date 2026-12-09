@@ -13,7 +13,9 @@
      settings-advanced (Advanced protection), settings-network (the VPN
      kill switch), settings-brave-spelling (Typing)
      and settings-free-space (Storage). settings-cpu-threads and
-     settings-32bit change start-up options. -->
+     settings-32bit change start-up options. settings-game-ready is the
+     card shown when a game launcher is installed, which runs
+     settings-32bit and settings-anticheat behind one password. -->
 <policyconfig>
   <vendor>Wild OS</vendor>
   <vendor_url>https://wildos.io</vendor_url>
@@ -163,6 +165,18 @@
       <allow_active>auth_admin_keep</allow_active>
     </defaults>
     <annotate key="org.freedesktop.policykit.exec.path">/usr/libexec/wildos/settings-anticheat</annotate>
+  </action>
+
+  <action id="org.wildos.settings.game-ready">
+    <description>Get this computer ready for games</description>
+    <message>Turn on Steam and 32-bit apps or anti-cheat support for games?</message>
+    <icon_name>applications-games</icon_name>
+    <defaults>
+      <allow_any>no</allow_any>
+      <allow_inactive>no</allow_inactive>
+      <allow_active>auth_admin_keep</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/libexec/wildos/settings-game-ready</annotate>
   </action>
 
   <action id="org.wildos.settings.wifi-driver">

@@ -106,3 +106,10 @@ void DialogsService::PrinterNotice(const QString &tag, const QString &stage, con
 {
     Q_EMIT printerNoticeRequested(tag, stage, name);
 }
+
+QString DialogsService::ShowGameReady(const QString &launcher, const QString &desktopId)
+{
+    setDelayedReply(true);
+    Q_EMIT gameReadyRequested(launcher, desktopId, message());
+    return {};
+}

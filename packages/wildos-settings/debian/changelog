@@ -1,3 +1,10 @@
+wildos-settings (0.1.190) trixie; urgency=medium
+
+  * Getting the PC ready for games from the card that comes up after
+    installing a game launcher asks for the password once, for Steam and
+    32-bit games and anti-cheat support together.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 11:00:00 +0000
 wildos-settings (0.1.189) trixie; urgency=medium
 
   * Show the input indicator, in Personalisation > Taskbar.

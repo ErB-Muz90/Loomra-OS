@@ -44,6 +44,7 @@ Window {
             case "windowsdevices": return windowsDevices;
             case "windowsstarting": return windowsStarting;
             case "compat32": return compat32;
+            case "gameready": return gameReady;
             case "stickykeys": return stickyKeys;
             case "autoplay": return autoPlay;
             default: return null;
@@ -148,6 +149,28 @@ Window {
             error: Prompts.info.error || ""
             onCancelled: Prompts.dismiss()
             onAccepted: Prompts.turnOn32bit()
+        }
+    }
+
+    Component {
+        id: gameReady
+        GameReadyCard {
+            launcherName: Prompts.info.launcherName || ""
+            iconName: Prompts.info.iconName || ""
+            compat: Prompts.info.compat || "off"
+            antiCheat: Prompts.info.antiCheat || "off"
+            antiCheatRestart: Prompts.info.antiCheatRestart !== false
+            stage: Prompts.info.stage || "ask"
+            step: Prompts.info.step || ""
+            error: Prompts.info.error || ""
+            turnedOn32bit: Prompts.info.turnedOn32bit === true
+            turnedOnAntiCheat: Prompts.info.turnedOnAntiCheat === true
+            restartDue: Prompts.info.restartDue === true
+            onAccepted: (with32bit, withAntiCheat) => Prompts.turnOnGameReady(with32bit, withAntiCheat)
+            onCancelled: Prompts.dismiss()
+            onRestartChosen: Prompts.restartNow()
+            onSettingsChosen: page => Prompts.openSettings(page)
+            onStageChanged: takeFocus()
         }
     }
 

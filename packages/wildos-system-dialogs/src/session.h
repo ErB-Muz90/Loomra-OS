@@ -30,6 +30,9 @@ QDBusObjectPath path();
 //
 // printer-driver (wildos-settings), as root through runuser, calls
 // PrinterNotice for its setting-up toasts.
+//
+// wildos-game-launchers (wildos-helpers) calls ShowGameReady when a game
+// launcher is installed.
 class DialogsService : public QObject, protected QDBusContext
 {
     Q_OBJECT
@@ -64,6 +67,10 @@ public Q_SLOTS:
     // tag: a short hex name for the printer, so each stage replaces the
     // last toast; stage: setting-up, ready, has-driver or failed.
     Q_SCRIPTABLE void PrinterNotice(const QString &tag, const QString &stage, const QString &name);
+    // A game launcher was installed (wildos-game-launchers): launcher is
+    // steam, heroic or lutris, desktopId the desktop file it was found by.
+    // Answers shown, ready, busy or unavailable (Prompts::askGameReady).
+    Q_SCRIPTABLE QString ShowGameReady(const QString &launcher, const QString &desktopId);
 
 Q_SIGNALS:
     void securityRequested();
@@ -74,4 +81,5 @@ Q_SIGNALS:
     void windowsStartingDone();
     void stickyKeysShortcutRequested();
     void printerNoticeRequested(const QString &tag, const QString &stage, const QString &name);
+    void gameReadyRequested(const QString &launcher, const QString &desktopId, const QDBusMessage &reply);
 };
