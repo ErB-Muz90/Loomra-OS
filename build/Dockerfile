@@ -184,3 +184,9 @@ RUN apt-get update \
 RUN apt-get update \
     && apt-get install -y --no-install-recommends qt6-shadertools-dev libkf6idletime-dev \
     && rm -rf /var/lib/apt/lists/*
+
+# PDF (wildos-pdf) reads documents aloud through Speech Dispatcher's C
+# library. Last, so no layer above is built again.
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends libspeechd-dev \
+    && rm -rf /var/lib/apt/lists/*
