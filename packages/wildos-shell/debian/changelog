@@ -1,3 +1,11 @@
+wildos-shell (0.1.77) trixie; urgency=medium
+
+  * Floorp, Zen and any other browser or terminal keep the middle mouse
+    button, so a middle click opens a link in a new tab or closes a tab
+    instead of starting autoscroll.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 10:00:00 +0000
+
 wildos-shell (0.1.76) trixie; urgency=medium
 
   * The screen saver also comes on while the PC is locked, after the same

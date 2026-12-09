@@ -32,7 +32,8 @@ constexpr int frameMs = 16;
 
 // Window classes, lower case, that keep the middle button for themselves.
 const char *const ownMiddleButton[] = {
-    "brave", "firefox", "mullvad", "librewolf", "chromium", "chrome", "vivaldi", "opera", "edge",
+    "brave", "firefox", "mullvad", "librewolf", "floorp", "waterfox", "chromium", "chrome", "vivaldi",
+    "opera", "edge",
     "libreoffice", "soffice",
     "konsole", "terminal", "kitty", "alacritty", "foot", "wezterm",
     "steam", "lutris", "heroic", "gamescope", "wine", ".exe",
@@ -42,11 +43,13 @@ const char *const ownMiddleButton[] = {
 
 // Kinds of app that pan or orbit with the middle button held (CAD, 3D,
 // drawing, maps, editors with timelines, games). On Windows they keep it,
-// as autoscroll there is something each app does for itself.
+// as autoscroll there is something each app does for itself. Browsers and
+// terminals are here too, so ones not named above (Zen, Pale Moon and the like)
+// still open links in new tabs and paste.
 const char *const ownMiddleCategories[] = {
     "Graphics", "2DGraphics", "3DGraphics", "VectorGraphics", "RasterGraphics", "Engineering",
     "Science", "Geography", "Maps", "Development", "IDE", "Game", "AudioVideoEditing",
-    "Building",
+    "Building", "WebBrowser", "TerminalEmulator",
 };
 
 // Whether the app's .desktop entry lets autoscroll in. A window with no
