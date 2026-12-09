@@ -34,6 +34,9 @@ UI.AppWindow {
     property int selectionPage: -1
     property var selectionRects: []
     property string selectionText: ""
+    // The first and last word selected, for Read aloud.
+    property int selectionFirst: -1
+    property int selectionLast: -1
 
     property string findText: ""
     property bool finding: false
@@ -102,11 +105,37 @@ UI.AppWindow {
         selectionPage = -1;
         selectionRects = [];
         selectionText = "";
+        selectionFirst = -1;
+        selectionLast = -1;
     }
     function setSelection(page, result) {
         selectionPage = page;
         selectionRects = result.rects ?? [];
         selectionText = result.text ?? "";
+        selectionFirst = result.first ?? -1;
+        selectionLast = result.last ?? -1;
+    }
+    // Read aloud, as in Edge: the selection if there is one, otherwise from
+    // the top of what shows of the current page on to the end.
+    function readAloud() {
+        if (!ready) {
+            return;
+        }
+        if (selectionText.length > 0 && selectionFirst >= 0) {
+            ReadAloud.readWords(selectionPage, selectionFirst, selectionLast);
+            return;
+        }
+        const page = pages.currentPage;
+        const h = pages.pageHeight(page);
+        const down = pages.turns === 0 && h > 0 ? Math.max(0, (pages.contentY - pages.tops[page]) / h) : 0;
+        ReadAloud.readFrom(page, Qt.point(0, down));
+    }
+    function toggleReadAloud() {
+        if (ReadAloud.active) {
+            ReadAloud.close();
+        } else {
+            readAloud();
+        }
     }
     function copySelection() {
         if (selectionText.length > 0) {
@@ -366,6 +395,8 @@ UI.AppWindow {
     Shortcut { sequences: [StandardKey.Undo]; enabled: PdfDocument.canUndo; onActivated: PdfDocument.undo() }
     Shortcut { sequences: [StandardKey.Redo, "Ctrl+Y"]; enabled: PdfDocument.canRedo; onActivated: PdfDocument.redo() }
     Shortcut { sequence: StandardKey.Copy; enabled: window.selectionText.length > 0; onActivated: window.copySelection() }
+    // Edge's key for Read aloud.
+    Shortcut { sequence: "Ctrl+Shift+U"; enabled: window.ready; onActivated: window.toggleReadAloud() }
     Shortcut { sequences: [StandardKey.ZoomIn, "Ctrl+="]; enabled: window.ready; onActivated: pages.setZoom(pages.zoom * 1.25) }
     Shortcut { sequences: [StandardKey.ZoomOut]; enabled: window.ready; onActivated: pages.setZoom(pages.zoom / 1.25) }
     Shortcut { sequence: "Ctrl+0"; enabled: window.ready; onActivated: pages.setZoom(1) }
@@ -633,6 +664,13 @@ UI.AppWindow {
                 spacing: 4
 
                 ToolButton {
+                    iconName: "read-aloud"
+                    tip: ReadAloud.active ? qsTr("Stop reading") : qsTr("Read aloud")
+                    enabled: window.ready
+                    active: ReadAloud.active
+                    onClicked: window.toggleReadAloud()
+                }
+                ToolButton {
                     iconName: "search"
                     tip: qsTr("Find")
                     enabled: window.ready
@@ -685,6 +723,8 @@ UI.AppWindow {
                     { text: qsTr("Undo"), icon: "undo", shortcut: "Ctrl+Z", enabled: PdfDocument.canUndo, run: () => PdfDocument.undo() },
                     { text: qsTr("Redo"), shortcut: "Ctrl+Y", enabled: PdfDocument.canRedo, run: () => PdfDocument.redo() },
                     { text: qsTr("Copy"), icon: "copy", shortcut: "Ctrl+C", enabled: window.selectionText.length > 0, run: () => window.copySelection() },
+                    { separator: true },
+                    { text: ReadAloud.active ? qsTr("Stop reading") : qsTr("Read aloud"), shortcut: "Ctrl+Shift+U", enabled: window.ready, run: () => window.toggleReadAloud() },
                     { separator: true },
                     { text: qsTr("Rotate right"), icon: "rotate", shortcut: "Ctrl+]", enabled: window.ready, run: () => pages.turn(1) },
                     { text: qsTr("Rotate left"), shortcut: "Ctrl+[", enabled: window.ready, run: () => pages.turn(-1) },
@@ -786,6 +826,31 @@ UI.AppWindow {
                     anchors.right: parent.right
                     anchors.margins: 12
                     z: 5
+                }
+
+                // Read aloud's bar, at the top in the middle as in Edge, or
+                // under the find bar where the window is too narrow for both.
+                ReadBar {
+                    anchors.horizontalCenter: parent.horizontalCenter
+                    anchors.top: parent.top
+                    anchors.topMargin: findBar.visible && (parent.width + width) / 2 > findBar.x - 8 ? findBar.height + 20 : 12
+                    visible: ReadAloud.active && window.ready
+                    z: 5
+                }
+
+                Connections {
+                    target: ReadAloud
+                    function onPieceChanged() {
+                        if (ReadAloud.page >= 0) {
+                            pages.showArea(ReadAloud.page, ReadAloud.area);
+                        }
+                    }
+                    function onNothingToRead() {
+                        window.say(qsTr("There's no text to read aloud here. A scanned PDF is a picture of its pages."));
+                    }
+                    function onCannotSpeak() {
+                        window.say(qsTr("Read aloud couldn't start speech on this PC."));
+                    }
                 }
 
                 // Nothing open yet, or the file could not be read.

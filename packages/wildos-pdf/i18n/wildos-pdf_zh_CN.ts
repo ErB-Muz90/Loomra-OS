@@ -302,6 +302,22 @@
             <source>Keep working</source>
             <translation>继续操作</translation>
         </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>停止朗读</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>朗读</translation>
+        </message>
+        <message>
+            <source>There's no text to read aloud here. A scanned PDF is a picture of its pages.</source>
+            <translation>这里没有可朗读的文字。扫描的 PDF 是页面的图片。</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>朗读无法在这台电脑上启动语音。</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -316,6 +332,14 @@
         <message>
             <source>Highlight</source>
             <translation>突出显示</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>朗读</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>从此处朗读</translation>
         </message>
     </context>
     <context>
@@ -370,6 +394,41 @@
         <message>
             <source>Remove</source>
             <translation>移除</translation>
+        </message>
+    </context>
+    <context>
+        <name>ReadBar</name>
+        <message>
+            <source>Previous paragraph</source>
+            <translation>上一段</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>暂停</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>播放</translation>
+        </message>
+        <message>
+            <source>Next paragraph</source>
+            <translation>下一段</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>停止朗读</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>第 %1 页</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>朗读</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>关闭</translation>
         </message>
     </context>
     <context>

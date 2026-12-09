@@ -302,6 +302,22 @@
             <source>Keep working</source>
             <translation>Çalışmaya devam et</translation>
         </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Okumayı durdur</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Sesli oku</translation>
+        </message>
+        <message>
+            <source>There's no text to read aloud here. A scanned PDF is a picture of its pages.</source>
+            <translation>Burada sesli okunacak metin yok. Taranmış bir PDF, sayfalarının bir resmidir.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>Sesli okuma bu bilgisayarda konuşmayı başlatamadı.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -316,6 +332,14 @@
         <message>
             <source>Highlight</source>
             <translation>Vurgula</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Sesli oku</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>Buradan sesli oku</translation>
         </message>
     </context>
     <context>
@@ -370,6 +394,41 @@
         <message>
             <source>Remove</source>
             <translation>Kaldır</translation>
+        </message>
+    </context>
+    <context>
+        <name>ReadBar</name>
+        <message>
+            <source>Previous paragraph</source>
+            <translation>Önceki paragraf</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Duraklat</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Oynat</translation>
+        </message>
+        <message>
+            <source>Next paragraph</source>
+            <translation>Sonraki paragraf</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Okumayı durdur</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>Sayfa %1</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Sesli oku</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Kapat</translation>
         </message>
     </context>
     <context>

@@ -302,6 +302,22 @@
             <source>Keep working</source>
             <translation>Συνέχεια εργασίας</translation>
         </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Διακοπή ανάγνωσης</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Ανάγνωση φωναχτά</translation>
+        </message>
+        <message>
+            <source>There's no text to read aloud here. A scanned PDF is a picture of its pages.</source>
+            <translation>Δεν υπάρχει κείμενο για ανάγνωση εδώ. Ένα σαρωμένο PDF είναι εικόνα των σελίδων του.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>Η ανάγνωση φωναχτά δεν μπόρεσε να ξεκινήσει την ομιλία σε αυτόν τον υπολογιστή.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -316,6 +332,14 @@
         <message>
             <source>Highlight</source>
             <translation>Επισήμανση</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Ανάγνωση φωναχτά</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>Ανάγνωση φωναχτά από εδώ</translation>
         </message>
     </context>
     <context>
@@ -370,6 +394,41 @@
         <message>
             <source>Remove</source>
             <translation>Κατάργηση</translation>
+        </message>
+    </context>
+    <context>
+        <name>ReadBar</name>
+        <message>
+            <source>Previous paragraph</source>
+            <translation>Προηγούμενη παράγραφος</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Παύση</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Αναπαραγωγή</translation>
+        </message>
+        <message>
+            <source>Next paragraph</source>
+            <translation>Επόμενη παράγραφος</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Διακοπή ανάγνωσης</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>Σελίδα %1</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Ανάγνωση φωναχτά</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Κλείσιμο</translation>
         </message>
     </context>
     <context>

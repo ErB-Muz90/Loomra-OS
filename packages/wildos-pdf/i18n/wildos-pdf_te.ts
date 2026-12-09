@@ -302,6 +302,22 @@
             <source>Keep working</source>
             <translation>పని కొనసాగించు</translation>
         </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>చదవడం ఆపండి</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>బిగ్గరగా చదవండి</translation>
+        </message>
+        <message>
+            <source>There's no text to read aloud here. A scanned PDF is a picture of its pages.</source>
+            <translation>ఇక్కడ బిగ్గరగా చదవడానికి వచనం లేదు. స్కాన్ చేసిన PDF దాని పేజీల చిత్రం.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>బిగ్గరగా చదవడానికి ఈ PCలో ప్రసంగాన్ని ప్రారంభించలేకపోయింది.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -316,6 +332,14 @@
         <message>
             <source>Highlight</source>
             <translation>హైలైట్</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>బిగ్గరగా చదవండి</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>ఇక్కడి నుండి బిగ్గరగా చదవండి</translation>
         </message>
     </context>
     <context>
@@ -370,6 +394,41 @@
         <message>
             <source>Remove</source>
             <translation>తీసివేయి</translation>
+        </message>
+    </context>
+    <context>
+        <name>ReadBar</name>
+        <message>
+            <source>Previous paragraph</source>
+            <translation>మునుపటి పేరా</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>పాజ్ చేయండి</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>ప్లే చేయండి</translation>
+        </message>
+        <message>
+            <source>Next paragraph</source>
+            <translation>తదుపరి పేరా</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>చదవడం ఆపండి</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>పేజీ %1</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>బిగ్గరగా చదవండి</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>మూసివేయి</translation>
         </message>
     </context>
     <context>

@@ -302,6 +302,22 @@
             <source>Keep working</source>
             <translation>Продължаване на работата</translation>
         </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Спри четенето</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Прочитай на глас</translation>
+        </message>
+        <message>
+            <source>There's no text to read aloud here. A scanned PDF is a picture of its pages.</source>
+            <translation>Тук няма текст за четене на глас. Сканираният PDF е картина на страниците си.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>Четенето на глас не можа да пусне говора на този компютър.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -316,6 +332,14 @@
         <message>
             <source>Highlight</source>
             <translation>Маркиране</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Прочитай на глас</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>Прочитай на глас оттук</translation>
         </message>
     </context>
     <context>
@@ -370,6 +394,41 @@
         <message>
             <source>Remove</source>
             <translation>Премахване</translation>
+        </message>
+    </context>
+    <context>
+        <name>ReadBar</name>
+        <message>
+            <source>Previous paragraph</source>
+            <translation>Предишен абзац</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Пауза</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Пусни</translation>
+        </message>
+        <message>
+            <source>Next paragraph</source>
+            <translation>Следващ абзац</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Спри четенето</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>Страница %1</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Прочитай на глас</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Затваряне</translation>
         </message>
     </context>
     <context>

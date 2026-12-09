@@ -137,6 +137,20 @@ Item {
         }
     }
 
+    // What Read aloud is reading, in a band of the accent as Edge shows it.
+    Repeater {
+        model: ReadAloud.page === page.index ? ReadAloud.rects : []
+        delegate: Rectangle {
+            required property var modelData
+            x: modelData.x * page.width - 1
+            y: modelData.y * page.height - 1
+            width: modelData.width * page.width + 2
+            height: modelData.height * page.height + 2
+            radius: 2
+            color: Qt.rgba(UI.Style.accent.r, UI.Style.accent.g, UI.Style.accent.b, 0.22)
+        }
+    }
+
     // The line being drawn with Draw, before it becomes an ink note.
     Shape {
         anchors.fill: parent
@@ -216,8 +230,14 @@ Item {
             }
         }
         onClicked: mouse => {
-            if (mouse.button === Qt.RightButton && page.tool === "select" && page.app.selectionText.length > 0) {
+            if (mouse.button !== Qt.RightButton || page.tool !== "select") {
+                return;
+            }
+            if (page.app.selectionText.length > 0) {
                 selectionMenu.popup();
+            } else if (PdfDocument.loaded) {
+                pageMenu.at = page.norm(mouse.x, mouse.y);
+                pageMenu.popup();
             }
         }
     }
@@ -280,7 +300,18 @@ Item {
         id: selectionMenu
         entries: [
             { text: qsTr("Copy"), icon: "copy", shortcut: "Ctrl+C", run: () => page.app.copySelection() },
-            { text: qsTr("Highlight"), run: () => page.app.highlightSelection(), enabled: PdfDocument.canAnnotate }
+            { text: qsTr("Highlight"), run: () => page.app.highlightSelection(), enabled: PdfDocument.canAnnotate },
+            { separator: true },
+            { text: qsTr("Read aloud"), shortcut: "Ctrl+Shift+U", run: () => page.app.readAloud() }
+        ]
+    }
+
+    // Right-click on the page with nothing selected, as in Edge.
+    UI.Menu {
+        id: pageMenu
+        property point at
+        entries: [
+            { text: qsTr("Read aloud from here"), run: () => ReadAloud.readFrom(page.index, pageMenu.at) }
         ]
     }
 

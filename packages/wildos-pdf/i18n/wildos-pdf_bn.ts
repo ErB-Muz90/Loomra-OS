@@ -302,6 +302,22 @@
             <source>Keep working</source>
             <translation>কাজ চালিয়ে যান</translation>
         </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>পড়া থামান</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>জোরে পড়ুন</translation>
+        </message>
+        <message>
+            <source>There's no text to read aloud here. A scanned PDF is a picture of its pages.</source>
+            <translation>এখানে জোরে পড়ার মতো কোনো লেখা নেই। স্ক্যান করা PDF তার পৃষ্ঠাগুলোর ছবি।</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>জোরে পড়ার জন্য এই পিসিতে কথা বলা শুরু করা যায়নি।</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -316,6 +332,14 @@
         <message>
             <source>Highlight</source>
             <translation>হাইলাইট</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>জোরে পড়ুন</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>এখান থেকে জোরে পড়ুন</translation>
         </message>
     </context>
     <context>
@@ -370,6 +394,41 @@
         <message>
             <source>Remove</source>
             <translation>সরান</translation>
+        </message>
+    </context>
+    <context>
+        <name>ReadBar</name>
+        <message>
+            <source>Previous paragraph</source>
+            <translation>আগের অনুচ্ছেদ</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>বিরতি</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>চালান</translation>
+        </message>
+        <message>
+            <source>Next paragraph</source>
+            <translation>পরের অনুচ্ছেদ</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>পড়া থামান</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>পৃষ্ঠা %1</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>জোরে পড়ুন</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>বন্ধ করুন</translation>
         </message>
     </context>
     <context>

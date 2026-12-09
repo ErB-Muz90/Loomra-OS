@@ -302,6 +302,22 @@
             <source>Keep working</source>
             <translation>Настави са радом</translation>
         </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Заустави читање</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Читај наглас</translation>
+        </message>
+        <message>
+            <source>There's no text to read aloud here. A scanned PDF is a picture of its pages.</source>
+            <translation>Овде нема текста за читање наглас. Скенирани PDF је слика својих страница.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>Читање наглас није могло да покрене говор на овом рачунару.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -316,6 +332,14 @@
         <message>
             <source>Highlight</source>
             <translation>Истакни</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Читај наглас</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>Читај наглас одавде</translation>
         </message>
     </context>
     <context>
@@ -370,6 +394,41 @@
         <message>
             <source>Remove</source>
             <translation>Уклони</translation>
+        </message>
+    </context>
+    <context>
+        <name>ReadBar</name>
+        <message>
+            <source>Previous paragraph</source>
+            <translation>Претходни пасус</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Пауза</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Пусти</translation>
+        </message>
+        <message>
+            <source>Next paragraph</source>
+            <translation>Следећи пасус</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Заустави читање</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>Страница %1</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Читај наглас</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Затвори</translation>
         </message>
     </context>
     <context>

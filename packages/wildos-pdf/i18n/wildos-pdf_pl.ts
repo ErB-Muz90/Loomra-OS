@@ -302,6 +302,22 @@
             <source>Keep working</source>
             <translation>Kontynuuj pracę</translation>
         </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Zatrzymaj czytanie</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Czytaj na głos</translation>
+        </message>
+        <message>
+            <source>There's no text to read aloud here. A scanned PDF is a picture of its pages.</source>
+            <translation>Nie ma tu tekstu do przeczytania na głos. Zeskanowany PDF to obraz jego stron.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>Czytanie na głos nie mogło uruchomić mowy na tym komputerze.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -316,6 +332,14 @@
         <message>
             <source>Highlight</source>
             <translation>Zakreślacz</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Czytaj na głos</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>Czytaj na głos od tego miejsca</translation>
         </message>
     </context>
     <context>
@@ -370,6 +394,41 @@
         <message>
             <source>Remove</source>
             <translation>Usuń</translation>
+        </message>
+    </context>
+    <context>
+        <name>ReadBar</name>
+        <message>
+            <source>Previous paragraph</source>
+            <translation>Poprzedni akapit</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Wstrzymaj</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Odtwórz</translation>
+        </message>
+        <message>
+            <source>Next paragraph</source>
+            <translation>Następny akapit</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Zatrzymaj czytanie</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>Strona %1</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Czytaj na głos</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Zamknij</translation>
         </message>
     </context>
     <context>

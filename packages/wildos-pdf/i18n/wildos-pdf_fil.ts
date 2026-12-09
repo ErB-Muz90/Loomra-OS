@@ -302,6 +302,22 @@
             <source>Keep working</source>
             <translation>Ituloy ang paggawa</translation>
         </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Itigil ang pagbasa</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Basahin nang malakas</translation>
+        </message>
+        <message>
+            <source>There's no text to read aloud here. A scanned PDF is a picture of its pages.</source>
+            <translation>Walang tekstong mababasa nang malakas dito. Ang na-scan na PDF ay larawan ng mga pahina nito.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>Hindi masimulan ang pagsasalita sa PC na ito para basahin nang malakas.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -316,6 +332,14 @@
         <message>
             <source>Highlight</source>
             <translation>I-highlight</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Basahin nang malakas</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>Basahin nang malakas mula rito</translation>
         </message>
     </context>
     <context>
@@ -370,6 +394,41 @@
         <message>
             <source>Remove</source>
             <translation>Alisin</translation>
+        </message>
+    </context>
+    <context>
+        <name>ReadBar</name>
+        <message>
+            <source>Previous paragraph</source>
+            <translation>Nakaraang talata</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>I-pause</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>I-play</translation>
+        </message>
+        <message>
+            <source>Next paragraph</source>
+            <translation>Susunod na talata</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Itigil ang pagbasa</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>Page %1</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Basahin nang malakas</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Isara</translation>
         </message>
     </context>
     <context>

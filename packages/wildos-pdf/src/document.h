@@ -84,8 +84,17 @@ public:
     Q_INVOKABLE void openInNewWindow(const QUrl &url);
 
     // From one point to another across the words on a page:
-    // { text, rects: [{ x, y, width, height }] }.
+    // { text, rects: [{ x, y, width, height }], first, last }, first and
+    // last being the words it runs between, for readingPieces().
     Q_INVOKABLE QVariantMap selectText(int page, const QPointF &from, const QPointF &to);
+    // For Read aloud: the page's words from first to last (-1 for the end
+    // of the page) as pieces to speak, in reading order: { text,
+    // paragraph, rects }. A piece is a paragraph, or a few sentences of a
+    // long one, so speech flows and a pause starts again close to where it
+    // stopped. Empty when the page has no text, as a scanned page has not.
+    QVariantList readingPieces(int page, int first = 0, int last = -1);
+    // The word nearest a point on the page, or -1 if it has no words.
+    int wordAt(int page, const QPointF &point);
     Q_INVOKABLE void copyText(const QString &text);
 
     Q_INVOKABLE bool addHighlight(int page, const QVariantList &rects);

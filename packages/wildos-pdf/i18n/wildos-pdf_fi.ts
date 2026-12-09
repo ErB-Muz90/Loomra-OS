@@ -302,6 +302,22 @@
             <source>Keep working</source>
             <translation>Jatka työskentelyä</translation>
         </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Lopeta lukeminen</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Lue ääneen</translation>
+        </message>
+        <message>
+            <source>There's no text to read aloud here. A scanned PDF is a picture of its pages.</source>
+            <translation>Täällä ei ole tekstiä luettavaksi ääneen. Skannattu PDF on kuva sivuistaan.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>Ääneen lukeminen ei voinut käynnistää puhetta tässä tietokoneessa.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -316,6 +332,14 @@
         <message>
             <source>Highlight</source>
             <translation>Korostus</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Lue ääneen</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>Lue ääneen tästä alkaen</translation>
         </message>
     </context>
     <context>
@@ -370,6 +394,41 @@
         <message>
             <source>Remove</source>
             <translation>Poista</translation>
+        </message>
+    </context>
+    <context>
+        <name>ReadBar</name>
+        <message>
+            <source>Previous paragraph</source>
+            <translation>Edellinen kappale</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Tauko</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Toista</translation>
+        </message>
+        <message>
+            <source>Next paragraph</source>
+            <translation>Seuraava kappale</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Lopeta lukeminen</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>Sivu %1</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Lue ääneen</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Sulje</translation>
         </message>
     </context>
     <context>

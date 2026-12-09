@@ -302,6 +302,22 @@
             <source>Keep working</source>
             <translation>متابعة العمل</translation>
         </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>إيقاف القراءة</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>القراءة بصوت عالٍ</translation>
+        </message>
+        <message>
+            <source>There's no text to read aloud here. A scanned PDF is a picture of its pages.</source>
+            <translation>لا يوجد نص للقراءة بصوت عالٍ هنا. ملف PDF الممسوح ضوئيًا هو صورة لصفحاته.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>تعذّر بدء الكلام على هذا الكمبيوتر للقراءة بصوت عالٍ.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -316,6 +332,14 @@
         <message>
             <source>Highlight</source>
             <translation>تمييز</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>القراءة بصوت عالٍ</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>القراءة بصوت عالٍ من هنا</translation>
         </message>
     </context>
     <context>
@@ -370,6 +394,41 @@
         <message>
             <source>Remove</source>
             <translation>إزالة</translation>
+        </message>
+    </context>
+    <context>
+        <name>ReadBar</name>
+        <message>
+            <source>Previous paragraph</source>
+            <translation>الفقرة السابقة</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>إيقاف مؤقت</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>تشغيل</translation>
+        </message>
+        <message>
+            <source>Next paragraph</source>
+            <translation>الفقرة التالية</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>إيقاف القراءة</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>الصفحة %1</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>القراءة بصوت عالٍ</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>إغلاق</translation>
         </message>
     </context>
     <context>

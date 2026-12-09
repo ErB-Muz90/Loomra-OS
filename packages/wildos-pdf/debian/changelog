@@ -1,3 +1,14 @@
+wildos-pdf (0.1.18) trixie; urgency=medium
+
+  * Read aloud, as in Edge: PDF reads the document in the voice chosen
+    for the PC, from the page you are on or just the selected text, and
+    highlights what it is reading. Right-click a page for Read aloud from
+    here; Ctrl+Shift+U starts and stops it. A small bar pauses, goes to
+    the paragraph before or after, and stops. A scanned PDF with no text
+    says so.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 15:00:00 +0000
+
 wildos-pdf (0.1.17) trixie; urgency=medium
 
   * Dialog buttons follow Windows 11's order, with Cancel last.

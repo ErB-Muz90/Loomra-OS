@@ -302,6 +302,22 @@
             <source>Keep working</source>
             <translation>Lanjutkan bekerja</translation>
         </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Berhenti membaca</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Bacakan</translation>
+        </message>
+        <message>
+            <source>There's no text to read aloud here. A scanned PDF is a picture of its pages.</source>
+            <translation>Tidak ada teks untuk dibacakan di sini. PDF hasil pindaian adalah gambar halaman-halamannya.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>Bacakan tidak dapat memulai suara di PC ini.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -316,6 +332,14 @@
         <message>
             <source>Highlight</source>
             <translation>Sorot</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Bacakan</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>Bacakan dari sini</translation>
         </message>
     </context>
     <context>
@@ -370,6 +394,41 @@
         <message>
             <source>Remove</source>
             <translation>Hapus</translation>
+        </message>
+    </context>
+    <context>
+        <name>ReadBar</name>
+        <message>
+            <source>Previous paragraph</source>
+            <translation>Paragraf sebelumnya</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Jeda</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Putar</translation>
+        </message>
+        <message>
+            <source>Next paragraph</source>
+            <translation>Paragraf berikutnya</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Berhenti membaca</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>Halaman %1</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Bacakan</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Tutup</translation>
         </message>
     </context>
     <context>

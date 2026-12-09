@@ -302,6 +302,22 @@
             <source>Keep working</source>
             <translation>काम सुरू ठेवा</translation>
         </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>वाचन थांबवा</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>मोठ्याने वाचा</translation>
+        </message>
+        <message>
+            <source>There's no text to read aloud here. A scanned PDF is a picture of its pages.</source>
+            <translation>येथे मोठ्याने वाचण्यासाठी कोणताही मजकूर नाही. स्कॅन केलेली PDF म्हणजे तिच्या पानांचे चित्र असते.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>मोठ्याने वाचण्यासाठी या पीसीवर आवाज सुरू करता आला नाही.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -316,6 +332,14 @@
         <message>
             <source>Highlight</source>
             <translation>हायलाइट करा</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>मोठ्याने वाचा</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>येथून मोठ्याने वाचा</translation>
         </message>
     </context>
     <context>
@@ -370,6 +394,41 @@
         <message>
             <source>Remove</source>
             <translation>काढा</translation>
+        </message>
+    </context>
+    <context>
+        <name>ReadBar</name>
+        <message>
+            <source>Previous paragraph</source>
+            <translation>मागील परिच्छेद</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>थांबवा</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>प्ले करा</translation>
+        </message>
+        <message>
+            <source>Next paragraph</source>
+            <translation>पुढील परिच्छेद</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>वाचन थांबवा</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>पान %1</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>मोठ्याने वाचा</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>बंद करा</translation>
         </message>
     </context>
     <context>

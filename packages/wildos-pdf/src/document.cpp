@@ -423,6 +423,191 @@ QVariantMap PdfDocument::selectText(int index, const QPointF &from, const QPoint
     }
     out.insert(QStringLiteral("text"), text);
     out.insert(QStringLiteral("rects"), rects);
+    out.insert(QStringLiteral("first"), first);
+    out.insert(QStringLiteral("last"), last);
+    return out;
+}
+
+int PdfDocument::wordAt(int index, const QPointF &point)
+{
+    QMutexLocker locker(&m_lock);
+    if (!m_doc || m_doc->isLocked() || index < 0 || index >= m_pageCount) {
+        return -1;
+    }
+    std::unique_ptr<Poppler::Page> page = m_doc->page(index);
+    if (!page) {
+        return -1;
+    }
+    const QSizeF size = page->pageSizeF();
+    const std::vector<std::unique_ptr<Poppler::TextBox>> words = page->textList();
+    int best = -1;
+    double bestDistance = 0;
+    for (int i = 0; i < int(words.size()); ++i) {
+        const double d = distanceTo(normalised(words.at(i)->boundingBox(), size), point);
+        if (best < 0 || d < bestDistance) {
+            best = i;
+            bestDistance = d;
+        }
+    }
+    return best;
+}
+
+QVariantList PdfDocument::readingPieces(int index, int first, int last)
+{
+    QMutexLocker locker(&m_lock);
+    QVariantList out;
+    if (!m_doc || m_doc->isLocked() || index < 0 || index >= m_pageCount) {
+        return out;
+    }
+    std::unique_ptr<Poppler::Page> page = m_doc->page(index);
+    if (!page) {
+        return out;
+    }
+    const QSizeF size = page->pageSizeF();
+    const std::vector<std::unique_ptr<Poppler::TextBox>> words = page->textList();
+    const int count = int(words.size());
+    if (count == 0) {
+        return out;
+    }
+    first = std::clamp(first, 0, count - 1);
+    last = last < 0 ? count - 1 : std::clamp(last, first, count - 1);
+
+    QList<QRectF> boxes;
+    boxes.reserve(count);
+    for (const auto &word : words) {
+        boxes << normalised(word->boundingBox(), size);
+    }
+
+    // Lines, by the same test selectText() uses.
+    struct Line {
+        QRectF box;
+        QList<int> words;
+        QString text;
+    };
+    QList<Line> lines;
+    for (int i = first; i <= last; ++i) {
+        const QRectF box = boxes.at(i);
+        if (!lines.isEmpty()) {
+            const QRectF before = boxes.at(i - 1);
+            if (box.top() < before.bottom() && box.bottom() > before.top() && box.left() >= before.left()) {
+                Line &line = lines.last();
+                if (words.at(i - 1)->hasSpaceAfter()) {
+                    line.text += QLatin1Char(' ');
+                }
+                line.box = line.box.united(box);
+                line.words << i;
+                line.text += words.at(i)->text();
+                continue;
+            }
+        }
+        lines << Line{box, {i}, words.at(i)->text()};
+    }
+
+    // Where a paragraph ends, read from the layout: a gap of more than
+    // most of a line, a jump back up the page to the next column, or a
+    // line that ends a sentence and is shorter than the next or is
+    // followed by an indented one.
+    auto endsSentence = [](const QString &text) {
+        return !text.isEmpty() && QStringLiteral(".!?:\"”)…").contains(text.back());
+    };
+    auto breaksAfter = [&](const Line &a, const Line &b) {
+        if (b.box.top() < a.box.top() - a.box.height() * 0.5) {
+            return true;
+        }
+        if (b.box.top() - a.box.bottom() > a.box.height() * 0.7) {
+            return true;
+        }
+        if (!endsSentence(a.text)) {
+            return false;
+        }
+        return a.box.right() < b.box.right() - 0.08 || b.box.left() > a.box.left() + 0.015;
+    };
+
+    // A paragraph's text with where each word starts in it, so a long one
+    // cut into pieces highlights just the words of each.
+    QString text;
+    QList<std::pair<int, int>> placed; // start in text, word
+    int paragraph = 0;
+    auto flush = [&]() {
+        if (text.trimmed().isEmpty()) {
+            text.clear();
+            placed.clear();
+            return;
+        }
+        QList<int> cuts{0};
+        int from = 0;
+        for (int k = 0; k + 1 < text.size(); ++k) {
+            if (k - from >= 320 && QStringLiteral(".!?…").contains(text.at(k)) && text.at(k + 1).isSpace()) {
+                cuts << k + 2;
+                from = k + 2;
+            }
+        }
+        // A short tail goes with the piece before it.
+        if (cuts.size() > 1 && text.size() - cuts.last() < 120) {
+            cuts.removeLast();
+        }
+        cuts << int(text.size());
+        for (int c = 0; c + 1 < cuts.size(); ++c) {
+            const int start = cuts.at(c);
+            const int end = cuts.at(c + 1);
+            // One band per line, as a selection is drawn.
+            QVariantList rects;
+            QRectF band;
+            for (const auto &[at, word] : placed) {
+                if (at < start || at >= end) {
+                    continue;
+                }
+                const QRectF box = boxes.at(word);
+                if (!band.isNull() && box.top() < band.bottom() && box.bottom() > band.top() && box.left() >= band.left()) {
+                    band = band.united(box);
+                } else {
+                    if (!band.isNull()) {
+                        rects << rectMap(band);
+                    }
+                    band = box;
+                }
+            }
+            if (!band.isNull()) {
+                rects << rectMap(band);
+            }
+            out << QVariantMap{{QStringLiteral("text"), text.mid(start, end - start).trimmed()},
+                               {QStringLiteral("paragraph"), paragraph},
+                               {QStringLiteral("rects"), rects}};
+        }
+        ++paragraph;
+        text.clear();
+        placed.clear();
+    };
+
+    for (int l = 0; l < lines.size(); ++l) {
+        const Line &line = lines.at(l);
+        if (!text.isEmpty()) {
+            // A word broken over two lines is joined up again; a hyphen
+            // before a capital or a digit is kept, as in "Anglo-Saxon".
+            const QString &next = line.text;
+            const bool broken = text.size() > 1 && text.back() == QLatin1Char('-') && text.at(text.size() - 2).isLetter()
+                && !next.isEmpty() && next.front().isLower();
+            if (broken) {
+                text.chop(1);
+            } else {
+                text += QLatin1Char(' ');
+            }
+        }
+        int at = int(text.size());
+        for (int i = 0; i < line.words.size(); ++i) {
+            const int word = line.words.at(i);
+            placed.append({at, word});
+            at += int(words.at(word)->text().size());
+            if (i + 1 < line.words.size() && words.at(word)->hasSpaceAfter()) {
+                ++at;
+            }
+        }
+        text += line.text;
+        if (l + 1 < lines.size() && breaksAfter(line, lines.at(l + 1))) {
+            flush();
+        }
+    }
+    flush();
     return out;
 }
 

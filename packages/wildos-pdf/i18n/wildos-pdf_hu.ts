@@ -302,6 +302,22 @@
             <source>Keep working</source>
             <translation>Folytatás</translation>
         </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Felolvasás leállítása</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Felolvasás</translation>
+        </message>
+        <message>
+            <source>There's no text to read aloud here. A scanned PDF is a picture of its pages.</source>
+            <translation>Itt nincs felolvasható szöveg. A beszkennelt PDF az oldalai képe.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>A felolvasás nem tudta elindítani a beszédet ezen a gépen.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -316,6 +332,14 @@
         <message>
             <source>Highlight</source>
             <translation>Kiemelés</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Felolvasás</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>Felolvasás innen</translation>
         </message>
     </context>
     <context>
@@ -370,6 +394,41 @@
         <message>
             <source>Remove</source>
             <translation>Eltávolítás</translation>
+        </message>
+    </context>
+    <context>
+        <name>ReadBar</name>
+        <message>
+            <source>Previous paragraph</source>
+            <translation>Előző bekezdés</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Szünet</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Lejátszás</translation>
+        </message>
+        <message>
+            <source>Next paragraph</source>
+            <translation>Következő bekezdés</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Felolvasás leállítása</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>%1. oldal</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Felolvasás</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Bezárás</translation>
         </message>
     </context>
     <context>

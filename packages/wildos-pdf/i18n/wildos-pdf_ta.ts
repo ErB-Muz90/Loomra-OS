@@ -302,6 +302,22 @@
             <source>Keep working</source>
             <translation>தொடர்ந்து செயல்படு</translation>
         </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>படிப்பதை நிறுத்து</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>உரக்கப் படி</translation>
+        </message>
+        <message>
+            <source>There's no text to read aloud here. A scanned PDF is a picture of its pages.</source>
+            <translation>இங்கே உரக்கப் படிக்க உரை எதுவும் இல்லை. ஸ்கேன் செய்யப்பட்ட PDF அதன் பக்கங்களின் படம்.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>உரக்கப் படிக்க இந்தக் கணினியில் பேச்சைத் தொடங்க முடியவில்லை.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -316,6 +332,14 @@
         <message>
             <source>Highlight</source>
             <translation>வண்ணமிடு</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>உரக்கப் படி</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>இங்கிருந்து உரக்கப் படி</translation>
         </message>
     </context>
     <context>
@@ -370,6 +394,41 @@
         <message>
             <source>Remove</source>
             <translation>அகற்று</translation>
+        </message>
+    </context>
+    <context>
+        <name>ReadBar</name>
+        <message>
+            <source>Previous paragraph</source>
+            <translation>முந்தைய பத்தி</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>இடைநிறுத்து</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>இயக்கு</translation>
+        </message>
+        <message>
+            <source>Next paragraph</source>
+            <translation>அடுத்த பத்தி</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>படிப்பதை நிறுத்து</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>பக்கம் %1</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>உரக்கப் படி</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>மூடு</translation>
         </message>
     </context>
     <context>

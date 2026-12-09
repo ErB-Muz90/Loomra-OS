@@ -302,6 +302,22 @@
             <source>Keep working</source>
             <translation>作業を続ける</translation>
         </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>読み上げを停止</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>読み上げ</translation>
+        </message>
+        <message>
+            <source>There's no text to read aloud here. A scanned PDF is a picture of its pages.</source>
+            <translation>ここには読み上げるテキストがありません。スキャンした PDF はページの画像です。</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>この PC で読み上げの音声を開始できませんでした。</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -316,6 +332,14 @@
         <message>
             <source>Highlight</source>
             <translation>強調表示</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>読み上げ</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>ここから読み上げ</translation>
         </message>
     </context>
     <context>
@@ -370,6 +394,41 @@
         <message>
             <source>Remove</source>
             <translation>削除</translation>
+        </message>
+    </context>
+    <context>
+        <name>ReadBar</name>
+        <message>
+            <source>Previous paragraph</source>
+            <translation>前の段落</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>一時停止</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>再生</translation>
+        </message>
+        <message>
+            <source>Next paragraph</source>
+            <translation>次の段落</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>読み上げを停止</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>%1 ページ</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>読み上げ</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>閉じる</translation>
         </message>
     </context>
     <context>

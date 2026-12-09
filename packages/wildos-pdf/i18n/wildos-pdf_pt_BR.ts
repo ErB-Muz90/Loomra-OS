@@ -302,6 +302,22 @@
             <source>Keep working</source>
             <translation>Continuar trabalhando</translation>
         </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Parar leitura</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Ler em voz alta</translation>
+        </message>
+        <message>
+            <source>There's no text to read aloud here. A scanned PDF is a picture of its pages.</source>
+            <translation>Não há texto para ler em voz alta aqui. Um PDF digitalizado é uma imagem das páginas.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>A leitura em voz alta não conseguiu iniciar a fala neste PC.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -316,6 +332,14 @@
         <message>
             <source>Highlight</source>
             <translation>Realçar</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Ler em voz alta</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>Ler em voz alta a partir daqui</translation>
         </message>
     </context>
     <context>
@@ -370,6 +394,41 @@
         <message>
             <source>Remove</source>
             <translation>Remover</translation>
+        </message>
+    </context>
+    <context>
+        <name>ReadBar</name>
+        <message>
+            <source>Previous paragraph</source>
+            <translation>Parágrafo anterior</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Pausar</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Reproduzir</translation>
+        </message>
+        <message>
+            <source>Next paragraph</source>
+            <translation>Próximo parágrafo</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Parar leitura</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>Página %1</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Ler em voz alta</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Fechar</translation>
         </message>
     </context>
     <context>

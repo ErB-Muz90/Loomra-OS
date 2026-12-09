@@ -9,6 +9,8 @@ find_package(Qt6 6.8 REQUIRED COMPONENTS Core Gui Widgets DBus PrintSupport Qml 
 find_package(Qt6Keychain REQUIRED)
 find_package(PkgConfig REQUIRED)
 pkg_check_modules(POPPLER REQUIRED IMPORTED_TARGET poppler-qt6)
+# Read aloud speaks through Speech Dispatcher.
+pkg_check_modules(SPEECHD REQUIRED IMPORTED_TARGET speech-dispatcher)
 
 qt_standard_project_setup(REQUIRES 6.8)
 
@@ -30,6 +32,7 @@ qt_add_qml_module(wildos-pdf
         src/document.cpp src/document.h
         src/history.cpp src/history.h
         src/pageprovider.cpp src/pageprovider.h
+        src/readaloud.cpp src/readaloud.h
         src/signatures.cpp src/signatures.h
 )
 
@@ -39,6 +42,7 @@ target_link_libraries(wildos-pdf PRIVATE
     Qt6::Widgets Qt6::Gui Qt6::DBus Qt6::PrintSupport Qt6::Qml Qt6::Quick Qt6::QuickControls2
     qt6keychain
     PkgConfig::POPPLER
+    PkgConfig::SPEECHD
 )
 
 install(TARGETS wildos-pdf RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})

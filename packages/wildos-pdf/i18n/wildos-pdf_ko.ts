@@ -302,6 +302,22 @@
             <source>Keep working</source>
             <translation>계속 작업</translation>
         </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>읽기 중지</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>소리 내어 읽기</translation>
+        </message>
+        <message>
+            <source>There's no text to read aloud here. A scanned PDF is a picture of its pages.</source>
+            <translation>여기에는 소리 내어 읽을 텍스트가 없습니다. 스캔한 PDF는 페이지를 찍은 그림입니다.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>이 PC에서 소리 내어 읽기 음성을 시작할 수 없습니다.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -316,6 +332,14 @@
         <message>
             <source>Highlight</source>
             <translation>강조 표시</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>소리 내어 읽기</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>여기서부터 소리 내어 읽기</translation>
         </message>
     </context>
     <context>
@@ -370,6 +394,41 @@
         <message>
             <source>Remove</source>
             <translation>제거</translation>
+        </message>
+    </context>
+    <context>
+        <name>ReadBar</name>
+        <message>
+            <source>Previous paragraph</source>
+            <translation>이전 단락</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>일시 중지</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>재생</translation>
+        </message>
+        <message>
+            <source>Next paragraph</source>
+            <translation>다음 단락</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>읽기 중지</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>%1페이지</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>소리 내어 읽기</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>닫기</translation>
         </message>
     </context>
     <context>

@@ -302,6 +302,22 @@
             <source>Keep working</source>
             <translation>Continuare lucru</translation>
         </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Oprește citirea</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Citește cu voce tare</translation>
+        </message>
+        <message>
+            <source>There's no text to read aloud here. A scanned PDF is a picture of its pages.</source>
+            <translation>Aici nu există text de citit cu voce tare. Un PDF scanat este o imagine a paginilor sale.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>Citirea cu voce tare nu a putut porni vorbirea pe acest PC.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -316,6 +332,14 @@
         <message>
             <source>Highlight</source>
             <translation>Evidențiere</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Citește cu voce tare</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>Citește cu voce tare de aici</translation>
         </message>
     </context>
     <context>
@@ -370,6 +394,41 @@
         <message>
             <source>Remove</source>
             <translation>Eliminare</translation>
+        </message>
+    </context>
+    <context>
+        <name>ReadBar</name>
+        <message>
+            <source>Previous paragraph</source>
+            <translation>Paragraful anterior</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Pauză</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Redare</translation>
+        </message>
+        <message>
+            <source>Next paragraph</source>
+            <translation>Paragraful următor</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Oprește citirea</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>Pagina %1</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Citește cu voce tare</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Închidere</translation>
         </message>
     </context>
     <context>

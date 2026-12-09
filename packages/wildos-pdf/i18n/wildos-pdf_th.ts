@@ -302,6 +302,22 @@
             <source>Keep working</source>
             <translation>ทำงานต่อ</translation>
         </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>หยุดอ่าน</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>อ่านออกเสียง</translation>
+        </message>
+        <message>
+            <source>There's no text to read aloud here. A scanned PDF is a picture of its pages.</source>
+            <translation>ไม่มีข้อความให้อ่านออกเสียงที่นี่ PDF ที่สแกนมาเป็นภาพของหน้าเอกสาร</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>ไม่สามารถเริ่มเสียงพูดสำหรับการอ่านออกเสียงบนพีซีนี้ได้</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -316,6 +332,14 @@
         <message>
             <source>Highlight</source>
             <translation>ไฮไลต์</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>อ่านออกเสียง</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>อ่านออกเสียงจากตรงนี้</translation>
         </message>
     </context>
     <context>
@@ -370,6 +394,41 @@
         <message>
             <source>Remove</source>
             <translation>เอาออก</translation>
+        </message>
+    </context>
+    <context>
+        <name>ReadBar</name>
+        <message>
+            <source>Previous paragraph</source>
+            <translation>ย่อหน้าก่อนหน้า</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>หยุดชั่วคราว</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>เล่น</translation>
+        </message>
+        <message>
+            <source>Next paragraph</source>
+            <translation>ย่อหน้าถัดไป</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>หยุดอ่าน</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>หน้า %1</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>อ่านออกเสียง</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>ปิด</translation>
         </message>
     </context>
     <context>

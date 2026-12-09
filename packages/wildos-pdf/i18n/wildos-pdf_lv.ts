@@ -302,6 +302,22 @@
             <source>Keep working</source>
             <translation>Turpināt darbu</translation>
         </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Pārtraukt lasīšanu</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Lasīt skaļi</translation>
+        </message>
+        <message>
+            <source>There's no text to read aloud here. A scanned PDF is a picture of its pages.</source>
+            <translation>Šeit nav teksta, ko lasīt skaļi. Skenēts PDF ir tā lappušu attēls.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>Lasīšana skaļi nevarēja palaist runu šajā datorā.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -316,6 +332,14 @@
         <message>
             <source>Highlight</source>
             <translation>Izcelt</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Lasīt skaļi</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>Lasīt skaļi no šejienes</translation>
         </message>
     </context>
     <context>
@@ -370,6 +394,41 @@
         <message>
             <source>Remove</source>
             <translation>Noņemt</translation>
+        </message>
+    </context>
+    <context>
+        <name>ReadBar</name>
+        <message>
+            <source>Previous paragraph</source>
+            <translation>Iepriekšējā rindkopa</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Pauze</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Atskaņot</translation>
+        </message>
+        <message>
+            <source>Next paragraph</source>
+            <translation>Nākamā rindkopa</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Pārtraukt lasīšanu</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>%1. lapa</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Lasīt skaļi</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Aizvērt</translation>
         </message>
     </context>
     <context>

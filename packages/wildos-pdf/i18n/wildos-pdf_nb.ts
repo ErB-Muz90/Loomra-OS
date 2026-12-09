@@ -302,6 +302,22 @@
             <source>Keep working</source>
             <translation>Fortsett å jobbe</translation>
         </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Stopp opplesingen</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Les høyt</translation>
+        </message>
+        <message>
+            <source>There's no text to read aloud here. A scanned PDF is a picture of its pages.</source>
+            <translation>Det er ingen tekst å lese høyt her. En skannet PDF er et bilde av sidene.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>Les høyt kunne ikke starte tale på denne PC-en.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -316,6 +332,14 @@
         <message>
             <source>Highlight</source>
             <translation>Utheving</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Les høyt</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>Les høyt herfra</translation>
         </message>
     </context>
     <context>
@@ -370,6 +394,41 @@
         <message>
             <source>Remove</source>
             <translation>Fjern</translation>
+        </message>
+    </context>
+    <context>
+        <name>ReadBar</name>
+        <message>
+            <source>Previous paragraph</source>
+            <translation>Forrige avsnitt</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Pause</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Spill av</translation>
+        </message>
+        <message>
+            <source>Next paragraph</source>
+            <translation>Neste avsnitt</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Stopp opplesingen</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>Side %1</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Les høyt</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Lukk</translation>
         </message>
     </context>
     <context>

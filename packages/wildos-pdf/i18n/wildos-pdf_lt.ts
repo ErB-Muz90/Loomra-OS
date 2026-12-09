@@ -302,6 +302,22 @@
             <source>Keep working</source>
             <translation>Tęsti darbą</translation>
         </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Stabdyti skaitymą</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Skaityti garsiai</translation>
+        </message>
+        <message>
+            <source>There's no text to read aloud here. A scanned PDF is a picture of its pages.</source>
+            <translation>Čia nėra teksto, kurį būtų galima skaityti garsiai. Nuskenuotas PDF yra jo puslapių paveikslėlis.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>Nepavyko šiame kompiuteryje paleisti kalbos garsiam skaitymui.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -316,6 +332,14 @@
         <message>
             <source>Highlight</source>
             <translation>Paryškinti</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Skaityti garsiai</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>Skaityti garsiai nuo čia</translation>
         </message>
     </context>
     <context>
@@ -370,6 +394,41 @@
         <message>
             <source>Remove</source>
             <translation>Pašalinti</translation>
+        </message>
+    </context>
+    <context>
+        <name>ReadBar</name>
+        <message>
+            <source>Previous paragraph</source>
+            <translation>Ankstesnė pastraipa</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Pristabdyti</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Leisti</translation>
+        </message>
+        <message>
+            <source>Next paragraph</source>
+            <translation>Kita pastraipa</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Stabdyti skaitymą</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>%1 puslapis</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Skaityti garsiai</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Uždaryti</translation>
         </message>
     </context>
     <context>

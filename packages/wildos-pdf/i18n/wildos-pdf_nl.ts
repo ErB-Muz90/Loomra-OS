@@ -302,6 +302,22 @@
             <source>Keep working</source>
             <translation>Doorgaan met werken</translation>
         </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Stoppen met voorlezen</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Voorlezen</translation>
+        </message>
+        <message>
+            <source>There's no text to read aloud here. A scanned PDF is a picture of its pages.</source>
+            <translation>Er is hier geen tekst om voor te lezen. Een gescande pdf is een afbeelding van de pagina's.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>Voorlezen kon de spraak op deze pc niet starten.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -316,6 +332,14 @@
         <message>
             <source>Highlight</source>
             <translation>Markeren</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Voorlezen</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>Vanaf hier voorlezen</translation>
         </message>
     </context>
     <context>
@@ -370,6 +394,41 @@
         <message>
             <source>Remove</source>
             <translation>Verwijderen</translation>
+        </message>
+    </context>
+    <context>
+        <name>ReadBar</name>
+        <message>
+            <source>Previous paragraph</source>
+            <translation>Vorige alinea</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Pauzeren</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Afspelen</translation>
+        </message>
+        <message>
+            <source>Next paragraph</source>
+            <translation>Volgende alinea</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Stoppen met voorlezen</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>Pagina %1</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Voorlezen</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Sluiten</translation>
         </message>
     </context>
     <context>

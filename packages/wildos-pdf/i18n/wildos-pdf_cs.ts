@@ -302,6 +302,22 @@
             <source>Keep working</source>
             <translation>Pokračovat v práci</translation>
         </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Zastavit čtení</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Číst nahlas</translation>
+        </message>
+        <message>
+            <source>There's no text to read aloud here. A scanned PDF is a picture of its pages.</source>
+            <translation>Není tu žádný text ke čtení nahlas. Naskenované PDF je obrázek svých stránek.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>Čtení nahlas nemohlo na tomto počítači spustit řeč.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -316,6 +332,14 @@
         <message>
             <source>Highlight</source>
             <translation>Zvýraznit</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Číst nahlas</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>Číst nahlas odtud</translation>
         </message>
     </context>
     <context>
@@ -370,6 +394,41 @@
         <message>
             <source>Remove</source>
             <translation>Odebrat</translation>
+        </message>
+    </context>
+    <context>
+        <name>ReadBar</name>
+        <message>
+            <source>Previous paragraph</source>
+            <translation>Předchozí odstavec</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Pozastavit</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Přehrát</translation>
+        </message>
+        <message>
+            <source>Next paragraph</source>
+            <translation>Další odstavec</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Zastavit čtení</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>Stránka %1</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Číst nahlas</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Zavřít</translation>
         </message>
     </context>
     <context>

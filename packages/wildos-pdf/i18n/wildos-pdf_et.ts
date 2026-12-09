@@ -302,6 +302,22 @@
             <source>Keep working</source>
             <translation>Jätka töötamist</translation>
         </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Lõpeta lugemine</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Loe valjusti</translation>
+        </message>
+        <message>
+            <source>There's no text to read aloud here. A scanned PDF is a picture of its pages.</source>
+            <translation>Siin pole teksti, mida valjusti lugeda. Skannitud PDF on pilt oma lehtedest.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>Valjusti lugemine ei saanud selles arvutis kõnet käivitada.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -316,6 +332,14 @@
         <message>
             <source>Highlight</source>
             <translation>Esiletõstmine</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Loe valjusti</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>Loe valjusti siit alates</translation>
         </message>
     </context>
     <context>
@@ -370,6 +394,41 @@
         <message>
             <source>Remove</source>
             <translation>Eemalda</translation>
+        </message>
+    </context>
+    <context>
+        <name>ReadBar</name>
+        <message>
+            <source>Previous paragraph</source>
+            <translation>Eelmine lõik</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Paus</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Esita</translation>
+        </message>
+        <message>
+            <source>Next paragraph</source>
+            <translation>Järgmine lõik</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Lõpeta lugemine</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>Leht %1</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Loe valjusti</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Sule</translation>
         </message>
     </context>
     <context>

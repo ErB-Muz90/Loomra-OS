@@ -302,6 +302,22 @@
             <source>Keep working</source>
             <translation>Nastavi raditi</translation>
         </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Zaustavi čitanje</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Čitaj naglas</translation>
+        </message>
+        <message>
+            <source>There's no text to read aloud here. A scanned PDF is a picture of its pages.</source>
+            <translation>Ovdje nema teksta za čitanje naglas. Skenirani PDF je slika svojih stranica.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>Čitanje naglas nije moglo pokrenuti govor na ovom računalu.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -316,6 +332,14 @@
         <message>
             <source>Highlight</source>
             <translation>Istakni</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Čitaj naglas</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>Čitaj naglas odavde</translation>
         </message>
     </context>
     <context>
@@ -370,6 +394,41 @@
         <message>
             <source>Remove</source>
             <translation>Ukloni</translation>
+        </message>
+    </context>
+    <context>
+        <name>ReadBar</name>
+        <message>
+            <source>Previous paragraph</source>
+            <translation>Prethodni odlomak</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Pauziraj</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Reproduciraj</translation>
+        </message>
+        <message>
+            <source>Next paragraph</source>
+            <translation>Sljedeći odlomak</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Zaustavi čitanje</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>Stranica %1</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Čitaj naglas</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Zatvori</translation>
         </message>
     </context>
     <context>

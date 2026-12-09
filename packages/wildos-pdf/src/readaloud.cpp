@@ -1,0 +1,365 @@
+#include "readaloud.h"
+
+#include "document.h"
+
+#include <QPointer>
+
+#include <cstdlib>
+
+
+void readAloudEvent(size_t message, size_t client, int finished);
+
+namespace
+{
+ReadAloud *self = nullptr;
+
+QRectF toRect(const QVariant &v)
+{
+    const QVariantMap m = v.toMap();
+    return QRectF(m.value(QStringLiteral("x")).toDouble(), m.value(QStringLiteral("y")).toDouble(), m.value(QStringLiteral("width")).toDouble(),
+                  m.value(QStringLiteral("height")).toDouble());
+}
+
+// Speech Dispatcher calls back on its own thread; the work is done on the
+// main one.
+void onEnd(size_t message, size_t client, SPDNotificationType type)
+{
+    readAloudEvent(message, client, type == SPD_EVENT_END ? 1 : 0);
+}
+}
+
+void readAloudEvent(size_t message, size_t, int finished)
+{
+    QPointer<ReadAloud> reader = self;
+    if (!reader) {
+        return;
+    }
+    QMetaObject::invokeMethod(reader, [reader, message, finished]() {
+        if (reader) {
+            reader->spoken(message, finished != 0);
+        }
+    }, Qt::QueuedConnection);
+}
+
+ReadAloud::ReadAloud(QObject *parent)
+    : QObject(parent)
+{
+    self = this;
+    // Another file opened in this window: what was being read is gone.
+    QObject::connect(PdfDocument::instance(), &PdfDocument::loadedChanged, this, &ReadAloud::close);
+}
+
+ReadAloud::~ReadAloud()
+{
+    closeSpeech();
+    self = nullptr;
+}
+
+ReadAloud *ReadAloud::create(QQmlEngine *, QJSEngine *)
+{
+    static ReadAloud *reader = new ReadAloud;
+    QJSEngine::setObjectOwnership(reader, QJSEngine::CppOwnership);
+    return reader;
+}
+
+bool ReadAloud::active() const
+{
+    return m_active;
+}
+
+bool ReadAloud::playing() const
+{
+    return m_playing;
+}
+
+int ReadAloud::page() const
+{
+    return m_index >= 0 ? m_page : -1;
+}
+
+QVariantList ReadAloud::rects() const
+{
+    if (m_index < 0 || m_index >= m_pieces.size()) {
+        return {};
+    }
+    return m_pieces.at(m_index).toMap().value(QStringLiteral("rects")).toList();
+}
+
+QRectF ReadAloud::area() const
+{
+    QRectF out;
+    for (const QVariant &r : rects()) {
+        out = out.united(toRect(r));
+    }
+    return out;
+}
+
+void ReadAloud::readFrom(int page, const QPointF &point)
+{
+    const int word = PdfDocument::instance()->wordAt(page, point);
+    begin({page, std::max(word, 0), -1, false});
+}
+
+void ReadAloud::readWords(int page, int first, int last)
+{
+    begin({page, first, last, true});
+}
+
+void ReadAloud::begin(const Start &start)
+{
+    cancel();
+    m_start = start;
+    bool found = false;
+    if (start.justThese) {
+        m_page = start.page;
+        m_pieces = PdfDocument::instance()->readingPieces(start.page, start.first, start.last);
+        found = !m_pieces.isEmpty();
+        if (found) {
+            show(0);
+        }
+    } else {
+        found = loadFrom(start.page, start.first);
+    }
+    if (!found) {
+        clear();
+        setPlaying(false);
+        Q_EMIT nothingToRead();
+        return;
+    }
+    setActive(true);
+    setPlaying(true);
+    speak();
+}
+
+bool ReadAloud::loadFrom(int page, int first)
+{
+    PdfDocument *document = PdfDocument::instance();
+    for (int p = std::max(page, 0); p < document->pageCount(); ++p) {
+        const QVariantList pieces = document->readingPieces(p, p == page ? first : 0, -1);
+        if (!pieces.isEmpty()) {
+            m_page = p;
+            m_pieces = pieces;
+            show(0);
+            return true;
+        }
+    }
+    return false;
+}
+
+void ReadAloud::show(int index)
+{
+    m_index = index;
+    Q_EMIT pieceChanged();
+}
+
+void ReadAloud::play()
+{
+    if (m_playing) {
+        return;
+    }
+    if (m_index < 0) {
+        if (m_start.page < 0) {
+            return;
+        }
+        begin(m_start);
+        return;
+    }
+    setPlaying(true);
+    speak();
+}
+
+void ReadAloud::pause()
+{
+    // Speech Dispatcher's own pause waits for the end of the piece with
+    // voices that don't report where they are, Wild OS's among them, so a
+    // pause stops and Play says the piece again from its start.
+    cancel();
+    setPlaying(false);
+}
+
+void ReadAloud::stop()
+{
+    cancel();
+    setPlaying(false);
+    clear();
+}
+
+void ReadAloud::close()
+{
+    stop();
+    closeSpeech();
+    m_start = {};
+    setActive(false);
+}
+
+void ReadAloud::nextParagraph()
+{
+    if (m_index < 0) {
+        return;
+    }
+    const int paragraph = m_pieces.at(m_index).toMap().value(QStringLiteral("paragraph")).toInt();
+    int next = m_index + 1;
+    while (next < m_pieces.size() && m_pieces.at(next).toMap().value(QStringLiteral("paragraph")).toInt() == paragraph) {
+        ++next;
+    }
+    cancel();
+    if (next < m_pieces.size()) {
+        show(next);
+    } else if (m_start.justThese || !loadFrom(m_page + 1)) {
+        stop();
+        return;
+    }
+    if (m_playing) {
+        speak();
+    }
+}
+
+void ReadAloud::previousParagraph()
+{
+    if (m_index < 0) {
+        return;
+    }
+    auto paragraphOf = [this](int i) {
+        return m_pieces.at(i).toMap().value(QStringLiteral("paragraph")).toInt();
+    };
+    // The start of the paragraph before this one, as a media player's
+    // Previous goes to the track before.
+    const int wanted = paragraphOf(m_index) - 1;
+    cancel();
+    if (wanted >= 0) {
+        int i = 0;
+        while (paragraphOf(i) != wanted) {
+            ++i;
+        }
+        show(i);
+    } else {
+        bool moved = false;
+        PdfDocument *document = PdfDocument::instance();
+        for (int p = m_page - 1; p >= 0 && !m_start.justThese; --p) {
+            const QVariantList pieces = document->readingPieces(p);
+            if (pieces.isEmpty()) {
+                continue;
+            }
+            // The last paragraph of the page before with any text.
+            m_page = p;
+            m_pieces = pieces;
+            int i = int(pieces.size()) - 1;
+            while (i > 0 && paragraphOf(i - 1) == paragraphOf(i)) {
+                --i;
+            }
+            show(i);
+            moved = true;
+            break;
+        }
+        if (!moved) {
+            show(0);
+        }
+    }
+    if (m_playing) {
+        speak();
+    }
+}
+
+void ReadAloud::speak()
+{
+    if (m_index < 0 || m_index >= m_pieces.size()) {
+        return;
+    }
+    if (!openSpeech()) {
+        setPlaying(false);
+        Q_EMIT cannotSpeak();
+        return;
+    }
+    const QByteArray text = m_pieces.at(m_index).toMap().value(QStringLiteral("text")).toString().toUtf8();
+    const int message = spd_say(m_speech, SPD_TEXT, text.constData());
+    if (message < 0) {
+        closeSpeech();
+        setPlaying(false);
+        Q_EMIT cannotSpeak();
+        return;
+    }
+    m_message = size_t(message);
+}
+
+void ReadAloud::spoken(size_t message, bool finished)
+{
+    if (message != m_message || m_message == 0) {
+        return;
+    }
+    m_message = 0;
+    if (!finished) {
+        // Something else spoke over it (a screen reader, another app):
+        // wait, as a pause, rather than talk over it.
+        setPlaying(false);
+        return;
+    }
+    if (m_index + 1 < m_pieces.size()) {
+        show(m_index + 1);
+    } else if (m_start.justThese || !loadFrom(m_page + 1)) {
+        // The end: back to where it started, ready to play again.
+        setPlaying(false);
+        clear();
+        return;
+    }
+    speak();
+}
+
+void ReadAloud::cancel()
+{
+    if (m_message != 0 && m_speech) {
+        m_message = 0;
+        spd_cancel(m_speech);
+    }
+    m_message = 0;
+}
+
+bool ReadAloud::openSpeech()
+{
+    if (m_speech) {
+        return true;
+    }
+    char *error = nullptr;
+    m_speech = spd_open2("wildos-pdf", "read-aloud", nullptr, SPD_MODE_THREADED, nullptr, 1, &error);
+    free(error);
+    if (!m_speech) {
+        return false;
+    }
+    m_speech->callback_end = onEnd;
+    m_speech->callback_cancel = onEnd;
+    spd_set_notification_on(m_speech, SPD_END);
+    spd_set_notification_on(m_speech, SPD_CANCEL);
+    return true;
+}
+
+void ReadAloud::closeSpeech()
+{
+    if (m_speech) {
+        m_message = 0;
+        spd_cancel(m_speech);
+        spd_close(m_speech);
+        m_speech = nullptr;
+    }
+}
+
+void ReadAloud::clear()
+{
+    m_pieces.clear();
+    m_page = -1;
+    show(-1);
+}
+
+void ReadAloud::setPlaying(bool playing)
+{
+    if (m_playing != playing) {
+        m_playing = playing;
+        Q_EMIT playingChanged();
+    }
+}
+
+void ReadAloud::setActive(bool active)
+{
+    if (m_active != active) {
+        m_active = active;
+        Q_EMIT activeChanged();
+    }
+}

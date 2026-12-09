@@ -302,6 +302,22 @@
             <source>Keep working</source>
             <translation>Tiếp tục làm việc</translation>
         </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Dừng đọc</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Đọc to</translation>
+        </message>
+        <message>
+            <source>There's no text to read aloud here. A scanned PDF is a picture of its pages.</source>
+            <translation>Không có văn bản nào để đọc to ở đây. PDF được quét là hình ảnh của các trang.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>Đọc to không thể bắt đầu giọng nói trên PC này.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -316,6 +332,14 @@
         <message>
             <source>Highlight</source>
             <translation>Đánh dấu</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Đọc to</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>Đọc to từ đây</translation>
         </message>
     </context>
     <context>
@@ -370,6 +394,41 @@
         <message>
             <source>Remove</source>
             <translation>Xóa</translation>
+        </message>
+    </context>
+    <context>
+        <name>ReadBar</name>
+        <message>
+            <source>Previous paragraph</source>
+            <translation>Đoạn trước</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Tạm dừng</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Phát</translation>
+        </message>
+        <message>
+            <source>Next paragraph</source>
+            <translation>Đoạn tiếp theo</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Dừng đọc</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>Trang %1</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Đọc to</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Đóng</translation>
         </message>
     </context>
     <context>

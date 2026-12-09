@@ -302,6 +302,22 @@
             <source>Keep working</source>
             <translation>Continua treballant</translation>
         </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Atura la lectura</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Llegeix en veu alta</translation>
+        </message>
+        <message>
+            <source>There's no text to read aloud here. A scanned PDF is a picture of its pages.</source>
+            <translation>Aquí no hi ha text per llegir en veu alta. Un PDF escanejat és una imatge de les seves pàgines.</translation>
+        </message>
+        <message>
+            <source>Read aloud couldn't start speech on this PC.</source>
+            <translation>La lectura en veu alta no ha pogut iniciar la veu en aquest ordinador.</translation>
+        </message>
     </context>
     <context>
         <name>PageItem</name>
@@ -316,6 +332,14 @@
         <message>
             <source>Highlight</source>
             <translation>Ressalta</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Llegeix en veu alta</translation>
+        </message>
+        <message>
+            <source>Read aloud from here</source>
+            <translation>Llegeix en veu alta des d'aquí</translation>
         </message>
     </context>
     <context>
@@ -370,6 +394,41 @@
         <message>
             <source>Remove</source>
             <translation>Elimina</translation>
+        </message>
+    </context>
+    <context>
+        <name>ReadBar</name>
+        <message>
+            <source>Previous paragraph</source>
+            <translation>Paràgraf anterior</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Pausa</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Reprodueix</translation>
+        </message>
+        <message>
+            <source>Next paragraph</source>
+            <translation>Paràgraf següent</translation>
+        </message>
+        <message>
+            <source>Stop reading</source>
+            <translation>Atura la lectura</translation>
+        </message>
+        <message>
+            <source>Page %1</source>
+            <translation>Pàgina %1</translation>
+        </message>
+        <message>
+            <source>Read aloud</source>
+            <translation>Llegeix en veu alta</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Tanca</translation>
         </message>
     </context>
     <context>
