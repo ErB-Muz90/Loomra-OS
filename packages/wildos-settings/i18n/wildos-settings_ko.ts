@@ -135,6 +135,90 @@
             <source>Cancel</source>
             <translation>취소</translation>
         </message>
+        <message>
+            <source>Graphics card</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Storage</source>
+            <translation type="unfinished">저장소</translation>
+        </message>
+        <message>
+            <source>Pen and touch</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Installed on</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Version %1</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Licence terms</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open source licences</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Related</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation type="unfinished">장치</translation>
+        </message>
+        <message>
+            <source>Everything inside and plugged into this PC, and its drivers</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Recovery</source>
+            <translation type="unfinished">복구</translation>
+        </message>
+        <message>
+            <source>Restore points, going back and resetting this PC</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Support</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Get help</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Guides for using and fixing Wild OS at help.wildos.io</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Report a problem</source>
+            <translation type="unfinished">문제 보고</translation>
+        </message>
+        <message>
+            <source>Tell us what went wrong so it can be fixed</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS website</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Source code</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Read it, build it or take part on GitHub</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>AcBackLink</name>
@@ -498,6 +582,14 @@
         <message>
             <source>Press Shift five times to turn sticky keys on or off</source>
             <translation>Shift 키를 다섯 번 눌러 고정 키 켜기 또는 끄기</translation>
+        </message>
+        <message>
+            <source>Shake to find the pointer</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Shaking the mouse makes the pointer bigger for a moment</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -1084,6 +1176,34 @@
         <message>
             <source>The drivers could not be signed. See /var/log/wildos/anticheat.log.</source>
             <translation>드라이버에 서명하지 못했습니다. /var/log/wildos/anticheat.log를 확인하세요.</translation>
+        </message>
+        <message>
+            <source>Updating the start-up settings</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Installing Easy Anti-Cheat from Epic</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Updating the start-up files. This takes a minute or two.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The setting could not be changed. See /var/log/wildos/anticheat.log.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Easy Anti-Cheat could not be downloaded from Epic. Check the internet connection and try again.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Easy Anti-Cheat could not be installed. See /var/log/wildos/anticheat.log.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The start-up settings could not be changed. See /var/log/wildos/anticheat.log.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -1848,6 +1968,110 @@
             <source>If you see %1 or %2, set it to %3 too. Wild OS needs it to start.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>The start-up settings were not changed</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Easy Anti-Cheat was not installed</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The setting was not changed</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>This PC's TPM is the older version 1.2. Some firmware can switch it to 2.0. If yours cannot, these games will not start on this PC.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Version 1.2</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Game checks</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Anti-cheat can look at the game it protects.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Set up. Restart the PC to finish.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Easy Anti-Cheat service</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Installed from Epic, for every game that uses it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Installed, but your account is not allowed to use it yet. Wild OS can sort that.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Wild OS can install it now.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Installed</source>
+            <translation type="unfinished">설치됨</translation>
+        </message>
+        <message>
+            <source>Not allowed yet</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Not installed</source>
+            <translation type="unfinished">설치 안 됨</translation>
+        </message>
+        <message>
+            <source>Start-up settings</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS sets these up once everything above is done.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The settings Easy Anti-Cheat checks when the PC starts, as Epic sets them up for Debian.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Last step</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Restart the PC to finish setting it up.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS can change this setting for you. It takes a restart.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>One is Easy Anti-Cheat's own service, which Wild OS can install for you. The others are below.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Easy Anti-Cheat's own service is missing. Wild OS can install it for you from Epic.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The start-up settings are set up. Restart the PC to finish.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS can change the start-up settings for you. It takes a restart.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>AppAccess</name>
@@ -2502,20 +2726,12 @@
             <translation>모든 미디어 및 장치에 자동 실행 사용</translation>
         </message>
         <message>
-            <source>Drives and memory cards are ready in Files as soon as you plug them in</source>
-            <translation>드라이브와 메모리 카드를 연결하는 즉시 파일에서 사용할 수 있습니다</translation>
-        </message>
-        <message>
             <source>On</source>
             <translation>켬</translation>
         </message>
         <message>
             <source>Off</source>
             <translation>꺼짐</translation>
-        </message>
-        <message>
-            <source>When to use AutoPlay</source>
-            <translation>자동 실행 사용 시점</translation>
         </message>
         <message>
             <source>When you plug in a drive or memory card</source>
@@ -2564,6 +2780,54 @@
         <message>
             <source>Drives and memory cards you plug in appear here.</source>
             <translation>연결한 드라이브와 메모리 카드가 여기에 표시됩니다.</translation>
+        </message>
+        <message>
+            <source>Ask me every time</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open device to view files (Files)</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open folder to view files (Files)</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Import photos and videos</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Take no action</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Choose what happens when you plug in a drive, memory card or phone</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Choose AutoPlay defaults</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Removable drive</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Memory card</source>
+            <translation type="unfinished">메모리 카드</translation>
+        </message>
+        <message>
+            <source>Phone or camera</source>
+            <translation type="unfinished">휴대폰 또는 카메라</translation>
+        </message>
+        <message>
+            <source>Ready in Files</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>It's ready in Files without a click</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -4282,10 +4546,6 @@
             <translation>Wild OS에서 암호를 확인할 수 없습니다. 다시 시도하세요.</translation>
         </message>
         <message>
-            <source>Clean the sensor and try again</source>
-            <translation>센서를 닦고 다시 시도하세요</translation>
-        </message>
-        <message>
             <source>Too quick, hold it a moment longer</source>
             <translation>너무 빠릅니다. 조금 더 오래 대고 계세요</translation>
         </message>
@@ -4306,10 +4566,6 @@
             <translation>판독기 연결이 끊겼습니다. 다시 연결하고 시도하세요.</translation>
         </message>
         <message>
-            <source>The reader couldn't save that finger. Try again.</source>
-            <translation>판독기에 해당 손가락을 저장할 수 없습니다. 다시 시도하세요.</translation>
-        </message>
-        <message>
             <source>An administrator's password is needed to change this.</source>
             <translation>이 설정을 변경하려면 관리자 암호가 필요합니다.</translation>
         </message>
@@ -4321,6 +4577,58 @@
             <source>This reader still holds a key from Windows Hello, so Wild OS can't use it. Wild OS never changes that key, because a mistake would break the reader for good. If Windows is still on this PC, its key can be brought across: see help.wildos.io/security/fingerprint-dell-xps/. Until then, sign in with your password.</source>
             <translation>이 판독기에 Windows Hello의 키가 남아 있어서 Wild OS에서 사용할 수 없습니다. 실수로 판독기가 영구적으로 손상될 수 있으므로 Wild OS는 이 키를 절대 변경하지 않습니다. 이 PC에 Windows가 아직 있다면 키를 가져올 수 있습니다. help.wildos.io/security/fingerprint-dell-xps/ 를 참조하세요. 그때까지는 암호로 로그인하세요.</translation>
         </message>
+        <message>
+            <source>Wild OS couldn't check which fingers are set up already. Try again.</source>
+            <translation>Wild OS에서 이미 설정된 손가락을 확인할 수 없습니다. 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>Lift your finger off the reader, then swipe again</source>
+            <translation>판독기에서 손가락을 뗀 다음 다시 밀어 주세요</translation>
+        </message>
+        <message>
+            <source>Lift your finger, then touch the sensor again</source>
+            <translation>손가락을 뗀 다음 센서에 다시 대세요</translation>
+        </message>
+        <message>
+            <source>Too short. Swipe from the first joint right down to the tip</source>
+            <translation>너무 짧습니다. 첫째 마디부터 손가락 끝까지 밀어 주세요</translation>
+        </message>
+        <message>
+            <source>Too fast. Swipe a little slower</source>
+            <translation>너무 빠릅니다. 조금 더 천천히 밀어 주세요</translation>
+        </message>
+        <message>
+            <source>Swipe down the middle of the reader</source>
+            <translation>판독기 가운데를 따라 밀어 주세요</translation>
+        </message>
+        <message>
+            <source>That swipe didn't read. Swipe again</source>
+            <translation>밀기를 읽지 못했습니다. 다시 밀어 주세요</translation>
+        </message>
+        <message>
+            <source>That touch didn't read. Try again</source>
+            <translation>터치를 읽지 못했습니다. 다시 시도하세요</translation>
+        </message>
+        <message>
+            <source>The reader reset itself and started this finger again. Keep swiping</source>
+            <translation>판독기가 재설정되어 이 손가락을 처음부터 다시 시작했습니다. 계속 밀어 주세요</translation>
+        </message>
+        <message>
+            <source>The reader reset itself and started this finger again. Keep touching it</source>
+            <translation>판독기가 재설정되어 이 손가락을 처음부터 다시 시작했습니다. 계속 대세요</translation>
+        </message>
+        <message>
+            <source>Your finger was read, but the print couldn't be saved. Try again.</source>
+            <translation>손가락은 읽었지만 지문을 저장할 수 없습니다. 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>The fingerprint reader keeps resetting part way through. Unplug it, plug it back in, then try again.</source>
+            <translation>지문 판독기가 도중에 계속 재설정됩니다. 분리했다가 다시 연결한 다음 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>The fingerprint reader keeps resetting part way through. Try again, or restart the PC if it keeps happening.</source>
+            <translation>지문 판독기가 도중에 계속 재설정됩니다. 다시 시도하거나 계속 발생하면 PC를 다시 시작하세요.</translation>
+        </message>
     </context>
     <context>
         <name>FingerprintSetup</name>
@@ -4331,10 +4639,6 @@
         <message>
             <source>First, confirm it's you</source>
             <translation>먼저 본인 확인</translation>
-        </message>
-        <message>
-            <source>Swipe your finger</source>
-            <translation>손가락을 밀어 주세요</translation>
         </message>
         <message>
             <source>Touch the sensor, then lift</source>
@@ -4359,10 +4663,6 @@
         <message>
             <source>Use your fingerprint to sign in, unlock and approve admin prompts. Add another finger in case this one's wet or cut.</source>
             <translation>지문으로 로그인하고, 잠금을 해제하고, 관리자 확인을 승인하세요. 손가락이 젖거나 다칠 때를 대비하여 다른 손가락도 추가하세요.</translation>
-        </message>
-        <message>
-            <source>Swipe the same finger across the reader, and repeat. Move it slightly each time.</source>
-            <translation>같은 손가락을 판독기 위로 밀고 반복하세요. 매번 조금씩 위치를 바꾸세요.</translation>
         </message>
         <message>
             <source>Rest the same finger on the reader, lift it, and repeat. Move it slightly each time.</source>
@@ -4399,6 +4699,22 @@
         <message>
             <source>Done</source>
             <translation>완료</translation>
+        </message>
+        <message>
+            <source>Swipe your finger down the reader</source>
+            <translation>판독기 위에서 아래로 손가락을 밀어 주세요</translation>
+        </message>
+        <message>
+            <source>Keep swiping</source>
+            <translation>계속 밀어 주세요</translation>
+        </message>
+        <message>
+            <source>Swipe the same finger down the reader in one smooth move, from the first joint to the tip, and repeat.</source>
+            <translation>같은 손가락을 첫째 마디부터 끝까지 한 번에 부드럽게 판독기 위에서 아래로 밀고 반복하세요.</translation>
+        </message>
+        <message>
+            <source>Swipe a few more times, a little to the left or right of centre each time, so it works however you swipe.</source>
+            <translation>어떻게 밀어도 인식되도록 매번 가운데에서 조금 왼쪽이나 오른쪽으로 몇 번 더 밀어 주세요.</translation>
         </message>
     </context>
     <context>
@@ -6090,6 +6406,70 @@
             <source>NVIDIA's own build needs a GeForce GTX 16 or RTX 20 series card or newer, so the driver was not changed.</source>
             <translation>NVIDIA 자체 빌드에는 GeForce GTX 16 또는 RTX 20 시리즈 이상의 카드가 필요하므로 드라이버를 변경하지 않았습니다.</translation>
         </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 of %2 files</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Download the driver</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Check the download</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Build it for this PC</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Sign it for Secure Boot</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Set it to start with the PC</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Remove NVIDIA's driver</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Set the open driver to start with the PC</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The long step. About 5 minutes on most PCs.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Taking out the driver installed now first.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Updating the start-up files.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Updating Store apps for the new driver.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Not needed, Secure Boot is off.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Not needed again, this PC already trusts its key.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Your PC asks for a code at the next restart.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>GraphicsDriverPage</name>
@@ -6136,10 +6516,6 @@
         <message>
             <source>Go back to the open driver</source>
             <translation>오픈 드라이버로 되돌리기</translation>
-        </message>
-        <message>
-            <source>This takes a few minutes. Save your work while it runs: once it finishes, apps may not open until the PC restarts.</source>
-            <translation>몇 분 걸립니다. 실행하는 동안 작업을 저장하세요. 완료되면 PC를 다시 시작하기 전에는 앱이 열리지 않을 수 있습니다.</translation>
         </message>
         <message>
             <source>One more step at the next restart</source>
@@ -6216,6 +6592,34 @@
         <message>
             <source>Install NVIDIA's driver, version %1</source>
             <translation>NVIDIA 드라이버 버전 %1 설치</translation>
+        </message>
+        <message>
+            <source>Going back to the open driver</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Installing NVIDIA's driver, version %1</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Installing NVIDIA's driver</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Step %1 of %2</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Save your work while this runs. Once it finishes, apps may not open until the PC restarts.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hide details</source>
+            <translation type="unfinished">세부 정보 숨기기</translation>
+        </message>
+        <message>
+            <source>Show details</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -8475,6 +8879,10 @@
             <source>Not available here</source>
             <translation>여기에서는 사용할 수 없습니다</translation>
         </message>
+        <message>
+            <source>On whenever on battery</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>HotCornersPreview</name>
@@ -8749,6 +9157,86 @@
         <message>
             <source>The typing method could not be downloaded. Check the internet connection and try again.</source>
             <translation>입력 방법을 다운로드할 수 없습니다. 인터넷 연결을 확인하고 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>Chinese (Simplified, Pinyin)</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Chinese (Traditional, Zhuyin)</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Japanese</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Korean</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Bangla (Avro Phonetic)</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hindi (phonetic)</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Marathi (phonetic)</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Tamil (phonetic)</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Telugu (phonetic)</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Letters add the accents: aa for â, s after a vowel for an acute accent</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Numbers add the accents: a6 for â, 1 after a vowel for an acute accent</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Type a word's Pinyin, then pick its characters</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Type Zhuyin (Bopomofo), then pick its characters</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Type in romaji for hiragana, with kanji to pick from</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hangul on the standard two-set (Dubeolsik) layout</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Type Bangla in English letters as it sounds: ami becomes আমি</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Type Hindi in English letters as it sounds: namaste becomes नमस्ते</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Type Marathi in English letters as it sounds</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Type Tamil in English letters as it sounds</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Type Telugu in English letters as it sounds</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -9069,10 +9557,6 @@
             <translation>취소</translation>
         </message>
         <message>
-            <source>Vietnamese typing needs a download</source>
-            <translation>베트남어를 입력하려면 다운로드가 필요합니다</translation>
-        </message>
-        <message>
             <source>This takes a minute.</source>
             <translation>1분 정도 걸립니다.</translation>
         </message>
@@ -9083,6 +9567,54 @@
         <message>
             <source>Download</source>
             <translation>다운로드</translation>
+        </message>
+        <message>
+            <source>Typing methods</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>A typing method needs a download</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Keyboard light</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Turn the keyboard light off</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>When you haven't typed or moved the pointer for a while. It comes back on at the next key press.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>After 5 seconds</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>After 10 seconds</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>After 30 seconds</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>After 1 minute</source>
+            <translation type="unfinished">1분 후</translation>
+        </message>
+        <message>
+            <source>After 5 minutes</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Never</source>
+            <translation type="unfinished">안 함</translation>
         </message>
     </context>
     <context>
@@ -9541,6 +10073,13 @@
         <message>
             <source>Windows side by side in tab rows and groups</source>
             <translation>탭 행과 그룹으로 창을 나란히 배치</translation>
+        </message>
+    </context>
+    <context>
+        <name>NavPane</name>
+        <message>
+            <source>Open navigation</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -10491,6 +11030,22 @@
             <source>Bottom right</source>
             <translation>오른쪽 아래</translation>
         </message>
+        <message>
+            <source>Turn on do not disturb automatically when playing a game</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Notifications wait in the list until the game closes</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Turn on do not disturb automatically when using an app full screen</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Videos, slideshows and anything else filling the screen</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>OldAppCompatibilityPage</name>
@@ -10983,10 +11538,6 @@
             <translation>자동 실행</translation>
         </message>
         <message>
-            <source>What happens when you plug in a drive or memory card</source>
-            <translation>드라이브나 메모리 카드를 연결했을 때의 동작</translation>
-        </message>
-        <message>
             <source>Thunderbolt</source>
             <translation>Thunderbolt</translation>
         </message>
@@ -11385,6 +11936,26 @@
         <message>
             <source>Docked windows side by side, tabs and groups</source>
             <translation>도킹된 창 나란히 배치, 탭 및 그룹</translation>
+        </message>
+        <message>
+            <source>What happens when you plug in a drive, memory card or phone</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screen saver</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wallpapers, Aurora, Matrix and more after a while without use</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Typing methods</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -12224,6 +12795,26 @@
         </message>
         <message>
             <source>Save memory</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Always</source>
+            <translation type="unfinished">항상</translation>
+        </message>
+        <message>
+            <source>Turn battery saver on automatically at</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Best battery life whenever this PC runs on battery, until you plug in.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Battery saver stays off unless you choose Best battery life</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation type="unfinished" />
         </message>
     </context>
@@ -16068,6 +16659,229 @@
         </message>
     </context>
     <context>
+        <name>ScreenSaverPage</name>
+        <message>
+            <source>30 seconds</source>
+            <translation type="unfinished">30초</translation>
+        </message>
+        <message>
+            <source>1 minute</source>
+            <translation type="unfinished">1분</translation>
+        </message>
+        <message>
+            <source>2 minutes</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>5 minutes</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Slow</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Normal</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Fast</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Follow the theme</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Sunset</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Ocean</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Forest</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation type="unfinished">사진</translation>
+        </message>
+        <message>
+            <source>All Wild OS wallpapers</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Only the one in use</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Change every</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Clock</source>
+            <translation type="unfinished">시계</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Lights up</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Every 20 seconds</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Every 30 seconds</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Every minute</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Every 2 minutes</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Every 5 minutes</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Never</source>
+            <translation type="unfinished">안 함</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Colours</source>
+            <translation type="unfinished">색</translation>
+        </message>
+        <message>
+            <source>Speed</source>
+            <translation type="unfinished">속도</translation>
+        </message>
+        <message>
+            <source>Colour</source>
+            <translation type="unfinished">컬러</translation>
+        </message>
+        <message>
+            <source>Green</source>
+            <translation type="unfinished">초록</translation>
+        </message>
+        <message>
+            <source>Theme colour</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Amount</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Sparse to dense</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Rainbow</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Temperatures</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Processor, graphics card and liquid cooler</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 minutes</source>
+            <translation type="unfinished">%1분</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Shows the screen saver now, until you press a key or move the mouse</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screen saver</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Shows after a while without using the keyboard or mouse, never over a video or a game</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>On</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Off</source>
+            <translation type="unfinished">꺼짐</translation>
+        </message>
+        <message>
+            <source>Start after</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Ask for my password when I come back</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The lock screen shows instead of the desktop</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screen savers</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>No folder chosen yet</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Change folder</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Choose a folder</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screen and sleep</source>
+            <translation type="unfinished">화면 및 절전</translation>
+        </message>
+        <message>
+            <source>When the screen turns off, which ends the screen saver</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screen lock</source>
+            <translation type="unfinished">화면 잠금</translation>
+        </message>
+        <message>
+            <source>When the screen locks and asks for your password</source>
+            <translation type="unfinished">화면이 잠기고 암호를 요구하는 시점</translation>
+        </message>
+        <message>
+            <source>Choose a folder of pictures</source>
+            <translation type="unfinished" />
+        </message>
+    </context>
+    <context>
         <name>SearchingFilesPage</name>
         <message>
             <source>The index was not rebuilt.</source>
@@ -16453,6 +17267,42 @@
         <message>
             <source>Zoom the screen out</source>
             <translation>화면 축소</translation>
+        </message>
+        <message>
+            <source>Open the Start button's menu</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open quick settings</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the calendar and notifications</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Maximise the window, or snap it up</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Restore or minimise the window, or snap it down</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Minimise every window but the one in use</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Minimise every window</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Bring back the minimised windows</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Save a screenshot of the whole screen</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -17271,6 +18121,34 @@
             <source>Notifications and alerts</source>
             <translation>알림 및 경고</translation>
         </message>
+        <message>
+            <source>Left channel</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Balance for the left speaker or earbud</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Right channel</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Balance for the right speaker or earbud</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Show media controls with the volume</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>When you change the volume while something is playing, show what is playing above the volume bar</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Input volume</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>StartupDisk</name>
@@ -17461,8 +18339,36 @@
             <translation>로그인할 때 시작되는 앱이 없습니다</translation>
         </message>
         <message>
-            <source>Apps that offer to start with Wild OS appear here, each with a switch.</source>
-            <translation>Wild OS와 함께 시작하도록 요청하는 앱이 스위치와 함께 여기에 표시됩니다.</translation>
+            <source>Remove</source>
+            <translation type="unfinished">제거</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation type="unfinished">%1 제거</translation>
+        </message>
+        <message>
+            <source>Apps that offer to start with Wild OS appear here, each with a switch. Add an app to start one yourself.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Add an app</source>
+            <translation type="unfinished">앱 추가</translation>
+        </message>
+        <message>
+            <source>Add an app to start when you sign in</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Search apps</source>
+            <translation type="unfinished">앱 검색</translation>
+        </message>
+        <message>
+            <source>No apps match</source>
+            <translation type="unfinished">일치하는 앱이 없습니다</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation type="unfinished">취소</translation>
         </message>
     </context>
     <context>
@@ -17714,6 +18620,26 @@
         <message>
             <source>The setting could not be changed.</source>
             <translation>설정을 변경할 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>%1, %2 free</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Pen and touch</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Touch</source>
+            <translation type="unfinished">터치</translation>
+        </message>
+        <message>
+            <source>Pen</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>No pen or touch input</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -18244,6 +19170,14 @@
             <source>Add a layout and switch between them</source>
             <translation>레이아웃을 추가하고 전환합니다</translation>
         </message>
+        <message>
+            <source>Typing methods</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>TopBarPage</name>
@@ -18619,6 +19553,57 @@
         <message>
             <source>Screen for %1</source>
             <translation>%1의 화면</translation>
+        </message>
+    </context>
+    <context>
+        <name>TypingMethodsPage</name>
+        <message>
+            <source>A typing method needs a download</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>This takes a minute.</source>
+            <translation type="unfinished">1분 정도 걸립니다.</translation>
+        </message>
+        <message>
+            <source>Wild OS downloads it once, then Windows key + Space switches to it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Download</source>
+            <translation type="unfinished">다운로드</translation>
+        </message>
+        <message>
+            <source>Typing methods</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>For languages typed on the English keys. Add one and Windows key + Space switches to it, like any keyboard layout.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Added</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Needs a download</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation type="unfinished">제거</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation type="unfinished">추가</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation type="unfinished">%1 제거</translation>
+        </message>
+        <message>
+            <source>Add %1</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -19158,6 +20143,96 @@
             <source>Check again</source>
             <translation>다시 확인</translation>
         </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Resume updates</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Pause updates</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Paused until %1</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Stop checking for and installing updates for a while</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Pause for 1 week</source>
+            <translation type="unfinished" />
+        </message>
+        <message numerus="yes">
+            <source>Pause for %n weeks</source>
+            <translation type="unfinished">
+                <numerusform />
+            </translation>
+        </message>
+        <message>
+            <source>Install updates automatically</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS updates download and install in the background. You only choose when to restart.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS finds updates and waits for you to install them.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Active hours</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS won't restart for updates between %1 and %2.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Set from when you use this PC.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>These change once Wild OS learns when you use this PC.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Adjust active hours</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Automatically</source>
+            <translation type="unfinished">자동</translation>
+        </message>
+        <message>
+            <source>Manually</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Start and end time</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Start time</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>to</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>End time</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>Updates</name>
@@ -19308,6 +20383,10 @@
         <message>
             <source>Kicksecure's update server could not be reached, so its updates come with a later check. Everything else was checked.</source>
             <translation>Kicksecure 업데이트 서버에 연결할 수 없으므로 해당 업데이트는 다음 확인 때 받습니다. 나머지는 모두 확인했습니다.</translation>
+        </message>
+        <message>
+            <source>Something already installed on this PC is in the way of the updates. The technical details below name it.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -20461,6 +21540,54 @@
         <message>
             <source>Choose a folder for Windows apps</source>
             <translation>Windows 앱에서 쓸 폴더 선택</translation>
+        </message>
+        <message>
+            <source>Intel built-in graphics</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>graphics card</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Graphics for Windows</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Off. Windows draws on the processor.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Windows gets it after this PC restarts.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Windows has a share of the built-in graphics.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Windows has the %1. Wild OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Windows gets a share of the built-in graphics when it next starts, once no Windows app is open.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Windows gets the %1 when it next starts, once no Windows app is open.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Give Windows the %1</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

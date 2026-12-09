@@ -135,6 +135,90 @@
             <source>Cancel</source>
             <translation>Atšaukti</translation>
         </message>
+        <message>
+            <source>Graphics card</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Storage</source>
+            <translation type="unfinished">Saugykla</translation>
+        </message>
+        <message>
+            <source>Pen and touch</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Installed on</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Version %1</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Licence terms</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open source licences</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Related</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Devices</source>
+            <translation type="unfinished">Įrenginiai</translation>
+        </message>
+        <message>
+            <source>Everything inside and plugged into this PC, and its drivers</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Recovery</source>
+            <translation type="unfinished">Atkūrimas</translation>
+        </message>
+        <message>
+            <source>Restore points, going back and resetting this PC</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Support</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Get help</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Guides for using and fixing Wild OS at help.wildos.io</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Report a problem</source>
+            <translation type="unfinished">Pranešti apie problemą</translation>
+        </message>
+        <message>
+            <source>Tell us what went wrong so it can be fixed</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS website</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Source code</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Read it, build it or take part on GitHub</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>AcBackLink</name>
@@ -498,6 +582,14 @@
         <message>
             <source>Press Shift five times to turn sticky keys on or off</source>
             <translation>Penkis kartus paspauskite Shift, kad įjungtumėte arba išjungtumėte lipniuosius klavišus</translation>
+        </message>
+        <message>
+            <source>Shake to find the pointer</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Shaking the mouse makes the pointer bigger for a moment</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -1084,6 +1176,34 @@
         <message>
             <source>The drivers could not be signed. See /var/log/wildos/anticheat.log.</source>
             <translation>Nepavyko pasirašyti tvarkyklių. Žr. /var/log/wildos/anticheat.log.</translation>
+        </message>
+        <message>
+            <source>Updating the start-up settings</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Installing Easy Anti-Cheat from Epic</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Updating the start-up files. This takes a minute or two.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The setting could not be changed. See /var/log/wildos/anticheat.log.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Easy Anti-Cheat could not be downloaded from Epic. Check the internet connection and try again.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Easy Anti-Cheat could not be installed. See /var/log/wildos/anticheat.log.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The start-up settings could not be changed. See /var/log/wildos/anticheat.log.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -1852,6 +1972,110 @@
             <source>If you see %1 or %2, set it to %3 too. Wild OS needs it to start.</source>
             <translation type="unfinished" />
         </message>
+        <message>
+            <source>The start-up settings were not changed</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Easy Anti-Cheat was not installed</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The setting was not changed</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>This PC's TPM is the older version 1.2. Some firmware can switch it to 2.0. If yours cannot, these games will not start on this PC.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Version 1.2</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Game checks</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Anti-cheat can look at the game it protects.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Set up. Restart the PC to finish.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Easy Anti-Cheat service</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Installed from Epic, for every game that uses it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Installed, but your account is not allowed to use it yet. Wild OS can sort that.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Wild OS can install it now.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Installed</source>
+            <translation type="unfinished">Įdiegta</translation>
+        </message>
+        <message>
+            <source>Not allowed yet</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Not installed</source>
+            <translation type="unfinished">Neįdiegta</translation>
+        </message>
+        <message>
+            <source>Start-up settings</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS sets these up once everything above is done.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The settings Easy Anti-Cheat checks when the PC starts, as Epic sets them up for Debian.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Last step</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Restart the PC to finish setting it up.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS can change this setting for you. It takes a restart.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>One is Easy Anti-Cheat's own service, which Wild OS can install for you. The others are below.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Easy Anti-Cheat's own service is missing. Wild OS can install it for you from Epic.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The start-up settings are set up. Restart the PC to finish.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS can change the start-up settings for you. It takes a restart.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>AppAccess</name>
@@ -2506,20 +2730,12 @@
             <translation>Naudoti automatinį paleidimą visai laikmenai ir įrenginiams</translation>
         </message>
         <message>
-            <source>Drives and memory cards are ready in Files as soon as you plug them in</source>
-            <translation>Diskai ir atminties kortelės paruošiami Failuose, vos tik juos prijungiate</translation>
-        </message>
-        <message>
             <source>On</source>
             <translation>Įjungta</translation>
         </message>
         <message>
             <source>Off</source>
             <translation>Išjungta</translation>
-        </message>
-        <message>
-            <source>When to use AutoPlay</source>
-            <translation>Kada naudoti automatinį paleidimą</translation>
         </message>
         <message>
             <source>When you plug in a drive or memory card</source>
@@ -2568,6 +2784,54 @@
         <message>
             <source>Drives and memory cards you plug in appear here.</source>
             <translation>Čia atsiranda prijungti diskai ir atminties kortelės.</translation>
+        </message>
+        <message>
+            <source>Ask me every time</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open device to view files (Files)</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open folder to view files (Files)</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Import photos and videos</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Take no action</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Choose what happens when you plug in a drive, memory card or phone</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Choose AutoPlay defaults</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Removable drive</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Memory card</source>
+            <translation type="unfinished">Atminties kortelė</translation>
+        </message>
+        <message>
+            <source>Phone or camera</source>
+            <translation type="unfinished">Telefonas arba kamera</translation>
+        </message>
+        <message>
+            <source>Ready in Files</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>It's ready in Files without a click</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -4288,10 +4552,6 @@
             <translation>Wild OS nepavyko patikrinti jūsų slaptažodžio. Bandykite dar kartą.</translation>
         </message>
         <message>
-            <source>Clean the sensor and try again</source>
-            <translation>Nuvalykite jutiklį ir bandykite dar kartą</translation>
-        </message>
-        <message>
             <source>Too quick, hold it a moment longer</source>
             <translation>Per greitai, palaikykite šiek tiek ilgiau</translation>
         </message>
@@ -4312,10 +4572,6 @@
             <translation>Skaitytuvas buvo atjungtas. Prijunkite jį iš naujo ir bandykite dar kartą.</translation>
         </message>
         <message>
-            <source>The reader couldn't save that finger. Try again.</source>
-            <translation>Skaitytuvas nepajėgė įrašyti to piršto. Bandykite dar kartą.</translation>
-        </message>
-        <message>
             <source>An administrator's password is needed to change this.</source>
             <translation>Norint tai pakeisti, reikia administratoriaus slaptažodžio.</translation>
         </message>
@@ -4327,6 +4583,58 @@
             <source>This reader still holds a key from Windows Hello, so Wild OS can't use it. Wild OS never changes that key, because a mistake would break the reader for good. If Windows is still on this PC, its key can be brought across: see help.wildos.io/security/fingerprint-dell-xps/. Until then, sign in with your password.</source>
             <translation>Šiame skaitytuve vis dar yra „Windows Hello“ raktas, todėl Wild OS jo naudoti negali. Wild OS niekada nekeičia to rakto, nes klaida skaitytuvą sugadintų visam laikui. Jei „Windows“ vis dar yra šiame kompiuteryje, jos raktą galima perkelti: žr. help.wildos.io/security/fingerprint-dell-xps/. Iki tol prisijunkite slaptažodžiu.</translation>
         </message>
+        <message>
+            <source>Wild OS couldn't check which fingers are set up already. Try again.</source>
+            <translation>Wild OS nepavyko patikrinti, kurie pirštai jau nustatyti. Bandykite dar kartą.</translation>
+        </message>
+        <message>
+            <source>Lift your finger off the reader, then swipe again</source>
+            <translation>Pakelkite pirštą nuo skaitytuvo, tada perbraukite dar kartą</translation>
+        </message>
+        <message>
+            <source>Lift your finger, then touch the sensor again</source>
+            <translation>Pakelkite pirštą, tada vėl palieskite jutiklį</translation>
+        </message>
+        <message>
+            <source>Too short. Swipe from the first joint right down to the tip</source>
+            <translation>Per trumpai. Perbraukite nuo pirmojo sąnario iki pat piršto galiuko</translation>
+        </message>
+        <message>
+            <source>Too fast. Swipe a little slower</source>
+            <translation>Per greitai. Perbraukite šiek tiek lėčiau</translation>
+        </message>
+        <message>
+            <source>Swipe down the middle of the reader</source>
+            <translation>Perbraukite per skaitytuvo vidurį</translation>
+        </message>
+        <message>
+            <source>That swipe didn't read. Swipe again</source>
+            <translation>To perbraukimo nepavyko nuskaityti. Perbraukite dar kartą</translation>
+        </message>
+        <message>
+            <source>That touch didn't read. Try again</source>
+            <translation>To palietimo nepavyko nuskaityti. Bandykite dar kartą</translation>
+        </message>
+        <message>
+            <source>The reader reset itself and started this finger again. Keep swiping</source>
+            <translation>Skaitytuvas pats save atkūrė ir pradėjo šį pirštą iš naujo. Toliau braukite</translation>
+        </message>
+        <message>
+            <source>The reader reset itself and started this finger again. Keep touching it</source>
+            <translation>Skaitytuvas pats save atkūrė ir pradėjo šį pirštą iš naujo. Toliau lieskite</translation>
+        </message>
+        <message>
+            <source>Your finger was read, but the print couldn't be saved. Try again.</source>
+            <translation>Pirštas nuskaitytas, bet atspaudo nepavyko įrašyti. Bandykite dar kartą.</translation>
+        </message>
+        <message>
+            <source>The fingerprint reader keeps resetting part way through. Unplug it, plug it back in, then try again.</source>
+            <translation>Piršto atspaudo skaitytuvas vis atsikuria įpusėjus. Atjunkite jį, vėl prijunkite ir bandykite dar kartą.</translation>
+        </message>
+        <message>
+            <source>The fingerprint reader keeps resetting part way through. Try again, or restart the PC if it keeps happening.</source>
+            <translation>Piršto atspaudo skaitytuvas vis atsikuria įpusėjus. Bandykite dar kartą arba paleiskite kompiuterį iš naujo, jei tai kartojasi.</translation>
+        </message>
     </context>
     <context>
         <name>FingerprintSetup</name>
@@ -4337,10 +4645,6 @@
         <message>
             <source>First, confirm it's you</source>
             <translation>Pirmiausia patvirtinkite, kad tai jūs</translation>
-        </message>
-        <message>
-            <source>Swipe your finger</source>
-            <translation>Perbraukite pirštu</translation>
         </message>
         <message>
             <source>Touch the sensor, then lift</source>
@@ -4365,10 +4669,6 @@
         <message>
             <source>Use your fingerprint to sign in, unlock and approve admin prompts. Add another finger in case this one's wet or cut.</source>
             <translation>Naudokite piršto atspaudą prisijungimui, atrakinimui ir administratoriaus užklausų patvirtinimui. Pridėkite kitą pirštą, jei šis šlapias ar įpjautas.</translation>
-        </message>
-        <message>
-            <source>Swipe the same finger across the reader, and repeat. Move it slightly each time.</source>
-            <translation>Perbraukite tuo pačiu pirštu per skaitytuvą ir kartokite. Kaskart šiek tiek pajudinkite.</translation>
         </message>
         <message>
             <source>Rest the same finger on the reader, lift it, and repeat. Move it slightly each time.</source>
@@ -4405,6 +4705,22 @@
         <message>
             <source>Done</source>
             <translation>Atlikta</translation>
+        </message>
+        <message>
+            <source>Swipe your finger down the reader</source>
+            <translation>Perbraukite pirštu žemyn per skaitytuvą</translation>
+        </message>
+        <message>
+            <source>Keep swiping</source>
+            <translation>Toliau braukite</translation>
+        </message>
+        <message>
+            <source>Swipe the same finger down the reader in one smooth move, from the first joint to the tip, and repeat.</source>
+            <translation>Perbraukite tuo pačiu pirštu žemyn per skaitytuvą vienu sklandžiu judesiu, nuo pirmojo sąnario iki galiuko, ir kartokite.</translation>
+        </message>
+        <message>
+            <source>Swipe a few more times, a little to the left or right of centre each time, so it works however you swipe.</source>
+            <translation>Perbraukite dar kelis kartus, kaskart šiek tiek kairiau ar dešiniau vidurio, kad veiktų, kaip bebrauktumėte.</translation>
         </message>
     </context>
     <context>
@@ -6098,6 +6414,70 @@
             <source>NVIDIA's own build needs a GeForce GTX 16 or RTX 20 series card or newer, so the driver was not changed.</source>
             <translation>Paties NVIDIA versijai reikia GeForce GTX 16 arba RTX 20 serijos ar naujesnės plokštės, todėl tvarkyklė nepakeista.</translation>
         </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 of %2 files</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Download the driver</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Check the download</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Build it for this PC</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Sign it for Secure Boot</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Set it to start with the PC</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Remove NVIDIA's driver</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Set the open driver to start with the PC</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The long step. About 5 minutes on most PCs.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Taking out the driver installed now first.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Updating the start-up files.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Updating Store apps for the new driver.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Not needed, Secure Boot is off.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Not needed again, this PC already trusts its key.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Your PC asks for a code at the next restart.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>GraphicsDriverPage</name>
@@ -6144,10 +6524,6 @@
         <message>
             <source>Go back to the open driver</source>
             <translation>Grįžti prie atvirojo kodo tvarkyklės</translation>
-        </message>
-        <message>
-            <source>This takes a few minutes. Save your work while it runs: once it finishes, apps may not open until the PC restarts.</source>
-            <translation>Tai užtrunka kelias minutes. Įrašykite savo darbą, kol tai vyksta: kai baigsis, programos gali neatsidaryti, kol kompiuteris nebus paleistas iš naujo.</translation>
         </message>
         <message>
             <source>One more step at the next restart</source>
@@ -6224,6 +6600,34 @@
         <message>
             <source>Install NVIDIA's driver, version %1</source>
             <translation>Įdiegti NVIDIA tvarkyklę, %1 versija</translation>
+        </message>
+        <message>
+            <source>Going back to the open driver</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Installing NVIDIA's driver, version %1</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Installing NVIDIA's driver</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Step %1 of %2</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Save your work while this runs. Once it finishes, apps may not open until the PC restarts.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hide details</source>
+            <translation type="unfinished">Slėpti išsamią informaciją</translation>
+        </message>
+        <message>
+            <source>Show details</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -8491,6 +8895,10 @@
             <source>Not available here</source>
             <translation>Čia nepasiekiama</translation>
         </message>
+        <message>
+            <source>On whenever on battery</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>HotCornersPreview</name>
@@ -8765,6 +9173,86 @@
         <message>
             <source>The typing method could not be downloaded. Check the internet connection and try again.</source>
             <translation>Nepavyko atsisiųsti įvesties būdo. Patikrinkite interneto ryšį ir bandykite dar kartą.</translation>
+        </message>
+        <message>
+            <source>Chinese (Simplified, Pinyin)</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Chinese (Traditional, Zhuyin)</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Japanese</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Korean</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Bangla (Avro Phonetic)</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hindi (phonetic)</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Marathi (phonetic)</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Tamil (phonetic)</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Telugu (phonetic)</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Letters add the accents: aa for â, s after a vowel for an acute accent</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Numbers add the accents: a6 for â, 1 after a vowel for an acute accent</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Type a word's Pinyin, then pick its characters</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Type Zhuyin (Bopomofo), then pick its characters</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Type in romaji for hiragana, with kanji to pick from</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hangul on the standard two-set (Dubeolsik) layout</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Type Bangla in English letters as it sounds: ami becomes আমি</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Type Hindi in English letters as it sounds: namaste becomes नमस्ते</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Type Marathi in English letters as it sounds</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Type Tamil in English letters as it sounds</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Type Telugu in English letters as it sounds</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -9085,10 +9573,6 @@
             <translation>Atšaukti</translation>
         </message>
         <message>
-            <source>Vietnamese typing needs a download</source>
-            <translation>Norint rašyti vietnamiečių kalba, reikia atsisiųsti</translation>
-        </message>
-        <message>
             <source>This takes a minute.</source>
             <translation>Tai užtrunka minutę.</translation>
         </message>
@@ -9099,6 +9583,54 @@
         <message>
             <source>Download</source>
             <translation>Atsisiųsti</translation>
+        </message>
+        <message>
+            <source>Typing methods</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>A typing method needs a download</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Keyboard light</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Turn the keyboard light off</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>When you haven't typed or moved the pointer for a while. It comes back on at the next key press.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>After 5 seconds</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>After 10 seconds</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>After 30 seconds</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>After 1 minute</source>
+            <translation type="unfinished">Po 1 minutės</translation>
+        </message>
+        <message>
+            <source>After 5 minutes</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Never</source>
+            <translation type="unfinished">Niekada</translation>
         </message>
     </context>
     <context>
@@ -9557,6 +10089,13 @@
         <message>
             <source>Windows side by side in tab rows and groups</source>
             <translation>Langai greta vienas kito skirtukų eilėse ir grupėse</translation>
+        </message>
+    </context>
+    <context>
+        <name>NavPane</name>
+        <message>
+            <source>Open navigation</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -10507,6 +11046,22 @@
             <source>Bottom right</source>
             <translation>Apačioje dešinėje</translation>
         </message>
+        <message>
+            <source>Turn on do not disturb automatically when playing a game</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Notifications wait in the list until the game closes</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Turn on do not disturb automatically when using an app full screen</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Videos, slideshows and anything else filling the screen</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>OldAppCompatibilityPage</name>
@@ -10999,10 +11554,6 @@
             <translation>Automatinis paleidimas</translation>
         </message>
         <message>
-            <source>What happens when you plug in a drive or memory card</source>
-            <translation>Kas vyksta, kai prijungiate diską ar atminties kortelę</translation>
-        </message>
-        <message>
             <source>Thunderbolt</source>
             <translation>Thunderbolt</translation>
         </message>
@@ -11401,6 +11952,26 @@
         <message>
             <source>Docked windows side by side, tabs and groups</source>
             <translation>Pritvirtinti langai greta, skirtukai ir grupės</translation>
+        </message>
+        <message>
+            <source>What happens when you plug in a drive, memory card or phone</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screen saver</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wallpapers, Aurora, Matrix and more after a while without use</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Typing methods</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -12248,6 +12819,26 @@
         </message>
         <message>
             <source>Save memory</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Always</source>
+            <translation type="unfinished">Visada</translation>
+        </message>
+        <message>
+            <source>Turn battery saver on automatically at</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Best battery life whenever this PC runs on battery, until you plug in.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Battery saver stays off unless you choose Best battery life</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
             <translation type="unfinished" />
         </message>
     </context>
@@ -16094,6 +16685,229 @@
         </message>
     </context>
     <context>
+        <name>ScreenSaverPage</name>
+        <message>
+            <source>30 seconds</source>
+            <translation type="unfinished">30 sekundžių</translation>
+        </message>
+        <message>
+            <source>1 minute</source>
+            <translation type="unfinished">1 minutė</translation>
+        </message>
+        <message>
+            <source>2 minutes</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>5 minutes</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Slow</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Normal</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Fast</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Follow the theme</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Sunset</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Ocean</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Forest</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation type="unfinished">Paveikslėliai</translation>
+        </message>
+        <message>
+            <source>All Wild OS wallpapers</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Only the one in use</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Change every</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Clock</source>
+            <translation type="unfinished">Laikrodis</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Lights up</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Every 20 seconds</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Every 30 seconds</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Every minute</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Every 2 minutes</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Every 5 minutes</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Never</source>
+            <translation type="unfinished">Niekada</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Colours</source>
+            <translation type="unfinished">Spalvos</translation>
+        </message>
+        <message>
+            <source>Speed</source>
+            <translation type="unfinished">Greitis</translation>
+        </message>
+        <message>
+            <source>Colour</source>
+            <translation type="unfinished">Spalvotas</translation>
+        </message>
+        <message>
+            <source>Green</source>
+            <translation type="unfinished">Žalia</translation>
+        </message>
+        <message>
+            <source>Theme colour</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Amount</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Sparse to dense</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Rainbow</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Temperatures</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Processor, graphics card and liquid cooler</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1 minutes</source>
+            <translation type="unfinished">%1 min.</translation>
+        </message>
+        <message>
+            <source>Preview</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Shows the screen saver now, until you press a key or move the mouse</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screen saver</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Shows after a while without using the keyboard or mouse, never over a video or a game</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>On</source>
+            <translation type="unfinished">Įjungta</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation type="unfinished">Išjungta</translation>
+        </message>
+        <message>
+            <source>Start after</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Ask for my password when I come back</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The lock screen shows instead of the desktop</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screen savers</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>No folder chosen yet</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Change folder</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Choose a folder</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screen and sleep</source>
+            <translation type="unfinished">Ekranas ir miegas</translation>
+        </message>
+        <message>
+            <source>When the screen turns off, which ends the screen saver</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screen lock</source>
+            <translation type="unfinished">Ekrano užraktas</translation>
+        </message>
+        <message>
+            <source>When the screen locks and asks for your password</source>
+            <translation type="unfinished">Kada ekranas užrakinamas ir prašo slaptažodžio</translation>
+        </message>
+        <message>
+            <source>Choose a folder of pictures</source>
+            <translation type="unfinished" />
+        </message>
+    </context>
+    <context>
         <name>SearchingFilesPage</name>
         <message>
             <source>The index was not rebuilt.</source>
@@ -16479,6 +17293,42 @@
         <message>
             <source>Zoom the screen out</source>
             <translation>Nutolinti ekraną</translation>
+        </message>
+        <message>
+            <source>Open the Start button's menu</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open quick settings</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the calendar and notifications</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Maximise the window, or snap it up</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Restore or minimise the window, or snap it down</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Minimise every window but the one in use</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Minimise every window</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Bring back the minimised windows</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Save a screenshot of the whole screen</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -17297,6 +18147,34 @@
             <source>Notifications and alerts</source>
             <translation>Pranešimai ir įspėjimai</translation>
         </message>
+        <message>
+            <source>Left channel</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Balance for the left speaker or earbud</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Right channel</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Balance for the right speaker or earbud</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Show media controls with the volume</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>When you change the volume while something is playing, show what is playing above the volume bar</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Input volume</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>StartupDisk</name>
@@ -17487,8 +18365,36 @@
             <translation>Jums prisijungus nepasileidžia jokia programa</translation>
         </message>
         <message>
-            <source>Apps that offer to start with Wild OS appear here, each with a switch.</source>
-            <translation>Programos, siūlančios pasileisti kartu su Wild OS, rodomos čia, kiekviena su jungikliu.</translation>
+            <source>Remove</source>
+            <translation type="unfinished">Pašalinti</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Apps that offer to start with Wild OS appear here, each with a switch. Add an app to start one yourself.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Add an app</source>
+            <translation type="unfinished">Pridėti programą</translation>
+        </message>
+        <message>
+            <source>Add an app to start when you sign in</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Search apps</source>
+            <translation type="unfinished">Ieškoti programų</translation>
+        </message>
+        <message>
+            <source>No apps match</source>
+            <translation type="unfinished">Programų neatitinka</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation type="unfinished">Atšaukti</translation>
         </message>
     </context>
     <context>
@@ -17740,6 +18646,26 @@
         <message>
             <source>The setting could not be changed.</source>
             <translation>Nustatymo pakeisti nepavyko.</translation>
+        </message>
+        <message>
+            <source>%1, %2 free</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Pen and touch</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Touch</source>
+            <translation type="unfinished">Lietimas</translation>
+        </message>
+        <message>
+            <source>Pen</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>No pen or touch input</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -18270,6 +19196,14 @@
             <source>Add a layout and switch between them</source>
             <translation>Pridėti išdėstymą ir perjungti juos</translation>
         </message>
+        <message>
+            <source>Typing methods</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>TopBarPage</name>
@@ -18645,6 +19579,57 @@
         <message>
             <source>Screen for %1</source>
             <translation>Ekranas: %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>TypingMethodsPage</name>
+        <message>
+            <source>A typing method needs a download</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>This takes a minute.</source>
+            <translation type="unfinished">Tai užtrunka minutę.</translation>
+        </message>
+        <message>
+            <source>Wild OS downloads it once, then Windows key + Space switches to it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Download</source>
+            <translation type="unfinished">Atsisiųsti</translation>
+        </message>
+        <message>
+            <source>Typing methods</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>For languages typed on the English keys. Add one and Windows key + Space switches to it, like any keyboard layout.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Added</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Needs a download</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation type="unfinished">Pašalinti</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation type="unfinished">Pridėti</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Add %1</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -19184,6 +20169,98 @@
             <source>Check again</source>
             <translation>Tikrinti dar kartą</translation>
         </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Resume updates</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Pause updates</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Paused until %1</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Stop checking for and installing updates for a while</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Pause for 1 week</source>
+            <translation type="unfinished" />
+        </message>
+        <message numerus="yes">
+            <source>Pause for %n weeks</source>
+            <translation type="unfinished">
+                <numerusform />
+                <numerusform />
+                <numerusform />
+            </translation>
+        </message>
+        <message>
+            <source>Install updates automatically</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS updates download and install in the background. You only choose when to restart.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS finds updates and waits for you to install them.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Active hours</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS won't restart for updates between %1 and %2.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Set from when you use this PC.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>These change once Wild OS learns when you use this PC.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Adjust active hours</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Automatically</source>
+            <translation type="unfinished">Automatiškai</translation>
+        </message>
+        <message>
+            <source>Manually</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Start and end time</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Start time</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>to</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>End time</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>Updates</name>
@@ -19334,6 +20411,10 @@
         <message>
             <source>%1 and %2</source>
             <translation>%1 ir %2</translation>
+        </message>
+        <message>
+            <source>Something already installed on this PC is in the way of the updates. The technical details below name it.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -20489,6 +21570,54 @@
         <message>
             <source>Choose a folder for Windows apps</source>
             <translation>Pasirinkite aplanką „Windows“ programoms</translation>
+        </message>
+        <message>
+            <source>Intel built-in graphics</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>graphics card</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Graphics for Windows</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Off. Windows draws on the processor.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Windows gets it after this PC restarts.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Windows has a share of the built-in graphics.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Windows has the %1. Wild OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Windows gets a share of the built-in graphics when it next starts, once no Windows app is open.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Windows gets the %1 when it next starts, once no Windows app is open.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Give Windows the %1</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
