@@ -85,6 +85,8 @@ void Notifications::show(const QString &deviceId, const QJsonObject &body)
     QVariantMap hints{
         {QStringLiteral("desktop-entry"), QStringLiteral("org.wildos.Settings")},
         {QStringLiteral("x-kde-origin-name"), app},
+        // Never sent on to another linked PC (forward.h).
+        {QStringLiteral("x-wildos-link"), true},
     };
     if (!replyId.isEmpty()) {
         actions << Reply << tr("Reply");

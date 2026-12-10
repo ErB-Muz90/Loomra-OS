@@ -1,7 +1,10 @@
-// "Send to your phone" in every Share menu (Files and other KDE apps, via
-// Purpose): each chosen file goes to the linked phone that is in reach,
-// through org.wildos.Link's SendPayload. Listed only while the phone link
-// is running, which it is from sign-in once a phone is paired.
+// "Send to a linked device" in every Share menu (KDE apps, via Purpose):
+// each chosen file goes to the linked phone or PC that is in reach,
+// through org.wildos.Link's SendPayload. With more than one in reach it
+// goes to a phone if one is there, as before PCs could be linked; Files
+// lists each device by name in its own Send to menu instead. Listed only
+// while the link is running, which it is from sign-in once anything is
+// paired.
 
 #include <KPluginFactory>
 #include <Purpose/PluginBase>
@@ -22,7 +25,7 @@ namespace
 const QString Service = QStringLiteral("org.wildos.Link");
 const QString Path = QStringLiteral("/org/wildos/Link");
 
-QString reachablePhone()
+QString reachableDevice()
 {
     const QDBusMessage reply =
         QDBusConnection::sessionBus().call(QDBusMessage::createMethodCall(Service, Path, Service, QStringLiteral("Devices")));
@@ -30,18 +33,22 @@ QString reachablePhone()
         return {};
     }
     const QDBusArgument arg = reply.arguments().first().value<QDBusArgument>();
-    QString found;
+    QString phone;
+    QString other;
     arg.beginArray();
     while (!arg.atEnd()) {
         QVariantMap device;
         arg >> device;
-        if (found.isEmpty() && device.value(QStringLiteral("type")).toString() == QLatin1String("phone")
-            && device.value(QStringLiteral("features")).toStringList().contains(QStringLiteral("share"))) {
-            found = device.value(QStringLiteral("id")).toString();
+        if (!device.value(QStringLiteral("features")).toStringList().contains(QStringLiteral("share"))) {
+            continue;
+        }
+        QString &slot = device.value(QStringLiteral("type")).toString() == QLatin1String("phone") ? phone : other;
+        if (slot.isEmpty()) {
+            slot = device.value(QStringLiteral("id")).toString();
         }
     }
     arg.endArray();
-    return found;
+    return phone.isEmpty() ? other : phone;
 }
 }
 
@@ -54,10 +61,10 @@ public:
 
     void start() override
     {
-        const QString phone = reachablePhone();
+        const QString phone = reachableDevice();
         if (phone.isEmpty()) {
             setError(1);
-            setErrorText(tr("Your phone is not in reach, or has Files and photos switched off."));
+            setErrorText(tr("No linked device is in reach with Send files switched on."));
             emitResult();
             return;
         }
@@ -79,7 +86,7 @@ public:
         }
         if (sent == 0) {
             setError(1);
-            setErrorText(tr("Nothing could be sent. Only files on this computer can go to your phone."));
+            setErrorText(tr("Nothing could be sent. Only files on this computer can go to a linked device."));
         }
         emitResult();
     }

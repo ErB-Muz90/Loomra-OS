@@ -3,6 +3,8 @@
 #include "beacon.h"
 #include "connection.h"
 #include "crypto.h"
+#include "discovery.h"
+#include "offers.h"
 #include "pairing.h"
 #include "payload.h"
 
@@ -28,6 +30,9 @@ namespace
 {
 constexpr quint16 PairingPort = 1717;
 constexpr int PairingMs = 2 * 60 * 1000;
+// A PC that stops answering nearby queries drops off the list after this.
+constexpr int NearbyMs = 8 * 1000;
+constexpr int MaxLookSeconds = 120;
 constexpr int MaxApprovalSeconds = 60;
 const QString ErrorPrefix = QStringLiteral("org.wildos.Link.Error.");
 
@@ -84,6 +89,18 @@ bool Service::start(bool onBus)
             }
             auto *connection = new Connection(socket, m_store, m_deviceName, m_deviceType, this);
             adopt(connection);
+            if (m_offers) {
+                connection->setAcceptStrangers(true);
+                connect(connection, &Connection::strangerReady, this, [this, connection](const QByteArray &key) {
+                    QSslSocket *stranger = connection->takeSocket();
+                    m_unidentified.removeAll(connection);
+                    connection->disconnect(this);
+                    connection->deleteLater();
+                    if (stranger && m_offers) {
+                        m_offers->incoming(stranger, key);
+                    }
+                });
+            }
             connection->startServer();
         }
     });
@@ -103,8 +120,35 @@ bool Service::start(bool onBus)
         closePairing(QStringLiteral("timeout"));
     });
 
+    if (m_discoveryPort != 0) {
+        m_discovery = new Discovery(m_store, m_discoveryPort, this);
+        if (m_deviceType == QLatin1String("desktop")) {
+            m_discovery->setAnswer([this] {
+                return QJsonObject{
+                    {QStringLiteral("id"), m_store->deviceId()},
+                    {QStringLiteral("name"), m_deviceName},
+                    {QStringLiteral("type"), m_deviceType},
+                    {QStringLiteral("port"), int(m_port)},
+                    {QStringLiteral("pairing"), m_pairingServer != nullptr},
+                };
+            });
+        }
+        connect(m_discovery, &Discovery::found, this, &Service::onFound);
+        connect(m_discovery, &Discovery::pairedAsking, this, &Service::onPairedAsking);
+        m_discovery->start();
+        m_nearbyTimer = new QTimer(this);
+        m_nearbyTimer->setInterval(2000);
+        connect(m_nearbyTimer, &QTimer::timeout, this, &Service::lookNearby);
+    }
+
     if (!onBus) {
         return true;
+    }
+    // Only a desktop on a session takes file offers from PCs it is not
+    // linked to: they need someone to ask.
+    if (m_deviceType == QLatin1String("desktop")) {
+        m_offers = new Offers(this);
+        connect(m_offers, &Offers::finished, this, &Service::TransferFinished);
     }
     QDBusConnection bus = m_deviceType == QLatin1String("phone") ? QDBusConnection::systemBus() : QDBusConnection::sessionBus();
     if (!bus.registerObject(QStringLiteral("/org/wildos/Link"), this,
@@ -189,6 +233,8 @@ QVariantMap Service::describe(const DeviceRecord &record) const
         {QStringLiteral("signal"), reachable ? m_signal.value(record.id, -1) : -1},
         {QStringLiteral("network"), reachable ? m_network.value(record.id) : QString()},
         {QStringLiteral("lastSeen"), record.lastSeen},
+        // Where it was last reached, empty before the first session.
+        {QStringLiteral("address"), record.address},
         {QStringLiteral("identityKey"), QString::fromLatin1(record.identityKey.toBase64())},
     };
 }
@@ -206,7 +252,25 @@ bool Service::usable(const QString &id, const QString &feature) const
     }
     const DeviceRecord *record = m_store->device(id);
     Connection *connection = connectionFor(id);
-    return record && connection && connection->ready() && record->enabled.value(feature) && connection->peerFeatures().contains(feature);
+    if (!record || !connection || !connection->ready()) {
+        return false;
+    }
+    if (record->type == QLatin1String("desktop") && feature == QLatin1String("notifications")) {
+        return accepts(id, feature, connection->peerFeatures());
+    }
+    return record->enabled.value(feature) && connection->peerFeatures().contains(feature);
+}
+
+bool Service::accepts(const QString &id, const QString &feature, const QStringList &peerFeatures) const
+{
+    const DeviceRecord *record = m_store->device(id);
+    if (!record) {
+        return false;
+    }
+    if (record->type == QLatin1String("desktop") && feature == QLatin1String("notifications")) {
+        return record->enabled.value(feature) || peerFeatures.contains(feature);
+    }
+    return record->enabled.value(feature);
 }
 
 DeviceList Service::Devices()
@@ -251,9 +315,17 @@ void Service::adopt(Connection *connection)
     connect(connection, &Connection::established, this, [this, connection] {
         m_unidentified.removeAll(connection);
         const QString id = connection->deviceId();
-        // Both sides may dial at once; the newest session wins and the
-        // other is closed.
+        // Both sides may dial at once. Both then keep the same one: the
+        // session the side with the lower device id dialled, or between
+        // two the same way round, the newest.
         if (Connection *old = connectionFor(id); old && old != connection) {
+            const bool lowerDials = m_store->deviceId() < id;
+            if (old->ready() && old->outgoing() == lowerDials && connection->outgoing() != lowerDials) {
+                connection->disconnect(this);
+                connection->close();
+                connection->deleteLater();
+                return;
+            }
             old->disconnect(this);
             old->close();
             old->deleteLater();
@@ -287,15 +359,164 @@ void Service::adopt(Connection *connection)
 
 void Service::dialAll()
 {
+    QList<DeviceRecord> lost;
     for (const DeviceRecord &record : m_store->devices()) {
-        if (record.address.isEmpty() || connectionFor(record.id)) {
+        if (connectionFor(record.id)) {
             continue;
         }
-        auto *socket = new QSslSocket;
-        auto *connection = new Connection(socket, m_store, m_deviceName, m_deviceType, this);
-        adopt(connection);
-        connection->startClient(record.address, m_peerPort);
+        lost.append(record);
+        if (!record.address.isEmpty()) {
+            dial(record.address, m_peerPort);
+        }
     }
+    // The stored address may be someone else's by now; asking the network
+    // finds the device wherever it is.
+    if (m_discovery && !lost.isEmpty()) {
+        m_discovery->query(lost, m_port, false);
+    }
+}
+
+void Service::dial(const QString &address, quint16 port)
+{
+    auto *socket = new QSslSocket;
+    auto *connection = new Connection(socket, m_store, m_deviceName, m_deviceType, this);
+    adopt(connection);
+    connection->startClient(address, port);
+}
+
+void Service::onPairedAsking(const QString &id, const QHostAddress &address, quint16 port)
+{
+    // Once per device every ten seconds, however often it asks; the TLS
+    // session then checks the key as for any other dial.
+    const qint64 last = m_seekDials.value(id);
+    if (connectionFor(id) || now() - last < 10 * 1000) {
+        return;
+    }
+    m_seekDials.insert(id, now());
+    qInfo("wildos-link: %s asked for this device from %s", qPrintable(id), qPrintable(address.toString()));
+    dial(address.toString(), port);
+}
+
+bool Service::looking() const
+{
+    return (m_pairingServer != nullptr) || now() < m_lookUntil;
+}
+
+void Service::lookNearby()
+{
+    bool changed = false;
+    for (auto it = m_nearby.begin(); it != m_nearby.end();) {
+        if (!looking() || now() - it->seen > NearbyMs) {
+            it = m_nearby.erase(it);
+            changed = true;
+        } else {
+            ++it;
+        }
+    }
+    if (changed) {
+        Q_EMIT NearbyChanged(Nearby());
+    }
+    if (!looking()) {
+        m_nearbyTimer->stop();
+        return;
+    }
+    m_discovery->query({}, m_port, true);
+}
+
+void Service::onFound(const QJsonObject &here, const QHostAddress &address)
+{
+    if (!looking()) {
+        return;
+    }
+    NearbyDevice device;
+    device.id = here.value(QStringLiteral("id")).toString();
+    device.name = here.value(QStringLiteral("name")).toString().simplified().left(64);
+    device.type = here.value(QStringLiteral("type")).toString();
+    device.address = address.toString();
+    device.port = quint16(here.value(QStringLiteral("port")).toInt());
+    device.pairing = here.value(QStringLiteral("pairing")).toBool();
+    device.seen = now();
+    if (device.id.size() != 32 || device.name.isEmpty() || device.type != QLatin1String("desktop") || device.port == 0 || m_nearby.size() > 64) {
+        return;
+    }
+    const auto old = m_nearby.constFind(device.id);
+    const bool changed = old == m_nearby.cend() || old->name != device.name || old->address != device.address || old->pairing != device.pairing;
+    m_nearby.insert(device.id, device);
+    if (changed) {
+        Q_EMIT NearbyChanged(Nearby());
+    }
+}
+
+DeviceList Service::Nearby()
+{
+    DeviceList list;
+    for (const NearbyDevice &device : std::as_const(m_nearby)) {
+        list.append({
+            {QStringLiteral("id"), device.id},
+            {QStringLiteral("name"), device.name},
+            {QStringLiteral("type"), device.type},
+            {QStringLiteral("address"), device.address},
+            {QStringLiteral("pairing"), device.pairing},
+            {QStringLiteral("linked"), m_store->device(device.id) != nullptr},
+        });
+    }
+    return list;
+}
+
+void Service::FindNearby(uint seconds)
+{
+    if (!m_discovery) {
+        error(QStringLiteral("NotReachable"), QStringLiteral("Finding devices on the network is off"));
+        return;
+    }
+    m_lookUntil = seconds == 0 ? 0 : now() + qint64(qMin(seconds, uint(MaxLookSeconds))) * 1000;
+    if (looking() && !m_nearbyTimer->isActive()) {
+        m_nearbyTimer->start();
+        lookNearby();
+    } else if (!looking()) {
+        lookNearby();
+    }
+}
+
+QString Service::PairWith(const QString &nearbyId)
+{
+    const auto it = m_nearby.constFind(nearbyId);
+    if (it == m_nearby.cend() || !it->pairing) {
+        error(QStringLiteral("NotReachable"), QStringLiteral("That PC is not in reach with Link a device open"));
+        return {};
+    }
+    if (!m_pairingOpen) {
+        error(QStringLiteral("NoPairing"), QStringLiteral("Open pairing first"));
+        return {};
+    }
+    if (m_pairing) {
+        error(QStringLiteral("Busy"), QStringLiteral("Already pairing"));
+        return {};
+    }
+    m_pairingTimer->start(PairingMs);
+    dialPairing(QHostAddress(it->address), PairingPort);
+    return m_pairingId;
+}
+
+QString Service::OfferFile(const QString &nearbyId, const QDBusUnixFileDescriptor &payload, qint64 size, const QString &filename)
+{
+    const auto it = m_nearby.constFind(nearbyId);
+    if (!m_offers || it == m_nearby.cend()) {
+        error(QStringLiteral("NotReachable"), QStringLiteral("That PC is not in reach"));
+        return {};
+    }
+    const QString name = QFileInfo(filename).fileName().left(200);
+    if (size <= 0 || !payload.isValid() || name.isEmpty()) {
+        error(QStringLiteral("InvalidArgument"), QStringLiteral("A file, its size and its name are needed"));
+        return {};
+    }
+    auto *file = new QFile;
+    if (!file->open(::dup(payload.fileDescriptor()), QIODevice::ReadOnly, QFileDevice::AutoCloseHandle)) {
+        delete file;
+        error(QStringLiteral("InvalidArgument"), QStringLiteral("The file cannot be read"));
+        return {};
+    }
+    return m_offers->offer(it->id, it->name, QHostAddress(it->address), it->port, file, size, name);
 }
 
 void Service::announce(const QString &id)
@@ -315,7 +536,7 @@ void Service::onPacket(Connection *connection, const Packet &packet)
     }
     const QString feature = featureOf(packet.type);
     // A packet for a feature this side has switched off is dropped.
-    if (!feature.isEmpty() && !m_store->device(id)->enabled.value(feature)) {
+    if (!feature.isEmpty() && !accepts(id, feature, connection->peerFeatures())) {
         return;
     }
     if (packet.type == PacketType::ApproveResponse) {
@@ -355,8 +576,10 @@ QString Service::Pair(const QString &transport)
     // Pairing mode is the same whichever is asked for: the computer listens
     // on 1717 and advertises over Bluetooth LE, and the phone dials it,
     // found by that advertisement or as the far end of the USB link.
-    if (transport != QLatin1String("usb") && transport != QLatin1String("bluetooth")) {
-        error(QStringLiteral("InvalidArgument"), QStringLiteral("transport is \"bluetooth\" or \"usb\""));
+    // "network" is the same again, and lets another PC on the network find
+    // this one (PairWith on that PC).
+    if (transport != QLatin1String("usb") && transport != QLatin1String("bluetooth") && transport != QLatin1String("network")) {
+        error(QStringLiteral("InvalidArgument"), QStringLiteral("transport is \"bluetooth\", \"usb\" or \"network\""));
         return {};
     }
     if (m_pairingOpen) {
@@ -391,6 +614,12 @@ QString Service::Pair(const QString &transport)
                 startPairing(socket, false);
             }
         });
+        // Other PCs in Link a device show up to pick from, and this one
+        // shows up on theirs.
+        if (m_nearbyTimer && !m_nearbyTimer->isActive()) {
+            m_nearbyTimer->start();
+            QTimer::singleShot(0, this, &Service::lookNearby);
+        }
     }
     Q_EMIT PairingChanged(true);
     return m_pairingId;

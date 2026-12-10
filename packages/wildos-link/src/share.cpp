@@ -21,33 +21,6 @@ namespace
 {
 const QString Server = QStringLiteral("org.freedesktop.Notifications");
 const QString ServerPath = QStringLiteral("/org/freedesktop/Notifications");
-
-// A name a phone sends is only ever a file name here: no folders, no
-// hidden files, nothing the file system would refuse.
-QString safeName(const QString &name)
-{
-    QString out = QFileInfo(name).fileName();
-    out.replace(QLatin1Char('/'), QLatin1Char('_')).replace(QLatin1Char('\\'), QLatin1Char('_'));
-    out.remove(QChar(0));
-    while (out.startsWith(QLatin1Char('.'))) {
-        out.remove(0, 1);
-    }
-    out = out.left(200).trimmed();
-    return out.isEmpty() ? QStringLiteral("From your phone") : out;
-}
-
-// photo.jpg, then photo (2).jpg and so on, so nothing is overwritten.
-QString freePath(const QString &directory, const QString &name)
-{
-    const QFileInfo info(name);
-    const QString base = info.completeBaseName().isEmpty() ? name : info.completeBaseName();
-    const QString suffix = info.suffix().isEmpty() ? QString() : QLatin1Char('.') + info.suffix();
-    QString path = directory + QLatin1Char('/') + name;
-    for (int n = 2; QFile::exists(path) || QFile::exists(path + QStringLiteral(".part")); ++n) {
-        path = directory + QLatin1Char('/') + base + QStringLiteral(" (%1)").arg(n) + suffix;
-    }
-    return path;
-}
 }
 
 Share::Share(Service *service)
@@ -63,6 +36,36 @@ Share::Share(Service *service)
     bus.connect(Server, ServerPath, Server, QStringLiteral("NotificationClosed"), this, SLOT(onClosed(uint, uint)));
 }
 
+QString Share::safeName(const QString &name, const QString &fallback)
+{
+    QString out = QFileInfo(name).fileName();
+    out.replace(QLatin1Char('/'), QLatin1Char('_')).replace(QLatin1Char('\\'), QLatin1Char('_'));
+    out.remove(QChar(0));
+    while (out.startsWith(QLatin1Char('.'))) {
+        out.remove(0, 1);
+    }
+    out = out.left(200).trimmed();
+    return out.isEmpty() ? fallback : out;
+}
+
+QString Share::freePath(const QString &directory, const QString &name)
+{
+    const QFileInfo info(name);
+    const QString base = info.completeBaseName().isEmpty() ? name : info.completeBaseName();
+    const QString suffix = info.suffix().isEmpty() ? QString() : QLatin1Char('.') + info.suffix();
+    QString path = directory + QLatin1Char('/') + name;
+    for (int n = 2; QFile::exists(path) || QFile::exists(path + QStringLiteral(".part")); ++n) {
+        path = directory + QLatin1Char('/') + base + QStringLiteral(" (%1)").arg(n) + suffix;
+    }
+    return path;
+}
+
+bool Share::fromPhone(const QString &deviceId) const
+{
+    const DeviceRecord *device = m_service->store()->device(deviceId);
+    return !device || device->type != QLatin1String("desktop");
+}
+
 QString Share::deviceName(const QString &deviceId) const
 {
     const DeviceRecord *device = m_service->store()->device(deviceId);
@@ -76,7 +79,7 @@ void Share::onPacket(const QString &type, const QString &deviceId, const QString
     }
     const QJsonObject object = QJsonDocument::fromJson(body.toUtf8()).object();
     if (hasPayload) {
-        receiveFile(deviceId, safeName(object.value(QStringLiteral("filename")).toString()), packetId,
+        receiveFile(deviceId, safeName(object.value(QStringLiteral("filename")).toString(), tr("From your phone")), packetId,
                     object.value(QStringLiteral("kind")).toString() == QLatin1String("photo"));
         return;
     }
@@ -100,7 +103,7 @@ void Share::receiveFile(const QString &deviceId, const QString &name, qint64 pac
         directory = QDir::homePath();
     }
     if (photo) {
-        directory += QLatin1Char('/') + safeName(deviceName(deviceId));
+        directory += QLatin1Char('/') + safeName(deviceName(deviceId), tr("Phone"));
     }
     QDir().mkpath(directory);
     const QString path = freePath(directory, name);
@@ -112,7 +115,8 @@ void Share::receiveFile(const QString &deviceId, const QString &name, qint64 pac
         return;
     }
     const QString from = deviceName(deviceId);
-    m_service->fetchPayload(deviceId, packetId, file, [this, file, path, from, photo](bool ok, const QString &) {
+    const bool phone = fromPhone(deviceId);
+    m_service->fetchPayload(deviceId, packetId, file, [this, file, path, from, photo, phone](bool ok, const QString &) {
         file->close();
         if (ok && photo && QFile::rename(file->fileName(), path)) {
             remember(path);
@@ -121,11 +125,18 @@ void Share::receiveFile(const QString &deviceId, const QString &name, qint64 pac
             file->remove();
         } else if (ok && QFile::rename(file->fileName(), path)) {
             remember(path);
-            notify(tr("%1 sent %2").arg(from, QFileInfo(path).fileName()), tr("Saved in Downloads"),
-                   {QStringLiteral("open-file"), tr("Open"), QStringLiteral("show-file"), tr("Show in folder")}, path);
+            if (phone) {
+                notify(tr("%1 sent %2").arg(from, QFileInfo(path).fileName()), tr("Saved in Downloads"),
+                       {QStringLiteral("open-file"), tr("Open"), QStringLiteral("show-file"), tr("Show in folder")}, path);
+            } else {
+                // Between your own linked PCs a file just arrives.
+                notify(tr("%1 from %2").arg(QFileInfo(path).fileName(), from), tr("Saved to Downloads"),
+                       {QStringLiteral("open-file"), tr("Open"), QStringLiteral("show-file"), tr("Show in Files")}, path);
+            }
         } else {
             file->remove();
-            notify(tr("A file from %1 did not arrive").arg(from), tr("The phone went out of reach. Send it again."), {}, QString());
+            notify(tr("A file from %1 did not arrive").arg(from),
+                   phone ? tr("The phone went out of reach. Send it again.") : tr("%1 went out of reach. Send it again.").arg(from), {}, QString());
         }
         file->deleteLater();
     });
@@ -157,7 +168,8 @@ void Share::notify(const QString &title, const QString &text, const QStringList 
 {
     QDBusInterface server(Server, ServerPath, Server);
     const QDBusReply<uint> reply = server.call(QStringLiteral("Notify"), tr("Phone"), 0u, QStringLiteral("phone"), title, text, actions,
-                                               QVariantMap{{QStringLiteral("desktop-entry"), QStringLiteral("org.wildos.Settings")}}, -1);
+                                               QVariantMap{{QStringLiteral("desktop-entry"), QStringLiteral("org.wildos.Settings")},
+                                                           {QStringLiteral("x-wildos-link"), true}}, -1);
     if (reply.isValid() && !target.isEmpty()) {
         m_targets.insert(reply.value(), target);
     }

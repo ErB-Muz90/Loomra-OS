@@ -50,10 +50,12 @@ public:
     void setAddress(const QString &id, const QString &address);
     void setLastSeen(const QString &id, qint64 when);
 
-    // Every feature module and its default: on, except the camera
-    // (phone as webcam), as drawn on the canvas.
+    // Every feature module and its default. With a phone everything is on
+    // except the camera (phone as webcam), as drawn on the canvas. With
+    // another PC only what two PCs share is on: the clipboard, files,
+    // presence and mirrored folders (sync); notifications start off.
     static const QStringList &features();
-    static bool defaultEnabled(const QString &feature);
+    static bool defaultEnabled(const QString &feature, const QString &peerType = QStringLiteral("phone"));
 
 private:
     QByteArray readSecret(const QString &key) const;

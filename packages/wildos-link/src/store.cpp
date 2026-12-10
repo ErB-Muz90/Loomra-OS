@@ -41,8 +41,13 @@ const QStringList &Store::features()
     return all;
 }
 
-bool Store::defaultEnabled(const QString &feature)
+bool Store::defaultEnabled(const QString &feature, const QString &peerType)
 {
+    if (peerType == QLatin1String("desktop")) {
+        static const QStringList shared = {QStringLiteral("clipboard"), QStringLiteral("share"), QStringLiteral("presence"),
+                                           QStringLiteral("sync")};
+        return shared.contains(feature);
+    }
     return feature != QLatin1String("camera");
 }
 
@@ -92,7 +97,7 @@ bool Store::load()
             record.lastSeen = object.value(QStringLiteral("lastSeen")).toInteger();
             const QJsonObject enabled = object.value(QStringLiteral("enabled")).toObject();
             for (const QString &feature : features()) {
-                record.enabled.insert(feature, enabled.contains(feature) ? enabled.value(feature).toBool() : defaultEnabled(feature));
+                record.enabled.insert(feature, enabled.contains(feature) ? enabled.value(feature).toBool() : defaultEnabled(feature, record.type));
             }
             record.pairSecret = QByteArray::fromBase64(readSecret(secretName(record.id)));
             if (record.pairSecret.size() != 32) {
@@ -131,7 +136,7 @@ void Store::add(const DeviceRecord &record)
     DeviceRecord copy = record;
     for (const QString &feature : features()) {
         if (!copy.enabled.contains(feature)) {
-            copy.enabled.insert(feature, defaultEnabled(feature));
+            copy.enabled.insert(feature, defaultEnabled(feature, copy.type));
         }
     }
     writeSecret(secretName(copy.id), copy.pairSecret.toBase64());

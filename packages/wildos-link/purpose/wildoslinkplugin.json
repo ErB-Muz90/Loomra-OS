@@ -1,10 +1,10 @@
 {
     "KPlugin": {
         "Authors": [{ "Email": "dev@wildos.io", "Name": "Wild OS" }],
-        "Description": "Send files to your linked phone",
-        "Icon": "smartphone",
+        "Description": "Send files to your linked phone or PC",
+        "Icon": "network-connect",
         "License": "GPL-3.0-or-later",
-        "Name": "Send to your phone"
+        "Name": "Send to a linked device"
     },
     "X-Purpose-Constraints": ["dbus:org.wildos.Link"],
     "X-Purpose-InboundArguments": ["urls"],

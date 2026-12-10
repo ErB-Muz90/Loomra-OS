@@ -71,6 +71,7 @@ void Connection::startServer()
 
 void Connection::startClient(const QString &host, quint16 port)
 {
+    m_outgoing = true;
     m_socket->connectToHostEncrypted(host, port, QStringLiteral("wildos-link"));
 }
 
@@ -84,6 +85,11 @@ void Connection::onEncrypted()
     const QByteArray key = Crypto::certificatePublicRaw(m_socket->peerCertificate());
     const DeviceRecord *device = m_store->deviceByKey(key);
     if (!device) {
+        if (m_acceptStrangers && key.size() == 32) {
+            m_keepAlive->stop();
+            Q_EMIT strangerReady(key);
+            return;
+        }
         // Unknown peers are dropped without a word.
         close();
         return;

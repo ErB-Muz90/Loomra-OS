@@ -1,5 +1,5 @@
 [Unit]
-Description=Wild OS phone link
+Description=Wild OS linked devices
 PartOf=graphical-session.target
 After=graphical-session.target
 

@@ -28,6 +28,10 @@ public:
     void setListenPort(quint16 port) { m_listenPort = port; }
     // The port the peer listens on, from its identity, or 0.
     quint16 peerListenPort() const { return m_peerListenPort; }
+    // Server side only: a peer whose key is not paired is handed over
+    // through strangerReady instead of being dropped, for a file offer
+    // (offers.h). Off by default and on the phone.
+    void setAcceptStrangers(bool accept) { m_acceptStrangers = accept; }
     // Hands the socket of a stream connection over to its handler; this
     // connection is finished with it.
     QSslSocket *takeSocket();
@@ -39,6 +43,8 @@ public:
     void startClient(const QString &host, quint16 port);
 
     QString deviceId() const { return m_deviceId; }
+    // This side dialled it (startClient).
+    bool outgoing() const { return m_outgoing; }
     bool ready() const { return m_ready; }
     QString peerAddress() const;
     int peerProtocolVersion() const { return m_peerProtocol; }
@@ -66,6 +72,9 @@ Q_SIGNALS:
     void payloadRequested(qint64 packetId);
     // The peer opened this connection for a live stream (wildos.call.audio).
     void streamRequested(const Packet &packet);
+    // An unpaired peer finished the TLS handshake (setAcceptStrangers);
+    // nothing has been read from it yet. Take the socket or close.
+    void strangerReady(const QByteArray &identityKey);
     void closed();
 
 private:
@@ -86,6 +95,8 @@ private:
     qint64 m_lastHeard = 0;
     class QTimer *m_keepAlive = nullptr;
     bool m_payload = false;
+    bool m_acceptStrangers = false;
+    bool m_outgoing = false;
     quint16 m_listenPort = 0;
     quint16 m_peerListenPort = 0;
     QIODevice *m_source = nullptr;

@@ -15,6 +15,14 @@ class Share : public QObject
 public:
     explicit Share(Service *service);
 
+    // A name another device sends, made safe to save as: only ever a file
+    // name, no folders, no hidden files.
+    static QString safeName(const QString &name, const QString &fallback);
+    // photo.jpg, then photo (2).jpg and so on, so nothing is overwritten.
+    static QString freePath(const QString &directory, const QString &name);
+    // Adds a file to received.json, which the taskbar's phone flyout lists.
+    static void remember(const QString &path);
+
 private Q_SLOTS:
     void onActionInvoked(uint id, const QString &key);
     void onClosed(uint id, uint reason);
@@ -26,8 +34,7 @@ private:
     void receiveFile(const QString &deviceId, const QString &name, qint64 packetId, bool photo);
     void notify(const QString &title, const QString &text, const QStringList &actions, const QString &target);
     QString deviceName(const QString &deviceId) const;
-    // Adds a file to received.json, which the taskbar's phone flyout lists.
-    void remember(const QString &path);
+    bool fromPhone(const QString &deviceId) const;
 
     Service *m_service;
     // Notification id to what its action opens, copies or shows.

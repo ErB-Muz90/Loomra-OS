@@ -19,10 +19,13 @@ add_library(linkcore STATIC
     src/clipboard.cpp src/clipboard.h
     src/connection.cpp src/connection.h
     src/crypto.cpp src/crypto.h
+    src/discovery.cpp src/discovery.h
     src/findme.cpp src/findme.h
+    src/forward.cpp src/forward.h
     src/hotspot.cpp src/hotspot.h
     src/media.cpp src/media.h
     src/notifications.cpp src/notifications.h
+    src/offers.cpp src/offers.h
     src/packet.cpp src/packet.h
     src/pairing.cpp src/pairing.h
     src/payload.cpp src/payload.h

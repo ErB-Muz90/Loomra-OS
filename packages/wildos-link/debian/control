@@ -10,15 +10,17 @@ Package: wildos-link
 Architecture: any
 Depends: ${shlibs:Depends}, ${misc:Depends}
 Recommends: pipewire-bin
-Description: Wild OS phone link
+Description: Wild OS linked devices
  The service that links a Wild OS PC with a phone running Wild OS Mobile,
- straight between the two with no server or account in the middle.
- Devices pair once, over Bluetooth or a USB cable, by comparing a six
- digit code on both screens; after that they talk over TLS 1.3 on the
- local network, each side trusting only the key it paired with.
+ or with another Wild OS PC, straight between the two with no server or
+ account in the middle. Devices pair once, over Bluetooth, a USB cable or
+ the local network, by comparing a six digit code on both screens; after
+ that they talk over TLS 1.3 on the local network, each side trusting only
+ the key it paired with. A PC that is not linked can only offer a file,
+ which is asked about first.
  .
- It runs only while something asks for it or a phone is paired. Other
+ It runs only while something asks for it or a device is paired. Other
  parts of Wild OS reach it through the org.wildos.Link D-Bus interface.
  .
- wildos-link-peer, a stand-in phone for the command line, is included for
- testing.
+ wildos-link-peer, a stand-in phone or PC for the command line, is
+ included for testing.

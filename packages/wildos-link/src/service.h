@@ -17,6 +17,8 @@
 class BeaconAdvert;
 class BeaconScan;
 class Connection;
+class Discovery;
+class Offers;
 class Pairing;
 class QHostAddress;
 class QTcpSocket;
@@ -30,10 +32,13 @@ using DeviceList = QList<QVariantMap>;
 // wildos-link's daemon and its D-Bus API, org.wildos.Link at
 // /org/wildos/Link (data/org.wildos.Link.xml). Sessions listen on TCP 1716
 // and are also dialled to each paired device's last known address every
-// 30 seconds while it is not connected; there is no broadcast discovery on
-// the network. While pairing mode is open the computer listens on TCP 1717
-// and advertises that over Bluetooth LE (beacon.h); the phone dials it,
-// found by the advertisement or as the far end of the USB link.
+// 30 seconds while it is not connected; at the same time a query on UDP
+// 1718 asks lost devices to dial back, so a new address after a DHCP
+// change is found (discovery.h). While pairing mode is open the computer
+// listens on TCP 1717 and advertises that over Bluetooth LE (beacon.h);
+// the phone dials it, found by the advertisement or as the far end of the
+// USB link. Another PC finds it with a nearby query and dials it the same
+// way (PairWith). A PC that is not linked can only offer a file (offers.h).
 class Service : public QObject, protected QDBusContext
 {
     Q_OBJECT
@@ -53,6 +58,8 @@ public:
     // The port paired devices are dialled on (the same 1716 on both OSes;
     // wildos-link-peer listens elsewhere when it shares a machine).
     void setPeerPort(quint16 port) { m_peerPort = port; }
+    // The UDP port for finding devices on the network (0: none).
+    void setDiscoveryPort(quint16 port) { m_discoveryPort = port; }
     Store *store() const { return m_store; }
     // For the daemon's own feature modules: sends when the device is
     // connected and the packet's feature is on at both ends.
@@ -89,6 +96,10 @@ public Q_SLOTS:
     DeviceList Devices();
     QVariantMap Device(const QString &id);
     QString Pair(const QString &transport);
+    QString PairWith(const QString &nearbyId);
+    DeviceList Nearby();
+    void FindNearby(uint seconds);
+    QString OfferFile(const QString &nearbyId, const QDBusUnixFileDescriptor &file, qint64 size, const QString &filename);
     void ConfirmPairing(const QString &pairingId, bool accept);
     void CancelPairing();
     void Unpair(const QString &id);
@@ -112,6 +123,8 @@ Q_SIGNALS:
     void PairingFinished(const QString &pairingId, const QString &id, const QString &reason);
     void ApprovalRequested(const QString &reqId, const QVariantMap &request);
     void ApprovalFinished(const QString &reqId, const QString &decision);
+    void NearbyChanged(const DeviceList &nearby);
+    void TransferFinished(const QString &transferId, const QString &result);
 
 private:
     struct PendingApproval {
@@ -135,6 +148,15 @@ private:
     QVariantMap describe(const DeviceRecord &record) const;
     Connection *connectionFor(const QString &id) const;
     bool usable(const QString &id, const QString &feature) const;
+    // Whether packets of a feature may flow with that device: this side's
+    // switch, except for notifications between two PCs, where each side's
+    // switch only says whether its own go to the other.
+    bool accepts(const QString &id, const QString &feature, const QStringList &peerFeatures) const;
+    bool looking() const;
+    void lookNearby();
+    void onFound(const QJsonObject &here, const QHostAddress &address);
+    void onPairedAsking(const QString &id, const QHostAddress &address, quint16 port);
+    void dial(const QString &address, quint16 port);
     void adopt(Connection *connection);
     void dialAll();
     void onPacket(Connection *connection, const Packet &packet);
@@ -161,6 +183,22 @@ private:
     QHash<QString, QPointer<Connection>> m_connections;
     QList<QPointer<Connection>> m_unidentified;
     QTimer *m_dialTimer = nullptr;
+    quint16 m_discoveryPort = 0;
+    Discovery *m_discovery = nullptr;
+    Offers *m_offers = nullptr;
+    struct NearbyDevice {
+        QString id;
+        QString name;
+        QString type;
+        QString address;
+        quint16 port = 0;
+        bool pairing = false;
+        qint64 seen = 0;
+    };
+    QHash<QString, NearbyDevice> m_nearby;
+    qint64 m_lookUntil = 0;
+    QTimer *m_nearbyTimer = nullptr;
+    QHash<QString, qint64> m_seekDials;
 
     bool m_pairingOpen = false;
     QString m_pairingId;

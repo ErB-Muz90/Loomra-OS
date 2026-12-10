@@ -49,7 +49,12 @@
         battery          i   0 to 100, or -1 when not known
         charging         b
         lastSeen         x   time of its last packet or advert, 0 if never
+        address          s   where it was last reached, empty before that
         identityKey      s   its Ed25519 public key, base64 (for wildos-link-approvers)
+      A "desktop" is another Wild OS PC. Its switches start with clipboard,
+      share, presence and sync on and everything else off. Between two PCs
+      "notifications" on one side means that side's own notifications show
+      on the other, so it is usable when either side has it on.
     -->
     <method name="Devices">
       <arg name="devices" type="aa{sv}" direction="out"/>
@@ -63,14 +68,68 @@
 
     <!--
       Opens pairing mode for 2 minutes. transport is "bluetooth" (advertise
-      the name over Bluetooth LE and accept the GATT pairing service) or
-      "usb" (wait on the USB network link). Returns a pairing id; progress
-      comes as PairingCode and PairingFinished. Calling it again while open
-      restarts the 2 minutes and returns the same id.
+      the name over Bluetooth LE and accept the GATT pairing service),
+      "usb" (wait on the USB network link) or "network"; on a desktop all
+      three do the same: listen on TCP 1717, advertise over Bluetooth LE,
+      and while open answer and send nearby queries (UDP 1718), so other
+      PCs in pairing mode appear in Nearby and this one in theirs. Returns
+      a pairing id; progress comes as PairingCode and PairingFinished.
+      Calling it again while open restarts the 2 minutes and returns the
+      same id.
     -->
     <method name="Pair">
       <arg name="transport" type="s" direction="in"/>
       <arg name="pairingId" type="s" direction="out"/>
+    </method>
+
+    <!--
+      Desktop to desktop: dials the pairing port of a PC from Nearby() that
+      has pairing open (its "pairing" is true). Pairing mode must be open
+      here too. Both PCs then get PairingCode with the same code, exactly as
+      with a phone. Returns the pairing id. NotReachable, NoPairing or Busy.
+    -->
+    <method name="PairWith">
+      <arg name="nearbyId" type="s" direction="in"/>
+      <arg name="pairingId" type="s" direction="out"/>
+    </method>
+
+    <!--
+      Wild OS PCs that answered this PC's nearby queries in the last few
+      seconds, linked or not. Queries go out only while pairing mode is
+      open or for the time FindNearby asked for, and they are only answered
+      on networks the firewall lets UDP 1718 in on (Home). Each entry:
+        id        s   its device id
+        name      s   its device name
+        type      s   "desktop"
+        address   s   the address it answered from
+        pairing   b   it has Link a device open (PairWith works)
+        linked    b   it is already paired with this PC
+    -->
+    <method name="Nearby">
+      <arg name="nearby" type="aa{sv}" direction="out"/>
+    </method>
+
+    <!--
+      Looks for nearby PCs for this many seconds (at most 120), as Send to
+      > Nearby does while it is open; 0 stops. Results come as NearbyChanged.
+    -->
+    <method name="FindNearby">
+      <arg name="seconds" type="u" direction="in"/>
+    </method>
+
+    <!--
+      Offers one file to a nearby PC that is not linked to this one (see
+      offers.h). That PC asks its person first; nothing is sent unless they
+      accept within two minutes. The daemon reads the file from the
+      descriptor, shows its own progress notifications and returns a
+      transfer id at once; the outcome comes as TransferFinished.
+    -->
+    <method name="OfferFile">
+      <arg name="nearbyId" type="s" direction="in"/>
+      <arg name="file" type="h" direction="in"/>
+      <arg name="size" type="x" direction="in"/>
+      <arg name="filename" type="s" direction="in"/>
+      <arg name="transferId" type="s" direction="out"/>
     </method>
 
     <!--
@@ -224,6 +283,17 @@
     <signal name="PresenceChanged">
       <arg name="id" type="s"/>
       <arg name="presence" type="s"/>
+    </signal>
+
+    <!-- The nearby list changed, with the whole new list as Nearby() gives it. -->
+    <signal name="NearbyChanged">
+      <arg name="nearby" type="aa{sv}"/>
+    </signal>
+
+    <!-- An OfferFile ended: "sent", "declined", "expired" or "failed". -->
+    <signal name="TransferFinished">
+      <arg name="transferId" type="s"/>
+      <arg name="result" type="s"/>
     </signal>
 
     <!-- Pairing mode opened or closed. -->

@@ -1,4 +1,6 @@
 #include "clipboard.h"
+#include "discovery.h"
+#include "forward.h"
 #include "findme.h"
 #include "hotspot.h"
 #include "media.h"
@@ -19,7 +21,7 @@ int main(int argc, char *argv[])
     app.setOrganizationDomain(QStringLiteral("wildos.io"));
 
     QCommandLineParser parser;
-    parser.setApplicationDescription(QStringLiteral("Wild OS phone link"));
+    parser.setApplicationDescription(QStringLiteral("Wild OS linked devices"));
     parser.addHelpOption();
     const QCommandLineOption type(QStringLiteral("type"), QStringLiteral("desktop (a user service) or phone (a system service)."),
                                   QStringLiteral("type"), QStringLiteral("desktop"));
@@ -42,11 +44,13 @@ int main(int argc, char *argv[])
         return 1;
     }
     Service service(&store, deviceType, 1716);
+    service.setDiscoveryPort(Discovery::DefaultPort);
     if (!service.start()) {
         return 1;
     }
     if (deviceType == QLatin1String("desktop")) {
         new Notifications(&service);
+        new Forward(&service);
         auto *clipboard = new Clipboard(&service);
         new Share(&service);
         new Media(&service);

@@ -17,6 +17,8 @@
 //   approve yes|no             answer approval requests from now on
 // Call audio the other side opens is echoed straight back. With --files DIR
 // it shares that folder read-only, as Wild OS Mobile does for phone:/.
+// With --discovery-port 1718 it finds and is found by lost paired devices
+// on the network as the daemon does.
 // With --screen FILE it answers wildos.screen.request with that JPEG as the
 // phone's screen (--screen-size WxH, default 160x346), and with
 // --screen unavailable it answers as a locked phone does.
@@ -249,7 +251,10 @@ int main(int argc, char *argv[])
                                     QStringLiteral("file"));
     const QCommandLineOption screenSize(QStringLiteral("screen-size"), QStringLiteral("The screen picture's size (default 160x346)."),
                                         QStringLiteral("WxH"), QStringLiteral("160x346"));
-    parser.addOptions({dir, type, port, peerPort, files, screen, screenSize});
+    const QCommandLineOption discoveryPort(QStringLiteral("discovery-port"),
+                                           QStringLiteral("UDP port to find and be found on (default 0, off; the daemon uses 1718)."),
+                                           QStringLiteral("port"), QStringLiteral("0"));
+    parser.addOptions({dir, type, port, peerPort, files, screen, screenSize, discoveryPort});
     parser.addPositionalArgument(QStringLiteral("command"), QStringLiteral("pair <host> or run [script]"));
     parser.process(app);
     const QStringList args = parser.positionalArguments();
@@ -263,6 +268,7 @@ int main(int argc, char *argv[])
     }
     Service service(&store, parser.value(type), quint16(parser.value(port).toUInt()));
     service.setPeerPort(quint16(parser.value(peerPort).toUInt()));
+    service.setDiscoveryPort(quint16(parser.value(discoveryPort).toUInt()));
 
     if (args.first() == QLatin1String("pair") && args.size() == 2) {
         auto *socket = new QTcpSocket;
