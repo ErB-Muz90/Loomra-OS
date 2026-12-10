@@ -190,3 +190,11 @@ RUN apt-get update \
 RUN apt-get update \
     && apt-get install -y --no-install-recommends libspeechd-dev \
     && rm -rf /var/lib/apt/lists/*
+
+# Small helpers that run all session are written in Rust (wildos-proton's
+# game mode helper first) and build offline against Debian's packaged
+# crates, which land in /usr/share/cargo/registry. Last, so no layer above
+# is built again.
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends cargo rustc librust-dbus-dev librust-libc-dev \
+    && rm -rf /var/lib/apt/lists/*

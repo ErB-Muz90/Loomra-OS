@@ -1,3 +1,10 @@
+wildos-proton (0.1.5) trixie; urgency=medium
+
+  * Game mode's helper, which watches for a Steam game all session, uses a
+    fraction of the memory it did.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 18:00:00 +0000
+
 wildos-proton (0.1.4) trixie; urgency=medium
 
   * Games hold notifications back only while "When playing a game" is on

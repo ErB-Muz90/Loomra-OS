@@ -1,0 +1,18 @@
+[package]
+name = "wildos-game-performance"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+# Only crates Debian packages as librust-*-dev, so the package builds offline
+# from /usr/share/cargo/registry (see debian/rules). dbus over zbus: it uses
+# the libdbus every PC already has loaded, with no async runtime or threads.
+[dependencies]
+dbus = "0.9"
+libc = "0.2"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"

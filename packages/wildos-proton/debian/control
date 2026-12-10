@@ -4,15 +4,21 @@ Priority: optional
 Maintainer: Wild OS Developers <dev@wildos.io>
 Build-Depends:
  debhelper-compat (= 13),
+ cargo,
+ rustc,
+ librust-dbus-dev,
+ librust-libc-dev,
+ libdbus-1-dev,
+ pkgconf,
 Standards-Version: 4.7.0
 Rules-Requires-Root: no
 
 Package: wildos-proton
-Architecture: all
+Architecture: any
 Depends:
  ${misc:Depends},
+ ${shlibs:Depends},
  python3,
- python3-gi,
  power-profiles-daemon,
  ntfs-3g,
  util-linux,
