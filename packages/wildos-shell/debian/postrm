@@ -5,6 +5,8 @@ REPLACED="
 /usr/share/plasma/shells/org.kde.plasma.desktop/contents/views/Panel.qml
 /usr/share/plasma/shells/org.kde.plasma.desktop/contents/applet/CompactApplet.qml
 /usr/share/kwin/aurorae/aurorae.qml
+/usr/share/plasma/wallpapers/org.kde.image/contents/ui/main.qml
+/usr/share/plasma/wallpapers/org.kde.slideshow/contents/ui/main.qml
 "
 HIDDEN="
 /usr/share/wayland-sessions/plasma.desktop

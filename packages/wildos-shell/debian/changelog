@@ -1,3 +1,12 @@
+wildos-shell (0.1.83) trixie; urgency=medium
+
+  * The wallpaper is loaded at the screen's own size at a fractional scale
+    such as 125%, 150% or 225%. It was loaded up to 2.6 times larger than
+    the screen, held once in memory and once on the graphics card: 73 MB of
+    each at 225% on a 4K screen, now 37.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 21:00:00 +0000
+
 wildos-shell (0.1.82) trixie; urgency=medium
 
   * The taskbar knows whether Save memory is on, so Start and quick

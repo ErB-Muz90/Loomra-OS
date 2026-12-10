@@ -5,11 +5,14 @@ set -e
 # under another name so package updates do not overwrite the Wild OS ones:
 #   the panel view, which draws the taskbar as the design's two pills;
 #   the taskbar pop-ups, which keep the design's 14 px from the pills;
-#   Aurorae's caption, which shows "Documents - Files" with a hyphen.
+#   Aurorae's caption, which shows "Documents - Files" with a hyphen;
+#   the picture and slideshow wallpapers, sized to the screen's real scale.
 REPLACED="
 /usr/share/plasma/shells/org.kde.plasma.desktop/contents/views/Panel.qml
 /usr/share/plasma/shells/org.kde.plasma.desktop/contents/applet/CompactApplet.qml
 /usr/share/kwin/aurorae/aurorae.qml
+/usr/share/plasma/wallpapers/org.kde.image/contents/ui/main.qml
+/usr/share/plasma/wallpapers/org.kde.slideshow/contents/ui/main.qml
 "
 
 # Plasma's own session entries would put "Plasma (Wayland)" and "Plasma

@@ -14,12 +14,20 @@ import org.wildos.shell as WildOS
 WallpaperItem {
     id: root
 
+    WildOS.PixelRatio {
+        id: pixels
+        item: root
+    }
+
     // As for org.kde.image: a picture file or a wallpaper package folder,
     // as a path or a file URL.
     readonly property string configuredImage: String(root.configuration.Image || "")
     readonly property string imagePath: configuredImage.startsWith("file://") ? decodeURIComponent(configuredImage.substring(7)) : configuredImage
     readonly property bool isPackage: imagePath !== "" && !/\.(jpe?g|png|webp|avif|jxl|svg)$/i.test(imagePath)
-    readonly property size wanted: Qt.size(width * Screen.devicePixelRatio, height * Screen.devicePixelRatio)
+    // The window's real scale: Screen.devicePixelRatio is the whole-number
+    // Wayland scale, 3 at 225%, which decoded 1.8 times the screen's pixels.
+    readonly property real pixelRatio: pixels.ratio > 0 ? pixels.ratio : Screen.devicePixelRatio
+    readonly property size wanted: Qt.size(Math.ceil(width * pixelRatio), Math.ceil(height * pixelRatio))
     // The picture breathes out to 8% larger, so it is decoded at that size
     // and the streaks stay one pixel to one pixel at the deepest breath.
     readonly property size decoded: Qt.size(Math.ceil(wanted.width * breath.deepest), Math.ceil(wanted.height * breath.deepest))

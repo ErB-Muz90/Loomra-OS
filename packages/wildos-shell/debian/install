@@ -6,3 +6,5 @@ updates/wildos-docked-taskbar.js usr/share/plasma/shells/org.kde.plasma.desktop/
 splash/wildos-wait-desktop usr/libexec/wildos/
 splash/plasma-ksplash-ready.service.d usr/lib/systemd/user/
 sensorface/* usr/share/ksysguard/sensorfaces/org.wildos.ksysguard.colourtext/
+wallpaper/plasma-image/main.qml usr/share/plasma/wallpapers/org.kde.image/contents/ui/
+wallpaper/plasma-image/main.qml usr/share/plasma/wallpapers/org.kde.slideshow/contents/ui/

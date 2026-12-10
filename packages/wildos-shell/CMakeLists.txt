@@ -26,7 +26,7 @@ qt_add_qml_module(wildosshell
             src/drmgpu.cpp src/drmgpu.h src/diskstats.cpp src/diskstats.h
             src/linkedphone.cpp src/linkedphone.h
             src/applauncher.cpp src/applauncher.h src/keyboardname.cpp src/keyboardname.h
-            src/dockedtrail.cpp src/dockedtrail.h
+            src/dockedtrail.cpp src/dockedtrail.h src/pixelratio.cpp src/pixelratio.h
 )
 target_include_directories(wildosshell PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
 target_link_libraries(wildosshell PRIVATE Qt6::Core Qt6::Gui Qt6::Qml Qt6::Quick Qt6::DBus KF6::ConfigCore KF6::ScreenDpms KF6::WindowSystem)
