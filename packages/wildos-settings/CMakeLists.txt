@@ -101,6 +101,7 @@ qt_add_qml_module(wildos-settings
         src/backuprewind.cpp src/backuprewind.h
         src/startupdisk.cpp src/startupdisk.h
         src/phonelink.cpp src/phonelink.h
+        src/mirror.cpp src/mirror.h
         src/freespace.cpp src/freespace.h
         src/savememory.cpp src/savememory.h
         src/firewall.cpp src/firewall.h

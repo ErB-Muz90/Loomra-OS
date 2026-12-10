@@ -92,6 +92,11 @@ QtObject {
         "phone": { title: QT_TR_NOOP("Linked devices"), icon: "phone", component: "PhonePage",
             description: QT_TR_NOOP("Link your phone or another PC for notifications, the clipboard and files"),
             keywords: "linked devices link a device universal clipboard airdrop send files nearby sharing continuity link pc link computer another pc second pc laptop desktop mirrored folders phone mobile smartphone link phone link your phone phone companion wild os mobile pair phone pairing notifications texts sms messages calls answer calls clipboard shared clipboard copy paste files photos send files hotspot instant hotspot tethering webcam phone as webcam camera ring phone find my phone battery unpair continuity" },
+        // Opened from a linked device's "Mirrored folders" row; only on a PC
+        // with wildos-link and its engine (exists).
+        "mirroredfolders": { title: QT_TR_NOOP("Mirrored folders"), parent: "phone", icon: "folder", component: "MirroredFoldersPage",
+            description: QT_TR_NOOP("Folders kept the same on your linked devices"),
+            keywords: "mirror mirrored folders mirror folder sync sync folders synchronise synchronize folder sync shared folder share folder between pcs keep in sync same files on both computers icloud drive onedrive dropbox google drive syncthing conflicts" },
 
         "devices": { title: QT_TR_NOOP("Bluetooth and devices"), icon: "bluetooth", component: "CategoryPage",
             children: ["bluetooth", "mouse", "touchpad", "touchscreen", "pen", "keyboard", "printers", "gamecontrollers", "autoplay", "thunderbolt"],
@@ -440,6 +445,9 @@ QtObject {
         }
         if (id === "phone") {
             return PhoneLink.installed;
+        }
+        if (id === "mirroredfolders") {
+            return MirroredFolders.installed;
         }
         return true;
     }
