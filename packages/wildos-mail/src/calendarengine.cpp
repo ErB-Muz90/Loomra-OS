@@ -1,4 +1,5 @@
 #include "calendarengine.h"
+#include "reminders.h"
 #include "formats.h"
 #include "microsoftsignin.h"
 
@@ -1333,8 +1334,10 @@ void CalendarEngine::saveEvent(const QVariantMap &data)
         bool ok;
         gchar *newUid = nullptr;
         if (creating) {
+            Reminders::ensureRunning();
             ok = e_cal_client_create_object_sync(target, icomp, E_CAL_OPERATION_FLAG_NONE, &newUid, nullptr, &err);
         } else {
+            Reminders::ensureRunning();
             ok = e_cal_client_modify_object_sync(target, icomp, (rid.isEmpty() || wholeSeries) ? E_CAL_OBJ_MOD_ALL : E_CAL_OBJ_MOD_THIS,
                                                  E_CAL_OPERATION_FLAG_NONE, nullptr, &err);
         }
@@ -1437,6 +1440,7 @@ void CalendarEngine::respond(const QString &key, const QString &status)
             g_object_unref(p);
         }
         // The calendar's server tells the organiser.
+        Reminders::ensureRunning();
         if (!e_cal_client_modify_object_sync(c, icomp, E_CAL_OBJ_MOD_ALL, E_CAL_OPERATION_FLAG_NONE, nullptr, &err)) {
             *error = str(err ? err->message : nullptr);
         }
@@ -1717,6 +1721,7 @@ void CalendarEngine::createSources(const QList<ESource *> &sources, std::functio
             list = g_list_append(list, s);
         }
         GError *err = nullptr;
+        Reminders::ensureRunning();
         if (!e_source_registry_create_sources_sync(registry, list, nullptr, &err)) {
             *error = str(err ? err->message : "");
         }
@@ -2409,6 +2414,7 @@ void CalendarEngine::answerInvitation(const QString &ics, const QString &status,
                 } else {
                     setMyStatus(existing, mine, partstat, false);
                     GError *err = nullptr;
+                    Reminders::ensureRunning();
                     if (!e_cal_client_modify_object_sync(E_CAL_CLIENT(client), existing, E_CAL_OBJ_MOD_ALL, E_CAL_OPERATION_FLAG_NONE, nullptr, &err)) {
                         outcome->error = str(err ? err->message : "");
                     }
@@ -2441,6 +2447,7 @@ void CalendarEngine::answerInvitation(const QString &ics, const QString &status,
                     ICalComponent *copy = i_cal_component_clone(event);
                     setMyStatus(copy, mine, partstat, true);
                     GError *err = nullptr;
+                    Reminders::ensureRunning();
                     if (!e_cal_client_create_object_sync(E_CAL_CLIENT(client), copy, E_CAL_OPERATION_FLAG_NONE, nullptr, nullptr, &err)) {
                         outcome->error = str(err ? err->message : "");
                     }
@@ -2655,8 +2662,10 @@ int readCalendar(ECalClient *client, const QString &path, QString *error)
         GError *err = nullptr;
         bool ok = false;
         if (detached(ev)) {
+            Reminders::ensureRunning();
             ok = e_cal_client_modify_object_sync(client, ev, E_CAL_OBJ_MOD_THIS, E_CAL_OPERATION_FLAG_NONE, nullptr, &err);
         } else {
+            Reminders::ensureRunning();
             ok = e_cal_client_create_object_sync(client, ev, E_CAL_OPERATION_FLAG_NONE, nullptr, nullptr, &err);
         }
         if (ok) {

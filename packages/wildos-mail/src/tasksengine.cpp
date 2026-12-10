@@ -1,4 +1,5 @@
 #include "tasksengine.h"
+#include "reminders.h"
 #include "formats.h"
 
 #include <QDesktopServices>
@@ -937,6 +938,7 @@ void TasksEngine::change(const QString &key, std::function<void(Task &)> local, 
         touch(comp);
         e_cal_component_commit_sequence(comp);
         e_cal_client_add_timezone_sync(c, z, nullptr, nullptr);
+        Reminders::ensureRunning();
         if (!e_cal_client_modify_object_sync(c, e_cal_component_get_icalcomponent(comp), E_CAL_OBJ_MOD_ALL, E_CAL_OPERATION_FLAG_NONE, nullptr, &err)) {
             *error = str(err ? err->message : "");
         }
@@ -1014,6 +1016,7 @@ void TasksEngine::addTask(const QString &title, const QString &view, const QVari
             e_cal_client_add_timezone_sync(c, z, nullptr, nullptr);
         }
         gchar *uid = nullptr;
+        Reminders::ensureRunning();
         if (e_cal_client_create_object_sync(c, icomp, E_CAL_OPERATION_FLAG_NONE, &uid, nullptr, &err)) {
             *newUid = uid ? str(uid) : str(e_cal_component_get_uid(comp));
         } else {
@@ -1167,6 +1170,7 @@ void TasksEngine::moveTo(const QString &key, const QString &listUid)
         ICalComponent *icomp = nullptr;
         GError *err = nullptr;
         if (e_cal_client_get_object_sync(source, uid.toUtf8().constData(), nullptr, &icomp, nullptr, &err)) {
+            Reminders::ensureRunning();
             if (e_cal_client_create_object_sync(target, icomp, E_CAL_OPERATION_FLAG_NONE, nullptr, nullptr, &err)) {
                 e_cal_client_remove_object_sync(source, uid.toUtf8().constData(), nullptr, E_CAL_OBJ_MOD_ALL, E_CAL_OPERATION_FLAG_NONE, nullptr, nullptr);
             } else {
@@ -1334,6 +1338,7 @@ void TasksEngine::addList(const QString &name)
     run([registry, source, error]() {
         GList *list = g_list_append(nullptr, source);
         GError *err = nullptr;
+        Reminders::ensureRunning();
         if (!e_source_registry_create_sources_sync(registry, list, nullptr, &err)) {
             *error = str(err ? err->message : "");
         }

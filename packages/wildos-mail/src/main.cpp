@@ -370,6 +370,14 @@ int runReminders(int argc, char *argv[])
         return 1;
     }
     QDBusConnection::sessionBus().registerService(remindersService);
+    // Started just before an app saves an event, it can look before the
+    // event is in, so it looks again before deciding to go.
+    QTimer::singleShot(std::chrono::seconds(20), &app, [&reminders] {
+        if (!reminders.needed()) {
+            qInfo("Calendar reminders: no account and no reminders, so not staying in memory");
+            QCoreApplication::quit();
+        }
+    });
     return app.exec();
 }
 

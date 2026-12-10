@@ -2,7 +2,9 @@
 #include "calendarengine.h"
 #include "formats.h"
 
+#include <QCoreApplication>
 #include <QDBusConnection>
+#include <QDBusConnectionInterface>
 #include <QDesktopServices>
 #include <QDBusMessage>
 #include <QDBusPendingCallWatcher>
@@ -58,6 +60,88 @@ Reminders::~Reminders()
     }
     g_clear_object(&m_watcher);
     g_clear_object(&m_registry);
+}
+
+void Reminders::ensureRunning()
+{
+    QDBusConnectionInterface *bus = QDBusConnection::sessionBus().interface();
+    if (bus && !bus->isServiceRegistered(QStringLiteral("org.wildos.CalendarReminders")).value()) {
+        QProcess::startDetached(QCoreApplication::applicationFilePath(), {QStringLiteral("--reminders")});
+    }
+}
+
+// A calendar, task list or memo list from an account syncs in events with
+// nothing on this PC open, so any one of those needs the program. This PC's
+// own lists only need it once something in them has a reminder, or a
+// reminder is snoozed or was missed. Most people with no account and no
+// reminders then have neither this program nor the calendar service in
+// memory all session.
+bool Reminders::needed() const
+{
+    GSettings *settings = g_settings_new("org.gnome.evolution-data-server.calendar");
+    const auto pending = [settings](const char *key) {
+        // Empty, these hold one empty string rather than nothing.
+        gchar **values = g_settings_get_strv(settings, key);
+        bool any = false;
+        for (gchar **v = values; v && *v && !any; ++v) {
+            any = **v != '\0';
+        }
+        g_strfreev(values);
+        return any;
+    };
+    const bool waiting = pending("reminders-past") || pending("reminders-snoozed");
+    g_object_unref(settings);
+    if (waiting) {
+        return true;
+    }
+    const struct {
+        const char *extension;
+        ECalClientSourceType type;
+    } kinds[] = {
+        {E_SOURCE_EXTENSION_CALENDAR, E_CAL_CLIENT_SOURCE_TYPE_EVENTS},
+        {E_SOURCE_EXTENSION_TASK_LIST, E_CAL_CLIENT_SOURCE_TYPE_TASKS},
+        {E_SOURCE_EXTENSION_MEMO_LIST, E_CAL_CLIENT_SOURCE_TYPE_MEMOS},
+    };
+    for (const auto &kind : kinds) {
+        GList *sources = e_source_registry_list_enabled(m_registry, kind.extension);
+        bool found = false;
+        for (GList *l = sources; l && !found; l = l->next) {
+            ESource *source = E_SOURCE(l->data);
+            auto *backend = E_SOURCE_BACKEND(e_source_get_extension(source, kind.extension));
+            const gchar *name = e_source_backend_get_backend_name(backend);
+            // The birthdays calendar, made from this PC's contacts: Calendar
+            // shows birthdays but never sets reminders for them.
+            if (g_strcmp0(name, "contacts") == 0) {
+                continue;
+            }
+            if (g_strcmp0(name, "local") != 0) {
+                found = true;
+                break;
+            }
+            GError *error = nullptr;
+            EClient *client = e_cal_client_connect_sync(source, kind.type, 10, nullptr, &error);
+            if (!client) {
+                // Can't tell, so keep reminding.
+                g_clear_error(&error);
+                found = true;
+                break;
+            }
+            GSList *objects = nullptr;
+            if (e_cal_client_get_object_list_sync(E_CAL_CLIENT(client), "(has-alarms?)", &objects, nullptr, &error)) {
+                found = objects != nullptr;
+                g_slist_free_full(objects, g_object_unref);
+            } else {
+                g_clear_error(&error);
+                found = true;
+            }
+            g_object_unref(client);
+        }
+        g_list_free_full(sources, g_object_unref);
+        if (found) {
+            return true;
+        }
+    }
+    return false;
 }
 
 bool Reminders::start()

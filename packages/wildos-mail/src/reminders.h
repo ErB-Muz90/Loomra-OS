@@ -22,6 +22,13 @@ public:
 
     // false when the calendar service can't be reached.
     bool start();
+    // Whether anything could ever need a reminder on this PC (see the
+    // .cpp); at sign-in the reminders program exits when nothing does.
+    bool needed() const;
+    // Starts the reminders program unless it is running. Called after
+    // anything that adds or changes an event, task or calendar, so a
+    // reminder set after a sign-in that found nothing still goes off.
+    static void ensureRunning();
 
 private Q_SLOTS:
     void onAction(uint id, const QString &action);
