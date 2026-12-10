@@ -4,4 +4,11 @@ set -e
 if [ "$1" = remove ] && [ -x /usr/libexec/wildos/settings-firewall ] && [ -d /run/systemd/system ]; then
     /usr/libexec/wildos/settings-firewall apply >/dev/null 2>&1 || true
 fi
+if [ "$1" = "remove" ] || [ "$1" = "purge" ] || [ "$1" = "abort-install" ]; then
+    for name in syncthing-ui syncthing-start; do
+        file=/usr/share/applications/$name.desktop
+        dpkg-divert --package wildos-link --remove --rename \
+            --divert "$file.syncthing" "$file" >/dev/null || true
+    done
+fi
 #DEBHELPER#

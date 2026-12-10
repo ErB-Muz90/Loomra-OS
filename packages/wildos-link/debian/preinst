@@ -1,0 +1,18 @@
+#!/bin/sh
+set -e
+
+# Syncthing is only the engine behind Mirrored folders, so its own menu
+# entries (its web page and "Start Syncthing") are moved aside: someone
+# opening them would see folders and devices Wild OS manages, under
+# another name.
+SYNCTHING_ENTRIES="syncthing-ui syncthing-start"
+
+if [ "$1" = "install" ] || [ "$1" = "upgrade" ]; then
+    for name in $SYNCTHING_ENTRIES; do
+        file=/usr/share/applications/$name.desktop
+        dpkg-divert --package wildos-link --add --rename \
+            --divert "$file.syncthing" "$file" >/dev/null
+    done
+fi
+
+#DEBHELPER#

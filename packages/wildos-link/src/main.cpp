@@ -4,6 +4,7 @@
 #include "findme.h"
 #include "hotspot.h"
 #include "media.h"
+#include "mirror.h"
 #include "notifications.h"
 #include "service.h"
 #include "share.h"
@@ -57,6 +58,7 @@ int main(int argc, char *argv[])
         new FindMe(&service);
         new Hotspot(&service);
         new Telephony(&service, clipboard);
+        new Mirror(&service, Mirror::defaultPaths());
     }
     return app.exec();
 }

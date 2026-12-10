@@ -24,6 +24,7 @@ add_library(linkcore STATIC
     src/forward.cpp src/forward.h
     src/hotspot.cpp src/hotspot.h
     src/media.cpp src/media.h
+    src/mirror.cpp src/mirror.h
     src/notifications.cpp src/notifications.h
     src/offers.cpp src/offers.h
     src/packet.cpp src/packet.h
@@ -32,6 +33,7 @@ add_library(linkcore STATIC
     src/service.cpp src/service.h
     src/share.cpp src/share.h
     src/store.cpp src/store.h
+    src/syncthing.cpp src/syncthing.h
     src/telephony.cpp src/telephony.h
 )
 target_link_libraries(linkcore PUBLIC Qt6::Core Qt6::DBus Qt6::Network qt6keychain OpenSSL::Crypto OpenSSL::SSL PkgConfig::OPUS)
@@ -75,7 +77,7 @@ install(TARGETS wildos-link-approve DESTINATION ${CMAKE_INSTALL_LIBEXECDIR}/wild
 install(PROGRAMS $<TARGET_FILE:wildos-link-approvers> DESTINATION ${CMAKE_INSTALL_LIBEXECDIR}/wildos RENAME wildos-link-approvers-add)
 install(PROGRAMS $<TARGET_FILE:wildos-link-approvers> DESTINATION ${CMAKE_INSTALL_LIBEXECDIR}/wildos RENAME wildos-link-approvers-remove)
 install(FILES data/org.wildos.link.policy DESTINATION ${CMAKE_INSTALL_DATADIR}/polkit-1/actions)
-install(FILES data/org.wildos.Link.xml DESTINATION ${CMAKE_INSTALL_DATADIR}/dbus-1/interfaces)
+install(FILES data/org.wildos.Link.xml data/org.wildos.Link.Mirror.xml DESTINATION ${CMAKE_INSTALL_DATADIR}/dbus-1/interfaces)
 install(FILES data/wildos-link.service DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/user)
 install(FILES data/org.wildos.Link.service DESTINATION ${CMAKE_INSTALL_DATADIR}/dbus-1/services)
 # NetworkManager ignores a profile anyone but root can read.
@@ -88,4 +90,8 @@ if(BUILD_TESTING)
     add_executable(wildos-link-selftest tests/selftest.cpp)
     target_link_libraries(wildos-link-selftest PRIVATE linkcore)
     add_test(NAME selftest COMMAND wildos-link-selftest)
+    # Two linked devices mirroring folders through real Syncthing engines;
+    # run by hand (wildos-link-mirrortest DIR), as it needs syncthing.
+    add_executable(wildos-link-mirrortest tests/mirrortest.cpp)
+    target_link_libraries(wildos-link-mirrortest PRIVATE linkcore)
 endif()

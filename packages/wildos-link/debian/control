@@ -8,7 +8,9 @@ Rules-Requires-Root: no
 
 Package: wildos-link
 Architecture: any
-Depends: ${shlibs:Depends}, ${misc:Depends}
+Depends: ${shlibs:Depends}, ${misc:Depends},
+# The engine behind Mirrored folders, run by the service and never shown.
+ syncthing
 Recommends: pipewire-bin
 Description: Wild OS linked devices
  The service that links a Wild OS PC with a phone running Wild OS Mobile,
@@ -18,6 +20,10 @@ Description: Wild OS linked devices
  that they talk over TLS 1.3 on the local network, each side trusting only
  the key it paired with. A PC that is not linked can only offer a file,
  which is asked about first.
+ .
+ Mirrored folders keeps chosen folders the same on linked PCs, through
+ Syncthing run by this service with everything beyond the local network
+ switched off.
  .
  It runs only while something asks for it or a device is paired. Other
  parts of Wild OS reach it through the org.wildos.Link D-Bus interface.

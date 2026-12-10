@@ -1,0 +1,87 @@
+<!DOCTYPE node PUBLIC "-//freedesktop//DTD D-BUS Object Introspection 1.0//EN"
+ "http://www.freedesktop.org/standards/dbus/1.0/introspect.dtd">
+<!--
+  org.wildos.Link.Mirror, version 1: Mirrored folders, on the session bus
+  under wildos-link's own name (org.wildos.Link) at /org/wildos/Link/Mirror.
+  Calling it starts the daemon. Settings > Linked devices > Mirrored folders
+  is drawn from it.
+
+  A mirrored folder is a folder under home kept the same on this PC and the
+  linked devices chosen for it, straight between them over the local
+  network. Devices are linked device ids, as org.wildos.Link gives them.
+  Lists cross as JSON text. Errors are org.wildos.Link.Error.<Name>:
+  InvalidArgument (the message says why, in words to show), UnknownDevice,
+  NotSupported, Denied.
+-->
+<node>
+  <interface name="org.wildos.Link.Mirror">
+
+    <!--
+      Every mirrored folder, a JSON array of objects:
+        id           folder id
+        name         the folder's name ("Documents")
+        path         its absolute path here
+        mode         "both", "send" (from this PC only) or "receive" (to
+                     this PC only)
+        trustedOnly  waits while this PC is not on a network marked Home
+        devices      [{id, name, reachable}] the devices it is mirrored with
+        state        starting, scanning, uptodate, sending, receiving,
+                     waiting, untrusted, conflicts or error
+        done, total  files so far and in all, while sending or receiving
+        waitingFor   names of the devices it waits for (state waiting)
+        conflicts    [{original, copy, device}] paths relative to the
+                     folder: files changed on two devices, both kept
+        error        what is wrong, in words (state error)
+    -->
+    <method name="Folders">
+      <arg name="folders" type="s" direction="out"/>
+    </method>
+
+    <!-- Linked devices that can mirror, JSON: [{id, name, reachable}]. -->
+    <method name="Devices">
+      <arg name="devices" type="s" direction="out"/>
+    </method>
+
+    <!-- Names of the folders mirrored with one device, for its row in Linked devices. -->
+    <method name="FoldersWith">
+      <arg name="deviceId" type="s" direction="in"/>
+      <arg name="names" type="as" direction="out"/>
+    </method>
+
+    <method name="Add">
+      <arg name="path" type="s" direction="in"/>
+      <arg name="devices" type="as" direction="in"/>
+      <arg name="mode" type="s" direction="in"/>
+      <arg name="trustedOnly" type="b" direction="in"/>
+      <arg name="id" type="s" direction="out"/>
+    </method>
+
+    <!-- New devices, direction or network choice. No devices removes it. -->
+    <method name="Change">
+      <arg name="id" type="s" direction="in"/>
+      <arg name="devices" type="as" direction="in"/>
+      <arg name="mode" type="s" direction="in"/>
+      <arg name="trustedOnly" type="b" direction="in"/>
+    </method>
+
+    <!-- Stops mirroring here and on the devices it was mirrored with. Files stay. -->
+    <method name="Remove">
+      <arg name="id" type="s" direction="in"/>
+    </method>
+
+    <!--
+      Settles one conflict. choice "original" moves the copy to the bin,
+      "copy" puts the copy in the original's place (the original goes to the
+      bin), "both" keeps both and takes it off the list.
+    -->
+    <method name="Resolve">
+      <arg name="id" type="s" direction="in"/>
+      <arg name="copy" type="s" direction="in"/>
+      <arg name="choice" type="s" direction="in"/>
+    </method>
+
+    <!-- Anything Folders() or Devices() returns changed. -->
+    <signal name="Changed"/>
+
+  </interface>
+</node>
