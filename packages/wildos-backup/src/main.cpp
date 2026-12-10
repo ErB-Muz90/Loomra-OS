@@ -8,10 +8,13 @@
 //                                  systemd user units start this
 //   wildos-backup --watch          catches up when a backup drive is
 //                                  plugged in after a missed backup
+//   wildos-backup --versions PATH  and the other commands for Rewind in
+//                                  Files and Settings (rewindcli.h)
 //
 // One window: a second start brings the running one forward.
 
 #include "drives.h"
+#include "rewindcli.h"
 #include "runner.h"
 #include "schedule.h"
 #include "settings.h"
@@ -149,6 +152,9 @@ int main(int argc, char *argv[])
     }
     if (hasArgument(argc, argv, "--watch")) {
         return runWatcher(argc, argv);
+    }
+    if (RewindCli::wanted(argc, argv)) {
+        return RewindCli::run(argc, argv);
     }
 
     // A QApplication, not a QGuiApplication: only then does the KDE

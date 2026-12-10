@@ -44,6 +44,7 @@ qt_add_qml_module(wildos-backup
         src/backupstatus.cpp src/backupstatus.h
         src/setup.cpp src/setup.h
         src/restore.cpp src/restore.h
+        src/rewindcli.cpp src/rewindcli.h
 )
 
 target_include_directories(wildos-backup PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
