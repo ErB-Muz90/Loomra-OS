@@ -4,6 +4,7 @@
 #include "store.h"
 
 #include <QDateTime>
+#include <QFile>
 #include <QJsonArray>
 #include <QSslConfiguration>
 #include <QSslSocket>
@@ -43,6 +44,21 @@ Connection::Connection(QSslSocket *socket, Store *store, const QString &deviceNa
 }
 
 Connection::~Connection() = default;
+
+namespace
+{
+// SMBIOS chassis types for portables: portable, laptop, notebook,
+// sub notebook, convertible, detachable.
+QString formFactor()
+{
+    QFile file(QStringLiteral("/sys/class/dmi/id/chassis_type"));
+    if (!file.open(QIODevice::ReadOnly)) {
+        return QStringLiteral("desktop");
+    }
+    static const QList<int> portable = {8, 9, 10, 14, 31, 32};
+    return portable.contains(file.readAll().trimmed().toInt()) ? QStringLiteral("laptop") : QStringLiteral("desktop");
+}
+}
 
 QSslConfiguration Connection::tlsConfiguration(Store *store, const QString &deviceName)
 {
@@ -114,13 +130,18 @@ void Connection::sendIdentity()
         }
     }
     m_identitySent = true;
-    send(Packet::make(PacketType::Identity, {
+    QJsonObject body{
         {QStringLiteral("deviceName"), m_deviceName},
         {QStringLiteral("deviceType"), m_deviceType},
         {QStringLiteral("protocolVersion"), 1},
         {QStringLiteral("features"), on},
         {QStringLiteral("port"), int(m_listenPort)},
-    }));
+    };
+    if (m_deviceType == QLatin1String("desktop")) {
+        static const QString own = formFactor();
+        body.insert(QStringLiteral("formFactor"), own);
+    }
+    send(Packet::make(PacketType::Identity, body));
 }
 
 void Connection::readLines()
@@ -153,6 +174,8 @@ void Connection::readLines()
         if (packet.type == PacketType::Identity) {
             m_peerProtocol = packet.body.value(QStringLiteral("protocolVersion")).toInt();
             m_peerListenPort = quint16(packet.body.value(QStringLiteral("port")).toInt());
+            const QString form = packet.body.value(QStringLiteral("formFactor")).toString();
+            m_peerFormFactor = form == QLatin1String("laptop") || form == QLatin1String("desktop") ? form : QString();
             m_peerFeatures.clear();
             for (const QJsonValue &feature : packet.body.value(QStringLiteral("features")).toArray()) {
                 m_peerFeatures.append(feature.toString());

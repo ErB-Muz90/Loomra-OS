@@ -31,10 +31,12 @@ always let through: Windows mode's own table (wildos_win) limits it, and a
 drop here would be final whatever that table allows. Nothing outgoing is
 limited.
 
-The phone link (wildos-link) is let in from Home networks and from a
+Linked devices (wildos-link) are let in from Home networks and from a
 phone's own USB cable network, which is only ever that phone; never from a
-public one. Its sessions take only the paired phone's key, and its
-pairing port answers only while pairing is open in Settings.
+public one. Its sessions take only paired devices' keys (a PC that is not
+linked can only offer a file, which the person is asked about), its
+pairing port answers only while pairing is open in Settings, and its
+discovery port is how linked PCs find each other on the network.
 
 Files in /etc/wildos/firewall.d/*.rules add rule lines of their own to the
 input chain on every network (dev access lets one PC's SSH in that way).
@@ -93,7 +95,12 @@ SERVICES = {
 }
 
 PHONE_LINK = "/usr/libexec/wildos/wildos-link"
-PHONE_LINK_PORTS = (("tcp", 1716), ("tcp", 1717))
+# 1716 sessions, 1717 pairing, and UDP 1718 for finding Wild OS PCs on
+# the network (Link a device, Send to > Nearby, and a linked PC whose
+# address changed). Opening 1718 only where 1716 is open is what keeps
+# that discovery to Home networks: elsewhere neither the queries nor the
+# answers get in.
+PHONE_LINK_PORTS = (("tcp", 1716), ("tcp", 1717), ("udp", 1718))
 
 
 def usb_link(dev):

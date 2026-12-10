@@ -39,6 +39,7 @@ QtObject {
         "system": r(3, 4, 18, 13, 2) + "M8 21h8M12 17v4",
         "display": r(3, 4, 18, 12, 2) + "M9 20h6M12 16v4",
         "computer": r(3, 6, 18, 12, 2) + "M7 14h2",
+        "laptop": r(4, 5, 16, 11, 1.5) + "M2 19h20",
         "document": "M6 3h9l4 4v14H6zM14 3v5h5",
         "document-lines": "M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6",
         "text-document": "M6 3h9l4 4v14H6zM14 3v5h5M9 13h6M9 17h6",

@@ -18,6 +18,9 @@ struct DeviceRecord {
     QString address;
     QMap<QString, bool> enabled;
     qint64 lastSeen = 0;
+    // A PC's own word for what it is, "laptop" or "desktop", once it has
+    // connected; empty for a phone.
+    QString formFactor;
 };
 
 // This device's identity key and the paired devices. Secrets (the identity
@@ -49,6 +52,7 @@ public:
     void setEnabled(const QString &id, const QString &feature, bool on);
     void setAddress(const QString &id, const QString &address);
     void setLastSeen(const QString &id, qint64 when);
+    void setFormFactor(const QString &id, const QString &formFactor);
 
     // Every feature module and its default. With a phone everything is on
     // except the camera (phone as webcam), as drawn on the canvas. With

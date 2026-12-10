@@ -4,14 +4,17 @@ import QtQuick.Templates as T
 import WildOS.Settings
 import WildOS.UI as UI
 
-// Pairing a phone (Pair-Desktop.dc): first how to start it on the phone,
-// then the six digit code both screens show, compared by the person before
-// either side trusts the other. The phone finds this computer over
-// Bluetooth and connects over the local network, or over a USB cable.
+// Link a device (Pair-Desktop.dc): first how to start it on the phone, and
+// the Wild OS PCs nearby that have Link a device open too, then the six
+// digit code both screens show, compared by the person before either side
+// trusts the other. The phone finds this computer over Bluetooth and
+// connects over the local network, or over a USB cable; a PC picked from
+// the list is dialled over the local network.
 T.Dialog {
     id: dialog
 
     readonly property string pairState: PhoneLink.pairingState
+    readonly property bool withPhone: PhoneLink.pairingPeerType !== "desktop"
 
     function start() {
         PhoneLink.startPairing();
@@ -91,8 +94,8 @@ T.Dialog {
                 UI.Label {
                     Layout.fillWidth: true
                     text: dialog.pairState === "code" || dialog.pairState === "confirming"
-                        ? qsTr("Pair with %1?").arg(PhoneLink.pairingPeer)
-                        : dialog.pairState === "failed" ? qsTr("Not paired") : qsTr("Pair a phone")
+                        ? qsTr("Link with %1?").arg(PhoneLink.pairingPeer)
+                        : dialog.pairState === "failed" ? qsTr("Not linked") : qsTr("Link a device")
                     size: 18
                     font.weight: UI.Style.weightSemiBold
                     wrapMode: Text.Wrap
@@ -103,7 +106,7 @@ T.Dialog {
                     Layout.fillWidth: true
                     text: dialog.pairState === "code" || dialog.pairState === "confirming"
                         ? qsTr("Connected")
-                        : dialog.pairState === "failed" ? "" : qsTr("Waiting for your phone")
+                        : dialog.pairState === "failed" ? "" : qsTr("Waiting for your phone or another PC")
                     visible: text.length > 0
                     color: UI.Style.inkMuted
                 }
@@ -146,13 +149,55 @@ T.Dialog {
                 UI.Label {
                     Layout.fillWidth: true
                     horizontalAlignment: Text.AlignHCenter
-                    text: dialog.pairState === "code" ? qsTr("Check the same code is showing on your phone")
-                        : dialog.pairState === "confirming" ? qsTr("Now choose Pair on your phone too")
+                    text: dialog.pairState === "code" ? (dialog.withPhone ? qsTr("Check the same code is showing on your phone")
+                                                                          : qsTr("Check the same code is showing on the other PC"))
+                        : dialog.pairState === "confirming" ? (dialog.withPhone ? qsTr("Now choose Pair on your phone too")
+                                                                                : qsTr("Now choose Codes match on the other PC too"))
                         : dialog.pairState === "failed" ? PhoneLink.pairingError
                         : qsTr("On your phone, open Settings > Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.")
                     color: UI.Style.inkMuted
                     wrapMode: Text.Wrap
                     elide: Text.ElideNone
+                }
+            }
+        }
+
+        ColumnLayout {
+            Layout.fillWidth: true
+            spacing: 6
+            visible: dialog.pairState === "waiting"
+
+            UI.Label {
+                Layout.fillWidth: true
+                text: qsTr("PCs nearby")
+                font.weight: UI.Style.weightSemiBold
+            }
+
+            UI.Label {
+                Layout.fillWidth: true
+                visible: PhoneLink.nearby.length === 0
+                text: qsTr("On another Wild OS PC on this network, open Settings > Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.")
+                color: UI.Style.inkMuted
+                wrapMode: Text.Wrap
+                elide: Text.ElideNone
+            }
+
+            Repeater {
+                model: PhoneLink.nearby
+
+                delegate: UI.SettingRow {
+                    id: nearbyRow
+                    required property var modelData
+                    Layout.fillWidth: true
+                    iconName: "desktop"
+                    title: nearbyRow.modelData.name
+                    description: nearbyRow.modelData.address
+
+                    UI.Button {
+                        anchors.verticalCenter: parent.verticalCenter
+                        text: qsTr("Link")
+                        onClicked: PhoneLink.pairWith(nearbyRow.modelData.id)
+                    }
                 }
             }
         }

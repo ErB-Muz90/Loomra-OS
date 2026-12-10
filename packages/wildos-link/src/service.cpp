@@ -235,6 +235,7 @@ QVariantMap Service::describe(const DeviceRecord &record) const
         {QStringLiteral("lastSeen"), record.lastSeen},
         // Where it was last reached, empty before the first session.
         {QStringLiteral("address"), record.address},
+        {QStringLiteral("formFactor"), record.formFactor},
         {QStringLiteral("identityKey"), QString::fromLatin1(record.identityKey.toBase64())},
     };
 }
@@ -332,6 +333,9 @@ void Service::adopt(Connection *connection)
         }
         m_connections.insert(id, connection);
         m_store->setAddress(id, connection->peerAddress());
+        if (!connection->peerFormFactor().isEmpty()) {
+            m_store->setFormFactor(id, connection->peerFormFactor());
+        }
         m_store->setLastSeen(id, now());
         announce(id);
         Q_EMIT PresenceChanged(id, QStringLiteral("near"));

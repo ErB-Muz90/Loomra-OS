@@ -49,6 +49,8 @@ public:
     QString peerAddress() const;
     int peerProtocolVersion() const { return m_peerProtocol; }
     QStringList peerFeatures() const { return m_peerFeatures; }
+    // "laptop" or "desktop" from a PC's identity, empty from a phone.
+    QString peerFormFactor() const { return m_peerFormFactor; }
 
     bool send(const Packet &packet);
     // Streams a payload the peer asked for on this connection, then
@@ -92,6 +94,7 @@ private:
     bool m_identitySent = false;
     int m_peerProtocol = 0;
     QStringList m_peerFeatures;
+    QString m_peerFormFactor;
     qint64 m_lastHeard = 0;
     class QTimer *m_keepAlive = nullptr;
     bool m_payload = false;

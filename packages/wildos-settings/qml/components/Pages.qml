@@ -87,10 +87,11 @@ QtObject {
             description: QT_TR_NOOP("Device specifications, rename this PC"),
             keywords: "device name rename pc computer name hostname specifications specs system information system info pc info processor cpu memory ram graphics gpu model version build operating system os wild os secure boot" },
 
-        // Only on a PC with wildos-link (exists).
-        "phone": { title: QT_TR_NOOP("Phone"), icon: "phone", component: "PhonePage",
-            description: QT_TR_NOOP("Link your phone for notifications, texts, calls and files"),
-            keywords: "phone mobile smartphone link phone link your phone phone companion wild os mobile pair phone pairing notifications texts sms messages calls answer calls clipboard shared clipboard copy paste files photos send files hotspot instant hotspot tethering webcam phone as webcam camera ring phone find my phone battery unpair continuity" },
+        // Only on a PC with wildos-link (exists). The id is still "phone",
+        // which the taskbar, edge widgets and older links open.
+        "phone": { title: QT_TR_NOOP("Linked devices"), icon: "phone", component: "PhonePage",
+            description: QT_TR_NOOP("Link your phone or another PC for notifications, the clipboard and files"),
+            keywords: "linked devices link a device universal clipboard airdrop send files nearby sharing continuity link pc link computer another pc second pc laptop desktop mirrored folders phone mobile smartphone link phone link your phone phone companion wild os mobile pair phone pairing notifications texts sms messages calls answer calls clipboard shared clipboard copy paste files photos send files hotspot instant hotspot tethering webcam phone as webcam camera ring phone find my phone battery unpair continuity" },
 
         "devices": { title: QT_TR_NOOP("Bluetooth and devices"), icon: "bluetooth", component: "CategoryPage",
             children: ["bluetooth", "mouse", "touchpad", "touchscreen", "pen", "keyboard", "printers", "gamecontrollers", "autoplay", "thunderbolt"],
@@ -337,6 +338,8 @@ QtObject {
     // Start's search used before it knew these, and KDE module names, so
     // "wildos-settings --page kcm_bluetooth" lands on Bluetooth.
     readonly property var aliases: ({
+        "linkeddevices": "phone",
+        "linked-devices": "phone",
         "personalization": "personalisation",
         "colors": "colours",
         "wallpaper": "background",

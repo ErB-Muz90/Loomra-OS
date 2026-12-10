@@ -50,6 +50,8 @@
         charging         b
         lastSeen         x   time of its last packet or advert, 0 if never
         address          s   where it was last reached, empty before that
+        formFactor       s   a PC's "laptop" or "desktop", from its identity
+                             packet (empty for a phone or before it connected)
         identityKey      s   its Ed25519 public key, base64 (for wildos-link-approvers)
       A "desktop" is another Wild OS PC. Its switches start with clipboard,
       share, presence and sync on and everything else off. Between two PCs

@@ -5,15 +5,68 @@ import QtCore
 import WildOS.Settings
 import WildOS.UI as UI
 
-// Settings > Phone (Main.dc on the phone link canvas): the paired phone
-// with Ring and Unpair, then a switch for each thing it does here. With no
-// phone paired, one card that says what linking does and starts pairing.
+// Settings > Linked devices (the page id stays "phone", which the taskbar,
+// edge widgets and older links open). Every linked phone and PC in a list,
+// Link a device to add one, and below the list the one picked: a phone
+// with Ring, Send files and its switches (Main.dc on the phone link
+// canvas), a PC with Shared clipboard, Send files, Notifications and its
+// mirrored folders. With nothing linked, one card that says what linking
+// does and starts it.
 PageScroll {
     id: page
 
-    readonly property var phone: PhoneLink.phone
-    readonly property bool paired: phone.id !== undefined
-    readonly property bool reachable: paired && phone.reachable === true
+    property string selectedId: ""
+    readonly property var devices: PhoneLink.devices
+    readonly property var selected: {
+        const list = page.devices;
+        for (const d of list) {
+            if (d.id === page.selectedId) {
+                return d;
+            }
+        }
+        return list.length > 0 ? list[0] : ({});
+    }
+    readonly property bool hasSelected: selected.id !== undefined
+    readonly property bool isPhone: hasSelected && selected.type === "phone"
+    readonly property bool isComputer: hasSelected && selected.type === "desktop"
+    // The phone parts below read these, as they did when the page had one phone.
+    readonly property var phone: isPhone ? selected : ({})
+    readonly property bool paired: isPhone
+    readonly property bool reachable: hasSelected && selected.reachable === true
+
+    function iconFor(device) {
+        if (device.type === "phone") {
+            return "phone";
+        }
+        return device.formFactor === "laptop" ? "laptop" : "desktop";
+    }
+
+    function seenText(ms) {
+        const seen = new Date(ms);
+        const today = new Date();
+        today.setHours(0, 0, 0, 0);
+        if (seen >= today) {
+            return qsTr("today");
+        }
+        if (seen >= new Date(today.getTime() - 86400000)) {
+            return qsTr("yesterday");
+        }
+        return seen.toLocaleDateString(Qt.locale(), "d MMMM");
+    }
+
+    function statusText(device) {
+        if (device.reachable === true) {
+            if (device.type === "phone") {
+                return (device.battery ?? -1) >= 0 ? qsTr("Connected nearby, battery %1%").arg(device.battery) : qsTr("Connected nearby");
+            }
+            return qsTr("Connected on this network");
+        }
+        return (device.lastSeen || 0) > 0 ? qsTr("Not connected, last seen %1").arg(page.seenText(device.lastSeen)) : qsTr("Not connected");
+    }
+
+    function has(feature) {
+        return page.reachable && (page.selected.features || []).indexOf(feature) >= 0;
+    }
 
     Component.onCompleted: PhoneLink.refresh()
 
@@ -31,7 +84,7 @@ PageScroll {
 
     UI.Card {
         Layout.fillWidth: true
-        visible: PhoneLink.loaded && !page.paired
+        visible: PhoneLink.loaded && page.devices.length === 0
 
         ColumnLayout {
             width: parent.width
@@ -49,20 +102,20 @@ PageScroll {
                     spacing: 4
 
                     UI.Label {
-                        text: qsTr("Link your phone")
+                        text: qsTr("Link your phone or another PC")
                         size: 18
                         font.weight: UI.Style.weightSemiBold
                     }
                     UI.Label {
                         Layout.fillWidth: true
-                        text: qsTr("See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. It works with Wild OS Mobile, straight between the two, with no account.")
+                        text: qsTr("See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Wild OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.")
                         color: UI.Style.inkMuted
                         wrapMode: Text.Wrap
                         elide: Text.ElideNone
                     }
                     UI.Label {
                         Layout.fillWidth: true
-                        text: qsTr("Phone link is experimental. For now it only works with phones running Wild OS Mobile.")
+                        text: qsTr("Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.")
                         color: UI.Style.inkMuted
                         size: 12
                         wrapMode: Text.Wrap
@@ -72,8 +125,63 @@ PageScroll {
 
                 UI.Button {
                     kind: "primary"
-                    text: qsTr("Pair a phone")
+                    text: qsTr("Link a device")
                     onClicked: pairDialog.start()
+                }
+            }
+        }
+    }
+
+    ColumnLayout {
+        Layout.fillWidth: true
+        spacing: 10
+        visible: page.devices.length > 0
+
+        RowLayout {
+            Layout.fillWidth: true
+
+            SectionTitle {
+                Layout.fillWidth: true
+                text: qsTr("Your devices")
+            }
+
+            UI.Button {
+                kind: "primary"
+                text: qsTr("Link a device")
+                onClicked: pairDialog.start()
+            }
+        }
+
+        UI.Card {
+            Layout.fillWidth: true
+
+            Column {
+                width: parent.width
+
+                Repeater {
+                    model: page.devices
+
+                    delegate: UI.SettingRow {
+                        id: deviceRow
+                        required property var modelData
+                        readonly property bool current: modelData.id === page.selected.id
+
+                        width: parent.width
+                        interactive: true
+                        iconName: page.iconFor(modelData)
+                        minHeight: 60
+                        title: modelData.name || ""
+                        description: page.statusText(modelData)
+                        Accessible.description: current ? qsTr("Shown below") : ""
+                        onClicked: page.selectedId = modelData.id
+
+                        UI.Icon {
+                            anchors.verticalCenter: parent.verticalCenter
+                            visible: deviceRow.current
+                            name: "check"
+                            color: UI.Style.accent
+                        }
+                    }
                 }
             }
         }
@@ -81,7 +189,7 @@ PageScroll {
 
     UI.Card {
         Layout.fillWidth: true
-        visible: page.paired
+        visible: page.hasSelected
 
         RowLayout {
             width: parent.width
@@ -93,7 +201,17 @@ PageScroll {
                 Layout.bottomMargin: 18
                 implicitWidth: 44
                 implicitHeight: 60
+                visible: page.isPhone
                 PhoneOutline {}
+            }
+
+            UI.Icon {
+                Layout.leftMargin: 20
+                Layout.topMargin: 18
+                Layout.bottomMargin: 18
+                visible: page.isComputer
+                name: page.iconFor(page.selected)
+                size: 40
             }
 
             ColumnLayout {
@@ -102,7 +220,7 @@ PageScroll {
 
                 UI.Label {
                     Layout.fillWidth: true
-                    text: page.phone.name || ""
+                    text: page.selected.name || ""
                     size: 18
                     font.weight: UI.Style.weightSemiBold
                 }
@@ -119,13 +237,13 @@ PageScroll {
                             color: page.reachable ? UI.Style.accent : UI.Style.inkSubtle
                         }
                         UI.Label {
-                            text: page.reachable ? qsTr("Connected nearby") : qsTr("Not connected")
+                            text: page.reachable ? (page.isPhone ? qsTr("Connected nearby") : qsTr("Connected on this network")) : qsTr("Not connected")
                             color: UI.Style.inkMuted
                         }
                     }
 
                     RowLayout {
-                        visible: page.reachable && (page.phone.battery || -1) >= 0
+                        visible: page.isPhone && page.reachable && (page.phone.battery || -1) >= 0
                         spacing: 6
                         BatteryGlyph {
                             level: page.phone.battery || 0
@@ -138,28 +256,29 @@ PageScroll {
                     }
 
                     UI.Label {
-                        text: qsTr("Wild OS Mobile")
+                        text: page.isPhone ? qsTr("Wild OS Mobile") : qsTr("Wild OS")
                         color: UI.Style.inkMuted
                     }
                 }
             }
 
             UI.Button {
+                visible: page.isPhone
                 text: qsTr("Ring phone")
-                enabled: page.reachable && (page.phone.features || []).indexOf("findmyphone") >= 0
+                enabled: page.has("findmyphone")
                 onClicked: PhoneLink.ring(page.phone.id)
             }
 
             UI.Button {
                 text: qsTr("Send files")
-                enabled: page.reachable && (page.phone.features || []).indexOf("share") >= 0
+                enabled: page.has("share")
                 onClicked: sendDialog.open()
             }
 
             UI.Button {
                 Layout.rightMargin: 20
                 kind: "text"
-                text: qsTr("Unpair")
+                text: page.isPhone ? qsTr("Unpair") : qsTr("Unlink")
                 onClicked: unpairDialog.open()
             }
         }
@@ -168,7 +287,74 @@ PageScroll {
     ColumnLayout {
         Layout.fillWidth: true
         spacing: 10
-        visible: page.paired
+        visible: page.isComputer
+
+        SectionTitle {
+            text: qsTr("Between this PC and %1").arg(page.selected.name || "")
+        }
+
+        UI.Card {
+            Layout.fillWidth: true
+
+            Column {
+                width: parent.width
+
+                Repeater {
+                    model: [
+                        { feature: "clipboard", icon: "copy", title: qsTr("Shared clipboard"),
+                          description: qsTr("Copy on one, paste on the other. Passwords and codes stay on the PC they were copied on") },
+                        { feature: "share", icon: "send", title: qsTr("Send files"),
+                          description: qsTr("No prompt between your own devices") },
+                        { feature: "notifications", icon: "bell", title: qsTr("Notifications"),
+                          description: qsTr("Show this PC's notifications on %1").arg(page.selected.name || "") }
+                    ]
+
+                    delegate: UI.SettingRow {
+                        id: pcRow
+                        required property var modelData
+                        readonly property bool on: (page.selected.enabled || {})[modelData.feature] === true
+
+                        width: parent.width
+                        iconName: modelData.icon
+                        minHeight: 60
+                        title: modelData.title
+                        description: modelData.description
+                        status: on ? qsTr("On") : qsTr("Off")
+
+                        UI.Toggle {
+                            anchors.verticalCenter: parent.verticalCenter
+                            checked: pcRow.on
+                            Accessible.name: pcRow.modelData.title
+                            onToggled: {
+                                errorNotice.hide();
+                                PhoneLink.setFeature(page.selected.id, pcRow.modelData.feature, checked);
+                            }
+                        }
+                    }
+                }
+
+                // Mirrored folders has its own page once it is there.
+                UI.SettingRow {
+                    width: parent.width
+                    visible: Pages.exists("mirroredfolders")
+                    iconName: "folder"
+                    minHeight: 60
+                    chevron: true
+                    title: qsTr("Mirrored folders")
+                    description: qsTr("Folders kept the same on both PCs")
+                    onClicked: {
+                        Navigator.request = "device:" + page.selected.id;
+                        Navigator.open("mirroredfolders");
+                    }
+                }
+            }
+        }
+    }
+
+    ColumnLayout {
+        Layout.fillWidth: true
+        spacing: 10
+        visible: page.isPhone
 
         SectionTitle {
             text: qsTr("Everyday")
@@ -230,7 +416,7 @@ PageScroll {
     ColumnLayout {
         Layout.fillWidth: true
         spacing: 10
-        visible: page.paired
+        visible: page.isPhone
 
         SectionTitle {
             text: qsTr("Security")
@@ -338,19 +524,20 @@ PageScroll {
 
     FileDialog {
         id: sendDialog
-        title: qsTr("Send to %1").arg(page.phone.name || "")
+        title: qsTr("Send to %1").arg(page.selected.name || "")
         fileMode: FileDialog.OpenFiles
         currentFolder: StandardPaths.writableLocation(StandardPaths.DocumentsLocation)
         onAccepted: {
             errorNotice.hide();
-            PhoneLink.sendFiles(page.phone.id, selectedFiles);
+            PhoneLink.sendFiles(page.selected.id, selectedFiles);
         }
     }
 
     UI.Dialog {
         id: unpairDialog
-        title: qsTr("Unpair %1?").arg(page.phone.name || "")
-        text: qsTr("This computer and the phone forget each other, on both sides. You can pair them again at any time.")
+        title: page.isPhone ? qsTr("Unpair %1?").arg(page.selected.name || "") : qsTr("Unlink %1?").arg(page.selected.name || "")
+        text: page.isPhone ? qsTr("This computer and the phone forget each other, on both sides. You can pair them again at any time.")
+                           : qsTr("The two PCs forget each other, on both sides. You can link them again at any time.")
 
         buttons: [
             UI.Button {
@@ -359,9 +546,9 @@ PageScroll {
             },
             UI.Button {
                 kind: "primary"
-                text: qsTr("Unpair")
+                text: page.isPhone ? qsTr("Unpair") : qsTr("Unlink")
                 onClicked: {
-                    PhoneLink.unpair(page.phone.id);
+                    PhoneLink.unpair(page.selected.id);
                     unpairDialog.close();
                 }
             }

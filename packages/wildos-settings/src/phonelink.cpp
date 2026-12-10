@@ -17,6 +17,8 @@
 #include <QJsonDocument>
 #include <QJsonObject>
 
+#include <algorithm>
+
 namespace
 {
 const QString Service = QStringLiteral("org.wildos.Link");
@@ -48,15 +50,28 @@ QString reasonText(const QString &reason)
         return QCoreApplication::translate("PhoneLink", "Pairing was turned down on one of the screens.");
     }
     if (reason == QLatin1String("mismatch")) {
-        return QCoreApplication::translate("PhoneLink", "The phone could not prove who it is, so it was not paired. Try again.");
+        return QCoreApplication::translate("PhoneLink", "The other device could not prove who it is, so it was not linked. Try again.");
     }
     if (reason == QLatin1String("timeout")) {
-        return QCoreApplication::translate("PhoneLink", "No phone answered in two minutes. Try again when your phone is ready.");
+        return QCoreApplication::translate("PhoneLink", "Nothing answered in two minutes. Try again when the other device is ready.");
     }
     if (reason == QLatin1String("cancelled")) {
         return {};
     }
-    return QCoreApplication::translate("PhoneLink", "The connection to the phone dropped before pairing finished. Try again.");
+    return QCoreApplication::translate("PhoneLink", "The connection dropped before pairing finished. Try again.");
+}
+
+QVariantList readList(const QDBusArgument &arg)
+{
+    QVariantList list;
+    arg.beginArray();
+    while (!arg.atEnd()) {
+        QVariantMap device;
+        arg >> device;
+        list.append(tidy(device));
+    }
+    arg.endArray();
+    return list;
 }
 }
 
@@ -90,6 +105,7 @@ void PhoneLink::connectSignals()
     bus.connect(Service, Path, Interface, QStringLiteral("PairingCode"), this, SLOT(onPairingCode(QString, QString, QString, QString)));
     bus.connect(Service, Path, Interface, QStringLiteral("PairingFinished"), this, SLOT(onPairingFinished(QString, QString, QString)));
     bus.connect(Service, Path, Interface, QStringLiteral("PairingChanged"), this, SLOT(onPairingChanged(bool)));
+    bus.connect(Service, Path, Interface, QStringLiteral("NearbyChanged"), this, SLOT(onNearbyChanged(QDBusMessage)));
     m_signalsConnected = true;
 }
 
@@ -103,51 +119,95 @@ void PhoneLink::refresh()
     connect(watcher, &QDBusPendingCallWatcher::finished, this, [this](QDBusPendingCallWatcher *w) {
         w->deleteLater();
         const QDBusMessage reply = w->reply();
-        QVariantList phones;
+        QVariantList devices;
         if (reply.type() == QDBusMessage::ReplyMessage && !reply.arguments().isEmpty()) {
-            const QDBusArgument arg = reply.arguments().first().value<QDBusArgument>();
-            arg.beginArray();
-            while (!arg.atEnd()) {
-                QVariantMap device;
-                arg >> device;
-                if (device.value(QStringLiteral("type")).toString() == QLatin1String("phone")) {
-                    phones.append(tidy(device));
-                }
-            }
-            arg.endArray();
+            devices = readList(reply.arguments().first().value<QDBusArgument>());
         }
-        m_phones = phones;
+        // Newest link first, as the page lists them.
+        std::stable_sort(devices.begin(), devices.end(), [](const QVariant &a, const QVariant &b) {
+            return a.toMap().value(QStringLiteral("lastSeen")).toLongLong() > b.toMap().value(QStringLiteral("lastSeen")).toLongLong();
+        });
+        m_devices = devices;
         m_loaded = true;
         Q_EMIT changed();
     });
 }
 
+QVariantList PhoneLink::phones() const
+{
+    QVariantList list;
+    for (const QVariant &value : m_devices) {
+        if (value.toMap().value(QStringLiteral("type")).toString() == QLatin1String("phone")) {
+            list.append(value);
+        }
+    }
+    return list;
+}
+
+QVariantMap PhoneLink::phone() const
+{
+    const QVariantList list = phones();
+    return list.isEmpty() ? QVariantMap() : list.first().toMap();
+}
+
+QVariantMap PhoneLink::device(const QString &id) const
+{
+    for (const QVariant &value : m_devices) {
+        if (value.toMap().value(QStringLiteral("id")).toString() == id) {
+            return value.toMap();
+        }
+    }
+    return {};
+}
+
 void PhoneLink::onDeviceChanged(const QString &id, const QVariantMap &device)
 {
-    if (device.value(QStringLiteral("type")).toString() != QLatin1String("phone")) {
-        return;
-    }
     const QVariantMap clean = tidy(device);
-    for (int i = 0; i < m_phones.size(); ++i) {
-        if (m_phones.at(i).toMap().value(QStringLiteral("id")).toString() == id) {
-            m_phones[i] = clean;
+    for (int i = 0; i < m_devices.size(); ++i) {
+        if (m_devices.at(i).toMap().value(QStringLiteral("id")).toString() == id) {
+            m_devices[i] = clean;
             Q_EMIT changed();
             return;
         }
     }
-    m_phones.prepend(clean);
+    m_devices.prepend(clean);
     Q_EMIT changed();
 }
 
 void PhoneLink::onDeviceRemoved(const QString &id)
 {
-    for (int i = 0; i < m_phones.size(); ++i) {
-        if (m_phones.at(i).toMap().value(QStringLiteral("id")).toString() == id) {
-            m_phones.removeAt(i);
+    for (int i = 0; i < m_devices.size(); ++i) {
+        if (m_devices.at(i).toMap().value(QStringLiteral("id")).toString() == id) {
+            m_devices.removeAt(i);
             Q_EMIT changed();
             return;
         }
     }
+}
+
+void PhoneLink::onNearbyChanged(const QDBusMessage &message)
+{
+    if (message.arguments().isEmpty()) {
+        return;
+    }
+    QVariantList list;
+    // Only the ones that can be paired with, and not already linked.
+    for (const QVariant &value : readList(message.arguments().first().value<QDBusArgument>())) {
+        const QVariantMap entry = value.toMap();
+        if (entry.value(QStringLiteral("pairing")).toBool() && !entry.value(QStringLiteral("linked")).toBool()) {
+            list.append(entry);
+        }
+    }
+    m_nearby = list;
+    Q_EMIT nearbyChanged();
+}
+
+void PhoneLink::pairWith(const QString &id)
+{
+    if (m_pairingState != QLatin1String("waiting")) {
+        return;
+    }
+    call(QStringLiteral("PairWith"), {id}, tr("That PC could not be reached. Check Link a device is still open on it."));
 }
 
 void PhoneLink::setPairing(const QString &state)
@@ -164,9 +224,12 @@ void PhoneLink::startPairing()
     }
     m_pairingCode.clear();
     m_pairingPeer.clear();
+    m_pairingPeerType.clear();
     m_pairingError.clear();
+    m_nearby.clear();
+    Q_EMIT nearbyChanged();
     setPairing(QStringLiteral("waiting"));
-    auto *watcher = new QDBusPendingCallWatcher(iface->asyncCall(QStringLiteral("Pair"), QStringLiteral("usb")), this);
+    auto *watcher = new QDBusPendingCallWatcher(iface->asyncCall(QStringLiteral("Pair"), QStringLiteral("network")), this);
     connect(watcher, &QDBusPendingCallWatcher::finished, this, [this](QDBusPendingCallWatcher *w) {
         w->deleteLater();
         QDBusPendingReply<QString> reply = *w;
@@ -200,17 +263,20 @@ void PhoneLink::cancelPairing()
     }
     call(QStringLiteral("CancelPairing"), {}, QString());
     m_pairingId.clear();
+    m_nearby.clear();
+    Q_EMIT nearbyChanged();
     setPairing(QString());
 }
 
 void PhoneLink::onPairingCode(const QString &pairingId, const QString &code, const QString &peerName, const QString &peerType)
 {
-    if (peerType != QLatin1String("phone") || (!m_pairingId.isEmpty() && pairingId != m_pairingId)) {
+    if ((peerType != QLatin1String("phone") && peerType != QLatin1String("desktop")) || (!m_pairingId.isEmpty() && pairingId != m_pairingId)) {
         return;
     }
     m_pairingId = pairingId;
     m_pairingCode = code;
     m_pairingPeer = peerName;
+    m_pairingPeerType = peerType;
     setPairing(QStringLiteral("code"));
 }
 
@@ -240,7 +306,7 @@ void PhoneLink::onPairingChanged(bool open)
 
 void PhoneLink::unpair(const QString &id)
 {
-    call(QStringLiteral("Unpair"), {id}, tr("The phone could not be unpaired. Try again."));
+    call(QStringLiteral("Unpair"), {id}, tr("The device could not be unlinked. Try again."));
 }
 
 void PhoneLink::setFeature(const QString &id, const QString &feature, bool on)
@@ -278,8 +344,14 @@ void PhoneLink::sendFiles(const QString &id, const QList<QUrl> &urls)
         }
     }
     if (failures > 0) {
-        Q_EMIT failed(failures == urls.size() ? tr("The files did not go. Check your phone is in reach with Files and photos on.")
-                                              : tr("Some files did not go. Check your phone is in reach and send those again."));
+        const bool phone = device(id).value(QStringLiteral("type")).toString() == QLatin1String("phone");
+        if (phone) {
+            Q_EMIT failed(failures == urls.size() ? tr("The files did not go. Check your phone is in reach with Files and photos on.")
+                                                  : tr("Some files did not go. Check your phone is in reach and send those again."));
+        } else {
+            Q_EMIT failed(failures == urls.size() ? tr("The files did not go. Check the PC is connected with Send files on.")
+                                                  : tr("Some files did not go. Check the PC is connected and send those again."));
+        }
     }
 }
 
@@ -291,7 +363,7 @@ bool PhoneLink::approver(const QString &id) const
 void PhoneLink::setApprover(const QString &id, bool on)
 {
     QString key;
-    for (const QVariant &value : std::as_const(m_phones)) {
+    for (const QVariant &value : std::as_const(m_devices)) {
         const QVariantMap phone = value.toMap();
         if (phone.value(QStringLiteral("id")).toString() == id) {
             key = phone.value(QStringLiteral("identityKey")).toString();
@@ -318,7 +390,7 @@ void PhoneLink::setApprover(const QString &id, bool on)
 
 bool PhoneLink::enabled(const QString &id, const QString &feature) const
 {
-    for (const QVariant &value : m_phones) {
+    for (const QVariant &value : m_devices) {
         const QVariantMap phone = value.toMap();
         if (phone.value(QStringLiteral("id")).toString() == id) {
             return phone.value(QStringLiteral("enabled")).toMap().value(feature).toBool();

@@ -95,6 +95,7 @@ bool Store::load()
             record.type = object.value(QStringLiteral("type")).toString();
             record.address = object.value(QStringLiteral("address")).toString();
             record.lastSeen = object.value(QStringLiteral("lastSeen")).toInteger();
+            record.formFactor = object.value(QStringLiteral("formFactor")).toString();
             const QJsonObject enabled = object.value(QStringLiteral("enabled")).toObject();
             for (const QString &feature : features()) {
                 record.enabled.insert(feature, enabled.contains(feature) ? enabled.value(feature).toBool() : defaultEnabled(feature, record.type));
@@ -170,6 +171,15 @@ void Store::setAddress(const QString &id, const QString &address)
     }
 }
 
+void Store::setFormFactor(const QString &id, const QString &formFactor)
+{
+    auto it = m_devices.find(id);
+    if (it != m_devices.end() && it->formFactor != formFactor) {
+        it->formFactor = formFactor;
+        saveDevices();
+    }
+}
+
 void Store::setLastSeen(const QString &id, qint64 when)
 {
     auto it = m_devices.find(id);
@@ -194,6 +204,7 @@ void Store::saveDevices() const
             {QStringLiteral("identityKey"), QString::fromLatin1(record.identityKey.toBase64())},
             {QStringLiteral("address"), record.address},
             {QStringLiteral("lastSeen"), record.lastSeen},
+            {QStringLiteral("formFactor"), record.formFactor},
             {QStringLiteral("enabled"), enabled},
         });
     }
