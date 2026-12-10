@@ -11,6 +11,9 @@
 #include <QDBusPendingReply>
 #include <QDir>
 #include <QFile>
+#include <QJsonArray>
+#include <QJsonDocument>
+#include <QJsonObject>
 #include <QThread>
 
 #include <grp.h>
@@ -389,12 +392,54 @@ void Agent::setError(const QString &text)
     Q_EMIT stateChanged();
 }
 
+// Settings > Accounts > Sign-in options keeps the list of added keys
+// readable by everyone (it holds names, never secrets), beside the file
+// pam_u2f reads.
+bool Agent::securityKey() const
+{
+    if (m_person < 0 || m_person >= m_people.size()) {
+        return false;
+    }
+    QFile file(QStringLiteral("/etc/wildos/security-keys/keys.json"));
+    if (!file.open(QIODevice::ReadOnly)) {
+        return false;
+    }
+    const QString login = m_people.at(m_person).login;
+    const QJsonArray keys = QJsonDocument::fromJson(file.readAll()).object().value(QLatin1String("keys")).toArray();
+    for (const QJsonValue &key : keys) {
+        if (key.toObject().value(QLatin1String("user")).toString() == login) {
+            return true;
+        }
+    }
+    return false;
+}
+
+// wildos-pin keeps how many digits a PIN has where anyone can see it (for
+// signing in as the last digit goes in), so that is also how the prompt
+// knows there is one.
+bool Agent::pin() const
+{
+    if (m_person < 0 || m_person >= m_people.size()) {
+        return false;
+    }
+    const QString login = m_people.at(m_person).login;
+    return !login.isEmpty() && !login.contains(QLatin1Char('/'))
+        && QFile::exists(QStringLiteral("/var/lib/wildos/pin/%1.length").arg(login));
+}
+
 // pam_fprintd speaks for the reader: "Place your right index finger on the
 // fingerprint reader", "Swipe ... across", "Failed to match fingerprint",
 // "Verification timed out". Its asks are instructions, not errors, and its
 // words are fprintd's.
 void Agent::onMessage(const QString &text, bool error)
 {
+    // pam_u2f's cue, while it waits for the key to be touched.
+    if (!error && text.contains(QLatin1String("touch the device"), Qt::CaseInsensitive)) {
+        m_error.clear();
+        m_info = tr("Touch your security key.");
+        Q_EMIT stateChanged();
+        return;
+    }
     if (!text.contains(QLatin1String("finger"), Qt::CaseInsensitive) && !text.contains(QLatin1String("Verification"))) {
         setError(text);
         return;

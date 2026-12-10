@@ -1,3 +1,10 @@
+wildos-helpers (0.1.2) trixie; urgency=medium
+
+  * The USB lock lets security keys added in Settings through while the
+    screen is locked, so they can unlock it.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 17:07:05 +0000
+
 wildos-helpers (0.1.1) trixie; urgency=medium
 
   * Notices when Steam, Heroic or Lutris is installed, so Wild OS can offer

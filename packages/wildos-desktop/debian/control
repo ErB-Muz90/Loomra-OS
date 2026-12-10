@@ -15,8 +15,12 @@ Depends:
  wildos-shell,
  wildos-ui,
  wildos-desktop-view,
-# fingerprint-turn reads the notes fingerprint-stamp writes.
- wildos-system-dialogs (>= 0.1.34),
+# fingerprint-turn reads the notes fingerprint-stamp writes; the
+# permission prompt takes the PIN and the security key from 0.1.42.
+ wildos-system-dialogs (>= 0.1.42),
+# Security keys at sign-in, the lock screen, sudo and administrator
+# prompts (the wildos-security-key PAM profile, /etc/pam.d/kde).
+ libpam-u2f,
  wildos-settings (>= 0.1.54),
 # Protect this PC: the disk unlock, Lockdown and cold sleep service.
  wildos-protect,

@@ -44,6 +44,8 @@ Depends:
  ${misc:Depends},
 # The USB lock and session helpers its services run (wildos-helpers).
  wildos-helpers (>= 0.1.0),
+# settings-security-keys registers a key with pamu2fcfg.
+ pamu2fcfg,
 # 40_wildos.cfg reads the processor choices settings-cpu-threads writes.
  wildos-base (>= 0.1.10),
 # Identify on the Display page puts a number on each screen with it.

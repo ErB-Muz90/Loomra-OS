@@ -10,6 +10,13 @@
 # Kicksecure's full stack, including the lockout.
 auth    requisite       pam_nologin.so
 auth    required        pam_succeed_if.so user != root quiet_success
+# A security key from Settings > Accounts > Sign-in options: an empty
+# password with the key plugged in asks for a touch (security-key-turn
+# decides; it fails for anything typed, and then both lines are skipped).
+# A touch skips everything to pam_permit; a key that isn't touched in time
+# or isn't the account's fails the try, as a wrong password does.
+auth    [success=ok default=1]  pam_exec.so quiet expose_authtok /usr/libexec/wildos/security-key-turn
+auth    [success=4 default=die] pam_u2f.so authfile=/etc/wildos/security-keys/u2f_keys origin=pam://wildos appid=pam://wildos cue
 # The PIN from Settings > Accounts > Sign-in options, typed in the password
 # box. The right PIN skips the three password lines below; anything else,
 # a missing module included, carries on to the password as before. The

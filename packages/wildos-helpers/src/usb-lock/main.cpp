@@ -37,6 +37,9 @@
 #include <QElapsedTimer>
 #include <QFile>
 #include <QHash>
+#include <QJsonArray>
+#include <QJsonDocument>
+#include <QJsonObject>
 #include <QProcess>
 #include <QRegularExpression>
 #include <QSet>
@@ -224,6 +227,24 @@ bool internal(const QString &rule)
 {
     const QString type = field(rule, u"with-connect-type"_s);
     return type == u"hardwired"_s || type == u"not used"_s;
+}
+
+// Security keys added in Settings > Accounts > Sign-in options unlock the
+// locked screen, so they must get through while it is locked, on any port.
+// settings-security-keys notes each key's USBGuard descriptor hash here.
+QSet<QString> securityKeyHashes()
+{
+    QSet<QString> hashes;
+    QFile file(root + u"/etc/wildos/security-keys/keys.json"_s);
+    if (!file.open(QIODevice::ReadOnly))
+        return hashes;
+    const QJsonArray keys = QJsonDocument::fromJson(file.readAll()).object().value(u"keys"_s).toArray();
+    for (const QJsonValue &key : keys) {
+        const QString hash = key.toObject().value(u"usb_hash"_s).toString();
+        if (!hash.isEmpty())
+            hashes.insert(hash);
+    }
+    return hashes;
 }
 
 struct Device {
@@ -518,10 +539,11 @@ private:
 
     void tick()
     {
+        const QSet<QString> keys = securityKeyHashes();
         for (const Device &d : devices().value_or(QList<Device>())) {
             if (d.target == u"allow"_s)
                 continue;
-            if (m_known.contains(identity(d.rule)) || internal(d.rule))
+            if (m_known.contains(identity(d.rule)) || internal(d.rule) || keys.contains(field(d.rule, u"hash"_s)))
                 usbguard({u"allow-device"_s, d.num});
             else
                 m_arrived.insert(field(d.rule, u"via-port"_s));

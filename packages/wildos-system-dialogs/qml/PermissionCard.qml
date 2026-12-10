@@ -21,8 +21,9 @@ Item {
     }
 
     // An empty password is a fingerprint, for a person with one enrolled
-    // (see Agent::fingerprint), unless the reader is already listening.
-    readonly property bool canSubmit: (password.text.length > 0 || (Agent.fingerprint && !Agent.listening)) && !card.waiting
+    // (see Agent::fingerprint), unless the reader is already listening, or
+    // a security key for a person who added one.
+    readonly property bool canSubmit: (password.text.length > 0 || (Agent.fingerprint && !Agent.listening) || Agent.securityKey) && !card.waiting
 
     function submit() {
         if (card.canSubmit && !Agent.busy) {
@@ -200,7 +201,11 @@ Item {
 
                 UI.Label {
                     id: passwordLabel
-                    text: Agent.forSelf ? qsTr("Your password (%1)").arg(card.who.text)
+                    text: Agent.pin
+                        ? (Agent.forSelf ? qsTr("Your password or PIN (%1)").arg(card.who.text)
+                           : Agent.people.length > 1 ? qsTr("Password or PIN for %1").arg(card.who.text)
+                           : qsTr("Administrator password or PIN (%1)").arg(card.who.text))
+                        : Agent.forSelf ? qsTr("Your password (%1)").arg(card.who.text)
                         : Agent.people.length > 1 ? qsTr("Password for %1").arg(card.who.text)
                         : qsTr("Administrator password (%1)").arg(card.who.text)
                     size: 13
@@ -273,6 +278,7 @@ Item {
                     visible: text.length > 0 && Agent.error.length === 0 && !card.waiting
                     text: Agent.info.length > 0 ? Agent.info
                         : Agent.fingerprint && !Agent.busy && !Agent.listening ? qsTr("Or leave it empty and select Yes, then touch the fingerprint reader.")
+                        : Agent.securityKey && !Agent.busy ? qsTr("Or plug in your security key, leave this empty and select Yes.")
                         : ""
                     size: 12
                     color: UI.Style.inkMuted

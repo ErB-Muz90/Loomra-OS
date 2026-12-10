@@ -67,6 +67,11 @@ class Agent : public PolkitQt1::Agent::Listener
     Q_PROPERTY(QString info READ info NOTIFY stateChanged)
     // The chosen person is you and has a finger enrolled.
     Q_PROPERTY(bool fingerprint READ fingerprint NOTIFY personChanged)
+    // The chosen person has a security key added in Settings, so an empty
+    // password with the key plugged in means "use my key".
+    Q_PROPERTY(bool securityKey READ securityKey NOTIFY personChanged)
+    // The chosen person has a PIN, which the prompt takes as well.
+    Q_PROPERTY(bool pin READ pin NOTIFY personChanged)
     // A touch on the reader would approve the request now.
     Q_PROPERTY(bool listening READ listening NOTIFY stateChanged)
     Q_PROPERTY(bool busy READ busy NOTIFY stateChanged)
@@ -96,6 +101,8 @@ public:
     QString error() const { return m_error; }
     QString info() const { return m_info; }
     bool fingerprint() const { return m_fingerprint && forSelf(); }
+    bool securityKey() const;
+    bool pin() const;
     bool listening() const { return m_listening; }
     bool busy() const { return m_busy; }
     int waitSeconds() const { return m_waitSeconds; }

@@ -69,6 +69,15 @@ fi
 first=$(head -c 1 | od -An -tx1 | tr -d ' \n')
 [ -z "$first" ] || [ "$first" = 00 ] || exit 1
 
+# With one of the account's security keys plugged in, an empty password is
+# the key's (security-key-turn, next in common-auth), not the finger's.
+if grep -q "^$PAM_USER:" /etc/wildos/security-keys/u2f_keys 2>/dev/null; then
+    for d in /sys/class/hidraw/hidraw*/device/report_descriptor; do
+        [ -r "$d" ] || continue
+        [ "$(head -c 3 "$d" | od -An -tx1 | tr -d ' \n')" = 06d0f1 ] && exit 1
+    done
+fi
+
 # A locked password (passwd -l) locks the account, and Kicksecure checks
 # that after the password; a finger must not get round it.
 case "$(getent shadow "$PAM_USER" | cut -d: -f2)" in

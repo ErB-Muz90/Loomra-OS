@@ -72,6 +72,7 @@ qt_add_qml_module(wildos-settings
         src/users.cpp src/users.h
         src/fingerprint.cpp src/fingerprint.h
         src/pin.cpp src/pin.h
+        src/securitykeys.cpp src/securitykeys.h
         src/passwordcheck.cpp src/passwordcheck.h
         src/language.cpp src/language.h
         src/appaccess.cpp src/appaccess.h
@@ -140,7 +141,7 @@ install(TARGETS wildos-settings RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
 install(FILES data/org.wildos.settings.desktop DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)
 # The helpers are looked up by these exact paths (polkit pins the update
 # helper to it), so they do not follow the distribution's libexec layout.
-install(PROGRAMS data/settings-update-policy data/settings-users data/settings-locale data/settings-protection data/settings-firewall data/settings-firewall-off data/settings-history data/settings-devices data/settings-network data/settings-cpu-threads data/settings-32bit data/settings-game-overlay data/steam-overlay data/settings-gamescope data/settings-graphics-driver data/settings-anticheat data/settings-game-ready data/anticheat-check data/settings-wifi-driver data/settings-input-method data/graphics-driver-trial data/nvidia-kernel-check data/settings-brave-spelling data/settings-fingerprint data/settings-free-space data/settings-advanced data/advanced-protection-apply data/settings-time-source data/settings-update-schedule data/updates-background DESTINATION ${CMAKE_INSTALL_PREFIX}/libexec/wildos)
+install(PROGRAMS data/settings-update-policy data/settings-users data/settings-locale data/settings-protection data/settings-firewall data/settings-firewall-off data/settings-history data/settings-devices data/settings-network data/settings-cpu-threads data/settings-32bit data/settings-game-overlay data/steam-overlay data/settings-gamescope data/settings-graphics-driver data/settings-anticheat data/settings-game-ready data/anticheat-check data/settings-wifi-driver data/settings-input-method data/graphics-driver-trial data/nvidia-kernel-check data/settings-brave-spelling data/settings-fingerprint data/settings-security-keys data/settings-free-space data/settings-advanced data/advanced-protection-apply data/settings-time-source data/settings-update-schedule data/updates-background DESTINATION ${CMAKE_INSTALL_PREFIX}/libexec/wildos)
 install(FILES data/org.wildos.settings.policy DESTINATION ${CMAKE_INSTALL_DATADIR}/polkit-1/actions)
 # Not in polkit's own folder: settings-32bit links it in while Steam and
 # 32-bit apps are on.

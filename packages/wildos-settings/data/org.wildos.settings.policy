@@ -6,7 +6,7 @@
      /usr/libexec/wildos, which takes only its own fixed requests:
      settings-update-policy and settings-update-schedule (Updates),
      settings-users and
-     settings-fingerprint (Accounts),
+     settings-fingerprint and settings-security-keys (Accounts),
      settings-locale and settings-time-source (Time and language),
      settings-protection,
      settings-firewall and settings-firewall-off (Privacy and security),
@@ -225,6 +225,18 @@
       <allow_active>auth_admin_keep</allow_active>
     </defaults>
     <annotate key="org.freedesktop.policykit.exec.path">/usr/libexec/wildos/settings-fingerprint</annotate>
+  </action>
+
+  <action id="org.wildos.settings.security-keys">
+    <description>Add or remove a security key</description>
+    <message>Add or remove a security key for signing in?</message>
+    <icon_name>security-high</icon_name>
+    <defaults>
+      <allow_any>no</allow_any>
+      <allow_inactive>no</allow_inactive>
+      <allow_active>auth_admin_keep</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/libexec/wildos/settings-security-keys</annotate>
   </action>
 
   <action id="org.wildos.settings.advanced">

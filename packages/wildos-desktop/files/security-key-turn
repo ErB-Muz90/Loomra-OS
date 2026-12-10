@@ -1,0 +1,74 @@
+#!/bin/sh
+# Decides whether a sign-in goes to a security key (a YubiKey or any FIDO2
+# key added in Settings > Accounts > Sign-in options) instead of the
+# password, through pam_exec, as fingerprint-turn does for the finger.
+#
+# An empty password with one of the account's keys plugged in means "use
+# my key": pam_u2f then asks for a touch. Anything typed is a password and
+# goes on to the usual checks untouched, and with no key plugged in an
+# empty password carries on to the fingerprint and the password as before,
+# so a lost key never locks anyone out.
+#
+# Used by common-auth (the wildos-security-key PAM profile: the sign-in
+# screen, sudo and administrator prompts) and /etc/pam.d/kde (the lock
+# screen, run as the signed-in person).
+#
+# Exits 0 only for an account with a key added, at least one FIDO key
+# plugged in, an empty password, no lockdown, and, outside the lock screen,
+# a password that is not locked.
+PATH=/usr/sbin:/usr/bin:/sbin:/bin
+KEYS=/etc/wildos/security-keys/u2f_keys
+
+case "$PAM_SERVICE" in
+    sddm|kde|sudo|sudo-i|polkit-1) ;;
+    *) exit 1 ;;
+esac
+case "$PAM_USER" in
+    ''|.|..|*/*|*:*) exit 1 ;;
+esac
+
+grep -q "^$PAM_USER:" "$KEYS" 2>/dev/null || exit 1
+
+# After a lockdown (Protect this PC) nothing but the password opens the PC
+# until it has been typed once.
+[ -e /run/wildos/lockdown ] && exit 1
+
+# Advanced protection's "Fingerprint and PIN need your password sometimes"
+# covers keys too: no key until the password has been typed since start-up,
+# and again once that many hours have passed (fingerprint-stamp's notes).
+hours=$(sed -n 's/^fingerprint_hours=//p' /etc/wildos/advanced-protection 2>/dev/null | tail -n 1)
+case "$hours" in ''|*[!0-9]*) hours=0 ;; esac
+if [ "$hours" -gt 0 ]; then
+    typed=$(cat "/run/wildos/fingerprint/$PAM_USER" 2>/dev/null) || exit 1
+    case "$typed" in ''|*[!0-9]*) exit 1 ;; esac
+    now=$(cut -d. -f1 /proc/uptime)
+    [ "$now" -ge "$typed" ] && [ $((now - typed)) -lt $((hours * 3600)) ] || exit 1
+fi
+
+# pam_exec writes the password and a NUL. Only the first byte is read, so
+# a real password never reaches a variable here.
+first=$(head -c 1 | od -An -tx1 | tr -d ' \n')
+[ -z "$first" ] || [ "$first" = 00 ] || exit 1
+
+# A FIDO key's HID report descriptor opens with the FIDO usage page,
+# 0xF1D0 (06 d0 f1).
+plugged=1
+for d in /sys/class/hidraw/hidraw*/device/report_descriptor; do
+    [ -r "$d" ] || continue
+    if [ "$(head -c 3 "$d" | od -An -tx1 | tr -d ' \n')" = 06d0f1 ]; then
+        plugged=0
+        break
+    fi
+done
+[ "$plugged" = 0 ] || exit 1
+
+# The lock screen runs this as the signed-in person, who can't read the
+# password's state; the account is already signed in.
+[ "$PAM_SERVICE" = kde ] && exit 0
+
+# A locked password (passwd -l) locks the account, and Kicksecure checks
+# that after the password; a key must not get round it.
+case "$(getent shadow "$PAM_USER" | cut -d: -f2)" in
+    '!'*|'*'*) exit 1 ;;
+esac
+exit 0

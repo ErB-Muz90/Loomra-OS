@@ -117,6 +117,11 @@ Item {
         // PAM text is never shown raw; only a recognised reason that signing
         // in is blocked comes through, as a plain sentence.
         function onInformationMessage(message) {
+            // pam_u2f, waiting for a security key added in Settings.
+            if (/touch the device/i.test(String(message || ""))) {
+                root.infoMessage = qsTr("Touch your security key");
+                return;
+            }
             const finger = Messages.fingerprint(message);
             if (finger !== null) {
                 root.infoMessage = finger;

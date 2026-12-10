@@ -137,6 +137,12 @@ Item {
     }
 
     function handlePamMessage(msg) {
+        // pam_u2f, waiting for a security key added in Settings.
+        if (/touch the device/i.test(String(msg || ""))) {
+            showMessage(qsTr("Touch your security key"));
+            notificationRemoveTimer.restart();
+            return;
+        }
         const plain = Messages.translate(msg);
         if (plain.length === 0)
             return;

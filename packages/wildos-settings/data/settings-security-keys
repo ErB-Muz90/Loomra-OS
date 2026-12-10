@@ -1,0 +1,205 @@
+#!/bin/sh
+# Adds and removes security keys (a YubiKey or any FIDO2/U2F key) for
+# Settings > Accounts > Sign-in options. Runs as root through pkexec
+# (org.wildos.settings.security-keys), only ever for the account that asked
+# (PKEXEC_UID). Every failure ends with one plain sentence on stderr, which
+# Settings shows as it is.
+#
+#   add      registers the key that is plugged in, after a touch
+#   remove ID
+#
+# /etc/wildos/security-keys/u2f_keys is pam_u2f's list, one line per
+# account: "name:credential:credential...". A credential is a key handle and
+# a public key, which open nothing by themselves, so the file is readable by
+# everyone: the lock screen runs pam_u2f as the person. keys.json beside it
+# holds what Settings and the permission prompt show (a name, when it was
+# added), also nothing secret.
+#
+# Each key added also gets a permanent pass through USB protection
+# (USBGuard), matched on the key's make, name and descriptor hash rather
+# than the port, so it is never held back or asked about again on any port.
+# The pass goes when the last key with that hash is removed.
+
+set -eu
+
+DIR=/etc/wildos/security-keys
+KEYS=$DIR/u2f_keys
+INDEX=$DIR/keys.json
+RULES=/etc/usbguard/rules.d/45-wildos-security-keys.conf
+ORIGIN=pam://wildos
+
+fail() {
+    echo "$1" >&2
+    exit "${2:-1}"
+}
+
+[ -n "${PKEXEC_UID:-}" ] || fail "Settings must ask for this." 2
+user=$(getent passwd "$PKEXEC_UID" | cut -d: -f1)
+case "$user" in
+    ''|.|..|*/*|*:*) fail "Wild OS couldn't tell which account this is for." ;;
+esac
+
+mkdir -p "$DIR"
+chmod 755 "$DIR"
+[ -f "$INDEX" ] || printf '{"keys": []}\n' > "$INDEX"
+touch "$KEYS"
+chmod 644 "$KEYS" "$INDEX"
+
+# The hidraw node of the first FIDO key plugged in (its HID report
+# descriptor opens with the FIDO usage page, 06 d0 f1).
+fido_hidraw() {
+    for d in /sys/class/hidraw/hidraw*; do
+        [ -r "$d/device/report_descriptor" ] || continue
+        if [ "$(head -c 3 "$d/device/report_descriptor" | od -An -tx1 | tr -d ' \n')" = 06d0f1 ]; then
+            echo "$d"
+            return 0
+        fi
+    done
+    return 1
+}
+
+# The USB device a hidraw node belongs to: the first parent with idVendor.
+usb_device() {
+    p=$(readlink -f "$1/device")
+    while [ "$p" != / ] && [ ! -e "$p/idVendor" ]; do
+        p=$(dirname "$p")
+    done
+    [ -e "$p/idVendor" ] && echo "$p"
+}
+
+case "${1:-}" in
+add)
+    [ $# -eq 1 ] || fail "usage: settings-security-keys add" 2
+    hid=$(fido_hidraw) || fail "No security key is plugged in. Plug it in and try again."
+    usb=$(usb_device "$hid" || true)
+    vendor=$(cat "$usb/idVendor" 2>/dev/null || echo "")
+    product=$(cat "$usb/product" 2>/dev/null || echo "")
+    case "$vendor" in
+        1050) name="YubiKey" ;;
+        *) name=${product:-"Security key"} ;;
+    esac
+
+    # pamu2fcfg waits for the touch; the key itself gives up after about
+    # 30 seconds without one.
+    cred=$(timeout 45 pamu2fcfg -n -o "$ORIGIN" -i "$ORIGIN" 2>/dev/null) \
+        || fail "The key wasn't touched in time, or it didn't answer. Try again."
+    cred=${cred#:}
+    case "$cred" in
+        ''|*'
+'*) fail "The key gave an answer Wild OS couldn't use." ;;
+    esac
+    id=$(printf '%s' "${cred%%,*}" | sha256sum | cut -c1-16)
+
+    tmp=$(mktemp "$DIR/.u2f_keys.XXXXXX") || fail "Wild OS could not save the key."
+    if grep -q "^$user:" "$KEYS"; then
+        awk -v u="$user" -v c="$cred" -F: 'BEGIN{OFS=":"} $1==u {print $0 ":" c; next} {print}' "$KEYS" > "$tmp"
+    else
+        cat "$KEYS" > "$tmp"
+        printf '%s:%s\n' "$user" "$cred" >> "$tmp"
+    fi
+    chmod 644 "$tmp"
+    mv "$tmp" "$KEYS"
+
+    # The USB pass, from USBGuard's own description of the device minus
+    # anything tied to the port or hub it is in now.
+    hash=""
+    if [ -n "$usb" ] && command -v usbguard >/dev/null; then
+        rule=$(usbguard generate-policy -d "${usb#/sys}" 2>/dev/null | grep '^allow ' | head -n 1 || true)
+        hash=$(printf '%s' "$rule" | sed -n 's/.* hash "\([^"]*\)".*/\1/p')
+        if [ -n "$rule" ] && [ -n "$hash" ]; then
+            rule=$(printf '%s' "$rule" | sed -e 's/ parent-hash "[^"]*"//' -e 's/ via-port "[^"]*"//' \
+                -e 's/ with-connect-type "[^"]*"//' -e 's/ serial ""//')
+            touch "$RULES"
+            chmod 600 "$RULES"
+            if ! grep -qF "hash \"$hash\"" "$RULES"; then
+                printf '%s\n' "$rule" >> "$RULES"
+                # Running now: add it to the live rules as well, so a
+                # replug before the next start is let through too.
+                if systemctl -q is-active usbguard 2>/dev/null; then
+                    usbguard append-rule "$rule" >/dev/null 2>&1 || true
+                fi
+            fi
+        fi
+    fi
+
+    added=$(date +%s)
+    python3 - "$INDEX" "$user" "$id" "$name" "$added" "$hash" <<'PY'
+import json, os, sys
+path, user, kid, name, added, usb_hash = sys.argv[1:]
+try:
+    data = json.load(open(path))
+except Exception:
+    data = {"keys": []}
+keys = data.setdefault("keys", [])
+same = [k for k in keys if k.get("user") == user and k.get("name", "").startswith(name)]
+label = name if not same else "%s %d" % (name, len(same) + 1)
+keys.append({"user": user, "id": kid, "name": label, "added": int(added), "usb_hash": usb_hash})
+tmp = path + ".tmp"
+with open(tmp, "w") as f:
+    json.dump(data, f, indent=1)
+os.chmod(tmp, 0o644)
+os.replace(tmp, path)
+PY
+    echo "$id"
+    ;;
+remove)
+    [ $# -eq 2 ] || fail "usage: settings-security-keys remove ID" 2
+    id=$2
+    case "$id" in ''|*[!0-9a-f]*) fail "usage: settings-security-keys remove ID" 2 ;; esac
+
+    tmp=$(mktemp "$DIR/.u2f_keys.XXXXXX") || fail "Wild OS could not remove the key."
+    # Drop the credential whose key handle hashes to ID from this account's
+    # line, and the line itself once it has none left.
+    while IFS= read -r line || [ -n "$line" ]; do
+        case "$line" in
+        "$user":*)
+            out=$user
+            rest=${line#"$user":}
+            IFS=:
+            for c in $rest; do
+                [ -n "$c" ] || continue
+                h=$(printf '%s' "${c%%,*}" | sha256sum | cut -c1-16)
+                [ "$h" = "$id" ] || out="$out:$c"
+            done
+            unset IFS
+            [ "$out" = "$user" ] || printf '%s\n' "$out"
+            ;;
+        *) printf '%s\n' "$line" ;;
+        esac
+    done < "$KEYS" > "$tmp"
+    chmod 644 "$tmp"
+    mv "$tmp" "$KEYS"
+
+    hash=$(python3 - "$INDEX" "$user" "$id" <<'PY'
+import json, os, sys
+path, user, kid = sys.argv[1:]
+data = json.load(open(path))
+keys = data.get("keys", [])
+gone = [k for k in keys if k.get("user") == user and k.get("id") == kid]
+left = [k for k in keys if not (k.get("user") == user and k.get("id") == kid)]
+data["keys"] = left
+tmp = path + ".tmp"
+with open(tmp, "w") as f:
+    json.dump(data, f, indent=1)
+os.chmod(tmp, 0o644)
+os.replace(tmp, path)
+h = gone[0].get("usb_hash", "") if gone else ""
+# Keep the pass while another added key (anyone's) is the same device.
+if h and not any(k.get("usb_hash") == h for k in left):
+    print(h)
+PY
+)
+    if [ -n "$hash" ] && [ -f "$RULES" ]; then
+        grep -vF "hash \"$hash\"" "$RULES" > "$RULES.tmp" || true
+        chmod 600 "$RULES.tmp"
+        mv "$RULES.tmp" "$RULES"
+        if systemctl -q is-active usbguard 2>/dev/null; then
+            usbguard list-rules 2>/dev/null | grep -F "hash \"$hash\"" | grep -v 'parent-hash\|via-port' | cut -d: -f1 |
+                while read -r n; do usbguard remove-rule "$n" >/dev/null 2>&1 || true; done
+        fi
+    fi
+    ;;
+*)
+    fail "usage: settings-security-keys add | remove ID" 2
+    ;;
+esac

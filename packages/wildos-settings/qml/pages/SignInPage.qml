@@ -212,8 +212,8 @@ PageScroll {
                     title: qsTr("PIN")
                     description: Pin.isSet && Advanced.available && Advanced.values.fingerprint_hours > 0
                         ? qsTr("Unlocks the lock screen. The sign-in screen asks for your password while Advanced protection's \"Fingerprint and PIN need your password sometimes\" is on.")
-                        : Pin.isSet ? qsTr("Signs you in and unlocks the lock screen. Your password still works.")
-                        : qsTr("A short number that signs you in and unlocks the lock screen instead of your password")
+                        : Pin.isSet ? qsTr("Signs you in, unlocks the lock screen and approves admin prompts. Your password still works.")
+                        : qsTr("A short number that signs you in, unlocks the lock screen and approves admin prompts instead of your password")
 
                     Row {
                         anchors.verticalCenter: parent.verticalCenter
@@ -240,12 +240,25 @@ PageScroll {
                         size: 20
                     }
                     title: qsTr("Security key")
-                    description: qsTr("Sign in with a USB or NFC key, like a YubiKey")
+                    description: SecurityKeys.keys.length === 0
+                        ? qsTr("Sign in with a USB key, like a YubiKey")
+                        : qsTr("Plug in your key, leave the password empty and press Enter, then touch the key. Works at sign-in, the lock screen and admin prompts.")
 
-                    UI.Button {
+                    Row {
                         anchors.verticalCenter: parent.verticalCenter
-                        text: qsTr("Add")
-                        onClicked: keyDialog.open()
+                        spacing: 8
+
+                        UI.Button {
+                            visible: SecurityKeys.keys.length > 0
+                            text: qsTr("Manage")
+                            onClicked: keysDialog.open()
+                        }
+
+                        UI.Button {
+                            text: qsTr("Add")
+                            enabled: SecurityKeys.busy === ""
+                            onClicked: keyDialog.open()
+                        }
                     }
                 }
             }
@@ -479,19 +492,141 @@ PageScroll {
         ]
     }
 
-    // pam_u2f isn't part of Wild OS yet, so there is nothing to add a key
-    // to; the row is here so the page reads as the design does.
+    Connections {
+        target: SecurityKeys
+        function onDone(what, name) {
+            keyDialog.close();
+            if (what === "added") {
+                notice.show(qsTr("Security key added"),
+                            qsTr("To sign in with %1, plug it in, leave the password empty, press Enter and touch the key. It also gets past USB protection on any port.").arg(name), false);
+            } else {
+                notice.show(qsTr("Security key removed"), qsTr("%1 no longer signs you in.").arg(name), false);
+                if (SecurityKeys.keys.length === 0) {
+                    keysDialog.close();
+                }
+            }
+        }
+        function onFailed(reason) {
+            if (keyDialog.visible) {
+                keyDialog.error = reason;
+            } else if (reason.length > 0) {
+                notice.show(qsTr("The security key was not removed"), reason, true);
+            }
+        }
+    }
+
+    // Adding a key: plug it in, approve with the password, touch it.
+    // settings-security-keys does the work as root, and only for you.
     UI.Dialog {
         id: keyDialog
 
-        title: qsTr("Security keys aren't ready yet")
-        text: qsTr("Wild OS can't sign in with a USB or NFC security key yet. Your password, and your fingerprint if you set one up, keep working as they do now.")
+        property string error
 
+        title: qsTr("Add a security key")
+        text: SecurityKeys.busy === "add"
+            ? qsTr("Touch your security key now. It blinks while it waits.")
+            : SecurityKeys.plugged
+                ? qsTr("Your key is plugged in. Select Add, approve with your password, then touch the key when it blinks.")
+                : qsTr("Plug your security key into any USB port. A YubiKey or any FIDO2 key works.")
+        onAboutToShow: {
+            error = "";
+            SecurityKeys.watch(true);
+        }
+        onClosed: {
+            SecurityKeys.watch(false);
+            SecurityKeys.cancel();
+        }
+
+        UI.Label {
+            Layout.fillWidth: true
+            visible: keyDialog.error.length > 0
+            text: keyDialog.error
+            size: 13
+            color: UI.Style.danger
+            wrapMode: Text.Wrap
+        }
+
+        UI.Label {
+            Layout.fillWidth: true
+            text: qsTr("Your password, PIN and fingerprint keep working. A key that is lost can be removed here.")
+            size: 13
+            color: UI.Style.inkMuted
+            wrapMode: Text.Wrap
+        }
+
+        primaryLast: true
         buttons: [
             UI.Button {
-                text: qsTr("OK")
-                kind: "primary"
+                text: qsTr("Cancel")
                 onClicked: keyDialog.close()
+            },
+            UI.Button {
+                text: qsTr("Add")
+                kind: "primary"
+                busy: SecurityKeys.busy === "add"
+                enabled: SecurityKeys.plugged && SecurityKeys.busy === ""
+                onClicked: {
+                    keyDialog.error = "";
+                    SecurityKeys.add();
+                }
+            }
+        ]
+    }
+
+    UI.Dialog {
+        id: keysDialog
+
+        title: qsTr("Your security keys")
+        text: qsTr("Each one signs you in on its own. Remove any you no longer have; your password always works.")
+
+        Repeater {
+            model: SecurityKeys.keys
+
+            RowLayout {
+                required property var modelData
+
+                Layout.fillWidth: true
+                spacing: 12
+
+                PathIcon {
+                    name: "security-key"
+                    size: 20
+                }
+
+                ColumnLayout {
+                    Layout.fillWidth: true
+                    spacing: 0
+
+                    UI.Label {
+                        Layout.fillWidth: true
+                        text: modelData.name
+                        size: 14
+                    }
+
+                    UI.Label {
+                        Layout.fillWidth: true
+                        text: qsTr("Added %1").arg(new Date(modelData.added).toLocaleDateString(Qt.locale(), Locale.ShortFormat))
+                        size: 12
+                        color: UI.Style.inkMuted
+                    }
+                }
+
+                UI.Button {
+                    text: qsTr("Remove")
+                    busy: SecurityKeys.busy === modelData.id
+                    enabled: SecurityKeys.busy === ""
+                    Accessible.name: qsTr("Remove %1").arg(modelData.name)
+                    onClicked: SecurityKeys.remove(modelData.id)
+                }
+            }
+        }
+
+        primaryLast: true
+        buttons: [
+            UI.Button {
+                text: qsTr("Close")
+                kind: "primary"
+                onClicked: keysDialog.close()
             }
         ]
     }

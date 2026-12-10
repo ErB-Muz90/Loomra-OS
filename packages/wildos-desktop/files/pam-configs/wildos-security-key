@@ -1,0 +1,8 @@
+Name: Security keys for the sign-in screen, sudo and administrator prompts (Wild OS)
+Default: yes
+Priority: 395
+Auth-Type: Primary
+Auth:
+	[success=ok default=2]	pam_exec.so quiet seteuid expose_authtok /usr/libexec/wildos/security-key-turn
+	[success=ok default=die]	pam_u2f.so authfile=/etc/wildos/security-keys/u2f_keys origin=pam://wildos appid=pam://wildos cue
+	[success=end default=ignore]	pam_faillock.so authsucc
