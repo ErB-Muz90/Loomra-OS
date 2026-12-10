@@ -14,7 +14,7 @@ const QString groupName = QStringLiteral("Gestures");
 const QHash<QString, QString> defaults = {
     {QStringLiteral("ThreeUp"), QStringLiteral("taskview")},
     {QStringLiteral("ThreeDown"), QStringLiteral("desktop")},
-    {QStringLiteral("ThreeSideways"), QStringLiteral("desktops")},
+    {QStringLiteral("ThreeSideways"), QStringLiteral("switchapps")},
     {QStringLiteral("FourUp"), QStringLiteral("taskview")},
     {QStringLiteral("FourDown"), QStringLiteral("desktop")},
     {QStringLiteral("FourSideways"), QStringLiteral("desktops")},

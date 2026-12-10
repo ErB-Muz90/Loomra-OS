@@ -9,6 +9,9 @@ find_package(PkgConfig REQUIRED)
 pkg_check_modules(Libinput REQUIRED IMPORTED_TARGET libinput>=1.27)
 
 add_library(wildos_gestures MODULE gestures.cpp gestures.h)
+# KWin does not install its window switcher's headers; the ones in
+# kwin-6.3.6 come from the release the package is built against.
+target_include_directories(wildos_gestures PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/kwin-6.3.6)
 set_target_properties(wildos_gestures PROPERTIES AUTOMOC ON PREFIX "")
 # The factory macro declares the Q_OBJECT plugin class, so moc has to see it.
 set_property(TARGET wildos_gestures APPEND PROPERTY AUTOMOC_MACRO_NAMES KWIN_EFFECT_FACTORY)

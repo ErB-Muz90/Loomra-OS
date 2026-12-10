@@ -35,6 +35,7 @@ PageScroll {
     // Sideways swipes move between things, so they get the actions that
     // go somewhere and back.
     readonly property var sidewaysActions: [
+        { value: "switchapps", text: qsTr("Switch apps") },
         { value: "desktops", text: qsTr("Switch desktops") },
         { value: "history", text: qsTr("Back and forward") },
         { value: "nothing", text: qsTr("Nothing") },

@@ -31,7 +31,7 @@ class Window;
 namespace WildOS
 {
 
-// Touchpad gestures as on a Mac, read from wildosrc [Gestures], which
+// Touchpad gestures as on Windows 11, read from wildosrc [Gestures], which
 // Settings > Bluetooth and devices > Touchpad > Gestures writes.
 //
 // The effect sits in KWin's input chain just ahead of its global shortcuts,
@@ -64,6 +64,7 @@ public:
         TaskView,
         ShowDesktop,
         SwitchDesktops,
+        SwitchApps,
         AppGrid,
         Notifications,
         BackForward,
@@ -98,6 +99,7 @@ private:
         HideWindows,
         ShowWindows,
         SlideDesktops,
+        SwitchApps,
         AtEnd,
     };
 
@@ -136,6 +138,8 @@ private:
     void finishAnimation();
     void clearTransform();
 
+    bool startSwitchingApps();
+    void stepApps(qreal travel);
     void slideDesktops(qreal offset);
     void endSlide(bool commit, qreal offset);
     void callShell(const QString &method);
@@ -157,6 +161,9 @@ private:
     bool m_pinching = false;
     qreal m_amount = 0;
     QList<Sample> m_samples;
+    // Switching apps: how many places the switcher has moved, right being
+    // forwards.
+    int m_appSteps = 0;
 
     // Show desktop: the windows it minimised, bottom of the stack first,
     // and the one that was in use.

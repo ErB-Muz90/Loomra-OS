@@ -11,6 +11,7 @@
 // KWin release, for the one accessor that hands over the libinput device;
 // the package depends on exactly the libkwin6 it was built against.
 #include "kwin-6.3.6/backends/libinput/device.h"
+#include "kwin-6.3.6/tabbox/tabbox.h"
 
 #include <core/output.h>
 #include <effect/effecthandler.h>
@@ -63,6 +64,8 @@ constexpr auto flickWindow = 60ms;
 // Fingers must move this far before a swipe's direction is read, so a
 // slightly crooked start does not pick the wrong one.
 constexpr qreal decideDistance = 12.0;
+// Switching apps moves the switcher one app along every 10 mm or so.
+constexpr qreal appStepDistance = 95.0;
 
 GesturesEffect::Action parseAction(const QString &value, GesturesEffect::Action fallback)
 {
@@ -72,6 +75,7 @@ GesturesEffect::Action parseAction(const QString &value, GesturesEffect::Action 
         {QStringLiteral("taskview"), Action::TaskView},
         {QStringLiteral("desktop"), Action::ShowDesktop},
         {QStringLiteral("desktops"), Action::SwitchDesktops},
+        {QStringLiteral("switchapps"), Action::SwitchApps},
         {QStringLiteral("appgrid"), Action::AppGrid},
         {QStringLiteral("notifications"), Action::Notifications},
         {QStringLiteral("history"), Action::BackForward},
@@ -154,11 +158,14 @@ void GesturesEffect::loadConfig()
         const QString key = QStringLiteral("%1%2").arg(fingers == 3 ? QStringLiteral("Three") : QStringLiteral("Four"), QLatin1String(direction));
         return parseAction(group.readEntry(key.toUtf8().constData(), QString()), carried);
     };
+    // As Windows 11 sets a touchpad up: three fingers sideways switch apps
+    // and four switch desktops; up is Task view and down the desktop for
+    // both.
     for (int fingers : {3, 4}) {
         m_actions[fingers] = {
             {Gesture::SwipeUp, read("Up", fingers, Action::TaskView)},
             {Gesture::SwipeDown, read("Down", fingers, Action::ShowDesktop)},
-            {Gesture::SwipeSideways, read("Sideways", fingers, Action::SwitchDesktops)},
+            {Gesture::SwipeSideways, read("Sideways", fingers, fingers == 3 ? Action::SwitchApps : Action::SwitchDesktops)},
         };
     }
     const bool drag = group.readEntry("ThreeFingerDrag", false);
@@ -392,6 +399,11 @@ void GesturesEffect::decide(Gesture gesture)
             m_mode = Mode::SlideDesktops;
         }
         break;
+    case Action::SwitchApps:
+        if (gesture == Gesture::SwipeSideways && startSwitchingApps()) {
+            m_mode = Mode::SwitchApps;
+        }
+        break;
     case Action::BackForward:
         if (gesture == Gesture::SwipeSideways) {
             m_mode = Mode::AtEnd;
@@ -447,6 +459,9 @@ void GesturesEffect::update(qreal amount, std::chrono::microseconds time)
         break;
     case Mode::SlideDesktops:
         slideDesktops(progress);
+        break;
+    case Mode::SwitchApps:
+        stepApps(m_delta.x());
         break;
     case Mode::Ignore:
     case Mode::AtEnd:
@@ -521,6 +536,12 @@ void GesturesEffect::end(bool cancelled, std::chrono::microseconds time)
     case Mode::SlideDesktops:
         endSlide(commit, progress);
         break;
+    case Mode::SwitchApps:
+        // Lifting the fingers picks the app, as letting go of Alt does.
+        if (KWin::TabBox::TabBox *tabbox = KWin::workspace()->tabbox(); tabbox && tabbox->isGrabbed()) {
+            cancelled ? tabbox->close(true) : tabbox->accept();
+        }
+        break;
     case Mode::AtEnd:
         if (!commit) {
             break;
@@ -539,6 +560,45 @@ void GesturesEffect::end(bool cancelled, std::chrono::microseconds time)
     }
     m_mode = Mode::Ignore;
     m_samples.clear();
+}
+
+// Switch apps, as three fingers sideways do on Windows 11: the Alt+Tab
+// switcher opens on the first movement with the next app already picked,
+// moves one app along for every step the fingers go on, and back as they
+// return. It is KWin's own switcher, opened as a screen edge opens it, so
+// it stays up without Alt held and lifting the fingers accepts it.
+bool GesturesEffect::startSwitchingApps()
+{
+    KWin::TabBox::TabBox *tabbox = KWin::workspace()->tabbox();
+    if (!tabbox || tabbox->isGrabbed() || tabbox->isDisplayed()) {
+        return false;
+    }
+    if (!tabbox->toggle(KWin::ElectricNone)) {
+        return false;
+    }
+    m_appSteps = 0;
+    return true;
+}
+
+void GesturesEffect::stepApps(qreal travel)
+{
+    KWin::TabBox::TabBox *tabbox = KWin::workspace()->tabbox();
+    if (!tabbox || !tabbox->isGrabbed()) {
+        return;
+    }
+    // Right picks the next app and left the one before; the first app
+    // along is picked as soon as the fingers set off either way.
+    const qreal along = std::abs(travel);
+    const int steps = along < decideDistance ? 0 : 1 + int((along - decideDistance) / appStepDistance);
+    const int target = travel < 0 ? -steps : steps;
+    while (m_appSteps < target) {
+        tabbox->nextPrev(true);
+        ++m_appSteps;
+    }
+    while (m_appSteps > target) {
+        tabbox->nextPrev(false);
+        --m_appSteps;
+    }
 }
 
 // Show desktop, as Windows does it: every window goes into the taskbar, and
