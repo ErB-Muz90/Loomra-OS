@@ -2,6 +2,8 @@ wildos-proton (0.1.5) trixie; urgency=medium
 
   * Game mode's helper, which watches for a Steam game all session, uses a
     fraction of the memory it did.
+  * The PC no longer stays on Performance after a game when the power
+    service is slow to answer.
 
  -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 18:00:00 +0000
 

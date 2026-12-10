@@ -27,16 +27,20 @@
 
 use std::ffi::OsStr;
 use std::fs;
+use std::os::fd::RawFd;
 use std::os::unix::ffi::OsStrExt;
 use std::os::unix::fs::MetadataExt;
 use std::path::PathBuf;
 use std::time::{Duration, Instant};
 
 use dbus::arg::PropMap;
-use dbus::blocking::Connection;
+use dbus::channel::{BusType, Channel};
+use dbus::message::MessageType;
+use dbus::Message;
 
 const POLL: Duration = Duration::from_secs(3);
 const TIMEOUT: Duration = Duration::from_millis(5000);
+const HOLD_TIMEOUT: Duration = Duration::from_secs(60);
 const PPD: (&str, &str) = ("org.freedesktop.UPower.PowerProfiles", "/org/freedesktop/UPower/PowerProfiles");
 const NOTIFY: (&str, &str) = ("org.freedesktop.Notifications", "/org/freedesktop/Notifications");
 
@@ -116,12 +120,30 @@ fn quiet_while_gaming() -> bool {
     true
 }
 
+/// A HoldProfile call whose reply hasn't come yet: its serial and when to
+/// stop waiting for it.
+struct Pending {
+    serial: u32,
+    until: Instant,
+}
+
+enum Wake {
+    Check,
+    Stop,
+}
+
 struct GameMode {
-    system: Connection,
-    session: Connection,
+    system: Channel,
+    session: Channel,
     app: Option<String>,
     profile: Option<u32>,
+    hold: Option<Pending>,
     quiet: Option<u32>,
+}
+
+fn call(bus: &Channel, target: (&str, &str), method: &str, args: impl FnOnce(Message) -> Message) -> Result<Message, dbus::Error> {
+    let msg = Message::new_method_call(target.0, target.1, target.0, method).expect("valid D-Bus names");
+    bus.send_with_reply_and_block(args(msg), TIMEOUT)
 }
 
 impl GameMode {
@@ -130,16 +152,40 @@ impl GameMode {
             return;
         }
         self.app = Some(app.to_owned());
-        let reason = format!("Steam game {app}");
-        // No power-profiles-daemon, or no Performance profile on this PC,
-        // leaves the profile alone.
-        self.profile = self
-            .system
-            .with_proxy(PPD.0, PPD.1, TIMEOUT)
-            .method_call(PPD.0, "HoldProfile", ("performance", reason.as_str(), "org.wildos.proton"))
-            .ok()
-            .map(|(cookie,): (u32,)| cookie);
+        // power-profiles-daemon can take many seconds to answer while it
+        // switches profile, so the reply is waited for alongside the checks
+        // instead of given up on: a hold it grants after a caller stops
+        // listening would never be let go. A call still out covers this game.
+        if self.hold.is_none() {
+            let reason = format!("Steam game {app}");
+            let msg = Message::new_method_call(PPD.0, PPD.1, PPD.0, "HoldProfile")
+                .expect("valid D-Bus names")
+                .append3("performance", reason, "org.wildos.proton");
+            if let Ok(serial) = self.system.send(msg) {
+                self.hold = Some(Pending { serial, until: Instant::now() + HOLD_TIMEOUT });
+            }
+        }
         let _ = fs::write(marker(), format!("{app}\n"));
+    }
+
+    /// The answer to HoldProfile. With no power-profiles-daemon, or no
+    /// Performance profile on this PC, the profile is left alone. A hold
+    /// granted once the game has closed, or while stopping, goes straight back.
+    fn held(&mut self, reply: Message) {
+        self.hold = None;
+        if reply.msg_type() != MessageType::MethodReturn {
+            return;
+        }
+        let Ok(cookie) = reply.read1::<u32>() else { return };
+        if self.app.is_some() && self.profile.is_none() {
+            self.profile = Some(cookie);
+        } else {
+            self.release(cookie);
+        }
+    }
+
+    fn release(&self, cookie: u32) {
+        let _ = call(&self.system, PPD, "ReleaseProfile", |m| m.append1(cookie));
     }
 
     fn drop(&mut self) {
@@ -147,7 +193,7 @@ impl GameMode {
             return;
         }
         if let Some(cookie) = self.profile.take() {
-            let _: Result<(), _> = self.system.with_proxy(PPD.0, PPD.1, TIMEOUT).method_call(PPD.0, "ReleaseProfile", (cookie,));
+            self.release(cookie);
         }
         self.unhush();
         let _ = fs::remove_file(marker());
@@ -158,17 +204,15 @@ impl GameMode {
         if self.quiet.is_some() {
             return;
         }
-        self.quiet = self
-            .session
-            .with_proxy(NOTIFY.0, NOTIFY.1, TIMEOUT)
-            .method_call(NOTIFY.0, "Inhibit", ("steam", format!("Steam game {app}"), PropMap::new()))
+        let reason = format!("Steam game {app}");
+        self.quiet = call(&self.session, NOTIFY, "Inhibit", |m| m.append3("steam", reason, PropMap::new()))
             .ok()
-            .map(|(cookie,): (u32,)| cookie);
+            .and_then(|reply| reply.read1::<u32>().ok());
     }
 
     fn unhush(&mut self) {
         if let Some(cookie) = self.quiet.take() {
-            let _: Result<(), _> = self.session.with_proxy(NOTIFY.0, NOTIFY.1, TIMEOUT).method_call(NOTIFY.0, "UnInhibit", (cookie,));
+            let _ = call(&self.session, NOTIFY, "UnInhibit", |m| m.append1(cookie));
         }
     }
 
@@ -186,60 +230,96 @@ impl GameMode {
         }
     }
 
-    /// Whether both buses are still there. Nothing is listened for, but
+    /// Reads what the system bus has sent, taking in the HoldProfile reply if
+    /// it is there; false once the bus is gone.
+    fn read_system(&mut self) -> bool {
+        let alive = self.system.read_write(Some(Duration::ZERO)).is_ok();
+        while let Some(msg) = self.system.pop_message() {
+            if self.hold.as_ref().is_some_and(|p| msg.get_reply_serial() == Some(p.serial)) {
+                self.held(msg);
+            }
+        }
+        if self.hold.as_ref().is_some_and(|p| Instant::now() >= p.until) {
+            self.hold = None;
+        }
+        alive && self.system.is_connected()
+    }
+
+    /// Whether both buses are still there. Nothing else is listened for, but
     /// whatever a bus sends is read off so it doesn't pile up in memory.
-    fn connected(&self) -> bool {
-        [&self.system, &self.session].iter().all(|conn| {
-            let channel = conn.channel();
-            let alive = channel.read_write(Some(Duration::ZERO)).is_ok() && channel.is_connected();
-            while channel.pop_message().is_some() {}
-            alive
-        })
+    fn connected(&mut self) -> bool {
+        let system = self.read_system();
+        let session = self.session.read_write(Some(Duration::ZERO)).is_ok() && self.session.is_connected();
+        while self.session.pop_message().is_some() {}
+        system && session
+    }
+
+    /// Waits until `until`, or until SIGTERM or SIGINT (`signals`, a
+    /// signalfd) or the system bus going away asks to stop, taking in a
+    /// HoldProfile reply whenever it comes. With no `signals`, waits only
+    /// for a reply still out.
+    fn wait(&mut self, signals: Option<RawFd>, until: Instant) -> Wake {
+        let bus = self.system.watch().fd;
+        loop {
+            if !self.read_system() {
+                return Wake::Stop;
+            }
+            let now = Instant::now();
+            let end = match (signals, &self.hold) {
+                (Some(_), _) => until,
+                (None, Some(p)) => p.until,
+                (None, None) => return Wake::Check,
+            };
+            if now >= end {
+                return Wake::Check;
+            }
+            let end = self.hold.as_ref().map_or(end, |p| end.min(p.until));
+            let left = (end.saturating_duration_since(now).as_nanos().div_ceil(1_000_000)).clamp(1, i32::MAX as u128) as i32;
+            let mut fds = [
+                libc::pollfd { fd: bus, events: libc::POLLIN, revents: 0 },
+                libc::pollfd { fd: signals.unwrap_or(-1), events: libc::POLLIN, revents: 0 },
+            ];
+            unsafe { libc::poll(fds.as_mut_ptr(), fds.len() as libc::nfds_t, left) };
+            if fds[1].revents & libc::POLLIN != 0 {
+                let mut info = [0u8; std::mem::size_of::<libc::signalfd_siginfo>()];
+                unsafe { libc::read(fds[1].fd, info.as_mut_ptr().cast(), info.len()) };
+                return Wake::Stop;
+            }
+        }
     }
 }
 
-fn connect(bus: fn() -> Result<Connection, dbus::Error>) -> Connection {
-    bus().unwrap_or_else(|e| {
-        eprintln!("wildos-game-performance: {}", e.message().unwrap_or("could not connect to D-Bus"));
-        std::process::exit(1);
-    })
-}
-
-/// Waits until `deadline` unless SIGTERM or SIGINT comes first; true if one
-/// did. The signals are blocked and taken here, so a stop always runs the
-/// release below rather than killing the process mid-call.
-fn stopped_before(signals: &libc::sigset_t, deadline: Instant) -> bool {
-    loop {
-        let left = deadline.saturating_duration_since(Instant::now());
-        if left.is_zero() {
-            return false;
+fn connect(bus: BusType) -> Channel {
+    match Channel::get_private(bus) {
+        Ok(mut channel) => {
+            channel.set_watch_enabled(true);
+            channel
         }
-        let ts = libc::timespec { tv_sec: left.as_secs() as libc::time_t, tv_nsec: left.subsec_nanos() as libc::c_long };
-        let got = unsafe { libc::sigtimedwait(signals, std::ptr::null_mut(), &ts) };
-        if got == libc::SIGTERM || got == libc::SIGINT {
-            return true;
-        }
-        if got < 0 && std::io::Error::last_os_error().raw_os_error() == Some(libc::EAGAIN) {
-            return false;
+        Err(e) => {
+            eprintln!("wildos-game-performance: {}", e.message().unwrap_or("could not connect to D-Bus"));
+            std::process::exit(1);
         }
     }
 }
 
 fn main() {
+    // Blocked and read from a signalfd, so a stop always runs the release
+    // below rather than killing the process mid-call.
     let signals = unsafe {
         let mut set: libc::sigset_t = std::mem::zeroed();
         libc::sigemptyset(&mut set);
         libc::sigaddset(&mut set, libc::SIGTERM);
         libc::sigaddset(&mut set, libc::SIGINT);
         libc::sigprocmask(libc::SIG_BLOCK, &set, std::ptr::null_mut());
-        set
+        libc::signalfd(-1, &set, libc::SFD_CLOEXEC)
     };
 
     let mut hold = GameMode {
-        system: connect(Connection::new_system),
-        session: connect(Connection::new_session),
+        system: connect(BusType::System),
+        session: connect(BusType::Session),
         app: None,
         profile: None,
+        hold: None,
         quiet: None,
     };
     // A marker left by a crash would keep the shell quiet with no game open.
@@ -257,9 +337,12 @@ fn main() {
         if next < now {
             next = now + POLL;
         }
-        if stopped_before(&signals, next) {
+        if let Wake::Stop = hold.wait(Some(signals), next) {
             break;
         }
     }
     hold.drop();
+    // A hold granted after this point would outlive the game, so a reply
+    // still out is waited for and handed back.
+    hold.wait(None, Instant::now());
 }
