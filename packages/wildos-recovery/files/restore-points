@@ -21,7 +21,7 @@ world-readable for Settings.
     restore-points apply-pending             ext4, from the initramfs
     restore-points restore ID --target DIR [--top DIR] [--boot DIR]
                                              from start-up recovery
-    restore-points prune
+    restore-points prune [--when-due]       measure only if not done today
     restore-points measure
     restore-points limits COUNT GB on|off
     restore-points boot                      once per start-up
@@ -701,8 +701,45 @@ def btrfs_exclusive(paths):
     return res
 
 
+# Measuring opens every file in every restore point, so after an update it
+# runs at most this often, unless the points are near their size limit.
+MEASURE_EVERY = 20 * 3600
+
+
+def measured_recently(store):
+    try:
+        return now() - os.path.getmtime(os.path.join(store.dir, "measured")) < MEASURE_EVERY
+    except OSError:
+        return False
+
+
+def forget_walked_files():
+    """The kernel keeps the details of every file measuring opened, about
+    130,000 of them, until memory runs short: 150 to 200 MB shown as in use,
+    part of it security labels it cannot free. Dropping them costs nothing
+    the system was using; files in use stay cached."""
+    try:
+        with open("/proc/sys/vm/drop_caches", "w") as f:
+            f.write("2")
+    except OSError:
+        pass
+
+
 def measure(store):
     """Record each point's cost, in bytes, and return the total."""
+    try:
+        return measure_points(store)
+    finally:
+        forget_walked_files()
+        try:
+            os.makedirs(store.dir, exist_ok=True)
+            with open(os.path.join(store.dir, "measured"), "w"):
+                pass
+        except OSError:
+            pass
+
+
+def measure_points(store):
     pts = store.points()
     total = 0
     if store.fs == "btrfs":
@@ -1205,11 +1242,11 @@ def apt_post():
 
 
 def spawn_prune():
-    """Measure and prune in the background, at idle priority."""
+    """Prune in the background, at idle priority, measuring when due."""
     if not os.path.isdir("/run/systemd/system"):
         return
     subprocess.Popen(["systemd-run", "--no-block", "--collect", "--unit", f"wildos-restore-points-prune-{now()}",
-                      "-p", "Nice=19", "-p", "IOSchedulingClass=idle", os.path.abspath(sys.argv[0]), "prune"],
+                      "-p", "Nice=19", "-p", "IOSchedulingClass=idle", os.path.abspath(sys.argv[0]), "prune", "--when-due"],
                      stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
 
@@ -1312,7 +1349,7 @@ def main(argv):
         return 0
 
     if cmd == "prune":
-        measure_and_prune()
+        measure_and_prune(when_due=flag("--when-due"))
         return 0
 
     if cmd == "measure":
@@ -1353,10 +1390,15 @@ def main(argv):
     return 2
 
 
-def measure_and_prune():
+def measure_and_prune(when_due=False):
     store = Store()
     with Lock():
-        prune(store, measured=True)
+        measured = True
+        if when_due and measured_recently(store):
+            limit = int(store.config()["max_gb"]) << 30
+            used = sum(p.get("bytes") or 0 for p in store.points())
+            measured = used >= limit * 0.8
+        prune(store, measured=measured)
     # The start-up menu lists each Btrfs restore point to start it from.
     if store.fs == "btrfs" and os.path.exists("/boot/grub/grub.cfg"):
         run(["update-grub"], check=False, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
