@@ -48,8 +48,20 @@ def state(domain):
     return s
 
 
+# Called after this process starts or resumes a domain, so winmoded can
+# start following libvirt again: while Windows is off it lets libvirt's
+# daemon exit instead of keeping a connection open.
+started = []
+
+
+def _started():
+    for hook in started:
+        hook()
+
+
 def start(domain):
     run("start", domain, timeout=180)
+    _started()
 
 
 def suspend(domain):
@@ -58,6 +70,7 @@ def suspend(domain):
 
 def resume(domain):
     run("resume", domain, timeout=30)
+    _started()
 
 
 def managedsave(domain):

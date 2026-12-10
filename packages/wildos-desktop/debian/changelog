@@ -1,3 +1,11 @@
+wildos-desktop (0.1.61) trixie; urgency=medium
+
+  * Wild OS's own apps, the taskbar and the edge widgets use less graphics
+    memory, about 28 MB on a 4K screen and more with apps open, with no
+    change to how anything looks.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 12:00:00 +0000
+
 wildos-desktop (0.1.60) trixie; urgency=medium
 
   * Bluetooth mice, keyboards, trackpads and game pads show their battery

@@ -390,6 +390,7 @@ class Service:
         }, authorize=self.authorize)
         self.power = hostinfo.Power(bus, self.host_changed)
         self.pressure = hostinfo.PressureWatch(self.host_changed)
+        virsh.started.append(self.libvirt_started)
         self.watch_libvirt()
         if virsh.state(self.domain) != "":
             ok, why = firewall.apply(self.cfg, self.state.get("file_sharing", False))
@@ -619,6 +620,31 @@ class Service:
         there was no virsh to watch."""
         GLib.idle_add(lambda: (self.events is None and self.watch_libvirt(), False)[1])
 
+    def following_wanted(self, st):
+        """Whether libvirt needs watching. While Windows is shut off or saved
+        to disk, and not being set up, only Wild OS starts it again, through
+        virsh.start (which says so), so the event stream's virsh process and
+        the two virsh runs every 30 s are left out until then."""
+        if st not in ("shut off", "saved"):
+            return True
+        return bool(self.setup.rec.get("running") or (self.setup.thread and self.setup.thread.is_alive()))
+
+    def follow_libvirt(self, st):
+        if self.following_wanted(st):
+            if self.events is None:
+                self.watch_libvirt()
+        elif self.events is not None:
+            events, self.events = self.events, None
+            events.terminate()
+            try:
+                events.wait(5)
+            except subprocess.TimeoutExpired:
+                events.kill()
+
+    def libvirt_started(self):
+        """From virsh.start or virsh.resume, on any thread."""
+        GLib.idle_add(lambda: (self.refresh(), False)[1])
+
     # What libvirt and logind say.
     def watch_libvirt(self):
         """virsh event streams lifecycle events, so state changes arrive as
@@ -632,6 +658,7 @@ class Service:
             self.events = None
             return
         os.set_blocking(self.events.stdout.fileno(), False)
+        proc = self.events
 
         def readable(fd, cond):
             try:
@@ -639,7 +666,10 @@ class Service:
             except BlockingIOError:
                 return True
             if not data:
-                GLib.timeout_add_seconds(5, lambda: (self.watch_libvirt(), False)[1])
+                # Unless follow_libvirt ended it on purpose.
+                if self.events is proc:
+                    self.events = None
+                    GLib.timeout_add_seconds(5, lambda: (self.events is None and self.watch_libvirt(), False)[1])
                 return False
             self.refresh()
             return True
@@ -669,7 +699,10 @@ class Service:
         the window list, read afresh in case an update was lost (the guest
         drops what it cannot send while the channel reconnects)."""
         self.host_changed()
-        st = virsh.state(self.domain)
+        if self.events is None and not self.following_wanted(self.life.vm_state):
+            st = self.life.vm_state
+        else:
+            st = virsh.state(self.domain)
         self.watch_office(st)
         try:
             self.watch_graphics()
@@ -983,6 +1016,7 @@ class Service:
             if st != "paused":
                 self.set_windows({})
         self.schedule_idle()
+        self.follow_libvirt(st)
         if st != prev:
             self.usb.vm_changed(st)
             self.changed()
@@ -1249,7 +1283,7 @@ class Service:
         def work():
             st = virsh.state(self.domain)
             if st == "paused":
-                virsh.run("resume", self.domain)
+                virsh.resume(self.domain)
             elif st == "saved":
                 # Loaded back first, so Windows shuts down properly rather
                 # than losing the save as a power cut would.
