@@ -4,6 +4,8 @@ wildos-link (0.1.5) trixie; urgency=medium
     network, confirm the same six-digit code. Shared clipboard with a
     "Copied on" notice, files between linked devices, and files from
     unlinked PCs nearby after you accept.
+  * Mirrored folders: a folder stays the same on your linked PCs, device
+    to device on Home networks, with both copies kept when both change.
 
  -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 17:35:20 +0000
 

@@ -341,7 +341,13 @@ PageScroll {
                     minHeight: 60
                     chevron: true
                     title: qsTr("Mirrored folders")
-                    description: qsTr("Folders kept the same on both PCs")
+                    // The folders shared with this PC, by name.
+                    description: {
+                        const names = MirroredFolders.folders.length >= 0 && page.selected
+                            ? MirroredFolders.foldersWith(page.selected.id) : [];
+                        return names.length > 0 ? names.join(", ") : qsTr("Folders kept the same on both PCs");
+                    }
+                    Component.onCompleted: if (Pages.exists("mirroredfolders")) MirroredFolders.refresh()
                     onClicked: {
                         Navigator.request = "device:" + page.selected.id;
                         Navigator.open("mirroredfolders");

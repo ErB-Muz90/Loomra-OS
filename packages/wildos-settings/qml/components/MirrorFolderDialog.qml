@@ -39,13 +39,17 @@ UI.Dialog {
     }
     readonly property bool ready: (editing || (folderPath.length > 0 && folderProblem.length === 0)) && chosenIds.length > 0
 
-    function openNew() {
+    // deviceId: the device whose page it was opened from, switched on.
+    function openNew(deviceId) {
         editing = null;
         folderUrl = "";
         const pick = {};
         // With one linked PC there is nothing to choose.
         if (MirroredFolders.devices.length === 1) {
             pick[MirroredFolders.devices[0].id] = true;
+        }
+        if (deviceId && MirroredFolders.devices.some(d => d.id === deviceId)) {
+            pick[deviceId] = true;
         }
         chosen = pick;
         mode = "both";

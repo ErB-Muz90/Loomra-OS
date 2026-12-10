@@ -12,7 +12,13 @@ import WildOS.UI as UI
 PageScroll {
     id: page
 
-    readonly property var folders: MirroredFolders.folders
+    // Opened from one linked device's page: its folders only, and it is
+    // already switched on in Add.
+    property string deviceId
+    readonly property var device: deviceId.length > 0 ? MirroredFolders.devices.find(d => d.id === deviceId) || null : null
+    readonly property var folders: deviceId.length > 0
+        ? MirroredFolders.folders.filter(f => (f.devices || []).some(d => d.id === deviceId))
+        : MirroredFolders.folders
     readonly property bool canMirror: MirroredFolders.devices.length > 0
 
     function withText(folder) {
@@ -74,7 +80,13 @@ PageScroll {
         folderMenu.popup(button, 0, button.height + 4);
     }
 
-    Component.onCompleted: MirroredFolders.refresh()
+    Component.onCompleted: {
+        if (Navigator.request.startsWith("device:")) {
+            deviceId = Navigator.request.substring(7);
+            Navigator.request = "";
+        }
+        MirroredFolders.refresh();
+    }
 
     Connections {
         target: MirroredFolders
@@ -94,6 +106,25 @@ PageScroll {
         color: UI.Style.inkMuted
         wrapMode: Text.Wrap
         elide: Text.ElideNone
+    }
+
+    RowLayout {
+        Layout.fillWidth: true
+        visible: page.deviceId.length > 0
+        spacing: 12
+
+        UI.Label {
+            Layout.fillWidth: true
+            text: page.device ? qsTr("Folders mirrored with %1").arg(page.device.name) : qsTr("Folders mirrored with this device")
+            color: UI.Style.inkMuted
+            elide: Text.ElideRight
+        }
+
+        UI.Button {
+            kind: "text"
+            text: qsTr("Show all")
+            onClicked: page.deviceId = ""
+        }
     }
 
     UI.Card {
@@ -189,7 +220,7 @@ PageScroll {
             kind: "primary"
             text: qsTr("Add a mirrored folder")
             enabled: page.canMirror
-            onClicked: addDialog.openNew()
+            onClicked: addDialog.openNew(page.deviceId)
         }
     }
 
