@@ -912,6 +912,21 @@
         </message>
     </context>
     <context>
+        <name>RewindCli</name>
+        <message>
+            <source>There is already something called %1 there.</source>
+            <translation>May bagay na nang nagngangalang %1 doon.</translation>
+        </message>
+        <message>
+            <source>Couldn't write to %1.</source>
+            <translation>Hindi makasulat sa %1.</translation>
+        </message>
+        <message>
+            <source>%1 isn't in that backup.</source>
+            <translation>Wala ang %1 sa backup na iyon.</translation>
+        </message>
+    </context>
+    <context>
         <name>Runner</name>
         <message>
             <source>The backup drive isn't plugged in.</source>
@@ -1239,6 +1254,14 @@
         <message>
             <source>Settings</source>
             <translation>Mga Setting</translation>
+        </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Isara ang navigation</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Buksan ang navigation</translation>
         </message>
     </context>
     <context>

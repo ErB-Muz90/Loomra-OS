@@ -242,13 +242,6 @@
         </message>
     </context>
     <context>
-        <name>AppTile</name>
-        <message>
-            <source>Folder %1</source>
-            <translation>கோப்புறை %1</translation>
-        </message>
-    </context>
-    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -747,9 +740,6 @@
         </message>
     </context>
     <context>
-        <name>EncryptedChip</name>
-    </context>
-    <context>
         <name>Flyout</name>
         <message>
             <source>Or drag a window to a screen edge.</source>
@@ -1097,12 +1087,61 @@
             <source>More keyboard settings</source>
             <translation>மேலும் விசைப்பலகை அமைப்புகள்</translation>
         </message>
-    </context>
-    <context>
-        <name>FolderView</name>
         <message>
-            <source>Folder name</source>
-            <translation>கோப்புறை பெயர்</translation>
+            <source>just now</source>
+            <translation>இப்போதுதான்</translation>
+        </message>
+        <message>
+            <source>1 min ago</source>
+            <translation>1 நிமி. முன்</translation>
+        </message>
+        <message>
+            <source>%1 min ago</source>
+            <translation>%1 நிமி. முன்</translation>
+        </message>
+        <message>
+            <source>1 hr ago</source>
+            <translation>1 மணி. முன்</translation>
+        </message>
+        <message>
+            <source>%1 hr ago</source>
+            <translation>%1 மணி. முன்</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>நேற்று</translation>
+        </message>
+        <message>
+            <source>%1 days ago</source>
+            <translation>%1 நாட்களுக்கு முன்</translation>
+        </message>
+        <message>
+            <source>%1%, charging</source>
+            <translation>%1%, சார்ஜ் ஆகிறது</translation>
+        </message>
+        <message>
+            <source>Phone settings</source>
+            <translation>ஃபோன் அமைப்புகள்</translation>
+        </message>
+        <message>
+            <source>Hotspot</source>
+            <translation>ஹாட்ஸ்பாட்</translation>
+        </message>
+        <message>
+            <source>Ring</source>
+            <translation>ஒலிக்கச் செய்</translation>
+        </message>
+        <message>
+            <source>From your phone</source>
+            <translation>உங்கள் ஃபோனிலிருந்து</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>கோப்புகளில் திற</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>புதுப்பிப்புகள் இடைநிறுத்தப்பட்டுள்ளன</translation>
         </message>
     </context>
     <context>
@@ -1508,6 +1547,10 @@
             <source>Power</source>
             <translation>ஆற்றல்</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>உங்கள் பாதுகாப்புச் சாவியைத் தொடவும்</translation>
+        </message>
     </context>
     <context>
         <name>Logout</name>
@@ -1710,6 +1753,10 @@
             <source>Sign in with</source>
             <translation>இதன் மூலம் உள்நுழை</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>உங்கள் பாதுகாப்புச் சாவியைத் தொடவும்</translation>
+        </message>
     </context>
     <context>
         <name>MainBlock</name>
@@ -1814,6 +1861,37 @@
         <message>
             <source>Next track</source>
             <translation>அடுத்த பாடல்</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaFlyout</name>
+        <message>
+            <source>Now playing</source>
+            <translation>இப்போது இயங்குவது</translation>
+        </message>
+        <message>
+            <source>Untitled</source>
+            <translation>தலைப்பில்லாதது</translation>
+        </message>
+        <message>
+            <source>Nothing playing</source>
+            <translation>எதுவும் இயங்கவில்லை</translation>
+        </message>
+        <message>
+            <source>Previous track</source>
+            <translation>முந்தைய டிராக்</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>இடைநிறுத்து</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>இயக்கு</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>அடுத்த டிராக்</translation>
         </message>
     </context>
     <context>
@@ -1973,10 +2051,6 @@
     <context>
         <name>NotificationsCard</name>
         <message>
-            <source>Turn off notifications from %1</source>
-            <translation>%1 இன் அறிவிப்புகளை முடக்கு</translation>
-        </message>
-        <message>
             <source>Notification settings</source>
             <translation>அறிவிப்பு அமைப்புகள்</translation>
         </message>
@@ -2015,6 +2089,61 @@
         <message>
             <source>New notifications from your apps will appear here.</source>
             <translation>உங்கள் பயன்பாடுகளின் புதிய அறிவிப்புகள் இங்கே தோன்றும்.</translation>
+        </message>
+    </context>
+    <context>
+        <name>OpenMeteoReport</name>
+        <message>
+            <source>Clear</source>
+            <translation>தெளிவான வானம்</translation>
+        </message>
+        <message>
+            <source>Mostly clear</source>
+            <translation>பெரும்பாலும் தெளிவு</translation>
+        </message>
+        <message>
+            <source>Partly cloudy</source>
+            <translation>ஓரளவு மேகமூட்டம்</translation>
+        </message>
+        <message>
+            <source>Cloudy</source>
+            <translation>மேகமூட்டம்</translation>
+        </message>
+        <message>
+            <source>Fog</source>
+            <translation>மூடுபனி</translation>
+        </message>
+        <message>
+            <source>Drizzle</source>
+            <translation>தூறல்</translation>
+        </message>
+        <message>
+            <source>Freezing rain</source>
+            <translation>உறைபனி மழை</translation>
+        </message>
+        <message>
+            <source>Light rain</source>
+            <translation>லேசான மழை</translation>
+        </message>
+        <message>
+            <source>Rain</source>
+            <translation>மழை</translation>
+        </message>
+        <message>
+            <source>Light snow</source>
+            <translation>லேசான பனிப்பொழிவு</translation>
+        </message>
+        <message>
+            <source>Snow</source>
+            <translation>பனிப்பொழிவு</translation>
+        </message>
+        <message>
+            <source>Thunderstorms</source>
+            <translation>இடியுடன் கூடிய மழை</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>இன்று</translation>
         </message>
     </context>
     <context>
@@ -2090,6 +2219,14 @@
         <message>
             <source>Best performance</source>
             <translation>சிறந்த செயல்திறன்</translation>
+        </message>
+        <message>
+            <source>Camera on</source>
+            <translation>கேமரா இயக்கத்தில்</translation>
+        </message>
+        <message>
+            <source>Camera off</source>
+            <translation>கேமரா முடக்கத்தில்</translation>
         </message>
     </context>
     <context>
@@ -2212,6 +2349,17 @@
         <message>
             <source>Use the arrow keys to pick a zone, then press Enter.</source>
             <translation>ஒரு மண்டலத்தைத் தேர்ந்தெடுக்க அம்புக்குறி விசைகளைப் பயன்படுத்தி, பிறகு Enter ஐ அழுத்தவும்.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PinnedArea</name>
+        <message>
+            <source>Folder</source>
+            <translation>கோப்புறை</translation>
+        </message>
+        <message>
+            <source>Folder name</source>
+            <translation>கோப்புறையின் பெயர்</translation>
         </message>
     </context>
     <context>
@@ -2451,6 +2599,13 @@
         </message>
     </context>
     <context>
+        <name>Splash</name>
+        <message>
+            <source>Welcome</source>
+            <translation>வரவேற்கிறோம்</translation>
+        </message>
+    </context>
+    <context>
         <name>StartButton</name>
         <message>
             <source>Start</source>
@@ -2546,6 +2701,17 @@
         <message>
             <source>Shut down</source>
             <translation>நிறுத்து</translation>
+        </message>
+    </context>
+    <context>
+        <name>StartingCard</name>
+        <message>
+            <source>Starting %1</source>
+            <translation>%1 தொடங்குகிறது</translation>
+        </message>
+        <message>
+            <source>Starting</source>
+            <translation>தொடங்குகிறது</translation>
         </message>
     </context>
     <context>
@@ -2925,6 +3091,17 @@
         </message>
     </context>
     <context>
+        <name>VietnamPlaces</name>
+        <message>
+            <source>before July 2025</source>
+            <translation>ஜூலை 2025 க்கு முன்</translation>
+        </message>
+        <message>
+            <source>Vietnam</source>
+            <translation>வியட்நாம்</translation>
+        </message>
+    </context>
+    <context>
         <name>VpnPage</name>
         <message>
             <source>Connected</source>
@@ -3039,6 +3216,14 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>இடங்கள் எதுவும் கிடைக்கவில்லை. எழுத்துப்பிழையைச் சரிபார்க்கவும், அல்லது அருகிலுள்ள பெரிய நகரத்தை முயற்சிக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>வரைபடத்தில் தேடுகிறது</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>அந்த இடம் இன்னும் வரைபடத்தில் இல்லை. அதன் மாவட்டம் அல்லது மாகாணத்தை முயலவும்.</translation>
         </message>
     </context>
     <context>
@@ -3182,6 +3367,14 @@
         <message>
             <source>Network settings</source>
             <translation>நெட்வொர்க் அமைப்புகள்</translation>
+        </message>
+        <message>
+            <source>Asking your phone to share its connection</source>
+            <translation>இணைப்பைப் பகிர உங்கள் ஃபோனிடம் கேட்கிறது</translation>
+        </message>
+        <message>
+            <source>Instant hotspot, no password needed</source>
+            <translation>உடனடி ஹாட்ஸ்பாட், கடவுச்சொல் தேவையில்லை</translation>
         </message>
     </context>
     <context>
@@ -4519,6 +4712,94 @@
         <message>
             <source>To switch, press Windows key + Space</source>
             <translation>மாற்ற, Windows விசை + Space ஐ அழுத்தவும்</translation>
+        </message>
+        <message>
+            <source>Turn off notifications from %1</source>
+            <translation>%1 இலிருந்து வரும் அறிவிப்புகளை முடக்கு</translation>
+        </message>
+        <message>
+            <source>Notification settings</source>
+            <translation>அறிவிப்பு அமைப்புகள்</translation>
+        </message>
+        <message>
+            <source>Downloading %1</source>
+            <translation>%1 பதிவிறக்குகிறது</translation>
+        </message>
+        <message>
+            <source>Setting up %1</source>
+            <translation>%1 அமைக்கிறது</translation>
+        </message>
+        <message>
+            <source>%1's installer is asking something</source>
+            <translation>%1 இன் நிறுவி ஏதோ கேட்கிறது</translation>
+        </message>
+        <message>
+            <source>%1 needs your password to carry on</source>
+            <translation>தொடர %1 க்கு உங்கள் கடவுச்சொல் தேவை</translation>
+        </message>
+        <message>
+            <source>Installing %1</source>
+            <translation>%1 நிறுவுகிறது</translation>
+        </message>
+        <message>
+            <source>Waiting for you. Click to show.</source>
+            <translation>உங்களுக்காகக் காத்திருக்கிறது. காட்ட கிளிக் செய்யவும்.</translation>
+        </message>
+        <message>
+            <source>%1. Click to show.</source>
+            <translation>%1. காட்ட கிளிக் செய்யவும்.</translation>
+        </message>
+        <message>
+            <source>Click to show.</source>
+            <translation>காட்ட கிளிக் செய்யவும்.</translation>
+        </message>
+        <message>
+            <source>Installs</source>
+            <translation>நிறுவல்கள்</translation>
+        </message>
+        <message>
+            <source>No phone linked</source>
+            <translation>ஃபோன் எதுவும் இணைக்கப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>%1, not connected</source>
+            <translation>%1, இணைக்கப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>%1, %2% battery</source>
+            <translation>%1, %2% பேட்டரி</translation>
+        </message>
+        <message>
+            <source>%1, connected</source>
+            <translation>%1, இணைக்கப்பட்டது</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>ஃபோன்</translation>
+        </message>
+        <message>
+            <source>Desktop %1</source>
+            <translation>டெஸ்க்டாப் %1</translation>
+        </message>
+        <message>
+            <source>New desktop</source>
+            <translation>புதிய டெஸ்க்டாப்</translation>
+        </message>
+        <message>
+            <source>Move to</source>
+            <translation>இதற்கு நகர்த்து</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>புதுப்பிப்புகள் %1 அன்று மீண்டும் தொடங்கும்.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>புதுப்பிப்புகள் இடைநிறுத்தப்பட்டுள்ளன</translation>
+        </message>
+        <message>
+            <source>Wild OS updates install by themselves. You can keep working.</source>
+            <translation>Wild OS புதுப்பிப்புகள் தானாக நிறுவப்படும். நீங்கள் தொடர்ந்து வேலை செய்யலாம்.</translation>
         </message>
     </context>
     <context>

@@ -17,6 +17,29 @@
         </message>
     </context>
     <context>
+        <name>HiveSaver</name>
+        <message>
+            <source>CPU</source>
+            <translation>CPU</translation>
+        </message>
+        <message>
+            <source>GPU</source>
+            <translation>GPU</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>GPU %1°</source>
+            <translation>GPU %1°</translation>
+        </message>
+        <message>
+            <source>LIQ %1°</source>
+            <translation>LIQ %1°</translation>
+        </message>
+    </context>
+    <context>
         <name>HotCorners</name>
         <message>
             <source>Keep awake on</source>
@@ -44,6 +67,42 @@
         <message>
             <source>Vietnamese (VNI)</source>
             <translation>ベトナム語 (VNI)</translation>
+        </message>
+        <message>
+            <source>Chinese (Simplified, Pinyin)</source>
+            <translation>中国語 (簡体字、ピンイン)</translation>
+        </message>
+        <message>
+            <source>Chinese (Traditional, Zhuyin)</source>
+            <translation>中国語 (繁体字、注音)</translation>
+        </message>
+        <message>
+            <source>Japanese</source>
+            <translation>日本語</translation>
+        </message>
+        <message>
+            <source>Korean</source>
+            <translation>韓国語</translation>
+        </message>
+        <message>
+            <source>Bangla (Avro Phonetic)</source>
+            <translation>ベンガル語 (Avro Phonetic)</translation>
+        </message>
+        <message>
+            <source>Hindi (phonetic)</source>
+            <translation>ヒンディー語 (フォネティック)</translation>
+        </message>
+        <message>
+            <source>Marathi (phonetic)</source>
+            <translation>マラーティー語 (フォネティック)</translation>
+        </message>
+        <message>
+            <source>Tamil (phonetic)</source>
+            <translation>タミル語 (フォネティック)</translation>
+        </message>
+        <message>
+            <source>Telugu (phonetic)</source>
+            <translation>テルグ語 (フォネティック)</translation>
         </message>
     </context>
     <context>
@@ -91,6 +150,81 @@
         <message>
             <source>Step out</source>
             <translation>グループから出る</translation>
+        </message>
+    </context>
+    <context>
+        <name>Savers</name>
+        <message>
+            <source>Wallpapers</source>
+            <translation>壁紙</translation>
+        </message>
+        <message>
+            <source>A slow drift across the wallpapers that come with Wild OS, each one fading into the next.</source>
+            <translation>Wild OS に付属する壁紙を、ゆっくりと次々に切り替えて表示します。</translation>
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation>Wild OS</translation>
+        </message>
+        <message>
+            <source>The W in glass, standing on a grid that runs to the horizon. Points of light lap its outline, and every so often the whole mark lights up.</source>
+            <translation>地平線まで続くグリッドの上に立つガラスの W。光の粒が輪郭をなぞり、ときどきマーク全体が光ります。</translation>
+        </message>
+        <message>
+            <source>Aurora</source>
+            <translation>オーロラ</translation>
+        </message>
+        <message>
+            <source>Soft colour that moves like light through fog.</source>
+            <translation>霧の中を通る光のように動く、やわらかな色。</translation>
+        </message>
+        <message>
+            <source>Mist</source>
+            <translation>ミスト</translation>
+        </message>
+        <message>
+            <source>Pale colour drifting on a near-white screen, for rooms and themes where a black screen looks wrong.</source>
+            <translation>ほぼ白い画面に淡い色が漂います。黒い画面が合わない部屋やテーマに。</translation>
+        </message>
+        <message>
+            <source>Matrix</source>
+            <translation>マトリックス</translation>
+        </message>
+        <message>
+            <source>Falling green code.</source>
+            <translation>流れ落ちる緑のコード。</translation>
+        </message>
+        <message>
+            <source>Hive</source>
+            <translation>ハイブ</translation>
+        </message>
+        <message>
+            <source>A honeycomb of moving colour with the PC's temperatures in the middle, as on Cooler's Hive face.</source>
+            <translation>動く色のハニカムの中央に PC の温度を表示します。Cooler のハイブ フェイスと同じです。</translation>
+        </message>
+        <message>
+            <source>Warp</source>
+            <translation>ワープ</translation>
+        </message>
+        <message>
+            <source>Beams of light flying out from a dark centre, as on the Overclock theme's Warp wallpaper.</source>
+            <translation>暗い中心から光線が飛び出します。Overclock テーマのワープ壁紙と同じです。</translation>
+        </message>
+        <message>
+            <source>Your pictures</source>
+            <translation>自分の画像</translation>
+        </message>
+        <message>
+            <source>The same slow drift as Wallpapers, through a folder of your own pictures.</source>
+            <translation>壁紙と同じゆっくりとした切り替えで、自分の画像フォルダーを表示します。</translation>
+        </message>
+        <message>
+            <source>Blank</source>
+            <translation>ブランク</translation>
+        </message>
+        <message>
+            <source>A black screen.</source>
+            <translation>黒い画面。</translation>
         </message>
     </context>
     <context>

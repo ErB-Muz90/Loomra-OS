@@ -912,6 +912,21 @@
         </message>
     </context>
     <context>
+        <name>RewindCli</name>
+        <message>
+            <source>There is already something called %1 there.</source>
+            <translation>அங்கே ஏற்கெனவே %1 என்ற பெயரில் ஒன்று உள்ளது.</translation>
+        </message>
+        <message>
+            <source>Couldn't write to %1.</source>
+            <translation>%1 இல் எழுத முடியவில்லை.</translation>
+        </message>
+        <message>
+            <source>%1 isn't in that backup.</source>
+            <translation>%1 அந்தக் காப்புப் பிரதியில் இல்லை.</translation>
+        </message>
+    </context>
+    <context>
         <name>Runner</name>
         <message>
             <source>The backup drive isn't plugged in.</source>
@@ -1239,6 +1254,14 @@
         <message>
             <source>Settings</source>
             <translation>அமைப்புகள்</translation>
+        </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>வழிசெலுத்தலை மூடு</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>வழிசெலுத்தலைத் திற</translation>
         </message>
     </context>
     <context>

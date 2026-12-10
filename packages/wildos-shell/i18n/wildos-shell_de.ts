@@ -17,6 +17,29 @@
         </message>
     </context>
     <context>
+        <name>HiveSaver</name>
+        <message>
+            <source>CPU</source>
+            <translation>CPU</translation>
+        </message>
+        <message>
+            <source>GPU</source>
+            <translation>GPU</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>GPU %1°</source>
+            <translation>GPU %1°</translation>
+        </message>
+        <message>
+            <source>LIQ %1°</source>
+            <translation>FLÜ %1°</translation>
+        </message>
+    </context>
+    <context>
         <name>HotCorners</name>
         <message>
             <source>Keep awake on</source>
@@ -44,6 +67,42 @@
         <message>
             <source>Vietnamese (VNI)</source>
             <translation>Vietnamesisch (VNI)</translation>
+        </message>
+        <message>
+            <source>Chinese (Simplified, Pinyin)</source>
+            <translation>Chinesisch (vereinfacht, Pinyin)</translation>
+        </message>
+        <message>
+            <source>Chinese (Traditional, Zhuyin)</source>
+            <translation>Chinesisch (traditionell, Zhuyin)</translation>
+        </message>
+        <message>
+            <source>Japanese</source>
+            <translation>Japanisch</translation>
+        </message>
+        <message>
+            <source>Korean</source>
+            <translation>Koreanisch</translation>
+        </message>
+        <message>
+            <source>Bangla (Avro Phonetic)</source>
+            <translation>Bengalisch (Avro phonetisch)</translation>
+        </message>
+        <message>
+            <source>Hindi (phonetic)</source>
+            <translation>Hindi (phonetisch)</translation>
+        </message>
+        <message>
+            <source>Marathi (phonetic)</source>
+            <translation>Marathi (phonetisch)</translation>
+        </message>
+        <message>
+            <source>Tamil (phonetic)</source>
+            <translation>Tamil (phonetisch)</translation>
+        </message>
+        <message>
+            <source>Telugu (phonetic)</source>
+            <translation>Telugu (phonetisch)</translation>
         </message>
     </context>
     <context>
@@ -91,6 +150,81 @@
         <message>
             <source>Step out</source>
             <translation>Gruppe verlassen</translation>
+        </message>
+    </context>
+    <context>
+        <name>Savers</name>
+        <message>
+            <source>Wallpapers</source>
+            <translation>Hintergrundbilder</translation>
+        </message>
+        <message>
+            <source>A slow drift across the wallpapers that come with Wild OS, each one fading into the next.</source>
+            <translation>Ein langsamer Lauf durch die Hintergrundbilder von Wild OS, jedes blendet in das nächste über.</translation>
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation>Wild OS</translation>
+        </message>
+        <message>
+            <source>The W in glass, standing on a grid that runs to the horizon. Points of light lap its outline, and every so often the whole mark lights up.</source>
+            <translation>Das W aus Glas auf einem Raster, das bis zum Horizont reicht. Lichtpunkte umspielen seinen Umriss, und ab und zu leuchtet das ganze Zeichen auf.</translation>
+        </message>
+        <message>
+            <source>Aurora</source>
+            <translation>Aurora</translation>
+        </message>
+        <message>
+            <source>Soft colour that moves like light through fog.</source>
+            <translation>Sanfte Farben, die sich wie Licht im Nebel bewegen.</translation>
+        </message>
+        <message>
+            <source>Mist</source>
+            <translation>Dunst</translation>
+        </message>
+        <message>
+            <source>Pale colour drifting on a near-white screen, for rooms and themes where a black screen looks wrong.</source>
+            <translation>Blasse Farben, die über einen fast weißen Bildschirm ziehen, für Räume und Designs, in denen ein schwarzer Bildschirm fehl am Platz wirkt.</translation>
+        </message>
+        <message>
+            <source>Matrix</source>
+            <translation>Matrix</translation>
+        </message>
+        <message>
+            <source>Falling green code.</source>
+            <translation>Fallender grüner Code.</translation>
+        </message>
+        <message>
+            <source>Hive</source>
+            <translation>Wabe</translation>
+        </message>
+        <message>
+            <source>A honeycomb of moving colour with the PC's temperatures in the middle, as on Cooler's Hive face.</source>
+            <translation>Eine Wabe aus bewegten Farben mit den Temperaturen des PCs in der Mitte, wie auf dem Wabe-Zifferblatt von Kühler.</translation>
+        </message>
+        <message>
+            <source>Warp</source>
+            <translation>Warp</translation>
+        </message>
+        <message>
+            <source>Beams of light flying out from a dark centre, as on the Overclock theme's Warp wallpaper.</source>
+            <translation>Lichtstrahlen, die aus einer dunklen Mitte herausfliegen, wie auf dem Warp-Hintergrundbild des Designs Overclock.</translation>
+        </message>
+        <message>
+            <source>Your pictures</source>
+            <translation>Ihre Bilder</translation>
+        </message>
+        <message>
+            <source>The same slow drift as Wallpapers, through a folder of your own pictures.</source>
+            <translation>Derselbe langsame Lauf wie bei Hintergrundbilder, durch einen Ordner mit Ihren eigenen Bildern.</translation>
+        </message>
+        <message>
+            <source>Blank</source>
+            <translation>Leer</translation>
+        </message>
+        <message>
+            <source>A black screen.</source>
+            <translation>Ein schwarzer Bildschirm.</translation>
         </message>
     </context>
     <context>

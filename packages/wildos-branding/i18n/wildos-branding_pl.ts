@@ -242,13 +242,6 @@
         </message>
     </context>
     <context>
-        <name>AppTile</name>
-        <message>
-            <source>Folder %1</source>
-            <translation>Folder %1</translation>
-        </message>
-    </context>
-    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -747,9 +740,6 @@
         </message>
     </context>
     <context>
-        <name>EncryptedChip</name>
-    </context>
-    <context>
         <name>Flyout</name>
         <message>
             <source>Or drag a window to a screen edge.</source>
@@ -1097,12 +1087,61 @@
             <source>More keyboard settings</source>
             <translation>Więcej ustawień klawiatury</translation>
         </message>
-    </context>
-    <context>
-        <name>FolderView</name>
         <message>
-            <source>Folder name</source>
-            <translation>Nazwa folderu</translation>
+            <source>just now</source>
+            <translation>przed chwilą</translation>
+        </message>
+        <message>
+            <source>1 min ago</source>
+            <translation>1 min temu</translation>
+        </message>
+        <message>
+            <source>%1 min ago</source>
+            <translation>%1 min temu</translation>
+        </message>
+        <message>
+            <source>1 hr ago</source>
+            <translation>1 godz. temu</translation>
+        </message>
+        <message>
+            <source>%1 hr ago</source>
+            <translation>%1 godz. temu</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>wczoraj</translation>
+        </message>
+        <message>
+            <source>%1 days ago</source>
+            <translation>%1 dni temu</translation>
+        </message>
+        <message>
+            <source>%1%, charging</source>
+            <translation>%1%, ładowanie</translation>
+        </message>
+        <message>
+            <source>Phone settings</source>
+            <translation>Ustawienia telefonu</translation>
+        </message>
+        <message>
+            <source>Hotspot</source>
+            <translation>Hotspot</translation>
+        </message>
+        <message>
+            <source>Ring</source>
+            <translation>Zadzwoń</translation>
+        </message>
+        <message>
+            <source>From your phone</source>
+            <translation>Z Twojego telefonu</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Otwórz w Plikach</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Aktualizacje są wstrzymane</translation>
         </message>
     </context>
     <context>
@@ -1509,6 +1548,10 @@
             <source>Power</source>
             <translation>Zasilanie</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>Dotknij swojego klucza bezpieczeństwa</translation>
+        </message>
     </context>
     <context>
         <name>Logout</name>
@@ -1711,6 +1754,10 @@
             <source>Sign in with</source>
             <translation>Zaloguj się za pomocą</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>Dotknij swojego klucza bezpieczeństwa</translation>
+        </message>
     </context>
     <context>
         <name>MainBlock</name>
@@ -1792,6 +1839,37 @@
     </context>
     <context>
         <name>MediaControls</name>
+        <message>
+            <source>Untitled</source>
+            <translation>Bez tytułu</translation>
+        </message>
+        <message>
+            <source>Nothing playing</source>
+            <translation>Nic nie jest odtwarzane</translation>
+        </message>
+        <message>
+            <source>Previous track</source>
+            <translation>Poprzedni utwór</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Wstrzymaj</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Odtwórz</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>Następny utwór</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaFlyout</name>
+        <message>
+            <source>Now playing</source>
+            <translation>Teraz odtwarzane</translation>
+        </message>
         <message>
             <source>Untitled</source>
             <translation>Bez tytułu</translation>
@@ -1974,10 +2052,6 @@
     <context>
         <name>NotificationsCard</name>
         <message>
-            <source>Turn off notifications from %1</source>
-            <translation>Wyłącz powiadomienia z: %1</translation>
-        </message>
-        <message>
             <source>Notification settings</source>
             <translation>Ustawienia powiadomień</translation>
         </message>
@@ -2016,6 +2090,61 @@
         <message>
             <source>New notifications from your apps will appear here.</source>
             <translation>Nowe powiadomienia z Twoich aplikacji pojawią się tutaj.</translation>
+        </message>
+    </context>
+    <context>
+        <name>OpenMeteoReport</name>
+        <message>
+            <source>Clear</source>
+            <translation>Bezchmurnie</translation>
+        </message>
+        <message>
+            <source>Mostly clear</source>
+            <translation>Przeważnie bezchmurnie</translation>
+        </message>
+        <message>
+            <source>Partly cloudy</source>
+            <translation>Częściowe zachmurzenie</translation>
+        </message>
+        <message>
+            <source>Cloudy</source>
+            <translation>Pochmurno</translation>
+        </message>
+        <message>
+            <source>Fog</source>
+            <translation>Mgła</translation>
+        </message>
+        <message>
+            <source>Drizzle</source>
+            <translation>Mżawka</translation>
+        </message>
+        <message>
+            <source>Freezing rain</source>
+            <translation>Marznący deszcz</translation>
+        </message>
+        <message>
+            <source>Light rain</source>
+            <translation>Lekki deszcz</translation>
+        </message>
+        <message>
+            <source>Rain</source>
+            <translation>Deszcz</translation>
+        </message>
+        <message>
+            <source>Light snow</source>
+            <translation>Lekki śnieg</translation>
+        </message>
+        <message>
+            <source>Snow</source>
+            <translation>Śnieg</translation>
+        </message>
+        <message>
+            <source>Thunderstorms</source>
+            <translation>Burze</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Dziś</translation>
         </message>
     </context>
     <context>
@@ -2091,6 +2220,14 @@
         <message>
             <source>Best performance</source>
             <translation>Najlepsza wydajność</translation>
+        </message>
+        <message>
+            <source>Camera on</source>
+            <translation>Kamera włączona</translation>
+        </message>
+        <message>
+            <source>Camera off</source>
+            <translation>Kamera wyłączona</translation>
         </message>
     </context>
     <context>
@@ -2213,6 +2350,17 @@
         <message>
             <source>Use the arrow keys to pick a zone, then press Enter.</source>
             <translation>Użyj klawiszy strzałek, aby wybrać strefę, a następnie naciśnij Enter.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PinnedArea</name>
+        <message>
+            <source>Folder</source>
+            <translation>Folder</translation>
+        </message>
+        <message>
+            <source>Folder name</source>
+            <translation>Nazwa folderu</translation>
         </message>
     </context>
     <context>
@@ -2452,6 +2600,13 @@
         </message>
     </context>
     <context>
+        <name>Splash</name>
+        <message>
+            <source>Welcome</source>
+            <translation>Witaj</translation>
+        </message>
+    </context>
+    <context>
         <name>StartButton</name>
         <message>
             <source>Start</source>
@@ -2547,6 +2702,17 @@
         <message>
             <source>Shut down</source>
             <translation>Zamknij</translation>
+        </message>
+    </context>
+    <context>
+        <name>StartingCard</name>
+        <message>
+            <source>Starting %1</source>
+            <translation>Uruchamianie %1</translation>
+        </message>
+        <message>
+            <source>Starting</source>
+            <translation>Uruchamianie</translation>
         </message>
     </context>
     <context>
@@ -2927,6 +3093,17 @@
         </message>
     </context>
     <context>
+        <name>VietnamPlaces</name>
+        <message>
+            <source>before July 2025</source>
+            <translation>przed lipcem 2025</translation>
+        </message>
+        <message>
+            <source>Vietnam</source>
+            <translation>Wietnam</translation>
+        </message>
+    </context>
+    <context>
         <name>VpnPage</name>
         <message>
             <source>Connected</source>
@@ -3041,6 +3218,14 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>Nie znaleziono miejsc. Sprawdź pisownię lub spróbuj większej miejscowości w pobliżu.</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>Szukanie na mapie</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>Tego miejsca nie ma jeszcze na mapie. Spróbuj podać jego dystrykt lub prowincję.</translation>
         </message>
     </context>
     <context>
@@ -3184,6 +3369,14 @@
         <message>
             <source>Network settings</source>
             <translation>Ustawienia sieci</translation>
+        </message>
+        <message>
+            <source>Asking your phone to share its connection</source>
+            <translation>Proszenie telefonu o udostępnienie połączenia</translation>
+        </message>
+        <message>
+            <source>Instant hotspot, no password needed</source>
+            <translation>Błyskawiczny hotspot, bez hasła</translation>
         </message>
     </context>
     <context>
@@ -4521,6 +4714,94 @@
         <message>
             <source>To switch, press Windows key + Space</source>
             <translation>Aby przełączyć, naciśnij klawisz Windows + spację</translation>
+        </message>
+        <message>
+            <source>Turn off notifications from %1</source>
+            <translation>Wyłącz powiadomienia z %1</translation>
+        </message>
+        <message>
+            <source>Notification settings</source>
+            <translation>Ustawienia powiadomień</translation>
+        </message>
+        <message>
+            <source>Downloading %1</source>
+            <translation>Pobieranie %1</translation>
+        </message>
+        <message>
+            <source>Setting up %1</source>
+            <translation>Konfigurowanie %1</translation>
+        </message>
+        <message>
+            <source>%1's installer is asking something</source>
+            <translation>Instalator %1 o coś pyta</translation>
+        </message>
+        <message>
+            <source>%1 needs your password to carry on</source>
+            <translation>%1 potrzebuje Twojego hasła, aby kontynuować</translation>
+        </message>
+        <message>
+            <source>Installing %1</source>
+            <translation>Instalowanie %1</translation>
+        </message>
+        <message>
+            <source>Waiting for you. Click to show.</source>
+            <translation>Czeka na Ciebie. Kliknij, aby pokazać.</translation>
+        </message>
+        <message>
+            <source>%1. Click to show.</source>
+            <translation>%1. Kliknij, aby pokazać.</translation>
+        </message>
+        <message>
+            <source>Click to show.</source>
+            <translation>Kliknij, aby pokazać.</translation>
+        </message>
+        <message>
+            <source>Installs</source>
+            <translation>Instalacje</translation>
+        </message>
+        <message>
+            <source>No phone linked</source>
+            <translation>Nie powiązano telefonu</translation>
+        </message>
+        <message>
+            <source>%1, not connected</source>
+            <translation>%1, nie połączono</translation>
+        </message>
+        <message>
+            <source>%1, %2% battery</source>
+            <translation>%1, bateria %2%</translation>
+        </message>
+        <message>
+            <source>%1, connected</source>
+            <translation>%1, połączono</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Telefon</translation>
+        </message>
+        <message>
+            <source>Desktop %1</source>
+            <translation>Pulpit %1</translation>
+        </message>
+        <message>
+            <source>New desktop</source>
+            <translation>Nowy pulpit</translation>
+        </message>
+        <message>
+            <source>Move to</source>
+            <translation>Przenieś do</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>Aktualizacje zostaną wznowione %1.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Aktualizacje są wstrzymane</translation>
+        </message>
+        <message>
+            <source>Wild OS updates install by themselves. You can keep working.</source>
+            <translation>Aktualizacje Wild OS instalują się same. Możesz dalej pracować.</translation>
         </message>
     </context>
     <context>

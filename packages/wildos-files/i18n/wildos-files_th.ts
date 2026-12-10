@@ -98,6 +98,10 @@
             <source>Details</source>
             <translation>รายละเอียด</translation>
         </message>
+        <message>
+            <source>Rewind</source>
+            <translation>ย้อนเวลา</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -171,6 +175,13 @@
         <message>
             <source>Created</source>
             <translation>สร้างเมื่อ</translation>
+        </message>
+    </context>
+    <context>
+        <name>DetailsView</name>
+        <message>
+            <source>Select all</source>
+            <translation>เลือกทั้งหมด</translation>
         </message>
     </context>
     <context>
@@ -278,6 +289,18 @@
             <source>Type the address as \\computer\folder, such as \\nas\Media</source>
             <translation>พิมพ์ที่อยู่ในรูปแบบ \\computer\folder เช่น \\nas\Media</translation>
         </message>
+        <message>
+            <source>Disc image</source>
+            <translation>อิมเมจดิสก์</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. Check that you can read it, then try again.</source>
+            <translation>ไม่สามารถเปิดอิมเมจดิสก์นี้ได้ ตรวจสอบว่าคุณอ่านไฟล์นี้ได้ แล้วลองอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
+            <translation>ไม่สามารถเปิดอิมเมจดิสก์นี้ได้ ไฟล์อาจเสียหาย หรือไม่ใช่อิมเมจดิสก์ประเภทที่ Wild OS อ่านได้</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -307,11 +330,11 @@
         </message>
         <message>
             <source>Select Continue to open it as an administrator. You will be asked for your password.</source>
-            <translation type="unfinished" />
+            <translation>เลือกดำเนินการต่อเพื่อเปิดในฐานะผู้ดูแลระบบ ระบบจะขอรหัสผ่านของคุณ</translation>
         </message>
         <message>
             <source>Continue</source>
-            <translation type="unfinished">ดำเนินการต่อ</translation>
+            <translation>ดำเนินการต่อ</translation>
         </message>
     </context>
     <context>
@@ -371,34 +394,6 @@
         <message>
             <source>Network sharing did not change. Your account may need to be allowed to share folders (the sambashare group).</source>
             <translation>การแชร์เครือข่ายไม่เปลี่ยนแปลง บัญชีของคุณอาจต้องได้รับอนุญาตให้แชร์โฟลเดอร์ (กลุ่ม sambashare)</translation>
-        </message>
-        <message>
-            <source>%1, changed %2</source>
-            <translation>%1 เปลี่ยนแปลงเมื่อ %2</translation>
-        </message>
-        <message>
-            <source>Restore this version?</source>
-            <translation>กู้คืนเวอร์ชันนี้หรือไม่</translation>
-        </message>
-        <message>
-            <source>%1 will be replaced with the earlier copy. You cannot undo this.</source>
-            <translation>%1 จะถูกแทนที่ด้วยสำเนาก่อนหน้า คุณเลิกทำสิ่งนี้ไม่ได้</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>กู้คืน</translation>
-        </message>
-        <message>
-            <source>restore this</source>
-            <translation>กู้คืนสิ่งนี้</translation>
-        </message>
-        <message>
-            <source>Copy made: %1</source>
-            <translation>สร้างสำเนาแล้ว: %1</translation>
-        </message>
-        <message>
-            <source>copy this</source>
-            <translation>คัดลอกสิ่งนี้</translation>
         </message>
         <message>
             <source>A name cannot contain /. Try a different name.</source>
@@ -756,6 +751,42 @@
             <source>Open in safe box</source>
             <translation>เปิดในกล่องปลอดภัย</translation>
         </message>
+        <message>
+            <source>PC nearby…</source>
+            <translation>พีซีใกล้เคียง…</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the device is connected with Send files on.</source>
+            <translation>ไฟล์ไม่ได้ถูกส่ง ตรวจสอบว่าอุปกรณ์เชื่อมต่ออยู่และเปิดส่งไฟล์ไว้</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Only files on this PC can be sent.</source>
+            <translation>บางไฟล์ไม่ได้ถูกส่ง ส่งได้เฉพาะไฟล์ที่อยู่ในพีซีเครื่องนี้</translation>
+        </message>
+        <message>
+            <source>Redo move</source>
+            <translation>ทำการย้ายซ้ำ</translation>
+        </message>
+        <message>
+            <source>Redo copy</source>
+            <translation>ทำการคัดลอกซ้ำ</translation>
+        </message>
+        <message>
+            <source>Redo rename</source>
+            <translation>ทำการเปลี่ยนชื่อซ้ำ</translation>
+        </message>
+        <message>
+            <source>Redo delete</source>
+            <translation>ทำการลบซ้ำ</translation>
+        </message>
+        <message>
+            <source>Redo new folder</source>
+            <translation>ทำโฟลเดอร์ใหม่ซ้ำ</translation>
+        </message>
+        <message>
+            <source>Redo</source>
+            <translation>ทำซ้ำ</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1079,6 +1110,130 @@
             <source>Disconnect</source>
             <translation>ตัดการเชื่อมต่อ</translation>
         </message>
+        <message>
+            <source>Saved versions of %1</source>
+            <translation>เวอร์ชันที่บันทึกไว้ของ %1</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>ตอนนี้</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>นำกลับมาเป็นสำเนา</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>นำกลับมา</translation>
+        </message>
+        <message>
+            <source>Looking on the backup drive…</source>
+            <translation>กำลังค้นหาในไดรฟ์สำรองข้อมูล…</translation>
+        </message>
+        <message>
+            <source>No earlier versions yet.</source>
+            <translation>ยังไม่มีเวอร์ชันก่อนหน้า</translation>
+        </message>
+        <message>
+            <source>Item check boxes</source>
+            <translation>กล่องกาเครื่องหมายของรายการ</translation>
+        </message>
+        <message>
+            <source>Group by</source>
+            <translation>จัดกลุ่มตาม</translation>
+        </message>
+        <message>
+            <source>(None)</source>
+            <translation>(ไม่มี)</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>ชื่อ</translation>
+        </message>
+        <message>
+            <source>Date modified</source>
+            <translation>วันที่แก้ไข</translation>
+        </message>
+        <message>
+            <source>Type</source>
+            <translation>ประเภท</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>ขนาด</translation>
+        </message>
+        <message>
+            <source>Apply to all folders</source>
+            <translation>ใช้กับทุกโฟลเดอร์</translation>
+        </message>
+        <message>
+            <source>Reset all folders</source>
+            <translation>รีเซ็ตทุกโฟลเดอร์</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>ความเป็นส่วนตัว</translation>
+        </message>
+        <message>
+            <source>Show recently used files</source>
+            <translation>แสดงไฟล์ที่ใช้ล่าสุด</translation>
+        </message>
+        <message>
+            <source>Show frequently used folders</source>
+            <translation>แสดงโฟลเดอร์ที่ใช้บ่อย</translation>
+        </message>
+        <message>
+            <source>Clear Files history</source>
+            <translation>ล้างประวัติไฟล์</translation>
+        </message>
+        <message>
+            <source>Mount</source>
+            <translation>เมานต์</translation>
+        </message>
+        <message>
+            <source>Remove from Favourites</source>
+            <translation>เอาออกจากรายการโปรด</translation>
+        </message>
+        <message>
+            <source>Add to Favourites</source>
+            <translation>เพิ่มในรายการโปรด</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>ย้อนเวลา</translation>
+        </message>
+        <message>
+            <source>Open file location</source>
+            <translation>เปิดตำแหน่งไฟล์</translation>
+        </message>
+        <message>
+            <source>Remove from list</source>
+            <translation>เอาออกจากรายการ</translation>
+        </message>
+        <message>
+            <source>Unpin from Quick access</source>
+            <translation>เลิกปักหมุดจากการเข้าถึงด่วน</translation>
+        </message>
+        <message>
+            <source>Pin to Quick access</source>
+            <translation>ปักหมุดกับการเข้าถึงด่วน</translation>
+        </message>
+        <message>
+            <source>Remove from Quick access</source>
+            <translation>เอาออกจากการเข้าถึงด่วน</translation>
+        </message>
+        <message>
+            <source>Clear Files history?</source>
+            <translation>ล้างประวัติไฟล์หรือไม่</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
+            <translation>หน้าแรกจะลืมไฟล์ที่คุณเปิดล่าสุดและโฟลเดอร์ที่คุณเปิดบ่อยที่สุด ไฟล์แนะนำใน เริ่ม จะถูกล้างด้วย ไฟล์และรายการโปรดของคุณยังคงเหมือนเดิม</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>ล้าง</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>
@@ -1220,15 +1375,115 @@
         </message>
         <message>
             <source>Administrator</source>
-            <translation type="unfinished" />
+            <translation>ผู้ดูแลระบบ</translation>
         </message>
         <message>
             <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation type="unfinished" />
+            <translation>คุณเปิดโฟลเดอร์นี้ในฐานะผู้ดูแลระบบ สิ่งที่คุณเปลี่ยนที่นี่จะเปลี่ยน Wild OS เอง จึงควรระวัง</translation>
         </message>
         <message>
             <source>Network drive</source>
             <translation>ไดรฟ์เครือข่าย</translation>
+        </message>
+        <message>
+            <source>Date created</source>
+            <translation>วันที่สร้าง</translation>
+        </message>
+        <message>
+            <source>Dimensions</source>
+            <translation>ขนาดภาพ</translation>
+        </message>
+        <message>
+            <source>Length</source>
+            <translation>ความยาว</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>ผู้เขียน</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>วันนี้</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>เมื่อวาน</translation>
+        </message>
+        <message>
+            <source>Earlier this week</source>
+            <translation>ก่อนหน้านี้ในสัปดาห์นี้</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>สัปดาห์ที่แล้ว</translation>
+        </message>
+        <message>
+            <source>Earlier this month</source>
+            <translation>ก่อนหน้านี้ในเดือนนี้</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>เดือนที่แล้ว</translation>
+        </message>
+        <message>
+            <source>Earlier this year</source>
+            <translation>ก่อนหน้านี้ในปีนี้</translation>
+        </message>
+        <message>
+            <source>A long time ago</source>
+            <translation>นานมาแล้ว</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>ว่างเปล่า</translation>
+        </message>
+        <message>
+            <source>Tiny (under 16 KB)</source>
+            <translation>จิ๋ว (ต่ำกว่า 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>เล็ก (16 KB ถึง 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>กลาง (1 ถึง 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>ใหญ่ (128 MB ถึง 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>ใหญ่มาก (1 ถึง 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>มหึมา (มากกว่า 4 GB)</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>อื่นๆ</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>วันที่</translation>
+        </message>
+        <message>
+            <source>File location</source>
+            <translation>ตำแหน่งไฟล์</translation>
+        </message>
+        <message>
+            <source>Folders</source>
+            <translation>โฟลเดอร์</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>รายการโปรด</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>ล่าสุด</translation>
         </message>
     </context>
     <context>
@@ -1471,10 +1726,28 @@
         </message>
     </context>
     <context>
+        <name>GroupHeader</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+    </context>
+    <context>
         <name>ImageProviders</name>
         <message>
             <source>No preview</source>
             <translation>ไม่มีตัวอย่าง</translation>
+        </message>
+    </context>
+    <context>
+        <name>ItemCheck</name>
+        <message>
+            <source>Select %1</source>
+            <translation>เลือก %1</translation>
         </message>
     </context>
     <context>
@@ -1535,6 +1808,21 @@
         </message>
     </context>
     <context>
+        <name>LinkedDevices</name>
+        <message>
+            <source>Phone</source>
+            <translation>โทรศัพท์</translation>
+        </message>
+        <message>
+            <source>PC</source>
+            <translation>พีซี</translation>
+        </message>
+        <message>
+            <source>%1 (not connected)</source>
+            <translation>%1 (ไม่ได้เชื่อมต่อ)</translation>
+        </message>
+    </context>
+    <context>
         <name>MapDriveDialog</name>
         <message>
             <source>Map network drive</source>
@@ -1590,6 +1878,29 @@
         <message>
             <source>Search</source>
             <translation>ค้นหา</translation>
+        </message>
+    </context>
+    <context>
+        <name>NearbyDialog</name>
+        <message>
+            <source>Send to a PC nearby</source>
+            <translation>ส่งไปยังพีซีใกล้เคียง</translation>
+        </message>
+        <message>
+            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>พีซี Wild OS ในเครือข่ายนี้ที่ไม่ได้เชื่อมโยงกับเครื่องนี้ พีซีอีกเครื่องจะถามก่อนรับทุกอย่าง</translation>
+        </message>
+        <message>
+            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
+            <translation>กำลังค้นหาพีซีใกล้เคียง พีซีเหล่านั้นต้องใช้ Wild OS และต้องตั้งเครือข่ายนี้เป็นส่วนตัวทั้งสองเครื่อง</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>ส่ง</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ยกเลิก</translation>
         </message>
     </context>
     <context>
@@ -1655,7 +1966,7 @@
         </message>
         <message>
             <source>Phone</source>
-            <translation type="unfinished" />
+            <translation>โทรศัพท์</translation>
         </message>
     </context>
     <context>
@@ -1717,10 +2028,6 @@
         <message>
             <source>Details</source>
             <translation>รายละเอียด</translation>
-        </message>
-        <message>
-            <source>Previous versions</source>
-            <translation>เวอร์ชันก่อนหน้า</translation>
         </message>
         <message>
             <source>Name</source>
@@ -1867,40 +2174,27 @@
             <translation>ไฟล์นี้ไม่มีรายละเอียดอื่น เช่น ผู้เขียนหรือกล้อง</translation>
         </message>
         <message>
-            <source>Earlier copies kept by the drive's snapshots, newest first.</source>
-            <translation>สำเนาก่อนหน้าที่เก็บไว้โดยสแนปชอตของไดรฟ์ ใหม่ที่สุดก่อน</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>เปิด</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>กู้คืน</translation>
-        </message>
-        <message>
-            <source>No previous versions</source>
-            <translation>ไม่มีเวอร์ชันก่อนหน้า</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this folder. Make a copy now to keep one by hand.</source>
-            <translation>ไดรฟ์นี้ไม่เก็บสแนปชอต จึงไม่มีสำเนาก่อนหน้าของโฟลเดอร์นี้ สร้างสำเนาตอนนี้เพื่อเก็บไว้เอง</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this file. Make a copy now to keep one by hand.</source>
-            <translation>ไดรฟ์นี้ไม่เก็บสแนปชอต จึงไม่มีสำเนาก่อนหน้าของไฟล์นี้ สร้างสำเนาตอนนี้เพื่อเก็บไว้เอง</translation>
-        </message>
-        <message>
-            <source>Make a copy now</source>
-            <translation>สร้างสำเนาตอนนี้</translation>
-        </message>
-        <message>
             <source>Cancel</source>
             <translation>ยกเลิก</translation>
         </message>
         <message>
             <source>OK</source>
             <translation>ตกลง</translation>
+        </message>
+    </context>
+    <context>
+        <name>QuickAccess</name>
+        <message>
+            <source>Quick access</source>
+            <translation>การเข้าถึงด่วน</translation>
+        </message>
+        <message>
+            <source>Files you open will show here, and files you add to Favourites from their menu.</source>
+            <translation>ไฟล์ที่คุณเปิดจะแสดงที่นี่ รวมถึงไฟล์ที่คุณเพิ่มในรายการโปรดจากเมนูของไฟล์</translation>
+        </message>
+        <message>
+            <source>Files you add to Favourites from their menu will show here.</source>
+            <translation>ไฟล์ที่คุณเพิ่มในรายการโปรดจากเมนูของไฟล์จะแสดงที่นี่</translation>
         </message>
     </context>
     <context>
@@ -1990,6 +2284,197 @@
         <message>
             <source>New name</source>
             <translation>ชื่อใหม่</translation>
+        </message>
+    </context>
+    <context>
+        <name>Rewind</name>
+        <message>
+            <source>Plug in your backup drive to go back this far.</source>
+            <translation>เสียบไดรฟ์สำรองข้อมูลของคุณเพื่อย้อนกลับไปไกลขนาดนี้</translation>
+        </message>
+        <message>
+            <source>Open Backup and type its password to go back this far.</source>
+            <translation>เปิดการสำรองข้อมูลและพิมพ์รหัสผ่านเพื่อย้อนกลับไปไกลขนาดนี้</translation>
+        </message>
+        <message>
+            <source>The backup drive is busy. Try again in a few minutes.</source>
+            <translation>ไดรฟ์สำรองข้อมูลไม่ว่าง ลองอีกครั้งในอีกไม่กี่นาที</translation>
+        </message>
+        <message>
+            <source>The backup drive couldn't be read.</source>
+            <translation>อ่านไดรฟ์สำรองข้อมูลไม่ได้</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>ตอนนี้</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minute(s) ago</source>
+            <translation>
+                <numerusform>%n นาทีที่แล้ว</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n hour(s) ago</source>
+            <translation>
+                <numerusform>%n ชั่วโมงที่แล้ว</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>เมื่อวาน</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n day(s) ago</source>
+            <translation>
+                <numerusform>%n วันที่แล้ว</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n week(s) ago</source>
+            <translation>
+                <numerusform>%n สัปดาห์ที่แล้ว</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n month(s) ago</source>
+            <translation>
+                <numerusform>%n เดือนที่แล้ว</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n year(s) ago</source>
+            <translation>
+                <numerusform>%n ปีที่แล้ว</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Your backup drive keeps one each day.</source>
+            <translation>ไดรฟ์สำรองข้อมูลของคุณเก็บไว้วันละหนึ่งเวอร์ชัน</translation>
+        </message>
+        <message>
+            <source>Rewind saves one every 15 minutes that a file has changed.</source>
+            <translation>ย้อนเวลาบันทึกหนึ่งเวอร์ชันทุก 15 นาทีที่ไฟล์มีการเปลี่ยนแปลง</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each day that a file has changed.</source>
+            <translation>ย้อนเวลาบันทึกหนึ่งเวอร์ชันในแต่ละวันที่ไฟล์มีการเปลี่ยนแปลง</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each hour that a file has changed.</source>
+            <translation>ย้อนเวลาบันทึกหนึ่งเวอร์ชันในแต่ละชั่วโมงที่ไฟล์มีการเปลี่ยนแปลง</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Backup isn't installed.</source>
+            <translation>ยังไม่ได้ติดตั้งการสำรองข้อมูล</translation>
+        </message>
+        <message>
+            <source>That version couldn't be opened.</source>
+            <translation>เปิดเวอร์ชันนั้นไม่ได้</translation>
+        </message>
+        <message>
+            <source>The copy couldn't be made.</source>
+            <translation>สร้างสำเนาไม่ได้</translation>
+        </message>
+        <message>
+            <source>Copy made: %1</source>
+            <translation>สร้างสำเนาแล้ว: %1</translation>
+        </message>
+        <message>
+            <source>Today's version couldn't be kept, so nothing was put back.</source>
+            <translation>เก็บเวอร์ชันของวันนี้ไว้ไม่ได้ จึงไม่ได้นำสิ่งใดกลับมา</translation>
+        </message>
+        <message>
+            <source>That version couldn't be put back.</source>
+            <translation>นำเวอร์ชันนั้นกลับมาไม่ได้</translation>
+        </message>
+        <message>
+            <source>%1 is back to how it was %2.</source>
+            <translation>%1 กลับไปเป็นเหมือนเมื่อ %2 แล้ว</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindBar</name>
+        <message>
+            <source>This is the folder as it is now. Nothing here can be changed while Rewind is open.</source>
+            <translation>นี่คือโฟลเดอร์ในสภาพปัจจุบัน เปลี่ยนแปลงอะไรที่นี่ไม่ได้ขณะที่ย้อนเวลาเปิดอยู่</translation>
+        </message>
+        <message>
+            <source>This is how the folder was. Nothing here can be changed.</source>
+            <translation>นี่คือสภาพของโฟลเดอร์ในตอนนั้น เปลี่ยนแปลงอะไรที่นี่ไม่ได้</translation>
+        </message>
+        <message>
+            <source>Back to now</source>
+            <translation>กลับมาที่ปัจจุบัน</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindDock</name>
+        <message>
+            <source>Drag the timeline back to see earlier versions.</source>
+            <translation>ลากไทม์ไลน์ย้อนกลับเพื่อดูเวอร์ชันก่อนหน้า</translation>
+        </message>
+        <message>
+            <source>Pick a file to put it back.</source>
+            <translation>เลือกไฟล์เพื่อนำกลับมา</translation>
+        </message>
+        <message>
+            <source>%1 comes back to this folder.</source>
+            <translation>%1 จะกลับมาที่โฟลเดอร์นี้</translation>
+        </message>
+        <message>
+            <source>%1 is the same now as it was then.</source>
+            <translation>%1 ตอนนี้เหมือนกับตอนนั้น</translation>
+        </message>
+        <message>
+            <source>%1 can come back as a copy from %2.</source>
+            <translation>%1 กลับมาเป็นสำเนาจาก %2 ได้</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version is kept in Rewind.</source>
+            <translation>%1 จะกลับไปเป็นเหมือนเมื่อ %2 เวอร์ชันของวันนี้จะเก็บไว้ในย้อนเวลา</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version goes to the Recycle Bin.</source>
+            <translation>%1 จะกลับไปเป็นเหมือนเมื่อ %2 เวอร์ชันของวันนี้จะไปที่ถังรีไซเคิล</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>ไทม์ไลน์</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>นำกลับมาเป็นสำเนา</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>นำกลับมา</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindFolder</name>
+        <message>
+            <source>This folder wasn't in that backup.</source>
+            <translation>โฟลเดอร์นี้ไม่อยู่ในข้อมูลสำรองนั้น</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindView</name>
+        <message>
+            <source>Deleted since</source>
+            <translation>ถูกลบตั้งแต่นั้น</translation>
+        </message>
+        <message>
+            <source>Different from now</source>
+            <translation>ต่างจากตอนนี้</translation>
+        </message>
+        <message>
+            <source>This folder was empty then.</source>
+            <translation>ตอนนั้นโฟลเดอร์นี้ว่างเปล่า</translation>
         </message>
     </context>
     <context>

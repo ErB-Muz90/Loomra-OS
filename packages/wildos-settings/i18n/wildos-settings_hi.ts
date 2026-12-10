@@ -137,87 +137,87 @@
         </message>
         <message>
             <source>Graphics card</source>
-            <translation type="unfinished" />
+            <translation>ग्राफ़िक्स कार्ड</translation>
         </message>
         <message>
             <source>Storage</source>
-            <translation type="unfinished">संग्रहण</translation>
+            <translation>स्टोरेज</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>पेन और टच</translation>
         </message>
         <message>
             <source>Installed on</source>
-            <translation type="unfinished" />
+            <translation>इंस्टॉल करने की तिथि</translation>
         </message>
         <message>
             <source>Version %1</source>
-            <translation type="unfinished" />
+            <translation>संस्करण %1</translation>
         </message>
         <message>
             <source>Wild OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS निःशुल्क और ओपन सोर्स है। आप इसकी लाइसेंस शर्तों के तहत इसका उपयोग करने, इसे साझा करने और इसे बदलने के लिए स्वतंत्र हैं।</translation>
         </message>
         <message>
             <source>Licence terms</source>
-            <translation type="unfinished" />
+            <translation>लाइसेंस की शर्तें</translation>
         </message>
         <message>
             <source>Open source licences</source>
-            <translation type="unfinished" />
+            <translation>ओपन सोर्स लाइसेंस</translation>
         </message>
         <message>
             <source>Related</source>
-            <translation type="unfinished" />
+            <translation>संबंधित</translation>
         </message>
         <message>
             <source>Devices</source>
-            <translation type="unfinished">डिवाइस</translation>
+            <translation>डिवाइस</translation>
         </message>
         <message>
             <source>Everything inside and plugged into this PC, and its drivers</source>
-            <translation type="unfinished" />
+            <translation>इस PC के अंदर और उसमें प्लग इन सब कुछ, और उनके ड्राइवर</translation>
         </message>
         <message>
             <source>Recovery</source>
-            <translation type="unfinished">रिकवरी</translation>
+            <translation>रिकवरी</translation>
         </message>
         <message>
             <source>Restore points, going back and resetting this PC</source>
-            <translation type="unfinished" />
+            <translation>रिस्टोर पॉइंट, वापस जाना और इस PC को रीसेट करना</translation>
         </message>
         <message>
             <source>Support</source>
-            <translation type="unfinished" />
+            <translation>सहायता</translation>
         </message>
         <message>
             <source>Get help</source>
-            <translation type="unfinished" />
+            <translation>मदद पाएँ</translation>
         </message>
         <message>
             <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation type="unfinished" />
+            <translation>help.wildos.io पर Wild OS के उपयोग और समस्याएँ ठीक करने की गाइड</translation>
         </message>
         <message>
             <source>Report a problem</source>
-            <translation type="unfinished">समस्या की रिपोर्ट करें</translation>
+            <translation>समस्या की रिपोर्ट करें</translation>
         </message>
         <message>
             <source>Tell us what went wrong so it can be fixed</source>
-            <translation type="unfinished" />
+            <translation>हमें बताएँ कि क्या गलत हुआ ताकि उसे ठीक किया जा सके</translation>
         </message>
         <message>
             <source>Wild OS website</source>
-            <translation type="unfinished" />
+            <translation>Wild OS वेबसाइट</translation>
         </message>
         <message>
             <source>Source code</source>
-            <translation type="unfinished" />
+            <translation>सोर्स कोड</translation>
         </message>
         <message>
             <source>Read it, build it or take part on GitHub</source>
-            <translation type="unfinished" />
+            <translation>GitHub पर इसे पढ़ें, बिल्ड करें या इसमें भाग लें</translation>
         </message>
     </context>
     <context>
@@ -585,11 +585,11 @@
         </message>
         <message>
             <source>Shake to find the pointer</source>
-            <translation type="unfinished" />
+            <translation>पॉइंटर ढूँढने के लिए हिलाएँ</translation>
         </message>
         <message>
             <source>Shaking the mouse makes the pointer bigger for a moment</source>
-            <translation type="unfinished" />
+            <translation>माउस हिलाने पर पॉइंटर कुछ पल के लिए बड़ा हो जाता है</translation>
         </message>
     </context>
     <context>
@@ -1068,11 +1068,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>कमज़ोर</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>ठीक-ठाक</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -1080,59 +1080,59 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>बहुत मज़बूत</translation>
         </message>
         <message>
             <source>Your disk isn't encrypted, so anyone who takes this PC can read everything on it.</source>
-            <translation type="unfinished" />
+            <translation>आपकी डिस्क एन्क्रिप्टेड नहीं है, इसलिए जो भी यह PC ले जाए वह इस पर सब कुछ पढ़ सकता है।</translation>
         </message>
         <message>
             <source>Your disk opens by itself when the PC is switched on. Adding a PIN means it doesn't.</source>
-            <translation type="unfinished" />
+            <translation>PC चालू होने पर आपकी डिस्क अपने आप खुल जाती है। PIN जोड़ने पर ऐसा नहीं होता।</translation>
         </message>
         <message>
             <source>Your disk is encrypted and opens with a password. While the PC is asleep, though, the key stays in memory, so only the lock screen stands in the way. A few minutes of set-up closes that gap.</source>
-            <translation type="unfinished" />
+            <translation>आपकी डिस्क एन्क्रिप्टेड है और पासवर्ड से खुलती है। लेकिन PC के स्लीप में रहने पर कुंजी मेमोरी में रहती है, इसलिए बीच में केवल लॉक स्क्रीन होती है। कुछ मिनट का सेटअप यह कमी दूर कर देता है।</translation>
         </message>
         <message>
             <source>Secure Boot is off, so someone with this PC could change how it starts and catch your password the next time you type it.</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot बंद है, इसलिए इस PC तक पहुँच वाला कोई व्यक्ति इसके शुरू होने का तरीका बदल सकता है और अगली बार टाइप करने पर आपका पासवर्ड पकड़ सकता है।</translation>
         </message>
         <message>
             <source>Your disk opens with a password alone. A YubiKey or the TPM chip with a PIN limits guessing, so a short PIN is enough and a copied disk is no use.</source>
-            <translation type="unfinished" />
+            <translation>आपकी डिस्क केवल पासवर्ड से खुलती है। YubiKey या PIN के साथ TPM चिप अनुमान लगाने को सीमित करती है, इसलिए छोटा PIN काफ़ी है और कॉपी की गई डिस्क किसी काम की नहीं रहती।</translation>
         </message>
         <message>
             <source>A PC left asleep keeps its key in memory. Letting it go cold after a while means a lost PC soon needs your PIN again.</source>
-            <translation type="unfinished" />
+            <translation>स्लीप में छोड़ा गया PC अपनी कुंजी मेमोरी में रखता है। कुछ समय बाद उसे ठंडा पड़ने देने से खोए हुए PC को जल्द ही फिर आपका PIN चाहिए होगा।</translation>
         </message>
         <message>
             <source>Add a second YubiKey and keep it somewhere safe, in case you lose the first.</source>
-            <translation type="unfinished" />
+            <translation>दूसरी YubiKey जोड़ें और उसे किसी सुरक्षित जगह रखें, ताकि पहली खो जाए तो काम आए।</translation>
         </message>
         <message>
             <source>This PC has everything Protect this PC can set up.</source>
-            <translation type="unfinished" />
+            <translation>इस PC में वह सब कुछ है जो "इस PC को सुरक्षित करें" सेट कर सकता है।</translation>
         </message>
         <message>
             <source>How strong is this PC?</source>
-            <translation type="unfinished" />
+            <translation>यह PC कितना मज़बूत है?</translation>
         </message>
         <message>
             <source>If someone else got hold of it while it was switched off</source>
-            <translation type="unfinished" />
+            <translation>अगर बंद होने पर यह किसी और के हाथ लग जाए</translation>
         </message>
         <message>
             <source>Start guided set-up</source>
-            <translation type="unfinished" />
+            <translation>निर्देशित सेटअप शुरू करें</translation>
         </message>
         <message>
             <source>Test going cold</source>
-            <translation type="unfinished" />
+            <translation>ठंडा पड़ना आज़माएँ</translation>
         </message>
         <message>
             <source>What each level means</source>
-            <translation type="unfinished" />
+            <translation>हर स्तर का मतलब</translation>
         </message>
     </context>
     <context>
@@ -1179,31 +1179,31 @@
         </message>
         <message>
             <source>Updating the start-up settings</source>
-            <translation type="unfinished" />
+            <translation>स्टार्टअप सेटिंग अपडेट की जा रही हैं</translation>
         </message>
         <message>
             <source>Installing Easy Anti-Cheat from Epic</source>
-            <translation type="unfinished" />
+            <translation>Epic से Easy Anti-Cheat इंस्टॉल किया जा रहा है</translation>
         </message>
         <message>
             <source>Updating the start-up files. This takes a minute or two.</source>
-            <translation type="unfinished" />
+            <translation>स्टार्टअप फ़ाइलें अपडेट की जा रही हैं। इसमें एक-दो मिनट लगते हैं।</translation>
         </message>
         <message>
             <source>The setting could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>सेटिंग बदली नहीं जा सकी। /var/log/wildos/anticheat.log देखें।</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be downloaded from Epic. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat को Epic से डाउनलोड नहीं किया जा सका। इंटरनेट कनेक्शन जाँचें और दोबारा कोशिश करें।</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be installed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat इंस्टॉल नहीं किया जा सका। /var/log/wildos/anticheat.log देखें।</translation>
         </message>
         <message>
             <source>The start-up settings could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>स्टार्टअप सेटिंग बदली नहीं जा सकीं। /var/log/wildos/anticheat.log देखें।</translation>
         </message>
     </context>
     <context>
@@ -1968,111 +1968,111 @@
         </message>
         <message>
             <source>If you see %1 or %2, set it to %3 too. Wild OS needs it to start.</source>
-            <translation type="unfinished" />
+            <translation>अगर आपको %1 या %2 दिखे, तो उसे भी %3 पर सेट करें। Wild OS को शुरू होने के लिए इसकी ज़रूरत है।</translation>
         </message>
         <message>
             <source>The start-up settings were not changed</source>
-            <translation type="unfinished" />
+            <translation>स्टार्टअप सेटिंग नहीं बदली गईं</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat was not installed</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat इंस्टॉल नहीं हुआ</translation>
         </message>
         <message>
             <source>The setting was not changed</source>
-            <translation type="unfinished" />
+            <translation>सेटिंग नहीं बदली गई</translation>
         </message>
         <message>
             <source>This PC's TPM is the older version 1.2. Some firmware can switch it to 2.0. If yours cannot, these games will not start on this PC.</source>
-            <translation type="unfinished" />
+            <translation>इस PC का TPM पुराना संस्करण 1.2 है। कुछ फ़र्मवेयर इसे 2.0 पर बदल सकते हैं। अगर आपका नहीं बदल सकता, तो ये गेम इस PC पर शुरू नहीं होंगे।</translation>
         </message>
         <message>
             <source>Version 1.2</source>
-            <translation type="unfinished" />
+            <translation>संस्करण 1.2</translation>
         </message>
         <message>
             <source>Game checks</source>
-            <translation type="unfinished" />
+            <translation>गेम जाँच</translation>
         </message>
         <message>
             <source>Anti-cheat can look at the game it protects.</source>
-            <translation type="unfinished" />
+            <translation>एंटी-चीट उस गेम को देख सकता है जिसकी वह सुरक्षा करता है।</translation>
         </message>
         <message>
             <source>Set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>सेट हो गया। पूरा करने के लिए PC को पुनः आरंभ करें।</translation>
         </message>
         <message>
             <source>Wild OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS प्रोग्रामों को एक-दूसरे को देखने से रोकता है, और एंटी-चीट को गेम देखना होता है। यह किसी प्रोग्राम को उन प्रोग्रामों को देखने देता है जिन्हें उसने शुरू किया, जैसा Debian और Ubuntu करते हैं।</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat service</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat सेवा</translation>
         </message>
         <message>
             <source>Installed from Epic, for every game that uses it.</source>
-            <translation type="unfinished" />
+            <translation>Epic से इंस्टॉल की गई, इसका उपयोग करने वाले हर गेम के लिए।</translation>
         </message>
         <message>
             <source>Installed, but your account is not allowed to use it yet. Wild OS can sort that.</source>
-            <translation type="unfinished" />
+            <translation>इंस्टॉल है, लेकिन आपके खाते को अभी इसका उपयोग करने की अनुमति नहीं है। Wild OS इसे ठीक कर सकता है।</translation>
         </message>
         <message>
             <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Wild OS can install it now.</source>
-            <translation type="unfinished" />
+            <translation>गेम पहली बार शुरू होने पर इसे Epic से इंस्टॉल करते हैं। इसके बिना वे एक अनपेक्षित त्रुटि के साथ रुक जाते हैं। Wild OS इसे अभी इंस्टॉल कर सकता है।</translation>
         </message>
         <message>
             <source>Installed</source>
-            <translation type="unfinished">इंस्टॉल किया गया</translation>
+            <translation>इंस्टॉल है</translation>
         </message>
         <message>
             <source>Not allowed yet</source>
-            <translation type="unfinished" />
+            <translation>अभी अनुमति नहीं</translation>
         </message>
         <message>
             <source>Not installed</source>
-            <translation type="unfinished">इंस्टॉल नहीं है</translation>
+            <translation>इंस्टॉल नहीं है</translation>
         </message>
         <message>
             <source>Start-up settings</source>
-            <translation type="unfinished" />
+            <translation>स्टार्टअप सेटिंग</translation>
         </message>
         <message>
             <source>Wild OS sets these up once everything above is done.</source>
-            <translation type="unfinished" />
+            <translation>ऊपर का सब कुछ हो जाने के बाद Wild OS इन्हें सेट करता है।</translation>
         </message>
         <message>
             <source>The settings Easy Anti-Cheat checks when the PC starts, as Epic sets them up for Debian.</source>
-            <translation type="unfinished" />
+            <translation>वे सेटिंग जिन्हें Easy Anti-Cheat PC शुरू होने पर जाँचता है, जैसे Epic उन्हें Debian के लिए सेट करता है।</translation>
         </message>
         <message>
             <source>Last step</source>
-            <translation type="unfinished" />
+            <translation>आख़िरी चरण</translation>
         </message>
         <message>
             <source>Restart the PC to finish setting it up.</source>
-            <translation type="unfinished" />
+            <translation>सेटअप पूरा करने के लिए PC को पुनः आरंभ करें।</translation>
         </message>
         <message>
             <source>Wild OS can change this setting for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS आपके लिए यह सेटिंग बदल सकता है। इसके लिए पुनः आरंभ करना होगा।</translation>
         </message>
         <message>
             <source>One is Easy Anti-Cheat's own service, which Wild OS can install for you. The others are below.</source>
-            <translation type="unfinished" />
+            <translation>एक Easy Anti-Cheat की अपनी सेवा है, जिसे Wild OS आपके लिए इंस्टॉल कर सकता है। बाकी नीचे हैं।</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat's own service is missing. Wild OS can install it for you from Epic.</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat की अपनी सेवा मौजूद नहीं है। Wild OS इसे आपके लिए Epic से इंस्टॉल कर सकता है।</translation>
         </message>
         <message>
             <source>The start-up settings are set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>स्टार्टअप सेटिंग सेट हो गई हैं। पूरा करने के लिए PC को पुनः आरंभ करें।</translation>
         </message>
         <message>
             <source>Wild OS can change the start-up settings for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS आपके लिए स्टार्टअप सेटिंग बदल सकता है। इसके लिए पुनः आरंभ करना होगा।</translation>
         </message>
     </context>
     <context>
@@ -2785,51 +2785,51 @@
         </message>
         <message>
             <source>Ask me every time</source>
-            <translation type="unfinished" />
+            <translation>हर बार मुझसे पूछें</translation>
         </message>
         <message>
             <source>Open device to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>फ़ाइलें देखने के लिए डिवाइस खोलें (फ़ाइलें)</translation>
         </message>
         <message>
             <source>Open folder to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>फ़ाइलें देखने के लिए फ़ोल्डर खोलें (फ़ाइलें)</translation>
         </message>
         <message>
             <source>Import photos and videos</source>
-            <translation type="unfinished" />
+            <translation>फ़ोटो और वीडियो आयात करें</translation>
         </message>
         <message>
             <source>Take no action</source>
-            <translation type="unfinished" />
+            <translation>कोई कार्रवाई न करें</translation>
         </message>
         <message>
             <source>Choose what happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>चुनें कि ड्राइव, मेमोरी कार्ड या फ़ोन प्लग इन करने पर क्या होता है</translation>
         </message>
         <message>
             <source>Choose AutoPlay defaults</source>
-            <translation type="unfinished" />
+            <translation>ऑटोप्ले डिफ़ॉल्ट चुनें</translation>
         </message>
         <message>
             <source>Removable drive</source>
-            <translation type="unfinished" />
+            <translation>हटाने योग्य ड्राइव</translation>
         </message>
         <message>
             <source>Memory card</source>
-            <translation type="unfinished">मेमोरी कार्ड</translation>
+            <translation>मेमोरी कार्ड</translation>
         </message>
         <message>
             <source>Phone or camera</source>
-            <translation type="unfinished">फ़ोन या कैमरा</translation>
+            <translation>फ़ोन या कैमरा</translation>
         </message>
         <message>
             <source>Ready in Files</source>
-            <translation type="unfinished" />
+            <translation>फ़ाइलें में तैयार</translation>
         </message>
         <message>
             <source>It's ready in Files without a click</source>
-            <translation type="unfinished" />
+            <translation>यह बिना क्लिक के फ़ाइलें में तैयार है</translation>
         </message>
     </context>
     <context>
@@ -2853,6 +2853,156 @@
         <message>
             <source>Pictures (*.jpg *.jpeg *.png *.webp)</source>
             <translation>चित्र (*.jpg *.jpeg *.png *.webp)</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewind</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>कुछ गड़बड़ हो गई। कुछ भी नहीं बदला गया।</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewindPage</name>
+        <message>
+            <source>Today only</source>
+            <translation>केवल आज</translation>
+        </message>
+        <message>
+            <source>1 day back</source>
+            <translation>1 दिन पीछे</translation>
+        </message>
+        <message>
+            <source>%1 days back</source>
+            <translation>%1 दिन पीछे</translation>
+        </message>
+        <message>
+            <source>%1 weeks back</source>
+            <translation>%1 सप्ताह पीछे</translation>
+        </message>
+        <message>
+            <source>%1 months back</source>
+            <translation>%1 महीने पीछे</translation>
+        </message>
+        <message>
+            <source>%1 years back</source>
+            <translation>%1 वर्ष पीछे</translation>
+        </message>
+        <message>
+            <source>Install Backup from the Store to keep copies on another drive</source>
+            <translation>दूसरी ड्राइव पर कॉपी रखने के लिए Store से बैकअप इंस्टॉल करें</translation>
+        </message>
+        <message>
+            <source>Not set up yet</source>
+            <translation>अभी सेट नहीं है</translation>
+        </message>
+        <message>
+            <source>Last backed up %1</source>
+            <translation>पिछला बैकअप %1</translation>
+        </message>
+        <message>
+            <source>No backup yet</source>
+            <translation>अभी कोई बैकअप नहीं</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>कुछ भी नहीं बदला गया</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>रीवाइंड</translation>
+        </message>
+        <message>
+            <source>Keeps earlier versions of your files on this PC</source>
+            <translation>आपकी फ़ाइलों के पिछले संस्करण इस PC पर रखता है</translation>
+        </message>
+        <message>
+            <source>This PC's disk can't keep versions, so Rewind uses your backups only</source>
+            <translation>इस PC की डिस्क संस्करण नहीं रख सकती, इसलिए रीवाइंड केवल आपके बैकअप का उपयोग करता है</translation>
+        </message>
+        <message>
+            <source>Save a version</source>
+            <translation>संस्करण सहेजें</translation>
+        </message>
+        <message>
+            <source>Every hour</source>
+            <translation>हर घंटे</translation>
+        </message>
+        <message>
+            <source>Every 15 minutes</source>
+            <translation>हर 15 मिनट</translation>
+        </message>
+        <message>
+            <source>Once a day</source>
+            <translation>दिन में एक बार</translation>
+        </message>
+        <message>
+            <source>Space for earlier versions</source>
+            <translation>पिछले संस्करणों के लिए जगह</translation>
+        </message>
+        <message>
+            <source>The oldest go first when it fills up</source>
+            <translation>भर जाने पर सबसे पुराने पहले हटते हैं</translation>
+        </message>
+        <message>
+            <source>Up to %1 GB</source>
+            <translation>%1 GB तक</translation>
+        </message>
+        <message>
+            <source>Backup drive</source>
+            <translation>बैकअप ड्राइव</translation>
+        </message>
+        <message>
+            <source>Open Backup</source>
+            <translation>बैकअप खोलें</translation>
+        </message>
+        <message>
+            <source>How far back you can go</source>
+            <translation>आप कितना पीछे जा सकते हैं</translation>
+        </message>
+        <message>
+            <source>On this PC</source>
+            <translation>इस PC पर</translation>
+        </message>
+        <message>
+            <source>%1 of %2 GB</source>
+            <translation>%2 GB में से %1</translation>
+        </message>
+        <message>
+            <source>The first version is saved within the hour</source>
+            <translation>पहला संस्करण एक घंटे के अंदर सहेजा जाता है</translation>
+        </message>
+        <message>
+            <source>Rewind is off</source>
+            <translation>रीवाइंड बंद है</translation>
+        </message>
+        <message>
+            <source>On the drive</source>
+            <translation>ड्राइव पर</translation>
+        </message>
+        <message>
+            <source>%1 isn't plugged in, so this is as it was last seen</source>
+            <translation>%1 प्लग इन नहीं है, इसलिए यह वैसा है जैसा पिछली बार देखा गया था</translation>
+        </message>
+        <message>
+            <source>The drive</source>
+            <translation>ड्राइव</translation>
+        </message>
+        <message>
+            <source>No backup drive</source>
+            <translation>कोई बैकअप ड्राइव नहीं</translation>
+        </message>
+        <message>
+            <source>%1% of the drive used</source>
+            <translation>ड्राइव का %1% उपयोग में है</translation>
+        </message>
+        <message>
+            <source>No backups yet</source>
+            <translation>अभी कोई बैकअप नहीं</translation>
+        </message>
+        <message>
+            <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
+            <translation>फ़ाइलें में किसी फ़ाइल पर राइट-क्लिक करें और रीवाइंड चुनें, या किसी फ़ोल्डर को पहले जैसा देखने के लिए कमांड बार पर रीवाइंड चुनें।</translation>
         </message>
     </context>
     <context>
@@ -4389,11 +4539,11 @@
         <name>EdgeWidgetsPage</name>
         <message>
             <source>Show widgets</source>
-            <translation type="unfinished" />
+            <translation>विजेट दिखाएँ</translation>
         </message>
         <message>
             <source>Clock, weather, your calendar and live readings in stacks along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>घड़ी, मौसम, आपका कैलेंडर और लाइव रीडिंग, स्क्रीन के किनारों पर ढेरों में</translation>
         </message>
         <message>
             <source>On</source>
@@ -4405,55 +4555,55 @@
         </message>
         <message>
             <source>Choose widgets</source>
-            <translation type="unfinished" />
+            <translation>विजेट चुनें</translation>
         </message>
         <message>
             <source>Drag widgets onto any edge, move them between edges or take them away. You can also right-click the desktop and choose Edit widgets.</source>
-            <translation type="unfinished" />
+            <translation>विजेट को किसी भी किनारे पर खींचें, उन्हें किनारों के बीच ले जाएँ या हटा दें। आप डेस्कटॉप पर राइट-क्लिक करके विजेट संपादित करें भी चुन सकते हैं।</translation>
         </message>
         <message>
             <source>Edit widgets</source>
-            <translation type="unfinished" />
+            <translation>विजेट संपादित करें</translation>
         </message>
         <message>
             <source>Look and place</source>
-            <translation type="unfinished" />
+            <translation>रूप और स्थान</translation>
         </message>
         <message>
             <source>Style</source>
-            <translation type="unfinished" />
+            <translation>शैली</translation>
         </message>
         <message>
             <source>Cards sit on a backing plate like the rest of Wild OS; bare widgets sit straight on the wallpaper</source>
-            <translation type="unfinished" />
+            <translation>कार्ड बाकी Wild OS की तरह एक पृष्ठभूमि प्लेट पर रहते हैं; खुले विजेट सीधे वॉलपेपर पर रहते हैं</translation>
         </message>
         <message>
             <source>Cards</source>
-            <translation type="unfinished" />
+            <translation>कार्ड</translation>
         </message>
         <message>
             <source>Bare</source>
-            <translation type="unfinished" />
+            <translation>खुले</translation>
         </message>
         <message>
             <source>Windows and widgets</source>
-            <translation type="unfinished" />
+            <translation>विंडो और विजेट</translation>
         </message>
         <message>
             <source>Windows can go over the widgets, or stop at them so the widgets always show</source>
-            <translation type="unfinished" />
+            <translation>विंडो विजेट के ऊपर जा सकती हैं, या उन पर रुक सकती हैं ताकि विजेट हमेशा दिखें</translation>
         </message>
         <message>
             <source>Windows cover them</source>
-            <translation type="unfinished" />
+            <translation>विंडो उन्हें ढक देती हैं</translation>
         </message>
         <message>
             <source>Windows stop at them</source>
-            <translation type="unfinished" />
+            <translation>विंडो उन पर रुक जाती हैं</translation>
         </message>
         <message>
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
-            <translation type="unfinished" />
+            <translation>रीडिंग इस PC और Wild OS के अपने ऐप्स से आती हैं। केवल मौसम ऑनलाइन जाता है, आपके टाइप किए स्थान का पूर्वानुमान लाने के लिए।</translation>
         </message>
     </context>
     <context>
@@ -6072,11 +6222,11 @@
         <name>GameOverlaySection</name>
         <message>
             <source>Performance overlay</source>
-            <translation type="unfinished" />
+            <translation>परफ़ॉर्मेंस ओवरले</translation>
         </message>
         <message>
             <source>Show a performance overlay in games</source>
-            <translation type="unfinished">गेम में प्रदर्शन ओवरले दिखाएँ</translation>
+            <translation>गेम में परफ़ॉर्मेंस ओवरले दिखाएँ</translation>
         </message>
         <message>
             <source>Turning it off…</source>
@@ -6084,15 +6234,15 @@
         </message>
         <message>
             <source>Downloading the overlay…</source>
-            <translation type="unfinished">ओवरले डाउनलोड हो रहा है…</translation>
+            <translation>ओवरले डाउनलोड हो रहा है…</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation type="unfinished" />
+            <translation>Vulkan और Proton गेम में फ़्रेम रेट, फ़्रेम टाइम, और प्रोसेसर व ग्राफ़िक्स रीडिंग। पहले Store से Steam इंस्टॉल करें।</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
-            <translation type="unfinished" />
+            <translation>Vulkan और Proton गेम में फ़्रेम रेट, फ़्रेम टाइम, और प्रोसेसर व ग्राफ़िक्स रीडिंग।</translation>
         </message>
         <message>
             <source>On</source>
@@ -6104,19 +6254,19 @@
         </message>
         <message>
             <source>Detail</source>
-            <translation type="unfinished" />
+            <translation>विवरण</translation>
         </message>
         <message>
             <source>How much the overlay shows when a game starts.</source>
-            <translation type="unfinished" />
+            <translation>गेम शुरू होने पर ओवरले कितना दिखाता है।</translation>
         </message>
         <message>
             <source>Frame rate</source>
-            <translation type="unfinished" />
+            <translation>फ़्रेम रेट</translation>
         </message>
         <message>
             <source>Bar</source>
-            <translation type="unfinished" />
+            <translation>बार</translation>
         </message>
         <message>
             <source>Standard</source>
@@ -6124,19 +6274,19 @@
         </message>
         <message>
             <source>Detailed</source>
-            <translation type="unfinished" />
+            <translation>विस्तृत</translation>
         </message>
         <message>
             <source>Corner</source>
-            <translation type="unfinished" />
+            <translation>कोना</translation>
         </message>
         <message>
             <source>Where it sits on screen.</source>
-            <translation type="unfinished" />
+            <translation>यह स्क्रीन पर कहाँ रहता है।</translation>
         </message>
         <message>
             <source>Top left</source>
-            <translation type="unfinished" />
+            <translation>ऊपर बाएँ</translation>
         </message>
         <message>
             <source>Top right</source>
@@ -6144,7 +6294,7 @@
         </message>
         <message>
             <source>Bottom left</source>
-            <translation type="unfinished" />
+            <translation>नीचे बाएँ</translation>
         </message>
         <message>
             <source>Bottom right</source>
@@ -6152,11 +6302,11 @@
         </message>
         <message>
             <source>Transparency</source>
-            <translation type="unfinished" />
+            <translation>पारदर्शिता</translation>
         </message>
         <message>
             <source>How much of the game shows through the panel.</source>
-            <translation type="unfinished" />
+            <translation>पैनल के आर-पार गेम कितना दिखता है।</translation>
         </message>
         <message>
             <source>%1%</source>
@@ -6164,15 +6314,15 @@
         </message>
         <message>
             <source>Frame rate cap</source>
-            <translation type="unfinished" />
+            <translation>फ़्रेम रेट सीमा</translation>
         </message>
         <message>
             <source>Holds games at this rate to keep the PC cooler and quieter.</source>
-            <translation type="unfinished" />
+            <translation>PC को ठंडा और शांत रखने के लिए गेम को इस दर पर रोके रखता है।</translation>
         </message>
         <message>
             <source>%1 FPS</source>
-            <translation type="unfinished" />
+            <translation>%1 FPS</translation>
         </message>
         <message>
             <source>Keys</source>
@@ -6180,51 +6330,51 @@
         </message>
         <message>
             <source>Change the overlay without leaving the game.</source>
-            <translation type="unfinished" />
+            <translation>गेम छोड़े बिना ओवरले बदलें।</translation>
         </message>
         <message>
             <source>Show keys</source>
-            <translation type="unfinished" />
+            <translation>कुंजियाँ दिखाएँ</translation>
         </message>
         <message>
             <source> plus </source>
-            <translation type="unfinished" />
+            <translation> और </translation>
         </message>
         <message>
             <source>Show or hide the overlay</source>
-            <translation type="unfinished" />
+            <translation>ओवरले दिखाएँ या छिपाएँ</translation>
         </message>
         <message>
             <source>Right Shift</source>
-            <translation type="unfinished" />
+            <translation>दायाँ Shift</translation>
         </message>
         <message>
             <source>Move it to another corner</source>
-            <translation type="unfinished" />
+            <translation>इसे दूसरे कोने में ले जाएँ</translation>
         </message>
         <message>
             <source>Switch between detail levels</source>
-            <translation type="unfinished" />
+            <translation>विवरण स्तरों के बीच बदलें</translation>
         </message>
         <message>
             <source>Turn the frame rate cap on or off</source>
-            <translation type="unfinished" />
+            <translation>फ़्रेम रेट सीमा चालू या बंद करें</translation>
         </message>
         <message>
             <source>Left Shift</source>
-            <translation type="unfinished" />
+            <translation>बायाँ Shift</translation>
         </message>
         <message>
             <source>Start or stop logging to a file</source>
-            <translation type="unfinished" />
+            <translation>फ़ाइल में लॉगिंग शुरू करें या रोकें</translation>
         </message>
         <message>
             <source>Reload the settings</source>
-            <translation type="unfinished" />
+            <translation>सेटिंग फिर से लोड करें</translation>
         </message>
         <message>
             <source>While a game is running</source>
-            <translation type="unfinished" />
+            <translation>गेम चलते समय</translation>
         </message>
     </context>
     <context>
@@ -6412,67 +6562,67 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%2 में से %1</translation>
         </message>
         <message>
             <source>%1 of %2 files</source>
-            <translation type="unfinished" />
+            <translation>%2 में से %1 फ़ाइलें</translation>
         </message>
         <message>
             <source>Download the driver</source>
-            <translation type="unfinished" />
+            <translation>ड्राइवर डाउनलोड करें</translation>
         </message>
         <message>
             <source>Check the download</source>
-            <translation type="unfinished" />
+            <translation>डाउनलोड जाँचें</translation>
         </message>
         <message>
             <source>Build it for this PC</source>
-            <translation type="unfinished" />
+            <translation>इसे इस PC के लिए बिल्ड करें</translation>
         </message>
         <message>
             <source>Sign it for Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot के लिए इस पर हस्ताक्षर करें</translation>
         </message>
         <message>
             <source>Set it to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>इसे PC के साथ शुरू होने के लिए सेट करें</translation>
         </message>
         <message>
             <source>Remove NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA का ड्राइवर हटाएँ</translation>
         </message>
         <message>
             <source>Set the open driver to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>ओपन ड्राइवर को PC के साथ शुरू होने के लिए सेट करें</translation>
         </message>
         <message>
             <source>The long step. About 5 minutes on most PCs.</source>
-            <translation type="unfinished" />
+            <translation>लंबा चरण। ज़्यादातर PC पर लगभग 5 मिनट।</translation>
         </message>
         <message>
             <source>Taking out the driver installed now first.</source>
-            <translation type="unfinished" />
+            <translation>पहले अभी इंस्टॉल ड्राइवर हटाया जा रहा है।</translation>
         </message>
         <message>
             <source>Updating the start-up files.</source>
-            <translation type="unfinished" />
+            <translation>स्टार्टअप फ़ाइलें अपडेट की जा रही हैं।</translation>
         </message>
         <message>
             <source>Updating Store apps for the new driver.</source>
-            <translation type="unfinished" />
+            <translation>नए ड्राइवर के लिए Store ऐप्स अपडेट किए जा रहे हैं।</translation>
         </message>
         <message>
             <source>Not needed, Secure Boot is off.</source>
-            <translation type="unfinished" />
+            <translation>ज़रूरत नहीं, Secure Boot बंद है।</translation>
         </message>
         <message>
             <source>Not needed again, this PC already trusts its key.</source>
-            <translation type="unfinished" />
+            <translation>फिर से ज़रूरत नहीं, यह PC पहले से इसकी कुंजी पर भरोसा करता है।</translation>
         </message>
         <message>
             <source>Your PC asks for a code at the next restart.</source>
-            <translation type="unfinished" />
+            <translation>अगली बार पुनः आरंभ करने पर आपका PC एक कोड माँगेगा।</translation>
         </message>
     </context>
     <context>
@@ -6599,31 +6749,31 @@
         </message>
         <message>
             <source>Going back to the open driver</source>
-            <translation type="unfinished" />
+            <translation>ओपन ड्राइवर पर वापस जाया जा रहा है</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver, version %1</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA का ड्राइवर, संस्करण %1, इंस्टॉल किया जा रहा है</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA का ड्राइवर इंस्टॉल किया जा रहा है</translation>
         </message>
         <message>
             <source>Step %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>चरण %2 में से %1</translation>
         </message>
         <message>
             <source>Save your work while this runs. Once it finishes, apps may not open until the PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>यह चलने के दौरान अपना काम सहेज लें। इसके पूरा होने के बाद, PC पुनः आरंभ होने तक ऐप्स शायद न खुलें।</translation>
         </message>
         <message>
             <source>Hide details</source>
-            <translation type="unfinished">विवरण छिपाएँ</translation>
+            <translation>विवरण छिपाएँ</translation>
         </message>
         <message>
             <source>Show details</source>
-            <translation type="unfinished" />
+            <translation>विवरण दिखाएँ</translation>
         </message>
     </context>
     <context>
@@ -8889,7 +9039,7 @@
         </message>
         <message>
             <source>On whenever on battery</source>
-            <translation type="unfinished" />
+            <translation>बैटरी पर होने पर हमेशा चालू</translation>
         </message>
     </context>
     <context>
@@ -9168,83 +9318,83 @@
         </message>
         <message>
             <source>Chinese (Simplified, Pinyin)</source>
-            <translation type="unfinished" />
+            <translation>चीनी (सरलीकृत, पिनयिन)</translation>
         </message>
         <message>
             <source>Chinese (Traditional, Zhuyin)</source>
-            <translation type="unfinished" />
+            <translation>चीनी (पारंपरिक, झुयिन)</translation>
         </message>
         <message>
             <source>Japanese</source>
-            <translation type="unfinished" />
+            <translation>जापानी</translation>
         </message>
         <message>
             <source>Korean</source>
-            <translation type="unfinished" />
+            <translation>कोरियाई</translation>
         </message>
         <message>
             <source>Bangla (Avro Phonetic)</source>
-            <translation type="unfinished" />
+            <translation>बांग्ला (अभ्र फ़ोनेटिक)</translation>
         </message>
         <message>
             <source>Hindi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>हिन्दी (फ़ोनेटिक)</translation>
         </message>
         <message>
             <source>Marathi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>मराठी (फ़ोनेटिक)</translation>
         </message>
         <message>
             <source>Tamil (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>तमिल (फ़ोनेटिक)</translation>
         </message>
         <message>
             <source>Telugu (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>तेलुगु (फ़ोनेटिक)</translation>
         </message>
         <message>
             <source>Letters add the accents: aa for â, s after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>अक्षर एक्सेंट जोड़ते हैं: â के लिए aa, एक्यूट एक्सेंट के लिए स्वर के बाद s</translation>
         </message>
         <message>
             <source>Numbers add the accents: a6 for â, 1 after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>अंक एक्सेंट जोड़ते हैं: â के लिए a6, एक्यूट एक्सेंट के लिए स्वर के बाद 1</translation>
         </message>
         <message>
             <source>Type a word's Pinyin, then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>किसी शब्द का पिनयिन टाइप करें, फिर उसके अक्षर चुनें</translation>
         </message>
         <message>
             <source>Type Zhuyin (Bopomofo), then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>झुयिन (बोपोमोफ़ो) टाइप करें, फिर उसके अक्षर चुनें</translation>
         </message>
         <message>
             <source>Type in romaji for hiragana, with kanji to pick from</source>
-            <translation type="unfinished" />
+            <translation>हिरागाना के लिए रोमाजी में टाइप करें, चुनने के लिए कांजी के साथ</translation>
         </message>
         <message>
             <source>Hangul on the standard two-set (Dubeolsik) layout</source>
-            <translation type="unfinished" />
+            <translation>मानक टू-सेट (Dubeolsik) लेआउट पर हंगुल</translation>
         </message>
         <message>
             <source>Type Bangla in English letters as it sounds: ami becomes আমি</source>
-            <translation type="unfinished" />
+            <translation>बांग्ला को अंग्रेज़ी अक्षरों में जैसे बोला जाता है वैसे टाइप करें: ami बन जाता है আমি</translation>
         </message>
         <message>
             <source>Type Hindi in English letters as it sounds: namaste becomes नमस्ते</source>
-            <translation type="unfinished" />
+            <translation>हिन्दी को अंग्रेज़ी अक्षरों में जैसे बोला जाता है वैसे टाइप करें: namaste बन जाता है नमस्ते</translation>
         </message>
         <message>
             <source>Type Marathi in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>मराठी को अंग्रेज़ी अक्षरों में जैसे बोला जाता है वैसे टाइप करें</translation>
         </message>
         <message>
             <source>Type Tamil in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>तमिल को अंग्रेज़ी अक्षरों में जैसे बोला जाता है वैसे टाइप करें</translation>
         </message>
         <message>
             <source>Type Telugu in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>तेलुगु को अंग्रेज़ी अक्षरों में जैसे बोला जाता है वैसे टाइप करें</translation>
         </message>
     </context>
     <context>
@@ -9578,51 +9728,51 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>टाइपिंग के तरीके</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>चीनी, जापानी, कोरियाई, बांग्ला, हिन्दी, वियतनामी और अन्य</translation>
         </message>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>एक टाइपिंग तरीके के लिए डाउनलोड ज़रूरी है</translation>
         </message>
         <message>
             <source>Keyboard light</source>
-            <translation type="unfinished" />
+            <translation>कीबोर्ड लाइट</translation>
         </message>
         <message>
             <source>Turn the keyboard light off</source>
-            <translation type="unfinished" />
+            <translation>कीबोर्ड लाइट बंद करें</translation>
         </message>
         <message>
             <source>When you haven't typed or moved the pointer for a while. It comes back on at the next key press.</source>
-            <translation type="unfinished" />
+            <translation>जब आपने कुछ समय से टाइप न किया हो या पॉइंटर न हिलाया हो। अगली कुंजी दबाने पर यह फिर जल जाती है।</translation>
         </message>
         <message>
             <source>After 5 seconds</source>
-            <translation type="unfinished" />
+            <translation>5 सेकंड बाद</translation>
         </message>
         <message>
             <source>After 10 seconds</source>
-            <translation type="unfinished" />
+            <translation>10 सेकंड बाद</translation>
         </message>
         <message>
             <source>After 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>30 सेकंड बाद</translation>
         </message>
         <message>
             <source>After 1 minute</source>
-            <translation type="unfinished">1 मिनट बाद</translation>
+            <translation>1 मिनट बाद</translation>
         </message>
         <message>
             <source>After 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>5 मिनट बाद</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">कभी नहीं</translation>
+            <translation>कभी नहीं</translation>
         </message>
     </context>
     <context>
@@ -9847,6 +9997,274 @@
         <message>
             <source>Stay on this page</source>
             <translation>इसी पेज पर रहें</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorConflictsDialog</name>
+        <message>
+            <source>Changed on both devices</source>
+            <translation>दोनों डिवाइस पर बदली गईं</translation>
+        </message>
+        <message>
+            <source>These files were changed on two devices before they could catch up with each other, so both copies were kept. Open them to compare, then keep one or both.</source>
+            <translation>ये फ़ाइलें एक-दूसरे से मेल खाने से पहले ही दो डिवाइस पर बदल दी गईं, इसलिए दोनों कॉपी रखी गईं। तुलना के लिए उन्हें खोलें, फिर एक या दोनों रखें।</translation>
+        </message>
+        <message>
+            <source>The copy that kept the name</source>
+            <translation>वह कॉपी जिसने नाम रखा</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>खोलें</translation>
+        </message>
+        <message>
+            <source>Keep this one</source>
+            <translation>इसे रखें</translation>
+        </message>
+        <message>
+            <source>The changes made on %1</source>
+            <translation>%1 पर किए गए बदलाव</translation>
+        </message>
+        <message>
+            <source>Keep both</source>
+            <translation>दोनों रखें</translation>
+        </message>
+        <message>
+            <source>Both files stay, each under its own name</source>
+            <translation>दोनों फ़ाइलें रहती हैं, हर एक अपने नाम से</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>बंद करें</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorFolderDialog</name>
+        <message>
+            <source>Change how %1 is mirrored</source>
+            <translation>बदलें कि %1 कैसे मिरर होता है</translation>
+        </message>
+        <message>
+            <source>Mirror a folder</source>
+            <translation>फ़ोल्डर मिरर करें</translation>
+        </message>
+        <message>
+            <source>Mirroring keeps folders the same on each device. It is not a backup.</source>
+            <translation>मिरर करना हर डिवाइस पर फ़ोल्डर को एक जैसा रखता है। यह बैकअप नहीं है।</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>फ़ोल्डर</translation>
+        </message>
+        <message>
+            <source>No folder chosen yet</source>
+            <translation>अभी कोई फ़ोल्डर नहीं चुना गया</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>बदलें</translation>
+        </message>
+        <message>
+            <source>Choose</source>
+            <translation>चुनें</translation>
+        </message>
+        <message>
+            <source>On this network</source>
+            <translation>इस नेटवर्क पर</translation>
+        </message>
+        <message>
+            <source>Not on this network right now. It catches up when it is</source>
+            <translation>अभी इस नेटवर्क पर नहीं है। आने पर यह मेल खा लेता है</translation>
+        </message>
+        <message>
+            <source>Changes go</source>
+            <translation>बदलाव किधर जाते हैं</translation>
+        </message>
+        <message>
+            <source>Both ways</source>
+            <translation>दोनों ओर</translation>
+        </message>
+        <message>
+            <source>From this PC only</source>
+            <translation>केवल इस PC से</translation>
+        </message>
+        <message>
+            <source>To this PC only</source>
+            <translation>केवल इस PC पर</translation>
+        </message>
+        <message>
+            <source>Only on networks I trust</source>
+            <translation>केवल उन नेटवर्क पर जिन पर मुझे भरोसा है</translation>
+        </message>
+        <message>
+            <source>Waits until this PC is on a network marked Home</source>
+            <translation>तब तक प्रतीक्षा करता है जब तक यह PC होम के रूप में चिह्नित नेटवर्क पर न हो</translation>
+        </message>
+        <message>
+            <source>Choose a folder to mirror</source>
+            <translation>मिरर करने के लिए फ़ोल्डर चुनें</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>सहेजें</translation>
+        </message>
+        <message>
+            <source>Mirror</source>
+            <translation>मिरर करें</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>रद्द करें</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFolders</name>
+        <message>
+            <source>Choose a folder in your home folder.</source>
+            <translation>अपने होम फ़ोल्डर में कोई फ़ोल्डर चुनें।</translation>
+        </message>
+        <message>
+            <source>Hidden folders and system folders can't be mirrored.</source>
+            <translation>छिपे हुए फ़ोल्डर और सिस्टम फ़ोल्डर मिरर नहीं किए जा सकते।</translation>
+        </message>
+        <message>
+            <source>This folder, or one inside it, is already mirrored.</source>
+            <translation>यह फ़ोल्डर, या इसके अंदर का कोई फ़ोल्डर, पहले से मिरर है।</translation>
+        </message>
+        <message>
+            <source>Mirrored folders isn't installed on this PC.</source>
+            <translation>इस PC पर मिरर फ़ोल्डर इंस्टॉल नहीं है।</translation>
+        </message>
+        <message>
+            <source>That device isn't linked any more.</source>
+            <translation>वह डिवाइस अब लिंक नहीं है।</translation>
+        </message>
+        <message>
+            <source>The linked devices service didn't answer. Try again.</source>
+            <translation>लिंक किए गए डिवाइस सेवा ने उत्तर नहीं दिया। दोबारा कोशिश करें।</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFoldersPage</name>
+        <message>
+            <source>Not mirrored with any device</source>
+            <translation>किसी डिवाइस के साथ मिरर नहीं है</translation>
+        </message>
+        <message>
+            <source>With %1</source>
+            <translation>%1 के साथ</translation>
+        </message>
+        <message>
+            <source>With %1 and %2</source>
+            <translation>%1 और %2 के साथ</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>अप टू डेट</translation>
+        </message>
+        <message>
+            <source>Sending %1 of %2 files</source>
+            <translation>%2 में से %1 फ़ाइलें भेजी जा रही हैं</translation>
+        </message>
+        <message>
+            <source>Getting %1 of %2 files</source>
+            <translation>%2 में से %1 फ़ाइलें ली जा रही हैं</translation>
+        </message>
+        <message>
+            <source>Waiting for %1 and %2. They aren't on this network</source>
+            <translation>%1 और %2 की प्रतीक्षा है। वे इस नेटवर्क पर नहीं हैं</translation>
+        </message>
+        <message>
+            <source>Waiting for %1. It isn't on this network</source>
+            <translation>%1 की प्रतीक्षा है। वह इस नेटवर्क पर नहीं है</translation>
+        </message>
+        <message>
+            <source>Waiting for a network marked Home</source>
+            <translation>होम के रूप में चिह्नित नेटवर्क की प्रतीक्षा है</translation>
+        </message>
+        <message>
+            <source>1 file was changed on both devices. Both copies were kept</source>
+            <translation>1 फ़ाइल दोनों डिवाइस पर बदली गई। दोनों कॉपी रखी गईं</translation>
+        </message>
+        <message>
+            <source>%1 files were changed on both devices. Both copies were kept</source>
+            <translation>%1 फ़ाइलें दोनों डिवाइस पर बदली गईं। दोनों कॉपी रखी गईं</translation>
+        </message>
+        <message>
+            <source>Checking files</source>
+            <translation>फ़ाइलें जाँची जा रही हैं</translation>
+        </message>
+        <message>
+            <source>This folder can't be mirrored right now</source>
+            <translation>यह फ़ोल्डर अभी मिरर नहीं किया जा सकता</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>तैयार हो रहा है</translation>
+        </message>
+        <message>
+            <source>Show in Files</source>
+            <translation>फ़ाइलें में दिखाएँ</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>बदलें</translation>
+        </message>
+        <message>
+            <source>Stop mirroring</source>
+            <translation>मिरर करना बंद करें</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>वह काम नहीं किया</translation>
+        </message>
+        <message>
+            <source>A mirrored folder stays the same on each device you choose. Changes go straight between them over your own network, with nothing stored anywhere else.</source>
+            <translation>मिरर फ़ोल्डर आपके चुने हर डिवाइस पर एक जैसा रहता है। बदलाव आपके अपने नेटवर्क पर सीधे उनके बीच जाते हैं, कहीं और कुछ भी संग्रहीत नहीं होता।</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with %1</source>
+            <translation>%1 के साथ मिरर किए गए फ़ोल्डर</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with this device</source>
+            <translation>इस डिवाइस के साथ मिरर किए गए फ़ोल्डर</translation>
+        </message>
+        <message>
+            <source>Show all</source>
+            <translation>सभी दिखाएँ</translation>
+        </message>
+        <message>
+            <source>Link another PC first</source>
+            <translation>पहले कोई दूसरा PC लिंक करें</translation>
+        </message>
+        <message>
+            <source>Mirrored folders works between PCs running Wild OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
+            <translation>मिरर फ़ोल्डर उन Wild OS वाले PC के बीच काम करता है जो लिंक किए गए डिवाइस में लिंक हैं। लिंक किया गया PC एक ही नेटवर्क पर होने पर यहाँ दिखता है।</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>समीक्षा करें</translation>
+        </message>
+        <message>
+            <source>Options for %1</source>
+            <translation>%1 के विकल्प</translation>
+        </message>
+        <message>
+            <source>Add a mirrored folder</source>
+            <translation>मिरर फ़ोल्डर जोड़ें</translation>
+        </message>
+        <message>
+            <source>Stop mirroring %1?</source>
+            <translation>%1 को मिरर करना बंद करें?</translation>
+        </message>
+        <message>
+            <source>The files stay where they are on every device. Changes stop going between them.</source>
+            <translation>फ़ाइलें हर डिवाइस पर जहाँ हैं वहीं रहती हैं। बदलाव उनके बीच जाना बंद हो जाते हैं।</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>रद्द करें</translation>
         </message>
     </context>
     <context>
@@ -10087,7 +10505,7 @@
         <name>NavPane</name>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>नेविगेशन खोलें</translation>
         </message>
     </context>
     <context>
@@ -11040,19 +11458,19 @@
         </message>
         <message>
             <source>Turn on do not disturb automatically when playing a game</source>
-            <translation type="unfinished" />
+            <translation>गेम खेलते समय परेशान न करें अपने आप चालू करें</translation>
         </message>
         <message>
             <source>Notifications wait in the list until the game closes</source>
-            <translation type="unfinished" />
+            <translation>गेम बंद होने तक सूचनाएँ सूची में प्रतीक्षा करती हैं</translation>
         </message>
         <message>
             <source>Turn on do not disturb automatically when using an app full screen</source>
-            <translation type="unfinished" />
+            <translation>किसी ऐप को फ़ुल स्क्रीन उपयोग करते समय परेशान न करें अपने आप चालू करें</translation>
         </message>
         <message>
             <source>Videos, slideshows and anything else filling the screen</source>
-            <translation type="unfinished" />
+            <translation>वीडियो, स्लाइडशो और स्क्रीन भरने वाली कोई भी चीज़</translation>
         </message>
     </context>
     <context>
@@ -11910,24 +12328,16 @@
             <translation>Steam और गेम</translation>
         </message>
         <message>
-            <source>Phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone for notifications, texts, calls and files</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Widgets</source>
-            <translation type="unfinished" />
+            <translation>विजेट</translation>
         </message>
         <message>
             <source>Clock, weather and live readings along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>स्क्रीन के किनारों पर घड़ी, मौसम और लाइव रीडिंग</translation>
         </message>
         <message>
             <source>Steam, Windows games, GameMode and the performance overlay</source>
-            <translation type="unfinished" />
+            <translation>Steam, Windows गेम, GameMode और परफ़ॉर्मेंस ओवरले</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -11947,23 +12357,23 @@
         </message>
         <message>
             <source>What happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>ड्राइव, मेमोरी कार्ड या फ़ोन प्लग इन करने पर क्या होता है</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>स्क्रीन सेवर</translation>
         </message>
         <message>
             <source>Wallpapers, Aurora, Matrix and more after a while without use</source>
-            <translation type="unfinished" />
+            <translation>कुछ समय उपयोग न होने पर वॉलपेपर, ऑरोरा, मैट्रिक्स और अन्य</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>टाइपिंग के तरीके</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>चीनी, जापानी, कोरियाई, बांग्ला, हिन्दी, वियतनामी और अन्य</translation>
         </message>
         <message>
             <source>Voice</source>
@@ -11973,40 +12383,48 @@
             <source>The voice that reads aloud, and how fast</source>
             <translation>वह आवाज़ जो पढ़कर सुनाती है, और कितनी तेज़ी से</translation>
         </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>बैकअप और रीवाइंड</translation>
+        </message>
+        <message>
+            <source>Earlier versions of your files, on this PC and your backup drive</source>
+            <translation>आपकी फ़ाइलों के पिछले संस्करण, इस PC और आपकी बैकअप ड्राइव पर</translation>
+        </message>
+        <message>
+            <source>Linked devices</source>
+            <translation>लिंक किए गए डिवाइस</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC for notifications, the clipboard and files</source>
+            <translation>सूचनाओं, क्लिपबोर्ड और फ़ाइलों के लिए अपना फ़ोन या दूसरा PC लिंक करें</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>मिरर फ़ोल्डर</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on your linked devices</source>
+            <translation>आपके लिंक किए गए डिवाइस पर एक जैसे रखे गए फ़ोल्डर</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
         <message>
-            <source>Pair with %1?</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Not paired</source>
-            <translation>पेयर नहीं किया गया</translation>
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Waiting for your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Code %1</source>
-            <translation type="unfinished" />
+            <translation>कोड %1</translation>
         </message>
         <message>
             <source>Check the same code is showing on your phone</source>
-            <translation type="unfinished" />
+            <translation>जाँचें कि आपके फ़ोन पर वही कोड दिख रहा है</translation>
         </message>
         <message>
             <source>Now choose Pair on your phone too</source>
-            <translation type="unfinished" />
+            <translation>अब अपने फ़ोन पर भी पेयर करें चुनें</translation>
         </message>
         <message>
             <source>Pairing stays between these two devices. Nothing goes through the internet, and you can unpair from either side.</source>
-            <translation type="unfinished" />
+            <translation>पेयरिंग इन दोनों डिवाइस के बीच ही रहती है। कुछ भी इंटरनेट से होकर नहीं जाता, और आप किसी भी तरफ़ से अनपेयर कर सकते हैं।</translation>
         </message>
         <message>
             <source>Close</source>
@@ -12022,7 +12440,7 @@
         </message>
         <message>
             <source>Codes match, pair</source>
-            <translation type="unfinished" />
+            <translation>कोड मेल खाते हैं, पेयर करें</translation>
         </message>
         <message>
             <source>Connected</source>
@@ -12030,7 +12448,43 @@
         </message>
         <message>
             <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation type="unfinished" />
+            <translation>अपने फ़ोन पर सेटिंग &gt; कंप्यूटर खोलें और पेयर करें चुनें। Bluetooth चालू रखें और दोनों को एक ही Wi-Fi पर रखें, या उन्हें केबल से जोड़ें।</translation>
+        </message>
+        <message>
+            <source>Link with %1?</source>
+            <translation>%1 से लिंक करें?</translation>
+        </message>
+        <message>
+            <source>Not linked</source>
+            <translation>लिंक नहीं है</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>डिवाइस लिंक करें</translation>
+        </message>
+        <message>
+            <source>Waiting for your phone or another PC</source>
+            <translation>आपके फ़ोन या दूसरे PC की प्रतीक्षा है</translation>
+        </message>
+        <message>
+            <source>Check the same code is showing on the other PC</source>
+            <translation>जाँचें कि दूसरे PC पर वही कोड दिख रहा है</translation>
+        </message>
+        <message>
+            <source>Now choose Codes match on the other PC too</source>
+            <translation>अब दूसरे PC पर भी कोड मेल खाते हैं चुनें</translation>
+        </message>
+        <message>
+            <source>PCs nearby</source>
+            <translation>पास के PC</translation>
+        </message>
+        <message>
+            <source>On another Wild OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
+            <translation>इस नेटवर्क पर दूसरे Wild OS PC पर सेटिंग &gt; लिंक किए गए डिवाइस खोलें और डिवाइस लिंक करें चुनें। वह यहाँ दिखेगा। दोनों PC पर नेटवर्क होम के रूप में चिह्नित होना चाहिए।</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>लिंक करें</translation>
         </message>
     </context>
     <context>
@@ -12272,70 +12726,70 @@
         <name>PhoneLink</name>
         <message>
             <source>Pairing was turned down on one of the screens.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not prove who it is, so it was not paired. Try again.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>No phone answered in two minutes. Try again when your phone is ready.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The connection to the phone dropped before pairing finished. Try again.</source>
-            <translation type="unfinished" />
+            <translation>किसी एक स्क्रीन पर पेयरिंग अस्वीकार कर दी गई।</translation>
         </message>
         <message>
             <source>Pairing could not start: %1</source>
-            <translation type="unfinished" />
+            <translation>पेयरिंग शुरू नहीं हो सकी: %1</translation>
         </message>
         <message>
             <source>The answer did not reach the phone link.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not be unpaired. Try again.</source>
-            <translation type="unfinished" />
+            <translation>उत्तर फ़ोन लिंक तक नहीं पहुँचा।</translation>
         </message>
         <message>
             <source>That setting could not be changed. Try again.</source>
-            <translation type="unfinished" />
+            <translation>वह सेटिंग बदली नहीं जा सकी। दोबारा कोशिश करें।</translation>
         </message>
         <message>
             <source>Your phone is not connected, so it could not ring.</source>
-            <translation type="unfinished" />
+            <translation>आपका फ़ोन कनेक्ट नहीं है, इसलिए वह रिंग नहीं कर सका।</translation>
         </message>
         <message>
             <source>The files did not go. Check your phone is in reach with Files and photos on.</source>
-            <translation type="unfinished" />
+            <translation>फ़ाइलें नहीं गईं। जाँचें कि आपका फ़ोन पहुँच में है और उस पर फ़ाइलें और फ़ोटो चालू है।</translation>
         </message>
         <message>
             <source>Some files did not go. Check your phone is in reach and send those again.</source>
-            <translation type="unfinished" />
+            <translation>कुछ फ़ाइलें नहीं गईं। जाँचें कि आपका फ़ोन पहुँच में है और उन्हें फिर से भेजें।</translation>
+        </message>
+        <message>
+            <source>The other device could not prove who it is, so it was not linked. Try again.</source>
+            <translation>दूसरा डिवाइस साबित नहीं कर सका कि वह कौन है, इसलिए उसे लिंक नहीं किया गया। दोबारा कोशिश करें।</translation>
+        </message>
+        <message>
+            <source>Nothing answered in two minutes. Try again when the other device is ready.</source>
+            <translation>दो मिनट तक किसी ने उत्तर नहीं दिया। दूसरा डिवाइस तैयार होने पर दोबारा कोशिश करें।</translation>
+        </message>
+        <message>
+            <source>The connection dropped before pairing finished. Try again.</source>
+            <translation>पेयरिंग पूरी होने से पहले कनेक्शन टूट गया। दोबारा कोशिश करें।</translation>
+        </message>
+        <message>
+            <source>That PC could not be reached. Check Link a device is still open on it.</source>
+            <translation>उस PC तक नहीं पहुँचा जा सका। जाँचें कि उस पर डिवाइस लिंक करें अब भी खुला है।</translation>
+        </message>
+        <message>
+            <source>The device could not be unlinked. Try again.</source>
+            <translation>डिवाइस को अनलिंक नहीं किया जा सका। दोबारा कोशिश करें।</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the PC is connected with Send files on.</source>
+            <translation>फ़ाइलें नहीं गईं। जाँचें कि PC कनेक्ट है और उस पर फ़ाइलें भेजें चालू है।</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Check the PC is connected and send those again.</source>
+            <translation>कुछ फ़ाइलें नहीं गईं। जाँचें कि PC कनेक्ट है और उन्हें फिर से भेजें।</translation>
         </message>
     </context>
     <context>
         <name>PhonePage</name>
         <message>
             <source>That did not work</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. It works with Wild OS Mobile, straight between the two, with no account.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
+            <translation>वह काम नहीं किया</translation>
         </message>
         <message>
             <source>Connected nearby</source>
-            <translation type="unfinished" />
+            <translation>पास में कनेक्ट है</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -12347,23 +12801,23 @@
         </message>
         <message>
             <source>Wild OS Mobile</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Mobile</translation>
         </message>
         <message>
             <source>Ring phone</source>
-            <translation type="unfinished" />
+            <translation>फ़ोन पर रिंग करें</translation>
         </message>
         <message>
             <source>Send files</source>
-            <translation type="unfinished" />
+            <translation>फ़ाइलें भेजें</translation>
         </message>
         <message>
             <source>Unpair</source>
-            <translation type="unfinished" />
+            <translation>अनपेयर करें</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>रोज़मर्रा</translation>
         </message>
         <message>
             <source>Notifications</source>
@@ -12371,39 +12825,39 @@
         </message>
         <message>
             <source>Phone notifications show here, and you can reply from them</source>
-            <translation type="unfinished" />
+            <translation>फ़ोन की सूचनाएँ यहाँ दिखती हैं, और आप उनसे जवाब दे सकते हैं</translation>
         </message>
         <message>
             <source>Calls and texts</source>
-            <translation type="unfinished" />
+            <translation>कॉल और टेक्स्ट</translation>
         </message>
         <message>
             <source>Answer calls with this computer's speakers and mic, and send texts</source>
-            <translation type="unfinished" />
+            <translation>इस कंप्यूटर के स्पीकर और माइक से कॉल का जवाब दें, और टेक्स्ट भेजें</translation>
         </message>
         <message>
             <source>Shared clipboard</source>
-            <translation type="unfinished" />
+            <translation>साझा क्लिपबोर्ड</translation>
         </message>
         <message>
             <source>Copy on one, paste on the other. Passwords and codes stay put unless you tap</source>
-            <translation type="unfinished" />
+            <translation>एक पर कॉपी करें, दूसरे पर चिपकाएँ। पासवर्ड और कोड तब तक वहीं रहते हैं जब तक आप टैप न करें</translation>
         </message>
         <message>
             <source>Files and photos</source>
-            <translation type="unfinished" />
+            <translation>फ़ाइलें और फ़ोटो</translation>
         </message>
         <message>
             <source>New photos and downloads from your phone appear in Files</source>
-            <translation type="unfinished" />
+            <translation>आपके फ़ोन की नई फ़ोटो और डाउनलोड फ़ाइलें में दिखते हैं</translation>
         </message>
         <message>
             <source>Instant hotspot</source>
-            <translation type="unfinished" />
+            <translation>इंस्टेंट हॉटस्पॉट</translation>
         </message>
         <message>
             <source>Your phone shows in the network list. No password needed</source>
-            <translation type="unfinished" />
+            <translation>आपका फ़ोन नेटवर्क सूची में दिखता है। पासवर्ड की ज़रूरत नहीं</translation>
         </message>
         <message>
             <source>On</source>
@@ -12419,31 +12873,111 @@
         </message>
         <message>
             <source>Approve with your phone</source>
-            <translation type="unfinished" />
+            <translation>अपने फ़ोन से स्वीकृत करें</translation>
         </message>
         <message>
             <source>Admin prompts and sudo can ask for your fingerprint on the phone. Your password always works too.</source>
-            <translation type="unfinished" />
+            <translation>एडमिन संकेत और sudo फ़ोन पर आपका फ़िंगरप्रिंट माँग सकते हैं। आपका पासवर्ड भी हमेशा काम करता है।</translation>
         </message>
         <message>
             <source>Send to %1</source>
-            <translation type="unfinished" />
+            <translation>%1 को भेजें</translation>
         </message>
         <message>
             <source>Unpair %1?</source>
-            <translation type="unfinished" />
+            <translation>%1 को अनपेयर करें?</translation>
         </message>
         <message>
             <source>This computer and the phone forget each other, on both sides. You can pair them again at any time.</source>
-            <translation type="unfinished" />
+            <translation>यह कंप्यूटर और फ़ोन दोनों तरफ़ से एक-दूसरे को भूल जाते हैं। आप उन्हें कभी भी फिर से पेयर कर सकते हैं।</translation>
         </message>
         <message>
             <source>Cancel</source>
             <translation>रद्द करें</translation>
         </message>
         <message>
-            <source>Phone link is experimental. For now it only works with phones running Wild OS Mobile.</source>
-            <translation type="unfinished" />
+            <source>today</source>
+            <translation>आज</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>कल</translation>
+        </message>
+        <message>
+            <source>Connected nearby, battery %1%</source>
+            <translation>पास में कनेक्ट है, बैटरी %1%</translation>
+        </message>
+        <message>
+            <source>Connected on this network</source>
+            <translation>इस नेटवर्क पर कनेक्ट है</translation>
+        </message>
+        <message>
+            <source>Not connected, last seen %1</source>
+            <translation>कनेक्ट नहीं है, पिछली बार %1 देखा गया</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC</source>
+            <translation>अपना फ़ोन या दूसरा PC लिंक करें</translation>
+        </message>
+        <message>
+            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Wild OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
+            <translation>अपने फ़ोन की सूचनाएँ, टेक्स्ट और कॉल यहाँ देखें, क्लिपबोर्ड और फ़ाइलें साझा करें, और इसे हॉटस्पॉट के रूप में उपयोग करें। दूसरा Wild OS PC लिंक करें ताकि एक पर कॉपी करके दूसरे पर चिपका सकें, और उनके बीच फ़ाइलें भेज सकें। यह बिना किसी खाते के, सीधे दोनों के बीच काम करता है।</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
+            <translation>लिंक किए गए डिवाइस प्रायोगिक है। फ़ोन को Wild OS Mobile चाहिए, और PC को होम के रूप में चिह्नित नेटवर्क पर होना चाहिए।</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>डिवाइस लिंक करें</translation>
+        </message>
+        <message>
+            <source>Your devices</source>
+            <translation>आपके डिवाइस</translation>
+        </message>
+        <message>
+            <source>Shown below</source>
+            <translation>नीचे दिखाए गए</translation>
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation>Wild OS</translation>
+        </message>
+        <message>
+            <source>Unlink</source>
+            <translation>अनलिंक करें</translation>
+        </message>
+        <message>
+            <source>Between this PC and %1</source>
+            <translation>इस PC और %1 के बीच</translation>
+        </message>
+        <message>
+            <source>Copy on one, paste on the other. Passwords and codes stay on the PC they were copied on</source>
+            <translation>एक पर कॉपी करें, दूसरे पर चिपकाएँ। पासवर्ड और कोड उसी PC पर रहते हैं जिस पर उन्हें कॉपी किया गया था</translation>
+        </message>
+        <message>
+            <source>No prompt between your own devices</source>
+            <translation>आपके अपने डिवाइस के बीच कोई संकेत नहीं</translation>
+        </message>
+        <message>
+            <source>Show this PC's notifications on %1</source>
+            <translation>इस PC की सूचनाएँ %1 पर दिखाएँ</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>मिरर फ़ोल्डर</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on both PCs</source>
+            <translation>दोनों PC पर एक जैसे रखे गए फ़ोल्डर</translation>
+        </message>
+        <message>
+            <source>Unlink %1?</source>
+            <translation>%1 को अनलिंक करें?</translation>
+        </message>
+        <message>
+            <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
+            <translation>दोनों PC दोनों तरफ़ से एक-दूसरे को भूल जाते हैं। आप उन्हें कभी भी फिर से लिंक कर सकते हैं।</translation>
         </message>
     </context>
     <context>
@@ -12803,39 +13337,39 @@
         </message>
         <message>
             <source>Compresses memory that hasn't been used for a while. Apps can take a moment longer to open after the PC has been idle.</source>
-            <translation type="unfinished" />
+            <translation>कुछ समय से उपयोग न हुई मेमोरी को कंप्रेस करता है। PC के निष्क्रिय रहने के बाद ऐप्स खुलने में थोड़ा ज़्यादा समय ले सकते हैं।</translation>
         </message>
         <message>
             <source>Memory is left as it is, so apps open as fast as they can.</source>
-            <translation type="unfinished" />
+            <translation>मेमोरी जैसी है वैसी छोड़ दी जाती है, ताकि ऐप्स जितनी जल्दी हो सके खुलें।</translation>
         </message>
         <message>
             <source>Speed first</source>
-            <translation type="unfinished" />
+            <translation>पहले गति</translation>
         </message>
         <message>
             <source>Save memory</source>
-            <translation type="unfinished" />
+            <translation>मेमोरी बचाएँ</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">हमेशा</translation>
+            <translation>हमेशा</translation>
         </message>
         <message>
             <source>Turn battery saver on automatically at</source>
-            <translation type="unfinished" />
+            <translation>बैटरी सेवर अपने आप चालू करें</translation>
         </message>
         <message>
             <source>Best battery life whenever this PC runs on battery, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>जब भी यह PC बैटरी पर चले, प्लग इन करने तक सबसे अच्छी बैटरी लाइफ़।</translation>
         </message>
         <message>
             <source>Battery saver stays off unless you choose Best battery life</source>
-            <translation type="unfinished" />
+            <translation>बैटरी सेवर तब तक बंद रहता है जब तक आप सबसे अच्छी बैटरी लाइफ़ न चुनें</translation>
         </message>
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>इस चार्ज से नीचे पावर मोड प्लग इन करने तक सबसे अच्छी बैटरी लाइफ़ पर चला जाता है।</translation>
         </message>
     </context>
     <context>
@@ -13913,19 +14447,19 @@
         <name>ProtectApplyingPage</name>
         <message>
             <source>Finishing up</source>
-            <translation type="unfinished" />
+            <translation>पूरा किया जा रहा है</translation>
         </message>
         <message>
             <source>Putting it all in place</source>
-            <translation type="unfinished" />
+            <translation>सब कुछ अपनी जगह रखा जा रहा है</translation>
         </message>
         <message>
             <source>You can keep working while this runs. Nothing is lost if the power goes off part way: each change only takes effect once it's been checked.</source>
-            <translation type="unfinished" />
+            <translation>यह चलने के दौरान आप काम जारी रख सकते हैं। अगर बीच में बिजली चली जाए तो कुछ नहीं खोता: हर बदलाव जाँचे जाने के बाद ही लागू होता है।</translation>
         </message>
         <message>
             <source>Sleep cold and test</source>
-            <translation type="unfinished" />
+            <translation>ठंडी स्लीप और परीक्षण</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -13933,47 +14467,47 @@
         </message>
         <message>
             <source>Secure Boot on</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot चालू</translation>
         </message>
         <message>
             <source>YubiKey linked to the disk</source>
-            <translation type="unfinished" />
+            <translation>YubiKey डिस्क से लिंक की गई</translation>
         </message>
         <message>
             <source>Backup YubiKey linked</source>
-            <translation type="unfinished" />
+            <translation>बैकअप YubiKey लिंक की गई</translation>
         </message>
         <message>
             <source>TPM plus PIN sealed to Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>TPM और PIN, Secure Boot से सील किए गए</translation>
         </message>
         <message>
             <source>New recovery key made and checked</source>
-            <translation type="unfinished" />
+            <translation>नई रिकवरी कुंजी बनाई और जाँची गई</translation>
         </message>
         <message>
             <source>Recovery key checked</source>
-            <translation type="unfinished" />
+            <translation>रिकवरी कुंजी जाँची गई</translation>
         </message>
         <message>
             <source>Lockdown and lockdown password</source>
-            <translation type="unfinished" />
+            <translation>लॉकडाउन और लॉकडाउन पासवर्ड</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>लॉकडाउन</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>%1 के बाद स्लीप ठंडी हो जाती है</translation>
         </message>
         <message>
             <source>Skipped</source>
-            <translation type="unfinished" />
+            <translation>छोड़ा गया</translation>
         </message>
         <message>
             <source>Setting up</source>
-            <translation type="unfinished" />
+            <translation>सेट किया जा रहा है</translation>
         </message>
         <message>
             <source>Waiting</source>
@@ -13981,15 +14515,15 @@
         </message>
         <message>
             <source>Didn't work</source>
-            <translation type="unfinished" />
+            <translation>काम नहीं किया</translation>
         </message>
         <message>
             <source>Testing cold sleep</source>
-            <translation type="unfinished" />
+            <translation>ठंडी स्लीप का परीक्षण</translation>
         </message>
         <message>
             <source>Test next</source>
-            <translation type="unfinished" />
+            <translation>आगे परीक्षण</translation>
         </message>
         <message>
             <source>Done</source>
@@ -13997,18 +14531,18 @@
         </message>
         <message>
             <source>The PC will go cold once to check everything works: it wipes the key from memory and sleeps. Wake it, and it asks for %1. That's exactly what waking after the cut-off looks like from now on.</source>
-            <translation type="unfinished" />
+            <translation>सब कुछ काम करता है यह जाँचने के लिए PC एक बार ठंडा होगा: यह कुंजी को मेमोरी से मिटाकर स्लीप में जाता है। इसे जगाएँ, और यह %1 माँगेगा। अब से कट-ऑफ़ के बाद जागना बिल्कुल ऐसा ही दिखेगा।</translation>
         </message>
     </context>
     <context>
         <name>ProtectCheckPage</name>
         <message>
             <source>Here is where this PC stands</source>
-            <translation type="unfinished" />
+            <translation>यह PC इस स्थिति में है</translation>
         </message>
         <message>
             <source>We looked at the hardware and settings that decide how well your files are protected. Green is already done. Blue is something this set-up will take care of.</source>
-            <translation type="unfinished" />
+            <translation>हमने वह हार्डवेयर और सेटिंग देखीं जो तय करती हैं कि आपकी फ़ाइलें कितनी अच्छी तरह सुरक्षित हैं। हरा पहले से हो चुका है। नीला वह है जिसे यह सेटअप संभालेगा।</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14020,11 +14554,11 @@
         </message>
         <message>
             <source>On. %1 with a slow, memory-hard password key</source>
-            <translation type="unfinished" />
+            <translation>चालू। धीमी, मेमोरी-भारी पासवर्ड कुंजी के साथ %1</translation>
         </message>
         <message>
             <source>On. %1</source>
-            <translation type="unfinished" />
+            <translation>चालू। %1</translation>
         </message>
         <message>
             <source>Off</source>
@@ -14032,19 +14566,19 @@
         </message>
         <message>
             <source>Off. Anyone who takes this PC can read what's on it</source>
-            <translation type="unfinished" />
+            <translation>बंद। जो भी यह PC ले जाए वह इस पर मौजूद सब कुछ पढ़ सकता है</translation>
         </message>
         <message>
             <source>Security chip (TPM 2.0)</source>
-            <translation type="unfinished" />
+            <translation>सुरक्षा चिप (TPM 2.0)</translation>
         </message>
         <message>
             <source>Found, made by %1, ready to use</source>
-            <translation type="unfinished" />
+            <translation>मिली, %1 द्वारा निर्मित, उपयोग के लिए तैयार</translation>
         </message>
         <message>
             <source>Found, ready to use</source>
-            <translation type="unfinished" />
+            <translation>मिली, उपयोग के लिए तैयार</translation>
         </message>
         <message>
             <source>Not ready</source>
@@ -14052,15 +14586,15 @@
         </message>
         <message>
             <source>Found, but it isn't ready to use. It may be switched off in the firmware</source>
-            <translation type="unfinished" />
+            <translation>मिली, लेकिन उपयोग के लिए तैयार नहीं है। हो सकता है यह फ़र्मवेयर में बंद हो</translation>
         </message>
         <message>
             <source>Not found</source>
-            <translation type="unfinished" />
+            <translation>नहीं मिली</translation>
         </message>
         <message>
             <source>Not found, so TPM plus PIN isn't offered</source>
-            <translation type="unfinished" />
+            <translation>नहीं मिली, इसलिए TPM और PIN का विकल्प नहीं दिया जाता</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14072,11 +14606,11 @@
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>करना है</translation>
         </message>
         <message>
             <source>Switched off in this PC's firmware</source>
-            <translation type="unfinished" />
+            <translation>इस PC के फ़र्मवेयर में बंद है</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14084,7 +14618,7 @@
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>यह PC पुराने तरीके (legacy BIOS) से शुरू हुआ, जिसमें Secure Boot नहीं होता</translation>
         </message>
         <message>
             <source>Security key</source>
@@ -14092,19 +14626,19 @@
         </message>
         <message>
             <source>%1 plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 प्लग इन है</translation>
         </message>
         <message>
             <source>%1 keys plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 कुंजियाँ प्लग इन हैं</translation>
         </message>
         <message>
             <source>Plug in later</source>
-            <translation type="unfinished" />
+            <translation>बाद में प्लग इन करें</translation>
         </message>
         <message>
             <source>None plugged in. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>कोई प्लग इन नहीं है। YubiKey 5 या कोई भी FIDO2 कुंजी काम करती है</translation>
         </message>
         <message>
             <source>Sleep</source>
@@ -14112,11 +14646,11 @@
         </message>
         <message>
             <source>Goes cold by hibernating to the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>एन्क्रिप्टेड डिस्क पर हाइबरनेट करके ठंडा होता है</translation>
         </message>
         <message>
             <source>Goes cold by wiping the key from memory</source>
-            <translation type="unfinished" />
+            <translation>कुंजी को मेमोरी से मिटाकर ठंडा होता है</translation>
         </message>
         <message>
             <source>Fingerprint reader</source>
@@ -14124,7 +14658,7 @@
         </message>
         <message>
             <source>Found. Never used to open the disk</source>
-            <translation type="unfinished" />
+            <translation>मिली। डिस्क खोलने के लिए कभी उपयोग नहीं हुई</translation>
         </message>
         <message>
             <source>Graphics</source>
@@ -14136,37 +14670,37 @@
         </message>
         <message>
             <source>NVIDIA's own driver needs Wild OS's key in the firmware before Secure Boot goes on</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot चालू होने से पहले NVIDIA के अपने ड्राइवर को फ़र्मवेयर में Wild OS की कुंजी चाहिए</translation>
         </message>
         <message>
             <source>NVIDIA, with its own driver running</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA, अपने ड्राइवर के साथ चल रहा है</translation>
         </message>
         <message>
             <source>NVIDIA, on the open driver</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA, ओपन ड्राइवर पर</translation>
         </message>
         <message>
             <source>Start-up check</source>
-            <translation type="unfinished" />
+            <translation>स्टार्टअप जाँच</translation>
         </message>
         <message>
             <source>Heads up</source>
-            <translation type="unfinished" />
+            <translation>ध्यान दें</translation>
         </message>
         <message>
             <source>Start-up has changed since the chip last checked it, so the next start may ask for your recovery key</source>
-            <translation type="unfinished" />
+            <translation>चिप की पिछली जाँच के बाद स्टार्टअप बदल गया है, इसलिए अगली बार शुरू होने पर आपकी रिकवरी कुंजी माँगी जा सकती है</translation>
         </message>
         <message>
             <source>Checked in 1 second. Nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>1 सेकंड में जाँचा गया। कुछ भी नहीं बदला गया।</translation>
         </message>
         <message numerus="yes">
             <source>Checked in %n seconds. Nothing was changed.</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n सेकंड में जाँचा गया। कुछ भी नहीं बदला गया।</numerusform>
+                <numerusform>%n सेकंड में जाँचा गया। कुछ भी नहीं बदला गया।</numerusform>
             </translation>
         </message>
     </context>
@@ -14178,11 +14712,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>कमज़ोर</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>ठीक-ठाक</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -14190,31 +14724,31 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>बहुत मज़बूत</translation>
         </message>
         <message>
             <source>All done</source>
-            <translation type="unfinished" />
+            <translation>सब हो गया</translation>
         </message>
         <message>
             <source>This PC now has peak protection</source>
-            <translation type="unfinished" />
+            <translation>इस PC में अब सर्वोच्च सुरक्षा है</translation>
         </message>
         <message>
             <source>Your protection is set up</source>
-            <translation type="unfinished" />
+            <translation>आपकी सुरक्षा सेट हो गई है</translation>
         </message>
         <message>
             <source>This PC is now ready to travel</source>
-            <translation type="unfinished" />
+            <translation>यह PC अब यात्रा के लिए तैयार है</translation>
         </message>
         <message>
             <source>This PC now has everyday protection</source>
-            <translation type="unfinished" />
+            <translation>इस PC में अब रोज़मर्रा की सुरक्षा है</translation>
         </message>
         <message>
             <source>Here's what that means in practice, including the one thing no setting can promise.</source>
-            <translation type="unfinished" />
+            <translation>व्यवहार में इसका क्या मतलब है, यह रहा, उस एक चीज़ समेत जिसका वादा कोई सेटिंग नहीं कर सकती।</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14222,19 +14756,19 @@
         </message>
         <message>
             <source>Print a summary</source>
-            <translation type="unfinished" />
+            <translation>सारांश प्रिंट करें</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey और PIN</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM और PIN</translation>
         </message>
         <message>
             <source>Takes it while switched off</source>
-            <translation type="unfinished" />
+            <translation>इसे बंद होने पर ले जाए</translation>
         </message>
         <message>
             <source>Stopped</source>
@@ -14242,63 +14776,63 @@
         </message>
         <message>
             <source>Not stopped</source>
-            <translation type="unfinished" />
+            <translation>रोका नहीं गया</translation>
         </message>
         <message>
             <source>The disk isn't encrypted</source>
-            <translation type="unfinished" />
+            <translation>डिस्क एन्क्रिप्टेड नहीं है</translation>
         </message>
         <message>
             <source>%1, or %2</source>
-            <translation type="unfinished" />
+            <translation>%1, या %2</translation>
         </message>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>आपका डिस्क पासवर्ड</translation>
         </message>
         <message>
             <source>Takes it while asleep</source>
-            <translation type="unfinished" />
+            <translation>इसे स्लीप में होने पर ले जाए</translation>
         </message>
         <message>
             <source>Stopped after %1</source>
-            <translation type="unfinished" />
+            <translation>%1 के बाद रोका गया</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>स्लीप ठंडी हो जाती है</translation>
         </message>
         <message>
             <source>The key stays in memory while it sleeps</source>
-            <translation type="unfinished" />
+            <translation>स्लीप के दौरान कुंजी मेमोरी में रहती है</translation>
         </message>
         <message>
             <source>Takes it while it's on and locked</source>
-            <translation type="unfinished" />
+            <translation>इसे चालू और लॉक होने पर ले जाए</translation>
         </message>
         <message>
             <source>Stopped by Lockdown</source>
-            <translation type="unfinished" />
+            <translation>लॉकडाउन ने रोका</translation>
         </message>
         <message>
             <source>Lock screen only</source>
-            <translation type="unfinished" />
+            <translation>केवल लॉक स्क्रीन</translation>
         </message>
         <message>
             <source>Lockdown, with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>लॉकडाउन, Ctrl+Alt+End से</translation>
         </message>
         <message>
             <source>The key is in memory behind the lock screen</source>
-            <translation type="unfinished" />
+            <translation>कुंजी लॉक स्क्रीन के पीछे मेमोरी में है</translation>
         </message>
         <message>
             <source>Changes start-up files while you're away</source>
-            <translation type="unfinished" />
+            <translation>आपकी अनुपस्थिति में स्टार्टअप फ़ाइलें बदले</translation>
         </message>
         <message>
             <source>Secure Boot and the security chip</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot और सुरक्षा चिप</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14310,95 +14844,95 @@
         </message>
         <message>
             <source>Copies the disk to guess the password</source>
-            <translation type="unfinished" />
+            <translation>पासवर्ड का अनुमान लगाने के लिए डिस्क कॉपी करे</translation>
         </message>
         <message>
             <source>Slowed down</source>
-            <translation type="unfinished" />
+            <translation>धीमा किया गया</translation>
         </message>
         <message>
             <source>Your disk password still opens it. Each guess is slow, so a long password holds</source>
-            <translation type="unfinished" />
+            <translation>आपका डिस्क पासवर्ड अब भी इसे खोलता है। हर अनुमान धीमा है, इसलिए लंबा पासवर्ड टिका रहता है</translation>
         </message>
         <message>
             <source>Forces you to use your fingerprint</source>
-            <translation type="unfinished" />
+            <translation>आपको फ़िंगरप्रिंट उपयोग करने पर मजबूर करे</translation>
         </message>
         <message>
             <source>Stopped after Lockdown</source>
-            <translation type="unfinished" />
+            <translation>लॉकडाउन के बाद रोका गया</translation>
         </message>
         <message>
             <source>Only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>केवल आपकी याददाश्त इसे खोलती है</translation>
         </message>
         <message>
             <source>Forces you to give up a password</source>
-            <translation type="unfinished" />
+            <translation>आपको पासवर्ड बताने पर मजबूर करे</translation>
         </message>
         <message>
             <source>No software can. In the UK a court can order it</source>
-            <translation type="unfinished" />
+            <translation>कोई सॉफ़्टवेयर नहीं रोक सकता। UK में अदालत इसका आदेश दे सकती है</translation>
         </message>
         <message>
             <source>Reads the memory chips of a sleeping PC in a lab</source>
-            <translation type="unfinished" />
+            <translation>किसी लैब में स्लीप में पड़े PC की मेमोरी चिप पढ़े</translation>
         </message>
         <message>
             <source>Very hard</source>
-            <translation type="unfinished" />
+            <translation>बहुत कठिन</translation>
         </message>
         <message>
             <source>What's open stays in memory while asleep. Switching off clears it</source>
-            <translation type="unfinished" />
+            <translation>जो खुला है वह स्लीप के दौरान मेमोरी में रहता है। बंद करने पर यह साफ़ हो जाता है</translation>
         </message>
         <message>
             <source>Strength: %1</source>
-            <translation type="unfinished" />
+            <translation>मज़बूती: %1</translation>
         </message>
         <message>
             <source>If someone %1: %2. %3.</source>
-            <translation type="unfinished" />
+            <translation>अगर कोई %1: %2. %3.</translation>
         </message>
         <message>
             <source>You can change any part of this in Settings &gt; Privacy and security &gt; Advanced protection.</source>
-            <translation type="unfinished" />
+            <translation>आप सेटिंग &gt; गोपनीयता और सुरक्षा &gt; उन्नत सुरक्षा में इसका कोई भी हिस्सा बदल सकते हैं।</translation>
         </message>
         <message>
             <source>If someone</source>
-            <translation type="unfinished" />
+            <translation>अगर कोई</translation>
         </message>
         <message>
             <source>Result</source>
-            <translation type="unfinished" />
+            <translation>परिणाम</translation>
         </message>
         <message>
             <source>Because of</source>
-            <translation type="unfinished" />
+            <translation>इसकी वजह से</translation>
         </message>
         <message>
             <source>Keep the key off the laptop</source>
-            <translation type="unfinished" />
+            <translation>कुंजी को लैपटॉप से दूर रखें</translation>
         </message>
         <message>
             <source>On your keys, not in the bag the laptop lives in</source>
-            <translation type="unfinished" />
+            <translation>अपनी चाबियों के गुच्छे पर, उस बैग में नहीं जिसमें लैपटॉप रहता है</translation>
         </message>
         <message>
             <source>Recovery key in two places</source>
-            <translation type="unfinished" />
+            <translation>रिकवरी कुंजी दो जगहों पर</translation>
         </message>
         <message>
             <source>Paper, away from the PC</source>
-            <translation type="unfinished" />
+            <translation>कागज़ पर, PC से दूर</translation>
         </message>
         <message>
             <source>Practise Lockdown once</source>
-            <translation type="unfinished" />
+            <translation>एक बार लॉकडाउन का अभ्यास करें</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End, so it's second nature</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End, ताकि यह आदत बन जाए</translation>
         </message>
     </context>
     <context>
@@ -14409,31 +14943,31 @@
         </message>
         <message>
             <source>The foundation everything else builds on. Your disk was encrypted when Wild OS was installed.</source>
-            <translation type="unfinished" />
+            <translation>वह नींव जिस पर बाकी सब बनता है। Wild OS इंस्टॉल होने पर आपकी डिस्क एन्क्रिप्ट की गई थी।</translation>
         </message>
         <message>
             <source>The foundation everything else builds on. This PC's disk isn't encrypted.</source>
-            <translation type="unfinished" />
+            <translation>वह नींव जिस पर बाकी सब बनता है। इस PC की डिस्क एन्क्रिप्टेड नहीं है।</translation>
         </message>
         <message>
             <source>Already on</source>
-            <translation type="unfinished" />
+            <translation>पहले से चालू</translation>
         </message>
         <message>
             <source>Not encrypted</source>
-            <translation type="unfinished" />
+            <translation>एन्क्रिप्टेड नहीं</translation>
         </message>
         <message>
             <source>Nothing to do here</source>
-            <translation type="unfinished" />
+            <translation>यहाँ करने को कुछ नहीं</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>डिस्क को उसी जगह एन्क्रिप्ट करना अभी उपलब्ध नहीं है</translation>
         </message>
         <message>
             <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Wild OS with encryption switched on protects it fully.</source>
-            <translation type="unfinished" />
+            <translation>जो भी यह PC ले जाए वह इस पर मौजूद सब कुछ पढ़ सकता है। आगे के चरण इसके चालू रहने पर फिर भी मदद करते हैं, और एन्क्रिप्शन चालू करके Wild OS को फिर से इंस्टॉल करने से यह पूरी तरह सुरक्षित हो जाता है।</translation>
         </message>
         <message>
             <source>Status</source>
@@ -14441,74 +14975,74 @@
         </message>
         <message>
             <source>On, for Wild OS and everything you save</source>
-            <translation type="unfinished" />
+            <translation>चालू, Wild OS और आपकी सहेजी हर चीज़ के लिए</translation>
         </message>
         <message>
             <source>Cipher</source>
-            <translation type="unfinished" />
+            <translation>सिफ़र</translation>
         </message>
         <message>
             <source>Password to key</source>
-            <translation type="unfinished" />
+            <translation>पासवर्ड से कुंजी</translation>
         </message>
         <message>
             <source>%1, slow and memory-hard</source>
-            <translation type="unfinished" />
+            <translation>%1, धीमा और मेमोरी-भारी</translation>
         </message>
         <message>
             <source>Swap and hibernate</source>
-            <translation type="unfinished" />
+            <translation>स्वैप और हाइबरनेट</translation>
         </message>
         <message>
             <source>Swap</source>
-            <translation type="unfinished" />
+            <translation>स्वैप</translation>
         </message>
         <message>
             <source>Inside the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>एन्क्रिप्टेड डिस्क के अंदर</translation>
         </message>
         <message>
             <source>In memory only, never written to disk</source>
-            <translation type="unfinished" />
+            <translation>केवल मेमोरी में, डिस्क पर कभी नहीं लिखा जाता</translation>
         </message>
         <message>
             <source>A thief who takes the PC while it's switched off and reads the disk in another computer</source>
-            <translation type="unfinished" />
+            <translation>कोई चोर जो PC के बंद रहते उसे ले जाए और डिस्क को दूसरे कंप्यूटर में पढ़े</translation>
         </message>
         <message>
             <source>Someone pulling the drive out to copy your files</source>
-            <translation type="unfinished" />
+            <translation>कोई व्यक्ति जो आपकी फ़ाइलें कॉपी करने के लिए ड्राइव निकाल ले</translation>
         </message>
         <message>
             <source>Selling or recycling the PC without wiping it</source>
-            <translation type="unfinished" />
+            <translation>PC को मिटाए बिना बेचना या रीसायकल करना</translation>
         </message>
         <message>
             <source>Every file is scrambled with a key that only your unlock method can open. Without it, the disk is random noise. There is no known shortcut for AES-256, including with quantum computers.</source>
-            <translation type="unfinished" />
+            <translation>हर फ़ाइल एक ऐसी कुंजी से गड़बड़ कर दी जाती है जिसे केवल आपका अनलॉक तरीका खोल सकता है। इसके बिना डिस्क बस बेतरतीब शोर है। AES-256 का कोई ज्ञात शॉर्टकट नहीं है, क्वांटम कंप्यूटर से भी नहीं।</translation>
         </message>
         <message>
             <source>Encryption protects a PC that is cold. Asleep or locked, the key is still in memory, which is what Lockdown and cold sleep fix later.</source>
-            <translation type="unfinished" />
+            <translation>एन्क्रिप्शन ठंडे PC की सुरक्षा करता है। स्लीप या लॉक होने पर कुंजी अब भी मेमोरी में होती है, जिसे बाद में लॉकडाउन और ठंडी स्लीप ठीक करते हैं।</translation>
         </message>
     </context>
     <context>
         <name>ProtectHomePage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>बस एक घरेलू PC</translation>
         </message>
         <message>
             <source>Just a home PC: are you sure?</source>
-            <translation type="unfinished" />
+            <translation>बस एक घरेलू PC: क्या आप निश्चित हैं?</translation>
         </message>
         <message>
             <source>That's a fair choice for a desktop that never leaves the house. Here's exactly what changes, so it's a decision and not a surprise.</source>
-            <translation type="unfinished" />
+            <translation>ऐसे डेस्कटॉप के लिए यह ठीक विकल्प है जो कभी घर से बाहर नहीं जाता। यह रहा कि ठीक-ठीक क्या बदलता है, ताकि यह एक फ़ैसला हो, कोई आश्चर्य नहीं।</translation>
         </message>
         <message>
             <source>Keep encryption on</source>
-            <translation type="unfinished" />
+            <translation>एन्क्रिप्शन चालू रखें</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14516,121 +15050,121 @@
         </message>
         <message>
             <source>Turn encryption off</source>
-            <translation type="unfinished" />
+            <translation>एन्क्रिप्शन बंद करें</translation>
         </message>
         <message>
             <source>You keep</source>
-            <translation type="unfinished" />
+            <translation>आपके पास रहता है</translation>
         </message>
         <message>
             <source>Lock screen, password and fingerprint sign-in</source>
-            <translation type="unfinished" />
+            <translation>लॉक स्क्रीन, पासवर्ड और फ़िंगरप्रिंट साइन-इन</translation>
         </message>
         <message>
             <source>Panic key, firewall and everything else in Wild OS</source>
-            <translation type="unfinished" />
+            <translation>पैनिक कुंजी, फ़ायरवॉल और Wild OS में बाकी सब कुछ</translation>
         </message>
         <message>
             <source>Starts straight to the desktop, no disk password</source>
-            <translation type="unfinished" />
+            <translation>सीधे डेस्कटॉप पर शुरू होता है, कोई डिस्क पासवर्ड नहीं</translation>
         </message>
         <message>
             <source>You give up</source>
-            <translation type="unfinished" />
+            <translation>आप छोड़ देते हैं</translation>
         </message>
         <message>
             <source>Anyone who takes the PC can read every file on it by plugging the drive into another computer</source>
-            <translation type="unfinished" />
+            <translation>जो भी PC ले जाए वह ड्राइव को दूसरे कंप्यूटर में लगाकर इस पर हर फ़ाइल पढ़ सकता है</translation>
         </message>
         <message>
             <source>Saved passwords in your browser and app sign-ins can be lifted the same way</source>
-            <translation type="unfinished" />
+            <translation>आपके ब्राउज़र में सहेजे गए पासवर्ड और ऐप साइन-इन भी इसी तरह निकाले जा सकते हैं</translation>
         </message>
         <message>
             <source>Selling or recycling the PC means wiping it properly first</source>
-            <translation type="unfinished" />
+            <translation>PC को बेचने या रीसायकल करने से पहले उसे ठीक से मिटाना होगा</translation>
         </message>
         <message>
             <source>I understand anyone with this PC in their hands could read my files</source>
-            <translation type="unfinished" />
+            <translation>मैं समझता/समझती हूँ कि जिसके हाथ में भी यह PC हो वह मेरी फ़ाइलें पढ़ सकता है</translation>
         </message>
         <message>
             <source>This PC's disk isn't encrypted,</source>
-            <translation type="unfinished" />
+            <translation>इस PC की डिस्क एन्क्रिप्टेड नहीं है,</translation>
         </message>
         <message>
             <source>so there's nothing to turn off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>इसलिए बंद करने को कुछ नहीं है। लॉक स्क्रीन, पैनिक कुंजी और फ़ायरवॉल जैसे हैं वैसे रहते हैं।</translation>
         </message>
         <message>
             <source>Turning encryption off isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>एन्क्रिप्शन बंद करना अभी उपलब्ध नहीं है।</translation>
         </message>
         <message>
             <source>Until it is, the disk stays encrypted. Day to day that costs nothing but typing your password at start-up.</source>
-            <translation type="unfinished" />
+            <translation>जब तक यह उपलब्ध नहीं होता, डिस्क एन्क्रिप्टेड रहती है। रोज़ाना इसकी कीमत बस स्टार्टअप पर अपना पासवर्ड टाइप करना है।</translation>
         </message>
         <message>
             <source>Turning encryption off has started.</source>
-            <translation type="unfinished" />
+            <translation>एन्क्रिप्शन बंद होना शुरू हो गया है।</translation>
         </message>
         <message>
             <source>It runs in the background, and you can keep using the PC while it does.</source>
-            <translation type="unfinished" />
+            <translation>यह बैकग्राउंड में चलता है, और इस दौरान आप PC का उपयोग जारी रख सकते हैं।</translation>
         </message>
         <message>
             <source>Turning encryption off takes a while</source>
-            <translation type="unfinished" />
+            <translation>एन्क्रिप्शन बंद होने में कुछ समय लगता है</translation>
         </message>
         <message>
             <source>and runs in the background. Turning it back on later means encrypting the disk in place, which this set-up can't do yet.</source>
-            <translation type="unfinished" />
+            <translation>और बैकग्राउंड में चलता है। बाद में इसे फिर चालू करने का मतलब है डिस्क को उसी जगह एन्क्रिप्ट करना, जो यह सेटअप अभी नहीं कर सकता।</translation>
         </message>
     </context>
     <context>
         <name>ProtectInfoPanel</name>
         <message>
             <source>What this protects you from</source>
-            <translation type="unfinished" />
+            <translation>यह आपको किससे बचाता है</translation>
         </message>
         <message>
             <source>How it works</source>
-            <translation type="unfinished" />
+            <translation>यह कैसे काम करता है</translation>
         </message>
     </context>
     <context>
         <name>ProtectLockdownPage</name>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>लॉकडाउन</translation>
         </message>
         <message>
             <source>One move that makes the PC need your memory again, for the moments when there's no time to switch off.</source>
-            <translation type="unfinished" />
+            <translation>एक कदम जो PC को फिर से आपकी याददाश्त पर निर्भर कर देता है, उन पलों के लिए जब बंद करने का समय न हो।</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>Works on the desktop and the lock screen</source>
-            <translation type="unfinished" />
+            <translation>डेस्कटॉप और लॉक स्क्रीन पर काम करता है</translation>
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End से लॉकडाउन</translation>
         </message>
         <message>
             <source>How it goes cold</source>
-            <translation type="unfinished" />
+            <translation>यह कैसे ठंडा होता है</translation>
         </message>
         <message>
             <source>Keep my apps open</source>
-            <translation type="unfinished" />
+            <translation>मेरे ऐप्स खुले रखें</translation>
         </message>
         <message>
             <source>Sleeps with the key wiped. Back where you were once you unlock</source>
-            <translation type="unfinished" />
+            <translation>कुंजी मिटाकर स्लीप में जाता है। अनलॉक करते ही आप जहाँ थे वहीं लौट आते हैं</translation>
         </message>
         <message>
             <source>Hibernate</source>
@@ -14638,19 +15172,19 @@
         </message>
         <message>
             <source>Saves everything to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>सब कुछ एन्क्रिप्टेड डिस्क पर सहेजकर बंद हो जाता है</translation>
         </message>
         <message>
             <source>Lockdown password</source>
-            <translation type="unfinished" />
+            <translation>लॉकडाउन पासवर्ड</translation>
         </message>
         <message>
             <source>A long password that is the only way back after a lockdown. Your everyday PIN stays short.</source>
-            <translation type="unfinished" />
+            <translation>एक लंबा पासवर्ड जो लॉकडाउन के बाद वापस आने का एकमात्र तरीका है। आपका रोज़ का PIN छोटा ही रहता है।</translation>
         </message>
         <message>
             <source>Set</source>
-            <translation type="unfinished" />
+            <translation>सेट है</translation>
         </message>
         <message>
             <source>Change</source>
@@ -14658,15 +15192,15 @@
         </message>
         <message>
             <source>Set password</source>
-            <translation type="unfinished" />
+            <translation>पासवर्ड सेट करें</translation>
         </message>
         <message>
             <source>Lockdown password, at least 12 characters</source>
-            <translation type="unfinished" />
+            <translation>लॉकडाउन पासवर्ड, कम से कम 12 वर्ण</translation>
         </message>
         <message>
             <source>Type it again</source>
-            <translation type="unfinished" />
+            <translation>इसे फिर से टाइप करें</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -14674,78 +15208,78 @@
         </message>
         <message>
             <source>When you trigger it</source>
-            <translation type="unfinished" />
+            <translation>जब आप इसे चालू करते हैं</translation>
         </message>
         <message>
             <source>Locks the screen and clears the clipboard</source>
-            <translation type="unfinished" />
+            <translation>स्क्रीन लॉक करता है और क्लिपबोर्ड साफ़ करता है</translation>
         </message>
         <message>
             <source>Cuts Wi-Fi, network and Bluetooth</source>
-            <translation type="unfinished" />
+            <translation>Wi-Fi, नेटवर्क और Bluetooth काट देता है</translation>
         </message>
         <message>
             <source>Turns off fingerprint and security keys</source>
-            <translation type="unfinished" />
+            <translation>फ़िंगरप्रिंट और सिक्योरिटी की बंद कर देता है</translation>
         </message>
         <message>
             <source>Saves your apps to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>आपके ऐप्स को एन्क्रिप्टेड डिस्क पर सहेजकर बंद हो जाता है</translation>
         </message>
         <message>
             <source>Wipes the key from memory and sleeps</source>
-            <translation type="unfinished" />
+            <translation>कुंजी को मेमोरी से मिटाकर स्लीप में जाता है</translation>
         </message>
         <message>
             <source>Waking needs your lockdown password</source>
-            <translation type="unfinished" />
+            <translation>जगाने के लिए आपका लॉकडाउन पासवर्ड चाहिए</translation>
         </message>
         <message>
             <source>Waking needs %1</source>
-            <translation type="unfinished" />
+            <translation>जगाने के लिए %1 चाहिए</translation>
         </message>
         <message>
             <source>Someone grabbing the laptop while it's open in front of you</source>
-            <translation type="unfinished" />
+            <translation>कोई आपके सामने खुला लैपटॉप छीन ले</translation>
         </message>
         <message>
             <source>Being made to unlock with your finger: after Lockdown, only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>उंगली से अनलॉक करने पर मजबूर किया जाना: लॉकडाउन के बाद केवल आपकी याददाश्त इसे खोलती है</translation>
         </message>
         <message>
             <source>It takes the PC from warm, where the key is in memory, to cold in about two seconds.</source>
-            <translation type="unfinished" />
+            <translation>यह लगभग दो सेकंड में PC को गर्म से, जहाँ कुंजी मेमोरी में होती है, ठंडा कर देता है।</translation>
         </message>
     </context>
     <context>
         <name>ProtectNeedsPage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>बस एक घरेलू PC</translation>
         </message>
         <message>
             <source>A desktop that stays in the house, with nothing on it you would worry about.</source>
-            <translation type="unfinished" />
+            <translation>एक डेस्कटॉप जो घर में रहता है, जिस पर ऐसा कुछ नहीं जिसकी आपको चिंता हो।</translation>
         </message>
         <message>
             <source>Nothing added at start-up</source>
-            <translation type="unfinished" />
+            <translation>स्टार्टअप पर कुछ नहीं जोड़ा जाता</translation>
         </message>
         <message>
             <source>Lock screen and panic key</source>
-            <translation type="unfinished" />
+            <translation>लॉक स्क्रीन और पैनिक कुंजी</translation>
         </message>
         <message>
             <source>Firewall and sign-in stay as they are</source>
-            <translation type="unfinished" />
+            <translation>फ़ायरवॉल और साइन-इन जैसे हैं वैसे रहते हैं</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>रोज़मर्रा</translation>
         </message>
         <message>
             <source>Most people. Your files, photos and accounts stay private if the PC is stolen.</source>
-            <translation type="unfinished" />
+            <translation>ज़्यादातर लोग। PC चोरी होने पर आपकी फ़ाइलें, फ़ोटो और खाते निजी रहते हैं।</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14753,109 +15287,109 @@
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End से लॉकडाउन</translation>
         </message>
         <message>
             <source>Goes cold after 3 hours asleep</source>
-            <translation type="unfinished" />
+            <translation>3 घंटे स्लीप के बाद ठंडा हो जाता है</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>सफ़र में</translation>
         </message>
         <message>
             <source>Laptops that travel, work machines, anything with client or company data.</source>
-            <translation type="unfinished" />
+            <translation>यात्रा करने वाले लैपटॉप, काम की मशीनें, क्लाइंट या कंपनी डेटा वाली कोई भी चीज़।</translation>
         </message>
         <message>
             <source>Everything in Everyday</source>
-            <translation type="unfinished" />
+            <translation>रोज़मर्रा का सब कुछ</translation>
         </message>
         <message>
             <source>Secure Boot and TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot और TPM व PIN</translation>
         </message>
         <message>
             <source>Goes cold after 1 hour asleep</source>
-            <translation type="unfinished" />
+            <translation>1 घंटे स्लीप के बाद ठंडा हो जाता है</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>सर्वोच्च सुरक्षा</translation>
         </message>
         <message>
             <source>Journalists, people at real risk, or anyone who just wants the strongest set-up there is.</source>
-            <translation type="unfinished" />
+            <translation>पत्रकार, वास्तविक खतरे में लोग, या कोई भी जो बस सबसे मज़बूत सेटअप चाहता है।</translation>
         </message>
         <message>
             <source>Everything in On the move</source>
-            <translation type="unfinished" />
+            <translation>सफ़र में का सब कुछ</translation>
         </message>
         <message>
             <source>YubiKey plus PIN to start</source>
-            <translation type="unfinished" />
+            <translation>शुरू करने के लिए YubiKey और PIN</translation>
         </message>
         <message>
             <source>Goes cold after 15 minutes asleep</source>
-            <translation type="unfinished" />
+            <translation>15 मिनट स्लीप के बाद ठंडा हो जाता है</translation>
         </message>
         <message>
             <source>What does this PC need protecting from?</source>
-            <translation type="unfinished" />
+            <translation>इस PC को किससे सुरक्षा चाहिए?</translation>
         </message>
         <message>
             <source>Encryption only matters when someone else has your PC in their hands. How likely that is, and who they might be, decides how far to go. You can change this any time.</source>
-            <translation type="unfinished" />
+            <translation>एन्क्रिप्शन तभी मायने रखता है जब आपका PC किसी और के हाथ में हो। इसकी कितनी संभावना है, और वह कौन हो सकता है, यह तय करता है कि कितनी दूर जाना है। आप इसे कभी भी बदल सकते हैं।</translation>
         </message>
         <message>
             <source>Rather pick each setting yourself?</source>
-            <translation type="unfinished" />
+            <translation>हर सेटिंग खुद चुनना चाहेंगे?</translation>
         </message>
         <message>
             <source>Choose settings one by one</source>
-            <translation type="unfinished" />
+            <translation>सेटिंग एक-एक करके चुनें</translation>
         </message>
         <message>
             <source>%1 changes nothing on this PC unless you ask it to turn disk encryption off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>%1 इस PC पर कुछ नहीं बदलता, जब तक आप उससे डिस्क एन्क्रिप्शन बंद करने को न कहें। लॉक स्क्रीन, पैनिक कुंजी और फ़ायरवॉल जैसे हैं वैसे रहते हैं।</translation>
         </message>
         <message>
             <source>Working out what %1 needs on this PC.</source>
-            <translation type="unfinished" />
+            <translation>पता लगाया जा रहा है कि इस PC पर %1 को क्या चाहिए।</translation>
         </message>
         <message>
             <source>Everything is already in place.</source>
-            <translation type="unfinished" />
+            <translation>सब कुछ पहले से अपनी जगह पर है।</translation>
         </message>
         <message>
             <source>About %1 minutes, with no restart.</source>
-            <translation type="unfinished" />
+            <translation>लगभग %1 मिनट, बिना पुनः आरंभ के।</translation>
         </message>
         <message>
             <source>About %1 minutes and one restart.</source>
-            <translation type="unfinished" />
+            <translation>लगभग %1 मिनट और एक बार पुनः आरंभ।</translation>
         </message>
         <message>
             <source>%1 sets up %2 things. We check this PC first and only ask you for the parts a computer can't do for you, like plugging in a key or choosing a PIN.</source>
-            <translation type="unfinished" />
+            <translation>%1 %2 चीज़ें सेट करता है। हम पहले इस PC की जाँच करते हैं और आपसे केवल वे हिस्से पूछते हैं जो कंप्यूटर आपके लिए नहीं कर सकता, जैसे कुंजी प्लग इन करना या PIN चुनना।</translation>
         </message>
     </context>
     <context>
         <name>ProtectPC</name>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>व्यवस्थापक का पासवर्ड नहीं दिया गया, इसलिए कुछ भी नहीं बदला गया।</translation>
         </message>
         <message>
             <source>Protect this PC didn't answer, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>इस PC को सुरक्षित करें ने उत्तर नहीं दिया, इसलिए कुछ भी नहीं बदला गया।</translation>
         </message>
     </context>
     <context>
         <name>ProtectPage</name>
         <message>
             <source>Step %1 of 10</source>
-            <translation type="unfinished" />
+            <translation>चरण 10 में से %1</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -14863,7 +15397,7 @@
         </message>
         <message>
             <source>Skip this step</source>
-            <translation type="unfinished" />
+            <translation>यह चरण छोड़ें</translation>
         </message>
         <message>
             <source>Back</source>
@@ -14874,18 +15408,18 @@
         <name>ProtectPinBoxes</name>
         <message>
             <source>Start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>स्टार्टअप PIN</translation>
         </message>
     </context>
     <context>
         <name>ProtectPlanPage</name>
         <message>
             <source>Your plan for %1</source>
-            <translation type="unfinished" />
+            <translation>%1 के लिए आपकी योजना</translation>
         </message>
         <message>
             <source>Everything below is switched on for %1. Turn off anything you don't want, and we'll explain what that leaves open before you move on.</source>
-            <translation type="unfinished" />
+            <translation>नीचे का सब कुछ %1 के लिए चालू है। जो नहीं चाहिए उसे बंद करें, और आगे बढ़ने से पहले हम बताएँगे कि इससे क्या खुला रह जाता है।</translation>
         </message>
         <message>
             <source>Start</source>
@@ -14893,19 +15427,19 @@
         </message>
         <message>
             <source>Nothing left to set up.</source>
-            <translation type="unfinished" />
+            <translation>सेट करने को कुछ नहीं बचा।</translation>
         </message>
         <message>
             <source>About %1 minutes, 1 restart. Save your work first.</source>
-            <translation type="unfinished" />
+            <translation>लगभग %1 मिनट, 1 बार पुनः आरंभ। पहले अपना काम सहेज लें।</translation>
         </message>
         <message>
             <source>About %1 minutes, no restarts.</source>
-            <translation type="unfinished" />
+            <translation>लगभग %1 मिनट, कोई पुनः आरंभ नहीं।</translation>
         </message>
         <message>
             <source>Keep disk encryption on</source>
-            <translation type="unfinished" />
+            <translation>डिस्क एन्क्रिप्शन चालू रखें</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14917,67 +15451,67 @@
         </message>
         <message>
             <source>Open the disk with a YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>डिस्क को YubiKey और PIN से खोलें</translation>
         </message>
         <message>
             <source>Also tie the disk to this PC's chip</source>
-            <translation type="unfinished" />
+            <translation>डिस्क को इस PC की चिप से भी जोड़ें</translation>
         </message>
         <message>
             <source>Open the disk with this PC's chip plus a PIN</source>
-            <translation type="unfinished" />
+            <translation>डिस्क को इस PC की चिप और PIN से खोलें</translation>
         </message>
         <message>
             <source>Check your recovery key</source>
-            <translation type="unfinished" />
+            <translation>अपनी रिकवरी कुंजी जाँचें</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>लॉकडाउन</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>%1 के बाद स्लीप ठंडी हो जाती है</translation>
         </message>
         <message>
             <source>Already done. Stops anyone reading a PC they took switched off</source>
-            <translation type="unfinished" />
+            <translation>पहले से हो चुका है। बंद हालत में ले जाए गए PC को कोई नहीं पढ़ सकता</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>डिस्क को उसी जगह एन्क्रिप्ट करना अभी उपलब्ध नहीं है</translation>
         </message>
         <message>
             <source>Stops start-up files being swapped while you're away</source>
-            <translation type="unfinished" />
+            <translation>आपकी अनुपस्थिति में स्टार्टअप फ़ाइलों को बदले जाने से रोकता है</translation>
         </message>
         <message>
             <source>Needs the key and your memory together, not just one</source>
-            <translation type="unfinished" />
+            <translation>कुंजी और आपकी याददाश्त दोनों साथ चाहिए, केवल एक नहीं</translation>
         </message>
         <message>
             <source>TPM plus PIN as your second way in, if the key is lost</source>
-            <translation type="unfinished" />
+            <translation>कुंजी खो जाने पर अंदर आने के दूसरे तरीके के रूप में TPM और PIN</translation>
         </message>
         <message>
             <source>A short PIN, checked by the chip, and only on this PC</source>
-            <translation type="unfinished" />
+            <translation>एक छोटा PIN, चिप द्वारा जाँचा गया, और केवल इसी PC पर</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. On paper, never sent anywhere</source>
-            <translation type="unfinished" />
+            <translation>बाकी सब खो जाने पर वापस आने का तरीका। कागज़ पर, कहीं भी भेजा नहीं जाता</translation>
         </message>
         <message>
             <source>One gesture throws the key out of memory and blocks fingerprint</source>
-            <translation type="unfinished" />
+            <translation>एक इशारा कुंजी को मेमोरी से बाहर कर देता है और फ़िंगरप्रिंट रोक देता है</translation>
         </message>
         <message>
             <source>A sleeping laptop stops being an easy target</source>
-            <translation type="unfinished" />
+            <translation>स्लीप में पड़ा लैपटॉप आसान निशाना नहीं रहता</translation>
         </message>
         <message>
             <source>Nothing to do</source>
-            <translation type="unfinished" />
+            <translation>करने को कुछ नहीं</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14985,15 +15519,15 @@
         </message>
         <message>
             <source>No TPM chip</source>
-            <translation type="unfinished" />
+            <translation>कोई TPM चिप नहीं</translation>
         </message>
         <message>
             <source>Already done</source>
-            <translation type="unfinished" />
+            <translation>पहले से हो चुका है</translation>
         </message>
         <message>
             <source>1 restart, %1 min</source>
-            <translation type="unfinished" />
+            <translation>1 बार पुनः आरंभ, %1 मिनट</translation>
         </message>
         <message>
             <source>%1 min</source>
@@ -15001,47 +15535,47 @@
         </message>
         <message>
             <source>To turn encryption off, choose Just a home PC in Your needs.</source>
-            <translation type="unfinished" />
+            <translation>एन्क्रिप्शन बंद करने के लिए, आपकी ज़रूरतें में बस एक घरेलू PC चुनें।</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>डिस्क को उसी जगह एन्क्रिप्ट करना अभी उपलब्ध नहीं है।</translation>
         </message>
         <message>
             <source>This PC has no TPM chip.</source>
-            <translation type="unfinished" />
+            <translation>इस PC में TPM चिप नहीं है।</translation>
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot.</source>
-            <translation type="unfinished" />
+            <translation>यह PC पुराने तरीके (legacy BIOS) से शुरू हुआ, जिसमें Secure Boot नहीं होता।</translation>
         </message>
         <message>
             <source>Working out the plan for this PC</source>
-            <translation type="unfinished" />
+            <translation>इस PC के लिए योजना बनाई जा रही है</translation>
         </message>
         <message>
             <source>Without Secure Boot, someone with this PC could change how it starts and catch your password the next time you type it. TPM plus PIN needs it too.</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot के बिना, इस PC तक पहुँच वाला कोई व्यक्ति इसके शुरू होने का तरीका बदल सकता है और अगली बार टाइप करने पर आपका पासवर्ड पकड़ सकता है। TPM और PIN को भी इसकी ज़रूरत है।</translation>
         </message>
         <message>
             <source>Without a YubiKey, a copied disk can be guessed at for as long as someone likes, so your password has to be long.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey के बिना, कॉपी की गई डिस्क पर कोई जितनी देर चाहे अनुमान लगा सकता है, इसलिए आपका पासवर्ड लंबा होना चाहिए।</translation>
         </message>
         <message>
             <source>Without TPM plus PIN, there's no short PIN that only works on this PC.</source>
-            <translation type="unfinished" />
+            <translation>TPM और PIN के बिना, कोई ऐसा छोटा PIN नहीं है जो केवल इसी PC पर काम करे।</translation>
         </message>
         <message>
             <source>Without checking your recovery key, you won't know it still works until the day you need it.</source>
-            <translation type="unfinished" />
+            <translation>अपनी रिकवरी कुंजी जाँचे बिना, आपको उस दिन तक पता नहीं चलेगा कि वह अब भी काम करती है जिस दिन उसकी ज़रूरत हो।</translation>
         </message>
         <message>
             <source>Without Lockdown, a PC taken while it's on is only behind the lock screen.</source>
-            <translation type="unfinished" />
+            <translation>लॉकडाउन के बिना, चालू हालत में ले जाया गया PC केवल लॉक स्क्रीन के पीछे होता है।</translation>
         </message>
         <message>
             <source>Without cold sleep, a sleeping laptop keeps its key in memory for as long as it sleeps.</source>
-            <translation type="unfinished" />
+            <translation>ठंडी स्लीप के बिना, स्लीप में पड़ा लैपटॉप जब तक सोता है तब तक अपनी कुंजी मेमोरी में रखता है।</translation>
         </message>
     </context>
     <context>
@@ -15055,26 +15589,26 @@
         <name>ProtectRail</name>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>इस PC को सुरक्षित करें</translation>
         </message>
         <message>
             <source>You can stop at any point. Nothing changes until you confirm each step.</source>
-            <translation type="unfinished" />
+            <translation>आप किसी भी समय रुक सकते हैं। जब तक आप हर चरण की पुष्टि नहीं करते, कुछ नहीं बदलता।</translation>
         </message>
     </context>
     <context>
         <name>ProtectRecoveryPage</name>
         <message>
             <source>Check you still have your recovery key</source>
-            <translation type="unfinished" />
+            <translation>जाँचें कि आपकी रिकवरी कुंजी अब भी आपके पास है</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. Wild OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
-            <translation type="unfinished" />
+            <translation>बाकी सब खो जाने पर वापस आने का तरीका। Wild OS ने इसे इंस्टॉल होते समय बनाया और एक बार दिखाया। यह इस PC पर कहीं नहीं रखी जाती, इसलिए केवल आपकी कॉपी मायने रखती है।</translation>
         </message>
         <message>
             <source>I've saved it</source>
-            <translation type="unfinished" />
+            <translation>मैंने इसे सहेज लिया है</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15082,19 +15616,19 @@
         </message>
         <message>
             <source>Type your recovery key</source>
-            <translation type="unfinished" />
+            <translation>अपनी रिकवरी कुंजी टाइप करें</translation>
         </message>
         <message>
             <source>Six groups of five letters and numbers, from your copy. Capitals and dashes are added for you.</source>
-            <translation type="unfinished" />
+            <translation>आपकी कॉपी से पाँच अक्षरों और अंकों के छह समूह। कैपिटल अक्षर और हाइफ़न आपके लिए जोड़ दिए जाते हैं।</translation>
         </message>
         <message>
             <source>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</source>
-            <translation type="unfinished" />
+            <translation>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</translation>
         </message>
         <message>
             <source>Recovery key</source>
-            <translation type="unfinished" />
+            <translation>रिकवरी कुंजी</translation>
         </message>
         <message>
             <source>Check</source>
@@ -15102,35 +15636,35 @@
         </message>
         <message>
             <source>That key opens the disk. Keep your copy where it is.</source>
-            <translation type="unfinished" />
+            <translation>वह कुंजी डिस्क खोलती है। अपनी कॉपी जहाँ है वहीं रखें।</translation>
         </message>
         <message>
             <source>That key doesn't open the disk. Check each group against your copy, or make a new key below.</source>
-            <translation type="unfinished" />
+            <translation>वह कुंजी डिस्क नहीं खोलती। हर समूह को अपनी कॉपी से मिलाएँ, या नीचे नई कुंजी बनाएँ।</translation>
         </message>
         <message>
             <source>Lost it, or has someone else seen it?</source>
-            <translation type="unfinished" />
+            <translation>खो गई, या किसी और ने देख ली?</translation>
         </message>
         <message>
             <source>Make a new one. The old key stops working once the new one has opened the disk.</source>
-            <translation type="unfinished" />
+            <translation>नई बनाएँ। नई कुंजी के डिस्क खोलते ही पुरानी काम करना बंद कर देती है।</translation>
         </message>
         <message>
             <source>Make a new recovery key</source>
-            <translation type="unfinished" />
+            <translation>नई रिकवरी कुंजी बनाएँ</translation>
         </message>
         <message>
             <source>Your disk password or current recovery key</source>
-            <translation type="unfinished" />
+            <translation>आपका डिस्क पासवर्ड या मौजूदा रिकवरी कुंजी</translation>
         </message>
         <message>
             <source>Needed to add the new key to the disk</source>
-            <translation type="unfinished" />
+            <translation>नई कुंजी को डिस्क में जोड़ने के लिए ज़रूरी</translation>
         </message>
         <message>
             <source>Make key</source>
-            <translation type="unfinished" />
+            <translation>कुंजी बनाएँ</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15138,7 +15672,7 @@
         </message>
         <message>
             <source>Your new recovery key</source>
-            <translation type="unfinished" />
+            <translation>आपकी नई रिकवरी कुंजी</translation>
         </message>
         <message>
             <source>Print</source>
@@ -15146,102 +15680,102 @@
         </message>
         <message>
             <source>Wild OS recovery key</source>
-            <translation type="unfinished" />
+            <translation>Wild OS रिकवरी कुंजी</translation>
         </message>
         <message>
             <source>Hide QR</source>
-            <translation type="unfinished" />
+            <translation>QR छिपाएँ</translation>
         </message>
         <message>
             <source>Show as QR</source>
-            <translation type="unfinished" />
+            <translation>QR के रूप में दिखाएँ</translation>
         </message>
         <message>
             <source>Check you have it</source>
-            <translation type="unfinished" />
+            <translation>जाँचें कि यह आपके पास है</translation>
         </message>
         <message>
             <source>Type groups 3 and 6 from your copy, not from the screen.</source>
-            <translation type="unfinished" />
+            <translation>समूह 3 और 6 अपनी कॉपी से टाइप करें, स्क्रीन से नहीं।</translation>
         </message>
         <message>
             <source>Group 3</source>
-            <translation type="unfinished" />
+            <translation>समूह 3</translation>
         </message>
         <message>
             <source>Group 6</source>
-            <translation type="unfinished" />
+            <translation>समूह 6</translation>
         </message>
         <message>
             <source>Losing your YubiKey and forgetting your PIN</source>
-            <translation type="unfinished" />
+            <translation>आपकी YubiKey खो जाना और PIN भूल जाना</translation>
         </message>
         <message>
             <source>A motherboard repair that wipes the security chip</source>
-            <translation type="unfinished" />
+            <translation>मदरबोर्ड की मरम्मत जो सुरक्षा चिप को मिटा दे</translation>
         </message>
         <message>
             <source>Being locked out after too many wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>बहुत ज़्यादा गलत PIN के बाद लॉक हो जाना</translation>
         </message>
         <message>
             <source>Forgetting your PIN and your password</source>
-            <translation type="unfinished" />
+            <translation>अपना PIN और पासवर्ड भूल जाना</translation>
         </message>
         <message>
             <source>Forgetting your disk password</source>
-            <translation type="unfinished" />
+            <translation>अपना डिस्क पासवर्ड भूल जाना</translation>
         </message>
         <message>
             <source>30 characters, 150 random bits, too many combinations to guess, quantum computers included. It opens the disk on its own. It's made on this PC, shown once, and never sent anywhere.</source>
-            <translation type="unfinished" />
+            <translation>30 वर्ण, 150 बेतरतीब बिट, अनुमान लगाने के लिए बहुत ज़्यादा संयोजन, क्वांटम कंप्यूटर समेत। यह अकेले ही डिस्क खोल देती है। यह इसी PC पर बनाई जाती है, एक बार दिखाई जाती है, और कहीं भेजी नहीं जाती।</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and your key, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>जिसे भी यह मिले वह आपकी डिस्क खोल सकता है। इसे लिख लें और PC से दूर रखें, बेहतर हो दो जगहों पर। अगर यह और आपकी कुंजी दोनों खो जाएँ, तो कोई भी आपकी फ़ाइलें वापस नहीं ला सकता, हम भी नहीं।</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and forget your password, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>जिसे भी यह मिले वह आपकी डिस्क खोल सकता है। इसे लिख लें और PC से दूर रखें, बेहतर हो दो जगहों पर। अगर यह खो जाए और आप अपना पासवर्ड भूल जाएँ, तो कोई भी आपकी फ़ाइलें वापस नहीं ला सकता, हम भी नहीं।</translation>
         </message>
         <message>
             <source>For: %1</source>
-            <translation type="unfinished" />
+            <translation>के लिए: %1</translation>
         </message>
         <message>
             <source>Made on %1.</source>
-            <translation type="unfinished" />
+            <translation>%1 को बनाई गई।</translation>
         </message>
         <message>
             <source>This key opens the encrypted disk on its own. Keep it away from the PC, ideally in two places, and don't photograph it.</source>
-            <translation type="unfinished" />
+            <translation>यह कुंजी अकेले ही एन्क्रिप्टेड डिस्क खोल देती है। इसे PC से दूर रखें, बेहतर हो दो जगहों पर, और इसकी फ़ोटो न लें।</translation>
         </message>
     </context>
     <context>
         <name>ProtectSecureBootPage</name>
         <message>
             <source>Boot Configuration &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot Configuration &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Advanced &gt; Secure Boot Configuration</source>
-            <translation type="unfinished" />
+            <translation>Advanced &gt; Secure Boot Configuration</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot (set a supervisor password first)</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot (पहले supervisor password सेट करें)</translation>
         </message>
         <message>
             <source>Settings &gt; Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Settings &gt; Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Turn on Secure Boot</source>
@@ -15249,7 +15783,7 @@
         </message>
         <message>
             <source>Makes sure only Wild OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
-            <translation type="unfinished" />
+            <translation>यह सुनिश्चित करता है कि केवल Wild OS की अपनी स्टार्टअप फ़ाइलें चल सकें, ताकि आपकी अनुपस्थिति में कोई उन्हें चुपचाप बदल न सके।</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15257,19 +15791,19 @@
         </message>
         <message>
             <source>I've switched it on</source>
-            <translation type="unfinished" />
+            <translation>मैंने इसे चालू कर दिया है</translation>
         </message>
         <message>
             <source>Secure Boot still reads as off. Restart into the firmware and switch it on, or skip this step.</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot अब भी बंद दिख रहा है। फ़र्मवेयर में पुनः आरंभ करके इसे चालू करें, या यह चरण छोड़ें।</translation>
         </message>
         <message>
             <source>Done for you</source>
-            <translation type="unfinished" />
+            <translation>आपके लिए कर दिया गया</translation>
         </message>
         <message>
             <source>Wild OS start-up files are signed</source>
-            <translation type="unfinished" />
+            <translation>Wild OS की स्टार्टअप फ़ाइलों पर हस्ताक्षर हैं</translation>
         </message>
         <message>
             <source>Done</source>
@@ -15277,19 +15811,19 @@
         </message>
         <message>
             <source>Wild OS key added to this PC's firmware list</source>
-            <translation type="unfinished" />
+            <translation>Wild OS की कुंजी इस PC की फ़र्मवेयर सूची में जोड़ी गई</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>करना है</translation>
         </message>
         <message>
             <source>Switch Secure Boot on in the firmware</source>
-            <translation type="unfinished" />
+            <translation>फ़र्मवेयर में Secure Boot चालू करें</translation>
         </message>
         <message>
             <source>Your turn</source>
-            <translation type="unfinished" />
+            <translation>आपकी बारी</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -15297,19 +15831,19 @@
         </message>
         <message>
             <source>One thing we can't do from here</source>
-            <translation type="unfinished" />
+            <translation>एक चीज़ जो हम यहाँ से नहीं कर सकते</translation>
         </message>
         <message>
             <source>This PC can't use Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>यह PC Secure Boot का उपयोग नहीं कर सकता</translation>
         </message>
         <message>
             <source>It started the old way (legacy BIOS), which has no Secure Boot. Skip this step; everything else still works.</source>
-            <translation type="unfinished" />
+            <translation>यह पुराने तरीके (legacy BIOS) से शुरू हुआ, जिसमें Secure Boot नहीं होता। यह चरण छोड़ें; बाकी सब फिर भी काम करता है।</translation>
         </message>
         <message>
             <source>This PC restarts straight away. Save anything open first.</source>
-            <translation type="unfinished" />
+            <translation>यह PC तुरंत पुनः आरंभ होगा। पहले जो भी खुला है उसे सहेज लें।</translation>
         </message>
         <message>
             <source>Restart now</source>
@@ -15317,7 +15851,7 @@
         </message>
         <message>
             <source>Restart into firmware</source>
-            <translation type="unfinished" />
+            <translation>फ़र्मवेयर में पुनः आरंभ करें</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15325,62 +15859,62 @@
         </message>
         <message>
             <source>Where to find it</source>
-            <translation type="unfinished" />
+            <translation>इसे कहाँ ढूँढें</translation>
         </message>
         <message>
             <source>Someone changing the start-up files while the PC is out of your sight, so the next time you type your password, they get a copy of it</source>
-            <translation type="unfinished" />
+            <translation>PC आपकी नज़र से दूर होने पर कोई स्टार्टअप फ़ाइलें बदल दे, ताकि अगली बार आप पासवर्ड टाइप करें तो उसकी एक कॉपी उसे मिल जाए</translation>
         </message>
         <message>
             <source>Malware that hides below Wild OS and loads before it</source>
-            <translation type="unfinished" />
+            <translation>मैलवेयर जो Wild OS के नीचे छिपता है और उससे पहले लोड होता है</translation>
         </message>
         <message>
             <source>When the PC starts, the firmware checks every start-up file carries a trusted signature before running it. A changed file has no valid signature, so it never runs. It also lets the security chip check start-up later in this set-up.</source>
-            <translation type="unfinished" />
+            <translation>PC शुरू होने पर फ़र्मवेयर हर स्टार्टअप फ़ाइल को चलाने से पहले जाँचता है कि उस पर भरोसेमंद हस्ताक्षर है। बदली गई फ़ाइल पर मान्य हस्ताक्षर नहीं होता, इसलिए वह कभी नहीं चलती। इससे इस सेटअप में आगे सुरक्षा चिप भी स्टार्टअप की जाँच कर पाती है।</translation>
         </message>
         <message>
             <source>Rare and targeted, but it's the one attack that beats a strong password. Without Secure Boot, the TPM step later is not offered.</source>
-            <translation type="unfinished" />
+            <translation>दुर्लभ और लक्षित, लेकिन यही एक हमला है जो मज़बूत पासवर्ड को भी मात देता है। Secure Boot के बिना, आगे का TPM चरण नहीं दिया जाता।</translation>
         </message>
         <message>
             <source>PC makers only let you switch Secure Boot on in the firmware screen. We'll restart straight into it.</source>
-            <translation type="unfinished" />
+            <translation>PC निर्माता Secure Boot को केवल फ़र्मवेयर स्क्रीन में चालू करने देते हैं। हम सीधे उसी में पुनः आरंभ करेंगे।</translation>
         </message>
         <message>
             <source>On this PC (%1) it's under %2.</source>
-            <translation type="unfinished" />
+            <translation>इस PC (%1) पर यह %2 के अंतर्गत है।</translation>
         </message>
         <message>
             <source>On this PC it's under %1.</source>
-            <translation type="unfinished" />
+            <translation>इस PC पर यह %1 के अंतर्गत है।</translation>
         </message>
         <message>
             <source>It's usually under Security or Boot, and called Secure Boot. Some PCs need a firmware password set before it can be changed.</source>
-            <translation type="unfinished" />
+            <translation>यह आमतौर पर Security या Boot के अंतर्गत होता है, और Secure Boot कहलाता है। कुछ PC में इसे बदलने से पहले फ़र्मवेयर पासवर्ड सेट करना होता है।</translation>
         </message>
         <message>
             <source>Switch it on, choose Save and Exit, then open Protect this PC again to carry on.</source>
-            <translation type="unfinished" />
+            <translation>इसे चालू करें, Save and Exit चुनें, फिर आगे बढ़ने के लिए इस PC को सुरक्षित करें फिर से खोलें।</translation>
         </message>
     </context>
     <context>
         <name>ProtectSleepPage</name>
         <message>
             <source>15 minutes</source>
-            <translation type="unfinished" />
+            <translation>15 मिनट</translation>
         </message>
         <message>
             <source>15 min</source>
-            <translation type="unfinished" />
+            <translation>15 मिनट</translation>
         </message>
         <message>
             <source>30 minutes</source>
-            <translation type="unfinished" />
+            <translation>30 मिनट</translation>
         </message>
         <message>
             <source>30 min</source>
-            <translation type="unfinished" />
+            <translation>30 मिनट</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15388,7 +15922,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 घंटे</translation>
         </message>
         <message>
             <source>Never</source>
@@ -15396,86 +15930,86 @@
         </message>
         <message>
             <source>Sleep that turns cold</source>
-            <translation type="unfinished" />
+            <translation>स्लीप जो ठंडी हो जाती है</translation>
         </message>
         <message>
             <source>Most laptops are taken asleep, not switched off. This makes a sleeping laptop just as hard to get into as one that's off.</source>
-            <translation type="unfinished" />
+            <translation>ज़्यादातर लैपटॉप स्लीप में ले जाए जाते हैं, बंद हालत में नहीं। इससे स्लीप में पड़े लैपटॉप में घुसना उतना ही कठिन हो जाता है जितना बंद लैपटॉप में।</translation>
         </message>
         <message>
             <source>After sleeping for</source>
-            <translation type="unfinished" />
+            <translation>इतनी देर स्लीप के बाद</translation>
         </message>
         <message>
             <source>Lid closed</source>
-            <translation type="unfinished" />
+            <translation>ढक्कन बंद</translation>
         </message>
         <message>
             <source>Key in memory</source>
-            <translation type="unfinished" />
+            <translation>कुंजी मेमोरी में</translation>
         </message>
         <message>
             <source>Key wiped, unlock needed</source>
-            <translation type="unfinished" />
+            <translation>कुंजी मिटाई गई, अनलॉक ज़रूरी</translation>
         </message>
         <message>
             <source>Set up for you</source>
-            <translation type="unfinished" />
+            <translation>आपके लिए सेट किया गया</translation>
         </message>
         <message>
             <source>Wake alarm set for the time you choose</source>
-            <translation type="unfinished" />
+            <translation>आपके चुने समय के लिए वेक अलार्म सेट है</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>करना है</translation>
         </message>
         <message>
             <source>Critical battery shuts down instead of sleeping on</source>
-            <translation type="unfinished" />
+            <translation>बैटरी बहुत कम होने पर स्लीप में रहने के बजाय बंद हो जाता है</translation>
         </message>
         <message>
             <source>The most common case: a laptop taken from a bag, a car or a hotel room while asleep</source>
-            <translation type="unfinished" />
+            <translation>सबसे आम मामला: बैग, कार या होटल के कमरे से स्लीप में पड़ा लैपटॉप ले जाया जाना</translation>
         </message>
         <message>
             <source>Reading the key out of memory from a sleeping PC</source>
-            <translation type="unfinished" />
+            <translation>स्लीप में पड़े PC की मेमोरी से कुंजी पढ़ना</translation>
         </message>
         <message>
             <source>Sleep as normal, so a quick break costs nothing. Once the laptop has been asleep for the time you choose, it wakes for a moment, wipes the key from memory and goes back to sleep.</source>
-            <translation type="unfinished" />
+            <translation>सामान्य रूप से स्लीप में जाता है, इसलिए छोटे ब्रेक में कुछ खर्च नहीं होता। आपके चुने समय तक स्लीप में रहने के बाद लैपटॉप एक पल के लिए जागता है, मेमोरी से कुंजी मिटाता है और फिर स्लीप में चला जाता है।</translation>
         </message>
         <message>
             <source>Waking after the cut-off takes a few seconds longer and asks for %1. Your apps are still where you left them.</source>
-            <translation type="unfinished" />
+            <translation>कट-ऑफ़ के बाद जागने में कुछ सेकंड ज़्यादा लगते हैं और यह %1 माँगता है। आपके ऐप्स वहीं रहते हैं जहाँ आपने छोड़े थे।</translation>
         </message>
     </context>
     <context>
         <name>ProtectTpmPage</name>
         <message>
             <source>Step 6 of 10, part 2 of 2</source>
-            <translation type="unfinished" />
+            <translation>चरण 10 में से 6, भाग 2 में से 2</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>चरण 10 में से 6</translation>
         </message>
         <message>
             <source>Your second way in: TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>अंदर आने का आपका दूसरा तरीका: TPM और PIN</translation>
         </message>
         <message>
             <source>Open the disk with TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>डिस्क को TPM और PIN से खोलें</translation>
         </message>
         <message>
             <source>If your YubiKey is lost or at home, this PC's own security chip and a PIN still let you in, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>अगर आपकी YubiKey खो जाए या घर पर रह जाए, तो इस PC की अपनी सुरक्षा चिप और एक PIN फिर भी आपको अंदर आने देते हैं, और केवल इसी PC पर।</translation>
         </message>
         <message>
             <source>This PC's own security chip and a short PIN open the disk, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>इस PC की अपनी सुरक्षा चिप और एक छोटा PIN डिस्क खोलते हैं, और केवल इसी PC पर।</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15483,97 +16017,97 @@
         </message>
         <message>
             <source>Change PIN</source>
-            <translation type="unfinished" />
+            <translation>PIN बदलें</translation>
         </message>
         <message>
             <source>Set PIN</source>
-            <translation type="unfinished" />
+            <translation>PIN सेट करें</translation>
         </message>
         <message>
             <source>TPM plus PIN needs Secure Boot on, so this PC can't use it yet. Turn on Secure Boot first, then come back to this step, or carry on without it.</source>
-            <translation type="unfinished" />
+            <translation>TPM और PIN के लिए Secure Boot चालू होना चाहिए, इसलिए यह PC अभी इसका उपयोग नहीं कर सकता। पहले Secure Boot चालू करें, फिर इस चरण पर लौटें, या इसके बिना आगे बढ़ें।</translation>
         </message>
         <message>
             <source>Your start-up PIN is set and opened the disk when checked.</source>
-            <translation type="unfinished" />
+            <translation>आपका स्टार्टअप PIN सेट है और जाँच में इसने डिस्क खोल दी।</translation>
         </message>
         <message>
             <source>Choose a start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>स्टार्टअप PIN चुनें</translation>
         </message>
         <message>
             <source>6 to 20 digits. It can be short because the chip, not the disk, checks it. Don't reuse your phone PIN.</source>
-            <translation type="unfinished" />
+            <translation>6 से 20 अंक। यह छोटा हो सकता है क्योंकि इसे डिस्क नहीं, चिप जाँचती है। अपने फ़ोन का PIN दोबारा उपयोग न करें।</translation>
         </message>
         <message>
             <source>Letters allowed too, if you'd rather</source>
-            <translation type="unfinished" />
+            <translation>चाहें तो अक्षर भी चल सकते हैं</translation>
         </message>
         <message>
             <source>Wrong tries</source>
-            <translation type="unfinished" />
+            <translation>गलत प्रयास</translation>
         </message>
         <message>
             <source>The chip makes you wait longer after each one</source>
-            <translation type="unfinished" />
+            <translation>हर गलत प्रयास के बाद चिप आपसे ज़्यादा देर प्रतीक्षा करवाती है</translation>
         </message>
         <message>
             <source>Opens only if</source>
-            <translation type="unfinished" />
+            <translation>केवल तभी खुलती है जब</translation>
         </message>
         <message>
             <source>Secure Boot is on, with the same keys as today</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot चालू हो, आज जैसी ही कुंजियों के साथ</translation>
         </message>
         <message>
             <source>After an update</source>
-            <translation type="unfinished" />
+            <translation>अपडेट के बाद</translation>
         </message>
         <message>
             <source>Keeps working, nothing to redo</source>
-            <translation type="unfinished" />
+            <translation>काम करता रहता है, कुछ दोबारा नहीं करना</translation>
         </message>
         <message>
             <source>Taking the drive out and guessing the PIN on another computer: the disk won't open anywhere but here</source>
-            <translation type="unfinished" />
+            <translation>ड्राइव निकालकर दूसरे कंप्यूटर पर PIN का अनुमान लगाना: डिस्क यहाँ के सिवा कहीं नहीं खुलेगी</translation>
         </message>
         <message>
             <source>Endless guessing on this PC: the chip counts wrong tries and locks out</source>
-            <translation type="unfinished" />
+            <translation>इस PC पर अनगिनत अनुमान: चिप गलत प्रयास गिनती है और लॉक कर देती है</translation>
         </message>
         <message>
             <source>Start-up files changed while you were away: the chip spots it and keeps the key</source>
-            <translation type="unfinished" />
+            <translation>आपकी अनुपस्थिति में स्टार्टअप फ़ाइलें बदली गईं: चिप इसे पकड़ लेती है और कुंजी अपने पास रखती है</translation>
         </message>
         <message>
             <source>The security chip on the motherboard holds a copy of the disk key. It hands it over only when the PIN is right and start-up matches what Secure Boot allows.</source>
-            <translation type="unfinished" />
+            <translation>मदरबोर्ड पर लगी सुरक्षा चिप डिस्क कुंजी की एक कॉपी रखती है। यह उसे तभी देती है जब PIN सही हो और स्टार्टअप वैसा ही हो जैसा Secure Boot अनुमति देता है।</translation>
         </message>
         <message>
             <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>PIN के बिना कभी उपयोग नहीं होती। बिना PIN वाली चिप हर उस व्यक्ति के लिए डिस्क खोल देती है जो PC चालू करे।</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockField</name>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>आपका डिस्क पासवर्ड</translation>
         </message>
         <message>
             <source>The password you type when this PC starts</source>
-            <translation type="unfinished" />
+            <translation>वह पासवर्ड जो आप यह PC शुरू होने पर टाइप करते हैं</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockPage</name>
         <message>
             <source>How should the disk open at start-up?</source>
-            <translation type="unfinished" />
+            <translation>स्टार्टअप पर डिस्क कैसे खुलनी चाहिए?</translation>
         </message>
         <message>
             <source>This is what someone would need to get past if they took your PC while it was switched off. Fingerprint is never used here: it can be taken from you.</source>
-            <translation type="unfinished" />
+            <translation>अगर कोई आपका PC बंद हालत में ले जाए, तो उसे यही पार करना होगा। फ़िंगरप्रिंट का यहाँ कभी उपयोग नहीं होता: इसे आपसे ज़बरदस्ती लिया जा सकता है।</translation>
         </message>
         <message>
             <source>Password</source>
@@ -15581,19 +16115,19 @@
         </message>
         <message>
             <source>Strong with 5 or 6 random words</source>
-            <translation type="unfinished" />
+            <translation>5 या 6 बेतरतीब शब्दों के साथ मज़बूत</translation>
         </message>
         <message>
             <source>Works on any PC</source>
-            <translation type="unfinished" />
+            <translation>किसी भी PC पर काम करता है</translation>
         </message>
         <message>
             <source>Only as strong as the password. A copied disk can be guessed at forever</source>
-            <translation type="unfinished" />
+            <translation>बस पासवर्ड जितना मज़बूत। कॉपी की गई डिस्क पर हमेशा अनुमान लगाया जा सकता है</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM और PIN</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -15601,98 +16135,98 @@
         </message>
         <message>
             <source>A short PIN is safe: the chip locks out after a few wrong tries</source>
-            <translation type="unfinished" />
+            <translation>छोटा PIN सुरक्षित है: कुछ गलत प्रयासों के बाद चिप लॉक हो जाती है</translation>
         </message>
         <message>
             <source>Only opens on this PC, and only if start-up wasn't changed</source>
-            <translation type="unfinished" />
+            <translation>केवल इसी PC पर खुलती है, और केवल तब जब स्टार्टअप बदला न गया हो</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey और PIN</translation>
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>बहुत मज़बूत</translation>
         </message>
         <message>
             <source>Needs the key in your hand and the PIN in your head</source>
-            <translation type="unfinished" />
+            <translation>कुंजी आपके हाथ में और PIN आपके दिमाग में होना चाहिए</translation>
         </message>
         <message>
             <source>The key locks itself after 8 wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>8 गलत PIN के बाद कुंजी खुद को लॉक कर लेती है</translation>
         </message>
         <message>
             <source>Not on this PC: no TPM chip</source>
-            <translation type="unfinished" />
+            <translation>इस PC पर नहीं: कोई TPM चिप नहीं</translation>
         </message>
         <message>
             <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>नहीं दिया जाता: बिना PIN वाली सुरक्षा चिप (Windows का डिफ़ॉल्ट)। यह हर उस व्यक्ति के लिए डिस्क खोल देती है जो PC चालू करे।</translation>
         </message>
         <message>
             <source>%1 uses all three, in this order.</source>
-            <translation type="unfinished" />
+            <translation>%1 तीनों का उपयोग करता है, इसी क्रम में।</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. TPM plus PIN is your way in if the key is lost or left at home. Your password still works after both, as the long way in.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey से आप रोज़ PC शुरू करते हैं। अगर कुंजी खो जाए या घर पर रह जाए तो TPM और PIN आपके अंदर आने का तरीका है। दोनों के बाद भी आपका पासवर्ड लंबे रास्ते के रूप में काम करता है।</translation>
         </message>
         <message>
             <source>YubiKey first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>पहले YubiKey, फिर आपका पासवर्ड।</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. Your password still works if the key is lost or left at home.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey से आप रोज़ PC शुरू करते हैं। अगर कुंजी खो जाए या घर पर रह जाए तो भी आपका पासवर्ड काम करता है।</translation>
         </message>
         <message>
             <source>PIN first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>पहले PIN, फिर आपका पासवर्ड।</translation>
         </message>
         <message>
             <source>Start-up asks for your PIN, checked by this PC's chip. Your password still works if the chip won't open the disk.</source>
-            <translation type="unfinished" />
+            <translation>स्टार्टअप आपका PIN माँगता है, जिसे इस PC की चिप जाँचती है। अगर चिप डिस्क न खोले तो भी आपका पासवर्ड काम करता है।</translation>
         </message>
         <message>
             <source>Password only.</source>
-            <translation type="unfinished" />
+            <translation>केवल पासवर्ड।</translation>
         </message>
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
-            <translation type="unfinished" />
+            <translation>स्टार्टअप पहले की तरह आपका डिस्क पासवर्ड माँगता रहता है।</translation>
         </message>
     </context>
     <context>
         <name>ProtectWindow</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>बस एक घरेलू PC</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>रोज़मर्रा</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>सफ़र में</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>सर्वोच्च सुरक्षा</translation>
         </message>
         <message>
             <source>Your needs</source>
-            <translation type="unfinished" />
+            <translation>आपकी ज़रूरतें</translation>
         </message>
         <message>
             <source>Check this PC</source>
-            <translation type="unfinished" />
+            <translation>इस PC की जाँच करें</translation>
         </message>
         <message>
             <source>Your plan</source>
-            <translation type="unfinished" />
+            <translation>आपकी योजना</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -15704,7 +16238,7 @@
         </message>
         <message>
             <source>Start-up unlock</source>
-            <translation type="unfinished" />
+            <translation>स्टार्टअप अनलॉक</translation>
         </message>
         <message>
             <source>Recovery</source>
@@ -15712,31 +16246,31 @@
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>लॉकडाउन</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>स्लीप ठंडी हो जाती है</translation>
         </message>
         <message>
             <source>Finish</source>
-            <translation type="unfinished" />
+            <translation>पूरा करें</translation>
         </message>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>इस PC को सुरक्षित करें</translation>
         </message>
         <message>
             <source>your YubiKey and PIN</source>
-            <translation type="unfinished" />
+            <translation>आपकी YubiKey और PIN</translation>
         </message>
         <message>
             <source>your start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>आपका स्टार्टअप PIN</translation>
         </message>
         <message>
             <source>your disk password</source>
-            <translation type="unfinished" />
+            <translation>आपका डिस्क पासवर्ड</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15744,7 +16278,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 घंटे</translation>
         </message>
         <message>
             <source>%1 minutes</source>
@@ -15756,30 +16290,30 @@
         </message>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>व्यवस्थापक का पासवर्ड नहीं दिया गया, इसलिए कुछ भी नहीं बदला गया।</translation>
         </message>
     </context>
     <context>
         <name>ProtectYubiKeyPage</name>
         <message>
             <source>Step 6 of 10, part 1 of 2</source>
-            <translation type="unfinished" />
+            <translation>चरण 10 में से 6, भाग 2 में से 1</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>चरण 10 में से 6</translation>
         </message>
         <message>
             <source>Add a backup YubiKey</source>
-            <translation type="unfinished" />
+            <translation>बैकअप YubiKey जोड़ें</translation>
         </message>
         <message>
             <source>Set up your YubiKey</source>
-            <translation type="unfinished" />
+            <translation>अपनी YubiKey सेट करें</translation>
         </message>
         <message>
             <source>Two parts together: a key you carry and a PIN only you know. Either one alone opens nothing.</source>
-            <translation type="unfinished" />
+            <translation>दो हिस्से एक साथ: एक कुंजी जो आप साथ रखते हैं और एक PIN जो केवल आप जानते हैं। अकेले किसी से कुछ नहीं खुलता।</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15787,55 +16321,55 @@
         </message>
         <message>
             <source>Link the key</source>
-            <translation type="unfinished" />
+            <translation>कुंजी लिंक करें</translation>
         </message>
         <message>
             <source>Plug in your backup key</source>
-            <translation type="unfinished" />
+            <translation>अपनी बैकअप कुंजी प्लग इन करें</translation>
         </message>
         <message>
             <source>Plug in your key</source>
-            <translation type="unfinished" />
+            <translation>अपनी कुंजी प्लग इन करें</translation>
         </message>
         <message>
             <source>Type the key's PIN</source>
-            <translation type="unfinished" />
+            <translation>कुंजी का PIN टाइप करें</translation>
         </message>
         <message>
             <source>Touch the key</source>
-            <translation type="unfinished" />
+            <translation>कुंजी को छुएँ</translation>
         </message>
         <message>
             <source>Add a backup key (recommended)</source>
-            <translation type="unfinished" />
+            <translation>बैकअप कुंजी जोड़ें (सुझाया गया)</translation>
         </message>
         <message>
             <source>%1 found</source>
-            <translation type="unfinished" />
+            <translation>%1 मिली</translation>
         </message>
         <message>
             <source>%1 keys found. Leave only the one to link plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 कुंजियाँ मिलीं। केवल वही प्लग इन रहने दें जिसे लिंक करना है</translation>
         </message>
         <message>
             <source>Unplug the first key, then plug in the backup one</source>
-            <translation type="unfinished" />
+            <translation>पहली कुंजी निकालें, फिर बैकअप वाली प्लग इन करें</translation>
         </message>
         <message>
             <source>Any USB port. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>कोई भी USB पोर्ट। YubiKey 5 या कोई भी FIDO2 कुंजी काम करती है</translation>
         </message>
         <message>
             <source>Kept on the key itself, so it works on any PC. A new key with no PIN takes this one</source>
-            <translation type="unfinished" />
+            <translation>कुंजी पर ही रखा जाता है, इसलिए यह किसी भी PC पर काम करता है। बिना PIN वाली नई कुंजी यही PIN ले लेती है</translation>
         </message>
         <message>
             <source>The key flashes. Touch it to link it to this disk, then once more to check</source>
-            <translation type="unfinished" />
+            <translation>कुंजी चमकती है। इसे इस डिस्क से लिंक करने के लिए छुएँ, फिर जाँच के लिए एक बार और</translation>
         </message>
         <message>
             <source>A second key kept somewhere safe, in case this one is lost</source>
-            <translation type="unfinished" />
+            <translation>एक दूसरी कुंजी किसी सुरक्षित जगह रखी हुई, अगर यह खो जाए</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -15843,39 +16377,39 @@
         </message>
         <message>
             <source>Key PIN</source>
-            <translation type="unfinished" />
+            <translation>कुंजी PIN</translation>
         </message>
         <message>
             <source>Add a backup key</source>
-            <translation type="unfinished" />
+            <translation>बैकअप कुंजी जोड़ें</translation>
         </message>
         <message>
             <source>Touch your key now</source>
-            <translation type="unfinished" />
+            <translation>अब अपनी कुंजी को छुएँ</translation>
         </message>
         <message>
             <source>Waiting for the key</source>
-            <translation type="unfinished" />
+            <translation>कुंजी की प्रतीक्षा है</translation>
         </message>
         <message>
             <source>A thief who has the PC and has watched you type your PIN</source>
-            <translation type="unfinished" />
+            <translation>एक चोर जिसके पास PC है और जिसने आपको PIN टाइप करते देखा है</translation>
         </message>
         <message>
             <source>Someone who has stolen your key but doesn't know the PIN</source>
-            <translation type="unfinished" />
+            <translation>कोई जिसने आपकी कुंजी चुरा ली है लेकिन PIN नहीं जानता</translation>
         </message>
         <message>
             <source>Guessing on another computer: the key itself counts wrong PINs and locks after 8</source>
-            <translation type="unfinished" />
+            <translation>दूसरे कंप्यूटर पर अनुमान लगाना: कुंजी खुद गलत PIN गिनती है और 8 के बाद लॉक हो जाती है</translation>
         </message>
         <message>
             <source>The disk key is sealed with a secret that never leaves the YubiKey. At start-up the PC asks the key to unseal it, and the key only answers after the right PIN and a touch from a real finger.</source>
-            <translation type="unfinished" />
+            <translation>डिस्क कुंजी एक ऐसे रहस्य से सील की जाती है जो कभी YubiKey से बाहर नहीं जाता। स्टार्टअप पर PC कुंजी से उसे खोलने को कहता है, और कुंजी केवल सही PIN और असली उंगली के स्पर्श के बाद ही उत्तर देती है।</translation>
         </message>
         <message>
             <source>Keep the backup key and recovery key apart from the PC. If someone takes the laptop and its bag, the key in the bag goes with it.</source>
-            <translation type="unfinished" />
+            <translation>बैकअप कुंजी और रिकवरी कुंजी को PC से अलग रखें। अगर कोई लैपटॉप और उसका बैग ले जाए, तो बैग में रखी कुंजी भी साथ चली जाती है।</translation>
         </message>
     </context>
     <context>
@@ -16402,22 +16936,6 @@
             <translation>पिछले संस्करण, सेफ़ मोड और रिपेयर टूल। Wild OS की प्रति इस PC पर आने के बाद उपलब्ध।</translation>
         </message>
         <message>
-            <source>Back up your files</source>
-            <translation>अपनी फ़ाइलों का बैकअप लें</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files, last done %1 at %2.</source>
-            <translation>रिस्टोर पॉइंट केवल सिस्टम को कवर करते हैं। बैकअप आपकी फ़ाइलें रखता है, आख़िरी बार %1 को %2 बजे हुआ।</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files.</source>
-            <translation>रिस्टोर पॉइंट केवल सिस्टम को कवर करते हैं। बैकअप आपकी फ़ाइलें रखता है।</translation>
-        </message>
-        <message>
-            <source>Open Backup</source>
-            <translation>बैकअप खोलें</translation>
-        </message>
-        <message>
             <source>Restore points stay on this PC, inside the encrypted disk.</source>
             <translation>रिस्टोर पॉइंट इस PC पर, एन्क्रिप्टेड डिस्क के अंदर रहते हैं।</translation>
         </message>
@@ -16460,6 +16978,18 @@
         <message>
             <source>Save</source>
             <translation>सहेजें</translation>
+        </message>
+        <message>
+            <source>Your own files</source>
+            <translation>आपकी अपनी फ़ाइलें</translation>
+        </message>
+        <message>
+            <source>Restore points cover the system only. Rewind and Backup keep earlier versions of your files.</source>
+            <translation>रिस्टोर पॉइंट केवल सिस्टम को कवर करते हैं। रीवाइंड और बैकअप आपकी फ़ाइलों के पिछले संस्करण रखते हैं।</translation>
+        </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>बैकअप और रीवाइंड</translation>
         </message>
     </context>
     <context>
@@ -16683,223 +17213,223 @@
         <name>ScreenSaverPage</name>
         <message>
             <source>30 seconds</source>
-            <translation type="unfinished">30 सेकंड</translation>
+            <translation>30 सेकंड</translation>
         </message>
         <message>
             <source>1 minute</source>
-            <translation type="unfinished">1 मिनट</translation>
+            <translation>1 मिनट</translation>
         </message>
         <message>
             <source>2 minutes</source>
-            <translation type="unfinished" />
+            <translation>2 मिनट</translation>
         </message>
         <message>
             <source>5 minutes</source>
-            <translation type="unfinished" />
+            <translation>5 मिनट</translation>
         </message>
         <message>
             <source>Slow</source>
-            <translation type="unfinished" />
+            <translation>धीमा</translation>
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished">सामान्य</translation>
+            <translation>सामान्य</translation>
         </message>
         <message>
             <source>Fast</source>
-            <translation type="unfinished" />
+            <translation>तेज़</translation>
         </message>
         <message>
             <source>Follow the theme</source>
-            <translation type="unfinished" />
+            <translation>थीम के अनुसार</translation>
         </message>
         <message>
             <source>Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Sunset</source>
-            <translation type="unfinished" />
+            <translation>सूर्यास्त</translation>
         </message>
         <message>
             <source>Ocean</source>
-            <translation type="unfinished" />
+            <translation>समुद्र</translation>
         </message>
         <message>
             <source>Forest</source>
-            <translation type="unfinished" />
+            <translation>जंगल</translation>
         </message>
         <message>
             <source>Pictures</source>
-            <translation type="unfinished">चित्र</translation>
+            <translation>तस्वीरें</translation>
         </message>
         <message>
             <source>All Wild OS wallpapers</source>
-            <translation type="unfinished" />
+            <translation>Wild OS के सभी वॉलपेपर</translation>
         </message>
         <message>
             <source>Only the one in use</source>
-            <translation type="unfinished" />
+            <translation>केवल उपयोग में वाला</translation>
         </message>
         <message>
             <source>Change every</source>
-            <translation type="unfinished" />
+            <translation>इतनी देर में बदलें</translation>
         </message>
         <message>
             <source>Clock</source>
-            <translation type="unfinished">घड़ी</translation>
+            <translation>घड़ी</translation>
         </message>
         <message>
             <source>Folder</source>
-            <translation type="unfinished" />
+            <translation>फ़ोल्डर</translation>
         </message>
         <message>
             <source>Lights up</source>
-            <translation type="unfinished" />
+            <translation>जगमगाता है</translation>
         </message>
         <message>
             <source>Every 20 seconds</source>
-            <translation type="unfinished" />
+            <translation>हर 20 सेकंड</translation>
         </message>
         <message>
             <source>Every 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>हर 30 सेकंड</translation>
         </message>
         <message>
             <source>Every minute</source>
-            <translation type="unfinished" />
+            <translation>हर मिनट</translation>
         </message>
         <message>
             <source>Every 2 minutes</source>
-            <translation type="unfinished" />
+            <translation>हर 2 मिनट</translation>
         </message>
         <message>
             <source>Every 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>हर 5 मिनट</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">कभी नहीं</translation>
+            <translation>कभी नहीं</translation>
         </message>
         <message>
             <source>Grid</source>
-            <translation type="unfinished" />
+            <translation>ग्रिड</translation>
         </message>
         <message>
             <source>Colours</source>
-            <translation type="unfinished">रंग</translation>
+            <translation>रंग</translation>
         </message>
         <message>
             <source>Speed</source>
-            <translation type="unfinished">गति</translation>
+            <translation>गति</translation>
         </message>
         <message>
             <source>Colour</source>
-            <translation type="unfinished">रंगीन</translation>
+            <translation>रंग</translation>
         </message>
         <message>
             <source>Green</source>
-            <translation type="unfinished">हरा</translation>
+            <translation>हरा</translation>
         </message>
         <message>
             <source>Theme colour</source>
-            <translation type="unfinished" />
+            <translation>थीम रंग</translation>
         </message>
         <message>
             <source>Amount</source>
-            <translation type="unfinished" />
+            <translation>मात्रा</translation>
         </message>
         <message>
             <source>Sparse to dense</source>
-            <translation type="unfinished" />
+            <translation>विरल से घना</translation>
         </message>
         <message>
             <source>Rainbow</source>
-            <translation type="unfinished" />
+            <translation>इंद्रधनुष</translation>
         </message>
         <message>
             <source>Temperatures</source>
-            <translation type="unfinished" />
+            <translation>तापमान</translation>
         </message>
         <message>
             <source>Processor, graphics card and liquid cooler</source>
-            <translation type="unfinished" />
+            <translation>प्रोसेसर, ग्राफ़िक्स कार्ड और लिक्विड कूलर</translation>
         </message>
         <message>
             <source>%1 minutes</source>
-            <translation type="unfinished">%1 मिनट</translation>
+            <translation>%1 मिनट</translation>
         </message>
         <message>
             <source>Preview</source>
-            <translation type="unfinished" />
+            <translation>पूर्वावलोकन</translation>
         </message>
         <message>
             <source>Shows the screen saver now, until you press a key or move the mouse</source>
-            <translation type="unfinished" />
+            <translation>कोई कुंजी दबाने या माउस हिलाने तक अभी स्क्रीन सेवर दिखाता है</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>स्क्रीन सेवर</translation>
         </message>
         <message>
             <source>Shows after a while without using the keyboard or mouse, never over a video or a game</source>
-            <translation type="unfinished" />
+            <translation>कुछ समय तक कीबोर्ड या माउस का उपयोग न होने पर दिखता है, वीडियो या गेम के ऊपर कभी नहीं</translation>
         </message>
         <message>
             <source>On</source>
-            <translation type="unfinished">चालू</translation>
+            <translation>चालू</translation>
         </message>
         <message>
             <source>Off</source>
-            <translation type="unfinished">बंद</translation>
+            <translation>बंद</translation>
         </message>
         <message>
             <source>Start after</source>
-            <translation type="unfinished" />
+            <translation>इसके बाद शुरू करें</translation>
         </message>
         <message>
             <source>Ask for my password when I come back</source>
-            <translation type="unfinished" />
+            <translation>वापस आने पर मेरा पासवर्ड माँगें</translation>
         </message>
         <message>
             <source>The lock screen shows instead of the desktop</source>
-            <translation type="unfinished" />
+            <translation>डेस्कटॉप के बजाय लॉक स्क्रीन दिखती है</translation>
         </message>
         <message>
             <source>Screen savers</source>
-            <translation type="unfinished" />
+            <translation>स्क्रीन सेवर</translation>
         </message>
         <message>
             <source>No folder chosen yet</source>
-            <translation type="unfinished" />
+            <translation>अभी कोई फ़ोल्डर नहीं चुना गया</translation>
         </message>
         <message>
             <source>Change folder</source>
-            <translation type="unfinished" />
+            <translation>फ़ोल्डर बदलें</translation>
         </message>
         <message>
             <source>Choose a folder</source>
-            <translation type="unfinished" />
+            <translation>फ़ोल्डर चुनें</translation>
         </message>
         <message>
             <source>Screen and sleep</source>
-            <translation type="unfinished">स्क्रीन और स्लीप</translation>
+            <translation>स्क्रीन और स्लीप</translation>
         </message>
         <message>
             <source>When the screen turns off, which ends the screen saver</source>
-            <translation type="unfinished" />
+            <translation>स्क्रीन कब बंद होती है, जिससे स्क्रीन सेवर समाप्त हो जाता है</translation>
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">स्क्रीन लॉक</translation>
+            <translation>स्क्रीन लॉक</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished">स्क्रीन कब लॉक होती है और पासवर्ड माँगती है</translation>
+            <translation>स्क्रीन कब लॉक होती है और आपका पासवर्ड माँगती है</translation>
         </message>
         <message>
             <source>Choose a folder of pictures</source>
-            <translation type="unfinished" />
+            <translation>तस्वीरों का फ़ोल्डर चुनें</translation>
         </message>
     </context>
     <context>
@@ -17144,6 +17674,13 @@
         </message>
     </context>
     <context>
+        <name>SecurityKeys</name>
+        <message>
+            <source>Wild OS couldn't change your security keys.</source>
+            <translation>Wild OS आपकी सिक्योरिटी की नहीं बदल सका।</translation>
+        </message>
+    </context>
+    <context>
         <name>Shortcuts</name>
         <message>
             <source>Desktop</source>
@@ -17291,39 +17828,39 @@
         </message>
         <message>
             <source>Open the Start button's menu</source>
-            <translation type="unfinished" />
+            <translation>स्टार्ट बटन का मेनू खोलें</translation>
         </message>
         <message>
             <source>Open quick settings</source>
-            <translation type="unfinished" />
+            <translation>त्वरित सेटिंग खोलें</translation>
         </message>
         <message>
             <source>Open the calendar and notifications</source>
-            <translation type="unfinished" />
+            <translation>कैलेंडर और सूचनाएँ खोलें</translation>
         </message>
         <message>
             <source>Maximise the window, or snap it up</source>
-            <translation type="unfinished" />
+            <translation>विंडो को बड़ा करें, या ऊपर स्नैप करें</translation>
         </message>
         <message>
             <source>Restore or minimise the window, or snap it down</source>
-            <translation type="unfinished" />
+            <translation>विंडो को वापस लाएँ या छोटा करें, या नीचे स्नैप करें</translation>
         </message>
         <message>
             <source>Minimise every window but the one in use</source>
-            <translation type="unfinished" />
+            <translation>उपयोग में वाली विंडो को छोड़कर हर विंडो छोटी करें</translation>
         </message>
         <message>
             <source>Minimise every window</source>
-            <translation type="unfinished" />
+            <translation>हर विंडो छोटी करें</translation>
         </message>
         <message>
             <source>Bring back the minimised windows</source>
-            <translation type="unfinished" />
+            <translation>छोटी की गई विंडो वापस लाएँ</translation>
         </message>
         <message>
             <source>Save a screenshot of the whole screen</source>
-            <translation type="unfinished" />
+            <translation>पूरी स्क्रीन का स्क्रीनशॉट सहेजें</translation>
         </message>
         <message>
             <source>Open notifications</source>
@@ -17645,24 +18182,12 @@
             <translation>PIN</translation>
         </message>
         <message>
-            <source>Signs you in and unlocks the lock screen. Your password still works.</source>
-            <translation>आपको साइन इन करता है और लॉक स्क्रीन अनलॉक करता है। आपका पासवर्ड अब भी काम करता है।</translation>
-        </message>
-        <message>
-            <source>A short number that signs you in and unlocks the lock screen instead of your password</source>
-            <translation>एक छोटी संख्या जो आपके पासवर्ड की जगह आपको साइन इन करती है और लॉक स्क्रीन अनलॉक करती है</translation>
-        </message>
-        <message>
             <source>Remove</source>
             <translation>हटाएँ</translation>
         </message>
         <message>
             <source>Security key</source>
             <translation>सुरक्षा कुंजी</translation>
-        </message>
-        <message>
-            <source>Sign in with a USB or NFC key, like a YubiKey</source>
-            <translation>YubiKey जैसी USB या NFC कुंजी से साइन इन करें</translation>
         </message>
         <message>
             <source>Add</source>
@@ -17775,18 +18300,6 @@
         <message>
             <source>Close</source>
             <translation>बंद करें</translation>
-        </message>
-        <message>
-            <source>Security keys aren't ready yet</source>
-            <translation>सुरक्षा कुंजियाँ अभी तैयार नहीं हैं</translation>
-        </message>
-        <message>
-            <source>Wild OS can't sign in with a USB or NFC security key yet. Your password, and your fingerprint if you set one up, keep working as they do now.</source>
-            <translation>Wild OS अभी USB या NFC सुरक्षा कुंजी से साइन इन नहीं कर सकता। आपका पासवर्ड, और फ़िंगरप्रिंट अगर आपने सेट किया है, जैसे अभी काम करते हैं वैसे ही करते रहेंगे।</translation>
-        </message>
-        <message>
-            <source>OK</source>
-            <translation>ठीक है</translation>
         </message>
         <message>
             <source>Open your saved passwords</source>
@@ -17915,6 +18428,78 @@
         <message>
             <source>Unlocks the lock screen. The sign-in screen asks for your password while Advanced protection's "Fingerprint and PIN need your password sometimes" is on.</source>
             <translation>लॉक स्क्रीन खोलता है। जब तक उन्नत सुरक्षा में "फ़िंगरप्रिंट और PIN को कभी-कभी आपका पासवर्ड चाहिए" चालू है, साइन-इन स्क्रीन आपका पासवर्ड माँगती है।</translation>
+        </message>
+        <message>
+            <source>Signs you in, unlocks the lock screen and approves admin prompts. Your password still works.</source>
+            <translation>आपको साइन इन करता है, लॉक स्क्रीन अनलॉक करता है और एडमिन संकेत स्वीकृत करता है। आपका पासवर्ड भी काम करता रहता है।</translation>
+        </message>
+        <message>
+            <source>A short number that signs you in, unlocks the lock screen and approves admin prompts instead of your password</source>
+            <translation>एक छोटी संख्या जो आपके पासवर्ड के बजाय आपको साइन इन करती है, लॉक स्क्रीन अनलॉक करती है और एडमिन संकेत स्वीकृत करती है</translation>
+        </message>
+        <message>
+            <source>Sign in with a USB key, like a YubiKey</source>
+            <translation>USB कुंजी से साइन इन करें, जैसे YubiKey</translation>
+        </message>
+        <message>
+            <source>Plug in your key, leave the password empty and press Enter, then touch the key. Works at sign-in, the lock screen and admin prompts.</source>
+            <translation>अपनी कुंजी प्लग इन करें, पासवर्ड खाली छोड़ें और Enter दबाएँ, फिर कुंजी को छुएँ। साइन-इन, लॉक स्क्रीन और एडमिन संकेतों पर काम करता है।</translation>
+        </message>
+        <message>
+            <source>Security key added</source>
+            <translation>सिक्योरिटी की जोड़ी गई</translation>
+        </message>
+        <message>
+            <source>To sign in with %1, plug it in, leave the password empty, press Enter and touch the key. It also gets past USB protection on any port.</source>
+            <translation>%1 से साइन इन करने के लिए, इसे प्लग इन करें, पासवर्ड खाली छोड़ें, Enter दबाएँ और कुंजी को छुएँ। यह किसी भी पोर्ट पर USB सुरक्षा को भी पार कर लेती है।</translation>
+        </message>
+        <message>
+            <source>Security key removed</source>
+            <translation>सिक्योरिटी की हटाई गई</translation>
+        </message>
+        <message>
+            <source>%1 no longer signs you in.</source>
+            <translation>%1 अब आपको साइन इन नहीं करती।</translation>
+        </message>
+        <message>
+            <source>The security key was not removed</source>
+            <translation>सिक्योरिटी की हटाई नहीं गई</translation>
+        </message>
+        <message>
+            <source>Add a security key</source>
+            <translation>सिक्योरिटी की जोड़ें</translation>
+        </message>
+        <message>
+            <source>Touch your security key now. It blinks while it waits.</source>
+            <translation>अब अपनी सिक्योरिटी की को छुएँ। प्रतीक्षा करते समय यह झपकती है।</translation>
+        </message>
+        <message>
+            <source>Your key is plugged in. Select Add, approve with your password, then touch the key when it blinks.</source>
+            <translation>आपकी कुंजी प्लग इन है। जोड़ें चुनें, अपने पासवर्ड से स्वीकृत करें, फिर कुंजी झपकने पर उसे छुएँ।</translation>
+        </message>
+        <message>
+            <source>Plug your security key into any USB port. A YubiKey or any FIDO2 key works.</source>
+            <translation>अपनी सिक्योरिटी की को किसी भी USB पोर्ट में लगाएँ। YubiKey या कोई भी FIDO2 कुंजी काम करती है।</translation>
+        </message>
+        <message>
+            <source>Your password, PIN and fingerprint keep working. A key that is lost can be removed here.</source>
+            <translation>आपका पासवर्ड, PIN और फ़िंगरप्रिंट काम करते रहते हैं। खोई हुई कुंजी यहाँ से हटाई जा सकती है।</translation>
+        </message>
+        <message>
+            <source>Your security keys</source>
+            <translation>आपकी सिक्योरिटी की</translation>
+        </message>
+        <message>
+            <source>Each one signs you in on its own. Remove any you no longer have; your password always works.</source>
+            <translation>हर एक अकेले ही आपको साइन इन करती है। जो अब आपके पास नहीं हैं उन्हें हटा दें; आपका पासवर्ड हमेशा काम करता है।</translation>
+        </message>
+        <message>
+            <source>Added %1</source>
+            <translation>%1 को जोड़ी गई</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1 हटाएँ</translation>
         </message>
     </context>
     <context>
@@ -18188,31 +18773,31 @@
         </message>
         <message>
             <source>Left channel</source>
-            <translation type="unfinished" />
+            <translation>बायाँ चैनल</translation>
         </message>
         <message>
             <source>Balance for the left speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>बाएँ स्पीकर या ईयरबड के लिए संतुलन</translation>
         </message>
         <message>
             <source>Right channel</source>
-            <translation type="unfinished" />
+            <translation>दायाँ चैनल</translation>
         </message>
         <message>
             <source>Balance for the right speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>दाएँ स्पीकर या ईयरबड के लिए संतुलन</translation>
         </message>
         <message>
             <source>Show media controls with the volume</source>
-            <translation type="unfinished" />
+            <translation>वॉल्यूम के साथ मीडिया नियंत्रण दिखाएँ</translation>
         </message>
         <message>
             <source>When you change the volume while something is playing, show what is playing above the volume bar</source>
-            <translation type="unfinished" />
+            <translation>कुछ चलते समय वॉल्यूम बदलने पर, वॉल्यूम बार के ऊपर दिखाएँ कि क्या चल रहा है</translation>
         </message>
         <message>
             <source>Input volume</source>
-            <translation type="unfinished" />
+            <translation>इनपुट वॉल्यूम</translation>
         </message>
     </context>
     <context>
@@ -18498,35 +19083,35 @@
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">हटाएँ</translation>
+            <translation>हटाएँ</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished">%1 हटाएँ</translation>
+            <translation>%1 हटाएँ</translation>
         </message>
         <message>
             <source>Apps that offer to start with Wild OS appear here, each with a switch. Add an app to start one yourself.</source>
-            <translation type="unfinished" />
+            <translation>जो ऐप्स Wild OS के साथ शुरू होने की पेशकश करते हैं वे यहाँ दिखते हैं, हर एक के साथ एक स्विच। किसी ऐप को खुद शुरू करवाने के लिए उसे जोड़ें।</translation>
         </message>
         <message>
             <source>Add an app</source>
-            <translation type="unfinished">ऐप जोड़ें</translation>
+            <translation>ऐप जोड़ें</translation>
         </message>
         <message>
             <source>Add an app to start when you sign in</source>
-            <translation type="unfinished" />
+            <translation>साइन इन करने पर शुरू होने के लिए ऐप जोड़ें</translation>
         </message>
         <message>
             <source>Search apps</source>
-            <translation type="unfinished">ऐप्स खोजें</translation>
+            <translation>ऐप्स खोजें</translation>
         </message>
         <message>
             <source>No apps match</source>
-            <translation type="unfinished">कोई ऐप मेल नहीं खाता</translation>
+            <translation>कोई ऐप मेल नहीं खाता</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished">रद्द करें</translation>
+            <translation>रद्द करें</translation>
         </message>
     </context>
     <context>
@@ -18781,23 +19366,23 @@
         </message>
         <message>
             <source>%1, %2 free</source>
-            <translation type="unfinished" />
+            <translation>%1, %2 खाली</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>पेन और टच</translation>
         </message>
         <message>
             <source>Touch</source>
-            <translation type="unfinished">स्पर्श</translation>
+            <translation>टच</translation>
         </message>
         <message>
             <source>Pen</source>
-            <translation type="unfinished" />
+            <translation>पेन</translation>
         </message>
         <message>
             <source>No pen or touch input</source>
-            <translation type="unfinished" />
+            <translation>कोई पेन या टच इनपुट नहीं</translation>
         </message>
     </context>
     <context>
@@ -19330,11 +19915,11 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>टाइपिंग के तरीके</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>चीनी, जापानी, कोरियाई, बांग्ला, हिन्दी, वियतनामी और अन्य</translation>
         </message>
     </context>
     <context>
@@ -19667,7 +20252,7 @@
         </message>
         <message>
             <source>Scrolling speed</source>
-            <translation type="unfinished" />
+            <translation>स्क्रॉल करने की गति</translation>
         </message>
     </context>
     <context>
@@ -19721,51 +20306,51 @@
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>एक टाइपिंग तरीके के लिए डाउनलोड ज़रूरी है</translation>
         </message>
         <message>
             <source>This takes a minute.</source>
-            <translation type="unfinished">इसमें एक मिनट लगता है।</translation>
+            <translation>इसमें एक मिनट लगता है।</translation>
         </message>
         <message>
             <source>Wild OS downloads it once, then Windows key + Space switches to it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS इसे एक बार डाउनलोड करता है, फिर Windows कुंजी + Space इस पर बदल देता है।</translation>
         </message>
         <message>
             <source>Download</source>
-            <translation type="unfinished">डाउनलोड करें</translation>
+            <translation>डाउनलोड करें</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>टाइपिंग के तरीके</translation>
         </message>
         <message>
             <source>For languages typed on the English keys. Add one and Windows key + Space switches to it, like any keyboard layout.</source>
-            <translation type="unfinished" />
+            <translation>उन भाषाओं के लिए जो अंग्रेज़ी कुंजियों पर टाइप की जाती हैं। एक जोड़ें और Windows कुंजी + Space किसी भी कीबोर्ड लेआउट की तरह इस पर बदल देता है।</translation>
         </message>
         <message>
             <source>Added</source>
-            <translation type="unfinished" />
+            <translation>जोड़ा गया</translation>
         </message>
         <message>
             <source>Needs a download</source>
-            <translation type="unfinished" />
+            <translation>डाउनलोड ज़रूरी है</translation>
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">हटाएँ</translation>
+            <translation>हटाएँ</translation>
         </message>
         <message>
             <source>Add</source>
-            <translation type="unfinished">जोड़ें</translation>
+            <translation>जोड़ें</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished">%1 हटाएँ</translation>
+            <translation>%1 हटाएँ</translation>
         </message>
         <message>
             <source>Add %1</source>
-            <translation type="unfinished" />
+            <translation>%1 जोड़ें</translation>
         </message>
     </context>
     <context>
@@ -20307,94 +20892,94 @@
         </message>
         <message>
             <source>Updates are paused</source>
-            <translation type="unfinished" />
+            <translation>अपडेट रोके गए हैं</translation>
         </message>
         <message>
             <source>Updates will resume on %1.</source>
-            <translation type="unfinished" />
+            <translation>अपडेट %1 को फिर शुरू होंगे।</translation>
         </message>
         <message>
             <source>Resume updates</source>
-            <translation type="unfinished" />
+            <translation>अपडेट फिर शुरू करें</translation>
         </message>
         <message>
             <source>Pause updates</source>
-            <translation type="unfinished" />
+            <translation>अपडेट रोकें</translation>
         </message>
         <message>
             <source>Paused until %1</source>
-            <translation type="unfinished" />
+            <translation>%1 तक रोके गए</translation>
         </message>
         <message>
             <source>Stop checking for and installing updates for a while</source>
-            <translation type="unfinished" />
+            <translation>कुछ समय के लिए अपडेट की जाँच और इंस्टॉल करना बंद करें</translation>
         </message>
         <message>
             <source>Pause for 1 week</source>
-            <translation type="unfinished" />
+            <translation>1 सप्ताह के लिए रोकें</translation>
         </message>
         <message numerus="yes">
             <source>Pause for %n weeks</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n सप्ताह के लिए रोकें</numerusform>
+                <numerusform>%n सप्ताह के लिए रोकें</numerusform>
             </translation>
         </message>
         <message>
             <source>Install updates automatically</source>
-            <translation type="unfinished" />
+            <translation>अपडेट अपने आप इंस्टॉल करें</translation>
         </message>
         <message>
             <source>Wild OS updates download and install in the background. You only choose when to restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS अपडेट बैकग्राउंड में डाउनलोड और इंस्टॉल होते हैं। आप केवल यह चुनते हैं कि कब पुनः आरंभ करना है।</translation>
         </message>
         <message>
             <source>Wild OS finds updates and waits for you to install them.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS अपडेट ढूँढता है और आपके इंस्टॉल करने की प्रतीक्षा करता है।</translation>
         </message>
         <message>
             <source>Active hours</source>
-            <translation type="unfinished" />
+            <translation>सक्रिय घंटे</translation>
         </message>
         <message>
             <source>Wild OS won't restart for updates between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS %1 और %2 के बीच अपडेट के लिए पुनः आरंभ नहीं करेगा।</translation>
         </message>
         <message>
             <source>Set from when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>आप इस PC का उपयोग कब करते हैं, उसके अनुसार सेट।</translation>
         </message>
         <message>
             <source>These change once Wild OS learns when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS के यह जान लेने पर कि आप इस PC का उपयोग कब करते हैं, ये बदल जाते हैं।</translation>
         </message>
         <message>
             <source>Adjust active hours</source>
-            <translation type="unfinished" />
+            <translation>सक्रिय घंटे समायोजित करें</translation>
         </message>
         <message>
             <source>Automatically</source>
-            <translation type="unfinished">अपने आप</translation>
+            <translation>अपने आप</translation>
         </message>
         <message>
             <source>Manually</source>
-            <translation type="unfinished" />
+            <translation>मैन्युअल रूप से</translation>
         </message>
         <message>
             <source>Start and end time</source>
-            <translation type="unfinished" />
+            <translation>शुरू और समाप्ति का समय</translation>
         </message>
         <message>
             <source>Start time</source>
-            <translation type="unfinished" />
+            <translation>शुरू होने का समय</translation>
         </message>
         <message>
             <source>to</source>
-            <translation type="unfinished" />
+            <translation>से</translation>
         </message>
         <message>
             <source>End time</source>
-            <translation type="unfinished" />
+            <translation>समाप्ति का समय</translation>
         </message>
     </context>
     <context>
@@ -20549,7 +21134,7 @@
         </message>
         <message>
             <source>Something already installed on this PC is in the way of the updates. The technical details below name it.</source>
-            <translation type="unfinished" />
+            <translation>इस PC पर पहले से इंस्टॉल कोई चीज़ अपडेट के रास्ते में आ रही है। नीचे दिए तकनीकी विवरण में उसका नाम है।</translation>
         </message>
     </context>
     <context>
@@ -20859,7 +21444,7 @@
         <name>WindowsGames</name>
         <message>
             <source>Windows drive</source>
-            <translation type="unfinished" />
+            <translation>Windows ड्राइव</translation>
         </message>
         <message>
             <source>Drive</source>
@@ -20867,7 +21452,7 @@
         </message>
         <message>
             <source>%1 (%2 GB)</source>
-            <translation type="unfinished" />
+            <translation>%1 (%2 GB)</translation>
         </message>
         <message>
             <source>The setting could not be changed.</source>
@@ -20875,23 +21460,23 @@
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>पहले Store से Steam इंस्टॉल करें और उसे एक बार खोलें।</translation>
         </message>
         <message>
             <source>The download did not match what Wild OS expects, so it was not used. Try again later.</source>
-            <translation type="unfinished" />
+            <translation>डाउनलोड Wild OS की अपेक्षा से मेल नहीं खाया, इसलिए उसका उपयोग नहीं किया गया। बाद में दोबारा कोशिश करें।</translation>
         </message>
         <message>
             <source>Wild OS Proton could not be downloaded. Check you're online and try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Proton डाउनलोड नहीं किया जा सका। जाँचें कि आप ऑनलाइन हैं और दोबारा कोशिश करें।</translation>
         </message>
         <message>
             <source>Windows left this drive hibernated, because Fast Startup is on. In Windows, open Control Panel, Power Options, "Choose what the power buttons do", untick "Turn on fast startup" and shut down. Then try again.</source>
-            <translation type="unfinished" />
+            <translation>Windows ने इस ड्राइव को हाइबरनेट हालत में छोड़ा, क्योंकि Fast Startup चालू है। Windows में Control Panel, Power Options, "Choose what the power buttons do" खोलें, "Turn on fast startup" से टिक हटाएँ और शट डाउन करें। फिर दोबारा कोशिश करें।</translation>
         </message>
         <message>
             <source>Windows did not shut down cleanly last time. Start Windows, shut it down normally, then try again.</source>
-            <translation type="unfinished" />
+            <translation>पिछली बार Windows ठीक से शट डाउन नहीं हुआ। Windows शुरू करें, उसे सामान्य रूप से शट डाउन करें, फिर दोबारा कोशिश करें।</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
@@ -20899,42 +21484,42 @@
         </message>
         <message>
             <source>The drive could not be set up.</source>
-            <translation type="unfinished" />
+            <translation>ड्राइव सेट नहीं की जा सकी।</translation>
         </message>
         <message>
             <source>The drive could not be changed.</source>
-            <translation type="unfinished" />
+            <translation>ड्राइव बदली नहीं जा सकी।</translation>
         </message>
     </context>
     <context>
         <name>WindowsGamesSection</name>
         <message>
             <source>Windows games</source>
-            <translation type="unfinished" />
+            <translation>Windows गेम</translation>
         </message>
         <message>
             <source>Wild OS Proton</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Proton</translation>
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>पहले Store से Steam इंस्टॉल करें और उसे एक बार खोलें।</translation>
         </message>
         <message>
             <source>Setting it up…</source>
-            <translation type="unfinished" />
+            <translation>सेट किया जा रहा है…</translation>
         </message>
         <message>
             <source>Downloading… %1%</source>
-            <translation type="unfinished" />
+            <translation>डाउनलोड हो रहा है… %1%</translation>
         </message>
         <message>
             <source>Installed. Mods load, games start with a current Microsoft C++ runtime, and HDR works on an HDR screen, with nothing to type in Steam.</source>
-            <translation type="unfinished" />
+            <translation>इंस्टॉल है। मॉड लोड होते हैं, गेम मौजूदा Microsoft C++ रनटाइम के साथ शुरू होते हैं, और HDR स्क्रीन पर HDR काम करता है, Steam में कुछ टाइप किए बिना।</translation>
         </message>
         <message>
             <source>Runs Windows games the way they run on Windows: mods load, HDR works on an HDR screen, and known problems are fixed for you. A %1 MB download.</source>
-            <translation type="unfinished" />
+            <translation>Windows गेम को वैसे ही चलाता है जैसे वे Windows पर चलते हैं: मॉड लोड होते हैं, HDR स्क्रीन पर HDR काम करता है, और ज्ञात समस्याएँ आपके लिए ठीक कर दी जाती हैं। %1 MB का डाउनलोड।</translation>
         </message>
         <message>
             <source>Installed</source>
@@ -20942,19 +21527,19 @@
         </message>
         <message>
             <source>Install</source>
-            <translation type="unfinished" />
+            <translation>इंस्टॉल करें</translation>
         </message>
         <message>
             <source>Use it for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>हर Windows गेम के लिए इसका उपयोग करें</translation>
         </message>
         <message>
             <source>Steam picks this up once you close it.</source>
-            <translation type="unfinished" />
+            <translation>Steam बंद करने पर यह इसे अपना लेता है।</translation>
         </message>
         <message>
             <source>Steam runs every Windows game with Wild OS Proton unless you choose another in a game's Properties.</source>
-            <translation type="unfinished" />
+            <translation>Steam हर Windows गेम को Wild OS Proton से चलाता है, जब तक आप किसी गेम की Properties में कोई दूसरा न चुनें।</translation>
         </message>
         <message>
             <source>On</source>
@@ -20966,46 +21551,46 @@
         </message>
         <message>
             <source>Use Wild OS Proton for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>हर Windows गेम के लिए Wild OS Proton का उपयोग करें</translation>
         </message>
         <message>
             <source>HDR in games</source>
-            <translation type="unfinished" />
+            <translation>गेम में HDR</translation>
         </message>
         <message>
             <source>While HDR is on in Display, games that support it can use it. Turn HDR on in the game's own settings too.</source>
-            <translation type="unfinished" />
+            <translation>जब डिस्प्ले में HDR चालू हो, तो उसे सपोर्ट करने वाले गेम इसका उपयोग कर सकते हैं। गेम की अपनी सेटिंग में भी HDR चालू करें।</translation>
         </message>
         <message>
             <source>Games installed in Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows में इंस्टॉल गेम</translation>
         </message>
         <message>
             <source>Steam plays the games on these drives without copying them, with their Windows settings and saves. Games you install or remove in Windows show up here the next time you sign in.</source>
-            <translation type="unfinished" />
+            <translation>Steam इन ड्राइव के गेम को कॉपी किए बिना, उनकी Windows सेटिंग और सेव के साथ खेलता है। Windows में आप जो गेम इंस्टॉल करते हैं या हटाते हैं वे अगली बार साइन इन करने पर यहाँ दिखते हैं।</translation>
         </message>
         <message>
             <source>Not used for games.</source>
-            <translation type="unfinished" />
+            <translation>गेम के लिए उपयोग नहीं होती।</translation>
         </message>
         <message>
             <source>No Steam games installed on it.</source>
-            <translation type="unfinished" />
+            <translation>इस पर कोई Steam गेम इंस्टॉल नहीं है।</translation>
         </message>
         <message numerus="yes">
             <source>%n game(s) in Steam</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Steam में %n गेम</numerusform>
+                <numerusform>Steam में %n गेम</numerusform>
             </translation>
         </message>
         <message>
             <source>Stop using</source>
-            <translation type="unfinished" />
+            <translation>उपयोग बंद करें</translation>
         </message>
         <message>
             <source>Use for games</source>
-            <translation type="unfinished" />
+            <translation>गेम के लिए उपयोग करें</translation>
         </message>
     </context>
     <context>
@@ -21707,51 +22292,51 @@
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>Intel बिल्ट-इन ग्राफ़िक्स</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>ग्राफ़िक्स कार्ड</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows के लिए ग्राफ़िक्स</translation>
         </message>
         <message>
             <source>Off. Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>बंद। Windows प्रोसेसर से ड्रॉ करता है।</translation>
         </message>
         <message>
             <source>Windows gets it after this PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>इस PC के पुनः आरंभ होने के बाद Windows को यह मिलता है।</translation>
         </message>
         <message>
             <source>Windows has a share of the built-in graphics.</source>
-            <translation type="unfinished" />
+            <translation>Windows के पास बिल्ट-इन ग्राफ़िक्स का एक हिस्सा है।</translation>
         </message>
         <message>
             <source>Windows has the %1. Wild OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>Windows के पास %1 है। इस बीच Wild OS इसका उपयोग नहीं कर सकता, और Windows डिस्क पर सहेजने के बजाय बंद हो जाता है।</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>Windows के अगली बार शुरू होने पर, जब कोई Windows ऐप खुला न हो, उसे बिल्ट-इन ग्राफ़िक्स का एक हिस्सा मिलता है।</translation>
         </message>
         <message>
             <source>Windows gets the %1 when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>Windows के अगली बार शुरू होने पर, जब कोई Windows ऐप खुला न हो, उसे %1 मिलता है।</translation>
         </message>
         <message>
             <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>इस PC पर कुछ भी अपने आप साझा नहीं होता। Windows को देने के लिए ऐसा ग्राफ़िक्स डिवाइस चुनें जिसका Wild OS उपयोग नहीं कर रहा।</translation>
         </message>
         <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>इस PC में ऐसे ग्राफ़िक्स नहीं हैं जिन्हें Windows साझा कर सके, इसलिए Windows प्रोसेसर से ड्रॉ करता है।</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>Windows को %1 दें</translation>
         </message>
     </context>
     <context>

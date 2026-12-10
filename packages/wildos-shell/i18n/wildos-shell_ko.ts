@@ -17,6 +17,29 @@
         </message>
     </context>
     <context>
+        <name>HiveSaver</name>
+        <message>
+            <source>CPU</source>
+            <translation>CPU</translation>
+        </message>
+        <message>
+            <source>GPU</source>
+            <translation>GPU</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>GPU %1°</source>
+            <translation>GPU %1°</translation>
+        </message>
+        <message>
+            <source>LIQ %1°</source>
+            <translation>LIQ %1°</translation>
+        </message>
+    </context>
+    <context>
         <name>HotCorners</name>
         <message>
             <source>Keep awake on</source>
@@ -44,6 +67,42 @@
         <message>
             <source>Vietnamese (VNI)</source>
             <translation>베트남어(VNI)</translation>
+        </message>
+        <message>
+            <source>Chinese (Simplified, Pinyin)</source>
+            <translation>중국어(간체, 병음)</translation>
+        </message>
+        <message>
+            <source>Chinese (Traditional, Zhuyin)</source>
+            <translation>중국어(번체, 주음)</translation>
+        </message>
+        <message>
+            <source>Japanese</source>
+            <translation>일본어</translation>
+        </message>
+        <message>
+            <source>Korean</source>
+            <translation>한국어</translation>
+        </message>
+        <message>
+            <source>Bangla (Avro Phonetic)</source>
+            <translation>벵골어(Avro 음성)</translation>
+        </message>
+        <message>
+            <source>Hindi (phonetic)</source>
+            <translation>힌디어(음성)</translation>
+        </message>
+        <message>
+            <source>Marathi (phonetic)</source>
+            <translation>마라티어(음성)</translation>
+        </message>
+        <message>
+            <source>Tamil (phonetic)</source>
+            <translation>타밀어(음성)</translation>
+        </message>
+        <message>
+            <source>Telugu (phonetic)</source>
+            <translation>텔루구어(음성)</translation>
         </message>
     </context>
     <context>
@@ -91,6 +150,81 @@
         <message>
             <source>Step out</source>
             <translation>그룹에서 나가기</translation>
+        </message>
+    </context>
+    <context>
+        <name>Savers</name>
+        <message>
+            <source>Wallpapers</source>
+            <translation>배경 화면</translation>
+        </message>
+        <message>
+            <source>A slow drift across the wallpapers that come with Wild OS, each one fading into the next.</source>
+            <translation>Wild OS에 포함된 배경 화면이 천천히 흘러가며 하나씩 다음 화면으로 바뀝니다.</translation>
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation>Wild OS</translation>
+        </message>
+        <message>
+            <source>The W in glass, standing on a grid that runs to the horizon. Points of light lap its outline, and every so often the whole mark lights up.</source>
+            <translation>지평선까지 이어진 격자 위에 유리로 된 W가 서 있습니다. 빛의 점들이 윤곽을 따라 흐르고, 가끔씩 로고 전체가 빛납니다.</translation>
+        </message>
+        <message>
+            <source>Aurora</source>
+            <translation>오로라</translation>
+        </message>
+        <message>
+            <source>Soft colour that moves like light through fog.</source>
+            <translation>안개 속 빛처럼 움직이는 부드러운 색.</translation>
+        </message>
+        <message>
+            <source>Mist</source>
+            <translation>안개</translation>
+        </message>
+        <message>
+            <source>Pale colour drifting on a near-white screen, for rooms and themes where a black screen looks wrong.</source>
+            <translation>거의 흰 화면 위로 옅은 색이 흘러갑니다. 검은 화면이 어울리지 않는 방이나 테마에 적합합니다.</translation>
+        </message>
+        <message>
+            <source>Matrix</source>
+            <translation>매트릭스</translation>
+        </message>
+        <message>
+            <source>Falling green code.</source>
+            <translation>떨어지는 녹색 코드.</translation>
+        </message>
+        <message>
+            <source>Hive</source>
+            <translation>벌집</translation>
+        </message>
+        <message>
+            <source>A honeycomb of moving colour with the PC's temperatures in the middle, as on Cooler's Hive face.</source>
+            <translation>움직이는 색의 벌집 한가운데에 PC 온도가 표시됩니다. Cooler의 Hive 화면과 같습니다.</translation>
+        </message>
+        <message>
+            <source>Warp</source>
+            <translation>워프</translation>
+        </message>
+        <message>
+            <source>Beams of light flying out from a dark centre, as on the Overclock theme's Warp wallpaper.</source>
+            <translation>어두운 중심에서 빛줄기가 뻗어 나옵니다. Overclock 테마의 Warp 배경 화면과 같습니다.</translation>
+        </message>
+        <message>
+            <source>Your pictures</source>
+            <translation>내 사진</translation>
+        </message>
+        <message>
+            <source>The same slow drift as Wallpapers, through a folder of your own pictures.</source>
+            <translation>배경 화면과 같은 느린 흐름으로 내 사진 폴더를 보여 줍니다.</translation>
+        </message>
+        <message>
+            <source>Blank</source>
+            <translation>빈 화면</translation>
+        </message>
+        <message>
+            <source>A black screen.</source>
+            <translation>검은 화면.</translation>
         </message>
     </context>
     <context>

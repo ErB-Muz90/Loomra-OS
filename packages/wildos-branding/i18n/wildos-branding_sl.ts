@@ -242,13 +242,6 @@
         </message>
     </context>
     <context>
-        <name>AppTile</name>
-        <message>
-            <source>Folder %1</source>
-            <translation>Mapa %1</translation>
-        </message>
-    </context>
-    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -747,9 +740,6 @@
         </message>
     </context>
     <context>
-        <name>EncryptedChip</name>
-    </context>
-    <context>
         <name>Flyout</name>
         <message>
             <source>Or drag a window to a screen edge.</source>
@@ -1097,12 +1087,61 @@
             <source>More keyboard settings</source>
             <translation>Več nastavitev tipkovnice</translation>
         </message>
-    </context>
-    <context>
-        <name>FolderView</name>
         <message>
-            <source>Folder name</source>
-            <translation>Ime mape</translation>
+            <source>just now</source>
+            <translation>pravkar</translation>
+        </message>
+        <message>
+            <source>1 min ago</source>
+            <translation>pred 1 min</translation>
+        </message>
+        <message>
+            <source>%1 min ago</source>
+            <translation>pred %1 min</translation>
+        </message>
+        <message>
+            <source>1 hr ago</source>
+            <translation>pred 1 h</translation>
+        </message>
+        <message>
+            <source>%1 hr ago</source>
+            <translation>pred %1 h</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>včeraj</translation>
+        </message>
+        <message>
+            <source>%1 days ago</source>
+            <translation>pred %1 dnevi</translation>
+        </message>
+        <message>
+            <source>%1%, charging</source>
+            <translation>%1 %, polnjenje</translation>
+        </message>
+        <message>
+            <source>Phone settings</source>
+            <translation>Nastavitve telefona</translation>
+        </message>
+        <message>
+            <source>Hotspot</source>
+            <translation>Dostopna točka</translation>
+        </message>
+        <message>
+            <source>Ring</source>
+            <translation>Pozvoni</translation>
+        </message>
+        <message>
+            <source>From your phone</source>
+            <translation>Iz vašega telefona</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Odpri v Datotekah</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Posodobitve so začasno ustavljene</translation>
         </message>
     </context>
     <context>
@@ -1510,6 +1549,10 @@
             <source>Power</source>
             <translation>Napajanje</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>Dotaknite se varnostnega ključa</translation>
+        </message>
     </context>
     <context>
         <name>Logout</name>
@@ -1712,6 +1755,10 @@
             <source>Sign in with</source>
             <translation>Prijava z</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>Dotaknite se varnostnega ključa</translation>
+        </message>
     </context>
     <context>
         <name>MainBlock</name>
@@ -1808,6 +1855,37 @@
         <message>
             <source>Pause</source>
             <translation>Začasno ustavi</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Predvajaj</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>Naslednja skladba</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaFlyout</name>
+        <message>
+            <source>Now playing</source>
+            <translation>Zdaj se predvaja</translation>
+        </message>
+        <message>
+            <source>Untitled</source>
+            <translation>Brez naslova</translation>
+        </message>
+        <message>
+            <source>Nothing playing</source>
+            <translation>Nič se ne predvaja</translation>
+        </message>
+        <message>
+            <source>Previous track</source>
+            <translation>Prejšnja skladba</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Premor</translation>
         </message>
         <message>
             <source>Play</source>
@@ -1975,10 +2053,6 @@
     <context>
         <name>NotificationsCard</name>
         <message>
-            <source>Turn off notifications from %1</source>
-            <translation>Izklopi obvestila iz %1</translation>
-        </message>
-        <message>
             <source>Notification settings</source>
             <translation>Nastavitve obvestil</translation>
         </message>
@@ -2017,6 +2091,61 @@
         <message>
             <source>New notifications from your apps will appear here.</source>
             <translation>Nova obvestila iz vaših aplikacij se prikažejo tukaj.</translation>
+        </message>
+    </context>
+    <context>
+        <name>OpenMeteoReport</name>
+        <message>
+            <source>Clear</source>
+            <translation>Jasno</translation>
+        </message>
+        <message>
+            <source>Mostly clear</source>
+            <translation>Pretežno jasno</translation>
+        </message>
+        <message>
+            <source>Partly cloudy</source>
+            <translation>Delno oblačno</translation>
+        </message>
+        <message>
+            <source>Cloudy</source>
+            <translation>Oblačno</translation>
+        </message>
+        <message>
+            <source>Fog</source>
+            <translation>Megla</translation>
+        </message>
+        <message>
+            <source>Drizzle</source>
+            <translation>Rosenje</translation>
+        </message>
+        <message>
+            <source>Freezing rain</source>
+            <translation>Leden dež</translation>
+        </message>
+        <message>
+            <source>Light rain</source>
+            <translation>Rahel dež</translation>
+        </message>
+        <message>
+            <source>Rain</source>
+            <translation>Dež</translation>
+        </message>
+        <message>
+            <source>Light snow</source>
+            <translation>Rahlo sneženje</translation>
+        </message>
+        <message>
+            <source>Snow</source>
+            <translation>Sneg</translation>
+        </message>
+        <message>
+            <source>Thunderstorms</source>
+            <translation>Nevihte</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Danes</translation>
         </message>
     </context>
     <context>
@@ -2092,6 +2221,14 @@
         <message>
             <source>Best performance</source>
             <translation>Najboljša zmogljivost</translation>
+        </message>
+        <message>
+            <source>Camera on</source>
+            <translation>Kamera vklopljena</translation>
+        </message>
+        <message>
+            <source>Camera off</source>
+            <translation>Kamera izklopljena</translation>
         </message>
     </context>
     <context>
@@ -2214,6 +2351,17 @@
         <message>
             <source>Use the arrow keys to pick a zone, then press Enter.</source>
             <translation>S puščičnimi tipkami izberite območje, nato pritisnite Enter.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PinnedArea</name>
+        <message>
+            <source>Folder</source>
+            <translation>Mapa</translation>
+        </message>
+        <message>
+            <source>Folder name</source>
+            <translation>Ime mape</translation>
         </message>
     </context>
     <context>
@@ -2453,6 +2601,13 @@
         </message>
     </context>
     <context>
+        <name>Splash</name>
+        <message>
+            <source>Welcome</source>
+            <translation>Dobrodošli</translation>
+        </message>
+    </context>
+    <context>
         <name>StartButton</name>
         <message>
             <source>Start</source>
@@ -2548,6 +2703,17 @@
         <message>
             <source>Shut down</source>
             <translation>Zaustavi</translation>
+        </message>
+    </context>
+    <context>
+        <name>StartingCard</name>
+        <message>
+            <source>Starting %1</source>
+            <translation>Zaganjanje: %1</translation>
+        </message>
+        <message>
+            <source>Starting</source>
+            <translation>Zaganjanje</translation>
         </message>
     </context>
     <context>
@@ -2929,6 +3095,17 @@
         </message>
     </context>
     <context>
+        <name>VietnamPlaces</name>
+        <message>
+            <source>before July 2025</source>
+            <translation>pred julijem 2025</translation>
+        </message>
+        <message>
+            <source>Vietnam</source>
+            <translation>Vietnam</translation>
+        </message>
+    </context>
+    <context>
         <name>VpnPage</name>
         <message>
             <source>Connected</source>
@@ -3043,6 +3220,14 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>Ni najdenih krajev. Preverite črkovanje ali poskusite z večjim mestom v bližini.</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>Iskanje na zemljevidu</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>Tega kraja še ni na zemljevidu. Poskusite z njegovim okrožjem ali provinco.</translation>
         </message>
     </context>
     <context>
@@ -3186,6 +3371,14 @@
         <message>
             <source>Network settings</source>
             <translation>Nastavitve omrežja</translation>
+        </message>
+        <message>
+            <source>Asking your phone to share its connection</source>
+            <translation>Prošnja telefonu za deljenje povezave</translation>
+        </message>
+        <message>
+            <source>Instant hotspot, no password needed</source>
+            <translation>Takojšnja dostopna točka, geslo ni potrebno</translation>
         </message>
     </context>
     <context>
@@ -4523,6 +4716,94 @@
         <message>
             <source>To switch, press Windows key + Space</source>
             <translation>Za preklop pritisnite tipko Windows + preslednico</translation>
+        </message>
+        <message>
+            <source>Turn off notifications from %1</source>
+            <translation>Izklopi obvestila aplikacije %1</translation>
+        </message>
+        <message>
+            <source>Notification settings</source>
+            <translation>Nastavitve obvestil</translation>
+        </message>
+        <message>
+            <source>Downloading %1</source>
+            <translation>Prenašanje: %1</translation>
+        </message>
+        <message>
+            <source>Setting up %1</source>
+            <translation>Nastavljanje: %1</translation>
+        </message>
+        <message>
+            <source>%1's installer is asking something</source>
+            <translation>Namestitveni program za %1 nekaj sprašuje</translation>
+        </message>
+        <message>
+            <source>%1 needs your password to carry on</source>
+            <translation>%1 za nadaljevanje potrebuje vaše geslo</translation>
+        </message>
+        <message>
+            <source>Installing %1</source>
+            <translation>Nameščanje: %1</translation>
+        </message>
+        <message>
+            <source>Waiting for you. Click to show.</source>
+            <translation>Čaka na vas. Kliknite za prikaz.</translation>
+        </message>
+        <message>
+            <source>%1. Click to show.</source>
+            <translation>%1. Kliknite za prikaz.</translation>
+        </message>
+        <message>
+            <source>Click to show.</source>
+            <translation>Kliknite za prikaz.</translation>
+        </message>
+        <message>
+            <source>Installs</source>
+            <translation>Namestitve</translation>
+        </message>
+        <message>
+            <source>No phone linked</source>
+            <translation>Noben telefon ni povezan</translation>
+        </message>
+        <message>
+            <source>%1, not connected</source>
+            <translation>%1, ni povezan</translation>
+        </message>
+        <message>
+            <source>%1, %2% battery</source>
+            <translation>%1, baterija %2 %</translation>
+        </message>
+        <message>
+            <source>%1, connected</source>
+            <translation>%1, povezan</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Telefon</translation>
+        </message>
+        <message>
+            <source>Desktop %1</source>
+            <translation>Namizje %1</translation>
+        </message>
+        <message>
+            <source>New desktop</source>
+            <translation>Novo namizje</translation>
+        </message>
+        <message>
+            <source>Move to</source>
+            <translation>Premakni na</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>Posodobitve se bodo nadaljevale %1.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Posodobitve so začasno ustavljene</translation>
+        </message>
+        <message>
+            <source>Wild OS updates install by themselves. You can keep working.</source>
+            <translation>Posodobitve sistema Wild OS se namestijo same. Lahko nadaljujete z delom.</translation>
         </message>
     </context>
     <context>

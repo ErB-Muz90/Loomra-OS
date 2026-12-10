@@ -242,13 +242,6 @@
         </message>
     </context>
     <context>
-        <name>AppTile</name>
-        <message>
-            <source>Folder %1</source>
-            <translation>Mape %1</translation>
-        </message>
-    </context>
-    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -747,9 +740,6 @@
         </message>
     </context>
     <context>
-        <name>EncryptedChip</name>
-    </context>
-    <context>
         <name>Flyout</name>
         <message>
             <source>Or drag a window to a screen edge.</source>
@@ -1097,12 +1087,61 @@
             <source>More keyboard settings</source>
             <translation>Citi tastatūras iestatījumi</translation>
         </message>
-    </context>
-    <context>
-        <name>FolderView</name>
         <message>
-            <source>Folder name</source>
-            <translation>Mapes nosaukums</translation>
+            <source>just now</source>
+            <translation>tikko</translation>
+        </message>
+        <message>
+            <source>1 min ago</source>
+            <translation>pirms 1 min</translation>
+        </message>
+        <message>
+            <source>%1 min ago</source>
+            <translation>pirms %1 min</translation>
+        </message>
+        <message>
+            <source>1 hr ago</source>
+            <translation>pirms 1 h</translation>
+        </message>
+        <message>
+            <source>%1 hr ago</source>
+            <translation>pirms %1 h</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>vakar</translation>
+        </message>
+        <message>
+            <source>%1 days ago</source>
+            <translation>pirms %1 dienām</translation>
+        </message>
+        <message>
+            <source>%1%, charging</source>
+            <translation>%1%, uzlādējas</translation>
+        </message>
+        <message>
+            <source>Phone settings</source>
+            <translation>Tālruņa iestatījumi</translation>
+        </message>
+        <message>
+            <source>Hotspot</source>
+            <translation>Tīklājs</translation>
+        </message>
+        <message>
+            <source>Ring</source>
+            <translation>Zvanīt</translation>
+        </message>
+        <message>
+            <source>From your phone</source>
+            <translation>No jūsu tālruņa</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Atvērt lietotnē Faili</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Atjauninājumi ir apturēti</translation>
         </message>
     </context>
     <context>
@@ -1509,6 +1548,10 @@
             <source>Power</source>
             <translation>Barošana</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>Pieskarieties savai drošības atslēgai</translation>
+        </message>
     </context>
     <context>
         <name>Logout</name>
@@ -1711,6 +1754,10 @@
             <source>Sign in with</source>
             <translation>Pierakstīties ar</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>Pieskarieties savai drošības atslēgai</translation>
+        </message>
     </context>
     <context>
         <name>MainBlock</name>
@@ -1807,6 +1854,37 @@
         <message>
             <source>Pause</source>
             <translation>Pauze</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Atskaņot</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>Nākamais ieraksts</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaFlyout</name>
+        <message>
+            <source>Now playing</source>
+            <translation>Tagad atskaņo</translation>
+        </message>
+        <message>
+            <source>Untitled</source>
+            <translation>Bez nosaukuma</translation>
+        </message>
+        <message>
+            <source>Nothing playing</source>
+            <translation>Nekas netiek atskaņots</translation>
+        </message>
+        <message>
+            <source>Previous track</source>
+            <translation>Iepriekšējais ieraksts</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Pauzēt</translation>
         </message>
         <message>
             <source>Play</source>
@@ -1974,10 +2052,6 @@
     <context>
         <name>NotificationsCard</name>
         <message>
-            <source>Turn off notifications from %1</source>
-            <translation>Izslēgt paziņojumus no %1</translation>
-        </message>
-        <message>
             <source>Notification settings</source>
             <translation>Paziņojumu iestatījumi</translation>
         </message>
@@ -2016,6 +2090,61 @@
         <message>
             <source>New notifications from your apps will appear here.</source>
             <translation>Jauni paziņojumi no jūsu lietotnēm parādīsies šeit.</translation>
+        </message>
+    </context>
+    <context>
+        <name>OpenMeteoReport</name>
+        <message>
+            <source>Clear</source>
+            <translation>Skaidrs</translation>
+        </message>
+        <message>
+            <source>Mostly clear</source>
+            <translation>Pārsvarā skaidrs</translation>
+        </message>
+        <message>
+            <source>Partly cloudy</source>
+            <translation>Daļēji mākoņains</translation>
+        </message>
+        <message>
+            <source>Cloudy</source>
+            <translation>Mākoņains</translation>
+        </message>
+        <message>
+            <source>Fog</source>
+            <translation>Migla</translation>
+        </message>
+        <message>
+            <source>Drizzle</source>
+            <translation>Smidzina</translation>
+        </message>
+        <message>
+            <source>Freezing rain</source>
+            <translation>Lietus ar sasalšanu</translation>
+        </message>
+        <message>
+            <source>Light rain</source>
+            <translation>Neliels lietus</translation>
+        </message>
+        <message>
+            <source>Rain</source>
+            <translation>Lietus</translation>
+        </message>
+        <message>
+            <source>Light snow</source>
+            <translation>Neliels sniegs</translation>
+        </message>
+        <message>
+            <source>Snow</source>
+            <translation>Sniegs</translation>
+        </message>
+        <message>
+            <source>Thunderstorms</source>
+            <translation>Pērkona negaiss</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Šodien</translation>
         </message>
     </context>
     <context>
@@ -2091,6 +2220,14 @@
         <message>
             <source>Best performance</source>
             <translation>Vislabākā veiktspēja</translation>
+        </message>
+        <message>
+            <source>Camera on</source>
+            <translation>Kamera ieslēgta</translation>
+        </message>
+        <message>
+            <source>Camera off</source>
+            <translation>Kamera izslēgta</translation>
         </message>
     </context>
     <context>
@@ -2213,6 +2350,17 @@
         <message>
             <source>Use the arrow keys to pick a zone, then press Enter.</source>
             <translation>Izmantojiet bulttaustiņus, lai izvēlētos zonu, pēc tam nospiediet Enter.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PinnedArea</name>
+        <message>
+            <source>Folder</source>
+            <translation>Mape</translation>
+        </message>
+        <message>
+            <source>Folder name</source>
+            <translation>Mapes nosaukums</translation>
         </message>
     </context>
     <context>
@@ -2452,6 +2600,13 @@
         </message>
     </context>
     <context>
+        <name>Splash</name>
+        <message>
+            <source>Welcome</source>
+            <translation>Laipni lūdzam</translation>
+        </message>
+    </context>
+    <context>
         <name>StartButton</name>
         <message>
             <source>Start</source>
@@ -2547,6 +2702,17 @@
         <message>
             <source>Shut down</source>
             <translation>Izslēgt</translation>
+        </message>
+    </context>
+    <context>
+        <name>StartingCard</name>
+        <message>
+            <source>Starting %1</source>
+            <translation>Startē %1</translation>
+        </message>
+        <message>
+            <source>Starting</source>
+            <translation>Startē</translation>
         </message>
     </context>
     <context>
@@ -2927,6 +3093,17 @@
         </message>
     </context>
     <context>
+        <name>VietnamPlaces</name>
+        <message>
+            <source>before July 2025</source>
+            <translation>pirms 2025. gada jūlija</translation>
+        </message>
+        <message>
+            <source>Vietnam</source>
+            <translation>Vjetnama</translation>
+        </message>
+    </context>
+    <context>
         <name>VpnPage</name>
         <message>
             <source>Connected</source>
@@ -3041,6 +3218,14 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>Vietas nav atrastas. Pārbaudi pareizrakstību vai pamēģini tuvāku lielāku pilsētu.</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>Meklē kartē</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>Šīs vietas kartē vēl nav. Mēģiniet tās rajonu vai provinci.</translation>
         </message>
     </context>
     <context>
@@ -3184,6 +3369,14 @@
         <message>
             <source>Network settings</source>
             <translation>Tīkla iestatījumi</translation>
+        </message>
+        <message>
+            <source>Asking your phone to share its connection</source>
+            <translation>Lūdz tālrunim koplietot savienojumu</translation>
+        </message>
+        <message>
+            <source>Instant hotspot, no password needed</source>
+            <translation>Tūlītējs tīklājs, parole nav vajadzīga</translation>
         </message>
     </context>
     <context>
@@ -4521,6 +4714,94 @@
         <message>
             <source>To switch, press Windows key + Space</source>
             <translation>Lai pārslēgtu, nospiediet Windows taustiņu + atstarpi</translation>
+        </message>
+        <message>
+            <source>Turn off notifications from %1</source>
+            <translation>Izslēgt paziņojumus no %1</translation>
+        </message>
+        <message>
+            <source>Notification settings</source>
+            <translation>Paziņojumu iestatījumi</translation>
+        </message>
+        <message>
+            <source>Downloading %1</source>
+            <translation>Lejupielādē %1</translation>
+        </message>
+        <message>
+            <source>Setting up %1</source>
+            <translation>Iestata %1</translation>
+        </message>
+        <message>
+            <source>%1's installer is asking something</source>
+            <translation>%1 instalētājs kaut ko jautā</translation>
+        </message>
+        <message>
+            <source>%1 needs your password to carry on</source>
+            <translation>Lai turpinātu, %1 nepieciešama jūsu parole</translation>
+        </message>
+        <message>
+            <source>Installing %1</source>
+            <translation>Instalē %1</translation>
+        </message>
+        <message>
+            <source>Waiting for you. Click to show.</source>
+            <translation>Gaida jūs. Noklikšķiniet, lai parādītu.</translation>
+        </message>
+        <message>
+            <source>%1. Click to show.</source>
+            <translation>%1. Noklikšķiniet, lai parādītu.</translation>
+        </message>
+        <message>
+            <source>Click to show.</source>
+            <translation>Noklikšķiniet, lai parādītu.</translation>
+        </message>
+        <message>
+            <source>Installs</source>
+            <translation>Instalēšana</translation>
+        </message>
+        <message>
+            <source>No phone linked</source>
+            <translation>Nav saistīta tālruņa</translation>
+        </message>
+        <message>
+            <source>%1, not connected</source>
+            <translation>%1, nav savienots</translation>
+        </message>
+        <message>
+            <source>%1, %2% battery</source>
+            <translation>%1, akumulators %2%</translation>
+        </message>
+        <message>
+            <source>%1, connected</source>
+            <translation>%1, savienots</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Tālrunis</translation>
+        </message>
+        <message>
+            <source>Desktop %1</source>
+            <translation>Darbvirsma %1</translation>
+        </message>
+        <message>
+            <source>New desktop</source>
+            <translation>Jauna darbvirsma</translation>
+        </message>
+        <message>
+            <source>Move to</source>
+            <translation>Pārvietot uz</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>Atjauninājumi atsāksies %1.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Atjauninājumi ir apturēti</translation>
+        </message>
+        <message>
+            <source>Wild OS updates install by themselves. You can keep working.</source>
+            <translation>Wild OS atjauninājumi instalējas paši. Varat turpināt strādāt.</translation>
         </message>
     </context>
     <context>

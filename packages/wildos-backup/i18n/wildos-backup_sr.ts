@@ -912,6 +912,21 @@
         </message>
     </context>
     <context>
+        <name>RewindCli</name>
+        <message>
+            <source>There is already something called %1 there.</source>
+            <translation>Тамо већ постоји нешто под именом %1.</translation>
+        </message>
+        <message>
+            <source>Couldn't write to %1.</source>
+            <translation>Уписивање у %1 није успело.</translation>
+        </message>
+        <message>
+            <source>%1 isn't in that backup.</source>
+            <translation>%1 није у тој резервној копији.</translation>
+        </message>
+    </context>
+    <context>
         <name>Runner</name>
         <message>
             <source>The backup drive isn't plugged in.</source>
@@ -1239,6 +1254,14 @@
         <message>
             <source>Settings</source>
             <translation>Подешавања</translation>
+        </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Затвори навигацију</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Отвори навигацију</translation>
         </message>
     </context>
     <context>

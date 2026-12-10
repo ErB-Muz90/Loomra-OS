@@ -91,6 +91,10 @@
             <source>Approve on your phone</source>
             <translation>Kinnita telefonis</translation>
         </message>
+        <message>
+            <source>Touch your security key.</source>
+            <translation>Puuduta oma turvavõtit.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -709,6 +713,22 @@
         <message>
             <source>No</source>
             <translation>Ei</translation>
+        </message>
+        <message>
+            <source>Your password or PIN (%1)</source>
+            <translation>Sinu parool või PIN-kood (%1)</translation>
+        </message>
+        <message>
+            <source>Password or PIN for %1</source>
+            <translation>Kasutaja %1 parool või PIN-kood</translation>
+        </message>
+        <message>
+            <source>Administrator password or PIN (%1)</source>
+            <translation>Administraatori parool või PIN-kood (%1)</translation>
+        </message>
+        <message>
+            <source>Or plug in your security key, leave this empty and select Yes.</source>
+            <translation>Või ühenda oma turvavõti, jäta see tühjaks ja vali Jah.</translation>
         </message>
     </context>
     <context>

@@ -242,13 +242,6 @@
         </message>
     </context>
     <context>
-        <name>AppTile</name>
-        <message>
-            <source>Folder %1</source>
-            <translation>फोल्डर %1</translation>
-        </message>
-    </context>
-    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -747,9 +740,6 @@
         </message>
     </context>
     <context>
-        <name>EncryptedChip</name>
-    </context>
-    <context>
         <name>Flyout</name>
         <message>
             <source>Or drag a window to a screen edge.</source>
@@ -1097,12 +1087,61 @@
             <source>More keyboard settings</source>
             <translation>कीबोर्डची आणखी सेटिंग्ज</translation>
         </message>
-    </context>
-    <context>
-        <name>FolderView</name>
         <message>
-            <source>Folder name</source>
-            <translation>फोल्डरचे नाव</translation>
+            <source>just now</source>
+            <translation>आत्ताच</translation>
+        </message>
+        <message>
+            <source>1 min ago</source>
+            <translation>1 मिनिटापूर्वी</translation>
+        </message>
+        <message>
+            <source>%1 min ago</source>
+            <translation>%1 मिनिटांपूर्वी</translation>
+        </message>
+        <message>
+            <source>1 hr ago</source>
+            <translation>1 तासापूर्वी</translation>
+        </message>
+        <message>
+            <source>%1 hr ago</source>
+            <translation>%1 तासांपूर्वी</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>काल</translation>
+        </message>
+        <message>
+            <source>%1 days ago</source>
+            <translation>%1 दिवसांपूर्वी</translation>
+        </message>
+        <message>
+            <source>%1%, charging</source>
+            <translation>%1%, चार्ज होत आहे</translation>
+        </message>
+        <message>
+            <source>Phone settings</source>
+            <translation>फोन सेटिंग्ज</translation>
+        </message>
+        <message>
+            <source>Hotspot</source>
+            <translation>हॉटस्पॉट</translation>
+        </message>
+        <message>
+            <source>Ring</source>
+            <translation>रिंग करा</translation>
+        </message>
+        <message>
+            <source>From your phone</source>
+            <translation>तुमच्या फोनवरून</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>फायलींमध्ये उघडा</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>अपडेट्स थांबवले आहेत</translation>
         </message>
     </context>
     <context>
@@ -1508,6 +1547,10 @@
             <source>Power</source>
             <translation>पॉवर</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>तुमच्या सिक्युरिटी कीला स्पर्श करा</translation>
+        </message>
     </context>
     <context>
         <name>Logout</name>
@@ -1710,6 +1753,10 @@
             <source>Sign in with</source>
             <translation>याने साइन इन करा</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>तुमच्या सिक्युरिटी कीला स्पर्श करा</translation>
+        </message>
     </context>
     <context>
         <name>MainBlock</name>
@@ -1791,6 +1838,37 @@
     </context>
     <context>
         <name>MediaControls</name>
+        <message>
+            <source>Untitled</source>
+            <translation>शीर्षकहीन</translation>
+        </message>
+        <message>
+            <source>Nothing playing</source>
+            <translation>काहीही वाजत नाही</translation>
+        </message>
+        <message>
+            <source>Previous track</source>
+            <translation>मागील ट्रॅक</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>विराम द्या</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>प्ले करा</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>पुढील ट्रॅक</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaFlyout</name>
+        <message>
+            <source>Now playing</source>
+            <translation>आता वाजत आहे</translation>
+        </message>
         <message>
             <source>Untitled</source>
             <translation>शीर्षकहीन</translation>
@@ -1973,10 +2051,6 @@
     <context>
         <name>NotificationsCard</name>
         <message>
-            <source>Turn off notifications from %1</source>
-            <translation>%1 च्या सूचना बंद करा</translation>
-        </message>
-        <message>
             <source>Notification settings</source>
             <translation>सूचना सेटिंग्ज</translation>
         </message>
@@ -2015,6 +2089,61 @@
         <message>
             <source>New notifications from your apps will appear here.</source>
             <translation>तुमच्या ॲप्समधील नवीन सूचना इथे दिसतील.</translation>
+        </message>
+    </context>
+    <context>
+        <name>OpenMeteoReport</name>
+        <message>
+            <source>Clear</source>
+            <translation>निरभ्र</translation>
+        </message>
+        <message>
+            <source>Mostly clear</source>
+            <translation>बहुतांश निरभ्र</translation>
+        </message>
+        <message>
+            <source>Partly cloudy</source>
+            <translation>अंशतः ढगाळ</translation>
+        </message>
+        <message>
+            <source>Cloudy</source>
+            <translation>ढगाळ</translation>
+        </message>
+        <message>
+            <source>Fog</source>
+            <translation>धुके</translation>
+        </message>
+        <message>
+            <source>Drizzle</source>
+            <translation>रिमझिम</translation>
+        </message>
+        <message>
+            <source>Freezing rain</source>
+            <translation>गोठवणारा पाऊस</translation>
+        </message>
+        <message>
+            <source>Light rain</source>
+            <translation>हलका पाऊस</translation>
+        </message>
+        <message>
+            <source>Rain</source>
+            <translation>पाऊस</translation>
+        </message>
+        <message>
+            <source>Light snow</source>
+            <translation>हलका हिमवर्षाव</translation>
+        </message>
+        <message>
+            <source>Snow</source>
+            <translation>हिमवर्षाव</translation>
+        </message>
+        <message>
+            <source>Thunderstorms</source>
+            <translation>वादळी पाऊस</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>आज</translation>
         </message>
     </context>
     <context>
@@ -2090,6 +2219,14 @@
         <message>
             <source>Best performance</source>
             <translation>सर्वोत्तम कार्यक्षमता</translation>
+        </message>
+        <message>
+            <source>Camera on</source>
+            <translation>कॅमेरा चालू</translation>
+        </message>
+        <message>
+            <source>Camera off</source>
+            <translation>कॅमेरा बंद</translation>
         </message>
     </context>
     <context>
@@ -2212,6 +2349,17 @@
         <message>
             <source>Use the arrow keys to pick a zone, then press Enter.</source>
             <translation>झोन निवडण्यासाठी ॲरो की वापरा, मग Enter दाबा.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PinnedArea</name>
+        <message>
+            <source>Folder</source>
+            <translation>फोल्डर</translation>
+        </message>
+        <message>
+            <source>Folder name</source>
+            <translation>फोल्डरचे नाव</translation>
         </message>
     </context>
     <context>
@@ -2451,6 +2599,13 @@
         </message>
     </context>
     <context>
+        <name>Splash</name>
+        <message>
+            <source>Welcome</source>
+            <translation>स्वागत आहे</translation>
+        </message>
+    </context>
+    <context>
         <name>StartButton</name>
         <message>
             <source>Start</source>
@@ -2546,6 +2701,17 @@
         <message>
             <source>Shut down</source>
             <translation>शट डाउन</translation>
+        </message>
+    </context>
+    <context>
+        <name>StartingCard</name>
+        <message>
+            <source>Starting %1</source>
+            <translation>%1 सुरू होत आहे</translation>
+        </message>
+        <message>
+            <source>Starting</source>
+            <translation>सुरू होत आहे</translation>
         </message>
     </context>
     <context>
@@ -2925,6 +3091,17 @@
         </message>
     </context>
     <context>
+        <name>VietnamPlaces</name>
+        <message>
+            <source>before July 2025</source>
+            <translation>जुलै 2025 पूर्वी</translation>
+        </message>
+        <message>
+            <source>Vietnam</source>
+            <translation>व्हिएतनाम</translation>
+        </message>
+    </context>
+    <context>
         <name>VpnPage</name>
         <message>
             <source>Connected</source>
@@ -3039,6 +3216,14 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>कोणतीही ठिकाणे सापडली नाहीत. स्पेलिंग तपासा किंवा जवळचे मोठे शहर वापरून पहा.</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>नकाशावर शोधत आहे</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>ते ठिकाण अजून नकाशावर नाही. त्याचा जिल्हा किंवा प्रांत वापरून पहा.</translation>
         </message>
     </context>
     <context>
@@ -3182,6 +3367,14 @@
         <message>
             <source>Network settings</source>
             <translation>नेटवर्क सेटिंग्ज</translation>
+        </message>
+        <message>
+            <source>Asking your phone to share its connection</source>
+            <translation>तुमच्या फोनला त्याचे कनेक्शन शेअर करण्यास सांगत आहे</translation>
+        </message>
+        <message>
+            <source>Instant hotspot, no password needed</source>
+            <translation>इन्स्टंट हॉटस्पॉट, पासवर्डची गरज नाही</translation>
         </message>
     </context>
     <context>
@@ -4519,6 +4712,94 @@
         <message>
             <source>To switch, press Windows key + Space</source>
             <translation>बदलण्यासाठी Windows की + Space दाबा</translation>
+        </message>
+        <message>
+            <source>Turn off notifications from %1</source>
+            <translation>%1 कडून येणाऱ्या सूचना बंद करा</translation>
+        </message>
+        <message>
+            <source>Notification settings</source>
+            <translation>सूचना सेटिंग्ज</translation>
+        </message>
+        <message>
+            <source>Downloading %1</source>
+            <translation>%1 डाउनलोड होत आहे</translation>
+        </message>
+        <message>
+            <source>Setting up %1</source>
+            <translation>%1 सेट होत आहे</translation>
+        </message>
+        <message>
+            <source>%1's installer is asking something</source>
+            <translation>%1 चा इंस्टॉलर काहीतरी विचारत आहे</translation>
+        </message>
+        <message>
+            <source>%1 needs your password to carry on</source>
+            <translation>पुढे जाण्यासाठी %1 ला तुमचा पासवर्ड हवा आहे</translation>
+        </message>
+        <message>
+            <source>Installing %1</source>
+            <translation>%1 इंस्टॉल होत आहे</translation>
+        </message>
+        <message>
+            <source>Waiting for you. Click to show.</source>
+            <translation>तुमची वाट पाहत आहे. दाखवण्यासाठी क्लिक करा.</translation>
+        </message>
+        <message>
+            <source>%1. Click to show.</source>
+            <translation>%1. दाखवण्यासाठी क्लिक करा.</translation>
+        </message>
+        <message>
+            <source>Click to show.</source>
+            <translation>दाखवण्यासाठी क्लिक करा.</translation>
+        </message>
+        <message>
+            <source>Installs</source>
+            <translation>इंस्टॉल्स</translation>
+        </message>
+        <message>
+            <source>No phone linked</source>
+            <translation>कोणताही फोन लिंक केलेला नाही</translation>
+        </message>
+        <message>
+            <source>%1, not connected</source>
+            <translation>%1, कनेक्ट केलेला नाही</translation>
+        </message>
+        <message>
+            <source>%1, %2% battery</source>
+            <translation>%1, %2% बॅटरी</translation>
+        </message>
+        <message>
+            <source>%1, connected</source>
+            <translation>%1, कनेक्ट केलेला</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>फोन</translation>
+        </message>
+        <message>
+            <source>Desktop %1</source>
+            <translation>डेस्कटॉप %1</translation>
+        </message>
+        <message>
+            <source>New desktop</source>
+            <translation>नवीन डेस्कटॉप</translation>
+        </message>
+        <message>
+            <source>Move to</source>
+            <translation>येथे हलवा</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>अपडेट्स %1 रोजी पुन्हा सुरू होतील.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>अपडेट्स थांबवले आहेत</translation>
+        </message>
+        <message>
+            <source>Wild OS updates install by themselves. You can keep working.</source>
+            <translation>Wild OS अपडेट्स आपोआप इंस्टॉल होतात. तुम्ही काम सुरू ठेवू शकता.</translation>
         </message>
     </context>
     <context>

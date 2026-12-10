@@ -98,6 +98,10 @@
             <source>Details</source>
             <translation>세부 정보</translation>
         </message>
+        <message>
+            <source>Rewind</source>
+            <translation>되감기</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -171,6 +175,13 @@
         <message>
             <source>Created</source>
             <translation>만든 날짜</translation>
+        </message>
+    </context>
+    <context>
+        <name>DetailsView</name>
+        <message>
+            <source>Select all</source>
+            <translation>모두 선택</translation>
         </message>
     </context>
     <context>
@@ -278,6 +289,18 @@
             <source>Type the address as \\computer\folder, such as \\nas\Media</source>
             <translation>주소를 \\computer\folder 형식으로 입력하세요(예: \\nas\Media)</translation>
         </message>
+        <message>
+            <source>Disc image</source>
+            <translation>디스크 이미지</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. Check that you can read it, then try again.</source>
+            <translation>이 디스크 이미지를 열 수 없습니다. 읽을 수 있는지 확인한 다음 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
+            <translation>이 디스크 이미지를 열 수 없습니다. 손상되었거나 Wild OS에서 읽을 수 없는 종류의 디스크 이미지일 수 있습니다.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -307,11 +330,11 @@
         </message>
         <message>
             <source>Select Continue to open it as an administrator. You will be asked for your password.</source>
-            <translation type="unfinished" />
+            <translation>관리자로 열려면 계속을 선택하세요. 암호를 묻습니다.</translation>
         </message>
         <message>
             <source>Continue</source>
-            <translation type="unfinished">계속</translation>
+            <translation>계속</translation>
         </message>
     </context>
     <context>
@@ -371,34 +394,6 @@
         <message>
             <source>Network sharing did not change. Your account may need to be allowed to share folders (the sambashare group).</source>
             <translation>네트워크 공유가 변경되지 않았습니다. 폴더를 공유하려면 계정이 허용되어야 할 수 있습니다(sambashare 그룹).</translation>
-        </message>
-        <message>
-            <source>%1, changed %2</source>
-            <translation>%1, %2에 변경됨</translation>
-        </message>
-        <message>
-            <source>Restore this version?</source>
-            <translation>이 버전을 복원하시겠습니까?</translation>
-        </message>
-        <message>
-            <source>%1 will be replaced with the earlier copy. You cannot undo this.</source>
-            <translation>%1이(가) 이전 사본으로 바뀝니다. 이 작업은 실행 취소할 수 없습니다.</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>복원</translation>
-        </message>
-        <message>
-            <source>restore this</source>
-            <translation>복원</translation>
-        </message>
-        <message>
-            <source>Copy made: %1</source>
-            <translation>사본을 만들었습니다: %1</translation>
-        </message>
-        <message>
-            <source>copy this</source>
-            <translation>복사</translation>
         </message>
         <message>
             <source>A name cannot contain /. Try a different name.</source>
@@ -756,6 +751,42 @@
             <source>Open in safe box</source>
             <translation>안전 상자에서 열기</translation>
         </message>
+        <message>
+            <source>PC nearby…</source>
+            <translation>근처 PC…</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the device is connected with Send files on.</source>
+            <translation>파일을 보내지 못했습니다. 장치가 연결되어 있고 파일 보내기가 켜져 있는지 확인하세요.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Only files on this PC can be sent.</source>
+            <translation>일부 파일을 보내지 못했습니다. 이 PC에 있는 파일만 보낼 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Redo move</source>
+            <translation>이동 다시 실행</translation>
+        </message>
+        <message>
+            <source>Redo copy</source>
+            <translation>복사 다시 실행</translation>
+        </message>
+        <message>
+            <source>Redo rename</source>
+            <translation>이름 바꾸기 다시 실행</translation>
+        </message>
+        <message>
+            <source>Redo delete</source>
+            <translation>삭제 다시 실행</translation>
+        </message>
+        <message>
+            <source>Redo new folder</source>
+            <translation>새 폴더 다시 실행</translation>
+        </message>
+        <message>
+            <source>Redo</source>
+            <translation>다시 실행</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1079,6 +1110,130 @@
             <source>Disconnect</source>
             <translation>연결 끊기</translation>
         </message>
+        <message>
+            <source>Saved versions of %1</source>
+            <translation>%1의 저장된 버전</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>현재</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>사본으로 되돌리기</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>되돌리기</translation>
+        </message>
+        <message>
+            <source>Looking on the backup drive…</source>
+            <translation>백업 드라이브에서 찾는 중…</translation>
+        </message>
+        <message>
+            <source>No earlier versions yet.</source>
+            <translation>아직 이전 버전이 없습니다.</translation>
+        </message>
+        <message>
+            <source>Item check boxes</source>
+            <translation>항목 확인란</translation>
+        </message>
+        <message>
+            <source>Group by</source>
+            <translation>그룹화 기준</translation>
+        </message>
+        <message>
+            <source>(None)</source>
+            <translation>(없음)</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>이름</translation>
+        </message>
+        <message>
+            <source>Date modified</source>
+            <translation>수정한 날짜</translation>
+        </message>
+        <message>
+            <source>Type</source>
+            <translation>유형</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>크기</translation>
+        </message>
+        <message>
+            <source>Apply to all folders</source>
+            <translation>모든 폴더에 적용</translation>
+        </message>
+        <message>
+            <source>Reset all folders</source>
+            <translation>모든 폴더 초기화</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>개인 정보</translation>
+        </message>
+        <message>
+            <source>Show recently used files</source>
+            <translation>최근에 사용한 파일 표시</translation>
+        </message>
+        <message>
+            <source>Show frequently used folders</source>
+            <translation>자주 사용하는 폴더 표시</translation>
+        </message>
+        <message>
+            <source>Clear Files history</source>
+            <translation>파일 기록 지우기</translation>
+        </message>
+        <message>
+            <source>Mount</source>
+            <translation>탑재</translation>
+        </message>
+        <message>
+            <source>Remove from Favourites</source>
+            <translation>즐겨찾기에서 제거</translation>
+        </message>
+        <message>
+            <source>Add to Favourites</source>
+            <translation>즐겨찾기에 추가</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>되감기</translation>
+        </message>
+        <message>
+            <source>Open file location</source>
+            <translation>파일 위치 열기</translation>
+        </message>
+        <message>
+            <source>Remove from list</source>
+            <translation>목록에서 제거</translation>
+        </message>
+        <message>
+            <source>Unpin from Quick access</source>
+            <translation>빠른 액세스에서 고정 해제</translation>
+        </message>
+        <message>
+            <source>Pin to Quick access</source>
+            <translation>빠른 액세스에 고정</translation>
+        </message>
+        <message>
+            <source>Remove from Quick access</source>
+            <translation>빠른 액세스에서 제거</translation>
+        </message>
+        <message>
+            <source>Clear Files history?</source>
+            <translation>파일 기록을 지우시겠습니까?</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
+            <translation>홈에서 최근에 연 파일과 가장 많이 연 폴더를 잊습니다. 시작의 추천 파일도 지워집니다. 파일과 즐겨찾기는 그대로 유지됩니다.</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>지우기</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>
@@ -1220,15 +1375,115 @@
         </message>
         <message>
             <source>Administrator</source>
-            <translation type="unfinished" />
+            <translation>관리자</translation>
         </message>
         <message>
             <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation type="unfinished" />
+            <translation>이 폴더를 관리자로 열었습니다. 여기서 변경하는 내용은 Wild OS 자체를 변경하므로 주의하세요.</translation>
         </message>
         <message>
             <source>Network drive</source>
             <translation>네트워크 드라이브</translation>
+        </message>
+        <message>
+            <source>Date created</source>
+            <translation>만든 날짜</translation>
+        </message>
+        <message>
+            <source>Dimensions</source>
+            <translation>크기(픽셀)</translation>
+        </message>
+        <message>
+            <source>Length</source>
+            <translation>길이</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>작성자</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>오늘</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>어제</translation>
+        </message>
+        <message>
+            <source>Earlier this week</source>
+            <translation>이번 주 초</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>지난주</translation>
+        </message>
+        <message>
+            <source>Earlier this month</source>
+            <translation>이번 달 초</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>지난달</translation>
+        </message>
+        <message>
+            <source>Earlier this year</source>
+            <translation>올해 초</translation>
+        </message>
+        <message>
+            <source>A long time ago</source>
+            <translation>오래 전</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>비어 있음</translation>
+        </message>
+        <message>
+            <source>Tiny (under 16 KB)</source>
+            <translation>아주 작음(16KB 미만)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>작음(16KB~1MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>보통(1~128MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>큼(128MB~1GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>아주 큼(1~4GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>매우 큼(4GB 초과)</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>기타</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>날짜</translation>
+        </message>
+        <message>
+            <source>File location</source>
+            <translation>파일 위치</translation>
+        </message>
+        <message>
+            <source>Folders</source>
+            <translation>폴더</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>즐겨찾기</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>최근 항목</translation>
         </message>
     </context>
     <context>
@@ -1471,10 +1726,28 @@
         </message>
     </context>
     <context>
+        <name>GroupHeader</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1(%2)</translation>
+        </message>
+    </context>
+    <context>
         <name>ImageProviders</name>
         <message>
             <source>No preview</source>
             <translation>미리 보기 없음</translation>
+        </message>
+    </context>
+    <context>
+        <name>ItemCheck</name>
+        <message>
+            <source>Select %1</source>
+            <translation>%1 선택</translation>
         </message>
     </context>
     <context>
@@ -1535,6 +1808,21 @@
         </message>
     </context>
     <context>
+        <name>LinkedDevices</name>
+        <message>
+            <source>Phone</source>
+            <translation>휴대폰</translation>
+        </message>
+        <message>
+            <source>PC</source>
+            <translation>PC</translation>
+        </message>
+        <message>
+            <source>%1 (not connected)</source>
+            <translation>%1(연결되지 않음)</translation>
+        </message>
+    </context>
+    <context>
         <name>MapDriveDialog</name>
         <message>
             <source>Map network drive</source>
@@ -1590,6 +1878,29 @@
         <message>
             <source>Search</source>
             <translation>검색</translation>
+        </message>
+    </context>
+    <context>
+        <name>NearbyDialog</name>
+        <message>
+            <source>Send to a PC nearby</source>
+            <translation>근처 PC로 보내기</translation>
+        </message>
+        <message>
+            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>이 PC와 연결되지 않은 같은 네트워크의 Wild OS PC입니다. 받는 PC에서 먼저 수락해야 전송됩니다.</translation>
+        </message>
+        <message>
+            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
+            <translation>근처 PC를 찾는 중입니다. 두 PC 모두 Wild OS가 있어야 하고 이 네트워크가 홈으로 설정되어 있어야 합니다.</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>보내기</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>취소</translation>
         </message>
     </context>
     <context>
@@ -1655,7 +1966,7 @@
         </message>
         <message>
             <source>Phone</source>
-            <translation type="unfinished" />
+            <translation>휴대폰</translation>
         </message>
     </context>
     <context>
@@ -1717,10 +2028,6 @@
         <message>
             <source>Details</source>
             <translation>세부 정보</translation>
-        </message>
-        <message>
-            <source>Previous versions</source>
-            <translation>이전 버전</translation>
         </message>
         <message>
             <source>Name</source>
@@ -1867,40 +2174,27 @@
             <translation>이 파일에는 작성자나 카메라 같은 다른 세부 정보가 없습니다.</translation>
         </message>
         <message>
-            <source>Earlier copies kept by the drive's snapshots, newest first.</source>
-            <translation>드라이브 스냅샷에 보관된 이전 사본입니다. 최신순으로 표시됩니다.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>열기</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>복원</translation>
-        </message>
-        <message>
-            <source>No previous versions</source>
-            <translation>이전 버전 없음</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this folder. Make a copy now to keep one by hand.</source>
-            <translation>이 드라이브는 스냅샷을 보관하지 않아서 이 폴더의 이전 사본이 없습니다. 지금 사본을 만들어 직접 보관하세요.</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this file. Make a copy now to keep one by hand.</source>
-            <translation>이 드라이브는 스냅샷을 보관하지 않아서 이 파일의 이전 사본이 없습니다. 지금 사본을 만들어 직접 보관하세요.</translation>
-        </message>
-        <message>
-            <source>Make a copy now</source>
-            <translation>지금 사본 만들기</translation>
-        </message>
-        <message>
             <source>Cancel</source>
             <translation>취소</translation>
         </message>
         <message>
             <source>OK</source>
             <translation>확인</translation>
+        </message>
+    </context>
+    <context>
+        <name>QuickAccess</name>
+        <message>
+            <source>Quick access</source>
+            <translation>빠른 액세스</translation>
+        </message>
+        <message>
+            <source>Files you open will show here, and files you add to Favourites from their menu.</source>
+            <translation>연 파일과 메뉴에서 즐겨찾기에 추가한 파일이 여기에 표시됩니다.</translation>
+        </message>
+        <message>
+            <source>Files you add to Favourites from their menu will show here.</source>
+            <translation>메뉴에서 즐겨찾기에 추가한 파일이 여기에 표시됩니다.</translation>
         </message>
     </context>
     <context>
@@ -1990,6 +2284,197 @@
         <message>
             <source>New name</source>
             <translation>새 이름</translation>
+        </message>
+    </context>
+    <context>
+        <name>Rewind</name>
+        <message>
+            <source>Plug in your backup drive to go back this far.</source>
+            <translation>이 시점까지 되돌아가려면 백업 드라이브를 연결하세요.</translation>
+        </message>
+        <message>
+            <source>Open Backup and type its password to go back this far.</source>
+            <translation>이 시점까지 되돌아가려면 백업을 열고 암호를 입력하세요.</translation>
+        </message>
+        <message>
+            <source>The backup drive is busy. Try again in a few minutes.</source>
+            <translation>백업 드라이브가 사용 중입니다. 몇 분 후에 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>The backup drive couldn't be read.</source>
+            <translation>백업 드라이브를 읽을 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>현재</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minute(s) ago</source>
+            <translation>
+                <numerusform>%n분 전</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n hour(s) ago</source>
+            <translation>
+                <numerusform>%n시간 전</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>어제</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n day(s) ago</source>
+            <translation>
+                <numerusform>%n일 전</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n week(s) ago</source>
+            <translation>
+                <numerusform>%n주 전</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n month(s) ago</source>
+            <translation>
+                <numerusform>%n개월 전</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n year(s) ago</source>
+            <translation>
+                <numerusform>%n년 전</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Your backup drive keeps one each day.</source>
+            <translation>백업 드라이브는 하루에 하나씩 보관합니다.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one every 15 minutes that a file has changed.</source>
+            <translation>되감기는 파일이 변경된 15분마다 하나씩 저장합니다.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each day that a file has changed.</source>
+            <translation>되감기는 파일이 변경된 날마다 하나씩 저장합니다.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each hour that a file has changed.</source>
+            <translation>되감기는 파일이 변경된 시간마다 하나씩 저장합니다.</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1(%2)</translation>
+        </message>
+        <message>
+            <source>Backup isn't installed.</source>
+            <translation>백업이 설치되어 있지 않습니다.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be opened.</source>
+            <translation>그 버전을 열 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>The copy couldn't be made.</source>
+            <translation>사본을 만들 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>Copy made: %1</source>
+            <translation>사본을 만들었습니다: %1</translation>
+        </message>
+        <message>
+            <source>Today's version couldn't be kept, so nothing was put back.</source>
+            <translation>오늘 버전을 보관할 수 없어서 아무것도 되돌리지 않았습니다.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be put back.</source>
+            <translation>그 버전을 되돌릴 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>%1 is back to how it was %2.</source>
+            <translation>%1이(가) %2 상태로 돌아갔습니다.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindBar</name>
+        <message>
+            <source>This is the folder as it is now. Nothing here can be changed while Rewind is open.</source>
+            <translation>현재 상태의 폴더입니다. 되감기가 열려 있는 동안에는 아무것도 변경할 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>This is how the folder was. Nothing here can be changed.</source>
+            <translation>이전 상태의 폴더입니다. 여기서는 아무것도 변경할 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>Back to now</source>
+            <translation>현재로 돌아가기</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindDock</name>
+        <message>
+            <source>Drag the timeline back to see earlier versions.</source>
+            <translation>타임라인을 뒤로 끌어 이전 버전을 확인하세요.</translation>
+        </message>
+        <message>
+            <source>Pick a file to put it back.</source>
+            <translation>되돌릴 파일을 선택하세요.</translation>
+        </message>
+        <message>
+            <source>%1 comes back to this folder.</source>
+            <translation>%1이(가) 이 폴더로 돌아옵니다.</translation>
+        </message>
+        <message>
+            <source>%1 is the same now as it was then.</source>
+            <translation>%1은(는) 지금과 그때가 같습니다.</translation>
+        </message>
+        <message>
+            <source>%1 can come back as a copy from %2.</source>
+            <translation>%1을(를) %2의 사본으로 되돌릴 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version is kept in Rewind.</source>
+            <translation>%1이(가) %2 상태로 돌아갑니다. 오늘 버전은 되감기에 보관됩니다.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version goes to the Recycle Bin.</source>
+            <translation>%1이(가) %2 상태로 돌아갑니다. 오늘 버전은 휴지통으로 이동합니다.</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>타임라인</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>사본으로 되돌리기</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>되돌리기</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindFolder</name>
+        <message>
+            <source>This folder wasn't in that backup.</source>
+            <translation>이 폴더는 그 백업에 없었습니다.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindView</name>
+        <message>
+            <source>Deleted since</source>
+            <translation>이후 삭제됨</translation>
+        </message>
+        <message>
+            <source>Different from now</source>
+            <translation>현재와 다름</translation>
+        </message>
+        <message>
+            <source>This folder was empty then.</source>
+            <translation>그때는 이 폴더가 비어 있었습니다.</translation>
         </message>
     </context>
     <context>

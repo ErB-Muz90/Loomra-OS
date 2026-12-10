@@ -137,87 +137,87 @@
         </message>
         <message>
             <source>Graphics card</source>
-            <translation type="unfinished" />
+            <translation>Відеокарта</translation>
         </message>
         <message>
             <source>Storage</source>
-            <translation type="unfinished">Сховище</translation>
+            <translation>Сховище</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>Перо й дотик</translation>
         </message>
         <message>
             <source>Installed on</source>
-            <translation type="unfinished" />
+            <translation>Дата встановлення</translation>
         </message>
         <message>
             <source>Version %1</source>
-            <translation type="unfinished" />
+            <translation>Версія %1</translation>
         </message>
         <message>
             <source>Wild OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS безкоштовна та з відкритим кодом. Ви можете вільно використовувати, поширювати й змінювати її згідно з умовами її ліцензій.</translation>
         </message>
         <message>
             <source>Licence terms</source>
-            <translation type="unfinished" />
+            <translation>Умови ліцензії</translation>
         </message>
         <message>
             <source>Open source licences</source>
-            <translation type="unfinished" />
+            <translation>Ліцензії відкритого коду</translation>
         </message>
         <message>
             <source>Related</source>
-            <translation type="unfinished" />
+            <translation>Пов'язане</translation>
         </message>
         <message>
             <source>Devices</source>
-            <translation type="unfinished">Пристрої</translation>
+            <translation>Пристрої</translation>
         </message>
         <message>
             <source>Everything inside and plugged into this PC, and its drivers</source>
-            <translation type="unfinished" />
+            <translation>Усе, що всередині цього ПК і підключене до нього, та його драйвери</translation>
         </message>
         <message>
             <source>Recovery</source>
-            <translation type="unfinished">Відновлення</translation>
+            <translation>Відновлення</translation>
         </message>
         <message>
             <source>Restore points, going back and resetting this PC</source>
-            <translation type="unfinished" />
+            <translation>Точки відновлення, повернення до попереднього стану й скидання цього ПК</translation>
         </message>
         <message>
             <source>Support</source>
-            <translation type="unfinished" />
+            <translation>Підтримка</translation>
         </message>
         <message>
             <source>Get help</source>
-            <translation type="unfinished" />
+            <translation>Отримати допомогу</translation>
         </message>
         <message>
             <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation type="unfinished" />
+            <translation>Посібники з використання й виправлення Wild OS на help.wildos.io</translation>
         </message>
         <message>
             <source>Report a problem</source>
-            <translation type="unfinished">Повідомити про проблему</translation>
+            <translation>Повідомити про проблему</translation>
         </message>
         <message>
             <source>Tell us what went wrong so it can be fixed</source>
-            <translation type="unfinished" />
+            <translation>Розкажіть нам, що пішло не так, щоб це можна було виправити</translation>
         </message>
         <message>
             <source>Wild OS website</source>
-            <translation type="unfinished" />
+            <translation>Вебсайт Wild OS</translation>
         </message>
         <message>
             <source>Source code</source>
-            <translation type="unfinished" />
+            <translation>Вихідний код</translation>
         </message>
         <message>
             <source>Read it, build it or take part on GitHub</source>
-            <translation type="unfinished" />
+            <translation>Читайте, збирайте або долучайтеся на GitHub</translation>
         </message>
     </context>
     <context>
@@ -585,11 +585,11 @@
         </message>
         <message>
             <source>Shake to find the pointer</source>
-            <translation type="unfinished" />
+            <translation>Струснути, щоб знайти вказівник</translation>
         </message>
         <message>
             <source>Shaking the mouse makes the pointer bigger for a moment</source>
-            <translation type="unfinished" />
+            <translation>Якщо струснути мишу, вказівник ненадовго збільшиться</translation>
         </message>
     </context>
     <context>
@@ -1068,11 +1068,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>Слабкий</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>Задовільний</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -1080,59 +1080,59 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Дуже сильний</translation>
         </message>
         <message>
             <source>Your disk isn't encrypted, so anyone who takes this PC can read everything on it.</source>
-            <translation type="unfinished" />
+            <translation>Ваш диск не зашифровано, тому будь-хто, хто забере цей ПК, зможе прочитати все на ньому.</translation>
         </message>
         <message>
             <source>Your disk opens by itself when the PC is switched on. Adding a PIN means it doesn't.</source>
-            <translation type="unfinished" />
+            <translation>Ваш диск відкривається сам, коли ПК вмикається. Якщо додати PIN-код, цього не буде.</translation>
         </message>
         <message>
             <source>Your disk is encrypted and opens with a password. While the PC is asleep, though, the key stays in memory, so only the lock screen stands in the way. A few minutes of set-up closes that gap.</source>
-            <translation type="unfinished" />
+            <translation>Ваш диск зашифровано, і він відкривається паролем. Але поки ПК у режимі сну, ключ залишається в пам'яті, тож захищає лише екран блокування. Кілька хвилин налаштування закриють цю прогалину.</translation>
         </message>
         <message>
             <source>Secure Boot is off, so someone with this PC could change how it starts and catch your password the next time you type it.</source>
-            <translation type="unfinished" />
+            <translation>Безпечне завантаження вимкнено, тож хтось із цим ПК може змінити спосіб його запуску й перехопити ваш пароль, коли ви наступного разу його введете.</translation>
         </message>
         <message>
             <source>Your disk opens with a password alone. A YubiKey or the TPM chip with a PIN limits guessing, so a short PIN is enough and a copied disk is no use.</source>
-            <translation type="unfinished" />
+            <translation>Ваш диск відкривається лише паролем. YubiKey або мікросхема TPM з PIN-кодом обмежують підбір, тож вистачить короткого PIN-коду, а скопійований диск буде марним.</translation>
         </message>
         <message>
             <source>A PC left asleep keeps its key in memory. Letting it go cold after a while means a lost PC soon needs your PIN again.</source>
-            <translation type="unfinished" />
+            <translation>ПК у режимі сну тримає ключ у пам'яті. Якщо через деякий час переводити його в холодний сон, загублений ПК невдовзі знову попросить ваш PIN-код.</translation>
         </message>
         <message>
             <source>Add a second YubiKey and keep it somewhere safe, in case you lose the first.</source>
-            <translation type="unfinished" />
+            <translation>Додайте другий YubiKey і зберігайте його в безпечному місці на випадок, якщо загубите перший.</translation>
         </message>
         <message>
             <source>This PC has everything Protect this PC can set up.</source>
-            <translation type="unfinished" />
+            <translation>На цьому ПК є все, що може налаштувати «Захистити цей ПК».</translation>
         </message>
         <message>
             <source>How strong is this PC?</source>
-            <translation type="unfinished" />
+            <translation>Наскільки захищений цей ПК?</translation>
         </message>
         <message>
             <source>If someone else got hold of it while it was switched off</source>
-            <translation type="unfinished" />
+            <translation>Якби хтось інший заволодів ним, поки він вимкнений</translation>
         </message>
         <message>
             <source>Start guided set-up</source>
-            <translation type="unfinished" />
+            <translation>Почати налаштування з підказками</translation>
         </message>
         <message>
             <source>Test going cold</source>
-            <translation type="unfinished" />
+            <translation>Перевірити холодний сон</translation>
         </message>
         <message>
             <source>What each level means</source>
-            <translation type="unfinished" />
+            <translation>Що означає кожен рівень</translation>
         </message>
     </context>
     <context>
@@ -1179,31 +1179,31 @@
         </message>
         <message>
             <source>Updating the start-up settings</source>
-            <translation type="unfinished" />
+            <translation>Оновлення параметрів запуску</translation>
         </message>
         <message>
             <source>Installing Easy Anti-Cheat from Epic</source>
-            <translation type="unfinished" />
+            <translation>Встановлення Easy Anti-Cheat від Epic</translation>
         </message>
         <message>
             <source>Updating the start-up files. This takes a minute or two.</source>
-            <translation type="unfinished" />
+            <translation>Оновлення файлів запуску. Це займе хвилину-дві.</translation>
         </message>
         <message>
             <source>The setting could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Не вдалося змінити параметр. Див. /var/log/wildos/anticheat.log.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be downloaded from Epic. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>Не вдалося завантажити Easy Anti-Cheat від Epic. Перевірте підключення до інтернету й спробуйте ще раз.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be installed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Не вдалося встановити Easy Anti-Cheat. Див. /var/log/wildos/anticheat.log.</translation>
         </message>
         <message>
             <source>The start-up settings could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Не вдалося змінити параметри запуску. Див. /var/log/wildos/anticheat.log.</translation>
         </message>
     </context>
     <context>
@@ -1970,111 +1970,111 @@
         </message>
         <message>
             <source>If you see %1 or %2, set it to %3 too. Wild OS needs it to start.</source>
-            <translation type="unfinished" />
+            <translation>Якщо бачите %1 або %2, також установіть значення %3. Wild OS потрібно це для запуску.</translation>
         </message>
         <message>
             <source>The start-up settings were not changed</source>
-            <translation type="unfinished" />
+            <translation>Параметри запуску не змінено</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat was not installed</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat не встановлено</translation>
         </message>
         <message>
             <source>The setting was not changed</source>
-            <translation type="unfinished" />
+            <translation>Параметр не змінено</translation>
         </message>
         <message>
             <source>This PC's TPM is the older version 1.2. Some firmware can switch it to 2.0. If yours cannot, these games will not start on this PC.</source>
-            <translation type="unfinished" />
+            <translation>TPM цього ПК старішої версії 1.2. Деякі мікропрограми можуть перемкнути його на 2.0. Якщо ваша не може, ці ігри не запускатимуться на цьому ПК.</translation>
         </message>
         <message>
             <source>Version 1.2</source>
-            <translation type="unfinished" />
+            <translation>Версія 1.2</translation>
         </message>
         <message>
             <source>Game checks</source>
-            <translation type="unfinished" />
+            <translation>Перевірки ігор</translation>
         </message>
         <message>
             <source>Anti-cheat can look at the game it protects.</source>
-            <translation type="unfinished" />
+            <translation>Античит може переглядати гру, яку захищає.</translation>
         </message>
         <message>
             <source>Set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>Налаштовано. Перезавантажте ПК, щоб завершити.</translation>
         </message>
         <message>
             <source>Wild OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS не дає програмам переглядати одна одну, а античиту потрібно переглядати гру. Це дозволяє програмі переглядати ті, які вона запустила, як у Debian і Ubuntu.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat service</source>
-            <translation type="unfinished" />
+            <translation>Служба Easy Anti-Cheat</translation>
         </message>
         <message>
             <source>Installed from Epic, for every game that uses it.</source>
-            <translation type="unfinished" />
+            <translation>Встановлено від Epic для кожної гри, яка її використовує.</translation>
         </message>
         <message>
             <source>Installed, but your account is not allowed to use it yet. Wild OS can sort that.</source>
-            <translation type="unfinished" />
+            <translation>Встановлено, але ваш обліковий запис ще не має права її використовувати. Wild OS може це виправити.</translation>
         </message>
         <message>
             <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Wild OS can install it now.</source>
-            <translation type="unfinished" />
+            <translation>Ігри встановлюють це від Epic під час першого запуску. Без нього вони зупиняються з неочікуваною помилкою. Wild OS може встановити це зараз.</translation>
         </message>
         <message>
             <source>Installed</source>
-            <translation type="unfinished">Установлено</translation>
+            <translation>Встановлено</translation>
         </message>
         <message>
             <source>Not allowed yet</source>
-            <translation type="unfinished" />
+            <translation>Ще не дозволено</translation>
         </message>
         <message>
             <source>Not installed</source>
-            <translation type="unfinished">Не встановлено</translation>
+            <translation>Не встановлено</translation>
         </message>
         <message>
             <source>Start-up settings</source>
-            <translation type="unfinished" />
+            <translation>Параметри запуску</translation>
         </message>
         <message>
             <source>Wild OS sets these up once everything above is done.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS налаштує їх, щойно все вище буде виконано.</translation>
         </message>
         <message>
             <source>The settings Easy Anti-Cheat checks when the PC starts, as Epic sets them up for Debian.</source>
-            <translation type="unfinished" />
+            <translation>Параметри, які Easy Anti-Cheat перевіряє під час запуску ПК, як Epic налаштовує їх для Debian.</translation>
         </message>
         <message>
             <source>Last step</source>
-            <translation type="unfinished" />
+            <translation>Останній крок</translation>
         </message>
         <message>
             <source>Restart the PC to finish setting it up.</source>
-            <translation type="unfinished" />
+            <translation>Перезавантажте ПК, щоб завершити налаштування.</translation>
         </message>
         <message>
             <source>Wild OS can change this setting for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS може змінити цей параметр за вас. Потрібне перезавантаження.</translation>
         </message>
         <message>
             <source>One is Easy Anti-Cheat's own service, which Wild OS can install for you. The others are below.</source>
-            <translation type="unfinished" />
+            <translation>Одна з них це власна служба Easy Anti-Cheat, яку Wild OS може встановити за вас. Решта нижче.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat's own service is missing. Wild OS can install it for you from Epic.</source>
-            <translation type="unfinished" />
+            <translation>Немає власної служби Easy Anti-Cheat. Wild OS може встановити її за вас від Epic.</translation>
         </message>
         <message>
             <source>The start-up settings are set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>Параметри запуску налаштовано. Перезавантажте ПК, щоб завершити.</translation>
         </message>
         <message>
             <source>Wild OS can change the start-up settings for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS може змінити параметри запуску за вас. Потрібне перезавантаження.</translation>
         </message>
     </context>
     <context>
@@ -2787,51 +2787,51 @@
         </message>
         <message>
             <source>Ask me every time</source>
-            <translation type="unfinished" />
+            <translation>Щоразу питати мене</translation>
         </message>
         <message>
             <source>Open device to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>Відкрити пристрій для перегляду файлів («Файли»)</translation>
         </message>
         <message>
             <source>Open folder to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>Відкрити папку для перегляду файлів («Файли»)</translation>
         </message>
         <message>
             <source>Import photos and videos</source>
-            <translation type="unfinished" />
+            <translation>Імпортувати фото й відео</translation>
         </message>
         <message>
             <source>Take no action</source>
-            <translation type="unfinished" />
+            <translation>Нічого не робити</translation>
         </message>
         <message>
             <source>Choose what happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>Виберіть, що відбувається, коли ви підключаєте диск, карту пам'яті чи телефон</translation>
         </message>
         <message>
             <source>Choose AutoPlay defaults</source>
-            <translation type="unfinished" />
+            <translation>Виберіть типові дії автовідтворення</translation>
         </message>
         <message>
             <source>Removable drive</source>
-            <translation type="unfinished" />
+            <translation>Знімний диск</translation>
         </message>
         <message>
             <source>Memory card</source>
-            <translation type="unfinished">Карта пам'яті</translation>
+            <translation>Карта пам'яті</translation>
         </message>
         <message>
             <source>Phone or camera</source>
-            <translation type="unfinished">Телефон або камера</translation>
+            <translation>Телефон або камера</translation>
         </message>
         <message>
             <source>Ready in Files</source>
-            <translation type="unfinished" />
+            <translation>Готово у «Файлах»</translation>
         </message>
         <message>
             <source>It's ready in Files without a click</source>
-            <translation type="unfinished" />
+            <translation>Він готовий у «Файлах» без жодного клацання</translation>
         </message>
     </context>
     <context>
@@ -2855,6 +2855,156 @@
         <message>
             <source>Pictures (*.jpg *.jpeg *.png *.webp)</source>
             <translation>Зображення (*.jpg *.jpeg *.png *.webp)</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewind</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Щось пішло не так. Нічого не змінено.</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewindPage</name>
+        <message>
+            <source>Today only</source>
+            <translation>Лише сьогодні</translation>
+        </message>
+        <message>
+            <source>1 day back</source>
+            <translation>1 день назад</translation>
+        </message>
+        <message>
+            <source>%1 days back</source>
+            <translation>%1 дн. назад</translation>
+        </message>
+        <message>
+            <source>%1 weeks back</source>
+            <translation>%1 тиж. назад</translation>
+        </message>
+        <message>
+            <source>%1 months back</source>
+            <translation>%1 міс. назад</translation>
+        </message>
+        <message>
+            <source>%1 years back</source>
+            <translation>%1 р. назад</translation>
+        </message>
+        <message>
+            <source>Install Backup from the Store to keep copies on another drive</source>
+            <translation>Встановіть «Резервне копіювання» зі Store, щоб зберігати копії на іншому диску</translation>
+        </message>
+        <message>
+            <source>Not set up yet</source>
+            <translation>Ще не налаштовано</translation>
+        </message>
+        <message>
+            <source>Last backed up %1</source>
+            <translation>Остання резервна копія %1</translation>
+        </message>
+        <message>
+            <source>No backup yet</source>
+            <translation>Резервних копій ще немає</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Нічого не змінено</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Перемотування</translation>
+        </message>
+        <message>
+            <source>Keeps earlier versions of your files on this PC</source>
+            <translation>Зберігає попередні версії ваших файлів на цьому ПК</translation>
+        </message>
+        <message>
+            <source>This PC's disk can't keep versions, so Rewind uses your backups only</source>
+            <translation>Диск цього ПК не може зберігати версії, тому Перемотування використовує лише ваші резервні копії</translation>
+        </message>
+        <message>
+            <source>Save a version</source>
+            <translation>Зберігати версію</translation>
+        </message>
+        <message>
+            <source>Every hour</source>
+            <translation>Щогодини</translation>
+        </message>
+        <message>
+            <source>Every 15 minutes</source>
+            <translation>Кожні 15 хвилин</translation>
+        </message>
+        <message>
+            <source>Once a day</source>
+            <translation>Раз на день</translation>
+        </message>
+        <message>
+            <source>Space for earlier versions</source>
+            <translation>Місце для попередніх версій</translation>
+        </message>
+        <message>
+            <source>The oldest go first when it fills up</source>
+            <translation>Коли воно заповнюється, найстаріші видаляються першими</translation>
+        </message>
+        <message>
+            <source>Up to %1 GB</source>
+            <translation>До %1 ГБ</translation>
+        </message>
+        <message>
+            <source>Backup drive</source>
+            <translation>Диск резервного копіювання</translation>
+        </message>
+        <message>
+            <source>Open Backup</source>
+            <translation>Відкрити Резервне копіювання</translation>
+        </message>
+        <message>
+            <source>How far back you can go</source>
+            <translation>Як далеко можна повернутися</translation>
+        </message>
+        <message>
+            <source>On this PC</source>
+            <translation>На цьому ПК</translation>
+        </message>
+        <message>
+            <source>%1 of %2 GB</source>
+            <translation>%1 з %2 ГБ</translation>
+        </message>
+        <message>
+            <source>The first version is saved within the hour</source>
+            <translation>Перша версія зберігається протягом години</translation>
+        </message>
+        <message>
+            <source>Rewind is off</source>
+            <translation>Перемотування вимкнено</translation>
+        </message>
+        <message>
+            <source>On the drive</source>
+            <translation>На диску</translation>
+        </message>
+        <message>
+            <source>%1 isn't plugged in, so this is as it was last seen</source>
+            <translation>%1 не підключено, тому показано стан, яким його бачили востаннє</translation>
+        </message>
+        <message>
+            <source>The drive</source>
+            <translation>Диск</translation>
+        </message>
+        <message>
+            <source>No backup drive</source>
+            <translation>Немає диска резервного копіювання</translation>
+        </message>
+        <message>
+            <source>%1% of the drive used</source>
+            <translation>Використано %1% диска</translation>
+        </message>
+        <message>
+            <source>No backups yet</source>
+            <translation>Резервних копій ще немає</translation>
+        </message>
+        <message>
+            <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
+            <translation>У «Файлах» клацніть файл правою кнопкою й виберіть «Перемотування» або виберіть «Перемотування» на панелі команд, щоб побачити папку такою, якою вона була.</translation>
         </message>
     </context>
     <context>
@@ -4392,11 +4542,11 @@
         <name>EdgeWidgetsPage</name>
         <message>
             <source>Show widgets</source>
-            <translation type="unfinished" />
+            <translation>Показувати віджети</translation>
         </message>
         <message>
             <source>Clock, weather, your calendar and live readings in stacks along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>Годинник, погода, ваш календар і поточні показники в стосах уздовж країв екрана</translation>
         </message>
         <message>
             <source>On</source>
@@ -4408,55 +4558,55 @@
         </message>
         <message>
             <source>Choose widgets</source>
-            <translation type="unfinished" />
+            <translation>Вибрати віджети</translation>
         </message>
         <message>
             <source>Drag widgets onto any edge, move them between edges or take them away. You can also right-click the desktop and choose Edit widgets.</source>
-            <translation type="unfinished" />
+            <translation>Перетягуйте віджети на будь-який край, переміщуйте їх між краями або прибирайте. Також можна клацнути робочий стіл правою кнопкою й вибрати «Змінити віджети».</translation>
         </message>
         <message>
             <source>Edit widgets</source>
-            <translation type="unfinished" />
+            <translation>Змінити віджети</translation>
         </message>
         <message>
             <source>Look and place</source>
-            <translation type="unfinished" />
+            <translation>Вигляд і розташування</translation>
         </message>
         <message>
             <source>Style</source>
-            <translation type="unfinished" />
+            <translation>Стиль</translation>
         </message>
         <message>
             <source>Cards sit on a backing plate like the rest of Wild OS; bare widgets sit straight on the wallpaper</source>
-            <translation type="unfinished" />
+            <translation>Картки лежать на підкладці, як і решта Wild OS; віджети без фону лежать просто на шпалерах</translation>
         </message>
         <message>
             <source>Cards</source>
-            <translation type="unfinished" />
+            <translation>Картки</translation>
         </message>
         <message>
             <source>Bare</source>
-            <translation type="unfinished" />
+            <translation>Без фону</translation>
         </message>
         <message>
             <source>Windows and widgets</source>
-            <translation type="unfinished" />
+            <translation>Вікна й віджети</translation>
         </message>
         <message>
             <source>Windows can go over the widgets, or stop at them so the widgets always show</source>
-            <translation type="unfinished" />
+            <translation>Вікна можуть перекривати віджети або зупинятися перед ними, щоб віджети завжди було видно</translation>
         </message>
         <message>
             <source>Windows cover them</source>
-            <translation type="unfinished" />
+            <translation>Вікна перекривають їх</translation>
         </message>
         <message>
             <source>Windows stop at them</source>
-            <translation type="unfinished" />
+            <translation>Вікна зупиняються перед ними</translation>
         </message>
         <message>
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
-            <translation type="unfinished" />
+            <translation>Показники надходять із цього ПК і власних програм Wild OS. В інтернет звертається лише «Погода», щоб отримати прогноз для введеного вами місця.</translation>
         </message>
     </context>
     <context>
@@ -6075,11 +6225,11 @@
         <name>GameOverlaySection</name>
         <message>
             <source>Performance overlay</source>
-            <translation type="unfinished" />
+            <translation>Накладка продуктивності</translation>
         </message>
         <message>
             <source>Show a performance overlay in games</source>
-            <translation type="unfinished">Показувати оверлей продуктивності в іграх</translation>
+            <translation>Показувати накладку продуктивності в іграх</translation>
         </message>
         <message>
             <source>Turning it off…</source>
@@ -6087,15 +6237,15 @@
         </message>
         <message>
             <source>Downloading the overlay…</source>
-            <translation type="unfinished">Завантаження оверлея…</translation>
+            <translation>Завантаження накладки…</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation type="unfinished" />
+            <translation>Частота кадрів, час кадру й показники процесора та графіки в іграх Vulkan і Proton. Спершу встановіть Steam зі Store.</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
-            <translation type="unfinished" />
+            <translation>Частота кадрів, час кадру й показники процесора та графіки в іграх Vulkan і Proton.</translation>
         </message>
         <message>
             <source>On</source>
@@ -6107,19 +6257,19 @@
         </message>
         <message>
             <source>Detail</source>
-            <translation type="unfinished" />
+            <translation>Деталізація</translation>
         </message>
         <message>
             <source>How much the overlay shows when a game starts.</source>
-            <translation type="unfinished" />
+            <translation>Скільки показує накладка, коли запускається гра.</translation>
         </message>
         <message>
             <source>Frame rate</source>
-            <translation type="unfinished" />
+            <translation>Частота кадрів</translation>
         </message>
         <message>
             <source>Bar</source>
-            <translation type="unfinished" />
+            <translation>Смуга</translation>
         </message>
         <message>
             <source>Standard</source>
@@ -6127,19 +6277,19 @@
         </message>
         <message>
             <source>Detailed</source>
-            <translation type="unfinished" />
+            <translation>Докладно</translation>
         </message>
         <message>
             <source>Corner</source>
-            <translation type="unfinished" />
+            <translation>Кут</translation>
         </message>
         <message>
             <source>Where it sits on screen.</source>
-            <translation type="unfinished" />
+            <translation>Де вона розташована на екрані.</translation>
         </message>
         <message>
             <source>Top left</source>
-            <translation type="unfinished" />
+            <translation>Угорі ліворуч</translation>
         </message>
         <message>
             <source>Top right</source>
@@ -6147,7 +6297,7 @@
         </message>
         <message>
             <source>Bottom left</source>
-            <translation type="unfinished" />
+            <translation>Унизу ліворуч</translation>
         </message>
         <message>
             <source>Bottom right</source>
@@ -6155,11 +6305,11 @@
         </message>
         <message>
             <source>Transparency</source>
-            <translation type="unfinished" />
+            <translation>Прозорість</translation>
         </message>
         <message>
             <source>How much of the game shows through the panel.</source>
-            <translation type="unfinished" />
+            <translation>Наскільки гру видно крізь панель.</translation>
         </message>
         <message>
             <source>%1%</source>
@@ -6167,15 +6317,15 @@
         </message>
         <message>
             <source>Frame rate cap</source>
-            <translation type="unfinished" />
+            <translation>Обмеження частоти кадрів</translation>
         </message>
         <message>
             <source>Holds games at this rate to keep the PC cooler and quieter.</source>
-            <translation type="unfinished" />
+            <translation>Утримує ігри на цій частоті, щоб ПК був холоднішим і тихішим.</translation>
         </message>
         <message>
             <source>%1 FPS</source>
-            <translation type="unfinished" />
+            <translation>%1 FPS</translation>
         </message>
         <message>
             <source>Keys</source>
@@ -6183,51 +6333,51 @@
         </message>
         <message>
             <source>Change the overlay without leaving the game.</source>
-            <translation type="unfinished" />
+            <translation>Змінюйте накладку, не виходячи з гри.</translation>
         </message>
         <message>
             <source>Show keys</source>
-            <translation type="unfinished" />
+            <translation>Показати клавіші</translation>
         </message>
         <message>
             <source> plus </source>
-            <translation type="unfinished" />
+            <translation> плюс </translation>
         </message>
         <message>
             <source>Show or hide the overlay</source>
-            <translation type="unfinished" />
+            <translation>Показати або сховати накладку</translation>
         </message>
         <message>
             <source>Right Shift</source>
-            <translation type="unfinished" />
+            <translation>Правий Shift</translation>
         </message>
         <message>
             <source>Move it to another corner</source>
-            <translation type="unfinished" />
+            <translation>Перемістити її в інший кут</translation>
         </message>
         <message>
             <source>Switch between detail levels</source>
-            <translation type="unfinished" />
+            <translation>Перемикати рівні деталізації</translation>
         </message>
         <message>
             <source>Turn the frame rate cap on or off</source>
-            <translation type="unfinished" />
+            <translation>Увімкнути або вимкнути обмеження частоти кадрів</translation>
         </message>
         <message>
             <source>Left Shift</source>
-            <translation type="unfinished" />
+            <translation>Лівий Shift</translation>
         </message>
         <message>
             <source>Start or stop logging to a file</source>
-            <translation type="unfinished" />
+            <translation>Почати або зупинити запис у файл</translation>
         </message>
         <message>
             <source>Reload the settings</source>
-            <translation type="unfinished" />
+            <translation>Перезавантажити параметри</translation>
         </message>
         <message>
             <source>While a game is running</source>
-            <translation type="unfinished" />
+            <translation>Під час гри</translation>
         </message>
     </context>
     <context>
@@ -6416,67 +6566,67 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%1 з %2</translation>
         </message>
         <message>
             <source>%1 of %2 files</source>
-            <translation type="unfinished" />
+            <translation>%1 з %2 файлів</translation>
         </message>
         <message>
             <source>Download the driver</source>
-            <translation type="unfinished" />
+            <translation>Завантажити драйвер</translation>
         </message>
         <message>
             <source>Check the download</source>
-            <translation type="unfinished" />
+            <translation>Перевірити завантаження</translation>
         </message>
         <message>
             <source>Build it for this PC</source>
-            <translation type="unfinished" />
+            <translation>Зібрати його для цього ПК</translation>
         </message>
         <message>
             <source>Sign it for Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Підписати його для безпечного завантаження</translation>
         </message>
         <message>
             <source>Set it to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>Налаштувати запуск разом із ПК</translation>
         </message>
         <message>
             <source>Remove NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>Вилучити драйвер NVIDIA</translation>
         </message>
         <message>
             <source>Set the open driver to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>Налаштувати запуск відкритого драйвера разом із ПК</translation>
         </message>
         <message>
             <source>The long step. About 5 minutes on most PCs.</source>
-            <translation type="unfinished" />
+            <translation>Довгий крок. Близько 5 хвилин на більшості ПК.</translation>
         </message>
         <message>
             <source>Taking out the driver installed now first.</source>
-            <translation type="unfinished" />
+            <translation>Спершу вилучається встановлений зараз драйвер.</translation>
         </message>
         <message>
             <source>Updating the start-up files.</source>
-            <translation type="unfinished" />
+            <translation>Оновлення файлів запуску.</translation>
         </message>
         <message>
             <source>Updating Store apps for the new driver.</source>
-            <translation type="unfinished" />
+            <translation>Оновлення програм зі Store для нового драйвера.</translation>
         </message>
         <message>
             <source>Not needed, Secure Boot is off.</source>
-            <translation type="unfinished" />
+            <translation>Не потрібно, безпечне завантаження вимкнено.</translation>
         </message>
         <message>
             <source>Not needed again, this PC already trusts its key.</source>
-            <translation type="unfinished" />
+            <translation>Більше не потрібно, цей ПК уже довіряє своєму ключу.</translation>
         </message>
         <message>
             <source>Your PC asks for a code at the next restart.</source>
-            <translation type="unfinished" />
+            <translation>Під час наступного перезавантаження ПК запитає код.</translation>
         </message>
     </context>
     <context>
@@ -6603,31 +6753,31 @@
         </message>
         <message>
             <source>Going back to the open driver</source>
-            <translation type="unfinished" />
+            <translation>Повернення до відкритого драйвера</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver, version %1</source>
-            <translation type="unfinished" />
+            <translation>Встановлення драйвера NVIDIA версії %1</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>Встановлення драйвера NVIDIA</translation>
         </message>
         <message>
             <source>Step %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>Крок %1 з %2</translation>
         </message>
         <message>
             <source>Save your work while this runs. Once it finishes, apps may not open until the PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>Збережіть роботу, поки це триває. Після завершення програми можуть не відкриватися, доки ПК не перезавантажиться.</translation>
         </message>
         <message>
             <source>Hide details</source>
-            <translation type="unfinished">Сховати подробиці</translation>
+            <translation>Сховати подробиці</translation>
         </message>
         <message>
             <source>Show details</source>
-            <translation type="unfinished" />
+            <translation>Показати подробиці</translation>
         </message>
     </context>
     <context>
@@ -8897,7 +9047,7 @@
         </message>
         <message>
             <source>On whenever on battery</source>
-            <translation type="unfinished" />
+            <translation>Увімкнено завжди, коли живлення від акумулятора</translation>
         </message>
     </context>
     <context>
@@ -9176,83 +9326,83 @@
         </message>
         <message>
             <source>Chinese (Simplified, Pinyin)</source>
-            <translation type="unfinished" />
+            <translation>Китайська (спрощена, піньїнь)</translation>
         </message>
         <message>
             <source>Chinese (Traditional, Zhuyin)</source>
-            <translation type="unfinished" />
+            <translation>Китайська (традиційна, чжуїнь)</translation>
         </message>
         <message>
             <source>Japanese</source>
-            <translation type="unfinished" />
+            <translation>Японська</translation>
         </message>
         <message>
             <source>Korean</source>
-            <translation type="unfinished" />
+            <translation>Корейська</translation>
         </message>
         <message>
             <source>Bangla (Avro Phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Бенгальська (фонетична Avro)</translation>
         </message>
         <message>
             <source>Hindi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Гінді (фонетична)</translation>
         </message>
         <message>
             <source>Marathi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Маратхі (фонетична)</translation>
         </message>
         <message>
             <source>Tamil (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Тамільська (фонетична)</translation>
         </message>
         <message>
             <source>Telugu (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Телугу (фонетична)</translation>
         </message>
         <message>
             <source>Letters add the accents: aa for â, s after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>Наголоси додаються літерами: aa для â, s після голосної для акута</translation>
         </message>
         <message>
             <source>Numbers add the accents: a6 for â, 1 after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>Наголоси додаються цифрами: a6 для â, 1 після голосної для акута</translation>
         </message>
         <message>
             <source>Type a word's Pinyin, then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>Введіть піньїнь слова, потім виберіть його ієрогліфи</translation>
         </message>
         <message>
             <source>Type Zhuyin (Bopomofo), then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>Введіть чжуїнь (бопомофо), потім виберіть ієрогліфи</translation>
         </message>
         <message>
             <source>Type in romaji for hiragana, with kanji to pick from</source>
-            <translation type="unfinished" />
+            <translation>Вводьте ромадзі для хірагани з вибором кандзі</translation>
         </message>
         <message>
             <source>Hangul on the standard two-set (Dubeolsik) layout</source>
-            <translation type="unfinished" />
+            <translation>Хангиль на стандартній двоярусній розкладці (Dubeolsik)</translation>
         </message>
         <message>
             <source>Type Bangla in English letters as it sounds: ami becomes আমি</source>
-            <translation type="unfinished" />
+            <translation>Вводьте бенгальську англійськими літерами так, як звучить: ami стає আমি</translation>
         </message>
         <message>
             <source>Type Hindi in English letters as it sounds: namaste becomes नमस्ते</source>
-            <translation type="unfinished" />
+            <translation>Вводьте гінді англійськими літерами так, як звучить: namaste стає नमस्ते</translation>
         </message>
         <message>
             <source>Type Marathi in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Вводьте маратхі англійськими літерами так, як звучить</translation>
         </message>
         <message>
             <source>Type Tamil in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Вводьте тамільську англійськими літерами так, як звучить</translation>
         </message>
         <message>
             <source>Type Telugu in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Вводьте телугу англійськими літерами так, як звучить</translation>
         </message>
     </context>
     <context>
@@ -9586,51 +9736,51 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Способи введення</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Китайська, японська, корейська, бенгальська, гінді, в'єтнамська та інші</translation>
         </message>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>Спосіб введення потребує завантаження</translation>
         </message>
         <message>
             <source>Keyboard light</source>
-            <translation type="unfinished" />
+            <translation>Підсвічування клавіатури</translation>
         </message>
         <message>
             <source>Turn the keyboard light off</source>
-            <translation type="unfinished" />
+            <translation>Вимикати підсвічування клавіатури</translation>
         </message>
         <message>
             <source>When you haven't typed or moved the pointer for a while. It comes back on at the next key press.</source>
-            <translation type="unfinished" />
+            <translation>Коли ви деякий час не друкували й не рухали вказівник. Знову вмикається з наступним натисканням клавіші.</translation>
         </message>
         <message>
             <source>After 5 seconds</source>
-            <translation type="unfinished" />
+            <translation>Через 5 секунд</translation>
         </message>
         <message>
             <source>After 10 seconds</source>
-            <translation type="unfinished" />
+            <translation>Через 10 секунд</translation>
         </message>
         <message>
             <source>After 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>Через 30 секунд</translation>
         </message>
         <message>
             <source>After 1 minute</source>
-            <translation type="unfinished">Через 1 хвилину</translation>
+            <translation>Через 1 хвилину</translation>
         </message>
         <message>
             <source>After 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>Через 5 хвилин</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">Ніколи</translation>
+            <translation>Ніколи</translation>
         </message>
     </context>
     <context>
@@ -9855,6 +10005,274 @@
         <message>
             <source>Stay on this page</source>
             <translation>Залишитися на цій сторінці</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorConflictsDialog</name>
+        <message>
+            <source>Changed on both devices</source>
+            <translation>Змінено на обох пристроях</translation>
+        </message>
+        <message>
+            <source>These files were changed on two devices before they could catch up with each other, so both copies were kept. Open them to compare, then keep one or both.</source>
+            <translation>Ці файли змінено на двох пристроях, перш ніж вони встигли синхронізуватися, тому збережено обидві копії. Відкрийте їх для порівняння, потім залиште одну або обидві.</translation>
+        </message>
+        <message>
+            <source>The copy that kept the name</source>
+            <translation>Копія, що зберегла назву</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Відкрити</translation>
+        </message>
+        <message>
+            <source>Keep this one</source>
+            <translation>Залишити цю</translation>
+        </message>
+        <message>
+            <source>The changes made on %1</source>
+            <translation>Зміни, зроблені на %1</translation>
+        </message>
+        <message>
+            <source>Keep both</source>
+            <translation>Залишити обидві</translation>
+        </message>
+        <message>
+            <source>Both files stay, each under its own name</source>
+            <translation>Залишаються обидва файли, кожен під своєю назвою</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Закрити</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorFolderDialog</name>
+        <message>
+            <source>Change how %1 is mirrored</source>
+            <translation>Змінити дзеркалювання %1</translation>
+        </message>
+        <message>
+            <source>Mirror a folder</source>
+            <translation>Дзеркалювати папку</translation>
+        </message>
+        <message>
+            <source>Mirroring keeps folders the same on each device. It is not a backup.</source>
+            <translation>Дзеркалювання підтримує однаковий вміст папок на кожному пристрої. Це не резервна копія.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Папка</translation>
+        </message>
+        <message>
+            <source>No folder chosen yet</source>
+            <translation>Папку ще не вибрано</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Змінити</translation>
+        </message>
+        <message>
+            <source>Choose</source>
+            <translation>Вибрати</translation>
+        </message>
+        <message>
+            <source>On this network</source>
+            <translation>У цій мережі</translation>
+        </message>
+        <message>
+            <source>Not on this network right now. It catches up when it is</source>
+            <translation>Зараз не в цій мережі. Синхронізується, коли буде</translation>
+        </message>
+        <message>
+            <source>Changes go</source>
+            <translation>Напрямок змін</translation>
+        </message>
+        <message>
+            <source>Both ways</source>
+            <translation>В обидва боки</translation>
+        </message>
+        <message>
+            <source>From this PC only</source>
+            <translation>Лише з цього ПК</translation>
+        </message>
+        <message>
+            <source>To this PC only</source>
+            <translation>Лише на цей ПК</translation>
+        </message>
+        <message>
+            <source>Only on networks I trust</source>
+            <translation>Лише в мережах, яким я довіряю</translation>
+        </message>
+        <message>
+            <source>Waits until this PC is on a network marked Home</source>
+            <translation>Чекає, доки цей ПК буде в мережі, позначеній як «Домашня»</translation>
+        </message>
+        <message>
+            <source>Choose a folder to mirror</source>
+            <translation>Виберіть папку для дзеркалювання</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Зберегти</translation>
+        </message>
+        <message>
+            <source>Mirror</source>
+            <translation>Дзеркалювати</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Скасувати</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFolders</name>
+        <message>
+            <source>Choose a folder in your home folder.</source>
+            <translation>Виберіть папку у своїй домашній папці.</translation>
+        </message>
+        <message>
+            <source>Hidden folders and system folders can't be mirrored.</source>
+            <translation>Приховані та системні папки не можна дзеркалювати.</translation>
+        </message>
+        <message>
+            <source>This folder, or one inside it, is already mirrored.</source>
+            <translation>Ця папка або папка всередині неї вже дзеркалюється.</translation>
+        </message>
+        <message>
+            <source>Mirrored folders isn't installed on this PC.</source>
+            <translation>Дзеркальні папки не встановлено на цьому ПК.</translation>
+        </message>
+        <message>
+            <source>That device isn't linked any more.</source>
+            <translation>Цей пристрій більше не пов'язано.</translation>
+        </message>
+        <message>
+            <source>The linked devices service didn't answer. Try again.</source>
+            <translation>Служба пов'язаних пристроїв не відповіла. Спробуйте ще раз.</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFoldersPage</name>
+        <message>
+            <source>Not mirrored with any device</source>
+            <translation>Не дзеркалюється з жодним пристроєм</translation>
+        </message>
+        <message>
+            <source>With %1</source>
+            <translation>З %1</translation>
+        </message>
+        <message>
+            <source>With %1 and %2</source>
+            <translation>З %1 і %2</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>Актуально</translation>
+        </message>
+        <message>
+            <source>Sending %1 of %2 files</source>
+            <translation>Надсилання %1 з %2 файлів</translation>
+        </message>
+        <message>
+            <source>Getting %1 of %2 files</source>
+            <translation>Отримання %1 з %2 файлів</translation>
+        </message>
+        <message>
+            <source>Waiting for %1 and %2. They aren't on this network</source>
+            <translation>Очікування %1 і %2. Їх немає в цій мережі</translation>
+        </message>
+        <message>
+            <source>Waiting for %1. It isn't on this network</source>
+            <translation>Очікування %1. Його немає в цій мережі</translation>
+        </message>
+        <message>
+            <source>Waiting for a network marked Home</source>
+            <translation>Очікування мережі, позначеної як «Домашня»</translation>
+        </message>
+        <message>
+            <source>1 file was changed on both devices. Both copies were kept</source>
+            <translation>1 файл змінено на обох пристроях. Збережено обидві копії</translation>
+        </message>
+        <message>
+            <source>%1 files were changed on both devices. Both copies were kept</source>
+            <translation>Файлів, змінених на обох пристроях: %1. Збережено обидві копії</translation>
+        </message>
+        <message>
+            <source>Checking files</source>
+            <translation>Перевірка файлів</translation>
+        </message>
+        <message>
+            <source>This folder can't be mirrored right now</source>
+            <translation>Цю папку зараз не можна дзеркалювати</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>Підготовка</translation>
+        </message>
+        <message>
+            <source>Show in Files</source>
+            <translation>Показати у «Файлах»</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Змінити</translation>
+        </message>
+        <message>
+            <source>Stop mirroring</source>
+            <translation>Припинити дзеркалювання</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>Не вдалося</translation>
+        </message>
+        <message>
+            <source>A mirrored folder stays the same on each device you choose. Changes go straight between them over your own network, with nothing stored anywhere else.</source>
+            <translation>Дзеркальна папка залишається однаковою на кожному вибраному вами пристрої. Зміни передаються безпосередньо між ними через вашу власну мережу, і ніде більше нічого не зберігається.</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with %1</source>
+            <translation>Папки, дзеркальовані з %1</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with this device</source>
+            <translation>Папки, дзеркальовані з цим пристроєм</translation>
+        </message>
+        <message>
+            <source>Show all</source>
+            <translation>Показати все</translation>
+        </message>
+        <message>
+            <source>Link another PC first</source>
+            <translation>Спершу пов'яжіть інший ПК</translation>
+        </message>
+        <message>
+            <source>Mirrored folders works between PCs running Wild OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
+            <translation>Дзеркальні папки працюють між ПК з Wild OS, пов'язаними в розділі «Пов'язані пристрої». Пов'язаний ПК з'являється тут, коли він у тій самій мережі.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>Переглянути</translation>
+        </message>
+        <message>
+            <source>Options for %1</source>
+            <translation>Параметри для %1</translation>
+        </message>
+        <message>
+            <source>Add a mirrored folder</source>
+            <translation>Додати дзеркальну папку</translation>
+        </message>
+        <message>
+            <source>Stop mirroring %1?</source>
+            <translation>Припинити дзеркалювання %1?</translation>
+        </message>
+        <message>
+            <source>The files stay where they are on every device. Changes stop going between them.</source>
+            <translation>Файли залишаться на своїх місцях на кожному пристрої. Зміни більше не передаватимуться між ними.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Скасувати</translation>
         </message>
     </context>
     <context>
@@ -10095,7 +10513,7 @@
         <name>NavPane</name>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>Відкрити навігацію</translation>
         </message>
     </context>
     <context>
@@ -11048,19 +11466,19 @@
         </message>
         <message>
             <source>Turn on do not disturb automatically when playing a game</source>
-            <translation type="unfinished" />
+            <translation>Автоматично вмикати режим «Не турбувати» під час гри</translation>
         </message>
         <message>
             <source>Notifications wait in the list until the game closes</source>
-            <translation type="unfinished" />
+            <translation>Сповіщення чекають у списку, доки гру не закрито</translation>
         </message>
         <message>
             <source>Turn on do not disturb automatically when using an app full screen</source>
-            <translation type="unfinished" />
+            <translation>Автоматично вмикати режим «Не турбувати», коли програма працює на весь екран</translation>
         </message>
         <message>
             <source>Videos, slideshows and anything else filling the screen</source>
-            <translation type="unfinished" />
+            <translation>Відео, слайд-шоу та будь-що інше, що заповнює екран</translation>
         </message>
     </context>
     <context>
@@ -11918,24 +12336,16 @@
             <translation>Steam та ігри</translation>
         </message>
         <message>
-            <source>Phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone for notifications, texts, calls and files</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Widgets</source>
-            <translation type="unfinished" />
+            <translation>Віджети</translation>
         </message>
         <message>
             <source>Clock, weather and live readings along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>Годинник, погода й поточні показники вздовж країв екрана</translation>
         </message>
         <message>
             <source>Steam, Windows games, GameMode and the performance overlay</source>
-            <translation type="unfinished" />
+            <translation>Steam, ігри для Windows, GameMode і накладка продуктивності</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -11955,23 +12365,23 @@
         </message>
         <message>
             <source>What happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>Що відбувається, коли ви підключаєте диск, карту пам'яті чи телефон</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>Заставка</translation>
         </message>
         <message>
             <source>Wallpapers, Aurora, Matrix and more after a while without use</source>
-            <translation type="unfinished" />
+            <translation>Шпалери, Полярне сяйво, Матриця та інше після деякого часу бездіяльності</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Способи введення</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Китайська, японська, корейська, бенгальська, гінді, в'єтнамська та інші</translation>
         </message>
         <message>
             <source>Voice</source>
@@ -11981,40 +12391,48 @@
             <source>The voice that reads aloud, and how fast</source>
             <translation>Голос, який читає вголос, і як швидко</translation>
         </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>Резервне копіювання й Перемотування</translation>
+        </message>
+        <message>
+            <source>Earlier versions of your files, on this PC and your backup drive</source>
+            <translation>Попередні версії ваших файлів на цьому ПК і на диску резервного копіювання</translation>
+        </message>
+        <message>
+            <source>Linked devices</source>
+            <translation>Пов'язані пристрої</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC for notifications, the clipboard and files</source>
+            <translation>Пов'яжіть телефон або інший ПК для сповіщень, буфера обміну й файлів</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>Дзеркальні папки</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on your linked devices</source>
+            <translation>Папки, які залишаються однаковими на ваших пов'язаних пристроях</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
         <message>
-            <source>Pair with %1?</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Not paired</source>
-            <translation>Не з'єднано в пару</translation>
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Waiting for your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Code %1</source>
-            <translation type="unfinished" />
+            <translation>Код %1</translation>
         </message>
         <message>
             <source>Check the same code is showing on your phone</source>
-            <translation type="unfinished" />
+            <translation>Переконайтеся, що на телефоні показано той самий код</translation>
         </message>
         <message>
             <source>Now choose Pair on your phone too</source>
-            <translation type="unfinished" />
+            <translation>Тепер виберіть «З'єднати» і на телефоні</translation>
         </message>
         <message>
             <source>Pairing stays between these two devices. Nothing goes through the internet, and you can unpair from either side.</source>
-            <translation type="unfinished" />
+            <translation>З'єднання залишається між цими двома пристроями. Ніщо не йде через інтернет, і роз'єднати можна з будь-якого боку.</translation>
         </message>
         <message>
             <source>Close</source>
@@ -12030,7 +12448,7 @@
         </message>
         <message>
             <source>Codes match, pair</source>
-            <translation type="unfinished" />
+            <translation>Коди збігаються, з'єднати</translation>
         </message>
         <message>
             <source>Connected</source>
@@ -12038,7 +12456,43 @@
         </message>
         <message>
             <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation type="unfinished" />
+            <translation>На телефоні відкрийте «Параметри &gt; Комп'ютер» і виберіть «З'єднати». Тримайте Bluetooth увімкненим і обидва пристрої в одній мережі Wi-Fi або з'єднайте їх кабелем.</translation>
+        </message>
+        <message>
+            <source>Link with %1?</source>
+            <translation>Пов'язати з %1?</translation>
+        </message>
+        <message>
+            <source>Not linked</source>
+            <translation>Не пов'язано</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>Пов'язати пристрій</translation>
+        </message>
+        <message>
+            <source>Waiting for your phone or another PC</source>
+            <translation>Очікування телефона або іншого ПК</translation>
+        </message>
+        <message>
+            <source>Check the same code is showing on the other PC</source>
+            <translation>Переконайтеся, що на іншому ПК показано той самий код</translation>
+        </message>
+        <message>
+            <source>Now choose Codes match on the other PC too</source>
+            <translation>Тепер виберіть «Коди збігаються» і на іншому ПК</translation>
+        </message>
+        <message>
+            <source>PCs nearby</source>
+            <translation>ПК поблизу</translation>
+        </message>
+        <message>
+            <source>On another Wild OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
+            <translation>На іншому ПК з Wild OS у цій мережі відкрийте «Параметри &gt; Пов'язані пристрої» і виберіть «Пов'язати пристрій». Він з'явиться тут. Обидва ПК потребують мережі, позначеної як «Домашня».</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>Пов'язати</translation>
         </message>
     </context>
     <context>
@@ -12280,70 +12734,70 @@
         <name>PhoneLink</name>
         <message>
             <source>Pairing was turned down on one of the screens.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not prove who it is, so it was not paired. Try again.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>No phone answered in two minutes. Try again when your phone is ready.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The connection to the phone dropped before pairing finished. Try again.</source>
-            <translation type="unfinished" />
+            <translation>З'єднання відхилено на одному з екранів.</translation>
         </message>
         <message>
             <source>Pairing could not start: %1</source>
-            <translation type="unfinished" />
+            <translation>Не вдалося почати з'єднання: %1</translation>
         </message>
         <message>
             <source>The answer did not reach the phone link.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not be unpaired. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Відповідь не дійшла до зв'язку з телефоном.</translation>
         </message>
         <message>
             <source>That setting could not be changed. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Не вдалося змінити цей параметр. Спробуйте ще раз.</translation>
         </message>
         <message>
             <source>Your phone is not connected, so it could not ring.</source>
-            <translation type="unfinished" />
+            <translation>Телефон не під'єднано, тому він не зміг задзвонити.</translation>
         </message>
         <message>
             <source>The files did not go. Check your phone is in reach with Files and photos on.</source>
-            <translation type="unfinished" />
+            <translation>Файли не надіслано. Переконайтеся, що телефон поруч і ввімкнено «Файли й фото».</translation>
         </message>
         <message>
             <source>Some files did not go. Check your phone is in reach and send those again.</source>
-            <translation type="unfinished" />
+            <translation>Деякі файли не надіслано. Переконайтеся, що телефон поруч, і надішліть їх ще раз.</translation>
+        </message>
+        <message>
+            <source>The other device could not prove who it is, so it was not linked. Try again.</source>
+            <translation>Інший пристрій не зміг підтвердити, хто він, тому його не пов'язано. Спробуйте ще раз.</translation>
+        </message>
+        <message>
+            <source>Nothing answered in two minutes. Try again when the other device is ready.</source>
+            <translation>Ніхто не відповів протягом двох хвилин. Спробуйте ще раз, коли інший пристрій буде готовий.</translation>
+        </message>
+        <message>
+            <source>The connection dropped before pairing finished. Try again.</source>
+            <translation>З'єднання обірвалося до завершення створення пари. Спробуйте ще раз.</translation>
+        </message>
+        <message>
+            <source>That PC could not be reached. Check Link a device is still open on it.</source>
+            <translation>Не вдалося зв'язатися з тим ПК. Переконайтеся, що на ньому досі відкрито «Пов'язати пристрій».</translation>
+        </message>
+        <message>
+            <source>The device could not be unlinked. Try again.</source>
+            <translation>Не вдалося від'єднати пристрій. Спробуйте ще раз.</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the PC is connected with Send files on.</source>
+            <translation>Файли не надіслано. Переконайтеся, що ПК під'єднано і ввімкнено «Надсилання файлів».</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Check the PC is connected and send those again.</source>
+            <translation>Деякі файли не надіслано. Переконайтеся, що ПК під'єднано, і надішліть їх ще раз.</translation>
         </message>
     </context>
     <context>
         <name>PhonePage</name>
         <message>
             <source>That did not work</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. It works with Wild OS Mobile, straight between the two, with no account.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
+            <translation>Не вдалося</translation>
         </message>
         <message>
             <source>Connected nearby</source>
-            <translation type="unfinished" />
+            <translation>Під'єднано поблизу</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -12355,23 +12809,23 @@
         </message>
         <message>
             <source>Wild OS Mobile</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Mobile</translation>
         </message>
         <message>
             <source>Ring phone</source>
-            <translation type="unfinished" />
+            <translation>Продзвонити телефон</translation>
         </message>
         <message>
             <source>Send files</source>
-            <translation type="unfinished" />
+            <translation>Надіслати файли</translation>
         </message>
         <message>
             <source>Unpair</source>
-            <translation type="unfinished" />
+            <translation>Роз'єднати</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Щоденне</translation>
         </message>
         <message>
             <source>Notifications</source>
@@ -12379,39 +12833,39 @@
         </message>
         <message>
             <source>Phone notifications show here, and you can reply from them</source>
-            <translation type="unfinished" />
+            <translation>Сповіщення телефона з'являються тут, і на них можна відповідати</translation>
         </message>
         <message>
             <source>Calls and texts</source>
-            <translation type="unfinished" />
+            <translation>Дзвінки й повідомлення</translation>
         </message>
         <message>
             <source>Answer calls with this computer's speakers and mic, and send texts</source>
-            <translation type="unfinished" />
+            <translation>Відповідайте на дзвінки через динаміки й мікрофон цього комп'ютера та надсилайте повідомлення</translation>
         </message>
         <message>
             <source>Shared clipboard</source>
-            <translation type="unfinished" />
+            <translation>Спільний буфер обміну</translation>
         </message>
         <message>
             <source>Copy on one, paste on the other. Passwords and codes stay put unless you tap</source>
-            <translation type="unfinished" />
+            <translation>Копіюйте на одному, вставляйте на іншому. Паролі й коди залишаються на місці, якщо ви не торкнетеся</translation>
         </message>
         <message>
             <source>Files and photos</source>
-            <translation type="unfinished" />
+            <translation>Файли й фото</translation>
         </message>
         <message>
             <source>New photos and downloads from your phone appear in Files</source>
-            <translation type="unfinished" />
+            <translation>Нові фото й завантаження з телефона з'являються у «Файлах»</translation>
         </message>
         <message>
             <source>Instant hotspot</source>
-            <translation type="unfinished" />
+            <translation>Миттєва точка доступу</translation>
         </message>
         <message>
             <source>Your phone shows in the network list. No password needed</source>
-            <translation type="unfinished" />
+            <translation>Ваш телефон показано в списку мереж. Пароль не потрібен</translation>
         </message>
         <message>
             <source>On</source>
@@ -12427,31 +12881,111 @@
         </message>
         <message>
             <source>Approve with your phone</source>
-            <translation type="unfinished" />
+            <translation>Підтвердження з телефона</translation>
         </message>
         <message>
             <source>Admin prompts and sudo can ask for your fingerprint on the phone. Your password always works too.</source>
-            <translation type="unfinished" />
+            <translation>Запити адміністратора й sudo можуть просити ваш відбиток пальця на телефоні. Ваш пароль теж завжди працює.</translation>
         </message>
         <message>
             <source>Send to %1</source>
-            <translation type="unfinished" />
+            <translation>Надіслати на %1</translation>
         </message>
         <message>
             <source>Unpair %1?</source>
-            <translation type="unfinished" />
+            <translation>Роз'єднати %1?</translation>
         </message>
         <message>
             <source>This computer and the phone forget each other, on both sides. You can pair them again at any time.</source>
-            <translation type="unfinished" />
+            <translation>Цей комп'ютер і телефон забудуть одне одного з обох боків. Ви можете знову з'єднати їх будь-коли.</translation>
         </message>
         <message>
             <source>Cancel</source>
             <translation>Скасувати</translation>
         </message>
         <message>
-            <source>Phone link is experimental. For now it only works with phones running Wild OS Mobile.</source>
-            <translation type="unfinished" />
+            <source>today</source>
+            <translation>сьогодні</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>вчора</translation>
+        </message>
+        <message>
+            <source>Connected nearby, battery %1%</source>
+            <translation>Під'єднано поблизу, заряд %1%</translation>
+        </message>
+        <message>
+            <source>Connected on this network</source>
+            <translation>Під'єднано в цій мережі</translation>
+        </message>
+        <message>
+            <source>Not connected, last seen %1</source>
+            <translation>Не під'єднано, востаннє %1</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC</source>
+            <translation>Пов'яжіть телефон або інший ПК</translation>
+        </message>
+        <message>
+            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Wild OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
+            <translation>Переглядайте тут сповіщення, повідомлення й дзвінки телефона, діліться буфером обміну й файлами та використовуйте його як точку доступу. Пов'яжіть інший ПК з Wild OS, щоб копіювати на одному й вставляти на іншому та надсилати файли між ними. Усе працює безпосередньо між двома пристроями, без облікового запису.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
+            <translation>Пов'язані пристрої експериментальні. Телефонам потрібна Wild OS Mobile, а ПК мають бути в мережі, позначеній як «Домашня».</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>Пов'язати пристрій</translation>
+        </message>
+        <message>
+            <source>Your devices</source>
+            <translation>Ваші пристрої</translation>
+        </message>
+        <message>
+            <source>Shown below</source>
+            <translation>Показано нижче</translation>
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation>Wild OS</translation>
+        </message>
+        <message>
+            <source>Unlink</source>
+            <translation>Від'єднати</translation>
+        </message>
+        <message>
+            <source>Between this PC and %1</source>
+            <translation>Між цим ПК і %1</translation>
+        </message>
+        <message>
+            <source>Copy on one, paste on the other. Passwords and codes stay on the PC they were copied on</source>
+            <translation>Копіюйте на одному, вставляйте на іншому. Паролі й коди залишаються на ПК, де їх скопійовано</translation>
+        </message>
+        <message>
+            <source>No prompt between your own devices</source>
+            <translation>Без запитів між вашими власними пристроями</translation>
+        </message>
+        <message>
+            <source>Show this PC's notifications on %1</source>
+            <translation>Показувати сповіщення цього ПК на %1</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>Дзеркальні папки</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on both PCs</source>
+            <translation>Папки, які залишаються однаковими на обох ПК</translation>
+        </message>
+        <message>
+            <source>Unlink %1?</source>
+            <translation>Від'єднати %1?</translation>
+        </message>
+        <message>
+            <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
+            <translation>Обидва ПК забудуть одне одного з обох боків. Ви можете знову пов'язати їх будь-коли.</translation>
         </message>
     </context>
     <context>
@@ -12815,39 +13349,39 @@
         </message>
         <message>
             <source>Compresses memory that hasn't been used for a while. Apps can take a moment longer to open after the PC has been idle.</source>
-            <translation type="unfinished" />
+            <translation>Стискає пам'ять, яка деякий час не використовувалася. Після простою ПК програми можуть відкриватися трохи довше.</translation>
         </message>
         <message>
             <source>Memory is left as it is, so apps open as fast as they can.</source>
-            <translation type="unfinished" />
+            <translation>Пам'ять залишається як є, тому програми відкриваються якнайшвидше.</translation>
         </message>
         <message>
             <source>Speed first</source>
-            <translation type="unfinished" />
+            <translation>Спершу швидкість</translation>
         </message>
         <message>
             <source>Save memory</source>
-            <translation type="unfinished" />
+            <translation>Економити пам'ять</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">Завжди</translation>
+            <translation>Завжди</translation>
         </message>
         <message>
             <source>Turn battery saver on automatically at</source>
-            <translation type="unfinished" />
+            <translation>Автоматично вмикати економію заряду на рівні</translation>
         </message>
         <message>
             <source>Best battery life whenever this PC runs on battery, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>Найдовша робота щоразу, коли цей ПК працює від акумулятора, доки ви не підключите живлення.</translation>
         </message>
         <message>
             <source>Battery saver stays off unless you choose Best battery life</source>
-            <translation type="unfinished" />
+            <translation>Економія заряду залишається вимкненою, якщо ви не виберете «Найдовша робота від акумулятора»</translation>
         </message>
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>Нижче цього заряду режим живлення перемикається на «Найдовша робота від акумулятора», доки ви не підключите живлення.</translation>
         </message>
     </context>
     <context>
@@ -13925,19 +14459,19 @@
         <name>ProtectApplyingPage</name>
         <message>
             <source>Finishing up</source>
-            <translation type="unfinished" />
+            <translation>Завершення</translation>
         </message>
         <message>
             <source>Putting it all in place</source>
-            <translation type="unfinished" />
+            <translation>Застосування всього</translation>
         </message>
         <message>
             <source>You can keep working while this runs. Nothing is lost if the power goes off part way: each change only takes effect once it's been checked.</source>
-            <translation type="unfinished" />
+            <translation>Можна працювати далі, поки це триває. Якщо живлення зникне посередині, нічого не втратиться: кожна зміна діє лише після перевірки.</translation>
         </message>
         <message>
             <source>Sleep cold and test</source>
-            <translation type="unfinished" />
+            <translation>Холодний сон і перевірка</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -13945,47 +14479,47 @@
         </message>
         <message>
             <source>Secure Boot on</source>
-            <translation type="unfinished" />
+            <translation>Безпечне завантаження ввімкнено</translation>
         </message>
         <message>
             <source>YubiKey linked to the disk</source>
-            <translation type="unfinished" />
+            <translation>YubiKey прив'язано до диска</translation>
         </message>
         <message>
             <source>Backup YubiKey linked</source>
-            <translation type="unfinished" />
+            <translation>Резервний YubiKey прив'язано</translation>
         </message>
         <message>
             <source>TPM plus PIN sealed to Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>TPM з PIN-кодом прив'язано до безпечного завантаження</translation>
         </message>
         <message>
             <source>New recovery key made and checked</source>
-            <translation type="unfinished" />
+            <translation>Новий ключ відновлення створено й перевірено</translation>
         </message>
         <message>
             <source>Recovery key checked</source>
-            <translation type="unfinished" />
+            <translation>Ключ відновлення перевірено</translation>
         </message>
         <message>
             <source>Lockdown and lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Повне блокування і його пароль</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Повне блокування</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>Сон стає холодним через %1</translation>
         </message>
         <message>
             <source>Skipped</source>
-            <translation type="unfinished" />
+            <translation>Пропущено</translation>
         </message>
         <message>
             <source>Setting up</source>
-            <translation type="unfinished" />
+            <translation>Налаштування</translation>
         </message>
         <message>
             <source>Waiting</source>
@@ -13993,15 +14527,15 @@
         </message>
         <message>
             <source>Didn't work</source>
-            <translation type="unfinished" />
+            <translation>Не вдалося</translation>
         </message>
         <message>
             <source>Testing cold sleep</source>
-            <translation type="unfinished" />
+            <translation>Перевірка холодного сну</translation>
         </message>
         <message>
             <source>Test next</source>
-            <translation type="unfinished" />
+            <translation>Перевірити далі</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14009,18 +14543,18 @@
         </message>
         <message>
             <source>The PC will go cold once to check everything works: it wipes the key from memory and sleeps. Wake it, and it asks for %1. That's exactly what waking after the cut-off looks like from now on.</source>
-            <translation type="unfinished" />
+            <translation>ПК один раз перейде в холодний сон, щоб перевірити, що все працює: він зітре ключ із пам'яті й засне. Розбудіть його, і він запитає %1. Саме так відтепер виглядатиме пробудження після граничного часу.</translation>
         </message>
     </context>
     <context>
         <name>ProtectCheckPage</name>
         <message>
             <source>Here is where this PC stands</source>
-            <translation type="unfinished" />
+            <translation>Ось стан цього ПК</translation>
         </message>
         <message>
             <source>We looked at the hardware and settings that decide how well your files are protected. Green is already done. Blue is something this set-up will take care of.</source>
-            <translation type="unfinished" />
+            <translation>Ми перевірили обладнання та параметри, від яких залежить, наскільки добре захищено ваші файли. Зелене вже виконано. Синє це те, про що подбає це налаштування.</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14032,11 +14566,11 @@
         </message>
         <message>
             <source>On. %1 with a slow, memory-hard password key</source>
-            <translation type="unfinished" />
+            <translation>Увімкнено. %1 з повільним ключем пароля, що вимагає багато пам'яті</translation>
         </message>
         <message>
             <source>On. %1</source>
-            <translation type="unfinished" />
+            <translation>Увімкнено. %1</translation>
         </message>
         <message>
             <source>Off</source>
@@ -14044,19 +14578,19 @@
         </message>
         <message>
             <source>Off. Anyone who takes this PC can read what's on it</source>
-            <translation type="unfinished" />
+            <translation>Вимкнено. Будь-хто, хто забере цей ПК, зможе прочитати, що на ньому</translation>
         </message>
         <message>
             <source>Security chip (TPM 2.0)</source>
-            <translation type="unfinished" />
+            <translation>Мікросхема безпеки (TPM 2.0)</translation>
         </message>
         <message>
             <source>Found, made by %1, ready to use</source>
-            <translation type="unfinished" />
+            <translation>Знайдено, виробник %1, готова до використання</translation>
         </message>
         <message>
             <source>Found, ready to use</source>
-            <translation type="unfinished" />
+            <translation>Знайдено, готова до використання</translation>
         </message>
         <message>
             <source>Not ready</source>
@@ -14064,15 +14598,15 @@
         </message>
         <message>
             <source>Found, but it isn't ready to use. It may be switched off in the firmware</source>
-            <translation type="unfinished" />
+            <translation>Знайдено, але вона не готова до використання. Можливо, її вимкнено в мікропрограмі</translation>
         </message>
         <message>
             <source>Not found</source>
-            <translation type="unfinished" />
+            <translation>Не знайдено</translation>
         </message>
         <message>
             <source>Not found, so TPM plus PIN isn't offered</source>
-            <translation type="unfinished" />
+            <translation>Не знайдено, тому TPM з PIN-кодом не пропонується</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14084,11 +14618,11 @@
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Потрібно зробити</translation>
         </message>
         <message>
             <source>Switched off in this PC's firmware</source>
-            <translation type="unfinished" />
+            <translation>Вимкнено в мікропрограмі цього ПК</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14096,7 +14630,7 @@
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Цей ПК запустився старим способом (застарілий BIOS), у якому немає безпечного завантаження</translation>
         </message>
         <message>
             <source>Security key</source>
@@ -14104,19 +14638,19 @@
         </message>
         <message>
             <source>%1 plugged in</source>
-            <translation type="unfinished" />
+            <translation>Підключено %1</translation>
         </message>
         <message>
             <source>%1 keys plugged in</source>
-            <translation type="unfinished" />
+            <translation>Підключено ключів: %1</translation>
         </message>
         <message>
             <source>Plug in later</source>
-            <translation type="unfinished" />
+            <translation>Підключити пізніше</translation>
         </message>
         <message>
             <source>None plugged in. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>Жодного не підключено. Підійде YubiKey 5 або будь-який ключ FIDO2</translation>
         </message>
         <message>
             <source>Sleep</source>
@@ -14124,11 +14658,11 @@
         </message>
         <message>
             <source>Goes cold by hibernating to the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>Переходить у холодний сон через глибокий сон на зашифрований диск</translation>
         </message>
         <message>
             <source>Goes cold by wiping the key from memory</source>
-            <translation type="unfinished" />
+            <translation>Переходить у холодний сон, стираючи ключ із пам'яті</translation>
         </message>
         <message>
             <source>Fingerprint reader</source>
@@ -14136,7 +14670,7 @@
         </message>
         <message>
             <source>Found. Never used to open the disk</source>
-            <translation type="unfinished" />
+            <translation>Знайдено. Ніколи не використовувався для відкриття диска</translation>
         </message>
         <message>
             <source>Graphics</source>
@@ -14148,38 +14682,38 @@
         </message>
         <message>
             <source>NVIDIA's own driver needs Wild OS's key in the firmware before Secure Boot goes on</source>
-            <translation type="unfinished" />
+            <translation>Власному драйверу NVIDIA потрібен ключ Wild OS у мікропрограмі, перш ніж увімкнеться безпечне завантаження</translation>
         </message>
         <message>
             <source>NVIDIA, with its own driver running</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA з власним драйвером</translation>
         </message>
         <message>
             <source>NVIDIA, on the open driver</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA з відкритим драйвером</translation>
         </message>
         <message>
             <source>Start-up check</source>
-            <translation type="unfinished" />
+            <translation>Перевірка запуску</translation>
         </message>
         <message>
             <source>Heads up</source>
-            <translation type="unfinished" />
+            <translation>Зверніть увагу</translation>
         </message>
         <message>
             <source>Start-up has changed since the chip last checked it, so the next start may ask for your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Запуск змінився відтоді, як мікросхема востаннє його перевіряла, тому під час наступного запуску може знадобитися ключ відновлення</translation>
         </message>
         <message>
             <source>Checked in 1 second. Nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Перевірено за 1 секунду. Нічого не змінено.</translation>
         </message>
         <message numerus="yes">
             <source>Checked in %n seconds. Nothing was changed.</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Перевірено за %n секунду. Нічого не змінено.</numerusform>
+                <numerusform>Перевірено за %n секунди. Нічого не змінено.</numerusform>
+                <numerusform>Перевірено за %n секунд. Нічого не змінено.</numerusform>
             </translation>
         </message>
     </context>
@@ -14191,11 +14725,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>Слабкий</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>Задовільний</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -14203,31 +14737,31 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Дуже сильний</translation>
         </message>
         <message>
             <source>All done</source>
-            <translation type="unfinished" />
+            <translation>Готово</translation>
         </message>
         <message>
             <source>This PC now has peak protection</source>
-            <translation type="unfinished" />
+            <translation>Тепер цей ПК має найвищий захист</translation>
         </message>
         <message>
             <source>Your protection is set up</source>
-            <translation type="unfinished" />
+            <translation>Ваш захист налаштовано</translation>
         </message>
         <message>
             <source>This PC is now ready to travel</source>
-            <translation type="unfinished" />
+            <translation>Тепер цей ПК готовий до подорожей</translation>
         </message>
         <message>
             <source>This PC now has everyday protection</source>
-            <translation type="unfinished" />
+            <translation>Тепер цей ПК має щоденний захист</translation>
         </message>
         <message>
             <source>Here's what that means in practice, including the one thing no setting can promise.</source>
-            <translation type="unfinished" />
+            <translation>Ось що це означає на практиці, включно з тим єдиним, чого не може гарантувати жоден параметр.</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14235,19 +14769,19 @@
         </message>
         <message>
             <source>Print a summary</source>
-            <translation type="unfinished" />
+            <translation>Надрукувати підсумок</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey з PIN-кодом</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM з PIN-кодом</translation>
         </message>
         <message>
             <source>Takes it while switched off</source>
-            <translation type="unfinished" />
+            <translation>Забирає його вимкненим</translation>
         </message>
         <message>
             <source>Stopped</source>
@@ -14255,63 +14789,63 @@
         </message>
         <message>
             <source>Not stopped</source>
-            <translation type="unfinished" />
+            <translation>Не зупинено</translation>
         </message>
         <message>
             <source>The disk isn't encrypted</source>
-            <translation type="unfinished" />
+            <translation>Диск не зашифровано</translation>
         </message>
         <message>
             <source>%1, or %2</source>
-            <translation type="unfinished" />
+            <translation>%1 або %2</translation>
         </message>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>Ваш пароль диска</translation>
         </message>
         <message>
             <source>Takes it while asleep</source>
-            <translation type="unfinished" />
+            <translation>Забирає його в режимі сну</translation>
         </message>
         <message>
             <source>Stopped after %1</source>
-            <translation type="unfinished" />
+            <translation>Зупинено через %1</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>Сон стає холодним</translation>
         </message>
         <message>
             <source>The key stays in memory while it sleeps</source>
-            <translation type="unfinished" />
+            <translation>Ключ залишається в пам'яті під час сну</translation>
         </message>
         <message>
             <source>Takes it while it's on and locked</source>
-            <translation type="unfinished" />
+            <translation>Забирає його ввімкненим і заблокованим</translation>
         </message>
         <message>
             <source>Stopped by Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Зупинено повним блокуванням</translation>
         </message>
         <message>
             <source>Lock screen only</source>
-            <translation type="unfinished" />
+            <translation>Лише екран блокування</translation>
         </message>
         <message>
             <source>Lockdown, with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Повне блокування, Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>The key is in memory behind the lock screen</source>
-            <translation type="unfinished" />
+            <translation>Ключ у пам'яті за екраном блокування</translation>
         </message>
         <message>
             <source>Changes start-up files while you're away</source>
-            <translation type="unfinished" />
+            <translation>Змінює файли запуску, поки вас немає</translation>
         </message>
         <message>
             <source>Secure Boot and the security chip</source>
-            <translation type="unfinished" />
+            <translation>Безпечне завантаження й мікросхема безпеки</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14323,95 +14857,95 @@
         </message>
         <message>
             <source>Copies the disk to guess the password</source>
-            <translation type="unfinished" />
+            <translation>Копіює диск, щоб підібрати пароль</translation>
         </message>
         <message>
             <source>Slowed down</source>
-            <translation type="unfinished" />
+            <translation>Уповільнено</translation>
         </message>
         <message>
             <source>Your disk password still opens it. Each guess is slow, so a long password holds</source>
-            <translation type="unfinished" />
+            <translation>Ваш пароль диска досі відкриває його. Кожна спроба повільна, тому довгий пароль витримає</translation>
         </message>
         <message>
             <source>Forces you to use your fingerprint</source>
-            <translation type="unfinished" />
+            <translation>Змушує вас використати відбиток пальця</translation>
         </message>
         <message>
             <source>Stopped after Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Зупинено після повного блокування</translation>
         </message>
         <message>
             <source>Only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>Відкрити може лише ваша пам'ять</translation>
         </message>
         <message>
             <source>Forces you to give up a password</source>
-            <translation type="unfinished" />
+            <translation>Змушує вас видати пароль</translation>
         </message>
         <message>
             <source>No software can. In the UK a court can order it</source>
-            <translation type="unfinished" />
+            <translation>Жодна програма не може. У Великій Британії це може наказати суд</translation>
         </message>
         <message>
             <source>Reads the memory chips of a sleeping PC in a lab</source>
-            <translation type="unfinished" />
+            <translation>Читає мікросхеми пам'яті ПК у режимі сну в лабораторії</translation>
         </message>
         <message>
             <source>Very hard</source>
-            <translation type="unfinished" />
+            <translation>Дуже складно</translation>
         </message>
         <message>
             <source>What's open stays in memory while asleep. Switching off clears it</source>
-            <translation type="unfinished" />
+            <translation>Відкрите залишається в пам'яті під час сну. Вимкнення очищає її</translation>
         </message>
         <message>
             <source>Strength: %1</source>
-            <translation type="unfinished" />
+            <translation>Надійність: %1</translation>
         </message>
         <message>
             <source>If someone %1: %2. %3.</source>
-            <translation type="unfinished" />
+            <translation>Якщо хтось %1: %2. %3.</translation>
         </message>
         <message>
             <source>You can change any part of this in Settings &gt; Privacy and security &gt; Advanced protection.</source>
-            <translation type="unfinished" />
+            <translation>Будь-яку частину цього можна змінити в «Параметри &gt; Конфіденційність і захист &gt; Розширений захист».</translation>
         </message>
         <message>
             <source>If someone</source>
-            <translation type="unfinished" />
+            <translation>Якщо хтось</translation>
         </message>
         <message>
             <source>Result</source>
-            <translation type="unfinished" />
+            <translation>Результат</translation>
         </message>
         <message>
             <source>Because of</source>
-            <translation type="unfinished" />
+            <translation>Завдяки</translation>
         </message>
         <message>
             <source>Keep the key off the laptop</source>
-            <translation type="unfinished" />
+            <translation>Тримайте ключ окремо від ноутбука</translation>
         </message>
         <message>
             <source>On your keys, not in the bag the laptop lives in</source>
-            <translation type="unfinished" />
+            <translation>На в'язці ключів, а не в сумці з ноутбуком</translation>
         </message>
         <message>
             <source>Recovery key in two places</source>
-            <translation type="unfinished" />
+            <translation>Ключ відновлення у двох місцях</translation>
         </message>
         <message>
             <source>Paper, away from the PC</source>
-            <translation type="unfinished" />
+            <translation>На папері, подалі від ПК</translation>
         </message>
         <message>
             <source>Practise Lockdown once</source>
-            <translation type="unfinished" />
+            <translation>Спробуйте повне блокування один раз</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End, so it's second nature</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End, щоб це стало звичкою</translation>
         </message>
     </context>
     <context>
@@ -14422,31 +14956,31 @@
         </message>
         <message>
             <source>The foundation everything else builds on. Your disk was encrypted when Wild OS was installed.</source>
-            <translation type="unfinished" />
+            <translation>Основа, на якій будується все інше. Ваш диск зашифровано під час встановлення Wild OS.</translation>
         </message>
         <message>
             <source>The foundation everything else builds on. This PC's disk isn't encrypted.</source>
-            <translation type="unfinished" />
+            <translation>Основа, на якій будується все інше. Диск цього ПК не зашифровано.</translation>
         </message>
         <message>
             <source>Already on</source>
-            <translation type="unfinished" />
+            <translation>Уже ввімкнено</translation>
         </message>
         <message>
             <source>Not encrypted</source>
-            <translation type="unfinished" />
+            <translation>Не зашифровано</translation>
         </message>
         <message>
             <source>Nothing to do here</source>
-            <translation type="unfinished" />
+            <translation>Тут нічого робити не потрібно</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>Шифрування диска на місці поки недоступне</translation>
         </message>
         <message>
             <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Wild OS with encryption switched on protects it fully.</source>
-            <translation type="unfinished" />
+            <translation>Будь-хто, хто забере цей ПК, зможе прочитати, що на ньому. Наступні кроки все одно допомагають, поки він увімкнений, а повторне встановлення Wild OS з увімкненим шифруванням захистить його повністю.</translation>
         </message>
         <message>
             <source>Status</source>
@@ -14454,74 +14988,74 @@
         </message>
         <message>
             <source>On, for Wild OS and everything you save</source>
-            <translation type="unfinished" />
+            <translation>Увімкнено для Wild OS і всього, що ви зберігаєте</translation>
         </message>
         <message>
             <source>Cipher</source>
-            <translation type="unfinished" />
+            <translation>Шифр</translation>
         </message>
         <message>
             <source>Password to key</source>
-            <translation type="unfinished" />
+            <translation>Перетворення пароля на ключ</translation>
         </message>
         <message>
             <source>%1, slow and memory-hard</source>
-            <translation type="unfinished" />
+            <translation>%1, повільний і вимогливий до пам'яті</translation>
         </message>
         <message>
             <source>Swap and hibernate</source>
-            <translation type="unfinished" />
+            <translation>Файл підкачки й глибокий сон</translation>
         </message>
         <message>
             <source>Swap</source>
-            <translation type="unfinished" />
+            <translation>Підкачка</translation>
         </message>
         <message>
             <source>Inside the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>Усередині зашифрованого диска</translation>
         </message>
         <message>
             <source>In memory only, never written to disk</source>
-            <translation type="unfinished" />
+            <translation>Лише в пам'яті, ніколи не записується на диск</translation>
         </message>
         <message>
             <source>A thief who takes the PC while it's switched off and reads the disk in another computer</source>
-            <translation type="unfinished" />
+            <translation>Злодій, який забирає вимкнений ПК і читає диск на іншому комп'ютері</translation>
         </message>
         <message>
             <source>Someone pulling the drive out to copy your files</source>
-            <translation type="unfinished" />
+            <translation>Хтось виймає диск, щоб скопіювати ваші файли</translation>
         </message>
         <message>
             <source>Selling or recycling the PC without wiping it</source>
-            <translation type="unfinished" />
+            <translation>Продаж або утилізація ПК без очищення</translation>
         </message>
         <message>
             <source>Every file is scrambled with a key that only your unlock method can open. Without it, the disk is random noise. There is no known shortcut for AES-256, including with quantum computers.</source>
-            <translation type="unfinished" />
+            <translation>Кожен файл шифрується ключем, який може відкрити лише ваш спосіб розблокування. Без нього диск це випадковий шум. Відомого обхідного шляху для AES-256 немає, навіть із квантовими комп'ютерами.</translation>
         </message>
         <message>
             <source>Encryption protects a PC that is cold. Asleep or locked, the key is still in memory, which is what Lockdown and cold sleep fix later.</source>
-            <translation type="unfinished" />
+            <translation>Шифрування захищає ПК у холодному стані. У режимі сну чи заблокованому стані ключ досі в пам'яті, і саме це пізніше виправляють повне блокування й холодний сон.</translation>
         </message>
     </context>
     <context>
         <name>ProtectHomePage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Просто домашній ПК</translation>
         </message>
         <message>
             <source>Just a home PC: are you sure?</source>
-            <translation type="unfinished" />
+            <translation>Просто домашній ПК: ви впевнені?</translation>
         </message>
         <message>
             <source>That's a fair choice for a desktop that never leaves the house. Here's exactly what changes, so it's a decision and not a surprise.</source>
-            <translation type="unfinished" />
+            <translation>Це розумний вибір для настільного ПК, який ніколи не залишає дім. Ось що саме зміниться, щоб це було рішенням, а не несподіванкою.</translation>
         </message>
         <message>
             <source>Keep encryption on</source>
-            <translation type="unfinished" />
+            <translation>Залишити шифрування ввімкненим</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14529,121 +15063,121 @@
         </message>
         <message>
             <source>Turn encryption off</source>
-            <translation type="unfinished" />
+            <translation>Вимкнути шифрування</translation>
         </message>
         <message>
             <source>You keep</source>
-            <translation type="unfinished" />
+            <translation>Ви зберігаєте</translation>
         </message>
         <message>
             <source>Lock screen, password and fingerprint sign-in</source>
-            <translation type="unfinished" />
+            <translation>Екран блокування, вхід за паролем і відбитком пальця</translation>
         </message>
         <message>
             <source>Panic key, firewall and everything else in Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Клавішу тривоги, брандмауер і все інше у Wild OS</translation>
         </message>
         <message>
             <source>Starts straight to the desktop, no disk password</source>
-            <translation type="unfinished" />
+            <translation>Запуск одразу до робочого стола, без пароля диска</translation>
         </message>
         <message>
             <source>You give up</source>
-            <translation type="unfinished" />
+            <translation>Ви втрачаєте</translation>
         </message>
         <message>
             <source>Anyone who takes the PC can read every file on it by plugging the drive into another computer</source>
-            <translation type="unfinished" />
+            <translation>Будь-хто, хто забере ПК, зможе прочитати кожен файл на ньому, підключивши диск до іншого комп'ютера</translation>
         </message>
         <message>
             <source>Saved passwords in your browser and app sign-ins can be lifted the same way</source>
-            <translation type="unfinished" />
+            <translation>Збережені паролі в браузері й дані входу в програми можна викрасти так само</translation>
         </message>
         <message>
             <source>Selling or recycling the PC means wiping it properly first</source>
-            <translation type="unfinished" />
+            <translation>Перед продажем чи утилізацією ПК його треба буде як слід очистити</translation>
         </message>
         <message>
             <source>I understand anyone with this PC in their hands could read my files</source>
-            <translation type="unfinished" />
+            <translation>Я розумію, що будь-хто, у чиїх руках цей ПК, зможе прочитати мої файли</translation>
         </message>
         <message>
             <source>This PC's disk isn't encrypted,</source>
-            <translation type="unfinished" />
+            <translation>Диск цього ПК не зашифровано,</translation>
         </message>
         <message>
             <source>so there's nothing to turn off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>тож вимикати нічого. Екран блокування, клавіша тривоги й брандмауер залишаються як є.</translation>
         </message>
         <message>
             <source>Turning encryption off isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>Вимкнення шифрування поки недоступне.</translation>
         </message>
         <message>
             <source>Until it is, the disk stays encrypted. Day to day that costs nothing but typing your password at start-up.</source>
-            <translation type="unfinished" />
+            <translation>Доти диск залишається зашифрованим. У повсякденному житті це коштує лише введення пароля під час запуску.</translation>
         </message>
         <message>
             <source>Turning encryption off has started.</source>
-            <translation type="unfinished" />
+            <translation>Вимкнення шифрування розпочато.</translation>
         </message>
         <message>
             <source>It runs in the background, and you can keep using the PC while it does.</source>
-            <translation type="unfinished" />
+            <translation>Воно працює у фоновому режимі, і ви можете далі користуватися ПК.</translation>
         </message>
         <message>
             <source>Turning encryption off takes a while</source>
-            <translation type="unfinished" />
+            <translation>Вимкнення шифрування займає певний час</translation>
         </message>
         <message>
             <source>and runs in the background. Turning it back on later means encrypting the disk in place, which this set-up can't do yet.</source>
-            <translation type="unfinished" />
+            <translation>і працює у фоновому режимі. Щоб потім знову його ввімкнути, доведеться шифрувати диск на місці, а це налаштування поки цього не вміє.</translation>
         </message>
     </context>
     <context>
         <name>ProtectInfoPanel</name>
         <message>
             <source>What this protects you from</source>
-            <translation type="unfinished" />
+            <translation>Від чого це вас захищає</translation>
         </message>
         <message>
             <source>How it works</source>
-            <translation type="unfinished" />
+            <translation>Як це працює</translation>
         </message>
     </context>
     <context>
         <name>ProtectLockdownPage</name>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Повне блокування</translation>
         </message>
         <message>
             <source>One move that makes the PC need your memory again, for the moments when there's no time to switch off.</source>
-            <translation type="unfinished" />
+            <translation>Одна дія, після якої ПК знову потребує вашої пам'яті, для моментів, коли немає часу вимкнути його.</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>Works on the desktop and the lock screen</source>
-            <translation type="unfinished" />
+            <translation>Працює на робочому столі й на екрані блокування</translation>
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Повне блокування клавішами Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>How it goes cold</source>
-            <translation type="unfinished" />
+            <translation>Як він переходить у холодний стан</translation>
         </message>
         <message>
             <source>Keep my apps open</source>
-            <translation type="unfinished" />
+            <translation>Не закривати мої програми</translation>
         </message>
         <message>
             <source>Sleeps with the key wiped. Back where you were once you unlock</source>
-            <translation type="unfinished" />
+            <translation>Засинає зі стертим ключем. Після розблокування ви там, де були</translation>
         </message>
         <message>
             <source>Hibernate</source>
@@ -14651,19 +15185,19 @@
         </message>
         <message>
             <source>Saves everything to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>Зберігає все на зашифрований диск і вимикається</translation>
         </message>
         <message>
             <source>Lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Пароль повного блокування</translation>
         </message>
         <message>
             <source>A long password that is the only way back after a lockdown. Your everyday PIN stays short.</source>
-            <translation type="unfinished" />
+            <translation>Довгий пароль, який є єдиним способом повернутися після повного блокування. Ваш щоденний PIN-код залишається коротким.</translation>
         </message>
         <message>
             <source>Set</source>
-            <translation type="unfinished" />
+            <translation>Установити</translation>
         </message>
         <message>
             <source>Change</source>
@@ -14671,15 +15205,15 @@
         </message>
         <message>
             <source>Set password</source>
-            <translation type="unfinished" />
+            <translation>Установити пароль</translation>
         </message>
         <message>
             <source>Lockdown password, at least 12 characters</source>
-            <translation type="unfinished" />
+            <translation>Пароль повного блокування, щонайменше 12 символів</translation>
         </message>
         <message>
             <source>Type it again</source>
-            <translation type="unfinished" />
+            <translation>Введіть його ще раз</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -14687,78 +15221,78 @@
         </message>
         <message>
             <source>When you trigger it</source>
-            <translation type="unfinished" />
+            <translation>Коли ви його запускаєте</translation>
         </message>
         <message>
             <source>Locks the screen and clears the clipboard</source>
-            <translation type="unfinished" />
+            <translation>Блокує екран і очищає буфер обміну</translation>
         </message>
         <message>
             <source>Cuts Wi-Fi, network and Bluetooth</source>
-            <translation type="unfinished" />
+            <translation>Вимикає Wi-Fi, мережу та Bluetooth</translation>
         </message>
         <message>
             <source>Turns off fingerprint and security keys</source>
-            <translation type="unfinished" />
+            <translation>Вимикає відбиток пальця й ключі безпеки</translation>
         </message>
         <message>
             <source>Saves your apps to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>Зберігає ваші програми на зашифрований диск і вимикається</translation>
         </message>
         <message>
             <source>Wipes the key from memory and sleeps</source>
-            <translation type="unfinished" />
+            <translation>Стирає ключ із пам'яті й засинає</translation>
         </message>
         <message>
             <source>Waking needs your lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Для пробудження потрібен пароль повного блокування</translation>
         </message>
         <message>
             <source>Waking needs %1</source>
-            <translation type="unfinished" />
+            <translation>Для пробудження потрібно %1</translation>
         </message>
         <message>
             <source>Someone grabbing the laptop while it's open in front of you</source>
-            <translation type="unfinished" />
+            <translation>Хтось вихоплює ноутбук, поки він відкритий перед вами</translation>
         </message>
         <message>
             <source>Being made to unlock with your finger: after Lockdown, only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>Вас змушують розблокувати пальцем: після повного блокування відкрити може лише ваша пам'ять</translation>
         </message>
         <message>
             <source>It takes the PC from warm, where the key is in memory, to cold in about two seconds.</source>
-            <translation type="unfinished" />
+            <translation>Воно переводить ПК з теплого стану, коли ключ у пам'яті, у холодний приблизно за дві секунди.</translation>
         </message>
     </context>
     <context>
         <name>ProtectNeedsPage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Просто домашній ПК</translation>
         </message>
         <message>
             <source>A desktop that stays in the house, with nothing on it you would worry about.</source>
-            <translation type="unfinished" />
+            <translation>Настільний ПК, який залишається вдома і на якому немає нічого, про що варто хвилюватися.</translation>
         </message>
         <message>
             <source>Nothing added at start-up</source>
-            <translation type="unfinished" />
+            <translation>Під час запуску нічого не додається</translation>
         </message>
         <message>
             <source>Lock screen and panic key</source>
-            <translation type="unfinished" />
+            <translation>Екран блокування й клавіша тривоги</translation>
         </message>
         <message>
             <source>Firewall and sign-in stay as they are</source>
-            <translation type="unfinished" />
+            <translation>Брандмауер і вхід залишаються як є</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Щоденний</translation>
         </message>
         <message>
             <source>Most people. Your files, photos and accounts stay private if the PC is stolen.</source>
-            <translation type="unfinished" />
+            <translation>Більшість людей. Ваші файли, фото й облікові записи залишаються приватними, якщо ПК вкрадуть.</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14766,109 +15300,109 @@
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Повне блокування клавішами Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>Goes cold after 3 hours asleep</source>
-            <translation type="unfinished" />
+            <translation>Холодний стан після 3 годин сну</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>У дорозі</translation>
         </message>
         <message>
             <source>Laptops that travel, work machines, anything with client or company data.</source>
-            <translation type="unfinished" />
+            <translation>Ноутбуки, які подорожують, робочі машини, будь-що з даними клієнтів чи компанії.</translation>
         </message>
         <message>
             <source>Everything in Everyday</source>
-            <translation type="unfinished" />
+            <translation>Усе з рівня «Щоденний»</translation>
         </message>
         <message>
             <source>Secure Boot and TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Безпечне завантаження й TPM з PIN-кодом</translation>
         </message>
         <message>
             <source>Goes cold after 1 hour asleep</source>
-            <translation type="unfinished" />
+            <translation>Холодний стан після 1 години сну</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>Найвищий захист</translation>
         </message>
         <message>
             <source>Journalists, people at real risk, or anyone who just wants the strongest set-up there is.</source>
-            <translation type="unfinished" />
+            <translation>Журналісти, люди в реальній небезпеці або будь-хто, хто просто хоче найсильніше налаштування.</translation>
         </message>
         <message>
             <source>Everything in On the move</source>
-            <translation type="unfinished" />
+            <translation>Усе з рівня «У дорозі»</translation>
         </message>
         <message>
             <source>YubiKey plus PIN to start</source>
-            <translation type="unfinished" />
+            <translation>YubiKey з PIN-кодом для запуску</translation>
         </message>
         <message>
             <source>Goes cold after 15 minutes asleep</source>
-            <translation type="unfinished" />
+            <translation>Холодний стан після 15 хвилин сну</translation>
         </message>
         <message>
             <source>What does this PC need protecting from?</source>
-            <translation type="unfinished" />
+            <translation>Від чого потрібно захищати цей ПК?</translation>
         </message>
         <message>
             <source>Encryption only matters when someone else has your PC in their hands. How likely that is, and who they might be, decides how far to go. You can change this any time.</source>
-            <translation type="unfinished" />
+            <translation>Шифрування має значення лише тоді, коли ваш ПК опиняється в чужих руках. Наскільки це ймовірно і хто це може бути, визначає, як далеко варто йти. Це можна змінити будь-коли.</translation>
         </message>
         <message>
             <source>Rather pick each setting yourself?</source>
-            <translation type="unfinished" />
+            <translation>Хочете вибрати кожен параметр самостійно?</translation>
         </message>
         <message>
             <source>Choose settings one by one</source>
-            <translation type="unfinished" />
+            <translation>Вибрати параметри по одному</translation>
         </message>
         <message>
             <source>%1 changes nothing on this PC unless you ask it to turn disk encryption off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>%1 нічого не змінює на цьому ПК, якщо ви не попросите вимкнути шифрування диска. Екран блокування, клавіша тривоги й брандмауер залишаються як є.</translation>
         </message>
         <message>
             <source>Working out what %1 needs on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Визначаємо, що потрібно для %1 на цьому ПК.</translation>
         </message>
         <message>
             <source>Everything is already in place.</source>
-            <translation type="unfinished" />
+            <translation>Усе вже налаштовано.</translation>
         </message>
         <message>
             <source>About %1 minutes, with no restart.</source>
-            <translation type="unfinished" />
+            <translation>Близько %1 хв, без перезавантаження.</translation>
         </message>
         <message>
             <source>About %1 minutes and one restart.</source>
-            <translation type="unfinished" />
+            <translation>Близько %1 хв і одне перезавантаження.</translation>
         </message>
         <message>
             <source>%1 sets up %2 things. We check this PC first and only ask you for the parts a computer can't do for you, like plugging in a key or choosing a PIN.</source>
-            <translation type="unfinished" />
+            <translation>%1 налаштовує стільки речей: %2. Спершу ми перевіряємо цей ПК і просимо вас лише про те, чого комп'ютер не може зробити за вас, як-от підключити ключ чи вибрати PIN-код.</translation>
         </message>
     </context>
     <context>
         <name>ProtectPC</name>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Пароль адміністратора не надано, тому нічого не змінено.</translation>
         </message>
         <message>
             <source>Protect this PC didn't answer, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>«Захистити цей ПК» не відповідає, тому нічого не змінено.</translation>
         </message>
     </context>
     <context>
         <name>ProtectPage</name>
         <message>
             <source>Step %1 of 10</source>
-            <translation type="unfinished" />
+            <translation>Крок %1 з 10</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -14876,7 +15410,7 @@
         </message>
         <message>
             <source>Skip this step</source>
-            <translation type="unfinished" />
+            <translation>Пропустити цей крок</translation>
         </message>
         <message>
             <source>Back</source>
@@ -14887,18 +15421,18 @@
         <name>ProtectPinBoxes</name>
         <message>
             <source>Start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>PIN-код запуску</translation>
         </message>
     </context>
     <context>
         <name>ProtectPlanPage</name>
         <message>
             <source>Your plan for %1</source>
-            <translation type="unfinished" />
+            <translation>Ваш план для рівня «%1»</translation>
         </message>
         <message>
             <source>Everything below is switched on for %1. Turn off anything you don't want, and we'll explain what that leaves open before you move on.</source>
-            <translation type="unfinished" />
+            <translation>Для рівня «%1» увімкнено все нижче. Вимкніть те, що вам не потрібно, і ми пояснимо, що залишиться відкритим, перш ніж ви продовжите.</translation>
         </message>
         <message>
             <source>Start</source>
@@ -14906,19 +15440,19 @@
         </message>
         <message>
             <source>Nothing left to set up.</source>
-            <translation type="unfinished" />
+            <translation>Налаштовувати більше нічого.</translation>
         </message>
         <message>
             <source>About %1 minutes, 1 restart. Save your work first.</source>
-            <translation type="unfinished" />
+            <translation>Близько %1 хв, 1 перезавантаження. Спершу збережіть роботу.</translation>
         </message>
         <message>
             <source>About %1 minutes, no restarts.</source>
-            <translation type="unfinished" />
+            <translation>Близько %1 хв, без перезавантажень.</translation>
         </message>
         <message>
             <source>Keep disk encryption on</source>
-            <translation type="unfinished" />
+            <translation>Залишити шифрування диска ввімкненим</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14930,67 +15464,67 @@
         </message>
         <message>
             <source>Open the disk with a YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Відкривати диск за допомогою YubiKey з PIN-кодом</translation>
         </message>
         <message>
             <source>Also tie the disk to this PC's chip</source>
-            <translation type="unfinished" />
+            <translation>Також прив'язати диск до мікросхеми цього ПК</translation>
         </message>
         <message>
             <source>Open the disk with this PC's chip plus a PIN</source>
-            <translation type="unfinished" />
+            <translation>Відкривати диск мікросхемою цього ПК з PIN-кодом</translation>
         </message>
         <message>
             <source>Check your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Перевірити ключ відновлення</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Повне блокування</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>Сон стає холодним через %1</translation>
         </message>
         <message>
             <source>Already done. Stops anyone reading a PC they took switched off</source>
-            <translation type="unfinished" />
+            <translation>Уже зроблено. Не дає нікому прочитати ПК, який забрали вимкненим</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>Шифрування диска на місці поки недоступне</translation>
         </message>
         <message>
             <source>Stops start-up files being swapped while you're away</source>
-            <translation type="unfinished" />
+            <translation>Не дає підмінити файли запуску, поки вас немає</translation>
         </message>
         <message>
             <source>Needs the key and your memory together, not just one</source>
-            <translation type="unfinished" />
+            <translation>Потрібні ключ і ваша пам'ять разом, а не щось одне</translation>
         </message>
         <message>
             <source>TPM plus PIN as your second way in, if the key is lost</source>
-            <translation type="unfinished" />
+            <translation>TPM з PIN-кодом як другий спосіб увійти, якщо ключ загублено</translation>
         </message>
         <message>
             <source>A short PIN, checked by the chip, and only on this PC</source>
-            <translation type="unfinished" />
+            <translation>Короткий PIN-код, який перевіряє мікросхема, і лише на цьому ПК</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. On paper, never sent anywhere</source>
-            <translation type="unfinished" />
+            <translation>Спосіб повернутися, якщо все інше втрачено. На папері, нікуди не надсилається</translation>
         </message>
         <message>
             <source>One gesture throws the key out of memory and blocks fingerprint</source>
-            <translation type="unfinished" />
+            <translation>Один жест викидає ключ із пам'яті й блокує відбиток пальця</translation>
         </message>
         <message>
             <source>A sleeping laptop stops being an easy target</source>
-            <translation type="unfinished" />
+            <translation>Сплячий ноутбук перестає бути легкою здобиччю</translation>
         </message>
         <message>
             <source>Nothing to do</source>
-            <translation type="unfinished" />
+            <translation>Нічого робити не потрібно</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14998,15 +15532,15 @@
         </message>
         <message>
             <source>No TPM chip</source>
-            <translation type="unfinished" />
+            <translation>Немає мікросхеми TPM</translation>
         </message>
         <message>
             <source>Already done</source>
-            <translation type="unfinished" />
+            <translation>Уже зроблено</translation>
         </message>
         <message>
             <source>1 restart, %1 min</source>
-            <translation type="unfinished" />
+            <translation>1 перезавантаження, %1 хв</translation>
         </message>
         <message>
             <source>%1 min</source>
@@ -15014,47 +15548,47 @@
         </message>
         <message>
             <source>To turn encryption off, choose Just a home PC in Your needs.</source>
-            <translation type="unfinished" />
+            <translation>Щоб вимкнути шифрування, виберіть «Просто домашній ПК» у розділі «Ваші потреби».</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>Шифрування диска на місці поки недоступне.</translation>
         </message>
         <message>
             <source>This PC has no TPM chip.</source>
-            <translation type="unfinished" />
+            <translation>На цьому ПК немає мікросхеми TPM.</translation>
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot.</source>
-            <translation type="unfinished" />
+            <translation>Цей ПК запустився старим способом (застарілий BIOS), у якому немає безпечного завантаження.</translation>
         </message>
         <message>
             <source>Working out the plan for this PC</source>
-            <translation type="unfinished" />
+            <translation>Складаємо план для цього ПК</translation>
         </message>
         <message>
             <source>Without Secure Boot, someone with this PC could change how it starts and catch your password the next time you type it. TPM plus PIN needs it too.</source>
-            <translation type="unfinished" />
+            <translation>Без безпечного завантаження хтось із цим ПК може змінити спосіб його запуску й перехопити ваш пароль, коли ви наступного разу його введете. TPM з PIN-кодом теж його потребує.</translation>
         </message>
         <message>
             <source>Without a YubiKey, a copied disk can be guessed at for as long as someone likes, so your password has to be long.</source>
-            <translation type="unfinished" />
+            <translation>Без YubiKey скопійований диск можна підбирати скільки завгодно, тож ваш пароль має бути довгим.</translation>
         </message>
         <message>
             <source>Without TPM plus PIN, there's no short PIN that only works on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Без TPM з PIN-кодом немає короткого PIN-коду, який працює лише на цьому ПК.</translation>
         </message>
         <message>
             <source>Without checking your recovery key, you won't know it still works until the day you need it.</source>
-            <translation type="unfinished" />
+            <translation>Якщо не перевірити ключ відновлення, ви не знатимете, чи він досі працює, аж до дня, коли він знадобиться.</translation>
         </message>
         <message>
             <source>Without Lockdown, a PC taken while it's on is only behind the lock screen.</source>
-            <translation type="unfinished" />
+            <translation>Без повного блокування ПК, забраний увімкненим, захищає лише екран блокування.</translation>
         </message>
         <message>
             <source>Without cold sleep, a sleeping laptop keeps its key in memory for as long as it sleeps.</source>
-            <translation type="unfinished" />
+            <translation>Без холодного сну сплячий ноутбук тримає ключ у пам'яті весь час, поки спить.</translation>
         </message>
     </context>
     <context>
@@ -15068,26 +15602,26 @@
         <name>ProtectRail</name>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>Захистити цей ПК</translation>
         </message>
         <message>
             <source>You can stop at any point. Nothing changes until you confirm each step.</source>
-            <translation type="unfinished" />
+            <translation>Ви можете зупинитися будь-коли. Нічого не змінюється, доки ви не підтвердите кожен крок.</translation>
         </message>
     </context>
     <context>
         <name>ProtectRecoveryPage</name>
         <message>
             <source>Check you still have your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Переконайтеся, що у вас досі є ключ відновлення</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. Wild OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
-            <translation type="unfinished" />
+            <translation>Спосіб повернутися, якщо все інше втрачено. Wild OS створила його під час встановлення й показала один раз. Він ніде не зберігається на цьому ПК, тож має значення лише ваша копія.</translation>
         </message>
         <message>
             <source>I've saved it</source>
-            <translation type="unfinished" />
+            <translation>Ключ збережено</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15095,19 +15629,19 @@
         </message>
         <message>
             <source>Type your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Введіть ключ відновлення</translation>
         </message>
         <message>
             <source>Six groups of five letters and numbers, from your copy. Capitals and dashes are added for you.</source>
-            <translation type="unfinished" />
+            <translation>Шість груп по п'ять літер і цифр із вашої копії. Великі літери й дефіси додаються автоматично.</translation>
         </message>
         <message>
             <source>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</source>
-            <translation type="unfinished" />
+            <translation>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</translation>
         </message>
         <message>
             <source>Recovery key</source>
-            <translation type="unfinished" />
+            <translation>Ключ відновлення</translation>
         </message>
         <message>
             <source>Check</source>
@@ -15115,35 +15649,35 @@
         </message>
         <message>
             <source>That key opens the disk. Keep your copy where it is.</source>
-            <translation type="unfinished" />
+            <translation>Цей ключ відкриває диск. Залиште свою копію там, де вона є.</translation>
         </message>
         <message>
             <source>That key doesn't open the disk. Check each group against your copy, or make a new key below.</source>
-            <translation type="unfinished" />
+            <translation>Цей ключ не відкриває диск. Звірте кожну групу зі своєю копією або створіть новий ключ нижче.</translation>
         </message>
         <message>
             <source>Lost it, or has someone else seen it?</source>
-            <translation type="unfinished" />
+            <translation>Загубили його або хтось інший його бачив?</translation>
         </message>
         <message>
             <source>Make a new one. The old key stops working once the new one has opened the disk.</source>
-            <translation type="unfinished" />
+            <translation>Створіть новий. Старий ключ перестане працювати, щойно новий відкриє диск.</translation>
         </message>
         <message>
             <source>Make a new recovery key</source>
-            <translation type="unfinished" />
+            <translation>Створити новий ключ відновлення</translation>
         </message>
         <message>
             <source>Your disk password or current recovery key</source>
-            <translation type="unfinished" />
+            <translation>Ваш пароль диска або поточний ключ відновлення</translation>
         </message>
         <message>
             <source>Needed to add the new key to the disk</source>
-            <translation type="unfinished" />
+            <translation>Потрібно, щоб додати новий ключ до диска</translation>
         </message>
         <message>
             <source>Make key</source>
-            <translation type="unfinished" />
+            <translation>Створити ключ</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15151,7 +15685,7 @@
         </message>
         <message>
             <source>Your new recovery key</source>
-            <translation type="unfinished" />
+            <translation>Ваш новий ключ відновлення</translation>
         </message>
         <message>
             <source>Print</source>
@@ -15159,102 +15693,102 @@
         </message>
         <message>
             <source>Wild OS recovery key</source>
-            <translation type="unfinished" />
+            <translation>Ключ відновлення Wild OS</translation>
         </message>
         <message>
             <source>Hide QR</source>
-            <translation type="unfinished" />
+            <translation>Сховати QR-код</translation>
         </message>
         <message>
             <source>Show as QR</source>
-            <translation type="unfinished" />
+            <translation>Показати як QR-код</translation>
         </message>
         <message>
             <source>Check you have it</source>
-            <translation type="unfinished" />
+            <translation>Переконайтеся, що він у вас є</translation>
         </message>
         <message>
             <source>Type groups 3 and 6 from your copy, not from the screen.</source>
-            <translation type="unfinished" />
+            <translation>Введіть групи 3 і 6 зі своєї копії, а не з екрана.</translation>
         </message>
         <message>
             <source>Group 3</source>
-            <translation type="unfinished" />
+            <translation>Група 3</translation>
         </message>
         <message>
             <source>Group 6</source>
-            <translation type="unfinished" />
+            <translation>Група 6</translation>
         </message>
         <message>
             <source>Losing your YubiKey and forgetting your PIN</source>
-            <translation type="unfinished" />
+            <translation>Втрата YubiKey і забутий PIN-код</translation>
         </message>
         <message>
             <source>A motherboard repair that wipes the security chip</source>
-            <translation type="unfinished" />
+            <translation>Ремонт материнської плати, що стирає мікросхему безпеки</translation>
         </message>
         <message>
             <source>Being locked out after too many wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>Блокування після забагатьох неправильних PIN-кодів</translation>
         </message>
         <message>
             <source>Forgetting your PIN and your password</source>
-            <translation type="unfinished" />
+            <translation>Забутий PIN-код і пароль</translation>
         </message>
         <message>
             <source>Forgetting your disk password</source>
-            <translation type="unfinished" />
+            <translation>Забутий пароль диска</translation>
         </message>
         <message>
             <source>30 characters, 150 random bits, too many combinations to guess, quantum computers included. It opens the disk on its own. It's made on this PC, shown once, and never sent anywhere.</source>
-            <translation type="unfinished" />
+            <translation>30 символів, 150 випадкових бітів, забагато комбінацій, щоб підібрати, навіть квантовим комп'ютерам. Він сам по собі відкриває диск. Його створено на цьому ПК, показано один раз і ніколи нікуди не надіслано.</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and your key, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>Будь-хто, хто його знайде, зможе відкрити ваш диск. Запишіть його й зберігайте подалі від ПК, найкраще у двох місцях. Якщо ви загубите і його, і свій ключ, ніхто не зможе повернути ваші файли, навіть ми.</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and forget your password, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>Будь-хто, хто його знайде, зможе відкрити ваш диск. Запишіть його й зберігайте подалі від ПК, найкраще у двох місцях. Якщо ви загубите його й забудете пароль, ніхто не зможе повернути ваші файли, навіть ми.</translation>
         </message>
         <message>
             <source>For: %1</source>
-            <translation type="unfinished" />
+            <translation>Для: %1</translation>
         </message>
         <message>
             <source>Made on %1.</source>
-            <translation type="unfinished" />
+            <translation>Створено %1.</translation>
         </message>
         <message>
             <source>This key opens the encrypted disk on its own. Keep it away from the PC, ideally in two places, and don't photograph it.</source>
-            <translation type="unfinished" />
+            <translation>Цей ключ сам по собі відкриває зашифрований диск. Зберігайте його подалі від ПК, найкраще у двох місцях, і не фотографуйте.</translation>
         </message>
     </context>
     <context>
         <name>ProtectSecureBootPage</name>
         <message>
             <source>Boot Configuration &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot Configuration &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Advanced &gt; Secure Boot Configuration</source>
-            <translation type="unfinished" />
+            <translation>Advanced &gt; Secure Boot Configuration</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot (set a supervisor password first)</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot (спершу встановіть пароль супервізора)</translation>
         </message>
         <message>
             <source>Settings &gt; Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Settings &gt; Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Turn on Secure Boot</source>
@@ -15262,7 +15796,7 @@
         </message>
         <message>
             <source>Makes sure only Wild OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
-            <translation type="unfinished" />
+            <translation>Гарантує, що запускатися можуть лише власні файли запуску Wild OS, тож ніхто не зможе непомітно підмінити їх, поки вас немає.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15270,19 +15804,19 @@
         </message>
         <message>
             <source>I've switched it on</source>
-            <translation type="unfinished" />
+            <translation>Уже ввімкнено</translation>
         </message>
         <message>
             <source>Secure Boot still reads as off. Restart into the firmware and switch it on, or skip this step.</source>
-            <translation type="unfinished" />
+            <translation>Безпечне завантаження досі показується вимкненим. Перезавантажтеся в мікропрограму й увімкніть його або пропустіть цей крок.</translation>
         </message>
         <message>
             <source>Done for you</source>
-            <translation type="unfinished" />
+            <translation>Зроблено за вас</translation>
         </message>
         <message>
             <source>Wild OS start-up files are signed</source>
-            <translation type="unfinished" />
+            <translation>Файли запуску Wild OS підписано</translation>
         </message>
         <message>
             <source>Done</source>
@@ -15290,19 +15824,19 @@
         </message>
         <message>
             <source>Wild OS key added to this PC's firmware list</source>
-            <translation type="unfinished" />
+            <translation>Ключ Wild OS додано до списку мікропрограми цього ПК</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Потрібно зробити</translation>
         </message>
         <message>
             <source>Switch Secure Boot on in the firmware</source>
-            <translation type="unfinished" />
+            <translation>Увімкнути безпечне завантаження в мікропрограмі</translation>
         </message>
         <message>
             <source>Your turn</source>
-            <translation type="unfinished" />
+            <translation>Ваша черга</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -15310,19 +15844,19 @@
         </message>
         <message>
             <source>One thing we can't do from here</source>
-            <translation type="unfinished" />
+            <translation>Одне, чого ми не можемо зробити звідси</translation>
         </message>
         <message>
             <source>This PC can't use Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Цей ПК не може використовувати безпечне завантаження</translation>
         </message>
         <message>
             <source>It started the old way (legacy BIOS), which has no Secure Boot. Skip this step; everything else still works.</source>
-            <translation type="unfinished" />
+            <translation>Він запустився старим способом (застарілий BIOS), у якому немає безпечного завантаження. Пропустіть цей крок; усе інше працюватиме.</translation>
         </message>
         <message>
             <source>This PC restarts straight away. Save anything open first.</source>
-            <translation type="unfinished" />
+            <translation>Цей ПК одразу перезавантажиться. Спершу збережіть усе відкрите.</translation>
         </message>
         <message>
             <source>Restart now</source>
@@ -15330,7 +15864,7 @@
         </message>
         <message>
             <source>Restart into firmware</source>
-            <translation type="unfinished" />
+            <translation>Перезавантажити в мікропрограму</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15338,62 +15872,62 @@
         </message>
         <message>
             <source>Where to find it</source>
-            <translation type="unfinished" />
+            <translation>Де це знайти</translation>
         </message>
         <message>
             <source>Someone changing the start-up files while the PC is out of your sight, so the next time you type your password, they get a copy of it</source>
-            <translation type="unfinished" />
+            <translation>Хтось змінює файли запуску, поки ПК поза вашим поглядом, і коли ви наступного разу введете пароль, отримає його копію</translation>
         </message>
         <message>
             <source>Malware that hides below Wild OS and loads before it</source>
-            <translation type="unfinished" />
+            <translation>Шкідливе ПЗ, яке ховається нижче Wild OS і завантажується перед нею</translation>
         </message>
         <message>
             <source>When the PC starts, the firmware checks every start-up file carries a trusted signature before running it. A changed file has no valid signature, so it never runs. It also lets the security chip check start-up later in this set-up.</source>
-            <translation type="unfinished" />
+            <translation>Під час запуску ПК мікропрограма перевіряє, чи кожен файл запуску має довірений підпис, перш ніж його виконати. Змінений файл не має дійсного підпису, тому ніколи не запуститься. Це також дає змогу мікросхемі безпеки пізніше в цьому налаштуванні перевіряти запуск.</translation>
         </message>
         <message>
             <source>Rare and targeted, but it's the one attack that beats a strong password. Without Secure Boot, the TPM step later is not offered.</source>
-            <translation type="unfinished" />
+            <translation>Рідкісна й цілеспрямована, але це єдина атака, що долає надійний пароль. Без безпечного завантаження крок TPM пізніше не пропонується.</translation>
         </message>
         <message>
             <source>PC makers only let you switch Secure Boot on in the firmware screen. We'll restart straight into it.</source>
-            <translation type="unfinished" />
+            <translation>Виробники ПК дозволяють вмикати безпечне завантаження лише на екрані мікропрограми. Ми перезавантажимо ПК одразу в нього.</translation>
         </message>
         <message>
             <source>On this PC (%1) it's under %2.</source>
-            <translation type="unfinished" />
+            <translation>На цьому ПК (%1) це в розділі %2.</translation>
         </message>
         <message>
             <source>On this PC it's under %1.</source>
-            <translation type="unfinished" />
+            <translation>На цьому ПК це в розділі %1.</translation>
         </message>
         <message>
             <source>It's usually under Security or Boot, and called Secure Boot. Some PCs need a firmware password set before it can be changed.</source>
-            <translation type="unfinished" />
+            <translation>Зазвичай це в розділі Security або Boot і називається Secure Boot. Деякі ПК потребують встановленого пароля мікропрограми, перш ніж це можна змінити.</translation>
         </message>
         <message>
             <source>Switch it on, choose Save and Exit, then open Protect this PC again to carry on.</source>
-            <translation type="unfinished" />
+            <translation>Увімкніть його, виберіть Save and Exit, потім знову відкрийте «Захистити цей ПК», щоб продовжити.</translation>
         </message>
     </context>
     <context>
         <name>ProtectSleepPage</name>
         <message>
             <source>15 minutes</source>
-            <translation type="unfinished" />
+            <translation>15 хвилин</translation>
         </message>
         <message>
             <source>15 min</source>
-            <translation type="unfinished" />
+            <translation>15 хв</translation>
         </message>
         <message>
             <source>30 minutes</source>
-            <translation type="unfinished" />
+            <translation>30 хвилин</translation>
         </message>
         <message>
             <source>30 min</source>
-            <translation type="unfinished" />
+            <translation>30 хв</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15401,7 +15935,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 години</translation>
         </message>
         <message>
             <source>Never</source>
@@ -15409,86 +15943,86 @@
         </message>
         <message>
             <source>Sleep that turns cold</source>
-            <translation type="unfinished" />
+            <translation>Сон, що стає холодним</translation>
         </message>
         <message>
             <source>Most laptops are taken asleep, not switched off. This makes a sleeping laptop just as hard to get into as one that's off.</source>
-            <translation type="unfinished" />
+            <translation>Більшість ноутбуків крадуть у режимі сну, а не вимкненими. Це робить сплячий ноутбук так само важкодоступним, як і вимкнений.</translation>
         </message>
         <message>
             <source>After sleeping for</source>
-            <translation type="unfinished" />
+            <translation>Після сну протягом</translation>
         </message>
         <message>
             <source>Lid closed</source>
-            <translation type="unfinished" />
+            <translation>Кришку закрито</translation>
         </message>
         <message>
             <source>Key in memory</source>
-            <translation type="unfinished" />
+            <translation>Ключ у пам'яті</translation>
         </message>
         <message>
             <source>Key wiped, unlock needed</source>
-            <translation type="unfinished" />
+            <translation>Ключ стерто, потрібне розблокування</translation>
         </message>
         <message>
             <source>Set up for you</source>
-            <translation type="unfinished" />
+            <translation>Налаштовано за вас</translation>
         </message>
         <message>
             <source>Wake alarm set for the time you choose</source>
-            <translation type="unfinished" />
+            <translation>Будильник пробудження на вибраний вами час</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Потрібно зробити</translation>
         </message>
         <message>
             <source>Critical battery shuts down instead of sleeping on</source>
-            <translation type="unfinished" />
+            <translation>Критичний заряд вимикає ПК замість продовження сну</translation>
         </message>
         <message>
             <source>The most common case: a laptop taken from a bag, a car or a hotel room while asleep</source>
-            <translation type="unfinished" />
+            <translation>Найпоширеніший випадок: ноутбук забирають із сумки, автомобіля чи готельного номера, поки він спить</translation>
         </message>
         <message>
             <source>Reading the key out of memory from a sleeping PC</source>
-            <translation type="unfinished" />
+            <translation>Зчитування ключа з пам'яті сплячого ПК</translation>
         </message>
         <message>
             <source>Sleep as normal, so a quick break costs nothing. Once the laptop has been asleep for the time you choose, it wakes for a moment, wipes the key from memory and goes back to sleep.</source>
-            <translation type="unfinished" />
+            <translation>Звичайний сон, тож коротка перерва нічого не коштує. Коли ноутбук проспить вибраний вами час, він на мить прокидається, стирає ключ із пам'яті й знову засинає.</translation>
         </message>
         <message>
             <source>Waking after the cut-off takes a few seconds longer and asks for %1. Your apps are still where you left them.</source>
-            <translation type="unfinished" />
+            <translation>Пробудження після граничного часу займає на кілька секунд довше й потребує %1. Ваші програми залишаються там, де ви їх залишили.</translation>
         </message>
     </context>
     <context>
         <name>ProtectTpmPage</name>
         <message>
             <source>Step 6 of 10, part 2 of 2</source>
-            <translation type="unfinished" />
+            <translation>Крок 6 з 10, частина 2 з 2</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>Крок 6 з 10</translation>
         </message>
         <message>
             <source>Your second way in: TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Ваш другий спосіб увійти: TPM з PIN-кодом</translation>
         </message>
         <message>
             <source>Open the disk with TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Відкривати диск за допомогою TPM з PIN-кодом</translation>
         </message>
         <message>
             <source>If your YubiKey is lost or at home, this PC's own security chip and a PIN still let you in, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Якщо ваш YubiKey загублено або він удома, власна мікросхема безпеки цього ПК і PIN-код усе одно впустять вас, і лише на цьому ПК.</translation>
         </message>
         <message>
             <source>This PC's own security chip and a short PIN open the disk, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Власна мікросхема безпеки цього ПК і короткий PIN-код відкривають диск, і лише на цьому ПК.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15496,97 +16030,97 @@
         </message>
         <message>
             <source>Change PIN</source>
-            <translation type="unfinished" />
+            <translation>Змінити PIN-код</translation>
         </message>
         <message>
             <source>Set PIN</source>
-            <translation type="unfinished" />
+            <translation>Установити PIN-код</translation>
         </message>
         <message>
             <source>TPM plus PIN needs Secure Boot on, so this PC can't use it yet. Turn on Secure Boot first, then come back to this step, or carry on without it.</source>
-            <translation type="unfinished" />
+            <translation>TPM з PIN-кодом потребує ввімкненого безпечного завантаження, тому цей ПК поки не може його використовувати. Спершу ввімкніть безпечне завантаження, потім поверніться до цього кроку або продовжуйте без нього.</translation>
         </message>
         <message>
             <source>Your start-up PIN is set and opened the disk when checked.</source>
-            <translation type="unfinished" />
+            <translation>PIN-код запуску встановлено, і під час перевірки він відкрив диск.</translation>
         </message>
         <message>
             <source>Choose a start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>Виберіть PIN-код запуску</translation>
         </message>
         <message>
             <source>6 to 20 digits. It can be short because the chip, not the disk, checks it. Don't reuse your phone PIN.</source>
-            <translation type="unfinished" />
+            <translation>Від 6 до 20 цифр. Він може бути коротким, бо його перевіряє мікросхема, а не диск. Не використовуйте PIN-код телефона.</translation>
         </message>
         <message>
             <source>Letters allowed too, if you'd rather</source>
-            <translation type="unfinished" />
+            <translation>За бажанням можна використовувати й літери</translation>
         </message>
         <message>
             <source>Wrong tries</source>
-            <translation type="unfinished" />
+            <translation>Неправильні спроби</translation>
         </message>
         <message>
             <source>The chip makes you wait longer after each one</source>
-            <translation type="unfinished" />
+            <translation>Після кожної мікросхема змушує чекати довше</translation>
         </message>
         <message>
             <source>Opens only if</source>
-            <translation type="unfinished" />
+            <translation>Відкривається, лише якщо</translation>
         </message>
         <message>
             <source>Secure Boot is on, with the same keys as today</source>
-            <translation type="unfinished" />
+            <translation>Безпечне завантаження ввімкнено з тими самими ключами, що й сьогодні</translation>
         </message>
         <message>
             <source>After an update</source>
-            <translation type="unfinished" />
+            <translation>Після оновлення</translation>
         </message>
         <message>
             <source>Keeps working, nothing to redo</source>
-            <translation type="unfinished" />
+            <translation>Продовжує працювати, нічого не треба переробляти</translation>
         </message>
         <message>
             <source>Taking the drive out and guessing the PIN on another computer: the disk won't open anywhere but here</source>
-            <translation type="unfinished" />
+            <translation>Вийняти диск і підбирати PIN-код на іншому комп'ютері: диск не відкриється ніде, крім цього ПК</translation>
         </message>
         <message>
             <source>Endless guessing on this PC: the chip counts wrong tries and locks out</source>
-            <translation type="unfinished" />
+            <translation>Безкінечний підбір на цьому ПК: мікросхема рахує неправильні спроби й блокується</translation>
         </message>
         <message>
             <source>Start-up files changed while you were away: the chip spots it and keeps the key</source>
-            <translation type="unfinished" />
+            <translation>Файли запуску змінили, поки вас не було: мікросхема це помічає й не віддає ключ</translation>
         </message>
         <message>
             <source>The security chip on the motherboard holds a copy of the disk key. It hands it over only when the PIN is right and start-up matches what Secure Boot allows.</source>
-            <translation type="unfinished" />
+            <translation>Мікросхема безпеки на материнській платі зберігає копію ключа диска. Вона віддає його, лише коли PIN-код правильний і запуск відповідає тому, що дозволяє безпечне завантаження.</translation>
         </message>
         <message>
             <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>Ніколи не використовується без PIN-коду. Мікросхема без PIN-коду відкриває диск будь-кому, хто вмикає ПК.</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockField</name>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>Ваш пароль диска</translation>
         </message>
         <message>
             <source>The password you type when this PC starts</source>
-            <translation type="unfinished" />
+            <translation>Пароль, який ви вводите під час запуску цього ПК</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockPage</name>
         <message>
             <source>How should the disk open at start-up?</source>
-            <translation type="unfinished" />
+            <translation>Як має відкриватися диск під час запуску?</translation>
         </message>
         <message>
             <source>This is what someone would need to get past if they took your PC while it was switched off. Fingerprint is never used here: it can be taken from you.</source>
-            <translation type="unfinished" />
+            <translation>Ось що довелося б подолати тому, хто забрав ваш ПК вимкненим. Відбиток пальця тут ніколи не використовується: його можуть забрати у вас силою.</translation>
         </message>
         <message>
             <source>Password</source>
@@ -15594,19 +16128,19 @@
         </message>
         <message>
             <source>Strong with 5 or 6 random words</source>
-            <translation type="unfinished" />
+            <translation>Надійний, якщо це 5 або 6 випадкових слів</translation>
         </message>
         <message>
             <source>Works on any PC</source>
-            <translation type="unfinished" />
+            <translation>Працює на будь-якому ПК</translation>
         </message>
         <message>
             <source>Only as strong as the password. A copied disk can be guessed at forever</source>
-            <translation type="unfinished" />
+            <translation>Надійний лише настільки, наскільки надійний пароль. Скопійований диск можна підбирати вічно</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM з PIN-кодом</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -15614,98 +16148,98 @@
         </message>
         <message>
             <source>A short PIN is safe: the chip locks out after a few wrong tries</source>
-            <translation type="unfinished" />
+            <translation>Короткий PIN-код безпечний: мікросхема блокується після кількох неправильних спроб</translation>
         </message>
         <message>
             <source>Only opens on this PC, and only if start-up wasn't changed</source>
-            <translation type="unfinished" />
+            <translation>Відкривається лише на цьому ПК і лише якщо запуск не змінювали</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey з PIN-кодом</translation>
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Дуже сильний</translation>
         </message>
         <message>
             <source>Needs the key in your hand and the PIN in your head</source>
-            <translation type="unfinished" />
+            <translation>Потрібні ключ у вашій руці й PIN-код у вашій голові</translation>
         </message>
         <message>
             <source>The key locks itself after 8 wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>Ключ блокується сам після 8 неправильних PIN-кодів</translation>
         </message>
         <message>
             <source>Not on this PC: no TPM chip</source>
-            <translation type="unfinished" />
+            <translation>Недоступно на цьому ПК: немає мікросхеми TPM</translation>
         </message>
         <message>
             <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>Не пропонується: мікросхема безпеки без PIN-коду (типово у Windows). Вона відкриває диск будь-кому, хто вмикає ПК.</translation>
         </message>
         <message>
             <source>%1 uses all three, in this order.</source>
-            <translation type="unfinished" />
+            <translation>%1 використовує всі три в такому порядку.</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. TPM plus PIN is your way in if the key is lost or left at home. Your password still works after both, as the long way in.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey це ваш щоденний спосіб запускати ПК. TPM з PIN-кодом це ваш спосіб увійти, якщо ключ загублено або залишено вдома. Ваш пароль працює й після них обох як довгий шлях.</translation>
         </message>
         <message>
             <source>YubiKey first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>Спершу YubiKey, потім ваш пароль.</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. Your password still works if the key is lost or left at home.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey це ваш щоденний спосіб запускати ПК. Ваш пароль усе одно працює, якщо ключ загублено або залишено вдома.</translation>
         </message>
         <message>
             <source>PIN first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>Спершу PIN-код, потім ваш пароль.</translation>
         </message>
         <message>
             <source>Start-up asks for your PIN, checked by this PC's chip. Your password still works if the chip won't open the disk.</source>
-            <translation type="unfinished" />
+            <translation>Під час запуску запитується PIN-код, який перевіряє мікросхема цього ПК. Ваш пароль усе одно працює, якщо мікросхема не відкриє диск.</translation>
         </message>
         <message>
             <source>Password only.</source>
-            <translation type="unfinished" />
+            <translation>Лише пароль.</translation>
         </message>
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
-            <translation type="unfinished" />
+            <translation>Під час запуску й надалі запитується пароль диска, як і зараз.</translation>
         </message>
     </context>
     <context>
         <name>ProtectWindow</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Просто домашній ПК</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Щоденний</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>У дорозі</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>Найвищий захист</translation>
         </message>
         <message>
             <source>Your needs</source>
-            <translation type="unfinished" />
+            <translation>Ваші потреби</translation>
         </message>
         <message>
             <source>Check this PC</source>
-            <translation type="unfinished" />
+            <translation>Перевірка ПК</translation>
         </message>
         <message>
             <source>Your plan</source>
-            <translation type="unfinished" />
+            <translation>Ваш план</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -15717,7 +16251,7 @@
         </message>
         <message>
             <source>Start-up unlock</source>
-            <translation type="unfinished" />
+            <translation>Розблокування під час запуску</translation>
         </message>
         <message>
             <source>Recovery</source>
@@ -15725,31 +16259,31 @@
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Повне блокування</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>Сон стає холодним</translation>
         </message>
         <message>
             <source>Finish</source>
-            <translation type="unfinished" />
+            <translation>Завершення</translation>
         </message>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>Захистити цей ПК</translation>
         </message>
         <message>
             <source>your YubiKey and PIN</source>
-            <translation type="unfinished" />
+            <translation>ваш YubiKey і PIN-код</translation>
         </message>
         <message>
             <source>your start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>ваш PIN-код запуску</translation>
         </message>
         <message>
             <source>your disk password</source>
-            <translation type="unfinished" />
+            <translation>ваш пароль диска</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15757,7 +16291,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 години</translation>
         </message>
         <message>
             <source>%1 minutes</source>
@@ -15769,30 +16303,30 @@
         </message>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Пароль адміністратора не надано, тому нічого не змінено.</translation>
         </message>
     </context>
     <context>
         <name>ProtectYubiKeyPage</name>
         <message>
             <source>Step 6 of 10, part 1 of 2</source>
-            <translation type="unfinished" />
+            <translation>Крок 6 з 10, частина 1 з 2</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>Крок 6 з 10</translation>
         </message>
         <message>
             <source>Add a backup YubiKey</source>
-            <translation type="unfinished" />
+            <translation>Додати резервний YubiKey</translation>
         </message>
         <message>
             <source>Set up your YubiKey</source>
-            <translation type="unfinished" />
+            <translation>Налаштуйте свій YubiKey</translation>
         </message>
         <message>
             <source>Two parts together: a key you carry and a PIN only you know. Either one alone opens nothing.</source>
-            <translation type="unfinished" />
+            <translation>Дві частини разом: ключ, який ви носите, і PIN-код, який знаєте лише ви. Жодна з них окремо нічого не відкриває.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15800,55 +16334,55 @@
         </message>
         <message>
             <source>Link the key</source>
-            <translation type="unfinished" />
+            <translation>Прив'язати ключ</translation>
         </message>
         <message>
             <source>Plug in your backup key</source>
-            <translation type="unfinished" />
+            <translation>Підключіть резервний ключ</translation>
         </message>
         <message>
             <source>Plug in your key</source>
-            <translation type="unfinished" />
+            <translation>Підключіть свій ключ</translation>
         </message>
         <message>
             <source>Type the key's PIN</source>
-            <translation type="unfinished" />
+            <translation>Введіть PIN-код ключа</translation>
         </message>
         <message>
             <source>Touch the key</source>
-            <translation type="unfinished" />
+            <translation>Торкніться ключа</translation>
         </message>
         <message>
             <source>Add a backup key (recommended)</source>
-            <translation type="unfinished" />
+            <translation>Додати резервний ключ (рекомендовано)</translation>
         </message>
         <message>
             <source>%1 found</source>
-            <translation type="unfinished" />
+            <translation>Знайдено %1</translation>
         </message>
         <message>
             <source>%1 keys found. Leave only the one to link plugged in</source>
-            <translation type="unfinished" />
+            <translation>Знайдено ключів: %1. Залиште підключеним лише той, який треба прив'язати</translation>
         </message>
         <message>
             <source>Unplug the first key, then plug in the backup one</source>
-            <translation type="unfinished" />
+            <translation>Від'єднайте перший ключ, потім підключіть резервний</translation>
         </message>
         <message>
             <source>Any USB port. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>Будь-який порт USB. Підійде YubiKey 5 або будь-який ключ FIDO2</translation>
         </message>
         <message>
             <source>Kept on the key itself, so it works on any PC. A new key with no PIN takes this one</source>
-            <translation type="unfinished" />
+            <translation>Зберігається на самому ключі, тому працює на будь-якому ПК. Новий ключ без PIN-коду отримає цей</translation>
         </message>
         <message>
             <source>The key flashes. Touch it to link it to this disk, then once more to check</source>
-            <translation type="unfinished" />
+            <translation>Ключ блимає. Торкніться його, щоб прив'язати до цього диска, потім ще раз для перевірки</translation>
         </message>
         <message>
             <source>A second key kept somewhere safe, in case this one is lost</source>
-            <translation type="unfinished" />
+            <translation>Другий ключ, який зберігається в безпечному місці на випадок втрати цього</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -15856,39 +16390,39 @@
         </message>
         <message>
             <source>Key PIN</source>
-            <translation type="unfinished" />
+            <translation>PIN-код ключа</translation>
         </message>
         <message>
             <source>Add a backup key</source>
-            <translation type="unfinished" />
+            <translation>Додати резервний ключ</translation>
         </message>
         <message>
             <source>Touch your key now</source>
-            <translation type="unfinished" />
+            <translation>Торкніться ключа зараз</translation>
         </message>
         <message>
             <source>Waiting for the key</source>
-            <translation type="unfinished" />
+            <translation>Очікування ключа</translation>
         </message>
         <message>
             <source>A thief who has the PC and has watched you type your PIN</source>
-            <translation type="unfinished" />
+            <translation>Злодій, у якого є ПК і який бачив, як ви вводите PIN-код</translation>
         </message>
         <message>
             <source>Someone who has stolen your key but doesn't know the PIN</source>
-            <translation type="unfinished" />
+            <translation>Хтось, хто вкрав ваш ключ, але не знає PIN-коду</translation>
         </message>
         <message>
             <source>Guessing on another computer: the key itself counts wrong PINs and locks after 8</source>
-            <translation type="unfinished" />
+            <translation>Підбір на іншому комп'ютері: сам ключ рахує неправильні PIN-коди й блокується після 8</translation>
         </message>
         <message>
             <source>The disk key is sealed with a secret that never leaves the YubiKey. At start-up the PC asks the key to unseal it, and the key only answers after the right PIN and a touch from a real finger.</source>
-            <translation type="unfinished" />
+            <translation>Ключ диска запечатано секретом, який ніколи не залишає YubiKey. Під час запуску ПК просить ключ розпечатати його, і ключ відповідає лише після правильного PIN-коду й дотику справжнього пальця.</translation>
         </message>
         <message>
             <source>Keep the backup key and recovery key apart from the PC. If someone takes the laptop and its bag, the key in the bag goes with it.</source>
-            <translation type="unfinished" />
+            <translation>Тримайте резервний ключ і ключ відновлення окремо від ПК. Якщо хтось забере ноутбук разом із сумкою, ключ у сумці зникне разом із ним.</translation>
         </message>
     </context>
     <context>
@@ -16415,22 +16949,6 @@
             <translation>Попередні версії, безпечний режим і засоби відновлення. Доступні, щойно копія Wild OS з'явиться на цьому ПК.</translation>
         </message>
         <message>
-            <source>Back up your files</source>
-            <translation>Створіть резервну копію файлів</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files, last done %1 at %2.</source>
-            <translation>Точки відновлення охоплюють лише систему. Резервне копіювання зберігає ваші файли, остання копія: %1 о %2.</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files.</source>
-            <translation>Точки відновлення охоплюють лише систему. Резервне копіювання зберігає ваші файли.</translation>
-        </message>
-        <message>
-            <source>Open Backup</source>
-            <translation>Відкрити Резервне копіювання</translation>
-        </message>
-        <message>
             <source>Restore points stay on this PC, inside the encrypted disk.</source>
             <translation>Точки відновлення зберігаються на цьому ПК, усередині зашифрованого диска.</translation>
         </message>
@@ -16473,6 +16991,18 @@
         <message>
             <source>Save</source>
             <translation>Зберегти</translation>
+        </message>
+        <message>
+            <source>Your own files</source>
+            <translation>Ваші власні файли</translation>
+        </message>
+        <message>
+            <source>Restore points cover the system only. Rewind and Backup keep earlier versions of your files.</source>
+            <translation>Точки відновлення охоплюють лише систему. Перемотування й Резервне копіювання зберігають попередні версії ваших файлів.</translation>
+        </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>Резервне копіювання й Перемотування</translation>
         </message>
     </context>
     <context>
@@ -16696,223 +17226,223 @@
         <name>ScreenSaverPage</name>
         <message>
             <source>30 seconds</source>
-            <translation type="unfinished">30 секунд</translation>
+            <translation>30 секунд</translation>
         </message>
         <message>
             <source>1 minute</source>
-            <translation type="unfinished">1 хв</translation>
+            <translation>1 хвилина</translation>
         </message>
         <message>
             <source>2 minutes</source>
-            <translation type="unfinished" />
+            <translation>2 хвилини</translation>
         </message>
         <message>
             <source>5 minutes</source>
-            <translation type="unfinished" />
+            <translation>5 хвилин</translation>
         </message>
         <message>
             <source>Slow</source>
-            <translation type="unfinished" />
+            <translation>Повільно</translation>
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished">Звичайна</translation>
+            <translation>Звичайно</translation>
         </message>
         <message>
             <source>Fast</source>
-            <translation type="unfinished" />
+            <translation>Швидко</translation>
         </message>
         <message>
             <source>Follow the theme</source>
-            <translation type="unfinished" />
+            <translation>Як у темі</translation>
         </message>
         <message>
             <source>Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Sunset</source>
-            <translation type="unfinished" />
+            <translation>Захід сонця</translation>
         </message>
         <message>
             <source>Ocean</source>
-            <translation type="unfinished" />
+            <translation>Океан</translation>
         </message>
         <message>
             <source>Forest</source>
-            <translation type="unfinished" />
+            <translation>Ліс</translation>
         </message>
         <message>
             <source>Pictures</source>
-            <translation type="unfinished">Зображення</translation>
+            <translation>Зображення</translation>
         </message>
         <message>
             <source>All Wild OS wallpapers</source>
-            <translation type="unfinished" />
+            <translation>Усі шпалери Wild OS</translation>
         </message>
         <message>
             <source>Only the one in use</source>
-            <translation type="unfinished" />
+            <translation>Лише поточні</translation>
         </message>
         <message>
             <source>Change every</source>
-            <translation type="unfinished" />
+            <translation>Змінювати кожні</translation>
         </message>
         <message>
             <source>Clock</source>
-            <translation type="unfinished">Годинник</translation>
+            <translation>Годинник</translation>
         </message>
         <message>
             <source>Folder</source>
-            <translation type="unfinished" />
+            <translation>Папка</translation>
         </message>
         <message>
             <source>Lights up</source>
-            <translation type="unfinished" />
+            <translation>Засвічування</translation>
         </message>
         <message>
             <source>Every 20 seconds</source>
-            <translation type="unfinished" />
+            <translation>Кожні 20 секунд</translation>
         </message>
         <message>
             <source>Every 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>Кожні 30 секунд</translation>
         </message>
         <message>
             <source>Every minute</source>
-            <translation type="unfinished" />
+            <translation>Щохвилини</translation>
         </message>
         <message>
             <source>Every 2 minutes</source>
-            <translation type="unfinished" />
+            <translation>Кожні 2 хвилини</translation>
         </message>
         <message>
             <source>Every 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>Кожні 5 хвилин</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">Ніколи</translation>
+            <translation>Ніколи</translation>
         </message>
         <message>
             <source>Grid</source>
-            <translation type="unfinished" />
+            <translation>Сітка</translation>
         </message>
         <message>
             <source>Colours</source>
-            <translation type="unfinished">Кольори</translation>
+            <translation>Кольори</translation>
         </message>
         <message>
             <source>Speed</source>
-            <translation type="unfinished">Швидкість</translation>
+            <translation>Швидкість</translation>
         </message>
         <message>
             <source>Colour</source>
-            <translation type="unfinished">Колір</translation>
+            <translation>Колір</translation>
         </message>
         <message>
             <source>Green</source>
-            <translation type="unfinished">Зелений</translation>
+            <translation>Зелений</translation>
         </message>
         <message>
             <source>Theme colour</source>
-            <translation type="unfinished" />
+            <translation>Колір теми</translation>
         </message>
         <message>
             <source>Amount</source>
-            <translation type="unfinished" />
+            <translation>Кількість</translation>
         </message>
         <message>
             <source>Sparse to dense</source>
-            <translation type="unfinished" />
+            <translation>Від рідкого до густого</translation>
         </message>
         <message>
             <source>Rainbow</source>
-            <translation type="unfinished" />
+            <translation>Веселка</translation>
         </message>
         <message>
             <source>Temperatures</source>
-            <translation type="unfinished" />
+            <translation>Температури</translation>
         </message>
         <message>
             <source>Processor, graphics card and liquid cooler</source>
-            <translation type="unfinished" />
+            <translation>Процесор, відеокарта й рідинне охолодження</translation>
         </message>
         <message>
             <source>%1 minutes</source>
-            <translation type="unfinished">%1 хв</translation>
+            <translation>%1 хв</translation>
         </message>
         <message>
             <source>Preview</source>
-            <translation type="unfinished" />
+            <translation>Попередній перегляд</translation>
         </message>
         <message>
             <source>Shows the screen saver now, until you press a key or move the mouse</source>
-            <translation type="unfinished" />
+            <translation>Показує заставку зараз, доки ви не натиснете клавішу або не порухаєте мишею</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>Заставка</translation>
         </message>
         <message>
             <source>Shows after a while without using the keyboard or mouse, never over a video or a game</source>
-            <translation type="unfinished" />
+            <translation>З'являється після деякого часу без використання клавіатури чи миші, ніколи поверх відео чи гри</translation>
         </message>
         <message>
             <source>On</source>
-            <translation type="unfinished">Увімк.</translation>
+            <translation>Увімкнено</translation>
         </message>
         <message>
             <source>Off</source>
-            <translation type="unfinished">Вимк.</translation>
+            <translation>Вимкнено</translation>
         </message>
         <message>
             <source>Start after</source>
-            <translation type="unfinished" />
+            <translation>Запускати через</translation>
         </message>
         <message>
             <source>Ask for my password when I come back</source>
-            <translation type="unfinished" />
+            <translation>Запитувати пароль, коли я повертаюся</translation>
         </message>
         <message>
             <source>The lock screen shows instead of the desktop</source>
-            <translation type="unfinished" />
+            <translation>Замість робочого стола показується екран блокування</translation>
         </message>
         <message>
             <source>Screen savers</source>
-            <translation type="unfinished" />
+            <translation>Заставки</translation>
         </message>
         <message>
             <source>No folder chosen yet</source>
-            <translation type="unfinished" />
+            <translation>Папку ще не вибрано</translation>
         </message>
         <message>
             <source>Change folder</source>
-            <translation type="unfinished" />
+            <translation>Змінити папку</translation>
         </message>
         <message>
             <source>Choose a folder</source>
-            <translation type="unfinished" />
+            <translation>Вибрати папку</translation>
         </message>
         <message>
             <source>Screen and sleep</source>
-            <translation type="unfinished">Екран і режим сну</translation>
+            <translation>Екран і сон</translation>
         </message>
         <message>
             <source>When the screen turns off, which ends the screen saver</source>
-            <translation type="unfinished" />
+            <translation>Коли екран вимикається, що завершує заставку</translation>
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">Блокування екрана</translation>
+            <translation>Блокування екрана</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished">Коли екран блокується й запитує пароль</translation>
+            <translation>Коли екран блокується й запитує пароль</translation>
         </message>
         <message>
             <source>Choose a folder of pictures</source>
-            <translation type="unfinished" />
+            <translation>Виберіть папку із зображеннями</translation>
         </message>
     </context>
     <context>
@@ -17157,6 +17687,13 @@
         </message>
     </context>
     <context>
+        <name>SecurityKeys</name>
+        <message>
+            <source>Wild OS couldn't change your security keys.</source>
+            <translation>Wild OS не вдалося змінити ваші ключі безпеки.</translation>
+        </message>
+    </context>
+    <context>
         <name>Shortcuts</name>
         <message>
             <source>Desktop</source>
@@ -17304,39 +17841,39 @@
         </message>
         <message>
             <source>Open the Start button's menu</source>
-            <translation type="unfinished" />
+            <translation>Відкрити меню кнопки «Пуск»</translation>
         </message>
         <message>
             <source>Open quick settings</source>
-            <translation type="unfinished" />
+            <translation>Відкрити швидкі параметри</translation>
         </message>
         <message>
             <source>Open the calendar and notifications</source>
-            <translation type="unfinished" />
+            <translation>Відкрити календар і сповіщення</translation>
         </message>
         <message>
             <source>Maximise the window, or snap it up</source>
-            <translation type="unfinished" />
+            <translation>Розгорнути вікно або прикріпити його вгору</translation>
         </message>
         <message>
             <source>Restore or minimise the window, or snap it down</source>
-            <translation type="unfinished" />
+            <translation>Відновити чи згорнути вікно або прикріпити його вниз</translation>
         </message>
         <message>
             <source>Minimise every window but the one in use</source>
-            <translation type="unfinished" />
+            <translation>Згорнути всі вікна, крім активного</translation>
         </message>
         <message>
             <source>Minimise every window</source>
-            <translation type="unfinished" />
+            <translation>Згорнути всі вікна</translation>
         </message>
         <message>
             <source>Bring back the minimised windows</source>
-            <translation type="unfinished" />
+            <translation>Повернути згорнуті вікна</translation>
         </message>
         <message>
             <source>Save a screenshot of the whole screen</source>
-            <translation type="unfinished" />
+            <translation>Зберегти знімок усього екрана</translation>
         </message>
         <message>
             <source>Open notifications</source>
@@ -17658,24 +18195,12 @@
             <translation>PIN-код</translation>
         </message>
         <message>
-            <source>Signs you in and unlocks the lock screen. Your password still works.</source>
-            <translation>Виконує вхід і розблоковує екран блокування. Пароль, як і раніше, працює.</translation>
-        </message>
-        <message>
-            <source>A short number that signs you in and unlocks the lock screen instead of your password</source>
-            <translation>Коротке число, яке виконує вхід і розблоковує екран блокування замість пароля</translation>
-        </message>
-        <message>
             <source>Remove</source>
             <translation>Вилучити</translation>
         </message>
         <message>
             <source>Security key</source>
             <translation>Ключ безпеки</translation>
-        </message>
-        <message>
-            <source>Sign in with a USB or NFC key, like a YubiKey</source>
-            <translation>Вхід за допомогою ключа USB або NFC, як-от YubiKey</translation>
         </message>
         <message>
             <source>Add</source>
@@ -17788,18 +18313,6 @@
         <message>
             <source>Close</source>
             <translation>Закрити</translation>
-        </message>
-        <message>
-            <source>Security keys aren't ready yet</source>
-            <translation>Ключі безпеки ще не готові</translation>
-        </message>
-        <message>
-            <source>Wild OS can't sign in with a USB or NFC security key yet. Your password, and your fingerprint if you set one up, keep working as they do now.</source>
-            <translation>Wild OS поки що не може виконувати вхід за допомогою ключа безпеки USB або NFC. Ваш пароль і відбиток пальця, якщо ви його налаштували, працюють, як і раніше.</translation>
-        </message>
-        <message>
-            <source>OK</source>
-            <translation>OK</translation>
         </message>
         <message>
             <source>Open your saved passwords</source>
@@ -17928,6 +18441,78 @@
         <message>
             <source>Unlocks the lock screen. The sign-in screen asks for your password while Advanced protection's "Fingerprint and PIN need your password sometimes" is on.</source>
             <translation>Знімає блокування екрана. Екран входу просить пароль, поки в Розширеному захисті ввімкнено «Відбиток пальця й PIN-код іноді потребують пароля».</translation>
+        </message>
+        <message>
+            <source>Signs you in, unlocks the lock screen and approves admin prompts. Your password still works.</source>
+            <translation>Виконує вхід, розблоковує екран блокування й підтверджує запити адміністратора. Ваш пароль теж працює.</translation>
+        </message>
+        <message>
+            <source>A short number that signs you in, unlocks the lock screen and approves admin prompts instead of your password</source>
+            <translation>Коротке число, яке замість пароля виконує вхід, розблоковує екран блокування й підтверджує запити адміністратора</translation>
+        </message>
+        <message>
+            <source>Sign in with a USB key, like a YubiKey</source>
+            <translation>Вхід за допомогою USB-ключа, наприклад YubiKey</translation>
+        </message>
+        <message>
+            <source>Plug in your key, leave the password empty and press Enter, then touch the key. Works at sign-in, the lock screen and admin prompts.</source>
+            <translation>Підключіть ключ, залиште пароль порожнім і натисніть Enter, потім торкніться ключа. Працює під час входу, на екрані блокування й у запитах адміністратора.</translation>
+        </message>
+        <message>
+            <source>Security key added</source>
+            <translation>Ключ безпеки додано</translation>
+        </message>
+        <message>
+            <source>To sign in with %1, plug it in, leave the password empty, press Enter and touch the key. It also gets past USB protection on any port.</source>
+            <translation>Щоб увійти з %1, підключіть його, залиште пароль порожнім, натисніть Enter і торкніться ключа. Він також обходить захист USB на будь-якому порту.</translation>
+        </message>
+        <message>
+            <source>Security key removed</source>
+            <translation>Ключ безпеки вилучено</translation>
+        </message>
+        <message>
+            <source>%1 no longer signs you in.</source>
+            <translation>%1 більше не виконує вхід.</translation>
+        </message>
+        <message>
+            <source>The security key was not removed</source>
+            <translation>Ключ безпеки не вилучено</translation>
+        </message>
+        <message>
+            <source>Add a security key</source>
+            <translation>Додати ключ безпеки</translation>
+        </message>
+        <message>
+            <source>Touch your security key now. It blinks while it waits.</source>
+            <translation>Торкніться ключа безпеки зараз. Він блимає, поки чекає.</translation>
+        </message>
+        <message>
+            <source>Your key is plugged in. Select Add, approve with your password, then touch the key when it blinks.</source>
+            <translation>Ваш ключ підключено. Виберіть «Додати», підтвердьте паролем, потім торкніться ключа, коли він заблимає.</translation>
+        </message>
+        <message>
+            <source>Plug your security key into any USB port. A YubiKey or any FIDO2 key works.</source>
+            <translation>Підключіть ключ безпеки до будь-якого порту USB. Підійде YubiKey або будь-який ключ FIDO2.</translation>
+        </message>
+        <message>
+            <source>Your password, PIN and fingerprint keep working. A key that is lost can be removed here.</source>
+            <translation>Ваш пароль, PIN-код і відбиток пальця працюватимуть і далі. Загублений ключ можна вилучити тут.</translation>
+        </message>
+        <message>
+            <source>Your security keys</source>
+            <translation>Ваші ключі безпеки</translation>
+        </message>
+        <message>
+            <source>Each one signs you in on its own. Remove any you no longer have; your password always works.</source>
+            <translation>Кожен із них сам по собі виконує вхід. Вилучіть ті, яких у вас більше немає; ваш пароль працює завжди.</translation>
+        </message>
+        <message>
+            <source>Added %1</source>
+            <translation>Додано %1</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Вилучити %1</translation>
         </message>
     </context>
     <context>
@@ -18201,31 +18786,31 @@
         </message>
         <message>
             <source>Left channel</source>
-            <translation type="unfinished" />
+            <translation>Лівий канал</translation>
         </message>
         <message>
             <source>Balance for the left speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>Баланс для лівого динаміка або навушника</translation>
         </message>
         <message>
             <source>Right channel</source>
-            <translation type="unfinished" />
+            <translation>Правий канал</translation>
         </message>
         <message>
             <source>Balance for the right speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>Баланс для правого динаміка або навушника</translation>
         </message>
         <message>
             <source>Show media controls with the volume</source>
-            <translation type="unfinished" />
+            <translation>Показувати елементи керування медіа разом із гучністю</translation>
         </message>
         <message>
             <source>When you change the volume while something is playing, show what is playing above the volume bar</source>
-            <translation type="unfinished" />
+            <translation>Коли ви змінюєте гучність під час відтворення, показувати над смугою гучності, що грає</translation>
         </message>
         <message>
             <source>Input volume</source>
-            <translation type="unfinished" />
+            <translation>Гучність входу</translation>
         </message>
     </context>
     <context>
@@ -18511,35 +19096,35 @@
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">Вилучити</translation>
+            <translation>Вилучити</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished" />
+            <translation>Вилучити %1</translation>
         </message>
         <message>
             <source>Apps that offer to start with Wild OS appear here, each with a switch. Add an app to start one yourself.</source>
-            <translation type="unfinished" />
+            <translation>Тут з'являються програми, які пропонують запускатися разом із Wild OS, кожна з перемикачем. Додайте програму, щоб запускати її самостійно.</translation>
         </message>
         <message>
             <source>Add an app</source>
-            <translation type="unfinished">Додати програму</translation>
+            <translation>Додати програму</translation>
         </message>
         <message>
             <source>Add an app to start when you sign in</source>
-            <translation type="unfinished" />
+            <translation>Додайте програму, яка запускатиметься під час входу</translation>
         </message>
         <message>
             <source>Search apps</source>
-            <translation type="unfinished">Пошук програм</translation>
+            <translation>Шукати програми</translation>
         </message>
         <message>
             <source>No apps match</source>
-            <translation type="unfinished">Відповідних програм немає</translation>
+            <translation>Немає відповідних програм</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished">Скасувати</translation>
+            <translation>Скасувати</translation>
         </message>
     </context>
     <context>
@@ -18794,23 +19379,23 @@
         </message>
         <message>
             <source>%1, %2 free</source>
-            <translation type="unfinished" />
+            <translation>%1, вільно %2</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>Перо й дотик</translation>
         </message>
         <message>
             <source>Touch</source>
-            <translation type="unfinished">Дотик</translation>
+            <translation>Дотик</translation>
         </message>
         <message>
             <source>Pen</source>
-            <translation type="unfinished" />
+            <translation>Перо</translation>
         </message>
         <message>
             <source>No pen or touch input</source>
-            <translation type="unfinished" />
+            <translation>Немає введення пером чи дотиком</translation>
         </message>
     </context>
     <context>
@@ -19343,11 +19928,11 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Способи введення</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Китайська, японська, корейська, бенгальська, гінді, в'єтнамська та інші</translation>
         </message>
     </context>
     <context>
@@ -19680,7 +20265,7 @@
         </message>
         <message>
             <source>Scrolling speed</source>
-            <translation type="unfinished" />
+            <translation>Швидкість прокручування</translation>
         </message>
     </context>
     <context>
@@ -19734,51 +20319,51 @@
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>Спосіб введення потребує завантаження</translation>
         </message>
         <message>
             <source>This takes a minute.</source>
-            <translation type="unfinished">Це займе хвилину.</translation>
+            <translation>Це займе хвилину.</translation>
         </message>
         <message>
             <source>Wild OS downloads it once, then Windows key + Space switches to it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS один раз завантажує його, а потім клавіша Windows + Пробіл перемикає на нього.</translation>
         </message>
         <message>
             <source>Download</source>
-            <translation type="unfinished">Завантажити</translation>
+            <translation>Завантажити</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Способи введення</translation>
         </message>
         <message>
             <source>For languages typed on the English keys. Add one and Windows key + Space switches to it, like any keyboard layout.</source>
-            <translation type="unfinished" />
+            <translation>Для мов, якими пишуть на англійських клавішах. Додайте один, і клавіша Windows + Пробіл перемикатиме на нього, як на будь-яку розкладку клавіатури.</translation>
         </message>
         <message>
             <source>Added</source>
-            <translation type="unfinished" />
+            <translation>Додано</translation>
         </message>
         <message>
             <source>Needs a download</source>
-            <translation type="unfinished" />
+            <translation>Потребує завантаження</translation>
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">Вилучити</translation>
+            <translation>Вилучити</translation>
         </message>
         <message>
             <source>Add</source>
-            <translation type="unfinished">Додати</translation>
+            <translation>Додати</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished" />
+            <translation>Вилучити %1</translation>
         </message>
         <message>
             <source>Add %1</source>
-            <translation type="unfinished" />
+            <translation>Додати %1</translation>
         </message>
     </context>
     <context>
@@ -20320,95 +20905,95 @@
         </message>
         <message>
             <source>Updates are paused</source>
-            <translation type="unfinished" />
+            <translation>Оновлення призупинено</translation>
         </message>
         <message>
             <source>Updates will resume on %1.</source>
-            <translation type="unfinished" />
+            <translation>Оновлення відновляться %1.</translation>
         </message>
         <message>
             <source>Resume updates</source>
-            <translation type="unfinished" />
+            <translation>Відновити оновлення</translation>
         </message>
         <message>
             <source>Pause updates</source>
-            <translation type="unfinished" />
+            <translation>Призупинити оновлення</translation>
         </message>
         <message>
             <source>Paused until %1</source>
-            <translation type="unfinished" />
+            <translation>Призупинено до %1</translation>
         </message>
         <message>
             <source>Stop checking for and installing updates for a while</source>
-            <translation type="unfinished" />
+            <translation>Тимчасово припинити пошук і встановлення оновлень</translation>
         </message>
         <message>
             <source>Pause for 1 week</source>
-            <translation type="unfinished" />
+            <translation>Призупинити на 1 тиждень</translation>
         </message>
         <message numerus="yes">
             <source>Pause for %n weeks</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Призупинити на %n тиждень</numerusform>
+                <numerusform>Призупинити на %n тижні</numerusform>
+                <numerusform>Призупинити на %n тижнів</numerusform>
             </translation>
         </message>
         <message>
             <source>Install updates automatically</source>
-            <translation type="unfinished" />
+            <translation>Встановлювати оновлення автоматично</translation>
         </message>
         <message>
             <source>Wild OS updates download and install in the background. You only choose when to restart.</source>
-            <translation type="unfinished" />
+            <translation>Оновлення Wild OS завантажуються й встановлюються у фоновому режимі. Ви лише вибираєте, коли перезавантажити ПК.</translation>
         </message>
         <message>
             <source>Wild OS finds updates and waits for you to install them.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS знаходить оновлення й чекає, доки ви їх встановите.</translation>
         </message>
         <message>
             <source>Active hours</source>
-            <translation type="unfinished" />
+            <translation>Активні години</translation>
         </message>
         <message>
             <source>Wild OS won't restart for updates between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS не перезавантажуватиметься для оновлень між %1 і %2.</translation>
         </message>
         <message>
             <source>Set from when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>Визначено за тим, коли ви користуєтеся цим ПК.</translation>
         </message>
         <message>
             <source>These change once Wild OS learns when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>Вони зміняться, коли Wild OS дізнається, коли ви користуєтеся цим ПК.</translation>
         </message>
         <message>
             <source>Adjust active hours</source>
-            <translation type="unfinished" />
+            <translation>Налаштувати активні години</translation>
         </message>
         <message>
             <source>Automatically</source>
-            <translation type="unfinished">Автоматично</translation>
+            <translation>Автоматично</translation>
         </message>
         <message>
             <source>Manually</source>
-            <translation type="unfinished" />
+            <translation>Вручну</translation>
         </message>
         <message>
             <source>Start and end time</source>
-            <translation type="unfinished" />
+            <translation>Час початку й завершення</translation>
         </message>
         <message>
             <source>Start time</source>
-            <translation type="unfinished" />
+            <translation>Час початку</translation>
         </message>
         <message>
             <source>to</source>
-            <translation type="unfinished" />
+            <translation>до</translation>
         </message>
         <message>
             <source>End time</source>
-            <translation type="unfinished" />
+            <translation>Час завершення</translation>
         </message>
     </context>
     <context>
@@ -20563,7 +21148,7 @@
         </message>
         <message>
             <source>Something already installed on this PC is in the way of the updates. The technical details below name it.</source>
-            <translation type="unfinished" />
+            <translation>Оновленням заважає щось, що вже встановлено на цьому ПК. Його названо в технічних подробицях нижче.</translation>
         </message>
     </context>
     <context>
@@ -20873,7 +21458,7 @@
         <name>WindowsGames</name>
         <message>
             <source>Windows drive</source>
-            <translation type="unfinished" />
+            <translation>Диск Windows</translation>
         </message>
         <message>
             <source>Drive</source>
@@ -20881,7 +21466,7 @@
         </message>
         <message>
             <source>%1 (%2 GB)</source>
-            <translation type="unfinished" />
+            <translation>%1 (%2 ГБ)</translation>
         </message>
         <message>
             <source>The setting could not be changed.</source>
@@ -20889,23 +21474,23 @@
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>Спершу встановіть Steam зі Store і один раз відкрийте його.</translation>
         </message>
         <message>
             <source>The download did not match what Wild OS expects, so it was not used. Try again later.</source>
-            <translation type="unfinished" />
+            <translation>Завантажений файл не відповідає очікуванням Wild OS, тому його не використано. Спробуйте пізніше.</translation>
         </message>
         <message>
             <source>Wild OS Proton could not be downloaded. Check you're online and try again.</source>
-            <translation type="unfinished" />
+            <translation>Не вдалося завантажити Wild OS Proton. Переконайтеся, що ви в мережі, і спробуйте ще раз.</translation>
         </message>
         <message>
             <source>Windows left this drive hibernated, because Fast Startup is on. In Windows, open Control Panel, Power Options, "Choose what the power buttons do", untick "Turn on fast startup" and shut down. Then try again.</source>
-            <translation type="unfinished" />
+            <translation>Windows залишила цей диск у глибокому сні, бо ввімкнено швидкий запуск. У Windows відкрийте «Панель керування», «Електроживлення», «Дії кнопок живлення», зніміть позначку «Увімкнути швидкий запуск» і завершіть роботу. Потім спробуйте ще раз.</translation>
         </message>
         <message>
             <source>Windows did not shut down cleanly last time. Start Windows, shut it down normally, then try again.</source>
-            <translation type="unfinished" />
+            <translation>Минулого разу Windows завершила роботу некоректно. Запустіть Windows, завершіть роботу як звичайно, потім спробуйте ще раз.</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
@@ -20913,42 +21498,42 @@
         </message>
         <message>
             <source>The drive could not be set up.</source>
-            <translation type="unfinished" />
+            <translation>Не вдалося налаштувати диск.</translation>
         </message>
         <message>
             <source>The drive could not be changed.</source>
-            <translation type="unfinished" />
+            <translation>Не вдалося змінити диск.</translation>
         </message>
     </context>
     <context>
         <name>WindowsGamesSection</name>
         <message>
             <source>Windows games</source>
-            <translation type="unfinished" />
+            <translation>Ігри для Windows</translation>
         </message>
         <message>
             <source>Wild OS Proton</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Proton</translation>
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>Спершу встановіть Steam зі Store і один раз відкрийте його.</translation>
         </message>
         <message>
             <source>Setting it up…</source>
-            <translation type="unfinished" />
+            <translation>Налаштування…</translation>
         </message>
         <message>
             <source>Downloading… %1%</source>
-            <translation type="unfinished" />
+            <translation>Завантаження… %1%</translation>
         </message>
         <message>
             <source>Installed. Mods load, games start with a current Microsoft C++ runtime, and HDR works on an HDR screen, with nothing to type in Steam.</source>
-            <translation type="unfinished" />
+            <translation>Встановлено. Моди завантажуються, ігри запускаються з актуальним середовищем Microsoft C++, а HDR працює на екрані з HDR, і нічого не треба вводити в Steam.</translation>
         </message>
         <message>
             <source>Runs Windows games the way they run on Windows: mods load, HDR works on an HDR screen, and known problems are fixed for you. A %1 MB download.</source>
-            <translation type="unfinished" />
+            <translation>Запускає ігри для Windows так, як вони працюють у Windows: моди завантажуються, HDR працює на екрані з HDR, а відомі проблеми виправлено за вас. Завантаження %1 МБ.</translation>
         </message>
         <message>
             <source>Installed</source>
@@ -20956,19 +21541,19 @@
         </message>
         <message>
             <source>Install</source>
-            <translation type="unfinished" />
+            <translation>Встановити</translation>
         </message>
         <message>
             <source>Use it for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>Використовувати для всіх ігор для Windows</translation>
         </message>
         <message>
             <source>Steam picks this up once you close it.</source>
-            <translation type="unfinished" />
+            <translation>Steam підхопить це, щойно ви його закриєте.</translation>
         </message>
         <message>
             <source>Steam runs every Windows game with Wild OS Proton unless you choose another in a game's Properties.</source>
-            <translation type="unfinished" />
+            <translation>Steam запускає всі ігри для Windows через Wild OS Proton, якщо ви не виберете інший у властивостях гри.</translation>
         </message>
         <message>
             <source>On</source>
@@ -20980,47 +21565,47 @@
         </message>
         <message>
             <source>Use Wild OS Proton for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>Використовувати Wild OS Proton для всіх ігор для Windows</translation>
         </message>
         <message>
             <source>HDR in games</source>
-            <translation type="unfinished" />
+            <translation>HDR в іграх</translation>
         </message>
         <message>
             <source>While HDR is on in Display, games that support it can use it. Turn HDR on in the game's own settings too.</source>
-            <translation type="unfinished" />
+            <translation>Поки HDR увімкнено в розділі «Дисплей», ігри, що його підтримують, можуть ним користуватися. Увімкніть HDR і в налаштуваннях самої гри.</translation>
         </message>
         <message>
             <source>Games installed in Windows</source>
-            <translation type="unfinished" />
+            <translation>Ігри, встановлені у Windows</translation>
         </message>
         <message>
             <source>Steam plays the games on these drives without copying them, with their Windows settings and saves. Games you install or remove in Windows show up here the next time you sign in.</source>
-            <translation type="unfinished" />
+            <translation>Steam запускає ігри з цих дисків без копіювання, з їхніми налаштуваннями й збереженнями з Windows. Ігри, які ви встановлюєте чи вилучаєте у Windows, з'являються тут під час наступного входу.</translation>
         </message>
         <message>
             <source>Not used for games.</source>
-            <translation type="unfinished" />
+            <translation>Не використовується для ігор.</translation>
         </message>
         <message>
             <source>No Steam games installed on it.</source>
-            <translation type="unfinished" />
+            <translation>На ньому не встановлено ігор Steam.</translation>
         </message>
         <message numerus="yes">
             <source>%n game(s) in Steam</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n гра в Steam</numerusform>
+                <numerusform>%n гри в Steam</numerusform>
+                <numerusform>%n ігор у Steam</numerusform>
             </translation>
         </message>
         <message>
             <source>Stop using</source>
-            <translation type="unfinished" />
+            <translation>Не використовувати</translation>
         </message>
         <message>
             <source>Use for games</source>
-            <translation type="unfinished" />
+            <translation>Використовувати для ігор</translation>
         </message>
     </context>
     <context>
@@ -21722,51 +22307,51 @@
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>Вбудована графіка Intel</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>відеокарту</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Графіка для Windows</translation>
         </message>
         <message>
             <source>Off. Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>Вимкнено. Windows малює за допомогою процесора.</translation>
         </message>
         <message>
             <source>Windows gets it after this PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>Windows отримає її після перезавантаження цього ПК.</translation>
         </message>
         <message>
             <source>Windows has a share of the built-in graphics.</source>
-            <translation type="unfinished" />
+            <translation>Windows має частку вбудованої графіки.</translation>
         </message>
         <message>
             <source>Windows has the %1. Wild OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>Windows має %1. Wild OS тим часом не може її використовувати, а Windows вимикається замість збереження на диск.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>Windows отримає частку вбудованої графіки під час наступного запуску, коли не буде відкрито жодної програми Windows.</translation>
         </message>
         <message>
             <source>Windows gets the %1 when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>Windows отримає %1 під час наступного запуску, коли не буде відкрито жодної програми Windows.</translation>
         </message>
         <message>
             <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>На цьому ПК нічого не надається спільно автоматично. Виберіть графічний пристрій, який Wild OS не використовує, щоб віддати його Windows.</translation>
         </message>
         <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>На цьому ПК немає графіки, яку Windows може використовувати спільно, тому Windows малює за допомогою процесора.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>Віддати Windows %1</translation>
         </message>
     </context>
     <context>

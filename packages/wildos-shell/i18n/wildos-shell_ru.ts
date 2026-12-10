@@ -17,6 +17,29 @@
         </message>
     </context>
     <context>
+        <name>HiveSaver</name>
+        <message>
+            <source>CPU</source>
+            <translation>ЦП</translation>
+        </message>
+        <message>
+            <source>GPU</source>
+            <translation>ГП</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>GPU %1°</source>
+            <translation>ГП %1°</translation>
+        </message>
+        <message>
+            <source>LIQ %1°</source>
+            <translation>ЖИДК %1°</translation>
+        </message>
+    </context>
+    <context>
         <name>HotCorners</name>
         <message>
             <source>Keep awake on</source>
@@ -44,6 +67,42 @@
         <message>
             <source>Vietnamese (VNI)</source>
             <translation>Вьетнамский (VNI)</translation>
+        </message>
+        <message>
+            <source>Chinese (Simplified, Pinyin)</source>
+            <translation>Китайский (упрощённый, пиньинь)</translation>
+        </message>
+        <message>
+            <source>Chinese (Traditional, Zhuyin)</source>
+            <translation>Китайский (традиционный, чжуинь)</translation>
+        </message>
+        <message>
+            <source>Japanese</source>
+            <translation>Японский</translation>
+        </message>
+        <message>
+            <source>Korean</source>
+            <translation>Корейский</translation>
+        </message>
+        <message>
+            <source>Bangla (Avro Phonetic)</source>
+            <translation>Бенгальский (фонетический Avro)</translation>
+        </message>
+        <message>
+            <source>Hindi (phonetic)</source>
+            <translation>Хинди (фонетический)</translation>
+        </message>
+        <message>
+            <source>Marathi (phonetic)</source>
+            <translation>Маратхи (фонетический)</translation>
+        </message>
+        <message>
+            <source>Tamil (phonetic)</source>
+            <translation>Тамильский (фонетический)</translation>
+        </message>
+        <message>
+            <source>Telugu (phonetic)</source>
+            <translation>Телугу (фонетический)</translation>
         </message>
     </context>
     <context>
@@ -91,6 +150,81 @@
         <message>
             <source>Step out</source>
             <translation>Выйти из группы</translation>
+        </message>
+    </context>
+    <context>
+        <name>Savers</name>
+        <message>
+            <source>Wallpapers</source>
+            <translation>Обои</translation>
+        </message>
+        <message>
+            <source>A slow drift across the wallpapers that come with Wild OS, each one fading into the next.</source>
+            <translation>Медленная смена обоев, поставляемых с Wild OS, каждые из которых плавно переходят в следующие.</translation>
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation>Wild OS</translation>
+        </message>
+        <message>
+            <source>The W in glass, standing on a grid that runs to the horizon. Points of light lap its outline, and every so often the whole mark lights up.</source>
+            <translation>Стеклянная буква W на сетке, уходящей к горизонту. По её контуру бегут огоньки, а время от времени загорается весь знак.</translation>
+        </message>
+        <message>
+            <source>Aurora</source>
+            <translation>Полярное сияние</translation>
+        </message>
+        <message>
+            <source>Soft colour that moves like light through fog.</source>
+            <translation>Мягкий цвет, который движется, как свет сквозь туман.</translation>
+        </message>
+        <message>
+            <source>Mist</source>
+            <translation>Дымка</translation>
+        </message>
+        <message>
+            <source>Pale colour drifting on a near-white screen, for rooms and themes where a black screen looks wrong.</source>
+            <translation>Бледный цвет, плывущий по почти белому экрану, для комнат и тем, где чёрный экран смотрится неуместно.</translation>
+        </message>
+        <message>
+            <source>Matrix</source>
+            <translation>Матрица</translation>
+        </message>
+        <message>
+            <source>Falling green code.</source>
+            <translation>Падающий зелёный код.</translation>
+        </message>
+        <message>
+            <source>Hive</source>
+            <translation>Улей</translation>
+        </message>
+        <message>
+            <source>A honeycomb of moving colour with the PC's temperatures in the middle, as on Cooler's Hive face.</source>
+            <translation>Соты из движущихся цветов с температурами компьютера в центре, как в оформлении «Улей» в Cooler.</translation>
+        </message>
+        <message>
+            <source>Warp</source>
+            <translation>Варп</translation>
+        </message>
+        <message>
+            <source>Beams of light flying out from a dark centre, as on the Overclock theme's Warp wallpaper.</source>
+            <translation>Лучи света, вылетающие из тёмного центра, как на обоях «Варп» темы Overclock.</translation>
+        </message>
+        <message>
+            <source>Your pictures</source>
+            <translation>Ваши изображения</translation>
+        </message>
+        <message>
+            <source>The same slow drift as Wallpapers, through a folder of your own pictures.</source>
+            <translation>Та же медленная смена, что и у «Обоев», но по папке с вашими изображениями.</translation>
+        </message>
+        <message>
+            <source>Blank</source>
+            <translation>Пусто</translation>
+        </message>
+        <message>
+            <source>A black screen.</source>
+            <translation>Чёрный экран.</translation>
         </message>
     </context>
     <context>

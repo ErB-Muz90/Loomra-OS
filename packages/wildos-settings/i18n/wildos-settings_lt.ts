@@ -137,87 +137,87 @@
         </message>
         <message>
             <source>Graphics card</source>
-            <translation type="unfinished" />
+            <translation>Vaizdo plokštė</translation>
         </message>
         <message>
             <source>Storage</source>
-            <translation type="unfinished">Saugykla</translation>
+            <translation>Saugykla</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>Rašiklis ir lietimas</translation>
         </message>
         <message>
             <source>Installed on</source>
-            <translation type="unfinished" />
+            <translation>Įdiegta</translation>
         </message>
         <message>
             <source>Version %1</source>
-            <translation type="unfinished" />
+            <translation>%1 versija</translation>
         </message>
         <message>
             <source>Wild OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS yra nemokama ir atvirojo kodo. Galite ją laisvai naudoti, bendrinti ir keisti pagal jos licencijų sąlygas.</translation>
         </message>
         <message>
             <source>Licence terms</source>
-            <translation type="unfinished" />
+            <translation>Licencijos sąlygos</translation>
         </message>
         <message>
             <source>Open source licences</source>
-            <translation type="unfinished" />
+            <translation>Atvirojo kodo licencijos</translation>
         </message>
         <message>
             <source>Related</source>
-            <translation type="unfinished" />
+            <translation>Susiję</translation>
         </message>
         <message>
             <source>Devices</source>
-            <translation type="unfinished">Įrenginiai</translation>
+            <translation>Įrenginiai</translation>
         </message>
         <message>
             <source>Everything inside and plugged into this PC, and its drivers</source>
-            <translation type="unfinished" />
+            <translation>Viskas, kas yra šiame kompiuteryje ir prie jo prijungta, ir tvarkyklės</translation>
         </message>
         <message>
             <source>Recovery</source>
-            <translation type="unfinished">Atkūrimas</translation>
+            <translation>Atkūrimas</translation>
         </message>
         <message>
             <source>Restore points, going back and resetting this PC</source>
-            <translation type="unfinished" />
+            <translation>Atkūrimo taškai, grįžimas atgal ir šio kompiuterio atstatymas</translation>
         </message>
         <message>
             <source>Support</source>
-            <translation type="unfinished" />
+            <translation>Pagalba</translation>
         </message>
         <message>
             <source>Get help</source>
-            <translation type="unfinished" />
+            <translation>Gauti pagalbos</translation>
         </message>
         <message>
             <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation type="unfinished" />
+            <translation>Wild OS naudojimo ir taisymo vadovai svetainėje help.wildos.io</translation>
         </message>
         <message>
             <source>Report a problem</source>
-            <translation type="unfinished">Pranešti apie problemą</translation>
+            <translation>Pranešti apie problemą</translation>
         </message>
         <message>
             <source>Tell us what went wrong so it can be fixed</source>
-            <translation type="unfinished" />
+            <translation>Papasakokite, kas nutiko, kad tai būtų ištaisyta</translation>
         </message>
         <message>
             <source>Wild OS website</source>
-            <translation type="unfinished" />
+            <translation>Wild OS svetainė</translation>
         </message>
         <message>
             <source>Source code</source>
-            <translation type="unfinished" />
+            <translation>Šaltinio kodas</translation>
         </message>
         <message>
             <source>Read it, build it or take part on GitHub</source>
-            <translation type="unfinished" />
+            <translation>Skaitykite, kompiliuokite arba prisidėkite GitHub</translation>
         </message>
     </context>
     <context>
@@ -585,11 +585,11 @@
         </message>
         <message>
             <source>Shake to find the pointer</source>
-            <translation type="unfinished" />
+            <translation>Supurtykite, kad rastumėte žymiklį</translation>
         </message>
         <message>
             <source>Shaking the mouse makes the pointer bigger for a moment</source>
-            <translation type="unfinished" />
+            <translation>Supurčius pelę žymiklis akimirkai padidėja</translation>
         </message>
     </context>
     <context>
@@ -1068,11 +1068,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>Silpna</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>Vidutinė</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -1080,59 +1080,59 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Labai stipri</translation>
         </message>
         <message>
             <source>Your disk isn't encrypted, so anyone who takes this PC can read everything on it.</source>
-            <translation type="unfinished" />
+            <translation>Jūsų diskas neužšifruotas, todėl bet kas, paėmęs šį kompiuterį, gali perskaityti viską, kas jame yra.</translation>
         </message>
         <message>
             <source>Your disk opens by itself when the PC is switched on. Adding a PIN means it doesn't.</source>
-            <translation type="unfinished" />
+            <translation>Jūsų diskas atsidaro pats, kai kompiuteris įjungiamas. Pridėjus PIN kodą, taip nebebus.</translation>
         </message>
         <message>
             <source>Your disk is encrypted and opens with a password. While the PC is asleep, though, the key stays in memory, so only the lock screen stands in the way. A few minutes of set-up closes that gap.</source>
-            <translation type="unfinished" />
+            <translation>Jūsų diskas užšifruotas ir atsidaro slaptažodžiu. Tačiau kol kompiuteris miega, raktas lieka atmintyje, todėl kelią pastoja tik užrakinimo ekranas. Kelios nustatymo minutės šią spragą užveria.</translation>
         </message>
         <message>
             <source>Secure Boot is off, so someone with this PC could change how it starts and catch your password the next time you type it.</source>
-            <translation type="unfinished" />
+            <translation>Saugusis įkrovimas išjungtas, todėl kas nors, turintis šį kompiuterį, galėtų pakeisti, kaip jis paleidžiamas, ir sugauti jūsų slaptažodį, kai kitą kartą jį įvesite.</translation>
         </message>
         <message>
             <source>Your disk opens with a password alone. A YubiKey or the TPM chip with a PIN limits guessing, so a short PIN is enough and a copied disk is no use.</source>
-            <translation type="unfinished" />
+            <translation>Jūsų diskas atsidaro vien slaptažodžiu. YubiKey arba TPM lustas su PIN kodu riboja spėliojimą, todėl užtenka trumpo PIN kodo, o nukopijuotas diskas niekam nenaudingas.</translation>
         </message>
         <message>
             <source>A PC left asleep keeps its key in memory. Letting it go cold after a while means a lost PC soon needs your PIN again.</source>
-            <translation type="unfinished" />
+            <translation>Miegantis kompiuteris laiko raktą atmintyje. Jei po kurio laiko leisite jam atvėsti, pamestam kompiuteriui netrukus vėl reikės jūsų PIN kodo.</translation>
         </message>
         <message>
             <source>Add a second YubiKey and keep it somewhere safe, in case you lose the first.</source>
-            <translation type="unfinished" />
+            <translation>Pridėkite antrą YubiKey ir laikykite jį saugioje vietoje, jei pamestumėte pirmąjį.</translation>
         </message>
         <message>
             <source>This PC has everything Protect this PC can set up.</source>
-            <translation type="unfinished" />
+            <translation>Šiame kompiuteryje yra viskas, ką gali nustatyti „Apsaugoti šį kompiuterį“.</translation>
         </message>
         <message>
             <source>How strong is this PC?</source>
-            <translation type="unfinished" />
+            <translation>Kiek stiprus šis kompiuteris?</translation>
         </message>
         <message>
             <source>If someone else got hold of it while it was switched off</source>
-            <translation type="unfinished" />
+            <translation>Jei kas nors jį gautų, kol jis išjungtas</translation>
         </message>
         <message>
             <source>Start guided set-up</source>
-            <translation type="unfinished" />
+            <translation>Pradėti nustatymą su vedliu</translation>
         </message>
         <message>
             <source>Test going cold</source>
-            <translation type="unfinished" />
+            <translation>Išbandyti atvėsimą</translation>
         </message>
         <message>
             <source>What each level means</source>
-            <translation type="unfinished" />
+            <translation>Ką reiškia kiekvienas lygis</translation>
         </message>
     </context>
     <context>
@@ -1179,31 +1179,31 @@
         </message>
         <message>
             <source>Updating the start-up settings</source>
-            <translation type="unfinished" />
+            <translation>Atnaujinami paleidimo nustatymai</translation>
         </message>
         <message>
             <source>Installing Easy Anti-Cheat from Epic</source>
-            <translation type="unfinished" />
+            <translation>Diegiama Epic Easy Anti-Cheat</translation>
         </message>
         <message>
             <source>Updating the start-up files. This takes a minute or two.</source>
-            <translation type="unfinished" />
+            <translation>Atnaujinami paleidimo failai. Tai užtrunka minutę ar dvi.</translation>
         </message>
         <message>
             <source>The setting could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Nustatymo pakeisti nepavyko. Žr. /var/log/wildos/anticheat.log.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be downloaded from Epic. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>Nepavyko atsisiųsti Easy Anti-Cheat iš Epic. Patikrinkite interneto ryšį ir bandykite dar kartą.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be installed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Nepavyko įdiegti Easy Anti-Cheat. Žr. /var/log/wildos/anticheat.log.</translation>
         </message>
         <message>
             <source>The start-up settings could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Paleidimo nustatymų pakeisti nepavyko. Žr. /var/log/wildos/anticheat.log.</translation>
         </message>
     </context>
     <context>
@@ -1970,111 +1970,111 @@
         </message>
         <message>
             <source>If you see %1 or %2, set it to %3 too. Wild OS needs it to start.</source>
-            <translation type="unfinished" />
+            <translation>Jei matote %1 arba %2, taip pat nustatykite %3. Wild OS to reikia, kad pasileistų.</translation>
         </message>
         <message>
             <source>The start-up settings were not changed</source>
-            <translation type="unfinished" />
+            <translation>Paleidimo nustatymai nepakeisti</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat was not installed</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat neįdiegta</translation>
         </message>
         <message>
             <source>The setting was not changed</source>
-            <translation type="unfinished" />
+            <translation>Nustatymas nepakeistas</translation>
         </message>
         <message>
             <source>This PC's TPM is the older version 1.2. Some firmware can switch it to 2.0. If yours cannot, these games will not start on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Šio kompiuterio TPM yra senesnės 1.2 versijos. Kai kurios programinės aparatinės įrangos gali jį perjungti į 2.0. Jei jūsiškė negali, šie žaidimai šiame kompiuteryje nepasileis.</translation>
         </message>
         <message>
             <source>Version 1.2</source>
-            <translation type="unfinished" />
+            <translation>1.2 versija</translation>
         </message>
         <message>
             <source>Game checks</source>
-            <translation type="unfinished" />
+            <translation>Žaidimų patikros</translation>
         </message>
         <message>
             <source>Anti-cheat can look at the game it protects.</source>
-            <translation type="unfinished" />
+            <translation>Anti-cheat gali stebėti žaidimą, kurį saugo.</translation>
         </message>
         <message>
             <source>Set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>Nustatyta. Paleiskite kompiuterį iš naujo, kad baigtumėte.</translation>
         </message>
         <message>
             <source>Wild OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS neleidžia programoms stebėti viena kitos, o anti-cheat turi stebėti žaidimą. Tai leidžia programai stebėti tas, kurias ji paleido, kaip daro Debian ir Ubuntu.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat service</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat paslauga</translation>
         </message>
         <message>
             <source>Installed from Epic, for every game that uses it.</source>
-            <translation type="unfinished" />
+            <translation>Įdiegta iš Epic, visiems ją naudojantiems žaidimams.</translation>
         </message>
         <message>
             <source>Installed, but your account is not allowed to use it yet. Wild OS can sort that.</source>
-            <translation type="unfinished" />
+            <translation>Įdiegta, bet jūsų paskyrai dar neleidžiama ją naudoti. Wild OS gali tai sutvarkyti.</translation>
         </message>
         <message>
             <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Wild OS can install it now.</source>
-            <translation type="unfinished" />
+            <translation>Žaidimai ją įdiegia iš Epic pirmą kartą pasileidę. Be jos jie sustoja su netikėta klaida. Wild OS gali ją įdiegti dabar.</translation>
         </message>
         <message>
             <source>Installed</source>
-            <translation type="unfinished">Įdiegta</translation>
+            <translation>Įdiegta</translation>
         </message>
         <message>
             <source>Not allowed yet</source>
-            <translation type="unfinished" />
+            <translation>Dar neleidžiama</translation>
         </message>
         <message>
             <source>Not installed</source>
-            <translation type="unfinished">Neįdiegta</translation>
+            <translation>Neįdiegta</translation>
         </message>
         <message>
             <source>Start-up settings</source>
-            <translation type="unfinished" />
+            <translation>Paleidimo nustatymai</translation>
         </message>
         <message>
             <source>Wild OS sets these up once everything above is done.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS juos nustato, kai viskas, kas aukščiau, bus atlikta.</translation>
         </message>
         <message>
             <source>The settings Easy Anti-Cheat checks when the PC starts, as Epic sets them up for Debian.</source>
-            <translation type="unfinished" />
+            <translation>Nustatymai, kuriuos Easy Anti-Cheat tikrina paleidžiant kompiuterį, taip, kaip Epic juos nustato Debian.</translation>
         </message>
         <message>
             <source>Last step</source>
-            <translation type="unfinished" />
+            <translation>Paskutinis veiksmas</translation>
         </message>
         <message>
             <source>Restart the PC to finish setting it up.</source>
-            <translation type="unfinished" />
+            <translation>Paleiskite kompiuterį iš naujo, kad baigtumėte nustatymą.</translation>
         </message>
         <message>
             <source>Wild OS can change this setting for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS gali pakeisti šį nustatymą už jus. Reikės paleisti iš naujo.</translation>
         </message>
         <message>
             <source>One is Easy Anti-Cheat's own service, which Wild OS can install for you. The others are below.</source>
-            <translation type="unfinished" />
+            <translation>Vienas yra pačios Easy Anti-Cheat paslauga, kurią Wild OS gali įdiegti už jus. Kiti yra žemiau.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat's own service is missing. Wild OS can install it for you from Epic.</source>
-            <translation type="unfinished" />
+            <translation>Trūksta pačios Easy Anti-Cheat paslaugos. Wild OS gali ją įdiegti už jus iš Epic.</translation>
         </message>
         <message>
             <source>The start-up settings are set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>Paleidimo nustatymai nustatyti. Paleiskite kompiuterį iš naujo, kad baigtumėte.</translation>
         </message>
         <message>
             <source>Wild OS can change the start-up settings for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS gali pakeisti paleidimo nustatymus už jus. Reikės paleisti iš naujo.</translation>
         </message>
     </context>
     <context>
@@ -2787,51 +2787,51 @@
         </message>
         <message>
             <source>Ask me every time</source>
-            <translation type="unfinished" />
+            <translation>Klausti kiekvieną kartą</translation>
         </message>
         <message>
             <source>Open device to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>Atidaryti įrenginį ir peržiūrėti failus (Failai)</translation>
         </message>
         <message>
             <source>Open folder to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>Atidaryti aplanką ir peržiūrėti failus (Failai)</translation>
         </message>
         <message>
             <source>Import photos and videos</source>
-            <translation type="unfinished" />
+            <translation>Importuoti nuotraukas ir vaizdo įrašus</translation>
         </message>
         <message>
             <source>Take no action</source>
-            <translation type="unfinished" />
+            <translation>Nieko nedaryti</translation>
         </message>
         <message>
             <source>Choose what happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>Pasirinkite, kas vyksta prijungus diską, atminties kortelę ar telefoną</translation>
         </message>
         <message>
             <source>Choose AutoPlay defaults</source>
-            <translation type="unfinished" />
+            <translation>Pasirinkite automatinio paleidimo numatytuosius veiksmus</translation>
         </message>
         <message>
             <source>Removable drive</source>
-            <translation type="unfinished" />
+            <translation>Keičiamasis diskas</translation>
         </message>
         <message>
             <source>Memory card</source>
-            <translation type="unfinished">Atminties kortelė</translation>
+            <translation>Atminties kortelė</translation>
         </message>
         <message>
             <source>Phone or camera</source>
-            <translation type="unfinished">Telefonas arba kamera</translation>
+            <translation>Telefonas ar fotoaparatas</translation>
         </message>
         <message>
             <source>Ready in Files</source>
-            <translation type="unfinished" />
+            <translation>Paruošta Failuose</translation>
         </message>
         <message>
             <source>It's ready in Files without a click</source>
-            <translation type="unfinished" />
+            <translation>Paruošta Failuose be jokio spustelėjimo</translation>
         </message>
     </context>
     <context>
@@ -2855,6 +2855,156 @@
         <message>
             <source>Pictures (*.jpg *.jpeg *.png *.webp)</source>
             <translation>Paveikslėliai (*.jpg *.jpeg *.png *.webp)</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewind</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Kažkas nepavyko. Niekas nepakeista.</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewindPage</name>
+        <message>
+            <source>Today only</source>
+            <translation>Tik šiandien</translation>
+        </message>
+        <message>
+            <source>1 day back</source>
+            <translation>1 diena atgal</translation>
+        </message>
+        <message>
+            <source>%1 days back</source>
+            <translation>%1 d. atgal</translation>
+        </message>
+        <message>
+            <source>%1 weeks back</source>
+            <translation>%1 sav. atgal</translation>
+        </message>
+        <message>
+            <source>%1 months back</source>
+            <translation>%1 mėn. atgal</translation>
+        </message>
+        <message>
+            <source>%1 years back</source>
+            <translation>%1 m. atgal</translation>
+        </message>
+        <message>
+            <source>Install Backup from the Store to keep copies on another drive</source>
+            <translation>Įdiekite Atsarginę kopiją iš Store, kad laikytumėte kopijas kitame diske</translation>
+        </message>
+        <message>
+            <source>Not set up yet</source>
+            <translation>Dar nenustatyta</translation>
+        </message>
+        <message>
+            <source>Last backed up %1</source>
+            <translation>Paskutinė atsarginė kopija %1</translation>
+        </message>
+        <message>
+            <source>No backup yet</source>
+            <translation>Atsarginės kopijos dar nėra</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Niekas nepakeista</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Atsukimas</translation>
+        </message>
+        <message>
+            <source>Keeps earlier versions of your files on this PC</source>
+            <translation>Laiko ankstesnes jūsų failų versijas šiame kompiuteryje</translation>
+        </message>
+        <message>
+            <source>This PC's disk can't keep versions, so Rewind uses your backups only</source>
+            <translation>Šio kompiuterio diskas negali laikyti versijų, todėl Atsukimas naudoja tik jūsų atsargines kopijas</translation>
+        </message>
+        <message>
+            <source>Save a version</source>
+            <translation>Įrašyti versiją</translation>
+        </message>
+        <message>
+            <source>Every hour</source>
+            <translation>Kas valandą</translation>
+        </message>
+        <message>
+            <source>Every 15 minutes</source>
+            <translation>Kas 15 minučių</translation>
+        </message>
+        <message>
+            <source>Once a day</source>
+            <translation>Kartą per dieną</translation>
+        </message>
+        <message>
+            <source>Space for earlier versions</source>
+            <translation>Vieta ankstesnėms versijoms</translation>
+        </message>
+        <message>
+            <source>The oldest go first when it fills up</source>
+            <translation>Prisipildžius seniausios šalinamos pirmiausia</translation>
+        </message>
+        <message>
+            <source>Up to %1 GB</source>
+            <translation>Iki %1 GB</translation>
+        </message>
+        <message>
+            <source>Backup drive</source>
+            <translation>Atsarginių kopijų diskas</translation>
+        </message>
+        <message>
+            <source>Open Backup</source>
+            <translation>Atidaryti Atsarginę kopiją</translation>
+        </message>
+        <message>
+            <source>How far back you can go</source>
+            <translation>Kaip toli galite grįžti</translation>
+        </message>
+        <message>
+            <source>On this PC</source>
+            <translation>Šiame kompiuteryje</translation>
+        </message>
+        <message>
+            <source>%1 of %2 GB</source>
+            <translation>%1 iš %2 GB</translation>
+        </message>
+        <message>
+            <source>The first version is saved within the hour</source>
+            <translation>Pirmoji versija įrašoma per valandą</translation>
+        </message>
+        <message>
+            <source>Rewind is off</source>
+            <translation>Atsukimas išjungtas</translation>
+        </message>
+        <message>
+            <source>On the drive</source>
+            <translation>Diske</translation>
+        </message>
+        <message>
+            <source>%1 isn't plugged in, so this is as it was last seen</source>
+            <translation>%1 neprijungtas, todėl rodoma, kaip buvo matyta paskutinį kartą</translation>
+        </message>
+        <message>
+            <source>The drive</source>
+            <translation>Diskas</translation>
+        </message>
+        <message>
+            <source>No backup drive</source>
+            <translation>Nėra atsarginių kopijų disko</translation>
+        </message>
+        <message>
+            <source>%1% of the drive used</source>
+            <translation>Naudojama %1% disko</translation>
+        </message>
+        <message>
+            <source>No backups yet</source>
+            <translation>Atsarginių kopijų dar nėra</translation>
+        </message>
+        <message>
+            <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
+            <translation>Failuose dešiniuoju pelės mygtuku spustelėkite failą ir pasirinkite Atsukimas arba komandų juostoje pasirinkite Atsukimas, kad pamatytumėte, koks aplankas buvo.</translation>
         </message>
     </context>
     <context>
@@ -4392,11 +4542,11 @@
         <name>EdgeWidgetsPage</name>
         <message>
             <source>Show widgets</source>
-            <translation type="unfinished" />
+            <translation>Rodyti valdiklius</translation>
         </message>
         <message>
             <source>Clock, weather, your calendar and live readings in stacks along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>Laikrodis, orai, jūsų kalendorius ir tiesioginiai rodmenys rietuvėse ekrano kraštuose</translation>
         </message>
         <message>
             <source>On</source>
@@ -4408,55 +4558,55 @@
         </message>
         <message>
             <source>Choose widgets</source>
-            <translation type="unfinished" />
+            <translation>Pasirinkti valdiklius</translation>
         </message>
         <message>
             <source>Drag widgets onto any edge, move them between edges or take them away. You can also right-click the desktop and choose Edit widgets.</source>
-            <translation type="unfinished" />
+            <translation>Vilkite valdiklius ant bet kurio krašto, perkelkite juos tarp kraštų arba pašalinkite. Taip pat galite dešiniuoju pelės mygtuku spustelėti darbalaukį ir pasirinkti Redaguoti valdiklius.</translation>
         </message>
         <message>
             <source>Edit widgets</source>
-            <translation type="unfinished" />
+            <translation>Redaguoti valdiklius</translation>
         </message>
         <message>
             <source>Look and place</source>
-            <translation type="unfinished" />
+            <translation>Išvaizda ir vieta</translation>
         </message>
         <message>
             <source>Style</source>
-            <translation type="unfinished" />
+            <translation>Stilius</translation>
         </message>
         <message>
             <source>Cards sit on a backing plate like the rest of Wild OS; bare widgets sit straight on the wallpaper</source>
-            <translation type="unfinished" />
+            <translation>Kortelės yra ant pagrindo plokštės kaip ir visa Wild OS; pliki valdikliai yra tiesiai ant darbalaukio fono</translation>
         </message>
         <message>
             <source>Cards</source>
-            <translation type="unfinished" />
+            <translation>Kortelės</translation>
         </message>
         <message>
             <source>Bare</source>
-            <translation type="unfinished" />
+            <translation>Pliki</translation>
         </message>
         <message>
             <source>Windows and widgets</source>
-            <translation type="unfinished" />
+            <translation>Langai ir valdikliai</translation>
         </message>
         <message>
             <source>Windows can go over the widgets, or stop at them so the widgets always show</source>
-            <translation type="unfinished" />
+            <translation>Langai gali uždengti valdiklius arba sustoti ties jais, kad valdikliai visada būtų matomi</translation>
         </message>
         <message>
             <source>Windows cover them</source>
-            <translation type="unfinished" />
+            <translation>Langai juos uždengia</translation>
         </message>
         <message>
             <source>Windows stop at them</source>
-            <translation type="unfinished" />
+            <translation>Langai sustoja ties jais</translation>
         </message>
         <message>
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
-            <translation type="unfinished" />
+            <translation>Rodmenys gaunami iš šio kompiuterio ir pačios Wild OS programų. Į internetą jungiasi tik Orai, kad gautų jūsų įvestos vietos prognozę.</translation>
         </message>
     </context>
     <context>
@@ -6075,11 +6225,11 @@
         <name>GameOverlaySection</name>
         <message>
             <source>Performance overlay</source>
-            <translation type="unfinished" />
+            <translation>Našumo perdanga</translation>
         </message>
         <message>
             <source>Show a performance overlay in games</source>
-            <translation type="unfinished">Rodyti našumo perdangą žaidimuose</translation>
+            <translation>Rodyti našumo perdangą žaidimuose</translation>
         </message>
         <message>
             <source>Turning it off…</source>
@@ -6087,15 +6237,15 @@
         </message>
         <message>
             <source>Downloading the overlay…</source>
-            <translation type="unfinished">Atsisiunčiama perdanga…</translation>
+            <translation>Atsisiunčiama perdanga…</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation type="unfinished" />
+            <translation>Kadrų dažnis, kadro trukmė ir procesoriaus bei grafikos rodmenys Vulkan ir Proton žaidimuose. Pirmiausia įdiekite Steam iš Store.</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
-            <translation type="unfinished" />
+            <translation>Kadrų dažnis, kadro trukmė ir procesoriaus bei grafikos rodmenys Vulkan ir Proton žaidimuose.</translation>
         </message>
         <message>
             <source>On</source>
@@ -6107,19 +6257,19 @@
         </message>
         <message>
             <source>Detail</source>
-            <translation type="unfinished" />
+            <translation>Išsamumas</translation>
         </message>
         <message>
             <source>How much the overlay shows when a game starts.</source>
-            <translation type="unfinished" />
+            <translation>Kiek perdanga rodo, kai žaidimas pasileidžia.</translation>
         </message>
         <message>
             <source>Frame rate</source>
-            <translation type="unfinished" />
+            <translation>Kadrų dažnis</translation>
         </message>
         <message>
             <source>Bar</source>
-            <translation type="unfinished" />
+            <translation>Juosta</translation>
         </message>
         <message>
             <source>Standard</source>
@@ -6127,19 +6277,19 @@
         </message>
         <message>
             <source>Detailed</source>
-            <translation type="unfinished" />
+            <translation>Išsamiai</translation>
         </message>
         <message>
             <source>Corner</source>
-            <translation type="unfinished" />
+            <translation>Kampas</translation>
         </message>
         <message>
             <source>Where it sits on screen.</source>
-            <translation type="unfinished" />
+            <translation>Kur ji yra ekrane.</translation>
         </message>
         <message>
             <source>Top left</source>
-            <translation type="unfinished" />
+            <translation>Viršuje kairėje</translation>
         </message>
         <message>
             <source>Top right</source>
@@ -6147,7 +6297,7 @@
         </message>
         <message>
             <source>Bottom left</source>
-            <translation type="unfinished" />
+            <translation>Apačioje kairėje</translation>
         </message>
         <message>
             <source>Bottom right</source>
@@ -6155,11 +6305,11 @@
         </message>
         <message>
             <source>Transparency</source>
-            <translation type="unfinished" />
+            <translation>Skaidrumas</translation>
         </message>
         <message>
             <source>How much of the game shows through the panel.</source>
-            <translation type="unfinished" />
+            <translation>Kiek žaidimo matosi pro skydelį.</translation>
         </message>
         <message>
             <source>%1%</source>
@@ -6167,15 +6317,15 @@
         </message>
         <message>
             <source>Frame rate cap</source>
-            <translation type="unfinished" />
+            <translation>Kadrų dažnio riba</translation>
         </message>
         <message>
             <source>Holds games at this rate to keep the PC cooler and quieter.</source>
-            <translation type="unfinished" />
+            <translation>Laiko žaidimus ties šiuo dažniu, kad kompiuteris būtų vėsesnis ir tylesnis.</translation>
         </message>
         <message>
             <source>%1 FPS</source>
-            <translation type="unfinished" />
+            <translation>%1 FPS</translation>
         </message>
         <message>
             <source>Keys</source>
@@ -6183,51 +6333,51 @@
         </message>
         <message>
             <source>Change the overlay without leaving the game.</source>
-            <translation type="unfinished" />
+            <translation>Keiskite perdangą neišeidami iš žaidimo.</translation>
         </message>
         <message>
             <source>Show keys</source>
-            <translation type="unfinished" />
+            <translation>Rodyti klavišus</translation>
         </message>
         <message>
             <source> plus </source>
-            <translation type="unfinished" />
+            <translation> plius </translation>
         </message>
         <message>
             <source>Show or hide the overlay</source>
-            <translation type="unfinished" />
+            <translation>Rodyti arba slėpti perdangą</translation>
         </message>
         <message>
             <source>Right Shift</source>
-            <translation type="unfinished" />
+            <translation>Dešinysis Shift</translation>
         </message>
         <message>
             <source>Move it to another corner</source>
-            <translation type="unfinished" />
+            <translation>Perkelti į kitą kampą</translation>
         </message>
         <message>
             <source>Switch between detail levels</source>
-            <translation type="unfinished" />
+            <translation>Perjungti išsamumo lygius</translation>
         </message>
         <message>
             <source>Turn the frame rate cap on or off</source>
-            <translation type="unfinished" />
+            <translation>Įjungti arba išjungti kadrų dažnio ribą</translation>
         </message>
         <message>
             <source>Left Shift</source>
-            <translation type="unfinished" />
+            <translation>Kairysis Shift</translation>
         </message>
         <message>
             <source>Start or stop logging to a file</source>
-            <translation type="unfinished" />
+            <translation>Pradėti arba sustabdyti žurnalo rašymą į failą</translation>
         </message>
         <message>
             <source>Reload the settings</source>
-            <translation type="unfinished" />
+            <translation>Iš naujo įkelti nustatymus</translation>
         </message>
         <message>
             <source>While a game is running</source>
-            <translation type="unfinished" />
+            <translation>Kol žaidimas veikia</translation>
         </message>
     </context>
     <context>
@@ -6416,67 +6566,67 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%1 iš %2</translation>
         </message>
         <message>
             <source>%1 of %2 files</source>
-            <translation type="unfinished" />
+            <translation>%1 iš %2 failų</translation>
         </message>
         <message>
             <source>Download the driver</source>
-            <translation type="unfinished" />
+            <translation>Atsisiųsti tvarkyklę</translation>
         </message>
         <message>
             <source>Check the download</source>
-            <translation type="unfinished" />
+            <translation>Patikrinti atsisiuntimą</translation>
         </message>
         <message>
             <source>Build it for this PC</source>
-            <translation type="unfinished" />
+            <translation>Sukurti šiam kompiuteriui</translation>
         </message>
         <message>
             <source>Sign it for Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Pasirašyti saugiajam įkrovimui</translation>
         </message>
         <message>
             <source>Set it to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>Nustatyti, kad pasileistų kartu su kompiuteriu</translation>
         </message>
         <message>
             <source>Remove NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>Pašalinti NVIDIA tvarkyklę</translation>
         </message>
         <message>
             <source>Set the open driver to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>Nustatyti, kad atvirojo kodo tvarkyklė pasileistų kartu su kompiuteriu</translation>
         </message>
         <message>
             <source>The long step. About 5 minutes on most PCs.</source>
-            <translation type="unfinished" />
+            <translation>Ilgas veiksmas. Daugumoje kompiuterių apie 5 minutes.</translation>
         </message>
         <message>
             <source>Taking out the driver installed now first.</source>
-            <translation type="unfinished" />
+            <translation>Pirmiausia šalinama dabar įdiegta tvarkyklė.</translation>
         </message>
         <message>
             <source>Updating the start-up files.</source>
-            <translation type="unfinished" />
+            <translation>Atnaujinami paleidimo failai.</translation>
         </message>
         <message>
             <source>Updating Store apps for the new driver.</source>
-            <translation type="unfinished" />
+            <translation>Store programos atnaujinamos naujai tvarkyklei.</translation>
         </message>
         <message>
             <source>Not needed, Secure Boot is off.</source>
-            <translation type="unfinished" />
+            <translation>Nereikia, saugusis įkrovimas išjungtas.</translation>
         </message>
         <message>
             <source>Not needed again, this PC already trusts its key.</source>
-            <translation type="unfinished" />
+            <translation>Daugiau nereikia, šis kompiuteris jau pasitiki savo raktu.</translation>
         </message>
         <message>
             <source>Your PC asks for a code at the next restart.</source>
-            <translation type="unfinished" />
+            <translation>Kitą kartą paleidus iš naujo, kompiuteris paprašys kodo.</translation>
         </message>
     </context>
     <context>
@@ -6603,31 +6753,31 @@
         </message>
         <message>
             <source>Going back to the open driver</source>
-            <translation type="unfinished" />
+            <translation>Grįžtama prie atvirojo kodo tvarkyklės</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver, version %1</source>
-            <translation type="unfinished" />
+            <translation>Diegiama NVIDIA tvarkyklė, %1 versija</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>Diegiama NVIDIA tvarkyklė</translation>
         </message>
         <message>
             <source>Step %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%1 žingsnis iš %2</translation>
         </message>
         <message>
             <source>Save your work while this runs. Once it finishes, apps may not open until the PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>Kol tai vyksta, įrašykite savo darbą. Kai baigsis, programos gali neatsidaryti, kol kompiuteris nebus paleistas iš naujo.</translation>
         </message>
         <message>
             <source>Hide details</source>
-            <translation type="unfinished">Slėpti išsamią informaciją</translation>
+            <translation>Slėpti išsamią informaciją</translation>
         </message>
         <message>
             <source>Show details</source>
-            <translation type="unfinished" />
+            <translation>Rodyti išsamią informaciją</translation>
         </message>
     </context>
     <context>
@@ -8897,7 +9047,7 @@
         </message>
         <message>
             <source>On whenever on battery</source>
-            <translation type="unfinished" />
+            <translation>Įjungta visada, kai veikia iš akumuliatoriaus</translation>
         </message>
     </context>
     <context>
@@ -9176,83 +9326,83 @@
         </message>
         <message>
             <source>Chinese (Simplified, Pinyin)</source>
-            <translation type="unfinished" />
+            <translation>Kinų (supaprastinta, pinyin)</translation>
         </message>
         <message>
             <source>Chinese (Traditional, Zhuyin)</source>
-            <translation type="unfinished" />
+            <translation>Kinų (tradicinė, zhuyin)</translation>
         </message>
         <message>
             <source>Japanese</source>
-            <translation type="unfinished" />
+            <translation>Japonų</translation>
         </message>
         <message>
             <source>Korean</source>
-            <translation type="unfinished" />
+            <translation>Korėjiečių</translation>
         </message>
         <message>
             <source>Bangla (Avro Phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Bengalų (Avro fonetinė)</translation>
         </message>
         <message>
             <source>Hindi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Hindi (fonetinė)</translation>
         </message>
         <message>
             <source>Marathi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Maratų (fonetinė)</translation>
         </message>
         <message>
             <source>Tamil (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Tamilų (fonetinė)</translation>
         </message>
         <message>
             <source>Telugu (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Telugų (fonetinė)</translation>
         </message>
         <message>
             <source>Letters add the accents: aa for â, s after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>Raidės prideda diakritikus: aa reiškia â, s po balsės prideda dešininį kirtį</translation>
         </message>
         <message>
             <source>Numbers add the accents: a6 for â, 1 after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>Skaičiai prideda diakritikus: a6 reiškia â, 1 po balsės prideda dešininį kirtį</translation>
         </message>
         <message>
             <source>Type a word's Pinyin, then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>Įveskite žodžio pinyin, tada pasirinkite jo rašmenis</translation>
         </message>
         <message>
             <source>Type Zhuyin (Bopomofo), then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>Įveskite zhuyin (bopomofo), tada pasirinkite rašmenis</translation>
         </message>
         <message>
             <source>Type in romaji for hiragana, with kanji to pick from</source>
-            <translation type="unfinished" />
+            <translation>Rašykite romaji, kad gautumėte hiraganą, o kandži galėsite pasirinkti</translation>
         </message>
         <message>
             <source>Hangul on the standard two-set (Dubeolsik) layout</source>
-            <translation type="unfinished" />
+            <translation>Hangul standartiniu dviejų rinkinių (Dubeolsik) išdėstymu</translation>
         </message>
         <message>
             <source>Type Bangla in English letters as it sounds: ami becomes আমি</source>
-            <translation type="unfinished" />
+            <translation>Rašykite bengališkai angliškomis raidėmis, kaip skamba: ami tampa আমি</translation>
         </message>
         <message>
             <source>Type Hindi in English letters as it sounds: namaste becomes नमस्ते</source>
-            <translation type="unfinished" />
+            <translation>Rašykite hindi kalba angliškomis raidėmis, kaip skamba: namaste tampa नमस्ते</translation>
         </message>
         <message>
             <source>Type Marathi in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Rašykite maratų kalba angliškomis raidėmis, kaip skamba</translation>
         </message>
         <message>
             <source>Type Tamil in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Rašykite tamilų kalba angliškomis raidėmis, kaip skamba</translation>
         </message>
         <message>
             <source>Type Telugu in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Rašykite telugų kalba angliškomis raidėmis, kaip skamba</translation>
         </message>
     </context>
     <context>
@@ -9586,51 +9736,51 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Įvesties būdai</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Kinų, japonų, korėjiečių, bengalų, hindi, vietnamiečių ir kitos</translation>
         </message>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>Įvesties būdui reikia atsisiuntimo</translation>
         </message>
         <message>
             <source>Keyboard light</source>
-            <translation type="unfinished" />
+            <translation>Klaviatūros apšvietimas</translation>
         </message>
         <message>
             <source>Turn the keyboard light off</source>
-            <translation type="unfinished" />
+            <translation>Išjungti klaviatūros apšvietimą</translation>
         </message>
         <message>
             <source>When you haven't typed or moved the pointer for a while. It comes back on at the next key press.</source>
-            <translation type="unfinished" />
+            <translation>Kai kurį laiką nerašote ir nejudinate žymiklio. Jis vėl įsijungia paspaudus bet kurį klavišą.</translation>
         </message>
         <message>
             <source>After 5 seconds</source>
-            <translation type="unfinished" />
+            <translation>Po 5 sekundžių</translation>
         </message>
         <message>
             <source>After 10 seconds</source>
-            <translation type="unfinished" />
+            <translation>Po 10 sekundžių</translation>
         </message>
         <message>
             <source>After 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>Po 30 sekundžių</translation>
         </message>
         <message>
             <source>After 1 minute</source>
-            <translation type="unfinished">Po 1 minutės</translation>
+            <translation>Po 1 minutės</translation>
         </message>
         <message>
             <source>After 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>Po 5 minučių</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">Niekada</translation>
+            <translation>Niekada</translation>
         </message>
     </context>
     <context>
@@ -9855,6 +10005,274 @@
         <message>
             <source>Stay on this page</source>
             <translation>Likti šiame puslapyje</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorConflictsDialog</name>
+        <message>
+            <source>Changed on both devices</source>
+            <translation>Pakeista abiejuose įrenginiuose</translation>
+        </message>
+        <message>
+            <source>These files were changed on two devices before they could catch up with each other, so both copies were kept. Open them to compare, then keep one or both.</source>
+            <translation>Šie failai buvo pakeisti dviejuose įrenginiuose, kol jie dar nespėjo vienas kito pasivyti, todėl palikti abu egzemplioriai. Atidarykite juos ir palyginkite, tada palikite vieną arba abu.</translation>
+        </message>
+        <message>
+            <source>The copy that kept the name</source>
+            <translation>Egzempliorius, išlaikęs pavadinimą</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Atidaryti</translation>
+        </message>
+        <message>
+            <source>Keep this one</source>
+            <translation>Palikti šį</translation>
+        </message>
+        <message>
+            <source>The changes made on %1</source>
+            <translation>Pakeitimai, atlikti %1</translation>
+        </message>
+        <message>
+            <source>Keep both</source>
+            <translation>Palikti abu</translation>
+        </message>
+        <message>
+            <source>Both files stay, each under its own name</source>
+            <translation>Lieka abu failai, kiekvienas savo pavadinimu</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Uždaryti</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorFolderDialog</name>
+        <message>
+            <source>Change how %1 is mirrored</source>
+            <translation>Keisti, kaip atspindimas %1</translation>
+        </message>
+        <message>
+            <source>Mirror a folder</source>
+            <translation>Atspindėti aplanką</translation>
+        </message>
+        <message>
+            <source>Mirroring keeps folders the same on each device. It is not a backup.</source>
+            <translation>Atspindėjimas palaiko aplankus vienodus kiekviename įrenginyje. Tai nėra atsarginė kopija.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Aplankas</translation>
+        </message>
+        <message>
+            <source>No folder chosen yet</source>
+            <translation>Aplankas dar nepasirinktas</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Keisti</translation>
+        </message>
+        <message>
+            <source>Choose</source>
+            <translation>Pasirinkti</translation>
+        </message>
+        <message>
+            <source>On this network</source>
+            <translation>Šiame tinkle</translation>
+        </message>
+        <message>
+            <source>Not on this network right now. It catches up when it is</source>
+            <translation>Šiuo metu ne šiame tinkle. Pasivys, kai bus</translation>
+        </message>
+        <message>
+            <source>Changes go</source>
+            <translation>Pakeitimai keliauja</translation>
+        </message>
+        <message>
+            <source>Both ways</source>
+            <translation>Abiem kryptimis</translation>
+        </message>
+        <message>
+            <source>From this PC only</source>
+            <translation>Tik iš šio kompiuterio</translation>
+        </message>
+        <message>
+            <source>To this PC only</source>
+            <translation>Tik į šį kompiuterį</translation>
+        </message>
+        <message>
+            <source>Only on networks I trust</source>
+            <translation>Tik patikimuose tinkluose</translation>
+        </message>
+        <message>
+            <source>Waits until this PC is on a network marked Home</source>
+            <translation>Laukiama, kol šis kompiuteris bus tinkle, pažymėtame kaip Privatusis</translation>
+        </message>
+        <message>
+            <source>Choose a folder to mirror</source>
+            <translation>Pasirinkite atspindimą aplanką</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Įrašyti</translation>
+        </message>
+        <message>
+            <source>Mirror</source>
+            <translation>Atspindėti</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atšaukti</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFolders</name>
+        <message>
+            <source>Choose a folder in your home folder.</source>
+            <translation>Pasirinkite aplanką savo asmeniniame aplanke.</translation>
+        </message>
+        <message>
+            <source>Hidden folders and system folders can't be mirrored.</source>
+            <translation>Paslėptų ir sistemos aplankų atspindėti negalima.</translation>
+        </message>
+        <message>
+            <source>This folder, or one inside it, is already mirrored.</source>
+            <translation>Šis aplankas arba aplankas jame jau atspindimas.</translation>
+        </message>
+        <message>
+            <source>Mirrored folders isn't installed on this PC.</source>
+            <translation>Veidrodiniai aplankai šiame kompiuteryje neįdiegti.</translation>
+        </message>
+        <message>
+            <source>That device isn't linked any more.</source>
+            <translation>Tas įrenginys nebesusietas.</translation>
+        </message>
+        <message>
+            <source>The linked devices service didn't answer. Try again.</source>
+            <translation>Susietų įrenginių paslauga neatsakė. Bandykite dar kartą.</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFoldersPage</name>
+        <message>
+            <source>Not mirrored with any device</source>
+            <translation>Neatspindimas jokiame įrenginyje</translation>
+        </message>
+        <message>
+            <source>With %1</source>
+            <translation>Su %1</translation>
+        </message>
+        <message>
+            <source>With %1 and %2</source>
+            <translation>Su %1 ir %2</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>Atnaujinta</translation>
+        </message>
+        <message>
+            <source>Sending %1 of %2 files</source>
+            <translation>Siunčiama failų: %1 iš %2</translation>
+        </message>
+        <message>
+            <source>Getting %1 of %2 files</source>
+            <translation>Gaunama failų: %1 iš %2</translation>
+        </message>
+        <message>
+            <source>Waiting for %1 and %2. They aren't on this network</source>
+            <translation>Laukiama %1 ir %2. Jų nėra šiame tinkle</translation>
+        </message>
+        <message>
+            <source>Waiting for %1. It isn't on this network</source>
+            <translation>Laukiama %1. Jo nėra šiame tinkle</translation>
+        </message>
+        <message>
+            <source>Waiting for a network marked Home</source>
+            <translation>Laukiama tinklo, pažymėto kaip Privatusis</translation>
+        </message>
+        <message>
+            <source>1 file was changed on both devices. Both copies were kept</source>
+            <translation>1 failas pakeistas abiejuose įrenginiuose. Palikti abu egzemplioriai</translation>
+        </message>
+        <message>
+            <source>%1 files were changed on both devices. Both copies were kept</source>
+            <translation>Failų, pakeistų abiejuose įrenginiuose: %1. Palikti abu egzemplioriai</translation>
+        </message>
+        <message>
+            <source>Checking files</source>
+            <translation>Tikrinami failai</translation>
+        </message>
+        <message>
+            <source>This folder can't be mirrored right now</source>
+            <translation>Šio aplanko šiuo metu atspindėti negalima</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>Ruošiamasi</translation>
+        </message>
+        <message>
+            <source>Show in Files</source>
+            <translation>Rodyti Failuose</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Keisti</translation>
+        </message>
+        <message>
+            <source>Stop mirroring</source>
+            <translation>Nebeatspindėti</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>Nepavyko</translation>
+        </message>
+        <message>
+            <source>A mirrored folder stays the same on each device you choose. Changes go straight between them over your own network, with nothing stored anywhere else.</source>
+            <translation>Veidrodinis aplankas lieka vienodas kiekviename pasirinktame įrenginyje. Pakeitimai keliauja tiesiai tarp jų jūsų pačių tinklu, niekur kitur nieko nesaugant.</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with %1</source>
+            <translation>Aplankai, atspindimi su %1</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with this device</source>
+            <translation>Aplankai, atspindimi su šiuo įrenginiu</translation>
+        </message>
+        <message>
+            <source>Show all</source>
+            <translation>Rodyti visus</translation>
+        </message>
+        <message>
+            <source>Link another PC first</source>
+            <translation>Pirmiausia susiekite kitą kompiuterį</translation>
+        </message>
+        <message>
+            <source>Mirrored folders works between PCs running Wild OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
+            <translation>Veidrodiniai aplankai veikia tarp kompiuterių su Wild OS, susietų skiltyje Susieti įrenginiai. Susietas kompiuteris čia atsiranda, kai yra tame pačiame tinkle.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>Peržiūrėti</translation>
+        </message>
+        <message>
+            <source>Options for %1</source>
+            <translation>%1 parinktys</translation>
+        </message>
+        <message>
+            <source>Add a mirrored folder</source>
+            <translation>Pridėti veidrodinį aplanką</translation>
+        </message>
+        <message>
+            <source>Stop mirroring %1?</source>
+            <translation>Nebeatspindėti %1?</translation>
+        </message>
+        <message>
+            <source>The files stay where they are on every device. Changes stop going between them.</source>
+            <translation>Failai lieka ten, kur yra, kiekviename įrenginyje. Pakeitimai nebekeliauja tarp jų.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atšaukti</translation>
         </message>
     </context>
     <context>
@@ -10095,7 +10513,7 @@
         <name>NavPane</name>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>Atidaryti naršymo skydelį</translation>
         </message>
     </context>
     <context>
@@ -11048,19 +11466,19 @@
         </message>
         <message>
             <source>Turn on do not disturb automatically when playing a game</source>
-            <translation type="unfinished" />
+            <translation>Automatiškai įjungti režimą Netrukdyti žaidžiant žaidimą</translation>
         </message>
         <message>
             <source>Notifications wait in the list until the game closes</source>
-            <translation type="unfinished" />
+            <translation>Pranešimai laukia sąraše, kol žaidimas užsidarys</translation>
         </message>
         <message>
             <source>Turn on do not disturb automatically when using an app full screen</source>
-            <translation type="unfinished" />
+            <translation>Automatiškai įjungti režimą Netrukdyti, kai programa naudojama visame ekrane</translation>
         </message>
         <message>
             <source>Videos, slideshows and anything else filling the screen</source>
-            <translation type="unfinished" />
+            <translation>Vaizdo įrašai, skaidrių demonstracijos ir visa kita, kas užpildo ekraną</translation>
         </message>
     </context>
     <context>
@@ -11918,24 +12336,16 @@
             <translation>Steam ir žaidimai</translation>
         </message>
         <message>
-            <source>Phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone for notifications, texts, calls and files</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Widgets</source>
-            <translation type="unfinished" />
+            <translation>Valdikliai</translation>
         </message>
         <message>
             <source>Clock, weather and live readings along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>Laikrodis, orai ir tiesioginiai rodmenys ekrano kraštuose</translation>
         </message>
         <message>
             <source>Steam, Windows games, GameMode and the performance overlay</source>
-            <translation type="unfinished" />
+            <translation>Steam, „Windows“ žaidimai, GameMode ir našumo perdanga</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -11955,23 +12365,23 @@
         </message>
         <message>
             <source>What happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>Kas vyksta prijungus diską, atminties kortelę ar telefoną</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>Ekrano užsklanda</translation>
         </message>
         <message>
             <source>Wallpapers, Aurora, Matrix and more after a while without use</source>
-            <translation type="unfinished" />
+            <translation>Darbalaukio fonai, Pašvaistė, Matrica ir kitos, kai kurį laiką nenaudojama</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Įvesties būdai</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Kinų, japonų, korėjiečių, bengalų, hindi, vietnamiečių ir kitos</translation>
         </message>
         <message>
             <source>Voice</source>
@@ -11981,40 +12391,48 @@
             <source>The voice that reads aloud, and how fast</source>
             <translation>Balsas, kuris skaito garsiai, ir kaip greitai</translation>
         </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>Atsarginė kopija ir Atsukimas</translation>
+        </message>
+        <message>
+            <source>Earlier versions of your files, on this PC and your backup drive</source>
+            <translation>Ankstesnės jūsų failų versijos, šiame kompiuteryje ir atsarginių kopijų diske</translation>
+        </message>
+        <message>
+            <source>Linked devices</source>
+            <translation>Susieti įrenginiai</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC for notifications, the clipboard and files</source>
+            <translation>Susiekite telefoną arba kitą kompiuterį, kad gautumėte pranešimus, iškarpinę ir failus</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>Veidrodiniai aplankai</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on your linked devices</source>
+            <translation>Aplankai, laikomi vienodi jūsų susietuose įrenginiuose</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
         <message>
-            <source>Pair with %1?</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Not paired</source>
-            <translation>Nesusieta</translation>
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Waiting for your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Code %1</source>
-            <translation type="unfinished" />
+            <translation>Kodas %1</translation>
         </message>
         <message>
             <source>Check the same code is showing on your phone</source>
-            <translation type="unfinished" />
+            <translation>Patikrinkite, ar telefone rodomas tas pats kodas</translation>
         </message>
         <message>
             <source>Now choose Pair on your phone too</source>
-            <translation type="unfinished" />
+            <translation>Dabar telefone taip pat pasirinkite Susieti</translation>
         </message>
         <message>
             <source>Pairing stays between these two devices. Nothing goes through the internet, and you can unpair from either side.</source>
-            <translation type="unfinished" />
+            <translation>Susiejimas lieka tarp šių dviejų įrenginių. Niekas nekeliauja per internetą, o atsieti galite iš bet kurios pusės.</translation>
         </message>
         <message>
             <source>Close</source>
@@ -12030,7 +12448,7 @@
         </message>
         <message>
             <source>Codes match, pair</source>
-            <translation type="unfinished" />
+            <translation>Kodai sutampa, susieti</translation>
         </message>
         <message>
             <source>Connected</source>
@@ -12038,7 +12456,43 @@
         </message>
         <message>
             <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation type="unfinished" />
+            <translation>Telefone atidarykite Nustatymai &gt; Kompiuteris ir pasirinkite Susieti. Laikykite įjungtą Bluetooth ir abu tame pačiame Wi-Fi tinkle arba sujunkite juos laidu.</translation>
+        </message>
+        <message>
+            <source>Link with %1?</source>
+            <translation>Susieti su %1?</translation>
+        </message>
+        <message>
+            <source>Not linked</source>
+            <translation>Nesusieta</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>Susieti įrenginį</translation>
+        </message>
+        <message>
+            <source>Waiting for your phone or another PC</source>
+            <translation>Laukiama jūsų telefono arba kito kompiuterio</translation>
+        </message>
+        <message>
+            <source>Check the same code is showing on the other PC</source>
+            <translation>Patikrinkite, ar kitame kompiuteryje rodomas tas pats kodas</translation>
+        </message>
+        <message>
+            <source>Now choose Codes match on the other PC too</source>
+            <translation>Dabar kitame kompiuteryje taip pat pasirinkite Kodai sutampa</translation>
+        </message>
+        <message>
+            <source>PCs nearby</source>
+            <translation>Netoliese esantys kompiuteriai</translation>
+        </message>
+        <message>
+            <source>On another Wild OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
+            <translation>Kitame šio tinklo Wild OS kompiuteryje atidarykite Parametrai &gt; Susieti įrenginiai ir pasirinkite Susieti įrenginį. Jis atsiras čia. Abiejuose kompiuteriuose tinklas turi būti pažymėtas kaip Privatusis.</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>Susieti</translation>
         </message>
     </context>
     <context>
@@ -12280,70 +12734,70 @@
         <name>PhoneLink</name>
         <message>
             <source>Pairing was turned down on one of the screens.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not prove who it is, so it was not paired. Try again.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>No phone answered in two minutes. Try again when your phone is ready.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The connection to the phone dropped before pairing finished. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Susiejimas atmestas viename iš ekranų.</translation>
         </message>
         <message>
             <source>Pairing could not start: %1</source>
-            <translation type="unfinished" />
+            <translation>Susiejimo pradėti nepavyko: %1</translation>
         </message>
         <message>
             <source>The answer did not reach the phone link.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not be unpaired. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Atsakymas nepasiekė telefono ryšio.</translation>
         </message>
         <message>
             <source>That setting could not be changed. Try again.</source>
-            <translation type="unfinished" />
+            <translation>To nustatymo pakeisti nepavyko. Bandykite dar kartą.</translation>
         </message>
         <message>
             <source>Your phone is not connected, so it could not ring.</source>
-            <translation type="unfinished" />
+            <translation>Jūsų telefonas neprisijungęs, todėl negalėjo suskambėti.</translation>
         </message>
         <message>
             <source>The files did not go. Check your phone is in reach with Files and photos on.</source>
-            <translation type="unfinished" />
+            <translation>Failai neišsiųsti. Patikrinkite, ar telefonas pasiekiamas ir įjungta Failai ir nuotraukos.</translation>
         </message>
         <message>
             <source>Some files did not go. Check your phone is in reach and send those again.</source>
-            <translation type="unfinished" />
+            <translation>Kai kurie failai neišsiųsti. Patikrinkite, ar telefonas pasiekiamas, ir išsiųskite juos dar kartą.</translation>
+        </message>
+        <message>
+            <source>The other device could not prove who it is, so it was not linked. Try again.</source>
+            <translation>Kitas įrenginys negalėjo įrodyti, kas jis yra, todėl nebuvo susietas. Bandykite dar kartą.</translation>
+        </message>
+        <message>
+            <source>Nothing answered in two minutes. Try again when the other device is ready.</source>
+            <translation>Per dvi minutes niekas neatsakė. Bandykite dar kartą, kai kitas įrenginys bus pasiruošęs.</translation>
+        </message>
+        <message>
+            <source>The connection dropped before pairing finished. Try again.</source>
+            <translation>Ryšys nutrūko prieš baigiant susiejimą. Bandykite dar kartą.</translation>
+        </message>
+        <message>
+            <source>That PC could not be reached. Check Link a device is still open on it.</source>
+            <translation>To kompiuterio pasiekti nepavyko. Patikrinkite, ar jame vis dar atidaryta Susieti įrenginį.</translation>
+        </message>
+        <message>
+            <source>The device could not be unlinked. Try again.</source>
+            <translation>Įrenginio atsieti nepavyko. Bandykite dar kartą.</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the PC is connected with Send files on.</source>
+            <translation>Failai neišsiųsti. Patikrinkite, ar kompiuteris prijungtas ir įjungta Siųsti failus.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Check the PC is connected and send those again.</source>
+            <translation>Kai kurie failai neišsiųsti. Patikrinkite, ar kompiuteris prijungtas, ir išsiųskite juos dar kartą.</translation>
         </message>
     </context>
     <context>
         <name>PhonePage</name>
         <message>
             <source>That did not work</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. It works with Wild OS Mobile, straight between the two, with no account.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
+            <translation>Nepavyko</translation>
         </message>
         <message>
             <source>Connected nearby</source>
-            <translation type="unfinished" />
+            <translation>Prisijungęs netoliese</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -12355,23 +12809,23 @@
         </message>
         <message>
             <source>Wild OS Mobile</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Mobile</translation>
         </message>
         <message>
             <source>Ring phone</source>
-            <translation type="unfinished" />
+            <translation>Suskambinti telefonui</translation>
         </message>
         <message>
             <source>Send files</source>
-            <translation type="unfinished" />
+            <translation>Siųsti failus</translation>
         </message>
         <message>
             <source>Unpair</source>
-            <translation type="unfinished" />
+            <translation>Atsieti</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Kasdieniai</translation>
         </message>
         <message>
             <source>Notifications</source>
@@ -12379,39 +12833,39 @@
         </message>
         <message>
             <source>Phone notifications show here, and you can reply from them</source>
-            <translation type="unfinished" />
+            <translation>Telefono pranešimai rodomi čia ir į juos galite atsakyti</translation>
         </message>
         <message>
             <source>Calls and texts</source>
-            <translation type="unfinished" />
+            <translation>Skambučiai ir žinutės</translation>
         </message>
         <message>
             <source>Answer calls with this computer's speakers and mic, and send texts</source>
-            <translation type="unfinished" />
+            <translation>Atsiliepkite į skambučius per šio kompiuterio garsiakalbius ir mikrofoną ir siųskite žinutes</translation>
         </message>
         <message>
             <source>Shared clipboard</source>
-            <translation type="unfinished" />
+            <translation>Bendra iškarpinė</translation>
         </message>
         <message>
             <source>Copy on one, paste on the other. Passwords and codes stay put unless you tap</source>
-            <translation type="unfinished" />
+            <translation>Kopijuokite viename, įklijuokite kitame. Slaptažodžiai ir kodai lieka vietoje, nebent bakstelėsite</translation>
         </message>
         <message>
             <source>Files and photos</source>
-            <translation type="unfinished" />
+            <translation>Failai ir nuotraukos</translation>
         </message>
         <message>
             <source>New photos and downloads from your phone appear in Files</source>
-            <translation type="unfinished" />
+            <translation>Naujos nuotraukos ir atsisiuntimai iš telefono atsiranda Failuose</translation>
         </message>
         <message>
             <source>Instant hotspot</source>
-            <translation type="unfinished" />
+            <translation>Akimirksniu veikiantis prieigos taškas</translation>
         </message>
         <message>
             <source>Your phone shows in the network list. No password needed</source>
-            <translation type="unfinished" />
+            <translation>Jūsų telefonas rodomas tinklų sąraše. Slaptažodžio nereikia</translation>
         </message>
         <message>
             <source>On</source>
@@ -12427,31 +12881,111 @@
         </message>
         <message>
             <source>Approve with your phone</source>
-            <translation type="unfinished" />
+            <translation>Patvirtinti telefonu</translation>
         </message>
         <message>
             <source>Admin prompts and sudo can ask for your fingerprint on the phone. Your password always works too.</source>
-            <translation type="unfinished" />
+            <translation>Administratoriaus užklausos ir sudo gali prašyti jūsų piršto atspaudo telefone. Jūsų slaptažodis taip pat visada tinka.</translation>
         </message>
         <message>
             <source>Send to %1</source>
-            <translation type="unfinished" />
+            <translation>Siųsti į %1</translation>
         </message>
         <message>
             <source>Unpair %1?</source>
-            <translation type="unfinished" />
+            <translation>Atsieti %1?</translation>
         </message>
         <message>
             <source>This computer and the phone forget each other, on both sides. You can pair them again at any time.</source>
-            <translation type="unfinished" />
+            <translation>Šis kompiuteris ir telefonas pamiršta vienas kitą, abiejose pusėse. Susieti juos vėl galite bet kada.</translation>
         </message>
         <message>
             <source>Cancel</source>
             <translation>Atšaukti</translation>
         </message>
         <message>
-            <source>Phone link is experimental. For now it only works with phones running Wild OS Mobile.</source>
-            <translation type="unfinished" />
+            <source>today</source>
+            <translation>šiandien</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>vakar</translation>
+        </message>
+        <message>
+            <source>Connected nearby, battery %1%</source>
+            <translation>Prisijungęs netoliese, akumuliatorius %1%</translation>
+        </message>
+        <message>
+            <source>Connected on this network</source>
+            <translation>Prisijungęs šiame tinkle</translation>
+        </message>
+        <message>
+            <source>Not connected, last seen %1</source>
+            <translation>Neprisijungęs, paskutinį kartą matytas %1</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC</source>
+            <translation>Susiekite telefoną arba kitą kompiuterį</translation>
+        </message>
+        <message>
+            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Wild OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
+            <translation>Matykite čia telefono pranešimus, žinutes ir skambučius, bendrinkite iškarpinę ir failus, naudokite jį kaip prieigos tašką. Susiekite kitą Wild OS kompiuterį, kad kopijuotumėte viename ir įklijuotumėte kitame bei siųstumėte failus tarp jų. Tai veikia tiesiogiai tarp dviejų įrenginių, be jokios paskyros.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
+            <translation>Susieti įrenginiai yra eksperimentinė funkcija. Telefonams reikia Wild OS Mobile, o kompiuteriai turi būti tinkle, pažymėtame kaip Privatusis.</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>Susieti įrenginį</translation>
+        </message>
+        <message>
+            <source>Your devices</source>
+            <translation>Jūsų įrenginiai</translation>
+        </message>
+        <message>
+            <source>Shown below</source>
+            <translation>Rodoma žemiau</translation>
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation>Wild OS</translation>
+        </message>
+        <message>
+            <source>Unlink</source>
+            <translation>Atsieti</translation>
+        </message>
+        <message>
+            <source>Between this PC and %1</source>
+            <translation>Tarp šio kompiuterio ir %1</translation>
+        </message>
+        <message>
+            <source>Copy on one, paste on the other. Passwords and codes stay on the PC they were copied on</source>
+            <translation>Kopijuokite viename, įklijuokite kitame. Slaptažodžiai ir kodai lieka kompiuteryje, kuriame buvo nukopijuoti</translation>
+        </message>
+        <message>
+            <source>No prompt between your own devices</source>
+            <translation>Jokių užklausų tarp jūsų pačių įrenginių</translation>
+        </message>
+        <message>
+            <source>Show this PC's notifications on %1</source>
+            <translation>Rodyti šio kompiuterio pranešimus įrenginyje %1</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>Veidrodiniai aplankai</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on both PCs</source>
+            <translation>Aplankai, laikomi vienodi abiejuose kompiuteriuose</translation>
+        </message>
+        <message>
+            <source>Unlink %1?</source>
+            <translation>Atsieti %1?</translation>
+        </message>
+        <message>
+            <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
+            <translation>Abu kompiuteriai pamiršta vienas kitą, abiejose pusėse. Susieti juos vėl galite bet kada.</translation>
         </message>
     </context>
     <context>
@@ -12815,39 +13349,39 @@
         </message>
         <message>
             <source>Compresses memory that hasn't been used for a while. Apps can take a moment longer to open after the PC has been idle.</source>
-            <translation type="unfinished" />
+            <translation>Suglaudina atmintį, kuri kurį laiką nenaudota. Kompiuteriui kurį laiką neveikus, programos gali atsidaryti šiek tiek lėčiau.</translation>
         </message>
         <message>
             <source>Memory is left as it is, so apps open as fast as they can.</source>
-            <translation type="unfinished" />
+            <translation>Atmintis paliekama tokia, kokia yra, todėl programos atsidaro kuo greičiau.</translation>
         </message>
         <message>
             <source>Speed first</source>
-            <translation type="unfinished" />
+            <translation>Pirmiausia greitis</translation>
         </message>
         <message>
             <source>Save memory</source>
-            <translation type="unfinished" />
+            <translation>Taupyti atmintį</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">Visada</translation>
+            <translation>Visada</translation>
         </message>
         <message>
             <source>Turn battery saver on automatically at</source>
-            <translation type="unfinished" />
+            <translation>Automatiškai įjungti akumuliatoriaus taupymą, kai įkrova</translation>
         </message>
         <message>
             <source>Best battery life whenever this PC runs on battery, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>Ilgiausias akumuliatoriaus veikimas visada, kai šis kompiuteris veikia iš akumuliatoriaus, kol prijungsite maitinimą.</translation>
         </message>
         <message>
             <source>Battery saver stays off unless you choose Best battery life</source>
-            <translation type="unfinished" />
+            <translation>Akumuliatoriaus taupymas lieka išjungtas, nebent pasirinksite Ilgiausias akumuliatoriaus veikimas</translation>
         </message>
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>Kai įkrova nukrenta žemiau šios ribos, energijos režimas persijungia į Ilgiausias akumuliatoriaus veikimas, kol prijungsite maitinimą.</translation>
         </message>
     </context>
     <context>
@@ -13925,19 +14459,19 @@
         <name>ProtectApplyingPage</name>
         <message>
             <source>Finishing up</source>
-            <translation type="unfinished" />
+            <translation>Baigiama</translation>
         </message>
         <message>
             <source>Putting it all in place</source>
-            <translation type="unfinished" />
+            <translation>Viskas sudedama į vietas</translation>
         </message>
         <message>
             <source>You can keep working while this runs. Nothing is lost if the power goes off part way: each change only takes effect once it's been checked.</source>
-            <translation type="unfinished" />
+            <translation>Kol tai vyksta, galite toliau dirbti. Jei pusiaukelėje dingtų elektra, niekas neprarandama: kiekvienas pakeitimas įsigalioja tik jį patikrinus.</translation>
         </message>
         <message>
             <source>Sleep cold and test</source>
-            <translation type="unfinished" />
+            <translation>Šaltasis miegas ir patikra</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -13945,47 +14479,47 @@
         </message>
         <message>
             <source>Secure Boot on</source>
-            <translation type="unfinished" />
+            <translation>Saugusis įkrovimas įjungtas</translation>
         </message>
         <message>
             <source>YubiKey linked to the disk</source>
-            <translation type="unfinished" />
+            <translation>YubiKey susietas su disku</translation>
         </message>
         <message>
             <source>Backup YubiKey linked</source>
-            <translation type="unfinished" />
+            <translation>Atsarginis YubiKey susietas</translation>
         </message>
         <message>
             <source>TPM plus PIN sealed to Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>TPM su PIN kodu užrakintas pagal saugųjį įkrovimą</translation>
         </message>
         <message>
             <source>New recovery key made and checked</source>
-            <translation type="unfinished" />
+            <translation>Sukurtas ir patikrintas naujas atkūrimo raktas</translation>
         </message>
         <message>
             <source>Recovery key checked</source>
-            <translation type="unfinished" />
+            <translation>Atkūrimo raktas patikrintas</translation>
         </message>
         <message>
             <source>Lockdown and lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Visiškas užrakinimas ir jo slaptažodis</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Visiškas užrakinimas</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>Miegas atvėsta po %1</translation>
         </message>
         <message>
             <source>Skipped</source>
-            <translation type="unfinished" />
+            <translation>Praleista</translation>
         </message>
         <message>
             <source>Setting up</source>
-            <translation type="unfinished" />
+            <translation>Nustatoma</translation>
         </message>
         <message>
             <source>Waiting</source>
@@ -13993,15 +14527,15 @@
         </message>
         <message>
             <source>Didn't work</source>
-            <translation type="unfinished" />
+            <translation>Nepavyko</translation>
         </message>
         <message>
             <source>Testing cold sleep</source>
-            <translation type="unfinished" />
+            <translation>Bandomas šaltasis miegas</translation>
         </message>
         <message>
             <source>Test next</source>
-            <translation type="unfinished" />
+            <translation>Patikra kita</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14009,18 +14543,18 @@
         </message>
         <message>
             <source>The PC will go cold once to check everything works: it wipes the key from memory and sleeps. Wake it, and it asks for %1. That's exactly what waking after the cut-off looks like from now on.</source>
-            <translation type="unfinished" />
+            <translation>Kompiuteris vieną kartą atvės, kad patikrintų, ar viskas veikia: jis ištrins raktą iš atminties ir užmigs. Pažadinkite jį ir jis paprašys %1. Būtent taip nuo šiol atrodys pabudimas po nustatyto laiko.</translation>
         </message>
     </context>
     <context>
         <name>ProtectCheckPage</name>
         <message>
             <source>Here is where this PC stands</source>
-            <translation type="unfinished" />
+            <translation>Štai kokia šio kompiuterio padėtis</translation>
         </message>
         <message>
             <source>We looked at the hardware and settings that decide how well your files are protected. Green is already done. Blue is something this set-up will take care of.</source>
-            <translation type="unfinished" />
+            <translation>Peržiūrėjome aparatinę įrangą ir nustatymus, nuo kurių priklauso, kaip gerai apsaugoti jūsų failai. Žalia reiškia, kad jau atlikta. Mėlyna reiškia, kad tuo pasirūpins šis nustatymas.</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14032,11 +14566,11 @@
         </message>
         <message>
             <source>On. %1 with a slow, memory-hard password key</source>
-            <translation type="unfinished" />
+            <translation>Įjungta. %1 su lėtu, daug atminties reikalaujančiu slaptažodžio raktu</translation>
         </message>
         <message>
             <source>On. %1</source>
-            <translation type="unfinished" />
+            <translation>Įjungta. %1</translation>
         </message>
         <message>
             <source>Off</source>
@@ -14044,19 +14578,19 @@
         </message>
         <message>
             <source>Off. Anyone who takes this PC can read what's on it</source>
-            <translation type="unfinished" />
+            <translation>Išjungta. Bet kas, paėmęs šį kompiuterį, gali perskaityti, kas jame yra</translation>
         </message>
         <message>
             <source>Security chip (TPM 2.0)</source>
-            <translation type="unfinished" />
+            <translation>Saugos lustas (TPM 2.0)</translation>
         </message>
         <message>
             <source>Found, made by %1, ready to use</source>
-            <translation type="unfinished" />
+            <translation>Rastas, pagamintas %1, paruoštas naudoti</translation>
         </message>
         <message>
             <source>Found, ready to use</source>
-            <translation type="unfinished" />
+            <translation>Rastas, paruoštas naudoti</translation>
         </message>
         <message>
             <source>Not ready</source>
@@ -14064,15 +14598,15 @@
         </message>
         <message>
             <source>Found, but it isn't ready to use. It may be switched off in the firmware</source>
-            <translation type="unfinished" />
+            <translation>Rastas, bet nepasiruošęs naudoti. Jis gali būti išjungtas programinėje aparatinėje įrangoje</translation>
         </message>
         <message>
             <source>Not found</source>
-            <translation type="unfinished" />
+            <translation>Nerasta</translation>
         </message>
         <message>
             <source>Not found, so TPM plus PIN isn't offered</source>
-            <translation type="unfinished" />
+            <translation>Nerasta, todėl TPM su PIN kodu nesiūlomas</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14084,11 +14618,11 @@
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Reikia atlikti</translation>
         </message>
         <message>
             <source>Switched off in this PC's firmware</source>
-            <translation type="unfinished" />
+            <translation>Išjungta šio kompiuterio programinėje aparatinėje įrangoje</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14096,7 +14630,7 @@
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Šis kompiuteris pasileido senuoju būdu (senasis BIOS), kuriame nėra saugiojo įkrovimo</translation>
         </message>
         <message>
             <source>Security key</source>
@@ -14104,19 +14638,19 @@
         </message>
         <message>
             <source>%1 plugged in</source>
-            <translation type="unfinished" />
+            <translation>Prijungtas %1</translation>
         </message>
         <message>
             <source>%1 keys plugged in</source>
-            <translation type="unfinished" />
+            <translation>Prijungta raktų: %1</translation>
         </message>
         <message>
             <source>Plug in later</source>
-            <translation type="unfinished" />
+            <translation>Prijungti vėliau</translation>
         </message>
         <message>
             <source>None plugged in. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>Neprijungtas nė vienas. Tinka YubiKey 5 arba bet kuris FIDO2 raktas</translation>
         </message>
         <message>
             <source>Sleep</source>
@@ -14124,11 +14658,11 @@
         </message>
         <message>
             <source>Goes cold by hibernating to the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>Atvėsta hibernuodamas į užšifruotą diską</translation>
         </message>
         <message>
             <source>Goes cold by wiping the key from memory</source>
-            <translation type="unfinished" />
+            <translation>Atvėsta ištrindamas raktą iš atminties</translation>
         </message>
         <message>
             <source>Fingerprint reader</source>
@@ -14136,7 +14670,7 @@
         </message>
         <message>
             <source>Found. Never used to open the disk</source>
-            <translation type="unfinished" />
+            <translation>Rastas. Niekada nenaudotas diskui atidaryti</translation>
         </message>
         <message>
             <source>Graphics</source>
@@ -14148,38 +14682,38 @@
         </message>
         <message>
             <source>NVIDIA's own driver needs Wild OS's key in the firmware before Secure Boot goes on</source>
-            <translation type="unfinished" />
+            <translation>Pačios NVIDIA tvarkyklei reikia Wild OS rakto programinėje aparatinėje įrangoje prieš įjungiant saugųjį įkrovimą</translation>
         </message>
         <message>
             <source>NVIDIA, with its own driver running</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA, veikia jos pačios tvarkyklė</translation>
         </message>
         <message>
             <source>NVIDIA, on the open driver</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA, su atvirojo kodo tvarkykle</translation>
         </message>
         <message>
             <source>Start-up check</source>
-            <translation type="unfinished" />
+            <translation>Paleidimo patikra</translation>
         </message>
         <message>
             <source>Heads up</source>
-            <translation type="unfinished" />
+            <translation>Dėmesio</translation>
         </message>
         <message>
             <source>Start-up has changed since the chip last checked it, so the next start may ask for your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Paleidimas pasikeitė nuo tada, kai lustas jį paskutinį kartą tikrino, todėl kitą kartą paleidžiant gali būti paprašyta atkūrimo rakto</translation>
         </message>
         <message>
             <source>Checked in 1 second. Nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Patikrinta per 1 sekundę. Niekas nepakeista.</translation>
         </message>
         <message numerus="yes">
             <source>Checked in %n seconds. Nothing was changed.</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Patikrinta per %n sekundę. Niekas nepakeista.</numerusform>
+                <numerusform>Patikrinta per %n sekundes. Niekas nepakeista.</numerusform>
+                <numerusform>Patikrinta per %n sekundžių. Niekas nepakeista.</numerusform>
             </translation>
         </message>
     </context>
@@ -14191,11 +14725,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>Silpna</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>Vidutinė</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -14203,31 +14737,31 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Labai stipri</translation>
         </message>
         <message>
             <source>All done</source>
-            <translation type="unfinished" />
+            <translation>Viskas atlikta</translation>
         </message>
         <message>
             <source>This PC now has peak protection</source>
-            <translation type="unfinished" />
+            <translation>Šis kompiuteris dabar turi aukščiausią apsaugą</translation>
         </message>
         <message>
             <source>Your protection is set up</source>
-            <translation type="unfinished" />
+            <translation>Jūsų apsauga nustatyta</translation>
         </message>
         <message>
             <source>This PC is now ready to travel</source>
-            <translation type="unfinished" />
+            <translation>Šis kompiuteris dabar pasiruošęs kelionėms</translation>
         </message>
         <message>
             <source>This PC now has everyday protection</source>
-            <translation type="unfinished" />
+            <translation>Šis kompiuteris dabar turi kasdienę apsaugą</translation>
         </message>
         <message>
             <source>Here's what that means in practice, including the one thing no setting can promise.</source>
-            <translation type="unfinished" />
+            <translation>Štai ką tai reiškia praktiškai, įskaitant vienintelį dalyką, kurio negali pažadėti joks nustatymas.</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14235,19 +14769,19 @@
         </message>
         <message>
             <source>Print a summary</source>
-            <translation type="unfinished" />
+            <translation>Spausdinti santrauką</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey su PIN kodu</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM su PIN kodu</translation>
         </message>
         <message>
             <source>Takes it while switched off</source>
-            <translation type="unfinished" />
+            <translation>Paima jį išjungtą</translation>
         </message>
         <message>
             <source>Stopped</source>
@@ -14255,63 +14789,63 @@
         </message>
         <message>
             <source>Not stopped</source>
-            <translation type="unfinished" />
+            <translation>Nesustabdoma</translation>
         </message>
         <message>
             <source>The disk isn't encrypted</source>
-            <translation type="unfinished" />
+            <translation>Diskas neužšifruotas</translation>
         </message>
         <message>
             <source>%1, or %2</source>
-            <translation type="unfinished" />
+            <translation>%1 arba %2</translation>
         </message>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>Jūsų disko slaptažodis</translation>
         </message>
         <message>
             <source>Takes it while asleep</source>
-            <translation type="unfinished" />
+            <translation>Paima jį miegantį</translation>
         </message>
         <message>
             <source>Stopped after %1</source>
-            <translation type="unfinished" />
+            <translation>Sustabdoma po %1</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>Miegas atvėsta</translation>
         </message>
         <message>
             <source>The key stays in memory while it sleeps</source>
-            <translation type="unfinished" />
+            <translation>Kol jis miega, raktas lieka atmintyje</translation>
         </message>
         <message>
             <source>Takes it while it's on and locked</source>
-            <translation type="unfinished" />
+            <translation>Paima jį įjungtą ir užrakintą</translation>
         </message>
         <message>
             <source>Stopped by Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Sustabdo Visiškas užrakinimas</translation>
         </message>
         <message>
             <source>Lock screen only</source>
-            <translation type="unfinished" />
+            <translation>Tik užrakinimo ekranas</translation>
         </message>
         <message>
             <source>Lockdown, with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Visiškas užrakinimas su Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>The key is in memory behind the lock screen</source>
-            <translation type="unfinished" />
+            <translation>Raktas yra atmintyje už užrakinimo ekrano</translation>
         </message>
         <message>
             <source>Changes start-up files while you're away</source>
-            <translation type="unfinished" />
+            <translation>Pakeičia paleidimo failus, kol jūsų nėra</translation>
         </message>
         <message>
             <source>Secure Boot and the security chip</source>
-            <translation type="unfinished" />
+            <translation>Saugusis įkrovimas ir saugos lustas</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14323,95 +14857,95 @@
         </message>
         <message>
             <source>Copies the disk to guess the password</source>
-            <translation type="unfinished" />
+            <translation>Nukopijuoja diską, kad atspėtų slaptažodį</translation>
         </message>
         <message>
             <source>Slowed down</source>
-            <translation type="unfinished" />
+            <translation>Sulėtinama</translation>
         </message>
         <message>
             <source>Your disk password still opens it. Each guess is slow, so a long password holds</source>
-            <translation type="unfinished" />
+            <translation>Jūsų disko slaptažodis vis dar jį atidaro. Kiekvienas spėjimas lėtas, todėl ilgas slaptažodis atlaiko</translation>
         </message>
         <message>
             <source>Forces you to use your fingerprint</source>
-            <translation type="unfinished" />
+            <translation>Priverčia jus panaudoti piršto atspaudą</translation>
         </message>
         <message>
             <source>Stopped after Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Sustabdoma po Visiško užrakinimo</translation>
         </message>
         <message>
             <source>Only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>Jį atidaro tik jūsų atmintis</translation>
         </message>
         <message>
             <source>Forces you to give up a password</source>
-            <translation type="unfinished" />
+            <translation>Priverčia jus atskleisti slaptažodį</translation>
         </message>
         <message>
             <source>No software can. In the UK a court can order it</source>
-            <translation type="unfinished" />
+            <translation>Jokia programinė įranga negali. JK teismas gali to įpareigoti</translation>
         </message>
         <message>
             <source>Reads the memory chips of a sleeping PC in a lab</source>
-            <translation type="unfinished" />
+            <translation>Laboratorijoje nuskaito miegančio kompiuterio atminties lustus</translation>
         </message>
         <message>
             <source>Very hard</source>
-            <translation type="unfinished" />
+            <translation>Labai sunku</translation>
         </message>
         <message>
             <source>What's open stays in memory while asleep. Switching off clears it</source>
-            <translation type="unfinished" />
+            <translation>Tai, kas atidaryta, miegant lieka atmintyje. Išjungus išvaloma</translation>
         </message>
         <message>
             <source>Strength: %1</source>
-            <translation type="unfinished" />
+            <translation>Stiprumas: %1</translation>
         </message>
         <message>
             <source>If someone %1: %2. %3.</source>
-            <translation type="unfinished" />
+            <translation>Jei kas nors %1: %2. %3.</translation>
         </message>
         <message>
             <source>You can change any part of this in Settings &gt; Privacy and security &gt; Advanced protection.</source>
-            <translation type="unfinished" />
+            <translation>Bet kurią šio nustatymo dalį galite pakeisti skiltyje Parametrai &gt; Privatumas ir sauga &gt; Išplėstinė apsauga.</translation>
         </message>
         <message>
             <source>If someone</source>
-            <translation type="unfinished" />
+            <translation>Jei kas nors</translation>
         </message>
         <message>
             <source>Result</source>
-            <translation type="unfinished" />
+            <translation>Rezultatas</translation>
         </message>
         <message>
             <source>Because of</source>
-            <translation type="unfinished" />
+            <translation>Dėl</translation>
         </message>
         <message>
             <source>Keep the key off the laptop</source>
-            <translation type="unfinished" />
+            <translation>Laikykite raktą atskirai nuo nešiojamojo kompiuterio</translation>
         </message>
         <message>
             <source>On your keys, not in the bag the laptop lives in</source>
-            <translation type="unfinished" />
+            <translation>Prie savo raktų, ne krepšyje, kuriame laikomas nešiojamasis kompiuteris</translation>
         </message>
         <message>
             <source>Recovery key in two places</source>
-            <translation type="unfinished" />
+            <translation>Atkūrimo raktas dviejose vietose</translation>
         </message>
         <message>
             <source>Paper, away from the PC</source>
-            <translation type="unfinished" />
+            <translation>Popieriuje, atokiau nuo kompiuterio</translation>
         </message>
         <message>
             <source>Practise Lockdown once</source>
-            <translation type="unfinished" />
+            <translation>Vieną kartą išbandykite Visišką užrakinimą</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End, so it's second nature</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End, kad taptų įpročiu</translation>
         </message>
     </context>
     <context>
@@ -14422,31 +14956,31 @@
         </message>
         <message>
             <source>The foundation everything else builds on. Your disk was encrypted when Wild OS was installed.</source>
-            <translation type="unfinished" />
+            <translation>Pagrindas, ant kurio statoma visa kita. Jūsų diskas buvo užšifruotas diegiant Wild OS.</translation>
         </message>
         <message>
             <source>The foundation everything else builds on. This PC's disk isn't encrypted.</source>
-            <translation type="unfinished" />
+            <translation>Pagrindas, ant kurio statoma visa kita. Šio kompiuterio diskas neužšifruotas.</translation>
         </message>
         <message>
             <source>Already on</source>
-            <translation type="unfinished" />
+            <translation>Jau įjungta</translation>
         </message>
         <message>
             <source>Not encrypted</source>
-            <translation type="unfinished" />
+            <translation>Neužšifruota</translation>
         </message>
         <message>
             <source>Nothing to do here</source>
-            <translation type="unfinished" />
+            <translation>Čia nieko daryti nereikia</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>Disko šifravimas vietoje kol kas negalimas</translation>
         </message>
         <message>
             <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Wild OS with encryption switched on protects it fully.</source>
-            <translation type="unfinished" />
+            <translation>Bet kas, paėmęs šį kompiuterį, gali perskaityti, kas jame yra. Tolesni veiksmai vis tiek padeda, kol jis įjungtas, o iš naujo įdiegus Wild OS su įjungtu šifravimu jis bus visiškai apsaugotas.</translation>
         </message>
         <message>
             <source>Status</source>
@@ -14454,74 +14988,74 @@
         </message>
         <message>
             <source>On, for Wild OS and everything you save</source>
-            <translation type="unfinished" />
+            <translation>Įjungta, Wild OS ir viskam, ką įrašote</translation>
         </message>
         <message>
             <source>Cipher</source>
-            <translation type="unfinished" />
+            <translation>Šifras</translation>
         </message>
         <message>
             <source>Password to key</source>
-            <translation type="unfinished" />
+            <translation>Slaptažodis į raktą</translation>
         </message>
         <message>
             <source>%1, slow and memory-hard</source>
-            <translation type="unfinished" />
+            <translation>%1, lėtas ir daug atminties reikalaujantis</translation>
         </message>
         <message>
             <source>Swap and hibernate</source>
-            <translation type="unfinished" />
+            <translation>Sukeitimų sritis ir hibernavimas</translation>
         </message>
         <message>
             <source>Swap</source>
-            <translation type="unfinished" />
+            <translation>Sukeitimų sritis</translation>
         </message>
         <message>
             <source>Inside the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>Užšifruotame diske</translation>
         </message>
         <message>
             <source>In memory only, never written to disk</source>
-            <translation type="unfinished" />
+            <translation>Tik atmintyje, niekada neįrašoma į diską</translation>
         </message>
         <message>
             <source>A thief who takes the PC while it's switched off and reads the disk in another computer</source>
-            <translation type="unfinished" />
+            <translation>Vagis, kuris paima išjungtą kompiuterį ir perskaito diską kitame kompiuteryje</translation>
         </message>
         <message>
             <source>Someone pulling the drive out to copy your files</source>
-            <translation type="unfinished" />
+            <translation>Kas nors ištraukia diską, kad nukopijuotų jūsų failus</translation>
         </message>
         <message>
             <source>Selling or recycling the PC without wiping it</source>
-            <translation type="unfinished" />
+            <translation>Kompiuterio pardavimas ar perdirbimas jo neišvalius</translation>
         </message>
         <message>
             <source>Every file is scrambled with a key that only your unlock method can open. Without it, the disk is random noise. There is no known shortcut for AES-256, including with quantum computers.</source>
-            <translation type="unfinished" />
+            <translation>Kiekvienas failas sumaišomas raktu, kurį gali atidaryti tik jūsų atrakinimo būdas. Be jo diskas yra atsitiktinis triukšmas. Jokio žinomo AES-256 apėjimo nėra, net ir su kvantiniais kompiuteriais.</translation>
         </message>
         <message>
             <source>Encryption protects a PC that is cold. Asleep or locked, the key is still in memory, which is what Lockdown and cold sleep fix later.</source>
-            <translation type="unfinished" />
+            <translation>Šifravimas apsaugo atvėsusį kompiuterį. Miegančio ar užrakinto kompiuterio raktas vis dar yra atmintyje, ir tai vėliau sutvarko Visiškas užrakinimas ir šaltasis miegas.</translation>
         </message>
     </context>
     <context>
         <name>ProtectHomePage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Tiesiog namų kompiuteris</translation>
         </message>
         <message>
             <source>Just a home PC: are you sure?</source>
-            <translation type="unfinished" />
+            <translation>Tiesiog namų kompiuteris: ar tikrai?</translation>
         </message>
         <message>
             <source>That's a fair choice for a desktop that never leaves the house. Here's exactly what changes, so it's a decision and not a surprise.</source>
-            <translation type="unfinished" />
+            <translation>Tai pagrįstas pasirinkimas staliniam kompiuteriui, kuris niekada nepalieka namų. Štai kas tiksliai pasikeičia, kad tai būtų sprendimas, o ne staigmena.</translation>
         </message>
         <message>
             <source>Keep encryption on</source>
-            <translation type="unfinished" />
+            <translation>Palikti šifravimą įjungtą</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14529,121 +15063,121 @@
         </message>
         <message>
             <source>Turn encryption off</source>
-            <translation type="unfinished" />
+            <translation>Išjungti šifravimą</translation>
         </message>
         <message>
             <source>You keep</source>
-            <translation type="unfinished" />
+            <translation>Jūs išlaikote</translation>
         </message>
         <message>
             <source>Lock screen, password and fingerprint sign-in</source>
-            <translation type="unfinished" />
+            <translation>Užrakinimo ekraną, slaptažodį ir prisijungimą piršto atspaudu</translation>
         </message>
         <message>
             <source>Panic key, firewall and everything else in Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Panikos klavišą, užkardą ir visa kita Wild OS</translation>
         </message>
         <message>
             <source>Starts straight to the desktop, no disk password</source>
-            <translation type="unfinished" />
+            <translation>Paleidžiama tiesiai į darbalaukį, be disko slaptažodžio</translation>
         </message>
         <message>
             <source>You give up</source>
-            <translation type="unfinished" />
+            <translation>Jūs atsisakote</translation>
         </message>
         <message>
             <source>Anyone who takes the PC can read every file on it by plugging the drive into another computer</source>
-            <translation type="unfinished" />
+            <translation>Bet kas, paėmęs kompiuterį, gali perskaityti kiekvieną jame esantį failą, prijungęs diską prie kito kompiuterio</translation>
         </message>
         <message>
             <source>Saved passwords in your browser and app sign-ins can be lifted the same way</source>
-            <translation type="unfinished" />
+            <translation>Naršyklėje įrašytus slaptažodžius ir programų prisijungimus galima pavogti tuo pačiu būdu</translation>
         </message>
         <message>
             <source>Selling or recycling the PC means wiping it properly first</source>
-            <translation type="unfinished" />
+            <translation>Parduodant ar atiduodant perdirbti kompiuterį, pirmiausia reikia jį tinkamai išvalyti</translation>
         </message>
         <message>
             <source>I understand anyone with this PC in their hands could read my files</source>
-            <translation type="unfinished" />
+            <translation>Suprantu, kad bet kas, laikantis šį kompiuterį rankose, galėtų perskaityti mano failus</translation>
         </message>
         <message>
             <source>This PC's disk isn't encrypted,</source>
-            <translation type="unfinished" />
+            <translation>Šio kompiuterio diskas neužšifruotas,</translation>
         </message>
         <message>
             <source>so there's nothing to turn off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>todėl nėra ko išjungti. Užrakinimo ekranas, panikos klavišas ir užkarda lieka tokie, kokie yra.</translation>
         </message>
         <message>
             <source>Turning encryption off isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>Šifravimo išjungimas kol kas negalimas.</translation>
         </message>
         <message>
             <source>Until it is, the disk stays encrypted. Day to day that costs nothing but typing your password at start-up.</source>
-            <translation type="unfinished" />
+            <translation>Kol jis taps galimas, diskas lieka užšifruotas. Kasdien tai nieko nekainuoja, tik reikia įvesti slaptažodį paleidžiant.</translation>
         </message>
         <message>
             <source>Turning encryption off has started.</source>
-            <translation type="unfinished" />
+            <translation>Šifravimo išjungimas pradėtas.</translation>
         </message>
         <message>
             <source>It runs in the background, and you can keep using the PC while it does.</source>
-            <translation type="unfinished" />
+            <translation>Jis vyksta fone, o tuo metu galite toliau naudotis kompiuteriu.</translation>
         </message>
         <message>
             <source>Turning encryption off takes a while</source>
-            <translation type="unfinished" />
+            <translation>Šifravimo išjungimas užtrunka</translation>
         </message>
         <message>
             <source>and runs in the background. Turning it back on later means encrypting the disk in place, which this set-up can't do yet.</source>
-            <translation type="unfinished" />
+            <translation>ir vyksta fone. Norint vėliau jį vėl įjungti, reikės užšifruoti diską vietoje, o šis nustatymas to dar negali.</translation>
         </message>
     </context>
     <context>
         <name>ProtectInfoPanel</name>
         <message>
             <source>What this protects you from</source>
-            <translation type="unfinished" />
+            <translation>Nuo ko tai apsaugo</translation>
         </message>
         <message>
             <source>How it works</source>
-            <translation type="unfinished" />
+            <translation>Kaip tai veikia</translation>
         </message>
     </context>
     <context>
         <name>ProtectLockdownPage</name>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Visiškas užrakinimas</translation>
         </message>
         <message>
             <source>One move that makes the PC need your memory again, for the moments when there's no time to switch off.</source>
-            <translation type="unfinished" />
+            <translation>Vienas veiksmas, po kurio kompiuteriui vėl reikia jūsų atminties, tais atvejais, kai nėra laiko jo išjungti.</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>Works on the desktop and the lock screen</source>
-            <translation type="unfinished" />
+            <translation>Veikia darbalaukyje ir užrakinimo ekrane</translation>
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Visiškas užrakinimas su Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>How it goes cold</source>
-            <translation type="unfinished" />
+            <translation>Kaip jis atvėsta</translation>
         </message>
         <message>
             <source>Keep my apps open</source>
-            <translation type="unfinished" />
+            <translation>Palikti programas atidarytas</translation>
         </message>
         <message>
             <source>Sleeps with the key wiped. Back where you were once you unlock</source>
-            <translation type="unfinished" />
+            <translation>Užmiega ištrynęs raktą. Atrakinus grįžtate ten, kur buvote</translation>
         </message>
         <message>
             <source>Hibernate</source>
@@ -14651,19 +15185,19 @@
         </message>
         <message>
             <source>Saves everything to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>Viską įrašo į užšifruotą diską ir išsijungia</translation>
         </message>
         <message>
             <source>Lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Visiško užrakinimo slaptažodis</translation>
         </message>
         <message>
             <source>A long password that is the only way back after a lockdown. Your everyday PIN stays short.</source>
-            <translation type="unfinished" />
+            <translation>Ilgas slaptažodis, kuris yra vienintelis kelias atgal po visiško užrakinimo. Jūsų kasdienis PIN kodas lieka trumpas.</translation>
         </message>
         <message>
             <source>Set</source>
-            <translation type="unfinished" />
+            <translation>Nustatyta</translation>
         </message>
         <message>
             <source>Change</source>
@@ -14671,15 +15205,15 @@
         </message>
         <message>
             <source>Set password</source>
-            <translation type="unfinished" />
+            <translation>Nustatyti slaptažodį</translation>
         </message>
         <message>
             <source>Lockdown password, at least 12 characters</source>
-            <translation type="unfinished" />
+            <translation>Visiško užrakinimo slaptažodis, bent 12 simbolių</translation>
         </message>
         <message>
             <source>Type it again</source>
-            <translation type="unfinished" />
+            <translation>Įveskite dar kartą</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -14687,78 +15221,78 @@
         </message>
         <message>
             <source>When you trigger it</source>
-            <translation type="unfinished" />
+            <translation>Kai jį suaktyvinate</translation>
         </message>
         <message>
             <source>Locks the screen and clears the clipboard</source>
-            <translation type="unfinished" />
+            <translation>Užrakina ekraną ir išvalo iškarpinę</translation>
         </message>
         <message>
             <source>Cuts Wi-Fi, network and Bluetooth</source>
-            <translation type="unfinished" />
+            <translation>Atjungia Wi-Fi, tinklą ir Bluetooth</translation>
         </message>
         <message>
             <source>Turns off fingerprint and security keys</source>
-            <translation type="unfinished" />
+            <translation>Išjungia piršto atspaudą ir saugos raktus</translation>
         </message>
         <message>
             <source>Saves your apps to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>Įrašo jūsų programas į užšifruotą diską ir išsijungia</translation>
         </message>
         <message>
             <source>Wipes the key from memory and sleeps</source>
-            <translation type="unfinished" />
+            <translation>Ištrina raktą iš atminties ir užmiega</translation>
         </message>
         <message>
             <source>Waking needs your lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Pabudimui reikia visiško užrakinimo slaptažodžio</translation>
         </message>
         <message>
             <source>Waking needs %1</source>
-            <translation type="unfinished" />
+            <translation>Pabudimui reikia %1</translation>
         </message>
         <message>
             <source>Someone grabbing the laptop while it's open in front of you</source>
-            <translation type="unfinished" />
+            <translation>Kas nors pagriebia nešiojamąjį kompiuterį, kol jis atidarytas prieš jus</translation>
         </message>
         <message>
             <source>Being made to unlock with your finger: after Lockdown, only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>Jus priverčia atrakinti pirštu: po Visiško užrakinimo jį atidaro tik jūsų atmintis</translation>
         </message>
         <message>
             <source>It takes the PC from warm, where the key is in memory, to cold in about two seconds.</source>
-            <translation type="unfinished" />
+            <translation>Jis per maždaug dvi sekundes perkelia kompiuterį iš šiltos būsenos, kai raktas yra atmintyje, į šaltą.</translation>
         </message>
     </context>
     <context>
         <name>ProtectNeedsPage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Tiesiog namų kompiuteris</translation>
         </message>
         <message>
             <source>A desktop that stays in the house, with nothing on it you would worry about.</source>
-            <translation type="unfinished" />
+            <translation>Stalinis kompiuteris, kuris lieka namuose ir kuriame nėra nieko, dėl ko nerimautumėte.</translation>
         </message>
         <message>
             <source>Nothing added at start-up</source>
-            <translation type="unfinished" />
+            <translation>Paleidžiant nieko nepridedama</translation>
         </message>
         <message>
             <source>Lock screen and panic key</source>
-            <translation type="unfinished" />
+            <translation>Užrakinimo ekranas ir panikos klavišas</translation>
         </message>
         <message>
             <source>Firewall and sign-in stay as they are</source>
-            <translation type="unfinished" />
+            <translation>Užkarda ir prisijungimas lieka tokie, kokie yra</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Kasdienė</translation>
         </message>
         <message>
             <source>Most people. Your files, photos and accounts stay private if the PC is stolen.</source>
-            <translation type="unfinished" />
+            <translation>Daugumai žmonių. Jūsų failai, nuotraukos ir paskyros lieka privačios, jei kompiuteris pavagiamas.</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14766,109 +15300,109 @@
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Visiškas užrakinimas su Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>Goes cold after 3 hours asleep</source>
-            <translation type="unfinished" />
+            <translation>Atvėsta po 3 valandų miego</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>Kelionėse</translation>
         </message>
         <message>
             <source>Laptops that travel, work machines, anything with client or company data.</source>
-            <translation type="unfinished" />
+            <translation>Keliaujantys nešiojamieji kompiuteriai, darbo kompiuteriai, viskas, kur yra klientų ar įmonės duomenų.</translation>
         </message>
         <message>
             <source>Everything in Everyday</source>
-            <translation type="unfinished" />
+            <translation>Viskas, kas yra Kasdienėje</translation>
         </message>
         <message>
             <source>Secure Boot and TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Saugusis įkrovimas ir TPM su PIN kodu</translation>
         </message>
         <message>
             <source>Goes cold after 1 hour asleep</source>
-            <translation type="unfinished" />
+            <translation>Atvėsta po 1 valandos miego</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>Aukščiausia apsauga</translation>
         </message>
         <message>
             <source>Journalists, people at real risk, or anyone who just wants the strongest set-up there is.</source>
-            <translation type="unfinished" />
+            <translation>Žurnalistams, tikrai rizikuojantiems žmonėms arba visiems, kurie tiesiog nori stipriausio įmanomo nustatymo.</translation>
         </message>
         <message>
             <source>Everything in On the move</source>
-            <translation type="unfinished" />
+            <translation>Viskas, kas yra Kelionėse</translation>
         </message>
         <message>
             <source>YubiKey plus PIN to start</source>
-            <translation type="unfinished" />
+            <translation>YubiKey su PIN kodu paleidžiant</translation>
         </message>
         <message>
             <source>Goes cold after 15 minutes asleep</source>
-            <translation type="unfinished" />
+            <translation>Atvėsta po 15 minučių miego</translation>
         </message>
         <message>
             <source>What does this PC need protecting from?</source>
-            <translation type="unfinished" />
+            <translation>Nuo ko reikia apsaugoti šį kompiuterį?</translation>
         </message>
         <message>
             <source>Encryption only matters when someone else has your PC in their hands. How likely that is, and who they might be, decides how far to go. You can change this any time.</source>
-            <translation type="unfinished" />
+            <translation>Šifravimas svarbus tik tada, kai jūsų kompiuteris patenka į kieno nors kito rankas. Kiek tai tikėtina ir kas tai galėtų būti, lemia, kiek toli eiti. Tai galite pakeisti bet kada.</translation>
         </message>
         <message>
             <source>Rather pick each setting yourself?</source>
-            <translation type="unfinished" />
+            <translation>Norite kiekvieną nustatymą pasirinkti patys?</translation>
         </message>
         <message>
             <source>Choose settings one by one</source>
-            <translation type="unfinished" />
+            <translation>Pasirinkti nustatymus po vieną</translation>
         </message>
         <message>
             <source>%1 changes nothing on this PC unless you ask it to turn disk encryption off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>%1 šiame kompiuteryje nieko nekeičia, nebent paprašysite išjungti disko šifravimą. Užrakinimo ekranas, panikos klavišas ir užkarda lieka tokie, kokie yra.</translation>
         </message>
         <message>
             <source>Working out what %1 needs on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Nustatoma, ko %1 reikia šiame kompiuteryje.</translation>
         </message>
         <message>
             <source>Everything is already in place.</source>
-            <translation type="unfinished" />
+            <translation>Viskas jau vietoje.</translation>
         </message>
         <message>
             <source>About %1 minutes, with no restart.</source>
-            <translation type="unfinished" />
+            <translation>Apie %1 min., be paleidimo iš naujo.</translation>
         </message>
         <message>
             <source>About %1 minutes and one restart.</source>
-            <translation type="unfinished" />
+            <translation>Apie %1 min. ir vienas paleidimas iš naujo.</translation>
         </message>
         <message>
             <source>%1 sets up %2 things. We check this PC first and only ask you for the parts a computer can't do for you, like plugging in a key or choosing a PIN.</source>
-            <translation type="unfinished" />
+            <translation>%1 nustato tiek dalykų: %2. Pirmiausia patikriname šį kompiuterį ir prašome jūsų tik to, ko kompiuteris negali padaryti už jus, pavyzdžiui, prijungti raktą ar pasirinkti PIN kodą.</translation>
         </message>
     </context>
     <context>
         <name>ProtectPC</name>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Administratoriaus slaptažodis nepateiktas, todėl niekas nepakeista.</translation>
         </message>
         <message>
             <source>Protect this PC didn't answer, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>„Apsaugoti šį kompiuterį“ neatsakė, todėl niekas nepakeista.</translation>
         </message>
     </context>
     <context>
         <name>ProtectPage</name>
         <message>
             <source>Step %1 of 10</source>
-            <translation type="unfinished" />
+            <translation>%1 žingsnis iš 10</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -14876,7 +15410,7 @@
         </message>
         <message>
             <source>Skip this step</source>
-            <translation type="unfinished" />
+            <translation>Praleisti šį žingsnį</translation>
         </message>
         <message>
             <source>Back</source>
@@ -14887,18 +15421,18 @@
         <name>ProtectPinBoxes</name>
         <message>
             <source>Start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>Paleidimo PIN kodas</translation>
         </message>
     </context>
     <context>
         <name>ProtectPlanPage</name>
         <message>
             <source>Your plan for %1</source>
-            <translation type="unfinished" />
+            <translation>Jūsų planas: %1</translation>
         </message>
         <message>
             <source>Everything below is switched on for %1. Turn off anything you don't want, and we'll explain what that leaves open before you move on.</source>
-            <translation type="unfinished" />
+            <translation>Viskas, kas žemiau, įjungta lygiui %1. Išjunkite tai, ko nenorite, ir prieš tęsiant paaiškinsime, kas tada lieka neapsaugota.</translation>
         </message>
         <message>
             <source>Start</source>
@@ -14906,19 +15440,19 @@
         </message>
         <message>
             <source>Nothing left to set up.</source>
-            <translation type="unfinished" />
+            <translation>Nebeliko ko nustatyti.</translation>
         </message>
         <message>
             <source>About %1 minutes, 1 restart. Save your work first.</source>
-            <translation type="unfinished" />
+            <translation>Apie %1 min., 1 paleidimas iš naujo. Pirmiausia įrašykite savo darbą.</translation>
         </message>
         <message>
             <source>About %1 minutes, no restarts.</source>
-            <translation type="unfinished" />
+            <translation>Apie %1 min., be paleidimų iš naujo.</translation>
         </message>
         <message>
             <source>Keep disk encryption on</source>
-            <translation type="unfinished" />
+            <translation>Palikti disko šifravimą įjungtą</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14930,67 +15464,67 @@
         </message>
         <message>
             <source>Open the disk with a YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Atidaryti diską su YubiKey ir PIN kodu</translation>
         </message>
         <message>
             <source>Also tie the disk to this PC's chip</source>
-            <translation type="unfinished" />
+            <translation>Taip pat susieti diską su šio kompiuterio lustu</translation>
         </message>
         <message>
             <source>Open the disk with this PC's chip plus a PIN</source>
-            <translation type="unfinished" />
+            <translation>Atidaryti diską su šio kompiuterio lustu ir PIN kodu</translation>
         </message>
         <message>
             <source>Check your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Patikrinti atkūrimo raktą</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Visiškas užrakinimas</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>Miegas atvėsta po %1</translation>
         </message>
         <message>
             <source>Already done. Stops anyone reading a PC they took switched off</source>
-            <translation type="unfinished" />
+            <translation>Jau atlikta. Neleidžia niekam perskaityti išjungto paimto kompiuterio</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>Disko šifravimas vietoje kol kas negalimas</translation>
         </message>
         <message>
             <source>Stops start-up files being swapped while you're away</source>
-            <translation type="unfinished" />
+            <translation>Neleidžia pakeisti paleidimo failų, kol jūsų nėra</translation>
         </message>
         <message>
             <source>Needs the key and your memory together, not just one</source>
-            <translation type="unfinished" />
+            <translation>Reikia ir rakto, ir jūsų atminties kartu, ne tik vieno</translation>
         </message>
         <message>
             <source>TPM plus PIN as your second way in, if the key is lost</source>
-            <translation type="unfinished" />
+            <translation>TPM su PIN kodu kaip antrasis būdas patekti, jei raktas pamestas</translation>
         </message>
         <message>
             <source>A short PIN, checked by the chip, and only on this PC</source>
-            <translation type="unfinished" />
+            <translation>Trumpas PIN kodas, tikrinamas lusto, ir tik šiame kompiuteryje</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. On paper, never sent anywhere</source>
-            <translation type="unfinished" />
+            <translation>Kelias atgal, jei visa kita prarasta. Popieriuje, niekur nesiunčiamas</translation>
         </message>
         <message>
             <source>One gesture throws the key out of memory and blocks fingerprint</source>
-            <translation type="unfinished" />
+            <translation>Vienas gestas išmeta raktą iš atminties ir užblokuoja piršto atspaudą</translation>
         </message>
         <message>
             <source>A sleeping laptop stops being an easy target</source>
-            <translation type="unfinished" />
+            <translation>Miegantis nešiojamasis kompiuteris nustoja būti lengvu taikiniu</translation>
         </message>
         <message>
             <source>Nothing to do</source>
-            <translation type="unfinished" />
+            <translation>Nieko daryti nereikia</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14998,15 +15532,15 @@
         </message>
         <message>
             <source>No TPM chip</source>
-            <translation type="unfinished" />
+            <translation>Nėra TPM lusto</translation>
         </message>
         <message>
             <source>Already done</source>
-            <translation type="unfinished" />
+            <translation>Jau atlikta</translation>
         </message>
         <message>
             <source>1 restart, %1 min</source>
-            <translation type="unfinished" />
+            <translation>1 paleidimas iš naujo, %1 min.</translation>
         </message>
         <message>
             <source>%1 min</source>
@@ -15014,47 +15548,47 @@
         </message>
         <message>
             <source>To turn encryption off, choose Just a home PC in Your needs.</source>
-            <translation type="unfinished" />
+            <translation>Norėdami išjungti šifravimą, skiltyje Jūsų poreikiai pasirinkite Tiesiog namų kompiuteris.</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>Disko šifravimas vietoje kol kas negalimas.</translation>
         </message>
         <message>
             <source>This PC has no TPM chip.</source>
-            <translation type="unfinished" />
+            <translation>Šiame kompiuteryje nėra TPM lusto.</translation>
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot.</source>
-            <translation type="unfinished" />
+            <translation>Šis kompiuteris pasileido senuoju būdu (senasis BIOS), kuriame nėra saugiojo įkrovimo.</translation>
         </message>
         <message>
             <source>Working out the plan for this PC</source>
-            <translation type="unfinished" />
+            <translation>Sudaromas šio kompiuterio planas</translation>
         </message>
         <message>
             <source>Without Secure Boot, someone with this PC could change how it starts and catch your password the next time you type it. TPM plus PIN needs it too.</source>
-            <translation type="unfinished" />
+            <translation>Be saugiojo įkrovimo kas nors, turintis šį kompiuterį, galėtų pakeisti, kaip jis paleidžiamas, ir sugauti jūsų slaptažodį, kai kitą kartą jį įvesite. TPM su PIN kodu jo taip pat reikia.</translation>
         </message>
         <message>
             <source>Without a YubiKey, a copied disk can be guessed at for as long as someone likes, so your password has to be long.</source>
-            <translation type="unfinished" />
+            <translation>Be YubiKey nukopijuotą diską galima bandyti atspėti kiek tik norima, todėl jūsų slaptažodis turi būti ilgas.</translation>
         </message>
         <message>
             <source>Without TPM plus PIN, there's no short PIN that only works on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Be TPM su PIN kodu nėra trumpo PIN kodo, veikiančio tik šiame kompiuteryje.</translation>
         </message>
         <message>
             <source>Without checking your recovery key, you won't know it still works until the day you need it.</source>
-            <translation type="unfinished" />
+            <translation>Nepatikrinę atkūrimo rakto nežinosite, ar jis vis dar veikia, iki tos dienos, kai jo prireiks.</translation>
         </message>
         <message>
             <source>Without Lockdown, a PC taken while it's on is only behind the lock screen.</source>
-            <translation type="unfinished" />
+            <translation>Be Visiško užrakinimo įjungtą paimtą kompiuterį saugo tik užrakinimo ekranas.</translation>
         </message>
         <message>
             <source>Without cold sleep, a sleeping laptop keeps its key in memory for as long as it sleeps.</source>
-            <translation type="unfinished" />
+            <translation>Be šaltojo miego miegantis nešiojamasis kompiuteris laiko raktą atmintyje tol, kol miega.</translation>
         </message>
     </context>
     <context>
@@ -15068,26 +15602,26 @@
         <name>ProtectRail</name>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>Apsaugoti šį kompiuterį</translation>
         </message>
         <message>
             <source>You can stop at any point. Nothing changes until you confirm each step.</source>
-            <translation type="unfinished" />
+            <translation>Galite sustoti bet kuriuo metu. Niekas nesikeičia, kol nepatvirtinate kiekvieno žingsnio.</translation>
         </message>
     </context>
     <context>
         <name>ProtectRecoveryPage</name>
         <message>
             <source>Check you still have your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Patikrinkite, ar vis dar turite atkūrimo raktą</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. Wild OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
-            <translation type="unfinished" />
+            <translation>Kelias atgal, jei visa kita prarasta. Wild OS jį sukūrė diegimo metu ir parodė vieną kartą. Jis niekur šiame kompiuteryje nelaikomas, todėl svarbi tik jūsų kopija.</translation>
         </message>
         <message>
             <source>I've saved it</source>
-            <translation type="unfinished" />
+            <translation>Įsirašiau jį</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15095,19 +15629,19 @@
         </message>
         <message>
             <source>Type your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Įveskite atkūrimo raktą</translation>
         </message>
         <message>
             <source>Six groups of five letters and numbers, from your copy. Capitals and dashes are added for you.</source>
-            <translation type="unfinished" />
+            <translation>Šešios penkių raidžių ir skaičių grupės iš jūsų kopijos. Didžiosios raidės ir brūkšneliai pridedami už jus.</translation>
         </message>
         <message>
             <source>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</source>
-            <translation type="unfinished" />
+            <translation>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</translation>
         </message>
         <message>
             <source>Recovery key</source>
-            <translation type="unfinished" />
+            <translation>Atkūrimo raktas</translation>
         </message>
         <message>
             <source>Check</source>
@@ -15115,35 +15649,35 @@
         </message>
         <message>
             <source>That key opens the disk. Keep your copy where it is.</source>
-            <translation type="unfinished" />
+            <translation>Šis raktas atidaro diską. Laikykite savo kopiją ten, kur ji yra.</translation>
         </message>
         <message>
             <source>That key doesn't open the disk. Check each group against your copy, or make a new key below.</source>
-            <translation type="unfinished" />
+            <translation>Šis raktas neatidaro disko. Palyginkite kiekvieną grupę su savo kopija arba sukurkite naują raktą žemiau.</translation>
         </message>
         <message>
             <source>Lost it, or has someone else seen it?</source>
-            <translation type="unfinished" />
+            <translation>Pametėte jį arba kas nors kitas jį matė?</translation>
         </message>
         <message>
             <source>Make a new one. The old key stops working once the new one has opened the disk.</source>
-            <translation type="unfinished" />
+            <translation>Sukurkite naują. Senasis raktas nustoja veikti, kai naujasis atidaro diską.</translation>
         </message>
         <message>
             <source>Make a new recovery key</source>
-            <translation type="unfinished" />
+            <translation>Sukurti naują atkūrimo raktą</translation>
         </message>
         <message>
             <source>Your disk password or current recovery key</source>
-            <translation type="unfinished" />
+            <translation>Jūsų disko slaptažodis arba dabartinis atkūrimo raktas</translation>
         </message>
         <message>
             <source>Needed to add the new key to the disk</source>
-            <translation type="unfinished" />
+            <translation>Reikia naujam raktui pridėti prie disko</translation>
         </message>
         <message>
             <source>Make key</source>
-            <translation type="unfinished" />
+            <translation>Sukurti raktą</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15151,7 +15685,7 @@
         </message>
         <message>
             <source>Your new recovery key</source>
-            <translation type="unfinished" />
+            <translation>Jūsų naujas atkūrimo raktas</translation>
         </message>
         <message>
             <source>Print</source>
@@ -15159,102 +15693,102 @@
         </message>
         <message>
             <source>Wild OS recovery key</source>
-            <translation type="unfinished" />
+            <translation>Wild OS atkūrimo raktas</translation>
         </message>
         <message>
             <source>Hide QR</source>
-            <translation type="unfinished" />
+            <translation>Slėpti QR</translation>
         </message>
         <message>
             <source>Show as QR</source>
-            <translation type="unfinished" />
+            <translation>Rodyti kaip QR</translation>
         </message>
         <message>
             <source>Check you have it</source>
-            <translation type="unfinished" />
+            <translation>Patikrinkite, ar jį turite</translation>
         </message>
         <message>
             <source>Type groups 3 and 6 from your copy, not from the screen.</source>
-            <translation type="unfinished" />
+            <translation>Įveskite 3 ir 6 grupes iš savo kopijos, ne iš ekrano.</translation>
         </message>
         <message>
             <source>Group 3</source>
-            <translation type="unfinished" />
+            <translation>3 grupė</translation>
         </message>
         <message>
             <source>Group 6</source>
-            <translation type="unfinished" />
+            <translation>6 grupė</translation>
         </message>
         <message>
             <source>Losing your YubiKey and forgetting your PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey praradimas ir PIN kodo pamiršimas</translation>
         </message>
         <message>
             <source>A motherboard repair that wipes the security chip</source>
-            <translation type="unfinished" />
+            <translation>Pagrindinės plokštės remontas, kuris išvalo saugos lustą</translation>
         </message>
         <message>
             <source>Being locked out after too many wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>Užblokavimas po per daug neteisingų PIN kodų</translation>
         </message>
         <message>
             <source>Forgetting your PIN and your password</source>
-            <translation type="unfinished" />
+            <translation>PIN kodo ir slaptažodžio pamiršimas</translation>
         </message>
         <message>
             <source>Forgetting your disk password</source>
-            <translation type="unfinished" />
+            <translation>Disko slaptažodžio pamiršimas</translation>
         </message>
         <message>
             <source>30 characters, 150 random bits, too many combinations to guess, quantum computers included. It opens the disk on its own. It's made on this PC, shown once, and never sent anywhere.</source>
-            <translation type="unfinished" />
+            <translation>30 simbolių, 150 atsitiktinių bitų, per daug derinių atspėti, net ir kvantiniams kompiuteriams. Jis pats vienas atidaro diską. Jis sukuriamas šiame kompiuteryje, parodomas vieną kartą ir niekur nesiunčiamas.</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and your key, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>Bet kas, jį radęs, gali atidaryti jūsų diską. Užsirašykite jį ir laikykite atokiau nuo kompiuterio, geriausia dviejose vietose. Jei pamesite jį ir savo raktą, niekas negalės atgauti jūsų failų, įskaitant mus.</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and forget your password, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>Bet kas, jį radęs, gali atidaryti jūsų diską. Užsirašykite jį ir laikykite atokiau nuo kompiuterio, geriausia dviejose vietose. Jei pamesite jį ir pamiršite slaptažodį, niekas negalės atgauti jūsų failų, įskaitant mus.</translation>
         </message>
         <message>
             <source>For: %1</source>
-            <translation type="unfinished" />
+            <translation>Kam: %1</translation>
         </message>
         <message>
             <source>Made on %1.</source>
-            <translation type="unfinished" />
+            <translation>Sukurta %1.</translation>
         </message>
         <message>
             <source>This key opens the encrypted disk on its own. Keep it away from the PC, ideally in two places, and don't photograph it.</source>
-            <translation type="unfinished" />
+            <translation>Šis raktas pats vienas atidaro užšifruotą diską. Laikykite jį atokiau nuo kompiuterio, geriausia dviejose vietose, ir jo nefotografuokite.</translation>
         </message>
     </context>
     <context>
         <name>ProtectSecureBootPage</name>
         <message>
             <source>Boot Configuration &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot Configuration &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Advanced &gt; Secure Boot Configuration</source>
-            <translation type="unfinished" />
+            <translation>Advanced &gt; Secure Boot Configuration</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot (set a supervisor password first)</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot (pirmiausia nustatykite supervisor slaptažodį)</translation>
         </message>
         <message>
             <source>Settings &gt; Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Settings &gt; Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Turn on Secure Boot</source>
@@ -15262,7 +15796,7 @@
         </message>
         <message>
             <source>Makes sure only Wild OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
-            <translation type="unfinished" />
+            <translation>Užtikrina, kad galėtų veikti tik pačios Wild OS paleidimo failai, todėl niekas negali jų tyliai pakeisti, kol jūsų nėra.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15270,19 +15804,19 @@
         </message>
         <message>
             <source>I've switched it on</source>
-            <translation type="unfinished" />
+            <translation>Įjungiau</translation>
         </message>
         <message>
             <source>Secure Boot still reads as off. Restart into the firmware and switch it on, or skip this step.</source>
-            <translation type="unfinished" />
+            <translation>Saugusis įkrovimas vis dar rodomas kaip išjungtas. Paleiskite iš naujo į programinę aparatinę įrangą ir įjunkite jį arba praleiskite šį žingsnį.</translation>
         </message>
         <message>
             <source>Done for you</source>
-            <translation type="unfinished" />
+            <translation>Atlikta už jus</translation>
         </message>
         <message>
             <source>Wild OS start-up files are signed</source>
-            <translation type="unfinished" />
+            <translation>Wild OS paleidimo failai pasirašyti</translation>
         </message>
         <message>
             <source>Done</source>
@@ -15290,19 +15824,19 @@
         </message>
         <message>
             <source>Wild OS key added to this PC's firmware list</source>
-            <translation type="unfinished" />
+            <translation>Wild OS raktas įtrauktas į šio kompiuterio programinės aparatinės įrangos sąrašą</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Reikia atlikti</translation>
         </message>
         <message>
             <source>Switch Secure Boot on in the firmware</source>
-            <translation type="unfinished" />
+            <translation>Įjunkite saugųjį įkrovimą programinėje aparatinėje įrangoje</translation>
         </message>
         <message>
             <source>Your turn</source>
-            <translation type="unfinished" />
+            <translation>Jūsų eilė</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -15310,19 +15844,19 @@
         </message>
         <message>
             <source>One thing we can't do from here</source>
-            <translation type="unfinished" />
+            <translation>Vienas dalykas, kurio negalime padaryti iš čia</translation>
         </message>
         <message>
             <source>This PC can't use Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Šis kompiuteris negali naudoti saugiojo įkrovimo</translation>
         </message>
         <message>
             <source>It started the old way (legacy BIOS), which has no Secure Boot. Skip this step; everything else still works.</source>
-            <translation type="unfinished" />
+            <translation>Jis pasileido senuoju būdu (senasis BIOS), kuriame nėra saugiojo įkrovimo. Praleiskite šį žingsnį; visa kita vis tiek veikia.</translation>
         </message>
         <message>
             <source>This PC restarts straight away. Save anything open first.</source>
-            <translation type="unfinished" />
+            <translation>Šis kompiuteris iškart pasileis iš naujo. Pirmiausia įrašykite viską, kas atidaryta.</translation>
         </message>
         <message>
             <source>Restart now</source>
@@ -15330,7 +15864,7 @@
         </message>
         <message>
             <source>Restart into firmware</source>
-            <translation type="unfinished" />
+            <translation>Paleisti iš naujo į programinę aparatinę įrangą</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15338,62 +15872,62 @@
         </message>
         <message>
             <source>Where to find it</source>
-            <translation type="unfinished" />
+            <translation>Kur tai rasti</translation>
         </message>
         <message>
             <source>Someone changing the start-up files while the PC is out of your sight, so the next time you type your password, they get a copy of it</source>
-            <translation type="unfinished" />
+            <translation>Kas nors pakeičia paleidimo failus, kol kompiuteris ne jūsų akyse, ir kitą kartą įvedus slaptažodį gauna jo kopiją</translation>
         </message>
         <message>
             <source>Malware that hides below Wild OS and loads before it</source>
-            <translation type="unfinished" />
+            <translation>Kenkėjiška programa, kuri slepiasi po Wild OS ir įsikelia anksčiau už ją</translation>
         </message>
         <message>
             <source>When the PC starts, the firmware checks every start-up file carries a trusted signature before running it. A changed file has no valid signature, so it never runs. It also lets the security chip check start-up later in this set-up.</source>
-            <translation type="unfinished" />
+            <translation>Paleidžiant kompiuterį, programinė aparatinė įranga prieš paleisdama kiekvieną paleidimo failą patikrina, ar jis turi patikimą parašą. Pakeistas failas neturi galiojančio parašo, todėl niekada nepaleidžiamas. Tai taip pat leidžia saugos lustui vėliau šiame nustatyme patikrinti paleidimą.</translation>
         </message>
         <message>
             <source>Rare and targeted, but it's the one attack that beats a strong password. Without Secure Boot, the TPM step later is not offered.</source>
-            <translation type="unfinished" />
+            <translation>Reta ir tikslinė, bet tai vienintelė ataka, kuri įveikia stiprų slaptažodį. Be saugiojo įkrovimo vėlesnis TPM žingsnis nesiūlomas.</translation>
         </message>
         <message>
             <source>PC makers only let you switch Secure Boot on in the firmware screen. We'll restart straight into it.</source>
-            <translation type="unfinished" />
+            <translation>Kompiuterių gamintojai leidžia įjungti saugųjį įkrovimą tik programinės aparatinės įrangos ekrane. Paleisime iš naujo tiesiai į jį.</translation>
         </message>
         <message>
             <source>On this PC (%1) it's under %2.</source>
-            <translation type="unfinished" />
+            <translation>Šiame kompiuteryje (%1) tai yra skiltyje %2.</translation>
         </message>
         <message>
             <source>On this PC it's under %1.</source>
-            <translation type="unfinished" />
+            <translation>Šiame kompiuteryje tai yra skiltyje %1.</translation>
         </message>
         <message>
             <source>It's usually under Security or Boot, and called Secure Boot. Some PCs need a firmware password set before it can be changed.</source>
-            <translation type="unfinished" />
+            <translation>Paprastai tai yra skiltyje Security arba Boot ir vadinasi Secure Boot. Kai kuriuose kompiuteriuose prieš keičiant reikia nustatyti programinės aparatinės įrangos slaptažodį.</translation>
         </message>
         <message>
             <source>Switch it on, choose Save and Exit, then open Protect this PC again to carry on.</source>
-            <translation type="unfinished" />
+            <translation>Įjunkite, pasirinkite Save and Exit, tada vėl atidarykite „Apsaugoti šį kompiuterį“, kad tęstumėte.</translation>
         </message>
     </context>
     <context>
         <name>ProtectSleepPage</name>
         <message>
             <source>15 minutes</source>
-            <translation type="unfinished" />
+            <translation>15 minučių</translation>
         </message>
         <message>
             <source>15 min</source>
-            <translation type="unfinished" />
+            <translation>15 min.</translation>
         </message>
         <message>
             <source>30 minutes</source>
-            <translation type="unfinished" />
+            <translation>30 minučių</translation>
         </message>
         <message>
             <source>30 min</source>
-            <translation type="unfinished" />
+            <translation>30 min.</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15401,7 +15935,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 valandos</translation>
         </message>
         <message>
             <source>Never</source>
@@ -15409,86 +15943,86 @@
         </message>
         <message>
             <source>Sleep that turns cold</source>
-            <translation type="unfinished" />
+            <translation>Atvėstantis miegas</translation>
         </message>
         <message>
             <source>Most laptops are taken asleep, not switched off. This makes a sleeping laptop just as hard to get into as one that's off.</source>
-            <translation type="unfinished" />
+            <translation>Dauguma nešiojamųjų kompiuterių pavagiami miegantys, o ne išjungti. Dėl to miegantis nešiojamasis kompiuteris tampa toks pat sunkiai įveikiamas kaip išjungtas.</translation>
         </message>
         <message>
             <source>After sleeping for</source>
-            <translation type="unfinished" />
+            <translation>Pamiegojus</translation>
         </message>
         <message>
             <source>Lid closed</source>
-            <translation type="unfinished" />
+            <translation>Uždarius dangtį</translation>
         </message>
         <message>
             <source>Key in memory</source>
-            <translation type="unfinished" />
+            <translation>Raktas atmintyje</translation>
         </message>
         <message>
             <source>Key wiped, unlock needed</source>
-            <translation type="unfinished" />
+            <translation>Raktas ištrintas, reikia atrakinti</translation>
         </message>
         <message>
             <source>Set up for you</source>
-            <translation type="unfinished" />
+            <translation>Nustatyta už jus</translation>
         </message>
         <message>
             <source>Wake alarm set for the time you choose</source>
-            <translation type="unfinished" />
+            <translation>Pažadinimo signalas nustatytas jūsų pasirinktam laikui</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Reikia atlikti</translation>
         </message>
         <message>
             <source>Critical battery shuts down instead of sleeping on</source>
-            <translation type="unfinished" />
+            <translation>Esant kritinei akumuliatoriaus įkrovai, kompiuteris išsijungia, o ne toliau miega</translation>
         </message>
         <message>
             <source>The most common case: a laptop taken from a bag, a car or a hotel room while asleep</source>
-            <translation type="unfinished" />
+            <translation>Dažniausias atvejis: nešiojamasis kompiuteris paimamas iš krepšio, automobilio ar viešbučio kambario, kol miega</translation>
         </message>
         <message>
             <source>Reading the key out of memory from a sleeping PC</source>
-            <translation type="unfinished" />
+            <translation>Rakto nuskaitymas iš miegančio kompiuterio atminties</translation>
         </message>
         <message>
             <source>Sleep as normal, so a quick break costs nothing. Once the laptop has been asleep for the time you choose, it wakes for a moment, wipes the key from memory and goes back to sleep.</source>
-            <translation type="unfinished" />
+            <translation>Miega kaip įprasta, todėl trumpa pertrauka nieko nekainuoja. Kai nešiojamasis kompiuteris išmiega jūsų pasirinktą laiką, jis akimirkai pabunda, ištrina raktą iš atminties ir vėl užmiega.</translation>
         </message>
         <message>
             <source>Waking after the cut-off takes a few seconds longer and asks for %1. Your apps are still where you left them.</source>
-            <translation type="unfinished" />
+            <translation>Pabudimas po nustatyto laiko užtrunka keliomis sekundėmis ilgiau ir prašo %1. Jūsų programos lieka ten, kur jas palikote.</translation>
         </message>
     </context>
     <context>
         <name>ProtectTpmPage</name>
         <message>
             <source>Step 6 of 10, part 2 of 2</source>
-            <translation type="unfinished" />
+            <translation>6 žingsnis iš 10, 2 dalis iš 2</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>6 žingsnis iš 10</translation>
         </message>
         <message>
             <source>Your second way in: TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Jūsų antrasis būdas patekti: TPM su PIN kodu</translation>
         </message>
         <message>
             <source>Open the disk with TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Atidaryti diską su TPM ir PIN kodu</translation>
         </message>
         <message>
             <source>If your YubiKey is lost or at home, this PC's own security chip and a PIN still let you in, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Jei jūsų YubiKey pamestas ar liko namuose, šio kompiuterio saugos lustas ir PIN kodas vis tiek jus įleis, ir tik šiame kompiuteryje.</translation>
         </message>
         <message>
             <source>This PC's own security chip and a short PIN open the disk, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Šio kompiuterio saugos lustas ir trumpas PIN kodas atidaro diską, ir tik šiame kompiuteryje.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15496,97 +16030,97 @@
         </message>
         <message>
             <source>Change PIN</source>
-            <translation type="unfinished" />
+            <translation>Keisti PIN kodą</translation>
         </message>
         <message>
             <source>Set PIN</source>
-            <translation type="unfinished" />
+            <translation>Nustatyti PIN kodą</translation>
         </message>
         <message>
             <source>TPM plus PIN needs Secure Boot on, so this PC can't use it yet. Turn on Secure Boot first, then come back to this step, or carry on without it.</source>
-            <translation type="unfinished" />
+            <translation>TPM su PIN kodu reikia įjungto saugiojo įkrovimo, todėl šis kompiuteris jo dar negali naudoti. Pirmiausia įjunkite saugųjį įkrovimą, tada grįžkite prie šio žingsnio arba tęskite be jo.</translation>
         </message>
         <message>
             <source>Your start-up PIN is set and opened the disk when checked.</source>
-            <translation type="unfinished" />
+            <translation>Jūsų paleidimo PIN kodas nustatytas ir patikrinus atidarė diską.</translation>
         </message>
         <message>
             <source>Choose a start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>Pasirinkite paleidimo PIN kodą</translation>
         </message>
         <message>
             <source>6 to 20 digits. It can be short because the chip, not the disk, checks it. Don't reuse your phone PIN.</source>
-            <translation type="unfinished" />
+            <translation>Nuo 6 iki 20 skaitmenų. Jis gali būti trumpas, nes jį tikrina lustas, o ne diskas. Nenaudokite telefono PIN kodo.</translation>
         </message>
         <message>
             <source>Letters allowed too, if you'd rather</source>
-            <translation type="unfinished" />
+            <translation>Jei norite, galima naudoti ir raides</translation>
         </message>
         <message>
             <source>Wrong tries</source>
-            <translation type="unfinished" />
+            <translation>Neteisingi bandymai</translation>
         </message>
         <message>
             <source>The chip makes you wait longer after each one</source>
-            <translation type="unfinished" />
+            <translation>Po kiekvieno lustas verčia laukti ilgiau</translation>
         </message>
         <message>
             <source>Opens only if</source>
-            <translation type="unfinished" />
+            <translation>Atsidaro tik jei</translation>
         </message>
         <message>
             <source>Secure Boot is on, with the same keys as today</source>
-            <translation type="unfinished" />
+            <translation>Saugusis įkrovimas įjungtas su tais pačiais raktais kaip šiandien</translation>
         </message>
         <message>
             <source>After an update</source>
-            <translation type="unfinished" />
+            <translation>Po naujinimo</translation>
         </message>
         <message>
             <source>Keeps working, nothing to redo</source>
-            <translation type="unfinished" />
+            <translation>Toliau veikia, nieko nereikia daryti iš naujo</translation>
         </message>
         <message>
             <source>Taking the drive out and guessing the PIN on another computer: the disk won't open anywhere but here</source>
-            <translation type="unfinished" />
+            <translation>Disko ištraukimas ir PIN kodo spėliojimas kitame kompiuteryje: diskas niekur kitur, tik čia, neatsidarys</translation>
         </message>
         <message>
             <source>Endless guessing on this PC: the chip counts wrong tries and locks out</source>
-            <translation type="unfinished" />
+            <translation>Begalinis spėliojimas šiame kompiuteryje: lustas skaičiuoja neteisingus bandymus ir užsiblokuoja</translation>
         </message>
         <message>
             <source>Start-up files changed while you were away: the chip spots it and keeps the key</source>
-            <translation type="unfinished" />
+            <translation>Paleidimo failai pakeisti, kol jūsų nebuvo: lustas tai pastebi ir neatiduoda rakto</translation>
         </message>
         <message>
             <source>The security chip on the motherboard holds a copy of the disk key. It hands it over only when the PIN is right and start-up matches what Secure Boot allows.</source>
-            <translation type="unfinished" />
+            <translation>Pagrindinės plokštės saugos lustas laiko disko rakto kopiją. Jis ją atiduoda tik tada, kai PIN kodas teisingas, o paleidimas atitinka tai, ką leidžia saugusis įkrovimas.</translation>
         </message>
         <message>
             <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>Niekada nenaudojamas be PIN kodo. Lustas be PIN kodo atidaro diską bet kam, kas įjungia kompiuterį.</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockField</name>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>Jūsų disko slaptažodis</translation>
         </message>
         <message>
             <source>The password you type when this PC starts</source>
-            <translation type="unfinished" />
+            <translation>Slaptažodis, kurį įvedate paleidžiant šį kompiuterį</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockPage</name>
         <message>
             <source>How should the disk open at start-up?</source>
-            <translation type="unfinished" />
+            <translation>Kaip diskas turėtų atsidaryti paleidžiant?</translation>
         </message>
         <message>
             <source>This is what someone would need to get past if they took your PC while it was switched off. Fingerprint is never used here: it can be taken from you.</source>
-            <translation type="unfinished" />
+            <translation>Tai, ką kas nors turėtų įveikti, jei paimtų jūsų kompiuterį, kol jis išjungtas. Piršto atspaudas čia niekada nenaudojamas: jį iš jūsų galima paimti jėga.</translation>
         </message>
         <message>
             <source>Password</source>
@@ -15594,19 +16128,19 @@
         </message>
         <message>
             <source>Strong with 5 or 6 random words</source>
-            <translation type="unfinished" />
+            <translation>Stiprus su 5 ar 6 atsitiktiniais žodžiais</translation>
         </message>
         <message>
             <source>Works on any PC</source>
-            <translation type="unfinished" />
+            <translation>Veikia bet kuriame kompiuteryje</translation>
         </message>
         <message>
             <source>Only as strong as the password. A copied disk can be guessed at forever</source>
-            <translation type="unfinished" />
+            <translation>Tik toks stiprus, koks slaptažodis. Nukopijuotą diską galima spėlioti amžinai</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM su PIN kodu</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -15614,98 +16148,98 @@
         </message>
         <message>
             <source>A short PIN is safe: the chip locks out after a few wrong tries</source>
-            <translation type="unfinished" />
+            <translation>Trumpas PIN kodas yra saugus: po kelių neteisingų bandymų lustas užsiblokuoja</translation>
         </message>
         <message>
             <source>Only opens on this PC, and only if start-up wasn't changed</source>
-            <translation type="unfinished" />
+            <translation>Atsidaro tik šiame kompiuteryje ir tik jei paleidimas nebuvo pakeistas</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey su PIN kodu</translation>
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Labai stipri</translation>
         </message>
         <message>
             <source>Needs the key in your hand and the PIN in your head</source>
-            <translation type="unfinished" />
+            <translation>Reikia rakto jūsų rankoje ir PIN kodo jūsų galvoje</translation>
         </message>
         <message>
             <source>The key locks itself after 8 wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>Po 8 neteisingų PIN kodų raktas užsiblokuoja</translation>
         </message>
         <message>
             <source>Not on this PC: no TPM chip</source>
-            <translation type="unfinished" />
+            <translation>Ne šiame kompiuteryje: nėra TPM lusto</translation>
         </message>
         <message>
             <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>Nesiūloma: saugos lustas be PIN kodo („Windows“ numatytasis). Jis atidaro diską bet kam, kas įjungia kompiuterį.</translation>
         </message>
         <message>
             <source>%1 uses all three, in this order.</source>
-            <translation type="unfinished" />
+            <translation>%1 naudoja visus tris šia tvarka.</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. TPM plus PIN is your way in if the key is lost or left at home. Your password still works after both, as the long way in.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey yra tai, kuo kasdien paleidžiate kompiuterį. TPM su PIN kodu yra jūsų būdas patekti, jei raktas pamestas ar paliktas namuose. Po jų abiejų jūsų slaptažodis vis tiek veikia kaip ilgasis būdas.</translation>
         </message>
         <message>
             <source>YubiKey first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>Pirmiausia YubiKey, tada jūsų slaptažodis.</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. Your password still works if the key is lost or left at home.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey yra tai, kuo kasdien paleidžiate kompiuterį. Jūsų slaptažodis vis tiek veikia, jei raktas pamestas ar paliktas namuose.</translation>
         </message>
         <message>
             <source>PIN first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>Pirmiausia PIN kodas, tada jūsų slaptažodis.</translation>
         </message>
         <message>
             <source>Start-up asks for your PIN, checked by this PC's chip. Your password still works if the chip won't open the disk.</source>
-            <translation type="unfinished" />
+            <translation>Paleidžiant prašoma PIN kodo, kurį tikrina šio kompiuterio lustas. Jūsų slaptažodis vis tiek veikia, jei lustas neatidaro disko.</translation>
         </message>
         <message>
             <source>Password only.</source>
-            <translation type="unfinished" />
+            <translation>Tik slaptažodis.</translation>
         </message>
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
-            <translation type="unfinished" />
+            <translation>Paleidžiant ir toliau prašoma disko slaptažodžio, kaip dabar.</translation>
         </message>
     </context>
     <context>
         <name>ProtectWindow</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Tiesiog namų kompiuteris</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Kasdienė</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>Kelionėse</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>Aukščiausia apsauga</translation>
         </message>
         <message>
             <source>Your needs</source>
-            <translation type="unfinished" />
+            <translation>Jūsų poreikiai</translation>
         </message>
         <message>
             <source>Check this PC</source>
-            <translation type="unfinished" />
+            <translation>Patikrinti šį kompiuterį</translation>
         </message>
         <message>
             <source>Your plan</source>
-            <translation type="unfinished" />
+            <translation>Jūsų planas</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -15717,7 +16251,7 @@
         </message>
         <message>
             <source>Start-up unlock</source>
-            <translation type="unfinished" />
+            <translation>Atrakinimas paleidžiant</translation>
         </message>
         <message>
             <source>Recovery</source>
@@ -15725,31 +16259,31 @@
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Visiškas užrakinimas</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>Miegas atvėsta</translation>
         </message>
         <message>
             <source>Finish</source>
-            <translation type="unfinished" />
+            <translation>Baigti</translation>
         </message>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>Apsaugoti šį kompiuterį</translation>
         </message>
         <message>
             <source>your YubiKey and PIN</source>
-            <translation type="unfinished" />
+            <translation>jūsų YubiKey ir PIN kodo</translation>
         </message>
         <message>
             <source>your start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>jūsų paleidimo PIN kodo</translation>
         </message>
         <message>
             <source>your disk password</source>
-            <translation type="unfinished" />
+            <translation>jūsų disko slaptažodžio</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15757,7 +16291,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 valandos</translation>
         </message>
         <message>
             <source>%1 minutes</source>
@@ -15769,30 +16303,30 @@
         </message>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Administratoriaus slaptažodis nepateiktas, todėl niekas nepakeista.</translation>
         </message>
     </context>
     <context>
         <name>ProtectYubiKeyPage</name>
         <message>
             <source>Step 6 of 10, part 1 of 2</source>
-            <translation type="unfinished" />
+            <translation>6 žingsnis iš 10, 1 dalis iš 2</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>6 žingsnis iš 10</translation>
         </message>
         <message>
             <source>Add a backup YubiKey</source>
-            <translation type="unfinished" />
+            <translation>Pridėti atsarginį YubiKey</translation>
         </message>
         <message>
             <source>Set up your YubiKey</source>
-            <translation type="unfinished" />
+            <translation>Nustatykite savo YubiKey</translation>
         </message>
         <message>
             <source>Two parts together: a key you carry and a PIN only you know. Either one alone opens nothing.</source>
-            <translation type="unfinished" />
+            <translation>Dvi dalys kartu: raktas, kurį nešiojatės, ir PIN kodas, kurį žinote tik jūs. Kiekviena atskirai nieko neatidaro.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15800,55 +16334,55 @@
         </message>
         <message>
             <source>Link the key</source>
-            <translation type="unfinished" />
+            <translation>Susieti raktą</translation>
         </message>
         <message>
             <source>Plug in your backup key</source>
-            <translation type="unfinished" />
+            <translation>Prijunkite atsarginį raktą</translation>
         </message>
         <message>
             <source>Plug in your key</source>
-            <translation type="unfinished" />
+            <translation>Prijunkite raktą</translation>
         </message>
         <message>
             <source>Type the key's PIN</source>
-            <translation type="unfinished" />
+            <translation>Įveskite rakto PIN kodą</translation>
         </message>
         <message>
             <source>Touch the key</source>
-            <translation type="unfinished" />
+            <translation>Palieskite raktą</translation>
         </message>
         <message>
             <source>Add a backup key (recommended)</source>
-            <translation type="unfinished" />
+            <translation>Pridėti atsarginį raktą (rekomenduojama)</translation>
         </message>
         <message>
             <source>%1 found</source>
-            <translation type="unfinished" />
+            <translation>Rastas %1</translation>
         </message>
         <message>
             <source>%1 keys found. Leave only the one to link plugged in</source>
-            <translation type="unfinished" />
+            <translation>Rasta raktų: %1. Palikite prijungtą tik tą, kurį norite susieti</translation>
         </message>
         <message>
             <source>Unplug the first key, then plug in the backup one</source>
-            <translation type="unfinished" />
+            <translation>Atjunkite pirmąjį raktą, tada prijunkite atsarginį</translation>
         </message>
         <message>
             <source>Any USB port. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>Bet kuris USB prievadas. Tinka YubiKey 5 arba bet kuris FIDO2 raktas</translation>
         </message>
         <message>
             <source>Kept on the key itself, so it works on any PC. A new key with no PIN takes this one</source>
-            <translation type="unfinished" />
+            <translation>Laikomas pačiame rakte, todėl veikia bet kuriame kompiuteryje. Naujas raktas be PIN kodo gauna šį</translation>
         </message>
         <message>
             <source>The key flashes. Touch it to link it to this disk, then once more to check</source>
-            <translation type="unfinished" />
+            <translation>Raktas mirksi. Palieskite jį, kad susietumėte su šiuo disku, tada dar kartą, kad patikrintumėte</translation>
         </message>
         <message>
             <source>A second key kept somewhere safe, in case this one is lost</source>
-            <translation type="unfinished" />
+            <translation>Antras raktas, laikomas saugioje vietoje, jei šis būtų pamestas</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -15856,39 +16390,39 @@
         </message>
         <message>
             <source>Key PIN</source>
-            <translation type="unfinished" />
+            <translation>Rakto PIN kodas</translation>
         </message>
         <message>
             <source>Add a backup key</source>
-            <translation type="unfinished" />
+            <translation>Pridėti atsarginį raktą</translation>
         </message>
         <message>
             <source>Touch your key now</source>
-            <translation type="unfinished" />
+            <translation>Palieskite raktą dabar</translation>
         </message>
         <message>
             <source>Waiting for the key</source>
-            <translation type="unfinished" />
+            <translation>Laukiama rakto</translation>
         </message>
         <message>
             <source>A thief who has the PC and has watched you type your PIN</source>
-            <translation type="unfinished" />
+            <translation>Vagis, kuris turi kompiuterį ir matė, kaip įvedate PIN kodą</translation>
         </message>
         <message>
             <source>Someone who has stolen your key but doesn't know the PIN</source>
-            <translation type="unfinished" />
+            <translation>Kas nors, pavogęs jūsų raktą, bet nežinantis PIN kodo</translation>
         </message>
         <message>
             <source>Guessing on another computer: the key itself counts wrong PINs and locks after 8</source>
-            <translation type="unfinished" />
+            <translation>Spėliojimas kitame kompiuteryje: pats raktas skaičiuoja neteisingus PIN kodus ir po 8 užsiblokuoja</translation>
         </message>
         <message>
             <source>The disk key is sealed with a secret that never leaves the YubiKey. At start-up the PC asks the key to unseal it, and the key only answers after the right PIN and a touch from a real finger.</source>
-            <translation type="unfinished" />
+            <translation>Disko raktas užrakintas paslaptimi, kuri niekada nepalieka YubiKey. Paleidžiant kompiuteris prašo rakto jį atrakinti, o raktas atsako tik po teisingo PIN kodo ir tikro piršto prisilietimo.</translation>
         </message>
         <message>
             <source>Keep the backup key and recovery key apart from the PC. If someone takes the laptop and its bag, the key in the bag goes with it.</source>
-            <translation type="unfinished" />
+            <translation>Atsarginį raktą ir atkūrimo raktą laikykite atskirai nuo kompiuterio. Jei kas nors paims nešiojamąjį kompiuterį su krepšiu, krepšyje esantis raktas iškeliaus kartu.</translation>
         </message>
     </context>
     <context>
@@ -16415,22 +16949,6 @@
             <translation>Ankstesnės versijos, saugusis režimas ir taisymo įrankiai. Pasiekiami, kai Wild OS kopija yra šiame kompiuteryje.</translation>
         </message>
         <message>
-            <source>Back up your files</source>
-            <translation>Kurti atsarginę failų kopiją</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files, last done %1 at %2.</source>
-            <translation>Atkūrimo taškai apima tik sistemą. Atsarginė kopija saugo jūsų failus, paskutinį kartą sukurta %1 %2.</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files.</source>
-            <translation>Atkūrimo taškai apima tik sistemą. Atsarginė kopija saugo jūsų failus.</translation>
-        </message>
-        <message>
-            <source>Open Backup</source>
-            <translation>Atidaryti Atsarginę kopiją</translation>
-        </message>
-        <message>
             <source>Restore points stay on this PC, inside the encrypted disk.</source>
             <translation>Atkūrimo taškai lieka šiame kompiuteryje, užšifruotame diske.</translation>
         </message>
@@ -16473,6 +16991,18 @@
         <message>
             <source>Save</source>
             <translation>Įrašyti</translation>
+        </message>
+        <message>
+            <source>Your own files</source>
+            <translation>Jūsų pačių failai</translation>
+        </message>
+        <message>
+            <source>Restore points cover the system only. Rewind and Backup keep earlier versions of your files.</source>
+            <translation>Atkūrimo taškai apima tik sistemą. Atsukimas ir Atsarginė kopija laiko ankstesnes jūsų failų versijas.</translation>
+        </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>Atsarginė kopija ir Atsukimas</translation>
         </message>
     </context>
     <context>
@@ -16696,223 +17226,223 @@
         <name>ScreenSaverPage</name>
         <message>
             <source>30 seconds</source>
-            <translation type="unfinished">30 sekundžių</translation>
+            <translation>30 sekundžių</translation>
         </message>
         <message>
             <source>1 minute</source>
-            <translation type="unfinished">1 minutė</translation>
+            <translation>1 minutė</translation>
         </message>
         <message>
             <source>2 minutes</source>
-            <translation type="unfinished" />
+            <translation>2 minutės</translation>
         </message>
         <message>
             <source>5 minutes</source>
-            <translation type="unfinished" />
+            <translation>5 minutės</translation>
         </message>
         <message>
             <source>Slow</source>
-            <translation type="unfinished" />
+            <translation>Lėtas</translation>
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished">Įprastas</translation>
+            <translation>Įprastas</translation>
         </message>
         <message>
             <source>Fast</source>
-            <translation type="unfinished" />
+            <translation>Greitas</translation>
         </message>
         <message>
             <source>Follow the theme</source>
-            <translation type="unfinished" />
+            <translation>Pagal temą</translation>
         </message>
         <message>
             <source>Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Sunset</source>
-            <translation type="unfinished" />
+            <translation>Saulėlydis</translation>
         </message>
         <message>
             <source>Ocean</source>
-            <translation type="unfinished" />
+            <translation>Vandenynas</translation>
         </message>
         <message>
             <source>Forest</source>
-            <translation type="unfinished" />
+            <translation>Miškas</translation>
         </message>
         <message>
             <source>Pictures</source>
-            <translation type="unfinished">Paveikslėliai</translation>
+            <translation>Paveikslėliai</translation>
         </message>
         <message>
             <source>All Wild OS wallpapers</source>
-            <translation type="unfinished" />
+            <translation>Visi Wild OS darbalaukio fonai</translation>
         </message>
         <message>
             <source>Only the one in use</source>
-            <translation type="unfinished" />
+            <translation>Tik naudojamas</translation>
         </message>
         <message>
             <source>Change every</source>
-            <translation type="unfinished" />
+            <translation>Keisti kas</translation>
         </message>
         <message>
             <source>Clock</source>
-            <translation type="unfinished">Laikrodis</translation>
+            <translation>Laikrodis</translation>
         </message>
         <message>
             <source>Folder</source>
-            <translation type="unfinished" />
+            <translation>Aplankas</translation>
         </message>
         <message>
             <source>Lights up</source>
-            <translation type="unfinished" />
+            <translation>Įsižiebia</translation>
         </message>
         <message>
             <source>Every 20 seconds</source>
-            <translation type="unfinished" />
+            <translation>Kas 20 sekundžių</translation>
         </message>
         <message>
             <source>Every 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>Kas 30 sekundžių</translation>
         </message>
         <message>
             <source>Every minute</source>
-            <translation type="unfinished" />
+            <translation>Kas minutę</translation>
         </message>
         <message>
             <source>Every 2 minutes</source>
-            <translation type="unfinished" />
+            <translation>Kas 2 minutes</translation>
         </message>
         <message>
             <source>Every 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>Kas 5 minutes</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">Niekada</translation>
+            <translation>Niekada</translation>
         </message>
         <message>
             <source>Grid</source>
-            <translation type="unfinished" />
+            <translation>Tinklelis</translation>
         </message>
         <message>
             <source>Colours</source>
-            <translation type="unfinished">Spalvos</translation>
+            <translation>Spalvos</translation>
         </message>
         <message>
             <source>Speed</source>
-            <translation type="unfinished">Greitis</translation>
+            <translation>Greitis</translation>
         </message>
         <message>
             <source>Colour</source>
-            <translation type="unfinished">Spalvotas</translation>
+            <translation>Spalva</translation>
         </message>
         <message>
             <source>Green</source>
-            <translation type="unfinished">Žalia</translation>
+            <translation>Žalia</translation>
         </message>
         <message>
             <source>Theme colour</source>
-            <translation type="unfinished" />
+            <translation>Temos spalva</translation>
         </message>
         <message>
             <source>Amount</source>
-            <translation type="unfinished" />
+            <translation>Kiekis</translation>
         </message>
         <message>
             <source>Sparse to dense</source>
-            <translation type="unfinished" />
+            <translation>Nuo retų iki tankių</translation>
         </message>
         <message>
             <source>Rainbow</source>
-            <translation type="unfinished" />
+            <translation>Vaivorykštė</translation>
         </message>
         <message>
             <source>Temperatures</source>
-            <translation type="unfinished" />
+            <translation>Temperatūros</translation>
         </message>
         <message>
             <source>Processor, graphics card and liquid cooler</source>
-            <translation type="unfinished" />
+            <translation>Procesorius, vaizdo plokštė ir skysčio aušintuvas</translation>
         </message>
         <message>
             <source>%1 minutes</source>
-            <translation type="unfinished">%1 min.</translation>
+            <translation>%1 min.</translation>
         </message>
         <message>
             <source>Preview</source>
-            <translation type="unfinished" />
+            <translation>Peržiūra</translation>
         </message>
         <message>
             <source>Shows the screen saver now, until you press a key or move the mouse</source>
-            <translation type="unfinished" />
+            <translation>Parodo ekrano užsklandą dabar, kol paspausite klavišą ar pajudinsite pelę</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>Ekrano užsklanda</translation>
         </message>
         <message>
             <source>Shows after a while without using the keyboard or mouse, never over a video or a game</source>
-            <translation type="unfinished" />
+            <translation>Rodoma kurį laiką nenaudojant klaviatūros ar pelės, niekada virš vaizdo įrašo ar žaidimo</translation>
         </message>
         <message>
             <source>On</source>
-            <translation type="unfinished">Įjungta</translation>
+            <translation>Įjungta</translation>
         </message>
         <message>
             <source>Off</source>
-            <translation type="unfinished">Išjungta</translation>
+            <translation>Išjungta</translation>
         </message>
         <message>
             <source>Start after</source>
-            <translation type="unfinished" />
+            <translation>Pradėti po</translation>
         </message>
         <message>
             <source>Ask for my password when I come back</source>
-            <translation type="unfinished" />
+            <translation>Grįžus prašyti mano slaptažodžio</translation>
         </message>
         <message>
             <source>The lock screen shows instead of the desktop</source>
-            <translation type="unfinished" />
+            <translation>Vietoj darbalaukio rodomas užrakinimo ekranas</translation>
         </message>
         <message>
             <source>Screen savers</source>
-            <translation type="unfinished" />
+            <translation>Ekrano užsklandos</translation>
         </message>
         <message>
             <source>No folder chosen yet</source>
-            <translation type="unfinished" />
+            <translation>Aplankas dar nepasirinktas</translation>
         </message>
         <message>
             <source>Change folder</source>
-            <translation type="unfinished" />
+            <translation>Keisti aplanką</translation>
         </message>
         <message>
             <source>Choose a folder</source>
-            <translation type="unfinished" />
+            <translation>Pasirinkti aplanką</translation>
         </message>
         <message>
             <source>Screen and sleep</source>
-            <translation type="unfinished">Ekranas ir miegas</translation>
+            <translation>Ekranas ir miegas</translation>
         </message>
         <message>
             <source>When the screen turns off, which ends the screen saver</source>
-            <translation type="unfinished" />
+            <translation>Kada išsijungia ekranas, o tai užbaigia ekrano užsklandą</translation>
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">Ekrano užraktas</translation>
+            <translation>Ekrano užraktas</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished">Kada ekranas užrakinamas ir prašo slaptažodžio</translation>
+            <translation>Kada ekranas užsirakina ir paprašo jūsų slaptažodžio</translation>
         </message>
         <message>
             <source>Choose a folder of pictures</source>
-            <translation type="unfinished" />
+            <translation>Pasirinkite paveikslėlių aplanką</translation>
         </message>
     </context>
     <context>
@@ -17157,6 +17687,13 @@
         </message>
     </context>
     <context>
+        <name>SecurityKeys</name>
+        <message>
+            <source>Wild OS couldn't change your security keys.</source>
+            <translation>Wild OS nepavyko pakeisti jūsų saugos raktų.</translation>
+        </message>
+    </context>
+    <context>
         <name>Shortcuts</name>
         <message>
             <source>Desktop</source>
@@ -17304,39 +17841,39 @@
         </message>
         <message>
             <source>Open the Start button's menu</source>
-            <translation type="unfinished" />
+            <translation>Atidaryti mygtuko Pradžia meniu</translation>
         </message>
         <message>
             <source>Open quick settings</source>
-            <translation type="unfinished" />
+            <translation>Atidaryti sparčiuosius nustatymus</translation>
         </message>
         <message>
             <source>Open the calendar and notifications</source>
-            <translation type="unfinished" />
+            <translation>Atidaryti kalendorių ir pranešimus</translation>
         </message>
         <message>
             <source>Maximise the window, or snap it up</source>
-            <translation type="unfinished" />
+            <translation>Padidinti langą arba pritraukti jį aukštyn</translation>
         </message>
         <message>
             <source>Restore or minimise the window, or snap it down</source>
-            <translation type="unfinished" />
+            <translation>Atkurti arba sumažinti langą arba pritraukti jį žemyn</translation>
         </message>
         <message>
             <source>Minimise every window but the one in use</source>
-            <translation type="unfinished" />
+            <translation>Sumažinti visus langus, išskyrus naudojamą</translation>
         </message>
         <message>
             <source>Minimise every window</source>
-            <translation type="unfinished" />
+            <translation>Sumažinti visus langus</translation>
         </message>
         <message>
             <source>Bring back the minimised windows</source>
-            <translation type="unfinished" />
+            <translation>Grąžinti sumažintus langus</translation>
         </message>
         <message>
             <source>Save a screenshot of the whole screen</source>
-            <translation type="unfinished" />
+            <translation>Įrašyti viso ekrano ekrano kopiją</translation>
         </message>
         <message>
             <source>Open notifications</source>
@@ -17658,24 +18195,12 @@
             <translation>PIN kodas</translation>
         </message>
         <message>
-            <source>Signs you in and unlocks the lock screen. Your password still works.</source>
-            <translation>Prijungia jus ir atrakina užrakinimo ekraną. Slaptažodis vis dar veikia.</translation>
-        </message>
-        <message>
-            <source>A short number that signs you in and unlocks the lock screen instead of your password</source>
-            <translation>Trumpas skaičius, kuris vietoj slaptažodžio prijungia jus ir atrakina užrakinimo ekraną</translation>
-        </message>
-        <message>
             <source>Remove</source>
             <translation>Pašalinti</translation>
         </message>
         <message>
             <source>Security key</source>
             <translation>Saugos raktas</translation>
-        </message>
-        <message>
-            <source>Sign in with a USB or NFC key, like a YubiKey</source>
-            <translation>Prisijunkite su USB ar NFC raktu, pavyzdžiui, YubiKey</translation>
         </message>
         <message>
             <source>Add</source>
@@ -17788,18 +18313,6 @@
         <message>
             <source>Close</source>
             <translation>Uždaryti</translation>
-        </message>
-        <message>
-            <source>Security keys aren't ready yet</source>
-            <translation>Saugos raktai dar neparengti</translation>
-        </message>
-        <message>
-            <source>Wild OS can't sign in with a USB or NFC security key yet. Your password, and your fingerprint if you set one up, keep working as they do now.</source>
-            <translation>Wild OS dar negali prisijungti su USB ar NFC saugos raktu. Slaptažodis ir piršto atspaudas, jei jį nustatėte, veikia kaip dabar.</translation>
-        </message>
-        <message>
-            <source>OK</source>
-            <translation>Gerai</translation>
         </message>
         <message>
             <source>Open your saved passwords</source>
@@ -17928,6 +18441,78 @@
         <message>
             <source>Unlocks the lock screen. The sign-in screen asks for your password while Advanced protection's "Fingerprint and PIN need your password sometimes" is on.</source>
             <translation>Atrakina užrakinimo ekraną. Prisijungimo ekranas prašo slaptažodžio, kol išplėstinės apsaugos parinktis „Piršto atspaudui ir PIN kodui kartais reikia slaptažodžio“ įjungta.</translation>
+        </message>
+        <message>
+            <source>Signs you in, unlocks the lock screen and approves admin prompts. Your password still works.</source>
+            <translation>Prijungia jus, atrakina užrakinimo ekraną ir patvirtina administratoriaus užklausas. Jūsų slaptažodis vis tiek veikia.</translation>
+        </message>
+        <message>
+            <source>A short number that signs you in, unlocks the lock screen and approves admin prompts instead of your password</source>
+            <translation>Trumpas skaičius, kuris vietoj slaptažodžio prijungia jus, atrakina užrakinimo ekraną ir patvirtina administratoriaus užklausas</translation>
+        </message>
+        <message>
+            <source>Sign in with a USB key, like a YubiKey</source>
+            <translation>Prisijungti su USB raktu, pavyzdžiui, YubiKey</translation>
+        </message>
+        <message>
+            <source>Plug in your key, leave the password empty and press Enter, then touch the key. Works at sign-in, the lock screen and admin prompts.</source>
+            <translation>Prijunkite raktą, palikite slaptažodį tuščią ir paspauskite Enter, tada palieskite raktą. Veikia prisijungiant, užrakinimo ekrane ir administratoriaus užklausose.</translation>
+        </message>
+        <message>
+            <source>Security key added</source>
+            <translation>Saugos raktas pridėtas</translation>
+        </message>
+        <message>
+            <source>To sign in with %1, plug it in, leave the password empty, press Enter and touch the key. It also gets past USB protection on any port.</source>
+            <translation>Norėdami prisijungti su %1, prijunkite jį, palikite slaptažodį tuščią, paspauskite Enter ir palieskite raktą. Jis taip pat praleidžiamas per USB apsaugą bet kuriame prievade.</translation>
+        </message>
+        <message>
+            <source>Security key removed</source>
+            <translation>Saugos raktas pašalintas</translation>
+        </message>
+        <message>
+            <source>%1 no longer signs you in.</source>
+            <translation>%1 jūsų nebeprijungia.</translation>
+        </message>
+        <message>
+            <source>The security key was not removed</source>
+            <translation>Saugos raktas nepašalintas</translation>
+        </message>
+        <message>
+            <source>Add a security key</source>
+            <translation>Pridėti saugos raktą</translation>
+        </message>
+        <message>
+            <source>Touch your security key now. It blinks while it waits.</source>
+            <translation>Palieskite saugos raktą dabar. Laukdamas jis mirksi.</translation>
+        </message>
+        <message>
+            <source>Your key is plugged in. Select Add, approve with your password, then touch the key when it blinks.</source>
+            <translation>Jūsų raktas prijungtas. Pasirinkite Pridėti, patvirtinkite slaptažodžiu, tada palieskite raktą, kai jis mirksės.</translation>
+        </message>
+        <message>
+            <source>Plug your security key into any USB port. A YubiKey or any FIDO2 key works.</source>
+            <translation>Prijunkite saugos raktą prie bet kurio USB prievado. Tinka YubiKey arba bet kuris FIDO2 raktas.</translation>
+        </message>
+        <message>
+            <source>Your password, PIN and fingerprint keep working. A key that is lost can be removed here.</source>
+            <translation>Jūsų slaptažodis, PIN kodas ir piršto atspaudas toliau veikia. Pamestą raktą galima pašalinti čia.</translation>
+        </message>
+        <message>
+            <source>Your security keys</source>
+            <translation>Jūsų saugos raktai</translation>
+        </message>
+        <message>
+            <source>Each one signs you in on its own. Remove any you no longer have; your password always works.</source>
+            <translation>Kiekvienas iš jų prijungia jus atskirai. Pašalinkite tuos, kurių nebeturite; jūsų slaptažodis visada veikia.</translation>
+        </message>
+        <message>
+            <source>Added %1</source>
+            <translation>Pridėtas %1</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Pašalinti %1</translation>
         </message>
     </context>
     <context>
@@ -18201,31 +18786,31 @@
         </message>
         <message>
             <source>Left channel</source>
-            <translation type="unfinished" />
+            <translation>Kairysis kanalas</translation>
         </message>
         <message>
             <source>Balance for the left speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>Kairiojo garsiakalbio ar ausinuko balansas</translation>
         </message>
         <message>
             <source>Right channel</source>
-            <translation type="unfinished" />
+            <translation>Dešinysis kanalas</translation>
         </message>
         <message>
             <source>Balance for the right speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>Dešiniojo garsiakalbio ar ausinuko balansas</translation>
         </message>
         <message>
             <source>Show media controls with the volume</source>
-            <translation type="unfinished" />
+            <translation>Rodyti medijos valdiklius su garsumu</translation>
         </message>
         <message>
             <source>When you change the volume while something is playing, show what is playing above the volume bar</source>
-            <translation type="unfinished" />
+            <translation>Kai keičiate garsumą, kol kas nors groja, virš garsumo juostos rodoma, kas groja</translation>
         </message>
         <message>
             <source>Input volume</source>
-            <translation type="unfinished" />
+            <translation>Įvesties garsumas</translation>
         </message>
     </context>
     <context>
@@ -18511,35 +19096,35 @@
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">Pašalinti</translation>
+            <translation>Pašalinti</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished" />
+            <translation>Pašalinti %1</translation>
         </message>
         <message>
             <source>Apps that offer to start with Wild OS appear here, each with a switch. Add an app to start one yourself.</source>
-            <translation type="unfinished" />
+            <translation>Čia atsiranda programos, siūlančios pasileisti kartu su Wild OS, kiekviena su jungikliu. Pridėkite programą, kad ją paleistumėte patys.</translation>
         </message>
         <message>
             <source>Add an app</source>
-            <translation type="unfinished">Pridėti programą</translation>
+            <translation>Pridėti programą</translation>
         </message>
         <message>
             <source>Add an app to start when you sign in</source>
-            <translation type="unfinished" />
+            <translation>Pridėkite programą, kuri pasileis jums prisijungus</translation>
         </message>
         <message>
             <source>Search apps</source>
-            <translation type="unfinished">Ieškoti programų</translation>
+            <translation>Ieškoti programų</translation>
         </message>
         <message>
             <source>No apps match</source>
-            <translation type="unfinished">Programų neatitinka</translation>
+            <translation>Atitinkančių programų nėra</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished">Atšaukti</translation>
+            <translation>Atšaukti</translation>
         </message>
     </context>
     <context>
@@ -18794,23 +19379,23 @@
         </message>
         <message>
             <source>%1, %2 free</source>
-            <translation type="unfinished" />
+            <translation>%1, laisva %2</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>Rašiklis ir lietimas</translation>
         </message>
         <message>
             <source>Touch</source>
-            <translation type="unfinished">Lietimas</translation>
+            <translation>Lietimas</translation>
         </message>
         <message>
             <source>Pen</source>
-            <translation type="unfinished" />
+            <translation>Rašiklis</translation>
         </message>
         <message>
             <source>No pen or touch input</source>
-            <translation type="unfinished" />
+            <translation>Nėra rašiklio ar lietimo įvesties</translation>
         </message>
     </context>
     <context>
@@ -19343,11 +19928,11 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Įvesties būdai</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Kinų, japonų, korėjiečių, bengalų, hindi, vietnamiečių ir kitos</translation>
         </message>
     </context>
     <context>
@@ -19680,7 +20265,7 @@
         </message>
         <message>
             <source>Scrolling speed</source>
-            <translation type="unfinished" />
+            <translation>Slinkimo greitis</translation>
         </message>
     </context>
     <context>
@@ -19734,51 +20319,51 @@
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>Įvesties būdui reikia atsisiuntimo</translation>
         </message>
         <message>
             <source>This takes a minute.</source>
-            <translation type="unfinished">Tai užtrunka minutę.</translation>
+            <translation>Tai užtrunka minutę.</translation>
         </message>
         <message>
             <source>Wild OS downloads it once, then Windows key + Space switches to it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS jį atsisiunčia vieną kartą, tada „Windows“ klavišas + tarpas į jį perjungia.</translation>
         </message>
         <message>
             <source>Download</source>
-            <translation type="unfinished">Atsisiųsti</translation>
+            <translation>Atsisiųsti</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Įvesties būdai</translation>
         </message>
         <message>
             <source>For languages typed on the English keys. Add one and Windows key + Space switches to it, like any keyboard layout.</source>
-            <translation type="unfinished" />
+            <translation>Kalboms, kuriomis rašoma angliškais klavišais. Pridėkite vieną ir „Windows“ klavišas + tarpas į jį perjungs, kaip į bet kurį klaviatūros išdėstymą.</translation>
         </message>
         <message>
             <source>Added</source>
-            <translation type="unfinished" />
+            <translation>Pridėta</translation>
         </message>
         <message>
             <source>Needs a download</source>
-            <translation type="unfinished" />
+            <translation>Reikia atsisiuntimo</translation>
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">Pašalinti</translation>
+            <translation>Pašalinti</translation>
         </message>
         <message>
             <source>Add</source>
-            <translation type="unfinished">Pridėti</translation>
+            <translation>Pridėti</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished" />
+            <translation>Pašalinti %1</translation>
         </message>
         <message>
             <source>Add %1</source>
-            <translation type="unfinished" />
+            <translation>Pridėti %1</translation>
         </message>
     </context>
     <context>
@@ -20320,95 +20905,95 @@
         </message>
         <message>
             <source>Updates are paused</source>
-            <translation type="unfinished" />
+            <translation>Naujinimai pristabdyti</translation>
         </message>
         <message>
             <source>Updates will resume on %1.</source>
-            <translation type="unfinished" />
+            <translation>Naujinimai bus tęsiami %1.</translation>
         </message>
         <message>
             <source>Resume updates</source>
-            <translation type="unfinished" />
+            <translation>Tęsti naujinimus</translation>
         </message>
         <message>
             <source>Pause updates</source>
-            <translation type="unfinished" />
+            <translation>Pristabdyti naujinimus</translation>
         </message>
         <message>
             <source>Paused until %1</source>
-            <translation type="unfinished" />
+            <translation>Pristabdyta iki %1</translation>
         </message>
         <message>
             <source>Stop checking for and installing updates for a while</source>
-            <translation type="unfinished" />
+            <translation>Kurį laiką netikrinti ir nediegti naujinimų</translation>
         </message>
         <message>
             <source>Pause for 1 week</source>
-            <translation type="unfinished" />
+            <translation>Pristabdyti 1 savaitei</translation>
         </message>
         <message numerus="yes">
             <source>Pause for %n weeks</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Pristabdyti %n savaitei</numerusform>
+                <numerusform>Pristabdyti %n savaitėms</numerusform>
+                <numerusform>Pristabdyti %n savaičių</numerusform>
             </translation>
         </message>
         <message>
             <source>Install updates automatically</source>
-            <translation type="unfinished" />
+            <translation>Automatiškai diegti naujinimus</translation>
         </message>
         <message>
             <source>Wild OS updates download and install in the background. You only choose when to restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS naujinimai atsisiunčiami ir įdiegiami fone. Jūs tik pasirenkate, kada paleisti iš naujo.</translation>
         </message>
         <message>
             <source>Wild OS finds updates and waits for you to install them.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS randa naujinimus ir laukia, kol juos įdiegsite.</translation>
         </message>
         <message>
             <source>Active hours</source>
-            <translation type="unfinished" />
+            <translation>Aktyvios valandos</translation>
         </message>
         <message>
             <source>Wild OS won't restart for updates between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS nepaleis iš naujo dėl naujinimų nuo %1 iki %2.</translation>
         </message>
         <message>
             <source>Set from when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>Nustatyta pagal tai, kada naudojate šį kompiuterį.</translation>
         </message>
         <message>
             <source>These change once Wild OS learns when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>Jos pasikeis, kai Wild OS sužinos, kada naudojate šį kompiuterį.</translation>
         </message>
         <message>
             <source>Adjust active hours</source>
-            <translation type="unfinished" />
+            <translation>Koreguoti aktyvias valandas</translation>
         </message>
         <message>
             <source>Automatically</source>
-            <translation type="unfinished">Automatiškai</translation>
+            <translation>Automatiškai</translation>
         </message>
         <message>
             <source>Manually</source>
-            <translation type="unfinished" />
+            <translation>Rankiniu būdu</translation>
         </message>
         <message>
             <source>Start and end time</source>
-            <translation type="unfinished" />
+            <translation>Pradžios ir pabaigos laikas</translation>
         </message>
         <message>
             <source>Start time</source>
-            <translation type="unfinished" />
+            <translation>Pradžios laikas</translation>
         </message>
         <message>
             <source>to</source>
-            <translation type="unfinished" />
+            <translation>iki</translation>
         </message>
         <message>
             <source>End time</source>
-            <translation type="unfinished" />
+            <translation>Pabaigos laikas</translation>
         </message>
     </context>
     <context>
@@ -20563,7 +21148,7 @@
         </message>
         <message>
             <source>Something already installed on this PC is in the way of the updates. The technical details below name it.</source>
-            <translation type="unfinished" />
+            <translation>Kažkas, jau įdiegta šiame kompiuteryje, trukdo naujinimams. Žemiau pateiktoje techninėje informacijoje tai įvardyta.</translation>
         </message>
     </context>
     <context>
@@ -20873,7 +21458,7 @@
         <name>WindowsGames</name>
         <message>
             <source>Windows drive</source>
-            <translation type="unfinished" />
+            <translation>„Windows“ diskas</translation>
         </message>
         <message>
             <source>Drive</source>
@@ -20881,7 +21466,7 @@
         </message>
         <message>
             <source>%1 (%2 GB)</source>
-            <translation type="unfinished" />
+            <translation>%1 (%2 GB)</translation>
         </message>
         <message>
             <source>The setting could not be changed.</source>
@@ -20889,23 +21474,23 @@
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>Pirmiausia įdiekite Steam iš Store ir vieną kartą jį atidarykite.</translation>
         </message>
         <message>
             <source>The download did not match what Wild OS expects, so it was not used. Try again later.</source>
-            <translation type="unfinished" />
+            <translation>Atsisiųstas failas neatitiko to, ko tikisi Wild OS, todėl nebuvo naudojamas. Bandykite dar kartą vėliau.</translation>
         </message>
         <message>
             <source>Wild OS Proton could not be downloaded. Check you're online and try again.</source>
-            <translation type="unfinished" />
+            <translation>Nepavyko atsisiųsti Wild OS Proton. Patikrinkite, ar esate prisijungę prie interneto, ir bandykite dar kartą.</translation>
         </message>
         <message>
             <source>Windows left this drive hibernated, because Fast Startup is on. In Windows, open Control Panel, Power Options, "Choose what the power buttons do", untick "Turn on fast startup" and shut down. Then try again.</source>
-            <translation type="unfinished" />
+            <translation>„Windows“ paliko šį diską hibernuotą, nes įjungtas spartusis paleidimas. „Windows“ atidarykite Control Panel, Power Options, „Choose what the power buttons do“, nuimkite žymėjimą nuo „Turn on fast startup“ ir išjunkite kompiuterį. Tada bandykite dar kartą.</translation>
         </message>
         <message>
             <source>Windows did not shut down cleanly last time. Start Windows, shut it down normally, then try again.</source>
-            <translation type="unfinished" />
+            <translation>Praėjusį kartą „Windows“ neišsijungė tvarkingai. Paleiskite „Windows“, išjunkite įprastai ir bandykite dar kartą.</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
@@ -20913,42 +21498,42 @@
         </message>
         <message>
             <source>The drive could not be set up.</source>
-            <translation type="unfinished" />
+            <translation>Disko nustatyti nepavyko.</translation>
         </message>
         <message>
             <source>The drive could not be changed.</source>
-            <translation type="unfinished" />
+            <translation>Disko pakeisti nepavyko.</translation>
         </message>
     </context>
     <context>
         <name>WindowsGamesSection</name>
         <message>
             <source>Windows games</source>
-            <translation type="unfinished" />
+            <translation>„Windows“ žaidimai</translation>
         </message>
         <message>
             <source>Wild OS Proton</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Proton</translation>
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>Pirmiausia įdiekite Steam iš Store ir vieną kartą jį atidarykite.</translation>
         </message>
         <message>
             <source>Setting it up…</source>
-            <translation type="unfinished" />
+            <translation>Nustatoma…</translation>
         </message>
         <message>
             <source>Downloading… %1%</source>
-            <translation type="unfinished" />
+            <translation>Atsisiunčiama… %1%</translation>
         </message>
         <message>
             <source>Installed. Mods load, games start with a current Microsoft C++ runtime, and HDR works on an HDR screen, with nothing to type in Steam.</source>
-            <translation type="unfinished" />
+            <translation>Įdiegta. Modifikacijos įkeliamos, žaidimai pasileidžia su naujausia Microsoft C++ vykdymo aplinka, o HDR veikia HDR ekrane, nieko nereikia rašyti Steam.</translation>
         </message>
         <message>
             <source>Runs Windows games the way they run on Windows: mods load, HDR works on an HDR screen, and known problems are fixed for you. A %1 MB download.</source>
-            <translation type="unfinished" />
+            <translation>Paleidžia „Windows“ žaidimus taip, kaip jie veikia „Windows“: modifikacijos įkeliamos, HDR veikia HDR ekrane, o žinomos problemos ištaisomos už jus. Atsisiuntimas %1 MB.</translation>
         </message>
         <message>
             <source>Installed</source>
@@ -20956,19 +21541,19 @@
         </message>
         <message>
             <source>Install</source>
-            <translation type="unfinished" />
+            <translation>Įdiegti</translation>
         </message>
         <message>
             <source>Use it for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>Naudoti visiems „Windows“ žaidimams</translation>
         </message>
         <message>
             <source>Steam picks this up once you close it.</source>
-            <translation type="unfinished" />
+            <translation>Steam tai perims, kai jį uždarysite.</translation>
         </message>
         <message>
             <source>Steam runs every Windows game with Wild OS Proton unless you choose another in a game's Properties.</source>
-            <translation type="unfinished" />
+            <translation>Steam paleidžia kiekvieną „Windows“ žaidimą su Wild OS Proton, nebent žaidimo ypatybėse pasirinksite kitą.</translation>
         </message>
         <message>
             <source>On</source>
@@ -20980,47 +21565,47 @@
         </message>
         <message>
             <source>Use Wild OS Proton for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>Naudoti Wild OS Proton visiems „Windows“ žaidimams</translation>
         </message>
         <message>
             <source>HDR in games</source>
-            <translation type="unfinished" />
+            <translation>HDR žaidimuose</translation>
         </message>
         <message>
             <source>While HDR is on in Display, games that support it can use it. Turn HDR on in the game's own settings too.</source>
-            <translation type="unfinished" />
+            <translation>Kol HDR įjungtas skiltyje Ekranas, jį palaikantys žaidimai gali jį naudoti. Taip pat įjunkite HDR paties žaidimo nustatymuose.</translation>
         </message>
         <message>
             <source>Games installed in Windows</source>
-            <translation type="unfinished" />
+            <translation>„Windows“ įdiegti žaidimai</translation>
         </message>
         <message>
             <source>Steam plays the games on these drives without copying them, with their Windows settings and saves. Games you install or remove in Windows show up here the next time you sign in.</source>
-            <translation type="unfinished" />
+            <translation>Steam paleidžia šiuose diskuose esančius žaidimus jų nekopijuodamas, su jų „Windows“ nustatymais ir įrašais. „Windows“ įdiegti ar pašalinti žaidimai čia atsiras kitą kartą jums prisijungus.</translation>
         </message>
         <message>
             <source>Not used for games.</source>
-            <translation type="unfinished" />
+            <translation>Nenaudojamas žaidimams.</translation>
         </message>
         <message>
             <source>No Steam games installed on it.</source>
-            <translation type="unfinished" />
+            <translation>Jame neįdiegta Steam žaidimų.</translation>
         </message>
         <message numerus="yes">
             <source>%n game(s) in Steam</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n žaidimas Steam</numerusform>
+                <numerusform>%n žaidimai Steam</numerusform>
+                <numerusform>%n žaidimų Steam</numerusform>
             </translation>
         </message>
         <message>
             <source>Stop using</source>
-            <translation type="unfinished" />
+            <translation>Nebenaudoti</translation>
         </message>
         <message>
             <source>Use for games</source>
-            <translation type="unfinished" />
+            <translation>Naudoti žaidimams</translation>
         </message>
     </context>
     <context>
@@ -21722,51 +22307,51 @@
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>Integruota Intel grafika</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>vaizdo plokštę</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Grafika „Windows“</translation>
         </message>
         <message>
             <source>Off. Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>Išjungta. „Windows“ piešia procesoriumi.</translation>
         </message>
         <message>
             <source>Windows gets it after this PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>„Windows“ ją gaus, kai šis kompiuteris bus paleistas iš naujo.</translation>
         </message>
         <message>
             <source>Windows has a share of the built-in graphics.</source>
-            <translation type="unfinished" />
+            <translation>„Windows“ turi dalį integruotos grafikos.</translation>
         </message>
         <message>
             <source>Windows has the %1. Wild OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>„Windows“ turi %1. Tuo metu Wild OS jos naudoti negali, o „Windows“ išsijungia, užuot įrašiusi būseną į diską.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>„Windows“ gaus dalį integruotos grafikos kitą kartą pasileidusi, kai nebus atidaryta jokia „Windows“ programa.</translation>
         </message>
         <message>
             <source>Windows gets the %1 when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>„Windows“ gaus %1 kitą kartą pasileidusi, kai nebus atidaryta jokia „Windows“ programa.</translation>
         </message>
         <message>
             <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>Šiame kompiuteryje niekas nebendrinama automatiškai. Pasirinkite grafikos įrenginį, kurio Wild OS nenaudoja, kad jį atiduotumėte „Windows“.</translation>
         </message>
         <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>Šiame kompiuteryje nėra grafikos, kurią „Windows“ galėtų bendrinti, todėl „Windows“ piešia procesoriumi.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>Atiduoti „Windows“ %1</translation>
         </message>
     </context>
     <context>

@@ -137,87 +137,87 @@
         </message>
         <message>
             <source>Graphics card</source>
-            <translation type="unfinished" />
+            <translation>Videokaart</translation>
         </message>
         <message>
             <source>Storage</source>
-            <translation type="unfinished">Opslag</translation>
+            <translation>Opslag</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>Pen en aanraking</translation>
         </message>
         <message>
             <source>Installed on</source>
-            <translation type="unfinished" />
+            <translation>Geïnstalleerd op</translation>
         </message>
         <message>
             <source>Version %1</source>
-            <translation type="unfinished" />
+            <translation>Versie %1</translation>
         </message>
         <message>
             <source>Wild OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS is gratis en open source. Je mag het gebruiken, delen en wijzigen volgens de voorwaarden van de licenties.</translation>
         </message>
         <message>
             <source>Licence terms</source>
-            <translation type="unfinished" />
+            <translation>Licentievoorwaarden</translation>
         </message>
         <message>
             <source>Open source licences</source>
-            <translation type="unfinished" />
+            <translation>Opensourcelicenties</translation>
         </message>
         <message>
             <source>Related</source>
-            <translation type="unfinished" />
+            <translation>Gerelateerd</translation>
         </message>
         <message>
             <source>Devices</source>
-            <translation type="unfinished">Apparaten</translation>
+            <translation>Apparaten</translation>
         </message>
         <message>
             <source>Everything inside and plugged into this PC, and its drivers</source>
-            <translation type="unfinished" />
+            <translation>Alles in en aangesloten op deze pc, en de stuurprogramma's</translation>
         </message>
         <message>
             <source>Recovery</source>
-            <translation type="unfinished">Herstel</translation>
+            <translation>Herstel</translation>
         </message>
         <message>
             <source>Restore points, going back and resetting this PC</source>
-            <translation type="unfinished" />
+            <translation>Herstelpunten, teruggaan en deze pc opnieuw instellen</translation>
         </message>
         <message>
             <source>Support</source>
-            <translation type="unfinished" />
+            <translation>Ondersteuning</translation>
         </message>
         <message>
             <source>Get help</source>
-            <translation type="unfinished" />
+            <translation>Hulp krijgen</translation>
         </message>
         <message>
             <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation type="unfinished" />
+            <translation>Handleidingen voor het gebruiken en repareren van Wild OS op help.wildos.io</translation>
         </message>
         <message>
             <source>Report a problem</source>
-            <translation type="unfinished">Probleem melden</translation>
+            <translation>Een probleem melden</translation>
         </message>
         <message>
             <source>Tell us what went wrong so it can be fixed</source>
-            <translation type="unfinished" />
+            <translation>Vertel ons wat er misging, zodat het kan worden opgelost</translation>
         </message>
         <message>
             <source>Wild OS website</source>
-            <translation type="unfinished" />
+            <translation>Website van Wild OS</translation>
         </message>
         <message>
             <source>Source code</source>
-            <translation type="unfinished" />
+            <translation>Broncode</translation>
         </message>
         <message>
             <source>Read it, build it or take part on GitHub</source>
-            <translation type="unfinished" />
+            <translation>Lees hem, bouw hem of doe mee op GitHub</translation>
         </message>
     </context>
     <context>
@@ -585,11 +585,11 @@
         </message>
         <message>
             <source>Shake to find the pointer</source>
-            <translation type="unfinished" />
+            <translation>Schudden om de aanwijzer te vinden</translation>
         </message>
         <message>
             <source>Shaking the mouse makes the pointer bigger for a moment</source>
-            <translation type="unfinished" />
+            <translation>Als je de muis schudt, wordt de aanwijzer even groter</translation>
         </message>
     </context>
     <context>
@@ -1068,11 +1068,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>Zwak</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>Redelijk</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -1080,59 +1080,59 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Heel sterk</translation>
         </message>
         <message>
             <source>Your disk isn't encrypted, so anyone who takes this PC can read everything on it.</source>
-            <translation type="unfinished" />
+            <translation>Je schijf is niet versleuteld, dus iedereen die deze pc meeneemt kan alles erop lezen.</translation>
         </message>
         <message>
             <source>Your disk opens by itself when the PC is switched on. Adding a PIN means it doesn't.</source>
-            <translation type="unfinished" />
+            <translation>Je schijf opent vanzelf als de pc wordt aangezet. Met een pincode gebeurt dat niet meer.</translation>
         </message>
         <message>
             <source>Your disk is encrypted and opens with a password. While the PC is asleep, though, the key stays in memory, so only the lock screen stands in the way. A few minutes of set-up closes that gap.</source>
-            <translation type="unfinished" />
+            <translation>Je schijf is versleuteld en opent met een wachtwoord. Maar terwijl de pc slaapt, blijft de sleutel in het geheugen en staat alleen het vergrendelscherm nog in de weg. Een paar minuten instellen dicht dat gat.</translation>
         </message>
         <message>
             <source>Secure Boot is off, so someone with this PC could change how it starts and catch your password the next time you type it.</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot staat uit, dus iemand met deze pc kan wijzigen hoe hij opstart en je wachtwoord onderscheppen als je het de volgende keer typt.</translation>
         </message>
         <message>
             <source>Your disk opens with a password alone. A YubiKey or the TPM chip with a PIN limits guessing, so a short PIN is enough and a copied disk is no use.</source>
-            <translation type="unfinished" />
+            <translation>Je schijf opent met alleen een wachtwoord. Een YubiKey of de TPM-chip met een pincode beperkt het raden, dus een korte pincode is genoeg en een gekopieerde schijf heeft geen zin.</translation>
         </message>
         <message>
             <source>A PC left asleep keeps its key in memory. Letting it go cold after a while means a lost PC soon needs your PIN again.</source>
-            <translation type="unfinished" />
+            <translation>Een slapende pc houdt zijn sleutel in het geheugen. Als je hem na een tijdje koud laat worden, heeft een verloren pc al snel weer je pincode nodig.</translation>
         </message>
         <message>
             <source>Add a second YubiKey and keep it somewhere safe, in case you lose the first.</source>
-            <translation type="unfinished" />
+            <translation>Voeg een tweede YubiKey toe en bewaar die op een veilige plek, voor het geval je de eerste kwijtraakt.</translation>
         </message>
         <message>
             <source>This PC has everything Protect this PC can set up.</source>
-            <translation type="unfinished" />
+            <translation>Deze pc heeft alles wat Deze pc beveiligen kan instellen.</translation>
         </message>
         <message>
             <source>How strong is this PC?</source>
-            <translation type="unfinished" />
+            <translation>Hoe sterk is deze pc?</translation>
         </message>
         <message>
             <source>If someone else got hold of it while it was switched off</source>
-            <translation type="unfinished" />
+            <translation>Als iemand anders hem in handen kreeg terwijl hij uit stond</translation>
         </message>
         <message>
             <source>Start guided set-up</source>
-            <translation type="unfinished" />
+            <translation>Begeleide installatie starten</translation>
         </message>
         <message>
             <source>Test going cold</source>
-            <translation type="unfinished" />
+            <translation>Koud worden testen</translation>
         </message>
         <message>
             <source>What each level means</source>
-            <translation type="unfinished" />
+            <translation>Wat elk niveau betekent</translation>
         </message>
     </context>
     <context>
@@ -1179,31 +1179,31 @@
         </message>
         <message>
             <source>Updating the start-up settings</source>
-            <translation type="unfinished" />
+            <translation>De opstartinstellingen bijwerken</translation>
         </message>
         <message>
             <source>Installing Easy Anti-Cheat from Epic</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat van Epic installeren</translation>
         </message>
         <message>
             <source>Updating the start-up files. This takes a minute or two.</source>
-            <translation type="unfinished" />
+            <translation>De opstartbestanden worden bijgewerkt. Dit duurt een minuut of twee.</translation>
         </message>
         <message>
             <source>The setting could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>De instelling kan niet worden gewijzigd. Zie /var/log/wildos/anticheat.log.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be downloaded from Epic. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat kan niet worden gedownload van Epic. Controleer de internetverbinding en probeer het opnieuw.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be installed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat kan niet worden geïnstalleerd. Zie /var/log/wildos/anticheat.log.</translation>
         </message>
         <message>
             <source>The start-up settings could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>De opstartinstellingen kunnen niet worden gewijzigd. Zie /var/log/wildos/anticheat.log.</translation>
         </message>
     </context>
     <context>
@@ -1968,111 +1968,111 @@
         </message>
         <message>
             <source>If you see %1 or %2, set it to %3 too. Wild OS needs it to start.</source>
-            <translation type="unfinished" />
+            <translation>Als je %1 of %2 ziet, zet die dan ook op %3. Wild OS heeft dat nodig om te starten.</translation>
         </message>
         <message>
             <source>The start-up settings were not changed</source>
-            <translation type="unfinished" />
+            <translation>De opstartinstellingen zijn niet gewijzigd</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat was not installed</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat is niet geïnstalleerd</translation>
         </message>
         <message>
             <source>The setting was not changed</source>
-            <translation type="unfinished" />
+            <translation>De instelling is niet gewijzigd</translation>
         </message>
         <message>
             <source>This PC's TPM is the older version 1.2. Some firmware can switch it to 2.0. If yours cannot, these games will not start on this PC.</source>
-            <translation type="unfinished" />
+            <translation>De TPM van deze pc is de oudere versie 1.2. Sommige firmware kan hem naar 2.0 omzetten. Als de jouwe dat niet kan, starten deze games niet op deze pc.</translation>
         </message>
         <message>
             <source>Version 1.2</source>
-            <translation type="unfinished" />
+            <translation>Versie 1.2</translation>
         </message>
         <message>
             <source>Game checks</source>
-            <translation type="unfinished" />
+            <translation>Gamecontroles</translation>
         </message>
         <message>
             <source>Anti-cheat can look at the game it protects.</source>
-            <translation type="unfinished" />
+            <translation>Anti-cheat kan kijken naar de game die het beschermt.</translation>
         </message>
         <message>
             <source>Set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>Ingesteld. Start de pc opnieuw op om te voltooien.</translation>
         </message>
         <message>
             <source>Wild OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS voorkomt dat programma's naar elkaar kijken, en anti-cheat moet naar de game kijken. Hiermee kan een programma kijken naar de programma's die het zelf heeft gestart, zoals bij Debian en Ubuntu.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat service</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat-service</translation>
         </message>
         <message>
             <source>Installed from Epic, for every game that uses it.</source>
-            <translation type="unfinished" />
+            <translation>Geïnstalleerd van Epic, voor elke game die het gebruikt.</translation>
         </message>
         <message>
             <source>Installed, but your account is not allowed to use it yet. Wild OS can sort that.</source>
-            <translation type="unfinished" />
+            <translation>Geïnstalleerd, maar je account mag het nog niet gebruiken. Wild OS kan dat regelen.</translation>
         </message>
         <message>
             <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Wild OS can install it now.</source>
-            <translation type="unfinished" />
+            <translation>Games installeren dit van Epic als ze voor het eerst starten. Zonder dit stoppen ze met een onverwachte fout. Wild OS kan het nu installeren.</translation>
         </message>
         <message>
             <source>Installed</source>
-            <translation type="unfinished">Geïnstalleerd</translation>
+            <translation>Geïnstalleerd</translation>
         </message>
         <message>
             <source>Not allowed yet</source>
-            <translation type="unfinished" />
+            <translation>Nog niet toegestaan</translation>
         </message>
         <message>
             <source>Not installed</source>
-            <translation type="unfinished">Niet geïnstalleerd</translation>
+            <translation>Niet geïnstalleerd</translation>
         </message>
         <message>
             <source>Start-up settings</source>
-            <translation type="unfinished" />
+            <translation>Opstartinstellingen</translation>
         </message>
         <message>
             <source>Wild OS sets these up once everything above is done.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS stelt deze in zodra alles hierboven klaar is.</translation>
         </message>
         <message>
             <source>The settings Easy Anti-Cheat checks when the PC starts, as Epic sets them up for Debian.</source>
-            <translation type="unfinished" />
+            <translation>De instellingen die Easy Anti-Cheat controleert als de pc start, zoals Epic ze voor Debian instelt.</translation>
         </message>
         <message>
             <source>Last step</source>
-            <translation type="unfinished" />
+            <translation>Laatste stap</translation>
         </message>
         <message>
             <source>Restart the PC to finish setting it up.</source>
-            <translation type="unfinished" />
+            <translation>Start de pc opnieuw op om het instellen te voltooien.</translation>
         </message>
         <message>
             <source>Wild OS can change this setting for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS kan deze instelling voor je wijzigen. Daarvoor is een herstart nodig.</translation>
         </message>
         <message>
             <source>One is Easy Anti-Cheat's own service, which Wild OS can install for you. The others are below.</source>
-            <translation type="unfinished" />
+            <translation>Een daarvan is de eigen service van Easy Anti-Cheat, die Wild OS voor je kan installeren. De andere staan hieronder.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat's own service is missing. Wild OS can install it for you from Epic.</source>
-            <translation type="unfinished" />
+            <translation>De eigen service van Easy Anti-Cheat ontbreekt. Wild OS kan hem voor je installeren van Epic.</translation>
         </message>
         <message>
             <source>The start-up settings are set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>De opstartinstellingen zijn ingesteld. Start de pc opnieuw op om te voltooien.</translation>
         </message>
         <message>
             <source>Wild OS can change the start-up settings for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS kan de opstartinstellingen voor je wijzigen. Daarvoor is een herstart nodig.</translation>
         </message>
     </context>
     <context>
@@ -2785,51 +2785,51 @@
         </message>
         <message>
             <source>Ask me every time</source>
-            <translation type="unfinished" />
+            <translation>Elke keer vragen</translation>
         </message>
         <message>
             <source>Open device to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>Apparaat openen om bestanden te bekijken (Bestanden)</translation>
         </message>
         <message>
             <source>Open folder to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>Map openen om bestanden te bekijken (Bestanden)</translation>
         </message>
         <message>
             <source>Import photos and videos</source>
-            <translation type="unfinished" />
+            <translation>Foto's en video's importeren</translation>
         </message>
         <message>
             <source>Take no action</source>
-            <translation type="unfinished" />
+            <translation>Geen actie ondernemen</translation>
         </message>
         <message>
             <source>Choose what happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>Kies wat er gebeurt als je een schijf, geheugenkaart of telefoon aansluit</translation>
         </message>
         <message>
             <source>Choose AutoPlay defaults</source>
-            <translation type="unfinished" />
+            <translation>Standaardinstellingen voor Automatisch afspelen kiezen</translation>
         </message>
         <message>
             <source>Removable drive</source>
-            <translation type="unfinished" />
+            <translation>Verwisselbare schijf</translation>
         </message>
         <message>
             <source>Memory card</source>
-            <translation type="unfinished">Geheugenkaart</translation>
+            <translation>Geheugenkaart</translation>
         </message>
         <message>
             <source>Phone or camera</source>
-            <translation type="unfinished">Telefoon of camera</translation>
+            <translation>Telefoon of camera</translation>
         </message>
         <message>
             <source>Ready in Files</source>
-            <translation type="unfinished" />
+            <translation>Klaar in Bestanden</translation>
         </message>
         <message>
             <source>It's ready in Files without a click</source>
-            <translation type="unfinished" />
+            <translation>Het staat klaar in Bestanden zonder te klikken</translation>
         </message>
     </context>
     <context>
@@ -2853,6 +2853,156 @@
         <message>
             <source>Pictures (*.jpg *.jpeg *.png *.webp)</source>
             <translation>Afbeeldingen (*.jpg *.jpeg *.png *.webp)</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewind</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Er ging iets mis. Er is niets gewijzigd.</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewindPage</name>
+        <message>
+            <source>Today only</source>
+            <translation>Alleen vandaag</translation>
+        </message>
+        <message>
+            <source>1 day back</source>
+            <translation>1 dag terug</translation>
+        </message>
+        <message>
+            <source>%1 days back</source>
+            <translation>%1 dagen terug</translation>
+        </message>
+        <message>
+            <source>%1 weeks back</source>
+            <translation>%1 weken terug</translation>
+        </message>
+        <message>
+            <source>%1 months back</source>
+            <translation>%1 maanden terug</translation>
+        </message>
+        <message>
+            <source>%1 years back</source>
+            <translation>%1 jaar terug</translation>
+        </message>
+        <message>
+            <source>Install Backup from the Store to keep copies on another drive</source>
+            <translation>Installeer Back-up uit de Store om kopieën op een andere schijf te bewaren</translation>
+        </message>
+        <message>
+            <source>Not set up yet</source>
+            <translation>Nog niet ingesteld</translation>
+        </message>
+        <message>
+            <source>Last backed up %1</source>
+            <translation>Laatste back-up %1</translation>
+        </message>
+        <message>
+            <source>No backup yet</source>
+            <translation>Nog geen back-up</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Er is niets gewijzigd</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Terugspoelen</translation>
+        </message>
+        <message>
+            <source>Keeps earlier versions of your files on this PC</source>
+            <translation>Bewaart eerdere versies van je bestanden op deze pc</translation>
+        </message>
+        <message>
+            <source>This PC's disk can't keep versions, so Rewind uses your backups only</source>
+            <translation>De schijf van deze pc kan geen versies bewaren, dus Terugspoelen gebruikt alleen je back-ups</translation>
+        </message>
+        <message>
+            <source>Save a version</source>
+            <translation>Een versie opslaan</translation>
+        </message>
+        <message>
+            <source>Every hour</source>
+            <translation>Elk uur</translation>
+        </message>
+        <message>
+            <source>Every 15 minutes</source>
+            <translation>Elke 15 minuten</translation>
+        </message>
+        <message>
+            <source>Once a day</source>
+            <translation>Eén keer per dag</translation>
+        </message>
+        <message>
+            <source>Space for earlier versions</source>
+            <translation>Ruimte voor eerdere versies</translation>
+        </message>
+        <message>
+            <source>The oldest go first when it fills up</source>
+            <translation>De oudste gaan eerst weg als hij vol raakt</translation>
+        </message>
+        <message>
+            <source>Up to %1 GB</source>
+            <translation>Tot %1 GB</translation>
+        </message>
+        <message>
+            <source>Backup drive</source>
+            <translation>Back-upschijf</translation>
+        </message>
+        <message>
+            <source>Open Backup</source>
+            <translation>Back-up openen</translation>
+        </message>
+        <message>
+            <source>How far back you can go</source>
+            <translation>Hoe ver je terug kunt gaan</translation>
+        </message>
+        <message>
+            <source>On this PC</source>
+            <translation>Op deze pc</translation>
+        </message>
+        <message>
+            <source>%1 of %2 GB</source>
+            <translation>%1 van %2 GB</translation>
+        </message>
+        <message>
+            <source>The first version is saved within the hour</source>
+            <translation>De eerste versie wordt binnen het uur opgeslagen</translation>
+        </message>
+        <message>
+            <source>Rewind is off</source>
+            <translation>Terugspoelen staat uit</translation>
+        </message>
+        <message>
+            <source>On the drive</source>
+            <translation>Op de schijf</translation>
+        </message>
+        <message>
+            <source>%1 isn't plugged in, so this is as it was last seen</source>
+            <translation>%1 is niet aangesloten, dus dit is hoe hij er de laatste keer bij stond</translation>
+        </message>
+        <message>
+            <source>The drive</source>
+            <translation>De schijf</translation>
+        </message>
+        <message>
+            <source>No backup drive</source>
+            <translation>Geen back-upschijf</translation>
+        </message>
+        <message>
+            <source>%1% of the drive used</source>
+            <translation>%1% van de schijf gebruikt</translation>
+        </message>
+        <message>
+            <source>No backups yet</source>
+            <translation>Nog geen back-ups</translation>
+        </message>
+        <message>
+            <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
+            <translation>Klik in Bestanden met de rechtermuisknop op een bestand en kies Terugspoelen, of kies Terugspoelen in de opdrachtbalk om een map te zien zoals hij was.</translation>
         </message>
     </context>
     <context>
@@ -4389,11 +4539,11 @@
         <name>EdgeWidgetsPage</name>
         <message>
             <source>Show widgets</source>
-            <translation type="unfinished" />
+            <translation>Widgets tonen</translation>
         </message>
         <message>
             <source>Clock, weather, your calendar and live readings in stacks along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>Klok, weer, je agenda en live metingen in stapels langs de randen van het scherm</translation>
         </message>
         <message>
             <source>On</source>
@@ -4405,55 +4555,55 @@
         </message>
         <message>
             <source>Choose widgets</source>
-            <translation type="unfinished" />
+            <translation>Widgets kiezen</translation>
         </message>
         <message>
             <source>Drag widgets onto any edge, move them between edges or take them away. You can also right-click the desktop and choose Edit widgets.</source>
-            <translation type="unfinished" />
+            <translation>Sleep widgets naar een rand, verplaats ze tussen randen of haal ze weg. Je kunt ook met de rechtermuisknop op het bureaublad klikken en Widgets bewerken kiezen.</translation>
         </message>
         <message>
             <source>Edit widgets</source>
-            <translation type="unfinished" />
+            <translation>Widgets bewerken</translation>
         </message>
         <message>
             <source>Look and place</source>
-            <translation type="unfinished" />
+            <translation>Uiterlijk en plaats</translation>
         </message>
         <message>
             <source>Style</source>
-            <translation type="unfinished" />
+            <translation>Stijl</translation>
         </message>
         <message>
             <source>Cards sit on a backing plate like the rest of Wild OS; bare widgets sit straight on the wallpaper</source>
-            <translation type="unfinished" />
+            <translation>Kaarten staan op een achtergrondplaat zoals de rest van Wild OS; losse widgets staan direct op de achtergrond</translation>
         </message>
         <message>
             <source>Cards</source>
-            <translation type="unfinished" />
+            <translation>Kaarten</translation>
         </message>
         <message>
             <source>Bare</source>
-            <translation type="unfinished" />
+            <translation>Los</translation>
         </message>
         <message>
             <source>Windows and widgets</source>
-            <translation type="unfinished" />
+            <translation>Vensters en widgets</translation>
         </message>
         <message>
             <source>Windows can go over the widgets, or stop at them so the widgets always show</source>
-            <translation type="unfinished" />
+            <translation>Vensters kunnen over de widgets heen gaan, of ervoor stoppen zodat de widgets altijd zichtbaar zijn</translation>
         </message>
         <message>
             <source>Windows cover them</source>
-            <translation type="unfinished" />
+            <translation>Vensters bedekken ze</translation>
         </message>
         <message>
             <source>Windows stop at them</source>
-            <translation type="unfinished" />
+            <translation>Vensters stoppen ervoor</translation>
         </message>
         <message>
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
-            <translation type="unfinished" />
+            <translation>Metingen komen van deze pc en de eigen apps van Wild OS. Alleen Weer gaat online, om de verwachting op te halen voor de plaats die je typt.</translation>
         </message>
     </context>
     <context>
@@ -6072,11 +6222,11 @@
         <name>GameOverlaySection</name>
         <message>
             <source>Performance overlay</source>
-            <translation type="unfinished" />
+            <translation>Prestatie-overlay</translation>
         </message>
         <message>
             <source>Show a performance overlay in games</source>
-            <translation type="unfinished">Een prestatie-overlay weergeven in games</translation>
+            <translation>Een prestatie-overlay tonen in games</translation>
         </message>
         <message>
             <source>Turning it off…</source>
@@ -6084,15 +6234,15 @@
         </message>
         <message>
             <source>Downloading the overlay…</source>
-            <translation type="unfinished">De overlay wordt gedownload…</translation>
+            <translation>De overlay wordt gedownload…</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation type="unfinished" />
+            <translation>Framerate, frametijd en metingen van processor en videokaart, in Vulkan- en Proton-games. Installeer eerst Steam uit de Store.</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
-            <translation type="unfinished" />
+            <translation>Framerate, frametijd en metingen van processor en videokaart, in Vulkan- en Proton-games.</translation>
         </message>
         <message>
             <source>On</source>
@@ -6104,19 +6254,19 @@
         </message>
         <message>
             <source>Detail</source>
-            <translation type="unfinished" />
+            <translation>Detail</translation>
         </message>
         <message>
             <source>How much the overlay shows when a game starts.</source>
-            <translation type="unfinished" />
+            <translation>Hoeveel de overlay toont als een game start.</translation>
         </message>
         <message>
             <source>Frame rate</source>
-            <translation type="unfinished" />
+            <translation>Framerate</translation>
         </message>
         <message>
             <source>Bar</source>
-            <translation type="unfinished" />
+            <translation>Balk</translation>
         </message>
         <message>
             <source>Standard</source>
@@ -6124,19 +6274,19 @@
         </message>
         <message>
             <source>Detailed</source>
-            <translation type="unfinished" />
+            <translation>Gedetailleerd</translation>
         </message>
         <message>
             <source>Corner</source>
-            <translation type="unfinished" />
+            <translation>Hoek</translation>
         </message>
         <message>
             <source>Where it sits on screen.</source>
-            <translation type="unfinished" />
+            <translation>Waar hij op het scherm staat.</translation>
         </message>
         <message>
             <source>Top left</source>
-            <translation type="unfinished" />
+            <translation>Linksboven</translation>
         </message>
         <message>
             <source>Top right</source>
@@ -6144,7 +6294,7 @@
         </message>
         <message>
             <source>Bottom left</source>
-            <translation type="unfinished" />
+            <translation>Linksonder</translation>
         </message>
         <message>
             <source>Bottom right</source>
@@ -6152,11 +6302,11 @@
         </message>
         <message>
             <source>Transparency</source>
-            <translation type="unfinished" />
+            <translation>Transparantie</translation>
         </message>
         <message>
             <source>How much of the game shows through the panel.</source>
-            <translation type="unfinished" />
+            <translation>Hoeveel van de game door het paneel heen zichtbaar is.</translation>
         </message>
         <message>
             <source>%1%</source>
@@ -6164,15 +6314,15 @@
         </message>
         <message>
             <source>Frame rate cap</source>
-            <translation type="unfinished" />
+            <translation>Framerate-limiet</translation>
         </message>
         <message>
             <source>Holds games at this rate to keep the PC cooler and quieter.</source>
-            <translation type="unfinished" />
+            <translation>Houdt games op deze snelheid zodat de pc koeler en stiller blijft.</translation>
         </message>
         <message>
             <source>%1 FPS</source>
-            <translation type="unfinished" />
+            <translation>%1 FPS</translation>
         </message>
         <message>
             <source>Keys</source>
@@ -6180,51 +6330,51 @@
         </message>
         <message>
             <source>Change the overlay without leaving the game.</source>
-            <translation type="unfinished" />
+            <translation>Wijzig de overlay zonder de game te verlaten.</translation>
         </message>
         <message>
             <source>Show keys</source>
-            <translation type="unfinished" />
+            <translation>Toetsen tonen</translation>
         </message>
         <message>
             <source> plus </source>
-            <translation type="unfinished" />
+            <translation> plus </translation>
         </message>
         <message>
             <source>Show or hide the overlay</source>
-            <translation type="unfinished" />
+            <translation>De overlay tonen of verbergen</translation>
         </message>
         <message>
             <source>Right Shift</source>
-            <translation type="unfinished" />
+            <translation>Rechter Shift</translation>
         </message>
         <message>
             <source>Move it to another corner</source>
-            <translation type="unfinished" />
+            <translation>Naar een andere hoek verplaatsen</translation>
         </message>
         <message>
             <source>Switch between detail levels</source>
-            <translation type="unfinished" />
+            <translation>Wisselen tussen detailniveaus</translation>
         </message>
         <message>
             <source>Turn the frame rate cap on or off</source>
-            <translation type="unfinished" />
+            <translation>De framerate-limiet in- of uitschakelen</translation>
         </message>
         <message>
             <source>Left Shift</source>
-            <translation type="unfinished" />
+            <translation>Linker Shift</translation>
         </message>
         <message>
             <source>Start or stop logging to a file</source>
-            <translation type="unfinished" />
+            <translation>Loggen naar een bestand starten of stoppen</translation>
         </message>
         <message>
             <source>Reload the settings</source>
-            <translation type="unfinished" />
+            <translation>De instellingen opnieuw laden</translation>
         </message>
         <message>
             <source>While a game is running</source>
-            <translation type="unfinished" />
+            <translation>Terwijl een game draait</translation>
         </message>
     </context>
     <context>
@@ -6412,67 +6562,67 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%1 van %2</translation>
         </message>
         <message>
             <source>%1 of %2 files</source>
-            <translation type="unfinished" />
+            <translation>%1 van %2 bestanden</translation>
         </message>
         <message>
             <source>Download the driver</source>
-            <translation type="unfinished" />
+            <translation>Het stuurprogramma downloaden</translation>
         </message>
         <message>
             <source>Check the download</source>
-            <translation type="unfinished" />
+            <translation>De download controleren</translation>
         </message>
         <message>
             <source>Build it for this PC</source>
-            <translation type="unfinished" />
+            <translation>Het bouwen voor deze pc</translation>
         </message>
         <message>
             <source>Sign it for Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Het ondertekenen voor Secure Boot</translation>
         </message>
         <message>
             <source>Set it to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>Het laten starten met de pc</translation>
         </message>
         <message>
             <source>Remove NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>Het stuurprogramma van NVIDIA verwijderen</translation>
         </message>
         <message>
             <source>Set the open driver to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>Het open stuurprogramma laten starten met de pc</translation>
         </message>
         <message>
             <source>The long step. About 5 minutes on most PCs.</source>
-            <translation type="unfinished" />
+            <translation>De lange stap. Ongeveer 5 minuten op de meeste pc's.</translation>
         </message>
         <message>
             <source>Taking out the driver installed now first.</source>
-            <translation type="unfinished" />
+            <translation>Eerst het huidige stuurprogramma verwijderen.</translation>
         </message>
         <message>
             <source>Updating the start-up files.</source>
-            <translation type="unfinished" />
+            <translation>De opstartbestanden worden bijgewerkt.</translation>
         </message>
         <message>
             <source>Updating Store apps for the new driver.</source>
-            <translation type="unfinished" />
+            <translation>Store-apps worden bijgewerkt voor het nieuwe stuurprogramma.</translation>
         </message>
         <message>
             <source>Not needed, Secure Boot is off.</source>
-            <translation type="unfinished" />
+            <translation>Niet nodig, Secure Boot staat uit.</translation>
         </message>
         <message>
             <source>Not needed again, this PC already trusts its key.</source>
-            <translation type="unfinished" />
+            <translation>Niet opnieuw nodig, deze pc vertrouwt zijn sleutel al.</translation>
         </message>
         <message>
             <source>Your PC asks for a code at the next restart.</source>
-            <translation type="unfinished" />
+            <translation>Je pc vraagt bij de volgende herstart om een code.</translation>
         </message>
     </context>
     <context>
@@ -6599,31 +6749,31 @@
         </message>
         <message>
             <source>Going back to the open driver</source>
-            <translation type="unfinished" />
+            <translation>Teruggaan naar het open stuurprogramma</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver, version %1</source>
-            <translation type="unfinished" />
+            <translation>Het stuurprogramma van NVIDIA installeren, versie %1</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>Het stuurprogramma van NVIDIA installeren</translation>
         </message>
         <message>
             <source>Step %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>Stap %1 van %2</translation>
         </message>
         <message>
             <source>Save your work while this runs. Once it finishes, apps may not open until the PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>Sla je werk op terwijl dit loopt. Als het klaar is, openen apps mogelijk pas na een herstart van de pc.</translation>
         </message>
         <message>
             <source>Hide details</source>
-            <translation type="unfinished">Details verbergen</translation>
+            <translation>Details verbergen</translation>
         </message>
         <message>
             <source>Show details</source>
-            <translation type="unfinished" />
+            <translation>Details tonen</translation>
         </message>
     </context>
     <context>
@@ -8889,7 +9039,7 @@
         </message>
         <message>
             <source>On whenever on battery</source>
-            <translation type="unfinished" />
+            <translation>Altijd aan op batterij</translation>
         </message>
     </context>
     <context>
@@ -9168,83 +9318,83 @@
         </message>
         <message>
             <source>Chinese (Simplified, Pinyin)</source>
-            <translation type="unfinished" />
+            <translation>Chinees (vereenvoudigd, pinyin)</translation>
         </message>
         <message>
             <source>Chinese (Traditional, Zhuyin)</source>
-            <translation type="unfinished" />
+            <translation>Chinees (traditioneel, zhuyin)</translation>
         </message>
         <message>
             <source>Japanese</source>
-            <translation type="unfinished" />
+            <translation>Japans</translation>
         </message>
         <message>
             <source>Korean</source>
-            <translation type="unfinished" />
+            <translation>Koreaans</translation>
         </message>
         <message>
             <source>Bangla (Avro Phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Bengaals (Avro fonetisch)</translation>
         </message>
         <message>
             <source>Hindi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Hindi (fonetisch)</translation>
         </message>
         <message>
             <source>Marathi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Marathi (fonetisch)</translation>
         </message>
         <message>
             <source>Tamil (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Tamil (fonetisch)</translation>
         </message>
         <message>
             <source>Telugu (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Telugu (fonetisch)</translation>
         </message>
         <message>
             <source>Letters add the accents: aa for â, s after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>Letters voegen de accenten toe: aa voor â, s na een klinker voor een accent aigu</translation>
         </message>
         <message>
             <source>Numbers add the accents: a6 for â, 1 after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>Cijfers voegen de accenten toe: a6 voor â, 1 na een klinker voor een accent aigu</translation>
         </message>
         <message>
             <source>Type a word's Pinyin, then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>Typ de pinyin van een woord en kies dan de tekens</translation>
         </message>
         <message>
             <source>Type Zhuyin (Bopomofo), then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>Typ zhuyin (bopomofo) en kies dan de tekens</translation>
         </message>
         <message>
             <source>Type in romaji for hiragana, with kanji to pick from</source>
-            <translation type="unfinished" />
+            <translation>Typ in romaji voor hiragana, met kanji om uit te kiezen</translation>
         </message>
         <message>
             <source>Hangul on the standard two-set (Dubeolsik) layout</source>
-            <translation type="unfinished" />
+            <translation>Hangul op de standaardindeling met twee sets (Dubeolsik)</translation>
         </message>
         <message>
             <source>Type Bangla in English letters as it sounds: ami becomes আমি</source>
-            <translation type="unfinished" />
+            <translation>Typ Bengaals in Latijnse letters zoals het klinkt: ami wordt আমি</translation>
         </message>
         <message>
             <source>Type Hindi in English letters as it sounds: namaste becomes नमस्ते</source>
-            <translation type="unfinished" />
+            <translation>Typ Hindi in Latijnse letters zoals het klinkt: namaste wordt नमस्ते</translation>
         </message>
         <message>
             <source>Type Marathi in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Typ Marathi in Latijnse letters zoals het klinkt</translation>
         </message>
         <message>
             <source>Type Tamil in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Typ Tamil in Latijnse letters zoals het klinkt</translation>
         </message>
         <message>
             <source>Type Telugu in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Typ Telugu in Latijnse letters zoals het klinkt</translation>
         </message>
     </context>
     <context>
@@ -9578,51 +9728,51 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Invoermethoden</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Chinees, Japans, Koreaans, Bengaals, Hindi, Vietnamees en meer</translation>
         </message>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>Een invoermethode moet worden gedownload</translation>
         </message>
         <message>
             <source>Keyboard light</source>
-            <translation type="unfinished" />
+            <translation>Toetsenbordverlichting</translation>
         </message>
         <message>
             <source>Turn the keyboard light off</source>
-            <translation type="unfinished" />
+            <translation>De toetsenbordverlichting uitschakelen</translation>
         </message>
         <message>
             <source>When you haven't typed or moved the pointer for a while. It comes back on at the next key press.</source>
-            <translation type="unfinished" />
+            <translation>Als je een tijdje niet hebt getypt of de aanwijzer niet hebt bewogen. Hij gaat weer aan bij de volgende toetsaanslag.</translation>
         </message>
         <message>
             <source>After 5 seconds</source>
-            <translation type="unfinished" />
+            <translation>Na 5 seconden</translation>
         </message>
         <message>
             <source>After 10 seconds</source>
-            <translation type="unfinished" />
+            <translation>Na 10 seconden</translation>
         </message>
         <message>
             <source>After 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>Na 30 seconden</translation>
         </message>
         <message>
             <source>After 1 minute</source>
-            <translation type="unfinished">Na 1 minuut</translation>
+            <translation>Na 1 minuut</translation>
         </message>
         <message>
             <source>After 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>Na 5 minuten</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">Nooit</translation>
+            <translation>Nooit</translation>
         </message>
     </context>
     <context>
@@ -9847,6 +9997,274 @@
         <message>
             <source>Stay on this page</source>
             <translation>Op deze pagina blijven</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorConflictsDialog</name>
+        <message>
+            <source>Changed on both devices</source>
+            <translation>Op beide apparaten gewijzigd</translation>
+        </message>
+        <message>
+            <source>These files were changed on two devices before they could catch up with each other, so both copies were kept. Open them to compare, then keep one or both.</source>
+            <translation>Deze bestanden zijn op twee apparaten gewijzigd voordat ze elkaar konden bijwerken, dus beide kopieën zijn bewaard. Open ze om te vergelijken en bewaar er dan een of allebei.</translation>
+        </message>
+        <message>
+            <source>The copy that kept the name</source>
+            <translation>De kopie die de naam heeft gehouden</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Openen</translation>
+        </message>
+        <message>
+            <source>Keep this one</source>
+            <translation>Deze bewaren</translation>
+        </message>
+        <message>
+            <source>The changes made on %1</source>
+            <translation>De wijzigingen op %1</translation>
+        </message>
+        <message>
+            <source>Keep both</source>
+            <translation>Allebei bewaren</translation>
+        </message>
+        <message>
+            <source>Both files stay, each under its own name</source>
+            <translation>Beide bestanden blijven, elk met een eigen naam</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Sluiten</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorFolderDialog</name>
+        <message>
+            <source>Change how %1 is mirrored</source>
+            <translation>Wijzigen hoe %1 wordt gespiegeld</translation>
+        </message>
+        <message>
+            <source>Mirror a folder</source>
+            <translation>Een map spiegelen</translation>
+        </message>
+        <message>
+            <source>Mirroring keeps folders the same on each device. It is not a backup.</source>
+            <translation>Spiegelen houdt mappen gelijk op elk apparaat. Het is geen back-up.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Map</translation>
+        </message>
+        <message>
+            <source>No folder chosen yet</source>
+            <translation>Nog geen map gekozen</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Wijzigen</translation>
+        </message>
+        <message>
+            <source>Choose</source>
+            <translation>Kiezen</translation>
+        </message>
+        <message>
+            <source>On this network</source>
+            <translation>Op dit netwerk</translation>
+        </message>
+        <message>
+            <source>Not on this network right now. It catches up when it is</source>
+            <translation>Nu niet op dit netwerk. Het wordt bijgewerkt zodra het dat wel is</translation>
+        </message>
+        <message>
+            <source>Changes go</source>
+            <translation>Wijzigingen gaan</translation>
+        </message>
+        <message>
+            <source>Both ways</source>
+            <translation>Beide kanten op</translation>
+        </message>
+        <message>
+            <source>From this PC only</source>
+            <translation>Alleen vanaf deze pc</translation>
+        </message>
+        <message>
+            <source>To this PC only</source>
+            <translation>Alleen naar deze pc</translation>
+        </message>
+        <message>
+            <source>Only on networks I trust</source>
+            <translation>Alleen op netwerken die ik vertrouw</translation>
+        </message>
+        <message>
+            <source>Waits until this PC is on a network marked Home</source>
+            <translation>Wacht tot deze pc op een netwerk is dat als Thuis is gemarkeerd</translation>
+        </message>
+        <message>
+            <source>Choose a folder to mirror</source>
+            <translation>Kies een map om te spiegelen</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Opslaan</translation>
+        </message>
+        <message>
+            <source>Mirror</source>
+            <translation>Spiegelen</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuleren</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFolders</name>
+        <message>
+            <source>Choose a folder in your home folder.</source>
+            <translation>Kies een map in je persoonlijke map.</translation>
+        </message>
+        <message>
+            <source>Hidden folders and system folders can't be mirrored.</source>
+            <translation>Verborgen mappen en systeemmappen kunnen niet worden gespiegeld.</translation>
+        </message>
+        <message>
+            <source>This folder, or one inside it, is already mirrored.</source>
+            <translation>Deze map, of een map erin, wordt al gespiegeld.</translation>
+        </message>
+        <message>
+            <source>Mirrored folders isn't installed on this PC.</source>
+            <translation>Gespiegelde mappen is niet geïnstalleerd op deze pc.</translation>
+        </message>
+        <message>
+            <source>That device isn't linked any more.</source>
+            <translation>Dat apparaat is niet meer gekoppeld.</translation>
+        </message>
+        <message>
+            <source>The linked devices service didn't answer. Try again.</source>
+            <translation>De service voor gekoppelde apparaten reageerde niet. Probeer het opnieuw.</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFoldersPage</name>
+        <message>
+            <source>Not mirrored with any device</source>
+            <translation>Niet gespiegeld met een apparaat</translation>
+        </message>
+        <message>
+            <source>With %1</source>
+            <translation>Met %1</translation>
+        </message>
+        <message>
+            <source>With %1 and %2</source>
+            <translation>Met %1 en %2</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>Bijgewerkt</translation>
+        </message>
+        <message>
+            <source>Sending %1 of %2 files</source>
+            <translation>%1 van %2 bestanden versturen</translation>
+        </message>
+        <message>
+            <source>Getting %1 of %2 files</source>
+            <translation>%1 van %2 bestanden ophalen</translation>
+        </message>
+        <message>
+            <source>Waiting for %1 and %2. They aren't on this network</source>
+            <translation>Wachten op %1 en %2. Ze zijn niet op dit netwerk</translation>
+        </message>
+        <message>
+            <source>Waiting for %1. It isn't on this network</source>
+            <translation>Wachten op %1. Het is niet op dit netwerk</translation>
+        </message>
+        <message>
+            <source>Waiting for a network marked Home</source>
+            <translation>Wachten op een netwerk dat als Thuis is gemarkeerd</translation>
+        </message>
+        <message>
+            <source>1 file was changed on both devices. Both copies were kept</source>
+            <translation>1 bestand is op beide apparaten gewijzigd. Beide kopieën zijn bewaard</translation>
+        </message>
+        <message>
+            <source>%1 files were changed on both devices. Both copies were kept</source>
+            <translation>%1 bestanden zijn op beide apparaten gewijzigd. Beide kopieën zijn bewaard</translation>
+        </message>
+        <message>
+            <source>Checking files</source>
+            <translation>Bestanden controleren</translation>
+        </message>
+        <message>
+            <source>This folder can't be mirrored right now</source>
+            <translation>Deze map kan nu niet worden gespiegeld</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>Bezig met voorbereiden</translation>
+        </message>
+        <message>
+            <source>Show in Files</source>
+            <translation>Tonen in Bestanden</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Wijzigen</translation>
+        </message>
+        <message>
+            <source>Stop mirroring</source>
+            <translation>Stoppen met spiegelen</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>Dat is niet gelukt</translation>
+        </message>
+        <message>
+            <source>A mirrored folder stays the same on each device you choose. Changes go straight between them over your own network, with nothing stored anywhere else.</source>
+            <translation>Een gespiegelde map blijft gelijk op elk apparaat dat je kiest. Wijzigingen gaan rechtstreeks tussen de apparaten via je eigen netwerk, zonder dat er ergens anders iets wordt opgeslagen.</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with %1</source>
+            <translation>Mappen gespiegeld met %1</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with this device</source>
+            <translation>Mappen gespiegeld met dit apparaat</translation>
+        </message>
+        <message>
+            <source>Show all</source>
+            <translation>Alles tonen</translation>
+        </message>
+        <message>
+            <source>Link another PC first</source>
+            <translation>Koppel eerst een andere pc</translation>
+        </message>
+        <message>
+            <source>Mirrored folders works between PCs running Wild OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
+            <translation>Gespiegelde mappen werkt tussen pc's met Wild OS die gekoppeld zijn in Gekoppelde apparaten. Een gekoppelde pc verschijnt hier als hij op hetzelfde netwerk is.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>Bekijken</translation>
+        </message>
+        <message>
+            <source>Options for %1</source>
+            <translation>Opties voor %1</translation>
+        </message>
+        <message>
+            <source>Add a mirrored folder</source>
+            <translation>Een gespiegelde map toevoegen</translation>
+        </message>
+        <message>
+            <source>Stop mirroring %1?</source>
+            <translation>Stoppen met spiegelen van %1?</translation>
+        </message>
+        <message>
+            <source>The files stay where they are on every device. Changes stop going between them.</source>
+            <translation>De bestanden blijven op elk apparaat waar ze zijn. Wijzigingen gaan niet meer tussen de apparaten.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuleren</translation>
         </message>
     </context>
     <context>
@@ -10087,7 +10505,7 @@
         <name>NavPane</name>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>Navigatie openen</translation>
         </message>
     </context>
     <context>
@@ -11040,19 +11458,19 @@
         </message>
         <message>
             <source>Turn on do not disturb automatically when playing a game</source>
-            <translation type="unfinished" />
+            <translation>Niet storen automatisch inschakelen tijdens het spelen van een game</translation>
         </message>
         <message>
             <source>Notifications wait in the list until the game closes</source>
-            <translation type="unfinished" />
+            <translation>Meldingen wachten in de lijst tot de game wordt gesloten</translation>
         </message>
         <message>
             <source>Turn on do not disturb automatically when using an app full screen</source>
-            <translation type="unfinished" />
+            <translation>Niet storen automatisch inschakelen als een app op volledig scherm wordt gebruikt</translation>
         </message>
         <message>
             <source>Videos, slideshows and anything else filling the screen</source>
-            <translation type="unfinished" />
+            <translation>Video's, diavoorstellingen en al het andere dat het scherm vult</translation>
         </message>
     </context>
     <context>
@@ -11910,24 +12328,16 @@
             <translation>Steam en games</translation>
         </message>
         <message>
-            <source>Phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone for notifications, texts, calls and files</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Widgets</source>
-            <translation type="unfinished" />
+            <translation>Widgets</translation>
         </message>
         <message>
             <source>Clock, weather and live readings along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>Klok, weer en live metingen langs de randen van het scherm</translation>
         </message>
         <message>
             <source>Steam, Windows games, GameMode and the performance overlay</source>
-            <translation type="unfinished" />
+            <translation>Steam, Windows-games, GameMode en de prestatie-overlay</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -11947,23 +12357,23 @@
         </message>
         <message>
             <source>What happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>Wat er gebeurt als je een schijf, geheugenkaart of telefoon aansluit</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>Schermbeveiliging</translation>
         </message>
         <message>
             <source>Wallpapers, Aurora, Matrix and more after a while without use</source>
-            <translation type="unfinished" />
+            <translation>Achtergronden, Aurora, Matrix en meer na een tijdje zonder gebruik</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Invoermethoden</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Chinees, Japans, Koreaans, Bengaals, Hindi, Vietnamees en meer</translation>
         </message>
         <message>
             <source>Voice</source>
@@ -11973,40 +12383,48 @@
             <source>The voice that reads aloud, and how fast</source>
             <translation>De stem die voorleest, en hoe snel</translation>
         </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>Back-up en Terugspoelen</translation>
+        </message>
+        <message>
+            <source>Earlier versions of your files, on this PC and your backup drive</source>
+            <translation>Eerdere versies van je bestanden, op deze pc en je back-upschijf</translation>
+        </message>
+        <message>
+            <source>Linked devices</source>
+            <translation>Gekoppelde apparaten</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC for notifications, the clipboard and files</source>
+            <translation>Koppel je telefoon of een andere pc voor meldingen, het klembord en bestanden</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>Gespiegelde mappen</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on your linked devices</source>
+            <translation>Mappen die gelijk blijven op je gekoppelde apparaten</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
         <message>
-            <source>Pair with %1?</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Not paired</source>
-            <translation>Niet gekoppeld</translation>
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Waiting for your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Code %1</source>
-            <translation type="unfinished" />
+            <translation>Code %1</translation>
         </message>
         <message>
             <source>Check the same code is showing on your phone</source>
-            <translation type="unfinished" />
+            <translation>Controleer of dezelfde code op je telefoon staat</translation>
         </message>
         <message>
             <source>Now choose Pair on your phone too</source>
-            <translation type="unfinished" />
+            <translation>Kies nu ook Koppelen op je telefoon</translation>
         </message>
         <message>
             <source>Pairing stays between these two devices. Nothing goes through the internet, and you can unpair from either side.</source>
-            <translation type="unfinished" />
+            <translation>De koppeling blijft tussen deze twee apparaten. Er gaat niets via internet en je kunt aan beide kanten ontkoppelen.</translation>
         </message>
         <message>
             <source>Close</source>
@@ -12022,7 +12440,7 @@
         </message>
         <message>
             <source>Codes match, pair</source>
-            <translation type="unfinished" />
+            <translation>Codes komen overeen, koppelen</translation>
         </message>
         <message>
             <source>Connected</source>
@@ -12030,7 +12448,43 @@
         </message>
         <message>
             <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation type="unfinished" />
+            <translation>Open op je telefoon Instellingen &gt; Computer en kies Koppelen. Laat Bluetooth aan en zet beide op hetzelfde wifi-netwerk, of verbind ze met een kabel.</translation>
+        </message>
+        <message>
+            <source>Link with %1?</source>
+            <translation>Koppelen met %1?</translation>
+        </message>
+        <message>
+            <source>Not linked</source>
+            <translation>Niet gekoppeld</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>Een apparaat koppelen</translation>
+        </message>
+        <message>
+            <source>Waiting for your phone or another PC</source>
+            <translation>Wachten op je telefoon of een andere pc</translation>
+        </message>
+        <message>
+            <source>Check the same code is showing on the other PC</source>
+            <translation>Controleer of dezelfde code op de andere pc staat</translation>
+        </message>
+        <message>
+            <source>Now choose Codes match on the other PC too</source>
+            <translation>Kies nu ook Codes komen overeen op de andere pc</translation>
+        </message>
+        <message>
+            <source>PCs nearby</source>
+            <translation>Pc's in de buurt</translation>
+        </message>
+        <message>
+            <source>On another Wild OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
+            <translation>Open op een andere Wild OS-pc op dit netwerk Instellingen &gt; Gekoppelde apparaten en kies Een apparaat koppelen. Hij verschijnt dan hier. Beide pc's moeten het netwerk als Thuis gemarkeerd hebben.</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>Koppelen</translation>
         </message>
     </context>
     <context>
@@ -12272,70 +12726,70 @@
         <name>PhoneLink</name>
         <message>
             <source>Pairing was turned down on one of the screens.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not prove who it is, so it was not paired. Try again.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>No phone answered in two minutes. Try again when your phone is ready.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The connection to the phone dropped before pairing finished. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Koppelen is op een van de schermen geweigerd.</translation>
         </message>
         <message>
             <source>Pairing could not start: %1</source>
-            <translation type="unfinished" />
+            <translation>Koppelen kan niet starten: %1</translation>
         </message>
         <message>
             <source>The answer did not reach the phone link.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not be unpaired. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Het antwoord heeft de telefoonkoppeling niet bereikt.</translation>
         </message>
         <message>
             <source>That setting could not be changed. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Die instelling kan niet worden gewijzigd. Probeer het opnieuw.</translation>
         </message>
         <message>
             <source>Your phone is not connected, so it could not ring.</source>
-            <translation type="unfinished" />
+            <translation>Je telefoon is niet verbonden, dus hij kan niet overgaan.</translation>
         </message>
         <message>
             <source>The files did not go. Check your phone is in reach with Files and photos on.</source>
-            <translation type="unfinished" />
+            <translation>De bestanden zijn niet verstuurd. Controleer of je telefoon binnen bereik is en Bestanden en foto's aan staat.</translation>
         </message>
         <message>
             <source>Some files did not go. Check your phone is in reach and send those again.</source>
-            <translation type="unfinished" />
+            <translation>Sommige bestanden zijn niet verstuurd. Controleer of je telefoon binnen bereik is en verstuur ze opnieuw.</translation>
+        </message>
+        <message>
+            <source>The other device could not prove who it is, so it was not linked. Try again.</source>
+            <translation>Het andere apparaat kon niet bewijzen wie het is, dus het is niet gekoppeld. Probeer het opnieuw.</translation>
+        </message>
+        <message>
+            <source>Nothing answered in two minutes. Try again when the other device is ready.</source>
+            <translation>Er kwam binnen twee minuten geen antwoord. Probeer het opnieuw als het andere apparaat klaar is.</translation>
+        </message>
+        <message>
+            <source>The connection dropped before pairing finished. Try again.</source>
+            <translation>De verbinding viel weg voordat het koppelen klaar was. Probeer het opnieuw.</translation>
+        </message>
+        <message>
+            <source>That PC could not be reached. Check Link a device is still open on it.</source>
+            <translation>Die pc is niet bereikbaar. Controleer of Een apparaat koppelen daar nog open staat.</translation>
+        </message>
+        <message>
+            <source>The device could not be unlinked. Try again.</source>
+            <translation>Het apparaat kan niet worden ontkoppeld. Probeer het opnieuw.</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the PC is connected with Send files on.</source>
+            <translation>De bestanden zijn niet verstuurd. Controleer of de pc verbonden is en Bestanden versturen aan staat.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Check the PC is connected and send those again.</source>
+            <translation>Sommige bestanden zijn niet verstuurd. Controleer of de pc verbonden is en verstuur ze opnieuw.</translation>
         </message>
     </context>
     <context>
         <name>PhonePage</name>
         <message>
             <source>That did not work</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. It works with Wild OS Mobile, straight between the two, with no account.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
+            <translation>Dat is niet gelukt</translation>
         </message>
         <message>
             <source>Connected nearby</source>
-            <translation type="unfinished" />
+            <translation>Verbonden in de buurt</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -12347,23 +12801,23 @@
         </message>
         <message>
             <source>Wild OS Mobile</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Mobile</translation>
         </message>
         <message>
             <source>Ring phone</source>
-            <translation type="unfinished" />
+            <translation>Telefoon laten overgaan</translation>
         </message>
         <message>
             <source>Send files</source>
-            <translation type="unfinished" />
+            <translation>Bestanden versturen</translation>
         </message>
         <message>
             <source>Unpair</source>
-            <translation type="unfinished" />
+            <translation>Ontkoppelen</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Dagelijks</translation>
         </message>
         <message>
             <source>Notifications</source>
@@ -12371,39 +12825,39 @@
         </message>
         <message>
             <source>Phone notifications show here, and you can reply from them</source>
-            <translation type="unfinished" />
+            <translation>Meldingen van je telefoon verschijnen hier en je kunt erop reageren</translation>
         </message>
         <message>
             <source>Calls and texts</source>
-            <translation type="unfinished" />
+            <translation>Gesprekken en sms'jes</translation>
         </message>
         <message>
             <source>Answer calls with this computer's speakers and mic, and send texts</source>
-            <translation type="unfinished" />
+            <translation>Neem gesprekken aan met de luidsprekers en microfoon van deze computer en stuur sms'jes</translation>
         </message>
         <message>
             <source>Shared clipboard</source>
-            <translation type="unfinished" />
+            <translation>Gedeeld klembord</translation>
         </message>
         <message>
             <source>Copy on one, paste on the other. Passwords and codes stay put unless you tap</source>
-            <translation type="unfinished" />
+            <translation>Kopieer op het ene, plak op het andere. Wachtwoorden en codes blijven waar ze zijn, tenzij je tikt</translation>
         </message>
         <message>
             <source>Files and photos</source>
-            <translation type="unfinished" />
+            <translation>Bestanden en foto's</translation>
         </message>
         <message>
             <source>New photos and downloads from your phone appear in Files</source>
-            <translation type="unfinished" />
+            <translation>Nieuwe foto's en downloads van je telefoon verschijnen in Bestanden</translation>
         </message>
         <message>
             <source>Instant hotspot</source>
-            <translation type="unfinished" />
+            <translation>Directe hotspot</translation>
         </message>
         <message>
             <source>Your phone shows in the network list. No password needed</source>
-            <translation type="unfinished" />
+            <translation>Je telefoon staat in de netwerklijst. Geen wachtwoord nodig</translation>
         </message>
         <message>
             <source>On</source>
@@ -12419,31 +12873,111 @@
         </message>
         <message>
             <source>Approve with your phone</source>
-            <translation type="unfinished" />
+            <translation>Goedkeuren met je telefoon</translation>
         </message>
         <message>
             <source>Admin prompts and sudo can ask for your fingerprint on the phone. Your password always works too.</source>
-            <translation type="unfinished" />
+            <translation>Beheerdersvragen en sudo kunnen om je vingerafdruk op de telefoon vragen. Je wachtwoord werkt ook altijd.</translation>
         </message>
         <message>
             <source>Send to %1</source>
-            <translation type="unfinished" />
+            <translation>Versturen naar %1</translation>
         </message>
         <message>
             <source>Unpair %1?</source>
-            <translation type="unfinished" />
+            <translation>%1 ontkoppelen?</translation>
         </message>
         <message>
             <source>This computer and the phone forget each other, on both sides. You can pair them again at any time.</source>
-            <translation type="unfinished" />
+            <translation>Deze computer en de telefoon vergeten elkaar, aan beide kanten. Je kunt ze altijd opnieuw koppelen.</translation>
         </message>
         <message>
             <source>Cancel</source>
             <translation>Annuleren</translation>
         </message>
         <message>
-            <source>Phone link is experimental. For now it only works with phones running Wild OS Mobile.</source>
-            <translation type="unfinished" />
+            <source>today</source>
+            <translation>vandaag</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>gisteren</translation>
+        </message>
+        <message>
+            <source>Connected nearby, battery %1%</source>
+            <translation>Verbonden in de buurt, batterij %1%</translation>
+        </message>
+        <message>
+            <source>Connected on this network</source>
+            <translation>Verbonden op dit netwerk</translation>
+        </message>
+        <message>
+            <source>Not connected, last seen %1</source>
+            <translation>Niet verbonden, laatst gezien %1</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC</source>
+            <translation>Koppel je telefoon of een andere pc</translation>
+        </message>
+        <message>
+            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Wild OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
+            <translation>Zie hier de meldingen, sms'jes en gesprekken van je telefoon, deel het klembord en bestanden, en gebruik hem als hotspot. Koppel een andere Wild OS-pc om op de ene te kopiëren en op de andere te plakken, en om bestanden tussen beide te versturen. Het werkt rechtstreeks tussen de twee, zonder account.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
+            <translation>Gekoppelde apparaten is experimenteel. Telefoons hebben Wild OS Mobile nodig en pc's moeten op een netwerk zijn dat als Thuis is gemarkeerd.</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>Een apparaat koppelen</translation>
+        </message>
+        <message>
+            <source>Your devices</source>
+            <translation>Je apparaten</translation>
+        </message>
+        <message>
+            <source>Shown below</source>
+            <translation>Hieronder weergegeven</translation>
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation>Wild OS</translation>
+        </message>
+        <message>
+            <source>Unlink</source>
+            <translation>Ontkoppelen</translation>
+        </message>
+        <message>
+            <source>Between this PC and %1</source>
+            <translation>Tussen deze pc en %1</translation>
+        </message>
+        <message>
+            <source>Copy on one, paste on the other. Passwords and codes stay on the PC they were copied on</source>
+            <translation>Kopieer op de ene, plak op de andere. Wachtwoorden en codes blijven op de pc waarop ze zijn gekopieerd</translation>
+        </message>
+        <message>
+            <source>No prompt between your own devices</source>
+            <translation>Geen vraag tussen je eigen apparaten</translation>
+        </message>
+        <message>
+            <source>Show this PC's notifications on %1</source>
+            <translation>Meldingen van deze pc tonen op %1</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>Gespiegelde mappen</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on both PCs</source>
+            <translation>Mappen die gelijk blijven op beide pc's</translation>
+        </message>
+        <message>
+            <source>Unlink %1?</source>
+            <translation>%1 ontkoppelen?</translation>
+        </message>
+        <message>
+            <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
+            <translation>De twee pc's vergeten elkaar, aan beide kanten. Je kunt ze altijd opnieuw koppelen.</translation>
         </message>
     </context>
     <context>
@@ -12803,39 +13337,39 @@
         </message>
         <message>
             <source>Compresses memory that hasn't been used for a while. Apps can take a moment longer to open after the PC has been idle.</source>
-            <translation type="unfinished" />
+            <translation>Comprimeert geheugen dat een tijdje niet is gebruikt. Apps kunnen iets langer nodig hebben om te openen nadat de pc inactief is geweest.</translation>
         </message>
         <message>
             <source>Memory is left as it is, so apps open as fast as they can.</source>
-            <translation type="unfinished" />
+            <translation>Het geheugen blijft zoals het is, dus apps openen zo snel mogelijk.</translation>
         </message>
         <message>
             <source>Speed first</source>
-            <translation type="unfinished" />
+            <translation>Snelheid eerst</translation>
         </message>
         <message>
             <source>Save memory</source>
-            <translation type="unfinished" />
+            <translation>Geheugen besparen</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">Altijd</translation>
+            <translation>Altijd</translation>
         </message>
         <message>
             <source>Turn battery saver on automatically at</source>
-            <translation type="unfinished" />
+            <translation>Batterijbesparing automatisch inschakelen bij</translation>
         </message>
         <message>
             <source>Best battery life whenever this PC runs on battery, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>Langste batterijduur zolang deze pc op de batterij werkt, tot je de lader aansluit.</translation>
         </message>
         <message>
             <source>Battery saver stays off unless you choose Best battery life</source>
-            <translation type="unfinished" />
+            <translation>Batterijbesparing blijft uit, tenzij je Langste batterijduur kiest</translation>
         </message>
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>Onder deze lading schakelt de energiemodus naar Langste batterijduur, tot je de lader aansluit.</translation>
         </message>
     </context>
     <context>
@@ -13913,19 +14447,19 @@
         <name>ProtectApplyingPage</name>
         <message>
             <source>Finishing up</source>
-            <translation type="unfinished" />
+            <translation>Bezig met afronden</translation>
         </message>
         <message>
             <source>Putting it all in place</source>
-            <translation type="unfinished" />
+            <translation>Alles op zijn plaats zetten</translation>
         </message>
         <message>
             <source>You can keep working while this runs. Nothing is lost if the power goes off part way: each change only takes effect once it's been checked.</source>
-            <translation type="unfinished" />
+            <translation>Je kunt doorwerken terwijl dit loopt. Er gaat niets verloren als de stroom halverwege uitvalt: elke wijziging gaat pas in als hij is gecontroleerd.</translation>
         </message>
         <message>
             <source>Sleep cold and test</source>
-            <translation type="unfinished" />
+            <translation>Koud slapen en testen</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -13933,47 +14467,47 @@
         </message>
         <message>
             <source>Secure Boot on</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot aan</translation>
         </message>
         <message>
             <source>YubiKey linked to the disk</source>
-            <translation type="unfinished" />
+            <translation>YubiKey gekoppeld aan de schijf</translation>
         </message>
         <message>
             <source>Backup YubiKey linked</source>
-            <translation type="unfinished" />
+            <translation>Reserve-YubiKey gekoppeld</translation>
         </message>
         <message>
             <source>TPM plus PIN sealed to Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>TPM plus pincode verzegeld aan Secure Boot</translation>
         </message>
         <message>
             <source>New recovery key made and checked</source>
-            <translation type="unfinished" />
+            <translation>Nieuwe herstelsleutel gemaakt en gecontroleerd</translation>
         </message>
         <message>
             <source>Recovery key checked</source>
-            <translation type="unfinished" />
+            <translation>Herstelsleutel gecontroleerd</translation>
         </message>
         <message>
             <source>Lockdown and lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Lockdown en lockdownwachtwoord</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Lockdown</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>Slaapstand wordt koud na %1</translation>
         </message>
         <message>
             <source>Skipped</source>
-            <translation type="unfinished" />
+            <translation>Overgeslagen</translation>
         </message>
         <message>
             <source>Setting up</source>
-            <translation type="unfinished" />
+            <translation>Bezig met instellen</translation>
         </message>
         <message>
             <source>Waiting</source>
@@ -13981,15 +14515,15 @@
         </message>
         <message>
             <source>Didn't work</source>
-            <translation type="unfinished" />
+            <translation>Niet gelukt</translation>
         </message>
         <message>
             <source>Testing cold sleep</source>
-            <translation type="unfinished" />
+            <translation>Koude slaapstand testen</translation>
         </message>
         <message>
             <source>Test next</source>
-            <translation type="unfinished" />
+            <translation>Hierna testen</translation>
         </message>
         <message>
             <source>Done</source>
@@ -13997,18 +14531,18 @@
         </message>
         <message>
             <source>The PC will go cold once to check everything works: it wipes the key from memory and sleeps. Wake it, and it asks for %1. That's exactly what waking after the cut-off looks like from now on.</source>
-            <translation type="unfinished" />
+            <translation>De pc wordt één keer koud om te controleren of alles werkt: hij wist de sleutel uit het geheugen en gaat slapen. Maak hem wakker en hij vraagt om %1. Zo ziet wakker worden na de grens er voortaan precies uit.</translation>
         </message>
     </context>
     <context>
         <name>ProtectCheckPage</name>
         <message>
             <source>Here is where this PC stands</source>
-            <translation type="unfinished" />
+            <translation>Zo staat deze pc ervoor</translation>
         </message>
         <message>
             <source>We looked at the hardware and settings that decide how well your files are protected. Green is already done. Blue is something this set-up will take care of.</source>
-            <translation type="unfinished" />
+            <translation>We hebben gekeken naar de hardware en instellingen die bepalen hoe goed je bestanden beschermd zijn. Groen is al gedaan. Blauw regelt deze installatie voor je.</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14020,11 +14554,11 @@
         </message>
         <message>
             <source>On. %1 with a slow, memory-hard password key</source>
-            <translation type="unfinished" />
+            <translation>Aan. %1 met een trage, geheugenintensieve wachtwoordsleutel</translation>
         </message>
         <message>
             <source>On. %1</source>
-            <translation type="unfinished" />
+            <translation>Aan. %1</translation>
         </message>
         <message>
             <source>Off</source>
@@ -14032,19 +14566,19 @@
         </message>
         <message>
             <source>Off. Anyone who takes this PC can read what's on it</source>
-            <translation type="unfinished" />
+            <translation>Uit. Iedereen die deze pc meeneemt, kan lezen wat erop staat</translation>
         </message>
         <message>
             <source>Security chip (TPM 2.0)</source>
-            <translation type="unfinished" />
+            <translation>Beveiligingschip (TPM 2.0)</translation>
         </message>
         <message>
             <source>Found, made by %1, ready to use</source>
-            <translation type="unfinished" />
+            <translation>Gevonden, gemaakt door %1, klaar voor gebruik</translation>
         </message>
         <message>
             <source>Found, ready to use</source>
-            <translation type="unfinished" />
+            <translation>Gevonden, klaar voor gebruik</translation>
         </message>
         <message>
             <source>Not ready</source>
@@ -14052,15 +14586,15 @@
         </message>
         <message>
             <source>Found, but it isn't ready to use. It may be switched off in the firmware</source>
-            <translation type="unfinished" />
+            <translation>Gevonden, maar niet klaar voor gebruik. Hij staat misschien uit in de firmware</translation>
         </message>
         <message>
             <source>Not found</source>
-            <translation type="unfinished" />
+            <translation>Niet gevonden</translation>
         </message>
         <message>
             <source>Not found, so TPM plus PIN isn't offered</source>
-            <translation type="unfinished" />
+            <translation>Niet gevonden, dus TPM plus pincode wordt niet aangeboden</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14072,11 +14606,11 @@
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Te doen</translation>
         </message>
         <message>
             <source>Switched off in this PC's firmware</source>
-            <translation type="unfinished" />
+            <translation>Uitgeschakeld in de firmware van deze pc</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14084,7 +14618,7 @@
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Deze pc is op de oude manier gestart (legacy BIOS), zonder Secure Boot</translation>
         </message>
         <message>
             <source>Security key</source>
@@ -14092,19 +14626,19 @@
         </message>
         <message>
             <source>%1 plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 aangesloten</translation>
         </message>
         <message>
             <source>%1 keys plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 sleutels aangesloten</translation>
         </message>
         <message>
             <source>Plug in later</source>
-            <translation type="unfinished" />
+            <translation>Later aansluiten</translation>
         </message>
         <message>
             <source>None plugged in. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>Geen aangesloten. Een YubiKey 5 of elke FIDO2-sleutel werkt</translation>
         </message>
         <message>
             <source>Sleep</source>
@@ -14112,11 +14646,11 @@
         </message>
         <message>
             <source>Goes cold by hibernating to the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>Wordt koud door in de sluimerstand te gaan op de versleutelde schijf</translation>
         </message>
         <message>
             <source>Goes cold by wiping the key from memory</source>
-            <translation type="unfinished" />
+            <translation>Wordt koud door de sleutel uit het geheugen te wissen</translation>
         </message>
         <message>
             <source>Fingerprint reader</source>
@@ -14124,7 +14658,7 @@
         </message>
         <message>
             <source>Found. Never used to open the disk</source>
-            <translation type="unfinished" />
+            <translation>Gevonden. Nooit gebruikt om de schijf te openen</translation>
         </message>
         <message>
             <source>Graphics</source>
@@ -14136,37 +14670,37 @@
         </message>
         <message>
             <source>NVIDIA's own driver needs Wild OS's key in the firmware before Secure Boot goes on</source>
-            <translation type="unfinished" />
+            <translation>Het eigen stuurprogramma van NVIDIA heeft de sleutel van Wild OS in de firmware nodig voordat Secure Boot aan gaat</translation>
         </message>
         <message>
             <source>NVIDIA, with its own driver running</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA, met het eigen stuurprogramma actief</translation>
         </message>
         <message>
             <source>NVIDIA, on the open driver</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA, met het open stuurprogramma</translation>
         </message>
         <message>
             <source>Start-up check</source>
-            <translation type="unfinished" />
+            <translation>Opstartcontrole</translation>
         </message>
         <message>
             <source>Heads up</source>
-            <translation type="unfinished" />
+            <translation>Let op</translation>
         </message>
         <message>
             <source>Start-up has changed since the chip last checked it, so the next start may ask for your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Het opstarten is gewijzigd sinds de chip het laatst controleerde, dus de volgende start kan om je herstelsleutel vragen</translation>
         </message>
         <message>
             <source>Checked in 1 second. Nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Gecontroleerd in 1 seconde. Er is niets gewijzigd.</translation>
         </message>
         <message numerus="yes">
             <source>Checked in %n seconds. Nothing was changed.</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Gecontroleerd in %n seconde. Er is niets gewijzigd.</numerusform>
+                <numerusform>Gecontroleerd in %n seconden. Er is niets gewijzigd.</numerusform>
             </translation>
         </message>
     </context>
@@ -14178,11 +14712,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>Zwak</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>Redelijk</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -14190,31 +14724,31 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Heel sterk</translation>
         </message>
         <message>
             <source>All done</source>
-            <translation type="unfinished" />
+            <translation>Helemaal klaar</translation>
         </message>
         <message>
             <source>This PC now has peak protection</source>
-            <translation type="unfinished" />
+            <translation>Deze pc heeft nu topbeveiliging</translation>
         </message>
         <message>
             <source>Your protection is set up</source>
-            <translation type="unfinished" />
+            <translation>Je beveiliging is ingesteld</translation>
         </message>
         <message>
             <source>This PC is now ready to travel</source>
-            <translation type="unfinished" />
+            <translation>Deze pc is nu klaar om mee op reis te gaan</translation>
         </message>
         <message>
             <source>This PC now has everyday protection</source>
-            <translation type="unfinished" />
+            <translation>Deze pc heeft nu dagelijkse beveiliging</translation>
         </message>
         <message>
             <source>Here's what that means in practice, including the one thing no setting can promise.</source>
-            <translation type="unfinished" />
+            <translation>Dit betekent het in de praktijk, inclusief het enige dat geen instelling kan beloven.</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14222,19 +14756,19 @@
         </message>
         <message>
             <source>Print a summary</source>
-            <translation type="unfinished" />
+            <translation>Een samenvatting afdrukken</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey plus pincode</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM plus pincode</translation>
         </message>
         <message>
             <source>Takes it while switched off</source>
-            <translation type="unfinished" />
+            <translation>Hem meeneemt terwijl hij uit staat</translation>
         </message>
         <message>
             <source>Stopped</source>
@@ -14242,63 +14776,63 @@
         </message>
         <message>
             <source>Not stopped</source>
-            <translation type="unfinished" />
+            <translation>Niet tegengehouden</translation>
         </message>
         <message>
             <source>The disk isn't encrypted</source>
-            <translation type="unfinished" />
+            <translation>De schijf is niet versleuteld</translation>
         </message>
         <message>
             <source>%1, or %2</source>
-            <translation type="unfinished" />
+            <translation>%1 of %2</translation>
         </message>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>Je schijfwachtwoord</translation>
         </message>
         <message>
             <source>Takes it while asleep</source>
-            <translation type="unfinished" />
+            <translation>Hem meeneemt terwijl hij slaapt</translation>
         </message>
         <message>
             <source>Stopped after %1</source>
-            <translation type="unfinished" />
+            <translation>Tegengehouden na %1</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>Slaapstand wordt koud</translation>
         </message>
         <message>
             <source>The key stays in memory while it sleeps</source>
-            <translation type="unfinished" />
+            <translation>De sleutel blijft in het geheugen terwijl hij slaapt</translation>
         </message>
         <message>
             <source>Takes it while it's on and locked</source>
-            <translation type="unfinished" />
+            <translation>Hem meeneemt terwijl hij aan en vergrendeld is</translation>
         </message>
         <message>
             <source>Stopped by Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Tegengehouden door Lockdown</translation>
         </message>
         <message>
             <source>Lock screen only</source>
-            <translation type="unfinished" />
+            <translation>Alleen het vergrendelscherm</translation>
         </message>
         <message>
             <source>Lockdown, with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Lockdown, met Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>The key is in memory behind the lock screen</source>
-            <translation type="unfinished" />
+            <translation>De sleutel staat in het geheugen achter het vergrendelscherm</translation>
         </message>
         <message>
             <source>Changes start-up files while you're away</source>
-            <translation type="unfinished" />
+            <translation>Opstartbestanden wijzigt terwijl je weg bent</translation>
         </message>
         <message>
             <source>Secure Boot and the security chip</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot en de beveiligingschip</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14310,95 +14844,95 @@
         </message>
         <message>
             <source>Copies the disk to guess the password</source>
-            <translation type="unfinished" />
+            <translation>De schijf kopieert om het wachtwoord te raden</translation>
         </message>
         <message>
             <source>Slowed down</source>
-            <translation type="unfinished" />
+            <translation>Vertraagd</translation>
         </message>
         <message>
             <source>Your disk password still opens it. Each guess is slow, so a long password holds</source>
-            <translation type="unfinished" />
+            <translation>Je schijfwachtwoord opent hem nog steeds. Elke gok is traag, dus een lang wachtwoord houdt stand</translation>
         </message>
         <message>
             <source>Forces you to use your fingerprint</source>
-            <translation type="unfinished" />
+            <translation>Je dwingt je vingerafdruk te gebruiken</translation>
         </message>
         <message>
             <source>Stopped after Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Tegengehouden na Lockdown</translation>
         </message>
         <message>
             <source>Only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>Alleen je geheugen opent hem</translation>
         </message>
         <message>
             <source>Forces you to give up a password</source>
-            <translation type="unfinished" />
+            <translation>Je dwingt een wachtwoord af te geven</translation>
         </message>
         <message>
             <source>No software can. In the UK a court can order it</source>
-            <translation type="unfinished" />
+            <translation>Geen software kan dat. In het VK kan een rechter het bevelen</translation>
         </message>
         <message>
             <source>Reads the memory chips of a sleeping PC in a lab</source>
-            <translation type="unfinished" />
+            <translation>In een lab de geheugenchips van een slapende pc uitleest</translation>
         </message>
         <message>
             <source>Very hard</source>
-            <translation type="unfinished" />
+            <translation>Heel moeilijk</translation>
         </message>
         <message>
             <source>What's open stays in memory while asleep. Switching off clears it</source>
-            <translation type="unfinished" />
+            <translation>Wat open is, blijft in het geheugen tijdens de slaapstand. Uitschakelen wist het</translation>
         </message>
         <message>
             <source>Strength: %1</source>
-            <translation type="unfinished" />
+            <translation>Sterkte: %1</translation>
         </message>
         <message>
             <source>If someone %1: %2. %3.</source>
-            <translation type="unfinished" />
+            <translation>Als iemand %1: %2. %3.</translation>
         </message>
         <message>
             <source>You can change any part of this in Settings &gt; Privacy and security &gt; Advanced protection.</source>
-            <translation type="unfinished" />
+            <translation>Je kunt elk onderdeel hiervan wijzigen in Instellingen &gt; Privacy en beveiliging &gt; Geavanceerde beveiliging.</translation>
         </message>
         <message>
             <source>If someone</source>
-            <translation type="unfinished" />
+            <translation>Als iemand</translation>
         </message>
         <message>
             <source>Result</source>
-            <translation type="unfinished" />
+            <translation>Resultaat</translation>
         </message>
         <message>
             <source>Because of</source>
-            <translation type="unfinished" />
+            <translation>Dankzij</translation>
         </message>
         <message>
             <source>Keep the key off the laptop</source>
-            <translation type="unfinished" />
+            <translation>Houd de sleutel weg van de laptop</translation>
         </message>
         <message>
             <source>On your keys, not in the bag the laptop lives in</source>
-            <translation type="unfinished" />
+            <translation>Aan je sleutelbos, niet in de tas waar de laptop in zit</translation>
         </message>
         <message>
             <source>Recovery key in two places</source>
-            <translation type="unfinished" />
+            <translation>Herstelsleutel op twee plekken</translation>
         </message>
         <message>
             <source>Paper, away from the PC</source>
-            <translation type="unfinished" />
+            <translation>Op papier, uit de buurt van de pc</translation>
         </message>
         <message>
             <source>Practise Lockdown once</source>
-            <translation type="unfinished" />
+            <translation>Oefen Lockdown één keer</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End, so it's second nature</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End, zodat het vanzelf gaat</translation>
         </message>
     </context>
     <context>
@@ -14409,31 +14943,31 @@
         </message>
         <message>
             <source>The foundation everything else builds on. Your disk was encrypted when Wild OS was installed.</source>
-            <translation type="unfinished" />
+            <translation>De basis waarop al het andere bouwt. Je schijf is versleuteld toen Wild OS werd geïnstalleerd.</translation>
         </message>
         <message>
             <source>The foundation everything else builds on. This PC's disk isn't encrypted.</source>
-            <translation type="unfinished" />
+            <translation>De basis waarop al het andere bouwt. De schijf van deze pc is niet versleuteld.</translation>
         </message>
         <message>
             <source>Already on</source>
-            <translation type="unfinished" />
+            <translation>Staat al aan</translation>
         </message>
         <message>
             <source>Not encrypted</source>
-            <translation type="unfinished" />
+            <translation>Niet versleuteld</translation>
         </message>
         <message>
             <source>Nothing to do here</source>
-            <translation type="unfinished" />
+            <translation>Hier valt niets te doen</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>Een schijf ter plekke versleutelen is nog niet beschikbaar</translation>
         </message>
         <message>
             <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Wild OS with encryption switched on protects it fully.</source>
-            <translation type="unfinished" />
+            <translation>Iedereen die deze pc meeneemt, kan lezen wat erop staat. De volgende stappen helpen nog steeds terwijl hij aan staat, en Wild OS opnieuw installeren met versleuteling ingeschakeld beschermt hem volledig.</translation>
         </message>
         <message>
             <source>Status</source>
@@ -14441,74 +14975,74 @@
         </message>
         <message>
             <source>On, for Wild OS and everything you save</source>
-            <translation type="unfinished" />
+            <translation>Aan, voor Wild OS en alles wat je opslaat</translation>
         </message>
         <message>
             <source>Cipher</source>
-            <translation type="unfinished" />
+            <translation>Versleuteling</translation>
         </message>
         <message>
             <source>Password to key</source>
-            <translation type="unfinished" />
+            <translation>Wachtwoord naar sleutel</translation>
         </message>
         <message>
             <source>%1, slow and memory-hard</source>
-            <translation type="unfinished" />
+            <translation>%1, traag en geheugenintensief</translation>
         </message>
         <message>
             <source>Swap and hibernate</source>
-            <translation type="unfinished" />
+            <translation>Wisselgeheugen en sluimerstand</translation>
         </message>
         <message>
             <source>Swap</source>
-            <translation type="unfinished" />
+            <translation>Wisselgeheugen</translation>
         </message>
         <message>
             <source>Inside the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>Binnen de versleutelde schijf</translation>
         </message>
         <message>
             <source>In memory only, never written to disk</source>
-            <translation type="unfinished" />
+            <translation>Alleen in het geheugen, nooit naar schijf geschreven</translation>
         </message>
         <message>
             <source>A thief who takes the PC while it's switched off and reads the disk in another computer</source>
-            <translation type="unfinished" />
+            <translation>Een dief die de pc meeneemt terwijl hij uit staat en de schijf in een andere computer leest</translation>
         </message>
         <message>
             <source>Someone pulling the drive out to copy your files</source>
-            <translation type="unfinished" />
+            <translation>Iemand die de schijf eruit haalt om je bestanden te kopiëren</translation>
         </message>
         <message>
             <source>Selling or recycling the PC without wiping it</source>
-            <translation type="unfinished" />
+            <translation>De pc verkopen of recyclen zonder hem te wissen</translation>
         </message>
         <message>
             <source>Every file is scrambled with a key that only your unlock method can open. Without it, the disk is random noise. There is no known shortcut for AES-256, including with quantum computers.</source>
-            <translation type="unfinished" />
+            <translation>Elk bestand wordt versleuteld met een sleutel die alleen jouw ontgrendelmethode kan openen. Zonder die sleutel is de schijf willekeurige ruis. Er is geen bekende kortere weg voor AES-256, ook niet met kwantumcomputers.</translation>
         </message>
         <message>
             <source>Encryption protects a PC that is cold. Asleep or locked, the key is still in memory, which is what Lockdown and cold sleep fix later.</source>
-            <translation type="unfinished" />
+            <translation>Versleuteling beschermt een pc die koud is. Slapend of vergrendeld staat de sleutel nog in het geheugen, en dat lossen Lockdown en de koude slaapstand later op.</translation>
         </message>
     </context>
     <context>
         <name>ProtectHomePage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Gewoon een thuis-pc</translation>
         </message>
         <message>
             <source>Just a home PC: are you sure?</source>
-            <translation type="unfinished" />
+            <translation>Gewoon een thuis-pc: weet je het zeker?</translation>
         </message>
         <message>
             <source>That's a fair choice for a desktop that never leaves the house. Here's exactly what changes, so it's a decision and not a surprise.</source>
-            <translation type="unfinished" />
+            <translation>Dat is een prima keuze voor een desktop die het huis nooit verlaat. Dit is precies wat er verandert, zodat het een beslissing is en geen verrassing.</translation>
         </message>
         <message>
             <source>Keep encryption on</source>
-            <translation type="unfinished" />
+            <translation>Versleuteling aan laten</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14516,121 +15050,121 @@
         </message>
         <message>
             <source>Turn encryption off</source>
-            <translation type="unfinished" />
+            <translation>Versleuteling uitschakelen</translation>
         </message>
         <message>
             <source>You keep</source>
-            <translation type="unfinished" />
+            <translation>Je houdt</translation>
         </message>
         <message>
             <source>Lock screen, password and fingerprint sign-in</source>
-            <translation type="unfinished" />
+            <translation>Vergrendelscherm, aanmelden met wachtwoord en vingerafdruk</translation>
         </message>
         <message>
             <source>Panic key, firewall and everything else in Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Paniektoets, firewall en al het andere in Wild OS</translation>
         </message>
         <message>
             <source>Starts straight to the desktop, no disk password</source>
-            <translation type="unfinished" />
+            <translation>Start direct naar het bureaublad, zonder schijfwachtwoord</translation>
         </message>
         <message>
             <source>You give up</source>
-            <translation type="unfinished" />
+            <translation>Je levert in</translation>
         </message>
         <message>
             <source>Anyone who takes the PC can read every file on it by plugging the drive into another computer</source>
-            <translation type="unfinished" />
+            <translation>Iedereen die de pc meeneemt, kan elk bestand erop lezen door de schijf in een andere computer te steken</translation>
         </message>
         <message>
             <source>Saved passwords in your browser and app sign-ins can be lifted the same way</source>
-            <translation type="unfinished" />
+            <translation>Opgeslagen wachtwoorden in je browser en aanmeldingen bij apps kunnen op dezelfde manier worden buitgemaakt</translation>
         </message>
         <message>
             <source>Selling or recycling the PC means wiping it properly first</source>
-            <translation type="unfinished" />
+            <translation>De pc verkopen of recyclen betekent dat je hem eerst goed moet wissen</translation>
         </message>
         <message>
             <source>I understand anyone with this PC in their hands could read my files</source>
-            <translation type="unfinished" />
+            <translation>Ik begrijp dat iedereen die deze pc in handen heeft mijn bestanden kan lezen</translation>
         </message>
         <message>
             <source>This PC's disk isn't encrypted,</source>
-            <translation type="unfinished" />
+            <translation>De schijf van deze pc is niet versleuteld,</translation>
         </message>
         <message>
             <source>so there's nothing to turn off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>dus er valt niets uit te schakelen. Het vergrendelscherm, de paniektoets en de firewall blijven zoals ze zijn.</translation>
         </message>
         <message>
             <source>Turning encryption off isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>Versleuteling uitschakelen is nog niet beschikbaar.</translation>
         </message>
         <message>
             <source>Until it is, the disk stays encrypted. Day to day that costs nothing but typing your password at start-up.</source>
-            <translation type="unfinished" />
+            <translation>Tot die tijd blijft de schijf versleuteld. Dagelijks kost dat niets behalve je wachtwoord typen bij het opstarten.</translation>
         </message>
         <message>
             <source>Turning encryption off has started.</source>
-            <translation type="unfinished" />
+            <translation>Het uitschakelen van de versleuteling is begonnen.</translation>
         </message>
         <message>
             <source>It runs in the background, and you can keep using the PC while it does.</source>
-            <translation type="unfinished" />
+            <translation>Het loopt op de achtergrond en je kunt de pc ondertussen gewoon gebruiken.</translation>
         </message>
         <message>
             <source>Turning encryption off takes a while</source>
-            <translation type="unfinished" />
+            <translation>Versleuteling uitschakelen duurt een tijdje</translation>
         </message>
         <message>
             <source>and runs in the background. Turning it back on later means encrypting the disk in place, which this set-up can't do yet.</source>
-            <translation type="unfinished" />
+            <translation>en loopt op de achtergrond. Later weer inschakelen betekent de schijf ter plekke versleutelen, en dat kan deze installatie nog niet.</translation>
         </message>
     </context>
     <context>
         <name>ProtectInfoPanel</name>
         <message>
             <source>What this protects you from</source>
-            <translation type="unfinished" />
+            <translation>Waartegen dit je beschermt</translation>
         </message>
         <message>
             <source>How it works</source>
-            <translation type="unfinished" />
+            <translation>Hoe het werkt</translation>
         </message>
     </context>
     <context>
         <name>ProtectLockdownPage</name>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Lockdown</translation>
         </message>
         <message>
             <source>One move that makes the PC need your memory again, for the moments when there's no time to switch off.</source>
-            <translation type="unfinished" />
+            <translation>Eén handeling waardoor de pc weer je geheugen nodig heeft, voor de momenten dat er geen tijd is om hem uit te zetten.</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>Works on the desktop and the lock screen</source>
-            <translation type="unfinished" />
+            <translation>Werkt op het bureaublad en het vergrendelscherm</translation>
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Lockdown met Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>How it goes cold</source>
-            <translation type="unfinished" />
+            <translation>Hoe hij koud wordt</translation>
         </message>
         <message>
             <source>Keep my apps open</source>
-            <translation type="unfinished" />
+            <translation>Mijn apps open houden</translation>
         </message>
         <message>
             <source>Sleeps with the key wiped. Back where you were once you unlock</source>
-            <translation type="unfinished" />
+            <translation>Slaapt met de sleutel gewist. Je bent terug waar je was zodra je ontgrendelt</translation>
         </message>
         <message>
             <source>Hibernate</source>
@@ -14638,19 +15172,19 @@
         </message>
         <message>
             <source>Saves everything to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>Slaat alles op de versleutelde schijf op en schakelt uit</translation>
         </message>
         <message>
             <source>Lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Lockdownwachtwoord</translation>
         </message>
         <message>
             <source>A long password that is the only way back after a lockdown. Your everyday PIN stays short.</source>
-            <translation type="unfinished" />
+            <translation>Een lang wachtwoord dat de enige weg terug is na een lockdown. Je dagelijkse pincode blijft kort.</translation>
         </message>
         <message>
             <source>Set</source>
-            <translation type="unfinished" />
+            <translation>Ingesteld</translation>
         </message>
         <message>
             <source>Change</source>
@@ -14658,15 +15192,15 @@
         </message>
         <message>
             <source>Set password</source>
-            <translation type="unfinished" />
+            <translation>Wachtwoord instellen</translation>
         </message>
         <message>
             <source>Lockdown password, at least 12 characters</source>
-            <translation type="unfinished" />
+            <translation>Lockdownwachtwoord, minstens 12 tekens</translation>
         </message>
         <message>
             <source>Type it again</source>
-            <translation type="unfinished" />
+            <translation>Typ het opnieuw</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -14674,78 +15208,78 @@
         </message>
         <message>
             <source>When you trigger it</source>
-            <translation type="unfinished" />
+            <translation>Als je het activeert</translation>
         </message>
         <message>
             <source>Locks the screen and clears the clipboard</source>
-            <translation type="unfinished" />
+            <translation>Vergrendelt het scherm en wist het klembord</translation>
         </message>
         <message>
             <source>Cuts Wi-Fi, network and Bluetooth</source>
-            <translation type="unfinished" />
+            <translation>Verbreekt wifi, netwerk en Bluetooth</translation>
         </message>
         <message>
             <source>Turns off fingerprint and security keys</source>
-            <translation type="unfinished" />
+            <translation>Schakelt vingerafdruk en beveiligingssleutels uit</translation>
         </message>
         <message>
             <source>Saves your apps to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>Slaat je apps op de versleutelde schijf op en schakelt uit</translation>
         </message>
         <message>
             <source>Wipes the key from memory and sleeps</source>
-            <translation type="unfinished" />
+            <translation>Wist de sleutel uit het geheugen en gaat slapen</translation>
         </message>
         <message>
             <source>Waking needs your lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Wakker maken vraagt je lockdownwachtwoord</translation>
         </message>
         <message>
             <source>Waking needs %1</source>
-            <translation type="unfinished" />
+            <translation>Wakker maken vraagt %1</translation>
         </message>
         <message>
             <source>Someone grabbing the laptop while it's open in front of you</source>
-            <translation type="unfinished" />
+            <translation>Iemand die de laptop grijpt terwijl hij open voor je staat</translation>
         </message>
         <message>
             <source>Being made to unlock with your finger: after Lockdown, only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>Gedwongen worden met je vinger te ontgrendelen: na Lockdown opent alleen je geheugen hem</translation>
         </message>
         <message>
             <source>It takes the PC from warm, where the key is in memory, to cold in about two seconds.</source>
-            <translation type="unfinished" />
+            <translation>Hij brengt de pc in ongeveer twee seconden van warm, met de sleutel in het geheugen, naar koud.</translation>
         </message>
     </context>
     <context>
         <name>ProtectNeedsPage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Gewoon een thuis-pc</translation>
         </message>
         <message>
             <source>A desktop that stays in the house, with nothing on it you would worry about.</source>
-            <translation type="unfinished" />
+            <translation>Een desktop die thuis blijft, zonder iets erop waar je je zorgen over zou maken.</translation>
         </message>
         <message>
             <source>Nothing added at start-up</source>
-            <translation type="unfinished" />
+            <translation>Niets extra bij het opstarten</translation>
         </message>
         <message>
             <source>Lock screen and panic key</source>
-            <translation type="unfinished" />
+            <translation>Vergrendelscherm en paniektoets</translation>
         </message>
         <message>
             <source>Firewall and sign-in stay as they are</source>
-            <translation type="unfinished" />
+            <translation>Firewall en aanmelden blijven zoals ze zijn</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Dagelijks</translation>
         </message>
         <message>
             <source>Most people. Your files, photos and accounts stay private if the PC is stolen.</source>
-            <translation type="unfinished" />
+            <translation>De meeste mensen. Je bestanden, foto's en accounts blijven privé als de pc wordt gestolen.</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14753,109 +15287,109 @@
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Lockdown met Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>Goes cold after 3 hours asleep</source>
-            <translation type="unfinished" />
+            <translation>Wordt koud na 3 uur slapen</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>Onderweg</translation>
         </message>
         <message>
             <source>Laptops that travel, work machines, anything with client or company data.</source>
-            <translation type="unfinished" />
+            <translation>Laptops die reizen, werkcomputers, alles met gegevens van klanten of het bedrijf.</translation>
         </message>
         <message>
             <source>Everything in Everyday</source>
-            <translation type="unfinished" />
+            <translation>Alles uit Dagelijks</translation>
         </message>
         <message>
             <source>Secure Boot and TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot en TPM plus pincode</translation>
         </message>
         <message>
             <source>Goes cold after 1 hour asleep</source>
-            <translation type="unfinished" />
+            <translation>Wordt koud na 1 uur slapen</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>Topbeveiliging</translation>
         </message>
         <message>
             <source>Journalists, people at real risk, or anyone who just wants the strongest set-up there is.</source>
-            <translation type="unfinished" />
+            <translation>Journalisten, mensen die echt gevaar lopen, of iedereen die gewoon de sterkste installatie wil die er is.</translation>
         </message>
         <message>
             <source>Everything in On the move</source>
-            <translation type="unfinished" />
+            <translation>Alles uit Onderweg</translation>
         </message>
         <message>
             <source>YubiKey plus PIN to start</source>
-            <translation type="unfinished" />
+            <translation>YubiKey plus pincode om te starten</translation>
         </message>
         <message>
             <source>Goes cold after 15 minutes asleep</source>
-            <translation type="unfinished" />
+            <translation>Wordt koud na 15 minuten slapen</translation>
         </message>
         <message>
             <source>What does this PC need protecting from?</source>
-            <translation type="unfinished" />
+            <translation>Waartegen moet deze pc beschermd worden?</translation>
         </message>
         <message>
             <source>Encryption only matters when someone else has your PC in their hands. How likely that is, and who they might be, decides how far to go. You can change this any time.</source>
-            <translation type="unfinished" />
+            <translation>Versleuteling doet er pas toe als iemand anders je pc in handen heeft. Hoe waarschijnlijk dat is, en wie het zou kunnen zijn, bepaalt hoe ver je gaat. Je kunt dit altijd wijzigen.</translation>
         </message>
         <message>
             <source>Rather pick each setting yourself?</source>
-            <translation type="unfinished" />
+            <translation>Liever elke instelling zelf kiezen?</translation>
         </message>
         <message>
             <source>Choose settings one by one</source>
-            <translation type="unfinished" />
+            <translation>Instellingen een voor een kiezen</translation>
         </message>
         <message>
             <source>%1 changes nothing on this PC unless you ask it to turn disk encryption off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>%1 wijzigt niets op deze pc, tenzij je vraagt de schijfversleuteling uit te schakelen. Het vergrendelscherm, de paniektoets en de firewall blijven zoals ze zijn.</translation>
         </message>
         <message>
             <source>Working out what %1 needs on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Uitzoeken wat %1 nodig heeft op deze pc.</translation>
         </message>
         <message>
             <source>Everything is already in place.</source>
-            <translation type="unfinished" />
+            <translation>Alles is al ingesteld.</translation>
         </message>
         <message>
             <source>About %1 minutes, with no restart.</source>
-            <translation type="unfinished" />
+            <translation>Ongeveer %1 minuten, zonder herstart.</translation>
         </message>
         <message>
             <source>About %1 minutes and one restart.</source>
-            <translation type="unfinished" />
+            <translation>Ongeveer %1 minuten en één herstart.</translation>
         </message>
         <message>
             <source>%1 sets up %2 things. We check this PC first and only ask you for the parts a computer can't do for you, like plugging in a key or choosing a PIN.</source>
-            <translation type="unfinished" />
+            <translation>%1 stelt %2 dingen in. We controleren eerst deze pc en vragen je alleen om de onderdelen die een computer niet voor je kan doen, zoals een sleutel aansluiten of een pincode kiezen.</translation>
         </message>
     </context>
     <context>
         <name>ProtectPC</name>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Het beheerderswachtwoord is niet opgegeven, dus er is niets gewijzigd.</translation>
         </message>
         <message>
             <source>Protect this PC didn't answer, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Deze pc beveiligen reageerde niet, dus er is niets gewijzigd.</translation>
         </message>
     </context>
     <context>
         <name>ProtectPage</name>
         <message>
             <source>Step %1 of 10</source>
-            <translation type="unfinished" />
+            <translation>Stap %1 van 10</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -14863,7 +15397,7 @@
         </message>
         <message>
             <source>Skip this step</source>
-            <translation type="unfinished" />
+            <translation>Deze stap overslaan</translation>
         </message>
         <message>
             <source>Back</source>
@@ -14874,18 +15408,18 @@
         <name>ProtectPinBoxes</name>
         <message>
             <source>Start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>Opstartpincode</translation>
         </message>
     </context>
     <context>
         <name>ProtectPlanPage</name>
         <message>
             <source>Your plan for %1</source>
-            <translation type="unfinished" />
+            <translation>Je plan voor %1</translation>
         </message>
         <message>
             <source>Everything below is switched on for %1. Turn off anything you don't want, and we'll explain what that leaves open before you move on.</source>
-            <translation type="unfinished" />
+            <translation>Alles hieronder staat aan voor %1. Schakel uit wat je niet wilt, en we leggen uit wat daardoor openblijft voordat je verdergaat.</translation>
         </message>
         <message>
             <source>Start</source>
@@ -14893,19 +15427,19 @@
         </message>
         <message>
             <source>Nothing left to set up.</source>
-            <translation type="unfinished" />
+            <translation>Niets meer in te stellen.</translation>
         </message>
         <message>
             <source>About %1 minutes, 1 restart. Save your work first.</source>
-            <translation type="unfinished" />
+            <translation>Ongeveer %1 minuten, 1 herstart. Sla eerst je werk op.</translation>
         </message>
         <message>
             <source>About %1 minutes, no restarts.</source>
-            <translation type="unfinished" />
+            <translation>Ongeveer %1 minuten, geen herstarts.</translation>
         </message>
         <message>
             <source>Keep disk encryption on</source>
-            <translation type="unfinished" />
+            <translation>Schijfversleuteling aan laten</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14917,67 +15451,67 @@
         </message>
         <message>
             <source>Open the disk with a YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>De schijf openen met een YubiKey plus pincode</translation>
         </message>
         <message>
             <source>Also tie the disk to this PC's chip</source>
-            <translation type="unfinished" />
+            <translation>De schijf ook aan de chip van deze pc koppelen</translation>
         </message>
         <message>
             <source>Open the disk with this PC's chip plus a PIN</source>
-            <translation type="unfinished" />
+            <translation>De schijf openen met de chip van deze pc plus een pincode</translation>
         </message>
         <message>
             <source>Check your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Je herstelsleutel controleren</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Lockdown</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>Slaapstand wordt koud na %1</translation>
         </message>
         <message>
             <source>Already done. Stops anyone reading a PC they took switched off</source>
-            <translation type="unfinished" />
+            <translation>Al gedaan. Voorkomt dat iemand een pc leest die hij heeft meegenomen terwijl die uit stond</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>Een schijf ter plekke versleutelen is nog niet beschikbaar</translation>
         </message>
         <message>
             <source>Stops start-up files being swapped while you're away</source>
-            <translation type="unfinished" />
+            <translation>Voorkomt dat opstartbestanden worden verwisseld terwijl je weg bent</translation>
         </message>
         <message>
             <source>Needs the key and your memory together, not just one</source>
-            <translation type="unfinished" />
+            <translation>Vraagt de sleutel en je geheugen samen, niet maar één van de twee</translation>
         </message>
         <message>
             <source>TPM plus PIN as your second way in, if the key is lost</source>
-            <translation type="unfinished" />
+            <translation>TPM plus pincode als je tweede weg naar binnen, als de sleutel kwijt is</translation>
         </message>
         <message>
             <source>A short PIN, checked by the chip, and only on this PC</source>
-            <translation type="unfinished" />
+            <translation>Een korte pincode, gecontroleerd door de chip, en alleen op deze pc</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. On paper, never sent anywhere</source>
-            <translation type="unfinished" />
+            <translation>De weg terug naar binnen als al het andere kwijt is. Op papier, nergens naartoe gestuurd</translation>
         </message>
         <message>
             <source>One gesture throws the key out of memory and blocks fingerprint</source>
-            <translation type="unfinished" />
+            <translation>Eén gebaar gooit de sleutel uit het geheugen en blokkeert de vingerafdruk</translation>
         </message>
         <message>
             <source>A sleeping laptop stops being an easy target</source>
-            <translation type="unfinished" />
+            <translation>Een slapende laptop is geen makkelijk doelwit meer</translation>
         </message>
         <message>
             <source>Nothing to do</source>
-            <translation type="unfinished" />
+            <translation>Niets te doen</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14985,15 +15519,15 @@
         </message>
         <message>
             <source>No TPM chip</source>
-            <translation type="unfinished" />
+            <translation>Geen TPM-chip</translation>
         </message>
         <message>
             <source>Already done</source>
-            <translation type="unfinished" />
+            <translation>Al gedaan</translation>
         </message>
         <message>
             <source>1 restart, %1 min</source>
-            <translation type="unfinished" />
+            <translation>1 herstart, %1 min</translation>
         </message>
         <message>
             <source>%1 min</source>
@@ -15001,47 +15535,47 @@
         </message>
         <message>
             <source>To turn encryption off, choose Just a home PC in Your needs.</source>
-            <translation type="unfinished" />
+            <translation>Kies Gewoon een thuis-pc bij Jouw behoeften om versleuteling uit te schakelen.</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>Een schijf ter plekke versleutelen is nog niet beschikbaar.</translation>
         </message>
         <message>
             <source>This PC has no TPM chip.</source>
-            <translation type="unfinished" />
+            <translation>Deze pc heeft geen TPM-chip.</translation>
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot.</source>
-            <translation type="unfinished" />
+            <translation>Deze pc is op de oude manier gestart (legacy BIOS), zonder Secure Boot.</translation>
         </message>
         <message>
             <source>Working out the plan for this PC</source>
-            <translation type="unfinished" />
+            <translation>Het plan voor deze pc uitwerken</translation>
         </message>
         <message>
             <source>Without Secure Boot, someone with this PC could change how it starts and catch your password the next time you type it. TPM plus PIN needs it too.</source>
-            <translation type="unfinished" />
+            <translation>Zonder Secure Boot kan iemand met deze pc wijzigen hoe hij opstart en je wachtwoord onderscheppen als je het de volgende keer typt. TPM plus pincode heeft het ook nodig.</translation>
         </message>
         <message>
             <source>Without a YubiKey, a copied disk can be guessed at for as long as someone likes, so your password has to be long.</source>
-            <translation type="unfinished" />
+            <translation>Zonder YubiKey kan iemand een gekopieerde schijf zo lang proberen te raden als hij wil, dus je wachtwoord moet lang zijn.</translation>
         </message>
         <message>
             <source>Without TPM plus PIN, there's no short PIN that only works on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Zonder TPM plus pincode is er geen korte pincode die alleen op deze pc werkt.</translation>
         </message>
         <message>
             <source>Without checking your recovery key, you won't know it still works until the day you need it.</source>
-            <translation type="unfinished" />
+            <translation>Als je je herstelsleutel niet controleert, weet je pas of hij nog werkt op de dag dat je hem nodig hebt.</translation>
         </message>
         <message>
             <source>Without Lockdown, a PC taken while it's on is only behind the lock screen.</source>
-            <translation type="unfinished" />
+            <translation>Zonder Lockdown staat een pc die wordt meegenomen terwijl hij aan staat alleen achter het vergrendelscherm.</translation>
         </message>
         <message>
             <source>Without cold sleep, a sleeping laptop keeps its key in memory for as long as it sleeps.</source>
-            <translation type="unfinished" />
+            <translation>Zonder koude slaapstand houdt een slapende laptop zijn sleutel in het geheugen zolang hij slaapt.</translation>
         </message>
     </context>
     <context>
@@ -15055,26 +15589,26 @@
         <name>ProtectRail</name>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>Deze pc beveiligen</translation>
         </message>
         <message>
             <source>You can stop at any point. Nothing changes until you confirm each step.</source>
-            <translation type="unfinished" />
+            <translation>Je kunt op elk moment stoppen. Er verandert niets tot je elke stap bevestigt.</translation>
         </message>
     </context>
     <context>
         <name>ProtectRecoveryPage</name>
         <message>
             <source>Check you still have your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Controleer of je je herstelsleutel nog hebt</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. Wild OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
-            <translation type="unfinished" />
+            <translation>De weg terug naar binnen als al het andere kwijt is. Wild OS heeft hem bij de installatie gemaakt en één keer getoond. Hij wordt nergens op deze pc bewaard, dus alleen jouw kopie telt.</translation>
         </message>
         <message>
             <source>I've saved it</source>
-            <translation type="unfinished" />
+            <translation>Ik heb hem opgeslagen</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15082,19 +15616,19 @@
         </message>
         <message>
             <source>Type your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Typ je herstelsleutel</translation>
         </message>
         <message>
             <source>Six groups of five letters and numbers, from your copy. Capitals and dashes are added for you.</source>
-            <translation type="unfinished" />
+            <translation>Zes groepen van vijf letters en cijfers, van je kopie. Hoofdletters en streepjes worden voor je toegevoegd.</translation>
         </message>
         <message>
             <source>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</source>
-            <translation type="unfinished" />
+            <translation>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</translation>
         </message>
         <message>
             <source>Recovery key</source>
-            <translation type="unfinished" />
+            <translation>Herstelsleutel</translation>
         </message>
         <message>
             <source>Check</source>
@@ -15102,35 +15636,35 @@
         </message>
         <message>
             <source>That key opens the disk. Keep your copy where it is.</source>
-            <translation type="unfinished" />
+            <translation>Die sleutel opent de schijf. Bewaar je kopie waar hij is.</translation>
         </message>
         <message>
             <source>That key doesn't open the disk. Check each group against your copy, or make a new key below.</source>
-            <translation type="unfinished" />
+            <translation>Die sleutel opent de schijf niet. Vergelijk elke groep met je kopie, of maak hieronder een nieuwe sleutel.</translation>
         </message>
         <message>
             <source>Lost it, or has someone else seen it?</source>
-            <translation type="unfinished" />
+            <translation>Kwijt, of heeft iemand anders hem gezien?</translation>
         </message>
         <message>
             <source>Make a new one. The old key stops working once the new one has opened the disk.</source>
-            <translation type="unfinished" />
+            <translation>Maak een nieuwe. De oude sleutel werkt niet meer zodra de nieuwe de schijf heeft geopend.</translation>
         </message>
         <message>
             <source>Make a new recovery key</source>
-            <translation type="unfinished" />
+            <translation>Een nieuwe herstelsleutel maken</translation>
         </message>
         <message>
             <source>Your disk password or current recovery key</source>
-            <translation type="unfinished" />
+            <translation>Je schijfwachtwoord of huidige herstelsleutel</translation>
         </message>
         <message>
             <source>Needed to add the new key to the disk</source>
-            <translation type="unfinished" />
+            <translation>Nodig om de nieuwe sleutel aan de schijf toe te voegen</translation>
         </message>
         <message>
             <source>Make key</source>
-            <translation type="unfinished" />
+            <translation>Sleutel maken</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15138,7 +15672,7 @@
         </message>
         <message>
             <source>Your new recovery key</source>
-            <translation type="unfinished" />
+            <translation>Je nieuwe herstelsleutel</translation>
         </message>
         <message>
             <source>Print</source>
@@ -15146,102 +15680,102 @@
         </message>
         <message>
             <source>Wild OS recovery key</source>
-            <translation type="unfinished" />
+            <translation>Herstelsleutel van Wild OS</translation>
         </message>
         <message>
             <source>Hide QR</source>
-            <translation type="unfinished" />
+            <translation>QR verbergen</translation>
         </message>
         <message>
             <source>Show as QR</source>
-            <translation type="unfinished" />
+            <translation>Tonen als QR</translation>
         </message>
         <message>
             <source>Check you have it</source>
-            <translation type="unfinished" />
+            <translation>Controleer of je hem hebt</translation>
         </message>
         <message>
             <source>Type groups 3 and 6 from your copy, not from the screen.</source>
-            <translation type="unfinished" />
+            <translation>Typ groep 3 en 6 over van je kopie, niet van het scherm.</translation>
         </message>
         <message>
             <source>Group 3</source>
-            <translation type="unfinished" />
+            <translation>Groep 3</translation>
         </message>
         <message>
             <source>Group 6</source>
-            <translation type="unfinished" />
+            <translation>Groep 6</translation>
         </message>
         <message>
             <source>Losing your YubiKey and forgetting your PIN</source>
-            <translation type="unfinished" />
+            <translation>Je YubiKey kwijtraken en je pincode vergeten</translation>
         </message>
         <message>
             <source>A motherboard repair that wipes the security chip</source>
-            <translation type="unfinished" />
+            <translation>Een moederbordreparatie die de beveiligingschip wist</translation>
         </message>
         <message>
             <source>Being locked out after too many wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>Buitengesloten worden na te veel verkeerde pincodes</translation>
         </message>
         <message>
             <source>Forgetting your PIN and your password</source>
-            <translation type="unfinished" />
+            <translation>Je pincode en je wachtwoord vergeten</translation>
         </message>
         <message>
             <source>Forgetting your disk password</source>
-            <translation type="unfinished" />
+            <translation>Je schijfwachtwoord vergeten</translation>
         </message>
         <message>
             <source>30 characters, 150 random bits, too many combinations to guess, quantum computers included. It opens the disk on its own. It's made on this PC, shown once, and never sent anywhere.</source>
-            <translation type="unfinished" />
+            <translation>30 tekens, 150 willekeurige bits, te veel combinaties om te raden, ook voor kwantumcomputers. Hij opent de schijf op zichzelf. Hij wordt op deze pc gemaakt, één keer getoond en nergens naartoe gestuurd.</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and your key, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>Iedereen die hem vindt, kan je schijf openen. Schrijf hem op en bewaar hem uit de buurt van de pc, het liefst op twee plekken. Als je hem en je sleutel kwijtraakt, kan niemand je bestanden terughalen, wij ook niet.</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and forget your password, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>Iedereen die hem vindt, kan je schijf openen. Schrijf hem op en bewaar hem uit de buurt van de pc, het liefst op twee plekken. Als je hem kwijtraakt en je wachtwoord vergeet, kan niemand je bestanden terughalen, wij ook niet.</translation>
         </message>
         <message>
             <source>For: %1</source>
-            <translation type="unfinished" />
+            <translation>Voor: %1</translation>
         </message>
         <message>
             <source>Made on %1.</source>
-            <translation type="unfinished" />
+            <translation>Gemaakt op %1.</translation>
         </message>
         <message>
             <source>This key opens the encrypted disk on its own. Keep it away from the PC, ideally in two places, and don't photograph it.</source>
-            <translation type="unfinished" />
+            <translation>Deze sleutel opent de versleutelde schijf op zichzelf. Bewaar hem uit de buurt van de pc, het liefst op twee plekken, en maak er geen foto van.</translation>
         </message>
     </context>
     <context>
         <name>ProtectSecureBootPage</name>
         <message>
             <source>Boot Configuration &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot Configuration &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Advanced &gt; Secure Boot Configuration</source>
-            <translation type="unfinished" />
+            <translation>Advanced &gt; Secure Boot Configuration</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot (set a supervisor password first)</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot (stel eerst een supervisor password in)</translation>
         </message>
         <message>
             <source>Settings &gt; Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Settings &gt; Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Turn on Secure Boot</source>
@@ -15249,7 +15783,7 @@
         </message>
         <message>
             <source>Makes sure only Wild OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
-            <translation type="unfinished" />
+            <translation>Zorgt dat alleen de eigen opstartbestanden van Wild OS kunnen draaien, zodat niemand ze ongemerkt kan verwisselen terwijl je weg bent.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15257,19 +15791,19 @@
         </message>
         <message>
             <source>I've switched it on</source>
-            <translation type="unfinished" />
+            <translation>Ik heb het ingeschakeld</translation>
         </message>
         <message>
             <source>Secure Boot still reads as off. Restart into the firmware and switch it on, or skip this step.</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot staat nog steeds uit. Start opnieuw op naar de firmware en schakel het in, of sla deze stap over.</translation>
         </message>
         <message>
             <source>Done for you</source>
-            <translation type="unfinished" />
+            <translation>Voor je gedaan</translation>
         </message>
         <message>
             <source>Wild OS start-up files are signed</source>
-            <translation type="unfinished" />
+            <translation>De opstartbestanden van Wild OS zijn ondertekend</translation>
         </message>
         <message>
             <source>Done</source>
@@ -15277,19 +15811,19 @@
         </message>
         <message>
             <source>Wild OS key added to this PC's firmware list</source>
-            <translation type="unfinished" />
+            <translation>Sleutel van Wild OS toegevoegd aan de firmwarelijst van deze pc</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Te doen</translation>
         </message>
         <message>
             <source>Switch Secure Boot on in the firmware</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot inschakelen in de firmware</translation>
         </message>
         <message>
             <source>Your turn</source>
-            <translation type="unfinished" />
+            <translation>Jouw beurt</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -15297,19 +15831,19 @@
         </message>
         <message>
             <source>One thing we can't do from here</source>
-            <translation type="unfinished" />
+            <translation>Eén ding dat we niet vanaf hier kunnen doen</translation>
         </message>
         <message>
             <source>This PC can't use Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Deze pc kan Secure Boot niet gebruiken</translation>
         </message>
         <message>
             <source>It started the old way (legacy BIOS), which has no Secure Boot. Skip this step; everything else still works.</source>
-            <translation type="unfinished" />
+            <translation>Hij is op de oude manier gestart (legacy BIOS), zonder Secure Boot. Sla deze stap over; al het andere werkt nog steeds.</translation>
         </message>
         <message>
             <source>This PC restarts straight away. Save anything open first.</source>
-            <translation type="unfinished" />
+            <translation>Deze pc start direct opnieuw op. Sla eerst alles op wat open is.</translation>
         </message>
         <message>
             <source>Restart now</source>
@@ -15317,7 +15851,7 @@
         </message>
         <message>
             <source>Restart into firmware</source>
-            <translation type="unfinished" />
+            <translation>Opnieuw opstarten naar firmware</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15325,62 +15859,62 @@
         </message>
         <message>
             <source>Where to find it</source>
-            <translation type="unfinished" />
+            <translation>Waar je het vindt</translation>
         </message>
         <message>
             <source>Someone changing the start-up files while the PC is out of your sight, so the next time you type your password, they get a copy of it</source>
-            <translation type="unfinished" />
+            <translation>Iemand die de opstartbestanden wijzigt terwijl de pc uit je zicht is, zodat hij een kopie van je wachtwoord krijgt als je het de volgende keer typt</translation>
         </message>
         <message>
             <source>Malware that hides below Wild OS and loads before it</source>
-            <translation type="unfinished" />
+            <translation>Malware die zich onder Wild OS verstopt en ervoor laadt</translation>
         </message>
         <message>
             <source>When the PC starts, the firmware checks every start-up file carries a trusted signature before running it. A changed file has no valid signature, so it never runs. It also lets the security chip check start-up later in this set-up.</source>
-            <translation type="unfinished" />
+            <translation>Als de pc start, controleert de firmware of elk opstartbestand een vertrouwde handtekening heeft voordat het wordt uitgevoerd. Een gewijzigd bestand heeft geen geldige handtekening, dus het draait nooit. Hiermee kan de beveiligingschip later in deze installatie ook het opstarten controleren.</translation>
         </message>
         <message>
             <source>Rare and targeted, but it's the one attack that beats a strong password. Without Secure Boot, the TPM step later is not offered.</source>
-            <translation type="unfinished" />
+            <translation>Zeldzaam en gericht, maar het is de enige aanval die een sterk wachtwoord verslaat. Zonder Secure Boot wordt de TPM-stap later niet aangeboden.</translation>
         </message>
         <message>
             <source>PC makers only let you switch Secure Boot on in the firmware screen. We'll restart straight into it.</source>
-            <translation type="unfinished" />
+            <translation>Pc-fabrikanten laten je Secure Boot alleen inschakelen in het firmwarescherm. We starten direct daarin opnieuw op.</translation>
         </message>
         <message>
             <source>On this PC (%1) it's under %2.</source>
-            <translation type="unfinished" />
+            <translation>Op deze pc (%1) staat het onder %2.</translation>
         </message>
         <message>
             <source>On this PC it's under %1.</source>
-            <translation type="unfinished" />
+            <translation>Op deze pc staat het onder %1.</translation>
         </message>
         <message>
             <source>It's usually under Security or Boot, and called Secure Boot. Some PCs need a firmware password set before it can be changed.</source>
-            <translation type="unfinished" />
+            <translation>Het staat meestal onder Security of Boot en heet Secure Boot. Bij sommige pc's moet eerst een firmwarewachtwoord worden ingesteld voordat het kan worden gewijzigd.</translation>
         </message>
         <message>
             <source>Switch it on, choose Save and Exit, then open Protect this PC again to carry on.</source>
-            <translation type="unfinished" />
+            <translation>Schakel het in, kies Save and Exit en open daarna Deze pc beveiligen opnieuw om verder te gaan.</translation>
         </message>
     </context>
     <context>
         <name>ProtectSleepPage</name>
         <message>
             <source>15 minutes</source>
-            <translation type="unfinished" />
+            <translation>15 minuten</translation>
         </message>
         <message>
             <source>15 min</source>
-            <translation type="unfinished" />
+            <translation>15 min</translation>
         </message>
         <message>
             <source>30 minutes</source>
-            <translation type="unfinished" />
+            <translation>30 minuten</translation>
         </message>
         <message>
             <source>30 min</source>
-            <translation type="unfinished" />
+            <translation>30 min</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15388,7 +15922,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 uur</translation>
         </message>
         <message>
             <source>Never</source>
@@ -15396,86 +15930,86 @@
         </message>
         <message>
             <source>Sleep that turns cold</source>
-            <translation type="unfinished" />
+            <translation>Slaapstand die koud wordt</translation>
         </message>
         <message>
             <source>Most laptops are taken asleep, not switched off. This makes a sleeping laptop just as hard to get into as one that's off.</source>
-            <translation type="unfinished" />
+            <translation>De meeste laptops worden meegenomen terwijl ze slapen, niet als ze uit staan. Hiermee is een slapende laptop net zo moeilijk binnen te komen als een die uit staat.</translation>
         </message>
         <message>
             <source>After sleeping for</source>
-            <translation type="unfinished" />
+            <translation>Na slapen gedurende</translation>
         </message>
         <message>
             <source>Lid closed</source>
-            <translation type="unfinished" />
+            <translation>Deksel dicht</translation>
         </message>
         <message>
             <source>Key in memory</source>
-            <translation type="unfinished" />
+            <translation>Sleutel in geheugen</translation>
         </message>
         <message>
             <source>Key wiped, unlock needed</source>
-            <translation type="unfinished" />
+            <translation>Sleutel gewist, ontgrendelen nodig</translation>
         </message>
         <message>
             <source>Set up for you</source>
-            <translation type="unfinished" />
+            <translation>Voor je ingesteld</translation>
         </message>
         <message>
             <source>Wake alarm set for the time you choose</source>
-            <translation type="unfinished" />
+            <translation>Wekalarm ingesteld op de tijd die je kiest</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Te doen</translation>
         </message>
         <message>
             <source>Critical battery shuts down instead of sleeping on</source>
-            <translation type="unfinished" />
+            <translation>Bij een kritieke batterij wordt uitgeschakeld in plaats van verder te slapen</translation>
         </message>
         <message>
             <source>The most common case: a laptop taken from a bag, a car or a hotel room while asleep</source>
-            <translation type="unfinished" />
+            <translation>Het meest voorkomende geval: een laptop die slapend uit een tas, een auto of een hotelkamer wordt meegenomen</translation>
         </message>
         <message>
             <source>Reading the key out of memory from a sleeping PC</source>
-            <translation type="unfinished" />
+            <translation>De sleutel uit het geheugen van een slapende pc lezen</translation>
         </message>
         <message>
             <source>Sleep as normal, so a quick break costs nothing. Once the laptop has been asleep for the time you choose, it wakes for a moment, wipes the key from memory and goes back to sleep.</source>
-            <translation type="unfinished" />
+            <translation>Gewoon slapen, dus een korte pauze kost niets. Zodra de laptop de tijd die je kiest heeft geslapen, wordt hij even wakker, wist de sleutel uit het geheugen en gaat weer slapen.</translation>
         </message>
         <message>
             <source>Waking after the cut-off takes a few seconds longer and asks for %1. Your apps are still where you left them.</source>
-            <translation type="unfinished" />
+            <translation>Wakker worden na de grens duurt een paar seconden langer en vraagt om %1. Je apps staan nog waar je ze hebt gelaten.</translation>
         </message>
     </context>
     <context>
         <name>ProtectTpmPage</name>
         <message>
             <source>Step 6 of 10, part 2 of 2</source>
-            <translation type="unfinished" />
+            <translation>Stap 6 van 10, deel 2 van 2</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>Stap 6 van 10</translation>
         </message>
         <message>
             <source>Your second way in: TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Je tweede weg naar binnen: TPM plus pincode</translation>
         </message>
         <message>
             <source>Open the disk with TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>De schijf openen met TPM plus pincode</translation>
         </message>
         <message>
             <source>If your YubiKey is lost or at home, this PC's own security chip and a PIN still let you in, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Als je YubiKey kwijt is of thuis ligt, kom je nog binnen met de eigen beveiligingschip van deze pc en een pincode, en alleen op deze pc.</translation>
         </message>
         <message>
             <source>This PC's own security chip and a short PIN open the disk, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>De eigen beveiligingschip van deze pc en een korte pincode openen de schijf, en alleen op deze pc.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15483,97 +16017,97 @@
         </message>
         <message>
             <source>Change PIN</source>
-            <translation type="unfinished" />
+            <translation>Pincode wijzigen</translation>
         </message>
         <message>
             <source>Set PIN</source>
-            <translation type="unfinished" />
+            <translation>Pincode instellen</translation>
         </message>
         <message>
             <source>TPM plus PIN needs Secure Boot on, so this PC can't use it yet. Turn on Secure Boot first, then come back to this step, or carry on without it.</source>
-            <translation type="unfinished" />
+            <translation>TPM plus pincode heeft Secure Boot nodig, dus deze pc kan het nog niet gebruiken. Schakel eerst Secure Boot in en kom dan terug naar deze stap, of ga zonder verder.</translation>
         </message>
         <message>
             <source>Your start-up PIN is set and opened the disk when checked.</source>
-            <translation type="unfinished" />
+            <translation>Je opstartpincode is ingesteld en heeft de schijf bij de controle geopend.</translation>
         </message>
         <message>
             <source>Choose a start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>Kies een opstartpincode</translation>
         </message>
         <message>
             <source>6 to 20 digits. It can be short because the chip, not the disk, checks it. Don't reuse your phone PIN.</source>
-            <translation type="unfinished" />
+            <translation>6 tot 20 cijfers. Hij mag kort zijn omdat de chip hem controleert, niet de schijf. Gebruik niet de pincode van je telefoon.</translation>
         </message>
         <message>
             <source>Letters allowed too, if you'd rather</source>
-            <translation type="unfinished" />
+            <translation>Letters mogen ook, als je dat liever hebt</translation>
         </message>
         <message>
             <source>Wrong tries</source>
-            <translation type="unfinished" />
+            <translation>Verkeerde pogingen</translation>
         </message>
         <message>
             <source>The chip makes you wait longer after each one</source>
-            <translation type="unfinished" />
+            <translation>De chip laat je na elke poging langer wachten</translation>
         </message>
         <message>
             <source>Opens only if</source>
-            <translation type="unfinished" />
+            <translation>Opent alleen als</translation>
         </message>
         <message>
             <source>Secure Boot is on, with the same keys as today</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot aan staat, met dezelfde sleutels als vandaag</translation>
         </message>
         <message>
             <source>After an update</source>
-            <translation type="unfinished" />
+            <translation>Na een update</translation>
         </message>
         <message>
             <source>Keeps working, nothing to redo</source>
-            <translation type="unfinished" />
+            <translation>Blijft werken, niets opnieuw te doen</translation>
         </message>
         <message>
             <source>Taking the drive out and guessing the PIN on another computer: the disk won't open anywhere but here</source>
-            <translation type="unfinished" />
+            <translation>De schijf eruit halen en de pincode op een andere computer raden: de schijf opent nergens anders dan hier</translation>
         </message>
         <message>
             <source>Endless guessing on this PC: the chip counts wrong tries and locks out</source>
-            <translation type="unfinished" />
+            <translation>Eindeloos raden op deze pc: de chip telt verkeerde pogingen en sluit je buiten</translation>
         </message>
         <message>
             <source>Start-up files changed while you were away: the chip spots it and keeps the key</source>
-            <translation type="unfinished" />
+            <translation>Opstartbestanden gewijzigd terwijl je weg was: de chip ziet het en houdt de sleutel vast</translation>
         </message>
         <message>
             <source>The security chip on the motherboard holds a copy of the disk key. It hands it over only when the PIN is right and start-up matches what Secure Boot allows.</source>
-            <translation type="unfinished" />
+            <translation>De beveiligingschip op het moederbord bewaart een kopie van de schijfsleutel. Hij geeft die alleen af als de pincode klopt en het opstarten overeenkomt met wat Secure Boot toestaat.</translation>
         </message>
         <message>
             <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>Nooit gebruikt zonder pincode. Een chip zonder pincode opent de schijf voor iedereen die de pc aanzet.</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockField</name>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>Je schijfwachtwoord</translation>
         </message>
         <message>
             <source>The password you type when this PC starts</source>
-            <translation type="unfinished" />
+            <translation>Het wachtwoord dat je typt als deze pc start</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockPage</name>
         <message>
             <source>How should the disk open at start-up?</source>
-            <translation type="unfinished" />
+            <translation>Hoe moet de schijf openen bij het opstarten?</translation>
         </message>
         <message>
             <source>This is what someone would need to get past if they took your PC while it was switched off. Fingerprint is never used here: it can be taken from you.</source>
-            <translation type="unfinished" />
+            <translation>Dit is wat iemand moet omzeilen als hij je pc meeneemt terwijl die uit staat. Een vingerafdruk wordt hier nooit gebruikt: die kan van je worden afgenomen.</translation>
         </message>
         <message>
             <source>Password</source>
@@ -15581,19 +16115,19 @@
         </message>
         <message>
             <source>Strong with 5 or 6 random words</source>
-            <translation type="unfinished" />
+            <translation>Sterk met 5 of 6 willekeurige woorden</translation>
         </message>
         <message>
             <source>Works on any PC</source>
-            <translation type="unfinished" />
+            <translation>Werkt op elke pc</translation>
         </message>
         <message>
             <source>Only as strong as the password. A copied disk can be guessed at forever</source>
-            <translation type="unfinished" />
+            <translation>Zo sterk als het wachtwoord. Een gekopieerde schijf kan eindeloos worden geraden</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM plus pincode</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -15601,98 +16135,98 @@
         </message>
         <message>
             <source>A short PIN is safe: the chip locks out after a few wrong tries</source>
-            <translation type="unfinished" />
+            <translation>Een korte pincode is veilig: de chip blokkeert na een paar verkeerde pogingen</translation>
         </message>
         <message>
             <source>Only opens on this PC, and only if start-up wasn't changed</source>
-            <translation type="unfinished" />
+            <translation>Opent alleen op deze pc, en alleen als het opstarten niet is gewijzigd</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey plus pincode</translation>
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Heel sterk</translation>
         </message>
         <message>
             <source>Needs the key in your hand and the PIN in your head</source>
-            <translation type="unfinished" />
+            <translation>Vraagt de sleutel in je hand en de pincode in je hoofd</translation>
         </message>
         <message>
             <source>The key locks itself after 8 wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>De sleutel blokkeert zichzelf na 8 verkeerde pincodes</translation>
         </message>
         <message>
             <source>Not on this PC: no TPM chip</source>
-            <translation type="unfinished" />
+            <translation>Niet op deze pc: geen TPM-chip</translation>
         </message>
         <message>
             <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>Niet aangeboden: de beveiligingschip zonder pincode (de standaard van Windows). Die opent de schijf voor iedereen die de pc aanzet.</translation>
         </message>
         <message>
             <source>%1 uses all three, in this order.</source>
-            <translation type="unfinished" />
+            <translation>%1 gebruikt ze alle drie, in deze volgorde.</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. TPM plus PIN is your way in if the key is lost or left at home. Your password still works after both, as the long way in.</source>
-            <translation type="unfinished" />
+            <translation>Met de YubiKey start je de pc dagelijks. TPM plus pincode is je weg naar binnen als de sleutel kwijt is of thuis ligt. Je wachtwoord werkt na beide nog steeds, als de lange weg naar binnen.</translation>
         </message>
         <message>
             <source>YubiKey first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>Eerst de YubiKey, dan je wachtwoord.</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. Your password still works if the key is lost or left at home.</source>
-            <translation type="unfinished" />
+            <translation>Met de YubiKey start je de pc dagelijks. Je wachtwoord werkt nog steeds als de sleutel kwijt is of thuis ligt.</translation>
         </message>
         <message>
             <source>PIN first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>Eerst de pincode, dan je wachtwoord.</translation>
         </message>
         <message>
             <source>Start-up asks for your PIN, checked by this PC's chip. Your password still works if the chip won't open the disk.</source>
-            <translation type="unfinished" />
+            <translation>Bij het opstarten wordt om je pincode gevraagd, gecontroleerd door de chip van deze pc. Je wachtwoord werkt nog steeds als de chip de schijf niet opent.</translation>
         </message>
         <message>
             <source>Password only.</source>
-            <translation type="unfinished" />
+            <translation>Alleen wachtwoord.</translation>
         </message>
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
-            <translation type="unfinished" />
+            <translation>Bij het opstarten wordt nog steeds om je schijfwachtwoord gevraagd, zoals nu.</translation>
         </message>
     </context>
     <context>
         <name>ProtectWindow</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Gewoon een thuis-pc</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Dagelijks</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>Onderweg</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>Topbeveiliging</translation>
         </message>
         <message>
             <source>Your needs</source>
-            <translation type="unfinished" />
+            <translation>Jouw behoeften</translation>
         </message>
         <message>
             <source>Check this PC</source>
-            <translation type="unfinished" />
+            <translation>Deze pc controleren</translation>
         </message>
         <message>
             <source>Your plan</source>
-            <translation type="unfinished" />
+            <translation>Jouw plan</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -15704,7 +16238,7 @@
         </message>
         <message>
             <source>Start-up unlock</source>
-            <translation type="unfinished" />
+            <translation>Ontgrendelen bij opstarten</translation>
         </message>
         <message>
             <source>Recovery</source>
@@ -15712,31 +16246,31 @@
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Lockdown</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>Slaapstand wordt koud</translation>
         </message>
         <message>
             <source>Finish</source>
-            <translation type="unfinished" />
+            <translation>Voltooien</translation>
         </message>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>Deze pc beveiligen</translation>
         </message>
         <message>
             <source>your YubiKey and PIN</source>
-            <translation type="unfinished" />
+            <translation>je YubiKey en pincode</translation>
         </message>
         <message>
             <source>your start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>je opstartpincode</translation>
         </message>
         <message>
             <source>your disk password</source>
-            <translation type="unfinished" />
+            <translation>je schijfwachtwoord</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15744,7 +16278,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 uur</translation>
         </message>
         <message>
             <source>%1 minutes</source>
@@ -15756,30 +16290,30 @@
         </message>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Het beheerderswachtwoord is niet opgegeven, dus er is niets gewijzigd.</translation>
         </message>
     </context>
     <context>
         <name>ProtectYubiKeyPage</name>
         <message>
             <source>Step 6 of 10, part 1 of 2</source>
-            <translation type="unfinished" />
+            <translation>Stap 6 van 10, deel 1 van 2</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>Stap 6 van 10</translation>
         </message>
         <message>
             <source>Add a backup YubiKey</source>
-            <translation type="unfinished" />
+            <translation>Een reserve-YubiKey toevoegen</translation>
         </message>
         <message>
             <source>Set up your YubiKey</source>
-            <translation type="unfinished" />
+            <translation>Je YubiKey instellen</translation>
         </message>
         <message>
             <source>Two parts together: a key you carry and a PIN only you know. Either one alone opens nothing.</source>
-            <translation type="unfinished" />
+            <translation>Twee delen samen: een sleutel die je bij je hebt en een pincode die alleen jij kent. Elk afzonderlijk opent niets.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15787,55 +16321,55 @@
         </message>
         <message>
             <source>Link the key</source>
-            <translation type="unfinished" />
+            <translation>De sleutel koppelen</translation>
         </message>
         <message>
             <source>Plug in your backup key</source>
-            <translation type="unfinished" />
+            <translation>Sluit je reservesleutel aan</translation>
         </message>
         <message>
             <source>Plug in your key</source>
-            <translation type="unfinished" />
+            <translation>Sluit je sleutel aan</translation>
         </message>
         <message>
             <source>Type the key's PIN</source>
-            <translation type="unfinished" />
+            <translation>Typ de pincode van de sleutel</translation>
         </message>
         <message>
             <source>Touch the key</source>
-            <translation type="unfinished" />
+            <translation>Raak de sleutel aan</translation>
         </message>
         <message>
             <source>Add a backup key (recommended)</source>
-            <translation type="unfinished" />
+            <translation>Een reservesleutel toevoegen (aanbevolen)</translation>
         </message>
         <message>
             <source>%1 found</source>
-            <translation type="unfinished" />
+            <translation>%1 gevonden</translation>
         </message>
         <message>
             <source>%1 keys found. Leave only the one to link plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 sleutels gevonden. Laat alleen de sleutel die je wilt koppelen aangesloten</translation>
         </message>
         <message>
             <source>Unplug the first key, then plug in the backup one</source>
-            <translation type="unfinished" />
+            <translation>Koppel de eerste sleutel los en sluit dan de reservesleutel aan</translation>
         </message>
         <message>
             <source>Any USB port. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>Elke USB-poort. Een YubiKey 5 of elke FIDO2-sleutel werkt</translation>
         </message>
         <message>
             <source>Kept on the key itself, so it works on any PC. A new key with no PIN takes this one</source>
-            <translation type="unfinished" />
+            <translation>Bewaard op de sleutel zelf, dus hij werkt op elke pc. Een nieuwe sleutel zonder pincode krijgt deze</translation>
         </message>
         <message>
             <source>The key flashes. Touch it to link it to this disk, then once more to check</source>
-            <translation type="unfinished" />
+            <translation>De sleutel knippert. Raak hem aan om hem aan deze schijf te koppelen, en dan nog een keer om te controleren</translation>
         </message>
         <message>
             <source>A second key kept somewhere safe, in case this one is lost</source>
-            <translation type="unfinished" />
+            <translation>Een tweede sleutel op een veilige plek, voor het geval je deze kwijtraakt</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -15843,39 +16377,39 @@
         </message>
         <message>
             <source>Key PIN</source>
-            <translation type="unfinished" />
+            <translation>Pincode van de sleutel</translation>
         </message>
         <message>
             <source>Add a backup key</source>
-            <translation type="unfinished" />
+            <translation>Een reservesleutel toevoegen</translation>
         </message>
         <message>
             <source>Touch your key now</source>
-            <translation type="unfinished" />
+            <translation>Raak je sleutel nu aan</translation>
         </message>
         <message>
             <source>Waiting for the key</source>
-            <translation type="unfinished" />
+            <translation>Wachten op de sleutel</translation>
         </message>
         <message>
             <source>A thief who has the PC and has watched you type your PIN</source>
-            <translation type="unfinished" />
+            <translation>Een dief die de pc heeft en je je pincode heeft zien typen</translation>
         </message>
         <message>
             <source>Someone who has stolen your key but doesn't know the PIN</source>
-            <translation type="unfinished" />
+            <translation>Iemand die je sleutel heeft gestolen maar de pincode niet kent</translation>
         </message>
         <message>
             <source>Guessing on another computer: the key itself counts wrong PINs and locks after 8</source>
-            <translation type="unfinished" />
+            <translation>Raden op een andere computer: de sleutel telt zelf verkeerde pincodes en blokkeert na 8</translation>
         </message>
         <message>
             <source>The disk key is sealed with a secret that never leaves the YubiKey. At start-up the PC asks the key to unseal it, and the key only answers after the right PIN and a touch from a real finger.</source>
-            <translation type="unfinished" />
+            <translation>De schijfsleutel is verzegeld met een geheim dat de YubiKey nooit verlaat. Bij het opstarten vraagt de pc de sleutel om hem te ontzegelen, en de sleutel antwoordt alleen na de juiste pincode en een aanraking van een echte vinger.</translation>
         </message>
         <message>
             <source>Keep the backup key and recovery key apart from the PC. If someone takes the laptop and its bag, the key in the bag goes with it.</source>
-            <translation type="unfinished" />
+            <translation>Bewaar de reservesleutel en de herstelsleutel apart van de pc. Als iemand de laptop en de tas meeneemt, gaat de sleutel in de tas mee.</translation>
         </message>
     </context>
     <context>
@@ -16402,22 +16936,6 @@
             <translation>Eerdere versies, veilige modus en herstelprogramma's. Beschikbaar zodra de kopie van Wild OS op deze pc staat.</translation>
         </message>
         <message>
-            <source>Back up your files</source>
-            <translation>Een back-up van je bestanden maken</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files, last done %1 at %2.</source>
-            <translation>Herstelpunten dekken alleen het systeem. Back-up bewaart je bestanden, laatst gemaakt op %1 om %2.</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files.</source>
-            <translation>Herstelpunten dekken alleen het systeem. Back-up bewaart je bestanden.</translation>
-        </message>
-        <message>
-            <source>Open Backup</source>
-            <translation>Back-up openen</translation>
-        </message>
-        <message>
             <source>Restore points stay on this PC, inside the encrypted disk.</source>
             <translation>Herstelpunten blijven op deze pc, binnen de versleutelde schijf.</translation>
         </message>
@@ -16460,6 +16978,18 @@
         <message>
             <source>Save</source>
             <translation>Opslaan</translation>
+        </message>
+        <message>
+            <source>Your own files</source>
+            <translation>Je eigen bestanden</translation>
+        </message>
+        <message>
+            <source>Restore points cover the system only. Rewind and Backup keep earlier versions of your files.</source>
+            <translation>Herstelpunten gelden alleen voor het systeem. Terugspoelen en Back-up bewaren eerdere versies van je bestanden.</translation>
+        </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>Back-up en Terugspoelen</translation>
         </message>
     </context>
     <context>
@@ -16683,223 +17213,223 @@
         <name>ScreenSaverPage</name>
         <message>
             <source>30 seconds</source>
-            <translation type="unfinished">30 seconden</translation>
+            <translation>30 seconden</translation>
         </message>
         <message>
             <source>1 minute</source>
-            <translation type="unfinished">1 minuut</translation>
+            <translation>1 minuut</translation>
         </message>
         <message>
             <source>2 minutes</source>
-            <translation type="unfinished" />
+            <translation>2 minuten</translation>
         </message>
         <message>
             <source>5 minutes</source>
-            <translation type="unfinished" />
+            <translation>5 minuten</translation>
         </message>
         <message>
             <source>Slow</source>
-            <translation type="unfinished" />
+            <translation>Langzaam</translation>
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished">Normaal</translation>
+            <translation>Normaal</translation>
         </message>
         <message>
             <source>Fast</source>
-            <translation type="unfinished" />
+            <translation>Snel</translation>
         </message>
         <message>
             <source>Follow the theme</source>
-            <translation type="unfinished" />
+            <translation>Het thema volgen</translation>
         </message>
         <message>
             <source>Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Sunset</source>
-            <translation type="unfinished" />
+            <translation>Zonsondergang</translation>
         </message>
         <message>
             <source>Ocean</source>
-            <translation type="unfinished" />
+            <translation>Oceaan</translation>
         </message>
         <message>
             <source>Forest</source>
-            <translation type="unfinished" />
+            <translation>Bos</translation>
         </message>
         <message>
             <source>Pictures</source>
-            <translation type="unfinished">Afbeeldingen</translation>
+            <translation>Afbeeldingen</translation>
         </message>
         <message>
             <source>All Wild OS wallpapers</source>
-            <translation type="unfinished" />
+            <translation>Alle achtergronden van Wild OS</translation>
         </message>
         <message>
             <source>Only the one in use</source>
-            <translation type="unfinished" />
+            <translation>Alleen degene die in gebruik is</translation>
         </message>
         <message>
             <source>Change every</source>
-            <translation type="unfinished" />
+            <translation>Wisselen elke</translation>
         </message>
         <message>
             <source>Clock</source>
-            <translation type="unfinished">Klok</translation>
+            <translation>Klok</translation>
         </message>
         <message>
             <source>Folder</source>
-            <translation type="unfinished" />
+            <translation>Map</translation>
         </message>
         <message>
             <source>Lights up</source>
-            <translation type="unfinished" />
+            <translation>Licht op</translation>
         </message>
         <message>
             <source>Every 20 seconds</source>
-            <translation type="unfinished" />
+            <translation>Elke 20 seconden</translation>
         </message>
         <message>
             <source>Every 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>Elke 30 seconden</translation>
         </message>
         <message>
             <source>Every minute</source>
-            <translation type="unfinished" />
+            <translation>Elke minuut</translation>
         </message>
         <message>
             <source>Every 2 minutes</source>
-            <translation type="unfinished" />
+            <translation>Elke 2 minuten</translation>
         </message>
         <message>
             <source>Every 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>Elke 5 minuten</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">Nooit</translation>
+            <translation>Nooit</translation>
         </message>
         <message>
             <source>Grid</source>
-            <translation type="unfinished" />
+            <translation>Raster</translation>
         </message>
         <message>
             <source>Colours</source>
-            <translation type="unfinished">Kleuren</translation>
+            <translation>Kleuren</translation>
         </message>
         <message>
             <source>Speed</source>
-            <translation type="unfinished">Snelheid</translation>
+            <translation>Snelheid</translation>
         </message>
         <message>
             <source>Colour</source>
-            <translation type="unfinished">Kleur</translation>
+            <translation>Kleur</translation>
         </message>
         <message>
             <source>Green</source>
-            <translation type="unfinished">Groen</translation>
+            <translation>Groen</translation>
         </message>
         <message>
             <source>Theme colour</source>
-            <translation type="unfinished" />
+            <translation>Themakleur</translation>
         </message>
         <message>
             <source>Amount</source>
-            <translation type="unfinished" />
+            <translation>Hoeveelheid</translation>
         </message>
         <message>
             <source>Sparse to dense</source>
-            <translation type="unfinished" />
+            <translation>Van dun naar dicht</translation>
         </message>
         <message>
             <source>Rainbow</source>
-            <translation type="unfinished" />
+            <translation>Regenboog</translation>
         </message>
         <message>
             <source>Temperatures</source>
-            <translation type="unfinished" />
+            <translation>Temperaturen</translation>
         </message>
         <message>
             <source>Processor, graphics card and liquid cooler</source>
-            <translation type="unfinished" />
+            <translation>Processor, videokaart en waterkoeling</translation>
         </message>
         <message>
             <source>%1 minutes</source>
-            <translation type="unfinished">%1 minuten</translation>
+            <translation>%1 minuten</translation>
         </message>
         <message>
             <source>Preview</source>
-            <translation type="unfinished" />
+            <translation>Voorbeeld</translation>
         </message>
         <message>
             <source>Shows the screen saver now, until you press a key or move the mouse</source>
-            <translation type="unfinished" />
+            <translation>Toont de schermbeveiliging nu, tot je op een toets drukt of de muis beweegt</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>Schermbeveiliging</translation>
         </message>
         <message>
             <source>Shows after a while without using the keyboard or mouse, never over a video or a game</source>
-            <translation type="unfinished" />
+            <translation>Verschijnt na een tijdje zonder toetsenbord of muis te gebruiken, nooit over een video of game</translation>
         </message>
         <message>
             <source>On</source>
-            <translation type="unfinished">Aan</translation>
+            <translation>Aan</translation>
         </message>
         <message>
             <source>Off</source>
-            <translation type="unfinished">Uit</translation>
+            <translation>Uit</translation>
         </message>
         <message>
             <source>Start after</source>
-            <translation type="unfinished" />
+            <translation>Starten na</translation>
         </message>
         <message>
             <source>Ask for my password when I come back</source>
-            <translation type="unfinished" />
+            <translation>Om mijn wachtwoord vragen als ik terugkom</translation>
         </message>
         <message>
             <source>The lock screen shows instead of the desktop</source>
-            <translation type="unfinished" />
+            <translation>Het vergrendelscherm verschijnt in plaats van het bureaublad</translation>
         </message>
         <message>
             <source>Screen savers</source>
-            <translation type="unfinished" />
+            <translation>Schermbeveiligingen</translation>
         </message>
         <message>
             <source>No folder chosen yet</source>
-            <translation type="unfinished" />
+            <translation>Nog geen map gekozen</translation>
         </message>
         <message>
             <source>Change folder</source>
-            <translation type="unfinished" />
+            <translation>Map wijzigen</translation>
         </message>
         <message>
             <source>Choose a folder</source>
-            <translation type="unfinished" />
+            <translation>Een map kiezen</translation>
         </message>
         <message>
             <source>Screen and sleep</source>
-            <translation type="unfinished">Scherm en slaapstand</translation>
+            <translation>Scherm en slaapstand</translation>
         </message>
         <message>
             <source>When the screen turns off, which ends the screen saver</source>
-            <translation type="unfinished" />
+            <translation>Wanneer het scherm uitgaat, wat de schermbeveiliging beëindigt</translation>
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">Schermvergrendeling</translation>
+            <translation>Schermvergrendeling</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished">Wanneer het scherm wordt vergrendeld en om je wachtwoord vraagt</translation>
+            <translation>Wanneer het scherm vergrendelt en om je wachtwoord vraagt</translation>
         </message>
         <message>
             <source>Choose a folder of pictures</source>
-            <translation type="unfinished" />
+            <translation>Kies een map met afbeeldingen</translation>
         </message>
     </context>
     <context>
@@ -17144,6 +17674,13 @@
         </message>
     </context>
     <context>
+        <name>SecurityKeys</name>
+        <message>
+            <source>Wild OS couldn't change your security keys.</source>
+            <translation>Wild OS kan je beveiligingssleutels niet wijzigen.</translation>
+        </message>
+    </context>
+    <context>
         <name>Shortcuts</name>
         <message>
             <source>Desktop</source>
@@ -17291,39 +17828,39 @@
         </message>
         <message>
             <source>Open the Start button's menu</source>
-            <translation type="unfinished" />
+            <translation>Het menu van de Startknop openen</translation>
         </message>
         <message>
             <source>Open quick settings</source>
-            <translation type="unfinished" />
+            <translation>Snelle instellingen openen</translation>
         </message>
         <message>
             <source>Open the calendar and notifications</source>
-            <translation type="unfinished" />
+            <translation>De agenda en meldingen openen</translation>
         </message>
         <message>
             <source>Maximise the window, or snap it up</source>
-            <translation type="unfinished" />
+            <translation>Het venster maximaliseren of naar boven uitlijnen</translation>
         </message>
         <message>
             <source>Restore or minimise the window, or snap it down</source>
-            <translation type="unfinished" />
+            <translation>Het venster herstellen of minimaliseren, of naar beneden uitlijnen</translation>
         </message>
         <message>
             <source>Minimise every window but the one in use</source>
-            <translation type="unfinished" />
+            <translation>Alle vensters minimaliseren behalve het actieve</translation>
         </message>
         <message>
             <source>Minimise every window</source>
-            <translation type="unfinished" />
+            <translation>Alle vensters minimaliseren</translation>
         </message>
         <message>
             <source>Bring back the minimised windows</source>
-            <translation type="unfinished" />
+            <translation>De geminimaliseerde vensters terughalen</translation>
         </message>
         <message>
             <source>Save a screenshot of the whole screen</source>
-            <translation type="unfinished" />
+            <translation>Een schermafbeelding van het hele scherm opslaan</translation>
         </message>
         <message>
             <source>Open notifications</source>
@@ -17645,24 +18182,12 @@
             <translation>Pincode</translation>
         </message>
         <message>
-            <source>Signs you in and unlocks the lock screen. Your password still works.</source>
-            <translation>Meldt je aan en ontgrendelt het vergrendelingsscherm. Je wachtwoord werkt nog steeds.</translation>
-        </message>
-        <message>
-            <source>A short number that signs you in and unlocks the lock screen instead of your password</source>
-            <translation>Een korte code waarmee je je aanmeldt en het vergrendelingsscherm ontgrendelt in plaats van met je wachtwoord</translation>
-        </message>
-        <message>
             <source>Remove</source>
             <translation>Verwijderen</translation>
         </message>
         <message>
             <source>Security key</source>
             <translation>Beveiligingssleutel</translation>
-        </message>
-        <message>
-            <source>Sign in with a USB or NFC key, like a YubiKey</source>
-            <translation>Meld je aan met een USB- of NFC-sleutel, zoals een YubiKey</translation>
         </message>
         <message>
             <source>Add</source>
@@ -17775,18 +18300,6 @@
         <message>
             <source>Close</source>
             <translation>Sluiten</translation>
-        </message>
-        <message>
-            <source>Security keys aren't ready yet</source>
-            <translation>Beveiligingssleutels zijn nog niet klaar</translation>
-        </message>
-        <message>
-            <source>Wild OS can't sign in with a USB or NFC security key yet. Your password, and your fingerprint if you set one up, keep working as they do now.</source>
-            <translation>Wild OS kan je nog niet aanmelden met een USB- of NFC-beveiligingssleutel. Je wachtwoord en je vingerafdruk, als je die hebt ingesteld, blijven werken zoals nu.</translation>
-        </message>
-        <message>
-            <source>OK</source>
-            <translation>OK</translation>
         </message>
         <message>
             <source>Open your saved passwords</source>
@@ -17915,6 +18428,78 @@
         <message>
             <source>Unlocks the lock screen. The sign-in screen asks for your password while Advanced protection's "Fingerprint and PIN need your password sometimes" is on.</source>
             <translation>Ontgrendelt het vergrendelscherm. Het aanmeldscherm vraagt je wachtwoord zolang ‘Vingerafdruk en pincode vragen soms je wachtwoord’ in Geavanceerde beveiliging aan staat.</translation>
+        </message>
+        <message>
+            <source>Signs you in, unlocks the lock screen and approves admin prompts. Your password still works.</source>
+            <translation>Meldt je aan, ontgrendelt het vergrendelscherm en keurt beheerdersvragen goed. Je wachtwoord werkt nog steeds.</translation>
+        </message>
+        <message>
+            <source>A short number that signs you in, unlocks the lock screen and approves admin prompts instead of your password</source>
+            <translation>Een kort getal dat je aanmeldt, het vergrendelscherm ontgrendelt en beheerdersvragen goedkeurt in plaats van je wachtwoord</translation>
+        </message>
+        <message>
+            <source>Sign in with a USB key, like a YubiKey</source>
+            <translation>Aanmelden met een USB-sleutel, zoals een YubiKey</translation>
+        </message>
+        <message>
+            <source>Plug in your key, leave the password empty and press Enter, then touch the key. Works at sign-in, the lock screen and admin prompts.</source>
+            <translation>Sluit je sleutel aan, laat het wachtwoord leeg en druk op Enter, en raak dan de sleutel aan. Werkt bij het aanmelden, op het vergrendelscherm en bij beheerdersvragen.</translation>
+        </message>
+        <message>
+            <source>Security key added</source>
+            <translation>Beveiligingssleutel toegevoegd</translation>
+        </message>
+        <message>
+            <source>To sign in with %1, plug it in, leave the password empty, press Enter and touch the key. It also gets past USB protection on any port.</source>
+            <translation>Om je aan te melden met %1 sluit je hem aan, laat je het wachtwoord leeg, druk je op Enter en raak je de sleutel aan. Hij komt ook langs USB-beveiliging op elke poort.</translation>
+        </message>
+        <message>
+            <source>Security key removed</source>
+            <translation>Beveiligingssleutel verwijderd</translation>
+        </message>
+        <message>
+            <source>%1 no longer signs you in.</source>
+            <translation>%1 meldt je niet meer aan.</translation>
+        </message>
+        <message>
+            <source>The security key was not removed</source>
+            <translation>De beveiligingssleutel is niet verwijderd</translation>
+        </message>
+        <message>
+            <source>Add a security key</source>
+            <translation>Een beveiligingssleutel toevoegen</translation>
+        </message>
+        <message>
+            <source>Touch your security key now. It blinks while it waits.</source>
+            <translation>Raak je beveiligingssleutel nu aan. Hij knippert terwijl hij wacht.</translation>
+        </message>
+        <message>
+            <source>Your key is plugged in. Select Add, approve with your password, then touch the key when it blinks.</source>
+            <translation>Je sleutel is aangesloten. Selecteer Toevoegen, keur goed met je wachtwoord en raak de sleutel aan als hij knippert.</translation>
+        </message>
+        <message>
+            <source>Plug your security key into any USB port. A YubiKey or any FIDO2 key works.</source>
+            <translation>Sluit je beveiligingssleutel aan op een USB-poort. Een YubiKey of elke FIDO2-sleutel werkt.</translation>
+        </message>
+        <message>
+            <source>Your password, PIN and fingerprint keep working. A key that is lost can be removed here.</source>
+            <translation>Je wachtwoord, pincode en vingerafdruk blijven werken. Een sleutel die kwijt is, kun je hier verwijderen.</translation>
+        </message>
+        <message>
+            <source>Your security keys</source>
+            <translation>Je beveiligingssleutels</translation>
+        </message>
+        <message>
+            <source>Each one signs you in on its own. Remove any you no longer have; your password always works.</source>
+            <translation>Elke sleutel meldt je op zichzelf aan. Verwijder de sleutels die je niet meer hebt; je wachtwoord werkt altijd.</translation>
+        </message>
+        <message>
+            <source>Added %1</source>
+            <translation>Toegevoegd op %1</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1 verwijderen</translation>
         </message>
     </context>
     <context>
@@ -18188,31 +18773,31 @@
         </message>
         <message>
             <source>Left channel</source>
-            <translation type="unfinished" />
+            <translation>Linkerkanaal</translation>
         </message>
         <message>
             <source>Balance for the left speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>Balans voor de linkerluidspreker of het linkeroordopje</translation>
         </message>
         <message>
             <source>Right channel</source>
-            <translation type="unfinished" />
+            <translation>Rechterkanaal</translation>
         </message>
         <message>
             <source>Balance for the right speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>Balans voor de rechterluidspreker of het rechteroordopje</translation>
         </message>
         <message>
             <source>Show media controls with the volume</source>
-            <translation type="unfinished" />
+            <translation>Mediabediening tonen bij het volume</translation>
         </message>
         <message>
             <source>When you change the volume while something is playing, show what is playing above the volume bar</source>
-            <translation type="unfinished" />
+            <translation>Als je het volume wijzigt terwijl er iets wordt afgespeeld, tonen wat er speelt boven de volumebalk</translation>
         </message>
         <message>
             <source>Input volume</source>
-            <translation type="unfinished" />
+            <translation>Invoervolume</translation>
         </message>
     </context>
     <context>
@@ -18498,35 +19083,35 @@
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">Verwijderen</translation>
+            <translation>Verwijderen</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished">%1 verwijderen</translation>
+            <translation>%1 verwijderen</translation>
         </message>
         <message>
             <source>Apps that offer to start with Wild OS appear here, each with a switch. Add an app to start one yourself.</source>
-            <translation type="unfinished" />
+            <translation>Apps die aanbieden met Wild OS te starten, verschijnen hier, elk met een schakelaar. Voeg een app toe om er zelf een te laten starten.</translation>
         </message>
         <message>
             <source>Add an app</source>
-            <translation type="unfinished">Een app toevoegen</translation>
+            <translation>Een app toevoegen</translation>
         </message>
         <message>
             <source>Add an app to start when you sign in</source>
-            <translation type="unfinished" />
+            <translation>Een app toevoegen die start als je je aanmeldt</translation>
         </message>
         <message>
             <source>Search apps</source>
-            <translation type="unfinished">Apps zoeken</translation>
+            <translation>Apps zoeken</translation>
         </message>
         <message>
             <source>No apps match</source>
-            <translation type="unfinished">Geen overeenkomende apps</translation>
+            <translation>Geen apps gevonden</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished">Annuleren</translation>
+            <translation>Annuleren</translation>
         </message>
     </context>
     <context>
@@ -18781,23 +19366,23 @@
         </message>
         <message>
             <source>%1, %2 free</source>
-            <translation type="unfinished" />
+            <translation>%1, %2 vrij</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>Pen en aanraking</translation>
         </message>
         <message>
             <source>Touch</source>
-            <translation type="unfinished">Aanraken</translation>
+            <translation>Aanraking</translation>
         </message>
         <message>
             <source>Pen</source>
-            <translation type="unfinished" />
+            <translation>Pen</translation>
         </message>
         <message>
             <source>No pen or touch input</source>
-            <translation type="unfinished" />
+            <translation>Geen pen- of aanraakinvoer</translation>
         </message>
     </context>
     <context>
@@ -19330,11 +19915,11 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Invoermethoden</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Chinees, Japans, Koreaans, Bengaals, Hindi, Vietnamees en meer</translation>
         </message>
     </context>
     <context>
@@ -19667,7 +20252,7 @@
         </message>
         <message>
             <source>Scrolling speed</source>
-            <translation type="unfinished" />
+            <translation>Schuifsnelheid</translation>
         </message>
     </context>
     <context>
@@ -19721,51 +20306,51 @@
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>Een invoermethode moet worden gedownload</translation>
         </message>
         <message>
             <source>This takes a minute.</source>
-            <translation type="unfinished">Dit duurt een minuut.</translation>
+            <translation>Dit duurt een minuut.</translation>
         </message>
         <message>
             <source>Wild OS downloads it once, then Windows key + Space switches to it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS downloadt hem één keer, daarna schakel je ernaar met Windows-toets + spatiebalk.</translation>
         </message>
         <message>
             <source>Download</source>
-            <translation type="unfinished">Downloaden</translation>
+            <translation>Downloaden</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Invoermethoden</translation>
         </message>
         <message>
             <source>For languages typed on the English keys. Add one and Windows key + Space switches to it, like any keyboard layout.</source>
-            <translation type="unfinished" />
+            <translation>Voor talen die op de Engelse toetsen worden getypt. Voeg er een toe en schakel ernaar met Windows-toets + spatiebalk, zoals bij elke toetsenbordindeling.</translation>
         </message>
         <message>
             <source>Added</source>
-            <translation type="unfinished" />
+            <translation>Toegevoegd</translation>
         </message>
         <message>
             <source>Needs a download</source>
-            <translation type="unfinished" />
+            <translation>Moet worden gedownload</translation>
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">Verwijderen</translation>
+            <translation>Verwijderen</translation>
         </message>
         <message>
             <source>Add</source>
-            <translation type="unfinished">Toevoegen</translation>
+            <translation>Toevoegen</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished">%1 verwijderen</translation>
+            <translation>%1 verwijderen</translation>
         </message>
         <message>
             <source>Add %1</source>
-            <translation type="unfinished" />
+            <translation>%1 toevoegen</translation>
         </message>
     </context>
     <context>
@@ -20307,94 +20892,94 @@
         </message>
         <message>
             <source>Updates are paused</source>
-            <translation type="unfinished" />
+            <translation>Updates zijn gepauzeerd</translation>
         </message>
         <message>
             <source>Updates will resume on %1.</source>
-            <translation type="unfinished" />
+            <translation>Updates gaan verder op %1.</translation>
         </message>
         <message>
             <source>Resume updates</source>
-            <translation type="unfinished" />
+            <translation>Updates hervatten</translation>
         </message>
         <message>
             <source>Pause updates</source>
-            <translation type="unfinished" />
+            <translation>Updates pauzeren</translation>
         </message>
         <message>
             <source>Paused until %1</source>
-            <translation type="unfinished" />
+            <translation>Gepauzeerd tot %1</translation>
         </message>
         <message>
             <source>Stop checking for and installing updates for a while</source>
-            <translation type="unfinished" />
+            <translation>Een tijdje stoppen met zoeken naar en installeren van updates</translation>
         </message>
         <message>
             <source>Pause for 1 week</source>
-            <translation type="unfinished" />
+            <translation>1 week pauzeren</translation>
         </message>
         <message numerus="yes">
             <source>Pause for %n weeks</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n week pauzeren</numerusform>
+                <numerusform>%n weken pauzeren</numerusform>
             </translation>
         </message>
         <message>
             <source>Install updates automatically</source>
-            <translation type="unfinished" />
+            <translation>Updates automatisch installeren</translation>
         </message>
         <message>
             <source>Wild OS updates download and install in the background. You only choose when to restart.</source>
-            <translation type="unfinished" />
+            <translation>Updates van Wild OS worden op de achtergrond gedownload en geïnstalleerd. Je kiest alleen wanneer je opnieuw opstart.</translation>
         </message>
         <message>
             <source>Wild OS finds updates and waits for you to install them.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS zoekt updates en wacht tot jij ze installeert.</translation>
         </message>
         <message>
             <source>Active hours</source>
-            <translation type="unfinished" />
+            <translation>Actieve uren</translation>
         </message>
         <message>
             <source>Wild OS won't restart for updates between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS start niet opnieuw op voor updates tussen %1 en %2.</translation>
         </message>
         <message>
             <source>Set from when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>Ingesteld op basis van wanneer je deze pc gebruikt.</translation>
         </message>
         <message>
             <source>These change once Wild OS learns when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>Deze veranderen zodra Wild OS leert wanneer je deze pc gebruikt.</translation>
         </message>
         <message>
             <source>Adjust active hours</source>
-            <translation type="unfinished" />
+            <translation>Actieve uren aanpassen</translation>
         </message>
         <message>
             <source>Automatically</source>
-            <translation type="unfinished">Automatisch</translation>
+            <translation>Automatisch</translation>
         </message>
         <message>
             <source>Manually</source>
-            <translation type="unfinished" />
+            <translation>Handmatig</translation>
         </message>
         <message>
             <source>Start and end time</source>
-            <translation type="unfinished" />
+            <translation>Begin- en eindtijd</translation>
         </message>
         <message>
             <source>Start time</source>
-            <translation type="unfinished" />
+            <translation>Begintijd</translation>
         </message>
         <message>
             <source>to</source>
-            <translation type="unfinished" />
+            <translation>tot</translation>
         </message>
         <message>
             <source>End time</source>
-            <translation type="unfinished" />
+            <translation>Eindtijd</translation>
         </message>
     </context>
     <context>
@@ -20549,7 +21134,7 @@
         </message>
         <message>
             <source>Something already installed on this PC is in the way of the updates. The technical details below name it.</source>
-            <translation type="unfinished" />
+            <translation>Iets dat al op deze pc is geïnstalleerd, zit de updates in de weg. De technische details hieronder noemen het.</translation>
         </message>
     </context>
     <context>
@@ -20859,7 +21444,7 @@
         <name>WindowsGames</name>
         <message>
             <source>Windows drive</source>
-            <translation type="unfinished" />
+            <translation>Windows-schijf</translation>
         </message>
         <message>
             <source>Drive</source>
@@ -20867,7 +21452,7 @@
         </message>
         <message>
             <source>%1 (%2 GB)</source>
-            <translation type="unfinished" />
+            <translation>%1 (%2 GB)</translation>
         </message>
         <message>
             <source>The setting could not be changed.</source>
@@ -20875,23 +21460,23 @@
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>Installeer Steam uit de Store en open het eerst één keer.</translation>
         </message>
         <message>
             <source>The download did not match what Wild OS expects, so it was not used. Try again later.</source>
-            <translation type="unfinished" />
+            <translation>De download kwam niet overeen met wat Wild OS verwacht, dus hij is niet gebruikt. Probeer het later opnieuw.</translation>
         </message>
         <message>
             <source>Wild OS Proton could not be downloaded. Check you're online and try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Proton kan niet worden gedownload. Controleer of je online bent en probeer het opnieuw.</translation>
         </message>
         <message>
             <source>Windows left this drive hibernated, because Fast Startup is on. In Windows, open Control Panel, Power Options, "Choose what the power buttons do", untick "Turn on fast startup" and shut down. Then try again.</source>
-            <translation type="unfinished" />
+            <translation>Windows heeft deze schijf in de sluimerstand achtergelaten, omdat Snel opstarten aan staat. Open in Windows het Configuratiescherm, Energiebeheer, "Het gedrag van de aan/uit-knoppen bepalen", vink "Snel opstarten inschakelen" uit en sluit af. Probeer het daarna opnieuw.</translation>
         </message>
         <message>
             <source>Windows did not shut down cleanly last time. Start Windows, shut it down normally, then try again.</source>
-            <translation type="unfinished" />
+            <translation>Windows is de vorige keer niet netjes afgesloten. Start Windows, sluit het normaal af en probeer het daarna opnieuw.</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
@@ -20899,42 +21484,42 @@
         </message>
         <message>
             <source>The drive could not be set up.</source>
-            <translation type="unfinished" />
+            <translation>De schijf kan niet worden ingesteld.</translation>
         </message>
         <message>
             <source>The drive could not be changed.</source>
-            <translation type="unfinished" />
+            <translation>De schijf kan niet worden gewijzigd.</translation>
         </message>
     </context>
     <context>
         <name>WindowsGamesSection</name>
         <message>
             <source>Windows games</source>
-            <translation type="unfinished" />
+            <translation>Windows-games</translation>
         </message>
         <message>
             <source>Wild OS Proton</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Proton</translation>
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>Installeer Steam uit de Store en open het eerst één keer.</translation>
         </message>
         <message>
             <source>Setting it up…</source>
-            <translation type="unfinished" />
+            <translation>Bezig met instellen…</translation>
         </message>
         <message>
             <source>Downloading… %1%</source>
-            <translation type="unfinished" />
+            <translation>Downloaden… %1%</translation>
         </message>
         <message>
             <source>Installed. Mods load, games start with a current Microsoft C++ runtime, and HDR works on an HDR screen, with nothing to type in Steam.</source>
-            <translation type="unfinished" />
+            <translation>Geïnstalleerd. Mods laden, games starten met een actuele Microsoft C++-runtime en HDR werkt op een HDR-scherm, zonder iets in Steam te typen.</translation>
         </message>
         <message>
             <source>Runs Windows games the way they run on Windows: mods load, HDR works on an HDR screen, and known problems are fixed for you. A %1 MB download.</source>
-            <translation type="unfinished" />
+            <translation>Speelt Windows-games zoals ze op Windows draaien: mods laden, HDR werkt op een HDR-scherm en bekende problemen worden voor je opgelost. Een download van %1 MB.</translation>
         </message>
         <message>
             <source>Installed</source>
@@ -20942,19 +21527,19 @@
         </message>
         <message>
             <source>Install</source>
-            <translation type="unfinished" />
+            <translation>Installeren</translation>
         </message>
         <message>
             <source>Use it for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>Gebruiken voor elke Windows-game</translation>
         </message>
         <message>
             <source>Steam picks this up once you close it.</source>
-            <translation type="unfinished" />
+            <translation>Steam neemt dit over zodra je het sluit.</translation>
         </message>
         <message>
             <source>Steam runs every Windows game with Wild OS Proton unless you choose another in a game's Properties.</source>
-            <translation type="unfinished" />
+            <translation>Steam speelt elke Windows-game met Wild OS Proton, tenzij je een andere kiest in de Eigenschappen van een game.</translation>
         </message>
         <message>
             <source>On</source>
@@ -20966,46 +21551,46 @@
         </message>
         <message>
             <source>Use Wild OS Proton for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Proton gebruiken voor elke Windows-game</translation>
         </message>
         <message>
             <source>HDR in games</source>
-            <translation type="unfinished" />
+            <translation>HDR in games</translation>
         </message>
         <message>
             <source>While HDR is on in Display, games that support it can use it. Turn HDR on in the game's own settings too.</source>
-            <translation type="unfinished" />
+            <translation>Zolang HDR aan staat in Beeldscherm, kunnen games die het ondersteunen het gebruiken. Schakel HDR ook in de eigen instellingen van de game in.</translation>
         </message>
         <message>
             <source>Games installed in Windows</source>
-            <translation type="unfinished" />
+            <translation>Games geïnstalleerd in Windows</translation>
         </message>
         <message>
             <source>Steam plays the games on these drives without copying them, with their Windows settings and saves. Games you install or remove in Windows show up here the next time you sign in.</source>
-            <translation type="unfinished" />
+            <translation>Steam speelt de games op deze schijven zonder ze te kopiëren, met hun Windows-instellingen en opgeslagen spellen. Games die je in Windows installeert of verwijdert, verschijnen hier de volgende keer dat je je aanmeldt.</translation>
         </message>
         <message>
             <source>Not used for games.</source>
-            <translation type="unfinished" />
+            <translation>Niet gebruikt voor games.</translation>
         </message>
         <message>
             <source>No Steam games installed on it.</source>
-            <translation type="unfinished" />
+            <translation>Er zijn geen Steam-games op geïnstalleerd.</translation>
         </message>
         <message numerus="yes">
             <source>%n game(s) in Steam</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n game in Steam</numerusform>
+                <numerusform>%n games in Steam</numerusform>
             </translation>
         </message>
         <message>
             <source>Stop using</source>
-            <translation type="unfinished" />
+            <translation>Niet meer gebruiken</translation>
         </message>
         <message>
             <source>Use for games</source>
-            <translation type="unfinished" />
+            <translation>Gebruiken voor games</translation>
         </message>
     </context>
     <context>
@@ -21707,51 +22292,51 @@
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>ingebouwde Intel-graphics</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>videokaart</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Graphics voor Windows</translation>
         </message>
         <message>
             <source>Off. Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>Uit. Windows tekent op de processor.</translation>
         </message>
         <message>
             <source>Windows gets it after this PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>Windows krijgt hem nadat deze pc opnieuw is opgestart.</translation>
         </message>
         <message>
             <source>Windows has a share of the built-in graphics.</source>
-            <translation type="unfinished" />
+            <translation>Windows heeft een deel van de ingebouwde graphics.</translation>
         </message>
         <message>
             <source>Windows has the %1. Wild OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>Windows heeft de %1. Wild OS kan die ondertussen niet gebruiken, en Windows sluit af in plaats van naar schijf op te slaan.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>Windows krijgt een deel van de ingebouwde graphics bij de volgende start, zodra er geen Windows-app open is.</translation>
         </message>
         <message>
             <source>Windows gets the %1 when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>Windows krijgt de %1 bij de volgende start, zodra er geen Windows-app open is.</translation>
         </message>
         <message>
             <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>Op deze pc wordt niets automatisch gedeeld. Kies een grafisch apparaat dat Wild OS niet gebruikt om het aan Windows te geven.</translation>
         </message>
         <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>Deze pc heeft geen graphics die Windows kan delen, dus Windows tekent op de processor.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>Geef Windows de %1</translation>
         </message>
     </context>
     <context>

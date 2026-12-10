@@ -137,87 +137,87 @@
         </message>
         <message>
             <source>Graphics card</source>
-            <translation type="unfinished" />
+            <translation>Card đồ họa</translation>
         </message>
         <message>
             <source>Storage</source>
-            <translation type="unfinished">Bộ nhớ</translation>
+            <translation>Bộ nhớ lưu trữ</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>Bút và cảm ứng</translation>
         </message>
         <message>
             <source>Installed on</source>
-            <translation type="unfinished" />
+            <translation>Cài đặt vào</translation>
         </message>
         <message>
             <source>Version %1</source>
-            <translation type="unfinished" />
+            <translation>Phiên bản %1</translation>
         </message>
         <message>
             <source>Wild OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS miễn phí và mã nguồn mở. Bạn được tự do sử dụng, chia sẻ và thay đổi theo các điều khoản giấy phép của nó.</translation>
         </message>
         <message>
             <source>Licence terms</source>
-            <translation type="unfinished" />
+            <translation>Điều khoản giấy phép</translation>
         </message>
         <message>
             <source>Open source licences</source>
-            <translation type="unfinished" />
+            <translation>Giấy phép mã nguồn mở</translation>
         </message>
         <message>
             <source>Related</source>
-            <translation type="unfinished" />
+            <translation>Liên quan</translation>
         </message>
         <message>
             <source>Devices</source>
-            <translation type="unfinished">Thiết bị</translation>
+            <translation>Thiết bị</translation>
         </message>
         <message>
             <source>Everything inside and plugged into this PC, and its drivers</source>
-            <translation type="unfinished" />
+            <translation>Mọi thứ bên trong và cắm vào PC này, cùng trình điều khiển của chúng</translation>
         </message>
         <message>
             <source>Recovery</source>
-            <translation type="unfinished">Khôi phục</translation>
+            <translation>Khôi phục</translation>
         </message>
         <message>
             <source>Restore points, going back and resetting this PC</source>
-            <translation type="unfinished" />
+            <translation>Điểm khôi phục, quay lại và đặt lại PC này</translation>
         </message>
         <message>
             <source>Support</source>
-            <translation type="unfinished" />
+            <translation>Hỗ trợ</translation>
         </message>
         <message>
             <source>Get help</source>
-            <translation type="unfinished" />
+            <translation>Nhận trợ giúp</translation>
         </message>
         <message>
             <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation type="unfinished" />
+            <translation>Hướng dẫn dùng và sửa lỗi Wild OS tại help.wildos.io</translation>
         </message>
         <message>
             <source>Report a problem</source>
-            <translation type="unfinished">Báo cáo sự cố</translation>
+            <translation>Báo cáo sự cố</translation>
         </message>
         <message>
             <source>Tell us what went wrong so it can be fixed</source>
-            <translation type="unfinished" />
+            <translation>Cho chúng tôi biết điều gì không ổn để có thể sửa</translation>
         </message>
         <message>
             <source>Wild OS website</source>
-            <translation type="unfinished" />
+            <translation>Trang web Wild OS</translation>
         </message>
         <message>
             <source>Source code</source>
-            <translation type="unfinished" />
+            <translation>Mã nguồn</translation>
         </message>
         <message>
             <source>Read it, build it or take part on GitHub</source>
-            <translation type="unfinished" />
+            <translation>Đọc, tự xây dựng hoặc tham gia trên GitHub</translation>
         </message>
     </context>
     <context>
@@ -585,11 +585,11 @@
         </message>
         <message>
             <source>Shake to find the pointer</source>
-            <translation type="unfinished" />
+            <translation>Lắc để tìm con trỏ</translation>
         </message>
         <message>
             <source>Shaking the mouse makes the pointer bigger for a moment</source>
-            <translation type="unfinished" />
+            <translation>Lắc chuột sẽ làm con trỏ to lên trong giây lát</translation>
         </message>
     </context>
     <context>
@@ -1068,11 +1068,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>Yếu</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>Khá</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -1080,59 +1080,59 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Rất mạnh</translation>
         </message>
         <message>
             <source>Your disk isn't encrypted, so anyone who takes this PC can read everything on it.</source>
-            <translation type="unfinished" />
+            <translation>Ổ đĩa của bạn chưa được mã hóa, nên bất kỳ ai lấy PC này đều đọc được mọi thứ trên đó.</translation>
         </message>
         <message>
             <source>Your disk opens by itself when the PC is switched on. Adding a PIN means it doesn't.</source>
-            <translation type="unfinished" />
+            <translation>Ổ đĩa của bạn tự mở khi PC được bật. Thêm mã PIN sẽ ngăn điều đó.</translation>
         </message>
         <message>
             <source>Your disk is encrypted and opens with a password. While the PC is asleep, though, the key stays in memory, so only the lock screen stands in the way. A few minutes of set-up closes that gap.</source>
-            <translation type="unfinished" />
+            <translation>Ổ đĩa của bạn đã được mã hóa và mở bằng mật khẩu. Tuy vậy, khi PC đang ngủ, khóa vẫn nằm trong bộ nhớ, nên chỉ còn màn hình khóa chắn đường. Vài phút thiết lập sẽ lấp khoảng trống đó.</translation>
         </message>
         <message>
             <source>Secure Boot is off, so someone with this PC could change how it starts and catch your password the next time you type it.</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot đang tắt, nên ai đó có PC này có thể thay đổi cách nó khởi động và bắt được mật khẩu của bạn vào lần tới bạn nhập.</translation>
         </message>
         <message>
             <source>Your disk opens with a password alone. A YubiKey or the TPM chip with a PIN limits guessing, so a short PIN is enough and a copied disk is no use.</source>
-            <translation type="unfinished" />
+            <translation>Ổ đĩa của bạn mở chỉ bằng mật khẩu. YubiKey hoặc chip TPM kèm mã PIN sẽ hạn chế việc đoán thử, nên mã PIN ngắn là đủ và một ổ đĩa bị sao chép sẽ vô dụng.</translation>
         </message>
         <message>
             <source>A PC left asleep keeps its key in memory. Letting it go cold after a while means a lost PC soon needs your PIN again.</source>
-            <translation type="unfinished" />
+            <translation>PC để ở chế độ ngủ vẫn giữ khóa trong bộ nhớ. Để PC nguội sau một lúc nghĩa là PC bị mất sẽ sớm cần lại mã PIN của bạn.</translation>
         </message>
         <message>
             <source>Add a second YubiKey and keep it somewhere safe, in case you lose the first.</source>
-            <translation type="unfinished" />
+            <translation>Thêm YubiKey thứ hai và cất ở nơi an toàn, phòng khi bạn làm mất chiếc đầu tiên.</translation>
         </message>
         <message>
             <source>This PC has everything Protect this PC can set up.</source>
-            <translation type="unfinished" />
+            <translation>PC này đã có mọi thứ mà Bảo vệ PC này có thể thiết lập.</translation>
         </message>
         <message>
             <source>How strong is this PC?</source>
-            <translation type="unfinished" />
+            <translation>PC này mạnh đến đâu?</translation>
         </message>
         <message>
             <source>If someone else got hold of it while it was switched off</source>
-            <translation type="unfinished" />
+            <translation>Nếu người khác có được nó khi đang tắt</translation>
         </message>
         <message>
             <source>Start guided set-up</source>
-            <translation type="unfinished" />
+            <translation>Bắt đầu thiết lập có hướng dẫn</translation>
         </message>
         <message>
             <source>Test going cold</source>
-            <translation type="unfinished" />
+            <translation>Thử chế độ nguội</translation>
         </message>
         <message>
             <source>What each level means</source>
-            <translation type="unfinished" />
+            <translation>Ý nghĩa của từng mức</translation>
         </message>
     </context>
     <context>
@@ -1179,31 +1179,31 @@
         </message>
         <message>
             <source>Updating the start-up settings</source>
-            <translation type="unfinished" />
+            <translation>Đang cập nhật cài đặt khởi động</translation>
         </message>
         <message>
             <source>Installing Easy Anti-Cheat from Epic</source>
-            <translation type="unfinished" />
+            <translation>Đang cài Easy Anti-Cheat từ Epic</translation>
         </message>
         <message>
             <source>Updating the start-up files. This takes a minute or two.</source>
-            <translation type="unfinished" />
+            <translation>Đang cập nhật các tệp khởi động. Việc này mất một hai phút.</translation>
         </message>
         <message>
             <source>The setting could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Không thể thay đổi cài đặt. Xem /var/log/wildos/anticheat.log.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be downloaded from Epic. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>Không thể tải Easy Anti-Cheat từ Epic. Hãy kiểm tra kết nối internet và thử lại.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be installed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Không thể cài đặt Easy Anti-Cheat. Xem /var/log/wildos/anticheat.log.</translation>
         </message>
         <message>
             <source>The start-up settings could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Không thể thay đổi cài đặt khởi động. Xem /var/log/wildos/anticheat.log.</translation>
         </message>
     </context>
     <context>
@@ -1966,111 +1966,111 @@
         </message>
         <message>
             <source>If you see %1 or %2, set it to %3 too. Wild OS needs it to start.</source>
-            <translation type="unfinished" />
+            <translation>Nếu bạn thấy %1 hoặc %2, cũng hãy đặt thành %3. Wild OS cần nó để khởi động.</translation>
         </message>
         <message>
             <source>The start-up settings were not changed</source>
-            <translation type="unfinished" />
+            <translation>Chưa thay đổi cài đặt khởi động</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat was not installed</source>
-            <translation type="unfinished" />
+            <translation>Chưa cài đặt Easy Anti-Cheat</translation>
         </message>
         <message>
             <source>The setting was not changed</source>
-            <translation type="unfinished" />
+            <translation>Chưa thay đổi cài đặt</translation>
         </message>
         <message>
             <source>This PC's TPM is the older version 1.2. Some firmware can switch it to 2.0. If yours cannot, these games will not start on this PC.</source>
-            <translation type="unfinished" />
+            <translation>TPM của PC này là phiên bản cũ 1.2. Một số firmware có thể chuyển nó sang 2.0. Nếu firmware của bạn không làm được, các trò chơi này sẽ không khởi động trên PC này.</translation>
         </message>
         <message>
             <source>Version 1.2</source>
-            <translation type="unfinished" />
+            <translation>Phiên bản 1.2</translation>
         </message>
         <message>
             <source>Game checks</source>
-            <translation type="unfinished" />
+            <translation>Kiểm tra trò chơi</translation>
         </message>
         <message>
             <source>Anti-cheat can look at the game it protects.</source>
-            <translation type="unfinished" />
+            <translation>Chống gian lận có thể xem trò chơi mà nó bảo vệ.</translation>
         </message>
         <message>
             <source>Set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>Đã thiết lập. Hãy khởi động lại PC để hoàn tất.</translation>
         </message>
         <message>
             <source>Wild OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS ngăn các chương trình xem lẫn nhau, còn chống gian lận phải xem được trò chơi. Tùy chọn này cho phép một chương trình xem các chương trình do nó khởi chạy, giống Debian và Ubuntu.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat service</source>
-            <translation type="unfinished" />
+            <translation>Dịch vụ Easy Anti-Cheat</translation>
         </message>
         <message>
             <source>Installed from Epic, for every game that uses it.</source>
-            <translation type="unfinished" />
+            <translation>Được cài từ Epic, cho mọi trò chơi sử dụng nó.</translation>
         </message>
         <message>
             <source>Installed, but your account is not allowed to use it yet. Wild OS can sort that.</source>
-            <translation type="unfinished" />
+            <translation>Đã cài đặt, nhưng tài khoản của bạn chưa được phép dùng. Wild OS có thể xử lý việc đó.</translation>
         </message>
         <message>
             <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Wild OS can install it now.</source>
-            <translation type="unfinished" />
+            <translation>Trò chơi cài thành phần này từ Epic vào lần đầu khởi động. Không có nó, trò chơi sẽ dừng với một lỗi bất ngờ. Wild OS có thể cài nó ngay bây giờ.</translation>
         </message>
         <message>
             <source>Installed</source>
-            <translation type="unfinished">Đã cài đặt</translation>
+            <translation>Đã cài đặt</translation>
         </message>
         <message>
             <source>Not allowed yet</source>
-            <translation type="unfinished" />
+            <translation>Chưa được phép</translation>
         </message>
         <message>
             <source>Not installed</source>
-            <translation type="unfinished">Chưa cài đặt</translation>
+            <translation>Chưa cài đặt</translation>
         </message>
         <message>
             <source>Start-up settings</source>
-            <translation type="unfinished" />
+            <translation>Cài đặt khởi động</translation>
         </message>
         <message>
             <source>Wild OS sets these up once everything above is done.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS thiết lập các mục này khi mọi thứ ở trên đã xong.</translation>
         </message>
         <message>
             <source>The settings Easy Anti-Cheat checks when the PC starts, as Epic sets them up for Debian.</source>
-            <translation type="unfinished" />
+            <translation>Các cài đặt Easy Anti-Cheat kiểm tra khi PC khởi động, theo cách Epic thiết lập cho Debian.</translation>
         </message>
         <message>
             <source>Last step</source>
-            <translation type="unfinished" />
+            <translation>Bước cuối</translation>
         </message>
         <message>
             <source>Restart the PC to finish setting it up.</source>
-            <translation type="unfinished" />
+            <translation>Hãy khởi động lại PC để hoàn tất thiết lập.</translation>
         </message>
         <message>
             <source>Wild OS can change this setting for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS có thể thay đổi cài đặt này cho bạn. Cần khởi động lại.</translation>
         </message>
         <message>
             <source>One is Easy Anti-Cheat's own service, which Wild OS can install for you. The others are below.</source>
-            <translation type="unfinished" />
+            <translation>Một là dịch vụ riêng của Easy Anti-Cheat, Wild OS có thể cài cho bạn. Các mục còn lại ở bên dưới.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat's own service is missing. Wild OS can install it for you from Epic.</source>
-            <translation type="unfinished" />
+            <translation>Thiếu dịch vụ riêng của Easy Anti-Cheat. Wild OS có thể cài nó cho bạn từ Epic.</translation>
         </message>
         <message>
             <source>The start-up settings are set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>Đã thiết lập cài đặt khởi động. Hãy khởi động lại PC để hoàn tất.</translation>
         </message>
         <message>
             <source>Wild OS can change the start-up settings for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS có thể thay đổi cài đặt khởi động cho bạn. Cần khởi động lại.</translation>
         </message>
     </context>
     <context>
@@ -2783,51 +2783,51 @@
         </message>
         <message>
             <source>Ask me every time</source>
-            <translation type="unfinished" />
+            <translation>Luôn hỏi tôi</translation>
         </message>
         <message>
             <source>Open device to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>Mở thiết bị để xem tệp (Tệp)</translation>
         </message>
         <message>
             <source>Open folder to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>Mở thư mục để xem tệp (Tệp)</translation>
         </message>
         <message>
             <source>Import photos and videos</source>
-            <translation type="unfinished" />
+            <translation>Nhập ảnh và video</translation>
         </message>
         <message>
             <source>Take no action</source>
-            <translation type="unfinished" />
+            <translation>Không làm gì</translation>
         </message>
         <message>
             <source>Choose what happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>Chọn điều xảy ra khi bạn cắm ổ đĩa, thẻ nhớ hoặc điện thoại</translation>
         </message>
         <message>
             <source>Choose AutoPlay defaults</source>
-            <translation type="unfinished" />
+            <translation>Chọn mặc định cho Tự động phát</translation>
         </message>
         <message>
             <source>Removable drive</source>
-            <translation type="unfinished" />
+            <translation>Ổ đĩa di động</translation>
         </message>
         <message>
             <source>Memory card</source>
-            <translation type="unfinished">Thẻ nhớ</translation>
+            <translation>Thẻ nhớ</translation>
         </message>
         <message>
             <source>Phone or camera</source>
-            <translation type="unfinished">Điện thoại hoặc camera</translation>
+            <translation>Điện thoại hoặc máy ảnh</translation>
         </message>
         <message>
             <source>Ready in Files</source>
-            <translation type="unfinished" />
+            <translation>Sẵn sàng trong Tệp</translation>
         </message>
         <message>
             <source>It's ready in Files without a click</source>
-            <translation type="unfinished" />
+            <translation>Đã sẵn sàng trong Tệp mà không cần nhấp</translation>
         </message>
     </context>
     <context>
@@ -2851,6 +2851,156 @@
         <message>
             <source>Pictures (*.jpg *.jpeg *.png *.webp)</source>
             <translation>Ảnh (*.jpg *.jpeg *.png *.webp)</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewind</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Đã xảy ra lỗi. Không có gì bị thay đổi.</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewindPage</name>
+        <message>
+            <source>Today only</source>
+            <translation>Chỉ hôm nay</translation>
+        </message>
+        <message>
+            <source>1 day back</source>
+            <translation>Lùi 1 ngày</translation>
+        </message>
+        <message>
+            <source>%1 days back</source>
+            <translation>Lùi %1 ngày</translation>
+        </message>
+        <message>
+            <source>%1 weeks back</source>
+            <translation>Lùi %1 tuần</translation>
+        </message>
+        <message>
+            <source>%1 months back</source>
+            <translation>Lùi %1 tháng</translation>
+        </message>
+        <message>
+            <source>%1 years back</source>
+            <translation>Lùi %1 năm</translation>
+        </message>
+        <message>
+            <source>Install Backup from the Store to keep copies on another drive</source>
+            <translation>Cài Sao lưu từ Store để giữ bản sao trên một ổ đĩa khác</translation>
+        </message>
+        <message>
+            <source>Not set up yet</source>
+            <translation>Chưa thiết lập</translation>
+        </message>
+        <message>
+            <source>Last backed up %1</source>
+            <translation>Sao lưu lần cuối %1</translation>
+        </message>
+        <message>
+            <source>No backup yet</source>
+            <translation>Chưa có bản sao lưu</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Không có gì bị thay đổi</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Tua lại</translation>
+        </message>
+        <message>
+            <source>Keeps earlier versions of your files on this PC</source>
+            <translation>Giữ các phiên bản cũ hơn của tệp trên PC này</translation>
+        </message>
+        <message>
+            <source>This PC's disk can't keep versions, so Rewind uses your backups only</source>
+            <translation>Ổ đĩa của PC này không giữ được phiên bản, nên Tua lại chỉ dùng bản sao lưu của bạn</translation>
+        </message>
+        <message>
+            <source>Save a version</source>
+            <translation>Lưu một phiên bản</translation>
+        </message>
+        <message>
+            <source>Every hour</source>
+            <translation>Mỗi giờ</translation>
+        </message>
+        <message>
+            <source>Every 15 minutes</source>
+            <translation>Mỗi 15 phút</translation>
+        </message>
+        <message>
+            <source>Once a day</source>
+            <translation>Mỗi ngày một lần</translation>
+        </message>
+        <message>
+            <source>Space for earlier versions</source>
+            <translation>Dung lượng cho các phiên bản cũ</translation>
+        </message>
+        <message>
+            <source>The oldest go first when it fills up</source>
+            <translation>Bản cũ nhất bị xóa trước khi đầy</translation>
+        </message>
+        <message>
+            <source>Up to %1 GB</source>
+            <translation>Tối đa %1 GB</translation>
+        </message>
+        <message>
+            <source>Backup drive</source>
+            <translation>Ổ sao lưu</translation>
+        </message>
+        <message>
+            <source>Open Backup</source>
+            <translation>Mở Sao lưu</translation>
+        </message>
+        <message>
+            <source>How far back you can go</source>
+            <translation>Bạn có thể quay lại bao xa</translation>
+        </message>
+        <message>
+            <source>On this PC</source>
+            <translation>Trên PC này</translation>
+        </message>
+        <message>
+            <source>%1 of %2 GB</source>
+            <translation>%1 trên %2 GB</translation>
+        </message>
+        <message>
+            <source>The first version is saved within the hour</source>
+            <translation>Phiên bản đầu tiên được lưu trong vòng một giờ</translation>
+        </message>
+        <message>
+            <source>Rewind is off</source>
+            <translation>Tua lại đang tắt</translation>
+        </message>
+        <message>
+            <source>On the drive</source>
+            <translation>Trên ổ đĩa</translation>
+        </message>
+        <message>
+            <source>%1 isn't plugged in, so this is as it was last seen</source>
+            <translation>%1 chưa được cắm, nên đây là trạng thái lần cuối thấy nó</translation>
+        </message>
+        <message>
+            <source>The drive</source>
+            <translation>Ổ đĩa</translation>
+        </message>
+        <message>
+            <source>No backup drive</source>
+            <translation>Không có ổ sao lưu</translation>
+        </message>
+        <message>
+            <source>%1% of the drive used</source>
+            <translation>Đã dùng %1% ổ đĩa</translation>
+        </message>
+        <message>
+            <source>No backups yet</source>
+            <translation>Chưa có bản sao lưu nào</translation>
+        </message>
+        <message>
+            <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
+            <translation>Trong Tệp, nhấp chuột phải vào một tệp và chọn Tua lại, hoặc chọn Tua lại trên thanh lệnh để xem một thư mục như trước kia.</translation>
         </message>
     </context>
     <context>
@@ -4386,11 +4536,11 @@
         <name>EdgeWidgetsPage</name>
         <message>
             <source>Show widgets</source>
-            <translation type="unfinished" />
+            <translation>Hiện tiện ích</translation>
         </message>
         <message>
             <source>Clock, weather, your calendar and live readings in stacks along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>Đồng hồ, thời tiết, lịch của bạn và số đo trực tiếp xếp chồng dọc các cạnh màn hình</translation>
         </message>
         <message>
             <source>On</source>
@@ -4402,55 +4552,55 @@
         </message>
         <message>
             <source>Choose widgets</source>
-            <translation type="unfinished" />
+            <translation>Chọn tiện ích</translation>
         </message>
         <message>
             <source>Drag widgets onto any edge, move them between edges or take them away. You can also right-click the desktop and choose Edit widgets.</source>
-            <translation type="unfinished" />
+            <translation>Kéo tiện ích vào bất kỳ cạnh nào, chuyển chúng giữa các cạnh hoặc bỏ đi. Bạn cũng có thể nhấp chuột phải vào màn hình nền và chọn Sửa tiện ích.</translation>
         </message>
         <message>
             <source>Edit widgets</source>
-            <translation type="unfinished" />
+            <translation>Sửa tiện ích</translation>
         </message>
         <message>
             <source>Look and place</source>
-            <translation type="unfinished" />
+            <translation>Giao diện và vị trí</translation>
         </message>
         <message>
             <source>Style</source>
-            <translation type="unfinished" />
+            <translation>Kiểu</translation>
         </message>
         <message>
             <source>Cards sit on a backing plate like the rest of Wild OS; bare widgets sit straight on the wallpaper</source>
-            <translation type="unfinished" />
+            <translation>Thẻ nằm trên một tấm nền như phần còn lại của Wild OS; tiện ích trần nằm thẳng trên hình nền</translation>
         </message>
         <message>
             <source>Cards</source>
-            <translation type="unfinished" />
+            <translation>Thẻ</translation>
         </message>
         <message>
             <source>Bare</source>
-            <translation type="unfinished" />
+            <translation>Trần</translation>
         </message>
         <message>
             <source>Windows and widgets</source>
-            <translation type="unfinished" />
+            <translation>Cửa sổ và tiện ích</translation>
         </message>
         <message>
             <source>Windows can go over the widgets, or stop at them so the widgets always show</source>
-            <translation type="unfinished" />
+            <translation>Cửa sổ có thể đè lên tiện ích, hoặc dừng lại ở đó để tiện ích luôn hiện</translation>
         </message>
         <message>
             <source>Windows cover them</source>
-            <translation type="unfinished" />
+            <translation>Cửa sổ che tiện ích</translation>
         </message>
         <message>
             <source>Windows stop at them</source>
-            <translation type="unfinished" />
+            <translation>Cửa sổ dừng ở tiện ích</translation>
         </message>
         <message>
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
-            <translation type="unfinished" />
+            <translation>Số đo lấy từ PC này và các ứng dụng riêng của Wild OS. Chỉ Thời tiết kết nối mạng, để lấy dự báo cho nơi bạn nhập.</translation>
         </message>
     </context>
     <context>
@@ -6069,11 +6219,11 @@
         <name>GameOverlaySection</name>
         <message>
             <source>Performance overlay</source>
-            <translation type="unfinished" />
+            <translation>Lớp phủ hiệu năng</translation>
         </message>
         <message>
             <source>Show a performance overlay in games</source>
-            <translation type="unfinished">Hiển thị lớp phủ hiệu suất trong trò chơi</translation>
+            <translation>Hiện lớp phủ hiệu năng trong trò chơi</translation>
         </message>
         <message>
             <source>Turning it off…</source>
@@ -6081,15 +6231,15 @@
         </message>
         <message>
             <source>Downloading the overlay…</source>
-            <translation type="unfinished">Đang tải lớp phủ…</translation>
+            <translation>Đang tải lớp phủ…</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation type="unfinished" />
+            <translation>Tốc độ khung hình, thời gian khung hình, và số đo bộ xử lý và đồ họa, trong trò chơi Vulkan và Proton. Hãy cài Steam từ Store trước.</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
-            <translation type="unfinished" />
+            <translation>Tốc độ khung hình, thời gian khung hình, và số đo bộ xử lý và đồ họa, trong trò chơi Vulkan và Proton.</translation>
         </message>
         <message>
             <source>On</source>
@@ -6101,19 +6251,19 @@
         </message>
         <message>
             <source>Detail</source>
-            <translation type="unfinished" />
+            <translation>Chi tiết</translation>
         </message>
         <message>
             <source>How much the overlay shows when a game starts.</source>
-            <translation type="unfinished" />
+            <translation>Lượng thông tin lớp phủ hiển thị khi trò chơi bắt đầu.</translation>
         </message>
         <message>
             <source>Frame rate</source>
-            <translation type="unfinished" />
+            <translation>Tốc độ khung hình</translation>
         </message>
         <message>
             <source>Bar</source>
-            <translation type="unfinished" />
+            <translation>Thanh</translation>
         </message>
         <message>
             <source>Standard</source>
@@ -6121,19 +6271,19 @@
         </message>
         <message>
             <source>Detailed</source>
-            <translation type="unfinished" />
+            <translation>Chi tiết đầy đủ</translation>
         </message>
         <message>
             <source>Corner</source>
-            <translation type="unfinished" />
+            <translation>Góc</translation>
         </message>
         <message>
             <source>Where it sits on screen.</source>
-            <translation type="unfinished" />
+            <translation>Vị trí trên màn hình.</translation>
         </message>
         <message>
             <source>Top left</source>
-            <translation type="unfinished" />
+            <translation>Trên cùng bên trái</translation>
         </message>
         <message>
             <source>Top right</source>
@@ -6141,7 +6291,7 @@
         </message>
         <message>
             <source>Bottom left</source>
-            <translation type="unfinished" />
+            <translation>Dưới cùng bên trái</translation>
         </message>
         <message>
             <source>Bottom right</source>
@@ -6149,11 +6299,11 @@
         </message>
         <message>
             <source>Transparency</source>
-            <translation type="unfinished" />
+            <translation>Độ trong suốt</translation>
         </message>
         <message>
             <source>How much of the game shows through the panel.</source>
-            <translation type="unfinished" />
+            <translation>Mức trò chơi hiện xuyên qua bảng.</translation>
         </message>
         <message>
             <source>%1%</source>
@@ -6161,15 +6311,15 @@
         </message>
         <message>
             <source>Frame rate cap</source>
-            <translation type="unfinished" />
+            <translation>Giới hạn tốc độ khung hình</translation>
         </message>
         <message>
             <source>Holds games at this rate to keep the PC cooler and quieter.</source>
-            <translation type="unfinished" />
+            <translation>Giữ trò chơi ở tốc độ này để PC mát và êm hơn.</translation>
         </message>
         <message>
             <source>%1 FPS</source>
-            <translation type="unfinished" />
+            <translation>%1 FPS</translation>
         </message>
         <message>
             <source>Keys</source>
@@ -6177,51 +6327,51 @@
         </message>
         <message>
             <source>Change the overlay without leaving the game.</source>
-            <translation type="unfinished" />
+            <translation>Thay đổi lớp phủ mà không cần rời trò chơi.</translation>
         </message>
         <message>
             <source>Show keys</source>
-            <translation type="unfinished" />
+            <translation>Hiện phím tắt</translation>
         </message>
         <message>
             <source> plus </source>
-            <translation type="unfinished" />
+            <translation> cộng </translation>
         </message>
         <message>
             <source>Show or hide the overlay</source>
-            <translation type="unfinished" />
+            <translation>Hiện hoặc ẩn lớp phủ</translation>
         </message>
         <message>
             <source>Right Shift</source>
-            <translation type="unfinished" />
+            <translation>Shift phải</translation>
         </message>
         <message>
             <source>Move it to another corner</source>
-            <translation type="unfinished" />
+            <translation>Chuyển sang góc khác</translation>
         </message>
         <message>
             <source>Switch between detail levels</source>
-            <translation type="unfinished" />
+            <translation>Chuyển giữa các mức chi tiết</translation>
         </message>
         <message>
             <source>Turn the frame rate cap on or off</source>
-            <translation type="unfinished" />
+            <translation>Bật hoặc tắt giới hạn tốc độ khung hình</translation>
         </message>
         <message>
             <source>Left Shift</source>
-            <translation type="unfinished" />
+            <translation>Shift trái</translation>
         </message>
         <message>
             <source>Start or stop logging to a file</source>
-            <translation type="unfinished" />
+            <translation>Bắt đầu hoặc dừng ghi nhật ký ra tệp</translation>
         </message>
         <message>
             <source>Reload the settings</source>
-            <translation type="unfinished" />
+            <translation>Tải lại cài đặt</translation>
         </message>
         <message>
             <source>While a game is running</source>
-            <translation type="unfinished" />
+            <translation>Khi trò chơi đang chạy</translation>
         </message>
     </context>
     <context>
@@ -6408,67 +6558,67 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%1 trên %2</translation>
         </message>
         <message>
             <source>%1 of %2 files</source>
-            <translation type="unfinished" />
+            <translation>%1 trên %2 tệp</translation>
         </message>
         <message>
             <source>Download the driver</source>
-            <translation type="unfinished" />
+            <translation>Tải trình điều khiển</translation>
         </message>
         <message>
             <source>Check the download</source>
-            <translation type="unfinished" />
+            <translation>Kiểm tra bản tải xuống</translation>
         </message>
         <message>
             <source>Build it for this PC</source>
-            <translation type="unfinished" />
+            <translation>Biên dịch cho PC này</translation>
         </message>
         <message>
             <source>Sign it for Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Ký để dùng với Secure Boot</translation>
         </message>
         <message>
             <source>Set it to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>Đặt để khởi động cùng PC</translation>
         </message>
         <message>
             <source>Remove NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>Gỡ trình điều khiển của NVIDIA</translation>
         </message>
         <message>
             <source>Set the open driver to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>Đặt trình điều khiển mở khởi động cùng PC</translation>
         </message>
         <message>
             <source>The long step. About 5 minutes on most PCs.</source>
-            <translation type="unfinished" />
+            <translation>Bước lâu nhất. Khoảng 5 phút trên hầu hết các PC.</translation>
         </message>
         <message>
             <source>Taking out the driver installed now first.</source>
-            <translation type="unfinished" />
+            <translation>Gỡ trình điều khiển đang cài trước.</translation>
         </message>
         <message>
             <source>Updating the start-up files.</source>
-            <translation type="unfinished" />
+            <translation>Đang cập nhật các tệp khởi động.</translation>
         </message>
         <message>
             <source>Updating Store apps for the new driver.</source>
-            <translation type="unfinished" />
+            <translation>Đang cập nhật ứng dụng Store cho trình điều khiển mới.</translation>
         </message>
         <message>
             <source>Not needed, Secure Boot is off.</source>
-            <translation type="unfinished" />
+            <translation>Không cần, Secure Boot đang tắt.</translation>
         </message>
         <message>
             <source>Not needed again, this PC already trusts its key.</source>
-            <translation type="unfinished" />
+            <translation>Không cần làm lại, PC này đã tin cậy khóa của nó.</translation>
         </message>
         <message>
             <source>Your PC asks for a code at the next restart.</source>
-            <translation type="unfinished" />
+            <translation>PC của bạn sẽ hỏi một mã vào lần khởi động lại tới.</translation>
         </message>
     </context>
     <context>
@@ -6595,31 +6745,31 @@
         </message>
         <message>
             <source>Going back to the open driver</source>
-            <translation type="unfinished" />
+            <translation>Đang quay lại trình điều khiển mở</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver, version %1</source>
-            <translation type="unfinished" />
+            <translation>Đang cài trình điều khiển của NVIDIA, phiên bản %1</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>Đang cài trình điều khiển của NVIDIA</translation>
         </message>
         <message>
             <source>Step %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>Bước %1 trên %2</translation>
         </message>
         <message>
             <source>Save your work while this runs. Once it finishes, apps may not open until the PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>Hãy lưu công việc trong lúc chạy. Khi xong, ứng dụng có thể không mở được cho đến khi PC khởi động lại.</translation>
         </message>
         <message>
             <source>Hide details</source>
-            <translation type="unfinished">Ẩn chi tiết</translation>
+            <translation>Ẩn chi tiết</translation>
         </message>
         <message>
             <source>Show details</source>
-            <translation type="unfinished" />
+            <translation>Hiện chi tiết</translation>
         </message>
     </context>
     <context>
@@ -8881,7 +9031,7 @@
         </message>
         <message>
             <source>On whenever on battery</source>
-            <translation type="unfinished" />
+            <translation>Bật mỗi khi dùng pin</translation>
         </message>
     </context>
     <context>
@@ -9160,83 +9310,83 @@
         </message>
         <message>
             <source>Chinese (Simplified, Pinyin)</source>
-            <translation type="unfinished" />
+            <translation>Tiếng Trung (Giản thể, Bính âm)</translation>
         </message>
         <message>
             <source>Chinese (Traditional, Zhuyin)</source>
-            <translation type="unfinished" />
+            <translation>Tiếng Trung (Phồn thể, Chú âm)</translation>
         </message>
         <message>
             <source>Japanese</source>
-            <translation type="unfinished" />
+            <translation>Tiếng Nhật</translation>
         </message>
         <message>
             <source>Korean</source>
-            <translation type="unfinished" />
+            <translation>Tiếng Hàn</translation>
         </message>
         <message>
             <source>Bangla (Avro Phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Tiếng Bengal (Avro ngữ âm)</translation>
         </message>
         <message>
             <source>Hindi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Tiếng Hindi (ngữ âm)</translation>
         </message>
         <message>
             <source>Marathi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Tiếng Marathi (ngữ âm)</translation>
         </message>
         <message>
             <source>Tamil (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Tiếng Tamil (ngữ âm)</translation>
         </message>
         <message>
             <source>Telugu (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Tiếng Telugu (ngữ âm)</translation>
         </message>
         <message>
             <source>Letters add the accents: aa for â, s after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>Gõ chữ cái để thêm dấu: aa thành â, s sau nguyên âm cho dấu sắc</translation>
         </message>
         <message>
             <source>Numbers add the accents: a6 for â, 1 after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>Gõ số để thêm dấu: a6 thành â, 1 sau nguyên âm cho dấu sắc</translation>
         </message>
         <message>
             <source>Type a word's Pinyin, then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>Gõ Bính âm của từ, rồi chọn chữ Hán</translation>
         </message>
         <message>
             <source>Type Zhuyin (Bopomofo), then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>Gõ Chú âm (Bopomofo), rồi chọn chữ Hán</translation>
         </message>
         <message>
             <source>Type in romaji for hiragana, with kanji to pick from</source>
-            <translation type="unfinished" />
+            <translation>Gõ romaji để ra hiragana, có kanji để chọn</translation>
         </message>
         <message>
             <source>Hangul on the standard two-set (Dubeolsik) layout</source>
-            <translation type="unfinished" />
+            <translation>Hangul theo bố cục hai bộ chuẩn (Dubeolsik)</translation>
         </message>
         <message>
             <source>Type Bangla in English letters as it sounds: ami becomes আমি</source>
-            <translation type="unfinished" />
+            <translation>Gõ tiếng Bengal bằng chữ Latinh theo cách đọc: ami thành আমি</translation>
         </message>
         <message>
             <source>Type Hindi in English letters as it sounds: namaste becomes नमस्ते</source>
-            <translation type="unfinished" />
+            <translation>Gõ tiếng Hindi bằng chữ Latinh theo cách đọc: namaste thành नमस्ते</translation>
         </message>
         <message>
             <source>Type Marathi in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Gõ tiếng Marathi bằng chữ Latinh theo cách đọc</translation>
         </message>
         <message>
             <source>Type Tamil in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Gõ tiếng Tamil bằng chữ Latinh theo cách đọc</translation>
         </message>
         <message>
             <source>Type Telugu in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Gõ tiếng Telugu bằng chữ Latinh theo cách đọc</translation>
         </message>
     </context>
     <context>
@@ -9570,51 +9720,51 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Kiểu gõ</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Tiếng Trung, Nhật, Hàn, Bengal, Hindi, Việt và nhiều hơn</translation>
         </message>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>Một kiểu gõ cần được tải xuống</translation>
         </message>
         <message>
             <source>Keyboard light</source>
-            <translation type="unfinished" />
+            <translation>Đèn bàn phím</translation>
         </message>
         <message>
             <source>Turn the keyboard light off</source>
-            <translation type="unfinished" />
+            <translation>Tắt đèn bàn phím</translation>
         </message>
         <message>
             <source>When you haven't typed or moved the pointer for a while. It comes back on at the next key press.</source>
-            <translation type="unfinished" />
+            <translation>Khi bạn không gõ phím hay di chuyển con trỏ một lúc. Đèn bật lại ở lần nhấn phím tiếp theo.</translation>
         </message>
         <message>
             <source>After 5 seconds</source>
-            <translation type="unfinished" />
+            <translation>Sau 5 giây</translation>
         </message>
         <message>
             <source>After 10 seconds</source>
-            <translation type="unfinished" />
+            <translation>Sau 10 giây</translation>
         </message>
         <message>
             <source>After 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>Sau 30 giây</translation>
         </message>
         <message>
             <source>After 1 minute</source>
-            <translation type="unfinished">Sau 1 phút</translation>
+            <translation>Sau 1 phút</translation>
         </message>
         <message>
             <source>After 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>Sau 5 phút</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">Không bao giờ</translation>
+            <translation>Không bao giờ</translation>
         </message>
     </context>
     <context>
@@ -9839,6 +9989,274 @@
         <message>
             <source>Stay on this page</source>
             <translation>Ở lại trang này</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorConflictsDialog</name>
+        <message>
+            <source>Changed on both devices</source>
+            <translation>Đã thay đổi trên cả hai thiết bị</translation>
+        </message>
+        <message>
+            <source>These files were changed on two devices before they could catch up with each other, so both copies were kept. Open them to compare, then keep one or both.</source>
+            <translation>Các tệp này đã bị thay đổi trên hai thiết bị trước khi chúng kịp đồng bộ với nhau, nên cả hai bản đều được giữ. Hãy mở để so sánh, rồi giữ một hoặc cả hai.</translation>
+        </message>
+        <message>
+            <source>The copy that kept the name</source>
+            <translation>Bản giữ nguyên tên</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Mở</translation>
+        </message>
+        <message>
+            <source>Keep this one</source>
+            <translation>Giữ bản này</translation>
+        </message>
+        <message>
+            <source>The changes made on %1</source>
+            <translation>Các thay đổi trên %1</translation>
+        </message>
+        <message>
+            <source>Keep both</source>
+            <translation>Giữ cả hai</translation>
+        </message>
+        <message>
+            <source>Both files stay, each under its own name</source>
+            <translation>Cả hai tệp được giữ, mỗi tệp một tên riêng</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Đóng</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorFolderDialog</name>
+        <message>
+            <source>Change how %1 is mirrored</source>
+            <translation>Thay đổi cách phản chiếu %1</translation>
+        </message>
+        <message>
+            <source>Mirror a folder</source>
+            <translation>Phản chiếu một thư mục</translation>
+        </message>
+        <message>
+            <source>Mirroring keeps folders the same on each device. It is not a backup.</source>
+            <translation>Phản chiếu giữ thư mục giống nhau trên mỗi thiết bị. Đây không phải là sao lưu.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Thư mục</translation>
+        </message>
+        <message>
+            <source>No folder chosen yet</source>
+            <translation>Chưa chọn thư mục</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Thay đổi</translation>
+        </message>
+        <message>
+            <source>Choose</source>
+            <translation>Chọn</translation>
+        </message>
+        <message>
+            <source>On this network</source>
+            <translation>Trong mạng này</translation>
+        </message>
+        <message>
+            <source>Not on this network right now. It catches up when it is</source>
+            <translation>Hiện không ở trong mạng này. Sẽ đồng bộ khi có mặt</translation>
+        </message>
+        <message>
+            <source>Changes go</source>
+            <translation>Thay đổi đi</translation>
+        </message>
+        <message>
+            <source>Both ways</source>
+            <translation>Cả hai chiều</translation>
+        </message>
+        <message>
+            <source>From this PC only</source>
+            <translation>Chỉ từ PC này</translation>
+        </message>
+        <message>
+            <source>To this PC only</source>
+            <translation>Chỉ đến PC này</translation>
+        </message>
+        <message>
+            <source>Only on networks I trust</source>
+            <translation>Chỉ trên mạng tôi tin cậy</translation>
+        </message>
+        <message>
+            <source>Waits until this PC is on a network marked Home</source>
+            <translation>Chờ đến khi PC này ở trên mạng được đánh dấu Riêng tư</translation>
+        </message>
+        <message>
+            <source>Choose a folder to mirror</source>
+            <translation>Chọn thư mục để phản chiếu</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Lưu</translation>
+        </message>
+        <message>
+            <source>Mirror</source>
+            <translation>Phản chiếu</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Hủy</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFolders</name>
+        <message>
+            <source>Choose a folder in your home folder.</source>
+            <translation>Hãy chọn một thư mục trong thư mục cá nhân của bạn.</translation>
+        </message>
+        <message>
+            <source>Hidden folders and system folders can't be mirrored.</source>
+            <translation>Không thể phản chiếu thư mục ẩn và thư mục hệ thống.</translation>
+        </message>
+        <message>
+            <source>This folder, or one inside it, is already mirrored.</source>
+            <translation>Thư mục này, hoặc một thư mục bên trong nó, đã được phản chiếu.</translation>
+        </message>
+        <message>
+            <source>Mirrored folders isn't installed on this PC.</source>
+            <translation>Thư mục phản chiếu chưa được cài đặt trên PC này.</translation>
+        </message>
+        <message>
+            <source>That device isn't linked any more.</source>
+            <translation>Thiết bị đó không còn được liên kết.</translation>
+        </message>
+        <message>
+            <source>The linked devices service didn't answer. Try again.</source>
+            <translation>Dịch vụ thiết bị đã liên kết không phản hồi. Hãy thử lại.</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFoldersPage</name>
+        <message>
+            <source>Not mirrored with any device</source>
+            <translation>Chưa phản chiếu với thiết bị nào</translation>
+        </message>
+        <message>
+            <source>With %1</source>
+            <translation>Với %1</translation>
+        </message>
+        <message>
+            <source>With %1 and %2</source>
+            <translation>Với %1 và %2</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>Đã cập nhật</translation>
+        </message>
+        <message>
+            <source>Sending %1 of %2 files</source>
+            <translation>Đang gửi %1 trên %2 tệp</translation>
+        </message>
+        <message>
+            <source>Getting %1 of %2 files</source>
+            <translation>Đang nhận %1 trên %2 tệp</translation>
+        </message>
+        <message>
+            <source>Waiting for %1 and %2. They aren't on this network</source>
+            <translation>Đang chờ %1 và %2. Chúng không ở trong mạng này</translation>
+        </message>
+        <message>
+            <source>Waiting for %1. It isn't on this network</source>
+            <translation>Đang chờ %1. Thiết bị không ở trong mạng này</translation>
+        </message>
+        <message>
+            <source>Waiting for a network marked Home</source>
+            <translation>Đang chờ mạng được đánh dấu Riêng tư</translation>
+        </message>
+        <message>
+            <source>1 file was changed on both devices. Both copies were kept</source>
+            <translation>1 tệp đã bị thay đổi trên cả hai thiết bị. Cả hai bản đều được giữ</translation>
+        </message>
+        <message>
+            <source>%1 files were changed on both devices. Both copies were kept</source>
+            <translation>%1 tệp đã bị thay đổi trên cả hai thiết bị. Cả hai bản đều được giữ</translation>
+        </message>
+        <message>
+            <source>Checking files</source>
+            <translation>Đang kiểm tra tệp</translation>
+        </message>
+        <message>
+            <source>This folder can't be mirrored right now</source>
+            <translation>Hiện không thể phản chiếu thư mục này</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>Đang chuẩn bị</translation>
+        </message>
+        <message>
+            <source>Show in Files</source>
+            <translation>Hiện trong Tệp</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Thay đổi</translation>
+        </message>
+        <message>
+            <source>Stop mirroring</source>
+            <translation>Dừng phản chiếu</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>Không thành công</translation>
+        </message>
+        <message>
+            <source>A mirrored folder stays the same on each device you choose. Changes go straight between them over your own network, with nothing stored anywhere else.</source>
+            <translation>Thư mục phản chiếu giữ nguyên như nhau trên mỗi thiết bị bạn chọn. Thay đổi đi thẳng giữa các thiết bị qua mạng của riêng bạn, không lưu ở bất kỳ nơi nào khác.</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with %1</source>
+            <translation>Thư mục phản chiếu với %1</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with this device</source>
+            <translation>Thư mục phản chiếu với thiết bị này</translation>
+        </message>
+        <message>
+            <source>Show all</source>
+            <translation>Hiện tất cả</translation>
+        </message>
+        <message>
+            <source>Link another PC first</source>
+            <translation>Hãy liên kết một PC khác trước</translation>
+        </message>
+        <message>
+            <source>Mirrored folders works between PCs running Wild OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
+            <translation>Thư mục phản chiếu hoạt động giữa các PC chạy Wild OS được liên kết trong Thiết bị đã liên kết. PC đã liên kết sẽ hiện ở đây khi ở cùng mạng.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>Xem lại</translation>
+        </message>
+        <message>
+            <source>Options for %1</source>
+            <translation>Tùy chọn cho %1</translation>
+        </message>
+        <message>
+            <source>Add a mirrored folder</source>
+            <translation>Thêm thư mục phản chiếu</translation>
+        </message>
+        <message>
+            <source>Stop mirroring %1?</source>
+            <translation>Dừng phản chiếu %1?</translation>
+        </message>
+        <message>
+            <source>The files stay where they are on every device. Changes stop going between them.</source>
+            <translation>Tệp vẫn ở nguyên chỗ trên mọi thiết bị. Thay đổi không còn được chuyển giữa chúng.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Hủy</translation>
         </message>
     </context>
     <context>
@@ -10079,7 +10497,7 @@
         <name>NavPane</name>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>Mở thanh điều hướng</translation>
         </message>
     </context>
     <context>
@@ -11032,19 +11450,19 @@
         </message>
         <message>
             <source>Turn on do not disturb automatically when playing a game</source>
-            <translation type="unfinished" />
+            <translation>Tự động bật không làm phiền khi chơi trò chơi</translation>
         </message>
         <message>
             <source>Notifications wait in the list until the game closes</source>
-            <translation type="unfinished" />
+            <translation>Thông báo chờ trong danh sách cho đến khi đóng trò chơi</translation>
         </message>
         <message>
             <source>Turn on do not disturb automatically when using an app full screen</source>
-            <translation type="unfinished" />
+            <translation>Tự động bật không làm phiền khi dùng ứng dụng toàn màn hình</translation>
         </message>
         <message>
             <source>Videos, slideshows and anything else filling the screen</source>
-            <translation type="unfinished" />
+            <translation>Video, trình chiếu và mọi thứ khác chiếm toàn màn hình</translation>
         </message>
     </context>
     <context>
@@ -11902,24 +12320,16 @@
             <translation>Steam và trò chơi</translation>
         </message>
         <message>
-            <source>Phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone for notifications, texts, calls and files</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Widgets</source>
-            <translation type="unfinished" />
+            <translation>Tiện ích</translation>
         </message>
         <message>
             <source>Clock, weather and live readings along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>Đồng hồ, thời tiết và số đo trực tiếp dọc các cạnh màn hình</translation>
         </message>
         <message>
             <source>Steam, Windows games, GameMode and the performance overlay</source>
-            <translation type="unfinished" />
+            <translation>Steam, trò chơi Windows, GameMode và lớp phủ hiệu năng</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -11939,23 +12349,23 @@
         </message>
         <message>
             <source>What happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>Điều xảy ra khi bạn cắm ổ đĩa, thẻ nhớ hoặc điện thoại</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>Trình bảo vệ màn hình</translation>
         </message>
         <message>
             <source>Wallpapers, Aurora, Matrix and more after a while without use</source>
-            <translation type="unfinished" />
+            <translation>Hình nền, Cực quang, Matrix và nhiều hơn sau một lúc không sử dụng</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Kiểu gõ</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Tiếng Trung, Nhật, Hàn, Bengal, Hindi, Việt và nhiều hơn</translation>
         </message>
         <message>
             <source>Voice</source>
@@ -11965,40 +12375,48 @@
             <source>The voice that reads aloud, and how fast</source>
             <translation>Giọng đọc to và tốc độ đọc</translation>
         </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>Sao lưu và Tua lại</translation>
+        </message>
+        <message>
+            <source>Earlier versions of your files, on this PC and your backup drive</source>
+            <translation>Các phiên bản cũ của tệp, trên PC này và trên ổ sao lưu</translation>
+        </message>
+        <message>
+            <source>Linked devices</source>
+            <translation>Thiết bị đã liên kết</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC for notifications, the clipboard and files</source>
+            <translation>Liên kết điện thoại hoặc PC khác để dùng thông báo, bảng nhớ tạm và tệp</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>Thư mục phản chiếu</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on your linked devices</source>
+            <translation>Thư mục được giữ giống nhau trên các thiết bị đã liên kết</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
         <message>
-            <source>Pair with %1?</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Not paired</source>
-            <translation>Chưa ghép nối</translation>
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Waiting for your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Code %1</source>
-            <translation type="unfinished" />
+            <translation>Mã %1</translation>
         </message>
         <message>
             <source>Check the same code is showing on your phone</source>
-            <translation type="unfinished" />
+            <translation>Hãy kiểm tra điện thoại đang hiện cùng mã</translation>
         </message>
         <message>
             <source>Now choose Pair on your phone too</source>
-            <translation type="unfinished" />
+            <translation>Giờ hãy chọn Ghép nối trên điện thoại</translation>
         </message>
         <message>
             <source>Pairing stays between these two devices. Nothing goes through the internet, and you can unpair from either side.</source>
-            <translation type="unfinished" />
+            <translation>Ghép nối chỉ diễn ra giữa hai thiết bị này. Không có gì đi qua internet, và bạn có thể hủy ghép nối từ bất kỳ bên nào.</translation>
         </message>
         <message>
             <source>Close</source>
@@ -12014,7 +12432,7 @@
         </message>
         <message>
             <source>Codes match, pair</source>
-            <translation type="unfinished" />
+            <translation>Mã khớp, ghép nối</translation>
         </message>
         <message>
             <source>Connected</source>
@@ -12022,7 +12440,43 @@
         </message>
         <message>
             <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation type="unfinished" />
+            <translation>Trên điện thoại, mở Cài đặt &gt; Máy tính và chọn Ghép nối. Giữ Bluetooth bật và cả hai dùng cùng Wi-Fi, hoặc nối chúng bằng cáp.</translation>
+        </message>
+        <message>
+            <source>Link with %1?</source>
+            <translation>Liên kết với %1?</translation>
+        </message>
+        <message>
+            <source>Not linked</source>
+            <translation>Chưa liên kết</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>Liên kết thiết bị</translation>
+        </message>
+        <message>
+            <source>Waiting for your phone or another PC</source>
+            <translation>Đang chờ điện thoại hoặc PC khác</translation>
+        </message>
+        <message>
+            <source>Check the same code is showing on the other PC</source>
+            <translation>Hãy kiểm tra PC kia đang hiện cùng mã</translation>
+        </message>
+        <message>
+            <source>Now choose Codes match on the other PC too</source>
+            <translation>Giờ hãy chọn Mã khớp trên PC kia</translation>
+        </message>
+        <message>
+            <source>PCs nearby</source>
+            <translation>PC ở gần</translation>
+        </message>
+        <message>
+            <source>On another Wild OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
+            <translation>Trên một PC Wild OS khác trong mạng này, mở Cài đặt &gt; Thiết bị đã liên kết và chọn Liên kết thiết bị. PC đó sẽ hiện ở đây. Cả hai PC cần đánh dấu mạng là Riêng tư.</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>Liên kết</translation>
         </message>
     </context>
     <context>
@@ -12264,70 +12718,70 @@
         <name>PhoneLink</name>
         <message>
             <source>Pairing was turned down on one of the screens.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not prove who it is, so it was not paired. Try again.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>No phone answered in two minutes. Try again when your phone is ready.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The connection to the phone dropped before pairing finished. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Ghép nối đã bị từ chối trên một trong hai màn hình.</translation>
         </message>
         <message>
             <source>Pairing could not start: %1</source>
-            <translation type="unfinished" />
+            <translation>Không thể bắt đầu ghép nối: %1</translation>
         </message>
         <message>
             <source>The answer did not reach the phone link.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not be unpaired. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Câu trả lời không đến được liên kết điện thoại.</translation>
         </message>
         <message>
             <source>That setting could not be changed. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Không thể thay đổi cài đặt đó. Hãy thử lại.</translation>
         </message>
         <message>
             <source>Your phone is not connected, so it could not ring.</source>
-            <translation type="unfinished" />
+            <translation>Điện thoại của bạn chưa kết nối, nên không thể đổ chuông.</translation>
         </message>
         <message>
             <source>The files did not go. Check your phone is in reach with Files and photos on.</source>
-            <translation type="unfinished" />
+            <translation>Chưa gửi được tệp. Hãy kiểm tra điện thoại ở trong tầm và đang bật Tệp và ảnh.</translation>
         </message>
         <message>
             <source>Some files did not go. Check your phone is in reach and send those again.</source>
-            <translation type="unfinished" />
+            <translation>Một số tệp chưa được gửi. Hãy kiểm tra điện thoại ở trong tầm và gửi lại các tệp đó.</translation>
+        </message>
+        <message>
+            <source>The other device could not prove who it is, so it was not linked. Try again.</source>
+            <translation>Thiết bị kia không xác minh được danh tính, nên chưa được liên kết. Hãy thử lại.</translation>
+        </message>
+        <message>
+            <source>Nothing answered in two minutes. Try again when the other device is ready.</source>
+            <translation>Không có phản hồi trong hai phút. Hãy thử lại khi thiết bị kia sẵn sàng.</translation>
+        </message>
+        <message>
+            <source>The connection dropped before pairing finished. Try again.</source>
+            <translation>Kết nối bị ngắt trước khi ghép nối xong. Hãy thử lại.</translation>
+        </message>
+        <message>
+            <source>That PC could not be reached. Check Link a device is still open on it.</source>
+            <translation>Không kết nối được với PC đó. Hãy kiểm tra Liên kết thiết bị vẫn đang mở trên PC đó.</translation>
+        </message>
+        <message>
+            <source>The device could not be unlinked. Try again.</source>
+            <translation>Không thể hủy liên kết thiết bị. Hãy thử lại.</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the PC is connected with Send files on.</source>
+            <translation>Chưa gửi được tệp. Hãy kiểm tra PC đã kết nối và đang bật Gửi tệp.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Check the PC is connected and send those again.</source>
+            <translation>Một số tệp chưa được gửi. Hãy kiểm tra PC đã kết nối và gửi lại các tệp đó.</translation>
         </message>
     </context>
     <context>
         <name>PhonePage</name>
         <message>
             <source>That did not work</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. It works with Wild OS Mobile, straight between the two, with no account.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
+            <translation>Không thành công</translation>
         </message>
         <message>
             <source>Connected nearby</source>
-            <translation type="unfinished" />
+            <translation>Đã kết nối ở gần</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -12339,23 +12793,23 @@
         </message>
         <message>
             <source>Wild OS Mobile</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Mobile</translation>
         </message>
         <message>
             <source>Ring phone</source>
-            <translation type="unfinished" />
+            <translation>Đổ chuông điện thoại</translation>
         </message>
         <message>
             <source>Send files</source>
-            <translation type="unfinished" />
+            <translation>Gửi tệp</translation>
         </message>
         <message>
             <source>Unpair</source>
-            <translation type="unfinished" />
+            <translation>Hủy ghép nối</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Hằng ngày</translation>
         </message>
         <message>
             <source>Notifications</source>
@@ -12363,39 +12817,39 @@
         </message>
         <message>
             <source>Phone notifications show here, and you can reply from them</source>
-            <translation type="unfinished" />
+            <translation>Thông báo điện thoại hiện ở đây, và bạn có thể trả lời từ đó</translation>
         </message>
         <message>
             <source>Calls and texts</source>
-            <translation type="unfinished" />
+            <translation>Cuộc gọi và tin nhắn</translation>
         </message>
         <message>
             <source>Answer calls with this computer's speakers and mic, and send texts</source>
-            <translation type="unfinished" />
+            <translation>Nghe cuộc gọi bằng loa và micrô của máy tính này, và gửi tin nhắn</translation>
         </message>
         <message>
             <source>Shared clipboard</source>
-            <translation type="unfinished" />
+            <translation>Bảng nhớ tạm dùng chung</translation>
         </message>
         <message>
             <source>Copy on one, paste on the other. Passwords and codes stay put unless you tap</source>
-            <translation type="unfinished" />
+            <translation>Sao chép trên máy này, dán trên máy kia. Mật khẩu và mã giữ nguyên chỗ trừ khi bạn chạm</translation>
         </message>
         <message>
             <source>Files and photos</source>
-            <translation type="unfinished" />
+            <translation>Tệp và ảnh</translation>
         </message>
         <message>
             <source>New photos and downloads from your phone appear in Files</source>
-            <translation type="unfinished" />
+            <translation>Ảnh mới và tệp tải xuống từ điện thoại hiện trong Tệp</translation>
         </message>
         <message>
             <source>Instant hotspot</source>
-            <translation type="unfinished" />
+            <translation>Điểm phát sóng tức thì</translation>
         </message>
         <message>
             <source>Your phone shows in the network list. No password needed</source>
-            <translation type="unfinished" />
+            <translation>Điện thoại của bạn hiện trong danh sách mạng. Không cần mật khẩu</translation>
         </message>
         <message>
             <source>On</source>
@@ -12411,31 +12865,111 @@
         </message>
         <message>
             <source>Approve with your phone</source>
-            <translation type="unfinished" />
+            <translation>Phê duyệt bằng điện thoại</translation>
         </message>
         <message>
             <source>Admin prompts and sudo can ask for your fingerprint on the phone. Your password always works too.</source>
-            <translation type="unfinished" />
+            <translation>Lời nhắc quản trị và sudo có thể hỏi vân tay trên điện thoại. Mật khẩu của bạn cũng luôn dùng được.</translation>
         </message>
         <message>
             <source>Send to %1</source>
-            <translation type="unfinished" />
+            <translation>Gửi tới %1</translation>
         </message>
         <message>
             <source>Unpair %1?</source>
-            <translation type="unfinished" />
+            <translation>Hủy ghép nối %1?</translation>
         </message>
         <message>
             <source>This computer and the phone forget each other, on both sides. You can pair them again at any time.</source>
-            <translation type="unfinished" />
+            <translation>Máy tính này và điện thoại sẽ quên nhau, ở cả hai bên. Bạn có thể ghép nối lại bất cứ lúc nào.</translation>
         </message>
         <message>
             <source>Cancel</source>
             <translation>Hủy</translation>
         </message>
         <message>
-            <source>Phone link is experimental. For now it only works with phones running Wild OS Mobile.</source>
-            <translation type="unfinished" />
+            <source>today</source>
+            <translation>hôm nay</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>hôm qua</translation>
+        </message>
+        <message>
+            <source>Connected nearby, battery %1%</source>
+            <translation>Đã kết nối ở gần, pin %1%</translation>
+        </message>
+        <message>
+            <source>Connected on this network</source>
+            <translation>Đã kết nối trong mạng này</translation>
+        </message>
+        <message>
+            <source>Not connected, last seen %1</source>
+            <translation>Chưa kết nối, thấy lần cuối %1</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC</source>
+            <translation>Liên kết điện thoại hoặc PC khác</translation>
+        </message>
+        <message>
+            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Wild OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
+            <translation>Xem thông báo, tin nhắn và cuộc gọi của điện thoại ở đây, chia sẻ bảng nhớ tạm và tệp, và dùng điện thoại làm điểm phát sóng. Liên kết một PC Wild OS khác để sao chép trên máy này và dán trên máy kia, và gửi tệp giữa hai máy. Hoạt động trực tiếp giữa hai thiết bị, không cần tài khoản.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
+            <translation>Thiết bị đã liên kết đang ở giai đoạn thử nghiệm. Điện thoại cần Wild OS Mobile, còn PC cần ở trên mạng được đánh dấu Riêng tư.</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>Liên kết thiết bị</translation>
+        </message>
+        <message>
+            <source>Your devices</source>
+            <translation>Thiết bị của bạn</translation>
+        </message>
+        <message>
+            <source>Shown below</source>
+            <translation>Hiện bên dưới</translation>
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation>Wild OS</translation>
+        </message>
+        <message>
+            <source>Unlink</source>
+            <translation>Hủy liên kết</translation>
+        </message>
+        <message>
+            <source>Between this PC and %1</source>
+            <translation>Giữa PC này và %1</translation>
+        </message>
+        <message>
+            <source>Copy on one, paste on the other. Passwords and codes stay on the PC they were copied on</source>
+            <translation>Sao chép trên máy này, dán trên máy kia. Mật khẩu và mã vẫn ở trên PC đã sao chép chúng</translation>
+        </message>
+        <message>
+            <source>No prompt between your own devices</source>
+            <translation>Không hỏi giữa các thiết bị của chính bạn</translation>
+        </message>
+        <message>
+            <source>Show this PC's notifications on %1</source>
+            <translation>Hiện thông báo của PC này trên %1</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>Thư mục phản chiếu</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on both PCs</source>
+            <translation>Thư mục được giữ giống nhau trên cả hai PC</translation>
+        </message>
+        <message>
+            <source>Unlink %1?</source>
+            <translation>Hủy liên kết %1?</translation>
+        </message>
+        <message>
+            <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
+            <translation>Hai PC sẽ quên nhau, ở cả hai bên. Bạn có thể liên kết lại bất cứ lúc nào.</translation>
         </message>
     </context>
     <context>
@@ -12791,39 +13325,39 @@
         </message>
         <message>
             <source>Compresses memory that hasn't been used for a while. Apps can take a moment longer to open after the PC has been idle.</source>
-            <translation type="unfinished" />
+            <translation>Nén bộ nhớ đã lâu không dùng. Ứng dụng có thể mở chậm hơn một chút sau khi PC để không.</translation>
         </message>
         <message>
             <source>Memory is left as it is, so apps open as fast as they can.</source>
-            <translation type="unfinished" />
+            <translation>Bộ nhớ được để nguyên, nên ứng dụng mở nhanh nhất có thể.</translation>
         </message>
         <message>
             <source>Speed first</source>
-            <translation type="unfinished" />
+            <translation>Ưu tiên tốc độ</translation>
         </message>
         <message>
             <source>Save memory</source>
-            <translation type="unfinished" />
+            <translation>Tiết kiệm bộ nhớ</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">Luôn luôn</translation>
+            <translation>Luôn luôn</translation>
         </message>
         <message>
             <source>Turn battery saver on automatically at</source>
-            <translation type="unfinished" />
+            <translation>Tự động bật tiết kiệm pin ở mức</translation>
         </message>
         <message>
             <source>Best battery life whenever this PC runs on battery, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>Thời lượng pin tốt nhất mỗi khi PC này chạy bằng pin, cho đến khi bạn cắm sạc.</translation>
         </message>
         <message>
             <source>Battery saver stays off unless you choose Best battery life</source>
-            <translation type="unfinished" />
+            <translation>Tiết kiệm pin luôn tắt trừ khi bạn chọn Thời lượng pin tốt nhất</translation>
         </message>
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>Dưới mức pin này, chế độ nguồn chuyển sang Thời lượng pin tốt nhất, cho đến khi bạn cắm sạc.</translation>
         </message>
     </context>
     <context>
@@ -13901,19 +14435,19 @@
         <name>ProtectApplyingPage</name>
         <message>
             <source>Finishing up</source>
-            <translation type="unfinished" />
+            <translation>Đang hoàn tất</translation>
         </message>
         <message>
             <source>Putting it all in place</source>
-            <translation type="unfinished" />
+            <translation>Đang áp dụng mọi thứ</translation>
         </message>
         <message>
             <source>You can keep working while this runs. Nothing is lost if the power goes off part way: each change only takes effect once it's been checked.</source>
-            <translation type="unfinished" />
+            <translation>Bạn có thể tiếp tục làm việc trong lúc chạy. Không mất gì nếu mất điện giữa chừng: mỗi thay đổi chỉ có hiệu lực sau khi đã được kiểm tra.</translation>
         </message>
         <message>
             <source>Sleep cold and test</source>
-            <translation type="unfinished" />
+            <translation>Ngủ nguội và thử</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -13921,47 +14455,47 @@
         </message>
         <message>
             <source>Secure Boot on</source>
-            <translation type="unfinished" />
+            <translation>Đã bật Secure Boot</translation>
         </message>
         <message>
             <source>YubiKey linked to the disk</source>
-            <translation type="unfinished" />
+            <translation>YubiKey đã liên kết với ổ đĩa</translation>
         </message>
         <message>
             <source>Backup YubiKey linked</source>
-            <translation type="unfinished" />
+            <translation>Đã liên kết YubiKey dự phòng</translation>
         </message>
         <message>
             <source>TPM plus PIN sealed to Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>TPM kèm mã PIN gắn với Secure Boot</translation>
         </message>
         <message>
             <source>New recovery key made and checked</source>
-            <translation type="unfinished" />
+            <translation>Đã tạo và kiểm tra khóa khôi phục mới</translation>
         </message>
         <message>
             <source>Recovery key checked</source>
-            <translation type="unfinished" />
+            <translation>Đã kiểm tra khóa khôi phục</translation>
         </message>
         <message>
             <source>Lockdown and lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Khóa chặt và mật khẩu khóa chặt</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Khóa chặt</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>Chế độ ngủ chuyển sang nguội sau %1</translation>
         </message>
         <message>
             <source>Skipped</source>
-            <translation type="unfinished" />
+            <translation>Đã bỏ qua</translation>
         </message>
         <message>
             <source>Setting up</source>
-            <translation type="unfinished" />
+            <translation>Đang thiết lập</translation>
         </message>
         <message>
             <source>Waiting</source>
@@ -13969,15 +14503,15 @@
         </message>
         <message>
             <source>Didn't work</source>
-            <translation type="unfinished" />
+            <translation>Không thành công</translation>
         </message>
         <message>
             <source>Testing cold sleep</source>
-            <translation type="unfinished" />
+            <translation>Đang thử ngủ nguội</translation>
         </message>
         <message>
             <source>Test next</source>
-            <translation type="unfinished" />
+            <translation>Thử tiếp theo</translation>
         </message>
         <message>
             <source>Done</source>
@@ -13985,18 +14519,18 @@
         </message>
         <message>
             <source>The PC will go cold once to check everything works: it wipes the key from memory and sleeps. Wake it, and it asks for %1. That's exactly what waking after the cut-off looks like from now on.</source>
-            <translation type="unfinished" />
+            <translation>PC sẽ chuyển sang nguội một lần để kiểm tra mọi thứ hoạt động: nó xóa khóa khỏi bộ nhớ và ngủ. Khi đánh thức, PC sẽ hỏi %1. Từ nay, đánh thức sau thời hạn sẽ diễn ra đúng như vậy.</translation>
         </message>
     </context>
     <context>
         <name>ProtectCheckPage</name>
         <message>
             <source>Here is where this PC stands</source>
-            <translation type="unfinished" />
+            <translation>Đây là tình trạng của PC này</translation>
         </message>
         <message>
             <source>We looked at the hardware and settings that decide how well your files are protected. Green is already done. Blue is something this set-up will take care of.</source>
-            <translation type="unfinished" />
+            <translation>Chúng tôi đã xem phần cứng và cài đặt quyết định mức độ bảo vệ tệp của bạn. Màu xanh lá là đã xong. Màu xanh dương là việc lần thiết lập này sẽ lo.</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14008,11 +14542,11 @@
         </message>
         <message>
             <source>On. %1 with a slow, memory-hard password key</source>
-            <translation type="unfinished" />
+            <translation>Bật. %1 với khóa mật khẩu chậm, tốn bộ nhớ</translation>
         </message>
         <message>
             <source>On. %1</source>
-            <translation type="unfinished" />
+            <translation>Bật. %1</translation>
         </message>
         <message>
             <source>Off</source>
@@ -14020,19 +14554,19 @@
         </message>
         <message>
             <source>Off. Anyone who takes this PC can read what's on it</source>
-            <translation type="unfinished" />
+            <translation>Tắt. Bất kỳ ai lấy PC này đều đọc được dữ liệu trên đó</translation>
         </message>
         <message>
             <source>Security chip (TPM 2.0)</source>
-            <translation type="unfinished" />
+            <translation>Chip bảo mật (TPM 2.0)</translation>
         </message>
         <message>
             <source>Found, made by %1, ready to use</source>
-            <translation type="unfinished" />
+            <translation>Đã tìm thấy, do %1 sản xuất, sẵn sàng sử dụng</translation>
         </message>
         <message>
             <source>Found, ready to use</source>
-            <translation type="unfinished" />
+            <translation>Đã tìm thấy, sẵn sàng sử dụng</translation>
         </message>
         <message>
             <source>Not ready</source>
@@ -14040,15 +14574,15 @@
         </message>
         <message>
             <source>Found, but it isn't ready to use. It may be switched off in the firmware</source>
-            <translation type="unfinished" />
+            <translation>Đã tìm thấy, nhưng chưa sẵn sàng. Có thể nó đang bị tắt trong firmware</translation>
         </message>
         <message>
             <source>Not found</source>
-            <translation type="unfinished" />
+            <translation>Không tìm thấy</translation>
         </message>
         <message>
             <source>Not found, so TPM plus PIN isn't offered</source>
-            <translation type="unfinished" />
+            <translation>Không tìm thấy, nên không có tùy chọn TPM kèm mã PIN</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14060,11 +14594,11 @@
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Cần làm</translation>
         </message>
         <message>
             <source>Switched off in this PC's firmware</source>
-            <translation type="unfinished" />
+            <translation>Đang tắt trong firmware của PC này</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14072,7 +14606,7 @@
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>PC này khởi động theo cách cũ (BIOS legacy), không có Secure Boot</translation>
         </message>
         <message>
             <source>Security key</source>
@@ -14080,19 +14614,19 @@
         </message>
         <message>
             <source>%1 plugged in</source>
-            <translation type="unfinished" />
+            <translation>Đã cắm %1</translation>
         </message>
         <message>
             <source>%1 keys plugged in</source>
-            <translation type="unfinished" />
+            <translation>Đã cắm %1 khóa</translation>
         </message>
         <message>
             <source>Plug in later</source>
-            <translation type="unfinished" />
+            <translation>Cắm sau</translation>
         </message>
         <message>
             <source>None plugged in. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>Chưa cắm khóa nào. YubiKey 5 hoặc bất kỳ khóa FIDO2 nào đều dùng được</translation>
         </message>
         <message>
             <source>Sleep</source>
@@ -14100,11 +14634,11 @@
         </message>
         <message>
             <source>Goes cold by hibernating to the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>Chuyển sang nguội bằng cách ngủ đông vào ổ đĩa đã mã hóa</translation>
         </message>
         <message>
             <source>Goes cold by wiping the key from memory</source>
-            <translation type="unfinished" />
+            <translation>Chuyển sang nguội bằng cách xóa khóa khỏi bộ nhớ</translation>
         </message>
         <message>
             <source>Fingerprint reader</source>
@@ -14112,7 +14646,7 @@
         </message>
         <message>
             <source>Found. Never used to open the disk</source>
-            <translation type="unfinished" />
+            <translation>Đã tìm thấy. Chưa từng dùng để mở ổ đĩa</translation>
         </message>
         <message>
             <source>Graphics</source>
@@ -14124,36 +14658,36 @@
         </message>
         <message>
             <source>NVIDIA's own driver needs Wild OS's key in the firmware before Secure Boot goes on</source>
-            <translation type="unfinished" />
+            <translation>Trình điều khiển riêng của NVIDIA cần khóa của Wild OS trong firmware trước khi bật Secure Boot</translation>
         </message>
         <message>
             <source>NVIDIA, with its own driver running</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA, đang chạy trình điều khiển riêng</translation>
         </message>
         <message>
             <source>NVIDIA, on the open driver</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA, dùng trình điều khiển mở</translation>
         </message>
         <message>
             <source>Start-up check</source>
-            <translation type="unfinished" />
+            <translation>Kiểm tra khởi động</translation>
         </message>
         <message>
             <source>Heads up</source>
-            <translation type="unfinished" />
+            <translation>Lưu ý</translation>
         </message>
         <message>
             <source>Start-up has changed since the chip last checked it, so the next start may ask for your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Quá trình khởi động đã thay đổi kể từ lần chip kiểm tra gần nhất, nên lần khởi động tới có thể hỏi khóa khôi phục</translation>
         </message>
         <message>
             <source>Checked in 1 second. Nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Đã kiểm tra trong 1 giây. Không có gì bị thay đổi.</translation>
         </message>
         <message numerus="yes">
             <source>Checked in %n seconds. Nothing was changed.</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>Đã kiểm tra trong %n giây. Không có gì bị thay đổi.</numerusform>
             </translation>
         </message>
     </context>
@@ -14165,11 +14699,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>Yếu</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>Khá</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -14177,31 +14711,31 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Rất mạnh</translation>
         </message>
         <message>
             <source>All done</source>
-            <translation type="unfinished" />
+            <translation>Đã xong</translation>
         </message>
         <message>
             <source>This PC now has peak protection</source>
-            <translation type="unfinished" />
+            <translation>PC này giờ có mức bảo vệ cao nhất</translation>
         </message>
         <message>
             <source>Your protection is set up</source>
-            <translation type="unfinished" />
+            <translation>Đã thiết lập bảo vệ</translation>
         </message>
         <message>
             <source>This PC is now ready to travel</source>
-            <translation type="unfinished" />
+            <translation>PC này giờ đã sẵn sàng mang đi</translation>
         </message>
         <message>
             <source>This PC now has everyday protection</source>
-            <translation type="unfinished" />
+            <translation>PC này giờ có mức bảo vệ hằng ngày</translation>
         </message>
         <message>
             <source>Here's what that means in practice, including the one thing no setting can promise.</source>
-            <translation type="unfinished" />
+            <translation>Đây là ý nghĩa thực tế, kể cả điều duy nhất mà không cài đặt nào hứa được.</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14209,19 +14743,19 @@
         </message>
         <message>
             <source>Print a summary</source>
-            <translation type="unfinished" />
+            <translation>In bản tóm tắt</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey kèm mã PIN</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM kèm mã PIN</translation>
         </message>
         <message>
             <source>Takes it while switched off</source>
-            <translation type="unfinished" />
+            <translation>Lấy nó khi đang tắt</translation>
         </message>
         <message>
             <source>Stopped</source>
@@ -14229,63 +14763,63 @@
         </message>
         <message>
             <source>Not stopped</source>
-            <translation type="unfinished" />
+            <translation>Không ngăn được</translation>
         </message>
         <message>
             <source>The disk isn't encrypted</source>
-            <translation type="unfinished" />
+            <translation>Ổ đĩa chưa được mã hóa</translation>
         </message>
         <message>
             <source>%1, or %2</source>
-            <translation type="unfinished" />
+            <translation>%1, hoặc %2</translation>
         </message>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>Mật khẩu ổ đĩa của bạn</translation>
         </message>
         <message>
             <source>Takes it while asleep</source>
-            <translation type="unfinished" />
+            <translation>Lấy nó khi đang ngủ</translation>
         </message>
         <message>
             <source>Stopped after %1</source>
-            <translation type="unfinished" />
+            <translation>Bị chặn sau %1</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>Chế độ ngủ chuyển sang nguội</translation>
         </message>
         <message>
             <source>The key stays in memory while it sleeps</source>
-            <translation type="unfinished" />
+            <translation>Khóa vẫn nằm trong bộ nhớ khi ngủ</translation>
         </message>
         <message>
             <source>Takes it while it's on and locked</source>
-            <translation type="unfinished" />
+            <translation>Lấy nó khi đang bật và khóa màn hình</translation>
         </message>
         <message>
             <source>Stopped by Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Bị chặn bởi Khóa chặt</translation>
         </message>
         <message>
             <source>Lock screen only</source>
-            <translation type="unfinished" />
+            <translation>Chỉ có màn hình khóa</translation>
         </message>
         <message>
             <source>Lockdown, with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Khóa chặt, với Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>The key is in memory behind the lock screen</source>
-            <translation type="unfinished" />
+            <translation>Khóa nằm trong bộ nhớ sau màn hình khóa</translation>
         </message>
         <message>
             <source>Changes start-up files while you're away</source>
-            <translation type="unfinished" />
+            <translation>Thay đổi tệp khởi động khi bạn vắng mặt</translation>
         </message>
         <message>
             <source>Secure Boot and the security chip</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot và chip bảo mật</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14297,95 +14831,95 @@
         </message>
         <message>
             <source>Copies the disk to guess the password</source>
-            <translation type="unfinished" />
+            <translation>Sao chép ổ đĩa để đoán mật khẩu</translation>
         </message>
         <message>
             <source>Slowed down</source>
-            <translation type="unfinished" />
+            <translation>Bị làm chậm</translation>
         </message>
         <message>
             <source>Your disk password still opens it. Each guess is slow, so a long password holds</source>
-            <translation type="unfinished" />
+            <translation>Mật khẩu ổ đĩa vẫn mở được nó. Mỗi lần đoán đều chậm, nên mật khẩu dài sẽ trụ vững</translation>
         </message>
         <message>
             <source>Forces you to use your fingerprint</source>
-            <translation type="unfinished" />
+            <translation>Buộc bạn dùng vân tay</translation>
         </message>
         <message>
             <source>Stopped after Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Bị chặn sau Khóa chặt</translation>
         </message>
         <message>
             <source>Only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>Chỉ trí nhớ của bạn mở được</translation>
         </message>
         <message>
             <source>Forces you to give up a password</source>
-            <translation type="unfinished" />
+            <translation>Buộc bạn khai mật khẩu</translation>
         </message>
         <message>
             <source>No software can. In the UK a court can order it</source>
-            <translation type="unfinished" />
+            <translation>Không phần mềm nào làm được. Ở Anh, tòa án có thể ra lệnh việc này</translation>
         </message>
         <message>
             <source>Reads the memory chips of a sleeping PC in a lab</source>
-            <translation type="unfinished" />
+            <translation>Đọc chip bộ nhớ của PC đang ngủ trong phòng thí nghiệm</translation>
         </message>
         <message>
             <source>Very hard</source>
-            <translation type="unfinished" />
+            <translation>Rất khó</translation>
         </message>
         <message>
             <source>What's open stays in memory while asleep. Switching off clears it</source>
-            <translation type="unfinished" />
+            <translation>Những gì đang mở vẫn nằm trong bộ nhớ khi ngủ. Tắt máy sẽ xóa chúng</translation>
         </message>
         <message>
             <source>Strength: %1</source>
-            <translation type="unfinished" />
+            <translation>Độ mạnh: %1</translation>
         </message>
         <message>
             <source>If someone %1: %2. %3.</source>
-            <translation type="unfinished" />
+            <translation>Nếu ai đó %1: %2. %3.</translation>
         </message>
         <message>
             <source>You can change any part of this in Settings &gt; Privacy and security &gt; Advanced protection.</source>
-            <translation type="unfinished" />
+            <translation>Bạn có thể thay đổi bất kỳ phần nào trong Cài đặt &gt; Quyền riêng tư và bảo mật &gt; Bảo vệ nâng cao.</translation>
         </message>
         <message>
             <source>If someone</source>
-            <translation type="unfinished" />
+            <translation>Nếu ai đó</translation>
         </message>
         <message>
             <source>Result</source>
-            <translation type="unfinished" />
+            <translation>Kết quả</translation>
         </message>
         <message>
             <source>Because of</source>
-            <translation type="unfinished" />
+            <translation>Nhờ</translation>
         </message>
         <message>
             <source>Keep the key off the laptop</source>
-            <translation type="unfinished" />
+            <translation>Đừng để khóa cùng máy tính xách tay</translation>
         </message>
         <message>
             <source>On your keys, not in the bag the laptop lives in</source>
-            <translation type="unfinished" />
+            <translation>Để trên chùm chìa khóa, không phải trong túi đựng máy tính</translation>
         </message>
         <message>
             <source>Recovery key in two places</source>
-            <translation type="unfinished" />
+            <translation>Khóa khôi phục ở hai nơi</translation>
         </message>
         <message>
             <source>Paper, away from the PC</source>
-            <translation type="unfinished" />
+            <translation>Giấy, để xa PC</translation>
         </message>
         <message>
             <source>Practise Lockdown once</source>
-            <translation type="unfinished" />
+            <translation>Tập dùng Khóa chặt một lần</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End, so it's second nature</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End, để thành phản xạ</translation>
         </message>
     </context>
     <context>
@@ -14396,31 +14930,31 @@
         </message>
         <message>
             <source>The foundation everything else builds on. Your disk was encrypted when Wild OS was installed.</source>
-            <translation type="unfinished" />
+            <translation>Nền tảng cho mọi thứ khác. Ổ đĩa của bạn đã được mã hóa khi cài Wild OS.</translation>
         </message>
         <message>
             <source>The foundation everything else builds on. This PC's disk isn't encrypted.</source>
-            <translation type="unfinished" />
+            <translation>Nền tảng cho mọi thứ khác. Ổ đĩa của PC này chưa được mã hóa.</translation>
         </message>
         <message>
             <source>Already on</source>
-            <translation type="unfinished" />
+            <translation>Đã bật</translation>
         </message>
         <message>
             <source>Not encrypted</source>
-            <translation type="unfinished" />
+            <translation>Chưa mã hóa</translation>
         </message>
         <message>
             <source>Nothing to do here</source>
-            <translation type="unfinished" />
+            <translation>Không cần làm gì ở đây</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>Chưa hỗ trợ mã hóa ổ đĩa tại chỗ</translation>
         </message>
         <message>
             <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Wild OS with encryption switched on protects it fully.</source>
-            <translation type="unfinished" />
+            <translation>Bất kỳ ai lấy PC này đều đọc được dữ liệu trên đó. Các bước tiếp theo vẫn giúp ích khi máy đang bật, và cài lại Wild OS với mã hóa được bật sẽ bảo vệ hoàn toàn.</translation>
         </message>
         <message>
             <source>Status</source>
@@ -14428,74 +14962,74 @@
         </message>
         <message>
             <source>On, for Wild OS and everything you save</source>
-            <translation type="unfinished" />
+            <translation>Bật, cho Wild OS và mọi thứ bạn lưu</translation>
         </message>
         <message>
             <source>Cipher</source>
-            <translation type="unfinished" />
+            <translation>Thuật toán mã hóa</translation>
         </message>
         <message>
             <source>Password to key</source>
-            <translation type="unfinished" />
+            <translation>Mật khẩu thành khóa</translation>
         </message>
         <message>
             <source>%1, slow and memory-hard</source>
-            <translation type="unfinished" />
+            <translation>%1, chậm và tốn bộ nhớ</translation>
         </message>
         <message>
             <source>Swap and hibernate</source>
-            <translation type="unfinished" />
+            <translation>Bộ nhớ hoán đổi và ngủ đông</translation>
         </message>
         <message>
             <source>Swap</source>
-            <translation type="unfinished" />
+            <translation>Bộ nhớ hoán đổi</translation>
         </message>
         <message>
             <source>Inside the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>Bên trong ổ đĩa đã mã hóa</translation>
         </message>
         <message>
             <source>In memory only, never written to disk</source>
-            <translation type="unfinished" />
+            <translation>Chỉ trong bộ nhớ, không bao giờ ghi ra ổ đĩa</translation>
         </message>
         <message>
             <source>A thief who takes the PC while it's switched off and reads the disk in another computer</source>
-            <translation type="unfinished" />
+            <translation>Kẻ trộm lấy PC khi đang tắt và đọc ổ đĩa trên máy tính khác</translation>
         </message>
         <message>
             <source>Someone pulling the drive out to copy your files</source>
-            <translation type="unfinished" />
+            <translation>Ai đó tháo ổ đĩa ra để sao chép tệp của bạn</translation>
         </message>
         <message>
             <source>Selling or recycling the PC without wiping it</source>
-            <translation type="unfinished" />
+            <translation>Bán hoặc tái chế PC mà không xóa sạch</translation>
         </message>
         <message>
             <source>Every file is scrambled with a key that only your unlock method can open. Without it, the disk is random noise. There is no known shortcut for AES-256, including with quantum computers.</source>
-            <translation type="unfinished" />
+            <translation>Mọi tệp đều được xáo trộn bằng một khóa chỉ cách mở khóa của bạn mới mở được. Không có nó, ổ đĩa chỉ là nhiễu ngẫu nhiên. Không có lối tắt nào được biết đến cho AES-256, kể cả với máy tính lượng tử.</translation>
         </message>
         <message>
             <source>Encryption protects a PC that is cold. Asleep or locked, the key is still in memory, which is what Lockdown and cold sleep fix later.</source>
-            <translation type="unfinished" />
+            <translation>Mã hóa bảo vệ PC ở trạng thái nguội. Khi ngủ hoặc khóa màn hình, khóa vẫn nằm trong bộ nhớ, và Khóa chặt cùng ngủ nguội sẽ khắc phục điều đó sau.</translation>
         </message>
     </context>
     <context>
         <name>ProtectHomePage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Chỉ là PC ở nhà</translation>
         </message>
         <message>
             <source>Just a home PC: are you sure?</source>
-            <translation type="unfinished" />
+            <translation>Chỉ là PC ở nhà: bạn chắc chứ?</translation>
         </message>
         <message>
             <source>That's a fair choice for a desktop that never leaves the house. Here's exactly what changes, so it's a decision and not a surprise.</source>
-            <translation type="unfinished" />
+            <translation>Đó là lựa chọn hợp lý cho máy bàn không bao giờ rời khỏi nhà. Đây chính xác là những gì thay đổi, để đó là quyết định chứ không phải bất ngờ.</translation>
         </message>
         <message>
             <source>Keep encryption on</source>
-            <translation type="unfinished" />
+            <translation>Giữ mã hóa</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14503,121 +15037,121 @@
         </message>
         <message>
             <source>Turn encryption off</source>
-            <translation type="unfinished" />
+            <translation>Tắt mã hóa</translation>
         </message>
         <message>
             <source>You keep</source>
-            <translation type="unfinished" />
+            <translation>Bạn giữ</translation>
         </message>
         <message>
             <source>Lock screen, password and fingerprint sign-in</source>
-            <translation type="unfinished" />
+            <translation>Màn hình khóa, đăng nhập bằng mật khẩu và vân tay</translation>
         </message>
         <message>
             <source>Panic key, firewall and everything else in Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Phím khẩn cấp, tường lửa và mọi thứ khác trong Wild OS</translation>
         </message>
         <message>
             <source>Starts straight to the desktop, no disk password</source>
-            <translation type="unfinished" />
+            <translation>Khởi động thẳng vào màn hình nền, không cần mật khẩu ổ đĩa</translation>
         </message>
         <message>
             <source>You give up</source>
-            <translation type="unfinished" />
+            <translation>Bạn từ bỏ</translation>
         </message>
         <message>
             <source>Anyone who takes the PC can read every file on it by plugging the drive into another computer</source>
-            <translation type="unfinished" />
+            <translation>Bất kỳ ai lấy PC đều đọc được mọi tệp trên đó bằng cách cắm ổ đĩa vào máy tính khác</translation>
         </message>
         <message>
             <source>Saved passwords in your browser and app sign-ins can be lifted the same way</source>
-            <translation type="unfinished" />
+            <translation>Mật khẩu đã lưu trong trình duyệt và thông tin đăng nhập ứng dụng có thể bị lấy theo cách tương tự</translation>
         </message>
         <message>
             <source>Selling or recycling the PC means wiping it properly first</source>
-            <translation type="unfinished" />
+            <translation>Khi bán hoặc tái chế PC, bạn phải xóa sạch đúng cách trước</translation>
         </message>
         <message>
             <source>I understand anyone with this PC in their hands could read my files</source>
-            <translation type="unfinished" />
+            <translation>Tôi hiểu rằng bất kỳ ai cầm PC này đều có thể đọc tệp của tôi</translation>
         </message>
         <message>
             <source>This PC's disk isn't encrypted,</source>
-            <translation type="unfinished" />
+            <translation>Ổ đĩa của PC này chưa được mã hóa,</translation>
         </message>
         <message>
             <source>so there's nothing to turn off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>nên không có gì để tắt. Màn hình khóa, phím khẩn cấp và tường lửa vẫn giữ nguyên.</translation>
         </message>
         <message>
             <source>Turning encryption off isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>Chưa hỗ trợ tắt mã hóa.</translation>
         </message>
         <message>
             <source>Until it is, the disk stays encrypted. Day to day that costs nothing but typing your password at start-up.</source>
-            <translation type="unfinished" />
+            <translation>Cho đến khi có, ổ đĩa vẫn được mã hóa. Hằng ngày, điều đó chỉ tốn công nhập mật khẩu khi khởi động.</translation>
         </message>
         <message>
             <source>Turning encryption off has started.</source>
-            <translation type="unfinished" />
+            <translation>Đã bắt đầu tắt mã hóa.</translation>
         </message>
         <message>
             <source>It runs in the background, and you can keep using the PC while it does.</source>
-            <translation type="unfinished" />
+            <translation>Việc này chạy nền, và bạn vẫn có thể dùng PC trong lúc đó.</translation>
         </message>
         <message>
             <source>Turning encryption off takes a while</source>
-            <translation type="unfinished" />
+            <translation>Tắt mã hóa mất một lúc</translation>
         </message>
         <message>
             <source>and runs in the background. Turning it back on later means encrypting the disk in place, which this set-up can't do yet.</source>
-            <translation type="unfinished" />
+            <translation>và chạy nền. Bật lại sau này nghĩa là phải mã hóa ổ đĩa tại chỗ, việc mà lần thiết lập này chưa làm được.</translation>
         </message>
     </context>
     <context>
         <name>ProtectInfoPanel</name>
         <message>
             <source>What this protects you from</source>
-            <translation type="unfinished" />
+            <translation>Điều này bảo vệ bạn khỏi gì</translation>
         </message>
         <message>
             <source>How it works</source>
-            <translation type="unfinished" />
+            <translation>Cách hoạt động</translation>
         </message>
     </context>
     <context>
         <name>ProtectLockdownPage</name>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Khóa chặt</translation>
         </message>
         <message>
             <source>One move that makes the PC need your memory again, for the moments when there's no time to switch off.</source>
-            <translation type="unfinished" />
+            <translation>Một thao tác khiến PC lại cần đến trí nhớ của bạn, cho những lúc không kịp tắt máy.</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>Works on the desktop and the lock screen</source>
-            <translation type="unfinished" />
+            <translation>Hoạt động trên màn hình nền và màn hình khóa</translation>
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Khóa chặt bằng Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>How it goes cold</source>
-            <translation type="unfinished" />
+            <translation>Cách chuyển sang nguội</translation>
         </message>
         <message>
             <source>Keep my apps open</source>
-            <translation type="unfinished" />
+            <translation>Giữ ứng dụng của tôi mở</translation>
         </message>
         <message>
             <source>Sleeps with the key wiped. Back where you were once you unlock</source>
-            <translation type="unfinished" />
+            <translation>Ngủ với khóa đã bị xóa. Trở lại đúng chỗ cũ khi bạn mở khóa</translation>
         </message>
         <message>
             <source>Hibernate</source>
@@ -14625,19 +15159,19 @@
         </message>
         <message>
             <source>Saves everything to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>Lưu mọi thứ vào ổ đĩa đã mã hóa và tắt nguồn</translation>
         </message>
         <message>
             <source>Lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Mật khẩu khóa chặt</translation>
         </message>
         <message>
             <source>A long password that is the only way back after a lockdown. Your everyday PIN stays short.</source>
-            <translation type="unfinished" />
+            <translation>Một mật khẩu dài, là cách duy nhất để quay lại sau khi khóa chặt. Mã PIN hằng ngày của bạn vẫn ngắn.</translation>
         </message>
         <message>
             <source>Set</source>
-            <translation type="unfinished" />
+            <translation>Đặt</translation>
         </message>
         <message>
             <source>Change</source>
@@ -14645,15 +15179,15 @@
         </message>
         <message>
             <source>Set password</source>
-            <translation type="unfinished" />
+            <translation>Đặt mật khẩu</translation>
         </message>
         <message>
             <source>Lockdown password, at least 12 characters</source>
-            <translation type="unfinished" />
+            <translation>Mật khẩu khóa chặt, ít nhất 12 ký tự</translation>
         </message>
         <message>
             <source>Type it again</source>
-            <translation type="unfinished" />
+            <translation>Nhập lại</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -14661,78 +15195,78 @@
         </message>
         <message>
             <source>When you trigger it</source>
-            <translation type="unfinished" />
+            <translation>Khi bạn kích hoạt</translation>
         </message>
         <message>
             <source>Locks the screen and clears the clipboard</source>
-            <translation type="unfinished" />
+            <translation>Khóa màn hình và xóa bảng nhớ tạm</translation>
         </message>
         <message>
             <source>Cuts Wi-Fi, network and Bluetooth</source>
-            <translation type="unfinished" />
+            <translation>Ngắt Wi-Fi, mạng và Bluetooth</translation>
         </message>
         <message>
             <source>Turns off fingerprint and security keys</source>
-            <translation type="unfinished" />
+            <translation>Tắt vân tay và khóa bảo mật</translation>
         </message>
         <message>
             <source>Saves your apps to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>Lưu ứng dụng vào ổ đĩa đã mã hóa và tắt nguồn</translation>
         </message>
         <message>
             <source>Wipes the key from memory and sleeps</source>
-            <translation type="unfinished" />
+            <translation>Xóa khóa khỏi bộ nhớ và ngủ</translation>
         </message>
         <message>
             <source>Waking needs your lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Đánh thức cần mật khẩu khóa chặt</translation>
         </message>
         <message>
             <source>Waking needs %1</source>
-            <translation type="unfinished" />
+            <translation>Đánh thức cần %1</translation>
         </message>
         <message>
             <source>Someone grabbing the laptop while it's open in front of you</source>
-            <translation type="unfinished" />
+            <translation>Ai đó giật lấy máy tính xách tay khi nó đang mở trước mặt bạn</translation>
         </message>
         <message>
             <source>Being made to unlock with your finger: after Lockdown, only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>Bị ép mở khóa bằng ngón tay: sau Khóa chặt, chỉ trí nhớ của bạn mở được</translation>
         </message>
         <message>
             <source>It takes the PC from warm, where the key is in memory, to cold in about two seconds.</source>
-            <translation type="unfinished" />
+            <translation>Nó đưa PC từ trạng thái ấm, khi khóa nằm trong bộ nhớ, sang nguội trong khoảng hai giây.</translation>
         </message>
     </context>
     <context>
         <name>ProtectNeedsPage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Chỉ là PC ở nhà</translation>
         </message>
         <message>
             <source>A desktop that stays in the house, with nothing on it you would worry about.</source>
-            <translation type="unfinished" />
+            <translation>Máy bàn luôn ở trong nhà, không có gì trên đó khiến bạn lo lắng.</translation>
         </message>
         <message>
             <source>Nothing added at start-up</source>
-            <translation type="unfinished" />
+            <translation>Không thêm gì khi khởi động</translation>
         </message>
         <message>
             <source>Lock screen and panic key</source>
-            <translation type="unfinished" />
+            <translation>Màn hình khóa và phím khẩn cấp</translation>
         </message>
         <message>
             <source>Firewall and sign-in stay as they are</source>
-            <translation type="unfinished" />
+            <translation>Tường lửa và đăng nhập giữ nguyên</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Hằng ngày</translation>
         </message>
         <message>
             <source>Most people. Your files, photos and accounts stay private if the PC is stolen.</source>
-            <translation type="unfinished" />
+            <translation>Hầu hết mọi người. Tệp, ảnh và tài khoản của bạn vẫn riêng tư nếu PC bị đánh cắp.</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14740,109 +15274,109 @@
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Khóa chặt bằng Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>Goes cold after 3 hours asleep</source>
-            <translation type="unfinished" />
+            <translation>Chuyển sang nguội sau 3 giờ ngủ</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>Di chuyển nhiều</translation>
         </message>
         <message>
             <source>Laptops that travel, work machines, anything with client or company data.</source>
-            <translation type="unfinished" />
+            <translation>Máy tính xách tay hay mang đi, máy làm việc, mọi thứ có dữ liệu khách hàng hoặc công ty.</translation>
         </message>
         <message>
             <source>Everything in Everyday</source>
-            <translation type="unfinished" />
+            <translation>Mọi thứ trong Hằng ngày</translation>
         </message>
         <message>
             <source>Secure Boot and TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot và TPM kèm mã PIN</translation>
         </message>
         <message>
             <source>Goes cold after 1 hour asleep</source>
-            <translation type="unfinished" />
+            <translation>Chuyển sang nguội sau 1 giờ ngủ</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>Bảo vệ cao nhất</translation>
         </message>
         <message>
             <source>Journalists, people at real risk, or anyone who just wants the strongest set-up there is.</source>
-            <translation type="unfinished" />
+            <translation>Nhà báo, người gặp rủi ro thực sự, hoặc bất kỳ ai chỉ muốn thiết lập mạnh nhất hiện có.</translation>
         </message>
         <message>
             <source>Everything in On the move</source>
-            <translation type="unfinished" />
+            <translation>Mọi thứ trong Di chuyển nhiều</translation>
         </message>
         <message>
             <source>YubiKey plus PIN to start</source>
-            <translation type="unfinished" />
+            <translation>YubiKey kèm mã PIN để khởi động</translation>
         </message>
         <message>
             <source>Goes cold after 15 minutes asleep</source>
-            <translation type="unfinished" />
+            <translation>Chuyển sang nguội sau 15 phút ngủ</translation>
         </message>
         <message>
             <source>What does this PC need protecting from?</source>
-            <translation type="unfinished" />
+            <translation>PC này cần được bảo vệ khỏi điều gì?</translation>
         </message>
         <message>
             <source>Encryption only matters when someone else has your PC in their hands. How likely that is, and who they might be, decides how far to go. You can change this any time.</source>
-            <translation type="unfinished" />
+            <translation>Mã hóa chỉ có ý nghĩa khi người khác cầm PC của bạn. Khả năng đó cao đến đâu, và họ có thể là ai, sẽ quyết định nên làm đến mức nào. Bạn có thể thay đổi bất cứ lúc nào.</translation>
         </message>
         <message>
             <source>Rather pick each setting yourself?</source>
-            <translation type="unfinished" />
+            <translation>Muốn tự chọn từng cài đặt?</translation>
         </message>
         <message>
             <source>Choose settings one by one</source>
-            <translation type="unfinished" />
+            <translation>Chọn từng cài đặt một</translation>
         </message>
         <message>
             <source>%1 changes nothing on this PC unless you ask it to turn disk encryption off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>%1 không thay đổi gì trên PC này trừ khi bạn yêu cầu tắt mã hóa ổ đĩa. Màn hình khóa, phím khẩn cấp và tường lửa vẫn giữ nguyên.</translation>
         </message>
         <message>
             <source>Working out what %1 needs on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Đang tính xem %1 cần gì trên PC này.</translation>
         </message>
         <message>
             <source>Everything is already in place.</source>
-            <translation type="unfinished" />
+            <translation>Mọi thứ đã sẵn sàng.</translation>
         </message>
         <message>
             <source>About %1 minutes, with no restart.</source>
-            <translation type="unfinished" />
+            <translation>Khoảng %1 phút, không cần khởi động lại.</translation>
         </message>
         <message>
             <source>About %1 minutes and one restart.</source>
-            <translation type="unfinished" />
+            <translation>Khoảng %1 phút và một lần khởi động lại.</translation>
         </message>
         <message>
             <source>%1 sets up %2 things. We check this PC first and only ask you for the parts a computer can't do for you, like plugging in a key or choosing a PIN.</source>
-            <translation type="unfinished" />
+            <translation>%1 thiết lập %2 mục. Chúng tôi kiểm tra PC này trước và chỉ hỏi bạn những phần máy tính không tự làm được, như cắm khóa hay chọn mã PIN.</translation>
         </message>
     </context>
     <context>
         <name>ProtectPC</name>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Chưa nhập mật khẩu quản trị viên, nên không có gì bị thay đổi.</translation>
         </message>
         <message>
             <source>Protect this PC didn't answer, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Bảo vệ PC này không phản hồi, nên không có gì bị thay đổi.</translation>
         </message>
     </context>
     <context>
         <name>ProtectPage</name>
         <message>
             <source>Step %1 of 10</source>
-            <translation type="unfinished" />
+            <translation>Bước %1 trên 10</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -14850,7 +15384,7 @@
         </message>
         <message>
             <source>Skip this step</source>
-            <translation type="unfinished" />
+            <translation>Bỏ qua bước này</translation>
         </message>
         <message>
             <source>Back</source>
@@ -14861,18 +15395,18 @@
         <name>ProtectPinBoxes</name>
         <message>
             <source>Start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>Mã PIN khởi động</translation>
         </message>
     </context>
     <context>
         <name>ProtectPlanPage</name>
         <message>
             <source>Your plan for %1</source>
-            <translation type="unfinished" />
+            <translation>Kế hoạch của bạn cho %1</translation>
         </message>
         <message>
             <source>Everything below is switched on for %1. Turn off anything you don't want, and we'll explain what that leaves open before you move on.</source>
-            <translation type="unfinished" />
+            <translation>Mọi thứ bên dưới đều được bật cho %1. Tắt những gì bạn không muốn, và chúng tôi sẽ giải thích điều đó để ngỏ những gì trước khi bạn tiếp tục.</translation>
         </message>
         <message>
             <source>Start</source>
@@ -14880,19 +15414,19 @@
         </message>
         <message>
             <source>Nothing left to set up.</source>
-            <translation type="unfinished" />
+            <translation>Không còn gì để thiết lập.</translation>
         </message>
         <message>
             <source>About %1 minutes, 1 restart. Save your work first.</source>
-            <translation type="unfinished" />
+            <translation>Khoảng %1 phút, 1 lần khởi động lại. Hãy lưu công việc trước.</translation>
         </message>
         <message>
             <source>About %1 minutes, no restarts.</source>
-            <translation type="unfinished" />
+            <translation>Khoảng %1 phút, không cần khởi động lại.</translation>
         </message>
         <message>
             <source>Keep disk encryption on</source>
-            <translation type="unfinished" />
+            <translation>Giữ mã hóa ổ đĩa</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14904,67 +15438,67 @@
         </message>
         <message>
             <source>Open the disk with a YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Mở ổ đĩa bằng YubiKey kèm mã PIN</translation>
         </message>
         <message>
             <source>Also tie the disk to this PC's chip</source>
-            <translation type="unfinished" />
+            <translation>Gắn thêm ổ đĩa với chip của PC này</translation>
         </message>
         <message>
             <source>Open the disk with this PC's chip plus a PIN</source>
-            <translation type="unfinished" />
+            <translation>Mở ổ đĩa bằng chip của PC này kèm mã PIN</translation>
         </message>
         <message>
             <source>Check your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Kiểm tra khóa khôi phục</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Khóa chặt</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>Chế độ ngủ chuyển sang nguội sau %1</translation>
         </message>
         <message>
             <source>Already done. Stops anyone reading a PC they took switched off</source>
-            <translation type="unfinished" />
+            <translation>Đã xong. Ngăn bất kỳ ai đọc PC mà họ lấy khi đang tắt</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>Chưa hỗ trợ mã hóa ổ đĩa tại chỗ</translation>
         </message>
         <message>
             <source>Stops start-up files being swapped while you're away</source>
-            <translation type="unfinished" />
+            <translation>Ngăn tệp khởi động bị tráo khi bạn vắng mặt</translation>
         </message>
         <message>
             <source>Needs the key and your memory together, not just one</source>
-            <translation type="unfinished" />
+            <translation>Cần cả khóa lẫn trí nhớ của bạn, không chỉ một thứ</translation>
         </message>
         <message>
             <source>TPM plus PIN as your second way in, if the key is lost</source>
-            <translation type="unfinished" />
+            <translation>TPM kèm mã PIN là cách vào thứ hai, nếu mất khóa</translation>
         </message>
         <message>
             <source>A short PIN, checked by the chip, and only on this PC</source>
-            <translation type="unfinished" />
+            <translation>Mã PIN ngắn, do chip kiểm tra, và chỉ trên PC này</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. On paper, never sent anywhere</source>
-            <translation type="unfinished" />
+            <translation>Cách vào lại nếu mất mọi thứ khác. Trên giấy, không bao giờ gửi đi đâu</translation>
         </message>
         <message>
             <source>One gesture throws the key out of memory and blocks fingerprint</source>
-            <translation type="unfinished" />
+            <translation>Một thao tác loại khóa khỏi bộ nhớ và chặn vân tay</translation>
         </message>
         <message>
             <source>A sleeping laptop stops being an easy target</source>
-            <translation type="unfinished" />
+            <translation>Máy tính xách tay đang ngủ không còn là mục tiêu dễ dàng</translation>
         </message>
         <message>
             <source>Nothing to do</source>
-            <translation type="unfinished" />
+            <translation>Không cần làm gì</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14972,15 +15506,15 @@
         </message>
         <message>
             <source>No TPM chip</source>
-            <translation type="unfinished" />
+            <translation>Không có chip TPM</translation>
         </message>
         <message>
             <source>Already done</source>
-            <translation type="unfinished" />
+            <translation>Đã xong</translation>
         </message>
         <message>
             <source>1 restart, %1 min</source>
-            <translation type="unfinished" />
+            <translation>1 lần khởi động lại, %1 phút</translation>
         </message>
         <message>
             <source>%1 min</source>
@@ -14988,47 +15522,47 @@
         </message>
         <message>
             <source>To turn encryption off, choose Just a home PC in Your needs.</source>
-            <translation type="unfinished" />
+            <translation>Để tắt mã hóa, hãy chọn Chỉ là PC ở nhà trong Nhu cầu của bạn.</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>Chưa hỗ trợ mã hóa ổ đĩa tại chỗ.</translation>
         </message>
         <message>
             <source>This PC has no TPM chip.</source>
-            <translation type="unfinished" />
+            <translation>PC này không có chip TPM.</translation>
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot.</source>
-            <translation type="unfinished" />
+            <translation>PC này khởi động theo cách cũ (BIOS legacy), không có Secure Boot.</translation>
         </message>
         <message>
             <source>Working out the plan for this PC</source>
-            <translation type="unfinished" />
+            <translation>Đang lập kế hoạch cho PC này</translation>
         </message>
         <message>
             <source>Without Secure Boot, someone with this PC could change how it starts and catch your password the next time you type it. TPM plus PIN needs it too.</source>
-            <translation type="unfinished" />
+            <translation>Không có Secure Boot, ai đó có PC này có thể thay đổi cách nó khởi động và bắt được mật khẩu của bạn vào lần tới bạn nhập. TPM kèm mã PIN cũng cần nó.</translation>
         </message>
         <message>
             <source>Without a YubiKey, a copied disk can be guessed at for as long as someone likes, so your password has to be long.</source>
-            <translation type="unfinished" />
+            <translation>Không có YubiKey, ổ đĩa bị sao chép có thể bị đoán thử bao lâu tùy ý, nên mật khẩu của bạn phải dài.</translation>
         </message>
         <message>
             <source>Without TPM plus PIN, there's no short PIN that only works on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Không có TPM kèm mã PIN, sẽ không có mã PIN ngắn chỉ hoạt động trên PC này.</translation>
         </message>
         <message>
             <source>Without checking your recovery key, you won't know it still works until the day you need it.</source>
-            <translation type="unfinished" />
+            <translation>Nếu không kiểm tra khóa khôi phục, bạn sẽ không biết nó còn dùng được cho đến ngày cần đến.</translation>
         </message>
         <message>
             <source>Without Lockdown, a PC taken while it's on is only behind the lock screen.</source>
-            <translation type="unfinished" />
+            <translation>Không có Khóa chặt, PC bị lấy khi đang bật chỉ còn màn hình khóa bảo vệ.</translation>
         </message>
         <message>
             <source>Without cold sleep, a sleeping laptop keeps its key in memory for as long as it sleeps.</source>
-            <translation type="unfinished" />
+            <translation>Không có ngủ nguội, máy tính xách tay đang ngủ giữ khóa trong bộ nhớ suốt thời gian ngủ.</translation>
         </message>
     </context>
     <context>
@@ -15042,26 +15576,26 @@
         <name>ProtectRail</name>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>Bảo vệ PC này</translation>
         </message>
         <message>
             <source>You can stop at any point. Nothing changes until you confirm each step.</source>
-            <translation type="unfinished" />
+            <translation>Bạn có thể dừng bất cứ lúc nào. Không có gì thay đổi cho đến khi bạn xác nhận từng bước.</translation>
         </message>
     </context>
     <context>
         <name>ProtectRecoveryPage</name>
         <message>
             <source>Check you still have your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Kiểm tra bạn vẫn còn khóa khôi phục</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. Wild OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
-            <translation type="unfinished" />
+            <translation>Cách vào lại nếu mất mọi thứ khác. Wild OS đã tạo nó khi cài đặt và hiển thị một lần. Nó không được lưu ở đâu trên PC này, nên chỉ bản của bạn là có giá trị.</translation>
         </message>
         <message>
             <source>I've saved it</source>
-            <translation type="unfinished" />
+            <translation>Tôi đã lưu lại</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15069,19 +15603,19 @@
         </message>
         <message>
             <source>Type your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Nhập khóa khôi phục</translation>
         </message>
         <message>
             <source>Six groups of five letters and numbers, from your copy. Capitals and dashes are added for you.</source>
-            <translation type="unfinished" />
+            <translation>Sáu nhóm, mỗi nhóm năm chữ cái và chữ số, từ bản của bạn. Chữ hoa và dấu gạch nối được tự động thêm.</translation>
         </message>
         <message>
             <source>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</source>
-            <translation type="unfinished" />
+            <translation>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</translation>
         </message>
         <message>
             <source>Recovery key</source>
-            <translation type="unfinished" />
+            <translation>Khóa khôi phục</translation>
         </message>
         <message>
             <source>Check</source>
@@ -15089,35 +15623,35 @@
         </message>
         <message>
             <source>That key opens the disk. Keep your copy where it is.</source>
-            <translation type="unfinished" />
+            <translation>Khóa đó mở được ổ đĩa. Hãy giữ bản của bạn ở chỗ cũ.</translation>
         </message>
         <message>
             <source>That key doesn't open the disk. Check each group against your copy, or make a new key below.</source>
-            <translation type="unfinished" />
+            <translation>Khóa đó không mở được ổ đĩa. Hãy đối chiếu từng nhóm với bản của bạn, hoặc tạo khóa mới bên dưới.</translation>
         </message>
         <message>
             <source>Lost it, or has someone else seen it?</source>
-            <translation type="unfinished" />
+            <translation>Bị mất, hoặc có người khác đã thấy?</translation>
         </message>
         <message>
             <source>Make a new one. The old key stops working once the new one has opened the disk.</source>
-            <translation type="unfinished" />
+            <translation>Hãy tạo khóa mới. Khóa cũ ngừng hoạt động khi khóa mới đã mở được ổ đĩa.</translation>
         </message>
         <message>
             <source>Make a new recovery key</source>
-            <translation type="unfinished" />
+            <translation>Tạo khóa khôi phục mới</translation>
         </message>
         <message>
             <source>Your disk password or current recovery key</source>
-            <translation type="unfinished" />
+            <translation>Mật khẩu ổ đĩa hoặc khóa khôi phục hiện tại</translation>
         </message>
         <message>
             <source>Needed to add the new key to the disk</source>
-            <translation type="unfinished" />
+            <translation>Cần để thêm khóa mới vào ổ đĩa</translation>
         </message>
         <message>
             <source>Make key</source>
-            <translation type="unfinished" />
+            <translation>Tạo khóa</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15125,7 +15659,7 @@
         </message>
         <message>
             <source>Your new recovery key</source>
-            <translation type="unfinished" />
+            <translation>Khóa khôi phục mới của bạn</translation>
         </message>
         <message>
             <source>Print</source>
@@ -15133,102 +15667,102 @@
         </message>
         <message>
             <source>Wild OS recovery key</source>
-            <translation type="unfinished" />
+            <translation>Khóa khôi phục Wild OS</translation>
         </message>
         <message>
             <source>Hide QR</source>
-            <translation type="unfinished" />
+            <translation>Ẩn mã QR</translation>
         </message>
         <message>
             <source>Show as QR</source>
-            <translation type="unfinished" />
+            <translation>Hiện dạng mã QR</translation>
         </message>
         <message>
             <source>Check you have it</source>
-            <translation type="unfinished" />
+            <translation>Kiểm tra bạn đã có nó</translation>
         </message>
         <message>
             <source>Type groups 3 and 6 from your copy, not from the screen.</source>
-            <translation type="unfinished" />
+            <translation>Nhập nhóm 3 và nhóm 6 từ bản của bạn, không phải từ màn hình.</translation>
         </message>
         <message>
             <source>Group 3</source>
-            <translation type="unfinished" />
+            <translation>Nhóm 3</translation>
         </message>
         <message>
             <source>Group 6</source>
-            <translation type="unfinished" />
+            <translation>Nhóm 6</translation>
         </message>
         <message>
             <source>Losing your YubiKey and forgetting your PIN</source>
-            <translation type="unfinished" />
+            <translation>Mất YubiKey và quên mã PIN</translation>
         </message>
         <message>
             <source>A motherboard repair that wipes the security chip</source>
-            <translation type="unfinished" />
+            <translation>Sửa bo mạch chủ làm xóa chip bảo mật</translation>
         </message>
         <message>
             <source>Being locked out after too many wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>Bị khóa sau quá nhiều lần nhập sai mã PIN</translation>
         </message>
         <message>
             <source>Forgetting your PIN and your password</source>
-            <translation type="unfinished" />
+            <translation>Quên cả mã PIN và mật khẩu</translation>
         </message>
         <message>
             <source>Forgetting your disk password</source>
-            <translation type="unfinished" />
+            <translation>Quên mật khẩu ổ đĩa</translation>
         </message>
         <message>
             <source>30 characters, 150 random bits, too many combinations to guess, quantum computers included. It opens the disk on its own. It's made on this PC, shown once, and never sent anywhere.</source>
-            <translation type="unfinished" />
+            <translation>30 ký tự, 150 bit ngẫu nhiên, quá nhiều tổ hợp để đoán, kể cả với máy tính lượng tử. Riêng nó cũng mở được ổ đĩa. Khóa được tạo trên PC này, hiển thị một lần và không bao giờ gửi đi đâu.</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and your key, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>Bất kỳ ai tìm thấy nó đều mở được ổ đĩa của bạn. Hãy chép ra giấy và cất xa PC, tốt nhất ở hai nơi. Nếu bạn mất nó và mất cả khóa, không ai lấy lại được tệp của bạn, kể cả chúng tôi.</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and forget your password, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>Bất kỳ ai tìm thấy nó đều mở được ổ đĩa của bạn. Hãy chép ra giấy và cất xa PC, tốt nhất ở hai nơi. Nếu bạn mất nó và quên mật khẩu, không ai lấy lại được tệp của bạn, kể cả chúng tôi.</translation>
         </message>
         <message>
             <source>For: %1</source>
-            <translation type="unfinished" />
+            <translation>Cho: %1</translation>
         </message>
         <message>
             <source>Made on %1.</source>
-            <translation type="unfinished" />
+            <translation>Tạo ngày %1.</translation>
         </message>
         <message>
             <source>This key opens the encrypted disk on its own. Keep it away from the PC, ideally in two places, and don't photograph it.</source>
-            <translation type="unfinished" />
+            <translation>Khóa này tự mở được ổ đĩa đã mã hóa. Hãy cất xa PC, tốt nhất ở hai nơi, và đừng chụp ảnh nó.</translation>
         </message>
     </context>
     <context>
         <name>ProtectSecureBootPage</name>
         <message>
             <source>Boot Configuration &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot Configuration &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Advanced &gt; Secure Boot Configuration</source>
-            <translation type="unfinished" />
+            <translation>Advanced &gt; Secure Boot Configuration</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot (set a supervisor password first)</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot (đặt mật khẩu supervisor trước)</translation>
         </message>
         <message>
             <source>Settings &gt; Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Settings &gt; Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Turn on Secure Boot</source>
@@ -15236,7 +15770,7 @@
         </message>
         <message>
             <source>Makes sure only Wild OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
-            <translation type="unfinished" />
+            <translation>Đảm bảo chỉ tệp khởi động của chính Wild OS mới chạy được, để không ai lặng lẽ tráo chúng khi bạn vắng mặt.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15244,19 +15778,19 @@
         </message>
         <message>
             <source>I've switched it on</source>
-            <translation type="unfinished" />
+            <translation>Tôi đã bật nó</translation>
         </message>
         <message>
             <source>Secure Boot still reads as off. Restart into the firmware and switch it on, or skip this step.</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot vẫn đang tắt. Hãy khởi động lại vào firmware và bật nó, hoặc bỏ qua bước này.</translation>
         </message>
         <message>
             <source>Done for you</source>
-            <translation type="unfinished" />
+            <translation>Đã làm cho bạn</translation>
         </message>
         <message>
             <source>Wild OS start-up files are signed</source>
-            <translation type="unfinished" />
+            <translation>Tệp khởi động Wild OS đã được ký</translation>
         </message>
         <message>
             <source>Done</source>
@@ -15264,19 +15798,19 @@
         </message>
         <message>
             <source>Wild OS key added to this PC's firmware list</source>
-            <translation type="unfinished" />
+            <translation>Đã thêm khóa Wild OS vào danh sách firmware của PC này</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Cần làm</translation>
         </message>
         <message>
             <source>Switch Secure Boot on in the firmware</source>
-            <translation type="unfinished" />
+            <translation>Bật Secure Boot trong firmware</translation>
         </message>
         <message>
             <source>Your turn</source>
-            <translation type="unfinished" />
+            <translation>Đến lượt bạn</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -15284,19 +15818,19 @@
         </message>
         <message>
             <source>One thing we can't do from here</source>
-            <translation type="unfinished" />
+            <translation>Một việc chúng tôi không làm được từ đây</translation>
         </message>
         <message>
             <source>This PC can't use Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>PC này không dùng được Secure Boot</translation>
         </message>
         <message>
             <source>It started the old way (legacy BIOS), which has no Secure Boot. Skip this step; everything else still works.</source>
-            <translation type="unfinished" />
+            <translation>PC khởi động theo cách cũ (BIOS legacy), không có Secure Boot. Hãy bỏ qua bước này; mọi thứ khác vẫn hoạt động.</translation>
         </message>
         <message>
             <source>This PC restarts straight away. Save anything open first.</source>
-            <translation type="unfinished" />
+            <translation>PC này sẽ khởi động lại ngay. Hãy lưu mọi thứ đang mở trước.</translation>
         </message>
         <message>
             <source>Restart now</source>
@@ -15304,7 +15838,7 @@
         </message>
         <message>
             <source>Restart into firmware</source>
-            <translation type="unfinished" />
+            <translation>Khởi động lại vào firmware</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15312,62 +15846,62 @@
         </message>
         <message>
             <source>Where to find it</source>
-            <translation type="unfinished" />
+            <translation>Tìm ở đâu</translation>
         </message>
         <message>
             <source>Someone changing the start-up files while the PC is out of your sight, so the next time you type your password, they get a copy of it</source>
-            <translation type="unfinished" />
+            <translation>Ai đó thay đổi tệp khởi động khi PC khuất tầm mắt bạn, để lần tới bạn nhập mật khẩu, họ có được một bản sao</translation>
         </message>
         <message>
             <source>Malware that hides below Wild OS and loads before it</source>
-            <translation type="unfinished" />
+            <translation>Phần mềm độc hại ẩn bên dưới Wild OS và tải trước nó</translation>
         </message>
         <message>
             <source>When the PC starts, the firmware checks every start-up file carries a trusted signature before running it. A changed file has no valid signature, so it never runs. It also lets the security chip check start-up later in this set-up.</source>
-            <translation type="unfinished" />
+            <translation>Khi PC khởi động, firmware kiểm tra mọi tệp khởi động đều mang chữ ký tin cậy trước khi chạy. Tệp bị thay đổi không có chữ ký hợp lệ, nên không bao giờ chạy. Nó cũng giúp chip bảo mật kiểm tra quá trình khởi động ở bước sau trong lần thiết lập này.</translation>
         </message>
         <message>
             <source>Rare and targeted, but it's the one attack that beats a strong password. Without Secure Boot, the TPM step later is not offered.</source>
-            <translation type="unfinished" />
+            <translation>Hiếm và có chủ đích, nhưng đó là kiểu tấn công duy nhất vượt qua được mật khẩu mạnh. Không có Secure Boot, bước TPM sau đó sẽ không được đề xuất.</translation>
         </message>
         <message>
             <source>PC makers only let you switch Secure Boot on in the firmware screen. We'll restart straight into it.</source>
-            <translation type="unfinished" />
+            <translation>Các hãng PC chỉ cho bật Secure Boot trong màn hình firmware. Chúng tôi sẽ khởi động lại thẳng vào đó.</translation>
         </message>
         <message>
             <source>On this PC (%1) it's under %2.</source>
-            <translation type="unfinished" />
+            <translation>Trên PC này (%1), nó nằm trong %2.</translation>
         </message>
         <message>
             <source>On this PC it's under %1.</source>
-            <translation type="unfinished" />
+            <translation>Trên PC này, nó nằm trong %1.</translation>
         </message>
         <message>
             <source>It's usually under Security or Boot, and called Secure Boot. Some PCs need a firmware password set before it can be changed.</source>
-            <translation type="unfinished" />
+            <translation>Thường nằm trong Security hoặc Boot, và tên là Secure Boot. Một số PC cần đặt mật khẩu firmware trước khi thay đổi được.</translation>
         </message>
         <message>
             <source>Switch it on, choose Save and Exit, then open Protect this PC again to carry on.</source>
-            <translation type="unfinished" />
+            <translation>Hãy bật nó, chọn Save and Exit, rồi mở lại Bảo vệ PC này để tiếp tục.</translation>
         </message>
     </context>
     <context>
         <name>ProtectSleepPage</name>
         <message>
             <source>15 minutes</source>
-            <translation type="unfinished" />
+            <translation>15 phút</translation>
         </message>
         <message>
             <source>15 min</source>
-            <translation type="unfinished" />
+            <translation>15 phút</translation>
         </message>
         <message>
             <source>30 minutes</source>
-            <translation type="unfinished" />
+            <translation>30 phút</translation>
         </message>
         <message>
             <source>30 min</source>
-            <translation type="unfinished" />
+            <translation>30 phút</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15375,7 +15909,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 giờ</translation>
         </message>
         <message>
             <source>Never</source>
@@ -15383,86 +15917,86 @@
         </message>
         <message>
             <source>Sleep that turns cold</source>
-            <translation type="unfinished" />
+            <translation>Chế độ ngủ chuyển sang nguội</translation>
         </message>
         <message>
             <source>Most laptops are taken asleep, not switched off. This makes a sleeping laptop just as hard to get into as one that's off.</source>
-            <translation type="unfinished" />
+            <translation>Hầu hết máy tính xách tay bị lấy khi đang ngủ, không phải khi tắt. Tùy chọn này khiến máy đang ngủ cũng khó vào như máy đã tắt.</translation>
         </message>
         <message>
             <source>After sleeping for</source>
-            <translation type="unfinished" />
+            <translation>Sau khi ngủ</translation>
         </message>
         <message>
             <source>Lid closed</source>
-            <translation type="unfinished" />
+            <translation>Gập nắp</translation>
         </message>
         <message>
             <source>Key in memory</source>
-            <translation type="unfinished" />
+            <translation>Khóa trong bộ nhớ</translation>
         </message>
         <message>
             <source>Key wiped, unlock needed</source>
-            <translation type="unfinished" />
+            <translation>Đã xóa khóa, cần mở khóa</translation>
         </message>
         <message>
             <source>Set up for you</source>
-            <translation type="unfinished" />
+            <translation>Đã thiết lập cho bạn</translation>
         </message>
         <message>
             <source>Wake alarm set for the time you choose</source>
-            <translation type="unfinished" />
+            <translation>Hẹn giờ đánh thức theo thời gian bạn chọn</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Cần làm</translation>
         </message>
         <message>
             <source>Critical battery shuts down instead of sleeping on</source>
-            <translation type="unfinished" />
+            <translation>Pin cạn nguy kịch sẽ tắt máy thay vì tiếp tục ngủ</translation>
         </message>
         <message>
             <source>The most common case: a laptop taken from a bag, a car or a hotel room while asleep</source>
-            <translation type="unfinished" />
+            <translation>Trường hợp phổ biến nhất: máy tính xách tay bị lấy từ túi, xe hơi hoặc phòng khách sạn khi đang ngủ</translation>
         </message>
         <message>
             <source>Reading the key out of memory from a sleeping PC</source>
-            <translation type="unfinished" />
+            <translation>Đọc khóa từ bộ nhớ của PC đang ngủ</translation>
         </message>
         <message>
             <source>Sleep as normal, so a quick break costs nothing. Once the laptop has been asleep for the time you choose, it wakes for a moment, wipes the key from memory and goes back to sleep.</source>
-            <translation type="unfinished" />
+            <translation>Ngủ như bình thường, nên nghỉ ngắn không tốn gì. Khi máy tính xách tay đã ngủ đủ thời gian bạn chọn, nó thức dậy trong giây lát, xóa khóa khỏi bộ nhớ và ngủ lại.</translation>
         </message>
         <message>
             <source>Waking after the cut-off takes a few seconds longer and asks for %1. Your apps are still where you left them.</source>
-            <translation type="unfinished" />
+            <translation>Đánh thức sau thời hạn sẽ lâu hơn vài giây và hỏi %1. Ứng dụng của bạn vẫn ở nguyên chỗ cũ.</translation>
         </message>
     </context>
     <context>
         <name>ProtectTpmPage</name>
         <message>
             <source>Step 6 of 10, part 2 of 2</source>
-            <translation type="unfinished" />
+            <translation>Bước 6 trên 10, phần 2 trên 2</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>Bước 6 trên 10</translation>
         </message>
         <message>
             <source>Your second way in: TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Cách vào thứ hai: TPM kèm mã PIN</translation>
         </message>
         <message>
             <source>Open the disk with TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Mở ổ đĩa bằng TPM kèm mã PIN</translation>
         </message>
         <message>
             <source>If your YubiKey is lost or at home, this PC's own security chip and a PIN still let you in, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Nếu YubiKey bị mất hoặc để ở nhà, chip bảo mật của chính PC này cùng mã PIN vẫn cho bạn vào, và chỉ trên PC này.</translation>
         </message>
         <message>
             <source>This PC's own security chip and a short PIN open the disk, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Chip bảo mật của chính PC này cùng mã PIN ngắn mở ổ đĩa, và chỉ trên PC này.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15470,97 +16004,97 @@
         </message>
         <message>
             <source>Change PIN</source>
-            <translation type="unfinished" />
+            <translation>Đổi mã PIN</translation>
         </message>
         <message>
             <source>Set PIN</source>
-            <translation type="unfinished" />
+            <translation>Đặt mã PIN</translation>
         </message>
         <message>
             <source>TPM plus PIN needs Secure Boot on, so this PC can't use it yet. Turn on Secure Boot first, then come back to this step, or carry on without it.</source>
-            <translation type="unfinished" />
+            <translation>TPM kèm mã PIN cần bật Secure Boot, nên PC này chưa dùng được. Hãy bật Secure Boot trước, rồi quay lại bước này, hoặc tiếp tục mà không có nó.</translation>
         </message>
         <message>
             <source>Your start-up PIN is set and opened the disk when checked.</source>
-            <translation type="unfinished" />
+            <translation>Mã PIN khởi động đã được đặt và mở được ổ đĩa khi kiểm tra.</translation>
         </message>
         <message>
             <source>Choose a start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>Chọn mã PIN khởi động</translation>
         </message>
         <message>
             <source>6 to 20 digits. It can be short because the chip, not the disk, checks it. Don't reuse your phone PIN.</source>
-            <translation type="unfinished" />
+            <translation>Từ 6 đến 20 chữ số. Có thể ngắn vì chip kiểm tra nó, không phải ổ đĩa. Đừng dùng lại mã PIN điện thoại.</translation>
         </message>
         <message>
             <source>Letters allowed too, if you'd rather</source>
-            <translation type="unfinished" />
+            <translation>Cũng cho phép dùng chữ cái, nếu bạn muốn</translation>
         </message>
         <message>
             <source>Wrong tries</source>
-            <translation type="unfinished" />
+            <translation>Số lần thử sai</translation>
         </message>
         <message>
             <source>The chip makes you wait longer after each one</source>
-            <translation type="unfinished" />
+            <translation>Chip bắt bạn chờ lâu hơn sau mỗi lần</translation>
         </message>
         <message>
             <source>Opens only if</source>
-            <translation type="unfinished" />
+            <translation>Chỉ mở khi</translation>
         </message>
         <message>
             <source>Secure Boot is on, with the same keys as today</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot đang bật, với cùng các khóa như hôm nay</translation>
         </message>
         <message>
             <source>After an update</source>
-            <translation type="unfinished" />
+            <translation>Sau khi cập nhật</translation>
         </message>
         <message>
             <source>Keeps working, nothing to redo</source>
-            <translation type="unfinished" />
+            <translation>Vẫn hoạt động, không cần làm lại</translation>
         </message>
         <message>
             <source>Taking the drive out and guessing the PIN on another computer: the disk won't open anywhere but here</source>
-            <translation type="unfinished" />
+            <translation>Tháo ổ đĩa ra và đoán mã PIN trên máy tính khác: ổ đĩa sẽ không mở ở đâu ngoài đây</translation>
         </message>
         <message>
             <source>Endless guessing on this PC: the chip counts wrong tries and locks out</source>
-            <translation type="unfinished" />
+            <translation>Đoán thử mãi trên PC này: chip đếm số lần sai và khóa lại</translation>
         </message>
         <message>
             <source>Start-up files changed while you were away: the chip spots it and keeps the key</source>
-            <translation type="unfinished" />
+            <translation>Tệp khởi động bị thay đổi khi bạn vắng mặt: chip phát hiện và giữ lại khóa</translation>
         </message>
         <message>
             <source>The security chip on the motherboard holds a copy of the disk key. It hands it over only when the PIN is right and start-up matches what Secure Boot allows.</source>
-            <translation type="unfinished" />
+            <translation>Chip bảo mật trên bo mạch chủ giữ một bản sao của khóa ổ đĩa. Nó chỉ giao khóa khi mã PIN đúng và quá trình khởi động khớp với những gì Secure Boot cho phép.</translation>
         </message>
         <message>
             <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>Không bao giờ dùng mà không có mã PIN. Chip không có mã PIN sẽ mở ổ đĩa cho bất kỳ ai bật PC.</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockField</name>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>Mật khẩu ổ đĩa của bạn</translation>
         </message>
         <message>
             <source>The password you type when this PC starts</source>
-            <translation type="unfinished" />
+            <translation>Mật khẩu bạn nhập khi PC này khởi động</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockPage</name>
         <message>
             <source>How should the disk open at start-up?</source>
-            <translation type="unfinished" />
+            <translation>Ổ đĩa nên mở thế nào khi khởi động?</translation>
         </message>
         <message>
             <source>This is what someone would need to get past if they took your PC while it was switched off. Fingerprint is never used here: it can be taken from you.</source>
-            <translation type="unfinished" />
+            <translation>Đây là thứ ai đó phải vượt qua nếu họ lấy PC của bạn khi đang tắt. Vân tay không bao giờ được dùng ở đây: nó có thể bị cưỡng ép lấy từ bạn.</translation>
         </message>
         <message>
             <source>Password</source>
@@ -15568,19 +16102,19 @@
         </message>
         <message>
             <source>Strong with 5 or 6 random words</source>
-            <translation type="unfinished" />
+            <translation>Mạnh với 5 hoặc 6 từ ngẫu nhiên</translation>
         </message>
         <message>
             <source>Works on any PC</source>
-            <translation type="unfinished" />
+            <translation>Hoạt động trên mọi PC</translation>
         </message>
         <message>
             <source>Only as strong as the password. A copied disk can be guessed at forever</source>
-            <translation type="unfinished" />
+            <translation>Chỉ mạnh bằng mật khẩu. Ổ đĩa bị sao chép có thể bị đoán thử mãi mãi</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM kèm mã PIN</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -15588,98 +16122,98 @@
         </message>
         <message>
             <source>A short PIN is safe: the chip locks out after a few wrong tries</source>
-            <translation type="unfinished" />
+            <translation>Mã PIN ngắn vẫn an toàn: chip khóa lại sau vài lần thử sai</translation>
         </message>
         <message>
             <source>Only opens on this PC, and only if start-up wasn't changed</source>
-            <translation type="unfinished" />
+            <translation>Chỉ mở trên PC này, và chỉ khi quá trình khởi động không bị thay đổi</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey kèm mã PIN</translation>
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Rất mạnh</translation>
         </message>
         <message>
             <source>Needs the key in your hand and the PIN in your head</source>
-            <translation type="unfinished" />
+            <translation>Cần khóa trong tay và mã PIN trong đầu</translation>
         </message>
         <message>
             <source>The key locks itself after 8 wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>Khóa tự khóa sau 8 lần nhập sai mã PIN</translation>
         </message>
         <message>
             <source>Not on this PC: no TPM chip</source>
-            <translation type="unfinished" />
+            <translation>Không có trên PC này: không có chip TPM</translation>
         </message>
         <message>
             <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>Không đề xuất: chip bảo mật không có mã PIN (mặc định của Windows). Nó mở ổ đĩa cho bất kỳ ai bật PC.</translation>
         </message>
         <message>
             <source>%1 uses all three, in this order.</source>
-            <translation type="unfinished" />
+            <translation>%1 dùng cả ba, theo thứ tự này.</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. TPM plus PIN is your way in if the key is lost or left at home. Your password still works after both, as the long way in.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey là cách bạn khởi động PC hằng ngày. TPM kèm mã PIN là cách vào nếu khóa bị mất hoặc để ở nhà. Mật khẩu vẫn dùng được sau cả hai, như cách vào dài nhất.</translation>
         </message>
         <message>
             <source>YubiKey first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey trước, rồi đến mật khẩu.</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. Your password still works if the key is lost or left at home.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey là cách bạn khởi động PC hằng ngày. Mật khẩu vẫn dùng được nếu khóa bị mất hoặc để ở nhà.</translation>
         </message>
         <message>
             <source>PIN first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>Mã PIN trước, rồi đến mật khẩu.</translation>
         </message>
         <message>
             <source>Start-up asks for your PIN, checked by this PC's chip. Your password still works if the chip won't open the disk.</source>
-            <translation type="unfinished" />
+            <translation>Khi khởi động sẽ hỏi mã PIN, do chip của PC này kiểm tra. Mật khẩu vẫn dùng được nếu chip không mở ổ đĩa.</translation>
         </message>
         <message>
             <source>Password only.</source>
-            <translation type="unfinished" />
+            <translation>Chỉ mật khẩu.</translation>
         </message>
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
-            <translation type="unfinished" />
+            <translation>Khi khởi động vẫn hỏi mật khẩu ổ đĩa, như hiện nay.</translation>
         </message>
     </context>
     <context>
         <name>ProtectWindow</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Chỉ là PC ở nhà</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Hằng ngày</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>Di chuyển nhiều</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>Bảo vệ cao nhất</translation>
         </message>
         <message>
             <source>Your needs</source>
-            <translation type="unfinished" />
+            <translation>Nhu cầu của bạn</translation>
         </message>
         <message>
             <source>Check this PC</source>
-            <translation type="unfinished" />
+            <translation>Kiểm tra PC này</translation>
         </message>
         <message>
             <source>Your plan</source>
-            <translation type="unfinished" />
+            <translation>Kế hoạch của bạn</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -15691,7 +16225,7 @@
         </message>
         <message>
             <source>Start-up unlock</source>
-            <translation type="unfinished" />
+            <translation>Mở khóa khi khởi động</translation>
         </message>
         <message>
             <source>Recovery</source>
@@ -15699,31 +16233,31 @@
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Khóa chặt</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>Chế độ ngủ chuyển sang nguội</translation>
         </message>
         <message>
             <source>Finish</source>
-            <translation type="unfinished" />
+            <translation>Hoàn tất</translation>
         </message>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>Bảo vệ PC này</translation>
         </message>
         <message>
             <source>your YubiKey and PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey và mã PIN của bạn</translation>
         </message>
         <message>
             <source>your start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>mã PIN khởi động của bạn</translation>
         </message>
         <message>
             <source>your disk password</source>
-            <translation type="unfinished" />
+            <translation>mật khẩu ổ đĩa của bạn</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15731,7 +16265,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 giờ</translation>
         </message>
         <message>
             <source>%1 minutes</source>
@@ -15743,30 +16277,30 @@
         </message>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Chưa nhập mật khẩu quản trị viên, nên không có gì bị thay đổi.</translation>
         </message>
     </context>
     <context>
         <name>ProtectYubiKeyPage</name>
         <message>
             <source>Step 6 of 10, part 1 of 2</source>
-            <translation type="unfinished" />
+            <translation>Bước 6 trên 10, phần 1 trên 2</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>Bước 6 trên 10</translation>
         </message>
         <message>
             <source>Add a backup YubiKey</source>
-            <translation type="unfinished" />
+            <translation>Thêm YubiKey dự phòng</translation>
         </message>
         <message>
             <source>Set up your YubiKey</source>
-            <translation type="unfinished" />
+            <translation>Thiết lập YubiKey</translation>
         </message>
         <message>
             <source>Two parts together: a key you carry and a PIN only you know. Either one alone opens nothing.</source>
-            <translation type="unfinished" />
+            <translation>Hai phần đi cùng nhau: một khóa bạn mang theo và một mã PIN chỉ bạn biết. Riêng một thứ không mở được gì.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15774,55 +16308,55 @@
         </message>
         <message>
             <source>Link the key</source>
-            <translation type="unfinished" />
+            <translation>Liên kết khóa</translation>
         </message>
         <message>
             <source>Plug in your backup key</source>
-            <translation type="unfinished" />
+            <translation>Cắm khóa dự phòng</translation>
         </message>
         <message>
             <source>Plug in your key</source>
-            <translation type="unfinished" />
+            <translation>Cắm khóa của bạn</translation>
         </message>
         <message>
             <source>Type the key's PIN</source>
-            <translation type="unfinished" />
+            <translation>Nhập mã PIN của khóa</translation>
         </message>
         <message>
             <source>Touch the key</source>
-            <translation type="unfinished" />
+            <translation>Chạm vào khóa</translation>
         </message>
         <message>
             <source>Add a backup key (recommended)</source>
-            <translation type="unfinished" />
+            <translation>Thêm khóa dự phòng (khuyên dùng)</translation>
         </message>
         <message>
             <source>%1 found</source>
-            <translation type="unfinished" />
+            <translation>Đã tìm thấy %1</translation>
         </message>
         <message>
             <source>%1 keys found. Leave only the one to link plugged in</source>
-            <translation type="unfinished" />
+            <translation>Đã tìm thấy %1 khóa. Chỉ để cắm khóa cần liên kết</translation>
         </message>
         <message>
             <source>Unplug the first key, then plug in the backup one</source>
-            <translation type="unfinished" />
+            <translation>Rút khóa đầu tiên, rồi cắm khóa dự phòng</translation>
         </message>
         <message>
             <source>Any USB port. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>Cổng USB bất kỳ. YubiKey 5 hoặc bất kỳ khóa FIDO2 nào đều dùng được</translation>
         </message>
         <message>
             <source>Kept on the key itself, so it works on any PC. A new key with no PIN takes this one</source>
-            <translation type="unfinished" />
+            <translation>Được lưu trên chính khóa, nên hoạt động trên mọi PC. Khóa mới chưa có mã PIN sẽ nhận mã này</translation>
         </message>
         <message>
             <source>The key flashes. Touch it to link it to this disk, then once more to check</source>
-            <translation type="unfinished" />
+            <translation>Khóa nhấp nháy. Chạm vào để liên kết với ổ đĩa này, rồi chạm thêm lần nữa để kiểm tra</translation>
         </message>
         <message>
             <source>A second key kept somewhere safe, in case this one is lost</source>
-            <translation type="unfinished" />
+            <translation>Khóa thứ hai cất ở nơi an toàn, phòng khi khóa này bị mất</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -15830,39 +16364,39 @@
         </message>
         <message>
             <source>Key PIN</source>
-            <translation type="unfinished" />
+            <translation>Mã PIN của khóa</translation>
         </message>
         <message>
             <source>Add a backup key</source>
-            <translation type="unfinished" />
+            <translation>Thêm khóa dự phòng</translation>
         </message>
         <message>
             <source>Touch your key now</source>
-            <translation type="unfinished" />
+            <translation>Chạm vào khóa ngay</translation>
         </message>
         <message>
             <source>Waiting for the key</source>
-            <translation type="unfinished" />
+            <translation>Đang chờ khóa</translation>
         </message>
         <message>
             <source>A thief who has the PC and has watched you type your PIN</source>
-            <translation type="unfinished" />
+            <translation>Kẻ trộm có PC và đã thấy bạn nhập mã PIN</translation>
         </message>
         <message>
             <source>Someone who has stolen your key but doesn't know the PIN</source>
-            <translation type="unfinished" />
+            <translation>Ai đó đã đánh cắp khóa nhưng không biết mã PIN</translation>
         </message>
         <message>
             <source>Guessing on another computer: the key itself counts wrong PINs and locks after 8</source>
-            <translation type="unfinished" />
+            <translation>Đoán thử trên máy tính khác: chính khóa đếm số lần nhập sai mã PIN và khóa lại sau 8 lần</translation>
         </message>
         <message>
             <source>The disk key is sealed with a secret that never leaves the YubiKey. At start-up the PC asks the key to unseal it, and the key only answers after the right PIN and a touch from a real finger.</source>
-            <translation type="unfinished" />
+            <translation>Khóa ổ đĩa được niêm phong bằng một bí mật không bao giờ rời khỏi YubiKey. Khi khởi động, PC yêu cầu khóa mở niêm phong, và khóa chỉ trả lời sau khi nhập đúng mã PIN và được chạm bằng ngón tay thật.</translation>
         </message>
         <message>
             <source>Keep the backup key and recovery key apart from the PC. If someone takes the laptop and its bag, the key in the bag goes with it.</source>
-            <translation type="unfinished" />
+            <translation>Hãy để khóa dự phòng và khóa khôi phục tách biệt khỏi PC. Nếu ai đó lấy máy tính xách tay cùng túi, khóa trong túi cũng mất theo.</translation>
         </message>
     </context>
     <context>
@@ -16389,22 +16923,6 @@
             <translation>Phiên bản trước đó, chế độ an toàn và công cụ sửa chữa. Có sẵn khi bản sao Wild OS đã có trên PC này.</translation>
         </message>
         <message>
-            <source>Back up your files</source>
-            <translation>Sao lưu tệp của bạn</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files, last done %1 at %2.</source>
-            <translation>Điểm khôi phục chỉ bao gồm hệ thống. Sao lưu giữ tệp của bạn, lần cuối thực hiện %1 lúc %2.</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files.</source>
-            <translation>Điểm khôi phục chỉ bao gồm hệ thống. Sao lưu giữ tệp của bạn.</translation>
-        </message>
-        <message>
-            <source>Open Backup</source>
-            <translation>Mở Sao lưu</translation>
-        </message>
-        <message>
             <source>Restore points stay on this PC, inside the encrypted disk.</source>
             <translation>Điểm khôi phục nằm trên PC này, bên trong ổ đĩa đã mã hóa.</translation>
         </message>
@@ -16447,6 +16965,18 @@
         <message>
             <source>Save</source>
             <translation>Lưu</translation>
+        </message>
+        <message>
+            <source>Your own files</source>
+            <translation>Tệp của riêng bạn</translation>
+        </message>
+        <message>
+            <source>Restore points cover the system only. Rewind and Backup keep earlier versions of your files.</source>
+            <translation>Điểm khôi phục chỉ bao gồm hệ thống. Tua lại và Sao lưu giữ các phiên bản cũ của tệp.</translation>
+        </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>Sao lưu và Tua lại</translation>
         </message>
     </context>
     <context>
@@ -16670,223 +17200,223 @@
         <name>ScreenSaverPage</name>
         <message>
             <source>30 seconds</source>
-            <translation type="unfinished">30 giây</translation>
+            <translation>30 giây</translation>
         </message>
         <message>
             <source>1 minute</source>
-            <translation type="unfinished">1 phút</translation>
+            <translation>1 phút</translation>
         </message>
         <message>
             <source>2 minutes</source>
-            <translation type="unfinished" />
+            <translation>2 phút</translation>
         </message>
         <message>
             <source>5 minutes</source>
-            <translation type="unfinished" />
+            <translation>5 phút</translation>
         </message>
         <message>
             <source>Slow</source>
-            <translation type="unfinished" />
+            <translation>Chậm</translation>
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished">Bình thường</translation>
+            <translation>Bình thường</translation>
         </message>
         <message>
             <source>Fast</source>
-            <translation type="unfinished" />
+            <translation>Nhanh</translation>
         </message>
         <message>
             <source>Follow the theme</source>
-            <translation type="unfinished" />
+            <translation>Theo chủ đề</translation>
         </message>
         <message>
             <source>Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Sunset</source>
-            <translation type="unfinished" />
+            <translation>Hoàng hôn</translation>
         </message>
         <message>
             <source>Ocean</source>
-            <translation type="unfinished" />
+            <translation>Đại dương</translation>
         </message>
         <message>
             <source>Forest</source>
-            <translation type="unfinished" />
+            <translation>Rừng</translation>
         </message>
         <message>
             <source>Pictures</source>
-            <translation type="unfinished">Ảnh</translation>
+            <translation>Ảnh</translation>
         </message>
         <message>
             <source>All Wild OS wallpapers</source>
-            <translation type="unfinished" />
+            <translation>Mọi hình nền Wild OS</translation>
         </message>
         <message>
             <source>Only the one in use</source>
-            <translation type="unfinished" />
+            <translation>Chỉ hình đang dùng</translation>
         </message>
         <message>
             <source>Change every</source>
-            <translation type="unfinished" />
+            <translation>Đổi sau mỗi</translation>
         </message>
         <message>
             <source>Clock</source>
-            <translation type="unfinished">Đồng hồ</translation>
+            <translation>Đồng hồ</translation>
         </message>
         <message>
             <source>Folder</source>
-            <translation type="unfinished" />
+            <translation>Thư mục</translation>
         </message>
         <message>
             <source>Lights up</source>
-            <translation type="unfinished" />
+            <translation>Sáng lên</translation>
         </message>
         <message>
             <source>Every 20 seconds</source>
-            <translation type="unfinished" />
+            <translation>Mỗi 20 giây</translation>
         </message>
         <message>
             <source>Every 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>Mỗi 30 giây</translation>
         </message>
         <message>
             <source>Every minute</source>
-            <translation type="unfinished" />
+            <translation>Mỗi phút</translation>
         </message>
         <message>
             <source>Every 2 minutes</source>
-            <translation type="unfinished" />
+            <translation>Mỗi 2 phút</translation>
         </message>
         <message>
             <source>Every 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>Mỗi 5 phút</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">Không bao giờ</translation>
+            <translation>Không bao giờ</translation>
         </message>
         <message>
             <source>Grid</source>
-            <translation type="unfinished" />
+            <translation>Lưới</translation>
         </message>
         <message>
             <source>Colours</source>
-            <translation type="unfinished">Màu</translation>
+            <translation>Màu sắc</translation>
         </message>
         <message>
             <source>Speed</source>
-            <translation type="unfinished">Tốc độ</translation>
+            <translation>Tốc độ</translation>
         </message>
         <message>
             <source>Colour</source>
-            <translation type="unfinished">Màu</translation>
+            <translation>Màu</translation>
         </message>
         <message>
             <source>Green</source>
-            <translation type="unfinished" />
+            <translation>Xanh lá</translation>
         </message>
         <message>
             <source>Theme colour</source>
-            <translation type="unfinished" />
+            <translation>Màu chủ đề</translation>
         </message>
         <message>
             <source>Amount</source>
-            <translation type="unfinished" />
+            <translation>Mật độ</translation>
         </message>
         <message>
             <source>Sparse to dense</source>
-            <translation type="unfinished" />
+            <translation>Từ thưa đến dày</translation>
         </message>
         <message>
             <source>Rainbow</source>
-            <translation type="unfinished" />
+            <translation>Cầu vồng</translation>
         </message>
         <message>
             <source>Temperatures</source>
-            <translation type="unfinished" />
+            <translation>Nhiệt độ</translation>
         </message>
         <message>
             <source>Processor, graphics card and liquid cooler</source>
-            <translation type="unfinished" />
+            <translation>Bộ xử lý, card đồ họa và tản nhiệt nước</translation>
         </message>
         <message>
             <source>%1 minutes</source>
-            <translation type="unfinished">%1 phút</translation>
+            <translation>%1 phút</translation>
         </message>
         <message>
             <source>Preview</source>
-            <translation type="unfinished" />
+            <translation>Xem trước</translation>
         </message>
         <message>
             <source>Shows the screen saver now, until you press a key or move the mouse</source>
-            <translation type="unfinished" />
+            <translation>Hiện trình bảo vệ màn hình ngay, cho đến khi bạn nhấn phím hoặc di chuột</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>Trình bảo vệ màn hình</translation>
         </message>
         <message>
             <source>Shows after a while without using the keyboard or mouse, never over a video or a game</source>
-            <translation type="unfinished" />
+            <translation>Hiện sau một lúc không dùng bàn phím hoặc chuột, không bao giờ đè lên video hay trò chơi</translation>
         </message>
         <message>
             <source>On</source>
-            <translation type="unfinished">Bật</translation>
+            <translation>Bật</translation>
         </message>
         <message>
             <source>Off</source>
-            <translation type="unfinished">Tắt</translation>
+            <translation>Tắt</translation>
         </message>
         <message>
             <source>Start after</source>
-            <translation type="unfinished" />
+            <translation>Bắt đầu sau</translation>
         </message>
         <message>
             <source>Ask for my password when I come back</source>
-            <translation type="unfinished" />
+            <translation>Hỏi mật khẩu khi tôi quay lại</translation>
         </message>
         <message>
             <source>The lock screen shows instead of the desktop</source>
-            <translation type="unfinished" />
+            <translation>Màn hình khóa hiện thay cho màn hình nền</translation>
         </message>
         <message>
             <source>Screen savers</source>
-            <translation type="unfinished" />
+            <translation>Trình bảo vệ màn hình</translation>
         </message>
         <message>
             <source>No folder chosen yet</source>
-            <translation type="unfinished" />
+            <translation>Chưa chọn thư mục</translation>
         </message>
         <message>
             <source>Change folder</source>
-            <translation type="unfinished" />
+            <translation>Đổi thư mục</translation>
         </message>
         <message>
             <source>Choose a folder</source>
-            <translation type="unfinished" />
+            <translation>Chọn thư mục</translation>
         </message>
         <message>
             <source>Screen and sleep</source>
-            <translation type="unfinished">Màn hình và ngủ</translation>
+            <translation>Màn hình và ngủ</translation>
         </message>
         <message>
             <source>When the screen turns off, which ends the screen saver</source>
-            <translation type="unfinished" />
+            <translation>Khi màn hình tắt, trình bảo vệ màn hình sẽ kết thúc</translation>
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">Khóa màn hình</translation>
+            <translation>Khóa màn hình</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished">Khi màn hình khóa và yêu cầu mật khẩu của bạn</translation>
+            <translation>Khi màn hình khóa và hỏi mật khẩu</translation>
         </message>
         <message>
             <source>Choose a folder of pictures</source>
-            <translation type="unfinished" />
+            <translation>Chọn một thư mục ảnh</translation>
         </message>
     </context>
     <context>
@@ -17131,6 +17661,13 @@
         </message>
     </context>
     <context>
+        <name>SecurityKeys</name>
+        <message>
+            <source>Wild OS couldn't change your security keys.</source>
+            <translation>Wild OS không thể thay đổi khóa bảo mật của bạn.</translation>
+        </message>
+    </context>
+    <context>
         <name>Shortcuts</name>
         <message>
             <source>Desktop</source>
@@ -17278,39 +17815,39 @@
         </message>
         <message>
             <source>Open the Start button's menu</source>
-            <translation type="unfinished" />
+            <translation>Mở menu của nút Bắt đầu</translation>
         </message>
         <message>
             <source>Open quick settings</source>
-            <translation type="unfinished" />
+            <translation>Mở cài đặt nhanh</translation>
         </message>
         <message>
             <source>Open the calendar and notifications</source>
-            <translation type="unfinished" />
+            <translation>Mở lịch và thông báo</translation>
         </message>
         <message>
             <source>Maximise the window, or snap it up</source>
-            <translation type="unfinished" />
+            <translation>Phóng to cửa sổ, hoặc ghim lên trên</translation>
         </message>
         <message>
             <source>Restore or minimise the window, or snap it down</source>
-            <translation type="unfinished" />
+            <translation>Khôi phục hoặc thu nhỏ cửa sổ, hoặc ghim xuống dưới</translation>
         </message>
         <message>
             <source>Minimise every window but the one in use</source>
-            <translation type="unfinished" />
+            <translation>Thu nhỏ mọi cửa sổ trừ cửa sổ đang dùng</translation>
         </message>
         <message>
             <source>Minimise every window</source>
-            <translation type="unfinished" />
+            <translation>Thu nhỏ mọi cửa sổ</translation>
         </message>
         <message>
             <source>Bring back the minimised windows</source>
-            <translation type="unfinished" />
+            <translation>Đưa các cửa sổ đã thu nhỏ trở lại</translation>
         </message>
         <message>
             <source>Save a screenshot of the whole screen</source>
-            <translation type="unfinished" />
+            <translation>Lưu ảnh chụp toàn màn hình</translation>
         </message>
         <message>
             <source>Open notifications</source>
@@ -17632,24 +18169,12 @@
             <translation>Mã PIN</translation>
         </message>
         <message>
-            <source>Signs you in and unlocks the lock screen. Your password still works.</source>
-            <translation>Đăng nhập và mở khóa màn hình khóa cho bạn. Mật khẩu vẫn dùng được.</translation>
-        </message>
-        <message>
-            <source>A short number that signs you in and unlocks the lock screen instead of your password</source>
-            <translation>Một dãy số ngắn dùng để đăng nhập và mở khóa màn hình khóa thay cho mật khẩu</translation>
-        </message>
-        <message>
             <source>Remove</source>
             <translation>Xóa</translation>
         </message>
         <message>
             <source>Security key</source>
             <translation>Khóa bảo mật</translation>
-        </message>
-        <message>
-            <source>Sign in with a USB or NFC key, like a YubiKey</source>
-            <translation>Đăng nhập bằng khóa USB hoặc NFC, như YubiKey</translation>
         </message>
         <message>
             <source>Add</source>
@@ -17762,18 +18287,6 @@
         <message>
             <source>Close</source>
             <translation>Đóng</translation>
-        </message>
-        <message>
-            <source>Security keys aren't ready yet</source>
-            <translation>Khóa bảo mật chưa sẵn sàng</translation>
-        </message>
-        <message>
-            <source>Wild OS can't sign in with a USB or NFC security key yet. Your password, and your fingerprint if you set one up, keep working as they do now.</source>
-            <translation>Wild OS chưa thể đăng nhập bằng khóa bảo mật USB hoặc NFC. Mật khẩu của bạn, và dấu vân tay nếu bạn đã thiết lập, vẫn hoạt động như hiện nay.</translation>
-        </message>
-        <message>
-            <source>OK</source>
-            <translation>OK</translation>
         </message>
         <message>
             <source>Open your saved passwords</source>
@@ -17902,6 +18415,78 @@
         <message>
             <source>Unlocks the lock screen. The sign-in screen asks for your password while Advanced protection's "Fingerprint and PIN need your password sometimes" is on.</source>
             <translation>Mở khóa màn hình khóa. Màn hình đăng nhập hỏi mật khẩu khi "Vân tay và mã PIN đôi khi cần mật khẩu" trong Bảo vệ nâng cao đang bật.</translation>
+        </message>
+        <message>
+            <source>Signs you in, unlocks the lock screen and approves admin prompts. Your password still works.</source>
+            <translation>Đăng nhập, mở màn hình khóa và phê duyệt lời nhắc quản trị. Mật khẩu của bạn vẫn dùng được.</translation>
+        </message>
+        <message>
+            <source>A short number that signs you in, unlocks the lock screen and approves admin prompts instead of your password</source>
+            <translation>Một dãy số ngắn để đăng nhập, mở màn hình khóa và phê duyệt lời nhắc quản trị thay cho mật khẩu</translation>
+        </message>
+        <message>
+            <source>Sign in with a USB key, like a YubiKey</source>
+            <translation>Đăng nhập bằng khóa USB, như YubiKey</translation>
+        </message>
+        <message>
+            <source>Plug in your key, leave the password empty and press Enter, then touch the key. Works at sign-in, the lock screen and admin prompts.</source>
+            <translation>Cắm khóa, để trống mật khẩu và nhấn Enter, rồi chạm vào khóa. Dùng được khi đăng nhập, ở màn hình khóa và lời nhắc quản trị.</translation>
+        </message>
+        <message>
+            <source>Security key added</source>
+            <translation>Đã thêm khóa bảo mật</translation>
+        </message>
+        <message>
+            <source>To sign in with %1, plug it in, leave the password empty, press Enter and touch the key. It also gets past USB protection on any port.</source>
+            <translation>Để đăng nhập bằng %1, hãy cắm nó vào, để trống mật khẩu, nhấn Enter và chạm vào khóa. Khóa cũng vượt qua được bảo vệ USB trên mọi cổng.</translation>
+        </message>
+        <message>
+            <source>Security key removed</source>
+            <translation>Đã xóa khóa bảo mật</translation>
+        </message>
+        <message>
+            <source>%1 no longer signs you in.</source>
+            <translation>%1 không còn dùng để đăng nhập.</translation>
+        </message>
+        <message>
+            <source>The security key was not removed</source>
+            <translation>Chưa xóa được khóa bảo mật</translation>
+        </message>
+        <message>
+            <source>Add a security key</source>
+            <translation>Thêm khóa bảo mật</translation>
+        </message>
+        <message>
+            <source>Touch your security key now. It blinks while it waits.</source>
+            <translation>Hãy chạm vào khóa bảo mật ngay. Khóa nhấp nháy trong lúc chờ.</translation>
+        </message>
+        <message>
+            <source>Your key is plugged in. Select Add, approve with your password, then touch the key when it blinks.</source>
+            <translation>Khóa của bạn đã được cắm. Chọn Thêm, phê duyệt bằng mật khẩu, rồi chạm vào khóa khi nó nhấp nháy.</translation>
+        </message>
+        <message>
+            <source>Plug your security key into any USB port. A YubiKey or any FIDO2 key works.</source>
+            <translation>Cắm khóa bảo mật vào cổng USB bất kỳ. YubiKey hoặc bất kỳ khóa FIDO2 nào đều dùng được.</translation>
+        </message>
+        <message>
+            <source>Your password, PIN and fingerprint keep working. A key that is lost can be removed here.</source>
+            <translation>Mật khẩu, mã PIN và vân tay vẫn dùng được. Khóa bị mất có thể được xóa ở đây.</translation>
+        </message>
+        <message>
+            <source>Your security keys</source>
+            <translation>Khóa bảo mật của bạn</translation>
+        </message>
+        <message>
+            <source>Each one signs you in on its own. Remove any you no longer have; your password always works.</source>
+            <translation>Mỗi khóa đều tự đăng nhập được. Hãy xóa những khóa bạn không còn giữ; mật khẩu của bạn luôn dùng được.</translation>
+        </message>
+        <message>
+            <source>Added %1</source>
+            <translation>Đã thêm %1</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Xóa %1</translation>
         </message>
     </context>
     <context>
@@ -18175,31 +18760,31 @@
         </message>
         <message>
             <source>Left channel</source>
-            <translation type="unfinished" />
+            <translation>Kênh trái</translation>
         </message>
         <message>
             <source>Balance for the left speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>Cân bằng cho loa hoặc tai nghe bên trái</translation>
         </message>
         <message>
             <source>Right channel</source>
-            <translation type="unfinished" />
+            <translation>Kênh phải</translation>
         </message>
         <message>
             <source>Balance for the right speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>Cân bằng cho loa hoặc tai nghe bên phải</translation>
         </message>
         <message>
             <source>Show media controls with the volume</source>
-            <translation type="unfinished" />
+            <translation>Hiện điều khiển phương tiện cùng âm lượng</translation>
         </message>
         <message>
             <source>When you change the volume while something is playing, show what is playing above the volume bar</source>
-            <translation type="unfinished" />
+            <translation>Khi bạn đổi âm lượng trong lúc đang phát, hiện nội dung đang phát phía trên thanh âm lượng</translation>
         </message>
         <message>
             <source>Input volume</source>
-            <translation type="unfinished" />
+            <translation>Âm lượng đầu vào</translation>
         </message>
     </context>
     <context>
@@ -18485,35 +19070,35 @@
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">Xóa</translation>
+            <translation>Xóa</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished" />
+            <translation>Xóa %1</translation>
         </message>
         <message>
             <source>Apps that offer to start with Wild OS appear here, each with a switch. Add an app to start one yourself.</source>
-            <translation type="unfinished" />
+            <translation>Các ứng dụng đề nghị khởi động cùng Wild OS sẽ hiện ở đây, mỗi ứng dụng có một công tắc. Thêm ứng dụng để tự đặt khởi động.</translation>
         </message>
         <message>
             <source>Add an app</source>
-            <translation type="unfinished">Thêm ứng dụng</translation>
+            <translation>Thêm ứng dụng</translation>
         </message>
         <message>
             <source>Add an app to start when you sign in</source>
-            <translation type="unfinished" />
+            <translation>Thêm ứng dụng khởi động khi bạn đăng nhập</translation>
         </message>
         <message>
             <source>Search apps</source>
-            <translation type="unfinished">Tìm ứng dụng</translation>
+            <translation>Tìm ứng dụng</translation>
         </message>
         <message>
             <source>No apps match</source>
-            <translation type="unfinished">Không có ứng dụng nào khớp</translation>
+            <translation>Không có ứng dụng phù hợp</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished">Hủy</translation>
+            <translation>Hủy</translation>
         </message>
     </context>
     <context>
@@ -18768,23 +19353,23 @@
         </message>
         <message>
             <source>%1, %2 free</source>
-            <translation type="unfinished" />
+            <translation>%1, còn trống %2</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>Bút và cảm ứng</translation>
         </message>
         <message>
             <source>Touch</source>
-            <translation type="unfinished">Cảm ứng</translation>
+            <translation>Cảm ứng</translation>
         </message>
         <message>
             <source>Pen</source>
-            <translation type="unfinished" />
+            <translation>Bút</translation>
         </message>
         <message>
             <source>No pen or touch input</source>
-            <translation type="unfinished" />
+            <translation>Không có đầu vào bút hoặc cảm ứng</translation>
         </message>
     </context>
     <context>
@@ -19317,11 +19902,11 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Kiểu gõ</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Tiếng Trung, Nhật, Hàn, Bengal, Hindi, Việt và nhiều hơn</translation>
         </message>
     </context>
     <context>
@@ -19654,7 +20239,7 @@
         </message>
         <message>
             <source>Scrolling speed</source>
-            <translation type="unfinished" />
+            <translation>Tốc độ cuộn</translation>
         </message>
     </context>
     <context>
@@ -19708,51 +20293,51 @@
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>Một kiểu gõ cần được tải xuống</translation>
         </message>
         <message>
             <source>This takes a minute.</source>
-            <translation type="unfinished">Việc này mất khoảng một phút.</translation>
+            <translation>Việc này mất khoảng một phút.</translation>
         </message>
         <message>
             <source>Wild OS downloads it once, then Windows key + Space switches to it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS tải xuống một lần, sau đó phím Windows + Space sẽ chuyển sang kiểu gõ này.</translation>
         </message>
         <message>
             <source>Download</source>
-            <translation type="unfinished">Tải xuống</translation>
+            <translation>Tải xuống</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Kiểu gõ</translation>
         </message>
         <message>
             <source>For languages typed on the English keys. Add one and Windows key + Space switches to it, like any keyboard layout.</source>
-            <translation type="unfinished" />
+            <translation>Dành cho các ngôn ngữ gõ trên bàn phím tiếng Anh. Thêm một kiểu gõ và phím Windows + Space sẽ chuyển sang nó, như mọi bố cục bàn phím khác.</translation>
         </message>
         <message>
             <source>Added</source>
-            <translation type="unfinished" />
+            <translation>Đã thêm</translation>
         </message>
         <message>
             <source>Needs a download</source>
-            <translation type="unfinished" />
+            <translation>Cần tải xuống</translation>
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">Xóa</translation>
+            <translation>Xóa</translation>
         </message>
         <message>
             <source>Add</source>
-            <translation type="unfinished">Thêm</translation>
+            <translation>Thêm</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished" />
+            <translation>Xóa %1</translation>
         </message>
         <message>
             <source>Add %1</source>
-            <translation type="unfinished" />
+            <translation>Thêm %1</translation>
         </message>
     </context>
     <context>
@@ -20294,93 +20879,93 @@
         </message>
         <message>
             <source>Updates are paused</source>
-            <translation type="unfinished" />
+            <translation>Cập nhật đang tạm dừng</translation>
         </message>
         <message>
             <source>Updates will resume on %1.</source>
-            <translation type="unfinished" />
+            <translation>Cập nhật sẽ tiếp tục vào %1.</translation>
         </message>
         <message>
             <source>Resume updates</source>
-            <translation type="unfinished" />
+            <translation>Tiếp tục cập nhật</translation>
         </message>
         <message>
             <source>Pause updates</source>
-            <translation type="unfinished" />
+            <translation>Tạm dừng cập nhật</translation>
         </message>
         <message>
             <source>Paused until %1</source>
-            <translation type="unfinished" />
+            <translation>Tạm dừng đến %1</translation>
         </message>
         <message>
             <source>Stop checking for and installing updates for a while</source>
-            <translation type="unfinished" />
+            <translation>Tạm ngừng kiểm tra và cài đặt bản cập nhật trong một thời gian</translation>
         </message>
         <message>
             <source>Pause for 1 week</source>
-            <translation type="unfinished" />
+            <translation>Tạm dừng 1 tuần</translation>
         </message>
         <message numerus="yes">
             <source>Pause for %n weeks</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>Tạm dừng %n tuần</numerusform>
             </translation>
         </message>
         <message>
             <source>Install updates automatically</source>
-            <translation type="unfinished" />
+            <translation>Tự động cài đặt bản cập nhật</translation>
         </message>
         <message>
             <source>Wild OS updates download and install in the background. You only choose when to restart.</source>
-            <translation type="unfinished" />
+            <translation>Bản cập nhật Wild OS được tải xuống và cài đặt ở chế độ nền. Bạn chỉ cần chọn lúc khởi động lại.</translation>
         </message>
         <message>
             <source>Wild OS finds updates and waits for you to install them.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS tìm bản cập nhật và chờ bạn cài đặt.</translation>
         </message>
         <message>
             <source>Active hours</source>
-            <translation type="unfinished" />
+            <translation>Giờ hoạt động</translation>
         </message>
         <message>
             <source>Wild OS won't restart for updates between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS sẽ không khởi động lại để cập nhật trong khoảng từ %1 đến %2.</translation>
         </message>
         <message>
             <source>Set from when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>Đặt theo thời gian bạn dùng PC này.</translation>
         </message>
         <message>
             <source>These change once Wild OS learns when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>Các giờ này sẽ thay đổi khi Wild OS biết bạn dùng PC này lúc nào.</translation>
         </message>
         <message>
             <source>Adjust active hours</source>
-            <translation type="unfinished" />
+            <translation>Điều chỉnh giờ hoạt động</translation>
         </message>
         <message>
             <source>Automatically</source>
-            <translation type="unfinished">Tự động</translation>
+            <translation>Tự động</translation>
         </message>
         <message>
             <source>Manually</source>
-            <translation type="unfinished" />
+            <translation>Thủ công</translation>
         </message>
         <message>
             <source>Start and end time</source>
-            <translation type="unfinished" />
+            <translation>Giờ bắt đầu và kết thúc</translation>
         </message>
         <message>
             <source>Start time</source>
-            <translation type="unfinished" />
+            <translation>Giờ bắt đầu</translation>
         </message>
         <message>
             <source>to</source>
-            <translation type="unfinished" />
+            <translation>đến</translation>
         </message>
         <message>
             <source>End time</source>
-            <translation type="unfinished" />
+            <translation>Giờ kết thúc</translation>
         </message>
     </context>
     <context>
@@ -20535,7 +21120,7 @@
         </message>
         <message>
             <source>Something already installed on this PC is in the way of the updates. The technical details below name it.</source>
-            <translation type="unfinished" />
+            <translation>Một thứ đã cài trên PC này đang cản trở bản cập nhật. Chi tiết kỹ thuật bên dưới có ghi tên nó.</translation>
         </message>
     </context>
     <context>
@@ -20845,7 +21430,7 @@
         <name>WindowsGames</name>
         <message>
             <source>Windows drive</source>
-            <translation type="unfinished" />
+            <translation>Ổ đĩa Windows</translation>
         </message>
         <message>
             <source>Drive</source>
@@ -20853,7 +21438,7 @@
         </message>
         <message>
             <source>%1 (%2 GB)</source>
-            <translation type="unfinished" />
+            <translation>%1 (%2 GB)</translation>
         </message>
         <message>
             <source>The setting could not be changed.</source>
@@ -20861,23 +21446,23 @@
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>Hãy cài Steam từ Store và mở nó một lần trước.</translation>
         </message>
         <message>
             <source>The download did not match what Wild OS expects, so it was not used. Try again later.</source>
-            <translation type="unfinished" />
+            <translation>Bản tải xuống không khớp với những gì Wild OS mong đợi, nên chưa được dùng. Hãy thử lại sau.</translation>
         </message>
         <message>
             <source>Wild OS Proton could not be downloaded. Check you're online and try again.</source>
-            <translation type="unfinished" />
+            <translation>Không thể tải Wild OS Proton. Hãy kiểm tra bạn đang trực tuyến và thử lại.</translation>
         </message>
         <message>
             <source>Windows left this drive hibernated, because Fast Startup is on. In Windows, open Control Panel, Power Options, "Choose what the power buttons do", untick "Turn on fast startup" and shut down. Then try again.</source>
-            <translation type="unfinished" />
+            <translation>Windows để ổ đĩa này ở trạng thái ngủ đông vì Khởi động nhanh đang bật. Trong Windows, mở Pa-nen Điều khiển, Tùy chọn Nguồn, "Chọn chức năng của nút nguồn", bỏ chọn "Bật khởi động nhanh" và tắt máy. Rồi thử lại.</translation>
         </message>
         <message>
             <source>Windows did not shut down cleanly last time. Start Windows, shut it down normally, then try again.</source>
-            <translation type="unfinished" />
+            <translation>Lần trước Windows không tắt đúng cách. Hãy khởi động Windows, tắt máy bình thường, rồi thử lại.</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
@@ -20885,42 +21470,42 @@
         </message>
         <message>
             <source>The drive could not be set up.</source>
-            <translation type="unfinished" />
+            <translation>Không thể thiết lập ổ đĩa.</translation>
         </message>
         <message>
             <source>The drive could not be changed.</source>
-            <translation type="unfinished" />
+            <translation>Không thể thay đổi ổ đĩa.</translation>
         </message>
     </context>
     <context>
         <name>WindowsGamesSection</name>
         <message>
             <source>Windows games</source>
-            <translation type="unfinished" />
+            <translation>Trò chơi Windows</translation>
         </message>
         <message>
             <source>Wild OS Proton</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Proton</translation>
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>Hãy cài Steam từ Store và mở nó một lần trước.</translation>
         </message>
         <message>
             <source>Setting it up…</source>
-            <translation type="unfinished" />
+            <translation>Đang thiết lập…</translation>
         </message>
         <message>
             <source>Downloading… %1%</source>
-            <translation type="unfinished" />
+            <translation>Đang tải xuống… %1%</translation>
         </message>
         <message>
             <source>Installed. Mods load, games start with a current Microsoft C++ runtime, and HDR works on an HDR screen, with nothing to type in Steam.</source>
-            <translation type="unfinished" />
+            <translation>Đã cài đặt. Mod được tải, trò chơi khởi động với Microsoft C++ runtime mới, và HDR hoạt động trên màn hình HDR, không cần nhập gì trong Steam.</translation>
         </message>
         <message>
             <source>Runs Windows games the way they run on Windows: mods load, HDR works on an HDR screen, and known problems are fixed for you. A %1 MB download.</source>
-            <translation type="unfinished" />
+            <translation>Chạy trò chơi Windows như trên Windows: mod được tải, HDR hoạt động trên màn hình HDR, và các lỗi đã biết được sửa sẵn cho bạn. Tải xuống %1 MB.</translation>
         </message>
         <message>
             <source>Installed</source>
@@ -20928,19 +21513,19 @@
         </message>
         <message>
             <source>Install</source>
-            <translation type="unfinished" />
+            <translation>Cài đặt</translation>
         </message>
         <message>
             <source>Use it for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>Dùng cho mọi trò chơi Windows</translation>
         </message>
         <message>
             <source>Steam picks this up once you close it.</source>
-            <translation type="unfinished" />
+            <translation>Steam sẽ nhận thay đổi này khi bạn đóng nó.</translation>
         </message>
         <message>
             <source>Steam runs every Windows game with Wild OS Proton unless you choose another in a game's Properties.</source>
-            <translation type="unfinished" />
+            <translation>Steam chạy mọi trò chơi Windows bằng Wild OS Proton trừ khi bạn chọn bản khác trong Thuộc tính của trò chơi.</translation>
         </message>
         <message>
             <source>On</source>
@@ -20952,45 +21537,45 @@
         </message>
         <message>
             <source>Use Wild OS Proton for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>Dùng Wild OS Proton cho mọi trò chơi Windows</translation>
         </message>
         <message>
             <source>HDR in games</source>
-            <translation type="unfinished" />
+            <translation>HDR trong trò chơi</translation>
         </message>
         <message>
             <source>While HDR is on in Display, games that support it can use it. Turn HDR on in the game's own settings too.</source>
-            <translation type="unfinished" />
+            <translation>Khi HDR đang bật trong Màn hình, các trò chơi hỗ trợ có thể dùng nó. Hãy bật HDR trong cài đặt riêng của trò chơi nữa.</translation>
         </message>
         <message>
             <source>Games installed in Windows</source>
-            <translation type="unfinished" />
+            <translation>Trò chơi đã cài trong Windows</translation>
         </message>
         <message>
             <source>Steam plays the games on these drives without copying them, with their Windows settings and saves. Games you install or remove in Windows show up here the next time you sign in.</source>
-            <translation type="unfinished" />
+            <translation>Steam chơi các trò chơi trên những ổ đĩa này mà không cần sao chép, giữ nguyên cài đặt và bản lưu Windows. Trò chơi bạn cài hoặc gỡ trong Windows sẽ hiện ở đây vào lần đăng nhập tiếp theo.</translation>
         </message>
         <message>
             <source>Not used for games.</source>
-            <translation type="unfinished" />
+            <translation>Không dùng cho trò chơi.</translation>
         </message>
         <message>
             <source>No Steam games installed on it.</source>
-            <translation type="unfinished" />
+            <translation>Không có trò chơi Steam nào được cài trên ổ này.</translation>
         </message>
         <message numerus="yes">
             <source>%n game(s) in Steam</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>%n trò chơi trong Steam</numerusform>
             </translation>
         </message>
         <message>
             <source>Stop using</source>
-            <translation type="unfinished" />
+            <translation>Ngừng sử dụng</translation>
         </message>
         <message>
             <source>Use for games</source>
-            <translation type="unfinished" />
+            <translation>Dùng cho trò chơi</translation>
         </message>
     </context>
     <context>
@@ -21692,51 +22277,51 @@
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>Đồ họa tích hợp Intel</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>card đồ họa</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Đồ họa cho Windows</translation>
         </message>
         <message>
             <source>Off. Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>Tắt. Windows vẽ bằng bộ xử lý.</translation>
         </message>
         <message>
             <source>Windows gets it after this PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>Windows sẽ nhận nó sau khi PC này khởi động lại.</translation>
         </message>
         <message>
             <source>Windows has a share of the built-in graphics.</source>
-            <translation type="unfinished" />
+            <translation>Windows được chia một phần đồ họa tích hợp.</translation>
         </message>
         <message>
             <source>Windows has the %1. Wild OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>Windows đang giữ %1. Trong lúc đó Wild OS không dùng được nó, và Windows sẽ tắt thay vì lưu vào ổ đĩa.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>Windows sẽ được chia một phần đồ họa tích hợp vào lần khởi động tới, khi không còn ứng dụng Windows nào mở.</translation>
         </message>
         <message>
             <source>Windows gets the %1 when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>Windows sẽ nhận %1 vào lần khởi động tới, khi không còn ứng dụng Windows nào mở.</translation>
         </message>
         <message>
             <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>PC này không tự động chia sẻ gì. Hãy chọn một thiết bị đồ họa Wild OS không dùng để giao cho Windows.</translation>
         </message>
         <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>PC này không có đồ họa nào Windows có thể dùng chung, nên Windows vẽ bằng bộ xử lý.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>Giao %1 cho Windows</translation>
         </message>
     </context>
     <context>

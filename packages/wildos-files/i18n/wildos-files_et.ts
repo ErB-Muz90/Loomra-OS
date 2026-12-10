@@ -98,6 +98,10 @@
             <source>Details</source>
             <translation>Üksikasjad</translation>
         </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Tagasikerimine</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -171,6 +175,13 @@
         <message>
             <source>Created</source>
             <translation>Loodud</translation>
+        </message>
+    </context>
+    <context>
+        <name>DetailsView</name>
+        <message>
+            <source>Select all</source>
+            <translation>Vali kõik</translation>
         </message>
     </context>
     <context>
@@ -278,6 +289,18 @@
             <source>Type the address as \\computer\folder, such as \\nas\Media</source>
             <translation>Sisesta aadress kujul \\computer\folder, näiteks \\nas\Media</translation>
         </message>
+        <message>
+            <source>Disc image</source>
+            <translation>Plaadikujutis</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. Check that you can read it, then try again.</source>
+            <translation>Seda plaadikujutist ei saanud avada. Kontrolli, et saad seda lugeda, ja proovi uuesti.</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
+            <translation>Seda plaadikujutist ei saanud avada. See võib olla kahjustatud või pole selline plaadikujutis, mida Wild OS lugeda oskab.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -307,11 +330,11 @@
         </message>
         <message>
             <source>Select Continue to open it as an administrator. You will be asked for your password.</source>
-            <translation type="unfinished" />
+            <translation>Vali Jätka, et avada see administraatorina. Sinult küsitakse parooli.</translation>
         </message>
         <message>
             <source>Continue</source>
-            <translation type="unfinished">Jätka</translation>
+            <translation>Jätka</translation>
         </message>
     </context>
     <context>
@@ -371,34 +394,6 @@
         <message>
             <source>Network sharing did not change. Your account may need to be allowed to share folders (the sambashare group).</source>
             <translation>Võrgujagamine ei muutunud. Sinu konto peab võib-olla saama kaustu jagada (rühm sambashare).</translation>
-        </message>
-        <message>
-            <source>%1, changed %2</source>
-            <translation>%1, muudetud %2</translation>
-        </message>
-        <message>
-            <source>Restore this version?</source>
-            <translation>Kas taastada see versioon?</translation>
-        </message>
-        <message>
-            <source>%1 will be replaced with the earlier copy. You cannot undo this.</source>
-            <translation>%1 asendatakse varasema koopiaga. Seda ei saa tagasi võtta.</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>Taasta</translation>
-        </message>
-        <message>
-            <source>restore this</source>
-            <translation>seda taastada</translation>
-        </message>
-        <message>
-            <source>Copy made: %1</source>
-            <translation>Koopia tehtud: %1</translation>
-        </message>
-        <message>
-            <source>copy this</source>
-            <translation>seda kopeerida</translation>
         </message>
         <message>
             <source>A name cannot contain /. Try a different name.</source>
@@ -756,6 +751,42 @@
             <source>Open in safe box</source>
             <translation>Ava turvakastis</translation>
         </message>
+        <message>
+            <source>PC nearby…</source>
+            <translation>Lähedalasuv arvuti…</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the device is connected with Send files on.</source>
+            <translation>Failid ei läinud. Kontrolli, et seade on ühendatud ja Saada failid on sees.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Only files on this PC can be sent.</source>
+            <translation>Mõned failid ei läinud. Saata saab ainult selles arvutis olevaid faile.</translation>
+        </message>
+        <message>
+            <source>Redo move</source>
+            <translation>Tee teisaldamine uuesti</translation>
+        </message>
+        <message>
+            <source>Redo copy</source>
+            <translation>Tee kopeerimine uuesti</translation>
+        </message>
+        <message>
+            <source>Redo rename</source>
+            <translation>Tee ümbernimetamine uuesti</translation>
+        </message>
+        <message>
+            <source>Redo delete</source>
+            <translation>Tee kustutamine uuesti</translation>
+        </message>
+        <message>
+            <source>Redo new folder</source>
+            <translation>Tee uus kaust uuesti</translation>
+        </message>
+        <message>
+            <source>Redo</source>
+            <translation>Tee uuesti</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1079,6 +1110,130 @@
             <source>Disconnect</source>
             <translation>Katkesta ühendus</translation>
         </message>
+        <message>
+            <source>Saved versions of %1</source>
+            <translation>Faili %1 salvestatud versioonid</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Praegu</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>Pane tagasi koopiana</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>Pane tagasi</translation>
+        </message>
+        <message>
+            <source>Looking on the backup drive…</source>
+            <translation>Otsin varunduse draivilt…</translation>
+        </message>
+        <message>
+            <source>No earlier versions yet.</source>
+            <translation>Varasemaid versioone veel pole.</translation>
+        </message>
+        <message>
+            <source>Item check boxes</source>
+            <translation>Üksuste märkeruudud</translation>
+        </message>
+        <message>
+            <source>Group by</source>
+            <translation>Rühmita</translation>
+        </message>
+        <message>
+            <source>(None)</source>
+            <translation>(Puudub)</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Nimi</translation>
+        </message>
+        <message>
+            <source>Date modified</source>
+            <translation>Muutmiskuupäev</translation>
+        </message>
+        <message>
+            <source>Type</source>
+            <translation>Tüüp</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>Suurus</translation>
+        </message>
+        <message>
+            <source>Apply to all folders</source>
+            <translation>Rakenda kõigile kaustadele</translation>
+        </message>
+        <message>
+            <source>Reset all folders</source>
+            <translation>Lähtesta kõik kaustad</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>Privaatsus</translation>
+        </message>
+        <message>
+            <source>Show recently used files</source>
+            <translation>Näita hiljuti kasutatud faile</translation>
+        </message>
+        <message>
+            <source>Show frequently used folders</source>
+            <translation>Näita sageli kasutatud kaustu</translation>
+        </message>
+        <message>
+            <source>Clear Files history</source>
+            <translation>Tühjenda Failide ajalugu</translation>
+        </message>
+        <message>
+            <source>Mount</source>
+            <translation>Haagi</translation>
+        </message>
+        <message>
+            <source>Remove from Favourites</source>
+            <translation>Eemalda lemmikutest</translation>
+        </message>
+        <message>
+            <source>Add to Favourites</source>
+            <translation>Lisa lemmikutesse</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Tagasikerimine</translation>
+        </message>
+        <message>
+            <source>Open file location</source>
+            <translation>Ava faili asukoht</translation>
+        </message>
+        <message>
+            <source>Remove from list</source>
+            <translation>Eemalda loendist</translation>
+        </message>
+        <message>
+            <source>Unpin from Quick access</source>
+            <translation>Vabasta kiirjuurdepääsust</translation>
+        </message>
+        <message>
+            <source>Pin to Quick access</source>
+            <translation>Kinnita kiirjuurdepääsu</translation>
+        </message>
+        <message>
+            <source>Remove from Quick access</source>
+            <translation>Eemalda kiirjuurdepääsust</translation>
+        </message>
+        <message>
+            <source>Clear Files history?</source>
+            <translation>Kas tühjendada Failide ajalugu?</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
+            <translation>Kodu unustab hiljuti avatud failid ja kõige sagedamini avatud kaustad. Ka Starti soovitatud failid tühjendatakse. Sinu failid ja lemmikud jäävad nii, nagu on.</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Tühjenda</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>
@@ -1220,15 +1375,115 @@
         </message>
         <message>
             <source>Administrator</source>
-            <translation type="unfinished" />
+            <translation>Administraator</translation>
         </message>
         <message>
             <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation type="unfinished" />
+            <translation>Avasid selle kausta administraatorina. Kõik, mida siin muudad, muudab Wild OS-i ennast, nii et ole ettevaatlik.</translation>
         </message>
         <message>
             <source>Network drive</source>
             <translation>Võrgudraiv</translation>
+        </message>
+        <message>
+            <source>Date created</source>
+            <translation>Loomiskuupäev</translation>
+        </message>
+        <message>
+            <source>Dimensions</source>
+            <translation>Mõõtmed</translation>
+        </message>
+        <message>
+            <source>Length</source>
+            <translation>Pikkus</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>Autorid</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Täna</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Eile</translation>
+        </message>
+        <message>
+            <source>Earlier this week</source>
+            <translation>Selle nädala alguses</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>Eelmisel nädalal</translation>
+        </message>
+        <message>
+            <source>Earlier this month</source>
+            <translation>Selle kuu alguses</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>Eelmisel kuul</translation>
+        </message>
+        <message>
+            <source>Earlier this year</source>
+            <translation>Selle aasta alguses</translation>
+        </message>
+        <message>
+            <source>A long time ago</source>
+            <translation>Ammu aega tagasi</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>Tühi</translation>
+        </message>
+        <message>
+            <source>Tiny (under 16 KB)</source>
+            <translation>Pisike (alla 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>Väike (16 KB kuni 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>Keskmine (1 kuni 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>Suur (128 MB kuni 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>Väga suur (1 kuni 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>Hiiglaslik (üle 4 GB)</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Muu</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Kuupäev</translation>
+        </message>
+        <message>
+            <source>File location</source>
+            <translation>Faili asukoht</translation>
+        </message>
+        <message>
+            <source>Folders</source>
+            <translation>Kaustad</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>Lemmikud</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Hiljutised</translation>
         </message>
     </context>
     <context>
@@ -1471,10 +1726,28 @@
         </message>
     </context>
     <context>
+        <name>GroupHeader</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+    </context>
+    <context>
         <name>ImageProviders</name>
         <message>
             <source>No preview</source>
             <translation>Eelvaadet pole</translation>
+        </message>
+    </context>
+    <context>
+        <name>ItemCheck</name>
+        <message>
+            <source>Select %1</source>
+            <translation>Vali %1</translation>
         </message>
     </context>
     <context>
@@ -1538,6 +1811,21 @@
         </message>
     </context>
     <context>
+        <name>LinkedDevices</name>
+        <message>
+            <source>Phone</source>
+            <translation>Telefon</translation>
+        </message>
+        <message>
+            <source>PC</source>
+            <translation>Arvuti</translation>
+        </message>
+        <message>
+            <source>%1 (not connected)</source>
+            <translation>%1 (pole ühendatud)</translation>
+        </message>
+    </context>
+    <context>
         <name>MapDriveDialog</name>
         <message>
             <source>Map network drive</source>
@@ -1593,6 +1881,29 @@
         <message>
             <source>Search</source>
             <translation>Otsing</translation>
+        </message>
+    </context>
+    <context>
+        <name>NearbyDialog</name>
+        <message>
+            <source>Send to a PC nearby</source>
+            <translation>Saada lähedalasuvasse arvutisse</translation>
+        </message>
+        <message>
+            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>Selle võrgu Wild OS-iga arvutid, mis pole selle arvutiga lingitud. Teine arvuti küsib enne, kui midagi saabub.</translation>
+        </message>
+        <message>
+            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
+            <translation>Otsin lähedalasuvaid arvuteid. Need vajavad Wild OS-i ja see võrk peab olema mõlemas märgitud Koduks.</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Saada</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Loobu</translation>
         </message>
     </context>
     <context>
@@ -1658,7 +1969,7 @@
         </message>
         <message>
             <source>Phone</source>
-            <translation type="unfinished" />
+            <translation>Telefon</translation>
         </message>
     </context>
     <context>
@@ -1720,10 +2031,6 @@
         <message>
             <source>Details</source>
             <translation>Üksikasjad</translation>
-        </message>
-        <message>
-            <source>Previous versions</source>
-            <translation>Eelmised versioonid</translation>
         </message>
         <message>
             <source>Name</source>
@@ -1870,40 +2177,27 @@
             <translation>Sellel failil pole muid üksikasju, näiteks autorit või kaamerat.</translation>
         </message>
         <message>
-            <source>Earlier copies kept by the drive's snapshots, newest first.</source>
-            <translation>Draivi hetktõmmiste säilitatud varasemad koopiad, uusimad eespool.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Ava</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>Taasta</translation>
-        </message>
-        <message>
-            <source>No previous versions</source>
-            <translation>Eelmisi versioone pole</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this folder. Make a copy now to keep one by hand.</source>
-            <translation>See draiv ei säilita hetktõmmiseid, seega selle kausta varasemaid koopiaid pole. Tee koopia kohe, et üks käsitsi säilitada.</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this file. Make a copy now to keep one by hand.</source>
-            <translation>See draiv ei säilita hetktõmmiseid, seega selle faili varasemaid koopiaid pole. Tee koopia kohe, et üks käsitsi säilitada.</translation>
-        </message>
-        <message>
-            <source>Make a copy now</source>
-            <translation>Tee koopia kohe</translation>
-        </message>
-        <message>
             <source>Cancel</source>
             <translation>Loobu</translation>
         </message>
         <message>
             <source>OK</source>
             <translation>OK</translation>
+        </message>
+    </context>
+    <context>
+        <name>QuickAccess</name>
+        <message>
+            <source>Quick access</source>
+            <translation>Kiirjuurdepääs</translation>
+        </message>
+        <message>
+            <source>Files you open will show here, and files you add to Favourites from their menu.</source>
+            <translation>Siin kuvatakse failid, mida avad, ja failid, mille lisad nende menüüst lemmikutesse.</translation>
+        </message>
+        <message>
+            <source>Files you add to Favourites from their menu will show here.</source>
+            <translation>Siin kuvatakse failid, mille lisad nende menüüst lemmikutesse.</translation>
         </message>
     </context>
     <context>
@@ -1993,6 +2287,203 @@
         <message>
             <source>New name</source>
             <translation>Uus nimi</translation>
+        </message>
+    </context>
+    <context>
+        <name>Rewind</name>
+        <message>
+            <source>Plug in your backup drive to go back this far.</source>
+            <translation>Nii kaugele tagasi minekuks ühenda oma varunduse draiv.</translation>
+        </message>
+        <message>
+            <source>Open Backup and type its password to go back this far.</source>
+            <translation>Nii kaugele tagasi minekuks ava Varundus ja sisesta selle parool.</translation>
+        </message>
+        <message>
+            <source>The backup drive is busy. Try again in a few minutes.</source>
+            <translation>Varunduse draiv on hõivatud. Proovi mõne minuti pärast uuesti.</translation>
+        </message>
+        <message>
+            <source>The backup drive couldn't be read.</source>
+            <translation>Varunduse draivi ei saanud lugeda.</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Praegu</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minute(s) ago</source>
+            <translation>
+                <numerusform>%n minut tagasi</numerusform>
+                <numerusform>%n minutit tagasi</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n hour(s) ago</source>
+            <translation>
+                <numerusform>%n tund tagasi</numerusform>
+                <numerusform>%n tundi tagasi</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Eile</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n day(s) ago</source>
+            <translation>
+                <numerusform>%n päev tagasi</numerusform>
+                <numerusform>%n päeva tagasi</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n week(s) ago</source>
+            <translation>
+                <numerusform>%n nädal tagasi</numerusform>
+                <numerusform>%n nädalat tagasi</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n month(s) ago</source>
+            <translation>
+                <numerusform>%n kuu tagasi</numerusform>
+                <numerusform>%n kuud tagasi</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n year(s) ago</source>
+            <translation>
+                <numerusform>%n aasta tagasi</numerusform>
+                <numerusform>%n aastat tagasi</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Your backup drive keeps one each day.</source>
+            <translation>Sinu varunduse draiv hoiab ühe iga päeva kohta.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one every 15 minutes that a file has changed.</source>
+            <translation>Tagasikerimine salvestab ühe iga 15 minuti järel, kui fail on muutunud.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each day that a file has changed.</source>
+            <translation>Tagasikerimine salvestab ühe igal päeval, kui fail on muutunud.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each hour that a file has changed.</source>
+            <translation>Tagasikerimine salvestab ühe igal tunnil, kui fail on muutunud.</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Backup isn't installed.</source>
+            <translation>Varundus pole installitud.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be opened.</source>
+            <translation>Seda versiooni ei saanud avada.</translation>
+        </message>
+        <message>
+            <source>The copy couldn't be made.</source>
+            <translation>Koopiat ei saanud teha.</translation>
+        </message>
+        <message>
+            <source>Copy made: %1</source>
+            <translation>Koopia tehtud: %1</translation>
+        </message>
+        <message>
+            <source>Today's version couldn't be kept, so nothing was put back.</source>
+            <translation>Tänast versiooni ei saanud säilitada, nii et midagi ei pandud tagasi.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be put back.</source>
+            <translation>Seda versiooni ei saanud tagasi panna.</translation>
+        </message>
+        <message>
+            <source>%1 is back to how it was %2.</source>
+            <translation>%1 on tagasi selline, nagu see oli %2.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindBar</name>
+        <message>
+            <source>This is the folder as it is now. Nothing here can be changed while Rewind is open.</source>
+            <translation>See on kaust sellisena, nagu see praegu on. Kui Tagasikerimine on avatud, ei saa siin midagi muuta.</translation>
+        </message>
+        <message>
+            <source>This is how the folder was. Nothing here can be changed.</source>
+            <translation>Nii see kaust oli. Siin ei saa midagi muuta.</translation>
+        </message>
+        <message>
+            <source>Back to now</source>
+            <translation>Tagasi praegusesse</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindDock</name>
+        <message>
+            <source>Drag the timeline back to see earlier versions.</source>
+            <translation>Varasemate versioonide nägemiseks lohista ajajoont tagasi.</translation>
+        </message>
+        <message>
+            <source>Pick a file to put it back.</source>
+            <translation>Vali fail, et see tagasi panna.</translation>
+        </message>
+        <message>
+            <source>%1 comes back to this folder.</source>
+            <translation>%1 tuleb tagasi sellesse kausta.</translation>
+        </message>
+        <message>
+            <source>%1 is the same now as it was then.</source>
+            <translation>%1 on praegu sama, mis siis.</translation>
+        </message>
+        <message>
+            <source>%1 can come back as a copy from %2.</source>
+            <translation>%1 saab tagasi tuua koopiana, nagu see oli %2.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version is kept in Rewind.</source>
+            <translation>%1 läheb tagasi selliseks, nagu see oli %2. Tänane versioon jääb Tagasikerimisse.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version goes to the Recycle Bin.</source>
+            <translation>%1 läheb tagasi selliseks, nagu see oli %2. Tänane versioon läheb prügikasti.</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>Ajajoon</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>Pane tagasi koopiana</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>Pane tagasi</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindFolder</name>
+        <message>
+            <source>This folder wasn't in that backup.</source>
+            <translation>Seda kausta selles varukoopias polnud.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindView</name>
+        <message>
+            <source>Deleted since</source>
+            <translation>Kustutatud vahepeal</translation>
+        </message>
+        <message>
+            <source>Different from now</source>
+            <translation>Praegusest erinev</translation>
+        </message>
+        <message>
+            <source>This folder was empty then.</source>
+            <translation>See kaust oli siis tühi.</translation>
         </message>
     </context>
     <context>

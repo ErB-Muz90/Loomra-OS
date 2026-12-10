@@ -91,6 +91,10 @@
             <source>Approve on your phone</source>
             <translation>スマートフォンで承認</translation>
         </message>
+        <message>
+            <source>Touch your security key.</source>
+            <translation>セキュリティ キーにタッチしてください。</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -708,6 +712,22 @@
         <message>
             <source>No</source>
             <translation>いいえ</translation>
+        </message>
+        <message>
+            <source>Your password or PIN (%1)</source>
+            <translation>パスワードまたは PIN (%1)</translation>
+        </message>
+        <message>
+            <source>Password or PIN for %1</source>
+            <translation>%1 のパスワードまたは PIN</translation>
+        </message>
+        <message>
+            <source>Administrator password or PIN (%1)</source>
+            <translation>管理者のパスワードまたは PIN (%1)</translation>
+        </message>
+        <message>
+            <source>Or plug in your security key, leave this empty and select Yes.</source>
+            <translation>または、セキュリティ キーを接続し、ここを空欄のまま [はい] を選択してください。</translation>
         </message>
     </context>
     <context>

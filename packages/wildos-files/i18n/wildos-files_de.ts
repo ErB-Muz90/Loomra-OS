@@ -98,6 +98,10 @@
             <source>Details</source>
             <translation>Details</translation>
         </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Zeitreise</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -171,6 +175,13 @@
         <message>
             <source>Created</source>
             <translation>Erstellt</translation>
+        </message>
+    </context>
+    <context>
+        <name>DetailsView</name>
+        <message>
+            <source>Select all</source>
+            <translation>Alles auswählen</translation>
         </message>
     </context>
     <context>
@@ -278,6 +289,18 @@
             <source>Type the address as \\computer\folder, such as \\nas\Media</source>
             <translation>Geben Sie die Adresse als \\computer\folder ein, zum Beispiel \\nas\Media</translation>
         </message>
+        <message>
+            <source>Disc image</source>
+            <translation>Datenträgerabbild</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. Check that you can read it, then try again.</source>
+            <translation>Dieses Datenträgerabbild konnte nicht geöffnet werden. Prüfen Sie, ob Sie es lesen können, und versuchen Sie es erneut.</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
+            <translation>Dieses Datenträgerabbild konnte nicht geöffnet werden. Es ist möglicherweise beschädigt oder keine Art von Datenträgerabbild, die Wild OS lesen kann.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -307,11 +330,11 @@
         </message>
         <message>
             <source>Select Continue to open it as an administrator. You will be asked for your password.</source>
-            <translation type="unfinished" />
+            <translation>Wählen Sie Fortfahren, um es als Administrator zu öffnen. Sie werden nach Ihrem Kennwort gefragt.</translation>
         </message>
         <message>
             <source>Continue</source>
-            <translation type="unfinished">Fortfahren</translation>
+            <translation>Fortfahren</translation>
         </message>
     </context>
     <context>
@@ -371,34 +394,6 @@
         <message>
             <source>Network sharing did not change. Your account may need to be allowed to share folders (the sambashare group).</source>
             <translation>Die Netzwerkfreigabe wurde nicht geändert. Ihr Konto muss möglicherweise Ordner freigeben dürfen (die Gruppe sambashare).</translation>
-        </message>
-        <message>
-            <source>%1, changed %2</source>
-            <translation>%1, geändert %2</translation>
-        </message>
-        <message>
-            <source>Restore this version?</source>
-            <translation>Diese Version wiederherstellen?</translation>
-        </message>
-        <message>
-            <source>%1 will be replaced with the earlier copy. You cannot undo this.</source>
-            <translation>%1 wird durch die frühere Kopie ersetzt. Dies kann nicht rückgängig gemacht werden.</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>Wiederherstellen</translation>
-        </message>
-        <message>
-            <source>restore this</source>
-            <translation>dies wiederherzustellen</translation>
-        </message>
-        <message>
-            <source>Copy made: %1</source>
-            <translation>Kopie erstellt: %1</translation>
-        </message>
-        <message>
-            <source>copy this</source>
-            <translation>dies zu kopieren</translation>
         </message>
         <message>
             <source>A name cannot contain /. Try a different name.</source>
@@ -756,6 +751,42 @@
             <source>Open in safe box</source>
             <translation>In Sicherheitsbox öffnen</translation>
         </message>
+        <message>
+            <source>PC nearby…</source>
+            <translation>PC in der Nähe…</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the device is connected with Send files on.</source>
+            <translation>Die Dateien wurden nicht gesendet. Prüfen Sie, ob das Gerät verbunden und Dateien senden eingeschaltet ist.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Only files on this PC can be sent.</source>
+            <translation>Einige Dateien wurden nicht gesendet. Nur Dateien auf diesem PC können gesendet werden.</translation>
+        </message>
+        <message>
+            <source>Redo move</source>
+            <translation>Verschieben wiederholen</translation>
+        </message>
+        <message>
+            <source>Redo copy</source>
+            <translation>Kopieren wiederholen</translation>
+        </message>
+        <message>
+            <source>Redo rename</source>
+            <translation>Umbenennen wiederholen</translation>
+        </message>
+        <message>
+            <source>Redo delete</source>
+            <translation>Löschen wiederholen</translation>
+        </message>
+        <message>
+            <source>Redo new folder</source>
+            <translation>Erstellen des Ordners wiederholen</translation>
+        </message>
+        <message>
+            <source>Redo</source>
+            <translation>Wiederholen</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1079,6 +1110,130 @@
             <source>Disconnect</source>
             <translation>Trennen</translation>
         </message>
+        <message>
+            <source>Saved versions of %1</source>
+            <translation>Gespeicherte Versionen von %1</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Jetzt</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>Als Kopie zurücklegen</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>Zurücklegen</translation>
+        </message>
+        <message>
+            <source>Looking on the backup drive…</source>
+            <translation>Auf dem Sicherungslaufwerk wird gesucht…</translation>
+        </message>
+        <message>
+            <source>No earlier versions yet.</source>
+            <translation>Noch keine früheren Versionen.</translation>
+        </message>
+        <message>
+            <source>Item check boxes</source>
+            <translation>Kontrollkästchen für Elemente</translation>
+        </message>
+        <message>
+            <source>Group by</source>
+            <translation>Gruppieren nach</translation>
+        </message>
+        <message>
+            <source>(None)</source>
+            <translation>(Keine)</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Name</translation>
+        </message>
+        <message>
+            <source>Date modified</source>
+            <translation>Änderungsdatum</translation>
+        </message>
+        <message>
+            <source>Type</source>
+            <translation>Typ</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>Größe</translation>
+        </message>
+        <message>
+            <source>Apply to all folders</source>
+            <translation>Auf alle Ordner anwenden</translation>
+        </message>
+        <message>
+            <source>Reset all folders</source>
+            <translation>Alle Ordner zurücksetzen</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>Datenschutz</translation>
+        </message>
+        <message>
+            <source>Show recently used files</source>
+            <translation>Zuletzt verwendete Dateien anzeigen</translation>
+        </message>
+        <message>
+            <source>Show frequently used folders</source>
+            <translation>Häufig verwendete Ordner anzeigen</translation>
+        </message>
+        <message>
+            <source>Clear Files history</source>
+            <translation>Verlauf von Dateien löschen</translation>
+        </message>
+        <message>
+            <source>Mount</source>
+            <translation>Bereitstellen</translation>
+        </message>
+        <message>
+            <source>Remove from Favourites</source>
+            <translation>Aus Favoriten entfernen</translation>
+        </message>
+        <message>
+            <source>Add to Favourites</source>
+            <translation>Zu Favoriten hinzufügen</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Zeitreise</translation>
+        </message>
+        <message>
+            <source>Open file location</source>
+            <translation>Dateispeicherort öffnen</translation>
+        </message>
+        <message>
+            <source>Remove from list</source>
+            <translation>Aus Liste entfernen</translation>
+        </message>
+        <message>
+            <source>Unpin from Quick access</source>
+            <translation>Von Schnellzugriff lösen</translation>
+        </message>
+        <message>
+            <source>Pin to Quick access</source>
+            <translation>An Schnellzugriff anheften</translation>
+        </message>
+        <message>
+            <source>Remove from Quick access</source>
+            <translation>Aus Schnellzugriff entfernen</translation>
+        </message>
+        <message>
+            <source>Clear Files history?</source>
+            <translation>Verlauf von Dateien löschen?</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
+            <translation>Die Startseite vergisst die zuletzt geöffneten Dateien und die am häufigsten geöffneten Ordner. Die empfohlenen Dateien in Start werden ebenfalls gelöscht. Ihre Dateien und Favoriten bleiben, wie sie sind.</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Löschen</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>
@@ -1220,15 +1375,115 @@
         </message>
         <message>
             <source>Administrator</source>
-            <translation type="unfinished" />
+            <translation>Administrator</translation>
         </message>
         <message>
             <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation type="unfinished" />
+            <translation>Sie haben diesen Ordner als Administrator geöffnet. Alles, was Sie hier ändern, ändert Wild OS selbst, seien Sie also vorsichtig.</translation>
         </message>
         <message>
             <source>Network drive</source>
             <translation>Netzlaufwerk</translation>
+        </message>
+        <message>
+            <source>Date created</source>
+            <translation>Erstelldatum</translation>
+        </message>
+        <message>
+            <source>Dimensions</source>
+            <translation>Abmessungen</translation>
+        </message>
+        <message>
+            <source>Length</source>
+            <translation>Länge</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>Autoren</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Heute</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Gestern</translation>
+        </message>
+        <message>
+            <source>Earlier this week</source>
+            <translation>Anfang dieser Woche</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>Letzte Woche</translation>
+        </message>
+        <message>
+            <source>Earlier this month</source>
+            <translation>Anfang dieses Monats</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>Letzten Monat</translation>
+        </message>
+        <message>
+            <source>Earlier this year</source>
+            <translation>Anfang dieses Jahres</translation>
+        </message>
+        <message>
+            <source>A long time ago</source>
+            <translation>Vor langer Zeit</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>Leer</translation>
+        </message>
+        <message>
+            <source>Tiny (under 16 KB)</source>
+            <translation>Winzig (unter 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>Klein (16 KB bis 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>Mittel (1 bis 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>Groß (128 MB bis 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>Sehr groß (1 bis 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>Riesig (über 4 GB)</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Andere</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Datum</translation>
+        </message>
+        <message>
+            <source>File location</source>
+            <translation>Dateispeicherort</translation>
+        </message>
+        <message>
+            <source>Folders</source>
+            <translation>Ordner</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>Favoriten</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Zuletzt verwendet</translation>
         </message>
     </context>
     <context>
@@ -1471,10 +1726,28 @@
         </message>
     </context>
     <context>
+        <name>GroupHeader</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+    </context>
+    <context>
         <name>ImageProviders</name>
         <message>
             <source>No preview</source>
             <translation>Keine Vorschau</translation>
+        </message>
+    </context>
+    <context>
+        <name>ItemCheck</name>
+        <message>
+            <source>Select %1</source>
+            <translation>%1 auswählen</translation>
         </message>
     </context>
     <context>
@@ -1538,6 +1811,21 @@
         </message>
     </context>
     <context>
+        <name>LinkedDevices</name>
+        <message>
+            <source>Phone</source>
+            <translation>Telefon</translation>
+        </message>
+        <message>
+            <source>PC</source>
+            <translation>PC</translation>
+        </message>
+        <message>
+            <source>%1 (not connected)</source>
+            <translation>%1 (nicht verbunden)</translation>
+        </message>
+    </context>
+    <context>
         <name>MapDriveDialog</name>
         <message>
             <source>Map network drive</source>
@@ -1593,6 +1881,29 @@
         <message>
             <source>Search</source>
             <translation>Suchen</translation>
+        </message>
+    </context>
+    <context>
+        <name>NearbyDialog</name>
+        <message>
+            <source>Send to a PC nearby</source>
+            <translation>An einen PC in der Nähe senden</translation>
+        </message>
+        <message>
+            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>Wild OS-PCs in diesem Netzwerk, die nicht mit diesem verknüpft sind. Der andere PC fragt nach, bevor etwas ankommt.</translation>
+        </message>
+        <message>
+            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
+            <translation>Suche nach PCs in der Nähe. Sie brauchen Wild OS, und dieses Netzwerk muss auf beiden als Privat markiert sein.</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Senden</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Abbrechen</translation>
         </message>
     </context>
     <context>
@@ -1658,7 +1969,7 @@
         </message>
         <message>
             <source>Phone</source>
-            <translation type="unfinished" />
+            <translation>Telefon</translation>
         </message>
     </context>
     <context>
@@ -1720,10 +2031,6 @@
         <message>
             <source>Details</source>
             <translation>Details</translation>
-        </message>
-        <message>
-            <source>Previous versions</source>
-            <translation>Vorgängerversionen</translation>
         </message>
         <message>
             <source>Name</source>
@@ -1870,40 +2177,27 @@
             <translation>Diese Datei enthält keine weiteren Angaben wie Autor oder Kamera.</translation>
         </message>
         <message>
-            <source>Earlier copies kept by the drive's snapshots, newest first.</source>
-            <translation>Frühere Kopien aus den Snapshots des Laufwerks, die neuesten zuerst.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Öffnen</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>Wiederherstellen</translation>
-        </message>
-        <message>
-            <source>No previous versions</source>
-            <translation>Keine Vorgängerversionen</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this folder. Make a copy now to keep one by hand.</source>
-            <translation>Dieses Laufwerk speichert keine Snapshots, daher gibt es keine früheren Kopien dieses Ordners. Erstellen Sie jetzt eine Kopie, um selbst eine aufzubewahren.</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this file. Make a copy now to keep one by hand.</source>
-            <translation>Dieses Laufwerk speichert keine Snapshots, daher gibt es keine früheren Kopien dieser Datei. Erstellen Sie jetzt eine Kopie, um selbst eine aufzubewahren.</translation>
-        </message>
-        <message>
-            <source>Make a copy now</source>
-            <translation>Jetzt Kopie erstellen</translation>
-        </message>
-        <message>
             <source>Cancel</source>
             <translation>Abbrechen</translation>
         </message>
         <message>
             <source>OK</source>
             <translation>OK</translation>
+        </message>
+    </context>
+    <context>
+        <name>QuickAccess</name>
+        <message>
+            <source>Quick access</source>
+            <translation>Schnellzugriff</translation>
+        </message>
+        <message>
+            <source>Files you open will show here, and files you add to Favourites from their menu.</source>
+            <translation>Dateien, die Sie öffnen, erscheinen hier, ebenso Dateien, die Sie über ihr Menü zu den Favoriten hinzufügen.</translation>
+        </message>
+        <message>
+            <source>Files you add to Favourites from their menu will show here.</source>
+            <translation>Dateien, die Sie über ihr Menü zu den Favoriten hinzufügen, erscheinen hier.</translation>
         </message>
     </context>
     <context>
@@ -1993,6 +2287,203 @@
         <message>
             <source>New name</source>
             <translation>Neuer Name</translation>
+        </message>
+    </context>
+    <context>
+        <name>Rewind</name>
+        <message>
+            <source>Plug in your backup drive to go back this far.</source>
+            <translation>Schließen Sie Ihr Sicherungslaufwerk an, um so weit zurückzugehen.</translation>
+        </message>
+        <message>
+            <source>Open Backup and type its password to go back this far.</source>
+            <translation>Öffnen Sie Datensicherung und geben Sie ihr Kennwort ein, um so weit zurückzugehen.</translation>
+        </message>
+        <message>
+            <source>The backup drive is busy. Try again in a few minutes.</source>
+            <translation>Das Sicherungslaufwerk ist beschäftigt. Versuchen Sie es in ein paar Minuten erneut.</translation>
+        </message>
+        <message>
+            <source>The backup drive couldn't be read.</source>
+            <translation>Das Sicherungslaufwerk konnte nicht gelesen werden.</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Jetzt</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minute(s) ago</source>
+            <translation>
+                <numerusform>vor %n Minute</numerusform>
+                <numerusform>vor %n Minuten</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n hour(s) ago</source>
+            <translation>
+                <numerusform>vor %n Stunde</numerusform>
+                <numerusform>vor %n Stunden</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Gestern</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n day(s) ago</source>
+            <translation>
+                <numerusform>vor %n Tag</numerusform>
+                <numerusform>vor %n Tagen</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n week(s) ago</source>
+            <translation>
+                <numerusform>vor %n Woche</numerusform>
+                <numerusform>vor %n Wochen</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n month(s) ago</source>
+            <translation>
+                <numerusform>vor %n Monat</numerusform>
+                <numerusform>vor %n Monaten</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n year(s) ago</source>
+            <translation>
+                <numerusform>vor %n Jahr</numerusform>
+                <numerusform>vor %n Jahren</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Your backup drive keeps one each day.</source>
+            <translation>Ihr Sicherungslaufwerk bewahrt eine pro Tag auf.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one every 15 minutes that a file has changed.</source>
+            <translation>Zeitreise speichert eine alle 15 Minuten, in denen sich eine Datei geändert hat.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each day that a file has changed.</source>
+            <translation>Zeitreise speichert eine an jedem Tag, an dem sich eine Datei geändert hat.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each hour that a file has changed.</source>
+            <translation>Zeitreise speichert eine in jeder Stunde, in der sich eine Datei geändert hat.</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Backup isn't installed.</source>
+            <translation>Datensicherung ist nicht installiert.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be opened.</source>
+            <translation>Diese Version konnte nicht geöffnet werden.</translation>
+        </message>
+        <message>
+            <source>The copy couldn't be made.</source>
+            <translation>Die Kopie konnte nicht erstellt werden.</translation>
+        </message>
+        <message>
+            <source>Copy made: %1</source>
+            <translation>Kopie erstellt: %1</translation>
+        </message>
+        <message>
+            <source>Today's version couldn't be kept, so nothing was put back.</source>
+            <translation>Die heutige Version konnte nicht aufbewahrt werden, daher wurde nichts zurückgelegt.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be put back.</source>
+            <translation>Diese Version konnte nicht zurückgelegt werden.</translation>
+        </message>
+        <message>
+            <source>%1 is back to how it was %2.</source>
+            <translation>%1 ist wieder so wie %2.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindBar</name>
+        <message>
+            <source>This is the folder as it is now. Nothing here can be changed while Rewind is open.</source>
+            <translation>Dies ist der Ordner im aktuellen Zustand. Solange Zeitreise geöffnet ist, kann hier nichts geändert werden.</translation>
+        </message>
+        <message>
+            <source>This is how the folder was. Nothing here can be changed.</source>
+            <translation>So sah der Ordner aus. Hier kann nichts geändert werden.</translation>
+        </message>
+        <message>
+            <source>Back to now</source>
+            <translation>Zurück zu jetzt</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindDock</name>
+        <message>
+            <source>Drag the timeline back to see earlier versions.</source>
+            <translation>Ziehen Sie die Zeitleiste zurück, um frühere Versionen zu sehen.</translation>
+        </message>
+        <message>
+            <source>Pick a file to put it back.</source>
+            <translation>Wählen Sie eine Datei aus, um sie zurückzulegen.</translation>
+        </message>
+        <message>
+            <source>%1 comes back to this folder.</source>
+            <translation>%1 kommt in diesen Ordner zurück.</translation>
+        </message>
+        <message>
+            <source>%1 is the same now as it was then.</source>
+            <translation>%1 ist jetzt genauso wie damals.</translation>
+        </message>
+        <message>
+            <source>%1 can come back as a copy from %2.</source>
+            <translation>%1 kann als Kopie von %2 zurückkommen.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version is kept in Rewind.</source>
+            <translation>%1 wird wieder so wie %2. Die heutige Version bleibt in Zeitreise erhalten.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version goes to the Recycle Bin.</source>
+            <translation>%1 wird wieder so wie %2. Die heutige Version kommt in den Papierkorb.</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>Zeitleiste</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>Als Kopie zurücklegen</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>Zurücklegen</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindFolder</name>
+        <message>
+            <source>This folder wasn't in that backup.</source>
+            <translation>Dieser Ordner war nicht in dieser Sicherung.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindView</name>
+        <message>
+            <source>Deleted since</source>
+            <translation>Seitdem gelöscht</translation>
+        </message>
+        <message>
+            <source>Different from now</source>
+            <translation>Anders als jetzt</translation>
+        </message>
+        <message>
+            <source>This folder was empty then.</source>
+            <translation>Dieser Ordner war damals leer.</translation>
         </message>
     </context>
     <context>

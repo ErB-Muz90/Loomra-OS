@@ -912,6 +912,21 @@
         </message>
     </context>
     <context>
+        <name>RewindCli</name>
+        <message>
+            <source>There is already something called %1 there.</source>
+            <translation>वहाँ पहले से %1 नाम का कुछ है।</translation>
+        </message>
+        <message>
+            <source>Couldn't write to %1.</source>
+            <translation>%1 में लिखा नहीं जा सका।</translation>
+        </message>
+        <message>
+            <source>%1 isn't in that backup.</source>
+            <translation>%1 उस बैकअप में नहीं है।</translation>
+        </message>
+    </context>
+    <context>
         <name>Runner</name>
         <message>
             <source>The backup drive isn't plugged in.</source>
@@ -1239,6 +1254,14 @@
         <message>
             <source>Settings</source>
             <translation>सेटिंग</translation>
+        </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>नेविगेशन बंद करें</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>नेविगेशन खोलें</translation>
         </message>
     </context>
     <context>

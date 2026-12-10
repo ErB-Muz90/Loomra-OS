@@ -242,13 +242,6 @@
         </message>
     </context>
     <context>
-        <name>AppTile</name>
-        <message>
-            <source>Folder %1</source>
-            <translation>폴더 %1</translation>
-        </message>
-    </context>
-    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -747,9 +740,6 @@
         </message>
     </context>
     <context>
-        <name>EncryptedChip</name>
-    </context>
-    <context>
         <name>Flyout</name>
         <message>
             <source>Or drag a window to a screen edge.</source>
@@ -1097,12 +1087,61 @@
             <source>More keyboard settings</source>
             <translation>키보드 설정 더 보기</translation>
         </message>
-    </context>
-    <context>
-        <name>FolderView</name>
         <message>
-            <source>Folder name</source>
-            <translation>폴더 이름</translation>
+            <source>just now</source>
+            <translation>방금</translation>
+        </message>
+        <message>
+            <source>1 min ago</source>
+            <translation>1분 전</translation>
+        </message>
+        <message>
+            <source>%1 min ago</source>
+            <translation>%1분 전</translation>
+        </message>
+        <message>
+            <source>1 hr ago</source>
+            <translation>1시간 전</translation>
+        </message>
+        <message>
+            <source>%1 hr ago</source>
+            <translation>%1시간 전</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>어제</translation>
+        </message>
+        <message>
+            <source>%1 days ago</source>
+            <translation>%1일 전</translation>
+        </message>
+        <message>
+            <source>%1%, charging</source>
+            <translation>%1%, 충전 중</translation>
+        </message>
+        <message>
+            <source>Phone settings</source>
+            <translation>휴대폰 설정</translation>
+        </message>
+        <message>
+            <source>Hotspot</source>
+            <translation>핫스팟</translation>
+        </message>
+        <message>
+            <source>Ring</source>
+            <translation>벨 울리기</translation>
+        </message>
+        <message>
+            <source>From your phone</source>
+            <translation>휴대폰에서</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>파일에서 열기</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>업데이트가 일시 중지됨</translation>
         </message>
     </context>
     <context>
@@ -1507,6 +1546,10 @@
             <source>Power</source>
             <translation>전원</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>보안 키를 터치하세요</translation>
+        </message>
     </context>
     <context>
         <name>Logout</name>
@@ -1709,6 +1752,10 @@
             <source>Sign in with</source>
             <translation>로그인 방법</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>보안 키를 터치하세요</translation>
+        </message>
     </context>
     <context>
         <name>MainBlock</name>
@@ -1790,6 +1837,37 @@
     </context>
     <context>
         <name>MediaControls</name>
+        <message>
+            <source>Untitled</source>
+            <translation>제목 없음</translation>
+        </message>
+        <message>
+            <source>Nothing playing</source>
+            <translation>재생 중인 항목 없음</translation>
+        </message>
+        <message>
+            <source>Previous track</source>
+            <translation>이전 트랙</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>일시 중지</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>재생</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>다음 트랙</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaFlyout</name>
+        <message>
+            <source>Now playing</source>
+            <translation>지금 재생 중</translation>
+        </message>
         <message>
             <source>Untitled</source>
             <translation>제목 없음</translation>
@@ -1972,10 +2050,6 @@
     <context>
         <name>NotificationsCard</name>
         <message>
-            <source>Turn off notifications from %1</source>
-            <translation>%1의 알림 끄기</translation>
-        </message>
-        <message>
             <source>Notification settings</source>
             <translation>알림 설정</translation>
         </message>
@@ -2014,6 +2088,61 @@
         <message>
             <source>New notifications from your apps will appear here.</source>
             <translation>앱의 새 알림이 여기에 표시됩니다.</translation>
+        </message>
+    </context>
+    <context>
+        <name>OpenMeteoReport</name>
+        <message>
+            <source>Clear</source>
+            <translation>맑음</translation>
+        </message>
+        <message>
+            <source>Mostly clear</source>
+            <translation>대체로 맑음</translation>
+        </message>
+        <message>
+            <source>Partly cloudy</source>
+            <translation>구름 조금</translation>
+        </message>
+        <message>
+            <source>Cloudy</source>
+            <translation>흐림</translation>
+        </message>
+        <message>
+            <source>Fog</source>
+            <translation>안개</translation>
+        </message>
+        <message>
+            <source>Drizzle</source>
+            <translation>이슬비</translation>
+        </message>
+        <message>
+            <source>Freezing rain</source>
+            <translation>어는 비</translation>
+        </message>
+        <message>
+            <source>Light rain</source>
+            <translation>약한 비</translation>
+        </message>
+        <message>
+            <source>Rain</source>
+            <translation>비</translation>
+        </message>
+        <message>
+            <source>Light snow</source>
+            <translation>약한 눈</translation>
+        </message>
+        <message>
+            <source>Snow</source>
+            <translation>눈</translation>
+        </message>
+        <message>
+            <source>Thunderstorms</source>
+            <translation>뇌우</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>오늘</translation>
         </message>
     </context>
     <context>
@@ -2089,6 +2218,14 @@
         <message>
             <source>Best performance</source>
             <translation>최고의 성능</translation>
+        </message>
+        <message>
+            <source>Camera on</source>
+            <translation>카메라 켜짐</translation>
+        </message>
+        <message>
+            <source>Camera off</source>
+            <translation>카메라 꺼짐</translation>
         </message>
     </context>
     <context>
@@ -2211,6 +2348,17 @@
         <message>
             <source>Use the arrow keys to pick a zone, then press Enter.</source>
             <translation>방향 키로 영역을 선택한 다음 Enter 키를 누르세요.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PinnedArea</name>
+        <message>
+            <source>Folder</source>
+            <translation>폴더</translation>
+        </message>
+        <message>
+            <source>Folder name</source>
+            <translation>폴더 이름</translation>
         </message>
     </context>
     <context>
@@ -2450,6 +2598,13 @@
         </message>
     </context>
     <context>
+        <name>Splash</name>
+        <message>
+            <source>Welcome</source>
+            <translation>환영합니다</translation>
+        </message>
+    </context>
+    <context>
         <name>StartButton</name>
         <message>
             <source>Start</source>
@@ -2545,6 +2700,17 @@
         <message>
             <source>Shut down</source>
             <translation>시스템 종료</translation>
+        </message>
+    </context>
+    <context>
+        <name>StartingCard</name>
+        <message>
+            <source>Starting %1</source>
+            <translation>%1 시작 중</translation>
+        </message>
+        <message>
+            <source>Starting</source>
+            <translation>시작 중</translation>
         </message>
     </context>
     <context>
@@ -2923,6 +3089,17 @@
         </message>
     </context>
     <context>
+        <name>VietnamPlaces</name>
+        <message>
+            <source>before July 2025</source>
+            <translation>2025년 7월 이전</translation>
+        </message>
+        <message>
+            <source>Vietnam</source>
+            <translation>베트남</translation>
+        </message>
+    </context>
+    <context>
         <name>VpnPage</name>
         <message>
             <source>Connected</source>
@@ -3037,6 +3214,14 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>지역을 찾을 수 없습니다. 철자를 확인하거나 근처의 더 큰 도시로 검색해 보세요.</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>지도에서 찾는 중</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>아직 지도에 없는 장소입니다. 구나 성으로 검색해 보세요.</translation>
         </message>
     </context>
     <context>
@@ -3180,6 +3365,14 @@
         <message>
             <source>Network settings</source>
             <translation>네트워크 설정</translation>
+        </message>
+        <message>
+            <source>Asking your phone to share its connection</source>
+            <translation>휴대폰에 연결 공유를 요청하는 중</translation>
+        </message>
+        <message>
+            <source>Instant hotspot, no password needed</source>
+            <translation>인스턴트 핫스팟, 암호 필요 없음</translation>
         </message>
     </context>
     <context>
@@ -4517,6 +4710,94 @@
         <message>
             <source>To switch, press Windows key + Space</source>
             <translation>전환하려면 Windows 키 + Space를 누르세요</translation>
+        </message>
+        <message>
+            <source>Turn off notifications from %1</source>
+            <translation>%1의 알림 끄기</translation>
+        </message>
+        <message>
+            <source>Notification settings</source>
+            <translation>알림 설정</translation>
+        </message>
+        <message>
+            <source>Downloading %1</source>
+            <translation>%1 다운로드 중</translation>
+        </message>
+        <message>
+            <source>Setting up %1</source>
+            <translation>%1 설정 중</translation>
+        </message>
+        <message>
+            <source>%1's installer is asking something</source>
+            <translation>%1 설치 프로그램에서 질문이 있습니다</translation>
+        </message>
+        <message>
+            <source>%1 needs your password to carry on</source>
+            <translation>%1에서 계속하려면 암호가 필요합니다</translation>
+        </message>
+        <message>
+            <source>Installing %1</source>
+            <translation>%1 설치 중</translation>
+        </message>
+        <message>
+            <source>Waiting for you. Click to show.</source>
+            <translation>입력을 기다리는 중. 클릭하여 표시하세요.</translation>
+        </message>
+        <message>
+            <source>%1. Click to show.</source>
+            <translation>%1. 클릭하여 표시하세요.</translation>
+        </message>
+        <message>
+            <source>Click to show.</source>
+            <translation>클릭하여 표시하세요.</translation>
+        </message>
+        <message>
+            <source>Installs</source>
+            <translation>설치</translation>
+        </message>
+        <message>
+            <source>No phone linked</source>
+            <translation>연결된 휴대폰 없음</translation>
+        </message>
+        <message>
+            <source>%1, not connected</source>
+            <translation>%1, 연결되지 않음</translation>
+        </message>
+        <message>
+            <source>%1, %2% battery</source>
+            <translation>%1, 배터리 %2%</translation>
+        </message>
+        <message>
+            <source>%1, connected</source>
+            <translation>%1, 연결됨</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>휴대폰</translation>
+        </message>
+        <message>
+            <source>Desktop %1</source>
+            <translation>데스크톱 %1</translation>
+        </message>
+        <message>
+            <source>New desktop</source>
+            <translation>새 데스크톱</translation>
+        </message>
+        <message>
+            <source>Move to</source>
+            <translation>이동</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>업데이트가 %1에 다시 시작됩니다.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>업데이트가 일시 중지됨</translation>
+        </message>
+        <message>
+            <source>Wild OS updates install by themselves. You can keep working.</source>
+            <translation>Wild OS 업데이트는 자동으로 설치됩니다. 계속 작업하셔도 됩니다.</translation>
         </message>
     </context>
     <context>

@@ -17,6 +17,29 @@
         </message>
     </context>
     <context>
+        <name>HiveSaver</name>
+        <message>
+            <source>CPU</source>
+            <translation>CPU</translation>
+        </message>
+        <message>
+            <source>GPU</source>
+            <translation>GPU</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>GPU %1°</source>
+            <translation>GPU %1°</translation>
+        </message>
+        <message>
+            <source>LIQ %1°</source>
+            <translation>KAP %1°</translation>
+        </message>
+    </context>
+    <context>
         <name>HotCorners</name>
         <message>
             <source>Keep awake on</source>
@@ -44,6 +67,42 @@
         <message>
             <source>Vietnamese (VNI)</source>
             <translation>Vietnamština (VNI)</translation>
+        </message>
+        <message>
+            <source>Chinese (Simplified, Pinyin)</source>
+            <translation>Čínština (zjednodušená, pinyin)</translation>
+        </message>
+        <message>
+            <source>Chinese (Traditional, Zhuyin)</source>
+            <translation>Čínština (tradiční, zhuyin)</translation>
+        </message>
+        <message>
+            <source>Japanese</source>
+            <translation>Japonština</translation>
+        </message>
+        <message>
+            <source>Korean</source>
+            <translation>Korejština</translation>
+        </message>
+        <message>
+            <source>Bangla (Avro Phonetic)</source>
+            <translation>Bengálština (fonetická Avro)</translation>
+        </message>
+        <message>
+            <source>Hindi (phonetic)</source>
+            <translation>Hindština (fonetická)</translation>
+        </message>
+        <message>
+            <source>Marathi (phonetic)</source>
+            <translation>Maráthština (fonetická)</translation>
+        </message>
+        <message>
+            <source>Tamil (phonetic)</source>
+            <translation>Tamilština (fonetická)</translation>
+        </message>
+        <message>
+            <source>Telugu (phonetic)</source>
+            <translation>Telugština (fonetická)</translation>
         </message>
     </context>
     <context>
@@ -91,6 +150,81 @@
         <message>
             <source>Step out</source>
             <translation>Opustit skupinu</translation>
+        </message>
+    </context>
+    <context>
+        <name>Savers</name>
+        <message>
+            <source>Wallpapers</source>
+            <translation>Tapety</translation>
+        </message>
+        <message>
+            <source>A slow drift across the wallpapers that come with Wild OS, each one fading into the next.</source>
+            <translation>Pomalé putování tapetami, které jsou součástí Wild OS, kdy každá plynule přechází v další.</translation>
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation>Wild OS</translation>
+        </message>
+        <message>
+            <source>The W in glass, standing on a grid that runs to the horizon. Points of light lap its outline, and every so often the whole mark lights up.</source>
+            <translation>Skleněné W stojící na mřížce, která sahá až k obzoru. Jeho obrys obtékají světelné body a občas se rozzáří celé logo.</translation>
+        </message>
+        <message>
+            <source>Aurora</source>
+            <translation>Polární záře</translation>
+        </message>
+        <message>
+            <source>Soft colour that moves like light through fog.</source>
+            <translation>Jemné barvy, které se pohybují jako světlo v mlze.</translation>
+        </message>
+        <message>
+            <source>Mist</source>
+            <translation>Mlha</translation>
+        </message>
+        <message>
+            <source>Pale colour drifting on a near-white screen, for rooms and themes where a black screen looks wrong.</source>
+            <translation>Bledé barvy plující po téměř bílé obrazovce, pro místnosti a motivy, kde černá obrazovka nevypadá dobře.</translation>
+        </message>
+        <message>
+            <source>Matrix</source>
+            <translation>Matrix</translation>
+        </message>
+        <message>
+            <source>Falling green code.</source>
+            <translation>Padající zelený kód.</translation>
+        </message>
+        <message>
+            <source>Hive</source>
+            <translation>Plástev</translation>
+        </message>
+        <message>
+            <source>A honeycomb of moving colour with the PC's temperatures in the middle, as on Cooler's Hive face.</source>
+            <translation>Plástev pohyblivých barev s teplotami počítače uprostřed, jako na ciferníku Plástev v aplikaci Cooler.</translation>
+        </message>
+        <message>
+            <source>Warp</source>
+            <translation>Deformace</translation>
+        </message>
+        <message>
+            <source>Beams of light flying out from a dark centre, as on the Overclock theme's Warp wallpaper.</source>
+            <translation>Paprsky světla vylétající z tmavého středu, jako na tapetě Deformace v motivu Overclock.</translation>
+        </message>
+        <message>
+            <source>Your pictures</source>
+            <translation>Vaše obrázky</translation>
+        </message>
+        <message>
+            <source>The same slow drift as Wallpapers, through a folder of your own pictures.</source>
+            <translation>Stejné pomalé putování jako u Tapet, ale složkou vašich vlastních obrázků.</translation>
+        </message>
+        <message>
+            <source>Blank</source>
+            <translation>Prázdné</translation>
+        </message>
+        <message>
+            <source>A black screen.</source>
+            <translation>Černá obrazovka.</translation>
         </message>
     </context>
     <context>

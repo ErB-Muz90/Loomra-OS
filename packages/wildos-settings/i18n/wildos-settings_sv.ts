@@ -137,87 +137,87 @@
         </message>
         <message>
             <source>Graphics card</source>
-            <translation type="unfinished" />
+            <translation>Grafikkort</translation>
         </message>
         <message>
             <source>Storage</source>
-            <translation type="unfinished">Lagring</translation>
+            <translation>Lagring</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>Penna och pekskärm</translation>
         </message>
         <message>
             <source>Installed on</source>
-            <translation type="unfinished" />
+            <translation>Installerat</translation>
         </message>
         <message>
             <source>Version %1</source>
-            <translation type="unfinished" />
+            <translation>Version %1</translation>
         </message>
         <message>
             <source>Wild OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS är fritt och har öppen källkod. Du får använda det, dela det och ändra det enligt villkoren i dess licenser.</translation>
         </message>
         <message>
             <source>Licence terms</source>
-            <translation type="unfinished" />
+            <translation>Licensvillkor</translation>
         </message>
         <message>
             <source>Open source licences</source>
-            <translation type="unfinished" />
+            <translation>Licenser för öppen källkod</translation>
         </message>
         <message>
             <source>Related</source>
-            <translation type="unfinished" />
+            <translation>Relaterat</translation>
         </message>
         <message>
             <source>Devices</source>
-            <translation type="unfinished">Enheter</translation>
+            <translation>Enheter</translation>
         </message>
         <message>
             <source>Everything inside and plugged into this PC, and its drivers</source>
-            <translation type="unfinished" />
+            <translation>Allt inuti och anslutet till den här datorn, och dess drivrutiner</translation>
         </message>
         <message>
             <source>Recovery</source>
-            <translation type="unfinished">Återställning</translation>
+            <translation>Återställning</translation>
         </message>
         <message>
             <source>Restore points, going back and resetting this PC</source>
-            <translation type="unfinished" />
+            <translation>Återställningspunkter, gå tillbaka och återställa den här datorn</translation>
         </message>
         <message>
             <source>Support</source>
-            <translation type="unfinished" />
+            <translation>Support</translation>
         </message>
         <message>
             <source>Get help</source>
-            <translation type="unfinished" />
+            <translation>Få hjälp</translation>
         </message>
         <message>
             <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation type="unfinished" />
+            <translation>Guider för att använda och felsöka Wild OS på help.wildos.io</translation>
         </message>
         <message>
             <source>Report a problem</source>
-            <translation type="unfinished">Rapportera ett problem</translation>
+            <translation>Rapportera ett problem</translation>
         </message>
         <message>
             <source>Tell us what went wrong so it can be fixed</source>
-            <translation type="unfinished" />
+            <translation>Berätta vad som gick fel så att det kan åtgärdas</translation>
         </message>
         <message>
             <source>Wild OS website</source>
-            <translation type="unfinished" />
+            <translation>Wild OS webbplats</translation>
         </message>
         <message>
             <source>Source code</source>
-            <translation type="unfinished" />
+            <translation>Källkod</translation>
         </message>
         <message>
             <source>Read it, build it or take part on GitHub</source>
-            <translation type="unfinished" />
+            <translation>Läs den, bygg den eller delta på GitHub</translation>
         </message>
     </context>
     <context>
@@ -585,11 +585,11 @@
         </message>
         <message>
             <source>Shake to find the pointer</source>
-            <translation type="unfinished" />
+            <translation>Skaka för att hitta pekaren</translation>
         </message>
         <message>
             <source>Shaking the mouse makes the pointer bigger for a moment</source>
-            <translation type="unfinished" />
+            <translation>När du skakar musen blir pekaren större en stund</translation>
         </message>
     </context>
     <context>
@@ -1068,11 +1068,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>Svag</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>Godtagbar</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -1080,59 +1080,59 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Mycket stark</translation>
         </message>
         <message>
             <source>Your disk isn't encrypted, so anyone who takes this PC can read everything on it.</source>
-            <translation type="unfinished" />
+            <translation>Din disk är inte krypterad, så den som tar den här datorn kan läsa allt på den.</translation>
         </message>
         <message>
             <source>Your disk opens by itself when the PC is switched on. Adding a PIN means it doesn't.</source>
-            <translation type="unfinished" />
+            <translation>Din disk öppnas av sig själv när datorn slås på. Med en PIN-kod gör den inte det.</translation>
         </message>
         <message>
             <source>Your disk is encrypted and opens with a password. While the PC is asleep, though, the key stays in memory, so only the lock screen stands in the way. A few minutes of set-up closes that gap.</source>
-            <translation type="unfinished" />
+            <translation>Din disk är krypterad och öppnas med ett lösenord. Men medan datorn är i viloläge stannar nyckeln i minnet, så bara låsskärmen står i vägen. Några minuters konfiguration täpper till det hålet.</translation>
         </message>
         <message>
             <source>Secure Boot is off, so someone with this PC could change how it starts and catch your password the next time you type it.</source>
-            <translation type="unfinished" />
+            <translation>Säker start är av, så någon som har den här datorn kan ändra hur den startar och fånga ditt lösenord nästa gång du skriver det.</translation>
         </message>
         <message>
             <source>Your disk opens with a password alone. A YubiKey or the TPM chip with a PIN limits guessing, so a short PIN is enough and a copied disk is no use.</source>
-            <translation type="unfinished" />
+            <translation>Din disk öppnas med bara ett lösenord. En YubiKey eller TPM-chipet med en PIN-kod begränsar gissningar, så en kort PIN-kod räcker och en kopierad disk är oanvändbar.</translation>
         </message>
         <message>
             <source>A PC left asleep keeps its key in memory. Letting it go cold after a while means a lost PC soon needs your PIN again.</source>
-            <translation type="unfinished" />
+            <translation>En dator som lämnas i viloläge behåller sin nyckel i minnet. Om den får bli kall efter en stund behöver en borttappad dator snart din PIN-kod igen.</translation>
         </message>
         <message>
             <source>Add a second YubiKey and keep it somewhere safe, in case you lose the first.</source>
-            <translation type="unfinished" />
+            <translation>Lägg till en andra YubiKey och förvara den säkert, ifall du tappar bort den första.</translation>
         </message>
         <message>
             <source>This PC has everything Protect this PC can set up.</source>
-            <translation type="unfinished" />
+            <translation>Den här datorn har allt som Skydda den här datorn kan konfigurera.</translation>
         </message>
         <message>
             <source>How strong is this PC?</source>
-            <translation type="unfinished" />
+            <translation>Hur stark är den här datorn?</translation>
         </message>
         <message>
             <source>If someone else got hold of it while it was switched off</source>
-            <translation type="unfinished" />
+            <translation>Om någon annan fick tag i den medan den var avstängd</translation>
         </message>
         <message>
             <source>Start guided set-up</source>
-            <translation type="unfinished" />
+            <translation>Starta guidad konfiguration</translation>
         </message>
         <message>
             <source>Test going cold</source>
-            <translation type="unfinished" />
+            <translation>Testa kallt viloläge</translation>
         </message>
         <message>
             <source>What each level means</source>
-            <translation type="unfinished" />
+            <translation>Vad varje nivå betyder</translation>
         </message>
     </context>
     <context>
@@ -1179,31 +1179,31 @@
         </message>
         <message>
             <source>Updating the start-up settings</source>
-            <translation type="unfinished" />
+            <translation>Uppdaterar startinställningarna</translation>
         </message>
         <message>
             <source>Installing Easy Anti-Cheat from Epic</source>
-            <translation type="unfinished" />
+            <translation>Installerar Easy Anti-Cheat från Epic</translation>
         </message>
         <message>
             <source>Updating the start-up files. This takes a minute or two.</source>
-            <translation type="unfinished" />
+            <translation>Uppdaterar startfilerna. Det tar en minut eller två.</translation>
         </message>
         <message>
             <source>The setting could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Inställningen kunde inte ändras. Se /var/log/wildos/anticheat.log.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be downloaded from Epic. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat kunde inte hämtas från Epic. Kontrollera internetanslutningen och försök igen.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be installed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat kunde inte installeras. Se /var/log/wildos/anticheat.log.</translation>
         </message>
         <message>
             <source>The start-up settings could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Startinställningarna kunde inte ändras. Se /var/log/wildos/anticheat.log.</translation>
         </message>
     </context>
     <context>
@@ -1968,111 +1968,111 @@
         </message>
         <message>
             <source>If you see %1 or %2, set it to %3 too. Wild OS needs it to start.</source>
-            <translation type="unfinished" />
+            <translation>Om du ser %1 eller %2, ställ in det på %3 också. Wild OS behöver det för att starta.</translation>
         </message>
         <message>
             <source>The start-up settings were not changed</source>
-            <translation type="unfinished" />
+            <translation>Startinställningarna ändrades inte</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat was not installed</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat installerades inte</translation>
         </message>
         <message>
             <source>The setting was not changed</source>
-            <translation type="unfinished" />
+            <translation>Inställningen ändrades inte</translation>
         </message>
         <message>
             <source>This PC's TPM is the older version 1.2. Some firmware can switch it to 2.0. If yours cannot, these games will not start on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Den här datorns TPM är den äldre versionen 1.2. Viss inbyggd programvara kan byta den till 2.0. Om din inte kan det startar de här spelen inte på den här datorn.</translation>
         </message>
         <message>
             <source>Version 1.2</source>
-            <translation type="unfinished" />
+            <translation>Version 1.2</translation>
         </message>
         <message>
             <source>Game checks</source>
-            <translation type="unfinished" />
+            <translation>Spelkontroller</translation>
         </message>
         <message>
             <source>Anti-cheat can look at the game it protects.</source>
-            <translation type="unfinished" />
+            <translation>Fuskskydd kan titta på spelet det skyddar.</translation>
         </message>
         <message>
             <source>Set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>Konfigurerat. Starta om datorn för att slutföra.</translation>
         </message>
         <message>
             <source>Wild OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS hindrar program från att titta på varandra, och fuskskydd måste titta på spelet. Det här låter ett program titta på de program det har startat, som Debian och Ubuntu gör.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat service</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat-tjänsten</translation>
         </message>
         <message>
             <source>Installed from Epic, for every game that uses it.</source>
-            <translation type="unfinished" />
+            <translation>Installerad från Epic, för alla spel som använder den.</translation>
         </message>
         <message>
             <source>Installed, but your account is not allowed to use it yet. Wild OS can sort that.</source>
-            <translation type="unfinished" />
+            <translation>Installerad, men ditt konto får inte använda den än. Wild OS kan ordna det.</translation>
         </message>
         <message>
             <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Wild OS can install it now.</source>
-            <translation type="unfinished" />
+            <translation>Spel installerar den här från Epic första gången de startar. Utan den stannar de med ett oväntat fel. Wild OS kan installera den nu.</translation>
         </message>
         <message>
             <source>Installed</source>
-            <translation type="unfinished">Installerat</translation>
+            <translation>Installerad</translation>
         </message>
         <message>
             <source>Not allowed yet</source>
-            <translation type="unfinished" />
+            <translation>Inte tillåten än</translation>
         </message>
         <message>
             <source>Not installed</source>
-            <translation type="unfinished">Inte installerat</translation>
+            <translation>Inte installerad</translation>
         </message>
         <message>
             <source>Start-up settings</source>
-            <translation type="unfinished" />
+            <translation>Startinställningar</translation>
         </message>
         <message>
             <source>Wild OS sets these up once everything above is done.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS konfigurerar dessa när allt ovan är klart.</translation>
         </message>
         <message>
             <source>The settings Easy Anti-Cheat checks when the PC starts, as Epic sets them up for Debian.</source>
-            <translation type="unfinished" />
+            <translation>Inställningarna som Easy Anti-Cheat kontrollerar när datorn startar, som Epic konfigurerar dem för Debian.</translation>
         </message>
         <message>
             <source>Last step</source>
-            <translation type="unfinished" />
+            <translation>Sista steget</translation>
         </message>
         <message>
             <source>Restart the PC to finish setting it up.</source>
-            <translation type="unfinished" />
+            <translation>Starta om datorn för att slutföra konfigurationen.</translation>
         </message>
         <message>
             <source>Wild OS can change this setting for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS kan ändra den här inställningen åt dig. Det kräver en omstart.</translation>
         </message>
         <message>
             <source>One is Easy Anti-Cheat's own service, which Wild OS can install for you. The others are below.</source>
-            <translation type="unfinished" />
+            <translation>En är Easy Anti-Cheats egen tjänst, som Wild OS kan installera åt dig. De andra finns nedan.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat's own service is missing. Wild OS can install it for you from Epic.</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheats egen tjänst saknas. Wild OS kan installera den åt dig från Epic.</translation>
         </message>
         <message>
             <source>The start-up settings are set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>Startinställningarna är konfigurerade. Starta om datorn för att slutföra.</translation>
         </message>
         <message>
             <source>Wild OS can change the start-up settings for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS kan ändra startinställningarna åt dig. Det kräver en omstart.</translation>
         </message>
     </context>
     <context>
@@ -2785,51 +2785,51 @@
         </message>
         <message>
             <source>Ask me every time</source>
-            <translation type="unfinished" />
+            <translation>Fråga mig varje gång</translation>
         </message>
         <message>
             <source>Open device to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>Öppna enheten för att visa filer (Filer)</translation>
         </message>
         <message>
             <source>Open folder to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>Öppna mappen för att visa filer (Filer)</translation>
         </message>
         <message>
             <source>Import photos and videos</source>
-            <translation type="unfinished" />
+            <translation>Importera foton och videor</translation>
         </message>
         <message>
             <source>Take no action</source>
-            <translation type="unfinished" />
+            <translation>Gör ingenting</translation>
         </message>
         <message>
             <source>Choose what happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>Välj vad som händer när du ansluter en enhet, ett minneskort eller en telefon</translation>
         </message>
         <message>
             <source>Choose AutoPlay defaults</source>
-            <translation type="unfinished" />
+            <translation>Välj standardinställningar för Autokör</translation>
         </message>
         <message>
             <source>Removable drive</source>
-            <translation type="unfinished" />
+            <translation>Flyttbar enhet</translation>
         </message>
         <message>
             <source>Memory card</source>
-            <translation type="unfinished">Minneskort</translation>
+            <translation>Minneskort</translation>
         </message>
         <message>
             <source>Phone or camera</source>
-            <translation type="unfinished">Telefon eller kamera</translation>
+            <translation>Telefon eller kamera</translation>
         </message>
         <message>
             <source>Ready in Files</source>
-            <translation type="unfinished" />
+            <translation>Klar i Filer</translation>
         </message>
         <message>
             <source>It's ready in Files without a click</source>
-            <translation type="unfinished" />
+            <translation>Den är klar i Filer utan ett klick</translation>
         </message>
     </context>
     <context>
@@ -2853,6 +2853,156 @@
         <message>
             <source>Pictures (*.jpg *.jpeg *.png *.webp)</source>
             <translation>Bilder (*.jpg *.jpeg *.png *.webp)</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewind</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Något gick fel. Ingenting ändrades.</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewindPage</name>
+        <message>
+            <source>Today only</source>
+            <translation>Bara i dag</translation>
+        </message>
+        <message>
+            <source>1 day back</source>
+            <translation>1 dag bakåt</translation>
+        </message>
+        <message>
+            <source>%1 days back</source>
+            <translation>%1 dagar bakåt</translation>
+        </message>
+        <message>
+            <source>%1 weeks back</source>
+            <translation>%1 veckor bakåt</translation>
+        </message>
+        <message>
+            <source>%1 months back</source>
+            <translation>%1 månader bakåt</translation>
+        </message>
+        <message>
+            <source>%1 years back</source>
+            <translation>%1 år bakåt</translation>
+        </message>
+        <message>
+            <source>Install Backup from the Store to keep copies on another drive</source>
+            <translation>Installera Säkerhetskopiering från Store för att spara kopior på en annan enhet</translation>
+        </message>
+        <message>
+            <source>Not set up yet</source>
+            <translation>Inte konfigurerat än</translation>
+        </message>
+        <message>
+            <source>Last backed up %1</source>
+            <translation>Senast säkerhetskopierat %1</translation>
+        </message>
+        <message>
+            <source>No backup yet</source>
+            <translation>Ingen säkerhetskopia än</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Ingenting ändrades</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Återspolning</translation>
+        </message>
+        <message>
+            <source>Keeps earlier versions of your files on this PC</source>
+            <translation>Sparar tidigare versioner av dina filer på den här datorn</translation>
+        </message>
+        <message>
+            <source>This PC's disk can't keep versions, so Rewind uses your backups only</source>
+            <translation>Den här datorns disk kan inte spara versioner, så Återspolning använder bara dina säkerhetskopior</translation>
+        </message>
+        <message>
+            <source>Save a version</source>
+            <translation>Spara en version</translation>
+        </message>
+        <message>
+            <source>Every hour</source>
+            <translation>Varje timme</translation>
+        </message>
+        <message>
+            <source>Every 15 minutes</source>
+            <translation>Var 15:e minut</translation>
+        </message>
+        <message>
+            <source>Once a day</source>
+            <translation>En gång om dagen</translation>
+        </message>
+        <message>
+            <source>Space for earlier versions</source>
+            <translation>Utrymme för tidigare versioner</translation>
+        </message>
+        <message>
+            <source>The oldest go first when it fills up</source>
+            <translation>De äldsta tas bort först när det blir fullt</translation>
+        </message>
+        <message>
+            <source>Up to %1 GB</source>
+            <translation>Upp till %1 GB</translation>
+        </message>
+        <message>
+            <source>Backup drive</source>
+            <translation>Säkerhetskopieringsenhet</translation>
+        </message>
+        <message>
+            <source>Open Backup</source>
+            <translation>Öppna Säkerhetskopiering</translation>
+        </message>
+        <message>
+            <source>How far back you can go</source>
+            <translation>Hur långt tillbaka du kan gå</translation>
+        </message>
+        <message>
+            <source>On this PC</source>
+            <translation>På den här datorn</translation>
+        </message>
+        <message>
+            <source>%1 of %2 GB</source>
+            <translation>%1 av %2 GB</translation>
+        </message>
+        <message>
+            <source>The first version is saved within the hour</source>
+            <translation>Den första versionen sparas inom en timme</translation>
+        </message>
+        <message>
+            <source>Rewind is off</source>
+            <translation>Återspolning är av</translation>
+        </message>
+        <message>
+            <source>On the drive</source>
+            <translation>På enheten</translation>
+        </message>
+        <message>
+            <source>%1 isn't plugged in, so this is as it was last seen</source>
+            <translation>%1 är inte ansluten, så det här är som den såg ut senast</translation>
+        </message>
+        <message>
+            <source>The drive</source>
+            <translation>Enheten</translation>
+        </message>
+        <message>
+            <source>No backup drive</source>
+            <translation>Ingen säkerhetskopieringsenhet</translation>
+        </message>
+        <message>
+            <source>%1% of the drive used</source>
+            <translation>%1% av enheten används</translation>
+        </message>
+        <message>
+            <source>No backups yet</source>
+            <translation>Inga säkerhetskopior än</translation>
+        </message>
+        <message>
+            <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
+            <translation>Högerklicka på en fil i Filer och välj Återspolning, eller välj Återspolning i kommandofältet för att se en mapp som den var.</translation>
         </message>
     </context>
     <context>
@@ -4389,11 +4539,11 @@
         <name>EdgeWidgetsPage</name>
         <message>
             <source>Show widgets</source>
-            <translation type="unfinished" />
+            <translation>Visa widgetar</translation>
         </message>
         <message>
             <source>Clock, weather, your calendar and live readings in stacks along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>Klocka, väder, din kalender och liveavläsningar i staplar längs skärmens kanter</translation>
         </message>
         <message>
             <source>On</source>
@@ -4405,55 +4555,55 @@
         </message>
         <message>
             <source>Choose widgets</source>
-            <translation type="unfinished" />
+            <translation>Välj widgetar</translation>
         </message>
         <message>
             <source>Drag widgets onto any edge, move them between edges or take them away. You can also right-click the desktop and choose Edit widgets.</source>
-            <translation type="unfinished" />
+            <translation>Dra widgetar till valfri kant, flytta dem mellan kanter eller ta bort dem. Du kan också högerklicka på skrivbordet och välja Redigera widgetar.</translation>
         </message>
         <message>
             <source>Edit widgets</source>
-            <translation type="unfinished" />
+            <translation>Redigera widgetar</translation>
         </message>
         <message>
             <source>Look and place</source>
-            <translation type="unfinished" />
+            <translation>Utseende och placering</translation>
         </message>
         <message>
             <source>Style</source>
-            <translation type="unfinished" />
+            <translation>Stil</translation>
         </message>
         <message>
             <source>Cards sit on a backing plate like the rest of Wild OS; bare widgets sit straight on the wallpaper</source>
-            <translation type="unfinished" />
+            <translation>Kort ligger på en bakgrundsplatta som resten av Wild OS, fristående widgetar ligger direkt på bakgrundsbilden</translation>
         </message>
         <message>
             <source>Cards</source>
-            <translation type="unfinished" />
+            <translation>Kort</translation>
         </message>
         <message>
             <source>Bare</source>
-            <translation type="unfinished" />
+            <translation>Fristående</translation>
         </message>
         <message>
             <source>Windows and widgets</source>
-            <translation type="unfinished" />
+            <translation>Fönster och widgetar</translation>
         </message>
         <message>
             <source>Windows can go over the widgets, or stop at them so the widgets always show</source>
-            <translation type="unfinished" />
+            <translation>Fönster kan gå över widgetarna, eller stanna vid dem så att widgetarna alltid syns</translation>
         </message>
         <message>
             <source>Windows cover them</source>
-            <translation type="unfinished" />
+            <translation>Fönster täcker dem</translation>
         </message>
         <message>
             <source>Windows stop at them</source>
-            <translation type="unfinished" />
+            <translation>Fönster stannar vid dem</translation>
         </message>
         <message>
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
-            <translation type="unfinished" />
+            <translation>Avläsningar kommer från den här datorn och Wild OS egna appar. Bara Väder går ut på nätet, för att hämta prognosen för platsen du anger.</translation>
         </message>
     </context>
     <context>
@@ -6072,11 +6222,11 @@
         <name>GameOverlaySection</name>
         <message>
             <source>Performance overlay</source>
-            <translation type="unfinished" />
+            <translation>Prestandaöverlägg</translation>
         </message>
         <message>
             <source>Show a performance overlay in games</source>
-            <translation type="unfinished">Visa en prestandaöverlagring i spel</translation>
+            <translation>Visa ett prestandaöverlägg i spel</translation>
         </message>
         <message>
             <source>Turning it off…</source>
@@ -6084,15 +6234,15 @@
         </message>
         <message>
             <source>Downloading the overlay…</source>
-            <translation type="unfinished">Hämtar överlagringen…</translation>
+            <translation>Hämtar överlägget…</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation type="unfinished" />
+            <translation>Bildfrekvens, bildtid och avläsningar för processor och grafik, i Vulkan- och Proton-spel. Installera Steam från Store först.</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
-            <translation type="unfinished" />
+            <translation>Bildfrekvens, bildtid och avläsningar för processor och grafik, i Vulkan- och Proton-spel.</translation>
         </message>
         <message>
             <source>On</source>
@@ -6104,19 +6254,19 @@
         </message>
         <message>
             <source>Detail</source>
-            <translation type="unfinished" />
+            <translation>Detaljnivå</translation>
         </message>
         <message>
             <source>How much the overlay shows when a game starts.</source>
-            <translation type="unfinished" />
+            <translation>Hur mycket överlägget visar när ett spel startar.</translation>
         </message>
         <message>
             <source>Frame rate</source>
-            <translation type="unfinished" />
+            <translation>Bildfrekvens</translation>
         </message>
         <message>
             <source>Bar</source>
-            <translation type="unfinished" />
+            <translation>Fält</translation>
         </message>
         <message>
             <source>Standard</source>
@@ -6124,19 +6274,19 @@
         </message>
         <message>
             <source>Detailed</source>
-            <translation type="unfinished" />
+            <translation>Detaljerat</translation>
         </message>
         <message>
             <source>Corner</source>
-            <translation type="unfinished" />
+            <translation>Hörn</translation>
         </message>
         <message>
             <source>Where it sits on screen.</source>
-            <translation type="unfinished" />
+            <translation>Var det sitter på skärmen.</translation>
         </message>
         <message>
             <source>Top left</source>
-            <translation type="unfinished" />
+            <translation>Uppe till vänster</translation>
         </message>
         <message>
             <source>Top right</source>
@@ -6144,7 +6294,7 @@
         </message>
         <message>
             <source>Bottom left</source>
-            <translation type="unfinished" />
+            <translation>Nere till vänster</translation>
         </message>
         <message>
             <source>Bottom right</source>
@@ -6152,11 +6302,11 @@
         </message>
         <message>
             <source>Transparency</source>
-            <translation type="unfinished" />
+            <translation>Genomskinlighet</translation>
         </message>
         <message>
             <source>How much of the game shows through the panel.</source>
-            <translation type="unfinished" />
+            <translation>Hur mycket av spelet som syns genom panelen.</translation>
         </message>
         <message>
             <source>%1%</source>
@@ -6164,15 +6314,15 @@
         </message>
         <message>
             <source>Frame rate cap</source>
-            <translation type="unfinished" />
+            <translation>Tak för bildfrekvens</translation>
         </message>
         <message>
             <source>Holds games at this rate to keep the PC cooler and quieter.</source>
-            <translation type="unfinished" />
+            <translation>Håller spel på den här frekvensen för att hålla datorn svalare och tystare.</translation>
         </message>
         <message>
             <source>%1 FPS</source>
-            <translation type="unfinished" />
+            <translation>%1 FPS</translation>
         </message>
         <message>
             <source>Keys</source>
@@ -6180,51 +6330,51 @@
         </message>
         <message>
             <source>Change the overlay without leaving the game.</source>
-            <translation type="unfinished" />
+            <translation>Ändra överlägget utan att lämna spelet.</translation>
         </message>
         <message>
             <source>Show keys</source>
-            <translation type="unfinished" />
+            <translation>Visa tangenter</translation>
         </message>
         <message>
             <source> plus </source>
-            <translation type="unfinished" />
+            <translation> plus </translation>
         </message>
         <message>
             <source>Show or hide the overlay</source>
-            <translation type="unfinished" />
+            <translation>Visa eller dölj överlägget</translation>
         </message>
         <message>
             <source>Right Shift</source>
-            <translation type="unfinished" />
+            <translation>Höger Shift</translation>
         </message>
         <message>
             <source>Move it to another corner</source>
-            <translation type="unfinished" />
+            <translation>Flytta det till ett annat hörn</translation>
         </message>
         <message>
             <source>Switch between detail levels</source>
-            <translation type="unfinished" />
+            <translation>Växla mellan detaljnivåer</translation>
         </message>
         <message>
             <source>Turn the frame rate cap on or off</source>
-            <translation type="unfinished" />
+            <translation>Slå på eller av taket för bildfrekvens</translation>
         </message>
         <message>
             <source>Left Shift</source>
-            <translation type="unfinished" />
+            <translation>Vänster Shift</translation>
         </message>
         <message>
             <source>Start or stop logging to a file</source>
-            <translation type="unfinished" />
+            <translation>Starta eller stoppa loggning till en fil</translation>
         </message>
         <message>
             <source>Reload the settings</source>
-            <translation type="unfinished" />
+            <translation>Läs in inställningarna igen</translation>
         </message>
         <message>
             <source>While a game is running</source>
-            <translation type="unfinished" />
+            <translation>Medan ett spel körs</translation>
         </message>
     </context>
     <context>
@@ -6412,67 +6562,67 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%1 av %2</translation>
         </message>
         <message>
             <source>%1 of %2 files</source>
-            <translation type="unfinished" />
+            <translation>%1 av %2 filer</translation>
         </message>
         <message>
             <source>Download the driver</source>
-            <translation type="unfinished" />
+            <translation>Hämta drivrutinen</translation>
         </message>
         <message>
             <source>Check the download</source>
-            <translation type="unfinished" />
+            <translation>Kontrollera hämtningen</translation>
         </message>
         <message>
             <source>Build it for this PC</source>
-            <translation type="unfinished" />
+            <translation>Bygg den för den här datorn</translation>
         </message>
         <message>
             <source>Sign it for Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Signera den för säker start</translation>
         </message>
         <message>
             <source>Set it to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>Ställ in den att starta med datorn</translation>
         </message>
         <message>
             <source>Remove NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>Ta bort NVIDIA-drivrutinen</translation>
         </message>
         <message>
             <source>Set the open driver to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>Ställ in den öppna drivrutinen att starta med datorn</translation>
         </message>
         <message>
             <source>The long step. About 5 minutes on most PCs.</source>
-            <translation type="unfinished" />
+            <translation>Det långa steget. Cirka 5 minuter på de flesta datorer.</translation>
         </message>
         <message>
             <source>Taking out the driver installed now first.</source>
-            <translation type="unfinished" />
+            <translation>Tar först bort drivrutinen som är installerad nu.</translation>
         </message>
         <message>
             <source>Updating the start-up files.</source>
-            <translation type="unfinished" />
+            <translation>Uppdaterar startfilerna.</translation>
         </message>
         <message>
             <source>Updating Store apps for the new driver.</source>
-            <translation type="unfinished" />
+            <translation>Uppdaterar Store-appar för den nya drivrutinen.</translation>
         </message>
         <message>
             <source>Not needed, Secure Boot is off.</source>
-            <translation type="unfinished" />
+            <translation>Behövs inte, säker start är av.</translation>
         </message>
         <message>
             <source>Not needed again, this PC already trusts its key.</source>
-            <translation type="unfinished" />
+            <translation>Behövs inte igen, den här datorn litar redan på sin nyckel.</translation>
         </message>
         <message>
             <source>Your PC asks for a code at the next restart.</source>
-            <translation type="unfinished" />
+            <translation>Din dator ber om en kod vid nästa omstart.</translation>
         </message>
     </context>
     <context>
@@ -6599,31 +6749,31 @@
         </message>
         <message>
             <source>Going back to the open driver</source>
-            <translation type="unfinished" />
+            <translation>Går tillbaka till den öppna drivrutinen</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver, version %1</source>
-            <translation type="unfinished" />
+            <translation>Installerar NVIDIA-drivrutinen, version %1</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>Installerar NVIDIA-drivrutinen</translation>
         </message>
         <message>
             <source>Step %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>Steg %1 av %2</translation>
         </message>
         <message>
             <source>Save your work while this runs. Once it finishes, apps may not open until the PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>Spara ditt arbete medan detta körs. När det är klart kanske appar inte öppnas förrän datorn startas om.</translation>
         </message>
         <message>
             <source>Hide details</source>
-            <translation type="unfinished">Dölj information</translation>
+            <translation>Dölj detaljer</translation>
         </message>
         <message>
             <source>Show details</source>
-            <translation type="unfinished" />
+            <translation>Visa detaljer</translation>
         </message>
     </context>
     <context>
@@ -8889,7 +9039,7 @@
         </message>
         <message>
             <source>On whenever on battery</source>
-            <translation type="unfinished" />
+            <translation>På när datorn går på batteri</translation>
         </message>
     </context>
     <context>
@@ -9168,83 +9318,83 @@
         </message>
         <message>
             <source>Chinese (Simplified, Pinyin)</source>
-            <translation type="unfinished" />
+            <translation>Kinesiska (förenklad, pinyin)</translation>
         </message>
         <message>
             <source>Chinese (Traditional, Zhuyin)</source>
-            <translation type="unfinished" />
+            <translation>Kinesiska (traditionell, zhuyin)</translation>
         </message>
         <message>
             <source>Japanese</source>
-            <translation type="unfinished" />
+            <translation>Japanska</translation>
         </message>
         <message>
             <source>Korean</source>
-            <translation type="unfinished" />
+            <translation>Koreanska</translation>
         </message>
         <message>
             <source>Bangla (Avro Phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Bengali (Avro fonetisk)</translation>
         </message>
         <message>
             <source>Hindi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Hindi (fonetisk)</translation>
         </message>
         <message>
             <source>Marathi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Marathi (fonetisk)</translation>
         </message>
         <message>
             <source>Tamil (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Tamil (fonetisk)</translation>
         </message>
         <message>
             <source>Telugu (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Telugu (fonetisk)</translation>
         </message>
         <message>
             <source>Letters add the accents: aa for â, s after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>Bokstäver lägger till accenterna: aa för â, s efter en vokal för akut accent</translation>
         </message>
         <message>
             <source>Numbers add the accents: a6 for â, 1 after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>Siffror lägger till accenterna: a6 för â, 1 efter en vokal för akut accent</translation>
         </message>
         <message>
             <source>Type a word's Pinyin, then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>Skriv ett ords pinyin och välj sedan dess tecken</translation>
         </message>
         <message>
             <source>Type Zhuyin (Bopomofo), then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>Skriv zhuyin (bopomofo) och välj sedan tecknen</translation>
         </message>
         <message>
             <source>Type in romaji for hiragana, with kanji to pick from</source>
-            <translation type="unfinished" />
+            <translation>Skriv med romaji för hiragana, med kanji att välja bland</translation>
         </message>
         <message>
             <source>Hangul on the standard two-set (Dubeolsik) layout</source>
-            <translation type="unfinished" />
+            <translation>Hangul med standardlayouten med två uppsättningar (dubeolsik)</translation>
         </message>
         <message>
             <source>Type Bangla in English letters as it sounds: ami becomes আমি</source>
-            <translation type="unfinished" />
+            <translation>Skriv bengali med engelska bokstäver som det låter: ami blir আমি</translation>
         </message>
         <message>
             <source>Type Hindi in English letters as it sounds: namaste becomes नमस्ते</source>
-            <translation type="unfinished" />
+            <translation>Skriv hindi med engelska bokstäver som det låter: namaste blir नमस्ते</translation>
         </message>
         <message>
             <source>Type Marathi in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Skriv marathi med engelska bokstäver som det låter</translation>
         </message>
         <message>
             <source>Type Tamil in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Skriv tamil med engelska bokstäver som det låter</translation>
         </message>
         <message>
             <source>Type Telugu in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Skriv telugu med engelska bokstäver som det låter</translation>
         </message>
     </context>
     <context>
@@ -9578,51 +9728,51 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Inmatningsmetoder</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Kinesiska, japanska, koreanska, bengali, hindi, vietnamesiska med flera</translation>
         </message>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>En inmatningsmetod behöver hämtas</translation>
         </message>
         <message>
             <source>Keyboard light</source>
-            <translation type="unfinished" />
+            <translation>Tangentbordsbelysning</translation>
         </message>
         <message>
             <source>Turn the keyboard light off</source>
-            <translation type="unfinished" />
+            <translation>Stäng av tangentbordsbelysningen</translation>
         </message>
         <message>
             <source>When you haven't typed or moved the pointer for a while. It comes back on at the next key press.</source>
-            <translation type="unfinished" />
+            <translation>När du inte har skrivit eller flyttat pekaren på ett tag. Den tänds igen vid nästa tangenttryckning.</translation>
         </message>
         <message>
             <source>After 5 seconds</source>
-            <translation type="unfinished" />
+            <translation>Efter 5 sekunder</translation>
         </message>
         <message>
             <source>After 10 seconds</source>
-            <translation type="unfinished" />
+            <translation>Efter 10 sekunder</translation>
         </message>
         <message>
             <source>After 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>Efter 30 sekunder</translation>
         </message>
         <message>
             <source>After 1 minute</source>
-            <translation type="unfinished">Efter 1 minut</translation>
+            <translation>Efter 1 minut</translation>
         </message>
         <message>
             <source>After 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>Efter 5 minuter</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">Aldrig</translation>
+            <translation>Aldrig</translation>
         </message>
     </context>
     <context>
@@ -9847,6 +9997,274 @@
         <message>
             <source>Stay on this page</source>
             <translation>Stanna kvar på sidan</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorConflictsDialog</name>
+        <message>
+            <source>Changed on both devices</source>
+            <translation>Ändrad på båda enheterna</translation>
+        </message>
+        <message>
+            <source>These files were changed on two devices before they could catch up with each other, so both copies were kept. Open them to compare, then keep one or both.</source>
+            <translation>De här filerna ändrades på två enheter innan de hann komma i fatt varandra, så båda kopiorna behölls. Öppna dem för att jämföra och behåll sedan den ena eller båda.</translation>
+        </message>
+        <message>
+            <source>The copy that kept the name</source>
+            <translation>Kopian som behöll namnet</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Öppna</translation>
+        </message>
+        <message>
+            <source>Keep this one</source>
+            <translation>Behåll den här</translation>
+        </message>
+        <message>
+            <source>The changes made on %1</source>
+            <translation>Ändringarna som gjordes på %1</translation>
+        </message>
+        <message>
+            <source>Keep both</source>
+            <translation>Behåll båda</translation>
+        </message>
+        <message>
+            <source>Both files stay, each under its own name</source>
+            <translation>Båda filerna finns kvar, var och en med sitt eget namn</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Stäng</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorFolderDialog</name>
+        <message>
+            <source>Change how %1 is mirrored</source>
+            <translation>Ändra hur %1 speglas</translation>
+        </message>
+        <message>
+            <source>Mirror a folder</source>
+            <translation>Spegla en mapp</translation>
+        </message>
+        <message>
+            <source>Mirroring keeps folders the same on each device. It is not a backup.</source>
+            <translation>Spegling håller mappar likadana på varje enhet. Det är ingen säkerhetskopia.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Mapp</translation>
+        </message>
+        <message>
+            <source>No folder chosen yet</source>
+            <translation>Ingen mapp vald än</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Ändra</translation>
+        </message>
+        <message>
+            <source>Choose</source>
+            <translation>Välj</translation>
+        </message>
+        <message>
+            <source>On this network</source>
+            <translation>På det här nätverket</translation>
+        </message>
+        <message>
+            <source>Not on this network right now. It catches up when it is</source>
+            <translation>Inte på det här nätverket just nu. Den kommer i fatt när den är det</translation>
+        </message>
+        <message>
+            <source>Changes go</source>
+            <translation>Ändringar går</translation>
+        </message>
+        <message>
+            <source>Both ways</source>
+            <translation>Åt båda hållen</translation>
+        </message>
+        <message>
+            <source>From this PC only</source>
+            <translation>Bara från den här datorn</translation>
+        </message>
+        <message>
+            <source>To this PC only</source>
+            <translation>Bara till den här datorn</translation>
+        </message>
+        <message>
+            <source>Only on networks I trust</source>
+            <translation>Bara på nätverk jag litar på</translation>
+        </message>
+        <message>
+            <source>Waits until this PC is on a network marked Home</source>
+            <translation>Väntar tills den här datorn är på ett nätverk markerat som Hem</translation>
+        </message>
+        <message>
+            <source>Choose a folder to mirror</source>
+            <translation>Välj en mapp att spegla</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Spara</translation>
+        </message>
+        <message>
+            <source>Mirror</source>
+            <translation>Spegla</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Avbryt</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFolders</name>
+        <message>
+            <source>Choose a folder in your home folder.</source>
+            <translation>Välj en mapp i din personliga mapp.</translation>
+        </message>
+        <message>
+            <source>Hidden folders and system folders can't be mirrored.</source>
+            <translation>Dolda mappar och systemmappar kan inte speglas.</translation>
+        </message>
+        <message>
+            <source>This folder, or one inside it, is already mirrored.</source>
+            <translation>Den här mappen, eller en mapp i den, speglas redan.</translation>
+        </message>
+        <message>
+            <source>Mirrored folders isn't installed on this PC.</source>
+            <translation>Speglade mappar är inte installerat på den här datorn.</translation>
+        </message>
+        <message>
+            <source>That device isn't linked any more.</source>
+            <translation>Den enheten är inte länkad längre.</translation>
+        </message>
+        <message>
+            <source>The linked devices service didn't answer. Try again.</source>
+            <translation>Tjänsten för länkade enheter svarade inte. Försök igen.</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFoldersPage</name>
+        <message>
+            <source>Not mirrored with any device</source>
+            <translation>Inte speglad med någon enhet</translation>
+        </message>
+        <message>
+            <source>With %1</source>
+            <translation>Med %1</translation>
+        </message>
+        <message>
+            <source>With %1 and %2</source>
+            <translation>Med %1 och %2</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>Uppdaterad</translation>
+        </message>
+        <message>
+            <source>Sending %1 of %2 files</source>
+            <translation>Skickar %1 av %2 filer</translation>
+        </message>
+        <message>
+            <source>Getting %1 of %2 files</source>
+            <translation>Hämtar %1 av %2 filer</translation>
+        </message>
+        <message>
+            <source>Waiting for %1 and %2. They aren't on this network</source>
+            <translation>Väntar på %1 och %2. De är inte på det här nätverket</translation>
+        </message>
+        <message>
+            <source>Waiting for %1. It isn't on this network</source>
+            <translation>Väntar på %1. Den är inte på det här nätverket</translation>
+        </message>
+        <message>
+            <source>Waiting for a network marked Home</source>
+            <translation>Väntar på ett nätverk markerat som Hem</translation>
+        </message>
+        <message>
+            <source>1 file was changed on both devices. Both copies were kept</source>
+            <translation>1 fil ändrades på båda enheterna. Båda kopiorna behölls</translation>
+        </message>
+        <message>
+            <source>%1 files were changed on both devices. Both copies were kept</source>
+            <translation>%1 filer ändrades på båda enheterna. Båda kopiorna behölls</translation>
+        </message>
+        <message>
+            <source>Checking files</source>
+            <translation>Kontrollerar filer</translation>
+        </message>
+        <message>
+            <source>This folder can't be mirrored right now</source>
+            <translation>Den här mappen kan inte speglas just nu</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>Förbereder</translation>
+        </message>
+        <message>
+            <source>Show in Files</source>
+            <translation>Visa i Filer</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Ändra</translation>
+        </message>
+        <message>
+            <source>Stop mirroring</source>
+            <translation>Sluta spegla</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>Det fungerade inte</translation>
+        </message>
+        <message>
+            <source>A mirrored folder stays the same on each device you choose. Changes go straight between them over your own network, with nothing stored anywhere else.</source>
+            <translation>En speglad mapp förblir likadan på varje enhet du väljer. Ändringar går direkt mellan dem över ditt eget nätverk, och ingenting lagras någon annanstans.</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with %1</source>
+            <translation>Mappar speglade med %1</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with this device</source>
+            <translation>Mappar speglade med den här enheten</translation>
+        </message>
+        <message>
+            <source>Show all</source>
+            <translation>Visa alla</translation>
+        </message>
+        <message>
+            <source>Link another PC first</source>
+            <translation>Länka en annan dator först</translation>
+        </message>
+        <message>
+            <source>Mirrored folders works between PCs running Wild OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
+            <translation>Speglade mappar fungerar mellan datorer med Wild OS som är länkade i Länkade enheter. En länkad dator visas här när den är på samma nätverk.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>Granska</translation>
+        </message>
+        <message>
+            <source>Options for %1</source>
+            <translation>Alternativ för %1</translation>
+        </message>
+        <message>
+            <source>Add a mirrored folder</source>
+            <translation>Lägg till en speglad mapp</translation>
+        </message>
+        <message>
+            <source>Stop mirroring %1?</source>
+            <translation>Vill du sluta spegla %1?</translation>
+        </message>
+        <message>
+            <source>The files stay where they are on every device. Changes stop going between them.</source>
+            <translation>Filerna stannar där de är på varje enhet. Ändringar slutar gå mellan dem.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Avbryt</translation>
         </message>
     </context>
     <context>
@@ -10087,7 +10505,7 @@
         <name>NavPane</name>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>Öppna navigeringen</translation>
         </message>
     </context>
     <context>
@@ -11040,19 +11458,19 @@
         </message>
         <message>
             <source>Turn on do not disturb automatically when playing a game</source>
-            <translation type="unfinished" />
+            <translation>Aktivera Stör ej automatiskt när jag spelar ett spel</translation>
         </message>
         <message>
             <source>Notifications wait in the list until the game closes</source>
-            <translation type="unfinished" />
+            <translation>Aviseringar väntar i listan tills spelet stängs</translation>
         </message>
         <message>
             <source>Turn on do not disturb automatically when using an app full screen</source>
-            <translation type="unfinished" />
+            <translation>Aktivera Stör ej automatiskt när jag använder en app i helskärm</translation>
         </message>
         <message>
             <source>Videos, slideshows and anything else filling the screen</source>
-            <translation type="unfinished" />
+            <translation>Videor, bildspel och allt annat som fyller skärmen</translation>
         </message>
     </context>
     <context>
@@ -11910,24 +12328,16 @@
             <translation>Steam och spel</translation>
         </message>
         <message>
-            <source>Phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone for notifications, texts, calls and files</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Widgets</source>
-            <translation type="unfinished" />
+            <translation>Widgetar</translation>
         </message>
         <message>
             <source>Clock, weather and live readings along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>Klocka, väder och liveavläsningar längs skärmens kanter</translation>
         </message>
         <message>
             <source>Steam, Windows games, GameMode and the performance overlay</source>
-            <translation type="unfinished" />
+            <translation>Steam, Windows-spel, GameMode och prestandaöverlägget</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -11947,23 +12357,23 @@
         </message>
         <message>
             <source>What happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>Vad som händer när du ansluter en enhet, ett minneskort eller en telefon</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>Skärmsläckare</translation>
         </message>
         <message>
             <source>Wallpapers, Aurora, Matrix and more after a while without use</source>
-            <translation type="unfinished" />
+            <translation>Bakgrundsbilder, Norrsken, Matrix med flera efter en stunds inaktivitet</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Inmatningsmetoder</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Kinesiska, japanska, koreanska, bengali, hindi, vietnamesiska med flera</translation>
         </message>
         <message>
             <source>Voice</source>
@@ -11973,40 +12383,48 @@
             <source>The voice that reads aloud, and how fast</source>
             <translation>Rösten som läser upp, och hur snabbt</translation>
         </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>Säkerhetskopiering och Återspolning</translation>
+        </message>
+        <message>
+            <source>Earlier versions of your files, on this PC and your backup drive</source>
+            <translation>Tidigare versioner av dina filer, på den här datorn och din säkerhetskopieringsenhet</translation>
+        </message>
+        <message>
+            <source>Linked devices</source>
+            <translation>Länkade enheter</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC for notifications, the clipboard and files</source>
+            <translation>Länka din telefon eller en annan dator för aviseringar, Urklipp och filer</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>Speglade mappar</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on your linked devices</source>
+            <translation>Mappar som hålls likadana på dina länkade enheter</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
         <message>
-            <source>Pair with %1?</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Not paired</source>
-            <translation>Inte parkopplad</translation>
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Waiting for your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Code %1</source>
-            <translation type="unfinished" />
+            <translation>Kod %1</translation>
         </message>
         <message>
             <source>Check the same code is showing on your phone</source>
-            <translation type="unfinished" />
+            <translation>Kontrollera att samma kod visas på din telefon</translation>
         </message>
         <message>
             <source>Now choose Pair on your phone too</source>
-            <translation type="unfinished" />
+            <translation>Välj nu Parkoppla på din telefon också</translation>
         </message>
         <message>
             <source>Pairing stays between these two devices. Nothing goes through the internet, and you can unpair from either side.</source>
-            <translation type="unfinished" />
+            <translation>Parkopplingen stannar mellan de här två enheterna. Ingenting går via internet, och du kan ta bort parkopplingen från båda håll.</translation>
         </message>
         <message>
             <source>Close</source>
@@ -12022,7 +12440,7 @@
         </message>
         <message>
             <source>Codes match, pair</source>
-            <translation type="unfinished" />
+            <translation>Koderna stämmer, parkoppla</translation>
         </message>
         <message>
             <source>Connected</source>
@@ -12030,7 +12448,43 @@
         </message>
         <message>
             <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation type="unfinished" />
+            <translation>Öppna Inställningar &gt; Dator på din telefon och välj Parkoppla. Ha Bluetooth på och båda på samma Wi-Fi, eller anslut dem med en kabel.</translation>
+        </message>
+        <message>
+            <source>Link with %1?</source>
+            <translation>Vill du länka med %1?</translation>
+        </message>
+        <message>
+            <source>Not linked</source>
+            <translation>Inte länkad</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>Länka en enhet</translation>
+        </message>
+        <message>
+            <source>Waiting for your phone or another PC</source>
+            <translation>Väntar på din telefon eller en annan dator</translation>
+        </message>
+        <message>
+            <source>Check the same code is showing on the other PC</source>
+            <translation>Kontrollera att samma kod visas på den andra datorn</translation>
+        </message>
+        <message>
+            <source>Now choose Codes match on the other PC too</source>
+            <translation>Välj nu Koderna stämmer på den andra datorn också</translation>
+        </message>
+        <message>
+            <source>PCs nearby</source>
+            <translation>Datorer i närheten</translation>
+        </message>
+        <message>
+            <source>On another Wild OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
+            <translation>Öppna Inställningar &gt; Länkade enheter på en annan Wild OS-dator på det här nätverket och välj Länka en enhet. Den visas här. Båda datorerna behöver nätverket markerat som Hem.</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>Länka</translation>
         </message>
     </context>
     <context>
@@ -12272,70 +12726,70 @@
         <name>PhoneLink</name>
         <message>
             <source>Pairing was turned down on one of the screens.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not prove who it is, so it was not paired. Try again.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>No phone answered in two minutes. Try again when your phone is ready.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The connection to the phone dropped before pairing finished. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Parkopplingen avböjdes på en av skärmarna.</translation>
         </message>
         <message>
             <source>Pairing could not start: %1</source>
-            <translation type="unfinished" />
+            <translation>Parkopplingen kunde inte starta: %1</translation>
         </message>
         <message>
             <source>The answer did not reach the phone link.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not be unpaired. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Svaret nådde inte telefonlänken.</translation>
         </message>
         <message>
             <source>That setting could not be changed. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Den inställningen kunde inte ändras. Försök igen.</translation>
         </message>
         <message>
             <source>Your phone is not connected, so it could not ring.</source>
-            <translation type="unfinished" />
+            <translation>Din telefon är inte ansluten, så den kunde inte ringa.</translation>
         </message>
         <message>
             <source>The files did not go. Check your phone is in reach with Files and photos on.</source>
-            <translation type="unfinished" />
+            <translation>Filerna skickades inte. Kontrollera att telefonen är inom räckhåll och har Filer och foton på.</translation>
         </message>
         <message>
             <source>Some files did not go. Check your phone is in reach and send those again.</source>
-            <translation type="unfinished" />
+            <translation>Vissa filer skickades inte. Kontrollera att telefonen är inom räckhåll och skicka dem igen.</translation>
+        </message>
+        <message>
+            <source>The other device could not prove who it is, so it was not linked. Try again.</source>
+            <translation>Den andra enheten kunde inte bevisa vem den är, så den länkades inte. Försök igen.</translation>
+        </message>
+        <message>
+            <source>Nothing answered in two minutes. Try again when the other device is ready.</source>
+            <translation>Inget svar på två minuter. Försök igen när den andra enheten är redo.</translation>
+        </message>
+        <message>
+            <source>The connection dropped before pairing finished. Try again.</source>
+            <translation>Anslutningen bröts innan parkopplingen var klar. Försök igen.</translation>
+        </message>
+        <message>
+            <source>That PC could not be reached. Check Link a device is still open on it.</source>
+            <translation>Den datorn gick inte att nå. Kontrollera att Länka en enhet fortfarande är öppet på den.</translation>
+        </message>
+        <message>
+            <source>The device could not be unlinked. Try again.</source>
+            <translation>Enheten kunde inte avlänkas. Försök igen.</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the PC is connected with Send files on.</source>
+            <translation>Filerna skickades inte. Kontrollera att datorn är ansluten och har Skicka filer på.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Check the PC is connected and send those again.</source>
+            <translation>Vissa filer skickades inte. Kontrollera att datorn är ansluten och skicka dem igen.</translation>
         </message>
     </context>
     <context>
         <name>PhonePage</name>
         <message>
             <source>That did not work</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. It works with Wild OS Mobile, straight between the two, with no account.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
+            <translation>Det fungerade inte</translation>
         </message>
         <message>
             <source>Connected nearby</source>
-            <translation type="unfinished" />
+            <translation>Ansluten i närheten</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -12347,23 +12801,23 @@
         </message>
         <message>
             <source>Wild OS Mobile</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Mobile</translation>
         </message>
         <message>
             <source>Ring phone</source>
-            <translation type="unfinished" />
+            <translation>Låt telefonen ringa</translation>
         </message>
         <message>
             <source>Send files</source>
-            <translation type="unfinished" />
+            <translation>Skicka filer</translation>
         </message>
         <message>
             <source>Unpair</source>
-            <translation type="unfinished" />
+            <translation>Ta bort parkoppling</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Vardag</translation>
         </message>
         <message>
             <source>Notifications</source>
@@ -12371,39 +12825,39 @@
         </message>
         <message>
             <source>Phone notifications show here, and you can reply from them</source>
-            <translation type="unfinished" />
+            <translation>Telefonens aviseringar visas här, och du kan svara från dem</translation>
         </message>
         <message>
             <source>Calls and texts</source>
-            <translation type="unfinished" />
+            <translation>Samtal och sms</translation>
         </message>
         <message>
             <source>Answer calls with this computer's speakers and mic, and send texts</source>
-            <translation type="unfinished" />
+            <translation>Svara på samtal med den här datorns högtalare och mikrofon, och skicka sms</translation>
         </message>
         <message>
             <source>Shared clipboard</source>
-            <translation type="unfinished" />
+            <translation>Delat Urklipp</translation>
         </message>
         <message>
             <source>Copy on one, paste on the other. Passwords and codes stay put unless you tap</source>
-            <translation type="unfinished" />
+            <translation>Kopiera på den ena, klistra in på den andra. Lösenord och koder stannar kvar om du inte trycker</translation>
         </message>
         <message>
             <source>Files and photos</source>
-            <translation type="unfinished" />
+            <translation>Filer och foton</translation>
         </message>
         <message>
             <source>New photos and downloads from your phone appear in Files</source>
-            <translation type="unfinished" />
+            <translation>Nya foton och hämtningar från din telefon visas i Filer</translation>
         </message>
         <message>
             <source>Instant hotspot</source>
-            <translation type="unfinished" />
+            <translation>Direkt surfzon</translation>
         </message>
         <message>
             <source>Your phone shows in the network list. No password needed</source>
-            <translation type="unfinished" />
+            <translation>Din telefon visas i nätverkslistan. Inget lösenord behövs</translation>
         </message>
         <message>
             <source>On</source>
@@ -12419,31 +12873,111 @@
         </message>
         <message>
             <source>Approve with your phone</source>
-            <translation type="unfinished" />
+            <translation>Godkänn med din telefon</translation>
         </message>
         <message>
             <source>Admin prompts and sudo can ask for your fingerprint on the phone. Your password always works too.</source>
-            <translation type="unfinished" />
+            <translation>Administratörsfrågor och sudo kan be om ditt fingeravtryck på telefonen. Ditt lösenord fungerar också alltid.</translation>
         </message>
         <message>
             <source>Send to %1</source>
-            <translation type="unfinished" />
+            <translation>Skicka till %1</translation>
         </message>
         <message>
             <source>Unpair %1?</source>
-            <translation type="unfinished" />
+            <translation>Vill du ta bort parkopplingen med %1?</translation>
         </message>
         <message>
             <source>This computer and the phone forget each other, on both sides. You can pair them again at any time.</source>
-            <translation type="unfinished" />
+            <translation>Den här datorn och telefonen glömmer varandra, på båda sidor. Du kan parkoppla dem igen när som helst.</translation>
         </message>
         <message>
             <source>Cancel</source>
             <translation>Avbryt</translation>
         </message>
         <message>
-            <source>Phone link is experimental. For now it only works with phones running Wild OS Mobile.</source>
-            <translation type="unfinished" />
+            <source>today</source>
+            <translation>i dag</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>i går</translation>
+        </message>
+        <message>
+            <source>Connected nearby, battery %1%</source>
+            <translation>Ansluten i närheten, batteri %1%</translation>
+        </message>
+        <message>
+            <source>Connected on this network</source>
+            <translation>Ansluten på det här nätverket</translation>
+        </message>
+        <message>
+            <source>Not connected, last seen %1</source>
+            <translation>Inte ansluten, senast sedd %1</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC</source>
+            <translation>Länka din telefon eller en annan dator</translation>
+        </message>
+        <message>
+            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Wild OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
+            <translation>Se telefonens aviseringar, sms och samtal här, dela Urklipp och filer, och använd den som surfzon. Länka en annan Wild OS-dator för att kopiera på den ena och klistra in på den andra, och skicka filer mellan dem. Det fungerar direkt mellan de två, utan konto.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
+            <translation>Länkade enheter är experimentellt. Telefoner behöver Wild OS Mobile, och datorer måste vara på ett nätverk markerat som Hem.</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>Länka en enhet</translation>
+        </message>
+        <message>
+            <source>Your devices</source>
+            <translation>Dina enheter</translation>
+        </message>
+        <message>
+            <source>Shown below</source>
+            <translation>Visas nedan</translation>
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation>Wild OS</translation>
+        </message>
+        <message>
+            <source>Unlink</source>
+            <translation>Ta bort länk</translation>
+        </message>
+        <message>
+            <source>Between this PC and %1</source>
+            <translation>Mellan den här datorn och %1</translation>
+        </message>
+        <message>
+            <source>Copy on one, paste on the other. Passwords and codes stay on the PC they were copied on</source>
+            <translation>Kopiera på den ena, klistra in på den andra. Lösenord och koder stannar på datorn där de kopierades</translation>
+        </message>
+        <message>
+            <source>No prompt between your own devices</source>
+            <translation>Ingen fråga mellan dina egna enheter</translation>
+        </message>
+        <message>
+            <source>Show this PC's notifications on %1</source>
+            <translation>Visa den här datorns aviseringar på %1</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>Speglade mappar</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on both PCs</source>
+            <translation>Mappar som hålls likadana på båda datorerna</translation>
+        </message>
+        <message>
+            <source>Unlink %1?</source>
+            <translation>Vill du ta bort länken till %1?</translation>
+        </message>
+        <message>
+            <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
+            <translation>De två datorerna glömmer varandra, på båda sidor. Du kan länka dem igen när som helst.</translation>
         </message>
     </context>
     <context>
@@ -12803,39 +13337,39 @@
         </message>
         <message>
             <source>Compresses memory that hasn't been used for a while. Apps can take a moment longer to open after the PC has been idle.</source>
-            <translation type="unfinished" />
+            <translation>Komprimerar minne som inte har använts på ett tag. Appar kan ta en stund längre att öppna efter att datorn har varit inaktiv.</translation>
         </message>
         <message>
             <source>Memory is left as it is, so apps open as fast as they can.</source>
-            <translation type="unfinished" />
+            <translation>Minnet lämnas som det är, så appar öppnas så snabbt de kan.</translation>
         </message>
         <message>
             <source>Speed first</source>
-            <translation type="unfinished" />
+            <translation>Hastighet först</translation>
         </message>
         <message>
             <source>Save memory</source>
-            <translation type="unfinished" />
+            <translation>Spara minne</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">Alltid</translation>
+            <translation>Alltid</translation>
         </message>
         <message>
             <source>Turn battery saver on automatically at</source>
-            <translation type="unfinished" />
+            <translation>Aktivera batterisparläge automatiskt vid</translation>
         </message>
         <message>
             <source>Best battery life whenever this PC runs on battery, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>Bästa batteritid när den här datorn går på batteri, tills du ansluter laddaren.</translation>
         </message>
         <message>
             <source>Battery saver stays off unless you choose Best battery life</source>
-            <translation type="unfinished" />
+            <translation>Batterisparläget förblir av om du inte väljer Bästa batteritid</translation>
         </message>
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>Under den här laddningsnivån byter energiläget till Bästa batteritid, tills du ansluter laddaren.</translation>
         </message>
     </context>
     <context>
@@ -13913,19 +14447,19 @@
         <name>ProtectApplyingPage</name>
         <message>
             <source>Finishing up</source>
-            <translation type="unfinished" />
+            <translation>Slutför</translation>
         </message>
         <message>
             <source>Putting it all in place</source>
-            <translation type="unfinished" />
+            <translation>Sätter allt på plats</translation>
         </message>
         <message>
             <source>You can keep working while this runs. Nothing is lost if the power goes off part way: each change only takes effect once it's been checked.</source>
-            <translation type="unfinished" />
+            <translation>Du kan fortsätta arbeta medan detta körs. Ingenting går förlorat om strömmen går mitt i: varje ändring träder i kraft först när den har kontrollerats.</translation>
         </message>
         <message>
             <source>Sleep cold and test</source>
-            <translation type="unfinished" />
+            <translation>Kallt viloläge och test</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -13933,47 +14467,47 @@
         </message>
         <message>
             <source>Secure Boot on</source>
-            <translation type="unfinished" />
+            <translation>Säker start på</translation>
         </message>
         <message>
             <source>YubiKey linked to the disk</source>
-            <translation type="unfinished" />
+            <translation>YubiKey länkad till disken</translation>
         </message>
         <message>
             <source>Backup YubiKey linked</source>
-            <translation type="unfinished" />
+            <translation>Reserv-YubiKey länkad</translation>
         </message>
         <message>
             <source>TPM plus PIN sealed to Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>TPM plus PIN-kod låst till säker start</translation>
         </message>
         <message>
             <source>New recovery key made and checked</source>
-            <translation type="unfinished" />
+            <translation>Ny återställningsnyckel skapad och kontrollerad</translation>
         </message>
         <message>
             <source>Recovery key checked</source>
-            <translation type="unfinished" />
+            <translation>Återställningsnyckel kontrollerad</translation>
         </message>
         <message>
             <source>Lockdown and lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Låsning och låsningslösenord</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Låsning</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>Viloläget blir kallt efter %1</translation>
         </message>
         <message>
             <source>Skipped</source>
-            <translation type="unfinished" />
+            <translation>Hoppades över</translation>
         </message>
         <message>
             <source>Setting up</source>
-            <translation type="unfinished" />
+            <translation>Konfigurerar</translation>
         </message>
         <message>
             <source>Waiting</source>
@@ -13981,15 +14515,15 @@
         </message>
         <message>
             <source>Didn't work</source>
-            <translation type="unfinished" />
+            <translation>Fungerade inte</translation>
         </message>
         <message>
             <source>Testing cold sleep</source>
-            <translation type="unfinished" />
+            <translation>Testar kallt viloläge</translation>
         </message>
         <message>
             <source>Test next</source>
-            <translation type="unfinished" />
+            <translation>Testa härnäst</translation>
         </message>
         <message>
             <source>Done</source>
@@ -13997,18 +14531,18 @@
         </message>
         <message>
             <source>The PC will go cold once to check everything works: it wipes the key from memory and sleeps. Wake it, and it asks for %1. That's exactly what waking after the cut-off looks like from now on.</source>
-            <translation type="unfinished" />
+            <translation>Datorn går in i kallt viloläge en gång för att kontrollera att allt fungerar: den raderar nyckeln från minnet och går i viloläge. Väck den, så ber den om %1. Precis så ser det ut att vakna efter gränsen från och med nu.</translation>
         </message>
     </context>
     <context>
         <name>ProtectCheckPage</name>
         <message>
             <source>Here is where this PC stands</source>
-            <translation type="unfinished" />
+            <translation>Så här står det till med den här datorn</translation>
         </message>
         <message>
             <source>We looked at the hardware and settings that decide how well your files are protected. Green is already done. Blue is something this set-up will take care of.</source>
-            <translation type="unfinished" />
+            <translation>Vi tittade på maskinvaran och inställningarna som avgör hur väl dina filer skyddas. Grönt är redan klart. Blått är något som den här konfigurationen tar hand om.</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14020,11 +14554,11 @@
         </message>
         <message>
             <source>On. %1 with a slow, memory-hard password key</source>
-            <translation type="unfinished" />
+            <translation>På. %1 med en långsam, minneskrävande lösenordsnyckel</translation>
         </message>
         <message>
             <source>On. %1</source>
-            <translation type="unfinished" />
+            <translation>På. %1</translation>
         </message>
         <message>
             <source>Off</source>
@@ -14032,19 +14566,19 @@
         </message>
         <message>
             <source>Off. Anyone who takes this PC can read what's on it</source>
-            <translation type="unfinished" />
+            <translation>Av. Den som tar den här datorn kan läsa vad som finns på den</translation>
         </message>
         <message>
             <source>Security chip (TPM 2.0)</source>
-            <translation type="unfinished" />
+            <translation>Säkerhetschip (TPM 2.0)</translation>
         </message>
         <message>
             <source>Found, made by %1, ready to use</source>
-            <translation type="unfinished" />
+            <translation>Hittat, tillverkat av %1, klart att använda</translation>
         </message>
         <message>
             <source>Found, ready to use</source>
-            <translation type="unfinished" />
+            <translation>Hittat, klart att använda</translation>
         </message>
         <message>
             <source>Not ready</source>
@@ -14052,15 +14586,15 @@
         </message>
         <message>
             <source>Found, but it isn't ready to use. It may be switched off in the firmware</source>
-            <translation type="unfinished" />
+            <translation>Hittat, men det är inte klart att använda. Det kan vara avstängt i den inbyggda programvaran</translation>
         </message>
         <message>
             <source>Not found</source>
-            <translation type="unfinished" />
+            <translation>Hittades inte</translation>
         </message>
         <message>
             <source>Not found, so TPM plus PIN isn't offered</source>
-            <translation type="unfinished" />
+            <translation>Hittades inte, så TPM plus PIN-kod erbjuds inte</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14072,11 +14606,11 @@
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Att göra</translation>
         </message>
         <message>
             <source>Switched off in this PC's firmware</source>
-            <translation type="unfinished" />
+            <translation>Avstängt i den här datorns inbyggda programvara</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14084,7 +14618,7 @@
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Den här datorn startade på det gamla sättet (äldre BIOS), som saknar säker start</translation>
         </message>
         <message>
             <source>Security key</source>
@@ -14092,19 +14626,19 @@
         </message>
         <message>
             <source>%1 plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 ansluten</translation>
         </message>
         <message>
             <source>%1 keys plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 nycklar anslutna</translation>
         </message>
         <message>
             <source>Plug in later</source>
-            <translation type="unfinished" />
+            <translation>Anslut senare</translation>
         </message>
         <message>
             <source>None plugged in. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>Ingen ansluten. En YubiKey 5 eller valfri FIDO2-nyckel fungerar</translation>
         </message>
         <message>
             <source>Sleep</source>
@@ -14112,11 +14646,11 @@
         </message>
         <message>
             <source>Goes cold by hibernating to the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>Blir kall genom att hibernera till den krypterade disken</translation>
         </message>
         <message>
             <source>Goes cold by wiping the key from memory</source>
-            <translation type="unfinished" />
+            <translation>Blir kall genom att radera nyckeln från minnet</translation>
         </message>
         <message>
             <source>Fingerprint reader</source>
@@ -14124,7 +14658,7 @@
         </message>
         <message>
             <source>Found. Never used to open the disk</source>
-            <translation type="unfinished" />
+            <translation>Hittat. Har aldrig använts för att öppna disken</translation>
         </message>
         <message>
             <source>Graphics</source>
@@ -14136,37 +14670,37 @@
         </message>
         <message>
             <source>NVIDIA's own driver needs Wild OS's key in the firmware before Secure Boot goes on</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA:s egen drivrutin behöver Wild OS nyckel i den inbyggda programvaran innan säker start slås på</translation>
         </message>
         <message>
             <source>NVIDIA, with its own driver running</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA, med sin egen drivrutin igång</translation>
         </message>
         <message>
             <source>NVIDIA, on the open driver</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA, med den öppna drivrutinen</translation>
         </message>
         <message>
             <source>Start-up check</source>
-            <translation type="unfinished" />
+            <translation>Startkontroll</translation>
         </message>
         <message>
             <source>Heads up</source>
-            <translation type="unfinished" />
+            <translation>Observera</translation>
         </message>
         <message>
             <source>Start-up has changed since the chip last checked it, so the next start may ask for your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Starten har ändrats sedan chipet senast kontrollerade den, så nästa start kan be om din återställningsnyckel</translation>
         </message>
         <message>
             <source>Checked in 1 second. Nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Kontrollerat på 1 sekund. Ingenting ändrades.</translation>
         </message>
         <message numerus="yes">
             <source>Checked in %n seconds. Nothing was changed.</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Kontrollerat på %n sekund. Ingenting ändrades.</numerusform>
+                <numerusform>Kontrollerat på %n sekunder. Ingenting ändrades.</numerusform>
             </translation>
         </message>
     </context>
@@ -14178,11 +14712,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>Svag</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>Godtagbar</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -14190,31 +14724,31 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Mycket stark</translation>
         </message>
         <message>
             <source>All done</source>
-            <translation type="unfinished" />
+            <translation>Klart</translation>
         </message>
         <message>
             <source>This PC now has peak protection</source>
-            <translation type="unfinished" />
+            <translation>Den här datorn har nu toppskydd</translation>
         </message>
         <message>
             <source>Your protection is set up</source>
-            <translation type="unfinished" />
+            <translation>Ditt skydd är konfigurerat</translation>
         </message>
         <message>
             <source>This PC is now ready to travel</source>
-            <translation type="unfinished" />
+            <translation>Den här datorn är nu redo att resa</translation>
         </message>
         <message>
             <source>This PC now has everyday protection</source>
-            <translation type="unfinished" />
+            <translation>Den här datorn har nu vardagsskydd</translation>
         </message>
         <message>
             <source>Here's what that means in practice, including the one thing no setting can promise.</source>
-            <translation type="unfinished" />
+            <translation>Så här betyder det i praktiken, inklusive det enda som ingen inställning kan lova.</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14222,19 +14756,19 @@
         </message>
         <message>
             <source>Print a summary</source>
-            <translation type="unfinished" />
+            <translation>Skriv ut en sammanfattning</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey plus PIN-kod</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM plus PIN-kod</translation>
         </message>
         <message>
             <source>Takes it while switched off</source>
-            <translation type="unfinished" />
+            <translation>Tar den medan den är avstängd</translation>
         </message>
         <message>
             <source>Stopped</source>
@@ -14242,63 +14776,63 @@
         </message>
         <message>
             <source>Not stopped</source>
-            <translation type="unfinished" />
+            <translation>Stoppas inte</translation>
         </message>
         <message>
             <source>The disk isn't encrypted</source>
-            <translation type="unfinished" />
+            <translation>Disken är inte krypterad</translation>
         </message>
         <message>
             <source>%1, or %2</source>
-            <translation type="unfinished" />
+            <translation>%1, eller %2</translation>
         </message>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>Ditt disklösenord</translation>
         </message>
         <message>
             <source>Takes it while asleep</source>
-            <translation type="unfinished" />
+            <translation>Tar den medan den är i viloläge</translation>
         </message>
         <message>
             <source>Stopped after %1</source>
-            <translation type="unfinished" />
+            <translation>Stoppas efter %1</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>Viloläget blir kallt</translation>
         </message>
         <message>
             <source>The key stays in memory while it sleeps</source>
-            <translation type="unfinished" />
+            <translation>Nyckeln stannar i minnet medan den är i viloläge</translation>
         </message>
         <message>
             <source>Takes it while it's on and locked</source>
-            <translation type="unfinished" />
+            <translation>Tar den medan den är på och låst</translation>
         </message>
         <message>
             <source>Stopped by Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Stoppas av Låsning</translation>
         </message>
         <message>
             <source>Lock screen only</source>
-            <translation type="unfinished" />
+            <translation>Bara låsskärmen</translation>
         </message>
         <message>
             <source>Lockdown, with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Låsning, med Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>The key is in memory behind the lock screen</source>
-            <translation type="unfinished" />
+            <translation>Nyckeln finns i minnet bakom låsskärmen</translation>
         </message>
         <message>
             <source>Changes start-up files while you're away</source>
-            <translation type="unfinished" />
+            <translation>Ändrar startfiler medan du är borta</translation>
         </message>
         <message>
             <source>Secure Boot and the security chip</source>
-            <translation type="unfinished" />
+            <translation>Säker start och säkerhetschippet</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14310,95 +14844,95 @@
         </message>
         <message>
             <source>Copies the disk to guess the password</source>
-            <translation type="unfinished" />
+            <translation>Kopierar disken för att gissa lösenordet</translation>
         </message>
         <message>
             <source>Slowed down</source>
-            <translation type="unfinished" />
+            <translation>Fördröjs</translation>
         </message>
         <message>
             <source>Your disk password still opens it. Each guess is slow, so a long password holds</source>
-            <translation type="unfinished" />
+            <translation>Ditt disklösenord öppnar den fortfarande. Varje gissning är långsam, så ett långt lösenord håller</translation>
         </message>
         <message>
             <source>Forces you to use your fingerprint</source>
-            <translation type="unfinished" />
+            <translation>Tvingar dig att använda ditt fingeravtryck</translation>
         </message>
         <message>
             <source>Stopped after Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Stoppas efter Låsning</translation>
         </message>
         <message>
             <source>Only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>Bara ditt minne öppnar den</translation>
         </message>
         <message>
             <source>Forces you to give up a password</source>
-            <translation type="unfinished" />
+            <translation>Tvingar dig att lämna ut ett lösenord</translation>
         </message>
         <message>
             <source>No software can. In the UK a court can order it</source>
-            <translation type="unfinished" />
+            <translation>Ingen programvara kan stoppa det. I Storbritannien kan en domstol beordra det</translation>
         </message>
         <message>
             <source>Reads the memory chips of a sleeping PC in a lab</source>
-            <translation type="unfinished" />
+            <translation>Läser minneskretsarna i en dator i viloläge i ett labb</translation>
         </message>
         <message>
             <source>Very hard</source>
-            <translation type="unfinished" />
+            <translation>Mycket svårt</translation>
         </message>
         <message>
             <source>What's open stays in memory while asleep. Switching off clears it</source>
-            <translation type="unfinished" />
+            <translation>Det som är öppet stannar i minnet under viloläge. Att stänga av rensar det</translation>
         </message>
         <message>
             <source>Strength: %1</source>
-            <translation type="unfinished" />
+            <translation>Styrka: %1</translation>
         </message>
         <message>
             <source>If someone %1: %2. %3.</source>
-            <translation type="unfinished" />
+            <translation>Om någon %1: %2. %3.</translation>
         </message>
         <message>
             <source>You can change any part of this in Settings &gt; Privacy and security &gt; Advanced protection.</source>
-            <translation type="unfinished" />
+            <translation>Du kan ändra vilken del som helst av detta i Inställningar &gt; Sekretess och säkerhet &gt; Avancerat skydd.</translation>
         </message>
         <message>
             <source>If someone</source>
-            <translation type="unfinished" />
+            <translation>Om någon</translation>
         </message>
         <message>
             <source>Result</source>
-            <translation type="unfinished" />
+            <translation>Resultat</translation>
         </message>
         <message>
             <source>Because of</source>
-            <translation type="unfinished" />
+            <translation>På grund av</translation>
         </message>
         <message>
             <source>Keep the key off the laptop</source>
-            <translation type="unfinished" />
+            <translation>Håll nyckeln borta från den bärbara datorn</translation>
         </message>
         <message>
             <source>On your keys, not in the bag the laptop lives in</source>
-            <translation type="unfinished" />
+            <translation>På din nyckelring, inte i väskan där datorn bor</translation>
         </message>
         <message>
             <source>Recovery key in two places</source>
-            <translation type="unfinished" />
+            <translation>Återställningsnyckeln på två ställen</translation>
         </message>
         <message>
             <source>Paper, away from the PC</source>
-            <translation type="unfinished" />
+            <translation>På papper, borta från datorn</translation>
         </message>
         <message>
             <source>Practise Lockdown once</source>
-            <translation type="unfinished" />
+            <translation>Öva på Låsning en gång</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End, so it's second nature</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End, så att det sitter i ryggmärgen</translation>
         </message>
     </context>
     <context>
@@ -14409,31 +14943,31 @@
         </message>
         <message>
             <source>The foundation everything else builds on. Your disk was encrypted when Wild OS was installed.</source>
-            <translation type="unfinished" />
+            <translation>Grunden som allt annat bygger på. Din disk krypterades när Wild OS installerades.</translation>
         </message>
         <message>
             <source>The foundation everything else builds on. This PC's disk isn't encrypted.</source>
-            <translation type="unfinished" />
+            <translation>Grunden som allt annat bygger på. Den här datorns disk är inte krypterad.</translation>
         </message>
         <message>
             <source>Already on</source>
-            <translation type="unfinished" />
+            <translation>Redan på</translation>
         </message>
         <message>
             <source>Not encrypted</source>
-            <translation type="unfinished" />
+            <translation>Inte krypterad</translation>
         </message>
         <message>
             <source>Nothing to do here</source>
-            <translation type="unfinished" />
+            <translation>Inget att göra här</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>Att kryptera en disk på plats är inte tillgängligt än</translation>
         </message>
         <message>
             <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Wild OS with encryption switched on protects it fully.</source>
-            <translation type="unfinished" />
+            <translation>Den som tar den här datorn kan läsa vad som finns på den. Stegen som följer hjälper ändå medan den är på, och att installera om Wild OS med kryptering påslagen skyddar den helt.</translation>
         </message>
         <message>
             <source>Status</source>
@@ -14441,74 +14975,74 @@
         </message>
         <message>
             <source>On, for Wild OS and everything you save</source>
-            <translation type="unfinished" />
+            <translation>På, för Wild OS och allt du sparar</translation>
         </message>
         <message>
             <source>Cipher</source>
-            <translation type="unfinished" />
+            <translation>Chiffer</translation>
         </message>
         <message>
             <source>Password to key</source>
-            <translation type="unfinished" />
+            <translation>Lösenord till nyckel</translation>
         </message>
         <message>
             <source>%1, slow and memory-hard</source>
-            <translation type="unfinished" />
+            <translation>%1, långsam och minneskrävande</translation>
         </message>
         <message>
             <source>Swap and hibernate</source>
-            <translation type="unfinished" />
+            <translation>Växlingsutrymme och hibernering</translation>
         </message>
         <message>
             <source>Swap</source>
-            <translation type="unfinished" />
+            <translation>Växlingsutrymme</translation>
         </message>
         <message>
             <source>Inside the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>Inuti den krypterade disken</translation>
         </message>
         <message>
             <source>In memory only, never written to disk</source>
-            <translation type="unfinished" />
+            <translation>Bara i minnet, skrivs aldrig till disk</translation>
         </message>
         <message>
             <source>A thief who takes the PC while it's switched off and reads the disk in another computer</source>
-            <translation type="unfinished" />
+            <translation>En tjuv som tar datorn medan den är avstängd och läser disken i en annan dator</translation>
         </message>
         <message>
             <source>Someone pulling the drive out to copy your files</source>
-            <translation type="unfinished" />
+            <translation>Någon som drar ut enheten för att kopiera dina filer</translation>
         </message>
         <message>
             <source>Selling or recycling the PC without wiping it</source>
-            <translation type="unfinished" />
+            <translation>Att sälja eller återvinna datorn utan att rensa den</translation>
         </message>
         <message>
             <source>Every file is scrambled with a key that only your unlock method can open. Without it, the disk is random noise. There is no known shortcut for AES-256, including with quantum computers.</source>
-            <translation type="unfinished" />
+            <translation>Varje fil krypteras med en nyckel som bara ditt upplåsningssätt kan öppna. Utan den är disken bara slumpmässigt brus. Det finns ingen känd genväg förbi AES-256, inte ens med kvantdatorer.</translation>
         </message>
         <message>
             <source>Encryption protects a PC that is cold. Asleep or locked, the key is still in memory, which is what Lockdown and cold sleep fix later.</source>
-            <translation type="unfinished" />
+            <translation>Kryptering skyddar en dator som är kall. I viloläge eller låst finns nyckeln fortfarande i minnet, och det är vad Låsning och kallt viloläge åtgärdar senare.</translation>
         </message>
     </context>
     <context>
         <name>ProtectHomePage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Bara en hemdator</translation>
         </message>
         <message>
             <source>Just a home PC: are you sure?</source>
-            <translation type="unfinished" />
+            <translation>Bara en hemdator: är du säker?</translation>
         </message>
         <message>
             <source>That's a fair choice for a desktop that never leaves the house. Here's exactly what changes, so it's a decision and not a surprise.</source>
-            <translation type="unfinished" />
+            <translation>Det är ett rimligt val för en stationär dator som aldrig lämnar huset. Här är exakt vad som ändras, så att det blir ett beslut och inte en överraskning.</translation>
         </message>
         <message>
             <source>Keep encryption on</source>
-            <translation type="unfinished" />
+            <translation>Behåll krypteringen på</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14516,121 +15050,121 @@
         </message>
         <message>
             <source>Turn encryption off</source>
-            <translation type="unfinished" />
+            <translation>Stäng av krypteringen</translation>
         </message>
         <message>
             <source>You keep</source>
-            <translation type="unfinished" />
+            <translation>Du behåller</translation>
         </message>
         <message>
             <source>Lock screen, password and fingerprint sign-in</source>
-            <translation type="unfinished" />
+            <translation>Låsskärm, lösenord och inloggning med fingeravtryck</translation>
         </message>
         <message>
             <source>Panic key, firewall and everything else in Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Panikknapp, brandvägg och allt annat i Wild OS</translation>
         </message>
         <message>
             <source>Starts straight to the desktop, no disk password</source>
-            <translation type="unfinished" />
+            <translation>Startar direkt till skrivbordet, utan disklösenord</translation>
         </message>
         <message>
             <source>You give up</source>
-            <translation type="unfinished" />
+            <translation>Du avstår från</translation>
         </message>
         <message>
             <source>Anyone who takes the PC can read every file on it by plugging the drive into another computer</source>
-            <translation type="unfinished" />
+            <translation>Den som tar datorn kan läsa alla filer på den genom att ansluta enheten till en annan dator</translation>
         </message>
         <message>
             <source>Saved passwords in your browser and app sign-ins can be lifted the same way</source>
-            <translation type="unfinished" />
+            <translation>Sparade lösenord i webbläsaren och inloggningar i appar kan plockas ut på samma sätt</translation>
         </message>
         <message>
             <source>Selling or recycling the PC means wiping it properly first</source>
-            <translation type="unfinished" />
+            <translation>Att sälja eller återvinna datorn kräver att den rensas ordentligt först</translation>
         </message>
         <message>
             <source>I understand anyone with this PC in their hands could read my files</source>
-            <translation type="unfinished" />
+            <translation>Jag förstår att den som har den här datorn i händerna kan läsa mina filer</translation>
         </message>
         <message>
             <source>This PC's disk isn't encrypted,</source>
-            <translation type="unfinished" />
+            <translation>Den här datorns disk är inte krypterad,</translation>
         </message>
         <message>
             <source>so there's nothing to turn off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>så det finns inget att stänga av. Låsskärmen, panikknappen och brandväggen förblir som de är.</translation>
         </message>
         <message>
             <source>Turning encryption off isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>Att stänga av krypteringen är inte tillgängligt än.</translation>
         </message>
         <message>
             <source>Until it is, the disk stays encrypted. Day to day that costs nothing but typing your password at start-up.</source>
-            <translation type="unfinished" />
+            <translation>Tills dess förblir disken krypterad. I vardagen kostar det inget mer än att skriva ditt lösenord vid start.</translation>
         </message>
         <message>
             <source>Turning encryption off has started.</source>
-            <translation type="unfinished" />
+            <translation>Avstängningen av krypteringen har startat.</translation>
         </message>
         <message>
             <source>It runs in the background, and you can keep using the PC while it does.</source>
-            <translation type="unfinished" />
+            <translation>Den körs i bakgrunden, och du kan fortsätta använda datorn under tiden.</translation>
         </message>
         <message>
             <source>Turning encryption off takes a while</source>
-            <translation type="unfinished" />
+            <translation>Att stänga av krypteringen tar en stund</translation>
         </message>
         <message>
             <source>and runs in the background. Turning it back on later means encrypting the disk in place, which this set-up can't do yet.</source>
-            <translation type="unfinished" />
+            <translation>och körs i bakgrunden. Att slå på den igen senare innebär att kryptera disken på plats, vilket den här konfigurationen inte kan göra än.</translation>
         </message>
     </context>
     <context>
         <name>ProtectInfoPanel</name>
         <message>
             <source>What this protects you from</source>
-            <translation type="unfinished" />
+            <translation>Vad det här skyddar dig mot</translation>
         </message>
         <message>
             <source>How it works</source>
-            <translation type="unfinished" />
+            <translation>Så fungerar det</translation>
         </message>
     </context>
     <context>
         <name>ProtectLockdownPage</name>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Låsning</translation>
         </message>
         <message>
             <source>One move that makes the PC need your memory again, for the moments when there's no time to switch off.</source>
-            <translation type="unfinished" />
+            <translation>Ett enda grepp som gör att datorn behöver ditt minne igen, för stunder när det inte finns tid att stänga av.</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>Works on the desktop and the lock screen</source>
-            <translation type="unfinished" />
+            <translation>Fungerar på skrivbordet och låsskärmen</translation>
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Låsning med Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>How it goes cold</source>
-            <translation type="unfinished" />
+            <translation>Hur den blir kall</translation>
         </message>
         <message>
             <source>Keep my apps open</source>
-            <translation type="unfinished" />
+            <translation>Håll mina appar öppna</translation>
         </message>
         <message>
             <source>Sleeps with the key wiped. Back where you were once you unlock</source>
-            <translation type="unfinished" />
+            <translation>Går i viloläge med nyckeln raderad. Tillbaka där du var när du låser upp</translation>
         </message>
         <message>
             <source>Hibernate</source>
@@ -14638,19 +15172,19 @@
         </message>
         <message>
             <source>Saves everything to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>Sparar allt till den krypterade disken och stänger av</translation>
         </message>
         <message>
             <source>Lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Låsningslösenord</translation>
         </message>
         <message>
             <source>A long password that is the only way back after a lockdown. Your everyday PIN stays short.</source>
-            <translation type="unfinished" />
+            <translation>Ett långt lösenord som är enda vägen tillbaka efter en låsning. Din vardagliga PIN-kod förblir kort.</translation>
         </message>
         <message>
             <source>Set</source>
-            <translation type="unfinished" />
+            <translation>Inställt</translation>
         </message>
         <message>
             <source>Change</source>
@@ -14658,15 +15192,15 @@
         </message>
         <message>
             <source>Set password</source>
-            <translation type="unfinished" />
+            <translation>Ange lösenord</translation>
         </message>
         <message>
             <source>Lockdown password, at least 12 characters</source>
-            <translation type="unfinished" />
+            <translation>Låsningslösenord, minst 12 tecken</translation>
         </message>
         <message>
             <source>Type it again</source>
-            <translation type="unfinished" />
+            <translation>Skriv det igen</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -14674,78 +15208,78 @@
         </message>
         <message>
             <source>When you trigger it</source>
-            <translation type="unfinished" />
+            <translation>När du utlöser den</translation>
         </message>
         <message>
             <source>Locks the screen and clears the clipboard</source>
-            <translation type="unfinished" />
+            <translation>Låser skärmen och rensar Urklipp</translation>
         </message>
         <message>
             <source>Cuts Wi-Fi, network and Bluetooth</source>
-            <translation type="unfinished" />
+            <translation>Kopplar bort Wi-Fi, nätverk och Bluetooth</translation>
         </message>
         <message>
             <source>Turns off fingerprint and security keys</source>
-            <translation type="unfinished" />
+            <translation>Stänger av fingeravtryck och säkerhetsnycklar</translation>
         </message>
         <message>
             <source>Saves your apps to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>Sparar dina appar till den krypterade disken och stänger av</translation>
         </message>
         <message>
             <source>Wipes the key from memory and sleeps</source>
-            <translation type="unfinished" />
+            <translation>Raderar nyckeln från minnet och går i viloläge</translation>
         </message>
         <message>
             <source>Waking needs your lockdown password</source>
-            <translation type="unfinished" />
+            <translation>För att vakna krävs ditt låsningslösenord</translation>
         </message>
         <message>
             <source>Waking needs %1</source>
-            <translation type="unfinished" />
+            <translation>För att vakna krävs %1</translation>
         </message>
         <message>
             <source>Someone grabbing the laptop while it's open in front of you</source>
-            <translation type="unfinished" />
+            <translation>Någon som rycker åt sig den bärbara datorn medan den är öppen framför dig</translation>
         </message>
         <message>
             <source>Being made to unlock with your finger: after Lockdown, only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>Att tvingas låsa upp med fingret: efter Låsning öppnar bara ditt minne den</translation>
         </message>
         <message>
             <source>It takes the PC from warm, where the key is in memory, to cold in about two seconds.</source>
-            <translation type="unfinished" />
+            <translation>Den tar datorn från varm, där nyckeln finns i minnet, till kall på ungefär två sekunder.</translation>
         </message>
     </context>
     <context>
         <name>ProtectNeedsPage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Bara en hemdator</translation>
         </message>
         <message>
             <source>A desktop that stays in the house, with nothing on it you would worry about.</source>
-            <translation type="unfinished" />
+            <translation>En stationär dator som stannar hemma, utan något på den som du skulle oroa dig för.</translation>
         </message>
         <message>
             <source>Nothing added at start-up</source>
-            <translation type="unfinished" />
+            <translation>Inget tillagt vid start</translation>
         </message>
         <message>
             <source>Lock screen and panic key</source>
-            <translation type="unfinished" />
+            <translation>Låsskärm och panikknapp</translation>
         </message>
         <message>
             <source>Firewall and sign-in stay as they are</source>
-            <translation type="unfinished" />
+            <translation>Brandvägg och inloggning förblir som de är</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Vardag</translation>
         </message>
         <message>
             <source>Most people. Your files, photos and accounts stay private if the PC is stolen.</source>
-            <translation type="unfinished" />
+            <translation>De flesta. Dina filer, foton och konton förblir privata om datorn blir stulen.</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14753,109 +15287,109 @@
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Låsning med Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>Goes cold after 3 hours asleep</source>
-            <translation type="unfinished" />
+            <translation>Blir kall efter 3 timmar i viloläge</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>På resande fot</translation>
         </message>
         <message>
             <source>Laptops that travel, work machines, anything with client or company data.</source>
-            <translation type="unfinished" />
+            <translation>Bärbara datorer som reser, arbetsdatorer, allt med kund- eller företagsdata.</translation>
         </message>
         <message>
             <source>Everything in Everyday</source>
-            <translation type="unfinished" />
+            <translation>Allt i Vardag</translation>
         </message>
         <message>
             <source>Secure Boot and TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Säker start och TPM plus PIN-kod</translation>
         </message>
         <message>
             <source>Goes cold after 1 hour asleep</source>
-            <translation type="unfinished" />
+            <translation>Blir kall efter 1 timme i viloläge</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>Toppskydd</translation>
         </message>
         <message>
             <source>Journalists, people at real risk, or anyone who just wants the strongest set-up there is.</source>
-            <translation type="unfinished" />
+            <translation>Journalister, personer som löper verklig risk, eller alla som helt enkelt vill ha den starkaste konfigurationen som finns.</translation>
         </message>
         <message>
             <source>Everything in On the move</source>
-            <translation type="unfinished" />
+            <translation>Allt i På resande fot</translation>
         </message>
         <message>
             <source>YubiKey plus PIN to start</source>
-            <translation type="unfinished" />
+            <translation>YubiKey plus PIN-kod för att starta</translation>
         </message>
         <message>
             <source>Goes cold after 15 minutes asleep</source>
-            <translation type="unfinished" />
+            <translation>Blir kall efter 15 minuter i viloläge</translation>
         </message>
         <message>
             <source>What does this PC need protecting from?</source>
-            <translation type="unfinished" />
+            <translation>Vad behöver den här datorn skyddas mot?</translation>
         </message>
         <message>
             <source>Encryption only matters when someone else has your PC in their hands. How likely that is, and who they might be, decides how far to go. You can change this any time.</source>
-            <translation type="unfinished" />
+            <translation>Kryptering spelar bara roll när någon annan har din dator i händerna. Hur troligt det är, och vem det kan vara, avgör hur långt du ska gå. Du kan ändra detta när som helst.</translation>
         </message>
         <message>
             <source>Rather pick each setting yourself?</source>
-            <translation type="unfinished" />
+            <translation>Vill du hellre välja varje inställning själv?</translation>
         </message>
         <message>
             <source>Choose settings one by one</source>
-            <translation type="unfinished" />
+            <translation>Välj inställningar en i taget</translation>
         </message>
         <message>
             <source>%1 changes nothing on this PC unless you ask it to turn disk encryption off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>%1 ändrar ingenting på den här datorn om du inte ber den stänga av diskkrypteringen. Låsskärmen, panikknappen och brandväggen förblir som de är.</translation>
         </message>
         <message>
             <source>Working out what %1 needs on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Tar reda på vad %1 behöver på den här datorn.</translation>
         </message>
         <message>
             <source>Everything is already in place.</source>
-            <translation type="unfinished" />
+            <translation>Allt är redan på plats.</translation>
         </message>
         <message>
             <source>About %1 minutes, with no restart.</source>
-            <translation type="unfinished" />
+            <translation>Cirka %1 minuter, utan omstart.</translation>
         </message>
         <message>
             <source>About %1 minutes and one restart.</source>
-            <translation type="unfinished" />
+            <translation>Cirka %1 minuter och en omstart.</translation>
         </message>
         <message>
             <source>%1 sets up %2 things. We check this PC first and only ask you for the parts a computer can't do for you, like plugging in a key or choosing a PIN.</source>
-            <translation type="unfinished" />
+            <translation>%1 konfigurerar %2 saker. Vi kontrollerar den här datorn först och ber dig bara om de delar som en dator inte kan göra åt dig, som att ansluta en nyckel eller välja en PIN-kod.</translation>
         </message>
     </context>
     <context>
         <name>ProtectPC</name>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Administratörslösenordet angavs inte, så ingenting ändrades.</translation>
         </message>
         <message>
             <source>Protect this PC didn't answer, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Skydda den här datorn svarade inte, så ingenting ändrades.</translation>
         </message>
     </context>
     <context>
         <name>ProtectPage</name>
         <message>
             <source>Step %1 of 10</source>
-            <translation type="unfinished" />
+            <translation>Steg %1 av 10</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -14863,7 +15397,7 @@
         </message>
         <message>
             <source>Skip this step</source>
-            <translation type="unfinished" />
+            <translation>Hoppa över det här steget</translation>
         </message>
         <message>
             <source>Back</source>
@@ -14874,18 +15408,18 @@
         <name>ProtectPinBoxes</name>
         <message>
             <source>Start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>PIN-kod vid start</translation>
         </message>
     </context>
     <context>
         <name>ProtectPlanPage</name>
         <message>
             <source>Your plan for %1</source>
-            <translation type="unfinished" />
+            <translation>Din plan för %1</translation>
         </message>
         <message>
             <source>Everything below is switched on for %1. Turn off anything you don't want, and we'll explain what that leaves open before you move on.</source>
-            <translation type="unfinished" />
+            <translation>Allt nedan är påslaget för %1. Stäng av det du inte vill ha, så förklarar vi vad det lämnar öppet innan du går vidare.</translation>
         </message>
         <message>
             <source>Start</source>
@@ -14893,19 +15427,19 @@
         </message>
         <message>
             <source>Nothing left to set up.</source>
-            <translation type="unfinished" />
+            <translation>Inget kvar att konfigurera.</translation>
         </message>
         <message>
             <source>About %1 minutes, 1 restart. Save your work first.</source>
-            <translation type="unfinished" />
+            <translation>Cirka %1 minuter, 1 omstart. Spara ditt arbete först.</translation>
         </message>
         <message>
             <source>About %1 minutes, no restarts.</source>
-            <translation type="unfinished" />
+            <translation>Cirka %1 minuter, inga omstarter.</translation>
         </message>
         <message>
             <source>Keep disk encryption on</source>
-            <translation type="unfinished" />
+            <translation>Behåll diskkrypteringen på</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14917,67 +15451,67 @@
         </message>
         <message>
             <source>Open the disk with a YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Öppna disken med en YubiKey plus PIN-kod</translation>
         </message>
         <message>
             <source>Also tie the disk to this PC's chip</source>
-            <translation type="unfinished" />
+            <translation>Knyt också disken till den här datorns chip</translation>
         </message>
         <message>
             <source>Open the disk with this PC's chip plus a PIN</source>
-            <translation type="unfinished" />
+            <translation>Öppna disken med den här datorns chip plus en PIN-kod</translation>
         </message>
         <message>
             <source>Check your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Kontrollera din återställningsnyckel</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Låsning</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>Viloläget blir kallt efter %1</translation>
         </message>
         <message>
             <source>Already done. Stops anyone reading a PC they took switched off</source>
-            <translation type="unfinished" />
+            <translation>Redan klart. Hindrar någon från att läsa en dator som de tog när den var avstängd</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>Att kryptera en disk på plats är inte tillgängligt än</translation>
         </message>
         <message>
             <source>Stops start-up files being swapped while you're away</source>
-            <translation type="unfinished" />
+            <translation>Hindrar att startfiler byts ut medan du är borta</translation>
         </message>
         <message>
             <source>Needs the key and your memory together, not just one</source>
-            <translation type="unfinished" />
+            <translation>Kräver nyckeln och ditt minne tillsammans, inte bara det ena</translation>
         </message>
         <message>
             <source>TPM plus PIN as your second way in, if the key is lost</source>
-            <translation type="unfinished" />
+            <translation>TPM plus PIN-kod som ditt andra sätt att komma in, om nyckeln försvinner</translation>
         </message>
         <message>
             <source>A short PIN, checked by the chip, and only on this PC</source>
-            <translation type="unfinished" />
+            <translation>En kort PIN-kod, kontrollerad av chipet, och bara på den här datorn</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. On paper, never sent anywhere</source>
-            <translation type="unfinished" />
+            <translation>Vägen tillbaka in om allt annat går förlorat. På papper, skickas aldrig någonstans</translation>
         </message>
         <message>
             <source>One gesture throws the key out of memory and blocks fingerprint</source>
-            <translation type="unfinished" />
+            <translation>Ett enda grepp kastar ut nyckeln ur minnet och blockerar fingeravtryck</translation>
         </message>
         <message>
             <source>A sleeping laptop stops being an easy target</source>
-            <translation type="unfinished" />
+            <translation>En bärbar dator i viloläge slutar vara ett lätt mål</translation>
         </message>
         <message>
             <source>Nothing to do</source>
-            <translation type="unfinished" />
+            <translation>Inget att göra</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14985,15 +15519,15 @@
         </message>
         <message>
             <source>No TPM chip</source>
-            <translation type="unfinished" />
+            <translation>Inget TPM-chip</translation>
         </message>
         <message>
             <source>Already done</source>
-            <translation type="unfinished" />
+            <translation>Redan klart</translation>
         </message>
         <message>
             <source>1 restart, %1 min</source>
-            <translation type="unfinished" />
+            <translation>1 omstart, %1 min</translation>
         </message>
         <message>
             <source>%1 min</source>
@@ -15001,47 +15535,47 @@
         </message>
         <message>
             <source>To turn encryption off, choose Just a home PC in Your needs.</source>
-            <translation type="unfinished" />
+            <translation>Om du vill stänga av krypteringen väljer du Bara en hemdator under Dina behov.</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>Att kryptera en disk på plats är inte tillgängligt än.</translation>
         </message>
         <message>
             <source>This PC has no TPM chip.</source>
-            <translation type="unfinished" />
+            <translation>Den här datorn har inget TPM-chip.</translation>
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot.</source>
-            <translation type="unfinished" />
+            <translation>Den här datorn startade på det gamla sättet (äldre BIOS), som saknar säker start.</translation>
         </message>
         <message>
             <source>Working out the plan for this PC</source>
-            <translation type="unfinished" />
+            <translation>Tar fram planen för den här datorn</translation>
         </message>
         <message>
             <source>Without Secure Boot, someone with this PC could change how it starts and catch your password the next time you type it. TPM plus PIN needs it too.</source>
-            <translation type="unfinished" />
+            <translation>Utan säker start kan någon som har den här datorn ändra hur den startar och fånga ditt lösenord nästa gång du skriver det. TPM plus PIN-kod behöver det också.</translation>
         </message>
         <message>
             <source>Without a YubiKey, a copied disk can be guessed at for as long as someone likes, so your password has to be long.</source>
-            <translation type="unfinished" />
+            <translation>Utan en YubiKey kan en kopierad disk gissas mot hur länge som helst, så ditt lösenord måste vara långt.</translation>
         </message>
         <message>
             <source>Without TPM plus PIN, there's no short PIN that only works on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Utan TPM plus PIN-kod finns ingen kort PIN-kod som bara fungerar på den här datorn.</translation>
         </message>
         <message>
             <source>Without checking your recovery key, you won't know it still works until the day you need it.</source>
-            <translation type="unfinished" />
+            <translation>Om du inte kontrollerar din återställningsnyckel vet du inte att den fortfarande fungerar förrän den dag du behöver den.</translation>
         </message>
         <message>
             <source>Without Lockdown, a PC taken while it's on is only behind the lock screen.</source>
-            <translation type="unfinished" />
+            <translation>Utan Låsning skyddas en dator som tas medan den är på bara av låsskärmen.</translation>
         </message>
         <message>
             <source>Without cold sleep, a sleeping laptop keeps its key in memory for as long as it sleeps.</source>
-            <translation type="unfinished" />
+            <translation>Utan kallt viloläge behåller en bärbar dator i viloläge sin nyckel i minnet så länge den sover.</translation>
         </message>
     </context>
     <context>
@@ -15055,26 +15589,26 @@
         <name>ProtectRail</name>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>Skydda den här datorn</translation>
         </message>
         <message>
             <source>You can stop at any point. Nothing changes until you confirm each step.</source>
-            <translation type="unfinished" />
+            <translation>Du kan sluta när som helst. Ingenting ändras förrän du bekräftar varje steg.</translation>
         </message>
     </context>
     <context>
         <name>ProtectRecoveryPage</name>
         <message>
             <source>Check you still have your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Kontrollera att du fortfarande har din återställningsnyckel</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. Wild OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
-            <translation type="unfinished" />
+            <translation>Vägen tillbaka in om allt annat går förlorat. Wild OS skapade den vid installationen och visade den en gång. Den sparas ingenstans på den här datorn, så bara din kopia räknas.</translation>
         </message>
         <message>
             <source>I've saved it</source>
-            <translation type="unfinished" />
+            <translation>Jag har sparat den</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15082,19 +15616,19 @@
         </message>
         <message>
             <source>Type your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Ange din återställningsnyckel</translation>
         </message>
         <message>
             <source>Six groups of five letters and numbers, from your copy. Capitals and dashes are added for you.</source>
-            <translation type="unfinished" />
+            <translation>Sex grupper med fem bokstäver och siffror, från din kopia. Versaler och bindestreck läggs till åt dig.</translation>
         </message>
         <message>
             <source>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</source>
-            <translation type="unfinished" />
+            <translation>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</translation>
         </message>
         <message>
             <source>Recovery key</source>
-            <translation type="unfinished" />
+            <translation>Återställningsnyckel</translation>
         </message>
         <message>
             <source>Check</source>
@@ -15102,35 +15636,35 @@
         </message>
         <message>
             <source>That key opens the disk. Keep your copy where it is.</source>
-            <translation type="unfinished" />
+            <translation>Den nyckeln öppnar disken. Behåll din kopia där den är.</translation>
         </message>
         <message>
             <source>That key doesn't open the disk. Check each group against your copy, or make a new key below.</source>
-            <translation type="unfinished" />
+            <translation>Den nyckeln öppnar inte disken. Jämför varje grupp med din kopia, eller skapa en ny nyckel nedan.</translation>
         </message>
         <message>
             <source>Lost it, or has someone else seen it?</source>
-            <translation type="unfinished" />
+            <translation>Har du tappat bort den, eller har någon annan sett den?</translation>
         </message>
         <message>
             <source>Make a new one. The old key stops working once the new one has opened the disk.</source>
-            <translation type="unfinished" />
+            <translation>Skapa en ny. Den gamla nyckeln slutar fungera när den nya har öppnat disken.</translation>
         </message>
         <message>
             <source>Make a new recovery key</source>
-            <translation type="unfinished" />
+            <translation>Skapa en ny återställningsnyckel</translation>
         </message>
         <message>
             <source>Your disk password or current recovery key</source>
-            <translation type="unfinished" />
+            <translation>Ditt disklösenord eller nuvarande återställningsnyckel</translation>
         </message>
         <message>
             <source>Needed to add the new key to the disk</source>
-            <translation type="unfinished" />
+            <translation>Behövs för att lägga till den nya nyckeln på disken</translation>
         </message>
         <message>
             <source>Make key</source>
-            <translation type="unfinished" />
+            <translation>Skapa nyckel</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15138,7 +15672,7 @@
         </message>
         <message>
             <source>Your new recovery key</source>
-            <translation type="unfinished" />
+            <translation>Din nya återställningsnyckel</translation>
         </message>
         <message>
             <source>Print</source>
@@ -15146,102 +15680,102 @@
         </message>
         <message>
             <source>Wild OS recovery key</source>
-            <translation type="unfinished" />
+            <translation>Återställningsnyckel för Wild OS</translation>
         </message>
         <message>
             <source>Hide QR</source>
-            <translation type="unfinished" />
+            <translation>Dölj QR</translation>
         </message>
         <message>
             <source>Show as QR</source>
-            <translation type="unfinished" />
+            <translation>Visa som QR</translation>
         </message>
         <message>
             <source>Check you have it</source>
-            <translation type="unfinished" />
+            <translation>Kontrollera att du har den</translation>
         </message>
         <message>
             <source>Type groups 3 and 6 from your copy, not from the screen.</source>
-            <translation type="unfinished" />
+            <translation>Skriv grupp 3 och 6 från din kopia, inte från skärmen.</translation>
         </message>
         <message>
             <source>Group 3</source>
-            <translation type="unfinished" />
+            <translation>Grupp 3</translation>
         </message>
         <message>
             <source>Group 6</source>
-            <translation type="unfinished" />
+            <translation>Grupp 6</translation>
         </message>
         <message>
             <source>Losing your YubiKey and forgetting your PIN</source>
-            <translation type="unfinished" />
+            <translation>Att tappa bort din YubiKey och glömma din PIN-kod</translation>
         </message>
         <message>
             <source>A motherboard repair that wipes the security chip</source>
-            <translation type="unfinished" />
+            <translation>En moderkortsreparation som rensar säkerhetschippet</translation>
         </message>
         <message>
             <source>Being locked out after too many wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>Att bli utelåst efter för många felaktiga PIN-koder</translation>
         </message>
         <message>
             <source>Forgetting your PIN and your password</source>
-            <translation type="unfinished" />
+            <translation>Att glömma din PIN-kod och ditt lösenord</translation>
         </message>
         <message>
             <source>Forgetting your disk password</source>
-            <translation type="unfinished" />
+            <translation>Att glömma ditt disklösenord</translation>
         </message>
         <message>
             <source>30 characters, 150 random bits, too many combinations to guess, quantum computers included. It opens the disk on its own. It's made on this PC, shown once, and never sent anywhere.</source>
-            <translation type="unfinished" />
+            <translation>30 tecken, 150 slumpmässiga bitar, för många kombinationer för att gissa, även med kvantdatorer. Den öppnar disken på egen hand. Den skapas på den här datorn, visas en gång och skickas aldrig någonstans.</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and your key, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>Den som hittar den kan öppna din disk. Skriv ner den och förvara den borta från datorn, helst på två ställen. Om du tappar bort den och din nyckel kan ingen få tillbaka dina filer, inte heller vi.</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and forget your password, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>Den som hittar den kan öppna din disk. Skriv ner den och förvara den borta från datorn, helst på två ställen. Om du tappar bort den och glömmer ditt lösenord kan ingen få tillbaka dina filer, inte heller vi.</translation>
         </message>
         <message>
             <source>For: %1</source>
-            <translation type="unfinished" />
+            <translation>För: %1</translation>
         </message>
         <message>
             <source>Made on %1.</source>
-            <translation type="unfinished" />
+            <translation>Skapad %1.</translation>
         </message>
         <message>
             <source>This key opens the encrypted disk on its own. Keep it away from the PC, ideally in two places, and don't photograph it.</source>
-            <translation type="unfinished" />
+            <translation>Den här nyckeln öppnar den krypterade disken på egen hand. Förvara den borta från datorn, helst på två ställen, och fotografera den inte.</translation>
         </message>
     </context>
     <context>
         <name>ProtectSecureBootPage</name>
         <message>
             <source>Boot Configuration &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot Configuration &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Advanced &gt; Secure Boot Configuration</source>
-            <translation type="unfinished" />
+            <translation>Advanced &gt; Secure Boot Configuration</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot (set a supervisor password first)</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot (ange ett supervisor password först)</translation>
         </message>
         <message>
             <source>Settings &gt; Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Settings &gt; Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Turn on Secure Boot</source>
@@ -15249,7 +15783,7 @@
         </message>
         <message>
             <source>Makes sure only Wild OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
-            <translation type="unfinished" />
+            <translation>Ser till att bara Wild OS egna startfiler kan köras, så att ingen i tysthet kan byta ut dem medan du är borta.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15257,19 +15791,19 @@
         </message>
         <message>
             <source>I've switched it on</source>
-            <translation type="unfinished" />
+            <translation>Jag har slagit på den</translation>
         </message>
         <message>
             <source>Secure Boot still reads as off. Restart into the firmware and switch it on, or skip this step.</source>
-            <translation type="unfinished" />
+            <translation>Säker start visas fortfarande som av. Starta om till den inbyggda programvaran och slå på den, eller hoppa över det här steget.</translation>
         </message>
         <message>
             <source>Done for you</source>
-            <translation type="unfinished" />
+            <translation>Gjort åt dig</translation>
         </message>
         <message>
             <source>Wild OS start-up files are signed</source>
-            <translation type="unfinished" />
+            <translation>Wild OS startfiler är signerade</translation>
         </message>
         <message>
             <source>Done</source>
@@ -15277,19 +15811,19 @@
         </message>
         <message>
             <source>Wild OS key added to this PC's firmware list</source>
-            <translation type="unfinished" />
+            <translation>Wild OS nyckel har lagts till i den här datorns lista i den inbyggda programvaran</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Att göra</translation>
         </message>
         <message>
             <source>Switch Secure Boot on in the firmware</source>
-            <translation type="unfinished" />
+            <translation>Slå på säker start i den inbyggda programvaran</translation>
         </message>
         <message>
             <source>Your turn</source>
-            <translation type="unfinished" />
+            <translation>Din tur</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -15297,19 +15831,19 @@
         </message>
         <message>
             <source>One thing we can't do from here</source>
-            <translation type="unfinished" />
+            <translation>En sak vi inte kan göra härifrån</translation>
         </message>
         <message>
             <source>This PC can't use Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Den här datorn kan inte använda säker start</translation>
         </message>
         <message>
             <source>It started the old way (legacy BIOS), which has no Secure Boot. Skip this step; everything else still works.</source>
-            <translation type="unfinished" />
+            <translation>Den startade på det gamla sättet (äldre BIOS), som saknar säker start. Hoppa över det här steget, allt annat fungerar ändå.</translation>
         </message>
         <message>
             <source>This PC restarts straight away. Save anything open first.</source>
-            <translation type="unfinished" />
+            <translation>Den här datorn startar om direkt. Spara allt som är öppet först.</translation>
         </message>
         <message>
             <source>Restart now</source>
@@ -15317,7 +15851,7 @@
         </message>
         <message>
             <source>Restart into firmware</source>
-            <translation type="unfinished" />
+            <translation>Starta om till inbyggd programvara</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15325,62 +15859,62 @@
         </message>
         <message>
             <source>Where to find it</source>
-            <translation type="unfinished" />
+            <translation>Var du hittar den</translation>
         </message>
         <message>
             <source>Someone changing the start-up files while the PC is out of your sight, so the next time you type your password, they get a copy of it</source>
-            <translation type="unfinished" />
+            <translation>Någon som ändrar startfilerna medan datorn är utom synhåll, så att de får en kopia av ditt lösenord nästa gång du skriver det</translation>
         </message>
         <message>
             <source>Malware that hides below Wild OS and loads before it</source>
-            <translation type="unfinished" />
+            <translation>Skadlig kod som gömmer sig under Wild OS och läses in före det</translation>
         </message>
         <message>
             <source>When the PC starts, the firmware checks every start-up file carries a trusted signature before running it. A changed file has no valid signature, so it never runs. It also lets the security chip check start-up later in this set-up.</source>
-            <translation type="unfinished" />
+            <translation>När datorn startar kontrollerar den inbyggda programvaran att varje startfil har en betrodd signatur innan den körs. En ändrad fil har ingen giltig signatur, så den körs aldrig. Det låter också säkerhetschippet kontrollera starten senare i den här konfigurationen.</translation>
         </message>
         <message>
             <source>Rare and targeted, but it's the one attack that beats a strong password. Without Secure Boot, the TPM step later is not offered.</source>
-            <translation type="unfinished" />
+            <translation>Ovanligt och riktat, men det är den enda attacken som slår ett starkt lösenord. Utan säker start erbjuds inte TPM-steget senare.</translation>
         </message>
         <message>
             <source>PC makers only let you switch Secure Boot on in the firmware screen. We'll restart straight into it.</source>
-            <translation type="unfinished" />
+            <translation>Datortillverkare låter dig bara slå på säker start på skärmen för inbyggd programvara. Vi startar om direkt till den.</translation>
         </message>
         <message>
             <source>On this PC (%1) it's under %2.</source>
-            <translation type="unfinished" />
+            <translation>På den här datorn (%1) finns den under %2.</translation>
         </message>
         <message>
             <source>On this PC it's under %1.</source>
-            <translation type="unfinished" />
+            <translation>På den här datorn finns den under %1.</translation>
         </message>
         <message>
             <source>It's usually under Security or Boot, and called Secure Boot. Some PCs need a firmware password set before it can be changed.</source>
-            <translation type="unfinished" />
+            <translation>Den finns oftast under Security eller Boot och heter Secure Boot. Vissa datorer kräver att ett lösenord för den inbyggda programvaran anges innan den kan ändras.</translation>
         </message>
         <message>
             <source>Switch it on, choose Save and Exit, then open Protect this PC again to carry on.</source>
-            <translation type="unfinished" />
+            <translation>Slå på den, välj Save and Exit och öppna sedan Skydda den här datorn igen för att fortsätta.</translation>
         </message>
     </context>
     <context>
         <name>ProtectSleepPage</name>
         <message>
             <source>15 minutes</source>
-            <translation type="unfinished" />
+            <translation>15 minuter</translation>
         </message>
         <message>
             <source>15 min</source>
-            <translation type="unfinished" />
+            <translation>15 min</translation>
         </message>
         <message>
             <source>30 minutes</source>
-            <translation type="unfinished" />
+            <translation>30 minuter</translation>
         </message>
         <message>
             <source>30 min</source>
-            <translation type="unfinished" />
+            <translation>30 min</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15388,7 +15922,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 timmar</translation>
         </message>
         <message>
             <source>Never</source>
@@ -15396,86 +15930,86 @@
         </message>
         <message>
             <source>Sleep that turns cold</source>
-            <translation type="unfinished" />
+            <translation>Viloläge som blir kallt</translation>
         </message>
         <message>
             <source>Most laptops are taken asleep, not switched off. This makes a sleeping laptop just as hard to get into as one that's off.</source>
-            <translation type="unfinished" />
+            <translation>De flesta bärbara datorer tas medan de är i viloläge, inte avstängda. Det här gör en bärbar dator i viloläge lika svår att ta sig in i som en avstängd.</translation>
         </message>
         <message>
             <source>After sleeping for</source>
-            <translation type="unfinished" />
+            <translation>Efter viloläge i</translation>
         </message>
         <message>
             <source>Lid closed</source>
-            <translation type="unfinished" />
+            <translation>Locket stängt</translation>
         </message>
         <message>
             <source>Key in memory</source>
-            <translation type="unfinished" />
+            <translation>Nyckeln i minnet</translation>
         </message>
         <message>
             <source>Key wiped, unlock needed</source>
-            <translation type="unfinished" />
+            <translation>Nyckeln raderad, upplåsning krävs</translation>
         </message>
         <message>
             <source>Set up for you</source>
-            <translation type="unfinished" />
+            <translation>Konfigurerat åt dig</translation>
         </message>
         <message>
             <source>Wake alarm set for the time you choose</source>
-            <translation type="unfinished" />
+            <translation>Väckningslarm inställt på den tid du väljer</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Att göra</translation>
         </message>
         <message>
             <source>Critical battery shuts down instead of sleeping on</source>
-            <translation type="unfinished" />
+            <translation>Kritisk batterinivå stänger av i stället för att fortsätta i viloläge</translation>
         </message>
         <message>
             <source>The most common case: a laptop taken from a bag, a car or a hotel room while asleep</source>
-            <translation type="unfinished" />
+            <translation>Det vanligaste fallet: en bärbar dator i viloläge som tas från en väska, en bil eller ett hotellrum</translation>
         </message>
         <message>
             <source>Reading the key out of memory from a sleeping PC</source>
-            <translation type="unfinished" />
+            <translation>Att läsa ut nyckeln ur minnet på en dator i viloläge</translation>
         </message>
         <message>
             <source>Sleep as normal, so a quick break costs nothing. Once the laptop has been asleep for the time you choose, it wakes for a moment, wipes the key from memory and goes back to sleep.</source>
-            <translation type="unfinished" />
+            <translation>Viloläget fungerar som vanligt, så en kort paus kostar ingenting. När den bärbara datorn har varit i viloläge den tid du väljer vaknar den en kort stund, raderar nyckeln från minnet och somnar om.</translation>
         </message>
         <message>
             <source>Waking after the cut-off takes a few seconds longer and asks for %1. Your apps are still where you left them.</source>
-            <translation type="unfinished" />
+            <translation>Att vakna efter gränsen tar några sekunder längre och kräver %1. Dina appar är kvar där du lämnade dem.</translation>
         </message>
     </context>
     <context>
         <name>ProtectTpmPage</name>
         <message>
             <source>Step 6 of 10, part 2 of 2</source>
-            <translation type="unfinished" />
+            <translation>Steg 6 av 10, del 2 av 2</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>Steg 6 av 10</translation>
         </message>
         <message>
             <source>Your second way in: TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Ditt andra sätt att komma in: TPM plus PIN-kod</translation>
         </message>
         <message>
             <source>Open the disk with TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Öppna disken med TPM plus PIN-kod</translation>
         </message>
         <message>
             <source>If your YubiKey is lost or at home, this PC's own security chip and a PIN still let you in, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Om din YubiKey är borta eller ligger hemma släpper den här datorns eget säkerhetschip och en PIN-kod ändå in dig, och bara på den här datorn.</translation>
         </message>
         <message>
             <source>This PC's own security chip and a short PIN open the disk, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Den här datorns eget säkerhetschip och en kort PIN-kod öppnar disken, och bara på den här datorn.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15483,97 +16017,97 @@
         </message>
         <message>
             <source>Change PIN</source>
-            <translation type="unfinished" />
+            <translation>Ändra PIN-kod</translation>
         </message>
         <message>
             <source>Set PIN</source>
-            <translation type="unfinished" />
+            <translation>Ange PIN-kod</translation>
         </message>
         <message>
             <source>TPM plus PIN needs Secure Boot on, so this PC can't use it yet. Turn on Secure Boot first, then come back to this step, or carry on without it.</source>
-            <translation type="unfinished" />
+            <translation>TPM plus PIN-kod kräver att säker start är på, så den här datorn kan inte använda det än. Slå på säker start först och kom sedan tillbaka till det här steget, eller fortsätt utan det.</translation>
         </message>
         <message>
             <source>Your start-up PIN is set and opened the disk when checked.</source>
-            <translation type="unfinished" />
+            <translation>Din PIN-kod vid start är inställd och öppnade disken vid kontrollen.</translation>
         </message>
         <message>
             <source>Choose a start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>Välj en PIN-kod för start</translation>
         </message>
         <message>
             <source>6 to 20 digits. It can be short because the chip, not the disk, checks it. Don't reuse your phone PIN.</source>
-            <translation type="unfinished" />
+            <translation>6 till 20 siffror. Den kan vara kort eftersom det är chipet, inte disken, som kontrollerar den. Återanvänd inte telefonens PIN-kod.</translation>
         </message>
         <message>
             <source>Letters allowed too, if you'd rather</source>
-            <translation type="unfinished" />
+            <translation>Bokstäver är också tillåtna, om du hellre vill</translation>
         </message>
         <message>
             <source>Wrong tries</source>
-            <translation type="unfinished" />
+            <translation>Felaktiga försök</translation>
         </message>
         <message>
             <source>The chip makes you wait longer after each one</source>
-            <translation type="unfinished" />
+            <translation>Chipet låter dig vänta längre efter varje</translation>
         </message>
         <message>
             <source>Opens only if</source>
-            <translation type="unfinished" />
+            <translation>Öppnas bara om</translation>
         </message>
         <message>
             <source>Secure Boot is on, with the same keys as today</source>
-            <translation type="unfinished" />
+            <translation>Säker start är på, med samma nycklar som i dag</translation>
         </message>
         <message>
             <source>After an update</source>
-            <translation type="unfinished" />
+            <translation>Efter en uppdatering</translation>
         </message>
         <message>
             <source>Keeps working, nothing to redo</source>
-            <translation type="unfinished" />
+            <translation>Fortsätter fungera, inget att göra om</translation>
         </message>
         <message>
             <source>Taking the drive out and guessing the PIN on another computer: the disk won't open anywhere but here</source>
-            <translation type="unfinished" />
+            <translation>Att ta ut enheten och gissa PIN-koden på en annan dator: disken öppnas ingen annanstans än här</translation>
         </message>
         <message>
             <source>Endless guessing on this PC: the chip counts wrong tries and locks out</source>
-            <translation type="unfinished" />
+            <translation>Oändliga gissningar på den här datorn: chipet räknar felaktiga försök och låser</translation>
         </message>
         <message>
             <source>Start-up files changed while you were away: the chip spots it and keeps the key</source>
-            <translation type="unfinished" />
+            <translation>Startfiler som ändrats medan du var borta: chipet märker det och behåller nyckeln</translation>
         </message>
         <message>
             <source>The security chip on the motherboard holds a copy of the disk key. It hands it over only when the PIN is right and start-up matches what Secure Boot allows.</source>
-            <translation type="unfinished" />
+            <translation>Säkerhetschippet på moderkortet har en kopia av disknyckeln. Det lämnar bara ut den när PIN-koden är rätt och starten stämmer med vad säker start tillåter.</translation>
         </message>
         <message>
             <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>Används aldrig utan PIN-kod. Ett chip utan PIN-kod öppnar disken för den som slår på datorn.</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockField</name>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>Ditt disklösenord</translation>
         </message>
         <message>
             <source>The password you type when this PC starts</source>
-            <translation type="unfinished" />
+            <translation>Lösenordet du skriver när den här datorn startar</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockPage</name>
         <message>
             <source>How should the disk open at start-up?</source>
-            <translation type="unfinished" />
+            <translation>Hur ska disken öppnas vid start?</translation>
         </message>
         <message>
             <source>This is what someone would need to get past if they took your PC while it was switched off. Fingerprint is never used here: it can be taken from you.</source>
-            <translation type="unfinished" />
+            <translation>Det här är vad någon skulle behöva ta sig förbi om de tog din dator medan den var avstängd. Fingeravtryck används aldrig här: det kan tas ifrån dig.</translation>
         </message>
         <message>
             <source>Password</source>
@@ -15581,19 +16115,19 @@
         </message>
         <message>
             <source>Strong with 5 or 6 random words</source>
-            <translation type="unfinished" />
+            <translation>Starkt med 5 eller 6 slumpmässiga ord</translation>
         </message>
         <message>
             <source>Works on any PC</source>
-            <translation type="unfinished" />
+            <translation>Fungerar på alla datorer</translation>
         </message>
         <message>
             <source>Only as strong as the password. A copied disk can be guessed at forever</source>
-            <translation type="unfinished" />
+            <translation>Bara så starkt som lösenordet. En kopierad disk kan gissas mot i all evighet</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM plus PIN-kod</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -15601,98 +16135,98 @@
         </message>
         <message>
             <source>A short PIN is safe: the chip locks out after a few wrong tries</source>
-            <translation type="unfinished" />
+            <translation>En kort PIN-kod är säker: chipet låser efter några felaktiga försök</translation>
         </message>
         <message>
             <source>Only opens on this PC, and only if start-up wasn't changed</source>
-            <translation type="unfinished" />
+            <translation>Öppnas bara på den här datorn, och bara om starten inte har ändrats</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey plus PIN-kod</translation>
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Mycket stark</translation>
         </message>
         <message>
             <source>Needs the key in your hand and the PIN in your head</source>
-            <translation type="unfinished" />
+            <translation>Kräver nyckeln i handen och PIN-koden i huvudet</translation>
         </message>
         <message>
             <source>The key locks itself after 8 wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>Nyckeln låser sig själv efter 8 felaktiga PIN-koder</translation>
         </message>
         <message>
             <source>Not on this PC: no TPM chip</source>
-            <translation type="unfinished" />
+            <translation>Inte på den här datorn: inget TPM-chip</translation>
         </message>
         <message>
             <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>Erbjuds inte: säkerhetschippet utan PIN-kod (standard i Windows). Det öppnar disken för vem som helst som slår på datorn.</translation>
         </message>
         <message>
             <source>%1 uses all three, in this order.</source>
-            <translation type="unfinished" />
+            <translation>%1 använder alla tre, i den här ordningen.</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. TPM plus PIN is your way in if the key is lost or left at home. Your password still works after both, as the long way in.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey är hur du startar datorn till vardags. TPM plus PIN-kod är din väg in om nyckeln försvinner eller ligger hemma. Ditt lösenord fungerar fortfarande efter båda, som den långa vägen in.</translation>
         </message>
         <message>
             <source>YubiKey first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey först, sedan ditt lösenord.</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. Your password still works if the key is lost or left at home.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey är hur du startar datorn till vardags. Ditt lösenord fungerar fortfarande om nyckeln försvinner eller ligger hemma.</translation>
         </message>
         <message>
             <source>PIN first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>PIN-kod först, sedan ditt lösenord.</translation>
         </message>
         <message>
             <source>Start-up asks for your PIN, checked by this PC's chip. Your password still works if the chip won't open the disk.</source>
-            <translation type="unfinished" />
+            <translation>Vid start efterfrågas din PIN-kod, som kontrolleras av den här datorns chip. Ditt lösenord fungerar fortfarande om chipet inte öppnar disken.</translation>
         </message>
         <message>
             <source>Password only.</source>
-            <translation type="unfinished" />
+            <translation>Bara lösenord.</translation>
         </message>
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
-            <translation type="unfinished" />
+            <translation>Vid start efterfrågas fortfarande ditt disklösenord, som nu.</translation>
         </message>
     </context>
     <context>
         <name>ProtectWindow</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Bara en hemdator</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Vardag</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>På resande fot</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>Toppskydd</translation>
         </message>
         <message>
             <source>Your needs</source>
-            <translation type="unfinished" />
+            <translation>Dina behov</translation>
         </message>
         <message>
             <source>Check this PC</source>
-            <translation type="unfinished" />
+            <translation>Kontrollera datorn</translation>
         </message>
         <message>
             <source>Your plan</source>
-            <translation type="unfinished" />
+            <translation>Din plan</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -15704,7 +16238,7 @@
         </message>
         <message>
             <source>Start-up unlock</source>
-            <translation type="unfinished" />
+            <translation>Upplåsning vid start</translation>
         </message>
         <message>
             <source>Recovery</source>
@@ -15712,31 +16246,31 @@
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Låsning</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>Viloläget blir kallt</translation>
         </message>
         <message>
             <source>Finish</source>
-            <translation type="unfinished" />
+            <translation>Slutför</translation>
         </message>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>Skydda den här datorn</translation>
         </message>
         <message>
             <source>your YubiKey and PIN</source>
-            <translation type="unfinished" />
+            <translation>din YubiKey och PIN-kod</translation>
         </message>
         <message>
             <source>your start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>din PIN-kod för start</translation>
         </message>
         <message>
             <source>your disk password</source>
-            <translation type="unfinished" />
+            <translation>ditt disklösenord</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15744,7 +16278,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 timmar</translation>
         </message>
         <message>
             <source>%1 minutes</source>
@@ -15756,30 +16290,30 @@
         </message>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Administratörslösenordet angavs inte, så ingenting ändrades.</translation>
         </message>
     </context>
     <context>
         <name>ProtectYubiKeyPage</name>
         <message>
             <source>Step 6 of 10, part 1 of 2</source>
-            <translation type="unfinished" />
+            <translation>Steg 6 av 10, del 1 av 2</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>Steg 6 av 10</translation>
         </message>
         <message>
             <source>Add a backup YubiKey</source>
-            <translation type="unfinished" />
+            <translation>Lägg till en reserv-YubiKey</translation>
         </message>
         <message>
             <source>Set up your YubiKey</source>
-            <translation type="unfinished" />
+            <translation>Konfigurera din YubiKey</translation>
         </message>
         <message>
             <source>Two parts together: a key you carry and a PIN only you know. Either one alone opens nothing.</source>
-            <translation type="unfinished" />
+            <translation>Två delar tillsammans: en nyckel du bär med dig och en PIN-kod som bara du kan. Var för sig öppnar de ingenting.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15787,55 +16321,55 @@
         </message>
         <message>
             <source>Link the key</source>
-            <translation type="unfinished" />
+            <translation>Länka nyckeln</translation>
         </message>
         <message>
             <source>Plug in your backup key</source>
-            <translation type="unfinished" />
+            <translation>Anslut din reservnyckel</translation>
         </message>
         <message>
             <source>Plug in your key</source>
-            <translation type="unfinished" />
+            <translation>Anslut din nyckel</translation>
         </message>
         <message>
             <source>Type the key's PIN</source>
-            <translation type="unfinished" />
+            <translation>Ange nyckelns PIN-kod</translation>
         </message>
         <message>
             <source>Touch the key</source>
-            <translation type="unfinished" />
+            <translation>Rör vid nyckeln</translation>
         </message>
         <message>
             <source>Add a backup key (recommended)</source>
-            <translation type="unfinished" />
+            <translation>Lägg till en reservnyckel (rekommenderas)</translation>
         </message>
         <message>
             <source>%1 found</source>
-            <translation type="unfinished" />
+            <translation>%1 hittades</translation>
         </message>
         <message>
             <source>%1 keys found. Leave only the one to link plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 nycklar hittades. Låt bara den som ska länkas vara ansluten</translation>
         </message>
         <message>
             <source>Unplug the first key, then plug in the backup one</source>
-            <translation type="unfinished" />
+            <translation>Koppla från den första nyckeln och anslut sedan reservnyckeln</translation>
         </message>
         <message>
             <source>Any USB port. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>Valfri USB-port. En YubiKey 5 eller valfri FIDO2-nyckel fungerar</translation>
         </message>
         <message>
             <source>Kept on the key itself, so it works on any PC. A new key with no PIN takes this one</source>
-            <translation type="unfinished" />
+            <translation>Sparas på själva nyckeln, så den fungerar på alla datorer. En ny nyckel utan PIN-kod får den här</translation>
         </message>
         <message>
             <source>The key flashes. Touch it to link it to this disk, then once more to check</source>
-            <translation type="unfinished" />
+            <translation>Nyckeln blinkar. Rör vid den för att länka den till den här disken och sedan en gång till för att kontrollera</translation>
         </message>
         <message>
             <source>A second key kept somewhere safe, in case this one is lost</source>
-            <translation type="unfinished" />
+            <translation>En andra nyckel som förvaras säkert, ifall den här försvinner</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -15843,39 +16377,39 @@
         </message>
         <message>
             <source>Key PIN</source>
-            <translation type="unfinished" />
+            <translation>Nyckelns PIN-kod</translation>
         </message>
         <message>
             <source>Add a backup key</source>
-            <translation type="unfinished" />
+            <translation>Lägg till en reservnyckel</translation>
         </message>
         <message>
             <source>Touch your key now</source>
-            <translation type="unfinished" />
+            <translation>Rör vid din nyckel nu</translation>
         </message>
         <message>
             <source>Waiting for the key</source>
-            <translation type="unfinished" />
+            <translation>Väntar på nyckeln</translation>
         </message>
         <message>
             <source>A thief who has the PC and has watched you type your PIN</source>
-            <translation type="unfinished" />
+            <translation>En tjuv som har datorn och har sett dig skriva din PIN-kod</translation>
         </message>
         <message>
             <source>Someone who has stolen your key but doesn't know the PIN</source>
-            <translation type="unfinished" />
+            <translation>Någon som har stulit din nyckel men inte kan PIN-koden</translation>
         </message>
         <message>
             <source>Guessing on another computer: the key itself counts wrong PINs and locks after 8</source>
-            <translation type="unfinished" />
+            <translation>Gissningar på en annan dator: nyckeln själv räknar felaktiga PIN-koder och låser efter 8</translation>
         </message>
         <message>
             <source>The disk key is sealed with a secret that never leaves the YubiKey. At start-up the PC asks the key to unseal it, and the key only answers after the right PIN and a touch from a real finger.</source>
-            <translation type="unfinished" />
+            <translation>Disknyckeln är förseglad med en hemlighet som aldrig lämnar YubiKey. Vid start ber datorn nyckeln att låsa upp den, och nyckeln svarar bara efter rätt PIN-kod och en beröring av ett riktigt finger.</translation>
         </message>
         <message>
             <source>Keep the backup key and recovery key apart from the PC. If someone takes the laptop and its bag, the key in the bag goes with it.</source>
-            <translation type="unfinished" />
+            <translation>Förvara reservnyckeln och återställningsnyckeln åtskilda från datorn. Om någon tar den bärbara datorn och dess väska följer nyckeln i väskan med.</translation>
         </message>
     </context>
     <context>
@@ -16402,22 +16936,6 @@
             <translation>Tidigare versioner, felsäkert läge och reparationsverktyg. Tillgängligt när kopian av Wild OS finns på den här datorn.</translation>
         </message>
         <message>
-            <source>Back up your files</source>
-            <translation>Säkerhetskopiera dina filer</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files, last done %1 at %2.</source>
-            <translation>Återställningspunkter omfattar bara systemet. Säkerhetskopiering sparar dina filer, senast gjord %1 kl. %2.</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files.</source>
-            <translation>Återställningspunkter omfattar bara systemet. Säkerhetskopiering sparar dina filer.</translation>
-        </message>
-        <message>
-            <source>Open Backup</source>
-            <translation>Öppna Säkerhetskopiering</translation>
-        </message>
-        <message>
             <source>Restore points stay on this PC, inside the encrypted disk.</source>
             <translation>Återställningspunkter finns kvar på den här datorn, inuti den krypterade disken.</translation>
         </message>
@@ -16460,6 +16978,18 @@
         <message>
             <source>Save</source>
             <translation>Spara</translation>
+        </message>
+        <message>
+            <source>Your own files</source>
+            <translation>Dina egna filer</translation>
+        </message>
+        <message>
+            <source>Restore points cover the system only. Rewind and Backup keep earlier versions of your files.</source>
+            <translation>Återställningspunkter omfattar bara systemet. Återspolning och Säkerhetskopiering sparar tidigare versioner av dina filer.</translation>
+        </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>Säkerhetskopiering och Återspolning</translation>
         </message>
     </context>
     <context>
@@ -16683,223 +17213,223 @@
         <name>ScreenSaverPage</name>
         <message>
             <source>30 seconds</source>
-            <translation type="unfinished">30 sekunder</translation>
+            <translation>30 sekunder</translation>
         </message>
         <message>
             <source>1 minute</source>
-            <translation type="unfinished">1 minut</translation>
+            <translation>1 minut</translation>
         </message>
         <message>
             <source>2 minutes</source>
-            <translation type="unfinished" />
+            <translation>2 minuter</translation>
         </message>
         <message>
             <source>5 minutes</source>
-            <translation type="unfinished" />
+            <translation>5 minuter</translation>
         </message>
         <message>
             <source>Slow</source>
-            <translation type="unfinished" />
+            <translation>Långsam</translation>
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished">Normal</translation>
+            <translation>Normal</translation>
         </message>
         <message>
             <source>Fast</source>
-            <translation type="unfinished" />
+            <translation>Snabb</translation>
         </message>
         <message>
             <source>Follow the theme</source>
-            <translation type="unfinished" />
+            <translation>Följ temat</translation>
         </message>
         <message>
             <source>Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Sunset</source>
-            <translation type="unfinished" />
+            <translation>Solnedgång</translation>
         </message>
         <message>
             <source>Ocean</source>
-            <translation type="unfinished" />
+            <translation>Hav</translation>
         </message>
         <message>
             <source>Forest</source>
-            <translation type="unfinished" />
+            <translation>Skog</translation>
         </message>
         <message>
             <source>Pictures</source>
-            <translation type="unfinished">Bilder</translation>
+            <translation>Bilder</translation>
         </message>
         <message>
             <source>All Wild OS wallpapers</source>
-            <translation type="unfinished" />
+            <translation>Alla Wild OS-bakgrundsbilder</translation>
         </message>
         <message>
             <source>Only the one in use</source>
-            <translation type="unfinished" />
+            <translation>Bara den som används</translation>
         </message>
         <message>
             <source>Change every</source>
-            <translation type="unfinished" />
+            <translation>Byt var</translation>
         </message>
         <message>
             <source>Clock</source>
-            <translation type="unfinished">Klocka</translation>
+            <translation>Klocka</translation>
         </message>
         <message>
             <source>Folder</source>
-            <translation type="unfinished" />
+            <translation>Mapp</translation>
         </message>
         <message>
             <source>Lights up</source>
-            <translation type="unfinished" />
+            <translation>Tänds</translation>
         </message>
         <message>
             <source>Every 20 seconds</source>
-            <translation type="unfinished" />
+            <translation>Var 20:e sekund</translation>
         </message>
         <message>
             <source>Every 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>Var 30:e sekund</translation>
         </message>
         <message>
             <source>Every minute</source>
-            <translation type="unfinished" />
+            <translation>Varje minut</translation>
         </message>
         <message>
             <source>Every 2 minutes</source>
-            <translation type="unfinished" />
+            <translation>Varannan minut</translation>
         </message>
         <message>
             <source>Every 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>Var 5:e minut</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">Aldrig</translation>
+            <translation>Aldrig</translation>
         </message>
         <message>
             <source>Grid</source>
-            <translation type="unfinished" />
+            <translation>Rutnät</translation>
         </message>
         <message>
             <source>Colours</source>
-            <translation type="unfinished">Färger</translation>
+            <translation>Färger</translation>
         </message>
         <message>
             <source>Speed</source>
-            <translation type="unfinished">Hastighet</translation>
+            <translation>Hastighet</translation>
         </message>
         <message>
             <source>Colour</source>
-            <translation type="unfinished">Färg</translation>
+            <translation>Färg</translation>
         </message>
         <message>
             <source>Green</source>
-            <translation type="unfinished">Grön</translation>
+            <translation>Grön</translation>
         </message>
         <message>
             <source>Theme colour</source>
-            <translation type="unfinished" />
+            <translation>Temafärg</translation>
         </message>
         <message>
             <source>Amount</source>
-            <translation type="unfinished" />
+            <translation>Mängd</translation>
         </message>
         <message>
             <source>Sparse to dense</source>
-            <translation type="unfinished" />
+            <translation>Gles till tät</translation>
         </message>
         <message>
             <source>Rainbow</source>
-            <translation type="unfinished" />
+            <translation>Regnbåge</translation>
         </message>
         <message>
             <source>Temperatures</source>
-            <translation type="unfinished" />
+            <translation>Temperaturer</translation>
         </message>
         <message>
             <source>Processor, graphics card and liquid cooler</source>
-            <translation type="unfinished" />
+            <translation>Processor, grafikkort och vätskekylare</translation>
         </message>
         <message>
             <source>%1 minutes</source>
-            <translation type="unfinished">%1 minuter</translation>
+            <translation>%1 minuter</translation>
         </message>
         <message>
             <source>Preview</source>
-            <translation type="unfinished" />
+            <translation>Förhandsgranska</translation>
         </message>
         <message>
             <source>Shows the screen saver now, until you press a key or move the mouse</source>
-            <translation type="unfinished" />
+            <translation>Visar skärmsläckaren nu, tills du trycker på en tangent eller flyttar musen</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>Skärmsläckare</translation>
         </message>
         <message>
             <source>Shows after a while without using the keyboard or mouse, never over a video or a game</source>
-            <translation type="unfinished" />
+            <translation>Visas efter en stund utan att du använder tangentbordet eller musen, aldrig över en video eller ett spel</translation>
         </message>
         <message>
             <source>On</source>
-            <translation type="unfinished">På</translation>
+            <translation>På</translation>
         </message>
         <message>
             <source>Off</source>
-            <translation type="unfinished">Av</translation>
+            <translation>Av</translation>
         </message>
         <message>
             <source>Start after</source>
-            <translation type="unfinished" />
+            <translation>Starta efter</translation>
         </message>
         <message>
             <source>Ask for my password when I come back</source>
-            <translation type="unfinished" />
+            <translation>Fråga efter mitt lösenord när jag kommer tillbaka</translation>
         </message>
         <message>
             <source>The lock screen shows instead of the desktop</source>
-            <translation type="unfinished" />
+            <translation>Låsskärmen visas i stället för skrivbordet</translation>
         </message>
         <message>
             <source>Screen savers</source>
-            <translation type="unfinished" />
+            <translation>Skärmsläckare</translation>
         </message>
         <message>
             <source>No folder chosen yet</source>
-            <translation type="unfinished" />
+            <translation>Ingen mapp vald än</translation>
         </message>
         <message>
             <source>Change folder</source>
-            <translation type="unfinished" />
+            <translation>Byt mapp</translation>
         </message>
         <message>
             <source>Choose a folder</source>
-            <translation type="unfinished" />
+            <translation>Välj en mapp</translation>
         </message>
         <message>
             <source>Screen and sleep</source>
-            <translation type="unfinished">Skärm och viloläge</translation>
+            <translation>Skärm och viloläge</translation>
         </message>
         <message>
             <source>When the screen turns off, which ends the screen saver</source>
-            <translation type="unfinished" />
+            <translation>När skärmen stängs av, vilket avslutar skärmsläckaren</translation>
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">Skärmlås</translation>
+            <translation>Skärmlås</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished">När skärmen låses och frågar efter ditt lösenord</translation>
+            <translation>När skärmen låses och ber om ditt lösenord</translation>
         </message>
         <message>
             <source>Choose a folder of pictures</source>
-            <translation type="unfinished" />
+            <translation>Välj en mapp med bilder</translation>
         </message>
     </context>
     <context>
@@ -17144,6 +17674,13 @@
         </message>
     </context>
     <context>
+        <name>SecurityKeys</name>
+        <message>
+            <source>Wild OS couldn't change your security keys.</source>
+            <translation>Wild OS kunde inte ändra dina säkerhetsnycklar.</translation>
+        </message>
+    </context>
+    <context>
         <name>Shortcuts</name>
         <message>
             <source>Desktop</source>
@@ -17291,39 +17828,39 @@
         </message>
         <message>
             <source>Open the Start button's menu</source>
-            <translation type="unfinished" />
+            <translation>Öppna Start-knappens meny</translation>
         </message>
         <message>
             <source>Open quick settings</source>
-            <translation type="unfinished" />
+            <translation>Öppna snabbinställningar</translation>
         </message>
         <message>
             <source>Open the calendar and notifications</source>
-            <translation type="unfinished" />
+            <translation>Öppna kalendern och aviseringarna</translation>
         </message>
         <message>
             <source>Maximise the window, or snap it up</source>
-            <translation type="unfinished" />
+            <translation>Maximera fönstret, eller fäst det uppåt</translation>
         </message>
         <message>
             <source>Restore or minimise the window, or snap it down</source>
-            <translation type="unfinished" />
+            <translation>Återställ eller minimera fönstret, eller fäst det nedåt</translation>
         </message>
         <message>
             <source>Minimise every window but the one in use</source>
-            <translation type="unfinished" />
+            <translation>Minimera alla fönster utom det som används</translation>
         </message>
         <message>
             <source>Minimise every window</source>
-            <translation type="unfinished" />
+            <translation>Minimera alla fönster</translation>
         </message>
         <message>
             <source>Bring back the minimised windows</source>
-            <translation type="unfinished" />
+            <translation>Ta tillbaka de minimerade fönstren</translation>
         </message>
         <message>
             <source>Save a screenshot of the whole screen</source>
-            <translation type="unfinished" />
+            <translation>Spara en skärmbild av hela skärmen</translation>
         </message>
         <message>
             <source>Open notifications</source>
@@ -17645,24 +18182,12 @@
             <translation>PIN-kod</translation>
         </message>
         <message>
-            <source>Signs you in and unlocks the lock screen. Your password still works.</source>
-            <translation>Loggar in dig och låser upp låsskärmen. Ditt lösenord fungerar fortfarande.</translation>
-        </message>
-        <message>
-            <source>A short number that signs you in and unlocks the lock screen instead of your password</source>
-            <translation>Ett kort nummer som loggar in dig och låser upp låsskärmen i stället för ditt lösenord</translation>
-        </message>
-        <message>
             <source>Remove</source>
             <translation>Ta bort</translation>
         </message>
         <message>
             <source>Security key</source>
             <translation>Säkerhetsnyckel</translation>
-        </message>
-        <message>
-            <source>Sign in with a USB or NFC key, like a YubiKey</source>
-            <translation>Logga in med en USB- eller NFC-nyckel, som en YubiKey</translation>
         </message>
         <message>
             <source>Add</source>
@@ -17775,18 +18300,6 @@
         <message>
             <source>Close</source>
             <translation>Stäng</translation>
-        </message>
-        <message>
-            <source>Security keys aren't ready yet</source>
-            <translation>Säkerhetsnycklar är inte redo än</translation>
-        </message>
-        <message>
-            <source>Wild OS can't sign in with a USB or NFC security key yet. Your password, and your fingerprint if you set one up, keep working as they do now.</source>
-            <translation>Wild OS kan inte logga in med en USB- eller NFC-säkerhetsnyckel än. Ditt lösenord, och ditt fingeravtryck om du har ställt in ett, fortsätter att fungera som nu.</translation>
-        </message>
-        <message>
-            <source>OK</source>
-            <translation>OK</translation>
         </message>
         <message>
             <source>Open your saved passwords</source>
@@ -17915,6 +18428,78 @@
         <message>
             <source>Unlocks the lock screen. The sign-in screen asks for your password while Advanced protection's "Fingerprint and PIN need your password sometimes" is on.</source>
             <translation>Låser upp låsskärmen. Inloggningsskärmen ber om ditt lösenord så länge ”Fingeravtryck och pinkod behöver ditt lösenord ibland” i Avancerat skydd är på.</translation>
+        </message>
+        <message>
+            <source>Signs you in, unlocks the lock screen and approves admin prompts. Your password still works.</source>
+            <translation>Loggar in dig, låser upp låsskärmen och godkänner administratörsfrågor. Ditt lösenord fungerar fortfarande.</translation>
+        </message>
+        <message>
+            <source>A short number that signs you in, unlocks the lock screen and approves admin prompts instead of your password</source>
+            <translation>En kort sifferkod som loggar in dig, låser upp låsskärmen och godkänner administratörsfrågor i stället för ditt lösenord</translation>
+        </message>
+        <message>
+            <source>Sign in with a USB key, like a YubiKey</source>
+            <translation>Logga in med en USB-nyckel, som en YubiKey</translation>
+        </message>
+        <message>
+            <source>Plug in your key, leave the password empty and press Enter, then touch the key. Works at sign-in, the lock screen and admin prompts.</source>
+            <translation>Anslut din nyckel, lämna lösenordet tomt och tryck på Enter, rör sedan vid nyckeln. Fungerar vid inloggning, på låsskärmen och vid administratörsfrågor.</translation>
+        </message>
+        <message>
+            <source>Security key added</source>
+            <translation>Säkerhetsnyckel tillagd</translation>
+        </message>
+        <message>
+            <source>To sign in with %1, plug it in, leave the password empty, press Enter and touch the key. It also gets past USB protection on any port.</source>
+            <translation>För att logga in med %1, anslut den, lämna lösenordet tomt, tryck på Enter och rör vid nyckeln. Den tar sig också förbi USB-skyddet på alla portar.</translation>
+        </message>
+        <message>
+            <source>Security key removed</source>
+            <translation>Säkerhetsnyckel borttagen</translation>
+        </message>
+        <message>
+            <source>%1 no longer signs you in.</source>
+            <translation>%1 loggar inte in dig längre.</translation>
+        </message>
+        <message>
+            <source>The security key was not removed</source>
+            <translation>Säkerhetsnyckeln togs inte bort</translation>
+        </message>
+        <message>
+            <source>Add a security key</source>
+            <translation>Lägg till en säkerhetsnyckel</translation>
+        </message>
+        <message>
+            <source>Touch your security key now. It blinks while it waits.</source>
+            <translation>Rör vid din säkerhetsnyckel nu. Den blinkar medan den väntar.</translation>
+        </message>
+        <message>
+            <source>Your key is plugged in. Select Add, approve with your password, then touch the key when it blinks.</source>
+            <translation>Din nyckel är ansluten. Välj Lägg till, godkänn med ditt lösenord och rör sedan vid nyckeln när den blinkar.</translation>
+        </message>
+        <message>
+            <source>Plug your security key into any USB port. A YubiKey or any FIDO2 key works.</source>
+            <translation>Anslut din säkerhetsnyckel till valfri USB-port. En YubiKey eller valfri FIDO2-nyckel fungerar.</translation>
+        </message>
+        <message>
+            <source>Your password, PIN and fingerprint keep working. A key that is lost can be removed here.</source>
+            <translation>Ditt lösenord, din PIN-kod och ditt fingeravtryck fortsätter att fungera. En nyckel som har försvunnit kan tas bort här.</translation>
+        </message>
+        <message>
+            <source>Your security keys</source>
+            <translation>Dina säkerhetsnycklar</translation>
+        </message>
+        <message>
+            <source>Each one signs you in on its own. Remove any you no longer have; your password always works.</source>
+            <translation>Var och en loggar in dig på egen hand. Ta bort de du inte längre har, ditt lösenord fungerar alltid.</translation>
+        </message>
+        <message>
+            <source>Added %1</source>
+            <translation>Tillagd %1</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Ta bort %1</translation>
         </message>
     </context>
     <context>
@@ -18188,31 +18773,31 @@
         </message>
         <message>
             <source>Left channel</source>
-            <translation type="unfinished" />
+            <translation>Vänster kanal</translation>
         </message>
         <message>
             <source>Balance for the left speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>Balans för vänster högtalare eller öronsnäcka</translation>
         </message>
         <message>
             <source>Right channel</source>
-            <translation type="unfinished" />
+            <translation>Höger kanal</translation>
         </message>
         <message>
             <source>Balance for the right speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>Balans för höger högtalare eller öronsnäcka</translation>
         </message>
         <message>
             <source>Show media controls with the volume</source>
-            <translation type="unfinished" />
+            <translation>Visa mediekontroller med volymen</translation>
         </message>
         <message>
             <source>When you change the volume while something is playing, show what is playing above the volume bar</source>
-            <translation type="unfinished" />
+            <translation>När du ändrar volymen medan något spelas, visa vad som spelas ovanför volymfältet</translation>
         </message>
         <message>
             <source>Input volume</source>
-            <translation type="unfinished" />
+            <translation>Ingångsvolym</translation>
         </message>
     </context>
     <context>
@@ -18498,35 +19083,35 @@
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">Ta bort</translation>
+            <translation>Ta bort</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished">Ta bort %1</translation>
+            <translation>Ta bort %1</translation>
         </message>
         <message>
             <source>Apps that offer to start with Wild OS appear here, each with a switch. Add an app to start one yourself.</source>
-            <translation type="unfinished" />
+            <translation>Appar som erbjuder sig att starta med Wild OS visas här, var och en med en knapp. Lägg till en app för att starta en själv.</translation>
         </message>
         <message>
             <source>Add an app</source>
-            <translation type="unfinished">Lägg till en app</translation>
+            <translation>Lägg till en app</translation>
         </message>
         <message>
             <source>Add an app to start when you sign in</source>
-            <translation type="unfinished" />
+            <translation>Lägg till en app som startar när du loggar in</translation>
         </message>
         <message>
             <source>Search apps</source>
-            <translation type="unfinished">Sök efter appar</translation>
+            <translation>Sök efter appar</translation>
         </message>
         <message>
             <source>No apps match</source>
-            <translation type="unfinished">Inga appar matchar</translation>
+            <translation>Inga appar matchar</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished">Avbryt</translation>
+            <translation>Avbryt</translation>
         </message>
     </context>
     <context>
@@ -18781,23 +19366,23 @@
         </message>
         <message>
             <source>%1, %2 free</source>
-            <translation type="unfinished" />
+            <translation>%1, %2 ledigt</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>Penna och pekskärm</translation>
         </message>
         <message>
             <source>Touch</source>
-            <translation type="unfinished">Beröring</translation>
+            <translation>Pekskärm</translation>
         </message>
         <message>
             <source>Pen</source>
-            <translation type="unfinished" />
+            <translation>Penna</translation>
         </message>
         <message>
             <source>No pen or touch input</source>
-            <translation type="unfinished" />
+            <translation>Ingen inmatning med penna eller pekskärm</translation>
         </message>
     </context>
     <context>
@@ -19330,11 +19915,11 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Inmatningsmetoder</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Kinesiska, japanska, koreanska, bengali, hindi, vietnamesiska med flera</translation>
         </message>
     </context>
     <context>
@@ -19667,7 +20252,7 @@
         </message>
         <message>
             <source>Scrolling speed</source>
-            <translation type="unfinished" />
+            <translation>Rullningshastighet</translation>
         </message>
     </context>
     <context>
@@ -19721,51 +20306,51 @@
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>En inmatningsmetod behöver hämtas</translation>
         </message>
         <message>
             <source>This takes a minute.</source>
-            <translation type="unfinished">Det tar någon minut.</translation>
+            <translation>Det tar en minut.</translation>
         </message>
         <message>
             <source>Wild OS downloads it once, then Windows key + Space switches to it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS hämtar den en gång, sedan växlar Windows-tangenten + blanksteg till den.</translation>
         </message>
         <message>
             <source>Download</source>
-            <translation type="unfinished">Ladda ned</translation>
+            <translation>Hämta</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Inmatningsmetoder</translation>
         </message>
         <message>
             <source>For languages typed on the English keys. Add one and Windows key + Space switches to it, like any keyboard layout.</source>
-            <translation type="unfinished" />
+            <translation>För språk som skrivs med de engelska tangenterna. Lägg till en så växlar Windows-tangenten + blanksteg till den, som vilken tangentbordslayout som helst.</translation>
         </message>
         <message>
             <source>Added</source>
-            <translation type="unfinished" />
+            <translation>Tillagd</translation>
         </message>
         <message>
             <source>Needs a download</source>
-            <translation type="unfinished" />
+            <translation>Behöver hämtas</translation>
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">Ta bort</translation>
+            <translation>Ta bort</translation>
         </message>
         <message>
             <source>Add</source>
-            <translation type="unfinished">Lägg till</translation>
+            <translation>Lägg till</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished">Ta bort %1</translation>
+            <translation>Ta bort %1</translation>
         </message>
         <message>
             <source>Add %1</source>
-            <translation type="unfinished" />
+            <translation>Lägg till %1</translation>
         </message>
     </context>
     <context>
@@ -20307,94 +20892,94 @@
         </message>
         <message>
             <source>Updates are paused</source>
-            <translation type="unfinished" />
+            <translation>Uppdateringar är pausade</translation>
         </message>
         <message>
             <source>Updates will resume on %1.</source>
-            <translation type="unfinished" />
+            <translation>Uppdateringarna återupptas %1.</translation>
         </message>
         <message>
             <source>Resume updates</source>
-            <translation type="unfinished" />
+            <translation>Återuppta uppdateringar</translation>
         </message>
         <message>
             <source>Pause updates</source>
-            <translation type="unfinished" />
+            <translation>Pausa uppdateringar</translation>
         </message>
         <message>
             <source>Paused until %1</source>
-            <translation type="unfinished" />
+            <translation>Pausade till %1</translation>
         </message>
         <message>
             <source>Stop checking for and installing updates for a while</source>
-            <translation type="unfinished" />
+            <translation>Sluta söka efter och installera uppdateringar ett tag</translation>
         </message>
         <message>
             <source>Pause for 1 week</source>
-            <translation type="unfinished" />
+            <translation>Pausa i 1 vecka</translation>
         </message>
         <message numerus="yes">
             <source>Pause for %n weeks</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Pausa i %n vecka</numerusform>
+                <numerusform>Pausa i %n veckor</numerusform>
             </translation>
         </message>
         <message>
             <source>Install updates automatically</source>
-            <translation type="unfinished" />
+            <translation>Installera uppdateringar automatiskt</translation>
         </message>
         <message>
             <source>Wild OS updates download and install in the background. You only choose when to restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS-uppdateringar hämtas och installeras i bakgrunden. Du väljer bara när du ska starta om.</translation>
         </message>
         <message>
             <source>Wild OS finds updates and waits for you to install them.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS hittar uppdateringar och väntar på att du ska installera dem.</translation>
         </message>
         <message>
             <source>Active hours</source>
-            <translation type="unfinished" />
+            <translation>Aktiva timmar</translation>
         </message>
         <message>
             <source>Wild OS won't restart for updates between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS startar inte om för uppdateringar mellan %1 och %2.</translation>
         </message>
         <message>
             <source>Set from when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>Inställt efter när du använder den här datorn.</translation>
         </message>
         <message>
             <source>These change once Wild OS learns when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>De här ändras när Wild OS lär sig när du använder den här datorn.</translation>
         </message>
         <message>
             <source>Adjust active hours</source>
-            <translation type="unfinished" />
+            <translation>Justera aktiva timmar</translation>
         </message>
         <message>
             <source>Automatically</source>
-            <translation type="unfinished">Automatiskt</translation>
+            <translation>Automatiskt</translation>
         </message>
         <message>
             <source>Manually</source>
-            <translation type="unfinished" />
+            <translation>Manuellt</translation>
         </message>
         <message>
             <source>Start and end time</source>
-            <translation type="unfinished" />
+            <translation>Start- och sluttid</translation>
         </message>
         <message>
             <source>Start time</source>
-            <translation type="unfinished" />
+            <translation>Starttid</translation>
         </message>
         <message>
             <source>to</source>
-            <translation type="unfinished" />
+            <translation>till</translation>
         </message>
         <message>
             <source>End time</source>
-            <translation type="unfinished" />
+            <translation>Sluttid</translation>
         </message>
     </context>
     <context>
@@ -20549,7 +21134,7 @@
         </message>
         <message>
             <source>Something already installed on this PC is in the way of the updates. The technical details below name it.</source>
-            <translation type="unfinished" />
+            <translation>Något som redan är installerat på den här datorn står i vägen för uppdateringarna. De tekniska detaljerna nedan namnger det.</translation>
         </message>
     </context>
     <context>
@@ -20859,7 +21444,7 @@
         <name>WindowsGames</name>
         <message>
             <source>Windows drive</source>
-            <translation type="unfinished" />
+            <translation>Windows-enhet</translation>
         </message>
         <message>
             <source>Drive</source>
@@ -20867,7 +21452,7 @@
         </message>
         <message>
             <source>%1 (%2 GB)</source>
-            <translation type="unfinished" />
+            <translation>%1 (%2 GB)</translation>
         </message>
         <message>
             <source>The setting could not be changed.</source>
@@ -20875,23 +21460,23 @@
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>Installera Steam från Store och öppna det en gång först.</translation>
         </message>
         <message>
             <source>The download did not match what Wild OS expects, so it was not used. Try again later.</source>
-            <translation type="unfinished" />
+            <translation>Hämtningen stämde inte med vad Wild OS förväntar sig, så den användes inte. Försök igen senare.</translation>
         </message>
         <message>
             <source>Wild OS Proton could not be downloaded. Check you're online and try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Proton kunde inte hämtas. Kontrollera att du är online och försök igen.</translation>
         </message>
         <message>
             <source>Windows left this drive hibernated, because Fast Startup is on. In Windows, open Control Panel, Power Options, "Choose what the power buttons do", untick "Turn on fast startup" and shut down. Then try again.</source>
-            <translation type="unfinished" />
+            <translation>Windows lämnade den här enheten i viloläge eftersom Snabbstart är på. Öppna Kontrollpanelen i Windows, Energialternativ, ”Välj vad strömbrytarna gör”, avmarkera ”Aktivera snabbstart” och stäng av. Försök sedan igen.</translation>
         </message>
         <message>
             <source>Windows did not shut down cleanly last time. Start Windows, shut it down normally, then try again.</source>
-            <translation type="unfinished" />
+            <translation>Windows stängdes inte av korrekt förra gången. Starta Windows, stäng av det på vanligt sätt och försök sedan igen.</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
@@ -20899,42 +21484,42 @@
         </message>
         <message>
             <source>The drive could not be set up.</source>
-            <translation type="unfinished" />
+            <translation>Enheten kunde inte konfigureras.</translation>
         </message>
         <message>
             <source>The drive could not be changed.</source>
-            <translation type="unfinished" />
+            <translation>Enheten kunde inte ändras.</translation>
         </message>
     </context>
     <context>
         <name>WindowsGamesSection</name>
         <message>
             <source>Windows games</source>
-            <translation type="unfinished" />
+            <translation>Windows-spel</translation>
         </message>
         <message>
             <source>Wild OS Proton</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Proton</translation>
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>Installera Steam från Store och öppna det en gång först.</translation>
         </message>
         <message>
             <source>Setting it up…</source>
-            <translation type="unfinished" />
+            <translation>Konfigurerar…</translation>
         </message>
         <message>
             <source>Downloading… %1%</source>
-            <translation type="unfinished" />
+            <translation>Hämtar… %1%</translation>
         </message>
         <message>
             <source>Installed. Mods load, games start with a current Microsoft C++ runtime, and HDR works on an HDR screen, with nothing to type in Steam.</source>
-            <translation type="unfinished" />
+            <translation>Installerat. Moddar läses in, spel startar med en aktuell Microsoft C++-körmiljö, och HDR fungerar på en HDR-skärm, utan något att skriva in i Steam.</translation>
         </message>
         <message>
             <source>Runs Windows games the way they run on Windows: mods load, HDR works on an HDR screen, and known problems are fixed for you. A %1 MB download.</source>
-            <translation type="unfinished" />
+            <translation>Kör Windows-spel som de körs i Windows: moddar läses in, HDR fungerar på en HDR-skärm, och kända problem åtgärdas åt dig. En hämtning på %1 MB.</translation>
         </message>
         <message>
             <source>Installed</source>
@@ -20942,19 +21527,19 @@
         </message>
         <message>
             <source>Install</source>
-            <translation type="unfinished" />
+            <translation>Installera</translation>
         </message>
         <message>
             <source>Use it for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>Använd det för alla Windows-spel</translation>
         </message>
         <message>
             <source>Steam picks this up once you close it.</source>
-            <translation type="unfinished" />
+            <translation>Steam märker detta när du stänger det.</translation>
         </message>
         <message>
             <source>Steam runs every Windows game with Wild OS Proton unless you choose another in a game's Properties.</source>
-            <translation type="unfinished" />
+            <translation>Steam kör alla Windows-spel med Wild OS Proton om du inte väljer något annat i ett spels Egenskaper.</translation>
         </message>
         <message>
             <source>On</source>
@@ -20966,46 +21551,46 @@
         </message>
         <message>
             <source>Use Wild OS Proton for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>Använd Wild OS Proton för alla Windows-spel</translation>
         </message>
         <message>
             <source>HDR in games</source>
-            <translation type="unfinished" />
+            <translation>HDR i spel</translation>
         </message>
         <message>
             <source>While HDR is on in Display, games that support it can use it. Turn HDR on in the game's own settings too.</source>
-            <translation type="unfinished" />
+            <translation>Medan HDR är på under Skärm kan spel som stöder det använda det. Slå på HDR i spelets egna inställningar också.</translation>
         </message>
         <message>
             <source>Games installed in Windows</source>
-            <translation type="unfinished" />
+            <translation>Spel installerade i Windows</translation>
         </message>
         <message>
             <source>Steam plays the games on these drives without copying them, with their Windows settings and saves. Games you install or remove in Windows show up here the next time you sign in.</source>
-            <translation type="unfinished" />
+            <translation>Steam spelar spelen på de här enheterna utan att kopiera dem, med deras Windows-inställningar och sparade spel. Spel du installerar eller tar bort i Windows visas här nästa gång du loggar in.</translation>
         </message>
         <message>
             <source>Not used for games.</source>
-            <translation type="unfinished" />
+            <translation>Används inte för spel.</translation>
         </message>
         <message>
             <source>No Steam games installed on it.</source>
-            <translation type="unfinished" />
+            <translation>Inga Steam-spel installerade på den.</translation>
         </message>
         <message numerus="yes">
             <source>%n game(s) in Steam</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n spel i Steam</numerusform>
+                <numerusform>%n spel i Steam</numerusform>
             </translation>
         </message>
         <message>
             <source>Stop using</source>
-            <translation type="unfinished" />
+            <translation>Sluta använda</translation>
         </message>
         <message>
             <source>Use for games</source>
-            <translation type="unfinished" />
+            <translation>Använd för spel</translation>
         </message>
     </context>
     <context>
@@ -21707,51 +22292,51 @@
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>Intels inbyggda grafik</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>grafikkort</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Grafik för Windows</translation>
         </message>
         <message>
             <source>Off. Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>Av. Windows ritar med processorn.</translation>
         </message>
         <message>
             <source>Windows gets it after this PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>Windows får det när den här datorn har startats om.</translation>
         </message>
         <message>
             <source>Windows has a share of the built-in graphics.</source>
-            <translation type="unfinished" />
+            <translation>Windows har en del av den inbyggda grafiken.</translation>
         </message>
         <message>
             <source>Windows has the %1. Wild OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>Windows har %1. Wild OS kan inte använda det under tiden, och Windows stängs av i stället för att spara till disk.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>Windows får en del av den inbyggda grafiken nästa gång det startar, när ingen Windows-app är öppen.</translation>
         </message>
         <message>
             <source>Windows gets the %1 when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>Windows får %1 nästa gång det startar, när ingen Windows-app är öppen.</translation>
         </message>
         <message>
             <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>Ingenting delas automatiskt på den här datorn. Välj en grafikenhet som Wild OS inte använder för att ge den till Windows.</translation>
         </message>
         <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>Den här datorn har ingen grafik som Windows kan dela, så Windows ritar med processorn.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>Ge Windows %1</translation>
         </message>
     </context>
     <context>

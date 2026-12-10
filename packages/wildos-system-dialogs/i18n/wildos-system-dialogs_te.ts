@@ -91,6 +91,10 @@
             <source>Approve on your phone</source>
             <translation>మీ ఫోన్‌లో ఆమోదించండి</translation>
         </message>
+        <message>
+            <source>Touch your security key.</source>
+            <translation>మీ సెక్యూరిటీ కీని తాకండి.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -709,6 +713,22 @@
         <message>
             <source>No</source>
             <translation>కాదు</translation>
+        </message>
+        <message>
+            <source>Your password or PIN (%1)</source>
+            <translation>మీ పాస్‌వర్డ్ లేదా పిన్ (%1)</translation>
+        </message>
+        <message>
+            <source>Password or PIN for %1</source>
+            <translation>%1 కోసం పాస్‌వర్డ్ లేదా పిన్</translation>
+        </message>
+        <message>
+            <source>Administrator password or PIN (%1)</source>
+            <translation>అడ్మినిస్ట్రేటర్ పాస్‌వర్డ్ లేదా పిన్ (%1)</translation>
+        </message>
+        <message>
+            <source>Or plug in your security key, leave this empty and select Yes.</source>
+            <translation>లేదా మీ సెక్యూరిటీ కీని ప్లగ్ ఇన్ చేసి, దీన్ని ఖాళీగా వదిలి అవును ఎంచుకోండి.</translation>
         </message>
     </context>
     <context>

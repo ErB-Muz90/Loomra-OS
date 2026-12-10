@@ -98,6 +98,10 @@
             <source>Details</source>
             <translation>Подробиці</translation>
         </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Перемотування</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -171,6 +175,13 @@
         <message>
             <source>Created</source>
             <translation>Створено</translation>
+        </message>
+    </context>
+    <context>
+        <name>DetailsView</name>
+        <message>
+            <source>Select all</source>
+            <translation>Вибрати все</translation>
         </message>
     </context>
     <context>
@@ -278,6 +289,18 @@
             <source>Type the address as \\computer\folder, such as \\nas\Media</source>
             <translation>Введіть адресу у форматі \\computer\folder, наприклад \\nas\Media</translation>
         </message>
+        <message>
+            <source>Disc image</source>
+            <translation>Образ диска</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. Check that you can read it, then try again.</source>
+            <translation>Не вдалося відкрити цей образ диска. Переконайтеся, що маєте доступ до нього, і спробуйте ще раз.</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
+            <translation>Не вдалося відкрити цей образ диска. Можливо, він пошкоджений або Wild OS не вміє читати такий тип образу.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -307,11 +330,11 @@
         </message>
         <message>
             <source>Select Continue to open it as an administrator. You will be asked for your password.</source>
-            <translation type="unfinished" />
+            <translation>Виберіть «Продовжити», щоб відкрити її як адміністратор. Вас попросять ввести пароль.</translation>
         </message>
         <message>
             <source>Continue</source>
-            <translation type="unfinished">Продовжити</translation>
+            <translation>Продовжити</translation>
         </message>
     </context>
     <context>
@@ -371,34 +394,6 @@
         <message>
             <source>Network sharing did not change. Your account may need to be allowed to share folders (the sambashare group).</source>
             <translation>Спільний доступ до мережі не змінився. Вашому обліковому запису може знадобитися дозвіл ділитися папками (група sambashare).</translation>
-        </message>
-        <message>
-            <source>%1, changed %2</source>
-            <translation>%1, змінено %2</translation>
-        </message>
-        <message>
-            <source>Restore this version?</source>
-            <translation>Відновити цю версію?</translation>
-        </message>
-        <message>
-            <source>%1 will be replaced with the earlier copy. You cannot undo this.</source>
-            <translation>%1 буде замінено попередньою копією. Цю дію не можна скасувати.</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>Відновити</translation>
-        </message>
-        <message>
-            <source>restore this</source>
-            <translation>відновити це</translation>
-        </message>
-        <message>
-            <source>Copy made: %1</source>
-            <translation>Створено копію: %1</translation>
-        </message>
-        <message>
-            <source>copy this</source>
-            <translation>скопіювати це</translation>
         </message>
         <message>
             <source>A name cannot contain /. Try a different name.</source>
@@ -756,6 +751,42 @@
             <source>Open in safe box</source>
             <translation>Відкрити в безпечному контейнері</translation>
         </message>
+        <message>
+            <source>PC nearby…</source>
+            <translation>ПК поблизу…</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the device is connected with Send files on.</source>
+            <translation>Файли не надіслано. Перевірте, чи пристрій під'єднано та чи ввімкнено «Надсилання файлів».</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Only files on this PC can be sent.</source>
+            <translation>Деякі файли не надіслано. Надсилати можна лише файли з цього ПК.</translation>
+        </message>
+        <message>
+            <source>Redo move</source>
+            <translation>Повторити переміщення</translation>
+        </message>
+        <message>
+            <source>Redo copy</source>
+            <translation>Повторити копіювання</translation>
+        </message>
+        <message>
+            <source>Redo rename</source>
+            <translation>Повторити перейменування</translation>
+        </message>
+        <message>
+            <source>Redo delete</source>
+            <translation>Повторити видалення</translation>
+        </message>
+        <message>
+            <source>Redo new folder</source>
+            <translation>Повторити створення папки</translation>
+        </message>
+        <message>
+            <source>Redo</source>
+            <translation>Повторити</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1079,6 +1110,130 @@
             <source>Disconnect</source>
             <translation>Відключити</translation>
         </message>
+        <message>
+            <source>Saved versions of %1</source>
+            <translation>Збережені версії %1</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Зараз</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>Повернути як копію</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>Повернути</translation>
+        </message>
+        <message>
+            <source>Looking on the backup drive…</source>
+            <translation>Пошук на диску резервного копіювання…</translation>
+        </message>
+        <message>
+            <source>No earlier versions yet.</source>
+            <translation>Попередніх версій ще немає.</translation>
+        </message>
+        <message>
+            <source>Item check boxes</source>
+            <translation>Прапорці елементів</translation>
+        </message>
+        <message>
+            <source>Group by</source>
+            <translation>Групувати за</translation>
+        </message>
+        <message>
+            <source>(None)</source>
+            <translation>(Немає)</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Ім'я</translation>
+        </message>
+        <message>
+            <source>Date modified</source>
+            <translation>Дата змінення</translation>
+        </message>
+        <message>
+            <source>Type</source>
+            <translation>Тип</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>Розмір</translation>
+        </message>
+        <message>
+            <source>Apply to all folders</source>
+            <translation>Застосувати до всіх папок</translation>
+        </message>
+        <message>
+            <source>Reset all folders</source>
+            <translation>Скинути для всіх папок</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>Конфіденційність</translation>
+        </message>
+        <message>
+            <source>Show recently used files</source>
+            <translation>Показувати нещодавно використані файли</translation>
+        </message>
+        <message>
+            <source>Show frequently used folders</source>
+            <translation>Показувати часто використовувані папки</translation>
+        </message>
+        <message>
+            <source>Clear Files history</source>
+            <translation>Очистити історію «Файлів»</translation>
+        </message>
+        <message>
+            <source>Mount</source>
+            <translation>Підключити</translation>
+        </message>
+        <message>
+            <source>Remove from Favourites</source>
+            <translation>Вилучити з вибраного</translation>
+        </message>
+        <message>
+            <source>Add to Favourites</source>
+            <translation>Додати до вибраного</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Перемотування</translation>
+        </message>
+        <message>
+            <source>Open file location</source>
+            <translation>Відкрити розташування файлу</translation>
+        </message>
+        <message>
+            <source>Remove from list</source>
+            <translation>Вилучити зі списку</translation>
+        </message>
+        <message>
+            <source>Unpin from Quick access</source>
+            <translation>Відкріпити від швидкого доступу</translation>
+        </message>
+        <message>
+            <source>Pin to Quick access</source>
+            <translation>Закріпити в швидкому доступі</translation>
+        </message>
+        <message>
+            <source>Remove from Quick access</source>
+            <translation>Вилучити зі швидкого доступу</translation>
+        </message>
+        <message>
+            <source>Clear Files history?</source>
+            <translation>Очистити історію «Файлів»?</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
+            <translation>Домашня папка забуде нещодавно відкриті файли й папки, які ви відкриваєте найчастіше. Рекомендовані файли в меню «Пуск» теж буде очищено. Ваші файли та вибране залишаться без змін.</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Очистити</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>
@@ -1220,15 +1375,115 @@
         </message>
         <message>
             <source>Administrator</source>
-            <translation type="unfinished" />
+            <translation>Адміністратор</translation>
         </message>
         <message>
             <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation type="unfinished" />
+            <translation>Ви відкрили цю папку як адміністратор. Усе, що ви тут змінюєте, змінює саму Wild OS, тож будьте обережні.</translation>
         </message>
         <message>
             <source>Network drive</source>
             <translation>Мережевий диск</translation>
+        </message>
+        <message>
+            <source>Date created</source>
+            <translation>Дата створення</translation>
+        </message>
+        <message>
+            <source>Dimensions</source>
+            <translation>Розміри</translation>
+        </message>
+        <message>
+            <source>Length</source>
+            <translation>Тривалість</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>Автори</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Сьогодні</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Учора</translation>
+        </message>
+        <message>
+            <source>Earlier this week</source>
+            <translation>Раніше цього тижня</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>Минулого тижня</translation>
+        </message>
+        <message>
+            <source>Earlier this month</source>
+            <translation>Раніше цього місяця</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>Минулого місяця</translation>
+        </message>
+        <message>
+            <source>Earlier this year</source>
+            <translation>Раніше цього року</translation>
+        </message>
+        <message>
+            <source>A long time ago</source>
+            <translation>Давно</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>Порожні</translation>
+        </message>
+        <message>
+            <source>Tiny (under 16 KB)</source>
+            <translation>Крихітні (менше 16 КБ)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>Малі (від 16 КБ до 1 МБ)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>Середні (від 1 до 128 МБ)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>Великі (від 128 МБ до 1 ГБ)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>Величезні (від 1 до 4 ГБ)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>Гігантські (понад 4 ГБ)</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Інше</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Дата</translation>
+        </message>
+        <message>
+            <source>File location</source>
+            <translation>Розташування файлу</translation>
+        </message>
+        <message>
+            <source>Folders</source>
+            <translation>Папки</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>Вибране</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Нещодавні</translation>
         </message>
     </context>
     <context>
@@ -1471,10 +1726,28 @@
         </message>
     </context>
     <context>
+        <name>GroupHeader</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+    </context>
+    <context>
         <name>ImageProviders</name>
         <message>
             <source>No preview</source>
             <translation>Немає попереднього перегляду</translation>
+        </message>
+    </context>
+    <context>
+        <name>ItemCheck</name>
+        <message>
+            <source>Select %1</source>
+            <translation>Вибрати %1</translation>
         </message>
     </context>
     <context>
@@ -1541,6 +1814,21 @@
         </message>
     </context>
     <context>
+        <name>LinkedDevices</name>
+        <message>
+            <source>Phone</source>
+            <translation>Телефон</translation>
+        </message>
+        <message>
+            <source>PC</source>
+            <translation>ПК</translation>
+        </message>
+        <message>
+            <source>%1 (not connected)</source>
+            <translation>%1 (не під'єднано)</translation>
+        </message>
+    </context>
+    <context>
         <name>MapDriveDialog</name>
         <message>
             <source>Map network drive</source>
@@ -1596,6 +1884,29 @@
         <message>
             <source>Search</source>
             <translation>Пошук</translation>
+        </message>
+    </context>
+    <context>
+        <name>NearbyDialog</name>
+        <message>
+            <source>Send to a PC nearby</source>
+            <translation>Надіслати на ПК поблизу</translation>
+        </message>
+        <message>
+            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>ПК з Wild OS у цій мережі, не пов'язані з цим. Інший ПК запитає дозволу, перш ніж щось отримати.</translation>
+        </message>
+        <message>
+            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
+            <translation>Пошук ПК поблизу. На них має бути Wild OS, а ця мережа має бути позначена як «Домашня» на обох.</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Надіслати</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Скасувати</translation>
         </message>
     </context>
     <context>
@@ -1661,7 +1972,7 @@
         </message>
         <message>
             <source>Phone</source>
-            <translation type="unfinished" />
+            <translation>Телефон</translation>
         </message>
     </context>
     <context>
@@ -1723,10 +2034,6 @@
         <message>
             <source>Details</source>
             <translation>Подробиці</translation>
-        </message>
-        <message>
-            <source>Previous versions</source>
-            <translation>Попередні версії</translation>
         </message>
         <message>
             <source>Name</source>
@@ -1873,40 +2180,27 @@
             <translation>Цей файл не містить інших відомостей, наприклад про автора чи камеру.</translation>
         </message>
         <message>
-            <source>Earlier copies kept by the drive's snapshots, newest first.</source>
-            <translation>Попередні копії, збережені знімками диска, найновіші першими.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Відкрити</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>Відновити</translation>
-        </message>
-        <message>
-            <source>No previous versions</source>
-            <translation>Немає попередніх версій</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this folder. Make a copy now to keep one by hand.</source>
-            <translation>Цей диск не зберігає знімків, тому попередніх копій цієї папки немає. Створіть копію зараз, щоб зберегти одну вручну.</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this file. Make a copy now to keep one by hand.</source>
-            <translation>Цей диск не зберігає знімків, тому попередніх копій цього файлу немає. Створіть копію зараз, щоб зберегти одну вручну.</translation>
-        </message>
-        <message>
-            <source>Make a copy now</source>
-            <translation>Створити копію зараз</translation>
-        </message>
-        <message>
             <source>Cancel</source>
             <translation>Скасувати</translation>
         </message>
         <message>
             <source>OK</source>
             <translation>OK</translation>
+        </message>
+    </context>
+    <context>
+        <name>QuickAccess</name>
+        <message>
+            <source>Quick access</source>
+            <translation>Швидкий доступ</translation>
+        </message>
+        <message>
+            <source>Files you open will show here, and files you add to Favourites from their menu.</source>
+            <translation>Тут з'являтимуться файли, які ви відкриваєте, і файли, додані до вибраного через їхнє меню.</translation>
+        </message>
+        <message>
+            <source>Files you add to Favourites from their menu will show here.</source>
+            <translation>Тут з'являтимуться файли, додані до вибраного через їхнє меню.</translation>
         </message>
     </context>
     <context>
@@ -1996,6 +2290,209 @@
         <message>
             <source>New name</source>
             <translation>Нова назва</translation>
+        </message>
+    </context>
+    <context>
+        <name>Rewind</name>
+        <message>
+            <source>Plug in your backup drive to go back this far.</source>
+            <translation>Підключіть диск резервного копіювання, щоб повернутися так далеко.</translation>
+        </message>
+        <message>
+            <source>Open Backup and type its password to go back this far.</source>
+            <translation>Відкрийте «Резервне копіювання» і введіть його пароль, щоб повернутися так далеко.</translation>
+        </message>
+        <message>
+            <source>The backup drive is busy. Try again in a few minutes.</source>
+            <translation>Диск резервного копіювання зайнятий. Спробуйте ще раз за кілька хвилин.</translation>
+        </message>
+        <message>
+            <source>The backup drive couldn't be read.</source>
+            <translation>Не вдалося прочитати диск резервного копіювання.</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Зараз</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minute(s) ago</source>
+            <translation>
+                <numerusform>%n хвилину тому</numerusform>
+                <numerusform>%n хвилини тому</numerusform>
+                <numerusform>%n хвилин тому</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n hour(s) ago</source>
+            <translation>
+                <numerusform>%n годину тому</numerusform>
+                <numerusform>%n години тому</numerusform>
+                <numerusform>%n годин тому</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Учора</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n day(s) ago</source>
+            <translation>
+                <numerusform>%n день тому</numerusform>
+                <numerusform>%n дні тому</numerusform>
+                <numerusform>%n днів тому</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n week(s) ago</source>
+            <translation>
+                <numerusform>%n тиждень тому</numerusform>
+                <numerusform>%n тижні тому</numerusform>
+                <numerusform>%n тижнів тому</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n month(s) ago</source>
+            <translation>
+                <numerusform>%n місяць тому</numerusform>
+                <numerusform>%n місяці тому</numerusform>
+                <numerusform>%n місяців тому</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n year(s) ago</source>
+            <translation>
+                <numerusform>%n рік тому</numerusform>
+                <numerusform>%n роки тому</numerusform>
+                <numerusform>%n років тому</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Your backup drive keeps one each day.</source>
+            <translation>Диск резервного копіювання зберігає одну версію на день.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one every 15 minutes that a file has changed.</source>
+            <translation>Перемотування зберігає версію кожні 15 хвилин, якщо файл змінювався.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each day that a file has changed.</source>
+            <translation>Перемотування зберігає версію щодня, якщо файл змінювався.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each hour that a file has changed.</source>
+            <translation>Перемотування зберігає версію щогодини, якщо файл змінювався.</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Backup isn't installed.</source>
+            <translation>Резервне копіювання не встановлено.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be opened.</source>
+            <translation>Не вдалося відкрити цю версію.</translation>
+        </message>
+        <message>
+            <source>The copy couldn't be made.</source>
+            <translation>Не вдалося створити копію.</translation>
+        </message>
+        <message>
+            <source>Copy made: %1</source>
+            <translation>Копію створено: %1</translation>
+        </message>
+        <message>
+            <source>Today's version couldn't be kept, so nothing was put back.</source>
+            <translation>Не вдалося зберегти сьогоднішню версію, тому нічого не повернуто.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be put back.</source>
+            <translation>Не вдалося повернути цю версію.</translation>
+        </message>
+        <message>
+            <source>%1 is back to how it was %2.</source>
+            <translation>%1 повернуто до версії, що була %2.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindBar</name>
+        <message>
+            <source>This is the folder as it is now. Nothing here can be changed while Rewind is open.</source>
+            <translation>Це папка в її теперішньому вигляді. Поки відкрито Перемотування, тут нічого не можна змінити.</translation>
+        </message>
+        <message>
+            <source>This is how the folder was. Nothing here can be changed.</source>
+            <translation>Так папка виглядала раніше. Тут нічого не можна змінити.</translation>
+        </message>
+        <message>
+            <source>Back to now</source>
+            <translation>Назад до теперішнього</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindDock</name>
+        <message>
+            <source>Drag the timeline back to see earlier versions.</source>
+            <translation>Перетягніть шкалу часу назад, щоб побачити попередні версії.</translation>
+        </message>
+        <message>
+            <source>Pick a file to put it back.</source>
+            <translation>Виберіть файл, щоб повернути його.</translation>
+        </message>
+        <message>
+            <source>%1 comes back to this folder.</source>
+            <translation>%1 повернеться до цієї папки.</translation>
+        </message>
+        <message>
+            <source>%1 is the same now as it was then.</source>
+            <translation>%1 зараз такий самий, як тоді.</translation>
+        </message>
+        <message>
+            <source>%1 can come back as a copy from %2.</source>
+            <translation>%1 можна повернути як копію (%2).</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version is kept in Rewind.</source>
+            <translation>%1 повернеться до версії, що була %2. Сьогоднішня версія зберігається в Перемотуванні.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version goes to the Recycle Bin.</source>
+            <translation>%1 повернеться до версії, що була %2. Сьогоднішня версія потрапить до кошика.</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>Шкала часу</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>Повернути як копію</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>Повернути</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindFolder</name>
+        <message>
+            <source>This folder wasn't in that backup.</source>
+            <translation>Цієї папки не було в тій резервній копії.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindView</name>
+        <message>
+            <source>Deleted since</source>
+            <translation>Видалено відтоді</translation>
+        </message>
+        <message>
+            <source>Different from now</source>
+            <translation>Відрізняється від теперішнього</translation>
+        </message>
+        <message>
+            <source>This folder was empty then.</source>
+            <translation>Тоді ця папка була порожня.</translation>
         </message>
     </context>
     <context>

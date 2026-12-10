@@ -98,6 +98,10 @@
             <source>Details</source>
             <translation>Pojedinosti</translation>
         </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Premotavanje</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -171,6 +175,13 @@
         <message>
             <source>Created</source>
             <translation>Izrađeno</translation>
+        </message>
+    </context>
+    <context>
+        <name>DetailsView</name>
+        <message>
+            <source>Select all</source>
+            <translation>Odaberi sve</translation>
         </message>
     </context>
     <context>
@@ -278,6 +289,18 @@
             <source>Type the address as \\computer\folder, such as \\nas\Media</source>
             <translation>Upišite adresu kao \\computer\folder, na primjer \\nas\Media</translation>
         </message>
+        <message>
+            <source>Disc image</source>
+            <translation>Slika diska</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. Check that you can read it, then try again.</source>
+            <translation>Ova slika diska nije se mogla otvoriti. Provjerite možete li je čitati i pokušajte ponovno.</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
+            <translation>Ova slika diska nije se mogla otvoriti. Možda je oštećena ili nije vrsta slike diska koju Wild OS može čitati.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -307,11 +330,11 @@
         </message>
         <message>
             <source>Select Continue to open it as an administrator. You will be asked for your password.</source>
-            <translation type="unfinished" />
+            <translation>Odaberite Nastavi da je otvorite kao administrator. Zatražit će se vaša zaporka.</translation>
         </message>
         <message>
             <source>Continue</source>
-            <translation type="unfinished">Nastavi</translation>
+            <translation>Nastavi</translation>
         </message>
     </context>
     <context>
@@ -371,34 +394,6 @@
         <message>
             <source>Network sharing did not change. Your account may need to be allowed to share folders (the sambashare group).</source>
             <translation>Mrežno dijeljenje nije promijenjeno. Vaš račun možda treba dopuštenje za dijeljenje mapa (grupa sambashare).</translation>
-        </message>
-        <message>
-            <source>%1, changed %2</source>
-            <translation>%1, izmijenjeno %2</translation>
-        </message>
-        <message>
-            <source>Restore this version?</source>
-            <translation>Vratiti ovu verziju?</translation>
-        </message>
-        <message>
-            <source>%1 will be replaced with the earlier copy. You cannot undo this.</source>
-            <translation>%1 bit će zamijenjen ranijom kopijom. Ovo se ne može poništiti.</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>Vrati</translation>
-        </message>
-        <message>
-            <source>restore this</source>
-            <translation>vraćanje ovoga</translation>
-        </message>
-        <message>
-            <source>Copy made: %1</source>
-            <translation>Kopija izrađena: %1</translation>
-        </message>
-        <message>
-            <source>copy this</source>
-            <translation>kopiranje ovoga</translation>
         </message>
         <message>
             <source>A name cannot contain /. Try a different name.</source>
@@ -756,6 +751,42 @@
             <source>Open in safe box</source>
             <translation>Otvori u sigurnoj kutiji</translation>
         </message>
+        <message>
+            <source>PC nearby…</source>
+            <translation>Računalo u blizini…</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the device is connected with Send files on.</source>
+            <translation>Datoteke nisu poslane. Provjerite je li uređaj povezan i je li uključeno Slanje datoteka.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Only files on this PC can be sent.</source>
+            <translation>Neke datoteke nisu poslane. Mogu se slati samo datoteke na ovom računalu.</translation>
+        </message>
+        <message>
+            <source>Redo move</source>
+            <translation>Ponovi premještanje</translation>
+        </message>
+        <message>
+            <source>Redo copy</source>
+            <translation>Ponovi kopiranje</translation>
+        </message>
+        <message>
+            <source>Redo rename</source>
+            <translation>Ponovi preimenovanje</translation>
+        </message>
+        <message>
+            <source>Redo delete</source>
+            <translation>Ponovi brisanje</translation>
+        </message>
+        <message>
+            <source>Redo new folder</source>
+            <translation>Ponovi novu mapu</translation>
+        </message>
+        <message>
+            <source>Redo</source>
+            <translation>Ponovi</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1079,6 +1110,130 @@
             <source>Disconnect</source>
             <translation>Prekini vezu</translation>
         </message>
+        <message>
+            <source>Saved versions of %1</source>
+            <translation>Spremljene verzije: %1</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Sada</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>Vrati kao kopiju</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>Vrati</translation>
+        </message>
+        <message>
+            <source>Looking on the backup drive…</source>
+            <translation>Traženje na pogonu za sigurnosne kopije…</translation>
+        </message>
+        <message>
+            <source>No earlier versions yet.</source>
+            <translation>Još nema ranijih verzija.</translation>
+        </message>
+        <message>
+            <source>Item check boxes</source>
+            <translation>Potvrdni okviri stavki</translation>
+        </message>
+        <message>
+            <source>Group by</source>
+            <translation>Grupiraj po</translation>
+        </message>
+        <message>
+            <source>(None)</source>
+            <translation>(Ništa)</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Naziv</translation>
+        </message>
+        <message>
+            <source>Date modified</source>
+            <translation>Datum izmjene</translation>
+        </message>
+        <message>
+            <source>Type</source>
+            <translation>Vrsta</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>Veličina</translation>
+        </message>
+        <message>
+            <source>Apply to all folders</source>
+            <translation>Primijeni na sve mape</translation>
+        </message>
+        <message>
+            <source>Reset all folders</source>
+            <translation>Vrati sve mape na zadano</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>Privatnost</translation>
+        </message>
+        <message>
+            <source>Show recently used files</source>
+            <translation>Prikaži nedavno korištene datoteke</translation>
+        </message>
+        <message>
+            <source>Show frequently used folders</source>
+            <translation>Prikaži često korištene mape</translation>
+        </message>
+        <message>
+            <source>Clear Files history</source>
+            <translation>Očisti povijest Datoteka</translation>
+        </message>
+        <message>
+            <source>Mount</source>
+            <translation>Montiraj</translation>
+        </message>
+        <message>
+            <source>Remove from Favourites</source>
+            <translation>Ukloni iz Favorita</translation>
+        </message>
+        <message>
+            <source>Add to Favourites</source>
+            <translation>Dodaj u Favorite</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Premotavanje</translation>
+        </message>
+        <message>
+            <source>Open file location</source>
+            <translation>Otvori lokaciju datoteke</translation>
+        </message>
+        <message>
+            <source>Remove from list</source>
+            <translation>Ukloni s popisa</translation>
+        </message>
+        <message>
+            <source>Unpin from Quick access</source>
+            <translation>Otkvači iz Brzog pristupa</translation>
+        </message>
+        <message>
+            <source>Pin to Quick access</source>
+            <translation>Prikvači u Brzi pristup</translation>
+        </message>
+        <message>
+            <source>Remove from Quick access</source>
+            <translation>Ukloni iz Brzog pristupa</translation>
+        </message>
+        <message>
+            <source>Clear Files history?</source>
+            <translation>Očistiti povijest Datoteka?</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
+            <translation>Početna će zaboraviti datoteke koje ste nedavno otvorili i mape koje najčešće otvarate. Očistit će se i preporučene datoteke u Startu. Vaše datoteke i favoriti ostaju kakvi jesu.</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Očisti</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>
@@ -1220,15 +1375,115 @@
         </message>
         <message>
             <source>Administrator</source>
-            <translation type="unfinished" />
+            <translation>Administrator</translation>
         </message>
         <message>
             <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation type="unfinished" />
+            <translation>Ovu ste mapu otvorili kao administrator. Sve što ovdje promijenite mijenja sam Wild OS, stoga budite oprezni.</translation>
         </message>
         <message>
             <source>Network drive</source>
             <translation>Mrežni pogon</translation>
+        </message>
+        <message>
+            <source>Date created</source>
+            <translation>Datum izrade</translation>
+        </message>
+        <message>
+            <source>Dimensions</source>
+            <translation>Dimenzije</translation>
+        </message>
+        <message>
+            <source>Length</source>
+            <translation>Trajanje</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>Autori</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Danas</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Jučer</translation>
+        </message>
+        <message>
+            <source>Earlier this week</source>
+            <translation>Ranije ovaj tjedan</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>Prošli tjedan</translation>
+        </message>
+        <message>
+            <source>Earlier this month</source>
+            <translation>Ranije ovaj mjesec</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>Prošli mjesec</translation>
+        </message>
+        <message>
+            <source>Earlier this year</source>
+            <translation>Ranije ove godine</translation>
+        </message>
+        <message>
+            <source>A long time ago</source>
+            <translation>Davno</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>Prazno</translation>
+        </message>
+        <message>
+            <source>Tiny (under 16 KB)</source>
+            <translation>Sićušno (manje od 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>Malo (16 KB do 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>Srednje (1 do 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>Veliko (128 MB do 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>Ogromno (1 do 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>Golemo (više od 4 GB)</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Ostalo</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Datum</translation>
+        </message>
+        <message>
+            <source>File location</source>
+            <translation>Lokacija datoteke</translation>
+        </message>
+        <message>
+            <source>Folders</source>
+            <translation>Mape</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>Favoriti</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Nedavno</translation>
         </message>
     </context>
     <context>
@@ -1471,10 +1726,28 @@
         </message>
     </context>
     <context>
+        <name>GroupHeader</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+    </context>
+    <context>
         <name>ImageProviders</name>
         <message>
             <source>No preview</source>
             <translation>Nema pregleda</translation>
+        </message>
+    </context>
+    <context>
+        <name>ItemCheck</name>
+        <message>
+            <source>Select %1</source>
+            <translation>Odaberi %1</translation>
         </message>
     </context>
     <context>
@@ -1541,6 +1814,21 @@
         </message>
     </context>
     <context>
+        <name>LinkedDevices</name>
+        <message>
+            <source>Phone</source>
+            <translation>Telefon</translation>
+        </message>
+        <message>
+            <source>PC</source>
+            <translation>Računalo</translation>
+        </message>
+        <message>
+            <source>%1 (not connected)</source>
+            <translation>%1 (nije povezano)</translation>
+        </message>
+    </context>
+    <context>
         <name>MapDriveDialog</name>
         <message>
             <source>Map network drive</source>
@@ -1596,6 +1884,29 @@
         <message>
             <source>Search</source>
             <translation>Traži</translation>
+        </message>
+    </context>
+    <context>
+        <name>NearbyDialog</name>
+        <message>
+            <source>Send to a PC nearby</source>
+            <translation>Pošalji na računalo u blizini</translation>
+        </message>
+        <message>
+            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>Wild OS računala na ovoj mreži koja nisu povezana s ovim. Drugo računalo pita prije nego što išta stigne.</translation>
+        </message>
+        <message>
+            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
+            <translation>Traženje računala u blizini. Trebaju imati Wild OS, a ova mreža mora biti označena kao Privatna na oba.</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Pošalji</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Odustani</translation>
         </message>
     </context>
     <context>
@@ -1661,7 +1972,7 @@
         </message>
         <message>
             <source>Phone</source>
-            <translation type="unfinished" />
+            <translation>Telefon</translation>
         </message>
     </context>
     <context>
@@ -1723,10 +2034,6 @@
         <message>
             <source>Details</source>
             <translation>Pojedinosti</translation>
-        </message>
-        <message>
-            <source>Previous versions</source>
-            <translation>Prethodne verzije</translation>
         </message>
         <message>
             <source>Name</source>
@@ -1873,40 +2180,27 @@
             <translation>Ova datoteka ne sadrži nikakve druge podatke, poput autora ili kamere.</translation>
         </message>
         <message>
-            <source>Earlier copies kept by the drive's snapshots, newest first.</source>
-            <translation>Ranije kopije koje čuvaju snimke pogona, od najnovije.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Otvori</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>Vrati</translation>
-        </message>
-        <message>
-            <source>No previous versions</source>
-            <translation>Nema prethodnih verzija</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this folder. Make a copy now to keep one by hand.</source>
-            <translation>Ovaj pogon ne čuva snimke, pa nema ranijih kopija ove mape. Izradite kopiju sada da je ručno zadržite.</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this file. Make a copy now to keep one by hand.</source>
-            <translation>Ovaj pogon ne čuva snimke, pa nema ranijih kopija ove datoteke. Izradite kopiju sada da je ručno zadržite.</translation>
-        </message>
-        <message>
-            <source>Make a copy now</source>
-            <translation>Izradi kopiju sada</translation>
-        </message>
-        <message>
             <source>Cancel</source>
             <translation>Odustani</translation>
         </message>
         <message>
             <source>OK</source>
             <translation>U redu</translation>
+        </message>
+    </context>
+    <context>
+        <name>QuickAccess</name>
+        <message>
+            <source>Quick access</source>
+            <translation>Brzi pristup</translation>
+        </message>
+        <message>
+            <source>Files you open will show here, and files you add to Favourites from their menu.</source>
+            <translation>Ovdje će se prikazati datoteke koje otvarate i datoteke koje iz njihova izbornika dodate u Favorite.</translation>
+        </message>
+        <message>
+            <source>Files you add to Favourites from their menu will show here.</source>
+            <translation>Ovdje će se prikazati datoteke koje iz njihova izbornika dodate u Favorite.</translation>
         </message>
     </context>
     <context>
@@ -1996,6 +2290,209 @@
         <message>
             <source>New name</source>
             <translation>Novi naziv</translation>
+        </message>
+    </context>
+    <context>
+        <name>Rewind</name>
+        <message>
+            <source>Plug in your backup drive to go back this far.</source>
+            <translation>Priključite pogon za sigurnosne kopije da se vratite ovako daleko.</translation>
+        </message>
+        <message>
+            <source>Open Backup and type its password to go back this far.</source>
+            <translation>Otvorite Backup i upišite njegovu zaporku da se vratite ovako daleko.</translation>
+        </message>
+        <message>
+            <source>The backup drive is busy. Try again in a few minutes.</source>
+            <translation>Pogon za sigurnosne kopije je zauzet. Pokušajte ponovno za nekoliko minuta.</translation>
+        </message>
+        <message>
+            <source>The backup drive couldn't be read.</source>
+            <translation>Pogon za sigurnosne kopije nije se mogao pročitati.</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Sada</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minute(s) ago</source>
+            <translation>
+                <numerusform>prije %n minutu</numerusform>
+                <numerusform>prije %n minute</numerusform>
+                <numerusform>prije %n minuta</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n hour(s) ago</source>
+            <translation>
+                <numerusform>prije %n sat</numerusform>
+                <numerusform>prije %n sata</numerusform>
+                <numerusform>prije %n sati</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Jučer</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n day(s) ago</source>
+            <translation>
+                <numerusform>prije %n dan</numerusform>
+                <numerusform>prije %n dana</numerusform>
+                <numerusform>prije %n dana</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n week(s) ago</source>
+            <translation>
+                <numerusform>prije %n tjedan</numerusform>
+                <numerusform>prije %n tjedna</numerusform>
+                <numerusform>prije %n tjedana</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n month(s) ago</source>
+            <translation>
+                <numerusform>prije %n mjesec</numerusform>
+                <numerusform>prije %n mjeseca</numerusform>
+                <numerusform>prije %n mjeseci</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n year(s) ago</source>
+            <translation>
+                <numerusform>prije %n godinu</numerusform>
+                <numerusform>prije %n godine</numerusform>
+                <numerusform>prije %n godina</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Your backup drive keeps one each day.</source>
+            <translation>Vaš pogon za sigurnosne kopije čuva jednu svaki dan.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one every 15 minutes that a file has changed.</source>
+            <translation>Premotavanje sprema jednu svakih 15 minuta u kojima se datoteka promijenila.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each day that a file has changed.</source>
+            <translation>Premotavanje sprema jednu svaki dan u kojem se datoteka promijenila.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each hour that a file has changed.</source>
+            <translation>Premotavanje sprema jednu svaki sat u kojem se datoteka promijenila.</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Backup isn't installed.</source>
+            <translation>Backup nije instaliran.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be opened.</source>
+            <translation>Ta se verzija nije mogla otvoriti.</translation>
+        </message>
+        <message>
+            <source>The copy couldn't be made.</source>
+            <translation>Kopija se nije mogla izraditi.</translation>
+        </message>
+        <message>
+            <source>Copy made: %1</source>
+            <translation>Kopija izrađena: %1</translation>
+        </message>
+        <message>
+            <source>Today's version couldn't be kept, so nothing was put back.</source>
+            <translation>Današnja verzija nije se mogla sačuvati, pa ništa nije vraćeno.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be put back.</source>
+            <translation>Ta se verzija nije mogla vratiti.</translation>
+        </message>
+        <message>
+            <source>%1 is back to how it was %2.</source>
+            <translation>%1 vraćeno je na stanje od %2.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindBar</name>
+        <message>
+            <source>This is the folder as it is now. Nothing here can be changed while Rewind is open.</source>
+            <translation>Ovo je mapa kakva je sada. Ovdje se ništa ne može mijenjati dok je Premotavanje otvoreno.</translation>
+        </message>
+        <message>
+            <source>This is how the folder was. Nothing here can be changed.</source>
+            <translation>Ovako je mapa izgledala. Ovdje se ništa ne može mijenjati.</translation>
+        </message>
+        <message>
+            <source>Back to now</source>
+            <translation>Natrag na sada</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindDock</name>
+        <message>
+            <source>Drag the timeline back to see earlier versions.</source>
+            <translation>Povucite vremensku crtu unatrag da vidite ranije verzije.</translation>
+        </message>
+        <message>
+            <source>Pick a file to put it back.</source>
+            <translation>Odaberite datoteku da je vratite.</translation>
+        </message>
+        <message>
+            <source>%1 comes back to this folder.</source>
+            <translation>%1 vraća se u ovu mapu.</translation>
+        </message>
+        <message>
+            <source>%1 is the same now as it was then.</source>
+            <translation>%1 je sada isto kao tada.</translation>
+        </message>
+        <message>
+            <source>%1 can come back as a copy from %2.</source>
+            <translation>%1 može se vratiti kao kopija od %2.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version is kept in Rewind.</source>
+            <translation>%1 vraća se na stanje od %2. Današnja verzija čuva se u Premotavanju.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version goes to the Recycle Bin.</source>
+            <translation>%1 vraća se na stanje od %2. Današnja verzija ide u koš za smeće.</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>Vremenska crta</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>Vrati kao kopiju</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>Vrati</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindFolder</name>
+        <message>
+            <source>This folder wasn't in that backup.</source>
+            <translation>Ova mapa nije bila u toj sigurnosnoj kopiji.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindView</name>
+        <message>
+            <source>Deleted since</source>
+            <translation>Izbrisano od tada</translation>
+        </message>
+        <message>
+            <source>Different from now</source>
+            <translation>Drukčije nego sada</translation>
+        </message>
+        <message>
+            <source>This folder was empty then.</source>
+            <translation>Ova je mapa tada bila prazna.</translation>
         </message>
     </context>
     <context>

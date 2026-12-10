@@ -91,6 +91,10 @@
             <source>Approve on your phone</source>
             <translation>Patvirtinkite telefone</translation>
         </message>
+        <message>
+            <source>Touch your security key.</source>
+            <translation>Palieskite saugos raktą.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -710,6 +714,22 @@
         <message>
             <source>No</source>
             <translation>Ne</translation>
+        </message>
+        <message>
+            <source>Your password or PIN (%1)</source>
+            <translation>Jūsų slaptažodis arba PIN kodas (%1)</translation>
+        </message>
+        <message>
+            <source>Password or PIN for %1</source>
+            <translation>%1 slaptažodis arba PIN kodas</translation>
+        </message>
+        <message>
+            <source>Administrator password or PIN (%1)</source>
+            <translation>Administratoriaus slaptažodis arba PIN kodas (%1)</translation>
+        </message>
+        <message>
+            <source>Or plug in your security key, leave this empty and select Yes.</source>
+            <translation>Arba prijunkite saugos raktą, palikite šį lauką tuščią ir pasirinkite Taip.</translation>
         </message>
     </context>
     <context>

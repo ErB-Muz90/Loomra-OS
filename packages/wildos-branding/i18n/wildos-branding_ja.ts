@@ -242,13 +242,6 @@
         </message>
     </context>
     <context>
-        <name>AppTile</name>
-        <message>
-            <source>Folder %1</source>
-            <translation>フォルダー %1</translation>
-        </message>
-    </context>
-    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -747,9 +740,6 @@
         </message>
     </context>
     <context>
-        <name>EncryptedChip</name>
-    </context>
-    <context>
         <name>Flyout</name>
         <message>
             <source>Or drag a window to a screen edge.</source>
@@ -1097,12 +1087,61 @@
             <source>More keyboard settings</source>
             <translation>その他のキーボード設定</translation>
         </message>
-    </context>
-    <context>
-        <name>FolderView</name>
         <message>
-            <source>Folder name</source>
-            <translation>フォルダー名</translation>
+            <source>just now</source>
+            <translation>たった今</translation>
+        </message>
+        <message>
+            <source>1 min ago</source>
+            <translation>1 分前</translation>
+        </message>
+        <message>
+            <source>%1 min ago</source>
+            <translation>%1 分前</translation>
+        </message>
+        <message>
+            <source>1 hr ago</source>
+            <translation>1 時間前</translation>
+        </message>
+        <message>
+            <source>%1 hr ago</source>
+            <translation>%1 時間前</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>昨日</translation>
+        </message>
+        <message>
+            <source>%1 days ago</source>
+            <translation>%1 日前</translation>
+        </message>
+        <message>
+            <source>%1%, charging</source>
+            <translation>%1%、充電中</translation>
+        </message>
+        <message>
+            <source>Phone settings</source>
+            <translation>スマートフォンの設定</translation>
+        </message>
+        <message>
+            <source>Hotspot</source>
+            <translation>ホットスポット</translation>
+        </message>
+        <message>
+            <source>Ring</source>
+            <translation>鳴らす</translation>
+        </message>
+        <message>
+            <source>From your phone</source>
+            <translation>スマートフォンから</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>ファイルで開く</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>更新は一時停止中です</translation>
         </message>
     </context>
     <context>
@@ -1507,6 +1546,10 @@
             <source>Power</source>
             <translation>電源</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>セキュリティ キーにタッチしてください</translation>
+        </message>
     </context>
     <context>
         <name>Logout</name>
@@ -1709,6 +1752,10 @@
             <source>Sign in with</source>
             <translation>サインイン方法</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>セキュリティ キーにタッチしてください</translation>
+        </message>
     </context>
     <context>
         <name>MainBlock</name>
@@ -1797,6 +1844,37 @@
         <message>
             <source>Nothing playing</source>
             <translation>再生中のメディアはありません</translation>
+        </message>
+        <message>
+            <source>Previous track</source>
+            <translation>前のトラック</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>一時停止</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>再生</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>次のトラック</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaFlyout</name>
+        <message>
+            <source>Now playing</source>
+            <translation>再生中</translation>
+        </message>
+        <message>
+            <source>Untitled</source>
+            <translation>無題</translation>
+        </message>
+        <message>
+            <source>Nothing playing</source>
+            <translation>再生していません</translation>
         </message>
         <message>
             <source>Previous track</source>
@@ -1972,10 +2050,6 @@
     <context>
         <name>NotificationsCard</name>
         <message>
-            <source>Turn off notifications from %1</source>
-            <translation>%1 からの通知をオフにする</translation>
-        </message>
-        <message>
             <source>Notification settings</source>
             <translation>通知の設定</translation>
         </message>
@@ -2014,6 +2088,61 @@
         <message>
             <source>New notifications from your apps will appear here.</source>
             <translation>アプリからの新しい通知がここに表示されます。</translation>
+        </message>
+    </context>
+    <context>
+        <name>OpenMeteoReport</name>
+        <message>
+            <source>Clear</source>
+            <translation>晴れ</translation>
+        </message>
+        <message>
+            <source>Mostly clear</source>
+            <translation>おおむね晴れ</translation>
+        </message>
+        <message>
+            <source>Partly cloudy</source>
+            <translation>晴れ時々曇り</translation>
+        </message>
+        <message>
+            <source>Cloudy</source>
+            <translation>曇り</translation>
+        </message>
+        <message>
+            <source>Fog</source>
+            <translation>霧</translation>
+        </message>
+        <message>
+            <source>Drizzle</source>
+            <translation>霧雨</translation>
+        </message>
+        <message>
+            <source>Freezing rain</source>
+            <translation>着氷性の雨</translation>
+        </message>
+        <message>
+            <source>Light rain</source>
+            <translation>小雨</translation>
+        </message>
+        <message>
+            <source>Rain</source>
+            <translation>雨</translation>
+        </message>
+        <message>
+            <source>Light snow</source>
+            <translation>小雪</translation>
+        </message>
+        <message>
+            <source>Snow</source>
+            <translation>雪</translation>
+        </message>
+        <message>
+            <source>Thunderstorms</source>
+            <translation>雷雨</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>今日</translation>
         </message>
     </context>
     <context>
@@ -2089,6 +2218,14 @@
         <message>
             <source>Best performance</source>
             <translation>最高のパフォーマンス</translation>
+        </message>
+        <message>
+            <source>Camera on</source>
+            <translation>カメラ オン</translation>
+        </message>
+        <message>
+            <source>Camera off</source>
+            <translation>カメラ オフ</translation>
         </message>
     </context>
     <context>
@@ -2211,6 +2348,17 @@
         <message>
             <source>Use the arrow keys to pick a zone, then press Enter.</source>
             <translation>方向キーでゾーンを選択し、Enter キーを押してください。</translation>
+        </message>
+    </context>
+    <context>
+        <name>PinnedArea</name>
+        <message>
+            <source>Folder</source>
+            <translation>フォルダー</translation>
+        </message>
+        <message>
+            <source>Folder name</source>
+            <translation>フォルダー名</translation>
         </message>
     </context>
     <context>
@@ -2450,6 +2598,13 @@
         </message>
     </context>
     <context>
+        <name>Splash</name>
+        <message>
+            <source>Welcome</source>
+            <translation>ようこそ</translation>
+        </message>
+    </context>
+    <context>
         <name>StartButton</name>
         <message>
             <source>Start</source>
@@ -2545,6 +2700,17 @@
         <message>
             <source>Shut down</source>
             <translation>シャットダウン</translation>
+        </message>
+    </context>
+    <context>
+        <name>StartingCard</name>
+        <message>
+            <source>Starting %1</source>
+            <translation>%1 を起動しています</translation>
+        </message>
+        <message>
+            <source>Starting</source>
+            <translation>起動しています</translation>
         </message>
     </context>
     <context>
@@ -2923,6 +3089,17 @@
         </message>
     </context>
     <context>
+        <name>VietnamPlaces</name>
+        <message>
+            <source>before July 2025</source>
+            <translation>2025 年 7 月以前</translation>
+        </message>
+        <message>
+            <source>Vietnam</source>
+            <translation>ベトナム</translation>
+        </message>
+    </context>
+    <context>
         <name>VpnPage</name>
         <message>
             <source>Connected</source>
@@ -3037,6 +3214,14 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>場所が見つかりません。スペルを確認するか、近くの大きな町を試してください。</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>地図で探しています</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>その場所はまだ地図にありません。区や省で試してください。</translation>
         </message>
     </context>
     <context>
@@ -3180,6 +3365,14 @@
         <message>
             <source>Network settings</source>
             <translation>ネットワークの設定</translation>
+        </message>
+        <message>
+            <source>Asking your phone to share its connection</source>
+            <translation>スマートフォンに接続の共有を依頼しています</translation>
+        </message>
+        <message>
+            <source>Instant hotspot, no password needed</source>
+            <translation>インスタント ホットスポット、パスワード不要</translation>
         </message>
     </context>
     <context>
@@ -4517,6 +4710,94 @@
         <message>
             <source>To switch, press Windows key + Space</source>
             <translation>切り替えるには Windows キー + Space を押します</translation>
+        </message>
+        <message>
+            <source>Turn off notifications from %1</source>
+            <translation>%1 からの通知をオフにする</translation>
+        </message>
+        <message>
+            <source>Notification settings</source>
+            <translation>通知の設定</translation>
+        </message>
+        <message>
+            <source>Downloading %1</source>
+            <translation>%1 をダウンロードしています</translation>
+        </message>
+        <message>
+            <source>Setting up %1</source>
+            <translation>%1 をセットアップしています</translation>
+        </message>
+        <message>
+            <source>%1's installer is asking something</source>
+            <translation>%1 のインストーラーが確認を求めています</translation>
+        </message>
+        <message>
+            <source>%1 needs your password to carry on</source>
+            <translation>続行するには %1 にパスワードが必要です</translation>
+        </message>
+        <message>
+            <source>Installing %1</source>
+            <translation>%1 をインストールしています</translation>
+        </message>
+        <message>
+            <source>Waiting for you. Click to show.</source>
+            <translation>入力を待っています。クリックして表示します。</translation>
+        </message>
+        <message>
+            <source>%1. Click to show.</source>
+            <translation>%1。クリックして表示します。</translation>
+        </message>
+        <message>
+            <source>Click to show.</source>
+            <translation>クリックして表示します。</translation>
+        </message>
+        <message>
+            <source>Installs</source>
+            <translation>インストール</translation>
+        </message>
+        <message>
+            <source>No phone linked</source>
+            <translation>リンクされたスマートフォンはありません</translation>
+        </message>
+        <message>
+            <source>%1, not connected</source>
+            <translation>%1、未接続</translation>
+        </message>
+        <message>
+            <source>%1, %2% battery</source>
+            <translation>%1、バッテリー %2%</translation>
+        </message>
+        <message>
+            <source>%1, connected</source>
+            <translation>%1、接続済み</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>スマートフォン</translation>
+        </message>
+        <message>
+            <source>Desktop %1</source>
+            <translation>デスクトップ %1</translation>
+        </message>
+        <message>
+            <source>New desktop</source>
+            <translation>新しいデスクトップ</translation>
+        </message>
+        <message>
+            <source>Move to</source>
+            <translation>移動先</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>更新は %1 に再開されます。</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>更新は一時停止中です</translation>
+        </message>
+        <message>
+            <source>Wild OS updates install by themselves. You can keep working.</source>
+            <translation>Wild OS の更新は自動でインストールされます。作業を続けられます。</translation>
         </message>
     </context>
     <context>

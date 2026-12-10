@@ -242,13 +242,6 @@
         </message>
     </context>
     <context>
-        <name>AppTile</name>
-        <message>
-            <source>Folder %1</source>
-            <translation>ফোল্ডার %1</translation>
-        </message>
-    </context>
-    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -747,9 +740,6 @@
         </message>
     </context>
     <context>
-        <name>EncryptedChip</name>
-    </context>
-    <context>
         <name>Flyout</name>
         <message>
             <source>Or drag a window to a screen edge.</source>
@@ -1097,12 +1087,61 @@
             <source>More keyboard settings</source>
             <translation>আরও কীবোর্ড সেটিংস</translation>
         </message>
-    </context>
-    <context>
-        <name>FolderView</name>
         <message>
-            <source>Folder name</source>
-            <translation>ফোল্ডারের নাম</translation>
+            <source>just now</source>
+            <translation>এইমাত্র</translation>
+        </message>
+        <message>
+            <source>1 min ago</source>
+            <translation>1 মিনিট আগে</translation>
+        </message>
+        <message>
+            <source>%1 min ago</source>
+            <translation>%1 মিনিট আগে</translation>
+        </message>
+        <message>
+            <source>1 hr ago</source>
+            <translation>1 ঘণ্টা আগে</translation>
+        </message>
+        <message>
+            <source>%1 hr ago</source>
+            <translation>%1 ঘণ্টা আগে</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>গতকাল</translation>
+        </message>
+        <message>
+            <source>%1 days ago</source>
+            <translation>%1 দিন আগে</translation>
+        </message>
+        <message>
+            <source>%1%, charging</source>
+            <translation>%1%, চার্জ হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Phone settings</source>
+            <translation>ফোন সেটিংস</translation>
+        </message>
+        <message>
+            <source>Hotspot</source>
+            <translation>হটস্পট</translation>
+        </message>
+        <message>
+            <source>Ring</source>
+            <translation>রিং করুন</translation>
+        </message>
+        <message>
+            <source>From your phone</source>
+            <translation>আপনার ফোন থেকে</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>ফাইলে খুলুন</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>আপডেট বিরতিতে আছে</translation>
         </message>
     </context>
     <context>
@@ -1508,6 +1547,10 @@
             <source>Power</source>
             <translation>পাওয়ার</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>আপনার সিকিউরিটি কী স্পর্শ করুন</translation>
+        </message>
     </context>
     <context>
         <name>Logout</name>
@@ -1710,6 +1753,10 @@
             <source>Sign in with</source>
             <translation>এর মাধ্যমে সাইন ইন করুন</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>আপনার সিকিউরিটি কী স্পর্শ করুন</translation>
+        </message>
     </context>
     <context>
         <name>MainBlock</name>
@@ -1806,6 +1853,37 @@
         <message>
             <source>Pause</source>
             <translation>বিরতি দিন</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>চালান</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>পরের ট্র্যাক</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaFlyout</name>
+        <message>
+            <source>Now playing</source>
+            <translation>এখন বাজছে</translation>
+        </message>
+        <message>
+            <source>Untitled</source>
+            <translation>শিরোনামহীন</translation>
+        </message>
+        <message>
+            <source>Nothing playing</source>
+            <translation>কিছু বাজছে না</translation>
+        </message>
+        <message>
+            <source>Previous track</source>
+            <translation>আগের ট্র্যাক</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>বিরতি</translation>
         </message>
         <message>
             <source>Play</source>
@@ -1973,10 +2051,6 @@
     <context>
         <name>NotificationsCard</name>
         <message>
-            <source>Turn off notifications from %1</source>
-            <translation>%1-এর বিজ্ঞপ্তি বন্ধ করুন</translation>
-        </message>
-        <message>
             <source>Notification settings</source>
             <translation>বিজ্ঞপ্তি সেটিংস</translation>
         </message>
@@ -2015,6 +2089,61 @@
         <message>
             <source>New notifications from your apps will appear here.</source>
             <translation>আপনার অ্যাপের নতুন বিজ্ঞপ্তি এখানে দেখা যাবে।</translation>
+        </message>
+    </context>
+    <context>
+        <name>OpenMeteoReport</name>
+        <message>
+            <source>Clear</source>
+            <translation>পরিষ্কার</translation>
+        </message>
+        <message>
+            <source>Mostly clear</source>
+            <translation>প্রায় পরিষ্কার</translation>
+        </message>
+        <message>
+            <source>Partly cloudy</source>
+            <translation>আংশিক মেঘলা</translation>
+        </message>
+        <message>
+            <source>Cloudy</source>
+            <translation>মেঘলা</translation>
+        </message>
+        <message>
+            <source>Fog</source>
+            <translation>কুয়াশা</translation>
+        </message>
+        <message>
+            <source>Drizzle</source>
+            <translation>গুঁড়ি গুঁড়ি বৃষ্টি</translation>
+        </message>
+        <message>
+            <source>Freezing rain</source>
+            <translation>হিমায়িত বৃষ্টি</translation>
+        </message>
+        <message>
+            <source>Light rain</source>
+            <translation>হালকা বৃষ্টি</translation>
+        </message>
+        <message>
+            <source>Rain</source>
+            <translation>বৃষ্টি</translation>
+        </message>
+        <message>
+            <source>Light snow</source>
+            <translation>হালকা তুষার</translation>
+        </message>
+        <message>
+            <source>Snow</source>
+            <translation>তুষার</translation>
+        </message>
+        <message>
+            <source>Thunderstorms</source>
+            <translation>বজ্রঝড়</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>আজ</translation>
         </message>
     </context>
     <context>
@@ -2090,6 +2219,14 @@
         <message>
             <source>Best performance</source>
             <translation>সেরা পারফরম্যান্স</translation>
+        </message>
+        <message>
+            <source>Camera on</source>
+            <translation>ক্যামেরা চালু</translation>
+        </message>
+        <message>
+            <source>Camera off</source>
+            <translation>ক্যামেরা বন্ধ</translation>
         </message>
     </context>
     <context>
@@ -2212,6 +2349,17 @@
         <message>
             <source>Use the arrow keys to pick a zone, then press Enter.</source>
             <translation>একটি জোন বেছে নিতে অ্যারো কী ব্যবহার করুন, তারপর Enter চাপুন।</translation>
+        </message>
+    </context>
+    <context>
+        <name>PinnedArea</name>
+        <message>
+            <source>Folder</source>
+            <translation>ফোল্ডার</translation>
+        </message>
+        <message>
+            <source>Folder name</source>
+            <translation>ফোল্ডারের নাম</translation>
         </message>
     </context>
     <context>
@@ -2451,6 +2599,13 @@
         </message>
     </context>
     <context>
+        <name>Splash</name>
+        <message>
+            <source>Welcome</source>
+            <translation>স্বাগতম</translation>
+        </message>
+    </context>
+    <context>
         <name>StartButton</name>
         <message>
             <source>Start</source>
@@ -2546,6 +2701,17 @@
         <message>
             <source>Shut down</source>
             <translation>শাট ডাউন</translation>
+        </message>
+    </context>
+    <context>
+        <name>StartingCard</name>
+        <message>
+            <source>Starting %1</source>
+            <translation>%1 চালু হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Starting</source>
+            <translation>চালু হচ্ছে</translation>
         </message>
     </context>
     <context>
@@ -2925,6 +3091,17 @@
         </message>
     </context>
     <context>
+        <name>VietnamPlaces</name>
+        <message>
+            <source>before July 2025</source>
+            <translation>জুলাই 2025-এর আগে</translation>
+        </message>
+        <message>
+            <source>Vietnam</source>
+            <translation>ভিয়েতনাম</translation>
+        </message>
+    </context>
+    <context>
         <name>VpnPage</name>
         <message>
             <source>Connected</source>
@@ -3039,6 +3216,14 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>কোনো জায়গা পাওয়া যায়নি। বানান দেখে নিন, অথবা কাছের কোনো বড় শহর দিয়ে চেষ্টা করুন।</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>মানচিত্রে খোঁজা হচ্ছে</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>জায়গাটি এখনও মানচিত্রে নেই। এর জেলা বা প্রদেশ দিয়ে চেষ্টা করুন।</translation>
         </message>
     </context>
     <context>
@@ -3182,6 +3367,14 @@
         <message>
             <source>Network settings</source>
             <translation>নেটওয়ার্ক সেটিংস</translation>
+        </message>
+        <message>
+            <source>Asking your phone to share its connection</source>
+            <translation>আপনার ফোনকে তার সংযোগ শেয়ার করতে বলা হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Instant hotspot, no password needed</source>
+            <translation>তাৎক্ষণিক হটস্পট, পাসওয়ার্ড লাগবে না</translation>
         </message>
     </context>
     <context>
@@ -4519,6 +4712,94 @@
         <message>
             <source>To switch, press Windows key + Space</source>
             <translation>বদলাতে Windows কী + Space চাপুন</translation>
+        </message>
+        <message>
+            <source>Turn off notifications from %1</source>
+            <translation>%1 থেকে বিজ্ঞপ্তি বন্ধ করুন</translation>
+        </message>
+        <message>
+            <source>Notification settings</source>
+            <translation>বিজ্ঞপ্তি সেটিংস</translation>
+        </message>
+        <message>
+            <source>Downloading %1</source>
+            <translation>%1 ডাউনলোড হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Setting up %1</source>
+            <translation>%1 সেট আপ হচ্ছে</translation>
+        </message>
+        <message>
+            <source>%1's installer is asking something</source>
+            <translation>%1-এর ইনস্টলার কিছু জানতে চাইছে</translation>
+        </message>
+        <message>
+            <source>%1 needs your password to carry on</source>
+            <translation>চালিয়ে যেতে %1-এর আপনার পাসওয়ার্ড লাগবে</translation>
+        </message>
+        <message>
+            <source>Installing %1</source>
+            <translation>%1 ইনস্টল হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Waiting for you. Click to show.</source>
+            <translation>আপনার অপেক্ষায়। দেখতে ক্লিক করুন।</translation>
+        </message>
+        <message>
+            <source>%1. Click to show.</source>
+            <translation>%1। দেখতে ক্লিক করুন।</translation>
+        </message>
+        <message>
+            <source>Click to show.</source>
+            <translation>দেখতে ক্লিক করুন।</translation>
+        </message>
+        <message>
+            <source>Installs</source>
+            <translation>ইনস্টল</translation>
+        </message>
+        <message>
+            <source>No phone linked</source>
+            <translation>কোনো ফোন লিঙ্ক করা নেই</translation>
+        </message>
+        <message>
+            <source>%1, not connected</source>
+            <translation>%1, সংযুক্ত নয়</translation>
+        </message>
+        <message>
+            <source>%1, %2% battery</source>
+            <translation>%1, %2% ব্যাটারি</translation>
+        </message>
+        <message>
+            <source>%1, connected</source>
+            <translation>%1, সংযুক্ত</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>ফোন</translation>
+        </message>
+        <message>
+            <source>Desktop %1</source>
+            <translation>ডেস্কটপ %1</translation>
+        </message>
+        <message>
+            <source>New desktop</source>
+            <translation>নতুন ডেস্কটপ</translation>
+        </message>
+        <message>
+            <source>Move to</source>
+            <translation>এখানে সরান</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>আপডেট আবার শুরু হবে %1।</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>আপডেট বিরতিতে আছে</translation>
+        </message>
+        <message>
+            <source>Wild OS updates install by themselves. You can keep working.</source>
+            <translation>Wild OS আপডেট নিজে থেকেই ইনস্টল হয়। আপনি কাজ চালিয়ে যেতে পারেন।</translation>
         </message>
     </context>
     <context>

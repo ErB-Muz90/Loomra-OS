@@ -242,13 +242,6 @@
         </message>
     </context>
     <context>
-        <name>AppTile</name>
-        <message>
-            <source>Folder %1</source>
-            <translation>Thư mục %1</translation>
-        </message>
-    </context>
-    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -747,9 +740,6 @@
         </message>
     </context>
     <context>
-        <name>EncryptedChip</name>
-    </context>
-    <context>
         <name>Flyout</name>
         <message>
             <source>Or drag a window to a screen edge.</source>
@@ -1097,12 +1087,61 @@
             <source>More keyboard settings</source>
             <translation>Thêm cài đặt bàn phím</translation>
         </message>
-    </context>
-    <context>
-        <name>FolderView</name>
         <message>
-            <source>Folder name</source>
-            <translation>Tên thư mục</translation>
+            <source>just now</source>
+            <translation>vừa xong</translation>
+        </message>
+        <message>
+            <source>1 min ago</source>
+            <translation>1 phút trước</translation>
+        </message>
+        <message>
+            <source>%1 min ago</source>
+            <translation>%1 phút trước</translation>
+        </message>
+        <message>
+            <source>1 hr ago</source>
+            <translation>1 giờ trước</translation>
+        </message>
+        <message>
+            <source>%1 hr ago</source>
+            <translation>%1 giờ trước</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>hôm qua</translation>
+        </message>
+        <message>
+            <source>%1 days ago</source>
+            <translation>%1 ngày trước</translation>
+        </message>
+        <message>
+            <source>%1%, charging</source>
+            <translation>%1%, đang sạc</translation>
+        </message>
+        <message>
+            <source>Phone settings</source>
+            <translation>Cài đặt điện thoại</translation>
+        </message>
+        <message>
+            <source>Hotspot</source>
+            <translation>Điểm phát sóng</translation>
+        </message>
+        <message>
+            <source>Ring</source>
+            <translation>Đổ chuông</translation>
+        </message>
+        <message>
+            <source>From your phone</source>
+            <translation>Từ điện thoại của bạn</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Mở trong Tệp</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Cập nhật đang tạm dừng</translation>
         </message>
     </context>
     <context>
@@ -1507,6 +1546,10 @@
             <source>Power</source>
             <translation>Nguồn</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>Chạm vào khóa bảo mật của bạn</translation>
+        </message>
     </context>
     <context>
         <name>Logout</name>
@@ -1709,6 +1752,10 @@
             <source>Sign in with</source>
             <translation>Đăng nhập bằng</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>Chạm vào khóa bảo mật của bạn</translation>
+        </message>
     </context>
     <context>
         <name>MainBlock</name>
@@ -1813,6 +1860,37 @@
         <message>
             <source>Next track</source>
             <translation>Bản nhạc tiếp theo</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaFlyout</name>
+        <message>
+            <source>Now playing</source>
+            <translation>Đang phát</translation>
+        </message>
+        <message>
+            <source>Untitled</source>
+            <translation>Không có tiêu đề</translation>
+        </message>
+        <message>
+            <source>Nothing playing</source>
+            <translation>Không có gì đang phát</translation>
+        </message>
+        <message>
+            <source>Previous track</source>
+            <translation>Bài trước</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Tạm dừng</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Phát</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>Bài tiếp theo</translation>
         </message>
     </context>
     <context>
@@ -1972,10 +2050,6 @@
     <context>
         <name>NotificationsCard</name>
         <message>
-            <source>Turn off notifications from %1</source>
-            <translation>Tắt thông báo từ %1</translation>
-        </message>
-        <message>
             <source>Notification settings</source>
             <translation>Cài đặt thông báo</translation>
         </message>
@@ -2014,6 +2088,61 @@
         <message>
             <source>New notifications from your apps will appear here.</source>
             <translation>Thông báo mới từ ứng dụng của bạn sẽ hiện ở đây.</translation>
+        </message>
+    </context>
+    <context>
+        <name>OpenMeteoReport</name>
+        <message>
+            <source>Clear</source>
+            <translation>Quang đãng</translation>
+        </message>
+        <message>
+            <source>Mostly clear</source>
+            <translation>Phần lớn quang đãng</translation>
+        </message>
+        <message>
+            <source>Partly cloudy</source>
+            <translation>Có mây rải rác</translation>
+        </message>
+        <message>
+            <source>Cloudy</source>
+            <translation>Nhiều mây</translation>
+        </message>
+        <message>
+            <source>Fog</source>
+            <translation>Sương mù</translation>
+        </message>
+        <message>
+            <source>Drizzle</source>
+            <translation>Mưa phùn</translation>
+        </message>
+        <message>
+            <source>Freezing rain</source>
+            <translation>Mưa băng</translation>
+        </message>
+        <message>
+            <source>Light rain</source>
+            <translation>Mưa nhỏ</translation>
+        </message>
+        <message>
+            <source>Rain</source>
+            <translation>Mưa</translation>
+        </message>
+        <message>
+            <source>Light snow</source>
+            <translation>Tuyết nhẹ</translation>
+        </message>
+        <message>
+            <source>Snow</source>
+            <translation>Tuyết</translation>
+        </message>
+        <message>
+            <source>Thunderstorms</source>
+            <translation>Dông</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Hôm nay</translation>
         </message>
     </context>
     <context>
@@ -2089,6 +2218,14 @@
         <message>
             <source>Best performance</source>
             <translation>Hiệu suất tốt nhất</translation>
+        </message>
+        <message>
+            <source>Camera on</source>
+            <translation>Đã bật camera</translation>
+        </message>
+        <message>
+            <source>Camera off</source>
+            <translation>Đã tắt camera</translation>
         </message>
     </context>
     <context>
@@ -2211,6 +2348,17 @@
         <message>
             <source>Use the arrow keys to pick a zone, then press Enter.</source>
             <translation>Dùng các phím mũi tên để chọn một vùng, rồi nhấn Enter.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PinnedArea</name>
+        <message>
+            <source>Folder</source>
+            <translation>Thư mục</translation>
+        </message>
+        <message>
+            <source>Folder name</source>
+            <translation>Tên thư mục</translation>
         </message>
     </context>
     <context>
@@ -2450,6 +2598,13 @@
         </message>
     </context>
     <context>
+        <name>Splash</name>
+        <message>
+            <source>Welcome</source>
+            <translation>Chào mừng</translation>
+        </message>
+    </context>
+    <context>
         <name>StartButton</name>
         <message>
             <source>Start</source>
@@ -2545,6 +2700,17 @@
         <message>
             <source>Shut down</source>
             <translation>Tắt máy</translation>
+        </message>
+    </context>
+    <context>
+        <name>StartingCard</name>
+        <message>
+            <source>Starting %1</source>
+            <translation>Đang khởi động %1</translation>
+        </message>
+        <message>
+            <source>Starting</source>
+            <translation>Đang khởi động</translation>
         </message>
     </context>
     <context>
@@ -2923,6 +3089,17 @@
         </message>
     </context>
     <context>
+        <name>VietnamPlaces</name>
+        <message>
+            <source>before July 2025</source>
+            <translation>trước tháng 7/2025</translation>
+        </message>
+        <message>
+            <source>Vietnam</source>
+            <translation>Việt Nam</translation>
+        </message>
+    </context>
+    <context>
         <name>VpnPage</name>
         <message>
             <source>Connected</source>
@@ -3037,6 +3214,14 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>Không tìm thấy địa điểm nào. Hãy kiểm tra chính tả hoặc thử một thị trấn lớn hơn gần đó.</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>Đang tìm trên bản đồ</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>Nơi đó chưa có trên bản đồ. Hãy thử quận, huyện hoặc tỉnh của nơi đó.</translation>
         </message>
     </context>
     <context>
@@ -3180,6 +3365,14 @@
         <message>
             <source>Network settings</source>
             <translation>Cài đặt mạng</translation>
+        </message>
+        <message>
+            <source>Asking your phone to share its connection</source>
+            <translation>Đang yêu cầu điện thoại chia sẻ kết nối</translation>
+        </message>
+        <message>
+            <source>Instant hotspot, no password needed</source>
+            <translation>Điểm phát sóng tức thì, không cần mật khẩu</translation>
         </message>
     </context>
     <context>
@@ -4517,6 +4710,94 @@
         <message>
             <source>To switch, press Windows key + Space</source>
             <translation>Để chuyển, nhấn phím Windows + Dấu cách</translation>
+        </message>
+        <message>
+            <source>Turn off notifications from %1</source>
+            <translation>Tắt thông báo từ %1</translation>
+        </message>
+        <message>
+            <source>Notification settings</source>
+            <translation>Cài đặt thông báo</translation>
+        </message>
+        <message>
+            <source>Downloading %1</source>
+            <translation>Đang tải xuống %1</translation>
+        </message>
+        <message>
+            <source>Setting up %1</source>
+            <translation>Đang thiết lập %1</translation>
+        </message>
+        <message>
+            <source>%1's installer is asking something</source>
+            <translation>Trình cài đặt của %1 đang hỏi bạn</translation>
+        </message>
+        <message>
+            <source>%1 needs your password to carry on</source>
+            <translation>%1 cần mật khẩu của bạn để tiếp tục</translation>
+        </message>
+        <message>
+            <source>Installing %1</source>
+            <translation>Đang cài đặt %1</translation>
+        </message>
+        <message>
+            <source>Waiting for you. Click to show.</source>
+            <translation>Đang chờ bạn. Nhấp để hiện.</translation>
+        </message>
+        <message>
+            <source>%1. Click to show.</source>
+            <translation>%1. Nhấp để hiện.</translation>
+        </message>
+        <message>
+            <source>Click to show.</source>
+            <translation>Nhấp để hiện.</translation>
+        </message>
+        <message>
+            <source>Installs</source>
+            <translation>Cài đặt ứng dụng</translation>
+        </message>
+        <message>
+            <source>No phone linked</source>
+            <translation>Chưa liên kết điện thoại</translation>
+        </message>
+        <message>
+            <source>%1, not connected</source>
+            <translation>%1, chưa kết nối</translation>
+        </message>
+        <message>
+            <source>%1, %2% battery</source>
+            <translation>%1, pin %2%</translation>
+        </message>
+        <message>
+            <source>%1, connected</source>
+            <translation>%1, đã kết nối</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Điện thoại</translation>
+        </message>
+        <message>
+            <source>Desktop %1</source>
+            <translation>Màn hình nền %1</translation>
+        </message>
+        <message>
+            <source>New desktop</source>
+            <translation>Màn hình nền mới</translation>
+        </message>
+        <message>
+            <source>Move to</source>
+            <translation>Chuyển tới</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>Cập nhật sẽ tiếp tục vào %1.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Cập nhật đang tạm dừng</translation>
+        </message>
+        <message>
+            <source>Wild OS updates install by themselves. You can keep working.</source>
+            <translation>Bản cập nhật của Wild OS tự cài đặt. Bạn có thể tiếp tục làm việc.</translation>
         </message>
     </context>
     <context>

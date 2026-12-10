@@ -242,13 +242,6 @@
         </message>
     </context>
     <context>
-        <name>AppTile</name>
-        <message>
-            <source>Folder %1</source>
-            <translation>Φάκελος %1</translation>
-        </message>
-    </context>
-    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -747,9 +740,6 @@
         </message>
     </context>
     <context>
-        <name>EncryptedChip</name>
-    </context>
-    <context>
         <name>Flyout</name>
         <message>
             <source>Or drag a window to a screen edge.</source>
@@ -1097,12 +1087,61 @@
             <source>More keyboard settings</source>
             <translation>Περισσότερες ρυθμίσεις πληκτρολογίου</translation>
         </message>
-    </context>
-    <context>
-        <name>FolderView</name>
         <message>
-            <source>Folder name</source>
-            <translation>Όνομα φακέλου</translation>
+            <source>just now</source>
+            <translation>μόλις τώρα</translation>
+        </message>
+        <message>
+            <source>1 min ago</source>
+            <translation>πριν από 1 λεπτό</translation>
+        </message>
+        <message>
+            <source>%1 min ago</source>
+            <translation>πριν από %1 λεπτά</translation>
+        </message>
+        <message>
+            <source>1 hr ago</source>
+            <translation>πριν από 1 ώρα</translation>
+        </message>
+        <message>
+            <source>%1 hr ago</source>
+            <translation>πριν από %1 ώρες</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>χθες</translation>
+        </message>
+        <message>
+            <source>%1 days ago</source>
+            <translation>πριν από %1 ημέρες</translation>
+        </message>
+        <message>
+            <source>%1%, charging</source>
+            <translation>%1%, φορτίζει</translation>
+        </message>
+        <message>
+            <source>Phone settings</source>
+            <translation>Ρυθμίσεις τηλεφώνου</translation>
+        </message>
+        <message>
+            <source>Hotspot</source>
+            <translation>Σημείο πρόσβασης</translation>
+        </message>
+        <message>
+            <source>Ring</source>
+            <translation>Κουδούνισμα</translation>
+        </message>
+        <message>
+            <source>From your phone</source>
+            <translation>Από το τηλέφωνό σας</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Άνοιγμα στα Αρχεία</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Οι ενημερώσεις έχουν παυθεί</translation>
         </message>
     </context>
     <context>
@@ -1508,6 +1547,10 @@
             <source>Power</source>
             <translation>Τροφοδοσία</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>Αγγίξτε το κλειδί ασφαλείας σας</translation>
+        </message>
     </context>
     <context>
         <name>Logout</name>
@@ -1710,6 +1753,10 @@
             <source>Sign in with</source>
             <translation>Σύνδεση με</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>Αγγίξτε το κλειδί ασφαλείας σας</translation>
+        </message>
     </context>
     <context>
         <name>MainBlock</name>
@@ -1798,6 +1845,37 @@
         <message>
             <source>Nothing playing</source>
             <translation>Δεν αναπαράγεται τίποτα</translation>
+        </message>
+        <message>
+            <source>Previous track</source>
+            <translation>Προηγούμενο κομμάτι</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Παύση</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Αναπαραγωγή</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>Επόμενο κομμάτι</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaFlyout</name>
+        <message>
+            <source>Now playing</source>
+            <translation>Παίζει τώρα</translation>
+        </message>
+        <message>
+            <source>Untitled</source>
+            <translation>Χωρίς τίτλο</translation>
+        </message>
+        <message>
+            <source>Nothing playing</source>
+            <translation>Δεν παίζει τίποτα</translation>
         </message>
         <message>
             <source>Previous track</source>
@@ -1973,10 +2051,6 @@
     <context>
         <name>NotificationsCard</name>
         <message>
-            <source>Turn off notifications from %1</source>
-            <translation>Απενεργοποίηση ειδοποιήσεων από το %1</translation>
-        </message>
-        <message>
             <source>Notification settings</source>
             <translation>Ρυθμίσεις ειδοποιήσεων</translation>
         </message>
@@ -2015,6 +2089,61 @@
         <message>
             <source>New notifications from your apps will appear here.</source>
             <translation>Οι νέες ειδοποιήσεις από τις εφαρμογές σας θα εμφανίζονται εδώ.</translation>
+        </message>
+    </context>
+    <context>
+        <name>OpenMeteoReport</name>
+        <message>
+            <source>Clear</source>
+            <translation>Αίθριος</translation>
+        </message>
+        <message>
+            <source>Mostly clear</source>
+            <translation>Κυρίως αίθριος</translation>
+        </message>
+        <message>
+            <source>Partly cloudy</source>
+            <translation>Μερικώς νεφελώδης</translation>
+        </message>
+        <message>
+            <source>Cloudy</source>
+            <translation>Συννεφιά</translation>
+        </message>
+        <message>
+            <source>Fog</source>
+            <translation>Ομίχλη</translation>
+        </message>
+        <message>
+            <source>Drizzle</source>
+            <translation>Ψιχάλα</translation>
+        </message>
+        <message>
+            <source>Freezing rain</source>
+            <translation>Παγωμένη βροχή</translation>
+        </message>
+        <message>
+            <source>Light rain</source>
+            <translation>Ασθενής βροχή</translation>
+        </message>
+        <message>
+            <source>Rain</source>
+            <translation>Βροχή</translation>
+        </message>
+        <message>
+            <source>Light snow</source>
+            <translation>Ασθενής χιονόπτωση</translation>
+        </message>
+        <message>
+            <source>Snow</source>
+            <translation>Χιόνι</translation>
+        </message>
+        <message>
+            <source>Thunderstorms</source>
+            <translation>Καταιγίδες</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Σήμερα</translation>
         </message>
     </context>
     <context>
@@ -2090,6 +2219,14 @@
         <message>
             <source>Best performance</source>
             <translation>Βέλτιστη απόδοση</translation>
+        </message>
+        <message>
+            <source>Camera on</source>
+            <translation>Κάμερα ενεργή</translation>
+        </message>
+        <message>
+            <source>Camera off</source>
+            <translation>Κάμερα ανενεργή</translation>
         </message>
     </context>
     <context>
@@ -2212,6 +2349,17 @@
         <message>
             <source>Use the arrow keys to pick a zone, then press Enter.</source>
             <translation>Χρησιμοποιήστε τα πλήκτρα βελών για να επιλέξετε ζώνη και μετά πατήστε Enter.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PinnedArea</name>
+        <message>
+            <source>Folder</source>
+            <translation>Φάκελος</translation>
+        </message>
+        <message>
+            <source>Folder name</source>
+            <translation>Όνομα φακέλου</translation>
         </message>
     </context>
     <context>
@@ -2451,6 +2599,13 @@
         </message>
     </context>
     <context>
+        <name>Splash</name>
+        <message>
+            <source>Welcome</source>
+            <translation>Καλώς ορίσατε</translation>
+        </message>
+    </context>
+    <context>
         <name>StartButton</name>
         <message>
             <source>Start</source>
@@ -2546,6 +2701,17 @@
         <message>
             <source>Shut down</source>
             <translation>Τερματισμός λειτουργίας</translation>
+        </message>
+    </context>
+    <context>
+        <name>StartingCard</name>
+        <message>
+            <source>Starting %1</source>
+            <translation>Εκκίνηση %1</translation>
+        </message>
+        <message>
+            <source>Starting</source>
+            <translation>Εκκίνηση</translation>
         </message>
     </context>
     <context>
@@ -2925,6 +3091,17 @@
         </message>
     </context>
     <context>
+        <name>VietnamPlaces</name>
+        <message>
+            <source>before July 2025</source>
+            <translation>πριν από τον Ιούλιο του 2025</translation>
+        </message>
+        <message>
+            <source>Vietnam</source>
+            <translation>Βιετνάμ</translation>
+        </message>
+    </context>
+    <context>
         <name>VpnPage</name>
         <message>
             <source>Connected</source>
@@ -3039,6 +3216,14 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>Δεν βρέθηκαν μέρη. Ελέγξτε την ορθογραφία ή δοκιμάστε μια μεγαλύτερη κοντινή πόλη.</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>Αναζήτηση στον χάρτη</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>Αυτό το μέρος δεν υπάρχει ακόμη στον χάρτη. Δοκιμάστε την περιφέρεια ή την επαρχία του.</translation>
         </message>
     </context>
     <context>
@@ -3182,6 +3367,14 @@
         <message>
             <source>Network settings</source>
             <translation>Ρυθμίσεις δικτύου</translation>
+        </message>
+        <message>
+            <source>Asking your phone to share its connection</source>
+            <translation>Ζητείται από το τηλέφωνό σας να μοιραστεί τη σύνδεσή του</translation>
+        </message>
+        <message>
+            <source>Instant hotspot, no password needed</source>
+            <translation>Άμεσο σημείο πρόσβασης, χωρίς κωδικό πρόσβασης</translation>
         </message>
     </context>
     <context>
@@ -4519,6 +4712,94 @@
         <message>
             <source>To switch, press Windows key + Space</source>
             <translation>Για εναλλαγή, πατήστε το πλήκτρο Windows + Διάστημα</translation>
+        </message>
+        <message>
+            <source>Turn off notifications from %1</source>
+            <translation>Απενεργοποίηση ειδοποιήσεων από %1</translation>
+        </message>
+        <message>
+            <source>Notification settings</source>
+            <translation>Ρυθμίσεις ειδοποιήσεων</translation>
+        </message>
+        <message>
+            <source>Downloading %1</source>
+            <translation>Λήψη %1</translation>
+        </message>
+        <message>
+            <source>Setting up %1</source>
+            <translation>Ρύθμιση %1</translation>
+        </message>
+        <message>
+            <source>%1's installer is asking something</source>
+            <translation>Το πρόγραμμα εγκατάστασης του %1 ρωτά κάτι</translation>
+        </message>
+        <message>
+            <source>%1 needs your password to carry on</source>
+            <translation>Το %1 χρειάζεται τον κωδικό πρόσβασής σας για να συνεχίσει</translation>
+        </message>
+        <message>
+            <source>Installing %1</source>
+            <translation>Εγκατάσταση %1</translation>
+        </message>
+        <message>
+            <source>Waiting for you. Click to show.</source>
+            <translation>Σας περιμένει. Κάντε κλικ για εμφάνιση.</translation>
+        </message>
+        <message>
+            <source>%1. Click to show.</source>
+            <translation>%1. Κάντε κλικ για εμφάνιση.</translation>
+        </message>
+        <message>
+            <source>Click to show.</source>
+            <translation>Κάντε κλικ για εμφάνιση.</translation>
+        </message>
+        <message>
+            <source>Installs</source>
+            <translation>Εγκαταστάσεις</translation>
+        </message>
+        <message>
+            <source>No phone linked</source>
+            <translation>Δεν υπάρχει συνδεδεμένο τηλέφωνο</translation>
+        </message>
+        <message>
+            <source>%1, not connected</source>
+            <translation>%1, δεν είναι συνδεδεμένο</translation>
+        </message>
+        <message>
+            <source>%1, %2% battery</source>
+            <translation>%1, μπαταρία %2%</translation>
+        </message>
+        <message>
+            <source>%1, connected</source>
+            <translation>%1, συνδεδεμένο</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Τηλέφωνο</translation>
+        </message>
+        <message>
+            <source>Desktop %1</source>
+            <translation>Επιφάνεια εργασίας %1</translation>
+        </message>
+        <message>
+            <source>New desktop</source>
+            <translation>Νέα επιφάνεια εργασίας</translation>
+        </message>
+        <message>
+            <source>Move to</source>
+            <translation>Μετακίνηση σε</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>Οι ενημερώσεις θα συνεχιστούν στις %1.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Οι ενημερώσεις έχουν παυθεί</translation>
+        </message>
+        <message>
+            <source>Wild OS updates install by themselves. You can keep working.</source>
+            <translation>Οι ενημερώσεις του Wild OS εγκαθίστανται μόνες τους. Μπορείτε να συνεχίσετε να εργάζεστε.</translation>
         </message>
     </context>
     <context>

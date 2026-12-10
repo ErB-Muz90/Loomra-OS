@@ -242,13 +242,6 @@
         </message>
     </context>
     <context>
-        <name>AppTile</name>
-        <message>
-            <source>Folder %1</source>
-            <translation>Map %1</translation>
-        </message>
-    </context>
-    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -747,9 +740,6 @@
         </message>
     </context>
     <context>
-        <name>EncryptedChip</name>
-    </context>
-    <context>
         <name>Flyout</name>
         <message>
             <source>Or drag a window to a screen edge.</source>
@@ -1097,12 +1087,61 @@
             <source>More keyboard settings</source>
             <translation>Meer toetsenbordinstellingen</translation>
         </message>
-    </context>
-    <context>
-        <name>FolderView</name>
         <message>
-            <source>Folder name</source>
-            <translation>Mapnaam</translation>
+            <source>just now</source>
+            <translation>zojuist</translation>
+        </message>
+        <message>
+            <source>1 min ago</source>
+            <translation>1 min geleden</translation>
+        </message>
+        <message>
+            <source>%1 min ago</source>
+            <translation>%1 min geleden</translation>
+        </message>
+        <message>
+            <source>1 hr ago</source>
+            <translation>1 uur geleden</translation>
+        </message>
+        <message>
+            <source>%1 hr ago</source>
+            <translation>%1 uur geleden</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>gisteren</translation>
+        </message>
+        <message>
+            <source>%1 days ago</source>
+            <translation>%1 dagen geleden</translation>
+        </message>
+        <message>
+            <source>%1%, charging</source>
+            <translation>%1%, wordt opgeladen</translation>
+        </message>
+        <message>
+            <source>Phone settings</source>
+            <translation>Telefooninstellingen</translation>
+        </message>
+        <message>
+            <source>Hotspot</source>
+            <translation>Hotspot</translation>
+        </message>
+        <message>
+            <source>Ring</source>
+            <translation>Laten overgaan</translation>
+        </message>
+        <message>
+            <source>From your phone</source>
+            <translation>Van je telefoon</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Openen in Bestanden</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Updates zijn gepauzeerd</translation>
         </message>
     </context>
     <context>
@@ -1508,6 +1547,10 @@
             <source>Power</source>
             <translation>Aan/uit</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>Raak je beveiligingssleutel aan</translation>
+        </message>
     </context>
     <context>
         <name>Logout</name>
@@ -1710,6 +1753,10 @@
             <source>Sign in with</source>
             <translation>Aanmelden met</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>Raak je beveiligingssleutel aan</translation>
+        </message>
     </context>
     <context>
         <name>MainBlock</name>
@@ -1814,6 +1861,37 @@
         <message>
             <source>Next track</source>
             <translation>Volgend nummer</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaFlyout</name>
+        <message>
+            <source>Now playing</source>
+            <translation>Nu aan het afspelen</translation>
+        </message>
+        <message>
+            <source>Untitled</source>
+            <translation>Zonder titel</translation>
+        </message>
+        <message>
+            <source>Nothing playing</source>
+            <translation>Er wordt niets afgespeeld</translation>
+        </message>
+        <message>
+            <source>Previous track</source>
+            <translation>Vorige nummer</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Pauzeren</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Afspelen</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>Volgende nummer</translation>
         </message>
     </context>
     <context>
@@ -1973,10 +2051,6 @@
     <context>
         <name>NotificationsCard</name>
         <message>
-            <source>Turn off notifications from %1</source>
-            <translation>Meldingen van %1 uitschakelen</translation>
-        </message>
-        <message>
             <source>Notification settings</source>
             <translation>Meldingsinstellingen</translation>
         </message>
@@ -2015,6 +2089,61 @@
         <message>
             <source>New notifications from your apps will appear here.</source>
             <translation>Nieuwe meldingen van je apps verschijnen hier.</translation>
+        </message>
+    </context>
+    <context>
+        <name>OpenMeteoReport</name>
+        <message>
+            <source>Clear</source>
+            <translation>Helder</translation>
+        </message>
+        <message>
+            <source>Mostly clear</source>
+            <translation>Overwegend helder</translation>
+        </message>
+        <message>
+            <source>Partly cloudy</source>
+            <translation>Half bewolkt</translation>
+        </message>
+        <message>
+            <source>Cloudy</source>
+            <translation>Bewolkt</translation>
+        </message>
+        <message>
+            <source>Fog</source>
+            <translation>Mist</translation>
+        </message>
+        <message>
+            <source>Drizzle</source>
+            <translation>Motregen</translation>
+        </message>
+        <message>
+            <source>Freezing rain</source>
+            <translation>IJzel</translation>
+        </message>
+        <message>
+            <source>Light rain</source>
+            <translation>Lichte regen</translation>
+        </message>
+        <message>
+            <source>Rain</source>
+            <translation>Regen</translation>
+        </message>
+        <message>
+            <source>Light snow</source>
+            <translation>Lichte sneeuw</translation>
+        </message>
+        <message>
+            <source>Snow</source>
+            <translation>Sneeuw</translation>
+        </message>
+        <message>
+            <source>Thunderstorms</source>
+            <translation>Onweer</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Vandaag</translation>
         </message>
     </context>
     <context>
@@ -2090,6 +2219,14 @@
         <message>
             <source>Best performance</source>
             <translation>Beste prestaties</translation>
+        </message>
+        <message>
+            <source>Camera on</source>
+            <translation>Camera aan</translation>
+        </message>
+        <message>
+            <source>Camera off</source>
+            <translation>Camera uit</translation>
         </message>
     </context>
     <context>
@@ -2212,6 +2349,17 @@
         <message>
             <source>Use the arrow keys to pick a zone, then press Enter.</source>
             <translation>Kies een zone met de pijltoetsen en druk dan op Enter.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PinnedArea</name>
+        <message>
+            <source>Folder</source>
+            <translation>Map</translation>
+        </message>
+        <message>
+            <source>Folder name</source>
+            <translation>Mapnaam</translation>
         </message>
     </context>
     <context>
@@ -2451,6 +2599,13 @@
         </message>
     </context>
     <context>
+        <name>Splash</name>
+        <message>
+            <source>Welcome</source>
+            <translation>Welkom</translation>
+        </message>
+    </context>
+    <context>
         <name>StartButton</name>
         <message>
             <source>Start</source>
@@ -2546,6 +2701,17 @@
         <message>
             <source>Shut down</source>
             <translation>Afsluiten</translation>
+        </message>
+    </context>
+    <context>
+        <name>StartingCard</name>
+        <message>
+            <source>Starting %1</source>
+            <translation>%1 wordt gestart</translation>
+        </message>
+        <message>
+            <source>Starting</source>
+            <translation>Bezig met starten</translation>
         </message>
     </context>
     <context>
@@ -2925,6 +3091,17 @@
         </message>
     </context>
     <context>
+        <name>VietnamPlaces</name>
+        <message>
+            <source>before July 2025</source>
+            <translation>vóór juli 2025</translation>
+        </message>
+        <message>
+            <source>Vietnam</source>
+            <translation>Vietnam</translation>
+        </message>
+    </context>
+    <context>
         <name>VpnPage</name>
         <message>
             <source>Connected</source>
@@ -3039,6 +3216,14 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>Geen plaatsen gevonden. Controleer de spelling of probeer een grotere plaats in de buurt.</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>Zoeken op de kaart</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>Die plaats staat nog niet op de kaart. Probeer het district of de provincie.</translation>
         </message>
     </context>
     <context>
@@ -3182,6 +3367,14 @@
         <message>
             <source>Network settings</source>
             <translation>Netwerkinstellingen</translation>
+        </message>
+        <message>
+            <source>Asking your phone to share its connection</source>
+            <translation>Je telefoon wordt gevraagd zijn verbinding te delen</translation>
+        </message>
+        <message>
+            <source>Instant hotspot, no password needed</source>
+            <translation>Directe hotspot, geen wachtwoord nodig</translation>
         </message>
     </context>
     <context>
@@ -4519,6 +4712,94 @@
         <message>
             <source>To switch, press Windows key + Space</source>
             <translation>Druk op Windows-toets + spatie om te wisselen</translation>
+        </message>
+        <message>
+            <source>Turn off notifications from %1</source>
+            <translation>Meldingen van %1 uitschakelen</translation>
+        </message>
+        <message>
+            <source>Notification settings</source>
+            <translation>Meldingsinstellingen</translation>
+        </message>
+        <message>
+            <source>Downloading %1</source>
+            <translation>%1 wordt gedownload</translation>
+        </message>
+        <message>
+            <source>Setting up %1</source>
+            <translation>%1 wordt ingesteld</translation>
+        </message>
+        <message>
+            <source>%1's installer is asking something</source>
+            <translation>Het installatieprogramma van %1 vraagt iets</translation>
+        </message>
+        <message>
+            <source>%1 needs your password to carry on</source>
+            <translation>%1 heeft je wachtwoord nodig om verder te gaan</translation>
+        </message>
+        <message>
+            <source>Installing %1</source>
+            <translation>%1 wordt geïnstalleerd</translation>
+        </message>
+        <message>
+            <source>Waiting for you. Click to show.</source>
+            <translation>Wacht op jou. Klik om te tonen.</translation>
+        </message>
+        <message>
+            <source>%1. Click to show.</source>
+            <translation>%1. Klik om te tonen.</translation>
+        </message>
+        <message>
+            <source>Click to show.</source>
+            <translation>Klik om te tonen.</translation>
+        </message>
+        <message>
+            <source>Installs</source>
+            <translation>Installaties</translation>
+        </message>
+        <message>
+            <source>No phone linked</source>
+            <translation>Geen telefoon gekoppeld</translation>
+        </message>
+        <message>
+            <source>%1, not connected</source>
+            <translation>%1, niet verbonden</translation>
+        </message>
+        <message>
+            <source>%1, %2% battery</source>
+            <translation>%1, %2% batterij</translation>
+        </message>
+        <message>
+            <source>%1, connected</source>
+            <translation>%1, verbonden</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Telefoon</translation>
+        </message>
+        <message>
+            <source>Desktop %1</source>
+            <translation>Bureaublad %1</translation>
+        </message>
+        <message>
+            <source>New desktop</source>
+            <translation>Nieuw bureaublad</translation>
+        </message>
+        <message>
+            <source>Move to</source>
+            <translation>Verplaatsen naar</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>Updates gaan verder op %1.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Updates zijn gepauzeerd</translation>
+        </message>
+        <message>
+            <source>Wild OS updates install by themselves. You can keep working.</source>
+            <translation>Updates van Wild OS installeren zichzelf. Je kunt gewoon doorwerken.</translation>
         </message>
     </context>
     <context>

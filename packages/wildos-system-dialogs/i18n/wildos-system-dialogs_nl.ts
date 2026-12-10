@@ -91,6 +91,10 @@
             <source>Approve on your phone</source>
             <translation>Goedkeuren op je telefoon</translation>
         </message>
+        <message>
+            <source>Touch your security key.</source>
+            <translation>Raak je beveiligingssleutel aan.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -709,6 +713,22 @@
         <message>
             <source>No</source>
             <translation>Nee</translation>
+        </message>
+        <message>
+            <source>Your password or PIN (%1)</source>
+            <translation>Je wachtwoord of pincode (%1)</translation>
+        </message>
+        <message>
+            <source>Password or PIN for %1</source>
+            <translation>Wachtwoord of pincode voor %1</translation>
+        </message>
+        <message>
+            <source>Administrator password or PIN (%1)</source>
+            <translation>Beheerderswachtwoord of pincode (%1)</translation>
+        </message>
+        <message>
+            <source>Or plug in your security key, leave this empty and select Yes.</source>
+            <translation>Of sluit je beveiligingssleutel aan, laat dit leeg en selecteer Ja.</translation>
         </message>
     </context>
     <context>

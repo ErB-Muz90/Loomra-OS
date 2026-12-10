@@ -912,6 +912,21 @@
         </message>
     </context>
     <context>
+        <name>RewindCli</name>
+        <message>
+            <source>There is already something called %1 there.</source>
+            <translation>Něco s názvem %1 tam už existuje.</translation>
+        </message>
+        <message>
+            <source>Couldn't write to %1.</source>
+            <translation>Do %1 se nepodařilo zapisovat.</translation>
+        </message>
+        <message>
+            <source>%1 isn't in that backup.</source>
+            <translation>%1 v této záloze není.</translation>
+        </message>
+    </context>
+    <context>
         <name>Runner</name>
         <message>
             <source>The backup drive isn't plugged in.</source>
@@ -1239,6 +1254,14 @@
         <message>
             <source>Settings</source>
             <translation>Nastavení</translation>
+        </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Zavřít navigaci</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Otevřít navigaci</translation>
         </message>
     </context>
     <context>

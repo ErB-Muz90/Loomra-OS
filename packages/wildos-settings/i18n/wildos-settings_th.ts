@@ -137,87 +137,87 @@
         </message>
         <message>
             <source>Graphics card</source>
-            <translation type="unfinished" />
+            <translation>การ์ดจอ</translation>
         </message>
         <message>
             <source>Storage</source>
-            <translation type="unfinished">ที่เก็บข้อมูล</translation>
+            <translation>ที่เก็บข้อมูล</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>ปากกาและการสัมผัส</translation>
         </message>
         <message>
             <source>Installed on</source>
-            <translation type="unfinished" />
+            <translation>ติดตั้งเมื่อ</translation>
         </message>
         <message>
             <source>Version %1</source>
-            <translation type="unfinished" />
+            <translation>เวอร์ชัน %1</translation>
         </message>
         <message>
             <source>Wild OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS เป็นซอฟต์แวร์ฟรีและโอเพนซอร์ส คุณใช้ แชร์ และแก้ไขได้อย่างอิสระภายใต้ข้อกำหนดของสัญญาอนุญาต</translation>
         </message>
         <message>
             <source>Licence terms</source>
-            <translation type="unfinished" />
+            <translation>ข้อกำหนดสัญญาอนุญาต</translation>
         </message>
         <message>
             <source>Open source licences</source>
-            <translation type="unfinished" />
+            <translation>สัญญาอนุญาตโอเพนซอร์ส</translation>
         </message>
         <message>
             <source>Related</source>
-            <translation type="unfinished" />
+            <translation>ที่เกี่ยวข้อง</translation>
         </message>
         <message>
             <source>Devices</source>
-            <translation type="unfinished">อุปกรณ์</translation>
+            <translation>อุปกรณ์</translation>
         </message>
         <message>
             <source>Everything inside and plugged into this PC, and its drivers</source>
-            <translation type="unfinished" />
+            <translation>ทุกอย่างภายในและที่เสียบอยู่กับพีซีเครื่องนี้ รวมถึงไดรเวอร์</translation>
         </message>
         <message>
             <source>Recovery</source>
-            <translation type="unfinished">การกู้คืน</translation>
+            <translation>การกู้คืน</translation>
         </message>
         <message>
             <source>Restore points, going back and resetting this PC</source>
-            <translation type="unfinished" />
+            <translation>จุดคืนค่า การย้อนกลับ และการรีเซ็ตพีซีเครื่องนี้</translation>
         </message>
         <message>
             <source>Support</source>
-            <translation type="unfinished" />
+            <translation>การสนับสนุน</translation>
         </message>
         <message>
             <source>Get help</source>
-            <translation type="unfinished" />
+            <translation>รับความช่วยเหลือ</translation>
         </message>
         <message>
             <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation type="unfinished" />
+            <translation>คู่มือการใช้และแก้ปัญหา Wild OS ที่ help.wildos.io</translation>
         </message>
         <message>
             <source>Report a problem</source>
-            <translation type="unfinished">รายงานปัญหา</translation>
+            <translation>รายงานปัญหา</translation>
         </message>
         <message>
             <source>Tell us what went wrong so it can be fixed</source>
-            <translation type="unfinished" />
+            <translation>บอกเราว่าเกิดอะไรขึ้นเพื่อให้แก้ไขได้</translation>
         </message>
         <message>
             <source>Wild OS website</source>
-            <translation type="unfinished" />
+            <translation>เว็บไซต์ Wild OS</translation>
         </message>
         <message>
             <source>Source code</source>
-            <translation type="unfinished" />
+            <translation>ซอร์สโค้ด</translation>
         </message>
         <message>
             <source>Read it, build it or take part on GitHub</source>
-            <translation type="unfinished" />
+            <translation>อ่าน สร้าง หรือมีส่วนร่วมบน GitHub</translation>
         </message>
     </context>
     <context>
@@ -585,11 +585,11 @@
         </message>
         <message>
             <source>Shake to find the pointer</source>
-            <translation type="unfinished" />
+            <translation>เขย่าเพื่อหาตัวชี้</translation>
         </message>
         <message>
             <source>Shaking the mouse makes the pointer bigger for a moment</source>
-            <translation type="unfinished" />
+            <translation>การเขย่าเมาส์ทำให้ตัวชี้ใหญ่ขึ้นชั่วครู่</translation>
         </message>
     </context>
     <context>
@@ -1068,11 +1068,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>อ่อน</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>พอใช้</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -1080,59 +1080,59 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>แข็งแกร่งมาก</translation>
         </message>
         <message>
             <source>Your disk isn't encrypted, so anyone who takes this PC can read everything on it.</source>
-            <translation type="unfinished" />
+            <translation>ดิสก์ของคุณไม่ได้เข้ารหัส ใครก็ตามที่เอาพีซีเครื่องนี้ไปจะอ่านทุกอย่างในนั้นได้</translation>
         </message>
         <message>
             <source>Your disk opens by itself when the PC is switched on. Adding a PIN means it doesn't.</source>
-            <translation type="unfinished" />
+            <translation>ดิสก์ของคุณเปิดเองเมื่อเปิดพีซี การเพิ่ม PIN จะทำให้ไม่เป็นเช่นนั้น</translation>
         </message>
         <message>
             <source>Your disk is encrypted and opens with a password. While the PC is asleep, though, the key stays in memory, so only the lock screen stands in the way. A few minutes of set-up closes that gap.</source>
-            <translation type="unfinished" />
+            <translation>ดิสก์ของคุณเข้ารหัสและเปิดด้วยรหัสผ่าน แต่ขณะที่พีซีอยู่ในโหมดสลีป คีย์ยังคงอยู่ในหน่วยความจำ จึงมีเพียงหน้าจอล็อกที่ขวางอยู่ ใช้เวลาตั้งค่าไม่กี่นาทีก็ปิดช่องโหว่นี้ได้</translation>
         </message>
         <message>
             <source>Secure Boot is off, so someone with this PC could change how it starts and catch your password the next time you type it.</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot ปิดอยู่ ผู้ที่ได้พีซีเครื่องนี้ไปจึงเปลี่ยนวิธีเริ่มระบบและดักจับรหัสผ่านของคุณในครั้งถัดไปที่คุณพิมพ์ได้</translation>
         </message>
         <message>
             <source>Your disk opens with a password alone. A YubiKey or the TPM chip with a PIN limits guessing, so a short PIN is enough and a copied disk is no use.</source>
-            <translation type="unfinished" />
+            <translation>ดิสก์ของคุณเปิดด้วยรหัสผ่านเพียงอย่างเดียว YubiKey หรือชิป TPM พร้อม PIN จะจำกัดการเดา PIN สั้นๆ จึงเพียงพอ และดิสก์ที่ถูกคัดลอกไปก็ไร้ประโยชน์</translation>
         </message>
         <message>
             <source>A PC left asleep keeps its key in memory. Letting it go cold after a while means a lost PC soon needs your PIN again.</source>
-            <translation type="unfinished" />
+            <translation>พีซีที่อยู่ในโหมดสลีปจะเก็บคีย์ไว้ในหน่วยความจำ การให้เข้าสู่สถานะเย็นหลังผ่านไประยะหนึ่งทำให้พีซีที่หายไปต้องใช้ PIN ของคุณอีกครั้งในไม่ช้า</translation>
         </message>
         <message>
             <source>Add a second YubiKey and keep it somewhere safe, in case you lose the first.</source>
-            <translation type="unfinished" />
+            <translation>เพิ่ม YubiKey ตัวที่สองและเก็บไว้ในที่ปลอดภัย เผื่อคุณทำตัวแรกหาย</translation>
         </message>
         <message>
             <source>This PC has everything Protect this PC can set up.</source>
-            <translation type="unfinished" />
+            <translation>พีซีเครื่องนี้มีทุกอย่างที่ปกป้องพีซีเครื่องนี้ตั้งค่าได้แล้ว</translation>
         </message>
         <message>
             <source>How strong is this PC?</source>
-            <translation type="unfinished" />
+            <translation>พีซีเครื่องนี้แข็งแกร่งแค่ไหน</translation>
         </message>
         <message>
             <source>If someone else got hold of it while it was switched off</source>
-            <translation type="unfinished" />
+            <translation>หากมีคนอื่นได้เครื่องไปขณะที่ปิดอยู่</translation>
         </message>
         <message>
             <source>Start guided set-up</source>
-            <translation type="unfinished" />
+            <translation>เริ่มการตั้งค่าแบบแนะนำ</translation>
         </message>
         <message>
             <source>Test going cold</source>
-            <translation type="unfinished" />
+            <translation>ทดสอบการเข้าสู่สถานะเย็น</translation>
         </message>
         <message>
             <source>What each level means</source>
-            <translation type="unfinished" />
+            <translation>ความหมายของแต่ละระดับ</translation>
         </message>
     </context>
     <context>
@@ -1179,31 +1179,31 @@
         </message>
         <message>
             <source>Updating the start-up settings</source>
-            <translation type="unfinished" />
+            <translation>กำลังอัปเดตการตั้งค่าเริ่มต้นระบบ</translation>
         </message>
         <message>
             <source>Installing Easy Anti-Cheat from Epic</source>
-            <translation type="unfinished" />
+            <translation>กำลังติดตั้ง Easy Anti-Cheat จาก Epic</translation>
         </message>
         <message>
             <source>Updating the start-up files. This takes a minute or two.</source>
-            <translation type="unfinished" />
+            <translation>กำลังอัปเดตไฟล์เริ่มต้นระบบ ใช้เวลาหนึ่งหรือสองนาที</translation>
         </message>
         <message>
             <source>The setting could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>เปลี่ยนการตั้งค่าไม่ได้ ดู /var/log/wildos/anticheat.log</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be downloaded from Epic. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>ดาวน์โหลด Easy Anti-Cheat จาก Epic ไม่ได้ ตรวจสอบการเชื่อมต่ออินเทอร์เน็ตแล้วลองอีกครั้ง</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be installed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>ติดตั้ง Easy Anti-Cheat ไม่ได้ ดู /var/log/wildos/anticheat.log</translation>
         </message>
         <message>
             <source>The start-up settings could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>เปลี่ยนการตั้งค่าเริ่มต้นระบบไม่ได้ ดู /var/log/wildos/anticheat.log</translation>
         </message>
     </context>
     <context>
@@ -1966,111 +1966,111 @@
         </message>
         <message>
             <source>If you see %1 or %2, set it to %3 too. Wild OS needs it to start.</source>
-            <translation type="unfinished" />
+            <translation>หากคุณเห็น %1 หรือ %2 ให้ตั้งเป็น %3 ด้วย Wild OS ต้องใช้เพื่อเริ่มทำงาน</translation>
         </message>
         <message>
             <source>The start-up settings were not changed</source>
-            <translation type="unfinished" />
+            <translation>ไม่ได้เปลี่ยนการตั้งค่าเริ่มต้นระบบ</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat was not installed</source>
-            <translation type="unfinished" />
+            <translation>ไม่ได้ติดตั้ง Easy Anti-Cheat</translation>
         </message>
         <message>
             <source>The setting was not changed</source>
-            <translation type="unfinished" />
+            <translation>ไม่ได้เปลี่ยนการตั้งค่า</translation>
         </message>
         <message>
             <source>This PC's TPM is the older version 1.2. Some firmware can switch it to 2.0. If yours cannot, these games will not start on this PC.</source>
-            <translation type="unfinished" />
+            <translation>TPM ของพีซีเครื่องนี้เป็นเวอร์ชัน 1.2 ซึ่งเก่ากว่า เฟิร์มแวร์บางตัวเปลี่ยนเป็น 2.0 ได้ หากของคุณทำไม่ได้ เกมเหล่านี้จะไม่เริ่มบนพีซีเครื่องนี้</translation>
         </message>
         <message>
             <source>Version 1.2</source>
-            <translation type="unfinished" />
+            <translation>เวอร์ชัน 1.2</translation>
         </message>
         <message>
             <source>Game checks</source>
-            <translation type="unfinished" />
+            <translation>การตรวจสอบเกม</translation>
         </message>
         <message>
             <source>Anti-cheat can look at the game it protects.</source>
-            <translation type="unfinished" />
+            <translation>ระบบป้องกันการโกงดูเกมที่ตัวเองปกป้องได้</translation>
         </message>
         <message>
             <source>Set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>ตั้งค่าแล้ว รีสตาร์ตพีซีเพื่อให้เสร็จ</translation>
         </message>
         <message>
             <source>Wild OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS ป้องกันไม่ให้โปรแกรมดูกันและกัน แต่ระบบป้องกันการโกงต้องดูเกม การตั้งค่านี้ให้โปรแกรมดูโปรแกรมที่ตัวเองเริ่มได้ เหมือนที่ Debian และ Ubuntu ทำ</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat service</source>
-            <translation type="unfinished" />
+            <translation>บริการ Easy Anti-Cheat</translation>
         </message>
         <message>
             <source>Installed from Epic, for every game that uses it.</source>
-            <translation type="unfinished" />
+            <translation>ติดตั้งจาก Epic สำหรับทุกเกมที่ใช้</translation>
         </message>
         <message>
             <source>Installed, but your account is not allowed to use it yet. Wild OS can sort that.</source>
-            <translation type="unfinished" />
+            <translation>ติดตั้งแล้ว แต่บัญชีของคุณยังไม่ได้รับอนุญาตให้ใช้ Wild OS จัดการให้ได้</translation>
         </message>
         <message>
             <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Wild OS can install it now.</source>
-            <translation type="unfinished" />
+            <translation>เกมจะติดตั้งสิ่งนี้จาก Epic ในครั้งแรกที่เริ่ม หากไม่มีจะหยุดพร้อมข้อผิดพลาดที่ไม่คาดคิด Wild OS ติดตั้งให้ได้เลยตอนนี้</translation>
         </message>
         <message>
             <source>Installed</source>
-            <translation type="unfinished">ติดตั้งแล้ว</translation>
+            <translation>ติดตั้งแล้ว</translation>
         </message>
         <message>
             <source>Not allowed yet</source>
-            <translation type="unfinished" />
+            <translation>ยังไม่ได้รับอนุญาต</translation>
         </message>
         <message>
             <source>Not installed</source>
-            <translation type="unfinished">ไม่ได้ติดตั้ง</translation>
+            <translation>ไม่ได้ติดตั้ง</translation>
         </message>
         <message>
             <source>Start-up settings</source>
-            <translation type="unfinished" />
+            <translation>การตั้งค่าเริ่มต้นระบบ</translation>
         </message>
         <message>
             <source>Wild OS sets these up once everything above is done.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS จะตั้งค่าเหล่านี้เมื่อทุกอย่างข้างบนเสร็จแล้ว</translation>
         </message>
         <message>
             <source>The settings Easy Anti-Cheat checks when the PC starts, as Epic sets them up for Debian.</source>
-            <translation type="unfinished" />
+            <translation>การตั้งค่าที่ Easy Anti-Cheat ตรวจสอบเมื่อพีซีเริ่มทำงาน ตามที่ Epic ตั้งไว้สำหรับ Debian</translation>
         </message>
         <message>
             <source>Last step</source>
-            <translation type="unfinished" />
+            <translation>ขั้นตอนสุดท้าย</translation>
         </message>
         <message>
             <source>Restart the PC to finish setting it up.</source>
-            <translation type="unfinished" />
+            <translation>รีสตาร์ตพีซีเพื่อตั้งค่าให้เสร็จ</translation>
         </message>
         <message>
             <source>Wild OS can change this setting for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS เปลี่ยนการตั้งค่านี้ให้คุณได้ ต้องรีสตาร์ตหนึ่งครั้ง</translation>
         </message>
         <message>
             <source>One is Easy Anti-Cheat's own service, which Wild OS can install for you. The others are below.</source>
-            <translation type="unfinished" />
+            <translation>หนึ่งคือบริการของ Easy Anti-Cheat เอง ซึ่ง Wild OS ติดตั้งให้คุณได้ ที่เหลืออยู่ด้านล่าง</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat's own service is missing. Wild OS can install it for you from Epic.</source>
-            <translation type="unfinished" />
+            <translation>ไม่มีบริการของ Easy Anti-Cheat เอง Wild OS ติดตั้งให้คุณจาก Epic ได้</translation>
         </message>
         <message>
             <source>The start-up settings are set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>ตั้งค่าการเริ่มต้นระบบแล้ว รีสตาร์ตพีซีเพื่อให้เสร็จ</translation>
         </message>
         <message>
             <source>Wild OS can change the start-up settings for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS เปลี่ยนการตั้งค่าเริ่มต้นระบบให้คุณได้ ต้องรีสตาร์ตหนึ่งครั้ง</translation>
         </message>
     </context>
     <context>
@@ -2783,51 +2783,51 @@
         </message>
         <message>
             <source>Ask me every time</source>
-            <translation type="unfinished" />
+            <translation>ถามทุกครั้ง</translation>
         </message>
         <message>
             <source>Open device to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>เปิดอุปกรณ์เพื่อดูไฟล์ (ไฟล์)</translation>
         </message>
         <message>
             <source>Open folder to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>เปิดโฟลเดอร์เพื่อดูไฟล์ (ไฟล์)</translation>
         </message>
         <message>
             <source>Import photos and videos</source>
-            <translation type="unfinished" />
+            <translation>นำเข้ารูปภาพและวิดีโอ</translation>
         </message>
         <message>
             <source>Take no action</source>
-            <translation type="unfinished" />
+            <translation>ไม่ต้องทำอะไร</translation>
         </message>
         <message>
             <source>Choose what happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>เลือกสิ่งที่จะเกิดขึ้นเมื่อคุณเสียบไดรฟ์ การ์ดหน่วยความจำ หรือโทรศัพท์</translation>
         </message>
         <message>
             <source>Choose AutoPlay defaults</source>
-            <translation type="unfinished" />
+            <translation>เลือกค่าเริ่มต้นของการเล่นอัตโนมัติ</translation>
         </message>
         <message>
             <source>Removable drive</source>
-            <translation type="unfinished" />
+            <translation>ไดรฟ์แบบถอดได้</translation>
         </message>
         <message>
             <source>Memory card</source>
-            <translation type="unfinished">การ์ดหน่วยความจำ</translation>
+            <translation>การ์ดหน่วยความจำ</translation>
         </message>
         <message>
             <source>Phone or camera</source>
-            <translation type="unfinished">โทรศัพท์หรือกล้อง</translation>
+            <translation>โทรศัพท์หรือกล้อง</translation>
         </message>
         <message>
             <source>Ready in Files</source>
-            <translation type="unfinished" />
+            <translation>พร้อมในไฟล์</translation>
         </message>
         <message>
             <source>It's ready in Files without a click</source>
-            <translation type="unfinished" />
+            <translation>พร้อมในไฟล์โดยไม่ต้องคลิก</translation>
         </message>
     </context>
     <context>
@@ -2851,6 +2851,156 @@
         <message>
             <source>Pictures (*.jpg *.jpeg *.png *.webp)</source>
             <translation>รูปภาพ (*.jpg *.jpeg *.png *.webp)</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewind</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>เกิดข้อผิดพลาด ไม่มีการเปลี่ยนแปลงใดๆ</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewindPage</name>
+        <message>
+            <source>Today only</source>
+            <translation>เฉพาะวันนี้</translation>
+        </message>
+        <message>
+            <source>1 day back</source>
+            <translation>ย้อนหลัง 1 วัน</translation>
+        </message>
+        <message>
+            <source>%1 days back</source>
+            <translation>ย้อนหลัง %1 วัน</translation>
+        </message>
+        <message>
+            <source>%1 weeks back</source>
+            <translation>ย้อนหลัง %1 สัปดาห์</translation>
+        </message>
+        <message>
+            <source>%1 months back</source>
+            <translation>ย้อนหลัง %1 เดือน</translation>
+        </message>
+        <message>
+            <source>%1 years back</source>
+            <translation>ย้อนหลัง %1 ปี</translation>
+        </message>
+        <message>
+            <source>Install Backup from the Store to keep copies on another drive</source>
+            <translation>ติดตั้งการสำรองข้อมูลจาก Store เพื่อเก็บสำเนาไว้ในไดรฟ์อื่น</translation>
+        </message>
+        <message>
+            <source>Not set up yet</source>
+            <translation>ยังไม่ได้ตั้งค่า</translation>
+        </message>
+        <message>
+            <source>Last backed up %1</source>
+            <translation>สำรองข้อมูลล่าสุด %1</translation>
+        </message>
+        <message>
+            <source>No backup yet</source>
+            <translation>ยังไม่มีข้อมูลสำรอง</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>ไม่มีการเปลี่ยนแปลงใดๆ</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>ย้อนเวลา</translation>
+        </message>
+        <message>
+            <source>Keeps earlier versions of your files on this PC</source>
+            <translation>เก็บเวอร์ชันก่อนหน้าของไฟล์ไว้บนพีซีเครื่องนี้</translation>
+        </message>
+        <message>
+            <source>This PC's disk can't keep versions, so Rewind uses your backups only</source>
+            <translation>ดิสก์ของพีซีเครื่องนี้เก็บเวอร์ชันไม่ได้ ย้อนเวลาจึงใช้เฉพาะข้อมูลสำรองของคุณ</translation>
+        </message>
+        <message>
+            <source>Save a version</source>
+            <translation>บันทึกเวอร์ชัน</translation>
+        </message>
+        <message>
+            <source>Every hour</source>
+            <translation>ทุกชั่วโมง</translation>
+        </message>
+        <message>
+            <source>Every 15 minutes</source>
+            <translation>ทุก 15 นาที</translation>
+        </message>
+        <message>
+            <source>Once a day</source>
+            <translation>วันละครั้ง</translation>
+        </message>
+        <message>
+            <source>Space for earlier versions</source>
+            <translation>พื้นที่สำหรับเวอร์ชันก่อนหน้า</translation>
+        </message>
+        <message>
+            <source>The oldest go first when it fills up</source>
+            <translation>เวอร์ชันที่เก่าที่สุดจะถูกลบก่อนเมื่อพื้นที่เต็ม</translation>
+        </message>
+        <message>
+            <source>Up to %1 GB</source>
+            <translation>สูงสุด %1 GB</translation>
+        </message>
+        <message>
+            <source>Backup drive</source>
+            <translation>ไดรฟ์สำรองข้อมูล</translation>
+        </message>
+        <message>
+            <source>Open Backup</source>
+            <translation>เปิดการสำรองข้อมูล</translation>
+        </message>
+        <message>
+            <source>How far back you can go</source>
+            <translation>ย้อนกลับไปได้ไกลแค่ไหน</translation>
+        </message>
+        <message>
+            <source>On this PC</source>
+            <translation>บนพีซีเครื่องนี้</translation>
+        </message>
+        <message>
+            <source>%1 of %2 GB</source>
+            <translation>%1 จาก %2 GB</translation>
+        </message>
+        <message>
+            <source>The first version is saved within the hour</source>
+            <translation>เวอร์ชันแรกจะบันทึกภายในหนึ่งชั่วโมง</translation>
+        </message>
+        <message>
+            <source>Rewind is off</source>
+            <translation>ย้อนเวลาปิดอยู่</translation>
+        </message>
+        <message>
+            <source>On the drive</source>
+            <translation>บนไดรฟ์</translation>
+        </message>
+        <message>
+            <source>%1 isn't plugged in, so this is as it was last seen</source>
+            <translation>%1 ไม่ได้เสียบอยู่ ข้อมูลนี้จึงเป็นสภาพที่เห็นครั้งล่าสุด</translation>
+        </message>
+        <message>
+            <source>The drive</source>
+            <translation>ไดรฟ์</translation>
+        </message>
+        <message>
+            <source>No backup drive</source>
+            <translation>ไม่มีไดรฟ์สำรองข้อมูล</translation>
+        </message>
+        <message>
+            <source>%1% of the drive used</source>
+            <translation>ใช้ไปแล้ว %1% ของไดรฟ์</translation>
+        </message>
+        <message>
+            <source>No backups yet</source>
+            <translation>ยังไม่มีข้อมูลสำรอง</translation>
+        </message>
+        <message>
+            <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
+            <translation>ในไฟล์ คลิกขวาที่ไฟล์แล้วเลือกย้อนเวลา หรือเลือกย้อนเวลาบนแถบคำสั่งเพื่อดูโฟลเดอร์ในสภาพเดิม</translation>
         </message>
     </context>
     <context>
@@ -4386,11 +4536,11 @@
         <name>EdgeWidgetsPage</name>
         <message>
             <source>Show widgets</source>
-            <translation type="unfinished" />
+            <translation>แสดงวิดเจ็ต</translation>
         </message>
         <message>
             <source>Clock, weather, your calendar and live readings in stacks along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>นาฬิกา สภาพอากาศ ปฏิทินของคุณ และค่าที่อ่านได้แบบสด ซ้อนกันตามขอบหน้าจอ</translation>
         </message>
         <message>
             <source>On</source>
@@ -4402,55 +4552,55 @@
         </message>
         <message>
             <source>Choose widgets</source>
-            <translation type="unfinished" />
+            <translation>เลือกวิดเจ็ต</translation>
         </message>
         <message>
             <source>Drag widgets onto any edge, move them between edges or take them away. You can also right-click the desktop and choose Edit widgets.</source>
-            <translation type="unfinished" />
+            <translation>ลากวิดเจ็ตไปที่ขอบใดก็ได้ ย้ายระหว่างขอบ หรือเอาออก คุณยังคลิกขวาที่เดสก์ท็อปแล้วเลือกแก้ไขวิดเจ็ตได้ด้วย</translation>
         </message>
         <message>
             <source>Edit widgets</source>
-            <translation type="unfinished" />
+            <translation>แก้ไขวิดเจ็ต</translation>
         </message>
         <message>
             <source>Look and place</source>
-            <translation type="unfinished" />
+            <translation>รูปลักษณ์และตำแหน่ง</translation>
         </message>
         <message>
             <source>Style</source>
-            <translation type="unfinished" />
+            <translation>สไตล์</translation>
         </message>
         <message>
             <source>Cards sit on a backing plate like the rest of Wild OS; bare widgets sit straight on the wallpaper</source>
-            <translation type="unfinished" />
+            <translation>การ์ดจะวางบนแผ่นรองเหมือนส่วนอื่นของ Wild OS ส่วนวิดเจ็ตแบบเปลือยจะวางบนภาพพื้นหลังโดยตรง</translation>
         </message>
         <message>
             <source>Cards</source>
-            <translation type="unfinished" />
+            <translation>การ์ด</translation>
         </message>
         <message>
             <source>Bare</source>
-            <translation type="unfinished" />
+            <translation>เปลือย</translation>
         </message>
         <message>
             <source>Windows and widgets</source>
-            <translation type="unfinished" />
+            <translation>หน้าต่างและวิดเจ็ต</translation>
         </message>
         <message>
             <source>Windows can go over the widgets, or stop at them so the widgets always show</source>
-            <translation type="unfinished" />
+            <translation>หน้าต่างจะทับวิดเจ็ตได้ หรือหยุดที่วิดเจ็ตเพื่อให้วิดเจ็ตแสดงอยู่เสมอ</translation>
         </message>
         <message>
             <source>Windows cover them</source>
-            <translation type="unfinished" />
+            <translation>หน้าต่างทับวิดเจ็ต</translation>
         </message>
         <message>
             <source>Windows stop at them</source>
-            <translation type="unfinished" />
+            <translation>หน้าต่างหยุดที่วิดเจ็ต</translation>
         </message>
         <message>
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
-            <translation type="unfinished" />
+            <translation>ค่าที่อ่านได้มาจากพีซีเครื่องนี้และแอปของ Wild OS เอง มีเพียงสภาพอากาศที่ออนไลน์ เพื่อดึงพยากรณ์ของสถานที่ที่คุณพิมพ์</translation>
         </message>
     </context>
     <context>
@@ -6069,11 +6219,11 @@
         <name>GameOverlaySection</name>
         <message>
             <source>Performance overlay</source>
-            <translation type="unfinished" />
+            <translation>โอเวอร์เลย์ประสิทธิภาพ</translation>
         </message>
         <message>
             <source>Show a performance overlay in games</source>
-            <translation type="unfinished">แสดงโอเวอร์เลย์ประสิทธิภาพในเกม</translation>
+            <translation>แสดงโอเวอร์เลย์ประสิทธิภาพในเกม</translation>
         </message>
         <message>
             <source>Turning it off…</source>
@@ -6081,15 +6231,15 @@
         </message>
         <message>
             <source>Downloading the overlay…</source>
-            <translation type="unfinished">กำลังดาวน์โหลดโอเวอร์เลย์…</translation>
+            <translation>กำลังดาวน์โหลดโอเวอร์เลย์…</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation type="unfinished" />
+            <translation>อัตราเฟรม เวลาเฟรม และค่าที่อ่านได้ของโปรเซสเซอร์และกราฟิก ในเกม Vulkan และ Proton ติดตั้ง Steam จาก Store ก่อน</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
-            <translation type="unfinished" />
+            <translation>อัตราเฟรม เวลาเฟรม และค่าที่อ่านได้ของโปรเซสเซอร์และกราฟิก ในเกม Vulkan และ Proton</translation>
         </message>
         <message>
             <source>On</source>
@@ -6101,19 +6251,19 @@
         </message>
         <message>
             <source>Detail</source>
-            <translation type="unfinished" />
+            <translation>รายละเอียด</translation>
         </message>
         <message>
             <source>How much the overlay shows when a game starts.</source>
-            <translation type="unfinished" />
+            <translation>โอเวอร์เลย์แสดงมากแค่ไหนเมื่อเกมเริ่ม</translation>
         </message>
         <message>
             <source>Frame rate</source>
-            <translation type="unfinished" />
+            <translation>อัตราเฟรม</translation>
         </message>
         <message>
             <source>Bar</source>
-            <translation type="unfinished" />
+            <translation>แถบ</translation>
         </message>
         <message>
             <source>Standard</source>
@@ -6121,19 +6271,19 @@
         </message>
         <message>
             <source>Detailed</source>
-            <translation type="unfinished" />
+            <translation>ละเอียด</translation>
         </message>
         <message>
             <source>Corner</source>
-            <translation type="unfinished" />
+            <translation>มุม</translation>
         </message>
         <message>
             <source>Where it sits on screen.</source>
-            <translation type="unfinished" />
+            <translation>ตำแหน่งบนหน้าจอ</translation>
         </message>
         <message>
             <source>Top left</source>
-            <translation type="unfinished" />
+            <translation>ซ้ายบน</translation>
         </message>
         <message>
             <source>Top right</source>
@@ -6141,7 +6291,7 @@
         </message>
         <message>
             <source>Bottom left</source>
-            <translation type="unfinished" />
+            <translation>ซ้ายล่าง</translation>
         </message>
         <message>
             <source>Bottom right</source>
@@ -6149,11 +6299,11 @@
         </message>
         <message>
             <source>Transparency</source>
-            <translation type="unfinished" />
+            <translation>ความโปร่งใส</translation>
         </message>
         <message>
             <source>How much of the game shows through the panel.</source>
-            <translation type="unfinished" />
+            <translation>มองเห็นเกมผ่านแผงได้มากแค่ไหน</translation>
         </message>
         <message>
             <source>%1%</source>
@@ -6161,15 +6311,15 @@
         </message>
         <message>
             <source>Frame rate cap</source>
-            <translation type="unfinished" />
+            <translation>จำกัดอัตราเฟรม</translation>
         </message>
         <message>
             <source>Holds games at this rate to keep the PC cooler and quieter.</source>
-            <translation type="unfinished" />
+            <translation>คงเกมไว้ที่อัตรานี้เพื่อให้พีซีเย็นและเงียบขึ้น</translation>
         </message>
         <message>
             <source>%1 FPS</source>
-            <translation type="unfinished" />
+            <translation>%1 FPS</translation>
         </message>
         <message>
             <source>Keys</source>
@@ -6177,51 +6327,51 @@
         </message>
         <message>
             <source>Change the overlay without leaving the game.</source>
-            <translation type="unfinished" />
+            <translation>เปลี่ยนโอเวอร์เลย์ได้โดยไม่ต้องออกจากเกม</translation>
         </message>
         <message>
             <source>Show keys</source>
-            <translation type="unfinished" />
+            <translation>แสดงปุ่มลัด</translation>
         </message>
         <message>
             <source> plus </source>
-            <translation type="unfinished" />
+            <translation> และ </translation>
         </message>
         <message>
             <source>Show or hide the overlay</source>
-            <translation type="unfinished" />
+            <translation>แสดงหรือซ่อนโอเวอร์เลย์</translation>
         </message>
         <message>
             <source>Right Shift</source>
-            <translation type="unfinished" />
+            <translation>Shift ขวา</translation>
         </message>
         <message>
             <source>Move it to another corner</source>
-            <translation type="unfinished" />
+            <translation>ย้ายไปมุมอื่น</translation>
         </message>
         <message>
             <source>Switch between detail levels</source>
-            <translation type="unfinished" />
+            <translation>สลับระดับรายละเอียด</translation>
         </message>
         <message>
             <source>Turn the frame rate cap on or off</source>
-            <translation type="unfinished" />
+            <translation>เปิดหรือปิดการจำกัดอัตราเฟรม</translation>
         </message>
         <message>
             <source>Left Shift</source>
-            <translation type="unfinished" />
+            <translation>Shift ซ้าย</translation>
         </message>
         <message>
             <source>Start or stop logging to a file</source>
-            <translation type="unfinished" />
+            <translation>เริ่มหรือหยุดบันทึกลงไฟล์</translation>
         </message>
         <message>
             <source>Reload the settings</source>
-            <translation type="unfinished" />
+            <translation>โหลดการตั้งค่าใหม่</translation>
         </message>
         <message>
             <source>While a game is running</source>
-            <translation type="unfinished" />
+            <translation>ขณะที่เกมกำลังทำงาน</translation>
         </message>
     </context>
     <context>
@@ -6408,67 +6558,67 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%1 จาก %2</translation>
         </message>
         <message>
             <source>%1 of %2 files</source>
-            <translation type="unfinished" />
+            <translation>%1 จาก %2 ไฟล์</translation>
         </message>
         <message>
             <source>Download the driver</source>
-            <translation type="unfinished" />
+            <translation>ดาวน์โหลดไดรเวอร์</translation>
         </message>
         <message>
             <source>Check the download</source>
-            <translation type="unfinished" />
+            <translation>ตรวจสอบไฟล์ที่ดาวน์โหลด</translation>
         </message>
         <message>
             <source>Build it for this PC</source>
-            <translation type="unfinished" />
+            <translation>สร้างสำหรับพีซีเครื่องนี้</translation>
         </message>
         <message>
             <source>Sign it for Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>ลงนามสำหรับ Secure Boot</translation>
         </message>
         <message>
             <source>Set it to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>ตั้งให้เริ่มพร้อมพีซี</translation>
         </message>
         <message>
             <source>Remove NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>เอาไดรเวอร์ของ NVIDIA ออก</translation>
         </message>
         <message>
             <source>Set the open driver to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>ตั้งไดรเวอร์แบบเปิดให้เริ่มพร้อมพีซี</translation>
         </message>
         <message>
             <source>The long step. About 5 minutes on most PCs.</source>
-            <translation type="unfinished" />
+            <translation>ขั้นตอนที่นานที่สุด ประมาณ 5 นาทีในพีซีส่วนใหญ่</translation>
         </message>
         <message>
             <source>Taking out the driver installed now first.</source>
-            <translation type="unfinished" />
+            <translation>กำลังเอาไดรเวอร์ที่ติดตั้งอยู่ตอนนี้ออกก่อน</translation>
         </message>
         <message>
             <source>Updating the start-up files.</source>
-            <translation type="unfinished" />
+            <translation>กำลังอัปเดตไฟล์เริ่มต้นระบบ</translation>
         </message>
         <message>
             <source>Updating Store apps for the new driver.</source>
-            <translation type="unfinished" />
+            <translation>กำลังอัปเดตแอปจาก Store สำหรับไดรเวอร์ใหม่</translation>
         </message>
         <message>
             <source>Not needed, Secure Boot is off.</source>
-            <translation type="unfinished" />
+            <translation>ไม่จำเป็น Secure Boot ปิดอยู่</translation>
         </message>
         <message>
             <source>Not needed again, this PC already trusts its key.</source>
-            <translation type="unfinished" />
+            <translation>ไม่จำเป็นอีก พีซีเครื่องนี้เชื่อถือกุญแจของตัวเองแล้ว</translation>
         </message>
         <message>
             <source>Your PC asks for a code at the next restart.</source>
-            <translation type="unfinished" />
+            <translation>พีซีของคุณจะขอรหัสเมื่อรีสตาร์ตครั้งถัดไป</translation>
         </message>
     </context>
     <context>
@@ -6595,31 +6745,31 @@
         </message>
         <message>
             <source>Going back to the open driver</source>
-            <translation type="unfinished" />
+            <translation>กำลังกลับไปใช้ไดรเวอร์แบบเปิด</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver, version %1</source>
-            <translation type="unfinished" />
+            <translation>กำลังติดตั้งไดรเวอร์ของ NVIDIA เวอร์ชัน %1</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>กำลังติดตั้งไดรเวอร์ของ NVIDIA</translation>
         </message>
         <message>
             <source>Step %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>ขั้นตอนที่ %1 จาก %2</translation>
         </message>
         <message>
             <source>Save your work while this runs. Once it finishes, apps may not open until the PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>บันทึกงานของคุณขณะที่ขั้นตอนนี้ทำงาน เมื่อเสร็จแล้ว แอปอาจเปิดไม่ได้จนกว่าพีซีจะรีสตาร์ต</translation>
         </message>
         <message>
             <source>Hide details</source>
-            <translation type="unfinished">ซ่อนรายละเอียด</translation>
+            <translation>ซ่อนรายละเอียด</translation>
         </message>
         <message>
             <source>Show details</source>
-            <translation type="unfinished" />
+            <translation>แสดงรายละเอียด</translation>
         </message>
     </context>
     <context>
@@ -8881,7 +9031,7 @@
         </message>
         <message>
             <source>On whenever on battery</source>
-            <translation type="unfinished" />
+            <translation>เปิดทุกครั้งที่ใช้แบตเตอรี่</translation>
         </message>
     </context>
     <context>
@@ -9160,83 +9310,83 @@
         </message>
         <message>
             <source>Chinese (Simplified, Pinyin)</source>
-            <translation type="unfinished" />
+            <translation>จีน (ตัวย่อ, พินอิน)</translation>
         </message>
         <message>
             <source>Chinese (Traditional, Zhuyin)</source>
-            <translation type="unfinished" />
+            <translation>จีน (ตัวเต็ม, จู้อิน)</translation>
         </message>
         <message>
             <source>Japanese</source>
-            <translation type="unfinished" />
+            <translation>ญี่ปุ่น</translation>
         </message>
         <message>
             <source>Korean</source>
-            <translation type="unfinished" />
+            <translation>เกาหลี</translation>
         </message>
         <message>
             <source>Bangla (Avro Phonetic)</source>
-            <translation type="unfinished" />
+            <translation>บังกลา (Avro แบบสัทศาสตร์)</translation>
         </message>
         <message>
             <source>Hindi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>ฮินดี (แบบสัทศาสตร์)</translation>
         </message>
         <message>
             <source>Marathi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>มราฐี (แบบสัทศาสตร์)</translation>
         </message>
         <message>
             <source>Tamil (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>ทมิฬ (แบบสัทศาสตร์)</translation>
         </message>
         <message>
             <source>Telugu (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>เตลูกู (แบบสัทศาสตร์)</translation>
         </message>
         <message>
             <source>Letters add the accents: aa for â, s after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>ใช้ตัวอักษรเติมวรรณยุกต์: aa เป็น â และ s หลังสระเป็นเครื่องหมายเน้นเสียงแหลม</translation>
         </message>
         <message>
             <source>Numbers add the accents: a6 for â, 1 after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>ใช้ตัวเลขเติมวรรณยุกต์: a6 เป็น â และ 1 หลังสระเป็นเครื่องหมายเน้นเสียงแหลม</translation>
         </message>
         <message>
             <source>Type a word's Pinyin, then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>พิมพ์พินอินของคำ แล้วเลือกตัวอักษร</translation>
         </message>
         <message>
             <source>Type Zhuyin (Bopomofo), then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>พิมพ์จู้อิน (ปอพอมอฟอ) แล้วเลือกตัวอักษร</translation>
         </message>
         <message>
             <source>Type in romaji for hiragana, with kanji to pick from</source>
-            <translation type="unfinished" />
+            <translation>พิมพ์เป็นโรมาจิเพื่อได้ฮิรางานะ พร้อมคันจิให้เลือก</translation>
         </message>
         <message>
             <source>Hangul on the standard two-set (Dubeolsik) layout</source>
-            <translation type="unfinished" />
+            <translation>ฮันกึลบนเลย์เอาต์สองชุดมาตรฐาน (Dubeolsik)</translation>
         </message>
         <message>
             <source>Type Bangla in English letters as it sounds: ami becomes আমি</source>
-            <translation type="unfinished" />
+            <translation>พิมพ์ภาษาบังกลาด้วยตัวอักษรอังกฤษตามเสียง: ami กลายเป็น আমি</translation>
         </message>
         <message>
             <source>Type Hindi in English letters as it sounds: namaste becomes नमस्ते</source>
-            <translation type="unfinished" />
+            <translation>พิมพ์ภาษาฮินดีด้วยตัวอักษรอังกฤษตามเสียง: namaste กลายเป็น नमस्ते</translation>
         </message>
         <message>
             <source>Type Marathi in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>พิมพ์ภาษามราฐีด้วยตัวอักษรอังกฤษตามเสียง</translation>
         </message>
         <message>
             <source>Type Tamil in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>พิมพ์ภาษาทมิฬด้วยตัวอักษรอังกฤษตามเสียง</translation>
         </message>
         <message>
             <source>Type Telugu in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>พิมพ์ภาษาเตลูกูด้วยตัวอักษรอังกฤษตามเสียง</translation>
         </message>
     </context>
     <context>
@@ -9570,51 +9720,51 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>วิธีการพิมพ์</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>จีน ญี่ปุ่น เกาหลี บังกลา ฮินดี เวียดนาม และอื่นๆ</translation>
         </message>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>วิธีการพิมพ์ต้องดาวน์โหลดเพิ่ม</translation>
         </message>
         <message>
             <source>Keyboard light</source>
-            <translation type="unfinished" />
+            <translation>ไฟคีย์บอร์ด</translation>
         </message>
         <message>
             <source>Turn the keyboard light off</source>
-            <translation type="unfinished" />
+            <translation>ปิดไฟคีย์บอร์ด</translation>
         </message>
         <message>
             <source>When you haven't typed or moved the pointer for a while. It comes back on at the next key press.</source>
-            <translation type="unfinished" />
+            <translation>เมื่อคุณไม่ได้พิมพ์หรือขยับตัวชี้มาสักพัก ไฟจะกลับมาเปิดเมื่อกดแป้นครั้งถัดไป</translation>
         </message>
         <message>
             <source>After 5 seconds</source>
-            <translation type="unfinished" />
+            <translation>หลังจาก 5 วินาที</translation>
         </message>
         <message>
             <source>After 10 seconds</source>
-            <translation type="unfinished" />
+            <translation>หลังจาก 10 วินาที</translation>
         </message>
         <message>
             <source>After 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>หลังจาก 30 วินาที</translation>
         </message>
         <message>
             <source>After 1 minute</source>
-            <translation type="unfinished">หลังจาก 1 นาที</translation>
+            <translation>หลังจาก 1 นาที</translation>
         </message>
         <message>
             <source>After 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>หลังจาก 5 นาที</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">ไม่เลย</translation>
+            <translation>ไม่เลย</translation>
         </message>
     </context>
     <context>
@@ -9839,6 +9989,274 @@
         <message>
             <source>Stay on this page</source>
             <translation>อยู่ในหน้านี้ต่อ</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorConflictsDialog</name>
+        <message>
+            <source>Changed on both devices</source>
+            <translation>เปลี่ยนแปลงบนทั้งสองอุปกรณ์</translation>
+        </message>
+        <message>
+            <source>These files were changed on two devices before they could catch up with each other, so both copies were kept. Open them to compare, then keep one or both.</source>
+            <translation>ไฟล์เหล่านี้ถูกเปลี่ยนแปลงบนสองอุปกรณ์ก่อนที่จะตามทันกัน จึงเก็บไว้ทั้งสองสำเนา เปิดเพื่อเปรียบเทียบ แล้วเก็บไว้หนึ่งหรือทั้งสองสำเนา</translation>
+        </message>
+        <message>
+            <source>The copy that kept the name</source>
+            <translation>สำเนาที่ใช้ชื่อเดิม</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>เปิด</translation>
+        </message>
+        <message>
+            <source>Keep this one</source>
+            <translation>เก็บสำเนานี้</translation>
+        </message>
+        <message>
+            <source>The changes made on %1</source>
+            <translation>การเปลี่ยนแปลงที่ทำบน %1</translation>
+        </message>
+        <message>
+            <source>Keep both</source>
+            <translation>เก็บทั้งสอง</translation>
+        </message>
+        <message>
+            <source>Both files stay, each under its own name</source>
+            <translation>ไฟล์ทั้งสองยังอยู่ แต่ละไฟล์ใช้ชื่อของตัวเอง</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>ปิด</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorFolderDialog</name>
+        <message>
+            <source>Change how %1 is mirrored</source>
+            <translation>เปลี่ยนวิธีมิเรอร์ %1</translation>
+        </message>
+        <message>
+            <source>Mirror a folder</source>
+            <translation>มิเรอร์โฟลเดอร์</translation>
+        </message>
+        <message>
+            <source>Mirroring keeps folders the same on each device. It is not a backup.</source>
+            <translation>การมิเรอร์ทำให้โฟลเดอร์เหมือนกันในทุกอุปกรณ์ ไม่ใช่การสำรองข้อมูล</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>โฟลเดอร์</translation>
+        </message>
+        <message>
+            <source>No folder chosen yet</source>
+            <translation>ยังไม่ได้เลือกโฟลเดอร์</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>เปลี่ยน</translation>
+        </message>
+        <message>
+            <source>Choose</source>
+            <translation>เลือก</translation>
+        </message>
+        <message>
+            <source>On this network</source>
+            <translation>ในเครือข่ายนี้</translation>
+        </message>
+        <message>
+            <source>Not on this network right now. It catches up when it is</source>
+            <translation>ตอนนี้ไม่ได้อยู่ในเครือข่ายนี้ จะตามทันเมื่อกลับมา</translation>
+        </message>
+        <message>
+            <source>Changes go</source>
+            <translation>การเปลี่ยนแปลงจะไป</translation>
+        </message>
+        <message>
+            <source>Both ways</source>
+            <translation>ทั้งสองทาง</translation>
+        </message>
+        <message>
+            <source>From this PC only</source>
+            <translation>จากพีซีเครื่องนี้เท่านั้น</translation>
+        </message>
+        <message>
+            <source>To this PC only</source>
+            <translation>มาที่พีซีเครื่องนี้เท่านั้น</translation>
+        </message>
+        <message>
+            <source>Only on networks I trust</source>
+            <translation>เฉพาะในเครือข่ายที่ฉันไว้ใจ</translation>
+        </message>
+        <message>
+            <source>Waits until this PC is on a network marked Home</source>
+            <translation>รอจนกว่าพีซีเครื่องนี้จะอยู่ในเครือข่ายที่ตั้งเป็นส่วนตัว</translation>
+        </message>
+        <message>
+            <source>Choose a folder to mirror</source>
+            <translation>เลือกโฟลเดอร์ที่จะมิเรอร์</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>บันทึก</translation>
+        </message>
+        <message>
+            <source>Mirror</source>
+            <translation>มิเรอร์</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ยกเลิก</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFolders</name>
+        <message>
+            <source>Choose a folder in your home folder.</source>
+            <translation>เลือกโฟลเดอร์ในโฟลเดอร์หลักของคุณ</translation>
+        </message>
+        <message>
+            <source>Hidden folders and system folders can't be mirrored.</source>
+            <translation>มิเรอร์โฟลเดอร์ที่ซ่อนและโฟลเดอร์ระบบไม่ได้</translation>
+        </message>
+        <message>
+            <source>This folder, or one inside it, is already mirrored.</source>
+            <translation>โฟลเดอร์นี้หรือโฟลเดอร์ข้างในถูกมิเรอร์อยู่แล้ว</translation>
+        </message>
+        <message>
+            <source>Mirrored folders isn't installed on this PC.</source>
+            <translation>ไม่ได้ติดตั้งโฟลเดอร์มิเรอร์บนพีซีเครื่องนี้</translation>
+        </message>
+        <message>
+            <source>That device isn't linked any more.</source>
+            <translation>อุปกรณ์นั้นไม่ได้เชื่อมโยงแล้ว</translation>
+        </message>
+        <message>
+            <source>The linked devices service didn't answer. Try again.</source>
+            <translation>บริการอุปกรณ์ที่เชื่อมโยงไม่ตอบสนอง ลองอีกครั้ง</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFoldersPage</name>
+        <message>
+            <source>Not mirrored with any device</source>
+            <translation>ไม่ได้มิเรอร์กับอุปกรณ์ใด</translation>
+        </message>
+        <message>
+            <source>With %1</source>
+            <translation>กับ %1</translation>
+        </message>
+        <message>
+            <source>With %1 and %2</source>
+            <translation>กับ %1 และ %2</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>เป็นปัจจุบัน</translation>
+        </message>
+        <message>
+            <source>Sending %1 of %2 files</source>
+            <translation>กำลังส่ง %1 จาก %2 ไฟล์</translation>
+        </message>
+        <message>
+            <source>Getting %1 of %2 files</source>
+            <translation>กำลังรับ %1 จาก %2 ไฟล์</translation>
+        </message>
+        <message>
+            <source>Waiting for %1 and %2. They aren't on this network</source>
+            <translation>กำลังรอ %1 และ %2 ซึ่งไม่ได้อยู่ในเครือข่ายนี้</translation>
+        </message>
+        <message>
+            <source>Waiting for %1. It isn't on this network</source>
+            <translation>กำลังรอ %1 ซึ่งไม่ได้อยู่ในเครือข่ายนี้</translation>
+        </message>
+        <message>
+            <source>Waiting for a network marked Home</source>
+            <translation>กำลังรอเครือข่ายที่ตั้งเป็นส่วนตัว</translation>
+        </message>
+        <message>
+            <source>1 file was changed on both devices. Both copies were kept</source>
+            <translation>มี 1 ไฟล์ที่ถูกเปลี่ยนแปลงบนทั้งสองอุปกรณ์ จึงเก็บไว้ทั้งสองสำเนา</translation>
+        </message>
+        <message>
+            <source>%1 files were changed on both devices. Both copies were kept</source>
+            <translation>มี %1 ไฟล์ที่ถูกเปลี่ยนแปลงบนทั้งสองอุปกรณ์ จึงเก็บไว้ทั้งสองสำเนา</translation>
+        </message>
+        <message>
+            <source>Checking files</source>
+            <translation>กำลังตรวจสอบไฟล์</translation>
+        </message>
+        <message>
+            <source>This folder can't be mirrored right now</source>
+            <translation>มิเรอร์โฟลเดอร์นี้ไม่ได้ในขณะนี้</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>กำลังเตรียมพร้อม</translation>
+        </message>
+        <message>
+            <source>Show in Files</source>
+            <translation>แสดงในไฟล์</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>เปลี่ยน</translation>
+        </message>
+        <message>
+            <source>Stop mirroring</source>
+            <translation>หยุดมิเรอร์</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>ไม่สำเร็จ</translation>
+        </message>
+        <message>
+            <source>A mirrored folder stays the same on each device you choose. Changes go straight between them over your own network, with nothing stored anywhere else.</source>
+            <translation>โฟลเดอร์มิเรอร์จะเหมือนกันในทุกอุปกรณ์ที่คุณเลือก การเปลี่ยนแปลงจะส่งตรงระหว่างอุปกรณ์ผ่านเครือข่ายของคุณเอง โดยไม่มีการเก็บไว้ที่อื่น</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with %1</source>
+            <translation>โฟลเดอร์ที่มิเรอร์กับ %1</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with this device</source>
+            <translation>โฟลเดอร์ที่มิเรอร์กับอุปกรณ์นี้</translation>
+        </message>
+        <message>
+            <source>Show all</source>
+            <translation>แสดงทั้งหมด</translation>
+        </message>
+        <message>
+            <source>Link another PC first</source>
+            <translation>เชื่อมโยงพีซีอีกเครื่องก่อน</translation>
+        </message>
+        <message>
+            <source>Mirrored folders works between PCs running Wild OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
+            <translation>โฟลเดอร์มิเรอร์ทำงานระหว่างพีซีที่ใช้ Wild OS ซึ่งเชื่อมโยงกันในอุปกรณ์ที่เชื่อมโยง พีซีที่เชื่อมโยงจะแสดงที่นี่เมื่ออยู่ในเครือข่ายเดียวกัน</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>ตรวจทาน</translation>
+        </message>
+        <message>
+            <source>Options for %1</source>
+            <translation>ตัวเลือกสำหรับ %1</translation>
+        </message>
+        <message>
+            <source>Add a mirrored folder</source>
+            <translation>เพิ่มโฟลเดอร์มิเรอร์</translation>
+        </message>
+        <message>
+            <source>Stop mirroring %1?</source>
+            <translation>หยุดมิเรอร์ %1 หรือไม่</translation>
+        </message>
+        <message>
+            <source>The files stay where they are on every device. Changes stop going between them.</source>
+            <translation>ไฟล์ยังอยู่ที่เดิมในทุกอุปกรณ์ แต่การเปลี่ยนแปลงจะไม่ส่งระหว่างกันอีก</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ยกเลิก</translation>
         </message>
     </context>
     <context>
@@ -10079,7 +10497,7 @@
         <name>NavPane</name>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>เปิดการนำทาง</translation>
         </message>
     </context>
     <context>
@@ -11032,19 +11450,19 @@
         </message>
         <message>
             <source>Turn on do not disturb automatically when playing a game</source>
-            <translation type="unfinished" />
+            <translation>เปิดห้ามรบกวนโดยอัตโนมัติเมื่อเล่นเกม</translation>
         </message>
         <message>
             <source>Notifications wait in the list until the game closes</source>
-            <translation type="unfinished" />
+            <translation>การแจ้งเตือนจะรออยู่ในรายการจนกว่าจะปิดเกม</translation>
         </message>
         <message>
             <source>Turn on do not disturb automatically when using an app full screen</source>
-            <translation type="unfinished" />
+            <translation>เปิดห้ามรบกวนโดยอัตโนมัติเมื่อใช้แอปแบบเต็มหน้าจอ</translation>
         </message>
         <message>
             <source>Videos, slideshows and anything else filling the screen</source>
-            <translation type="unfinished" />
+            <translation>วิดีโอ สไลด์โชว์ และสิ่งอื่นที่เต็มหน้าจอ</translation>
         </message>
     </context>
     <context>
@@ -11902,24 +12320,16 @@
             <translation>Steam และเกม</translation>
         </message>
         <message>
-            <source>Phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone for notifications, texts, calls and files</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Widgets</source>
-            <translation type="unfinished" />
+            <translation>วิดเจ็ต</translation>
         </message>
         <message>
             <source>Clock, weather and live readings along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>นาฬิกา สภาพอากาศ และค่าที่อ่านได้แบบสดตามขอบหน้าจอ</translation>
         </message>
         <message>
             <source>Steam, Windows games, GameMode and the performance overlay</source>
-            <translation type="unfinished" />
+            <translation>Steam เกม Windows, GameMode และโอเวอร์เลย์ประสิทธิภาพ</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -11939,23 +12349,23 @@
         </message>
         <message>
             <source>What happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>สิ่งที่จะเกิดขึ้นเมื่อคุณเสียบไดรฟ์ การ์ดหน่วยความจำ หรือโทรศัพท์</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>โปรแกรมรักษาหน้าจอ</translation>
         </message>
         <message>
             <source>Wallpapers, Aurora, Matrix and more after a while without use</source>
-            <translation type="unfinished" />
+            <translation>ภาพพื้นหลัง แสงเหนือ Matrix และอื่นๆ เมื่อไม่ได้ใช้งานสักพัก</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>วิธีการพิมพ์</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>จีน ญี่ปุ่น เกาหลี บังกลา ฮินดี เวียดนาม และอื่นๆ</translation>
         </message>
         <message>
             <source>Voice</source>
@@ -11965,40 +12375,48 @@
             <source>The voice that reads aloud, and how fast</source>
             <translation>เสียงที่อ่านออกเสียง และความเร็ว</translation>
         </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>การสำรองข้อมูลและย้อนเวลา</translation>
+        </message>
+        <message>
+            <source>Earlier versions of your files, on this PC and your backup drive</source>
+            <translation>เวอร์ชันก่อนหน้าของไฟล์ บนพีซีเครื่องนี้และไดรฟ์สำรองข้อมูล</translation>
+        </message>
+        <message>
+            <source>Linked devices</source>
+            <translation>อุปกรณ์ที่เชื่อมโยง</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC for notifications, the clipboard and files</source>
+            <translation>เชื่อมโยงโทรศัพท์หรือพีซีอีกเครื่องเพื่อใช้การแจ้งเตือน คลิปบอร์ด และไฟล์</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>โฟลเดอร์มิเรอร์</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on your linked devices</source>
+            <translation>โฟลเดอร์ที่เหมือนกันในอุปกรณ์ที่เชื่อมโยงของคุณ</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
         <message>
-            <source>Pair with %1?</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Not paired</source>
-            <translation>ยังไม่ได้จับคู่</translation>
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Waiting for your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Code %1</source>
-            <translation type="unfinished" />
+            <translation>รหัส %1</translation>
         </message>
         <message>
             <source>Check the same code is showing on your phone</source>
-            <translation type="unfinished" />
+            <translation>ตรวจสอบว่ารหัสเดียวกันแสดงอยู่บนโทรศัพท์ของคุณ</translation>
         </message>
         <message>
             <source>Now choose Pair on your phone too</source>
-            <translation type="unfinished" />
+            <translation>ตอนนี้เลือกจับคู่บนโทรศัพท์ของคุณด้วย</translation>
         </message>
         <message>
             <source>Pairing stays between these two devices. Nothing goes through the internet, and you can unpair from either side.</source>
-            <translation type="unfinished" />
+            <translation>การจับคู่อยู่ระหว่างสองอุปกรณ์นี้เท่านั้น ไม่มีอะไรผ่านอินเทอร์เน็ต และคุณเลิกจับคู่ได้จากทั้งสองฝั่ง</translation>
         </message>
         <message>
             <source>Close</source>
@@ -12014,7 +12432,7 @@
         </message>
         <message>
             <source>Codes match, pair</source>
-            <translation type="unfinished" />
+            <translation>รหัสตรงกัน จับคู่</translation>
         </message>
         <message>
             <source>Connected</source>
@@ -12022,7 +12440,43 @@
         </message>
         <message>
             <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation type="unfinished" />
+            <translation>บนโทรศัพท์ของคุณ เปิดการตั้งค่า &gt; คอมพิวเตอร์ แล้วเลือกจับคู่ เปิด Bluetooth ไว้และให้ทั้งสองเครื่องอยู่ใน Wi-Fi เดียวกัน หรือเชื่อมต่อด้วยสาย</translation>
+        </message>
+        <message>
+            <source>Link with %1?</source>
+            <translation>เชื่อมโยงกับ %1 หรือไม่</translation>
+        </message>
+        <message>
+            <source>Not linked</source>
+            <translation>ไม่ได้เชื่อมโยง</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>เชื่อมโยงอุปกรณ์</translation>
+        </message>
+        <message>
+            <source>Waiting for your phone or another PC</source>
+            <translation>กำลังรอโทรศัพท์ของคุณหรือพีซีอีกเครื่อง</translation>
+        </message>
+        <message>
+            <source>Check the same code is showing on the other PC</source>
+            <translation>ตรวจสอบว่ารหัสเดียวกันแสดงอยู่บนพีซีอีกเครื่อง</translation>
+        </message>
+        <message>
+            <source>Now choose Codes match on the other PC too</source>
+            <translation>ตอนนี้เลือกรหัสตรงกันบนพีซีอีกเครื่องด้วย</translation>
+        </message>
+        <message>
+            <source>PCs nearby</source>
+            <translation>พีซีใกล้เคียง</translation>
+        </message>
+        <message>
+            <source>On another Wild OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
+            <translation>บนพีซี Wild OS อีกเครื่องในเครือข่ายนี้ เปิดการตั้งค่า &gt; อุปกรณ์ที่เชื่อมโยง แล้วเลือกเชื่อมโยงอุปกรณ์ พีซีนั้นจะแสดงที่นี่ พีซีทั้งสองเครื่องต้องตั้งเครือข่ายเป็นส่วนตัว</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>เชื่อมโยง</translation>
         </message>
     </context>
     <context>
@@ -12264,70 +12718,70 @@
         <name>PhoneLink</name>
         <message>
             <source>Pairing was turned down on one of the screens.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not prove who it is, so it was not paired. Try again.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>No phone answered in two minutes. Try again when your phone is ready.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The connection to the phone dropped before pairing finished. Try again.</source>
-            <translation type="unfinished" />
+            <translation>การจับคู่ถูกปฏิเสธบนหน้าจอหนึ่ง</translation>
         </message>
         <message>
             <source>Pairing could not start: %1</source>
-            <translation type="unfinished" />
+            <translation>เริ่มการจับคู่ไม่ได้: %1</translation>
         </message>
         <message>
             <source>The answer did not reach the phone link.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not be unpaired. Try again.</source>
-            <translation type="unfinished" />
+            <translation>คำตอบไปไม่ถึงการเชื่อมโยงโทรศัพท์</translation>
         </message>
         <message>
             <source>That setting could not be changed. Try again.</source>
-            <translation type="unfinished" />
+            <translation>เปลี่ยนการตั้งค่านั้นไม่ได้ ลองอีกครั้ง</translation>
         </message>
         <message>
             <source>Your phone is not connected, so it could not ring.</source>
-            <translation type="unfinished" />
+            <translation>โทรศัพท์ของคุณไม่ได้เชื่อมต่อ จึงส่งเสียงไม่ได้</translation>
         </message>
         <message>
             <source>The files did not go. Check your phone is in reach with Files and photos on.</source>
-            <translation type="unfinished" />
+            <translation>ไฟล์ไม่ได้ถูกส่ง ตรวจสอบว่าโทรศัพท์ของคุณอยู่ในระยะและเปิดไฟล์และรูปภาพไว้</translation>
         </message>
         <message>
             <source>Some files did not go. Check your phone is in reach and send those again.</source>
-            <translation type="unfinished" />
+            <translation>บางไฟล์ไม่ได้ถูกส่ง ตรวจสอบว่าโทรศัพท์ของคุณอยู่ในระยะแล้วส่งไฟล์เหล่านั้นอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>The other device could not prove who it is, so it was not linked. Try again.</source>
+            <translation>อุปกรณ์อีกเครื่องพิสูจน์ตัวตนไม่ได้ จึงไม่ได้เชื่อมโยง ลองอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>Nothing answered in two minutes. Try again when the other device is ready.</source>
+            <translation>ไม่มีการตอบสนองภายในสองนาที ลองอีกครั้งเมื่ออุปกรณ์อีกเครื่องพร้อม</translation>
+        </message>
+        <message>
+            <source>The connection dropped before pairing finished. Try again.</source>
+            <translation>การเชื่อมต่อหลุดก่อนการจับคู่จะเสร็จ ลองอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>That PC could not be reached. Check Link a device is still open on it.</source>
+            <translation>ติดต่อพีซีเครื่องนั้นไม่ได้ ตรวจสอบว่าเชื่อมโยงอุปกรณ์ยังเปิดอยู่บนเครื่องนั้น</translation>
+        </message>
+        <message>
+            <source>The device could not be unlinked. Try again.</source>
+            <translation>เลิกเชื่อมโยงอุปกรณ์ไม่ได้ ลองอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the PC is connected with Send files on.</source>
+            <translation>ไฟล์ไม่ได้ถูกส่ง ตรวจสอบว่าพีซีเชื่อมต่ออยู่และเปิดส่งไฟล์ไว้</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Check the PC is connected and send those again.</source>
+            <translation>บางไฟล์ไม่ได้ถูกส่ง ตรวจสอบว่าพีซีเชื่อมต่ออยู่แล้วส่งไฟล์เหล่านั้นอีกครั้ง</translation>
         </message>
     </context>
     <context>
         <name>PhonePage</name>
         <message>
             <source>That did not work</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. It works with Wild OS Mobile, straight between the two, with no account.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
+            <translation>ไม่สำเร็จ</translation>
         </message>
         <message>
             <source>Connected nearby</source>
-            <translation type="unfinished" />
+            <translation>เชื่อมต่ออยู่ใกล้ๆ</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -12339,23 +12793,23 @@
         </message>
         <message>
             <source>Wild OS Mobile</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Mobile</translation>
         </message>
         <message>
             <source>Ring phone</source>
-            <translation type="unfinished" />
+            <translation>ส่งเสียงเรียกโทรศัพท์</translation>
         </message>
         <message>
             <source>Send files</source>
-            <translation type="unfinished" />
+            <translation>ส่งไฟล์</translation>
         </message>
         <message>
             <source>Unpair</source>
-            <translation type="unfinished" />
+            <translation>เลิกจับคู่</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>ใช้ทุกวัน</translation>
         </message>
         <message>
             <source>Notifications</source>
@@ -12363,39 +12817,39 @@
         </message>
         <message>
             <source>Phone notifications show here, and you can reply from them</source>
-            <translation type="unfinished" />
+            <translation>การแจ้งเตือนของโทรศัพท์จะแสดงที่นี่ และคุณตอบกลับจากการแจ้งเตือนได้</translation>
         </message>
         <message>
             <source>Calls and texts</source>
-            <translation type="unfinished" />
+            <translation>การโทรและข้อความ</translation>
         </message>
         <message>
             <source>Answer calls with this computer's speakers and mic, and send texts</source>
-            <translation type="unfinished" />
+            <translation>รับสายด้วยลำโพงและไมโครโฟนของคอมพิวเตอร์เครื่องนี้ และส่งข้อความ</translation>
         </message>
         <message>
             <source>Shared clipboard</source>
-            <translation type="unfinished" />
+            <translation>คลิปบอร์ดที่แชร์</translation>
         </message>
         <message>
             <source>Copy on one, paste on the other. Passwords and codes stay put unless you tap</source>
-            <translation type="unfinished" />
+            <translation>คัดลอกบนเครื่องหนึ่ง วางบนอีกเครื่อง รหัสผ่านและรหัสจะอยู่ที่เดิมเว้นแต่คุณจะแตะ</translation>
         </message>
         <message>
             <source>Files and photos</source>
-            <translation type="unfinished" />
+            <translation>ไฟล์และรูปภาพ</translation>
         </message>
         <message>
             <source>New photos and downloads from your phone appear in Files</source>
-            <translation type="unfinished" />
+            <translation>รูปภาพและไฟล์ดาวน์โหลดใหม่จากโทรศัพท์ของคุณจะปรากฏในไฟล์</translation>
         </message>
         <message>
             <source>Instant hotspot</source>
-            <translation type="unfinished" />
+            <translation>ฮอตสปอตทันที</translation>
         </message>
         <message>
             <source>Your phone shows in the network list. No password needed</source>
-            <translation type="unfinished" />
+            <translation>โทรศัพท์ของคุณจะแสดงในรายการเครือข่าย ไม่ต้องใช้รหัสผ่าน</translation>
         </message>
         <message>
             <source>On</source>
@@ -12411,31 +12865,111 @@
         </message>
         <message>
             <source>Approve with your phone</source>
-            <translation type="unfinished" />
+            <translation>อนุมัติด้วยโทรศัพท์ของคุณ</translation>
         </message>
         <message>
             <source>Admin prompts and sudo can ask for your fingerprint on the phone. Your password always works too.</source>
-            <translation type="unfinished" />
+            <translation>การขอสิทธิ์ผู้ดูแลระบบและ sudo จะขอลายนิ้วมือของคุณบนโทรศัพท์ได้ รหัสผ่านของคุณก็ยังใช้ได้เสมอ</translation>
         </message>
         <message>
             <source>Send to %1</source>
-            <translation type="unfinished" />
+            <translation>ส่งไปยัง %1</translation>
         </message>
         <message>
             <source>Unpair %1?</source>
-            <translation type="unfinished" />
+            <translation>เลิกจับคู่ %1 หรือไม่</translation>
         </message>
         <message>
             <source>This computer and the phone forget each other, on both sides. You can pair them again at any time.</source>
-            <translation type="unfinished" />
+            <translation>คอมพิวเตอร์เครื่องนี้และโทรศัพท์จะลืมกันและกันทั้งสองฝั่ง คุณจับคู่ใหม่ได้ทุกเมื่อ</translation>
         </message>
         <message>
             <source>Cancel</source>
             <translation>ยกเลิก</translation>
         </message>
         <message>
-            <source>Phone link is experimental. For now it only works with phones running Wild OS Mobile.</source>
-            <translation type="unfinished" />
+            <source>today</source>
+            <translation>วันนี้</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>เมื่อวาน</translation>
+        </message>
+        <message>
+            <source>Connected nearby, battery %1%</source>
+            <translation>เชื่อมต่ออยู่ใกล้ๆ แบตเตอรี่ %1%</translation>
+        </message>
+        <message>
+            <source>Connected on this network</source>
+            <translation>เชื่อมต่อในเครือข่ายนี้</translation>
+        </message>
+        <message>
+            <source>Not connected, last seen %1</source>
+            <translation>ไม่ได้เชื่อมต่อ เห็นครั้งล่าสุด %1</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC</source>
+            <translation>เชื่อมโยงโทรศัพท์หรือพีซีอีกเครื่อง</translation>
+        </message>
+        <message>
+            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Wild OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
+            <translation>ดูการแจ้งเตือน ข้อความ และการโทรของโทรศัพท์ได้ที่นี่ แชร์คลิปบอร์ดและไฟล์ และใช้เป็นฮอตสปอต เชื่อมโยงพีซี Wild OS อีกเครื่องเพื่อคัดลอกบนเครื่องหนึ่งแล้ววางบนอีกเครื่อง และส่งไฟล์ระหว่างกัน ทำงานตรงระหว่างสองเครื่องโดยไม่ต้องใช้บัญชี</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
+            <translation>อุปกรณ์ที่เชื่อมโยงยังอยู่ในขั้นทดลอง โทรศัพท์ต้องใช้ Wild OS Mobile และพีซีต้องอยู่ในเครือข่ายที่ตั้งเป็นส่วนตัว</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>เชื่อมโยงอุปกรณ์</translation>
+        </message>
+        <message>
+            <source>Your devices</source>
+            <translation>อุปกรณ์ของคุณ</translation>
+        </message>
+        <message>
+            <source>Shown below</source>
+            <translation>แสดงด้านล่าง</translation>
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation>Wild OS</translation>
+        </message>
+        <message>
+            <source>Unlink</source>
+            <translation>เลิกเชื่อมโยง</translation>
+        </message>
+        <message>
+            <source>Between this PC and %1</source>
+            <translation>ระหว่างพีซีเครื่องนี้กับ %1</translation>
+        </message>
+        <message>
+            <source>Copy on one, paste on the other. Passwords and codes stay on the PC they were copied on</source>
+            <translation>คัดลอกบนเครื่องหนึ่ง วางบนอีกเครื่อง รหัสผ่านและรหัสจะอยู่บนพีซีที่คัดลอกมา</translation>
+        </message>
+        <message>
+            <source>No prompt between your own devices</source>
+            <translation>ไม่ต้องยืนยันระหว่างอุปกรณ์ของคุณเอง</translation>
+        </message>
+        <message>
+            <source>Show this PC's notifications on %1</source>
+            <translation>แสดงการแจ้งเตือนของพีซีเครื่องนี้บน %1</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>โฟลเดอร์มิเรอร์</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on both PCs</source>
+            <translation>โฟลเดอร์ที่เหมือนกันบนพีซีทั้งสองเครื่อง</translation>
+        </message>
+        <message>
+            <source>Unlink %1?</source>
+            <translation>เลิกเชื่อมโยง %1 หรือไม่</translation>
+        </message>
+        <message>
+            <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
+            <translation>พีซีทั้งสองเครื่องจะลืมกันและกันทั้งสองฝั่ง คุณเชื่อมโยงใหม่ได้ทุกเมื่อ</translation>
         </message>
     </context>
     <context>
@@ -12791,39 +13325,39 @@
         </message>
         <message>
             <source>Compresses memory that hasn't been used for a while. Apps can take a moment longer to open after the PC has been idle.</source>
-            <translation type="unfinished" />
+            <translation>บีบอัดหน่วยความจำที่ไม่ได้ใช้มาสักพัก แอปอาจใช้เวลาเปิดนานขึ้นเล็กน้อยหลังจากพีซีไม่ได้ใช้งาน</translation>
         </message>
         <message>
             <source>Memory is left as it is, so apps open as fast as they can.</source>
-            <translation type="unfinished" />
+            <translation>หน่วยความจำจะคงไว้ตามเดิม แอปจึงเปิดได้เร็วที่สุด</translation>
         </message>
         <message>
             <source>Speed first</source>
-            <translation type="unfinished" />
+            <translation>เน้นความเร็ว</translation>
         </message>
         <message>
             <source>Save memory</source>
-            <translation type="unfinished" />
+            <translation>ประหยัดหน่วยความจำ</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">เสมอ</translation>
+            <translation>เสมอ</translation>
         </message>
         <message>
             <source>Turn battery saver on automatically at</source>
-            <translation type="unfinished" />
+            <translation>เปิดโหมดประหยัดแบตเตอรี่โดยอัตโนมัติที่</translation>
         </message>
         <message>
             <source>Best battery life whenever this PC runs on battery, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>แบตเตอรี่อยู่ได้นานที่สุดทุกครั้งที่พีซีเครื่องนี้ใช้แบตเตอรี่ จนกว่าคุณจะเสียบปลั๊ก</translation>
         </message>
         <message>
             <source>Battery saver stays off unless you choose Best battery life</source>
-            <translation type="unfinished" />
+            <translation>โหมดประหยัดแบตเตอรี่จะปิดอยู่เว้นแต่คุณเลือกแบตเตอรี่อยู่ได้นานที่สุด</translation>
         </message>
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>เมื่อแบตเตอรี่ต่ำกว่าระดับนี้ โหมดพลังงานจะเปลี่ยนเป็นแบตเตอรี่อยู่ได้นานที่สุด จนกว่าคุณจะเสียบปลั๊ก</translation>
         </message>
     </context>
     <context>
@@ -13901,19 +14435,19 @@
         <name>ProtectApplyingPage</name>
         <message>
             <source>Finishing up</source>
-            <translation type="unfinished" />
+            <translation>กำลังเสร็จสิ้น</translation>
         </message>
         <message>
             <source>Putting it all in place</source>
-            <translation type="unfinished" />
+            <translation>กำลังจัดวางทุกอย่างให้เข้าที่</translation>
         </message>
         <message>
             <source>You can keep working while this runs. Nothing is lost if the power goes off part way: each change only takes effect once it's been checked.</source>
-            <translation type="unfinished" />
+            <translation>คุณทำงานต่อได้ขณะที่ขั้นตอนนี้ทำงาน ไม่มีอะไรสูญหายหากไฟดับระหว่างทาง การเปลี่ยนแปลงแต่ละอย่างจะมีผลเมื่อตรวจสอบแล้วเท่านั้น</translation>
         </message>
         <message>
             <source>Sleep cold and test</source>
-            <translation type="unfinished" />
+            <translation>สลีปแบบเย็นและทดสอบ</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -13921,47 +14455,47 @@
         </message>
         <message>
             <source>Secure Boot on</source>
-            <translation type="unfinished" />
+            <translation>เปิด Secure Boot</translation>
         </message>
         <message>
             <source>YubiKey linked to the disk</source>
-            <translation type="unfinished" />
+            <translation>เชื่อมโยง YubiKey กับดิสก์แล้ว</translation>
         </message>
         <message>
             <source>Backup YubiKey linked</source>
-            <translation type="unfinished" />
+            <translation>เชื่อมโยง YubiKey สำรองแล้ว</translation>
         </message>
         <message>
             <source>TPM plus PIN sealed to Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>TPM พร้อม PIN ผูกกับ Secure Boot</translation>
         </message>
         <message>
             <source>New recovery key made and checked</source>
-            <translation type="unfinished" />
+            <translation>สร้างและตรวจสอบคีย์การกู้คืนใหม่แล้ว</translation>
         </message>
         <message>
             <source>Recovery key checked</source>
-            <translation type="unfinished" />
+            <translation>ตรวจสอบคีย์การกู้คืนแล้ว</translation>
         </message>
         <message>
             <source>Lockdown and lockdown password</source>
-            <translation type="unfinished" />
+            <translation>ล็อกดาวน์และรหัสผ่านล็อกดาวน์</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>ล็อกดาวน์</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>สลีปเข้าสู่สถานะเย็นหลังจาก %1</translation>
         </message>
         <message>
             <source>Skipped</source>
-            <translation type="unfinished" />
+            <translation>ข้ามแล้ว</translation>
         </message>
         <message>
             <source>Setting up</source>
-            <translation type="unfinished" />
+            <translation>กำลังตั้งค่า</translation>
         </message>
         <message>
             <source>Waiting</source>
@@ -13969,15 +14503,15 @@
         </message>
         <message>
             <source>Didn't work</source>
-            <translation type="unfinished" />
+            <translation>ไม่สำเร็จ</translation>
         </message>
         <message>
             <source>Testing cold sleep</source>
-            <translation type="unfinished" />
+            <translation>กำลังทดสอบสลีปแบบเย็น</translation>
         </message>
         <message>
             <source>Test next</source>
-            <translation type="unfinished" />
+            <translation>ทดสอบถัดไป</translation>
         </message>
         <message>
             <source>Done</source>
@@ -13985,18 +14519,18 @@
         </message>
         <message>
             <source>The PC will go cold once to check everything works: it wipes the key from memory and sleeps. Wake it, and it asks for %1. That's exactly what waking after the cut-off looks like from now on.</source>
-            <translation type="unfinished" />
+            <translation>พีซีจะเข้าสู่สถานะเย็นหนึ่งครั้งเพื่อตรวจสอบว่าทุกอย่างทำงาน โดยจะล้างคีย์ออกจากหน่วยความจำแล้วสลีป เมื่อปลุกเครื่อง ระบบจะขอ %1 นั่นคือสิ่งที่จะเกิดขึ้นเมื่อปลุกเครื่องหลังเวลาที่กำหนดนับจากนี้</translation>
         </message>
     </context>
     <context>
         <name>ProtectCheckPage</name>
         <message>
             <source>Here is where this PC stands</source>
-            <translation type="unfinished" />
+            <translation>นี่คือสถานะของพีซีเครื่องนี้</translation>
         </message>
         <message>
             <source>We looked at the hardware and settings that decide how well your files are protected. Green is already done. Blue is something this set-up will take care of.</source>
-            <translation type="unfinished" />
+            <translation>เราตรวจสอบฮาร์ดแวร์และการตั้งค่าที่กำหนดว่าไฟล์ของคุณได้รับการป้องกันดีแค่ไหน สีเขียวคือทำแล้ว สีน้ำเงินคือสิ่งที่การตั้งค่านี้จะจัดการให้</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14008,11 +14542,11 @@
         </message>
         <message>
             <source>On. %1 with a slow, memory-hard password key</source>
-            <translation type="unfinished" />
+            <translation>เปิด %1 พร้อมคีย์รหัสผ่านที่ช้าและใช้หน่วยความจำมาก</translation>
         </message>
         <message>
             <source>On. %1</source>
-            <translation type="unfinished" />
+            <translation>เปิด %1</translation>
         </message>
         <message>
             <source>Off</source>
@@ -14020,19 +14554,19 @@
         </message>
         <message>
             <source>Off. Anyone who takes this PC can read what's on it</source>
-            <translation type="unfinished" />
+            <translation>ปิด ใครก็ตามที่เอาพีซีเครื่องนี้ไปจะอ่านข้อมูลในนั้นได้</translation>
         </message>
         <message>
             <source>Security chip (TPM 2.0)</source>
-            <translation type="unfinished" />
+            <translation>ชิปความปลอดภัย (TPM 2.0)</translation>
         </message>
         <message>
             <source>Found, made by %1, ready to use</source>
-            <translation type="unfinished" />
+            <translation>พบแล้ว ผลิตโดย %1 พร้อมใช้งาน</translation>
         </message>
         <message>
             <source>Found, ready to use</source>
-            <translation type="unfinished" />
+            <translation>พบแล้ว พร้อมใช้งาน</translation>
         </message>
         <message>
             <source>Not ready</source>
@@ -14040,15 +14574,15 @@
         </message>
         <message>
             <source>Found, but it isn't ready to use. It may be switched off in the firmware</source>
-            <translation type="unfinished" />
+            <translation>พบแล้ว แต่ยังไม่พร้อมใช้งาน อาจถูกปิดไว้ในเฟิร์มแวร์</translation>
         </message>
         <message>
             <source>Not found</source>
-            <translation type="unfinished" />
+            <translation>ไม่พบ</translation>
         </message>
         <message>
             <source>Not found, so TPM plus PIN isn't offered</source>
-            <translation type="unfinished" />
+            <translation>ไม่พบ จึงไม่มีตัวเลือก TPM พร้อม PIN</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14060,11 +14594,11 @@
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>ต้องทำ</translation>
         </message>
         <message>
             <source>Switched off in this PC's firmware</source>
-            <translation type="unfinished" />
+            <translation>ปิดอยู่ในเฟิร์มแวร์ของพีซีเครื่องนี้</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14072,7 +14606,7 @@
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>พีซีเครื่องนี้เริ่มด้วยวิธีเก่า (legacy BIOS) ซึ่งไม่มี Secure Boot</translation>
         </message>
         <message>
             <source>Security key</source>
@@ -14080,19 +14614,19 @@
         </message>
         <message>
             <source>%1 plugged in</source>
-            <translation type="unfinished" />
+            <translation>เสียบ %1 อยู่</translation>
         </message>
         <message>
             <source>%1 keys plugged in</source>
-            <translation type="unfinished" />
+            <translation>เสียบคีย์อยู่ %1 ตัว</translation>
         </message>
         <message>
             <source>Plug in later</source>
-            <translation type="unfinished" />
+            <translation>เสียบทีหลัง</translation>
         </message>
         <message>
             <source>None plugged in. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>ไม่ได้เสียบ ใช้ YubiKey 5 หรือคีย์ FIDO2 ใดก็ได้</translation>
         </message>
         <message>
             <source>Sleep</source>
@@ -14100,11 +14634,11 @@
         </message>
         <message>
             <source>Goes cold by hibernating to the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>เข้าสู่สถานะเย็นโดยไฮเบอร์เนตไปยังดิสก์ที่เข้ารหัส</translation>
         </message>
         <message>
             <source>Goes cold by wiping the key from memory</source>
-            <translation type="unfinished" />
+            <translation>เข้าสู่สถานะเย็นโดยล้างคีย์ออกจากหน่วยความจำ</translation>
         </message>
         <message>
             <source>Fingerprint reader</source>
@@ -14112,7 +14646,7 @@
         </message>
         <message>
             <source>Found. Never used to open the disk</source>
-            <translation type="unfinished" />
+            <translation>พบแล้ว ไม่เคยใช้เปิดดิสก์</translation>
         </message>
         <message>
             <source>Graphics</source>
@@ -14124,36 +14658,36 @@
         </message>
         <message>
             <source>NVIDIA's own driver needs Wild OS's key in the firmware before Secure Boot goes on</source>
-            <translation type="unfinished" />
+            <translation>ไดรเวอร์ของ NVIDIA ต้องมีคีย์ของ Wild OS ในเฟิร์มแวร์ก่อนเปิด Secure Boot</translation>
         </message>
         <message>
             <source>NVIDIA, with its own driver running</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA กำลังใช้ไดรเวอร์ของตัวเอง</translation>
         </message>
         <message>
             <source>NVIDIA, on the open driver</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA ใช้ไดรเวอร์แบบเปิด</translation>
         </message>
         <message>
             <source>Start-up check</source>
-            <translation type="unfinished" />
+            <translation>การตรวจสอบการเริ่มต้นระบบ</translation>
         </message>
         <message>
             <source>Heads up</source>
-            <translation type="unfinished" />
+            <translation>โปรดทราบ</translation>
         </message>
         <message>
             <source>Start-up has changed since the chip last checked it, so the next start may ask for your recovery key</source>
-            <translation type="unfinished" />
+            <translation>การเริ่มต้นระบบเปลี่ยนไปตั้งแต่ชิปตรวจสอบครั้งล่าสุด การเริ่มครั้งถัดไปจึงอาจขอคีย์การกู้คืนของคุณ</translation>
         </message>
         <message>
             <source>Checked in 1 second. Nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>ตรวจสอบใน 1 วินาที ไม่มีการเปลี่ยนแปลงใดๆ</translation>
         </message>
         <message numerus="yes">
             <source>Checked in %n seconds. Nothing was changed.</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>ตรวจสอบใน %n วินาที ไม่มีการเปลี่ยนแปลงใดๆ</numerusform>
             </translation>
         </message>
     </context>
@@ -14165,11 +14699,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>อ่อน</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>พอใช้</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -14177,31 +14711,31 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>แข็งแกร่งมาก</translation>
         </message>
         <message>
             <source>All done</source>
-            <translation type="unfinished" />
+            <translation>เสร็จเรียบร้อย</translation>
         </message>
         <message>
             <source>This PC now has peak protection</source>
-            <translation type="unfinished" />
+            <translation>ตอนนี้พีซีเครื่องนี้มีการป้องกันสูงสุด</translation>
         </message>
         <message>
             <source>Your protection is set up</source>
-            <translation type="unfinished" />
+            <translation>ตั้งค่าการป้องกันของคุณแล้ว</translation>
         </message>
         <message>
             <source>This PC is now ready to travel</source>
-            <translation type="unfinished" />
+            <translation>ตอนนี้พีซีเครื่องนี้พร้อมสำหรับการเดินทาง</translation>
         </message>
         <message>
             <source>This PC now has everyday protection</source>
-            <translation type="unfinished" />
+            <translation>ตอนนี้พีซีเครื่องนี้มีการป้องกันสำหรับการใช้งานทุกวัน</translation>
         </message>
         <message>
             <source>Here's what that means in practice, including the one thing no setting can promise.</source>
-            <translation type="unfinished" />
+            <translation>นี่คือความหมายในทางปฏิบัติ รวมถึงสิ่งหนึ่งที่ไม่มีการตั้งค่าใดสัญญาได้</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14209,19 +14743,19 @@
         </message>
         <message>
             <source>Print a summary</source>
-            <translation type="unfinished" />
+            <translation>พิมพ์สรุป</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey พร้อม PIN</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM พร้อม PIN</translation>
         </message>
         <message>
             <source>Takes it while switched off</source>
-            <translation type="unfinished" />
+            <translation>เอาไปขณะที่ปิดเครื่องอยู่</translation>
         </message>
         <message>
             <source>Stopped</source>
@@ -14229,63 +14763,63 @@
         </message>
         <message>
             <source>Not stopped</source>
-            <translation type="unfinished" />
+            <translation>ไม่ถูกหยุด</translation>
         </message>
         <message>
             <source>The disk isn't encrypted</source>
-            <translation type="unfinished" />
+            <translation>ดิสก์ไม่ได้เข้ารหัส</translation>
         </message>
         <message>
             <source>%1, or %2</source>
-            <translation type="unfinished" />
+            <translation>%1 หรือ %2</translation>
         </message>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>รหัสผ่านดิสก์ของคุณ</translation>
         </message>
         <message>
             <source>Takes it while asleep</source>
-            <translation type="unfinished" />
+            <translation>เอาไปขณะที่อยู่ในโหมดสลีป</translation>
         </message>
         <message>
             <source>Stopped after %1</source>
-            <translation type="unfinished" />
+            <translation>ถูกหยุดหลังจาก %1</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>สลีปเข้าสู่สถานะเย็น</translation>
         </message>
         <message>
             <source>The key stays in memory while it sleeps</source>
-            <translation type="unfinished" />
+            <translation>คีย์อยู่ในหน่วยความจำขณะสลีป</translation>
         </message>
         <message>
             <source>Takes it while it's on and locked</source>
-            <translation type="unfinished" />
+            <translation>เอาไปขณะที่เปิดและล็อกอยู่</translation>
         </message>
         <message>
             <source>Stopped by Lockdown</source>
-            <translation type="unfinished" />
+            <translation>ถูกหยุดโดยล็อกดาวน์</translation>
         </message>
         <message>
             <source>Lock screen only</source>
-            <translation type="unfinished" />
+            <translation>หน้าจอล็อกเท่านั้น</translation>
         </message>
         <message>
             <source>Lockdown, with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>ล็อกดาวน์ด้วย Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>The key is in memory behind the lock screen</source>
-            <translation type="unfinished" />
+            <translation>คีย์อยู่ในหน่วยความจำหลังหน้าจอล็อก</translation>
         </message>
         <message>
             <source>Changes start-up files while you're away</source>
-            <translation type="unfinished" />
+            <translation>เปลี่ยนไฟล์เริ่มต้นระบบขณะที่คุณไม่อยู่</translation>
         </message>
         <message>
             <source>Secure Boot and the security chip</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot และชิปความปลอดภัย</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14297,95 +14831,95 @@
         </message>
         <message>
             <source>Copies the disk to guess the password</source>
-            <translation type="unfinished" />
+            <translation>คัดลอกดิสก์เพื่อเดารหัสผ่าน</translation>
         </message>
         <message>
             <source>Slowed down</source>
-            <translation type="unfinished" />
+            <translation>ถูกทำให้ช้าลง</translation>
         </message>
         <message>
             <source>Your disk password still opens it. Each guess is slow, so a long password holds</source>
-            <translation type="unfinished" />
+            <translation>รหัสผ่านดิสก์ของคุณยังเปิดได้ การเดาแต่ละครั้งช้า รหัสผ่านที่ยาวจึงต้านทานได้</translation>
         </message>
         <message>
             <source>Forces you to use your fingerprint</source>
-            <translation type="unfinished" />
+            <translation>บังคับให้คุณใช้ลายนิ้วมือ</translation>
         </message>
         <message>
             <source>Stopped after Lockdown</source>
-            <translation type="unfinished" />
+            <translation>ถูกหยุดหลังล็อกดาวน์</translation>
         </message>
         <message>
             <source>Only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>มีเพียงความจำของคุณที่เปิดได้</translation>
         </message>
         <message>
             <source>Forces you to give up a password</source>
-            <translation type="unfinished" />
+            <translation>บังคับให้คุณเปิดเผยรหัสผ่าน</translation>
         </message>
         <message>
             <source>No software can. In the UK a court can order it</source>
-            <translation type="unfinished" />
+            <translation>ไม่มีซอฟต์แวร์ใดหยุดได้ ในสหราชอาณาจักร ศาลสั่งให้เปิดเผยได้</translation>
         </message>
         <message>
             <source>Reads the memory chips of a sleeping PC in a lab</source>
-            <translation type="unfinished" />
+            <translation>อ่านชิปหน่วยความจำของพีซีที่สลีปอยู่ในห้องแล็บ</translation>
         </message>
         <message>
             <source>Very hard</source>
-            <translation type="unfinished" />
+            <translation>ยากมาก</translation>
         </message>
         <message>
             <source>What's open stays in memory while asleep. Switching off clears it</source>
-            <translation type="unfinished" />
+            <translation>สิ่งที่เปิดอยู่จะอยู่ในหน่วยความจำขณะสลีป การปิดเครื่องจะล้างออก</translation>
         </message>
         <message>
             <source>Strength: %1</source>
-            <translation type="unfinished" />
+            <translation>ความแข็งแกร่ง: %1</translation>
         </message>
         <message>
             <source>If someone %1: %2. %3.</source>
-            <translation type="unfinished" />
+            <translation>หากมีคน%1: %2 %3</translation>
         </message>
         <message>
             <source>You can change any part of this in Settings &gt; Privacy and security &gt; Advanced protection.</source>
-            <translation type="unfinished" />
+            <translation>คุณเปลี่ยนส่วนใดก็ได้ในการตั้งค่า &gt; ความเป็นส่วนตัวและความปลอดภัย &gt; การป้องกันขั้นสูง</translation>
         </message>
         <message>
             <source>If someone</source>
-            <translation type="unfinished" />
+            <translation>หากมีคน</translation>
         </message>
         <message>
             <source>Result</source>
-            <translation type="unfinished" />
+            <translation>ผลลัพธ์</translation>
         </message>
         <message>
             <source>Because of</source>
-            <translation type="unfinished" />
+            <translation>เพราะ</translation>
         </message>
         <message>
             <source>Keep the key off the laptop</source>
-            <translation type="unfinished" />
+            <translation>เก็บคีย์ไว้ห่างจากแล็ปท็อป</translation>
         </message>
         <message>
             <source>On your keys, not in the bag the laptop lives in</source>
-            <translation type="unfinished" />
+            <translation>ไว้ในพวงกุญแจ ไม่ใช่ในกระเป๋าที่ใส่แล็ปท็อป</translation>
         </message>
         <message>
             <source>Recovery key in two places</source>
-            <translation type="unfinished" />
+            <translation>คีย์การกู้คืนในสองที่</translation>
         </message>
         <message>
             <source>Paper, away from the PC</source>
-            <translation type="unfinished" />
+            <translation>บนกระดาษ ห่างจากพีซี</translation>
         </message>
         <message>
             <source>Practise Lockdown once</source>
-            <translation type="unfinished" />
+            <translation>ฝึกล็อกดาวน์หนึ่งครั้ง</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End, so it's second nature</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End จนเป็นความเคยชิน</translation>
         </message>
     </context>
     <context>
@@ -14396,31 +14930,31 @@
         </message>
         <message>
             <source>The foundation everything else builds on. Your disk was encrypted when Wild OS was installed.</source>
-            <translation type="unfinished" />
+            <translation>รากฐานที่ทุกอย่างสร้างต่อยอด ดิสก์ของคุณถูกเข้ารหัสเมื่อติดตั้ง Wild OS</translation>
         </message>
         <message>
             <source>The foundation everything else builds on. This PC's disk isn't encrypted.</source>
-            <translation type="unfinished" />
+            <translation>รากฐานที่ทุกอย่างสร้างต่อยอด ดิสก์ของพีซีเครื่องนี้ไม่ได้เข้ารหัส</translation>
         </message>
         <message>
             <source>Already on</source>
-            <translation type="unfinished" />
+            <translation>เปิดอยู่แล้ว</translation>
         </message>
         <message>
             <source>Not encrypted</source>
-            <translation type="unfinished" />
+            <translation>ไม่ได้เข้ารหัส</translation>
         </message>
         <message>
             <source>Nothing to do here</source>
-            <translation type="unfinished" />
+            <translation>ไม่ต้องทำอะไรตรงนี้</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>ยังเข้ารหัสดิสก์ในที่เดิมไม่ได้</translation>
         </message>
         <message>
             <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Wild OS with encryption switched on protects it fully.</source>
-            <translation type="unfinished" />
+            <translation>ใครก็ตามที่เอาพีซีเครื่องนี้ไปจะอ่านข้อมูลในนั้นได้ ขั้นตอนถัดไปยังช่วยได้ขณะที่เครื่องเปิดอยู่ และการติดตั้ง Wild OS ใหม่โดยเปิดการเข้ารหัสจะป้องกันได้เต็มที่</translation>
         </message>
         <message>
             <source>Status</source>
@@ -14428,74 +14962,74 @@
         </message>
         <message>
             <source>On, for Wild OS and everything you save</source>
-            <translation type="unfinished" />
+            <translation>เปิดสำหรับ Wild OS และทุกอย่างที่คุณบันทึก</translation>
         </message>
         <message>
             <source>Cipher</source>
-            <translation type="unfinished" />
+            <translation>อัลกอริทึมเข้ารหัส</translation>
         </message>
         <message>
             <source>Password to key</source>
-            <translation type="unfinished" />
+            <translation>รหัสผ่านเป็นคีย์</translation>
         </message>
         <message>
             <source>%1, slow and memory-hard</source>
-            <translation type="unfinished" />
+            <translation>%1 ช้าและใช้หน่วยความจำมาก</translation>
         </message>
         <message>
             <source>Swap and hibernate</source>
-            <translation type="unfinished" />
+            <translation>Swap และไฮเบอร์เนต</translation>
         </message>
         <message>
             <source>Swap</source>
-            <translation type="unfinished" />
+            <translation>Swap</translation>
         </message>
         <message>
             <source>Inside the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>ภายในดิสก์ที่เข้ารหัส</translation>
         </message>
         <message>
             <source>In memory only, never written to disk</source>
-            <translation type="unfinished" />
+            <translation>ในหน่วยความจำเท่านั้น ไม่เคยเขียนลงดิสก์</translation>
         </message>
         <message>
             <source>A thief who takes the PC while it's switched off and reads the disk in another computer</source>
-            <translation type="unfinished" />
+            <translation>ขโมยที่เอาพีซีไปขณะปิดเครื่องอยู่และอ่านดิสก์ในคอมพิวเตอร์อื่น</translation>
         </message>
         <message>
             <source>Someone pulling the drive out to copy your files</source>
-            <translation type="unfinished" />
+            <translation>คนที่ถอดไดรฟ์ออกเพื่อคัดลอกไฟล์ของคุณ</translation>
         </message>
         <message>
             <source>Selling or recycling the PC without wiping it</source>
-            <translation type="unfinished" />
+            <translation>ขายหรือรีไซเคิลพีซีโดยไม่ได้ล้างข้อมูล</translation>
         </message>
         <message>
             <source>Every file is scrambled with a key that only your unlock method can open. Without it, the disk is random noise. There is no known shortcut for AES-256, including with quantum computers.</source>
-            <translation type="unfinished" />
+            <translation>ทุกไฟล์ถูกเข้ารหัสด้วยคีย์ที่มีเพียงวิธีปลดล็อกของคุณเท่านั้นที่เปิดได้ หากไม่มีคีย์ ดิสก์ก็เป็นเพียงข้อมูลสุ่ม ไม่มีทางลัดที่รู้จักสำหรับ AES-256 แม้แต่กับคอมพิวเตอร์ควอนตัม</translation>
         </message>
         <message>
             <source>Encryption protects a PC that is cold. Asleep or locked, the key is still in memory, which is what Lockdown and cold sleep fix later.</source>
-            <translation type="unfinished" />
+            <translation>การเข้ารหัสป้องกันพีซีที่อยู่ในสถานะเย็น ขณะสลีปหรือล็อก คีย์ยังอยู่ในหน่วยความจำ ซึ่งล็อกดาวน์และสลีปแบบเย็นจะแก้ไขในภายหลัง</translation>
         </message>
     </context>
     <context>
         <name>ProtectHomePage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>แค่พีซีในบ้าน</translation>
         </message>
         <message>
             <source>Just a home PC: are you sure?</source>
-            <translation type="unfinished" />
+            <translation>แค่พีซีในบ้าน: แน่ใจหรือไม่</translation>
         </message>
         <message>
             <source>That's a fair choice for a desktop that never leaves the house. Here's exactly what changes, so it's a decision and not a surprise.</source>
-            <translation type="unfinished" />
+            <translation>เป็นตัวเลือกที่สมเหตุสมผลสำหรับเดสก์ท็อปที่ไม่เคยออกจากบ้าน นี่คือสิ่งที่เปลี่ยนไปอย่างชัดเจน เพื่อให้เป็นการตัดสินใจ ไม่ใช่เรื่องที่คาดไม่ถึง</translation>
         </message>
         <message>
             <source>Keep encryption on</source>
-            <translation type="unfinished" />
+            <translation>เปิดการเข้ารหัสไว้</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14503,121 +15037,121 @@
         </message>
         <message>
             <source>Turn encryption off</source>
-            <translation type="unfinished" />
+            <translation>ปิดการเข้ารหัส</translation>
         </message>
         <message>
             <source>You keep</source>
-            <translation type="unfinished" />
+            <translation>สิ่งที่คุณยังมี</translation>
         </message>
         <message>
             <source>Lock screen, password and fingerprint sign-in</source>
-            <translation type="unfinished" />
+            <translation>หน้าจอล็อก รหัสผ่าน และการลงชื่อเข้าใช้ด้วยลายนิ้วมือ</translation>
         </message>
         <message>
             <source>Panic key, firewall and everything else in Wild OS</source>
-            <translation type="unfinished" />
+            <translation>ปุ่มฉุกเฉิน ไฟร์วอลล์ และทุกอย่างใน Wild OS</translation>
         </message>
         <message>
             <source>Starts straight to the desktop, no disk password</source>
-            <translation type="unfinished" />
+            <translation>เริ่มเข้าสู่เดสก์ท็อปทันที ไม่ต้องใช้รหัสผ่านดิสก์</translation>
         </message>
         <message>
             <source>You give up</source>
-            <translation type="unfinished" />
+            <translation>สิ่งที่คุณสละ</translation>
         </message>
         <message>
             <source>Anyone who takes the PC can read every file on it by plugging the drive into another computer</source>
-            <translation type="unfinished" />
+            <translation>ใครก็ตามที่เอาพีซีไปจะอ่านทุกไฟล์ในนั้นได้โดยเสียบไดรฟ์เข้ากับคอมพิวเตอร์อื่น</translation>
         </message>
         <message>
             <source>Saved passwords in your browser and app sign-ins can be lifted the same way</source>
-            <translation type="unfinished" />
+            <translation>รหัสผ่านที่บันทึกไว้ในเบราว์เซอร์และการลงชื่อเข้าใช้แอปก็ถูกดึงออกไปได้ด้วยวิธีเดียวกัน</translation>
         </message>
         <message>
             <source>Selling or recycling the PC means wiping it properly first</source>
-            <translation type="unfinished" />
+            <translation>การขายหรือรีไซเคิลพีซีหมายความว่าต้องล้างข้อมูลให้เรียบร้อยก่อน</translation>
         </message>
         <message>
             <source>I understand anyone with this PC in their hands could read my files</source>
-            <translation type="unfinished" />
+            <translation>ฉันเข้าใจว่าใครก็ตามที่ได้พีซีเครื่องนี้ไปจะอ่านไฟล์ของฉันได้</translation>
         </message>
         <message>
             <source>This PC's disk isn't encrypted,</source>
-            <translation type="unfinished" />
+            <translation>ดิสก์ของพีซีเครื่องนี้ไม่ได้เข้ารหัส</translation>
         </message>
         <message>
             <source>so there's nothing to turn off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>จึงไม่มีอะไรให้ปิด หน้าจอล็อก ปุ่มฉุกเฉิน และไฟร์วอลล์ยังคงเหมือนเดิม</translation>
         </message>
         <message>
             <source>Turning encryption off isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>ยังปิดการเข้ารหัสไม่ได้</translation>
         </message>
         <message>
             <source>Until it is, the disk stays encrypted. Day to day that costs nothing but typing your password at start-up.</source>
-            <translation type="unfinished" />
+            <translation>ในระหว่างนี้ ดิสก์จะยังเข้ารหัสอยู่ ในการใช้งานประจำวันก็แค่พิมพ์รหัสผ่านตอนเริ่มเครื่อง</translation>
         </message>
         <message>
             <source>Turning encryption off has started.</source>
-            <translation type="unfinished" />
+            <translation>เริ่มปิดการเข้ารหัสแล้ว</translation>
         </message>
         <message>
             <source>It runs in the background, and you can keep using the PC while it does.</source>
-            <translation type="unfinished" />
+            <translation>ทำงานอยู่เบื้องหลัง และคุณใช้พีซีต่อได้ระหว่างนั้น</translation>
         </message>
         <message>
             <source>Turning encryption off takes a while</source>
-            <translation type="unfinished" />
+            <translation>การปิดการเข้ารหัสใช้เวลาสักพัก</translation>
         </message>
         <message>
             <source>and runs in the background. Turning it back on later means encrypting the disk in place, which this set-up can't do yet.</source>
-            <translation type="unfinished" />
+            <translation>และทำงานอยู่เบื้องหลัง การเปิดกลับในภายหลังหมายถึงการเข้ารหัสดิสก์ในที่เดิม ซึ่งการตั้งค่านี้ยังทำไม่ได้</translation>
         </message>
     </context>
     <context>
         <name>ProtectInfoPanel</name>
         <message>
             <source>What this protects you from</source>
-            <translation type="unfinished" />
+            <translation>สิ่งนี้ป้องกันคุณจากอะไร</translation>
         </message>
         <message>
             <source>How it works</source>
-            <translation type="unfinished" />
+            <translation>ทำงานอย่างไร</translation>
         </message>
     </context>
     <context>
         <name>ProtectLockdownPage</name>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>ล็อกดาวน์</translation>
         </message>
         <message>
             <source>One move that makes the PC need your memory again, for the moments when there's no time to switch off.</source>
-            <translation type="unfinished" />
+            <translation>การกระทำเดียวที่ทำให้พีซีต้องใช้ความจำของคุณอีกครั้ง สำหรับตอนที่ไม่มีเวลาปิดเครื่อง</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>Works on the desktop and the lock screen</source>
-            <translation type="unfinished" />
+            <translation>ใช้ได้บนเดสก์ท็อปและหน้าจอล็อก</translation>
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>ล็อกดาวน์ด้วย Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>How it goes cold</source>
-            <translation type="unfinished" />
+            <translation>วิธีเข้าสู่สถานะเย็น</translation>
         </message>
         <message>
             <source>Keep my apps open</source>
-            <translation type="unfinished" />
+            <translation>เปิดแอปของฉันไว้</translation>
         </message>
         <message>
             <source>Sleeps with the key wiped. Back where you were once you unlock</source>
-            <translation type="unfinished" />
+            <translation>สลีปโดยล้างคีย์ กลับมาที่เดิมเมื่อคุณปลดล็อก</translation>
         </message>
         <message>
             <source>Hibernate</source>
@@ -14625,19 +15159,19 @@
         </message>
         <message>
             <source>Saves everything to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>บันทึกทุกอย่างลงดิสก์ที่เข้ารหัสแล้วปิดเครื่อง</translation>
         </message>
         <message>
             <source>Lockdown password</source>
-            <translation type="unfinished" />
+            <translation>รหัสผ่านล็อกดาวน์</translation>
         </message>
         <message>
             <source>A long password that is the only way back after a lockdown. Your everyday PIN stays short.</source>
-            <translation type="unfinished" />
+            <translation>รหัสผ่านยาวที่เป็นทางเดียวที่จะกลับเข้าได้หลังล็อกดาวน์ PIN ที่ใช้ทุกวันยังสั้นเหมือนเดิม</translation>
         </message>
         <message>
             <source>Set</source>
-            <translation type="unfinished" />
+            <translation>ตั้งแล้ว</translation>
         </message>
         <message>
             <source>Change</source>
@@ -14645,15 +15179,15 @@
         </message>
         <message>
             <source>Set password</source>
-            <translation type="unfinished" />
+            <translation>ตั้งรหัสผ่าน</translation>
         </message>
         <message>
             <source>Lockdown password, at least 12 characters</source>
-            <translation type="unfinished" />
+            <translation>รหัสผ่านล็อกดาวน์ อย่างน้อย 12 ตัวอักษร</translation>
         </message>
         <message>
             <source>Type it again</source>
-            <translation type="unfinished" />
+            <translation>พิมพ์อีกครั้ง</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -14661,78 +15195,78 @@
         </message>
         <message>
             <source>When you trigger it</source>
-            <translation type="unfinished" />
+            <translation>เมื่อคุณสั่งใช้</translation>
         </message>
         <message>
             <source>Locks the screen and clears the clipboard</source>
-            <translation type="unfinished" />
+            <translation>ล็อกหน้าจอและล้างคลิปบอร์ด</translation>
         </message>
         <message>
             <source>Cuts Wi-Fi, network and Bluetooth</source>
-            <translation type="unfinished" />
+            <translation>ตัด Wi-Fi เครือข่าย และ Bluetooth</translation>
         </message>
         <message>
             <source>Turns off fingerprint and security keys</source>
-            <translation type="unfinished" />
+            <translation>ปิดลายนิ้วมือและคีย์ความปลอดภัย</translation>
         </message>
         <message>
             <source>Saves your apps to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>บันทึกแอปของคุณลงดิสก์ที่เข้ารหัสแล้วปิดเครื่อง</translation>
         </message>
         <message>
             <source>Wipes the key from memory and sleeps</source>
-            <translation type="unfinished" />
+            <translation>ล้างคีย์ออกจากหน่วยความจำแล้วสลีป</translation>
         </message>
         <message>
             <source>Waking needs your lockdown password</source>
-            <translation type="unfinished" />
+            <translation>การปลุกเครื่องต้องใช้รหัสผ่านล็อกดาวน์ของคุณ</translation>
         </message>
         <message>
             <source>Waking needs %1</source>
-            <translation type="unfinished" />
+            <translation>การปลุกเครื่องต้องใช้ %1</translation>
         </message>
         <message>
             <source>Someone grabbing the laptop while it's open in front of you</source>
-            <translation type="unfinished" />
+            <translation>คนที่ฉวยแล็ปท็อปไปขณะเปิดอยู่ตรงหน้าคุณ</translation>
         </message>
         <message>
             <source>Being made to unlock with your finger: after Lockdown, only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>ถูกบังคับให้ปลดล็อกด้วยนิ้ว: หลังล็อกดาวน์ มีเพียงความจำของคุณที่เปิดได้</translation>
         </message>
         <message>
             <source>It takes the PC from warm, where the key is in memory, to cold in about two seconds.</source>
-            <translation type="unfinished" />
+            <translation>ทำให้พีซีเปลี่ยนจากสถานะอุ่นที่คีย์อยู่ในหน่วยความจำ ไปเป็นสถานะเย็นในเวลาประมาณสองวินาที</translation>
         </message>
     </context>
     <context>
         <name>ProtectNeedsPage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>แค่พีซีในบ้าน</translation>
         </message>
         <message>
             <source>A desktop that stays in the house, with nothing on it you would worry about.</source>
-            <translation type="unfinished" />
+            <translation>เดสก์ท็อปที่อยู่ในบ้าน ไม่มีอะไรในเครื่องที่คุณต้องกังวล</translation>
         </message>
         <message>
             <source>Nothing added at start-up</source>
-            <translation type="unfinished" />
+            <translation>ไม่มีอะไรเพิ่มตอนเริ่มเครื่อง</translation>
         </message>
         <message>
             <source>Lock screen and panic key</source>
-            <translation type="unfinished" />
+            <translation>หน้าจอล็อกและปุ่มฉุกเฉิน</translation>
         </message>
         <message>
             <source>Firewall and sign-in stay as they are</source>
-            <translation type="unfinished" />
+            <translation>ไฟร์วอลล์และการลงชื่อเข้าใช้ยังคงเหมือนเดิม</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>ใช้ทุกวัน</translation>
         </message>
         <message>
             <source>Most people. Your files, photos and accounts stay private if the PC is stolen.</source>
-            <translation type="unfinished" />
+            <translation>คนส่วนใหญ่ ไฟล์ รูปภาพ และบัญชีของคุณยังเป็นส่วนตัวหากพีซีถูกขโมย</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14740,109 +15274,109 @@
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>ล็อกดาวน์ด้วย Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>Goes cold after 3 hours asleep</source>
-            <translation type="unfinished" />
+            <translation>เข้าสู่สถานะเย็นหลังสลีป 3 ชั่วโมง</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>เดินทางบ่อย</translation>
         </message>
         <message>
             <source>Laptops that travel, work machines, anything with client or company data.</source>
-            <translation type="unfinished" />
+            <translation>แล็ปท็อปที่พกพาไปไหนมาไหน เครื่องทำงาน หรืออะไรก็ตามที่มีข้อมูลลูกค้าหรือบริษัท</translation>
         </message>
         <message>
             <source>Everything in Everyday</source>
-            <translation type="unfinished" />
+            <translation>ทุกอย่างในใช้ทุกวัน</translation>
         </message>
         <message>
             <source>Secure Boot and TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot และ TPM พร้อม PIN</translation>
         </message>
         <message>
             <source>Goes cold after 1 hour asleep</source>
-            <translation type="unfinished" />
+            <translation>เข้าสู่สถานะเย็นหลังสลีป 1 ชั่วโมง</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>การป้องกันสูงสุด</translation>
         </message>
         <message>
             <source>Journalists, people at real risk, or anyone who just wants the strongest set-up there is.</source>
-            <translation type="unfinished" />
+            <translation>นักข่าว ผู้ที่มีความเสี่ยงจริง หรือใครก็ตามที่ต้องการการตั้งค่าที่แข็งแกร่งที่สุด</translation>
         </message>
         <message>
             <source>Everything in On the move</source>
-            <translation type="unfinished" />
+            <translation>ทุกอย่างในเดินทางบ่อย</translation>
         </message>
         <message>
             <source>YubiKey plus PIN to start</source>
-            <translation type="unfinished" />
+            <translation>YubiKey พร้อม PIN เพื่อเริ่มเครื่อง</translation>
         </message>
         <message>
             <source>Goes cold after 15 minutes asleep</source>
-            <translation type="unfinished" />
+            <translation>เข้าสู่สถานะเย็นหลังสลีป 15 นาที</translation>
         </message>
         <message>
             <source>What does this PC need protecting from?</source>
-            <translation type="unfinished" />
+            <translation>พีซีเครื่องนี้ต้องการการป้องกันจากอะไร</translation>
         </message>
         <message>
             <source>Encryption only matters when someone else has your PC in their hands. How likely that is, and who they might be, decides how far to go. You can change this any time.</source>
-            <translation type="unfinished" />
+            <translation>การเข้ารหัสสำคัญเฉพาะเมื่อมีคนอื่นได้พีซีของคุณไป โอกาสที่จะเกิดขึ้นและผู้ที่อาจเป็นคนนั้นจะกำหนดว่าควรป้องกันแค่ไหน คุณเปลี่ยนได้ทุกเมื่อ</translation>
         </message>
         <message>
             <source>Rather pick each setting yourself?</source>
-            <translation type="unfinished" />
+            <translation>อยากเลือกแต่ละการตั้งค่าเองหรือไม่</translation>
         </message>
         <message>
             <source>Choose settings one by one</source>
-            <translation type="unfinished" />
+            <translation>เลือกการตั้งค่าทีละรายการ</translation>
         </message>
         <message>
             <source>%1 changes nothing on this PC unless you ask it to turn disk encryption off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>%1 ไม่เปลี่ยนแปลงอะไรบนพีซีเครื่องนี้ เว้นแต่คุณจะสั่งให้ปิดการเข้ารหัสดิสก์ หน้าจอล็อก ปุ่มฉุกเฉิน และไฟร์วอลล์ยังคงเหมือนเดิม</translation>
         </message>
         <message>
             <source>Working out what %1 needs on this PC.</source>
-            <translation type="unfinished" />
+            <translation>กำลังคำนวณว่า %1 ต้องใช้อะไรบนพีซีเครื่องนี้</translation>
         </message>
         <message>
             <source>Everything is already in place.</source>
-            <translation type="unfinished" />
+            <translation>ทุกอย่างพร้อมอยู่แล้ว</translation>
         </message>
         <message>
             <source>About %1 minutes, with no restart.</source>
-            <translation type="unfinished" />
+            <translation>ประมาณ %1 นาที ไม่ต้องรีสตาร์ต</translation>
         </message>
         <message>
             <source>About %1 minutes and one restart.</source>
-            <translation type="unfinished" />
+            <translation>ประมาณ %1 นาที และรีสตาร์ตหนึ่งครั้ง</translation>
         </message>
         <message>
             <source>%1 sets up %2 things. We check this PC first and only ask you for the parts a computer can't do for you, like plugging in a key or choosing a PIN.</source>
-            <translation type="unfinished" />
+            <translation>%1 จะตั้งค่า %2 อย่าง เราตรวจสอบพีซีเครื่องนี้ก่อน และจะขอให้คุณทำเฉพาะส่วนที่คอมพิวเตอร์ทำแทนไม่ได้ เช่น เสียบคีย์หรือเลือก PIN</translation>
         </message>
     </context>
     <context>
         <name>ProtectPC</name>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>ไม่ได้ป้อนรหัสผ่านผู้ดูแลระบบ จึงไม่มีการเปลี่ยนแปลงใดๆ</translation>
         </message>
         <message>
             <source>Protect this PC didn't answer, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>ปกป้องพีซีเครื่องนี้ไม่ตอบสนอง จึงไม่มีการเปลี่ยนแปลงใดๆ</translation>
         </message>
     </context>
     <context>
         <name>ProtectPage</name>
         <message>
             <source>Step %1 of 10</source>
-            <translation type="unfinished" />
+            <translation>ขั้นตอนที่ %1 จาก 10</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -14850,7 +15384,7 @@
         </message>
         <message>
             <source>Skip this step</source>
-            <translation type="unfinished" />
+            <translation>ข้ามขั้นตอนนี้</translation>
         </message>
         <message>
             <source>Back</source>
@@ -14861,18 +15395,18 @@
         <name>ProtectPinBoxes</name>
         <message>
             <source>Start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>PIN เริ่มเครื่อง</translation>
         </message>
     </context>
     <context>
         <name>ProtectPlanPage</name>
         <message>
             <source>Your plan for %1</source>
-            <translation type="unfinished" />
+            <translation>แผนของคุณสำหรับ %1</translation>
         </message>
         <message>
             <source>Everything below is switched on for %1. Turn off anything you don't want, and we'll explain what that leaves open before you move on.</source>
-            <translation type="unfinished" />
+            <translation>ทุกอย่างด้านล่างเปิดอยู่สำหรับ %1 ปิดสิ่งที่คุณไม่ต้องการ แล้วเราจะอธิบายว่าจะเหลือช่องโหว่อะไรก่อนที่คุณจะไปต่อ</translation>
         </message>
         <message>
             <source>Start</source>
@@ -14880,19 +15414,19 @@
         </message>
         <message>
             <source>Nothing left to set up.</source>
-            <translation type="unfinished" />
+            <translation>ไม่มีอะไรเหลือให้ตั้งค่า</translation>
         </message>
         <message>
             <source>About %1 minutes, 1 restart. Save your work first.</source>
-            <translation type="unfinished" />
+            <translation>ประมาณ %1 นาที รีสตาร์ต 1 ครั้ง บันทึกงานของคุณก่อน</translation>
         </message>
         <message>
             <source>About %1 minutes, no restarts.</source>
-            <translation type="unfinished" />
+            <translation>ประมาณ %1 นาที ไม่ต้องรีสตาร์ต</translation>
         </message>
         <message>
             <source>Keep disk encryption on</source>
-            <translation type="unfinished" />
+            <translation>เปิดการเข้ารหัสดิสก์ไว้</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14904,67 +15438,67 @@
         </message>
         <message>
             <source>Open the disk with a YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>เปิดดิสก์ด้วย YubiKey พร้อม PIN</translation>
         </message>
         <message>
             <source>Also tie the disk to this PC's chip</source>
-            <translation type="unfinished" />
+            <translation>ผูกดิสก์กับชิปของพีซีเครื่องนี้ด้วย</translation>
         </message>
         <message>
             <source>Open the disk with this PC's chip plus a PIN</source>
-            <translation type="unfinished" />
+            <translation>เปิดดิสก์ด้วยชิปของพีซีเครื่องนี้พร้อม PIN</translation>
         </message>
         <message>
             <source>Check your recovery key</source>
-            <translation type="unfinished" />
+            <translation>ตรวจสอบคีย์การกู้คืนของคุณ</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>ล็อกดาวน์</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>สลีปเข้าสู่สถานะเย็นหลังจาก %1</translation>
         </message>
         <message>
             <source>Already done. Stops anyone reading a PC they took switched off</source>
-            <translation type="unfinished" />
+            <translation>ทำแล้ว ป้องกันไม่ให้ใครอ่านพีซีที่เอาไปขณะปิดเครื่องอยู่</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>ยังเข้ารหัสดิสก์ในที่เดิมไม่ได้</translation>
         </message>
         <message>
             <source>Stops start-up files being swapped while you're away</source>
-            <translation type="unfinished" />
+            <translation>ป้องกันไม่ให้ไฟล์เริ่มต้นระบบถูกสลับขณะที่คุณไม่อยู่</translation>
         </message>
         <message>
             <source>Needs the key and your memory together, not just one</source>
-            <translation type="unfinished" />
+            <translation>ต้องใช้คีย์และความจำของคุณพร้อมกัน ไม่ใช่อย่างใดอย่างหนึ่ง</translation>
         </message>
         <message>
             <source>TPM plus PIN as your second way in, if the key is lost</source>
-            <translation type="unfinished" />
+            <translation>TPM พร้อม PIN เป็นทางเข้าที่สอง หากคีย์หาย</translation>
         </message>
         <message>
             <source>A short PIN, checked by the chip, and only on this PC</source>
-            <translation type="unfinished" />
+            <translation>PIN สั้นๆ ที่ชิปตรวจสอบ และใช้ได้เฉพาะบนพีซีเครื่องนี้</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. On paper, never sent anywhere</source>
-            <translation type="unfinished" />
+            <translation>ทางกลับเข้าหากทุกอย่างหายไป อยู่บนกระดาษ ไม่เคยส่งไปที่ใด</translation>
         </message>
         <message>
             <source>One gesture throws the key out of memory and blocks fingerprint</source>
-            <translation type="unfinished" />
+            <translation>การกระทำเดียวโยนคีย์ออกจากหน่วยความจำและบล็อกลายนิ้วมือ</translation>
         </message>
         <message>
             <source>A sleeping laptop stops being an easy target</source>
-            <translation type="unfinished" />
+            <translation>แล็ปท็อปที่สลีปอยู่จะไม่ใช่เป้าหมายที่ง่ายอีกต่อไป</translation>
         </message>
         <message>
             <source>Nothing to do</source>
-            <translation type="unfinished" />
+            <translation>ไม่ต้องทำอะไร</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14972,15 +15506,15 @@
         </message>
         <message>
             <source>No TPM chip</source>
-            <translation type="unfinished" />
+            <translation>ไม่มีชิป TPM</translation>
         </message>
         <message>
             <source>Already done</source>
-            <translation type="unfinished" />
+            <translation>ทำแล้ว</translation>
         </message>
         <message>
             <source>1 restart, %1 min</source>
-            <translation type="unfinished" />
+            <translation>รีสตาร์ต 1 ครั้ง %1 นาที</translation>
         </message>
         <message>
             <source>%1 min</source>
@@ -14988,47 +15522,47 @@
         </message>
         <message>
             <source>To turn encryption off, choose Just a home PC in Your needs.</source>
-            <translation type="unfinished" />
+            <translation>หากต้องการปิดการเข้ารหัส ให้เลือกแค่พีซีในบ้านในความต้องการของคุณ</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>ยังเข้ารหัสดิสก์ในที่เดิมไม่ได้</translation>
         </message>
         <message>
             <source>This PC has no TPM chip.</source>
-            <translation type="unfinished" />
+            <translation>พีซีเครื่องนี้ไม่มีชิป TPM</translation>
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot.</source>
-            <translation type="unfinished" />
+            <translation>พีซีเครื่องนี้เริ่มด้วยวิธีเก่า (legacy BIOS) ซึ่งไม่มี Secure Boot</translation>
         </message>
         <message>
             <source>Working out the plan for this PC</source>
-            <translation type="unfinished" />
+            <translation>กำลังวางแผนสำหรับพีซีเครื่องนี้</translation>
         </message>
         <message>
             <source>Without Secure Boot, someone with this PC could change how it starts and catch your password the next time you type it. TPM plus PIN needs it too.</source>
-            <translation type="unfinished" />
+            <translation>หากไม่มี Secure Boot ผู้ที่ได้พีซีเครื่องนี้ไปอาจเปลี่ยนวิธีเริ่มระบบและดักจับรหัสผ่านของคุณในครั้งถัดไปที่คุณพิมพ์ TPM พร้อม PIN ก็ต้องใช้ Secure Boot ด้วย</translation>
         </message>
         <message>
             <source>Without a YubiKey, a copied disk can be guessed at for as long as someone likes, so your password has to be long.</source>
-            <translation type="unfinished" />
+            <translation>หากไม่มี YubiKey ดิสก์ที่ถูกคัดลอกไปจะถูกเดารหัสได้นานเท่าที่ต้องการ รหัสผ่านของคุณจึงต้องยาว</translation>
         </message>
         <message>
             <source>Without TPM plus PIN, there's no short PIN that only works on this PC.</source>
-            <translation type="unfinished" />
+            <translation>หากไม่มี TPM พร้อม PIN ก็จะไม่มี PIN สั้นๆ ที่ใช้ได้เฉพาะบนพีซีเครื่องนี้</translation>
         </message>
         <message>
             <source>Without checking your recovery key, you won't know it still works until the day you need it.</source>
-            <translation type="unfinished" />
+            <translation>หากไม่ตรวจสอบคีย์การกู้คืน คุณจะไม่รู้ว่ายังใช้ได้หรือไม่จนถึงวันที่ต้องใช้</translation>
         </message>
         <message>
             <source>Without Lockdown, a PC taken while it's on is only behind the lock screen.</source>
-            <translation type="unfinished" />
+            <translation>หากไม่มีล็อกดาวน์ พีซีที่ถูกเอาไปขณะเปิดอยู่จะมีเพียงหน้าจอล็อกขวางไว้</translation>
         </message>
         <message>
             <source>Without cold sleep, a sleeping laptop keeps its key in memory for as long as it sleeps.</source>
-            <translation type="unfinished" />
+            <translation>หากไม่มีสลีปแบบเย็น แล็ปท็อปที่สลีปอยู่จะเก็บคีย์ไว้ในหน่วยความจำตลอดเวลาที่สลีป</translation>
         </message>
     </context>
     <context>
@@ -15042,26 +15576,26 @@
         <name>ProtectRail</name>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>ปกป้องพีซีเครื่องนี้</translation>
         </message>
         <message>
             <source>You can stop at any point. Nothing changes until you confirm each step.</source>
-            <translation type="unfinished" />
+            <translation>คุณหยุดได้ทุกเมื่อ ไม่มีอะไรเปลี่ยนแปลงจนกว่าคุณจะยืนยันแต่ละขั้นตอน</translation>
         </message>
     </context>
     <context>
         <name>ProtectRecoveryPage</name>
         <message>
             <source>Check you still have your recovery key</source>
-            <translation type="unfinished" />
+            <translation>ตรวจสอบว่าคุณยังมีคีย์การกู้คืน</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. Wild OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
-            <translation type="unfinished" />
+            <translation>ทางกลับเข้าหากทุกอย่างหายไป Wild OS สร้างคีย์นี้ตอนติดตั้งและแสดงเพียงครั้งเดียว คีย์ไม่ได้เก็บไว้ที่ใดในพีซีเครื่องนี้ จึงมีเพียงสำเนาของคุณที่ใช้ได้</translation>
         </message>
         <message>
             <source>I've saved it</source>
-            <translation type="unfinished" />
+            <translation>ฉันบันทึกไว้แล้ว</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15069,19 +15603,19 @@
         </message>
         <message>
             <source>Type your recovery key</source>
-            <translation type="unfinished" />
+            <translation>พิมพ์คีย์การกู้คืนของคุณ</translation>
         </message>
         <message>
             <source>Six groups of five letters and numbers, from your copy. Capitals and dashes are added for you.</source>
-            <translation type="unfinished" />
+            <translation>หกกลุ่ม กลุ่มละห้าตัวอักษรและตัวเลข จากสำเนาของคุณ ระบบจะใส่ตัวพิมพ์ใหญ่และขีดให้เอง</translation>
         </message>
         <message>
             <source>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</source>
-            <translation type="unfinished" />
+            <translation>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</translation>
         </message>
         <message>
             <source>Recovery key</source>
-            <translation type="unfinished" />
+            <translation>คีย์การกู้คืน</translation>
         </message>
         <message>
             <source>Check</source>
@@ -15089,35 +15623,35 @@
         </message>
         <message>
             <source>That key opens the disk. Keep your copy where it is.</source>
-            <translation type="unfinished" />
+            <translation>คีย์นั้นเปิดดิสก์ได้ เก็บสำเนาของคุณไว้ที่เดิม</translation>
         </message>
         <message>
             <source>That key doesn't open the disk. Check each group against your copy, or make a new key below.</source>
-            <translation type="unfinished" />
+            <translation>คีย์นั้นเปิดดิสก์ไม่ได้ ตรวจสอบแต่ละกลุ่มกับสำเนาของคุณ หรือสร้างคีย์ใหม่ด้านล่าง</translation>
         </message>
         <message>
             <source>Lost it, or has someone else seen it?</source>
-            <translation type="unfinished" />
+            <translation>ทำหาย หรือมีคนอื่นเห็นแล้ว</translation>
         </message>
         <message>
             <source>Make a new one. The old key stops working once the new one has opened the disk.</source>
-            <translation type="unfinished" />
+            <translation>สร้างคีย์ใหม่ คีย์เก่าจะใช้ไม่ได้เมื่อคีย์ใหม่เปิดดิสก์แล้ว</translation>
         </message>
         <message>
             <source>Make a new recovery key</source>
-            <translation type="unfinished" />
+            <translation>สร้างคีย์การกู้คืนใหม่</translation>
         </message>
         <message>
             <source>Your disk password or current recovery key</source>
-            <translation type="unfinished" />
+            <translation>รหัสผ่านดิสก์หรือคีย์การกู้คืนปัจจุบันของคุณ</translation>
         </message>
         <message>
             <source>Needed to add the new key to the disk</source>
-            <translation type="unfinished" />
+            <translation>ต้องใช้เพื่อเพิ่มคีย์ใหม่ลงในดิสก์</translation>
         </message>
         <message>
             <source>Make key</source>
-            <translation type="unfinished" />
+            <translation>สร้างคีย์</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15125,7 +15659,7 @@
         </message>
         <message>
             <source>Your new recovery key</source>
-            <translation type="unfinished" />
+            <translation>คีย์การกู้คืนใหม่ของคุณ</translation>
         </message>
         <message>
             <source>Print</source>
@@ -15133,102 +15667,102 @@
         </message>
         <message>
             <source>Wild OS recovery key</source>
-            <translation type="unfinished" />
+            <translation>คีย์การกู้คืน Wild OS</translation>
         </message>
         <message>
             <source>Hide QR</source>
-            <translation type="unfinished" />
+            <translation>ซ่อน QR</translation>
         </message>
         <message>
             <source>Show as QR</source>
-            <translation type="unfinished" />
+            <translation>แสดงเป็น QR</translation>
         </message>
         <message>
             <source>Check you have it</source>
-            <translation type="unfinished" />
+            <translation>ตรวจสอบว่าคุณมีคีย์</translation>
         </message>
         <message>
             <source>Type groups 3 and 6 from your copy, not from the screen.</source>
-            <translation type="unfinished" />
+            <translation>พิมพ์กลุ่มที่ 3 และ 6 จากสำเนาของคุณ ไม่ใช่จากหน้าจอ</translation>
         </message>
         <message>
             <source>Group 3</source>
-            <translation type="unfinished" />
+            <translation>กลุ่มที่ 3</translation>
         </message>
         <message>
             <source>Group 6</source>
-            <translation type="unfinished" />
+            <translation>กลุ่มที่ 6</translation>
         </message>
         <message>
             <source>Losing your YubiKey and forgetting your PIN</source>
-            <translation type="unfinished" />
+            <translation>ทำ YubiKey หายและลืม PIN</translation>
         </message>
         <message>
             <source>A motherboard repair that wipes the security chip</source>
-            <translation type="unfinished" />
+            <translation>การซ่อมเมนบอร์ดที่ล้างชิปความปลอดภัย</translation>
         </message>
         <message>
             <source>Being locked out after too many wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>ถูกล็อกหลังป้อน PIN ผิดหลายครั้งเกินไป</translation>
         </message>
         <message>
             <source>Forgetting your PIN and your password</source>
-            <translation type="unfinished" />
+            <translation>ลืมทั้ง PIN และรหัสผ่าน</translation>
         </message>
         <message>
             <source>Forgetting your disk password</source>
-            <translation type="unfinished" />
+            <translation>ลืมรหัสผ่านดิสก์</translation>
         </message>
         <message>
             <source>30 characters, 150 random bits, too many combinations to guess, quantum computers included. It opens the disk on its own. It's made on this PC, shown once, and never sent anywhere.</source>
-            <translation type="unfinished" />
+            <translation>30 ตัวอักษร 150 บิตแบบสุ่ม มีชุดค่าผสมมากเกินกว่าจะเดาได้ แม้แต่กับคอมพิวเตอร์ควอนตัม เปิดดิสก์ได้ด้วยตัวเอง สร้างบนพีซีเครื่องนี้ แสดงเพียงครั้งเดียว และไม่เคยส่งไปที่ใด</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and your key, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>ใครก็ตามที่พบคีย์นี้จะเปิดดิสก์ของคุณได้ จดไว้และเก็บให้ห่างจากพีซี ควรเก็บไว้สองที่ หากคุณทำคีย์นี้และคีย์ของคุณหาย จะไม่มีใครกู้ไฟล์ของคุณคืนได้ รวมถึงเราด้วย</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and forget your password, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>ใครก็ตามที่พบคีย์นี้จะเปิดดิสก์ของคุณได้ จดไว้และเก็บให้ห่างจากพีซี ควรเก็บไว้สองที่ หากคุณทำคีย์นี้หายและลืมรหัสผ่าน จะไม่มีใครกู้ไฟล์ของคุณคืนได้ รวมถึงเราด้วย</translation>
         </message>
         <message>
             <source>For: %1</source>
-            <translation type="unfinished" />
+            <translation>สำหรับ: %1</translation>
         </message>
         <message>
             <source>Made on %1.</source>
-            <translation type="unfinished" />
+            <translation>สร้างเมื่อ %1</translation>
         </message>
         <message>
             <source>This key opens the encrypted disk on its own. Keep it away from the PC, ideally in two places, and don't photograph it.</source>
-            <translation type="unfinished" />
+            <translation>คีย์นี้เปิดดิสก์ที่เข้ารหัสได้ด้วยตัวเอง เก็บให้ห่างจากพีซี ควรเก็บไว้สองที่ และอย่าถ่ายรูป</translation>
         </message>
     </context>
     <context>
         <name>ProtectSecureBootPage</name>
         <message>
             <source>Boot Configuration &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot Configuration &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Advanced &gt; Secure Boot Configuration</source>
-            <translation type="unfinished" />
+            <translation>Advanced &gt; Secure Boot Configuration</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot (set a supervisor password first)</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot (ตั้งรหัสผ่าน supervisor ก่อน)</translation>
         </message>
         <message>
             <source>Settings &gt; Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Settings &gt; Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Turn on Secure Boot</source>
@@ -15236,7 +15770,7 @@
         </message>
         <message>
             <source>Makes sure only Wild OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
-            <translation type="unfinished" />
+            <translation>ทำให้แน่ใจว่ามีเพียงไฟล์เริ่มต้นระบบของ Wild OS เท่านั้นที่ทำงานได้ จึงไม่มีใครแอบสลับไฟล์เหล่านั้นขณะที่คุณไม่อยู่</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15244,19 +15778,19 @@
         </message>
         <message>
             <source>I've switched it on</source>
-            <translation type="unfinished" />
+            <translation>ฉันเปิดแล้ว</translation>
         </message>
         <message>
             <source>Secure Boot still reads as off. Restart into the firmware and switch it on, or skip this step.</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot ยังแสดงว่าปิดอยู่ รีสตาร์ตเข้าเฟิร์มแวร์แล้วเปิด หรือข้ามขั้นตอนนี้</translation>
         </message>
         <message>
             <source>Done for you</source>
-            <translation type="unfinished" />
+            <translation>ทำให้คุณแล้ว</translation>
         </message>
         <message>
             <source>Wild OS start-up files are signed</source>
-            <translation type="unfinished" />
+            <translation>ไฟล์เริ่มต้นระบบของ Wild OS ลงนามแล้ว</translation>
         </message>
         <message>
             <source>Done</source>
@@ -15264,19 +15798,19 @@
         </message>
         <message>
             <source>Wild OS key added to this PC's firmware list</source>
-            <translation type="unfinished" />
+            <translation>เพิ่มคีย์ของ Wild OS ในรายการเฟิร์มแวร์ของพีซีเครื่องนี้แล้ว</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>ต้องทำ</translation>
         </message>
         <message>
             <source>Switch Secure Boot on in the firmware</source>
-            <translation type="unfinished" />
+            <translation>เปิด Secure Boot ในเฟิร์มแวร์</translation>
         </message>
         <message>
             <source>Your turn</source>
-            <translation type="unfinished" />
+            <translation>ถึงตาคุณ</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -15284,19 +15818,19 @@
         </message>
         <message>
             <source>One thing we can't do from here</source>
-            <translation type="unfinished" />
+            <translation>สิ่งหนึ่งที่เราทำจากที่นี่ไม่ได้</translation>
         </message>
         <message>
             <source>This PC can't use Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>พีซีเครื่องนี้ใช้ Secure Boot ไม่ได้</translation>
         </message>
         <message>
             <source>It started the old way (legacy BIOS), which has no Secure Boot. Skip this step; everything else still works.</source>
-            <translation type="unfinished" />
+            <translation>เริ่มด้วยวิธีเก่า (legacy BIOS) ซึ่งไม่มี Secure Boot ข้ามขั้นตอนนี้ได้ ส่วนอื่นยังทำงานได้ตามปกติ</translation>
         </message>
         <message>
             <source>This PC restarts straight away. Save anything open first.</source>
-            <translation type="unfinished" />
+            <translation>พีซีเครื่องนี้จะรีสตาร์ตทันที บันทึกสิ่งที่เปิดอยู่ก่อน</translation>
         </message>
         <message>
             <source>Restart now</source>
@@ -15304,7 +15838,7 @@
         </message>
         <message>
             <source>Restart into firmware</source>
-            <translation type="unfinished" />
+            <translation>รีสตาร์ตเข้าเฟิร์มแวร์</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15312,62 +15846,62 @@
         </message>
         <message>
             <source>Where to find it</source>
-            <translation type="unfinished" />
+            <translation>จะหาได้ที่ไหน</translation>
         </message>
         <message>
             <source>Someone changing the start-up files while the PC is out of your sight, so the next time you type your password, they get a copy of it</source>
-            <translation type="unfinished" />
+            <translation>คนที่เปลี่ยนไฟล์เริ่มต้นระบบขณะที่พีซีอยู่นอกสายตาคุณ ครั้งถัดไปที่คุณพิมพ์รหัสผ่าน เขาก็จะได้สำเนาไป</translation>
         </message>
         <message>
             <source>Malware that hides below Wild OS and loads before it</source>
-            <translation type="unfinished" />
+            <translation>มัลแวร์ที่ซ่อนอยู่ใต้ Wild OS และโหลดก่อน Wild OS</translation>
         </message>
         <message>
             <source>When the PC starts, the firmware checks every start-up file carries a trusted signature before running it. A changed file has no valid signature, so it never runs. It also lets the security chip check start-up later in this set-up.</source>
-            <translation type="unfinished" />
+            <translation>เมื่อพีซีเริ่มทำงาน เฟิร์มแวร์จะตรวจสอบว่าไฟล์เริ่มต้นระบบทุกไฟล์มีลายเซ็นที่เชื่อถือได้ก่อนเรียกใช้ ไฟล์ที่ถูกเปลี่ยนจะไม่มีลายเซ็นที่ถูกต้อง จึงไม่ถูกเรียกใช้ ทั้งยังทำให้ชิปความปลอดภัยตรวจสอบการเริ่มต้นระบบได้ในขั้นตอนถัดไปของการตั้งค่านี้</translation>
         </message>
         <message>
             <source>Rare and targeted, but it's the one attack that beats a strong password. Without Secure Boot, the TPM step later is not offered.</source>
-            <translation type="unfinished" />
+            <translation>เกิดขึ้นน้อยและเจาะจงเป้าหมาย แต่เป็นการโจมตีเดียวที่เอาชนะรหัสผ่านที่แข็งแกร่งได้ หากไม่มี Secure Boot จะไม่มีขั้นตอน TPM ในภายหลัง</translation>
         </message>
         <message>
             <source>PC makers only let you switch Secure Boot on in the firmware screen. We'll restart straight into it.</source>
-            <translation type="unfinished" />
+            <translation>ผู้ผลิตพีซีให้เปิด Secure Boot ได้เฉพาะในหน้าจอเฟิร์มแวร์ เราจะรีสตาร์ตเข้าไปให้ทันที</translation>
         </message>
         <message>
             <source>On this PC (%1) it's under %2.</source>
-            <translation type="unfinished" />
+            <translation>ในพีซีเครื่องนี้ (%1) อยู่ใต้ %2</translation>
         </message>
         <message>
             <source>On this PC it's under %1.</source>
-            <translation type="unfinished" />
+            <translation>ในพีซีเครื่องนี้อยู่ใต้ %1</translation>
         </message>
         <message>
             <source>It's usually under Security or Boot, and called Secure Boot. Some PCs need a firmware password set before it can be changed.</source>
-            <translation type="unfinished" />
+            <translation>มักอยู่ใต้ Security หรือ Boot และเรียกว่า Secure Boot พีซีบางเครื่องต้องตั้งรหัสผ่านเฟิร์มแวร์ก่อนจึงจะเปลี่ยนได้</translation>
         </message>
         <message>
             <source>Switch it on, choose Save and Exit, then open Protect this PC again to carry on.</source>
-            <translation type="unfinished" />
+            <translation>เปิดใช้งาน เลือก Save and Exit แล้วเปิดปกป้องพีซีเครื่องนี้อีกครั้งเพื่อทำต่อ</translation>
         </message>
     </context>
     <context>
         <name>ProtectSleepPage</name>
         <message>
             <source>15 minutes</source>
-            <translation type="unfinished" />
+            <translation>15 นาที</translation>
         </message>
         <message>
             <source>15 min</source>
-            <translation type="unfinished" />
+            <translation>15 นาที</translation>
         </message>
         <message>
             <source>30 minutes</source>
-            <translation type="unfinished" />
+            <translation>30 นาที</translation>
         </message>
         <message>
             <source>30 min</source>
-            <translation type="unfinished" />
+            <translation>30 นาที</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15375,7 +15909,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 ชั่วโมง</translation>
         </message>
         <message>
             <source>Never</source>
@@ -15383,86 +15917,86 @@
         </message>
         <message>
             <source>Sleep that turns cold</source>
-            <translation type="unfinished" />
+            <translation>สลีปที่เข้าสู่สถานะเย็น</translation>
         </message>
         <message>
             <source>Most laptops are taken asleep, not switched off. This makes a sleeping laptop just as hard to get into as one that's off.</source>
-            <translation type="unfinished" />
+            <translation>แล็ปท็อปส่วนใหญ่ถูกขโมยขณะสลีป ไม่ใช่ขณะปิดเครื่อง การตั้งค่านี้ทำให้แล็ปท็อปที่สลีปอยู่เข้าถึงได้ยากพอๆ กับเครื่องที่ปิดอยู่</translation>
         </message>
         <message>
             <source>After sleeping for</source>
-            <translation type="unfinished" />
+            <translation>หลังจากสลีปเป็นเวลา</translation>
         </message>
         <message>
             <source>Lid closed</source>
-            <translation type="unfinished" />
+            <translation>ปิดฝา</translation>
         </message>
         <message>
             <source>Key in memory</source>
-            <translation type="unfinished" />
+            <translation>คีย์อยู่ในหน่วยความจำ</translation>
         </message>
         <message>
             <source>Key wiped, unlock needed</source>
-            <translation type="unfinished" />
+            <translation>ล้างคีย์แล้ว ต้องปลดล็อก</translation>
         </message>
         <message>
             <source>Set up for you</source>
-            <translation type="unfinished" />
+            <translation>ตั้งค่าให้คุณแล้ว</translation>
         </message>
         <message>
             <source>Wake alarm set for the time you choose</source>
-            <translation type="unfinished" />
+            <translation>ตั้งการปลุกตามเวลาที่คุณเลือก</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>ต้องทำ</translation>
         </message>
         <message>
             <source>Critical battery shuts down instead of sleeping on</source>
-            <translation type="unfinished" />
+            <translation>แบตเตอรี่วิกฤตจะปิดเครื่องแทนการสลีปต่อ</translation>
         </message>
         <message>
             <source>The most common case: a laptop taken from a bag, a car or a hotel room while asleep</source>
-            <translation type="unfinished" />
+            <translation>กรณีที่พบบ่อยที่สุด: แล็ปท็อปถูกเอาไปจากกระเป๋า รถ หรือห้องโรงแรมขณะสลีป</translation>
         </message>
         <message>
             <source>Reading the key out of memory from a sleeping PC</source>
-            <translation type="unfinished" />
+            <translation>การอ่านคีย์ออกจากหน่วยความจำของพีซีที่สลีปอยู่</translation>
         </message>
         <message>
             <source>Sleep as normal, so a quick break costs nothing. Once the laptop has been asleep for the time you choose, it wakes for a moment, wipes the key from memory and goes back to sleep.</source>
-            <translation type="unfinished" />
+            <translation>สลีปตามปกติ การพักสั้นๆ จึงไม่เสียอะไร เมื่อแล็ปท็อปสลีปครบเวลาที่คุณเลือก จะตื่นขึ้นชั่วครู่ ล้างคีย์ออกจากหน่วยความจำ แล้วกลับไปสลีป</translation>
         </message>
         <message>
             <source>Waking after the cut-off takes a few seconds longer and asks for %1. Your apps are still where you left them.</source>
-            <translation type="unfinished" />
+            <translation>การปลุกเครื่องหลังเวลาที่กำหนดจะใช้เวลานานขึ้นไม่กี่วินาทีและขอ %1 แอปของคุณยังอยู่ที่เดิม</translation>
         </message>
     </context>
     <context>
         <name>ProtectTpmPage</name>
         <message>
             <source>Step 6 of 10, part 2 of 2</source>
-            <translation type="unfinished" />
+            <translation>ขั้นตอนที่ 6 จาก 10 ส่วนที่ 2 จาก 2</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>ขั้นตอนที่ 6 จาก 10</translation>
         </message>
         <message>
             <source>Your second way in: TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>ทางเข้าที่สองของคุณ: TPM พร้อม PIN</translation>
         </message>
         <message>
             <source>Open the disk with TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>เปิดดิสก์ด้วย TPM พร้อม PIN</translation>
         </message>
         <message>
             <source>If your YubiKey is lost or at home, this PC's own security chip and a PIN still let you in, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>หาก YubiKey หายหรือลืมไว้ที่บ้าน ชิปความปลอดภัยของพีซีเครื่องนี้และ PIN ยังให้คุณเข้าได้ และใช้ได้เฉพาะบนพีซีเครื่องนี้</translation>
         </message>
         <message>
             <source>This PC's own security chip and a short PIN open the disk, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>ชิปความปลอดภัยของพีซีเครื่องนี้และ PIN สั้นๆ จะเปิดดิสก์ได้ และใช้ได้เฉพาะบนพีซีเครื่องนี้</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15470,97 +16004,97 @@
         </message>
         <message>
             <source>Change PIN</source>
-            <translation type="unfinished" />
+            <translation>เปลี่ยน PIN</translation>
         </message>
         <message>
             <source>Set PIN</source>
-            <translation type="unfinished" />
+            <translation>ตั้ง PIN</translation>
         </message>
         <message>
             <source>TPM plus PIN needs Secure Boot on, so this PC can't use it yet. Turn on Secure Boot first, then come back to this step, or carry on without it.</source>
-            <translation type="unfinished" />
+            <translation>TPM พร้อม PIN ต้องเปิด Secure Boot พีซีเครื่องนี้จึงยังใช้ไม่ได้ เปิด Secure Boot ก่อน แล้วกลับมาที่ขั้นตอนนี้ หรือทำต่อโดยไม่ใช้</translation>
         </message>
         <message>
             <source>Your start-up PIN is set and opened the disk when checked.</source>
-            <translation type="unfinished" />
+            <translation>ตั้ง PIN เริ่มเครื่องแล้ว และเปิดดิสก์ได้เมื่อตรวจสอบ</translation>
         </message>
         <message>
             <source>Choose a start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>เลือก PIN เริ่มเครื่อง</translation>
         </message>
         <message>
             <source>6 to 20 digits. It can be short because the chip, not the disk, checks it. Don't reuse your phone PIN.</source>
-            <translation type="unfinished" />
+            <translation>6 ถึง 20 หลัก สั้นได้เพราะชิปเป็นผู้ตรวจสอบ ไม่ใช่ดิสก์ อย่าใช้ PIN เดียวกับโทรศัพท์</translation>
         </message>
         <message>
             <source>Letters allowed too, if you'd rather</source>
-            <translation type="unfinished" />
+            <translation>ใช้ตัวอักษรได้ด้วยหากต้องการ</translation>
         </message>
         <message>
             <source>Wrong tries</source>
-            <translation type="unfinished" />
+            <translation>การลองผิด</translation>
         </message>
         <message>
             <source>The chip makes you wait longer after each one</source>
-            <translation type="unfinished" />
+            <translation>ชิปจะให้คุณรอนานขึ้นหลังลองผิดแต่ละครั้ง</translation>
         </message>
         <message>
             <source>Opens only if</source>
-            <translation type="unfinished" />
+            <translation>เปิดได้เฉพาะเมื่อ</translation>
         </message>
         <message>
             <source>Secure Boot is on, with the same keys as today</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot เปิดอยู่ โดยใช้คีย์ชุดเดียวกับวันนี้</translation>
         </message>
         <message>
             <source>After an update</source>
-            <translation type="unfinished" />
+            <translation>หลังการอัปเดต</translation>
         </message>
         <message>
             <source>Keeps working, nothing to redo</source>
-            <translation type="unfinished" />
+            <translation>ยังใช้งานได้ ไม่ต้องทำอะไรใหม่</translation>
         </message>
         <message>
             <source>Taking the drive out and guessing the PIN on another computer: the disk won't open anywhere but here</source>
-            <translation type="unfinished" />
+            <translation>ถอดไดรฟ์ออกแล้วเดา PIN บนคอมพิวเตอร์อื่น: ดิสก์จะไม่เปิดที่ใดนอกจากที่นี่</translation>
         </message>
         <message>
             <source>Endless guessing on this PC: the chip counts wrong tries and locks out</source>
-            <translation type="unfinished" />
+            <translation>เดาไม่รู้จบบนพีซีเครื่องนี้: ชิปนับการลองผิดและล็อก</translation>
         </message>
         <message>
             <source>Start-up files changed while you were away: the chip spots it and keeps the key</source>
-            <translation type="unfinished" />
+            <translation>ไฟล์เริ่มต้นระบบถูกเปลี่ยนขณะที่คุณไม่อยู่: ชิปตรวจพบและเก็บคีย์ไว้</translation>
         </message>
         <message>
             <source>The security chip on the motherboard holds a copy of the disk key. It hands it over only when the PIN is right and start-up matches what Secure Boot allows.</source>
-            <translation type="unfinished" />
+            <translation>ชิปความปลอดภัยบนเมนบอร์ดเก็บสำเนาคีย์ดิสก์ไว้ และจะส่งให้เฉพาะเมื่อ PIN ถูกต้องและการเริ่มต้นระบบตรงกับที่ Secure Boot อนุญาต</translation>
         </message>
         <message>
             <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>ไม่เคยใช้โดยไม่มี PIN ชิปที่ไม่มี PIN จะเปิดดิสก์ให้ใครก็ตามที่เปิดพีซี</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockField</name>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>รหัสผ่านดิสก์ของคุณ</translation>
         </message>
         <message>
             <source>The password you type when this PC starts</source>
-            <translation type="unfinished" />
+            <translation>รหัสผ่านที่คุณพิมพ์เมื่อพีซีเครื่องนี้เริ่มทำงาน</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockPage</name>
         <message>
             <source>How should the disk open at start-up?</source>
-            <translation type="unfinished" />
+            <translation>ดิสก์ควรเปิดอย่างไรเมื่อเริ่มเครื่อง</translation>
         </message>
         <message>
             <source>This is what someone would need to get past if they took your PC while it was switched off. Fingerprint is never used here: it can be taken from you.</source>
-            <translation type="unfinished" />
+            <translation>นี่คือสิ่งที่คนอื่นต้องผ่านไปให้ได้หากเอาพีซีของคุณไปขณะปิดเครื่องอยู่ ที่นี่ไม่ใช้ลายนิ้วมือ เพราะอาจถูกบังคับเอาไปจากคุณได้</translation>
         </message>
         <message>
             <source>Password</source>
@@ -15568,19 +16102,19 @@
         </message>
         <message>
             <source>Strong with 5 or 6 random words</source>
-            <translation type="unfinished" />
+            <translation>แข็งแกร่งด้วยคำสุ่ม 5 หรือ 6 คำ</translation>
         </message>
         <message>
             <source>Works on any PC</source>
-            <translation type="unfinished" />
+            <translation>ใช้ได้กับทุกพีซี</translation>
         </message>
         <message>
             <source>Only as strong as the password. A copied disk can be guessed at forever</source>
-            <translation type="unfinished" />
+            <translation>แข็งแกร่งเท่ากับรหัสผ่านเท่านั้น ดิสก์ที่ถูกคัดลอกไปจะถูกเดาได้ไม่สิ้นสุด</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM พร้อม PIN</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -15588,98 +16122,98 @@
         </message>
         <message>
             <source>A short PIN is safe: the chip locks out after a few wrong tries</source>
-            <translation type="unfinished" />
+            <translation>PIN สั้นๆ ก็ปลอดภัย เพราะชิปจะล็อกหลังลองผิดไม่กี่ครั้ง</translation>
         </message>
         <message>
             <source>Only opens on this PC, and only if start-up wasn't changed</source>
-            <translation type="unfinished" />
+            <translation>เปิดได้เฉพาะบนพีซีเครื่องนี้ และเฉพาะเมื่อการเริ่มต้นระบบไม่ถูกเปลี่ยน</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey พร้อม PIN</translation>
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>แข็งแกร่งมาก</translation>
         </message>
         <message>
             <source>Needs the key in your hand and the PIN in your head</source>
-            <translation type="unfinished" />
+            <translation>ต้องมีคีย์อยู่ในมือและ PIN อยู่ในหัว</translation>
         </message>
         <message>
             <source>The key locks itself after 8 wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>คีย์จะล็อกตัวเองหลังป้อน PIN ผิด 8 ครั้ง</translation>
         </message>
         <message>
             <source>Not on this PC: no TPM chip</source>
-            <translation type="unfinished" />
+            <translation>ไม่มีในพีซีเครื่องนี้: ไม่มีชิป TPM</translation>
         </message>
         <message>
             <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>ไม่มีให้เลือก: ชิปความปลอดภัยโดยไม่มี PIN (ค่าเริ่มต้นของ Windows) ซึ่งเปิดดิสก์ให้ใครก็ตามที่เปิดพีซี</translation>
         </message>
         <message>
             <source>%1 uses all three, in this order.</source>
-            <translation type="unfinished" />
+            <translation>%1 ใช้ทั้งสามอย่างตามลำดับนี้</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. TPM plus PIN is your way in if the key is lost or left at home. Your password still works after both, as the long way in.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey คือวิธีเริ่มพีซีในการใช้งานประจำวัน TPM พร้อม PIN คือทางเข้าหากคีย์หายหรือลืมไว้ที่บ้าน รหัสผ่านของคุณยังใช้ได้หลังจากทั้งสองอย่าง เป็นทางเข้าแบบยาว</translation>
         </message>
         <message>
             <source>YubiKey first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey ก่อน แล้วจึงรหัสผ่าน</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. Your password still works if the key is lost or left at home.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey คือวิธีเริ่มพีซีในการใช้งานประจำวัน รหัสผ่านของคุณยังใช้ได้หากคีย์หายหรือลืมไว้ที่บ้าน</translation>
         </message>
         <message>
             <source>PIN first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>PIN ก่อน แล้วจึงรหัสผ่าน</translation>
         </message>
         <message>
             <source>Start-up asks for your PIN, checked by this PC's chip. Your password still works if the chip won't open the disk.</source>
-            <translation type="unfinished" />
+            <translation>การเริ่มเครื่องจะขอ PIN ของคุณ ซึ่งชิปของพีซีเครื่องนี้ตรวจสอบ รหัสผ่านของคุณยังใช้ได้หากชิปไม่เปิดดิสก์</translation>
         </message>
         <message>
             <source>Password only.</source>
-            <translation type="unfinished" />
+            <translation>รหัสผ่านเท่านั้น</translation>
         </message>
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
-            <translation type="unfinished" />
+            <translation>การเริ่มเครื่องยังขอรหัสผ่านดิสก์ของคุณเหมือนตอนนี้</translation>
         </message>
     </context>
     <context>
         <name>ProtectWindow</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>แค่พีซีในบ้าน</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>ใช้ทุกวัน</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>เดินทางบ่อย</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>การป้องกันสูงสุด</translation>
         </message>
         <message>
             <source>Your needs</source>
-            <translation type="unfinished" />
+            <translation>ความต้องการของคุณ</translation>
         </message>
         <message>
             <source>Check this PC</source>
-            <translation type="unfinished" />
+            <translation>ตรวจสอบพีซีเครื่องนี้</translation>
         </message>
         <message>
             <source>Your plan</source>
-            <translation type="unfinished" />
+            <translation>แผนของคุณ</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -15691,7 +16225,7 @@
         </message>
         <message>
             <source>Start-up unlock</source>
-            <translation type="unfinished" />
+            <translation>การปลดล็อกตอนเริ่มเครื่อง</translation>
         </message>
         <message>
             <source>Recovery</source>
@@ -15699,31 +16233,31 @@
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>ล็อกดาวน์</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>สลีปเข้าสู่สถานะเย็น</translation>
         </message>
         <message>
             <source>Finish</source>
-            <translation type="unfinished" />
+            <translation>เสร็จสิ้น</translation>
         </message>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>ปกป้องพีซีเครื่องนี้</translation>
         </message>
         <message>
             <source>your YubiKey and PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey และ PIN ของคุณ</translation>
         </message>
         <message>
             <source>your start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>PIN เริ่มเครื่องของคุณ</translation>
         </message>
         <message>
             <source>your disk password</source>
-            <translation type="unfinished" />
+            <translation>รหัสผ่านดิสก์ของคุณ</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15731,7 +16265,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 ชั่วโมง</translation>
         </message>
         <message>
             <source>%1 minutes</source>
@@ -15743,30 +16277,30 @@
         </message>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>ไม่ได้ป้อนรหัสผ่านผู้ดูแลระบบ จึงไม่มีการเปลี่ยนแปลงใดๆ</translation>
         </message>
     </context>
     <context>
         <name>ProtectYubiKeyPage</name>
         <message>
             <source>Step 6 of 10, part 1 of 2</source>
-            <translation type="unfinished" />
+            <translation>ขั้นตอนที่ 6 จาก 10 ส่วนที่ 1 จาก 2</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>ขั้นตอนที่ 6 จาก 10</translation>
         </message>
         <message>
             <source>Add a backup YubiKey</source>
-            <translation type="unfinished" />
+            <translation>เพิ่ม YubiKey สำรอง</translation>
         </message>
         <message>
             <source>Set up your YubiKey</source>
-            <translation type="unfinished" />
+            <translation>ตั้งค่า YubiKey ของคุณ</translation>
         </message>
         <message>
             <source>Two parts together: a key you carry and a PIN only you know. Either one alone opens nothing.</source>
-            <translation type="unfinished" />
+            <translation>สองส่วนร่วมกัน: คีย์ที่คุณพกและ PIN ที่มีเพียงคุณรู้ อย่างใดอย่างหนึ่งเพียงลำพังเปิดอะไรไม่ได้</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15774,55 +16308,55 @@
         </message>
         <message>
             <source>Link the key</source>
-            <translation type="unfinished" />
+            <translation>เชื่อมโยงคีย์</translation>
         </message>
         <message>
             <source>Plug in your backup key</source>
-            <translation type="unfinished" />
+            <translation>เสียบคีย์สำรองของคุณ</translation>
         </message>
         <message>
             <source>Plug in your key</source>
-            <translation type="unfinished" />
+            <translation>เสียบคีย์ของคุณ</translation>
         </message>
         <message>
             <source>Type the key's PIN</source>
-            <translation type="unfinished" />
+            <translation>พิมพ์ PIN ของคีย์</translation>
         </message>
         <message>
             <source>Touch the key</source>
-            <translation type="unfinished" />
+            <translation>แตะที่คีย์</translation>
         </message>
         <message>
             <source>Add a backup key (recommended)</source>
-            <translation type="unfinished" />
+            <translation>เพิ่มคีย์สำรอง (แนะนำ)</translation>
         </message>
         <message>
             <source>%1 found</source>
-            <translation type="unfinished" />
+            <translation>พบ %1</translation>
         </message>
         <message>
             <source>%1 keys found. Leave only the one to link plugged in</source>
-            <translation type="unfinished" />
+            <translation>พบคีย์ %1 ตัว เสียบไว้เฉพาะตัวที่จะเชื่อมโยง</translation>
         </message>
         <message>
             <source>Unplug the first key, then plug in the backup one</source>
-            <translation type="unfinished" />
+            <translation>ถอดคีย์ตัวแรก แล้วเสียบคีย์สำรอง</translation>
         </message>
         <message>
             <source>Any USB port. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>พอร์ต USB ใดก็ได้ ใช้ YubiKey 5 หรือคีย์ FIDO2 ใดก็ได้</translation>
         </message>
         <message>
             <source>Kept on the key itself, so it works on any PC. A new key with no PIN takes this one</source>
-            <translation type="unfinished" />
+            <translation>เก็บไว้บนตัวคีย์เอง จึงใช้ได้กับทุกพีซี คีย์ใหม่ที่ยังไม่มี PIN จะใช้ PIN นี้</translation>
         </message>
         <message>
             <source>The key flashes. Touch it to link it to this disk, then once more to check</source>
-            <translation type="unfinished" />
+            <translation>คีย์จะกะพริบ แตะเพื่อเชื่อมโยงกับดิสก์นี้ แล้วแตะอีกครั้งเพื่อตรวจสอบ</translation>
         </message>
         <message>
             <source>A second key kept somewhere safe, in case this one is lost</source>
-            <translation type="unfinished" />
+            <translation>คีย์ตัวที่สองเก็บไว้ในที่ปลอดภัย เผื่อตัวนี้หาย</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -15830,39 +16364,39 @@
         </message>
         <message>
             <source>Key PIN</source>
-            <translation type="unfinished" />
+            <translation>PIN ของคีย์</translation>
         </message>
         <message>
             <source>Add a backup key</source>
-            <translation type="unfinished" />
+            <translation>เพิ่มคีย์สำรอง</translation>
         </message>
         <message>
             <source>Touch your key now</source>
-            <translation type="unfinished" />
+            <translation>แตะคีย์ของคุณตอนนี้</translation>
         </message>
         <message>
             <source>Waiting for the key</source>
-            <translation type="unfinished" />
+            <translation>กำลังรอคีย์</translation>
         </message>
         <message>
             <source>A thief who has the PC and has watched you type your PIN</source>
-            <translation type="unfinished" />
+            <translation>ขโมยที่ได้พีซีไปและเคยเห็นคุณพิมพ์ PIN</translation>
         </message>
         <message>
             <source>Someone who has stolen your key but doesn't know the PIN</source>
-            <translation type="unfinished" />
+            <translation>คนที่ขโมยคีย์ของคุณไปแต่ไม่รู้ PIN</translation>
         </message>
         <message>
             <source>Guessing on another computer: the key itself counts wrong PINs and locks after 8</source>
-            <translation type="unfinished" />
+            <translation>การเดาบนคอมพิวเตอร์อื่น: ตัวคีย์เองนับ PIN ที่ผิดและล็อกหลัง 8 ครั้ง</translation>
         </message>
         <message>
             <source>The disk key is sealed with a secret that never leaves the YubiKey. At start-up the PC asks the key to unseal it, and the key only answers after the right PIN and a touch from a real finger.</source>
-            <translation type="unfinished" />
+            <translation>คีย์ดิสก์ถูกปิดผนึกด้วยความลับที่ไม่เคยออกจาก YubiKey ตอนเริ่มเครื่อง พีซีจะขอให้คีย์เปิดผนึก และคีย์จะตอบหลังจากได้ PIN ที่ถูกต้องและการแตะจากนิ้วจริงเท่านั้น</translation>
         </message>
         <message>
             <source>Keep the backup key and recovery key apart from the PC. If someone takes the laptop and its bag, the key in the bag goes with it.</source>
-            <translation type="unfinished" />
+            <translation>เก็บคีย์สำรองและคีย์การกู้คืนแยกจากพีซี หากมีคนเอาแล็ปท็อปและกระเป๋าไป คีย์ในกระเป๋าก็จะหายไปด้วย</translation>
         </message>
     </context>
     <context>
@@ -16389,22 +16923,6 @@
             <translation>เวอร์ชันก่อนหน้า เซฟโหมด และเครื่องมือซ่อมแซม ใช้ได้เมื่อมีสำเนา Wild OS บนพีซีเครื่องนี้แล้ว</translation>
         </message>
         <message>
-            <source>Back up your files</source>
-            <translation>สำรองไฟล์ของคุณ</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files, last done %1 at %2.</source>
-            <translation>จุดคืนค่าครอบคลุมเฉพาะระบบ การสำรองข้อมูลจะเก็บไฟล์ของคุณ ครั้งล่าสุด %1 เวลา %2</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files.</source>
-            <translation>จุดคืนค่าครอบคลุมเฉพาะระบบ การสำรองข้อมูลจะเก็บไฟล์ของคุณ</translation>
-        </message>
-        <message>
-            <source>Open Backup</source>
-            <translation>เปิดการสำรองข้อมูล</translation>
-        </message>
-        <message>
             <source>Restore points stay on this PC, inside the encrypted disk.</source>
             <translation>จุดคืนค่าจะอยู่บนพีซีเครื่องนี้ ภายในดิสก์ที่เข้ารหัส</translation>
         </message>
@@ -16447,6 +16965,18 @@
         <message>
             <source>Save</source>
             <translation>บันทึก</translation>
+        </message>
+        <message>
+            <source>Your own files</source>
+            <translation>ไฟล์ของคุณเอง</translation>
+        </message>
+        <message>
+            <source>Restore points cover the system only. Rewind and Backup keep earlier versions of your files.</source>
+            <translation>จุดคืนค่าครอบคลุมเฉพาะระบบ ย้อนเวลาและการสำรองข้อมูลเก็บเวอร์ชันก่อนหน้าของไฟล์ของคุณ</translation>
+        </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>การสำรองข้อมูลและย้อนเวลา</translation>
         </message>
     </context>
     <context>
@@ -16670,223 +17200,223 @@
         <name>ScreenSaverPage</name>
         <message>
             <source>30 seconds</source>
-            <translation type="unfinished">30 วินาที</translation>
+            <translation>30 วินาที</translation>
         </message>
         <message>
             <source>1 minute</source>
-            <translation type="unfinished">1 นาที</translation>
+            <translation>1 นาที</translation>
         </message>
         <message>
             <source>2 minutes</source>
-            <translation type="unfinished" />
+            <translation>2 นาที</translation>
         </message>
         <message>
             <source>5 minutes</source>
-            <translation type="unfinished" />
+            <translation>5 นาที</translation>
         </message>
         <message>
             <source>Slow</source>
-            <translation type="unfinished" />
+            <translation>ช้า</translation>
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished">ปกติ</translation>
+            <translation>ปกติ</translation>
         </message>
         <message>
             <source>Fast</source>
-            <translation type="unfinished" />
+            <translation>เร็ว</translation>
         </message>
         <message>
             <source>Follow the theme</source>
-            <translation type="unfinished" />
+            <translation>ตามธีม</translation>
         </message>
         <message>
             <source>Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Sunset</source>
-            <translation type="unfinished" />
+            <translation>พระอาทิตย์ตก</translation>
         </message>
         <message>
             <source>Ocean</source>
-            <translation type="unfinished" />
+            <translation>มหาสมุทร</translation>
         </message>
         <message>
             <source>Forest</source>
-            <translation type="unfinished" />
+            <translation>ป่า</translation>
         </message>
         <message>
             <source>Pictures</source>
-            <translation type="unfinished">รูปภาพ</translation>
+            <translation>รูปภาพ</translation>
         </message>
         <message>
             <source>All Wild OS wallpapers</source>
-            <translation type="unfinished" />
+            <translation>ภาพพื้นหลัง Wild OS ทั้งหมด</translation>
         </message>
         <message>
             <source>Only the one in use</source>
-            <translation type="unfinished" />
+            <translation>เฉพาะภาพที่ใช้อยู่</translation>
         </message>
         <message>
             <source>Change every</source>
-            <translation type="unfinished" />
+            <translation>เปลี่ยนทุก</translation>
         </message>
         <message>
             <source>Clock</source>
-            <translation type="unfinished">นาฬิกา</translation>
+            <translation>นาฬิกา</translation>
         </message>
         <message>
             <source>Folder</source>
-            <translation type="unfinished" />
+            <translation>โฟลเดอร์</translation>
         </message>
         <message>
             <source>Lights up</source>
-            <translation type="unfinished" />
+            <translation>สว่างขึ้น</translation>
         </message>
         <message>
             <source>Every 20 seconds</source>
-            <translation type="unfinished" />
+            <translation>ทุก 20 วินาที</translation>
         </message>
         <message>
             <source>Every 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>ทุก 30 วินาที</translation>
         </message>
         <message>
             <source>Every minute</source>
-            <translation type="unfinished" />
+            <translation>ทุกนาที</translation>
         </message>
         <message>
             <source>Every 2 minutes</source>
-            <translation type="unfinished" />
+            <translation>ทุก 2 นาที</translation>
         </message>
         <message>
             <source>Every 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>ทุก 5 นาที</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">ไม่เลย</translation>
+            <translation>ไม่เลย</translation>
         </message>
         <message>
             <source>Grid</source>
-            <translation type="unfinished" />
+            <translation>ตาราง</translation>
         </message>
         <message>
             <source>Colours</source>
-            <translation type="unfinished">สี</translation>
+            <translation>สี</translation>
         </message>
         <message>
             <source>Speed</source>
-            <translation type="unfinished">ความเร็ว</translation>
+            <translation>ความเร็ว</translation>
         </message>
         <message>
             <source>Colour</source>
-            <translation type="unfinished">สี</translation>
+            <translation>สี</translation>
         </message>
         <message>
             <source>Green</source>
-            <translation type="unfinished">เขียว</translation>
+            <translation>สีเขียว</translation>
         </message>
         <message>
             <source>Theme colour</source>
-            <translation type="unfinished" />
+            <translation>สีธีม</translation>
         </message>
         <message>
             <source>Amount</source>
-            <translation type="unfinished" />
+            <translation>ปริมาณ</translation>
         </message>
         <message>
             <source>Sparse to dense</source>
-            <translation type="unfinished" />
+            <translation>จากบางไปหนาแน่น</translation>
         </message>
         <message>
             <source>Rainbow</source>
-            <translation type="unfinished" />
+            <translation>สีรุ้ง</translation>
         </message>
         <message>
             <source>Temperatures</source>
-            <translation type="unfinished" />
+            <translation>อุณหภูมิ</translation>
         </message>
         <message>
             <source>Processor, graphics card and liquid cooler</source>
-            <translation type="unfinished" />
+            <translation>โปรเซสเซอร์ การ์ดจอ และระบบระบายความร้อนด้วยน้ำ</translation>
         </message>
         <message>
             <source>%1 minutes</source>
-            <translation type="unfinished">%1 นาที</translation>
+            <translation>%1 นาที</translation>
         </message>
         <message>
             <source>Preview</source>
-            <translation type="unfinished" />
+            <translation>ตัวอย่าง</translation>
         </message>
         <message>
             <source>Shows the screen saver now, until you press a key or move the mouse</source>
-            <translation type="unfinished" />
+            <translation>แสดงโปรแกรมรักษาหน้าจอตอนนี้ จนกว่าคุณจะกดแป้นหรือขยับเมาส์</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>โปรแกรมรักษาหน้าจอ</translation>
         </message>
         <message>
             <source>Shows after a while without using the keyboard or mouse, never over a video or a game</source>
-            <translation type="unfinished" />
+            <translation>แสดงหลังจากไม่ได้ใช้คีย์บอร์ดหรือเมาส์สักพัก ไม่แสดงทับวิดีโอหรือเกม</translation>
         </message>
         <message>
             <source>On</source>
-            <translation type="unfinished">เปิด</translation>
+            <translation>เปิด</translation>
         </message>
         <message>
             <source>Off</source>
-            <translation type="unfinished">ปิด</translation>
+            <translation>ปิด</translation>
         </message>
         <message>
             <source>Start after</source>
-            <translation type="unfinished" />
+            <translation>เริ่มหลังจาก</translation>
         </message>
         <message>
             <source>Ask for my password when I come back</source>
-            <translation type="unfinished" />
+            <translation>ขอรหัสผ่านเมื่อฉันกลับมา</translation>
         </message>
         <message>
             <source>The lock screen shows instead of the desktop</source>
-            <translation type="unfinished" />
+            <translation>หน้าจอล็อกจะแสดงแทนเดสก์ท็อป</translation>
         </message>
         <message>
             <source>Screen savers</source>
-            <translation type="unfinished" />
+            <translation>โปรแกรมรักษาหน้าจอ</translation>
         </message>
         <message>
             <source>No folder chosen yet</source>
-            <translation type="unfinished" />
+            <translation>ยังไม่ได้เลือกโฟลเดอร์</translation>
         </message>
         <message>
             <source>Change folder</source>
-            <translation type="unfinished" />
+            <translation>เปลี่ยนโฟลเดอร์</translation>
         </message>
         <message>
             <source>Choose a folder</source>
-            <translation type="unfinished" />
+            <translation>เลือกโฟลเดอร์</translation>
         </message>
         <message>
             <source>Screen and sleep</source>
-            <translation type="unfinished">หน้าจอและสลีป</translation>
+            <translation>หน้าจอและสลีป</translation>
         </message>
         <message>
             <source>When the screen turns off, which ends the screen saver</source>
-            <translation type="unfinished" />
+            <translation>เมื่อหน้าจอปิด ซึ่งจะจบโปรแกรมรักษาหน้าจอ</translation>
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">การล็อกหน้าจอ</translation>
+            <translation>การล็อกหน้าจอ</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished">เมื่อหน้าจอล็อกและขอรหัสผ่านของคุณ</translation>
+            <translation>เมื่อหน้าจอล็อกและขอรหัสผ่านของคุณ</translation>
         </message>
         <message>
             <source>Choose a folder of pictures</source>
-            <translation type="unfinished" />
+            <translation>เลือกโฟลเดอร์รูปภาพ</translation>
         </message>
     </context>
     <context>
@@ -17131,6 +17661,13 @@
         </message>
     </context>
     <context>
+        <name>SecurityKeys</name>
+        <message>
+            <source>Wild OS couldn't change your security keys.</source>
+            <translation>Wild OS เปลี่ยนคีย์ความปลอดภัยของคุณไม่ได้</translation>
+        </message>
+    </context>
+    <context>
         <name>Shortcuts</name>
         <message>
             <source>Desktop</source>
@@ -17278,39 +17815,39 @@
         </message>
         <message>
             <source>Open the Start button's menu</source>
-            <translation type="unfinished" />
+            <translation>เปิดเมนูของปุ่มเริ่ม</translation>
         </message>
         <message>
             <source>Open quick settings</source>
-            <translation type="unfinished" />
+            <translation>เปิดการตั้งค่าด่วน</translation>
         </message>
         <message>
             <source>Open the calendar and notifications</source>
-            <translation type="unfinished" />
+            <translation>เปิดปฏิทินและการแจ้งเตือน</translation>
         </message>
         <message>
             <source>Maximise the window, or snap it up</source>
-            <translation type="unfinished" />
+            <translation>ขยายหน้าต่างให้ใหญ่สุด หรือสแนปขึ้น</translation>
         </message>
         <message>
             <source>Restore or minimise the window, or snap it down</source>
-            <translation type="unfinished" />
+            <translation>คืนค่าหรือย่อหน้าต่าง หรือสแนปลง</translation>
         </message>
         <message>
             <source>Minimise every window but the one in use</source>
-            <translation type="unfinished" />
+            <translation>ย่อทุกหน้าต่างยกเว้นหน้าต่างที่ใช้อยู่</translation>
         </message>
         <message>
             <source>Minimise every window</source>
-            <translation type="unfinished" />
+            <translation>ย่อทุกหน้าต่าง</translation>
         </message>
         <message>
             <source>Bring back the minimised windows</source>
-            <translation type="unfinished" />
+            <translation>นำหน้าต่างที่ย่อไว้กลับมา</translation>
         </message>
         <message>
             <source>Save a screenshot of the whole screen</source>
-            <translation type="unfinished" />
+            <translation>บันทึกภาพหน้าจอทั้งหน้าจอ</translation>
         </message>
         <message>
             <source>Open notifications</source>
@@ -17632,24 +18169,12 @@
             <translation>PIN</translation>
         </message>
         <message>
-            <source>Signs you in and unlocks the lock screen. Your password still works.</source>
-            <translation>ลงชื่อเข้าใช้และปลดล็อกหน้าจอล็อก รหัสผ่านของคุณยังใช้ได้</translation>
-        </message>
-        <message>
-            <source>A short number that signs you in and unlocks the lock screen instead of your password</source>
-            <translation>ตัวเลขสั้นๆ ที่ใช้ลงชื่อเข้าใช้และปลดล็อกหน้าจอล็อกแทนรหัสผ่าน</translation>
-        </message>
-        <message>
             <source>Remove</source>
             <translation>เอาออก</translation>
         </message>
         <message>
             <source>Security key</source>
             <translation>คีย์ความปลอดภัย</translation>
-        </message>
-        <message>
-            <source>Sign in with a USB or NFC key, like a YubiKey</source>
-            <translation>ลงชื่อเข้าใช้ด้วยคีย์ USB หรือ NFC เช่น YubiKey</translation>
         </message>
         <message>
             <source>Add</source>
@@ -17762,18 +18287,6 @@
         <message>
             <source>Close</source>
             <translation>ปิด</translation>
-        </message>
-        <message>
-            <source>Security keys aren't ready yet</source>
-            <translation>คีย์ความปลอดภัยยังไม่พร้อมใช้งาน</translation>
-        </message>
-        <message>
-            <source>Wild OS can't sign in with a USB or NFC security key yet. Your password, and your fingerprint if you set one up, keep working as they do now.</source>
-            <translation>Wild OS ยังลงชื่อเข้าใช้ด้วยคีย์ความปลอดภัย USB หรือ NFC ไม่ได้ รหัสผ่านของคุณ และลายนิ้วมือหากคุณตั้งค่าไว้ ยังใช้งานได้เหมือนเดิม</translation>
-        </message>
-        <message>
-            <source>OK</source>
-            <translation>ตกลง</translation>
         </message>
         <message>
             <source>Open your saved passwords</source>
@@ -17902,6 +18415,78 @@
         <message>
             <source>Unlocks the lock screen. The sign-in screen asks for your password while Advanced protection's "Fingerprint and PIN need your password sometimes" is on.</source>
             <translation>ปลดล็อกหน้าจอล็อก หน้าจอลงชื่อเข้าใช้จะขอรหัสผ่านตราบใดที่ "ลายนิ้วมือและ PIN ต้องใช้รหัสผ่านเป็นบางครั้ง" ในการป้องกันขั้นสูงเปิดอยู่</translation>
+        </message>
+        <message>
+            <source>Signs you in, unlocks the lock screen and approves admin prompts. Your password still works.</source>
+            <translation>ลงชื่อเข้าใช้ ปลดล็อกหน้าจอล็อก และอนุมัติการขอสิทธิ์ผู้ดูแลระบบ รหัสผ่านของคุณยังใช้ได้</translation>
+        </message>
+        <message>
+            <source>A short number that signs you in, unlocks the lock screen and approves admin prompts instead of your password</source>
+            <translation>ตัวเลขสั้นๆ ที่ใช้ลงชื่อเข้าใช้ ปลดล็อกหน้าจอล็อก และอนุมัติการขอสิทธิ์ผู้ดูแลระบบแทนรหัสผ่านของคุณ</translation>
+        </message>
+        <message>
+            <source>Sign in with a USB key, like a YubiKey</source>
+            <translation>ลงชื่อเข้าใช้ด้วยคีย์ USB เช่น YubiKey</translation>
+        </message>
+        <message>
+            <source>Plug in your key, leave the password empty and press Enter, then touch the key. Works at sign-in, the lock screen and admin prompts.</source>
+            <translation>เสียบคีย์ของคุณ ปล่อยรหัสผ่านว่างไว้แล้วกด Enter จากนั้นแตะคีย์ ใช้ได้ตอนลงชื่อเข้าใช้ หน้าจอล็อก และการขอสิทธิ์ผู้ดูแลระบบ</translation>
+        </message>
+        <message>
+            <source>Security key added</source>
+            <translation>เพิ่มคีย์ความปลอดภัยแล้ว</translation>
+        </message>
+        <message>
+            <source>To sign in with %1, plug it in, leave the password empty, press Enter and touch the key. It also gets past USB protection on any port.</source>
+            <translation>หากต้องการลงชื่อเข้าใช้ด้วย %1 ให้เสียบคีย์ ปล่อยรหัสผ่านว่างไว้ กด Enter แล้วแตะคีย์ คีย์นี้ยังผ่านการป้องกัน USB ได้ทุกพอร์ต</translation>
+        </message>
+        <message>
+            <source>Security key removed</source>
+            <translation>เอาคีย์ความปลอดภัยออกแล้ว</translation>
+        </message>
+        <message>
+            <source>%1 no longer signs you in.</source>
+            <translation>%1 ใช้ลงชื่อเข้าใช้ไม่ได้อีกต่อไป</translation>
+        </message>
+        <message>
+            <source>The security key was not removed</source>
+            <translation>ไม่ได้เอาคีย์ความปลอดภัยออก</translation>
+        </message>
+        <message>
+            <source>Add a security key</source>
+            <translation>เพิ่มคีย์ความปลอดภัย</translation>
+        </message>
+        <message>
+            <source>Touch your security key now. It blinks while it waits.</source>
+            <translation>แตะคีย์ความปลอดภัยของคุณตอนนี้ คีย์จะกะพริบขณะรอ</translation>
+        </message>
+        <message>
+            <source>Your key is plugged in. Select Add, approve with your password, then touch the key when it blinks.</source>
+            <translation>เสียบคีย์ของคุณแล้ว เลือกเพิ่ม อนุมัติด้วยรหัสผ่าน แล้วแตะคีย์เมื่อกะพริบ</translation>
+        </message>
+        <message>
+            <source>Plug your security key into any USB port. A YubiKey or any FIDO2 key works.</source>
+            <translation>เสียบคีย์ความปลอดภัยของคุณเข้ากับพอร์ต USB ใดก็ได้ ใช้ YubiKey หรือคีย์ FIDO2 ใดก็ได้</translation>
+        </message>
+        <message>
+            <source>Your password, PIN and fingerprint keep working. A key that is lost can be removed here.</source>
+            <translation>รหัสผ่าน PIN และลายนิ้วมือของคุณยังใช้ได้ คีย์ที่หายสามารถเอาออกได้ที่นี่</translation>
+        </message>
+        <message>
+            <source>Your security keys</source>
+            <translation>คีย์ความปลอดภัยของคุณ</translation>
+        </message>
+        <message>
+            <source>Each one signs you in on its own. Remove any you no longer have; your password always works.</source>
+            <translation>แต่ละตัวลงชื่อเข้าใช้ได้ด้วยตัวเอง เอาตัวที่คุณไม่มีแล้วออก รหัสผ่านของคุณใช้ได้เสมอ</translation>
+        </message>
+        <message>
+            <source>Added %1</source>
+            <translation>เพิ่มเมื่อ %1</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>เอา %1 ออก</translation>
         </message>
     </context>
     <context>
@@ -18175,31 +18760,31 @@
         </message>
         <message>
             <source>Left channel</source>
-            <translation type="unfinished" />
+            <translation>ช่องสัญญาณซ้าย</translation>
         </message>
         <message>
             <source>Balance for the left speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>สมดุลสำหรับลำโพงหรือหูฟังข้างซ้าย</translation>
         </message>
         <message>
             <source>Right channel</source>
-            <translation type="unfinished" />
+            <translation>ช่องสัญญาณขวา</translation>
         </message>
         <message>
             <source>Balance for the right speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>สมดุลสำหรับลำโพงหรือหูฟังข้างขวา</translation>
         </message>
         <message>
             <source>Show media controls with the volume</source>
-            <translation type="unfinished" />
+            <translation>แสดงตัวควบคุมสื่อพร้อมระดับเสียง</translation>
         </message>
         <message>
             <source>When you change the volume while something is playing, show what is playing above the volume bar</source>
-            <translation type="unfinished" />
+            <translation>เมื่อคุณเปลี่ยนระดับเสียงขณะที่มีบางอย่างเล่นอยู่ ให้แสดงสิ่งที่กำลังเล่นเหนือแถบระดับเสียง</translation>
         </message>
         <message>
             <source>Input volume</source>
-            <translation type="unfinished" />
+            <translation>ระดับเสียงขาเข้า</translation>
         </message>
     </context>
     <context>
@@ -18485,35 +19070,35 @@
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">เอาออก</translation>
+            <translation>เอาออก</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished" />
+            <translation>เอา %1 ออก</translation>
         </message>
         <message>
             <source>Apps that offer to start with Wild OS appear here, each with a switch. Add an app to start one yourself.</source>
-            <translation type="unfinished" />
+            <translation>แอปที่เสนอให้เริ่มพร้อม Wild OS จะปรากฏที่นี่ พร้อมสวิตช์ของแต่ละแอป เพิ่มแอปเพื่อตั้งให้เริ่มเอง</translation>
         </message>
         <message>
             <source>Add an app</source>
-            <translation type="unfinished">เพิ่มแอป</translation>
+            <translation>เพิ่มแอป</translation>
         </message>
         <message>
             <source>Add an app to start when you sign in</source>
-            <translation type="unfinished" />
+            <translation>เพิ่มแอปให้เริ่มเมื่อคุณลงชื่อเข้าใช้</translation>
         </message>
         <message>
             <source>Search apps</source>
-            <translation type="unfinished">ค้นหาแอป</translation>
+            <translation>ค้นหาแอป</translation>
         </message>
         <message>
             <source>No apps match</source>
-            <translation type="unfinished">ไม่มีแอปที่ตรงกัน</translation>
+            <translation>ไม่มีแอปที่ตรงกัน</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished">ยกเลิก</translation>
+            <translation>ยกเลิก</translation>
         </message>
     </context>
     <context>
@@ -18768,23 +19353,23 @@
         </message>
         <message>
             <source>%1, %2 free</source>
-            <translation type="unfinished" />
+            <translation>%1 ว่าง %2</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>ปากกาและการสัมผัส</translation>
         </message>
         <message>
             <source>Touch</source>
-            <translation type="unfinished">การสัมผัส</translation>
+            <translation>การสัมผัส</translation>
         </message>
         <message>
             <source>Pen</source>
-            <translation type="unfinished" />
+            <translation>ปากกา</translation>
         </message>
         <message>
             <source>No pen or touch input</source>
-            <translation type="unfinished" />
+            <translation>ไม่มีการป้อนข้อมูลด้วยปากกาหรือการสัมผัส</translation>
         </message>
     </context>
     <context>
@@ -19317,11 +19902,11 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>วิธีการพิมพ์</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>จีน ญี่ปุ่น เกาหลี บังกลา ฮินดี เวียดนาม และอื่นๆ</translation>
         </message>
     </context>
     <context>
@@ -19654,7 +20239,7 @@
         </message>
         <message>
             <source>Scrolling speed</source>
-            <translation type="unfinished" />
+            <translation>ความเร็วในการเลื่อน</translation>
         </message>
     </context>
     <context>
@@ -19708,51 +20293,51 @@
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>วิธีการพิมพ์ต้องดาวน์โหลดเพิ่ม</translation>
         </message>
         <message>
             <source>This takes a minute.</source>
-            <translation type="unfinished">ใช้เวลาประมาณหนึ่งนาที</translation>
+            <translation>ใช้เวลาประมาณหนึ่งนาที</translation>
         </message>
         <message>
             <source>Wild OS downloads it once, then Windows key + Space switches to it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS จะดาวน์โหลดครั้งเดียว จากนั้นกดปุ่ม Windows + Space เพื่อสลับไปใช้</translation>
         </message>
         <message>
             <source>Download</source>
-            <translation type="unfinished">ดาวน์โหลด</translation>
+            <translation>ดาวน์โหลด</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>วิธีการพิมพ์</translation>
         </message>
         <message>
             <source>For languages typed on the English keys. Add one and Windows key + Space switches to it, like any keyboard layout.</source>
-            <translation type="unfinished" />
+            <translation>สำหรับภาษาที่พิมพ์ด้วยแป้นภาษาอังกฤษ เพิ่มวิธีการพิมพ์แล้วกดปุ่ม Windows + Space เพื่อสลับไปใช้ เหมือนเลย์เอาต์คีย์บอร์ดทั่วไป</translation>
         </message>
         <message>
             <source>Added</source>
-            <translation type="unfinished" />
+            <translation>เพิ่มแล้ว</translation>
         </message>
         <message>
             <source>Needs a download</source>
-            <translation type="unfinished" />
+            <translation>ต้องดาวน์โหลด</translation>
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">เอาออก</translation>
+            <translation>เอาออก</translation>
         </message>
         <message>
             <source>Add</source>
-            <translation type="unfinished">เพิ่ม</translation>
+            <translation>เพิ่ม</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished" />
+            <translation>เอา %1 ออก</translation>
         </message>
         <message>
             <source>Add %1</source>
-            <translation type="unfinished" />
+            <translation>เพิ่ม %1</translation>
         </message>
     </context>
     <context>
@@ -20294,93 +20879,93 @@
         </message>
         <message>
             <source>Updates are paused</source>
-            <translation type="unfinished" />
+            <translation>หยุดการอัปเดตชั่วคราวอยู่</translation>
         </message>
         <message>
             <source>Updates will resume on %1.</source>
-            <translation type="unfinished" />
+            <translation>การอัปเดตจะกลับมาทำงานต่อในวันที่ %1</translation>
         </message>
         <message>
             <source>Resume updates</source>
-            <translation type="unfinished" />
+            <translation>กลับมาอัปเดตต่อ</translation>
         </message>
         <message>
             <source>Pause updates</source>
-            <translation type="unfinished" />
+            <translation>หยุดการอัปเดตชั่วคราว</translation>
         </message>
         <message>
             <source>Paused until %1</source>
-            <translation type="unfinished" />
+            <translation>หยุดชั่วคราวจนถึง %1</translation>
         </message>
         <message>
             <source>Stop checking for and installing updates for a while</source>
-            <translation type="unfinished" />
+            <translation>หยุดตรวจหาและติดตั้งการอัปเดตชั่วคราว</translation>
         </message>
         <message>
             <source>Pause for 1 week</source>
-            <translation type="unfinished" />
+            <translation>หยุดชั่วคราว 1 สัปดาห์</translation>
         </message>
         <message numerus="yes">
             <source>Pause for %n weeks</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>หยุดชั่วคราว %n สัปดาห์</numerusform>
             </translation>
         </message>
         <message>
             <source>Install updates automatically</source>
-            <translation type="unfinished" />
+            <translation>ติดตั้งการอัปเดตโดยอัตโนมัติ</translation>
         </message>
         <message>
             <source>Wild OS updates download and install in the background. You only choose when to restart.</source>
-            <translation type="unfinished" />
+            <translation>การอัปเดต Wild OS จะดาวน์โหลดและติดตั้งอยู่เบื้องหลัง คุณเพียงเลือกว่าจะรีสตาร์ตเมื่อใด</translation>
         </message>
         <message>
             <source>Wild OS finds updates and waits for you to install them.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS จะค้นหาการอัปเดตและรอให้คุณติดตั้ง</translation>
         </message>
         <message>
             <source>Active hours</source>
-            <translation type="unfinished" />
+            <translation>ชั่วโมงการใช้งาน</translation>
         </message>
         <message>
             <source>Wild OS won't restart for updates between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS จะไม่รีสตาร์ตเพื่ออัปเดตระหว่าง %1 ถึง %2</translation>
         </message>
         <message>
             <source>Set from when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>ตั้งตามช่วงเวลาที่คุณใช้พีซีเครื่องนี้</translation>
         </message>
         <message>
             <source>These change once Wild OS learns when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>ค่าเหล่านี้จะเปลี่ยนเมื่อ Wild OS เรียนรู้ว่าคุณใช้พีซีเครื่องนี้เมื่อใด</translation>
         </message>
         <message>
             <source>Adjust active hours</source>
-            <translation type="unfinished" />
+            <translation>ปรับชั่วโมงการใช้งาน</translation>
         </message>
         <message>
             <source>Automatically</source>
-            <translation type="unfinished">โดยอัตโนมัติ</translation>
+            <translation>โดยอัตโนมัติ</translation>
         </message>
         <message>
             <source>Manually</source>
-            <translation type="unfinished" />
+            <translation>ด้วยตนเอง</translation>
         </message>
         <message>
             <source>Start and end time</source>
-            <translation type="unfinished" />
+            <translation>เวลาเริ่มและเวลาสิ้นสุด</translation>
         </message>
         <message>
             <source>Start time</source>
-            <translation type="unfinished" />
+            <translation>เวลาเริ่ม</translation>
         </message>
         <message>
             <source>to</source>
-            <translation type="unfinished" />
+            <translation>ถึง</translation>
         </message>
         <message>
             <source>End time</source>
-            <translation type="unfinished" />
+            <translation>เวลาสิ้นสุด</translation>
         </message>
     </context>
     <context>
@@ -20535,7 +21120,7 @@
         </message>
         <message>
             <source>Something already installed on this PC is in the way of the updates. The technical details below name it.</source>
-            <translation type="unfinished" />
+            <translation>มีบางอย่างที่ติดตั้งอยู่บนพีซีเครื่องนี้ขวางการอัปเดต รายละเอียดทางเทคนิคด้านล่างระบุชื่อไว้</translation>
         </message>
     </context>
     <context>
@@ -20845,7 +21430,7 @@
         <name>WindowsGames</name>
         <message>
             <source>Windows drive</source>
-            <translation type="unfinished" />
+            <translation>ไดรฟ์ Windows</translation>
         </message>
         <message>
             <source>Drive</source>
@@ -20853,7 +21438,7 @@
         </message>
         <message>
             <source>%1 (%2 GB)</source>
-            <translation type="unfinished" />
+            <translation>%1 (%2 GB)</translation>
         </message>
         <message>
             <source>The setting could not be changed.</source>
@@ -20861,23 +21446,23 @@
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>ติดตั้ง Steam จาก Store และเปิดหนึ่งครั้งก่อน</translation>
         </message>
         <message>
             <source>The download did not match what Wild OS expects, so it was not used. Try again later.</source>
-            <translation type="unfinished" />
+            <translation>ไฟล์ที่ดาวน์โหลดไม่ตรงกับที่ Wild OS คาดไว้ จึงไม่ได้ใช้ ลองอีกครั้งภายหลัง</translation>
         </message>
         <message>
             <source>Wild OS Proton could not be downloaded. Check you're online and try again.</source>
-            <translation type="unfinished" />
+            <translation>ดาวน์โหลด Wild OS Proton ไม่ได้ ตรวจสอบว่าคุณออนไลน์อยู่แล้วลองอีกครั้ง</translation>
         </message>
         <message>
             <source>Windows left this drive hibernated, because Fast Startup is on. In Windows, open Control Panel, Power Options, "Choose what the power buttons do", untick "Turn on fast startup" and shut down. Then try again.</source>
-            <translation type="unfinished" />
+            <translation>Windows ปล่อยไดรฟ์นี้ไว้ในสถานะไฮเบอร์เนต เพราะเปิดการเริ่มต้นอย่างรวดเร็วไว้ ใน Windows เปิดแผงควบคุม ตัวเลือกการใช้พลังงาน “เลือกสิ่งที่ปุ่มเปิดปิดทำ” ยกเลิกการเลือก “เปิดการเริ่มต้นอย่างรวดเร็ว” แล้วปิดเครื่อง จากนั้นลองอีกครั้ง</translation>
         </message>
         <message>
             <source>Windows did not shut down cleanly last time. Start Windows, shut it down normally, then try again.</source>
-            <translation type="unfinished" />
+            <translation>ครั้งที่แล้ว Windows ไม่ได้ปิดเครื่องอย่างสมบูรณ์ เริ่ม Windows แล้วปิดเครื่องตามปกติ จากนั้นลองอีกครั้ง</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
@@ -20885,42 +21470,42 @@
         </message>
         <message>
             <source>The drive could not be set up.</source>
-            <translation type="unfinished" />
+            <translation>ตั้งค่าไดรฟ์ไม่ได้</translation>
         </message>
         <message>
             <source>The drive could not be changed.</source>
-            <translation type="unfinished" />
+            <translation>เปลี่ยนไดรฟ์ไม่ได้</translation>
         </message>
     </context>
     <context>
         <name>WindowsGamesSection</name>
         <message>
             <source>Windows games</source>
-            <translation type="unfinished" />
+            <translation>เกม Windows</translation>
         </message>
         <message>
             <source>Wild OS Proton</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Proton</translation>
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>ติดตั้ง Steam จาก Store และเปิดหนึ่งครั้งก่อน</translation>
         </message>
         <message>
             <source>Setting it up…</source>
-            <translation type="unfinished" />
+            <translation>กำลังตั้งค่า…</translation>
         </message>
         <message>
             <source>Downloading… %1%</source>
-            <translation type="unfinished" />
+            <translation>กำลังดาวน์โหลด… %1%</translation>
         </message>
         <message>
             <source>Installed. Mods load, games start with a current Microsoft C++ runtime, and HDR works on an HDR screen, with nothing to type in Steam.</source>
-            <translation type="unfinished" />
+            <translation>ติดตั้งแล้ว ม็อดโหลดได้ เกมเริ่มด้วยรันไทม์ Microsoft C++ ปัจจุบัน และ HDR ใช้ได้บนหน้าจอ HDR โดยไม่ต้องพิมพ์อะไรใน Steam</translation>
         </message>
         <message>
             <source>Runs Windows games the way they run on Windows: mods load, HDR works on an HDR screen, and known problems are fixed for you. A %1 MB download.</source>
-            <translation type="unfinished" />
+            <translation>เรียกใช้เกม Windows แบบเดียวกับที่ทำงานบน Windows: ม็อดโหลดได้ HDR ใช้ได้บนหน้าจอ HDR และปัญหาที่รู้จักจะได้รับการแก้ไขให้ ดาวน์โหลด %1 MB</translation>
         </message>
         <message>
             <source>Installed</source>
@@ -20928,19 +21513,19 @@
         </message>
         <message>
             <source>Install</source>
-            <translation type="unfinished" />
+            <translation>ติดตั้ง</translation>
         </message>
         <message>
             <source>Use it for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>ใช้กับเกม Windows ทุกเกม</translation>
         </message>
         <message>
             <source>Steam picks this up once you close it.</source>
-            <translation type="unfinished" />
+            <translation>Steam จะใช้การตั้งค่านี้เมื่อคุณปิด Steam</translation>
         </message>
         <message>
             <source>Steam runs every Windows game with Wild OS Proton unless you choose another in a game's Properties.</source>
-            <translation type="unfinished" />
+            <translation>Steam จะเรียกใช้เกม Windows ทุกเกมด้วย Wild OS Proton เว้นแต่คุณเลือกตัวอื่นในคุณสมบัติของเกม</translation>
         </message>
         <message>
             <source>On</source>
@@ -20952,45 +21537,45 @@
         </message>
         <message>
             <source>Use Wild OS Proton for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>ใช้ Wild OS Proton กับเกม Windows ทุกเกม</translation>
         </message>
         <message>
             <source>HDR in games</source>
-            <translation type="unfinished" />
+            <translation>HDR ในเกม</translation>
         </message>
         <message>
             <source>While HDR is on in Display, games that support it can use it. Turn HDR on in the game's own settings too.</source>
-            <translation type="unfinished" />
+            <translation>ขณะที่ HDR เปิดอยู่ในจอแสดงผล เกมที่รองรับจะใช้ HDR ได้ เปิด HDR ในการตั้งค่าของเกมด้วย</translation>
         </message>
         <message>
             <source>Games installed in Windows</source>
-            <translation type="unfinished" />
+            <translation>เกมที่ติดตั้งใน Windows</translation>
         </message>
         <message>
             <source>Steam plays the games on these drives without copying them, with their Windows settings and saves. Games you install or remove in Windows show up here the next time you sign in.</source>
-            <translation type="unfinished" />
+            <translation>Steam เล่นเกมบนไดรฟ์เหล่านี้ได้โดยไม่ต้องคัดลอก พร้อมการตั้งค่าและเซฟของ Windows เกมที่คุณติดตั้งหรือเอาออกใน Windows จะแสดงที่นี่ในครั้งถัดไปที่คุณลงชื่อเข้าใช้</translation>
         </message>
         <message>
             <source>Not used for games.</source>
-            <translation type="unfinished" />
+            <translation>ไม่ได้ใช้สำหรับเกม</translation>
         </message>
         <message>
             <source>No Steam games installed on it.</source>
-            <translation type="unfinished" />
+            <translation>ไม่มีเกม Steam ที่ติดตั้งอยู่</translation>
         </message>
         <message numerus="yes">
             <source>%n game(s) in Steam</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>%n เกมใน Steam</numerusform>
             </translation>
         </message>
         <message>
             <source>Stop using</source>
-            <translation type="unfinished" />
+            <translation>หยุดใช้</translation>
         </message>
         <message>
             <source>Use for games</source>
-            <translation type="unfinished" />
+            <translation>ใช้สำหรับเกม</translation>
         </message>
     </context>
     <context>
@@ -21692,51 +22277,51 @@
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>กราฟิกในตัวของ Intel</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>การ์ดจอ</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>กราฟิกสำหรับ Windows</translation>
         </message>
         <message>
             <source>Off. Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>ปิด Windows ใช้โปรเซสเซอร์ในการแสดงผล</translation>
         </message>
         <message>
             <source>Windows gets it after this PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>Windows จะได้ใช้หลังจากพีซีเครื่องนี้รีสตาร์ต</translation>
         </message>
         <message>
             <source>Windows has a share of the built-in graphics.</source>
-            <translation type="unfinished" />
+            <translation>Windows ได้ใช้กราฟิกในตัวร่วมกัน</translation>
         </message>
         <message>
             <source>Windows has the %1. Wild OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>Windows ได้ใช้ %1 ระหว่างนี้ Wild OS จะใช้ไม่ได้ และ Windows จะปิดเครื่องแทนการบันทึกลงดิสก์</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>Windows จะได้ใช้กราฟิกในตัวร่วมกันเมื่อเริ่มครั้งถัดไป เมื่อไม่มีแอป Windows เปิดอยู่</translation>
         </message>
         <message>
             <source>Windows gets the %1 when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>Windows จะได้ใช้ %1 เมื่อเริ่มครั้งถัดไป เมื่อไม่มีแอป Windows เปิดอยู่</translation>
         </message>
         <message>
             <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>พีซีเครื่องนี้ไม่ได้แชร์อะไรโดยอัตโนมัติ เลือกอุปกรณ์กราฟิกที่ Wild OS ไม่ได้ใช้เพื่อมอบให้ Windows</translation>
         </message>
         <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>พีซีเครื่องนี้ไม่มีกราฟิกที่แชร์ให้ Windows ได้ Windows จึงใช้โปรเซสเซอร์ในการแสดงผล</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>มอบ %1 ให้ Windows</translation>
         </message>
     </context>
     <context>

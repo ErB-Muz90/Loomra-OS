@@ -17,6 +17,29 @@
         </message>
     </context>
     <context>
+        <name>HiveSaver</name>
+        <message>
+            <source>CPU</source>
+            <translation>CPU</translation>
+        </message>
+        <message>
+            <source>GPU</source>
+            <translation>GPU</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>GPU %1°</source>
+            <translation>GPU %1°</translation>
+        </message>
+        <message>
+            <source>LIQ %1°</source>
+            <translation>LIQ %1°</translation>
+        </message>
+    </context>
+    <context>
         <name>HotCorners</name>
         <message>
             <source>Keep awake on</source>
@@ -44,6 +67,42 @@
         <message>
             <source>Vietnamese (VNI)</source>
             <translation>Vietnamees (VNI)</translation>
+        </message>
+        <message>
+            <source>Chinese (Simplified, Pinyin)</source>
+            <translation>Chinees (vereenvoudigd, pinyin)</translation>
+        </message>
+        <message>
+            <source>Chinese (Traditional, Zhuyin)</source>
+            <translation>Chinees (traditioneel, zhuyin)</translation>
+        </message>
+        <message>
+            <source>Japanese</source>
+            <translation>Japans</translation>
+        </message>
+        <message>
+            <source>Korean</source>
+            <translation>Koreaans</translation>
+        </message>
+        <message>
+            <source>Bangla (Avro Phonetic)</source>
+            <translation>Bengaals (Avro fonetisch)</translation>
+        </message>
+        <message>
+            <source>Hindi (phonetic)</source>
+            <translation>Hindi (fonetisch)</translation>
+        </message>
+        <message>
+            <source>Marathi (phonetic)</source>
+            <translation>Marathi (fonetisch)</translation>
+        </message>
+        <message>
+            <source>Tamil (phonetic)</source>
+            <translation>Tamil (fonetisch)</translation>
+        </message>
+        <message>
+            <source>Telugu (phonetic)</source>
+            <translation>Telugu (fonetisch)</translation>
         </message>
     </context>
     <context>
@@ -91,6 +150,81 @@
         <message>
             <source>Step out</source>
             <translation>Groep verlaten</translation>
+        </message>
+    </context>
+    <context>
+        <name>Savers</name>
+        <message>
+            <source>Wallpapers</source>
+            <translation>Achtergronden</translation>
+        </message>
+        <message>
+            <source>A slow drift across the wallpapers that come with Wild OS, each one fading into the next.</source>
+            <translation>Een langzame tocht langs de achtergronden van Wild OS, die een voor een in elkaar overvloeien.</translation>
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation>Wild OS</translation>
+        </message>
+        <message>
+            <source>The W in glass, standing on a grid that runs to the horizon. Points of light lap its outline, and every so often the whole mark lights up.</source>
+            <translation>De W van glas, op een raster dat tot aan de horizon loopt. Lichtpuntjes glijden langs de rand en af en toe licht het hele logo op.</translation>
+        </message>
+        <message>
+            <source>Aurora</source>
+            <translation>Aurora</translation>
+        </message>
+        <message>
+            <source>Soft colour that moves like light through fog.</source>
+            <translation>Zachte kleuren die bewegen als licht door mist.</translation>
+        </message>
+        <message>
+            <source>Mist</source>
+            <translation>Nevel</translation>
+        </message>
+        <message>
+            <source>Pale colour drifting on a near-white screen, for rooms and themes where a black screen looks wrong.</source>
+            <translation>Lichte kleuren die drijven op een bijna wit scherm, voor ruimtes en thema's waar een zwart scherm niet past.</translation>
+        </message>
+        <message>
+            <source>Matrix</source>
+            <translation>Matrix</translation>
+        </message>
+        <message>
+            <source>Falling green code.</source>
+            <translation>Vallende groene code.</translation>
+        </message>
+        <message>
+            <source>Hive</source>
+            <translation>Hive</translation>
+        </message>
+        <message>
+            <source>A honeycomb of moving colour with the PC's temperatures in the middle, as on Cooler's Hive face.</source>
+            <translation>Een honingraat van bewegende kleur met de temperaturen van de pc in het midden, zoals op de Hive-weergave van Cooler.</translation>
+        </message>
+        <message>
+            <source>Warp</source>
+            <translation>Warp</translation>
+        </message>
+        <message>
+            <source>Beams of light flying out from a dark centre, as on the Overclock theme's Warp wallpaper.</source>
+            <translation>Lichtstralen die vanuit een donker midden naar buiten schieten, zoals op de Warp-achtergrond van het thema Overclock.</translation>
+        </message>
+        <message>
+            <source>Your pictures</source>
+            <translation>Je afbeeldingen</translation>
+        </message>
+        <message>
+            <source>The same slow drift as Wallpapers, through a folder of your own pictures.</source>
+            <translation>Dezelfde langzame tocht als Achtergronden, door een map met je eigen afbeeldingen.</translation>
+        </message>
+        <message>
+            <source>Blank</source>
+            <translation>Leeg</translation>
+        </message>
+        <message>
+            <source>A black screen.</source>
+            <translation>Een zwart scherm.</translation>
         </message>
     </context>
     <context>

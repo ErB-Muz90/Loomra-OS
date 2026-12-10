@@ -91,6 +91,10 @@
             <source>Approve on your phone</source>
             <translation>Εγκρίνετε στο τηλέφωνό σας</translation>
         </message>
+        <message>
+            <source>Touch your security key.</source>
+            <translation>Αγγίξτε το κλειδί ασφαλείας σας.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -709,6 +713,22 @@
         <message>
             <source>No</source>
             <translation>Όχι</translation>
+        </message>
+        <message>
+            <source>Your password or PIN (%1)</source>
+            <translation>Ο κωδικός πρόσβασης ή το PIN σας (%1)</translation>
+        </message>
+        <message>
+            <source>Password or PIN for %1</source>
+            <translation>Κωδικός πρόσβασης ή PIN για %1</translation>
+        </message>
+        <message>
+            <source>Administrator password or PIN (%1)</source>
+            <translation>Κωδικός πρόσβασης ή PIN διαχειριστή (%1)</translation>
+        </message>
+        <message>
+            <source>Or plug in your security key, leave this empty and select Yes.</source>
+            <translation>Ή συνδέστε το κλειδί ασφαλείας σας, αφήστε αυτό το πεδίο κενό και επιλέξτε Ναι.</translation>
         </message>
     </context>
     <context>

@@ -242,13 +242,6 @@
         </message>
     </context>
     <context>
-        <name>AppTile</name>
-        <message>
-            <source>Folder %1</source>
-            <translation>ఫోల్డర్ %1</translation>
-        </message>
-    </context>
-    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -747,9 +740,6 @@
         </message>
     </context>
     <context>
-        <name>EncryptedChip</name>
-    </context>
-    <context>
         <name>Flyout</name>
         <message>
             <source>Or drag a window to a screen edge.</source>
@@ -1097,12 +1087,61 @@
             <source>More keyboard settings</source>
             <translation>మరిన్ని కీబోర్డ్ సెట్టింగ్‌లు</translation>
         </message>
-    </context>
-    <context>
-        <name>FolderView</name>
         <message>
-            <source>Folder name</source>
-            <translation>ఫోల్డర్ పేరు</translation>
+            <source>just now</source>
+            <translation>ఇప్పుడే</translation>
+        </message>
+        <message>
+            <source>1 min ago</source>
+            <translation>1 నిమి. క్రితం</translation>
+        </message>
+        <message>
+            <source>%1 min ago</source>
+            <translation>%1 నిమి. క్రితం</translation>
+        </message>
+        <message>
+            <source>1 hr ago</source>
+            <translation>1 గం. క్రితం</translation>
+        </message>
+        <message>
+            <source>%1 hr ago</source>
+            <translation>%1 గం. క్రితం</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>నిన్న</translation>
+        </message>
+        <message>
+            <source>%1 days ago</source>
+            <translation>%1 రోజుల క్రితం</translation>
+        </message>
+        <message>
+            <source>%1%, charging</source>
+            <translation>%1%, ఛార్జ్ అవుతోంది</translation>
+        </message>
+        <message>
+            <source>Phone settings</source>
+            <translation>ఫోన్ సెట్టింగ్‌లు</translation>
+        </message>
+        <message>
+            <source>Hotspot</source>
+            <translation>హాట్‌స్పాట్</translation>
+        </message>
+        <message>
+            <source>Ring</source>
+            <translation>రింగ్ చేయి</translation>
+        </message>
+        <message>
+            <source>From your phone</source>
+            <translation>మీ ఫోన్ నుండి</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>ఫైళ్లలో తెరువు</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>నవీకరణలు పాజ్ చేయబడ్డాయి</translation>
         </message>
     </context>
     <context>
@@ -1508,6 +1547,10 @@
             <source>Power</source>
             <translation>పవర్</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>మీ సెక్యూరిటీ కీని తాకండి</translation>
+        </message>
     </context>
     <context>
         <name>Logout</name>
@@ -1710,6 +1753,10 @@
             <source>Sign in with</source>
             <translation>దీనితో సైన్ ఇన్ చేయండి</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>మీ సెక్యూరిటీ కీని తాకండి</translation>
+        </message>
     </context>
     <context>
         <name>MainBlock</name>
@@ -1794,6 +1841,37 @@
         <message>
             <source>Untitled</source>
             <translation>పేరులేనిది</translation>
+        </message>
+        <message>
+            <source>Nothing playing</source>
+            <translation>ఏదీ ప్లే కావడం లేదు</translation>
+        </message>
+        <message>
+            <source>Previous track</source>
+            <translation>మునుపటి ట్రాక్</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>పాజ్ చేయి</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>ప్లే చేయి</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>తదుపరి ట్రాక్</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaFlyout</name>
+        <message>
+            <source>Now playing</source>
+            <translation>ఇప్పుడు ప్లే అవుతోంది</translation>
+        </message>
+        <message>
+            <source>Untitled</source>
+            <translation>శీర్షిక లేదు</translation>
         </message>
         <message>
             <source>Nothing playing</source>
@@ -1973,10 +2051,6 @@
     <context>
         <name>NotificationsCard</name>
         <message>
-            <source>Turn off notifications from %1</source>
-            <translation>%1 నుండి నోటిఫికేషన్‌లను ఆఫ్ చేయి</translation>
-        </message>
-        <message>
             <source>Notification settings</source>
             <translation>నోటిఫికేషన్ సెట్టింగ్‌లు</translation>
         </message>
@@ -2015,6 +2089,61 @@
         <message>
             <source>New notifications from your apps will appear here.</source>
             <translation>మీ యాప్‌ల నుండి కొత్త నోటిఫికేషన్‌లు ఇక్కడ కనిపిస్తాయి.</translation>
+        </message>
+    </context>
+    <context>
+        <name>OpenMeteoReport</name>
+        <message>
+            <source>Clear</source>
+            <translation>నిర్మలం</translation>
+        </message>
+        <message>
+            <source>Mostly clear</source>
+            <translation>చాలావరకు నిర్మలం</translation>
+        </message>
+        <message>
+            <source>Partly cloudy</source>
+            <translation>పాక్షికంగా మేఘావృతం</translation>
+        </message>
+        <message>
+            <source>Cloudy</source>
+            <translation>మేఘావృతం</translation>
+        </message>
+        <message>
+            <source>Fog</source>
+            <translation>పొగమంచు</translation>
+        </message>
+        <message>
+            <source>Drizzle</source>
+            <translation>చిరుజల్లులు</translation>
+        </message>
+        <message>
+            <source>Freezing rain</source>
+            <translation>గడ్డకట్టే వర్షం</translation>
+        </message>
+        <message>
+            <source>Light rain</source>
+            <translation>తేలికపాటి వర్షం</translation>
+        </message>
+        <message>
+            <source>Rain</source>
+            <translation>వర్షం</translation>
+        </message>
+        <message>
+            <source>Light snow</source>
+            <translation>తేలికపాటి మంచు</translation>
+        </message>
+        <message>
+            <source>Snow</source>
+            <translation>మంచు</translation>
+        </message>
+        <message>
+            <source>Thunderstorms</source>
+            <translation>ఉరుములతో కూడిన వర్షం</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>ఈరోజు</translation>
         </message>
     </context>
     <context>
@@ -2090,6 +2219,14 @@
         <message>
             <source>Best performance</source>
             <translation>ఉత్తమ పనితీరు</translation>
+        </message>
+        <message>
+            <source>Camera on</source>
+            <translation>కెమెరా ఆన్</translation>
+        </message>
+        <message>
+            <source>Camera off</source>
+            <translation>కెమెరా ఆఫ్</translation>
         </message>
     </context>
     <context>
@@ -2212,6 +2349,17 @@
         <message>
             <source>Use the arrow keys to pick a zone, then press Enter.</source>
             <translation>జోన్‌ను ఎంచుకోవడానికి బాణం కీలను ఉపయోగించి, ఆపై Enter నొక్కండి.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PinnedArea</name>
+        <message>
+            <source>Folder</source>
+            <translation>ఫోల్డర్</translation>
+        </message>
+        <message>
+            <source>Folder name</source>
+            <translation>ఫోల్డర్ పేరు</translation>
         </message>
     </context>
     <context>
@@ -2451,6 +2599,13 @@
         </message>
     </context>
     <context>
+        <name>Splash</name>
+        <message>
+            <source>Welcome</source>
+            <translation>స్వాగతం</translation>
+        </message>
+    </context>
+    <context>
         <name>StartButton</name>
         <message>
             <source>Start</source>
@@ -2546,6 +2701,17 @@
         <message>
             <source>Shut down</source>
             <translation>షట్ డౌన్</translation>
+        </message>
+    </context>
+    <context>
+        <name>StartingCard</name>
+        <message>
+            <source>Starting %1</source>
+            <translation>%1 ప్రారంభమవుతోంది</translation>
+        </message>
+        <message>
+            <source>Starting</source>
+            <translation>ప్రారంభమవుతోంది</translation>
         </message>
     </context>
     <context>
@@ -2925,6 +3091,17 @@
         </message>
     </context>
     <context>
+        <name>VietnamPlaces</name>
+        <message>
+            <source>before July 2025</source>
+            <translation>జూలై 2025కి ముందు</translation>
+        </message>
+        <message>
+            <source>Vietnam</source>
+            <translation>వియత్నాం</translation>
+        </message>
+    </context>
+    <context>
         <name>VpnPage</name>
         <message>
             <source>Connected</source>
@@ -3039,6 +3216,14 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>ప్రదేశాలు ఏవీ కనిపించలేదు. స్పెల్లింగ్‌ను తనిఖీ చేయండి, లేదా సమీపంలోని పెద్ద పట్టణాన్ని ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>దాన్ని మ్యాప్‌లో వెతుకుతోంది</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>ఆ ప్రదేశం ఇంకా మ్యాప్‌లో లేదు. దాని జిల్లా లేదా ప్రావిన్స్‌ను ప్రయత్నించండి.</translation>
         </message>
     </context>
     <context>
@@ -3182,6 +3367,14 @@
         <message>
             <source>Network settings</source>
             <translation>నెట్‌వర్క్ సెట్టింగ్‌లు</translation>
+        </message>
+        <message>
+            <source>Asking your phone to share its connection</source>
+            <translation>దాని కనెక్షన్‌ను షేర్ చేయమని మీ ఫోన్‌ను అడుగుతోంది</translation>
+        </message>
+        <message>
+            <source>Instant hotspot, no password needed</source>
+            <translation>తక్షణ హాట్‌స్పాట్, పాస్‌వర్డ్ అవసరం లేదు</translation>
         </message>
     </context>
     <context>
@@ -4519,6 +4712,94 @@
         <message>
             <source>To switch, press Windows key + Space</source>
             <translation>మార్చడానికి Windows కీ + Space నొక్కండి</translation>
+        </message>
+        <message>
+            <source>Turn off notifications from %1</source>
+            <translation>%1 నుండి నోటిఫికేషన్‌లను ఆఫ్ చేయి</translation>
+        </message>
+        <message>
+            <source>Notification settings</source>
+            <translation>నోటిఫికేషన్ సెట్టింగ్‌లు</translation>
+        </message>
+        <message>
+            <source>Downloading %1</source>
+            <translation>%1ను డౌన్‌లోడ్ చేస్తోంది</translation>
+        </message>
+        <message>
+            <source>Setting up %1</source>
+            <translation>%1ను సెటప్ చేస్తోంది</translation>
+        </message>
+        <message>
+            <source>%1's installer is asking something</source>
+            <translation>%1 ఇన్‌స్టాలర్ ఏదో అడుగుతోంది</translation>
+        </message>
+        <message>
+            <source>%1 needs your password to carry on</source>
+            <translation>కొనసాగడానికి %1కు మీ పాస్‌వర్డ్ అవసరం</translation>
+        </message>
+        <message>
+            <source>Installing %1</source>
+            <translation>%1ను ఇన్‌స్టాల్ చేస్తోంది</translation>
+        </message>
+        <message>
+            <source>Waiting for you. Click to show.</source>
+            <translation>మీ కోసం వేచి ఉంది. చూపించడానికి క్లిక్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>%1. Click to show.</source>
+            <translation>%1. చూపించడానికి క్లిక్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Click to show.</source>
+            <translation>చూపించడానికి క్లిక్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Installs</source>
+            <translation>ఇన్‌స్టాల్‌లు</translation>
+        </message>
+        <message>
+            <source>No phone linked</source>
+            <translation>ఏ ఫోన్ లింక్ చేయబడలేదు</translation>
+        </message>
+        <message>
+            <source>%1, not connected</source>
+            <translation>%1, కనెక్ట్ కాలేదు</translation>
+        </message>
+        <message>
+            <source>%1, %2% battery</source>
+            <translation>%1, %2% బ్యాటరీ</translation>
+        </message>
+        <message>
+            <source>%1, connected</source>
+            <translation>%1, కనెక్ట్ అయింది</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>ఫోన్</translation>
+        </message>
+        <message>
+            <source>Desktop %1</source>
+            <translation>డెస్క్‌టాప్ %1</translation>
+        </message>
+        <message>
+            <source>New desktop</source>
+            <translation>కొత్త డెస్క్‌టాప్</translation>
+        </message>
+        <message>
+            <source>Move to</source>
+            <translation>ఇక్కడికి తరలించు</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>నవీకరణలు %1న మళ్లీ ప్రారంభమవుతాయి.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>నవీకరణలు పాజ్ చేయబడ్డాయి</translation>
+        </message>
+        <message>
+            <source>Wild OS updates install by themselves. You can keep working.</source>
+            <translation>Wild OS నవీకరణలు వాటంతట అవే ఇన్‌స్టాల్ అవుతాయి. మీరు పని కొనసాగించవచ్చు.</translation>
         </message>
     </context>
     <context>

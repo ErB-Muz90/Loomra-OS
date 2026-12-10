@@ -17,6 +17,29 @@
         </message>
     </context>
     <context>
+        <name>HiveSaver</name>
+        <message>
+            <source>CPU</source>
+            <translation>CPU</translation>
+        </message>
+        <message>
+            <source>GPU</source>
+            <translation>GPU</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>GPU %1°</source>
+            <translation>GPU %1°</translation>
+        </message>
+        <message>
+            <source>LIQ %1°</source>
+            <translation>FOLY %1°</translation>
+        </message>
+    </context>
+    <context>
         <name>HotCorners</name>
         <message>
             <source>Keep awake on</source>
@@ -44,6 +67,42 @@
         <message>
             <source>Vietnamese (VNI)</source>
             <translation>Vietnámi (VNI)</translation>
+        </message>
+        <message>
+            <source>Chinese (Simplified, Pinyin)</source>
+            <translation>Kínai (egyszerűsített, pinjin)</translation>
+        </message>
+        <message>
+            <source>Chinese (Traditional, Zhuyin)</source>
+            <translation>Kínai (hagyományos, zhuyin)</translation>
+        </message>
+        <message>
+            <source>Japanese</source>
+            <translation>Japán</translation>
+        </message>
+        <message>
+            <source>Korean</source>
+            <translation>Koreai</translation>
+        </message>
+        <message>
+            <source>Bangla (Avro Phonetic)</source>
+            <translation>Bangla (Avro fonetikus)</translation>
+        </message>
+        <message>
+            <source>Hindi (phonetic)</source>
+            <translation>Hindi (fonetikus)</translation>
+        </message>
+        <message>
+            <source>Marathi (phonetic)</source>
+            <translation>Maráthi (fonetikus)</translation>
+        </message>
+        <message>
+            <source>Tamil (phonetic)</source>
+            <translation>Tamil (fonetikus)</translation>
+        </message>
+        <message>
+            <source>Telugu (phonetic)</source>
+            <translation>Telugu (fonetikus)</translation>
         </message>
     </context>
     <context>
@@ -91,6 +150,81 @@
         <message>
             <source>Step out</source>
             <translation>Kilépés</translation>
+        </message>
+    </context>
+    <context>
+        <name>Savers</name>
+        <message>
+            <source>Wallpapers</source>
+            <translation>Háttérképek</translation>
+        </message>
+        <message>
+            <source>A slow drift across the wallpapers that come with Wild OS, each one fading into the next.</source>
+            <translation>Lassú vándorlás a Wild OS-hez tartozó háttérképeken, mindegyik átúszik a következőbe.</translation>
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation>Wild OS</translation>
+        </message>
+        <message>
+            <source>The W in glass, standing on a grid that runs to the horizon. Points of light lap its outline, and every so often the whole mark lights up.</source>
+            <translation>Az üveg W egy horizontig futó rácson áll. Fénypontok futnak körbe a körvonalán, és időnként az egész jel felragyog.</translation>
+        </message>
+        <message>
+            <source>Aurora</source>
+            <translation>Aurora</translation>
+        </message>
+        <message>
+            <source>Soft colour that moves like light through fog.</source>
+            <translation>Lágy szín, amely úgy mozog, mint a fény a ködben.</translation>
+        </message>
+        <message>
+            <source>Mist</source>
+            <translation>Pára</translation>
+        </message>
+        <message>
+            <source>Pale colour drifting on a near-white screen, for rooms and themes where a black screen looks wrong.</source>
+            <translation>Halvány szín sodródik egy majdnem fehér képernyőn, olyan helyiségekhez és témákhoz, ahol a fekete képernyő nem illik.</translation>
+        </message>
+        <message>
+            <source>Matrix</source>
+            <translation>Mátrix</translation>
+        </message>
+        <message>
+            <source>Falling green code.</source>
+            <translation>Hulló zöld kód.</translation>
+        </message>
+        <message>
+            <source>Hive</source>
+            <translation>Méhkas</translation>
+        </message>
+        <message>
+            <source>A honeycomb of moving colour with the PC's temperatures in the middle, as on Cooler's Hive face.</source>
+            <translation>Mozgó színek méhsejtje, középen a számítógép hőmérsékleteivel, mint a Cooler Méhkas kijelzőjén.</translation>
+        </message>
+        <message>
+            <source>Warp</source>
+            <translation>Hipertér</translation>
+        </message>
+        <message>
+            <source>Beams of light flying out from a dark centre, as on the Overclock theme's Warp wallpaper.</source>
+            <translation>Sötét középpontból kiröppenő fénysugarak, mint az Overclock téma Hipertér háttérképén.</translation>
+        </message>
+        <message>
+            <source>Your pictures</source>
+            <translation>Saját képek</translation>
+        </message>
+        <message>
+            <source>The same slow drift as Wallpapers, through a folder of your own pictures.</source>
+            <translation>Ugyanaz a lassú vándorlás, mint a Háttérképeknél, a saját képeit tartalmazó mappán át.</translation>
+        </message>
+        <message>
+            <source>Blank</source>
+            <translation>Üres</translation>
+        </message>
+        <message>
+            <source>A black screen.</source>
+            <translation>Fekete képernyő.</translation>
         </message>
     </context>
     <context>

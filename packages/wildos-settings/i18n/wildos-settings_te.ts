@@ -137,87 +137,87 @@
         </message>
         <message>
             <source>Graphics card</source>
-            <translation type="unfinished" />
+            <translation>గ్రాఫిక్స్ కార్డ్</translation>
         </message>
         <message>
             <source>Storage</source>
-            <translation type="unfinished">నిల్వ</translation>
+            <translation>నిల్వ</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>పెన్ మరియు టచ్</translation>
         </message>
         <message>
             <source>Installed on</source>
-            <translation type="unfinished" />
+            <translation>ఇన్‌స్టాల్ చేసిన తేదీ</translation>
         </message>
         <message>
             <source>Version %1</source>
-            <translation type="unfinished" />
+            <translation>వెర్షన్ %1</translation>
         </message>
         <message>
             <source>Wild OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS ఉచితం మరియు ఓపెన్ సోర్స్. దాని లైసెన్స్‌ల నిబంధనల ప్రకారం మీరు దాన్ని ఉపయోగించవచ్చు, షేర్ చేయవచ్చు మరియు మార్చవచ్చు.</translation>
         </message>
         <message>
             <source>Licence terms</source>
-            <translation type="unfinished" />
+            <translation>లైసెన్స్ నిబంధనలు</translation>
         </message>
         <message>
             <source>Open source licences</source>
-            <translation type="unfinished" />
+            <translation>ఓపెన్ సోర్స్ లైసెన్స్‌లు</translation>
         </message>
         <message>
             <source>Related</source>
-            <translation type="unfinished" />
+            <translation>సంబంధితం</translation>
         </message>
         <message>
             <source>Devices</source>
-            <translation type="unfinished">పరికరాలు</translation>
+            <translation>పరికరాలు</translation>
         </message>
         <message>
             <source>Everything inside and plugged into this PC, and its drivers</source>
-            <translation type="unfinished" />
+            <translation>ఈ PC లోపల ఉన్నవి మరియు దానికి ప్లగ్ చేసినవి అన్నీ, మరియు వాటి డ్రైవర్‌లు</translation>
         </message>
         <message>
             <source>Recovery</source>
-            <translation type="unfinished">రికవరీ</translation>
+            <translation>రికవరీ</translation>
         </message>
         <message>
             <source>Restore points, going back and resetting this PC</source>
-            <translation type="unfinished" />
+            <translation>పునరుద్ధరణ పాయింట్‌లు, వెనక్కి వెళ్లడం మరియు ఈ PCని రీసెట్ చేయడం</translation>
         </message>
         <message>
             <source>Support</source>
-            <translation type="unfinished" />
+            <translation>మద్దతు</translation>
         </message>
         <message>
             <source>Get help</source>
-            <translation type="unfinished" />
+            <translation>సహాయం పొందండి</translation>
         </message>
         <message>
             <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation type="unfinished" />
+            <translation>help.wildos.ioలో Wild OSను ఉపయోగించడానికి మరియు సరిచేయడానికి గైడ్‌లు</translation>
         </message>
         <message>
             <source>Report a problem</source>
-            <translation type="unfinished">సమస్యను నివేదించండి</translation>
+            <translation>సమస్యను నివేదించండి</translation>
         </message>
         <message>
             <source>Tell us what went wrong so it can be fixed</source>
-            <translation type="unfinished" />
+            <translation>ఏమి తప్పు జరిగిందో మాకు చెప్పండి, తద్వారా దాన్ని సరిచేయవచ్చు</translation>
         </message>
         <message>
             <source>Wild OS website</source>
-            <translation type="unfinished" />
+            <translation>Wild OS వెబ్‌సైట్</translation>
         </message>
         <message>
             <source>Source code</source>
-            <translation type="unfinished" />
+            <translation>సోర్స్ కోడ్</translation>
         </message>
         <message>
             <source>Read it, build it or take part on GitHub</source>
-            <translation type="unfinished" />
+            <translation>GitHubలో దాన్ని చదవండి, బిల్డ్ చేయండి లేదా పాల్గొనండి</translation>
         </message>
     </context>
     <context>
@@ -585,11 +585,11 @@
         </message>
         <message>
             <source>Shake to find the pointer</source>
-            <translation type="unfinished" />
+            <translation>పాయింటర్‌ను కనుగొనడానికి షేక్ చేయండి</translation>
         </message>
         <message>
             <source>Shaking the mouse makes the pointer bigger for a moment</source>
-            <translation type="unfinished" />
+            <translation>మౌస్‌ను షేక్ చేస్తే పాయింటర్ కొద్దిసేపు పెద్దదవుతుంది</translation>
         </message>
     </context>
     <context>
@@ -1068,11 +1068,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>బలహీనం</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>పర్వాలేదు</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -1080,59 +1080,59 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>చాలా బలమైనది</translation>
         </message>
         <message>
             <source>Your disk isn't encrypted, so anyone who takes this PC can read everything on it.</source>
-            <translation type="unfinished" />
+            <translation>మీ డిస్క్ ఎన్‌క్రిప్ట్ చేయబడలేదు, కాబట్టి ఈ PCని తీసుకెళ్లే ఎవరైనా దానిలోని ప్రతిదాన్ని చదవగలరు.</translation>
         </message>
         <message>
             <source>Your disk opens by itself when the PC is switched on. Adding a PIN means it doesn't.</source>
-            <translation type="unfinished" />
+            <translation>PC ఆన్ చేసినప్పుడు మీ డిస్క్ దానంతట అదే తెరుచుకుంటుంది. పిన్ జోడిస్తే అలా జరగదు.</translation>
         </message>
         <message>
             <source>Your disk is encrypted and opens with a password. While the PC is asleep, though, the key stays in memory, so only the lock screen stands in the way. A few minutes of set-up closes that gap.</source>
-            <translation type="unfinished" />
+            <translation>మీ డిస్క్ ఎన్‌క్రిప్ట్ చేయబడింది మరియు పాస్‌వర్డ్‌తో తెరుచుకుంటుంది. అయితే PC నిద్రలో ఉన్నప్పుడు కీ మెమరీలో ఉంటుంది, కాబట్టి లాక్ స్క్రీన్ మాత్రమే అడ్డుగా ఉంటుంది. కొన్ని నిమిషాల సెటప్ ఆ లోపాన్ని మూసివేస్తుంది.</translation>
         </message>
         <message>
             <source>Secure Boot is off, so someone with this PC could change how it starts and catch your password the next time you type it.</source>
-            <translation type="unfinished" />
+            <translation>సెక్యూర్ బూట్ ఆఫ్‌లో ఉంది, కాబట్టి ఈ PC చేతిలో ఉన్న ఎవరైనా అది ఎలా ప్రారంభమవుతుందో మార్చి, మీరు తదుపరిసారి టైప్ చేసినప్పుడు మీ పాస్‌వర్డ్‌ను పట్టుకోగలరు.</translation>
         </message>
         <message>
             <source>Your disk opens with a password alone. A YubiKey or the TPM chip with a PIN limits guessing, so a short PIN is enough and a copied disk is no use.</source>
-            <translation type="unfinished" />
+            <translation>మీ డిస్క్ పాస్‌వర్డ్‌తో మాత్రమే తెరుచుకుంటుంది. YubiKey లేదా పిన్‌తో TPM చిప్ ఊహించే ప్రయత్నాలను పరిమితం చేస్తుంది, కాబట్టి చిన్న పిన్ సరిపోతుంది మరియు కాపీ చేసిన డిస్క్ పనికిరాదు.</translation>
         </message>
         <message>
             <source>A PC left asleep keeps its key in memory. Letting it go cold after a while means a lost PC soon needs your PIN again.</source>
-            <translation type="unfinished" />
+            <translation>నిద్రలో వదిలిన PC తన కీని మెమరీలో ఉంచుకుంటుంది. కొంత సమయం తర్వాత దాన్ని చల్లబడనిస్తే, పోయిన PCకి త్వరలోనే మళ్లీ మీ పిన్ అవసరమవుతుంది.</translation>
         </message>
         <message>
             <source>Add a second YubiKey and keep it somewhere safe, in case you lose the first.</source>
-            <translation type="unfinished" />
+            <translation>మొదటిది పోగొట్టుకుంటే పనికొచ్చేలా, రెండవ YubiKeyని జోడించి దాన్ని ఎక్కడైనా సురక్షితంగా ఉంచండి.</translation>
         </message>
         <message>
             <source>This PC has everything Protect this PC can set up.</source>
-            <translation type="unfinished" />
+            <translation>ఈ PCని రక్షించు సెటప్ చేయగలిగేవన్నీ ఈ PCలో ఉన్నాయి.</translation>
         </message>
         <message>
             <source>How strong is this PC?</source>
-            <translation type="unfinished" />
+            <translation>ఈ PC ఎంత బలంగా ఉంది?</translation>
         </message>
         <message>
             <source>If someone else got hold of it while it was switched off</source>
-            <translation type="unfinished" />
+            <translation>ఇది ఆఫ్‌లో ఉన్నప్పుడు వేరొకరి చేతికి చిక్కితే</translation>
         </message>
         <message>
             <source>Start guided set-up</source>
-            <translation type="unfinished" />
+            <translation>గైడెడ్ సెటప్ ప్రారంభించు</translation>
         </message>
         <message>
             <source>Test going cold</source>
-            <translation type="unfinished" />
+            <translation>చల్లబడటాన్ని పరీక్షించు</translation>
         </message>
         <message>
             <source>What each level means</source>
-            <translation type="unfinished" />
+            <translation>ప్రతి స్థాయి అర్థం ఏమిటి</translation>
         </message>
     </context>
     <context>
@@ -1179,31 +1179,31 @@
         </message>
         <message>
             <source>Updating the start-up settings</source>
-            <translation type="unfinished" />
+            <translation>ప్రారంభ సెట్టింగ్‌లను నవీకరిస్తోంది</translation>
         </message>
         <message>
             <source>Installing Easy Anti-Cheat from Epic</source>
-            <translation type="unfinished" />
+            <translation>Epic నుండి Easy Anti-Cheatను ఇన్‌స్టాల్ చేస్తోంది</translation>
         </message>
         <message>
             <source>Updating the start-up files. This takes a minute or two.</source>
-            <translation type="unfinished" />
+            <translation>ప్రారంభ ఫైళ్లను నవీకరిస్తోంది. దీనికి ఒకటి రెండు నిమిషాలు పడుతుంది.</translation>
         </message>
         <message>
             <source>The setting could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>సెట్టింగ్‌ను మార్చడం సాధ్యం కాలేదు. /var/log/wildos/anticheat.log చూడండి.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be downloaded from Epic. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>Epic నుండి Easy Anti-Cheatను డౌన్‌లోడ్ చేయడం సాధ్యం కాలేదు. ఇంటర్నెట్ కనెక్షన్‌ను తనిఖీ చేసి మళ్లీ ప్రయత్నించండి.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be installed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheatను ఇన్‌స్టాల్ చేయడం సాధ్యం కాలేదు. /var/log/wildos/anticheat.log చూడండి.</translation>
         </message>
         <message>
             <source>The start-up settings could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>ప్రారంభ సెట్టింగ్‌లను మార్చడం సాధ్యం కాలేదు. /var/log/wildos/anticheat.log చూడండి.</translation>
         </message>
     </context>
     <context>
@@ -1968,111 +1968,111 @@
         </message>
         <message>
             <source>If you see %1 or %2, set it to %3 too. Wild OS needs it to start.</source>
-            <translation type="unfinished" />
+            <translation>మీకు %1 లేదా %2 కనిపిస్తే, దాన్ని కూడా %3కి సెట్ చేయండి. ప్రారంభం కావడానికి Wild OSకు అది అవసరం.</translation>
         </message>
         <message>
             <source>The start-up settings were not changed</source>
-            <translation type="unfinished" />
+            <translation>ప్రారంభ సెట్టింగ్‌లు మార్చబడలేదు</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat was not installed</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat ఇన్‌స్టాల్ చేయబడలేదు</translation>
         </message>
         <message>
             <source>The setting was not changed</source>
-            <translation type="unfinished" />
+            <translation>సెట్టింగ్ మార్చబడలేదు</translation>
         </message>
         <message>
             <source>This PC's TPM is the older version 1.2. Some firmware can switch it to 2.0. If yours cannot, these games will not start on this PC.</source>
-            <translation type="unfinished" />
+            <translation>ఈ PC యొక్క TPM పాత వెర్షన్ 1.2. కొన్ని ఫర్మ్‌వేర్‌లు దాన్ని 2.0కి మార్చగలవు. మీది మార్చలేకపోతే, ఈ గేమ్‌లు ఈ PCలో ప్రారంభం కావు.</translation>
         </message>
         <message>
             <source>Version 1.2</source>
-            <translation type="unfinished" />
+            <translation>వెర్షన్ 1.2</translation>
         </message>
         <message>
             <source>Game checks</source>
-            <translation type="unfinished" />
+            <translation>గేమ్ తనిఖీలు</translation>
         </message>
         <message>
             <source>Anti-cheat can look at the game it protects.</source>
-            <translation type="unfinished" />
+            <translation>యాంటీ-చీట్ తాను రక్షించే గేమ్‌ను చూడగలదు.</translation>
         </message>
         <message>
             <source>Set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>సెటప్ అయింది. పూర్తి చేయడానికి PCని పునఃప్రారంభించండి.</translation>
         </message>
         <message>
             <source>Wild OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS ప్రోగ్రామ్‌లు ఒకదాన్నొకటి చూడకుండా ఆపుతుంది, కానీ యాంటీ-చీట్ గేమ్‌ను చూడాలి. Debian మరియు Ubuntu చేసినట్లుగా, ఇది ఒక ప్రోగ్రామ్ తాను ప్రారంభించిన వాటిని చూడనిస్తుంది.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat service</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat సేవ</translation>
         </message>
         <message>
             <source>Installed from Epic, for every game that uses it.</source>
-            <translation type="unfinished" />
+            <translation>Epic నుండి ఇన్‌స్టాల్ చేయబడింది, దాన్ని ఉపయోగించే ప్రతి గేమ్ కోసం.</translation>
         </message>
         <message>
             <source>Installed, but your account is not allowed to use it yet. Wild OS can sort that.</source>
-            <translation type="unfinished" />
+            <translation>ఇన్‌స్టాల్ అయింది, కానీ మీ ఖాతాకు దాన్ని ఉపయోగించడానికి ఇంకా అనుమతి లేదు. Wild OS దాన్ని సరిచేయగలదు.</translation>
         </message>
         <message>
             <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Wild OS can install it now.</source>
-            <translation type="unfinished" />
+            <translation>గేమ్‌లు మొదటిసారి ప్రారంభమైనప్పుడు దీన్ని Epic నుండి ఇన్‌స్టాల్ చేస్తాయి. ఇది లేకుండా అవి ఊహించని లోపంతో ఆగిపోతాయి. Wild OS దీన్ని ఇప్పుడు ఇన్‌స్టాల్ చేయగలదు.</translation>
         </message>
         <message>
             <source>Installed</source>
-            <translation type="unfinished">ఇన్‌స్టాల్ చేయబడింది</translation>
+            <translation>ఇన్‌స్టాల్ అయింది</translation>
         </message>
         <message>
             <source>Not allowed yet</source>
-            <translation type="unfinished" />
+            <translation>ఇంకా అనుమతి లేదు</translation>
         </message>
         <message>
             <source>Not installed</source>
-            <translation type="unfinished">ఇన్‌స్టాల్ చేయలేదు</translation>
+            <translation>ఇన్‌స్టాల్ కాలేదు</translation>
         </message>
         <message>
             <source>Start-up settings</source>
-            <translation type="unfinished" />
+            <translation>ప్రారంభ సెట్టింగ్‌లు</translation>
         </message>
         <message>
             <source>Wild OS sets these up once everything above is done.</source>
-            <translation type="unfinished" />
+            <translation>పైనవన్నీ పూర్తయ్యాక Wild OS వీటిని సెటప్ చేస్తుంది.</translation>
         </message>
         <message>
             <source>The settings Easy Anti-Cheat checks when the PC starts, as Epic sets them up for Debian.</source>
-            <translation type="unfinished" />
+            <translation>PC ప్రారంభమైనప్పుడు Easy Anti-Cheat తనిఖీ చేసే సెట్టింగ్‌లు, Debian కోసం Epic సెటప్ చేసినట్లుగా.</translation>
         </message>
         <message>
             <source>Last step</source>
-            <translation type="unfinished" />
+            <translation>చివరి దశ</translation>
         </message>
         <message>
             <source>Restart the PC to finish setting it up.</source>
-            <translation type="unfinished" />
+            <translation>సెటప్ పూర్తి చేయడానికి PCని పునఃప్రారంభించండి.</translation>
         </message>
         <message>
             <source>Wild OS can change this setting for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS మీ కోసం ఈ సెట్టింగ్‌ను మార్చగలదు. దీనికి పునఃప్రారంభం అవసరం.</translation>
         </message>
         <message>
             <source>One is Easy Anti-Cheat's own service, which Wild OS can install for you. The others are below.</source>
-            <translation type="unfinished" />
+            <translation>ఒకటి Easy Anti-Cheat సొంత సేవ, దాన్ని Wild OS మీ కోసం ఇన్‌స్టాల్ చేయగలదు. మిగతావి క్రింద ఉన్నాయి.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat's own service is missing. Wild OS can install it for you from Epic.</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat సొంత సేవ లేదు. Wild OS దాన్ని మీ కోసం Epic నుండి ఇన్‌స్టాల్ చేయగలదు.</translation>
         </message>
         <message>
             <source>The start-up settings are set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>ప్రారంభ సెట్టింగ్‌లు సెటప్ అయ్యాయి. పూర్తి చేయడానికి PCని పునఃప్రారంభించండి.</translation>
         </message>
         <message>
             <source>Wild OS can change the start-up settings for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS మీ కోసం ప్రారంభ సెట్టింగ్‌లను మార్చగలదు. దీనికి పునఃప్రారంభం అవసరం.</translation>
         </message>
     </context>
     <context>
@@ -2785,51 +2785,51 @@
         </message>
         <message>
             <source>Ask me every time</source>
-            <translation type="unfinished" />
+            <translation>ప్రతిసారీ నన్ను అడుగు</translation>
         </message>
         <message>
             <source>Open device to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>ఫైళ్లను చూడటానికి పరికరాన్ని తెరువు (ఫైళ్లు)</translation>
         </message>
         <message>
             <source>Open folder to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>ఫైళ్లను చూడటానికి ఫోల్డర్‌ను తెరువు (ఫైళ్లు)</translation>
         </message>
         <message>
             <source>Import photos and videos</source>
-            <translation type="unfinished" />
+            <translation>ఫోటోలు మరియు వీడియోలను దిగుమతి చేయి</translation>
         </message>
         <message>
             <source>Take no action</source>
-            <translation type="unfinished" />
+            <translation>ఏ చర్యా తీసుకోవద్దు</translation>
         </message>
         <message>
             <source>Choose what happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>మీరు డ్రైవ్, మెమరీ కార్డ్ లేదా ఫోన్‌ను ప్లగ్ ఇన్ చేసినప్పుడు ఏమి జరగాలో ఎంచుకోండి</translation>
         </message>
         <message>
             <source>Choose AutoPlay defaults</source>
-            <translation type="unfinished" />
+            <translation>ఆటోప్లే డిఫాల్ట్‌లను ఎంచుకోండి</translation>
         </message>
         <message>
             <source>Removable drive</source>
-            <translation type="unfinished" />
+            <translation>తీసివేయగల డ్రైవ్</translation>
         </message>
         <message>
             <source>Memory card</source>
-            <translation type="unfinished">మెమరీ కార్డ్</translation>
+            <translation>మెమరీ కార్డ్</translation>
         </message>
         <message>
             <source>Phone or camera</source>
-            <translation type="unfinished">ఫోన్ లేదా కెమెరా</translation>
+            <translation>ఫోన్ లేదా కెమెరా</translation>
         </message>
         <message>
             <source>Ready in Files</source>
-            <translation type="unfinished" />
+            <translation>ఫైళ్లలో సిద్ధంగా ఉంది</translation>
         </message>
         <message>
             <source>It's ready in Files without a click</source>
-            <translation type="unfinished" />
+            <translation>క్లిక్ లేకుండానే ఇది ఫైళ్లలో సిద్ధంగా ఉంటుంది</translation>
         </message>
     </context>
     <context>
@@ -2853,6 +2853,156 @@
         <message>
             <source>Pictures (*.jpg *.jpeg *.png *.webp)</source>
             <translation>చిత్రాలు (*.jpg *.jpeg *.png *.webp)</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewind</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>ఏదో తప్పు జరిగింది. ఏదీ మార్చబడలేదు.</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewindPage</name>
+        <message>
+            <source>Today only</source>
+            <translation>ఈరోజు మాత్రమే</translation>
+        </message>
+        <message>
+            <source>1 day back</source>
+            <translation>1 రోజు వెనక్కి</translation>
+        </message>
+        <message>
+            <source>%1 days back</source>
+            <translation>%1 రోజులు వెనక్కి</translation>
+        </message>
+        <message>
+            <source>%1 weeks back</source>
+            <translation>%1 వారాలు వెనక్కి</translation>
+        </message>
+        <message>
+            <source>%1 months back</source>
+            <translation>%1 నెలలు వెనక్కి</translation>
+        </message>
+        <message>
+            <source>%1 years back</source>
+            <translation>%1 సంవత్సరాలు వెనక్కి</translation>
+        </message>
+        <message>
+            <source>Install Backup from the Store to keep copies on another drive</source>
+            <translation>మరో డ్రైవ్‌లో కాపీలను ఉంచడానికి Store నుండి బ్యాకప్‌ను ఇన్‌స్టాల్ చేయండి</translation>
+        </message>
+        <message>
+            <source>Not set up yet</source>
+            <translation>ఇంకా సెటప్ చేయలేదు</translation>
+        </message>
+        <message>
+            <source>Last backed up %1</source>
+            <translation>చివరి బ్యాకప్ %1</translation>
+        </message>
+        <message>
+            <source>No backup yet</source>
+            <translation>ఇంకా బ్యాకప్ లేదు</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>ఏదీ మార్చబడలేదు</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>రివైండ్</translation>
+        </message>
+        <message>
+            <source>Keeps earlier versions of your files on this PC</source>
+            <translation>మీ ఫైళ్ల మునుపటి వెర్షన్‌లను ఈ PCలో ఉంచుతుంది</translation>
+        </message>
+        <message>
+            <source>This PC's disk can't keep versions, so Rewind uses your backups only</source>
+            <translation>ఈ PC డిస్క్ వెర్షన్‌లను ఉంచలేదు, కాబట్టి రివైండ్ మీ బ్యాకప్‌లను మాత్రమే ఉపయోగిస్తుంది</translation>
+        </message>
+        <message>
+            <source>Save a version</source>
+            <translation>వెర్షన్‌ను సేవ్ చేయి</translation>
+        </message>
+        <message>
+            <source>Every hour</source>
+            <translation>ప్రతి గంటకు</translation>
+        </message>
+        <message>
+            <source>Every 15 minutes</source>
+            <translation>ప్రతి 15 నిమిషాలకు</translation>
+        </message>
+        <message>
+            <source>Once a day</source>
+            <translation>రోజుకు ఒకసారి</translation>
+        </message>
+        <message>
+            <source>Space for earlier versions</source>
+            <translation>మునుపటి వెర్షన్‌ల కోసం స్థలం</translation>
+        </message>
+        <message>
+            <source>The oldest go first when it fills up</source>
+            <translation>నిండినప్పుడు పాతవి ముందుగా తొలగిపోతాయి</translation>
+        </message>
+        <message>
+            <source>Up to %1 GB</source>
+            <translation>%1 GB వరకు</translation>
+        </message>
+        <message>
+            <source>Backup drive</source>
+            <translation>బ్యాకప్ డ్రైవ్</translation>
+        </message>
+        <message>
+            <source>Open Backup</source>
+            <translation>బ్యాకప్‌ను తెరువు</translation>
+        </message>
+        <message>
+            <source>How far back you can go</source>
+            <translation>మీరు ఎంత వెనక్కి వెళ్లగలరు</translation>
+        </message>
+        <message>
+            <source>On this PC</source>
+            <translation>ఈ PCలో</translation>
+        </message>
+        <message>
+            <source>%1 of %2 GB</source>
+            <translation>%2 GBలో %1</translation>
+        </message>
+        <message>
+            <source>The first version is saved within the hour</source>
+            <translation>మొదటి వెర్షన్ గంటలోపు సేవ్ అవుతుంది</translation>
+        </message>
+        <message>
+            <source>Rewind is off</source>
+            <translation>రివైండ్ ఆఫ్‌లో ఉంది</translation>
+        </message>
+        <message>
+            <source>On the drive</source>
+            <translation>డ్రైవ్‌లో</translation>
+        </message>
+        <message>
+            <source>%1 isn't plugged in, so this is as it was last seen</source>
+            <translation>%1 ప్లగ్ ఇన్ చేయబడలేదు, కాబట్టి ఇది చివరిసారి చూసినప్పటిది</translation>
+        </message>
+        <message>
+            <source>The drive</source>
+            <translation>డ్రైవ్</translation>
+        </message>
+        <message>
+            <source>No backup drive</source>
+            <translation>బ్యాకప్ డ్రైవ్ లేదు</translation>
+        </message>
+        <message>
+            <source>%1% of the drive used</source>
+            <translation>డ్రైవ్‌లో %1% ఉపయోగించబడింది</translation>
+        </message>
+        <message>
+            <source>No backups yet</source>
+            <translation>ఇంకా బ్యాకప్‌లు లేవు</translation>
+        </message>
+        <message>
+            <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
+            <translation>ఫైళ్లలో, ఒక ఫైల్‌ను రైట్-క్లిక్ చేసి రివైండ్ ఎంచుకోండి, లేదా ఫోల్డర్ ఎలా ఉండేదో చూడటానికి కమాండ్ బార్‌లో రివైండ్ ఎంచుకోండి.</translation>
         </message>
     </context>
     <context>
@@ -4389,11 +4539,11 @@
         <name>EdgeWidgetsPage</name>
         <message>
             <source>Show widgets</source>
-            <translation type="unfinished" />
+            <translation>విడ్జెట్‌లను చూపించు</translation>
         </message>
         <message>
             <source>Clock, weather, your calendar and live readings in stacks along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>గడియారం, వాతావరణం, మీ క్యాలెండర్ మరియు లైవ్ రీడింగ్‌లు, స్క్రీన్ అంచుల వెంబడి స్టాక్‌లలో</translation>
         </message>
         <message>
             <source>On</source>
@@ -4405,55 +4555,55 @@
         </message>
         <message>
             <source>Choose widgets</source>
-            <translation type="unfinished" />
+            <translation>విడ్జెట్‌లను ఎంచుకోండి</translation>
         </message>
         <message>
             <source>Drag widgets onto any edge, move them between edges or take them away. You can also right-click the desktop and choose Edit widgets.</source>
-            <translation type="unfinished" />
+            <translation>విడ్జెట్‌లను ఏ అంచుకైనా లాగండి, వాటిని అంచుల మధ్య తరలించండి లేదా తీసివేయండి. మీరు డెస్క్‌టాప్‌ను రైట్-క్లిక్ చేసి విడ్జెట్‌లను సవరించు కూడా ఎంచుకోవచ్చు.</translation>
         </message>
         <message>
             <source>Edit widgets</source>
-            <translation type="unfinished" />
+            <translation>విడ్జెట్‌లను సవరించు</translation>
         </message>
         <message>
             <source>Look and place</source>
-            <translation type="unfinished" />
+            <translation>రూపం మరియు స్థానం</translation>
         </message>
         <message>
             <source>Style</source>
-            <translation type="unfinished" />
+            <translation>శైలి</translation>
         </message>
         <message>
             <source>Cards sit on a backing plate like the rest of Wild OS; bare widgets sit straight on the wallpaper</source>
-            <translation type="unfinished" />
+            <translation>కార్డ్‌లు మిగతా Wild OS లాగా ఒక బ్యాకింగ్ ప్లేట్‌పై ఉంటాయి; బేర్ విడ్జెట్‌లు నేరుగా వాల్‌పేపర్‌పై ఉంటాయి</translation>
         </message>
         <message>
             <source>Cards</source>
-            <translation type="unfinished" />
+            <translation>కార్డ్‌లు</translation>
         </message>
         <message>
             <source>Bare</source>
-            <translation type="unfinished" />
+            <translation>బేర్</translation>
         </message>
         <message>
             <source>Windows and widgets</source>
-            <translation type="unfinished" />
+            <translation>విండోలు మరియు విడ్జెట్‌లు</translation>
         </message>
         <message>
             <source>Windows can go over the widgets, or stop at them so the widgets always show</source>
-            <translation type="unfinished" />
+            <translation>విండోలు విడ్జెట్‌లపైకి వెళ్లవచ్చు, లేదా విడ్జెట్‌లు ఎప్పుడూ కనిపించేలా వాటి వద్దే ఆగవచ్చు</translation>
         </message>
         <message>
             <source>Windows cover them</source>
-            <translation type="unfinished" />
+            <translation>విండోలు వాటిని కప్పుతాయి</translation>
         </message>
         <message>
             <source>Windows stop at them</source>
-            <translation type="unfinished" />
+            <translation>విండోలు వాటి వద్ద ఆగుతాయి</translation>
         </message>
         <message>
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
-            <translation type="unfinished" />
+            <translation>రీడింగ్‌లు ఈ PC నుండి మరియు Wild OS సొంత యాప్‌ల నుండి వస్తాయి. మీరు టైప్ చేసే ప్రదేశానికి వాతావరణ సూచనను తీసుకురావడానికి వాతావరణం మాత్రమే ఆన్‌లైన్‌కు వెళ్తుంది.</translation>
         </message>
     </context>
     <context>
@@ -6072,11 +6222,11 @@
         <name>GameOverlaySection</name>
         <message>
             <source>Performance overlay</source>
-            <translation type="unfinished" />
+            <translation>పనితీరు ఓవర్‌లే</translation>
         </message>
         <message>
             <source>Show a performance overlay in games</source>
-            <translation type="unfinished">గేమ్‌లలో పనితీరు ఓవర్‌లే చూపించు</translation>
+            <translation>గేమ్‌లలో పనితీరు ఓవర్‌లేను చూపించు</translation>
         </message>
         <message>
             <source>Turning it off…</source>
@@ -6084,15 +6234,15 @@
         </message>
         <message>
             <source>Downloading the overlay…</source>
-            <translation type="unfinished">ఓవర్‌లేను డౌన్‌లోడ్ చేస్తోంది…</translation>
+            <translation>ఓవర్‌లేను డౌన్‌లోడ్ చేస్తోంది…</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation type="unfinished" />
+            <translation>Vulkan మరియు Proton గేమ్‌లలో ఫ్రేమ్ రేట్, ఫ్రేమ్ సమయం, మరియు ప్రాసెసర్, గ్రాఫిక్స్ రీడింగ్‌లు. ముందుగా Store నుండి Steamను ఇన్‌స్టాల్ చేయండి.</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
-            <translation type="unfinished" />
+            <translation>Vulkan మరియు Proton గేమ్‌లలో ఫ్రేమ్ రేట్, ఫ్రేమ్ సమయం, మరియు ప్రాసెసర్, గ్రాఫిక్స్ రీడింగ్‌లు.</translation>
         </message>
         <message>
             <source>On</source>
@@ -6104,19 +6254,19 @@
         </message>
         <message>
             <source>Detail</source>
-            <translation type="unfinished" />
+            <translation>వివరం</translation>
         </message>
         <message>
             <source>How much the overlay shows when a game starts.</source>
-            <translation type="unfinished" />
+            <translation>గేమ్ ప్రారంభమైనప్పుడు ఓవర్‌లే ఎంత చూపిస్తుంది.</translation>
         </message>
         <message>
             <source>Frame rate</source>
-            <translation type="unfinished" />
+            <translation>ఫ్రేమ్ రేట్</translation>
         </message>
         <message>
             <source>Bar</source>
-            <translation type="unfinished" />
+            <translation>బార్</translation>
         </message>
         <message>
             <source>Standard</source>
@@ -6124,19 +6274,19 @@
         </message>
         <message>
             <source>Detailed</source>
-            <translation type="unfinished" />
+            <translation>వివరంగా</translation>
         </message>
         <message>
             <source>Corner</source>
-            <translation type="unfinished" />
+            <translation>మూల</translation>
         </message>
         <message>
             <source>Where it sits on screen.</source>
-            <translation type="unfinished" />
+            <translation>అది స్క్రీన్‌పై ఎక్కడ ఉంటుంది.</translation>
         </message>
         <message>
             <source>Top left</source>
-            <translation type="unfinished" />
+            <translation>పైన ఎడమ</translation>
         </message>
         <message>
             <source>Top right</source>
@@ -6144,7 +6294,7 @@
         </message>
         <message>
             <source>Bottom left</source>
-            <translation type="unfinished" />
+            <translation>కింద ఎడమ</translation>
         </message>
         <message>
             <source>Bottom right</source>
@@ -6152,11 +6302,11 @@
         </message>
         <message>
             <source>Transparency</source>
-            <translation type="unfinished" />
+            <translation>పారదర్శకత</translation>
         </message>
         <message>
             <source>How much of the game shows through the panel.</source>
-            <translation type="unfinished" />
+            <translation>ప్యానెల్ గుండా గేమ్ ఎంత కనిపిస్తుంది.</translation>
         </message>
         <message>
             <source>%1%</source>
@@ -6164,15 +6314,15 @@
         </message>
         <message>
             <source>Frame rate cap</source>
-            <translation type="unfinished" />
+            <translation>ఫ్రేమ్ రేట్ పరిమితి</translation>
         </message>
         <message>
             <source>Holds games at this rate to keep the PC cooler and quieter.</source>
-            <translation type="unfinished" />
+            <translation>PCని చల్లగా మరియు నిశ్శబ్దంగా ఉంచడానికి గేమ్‌లను ఈ రేటు వద్ద ఉంచుతుంది.</translation>
         </message>
         <message>
             <source>%1 FPS</source>
-            <translation type="unfinished" />
+            <translation>%1 FPS</translation>
         </message>
         <message>
             <source>Keys</source>
@@ -6180,51 +6330,51 @@
         </message>
         <message>
             <source>Change the overlay without leaving the game.</source>
-            <translation type="unfinished" />
+            <translation>గేమ్ నుండి బయటకు రాకుండానే ఓవర్‌లేను మార్చండి.</translation>
         </message>
         <message>
             <source>Show keys</source>
-            <translation type="unfinished" />
+            <translation>కీలను చూపించు</translation>
         </message>
         <message>
             <source> plus </source>
-            <translation type="unfinished" />
+            <translation> ప్లస్ </translation>
         </message>
         <message>
             <source>Show or hide the overlay</source>
-            <translation type="unfinished" />
+            <translation>ఓవర్‌లేను చూపించు లేదా దాచు</translation>
         </message>
         <message>
             <source>Right Shift</source>
-            <translation type="unfinished" />
+            <translation>Right Shift</translation>
         </message>
         <message>
             <source>Move it to another corner</source>
-            <translation type="unfinished" />
+            <translation>దాన్ని మరో మూలకు తరలించు</translation>
         </message>
         <message>
             <source>Switch between detail levels</source>
-            <translation type="unfinished" />
+            <translation>వివర స్థాయిల మధ్య మారు</translation>
         </message>
         <message>
             <source>Turn the frame rate cap on or off</source>
-            <translation type="unfinished" />
+            <translation>ఫ్రేమ్ రేట్ పరిమితిని ఆన్ లేదా ఆఫ్ చేయి</translation>
         </message>
         <message>
             <source>Left Shift</source>
-            <translation type="unfinished" />
+            <translation>Left Shift</translation>
         </message>
         <message>
             <source>Start or stop logging to a file</source>
-            <translation type="unfinished" />
+            <translation>ఫైల్‌కు లాగింగ్‌ను ప్రారంభించు లేదా ఆపు</translation>
         </message>
         <message>
             <source>Reload the settings</source>
-            <translation type="unfinished" />
+            <translation>సెట్టింగ్‌లను మళ్లీ లోడ్ చేయి</translation>
         </message>
         <message>
             <source>While a game is running</source>
-            <translation type="unfinished" />
+            <translation>గేమ్ నడుస్తున్నప్పుడు</translation>
         </message>
     </context>
     <context>
@@ -6412,67 +6562,67 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%2లో %1</translation>
         </message>
         <message>
             <source>%1 of %2 files</source>
-            <translation type="unfinished" />
+            <translation>%2 ఫైళ్లలో %1</translation>
         </message>
         <message>
             <source>Download the driver</source>
-            <translation type="unfinished" />
+            <translation>డ్రైవర్‌ను డౌన్‌లోడ్ చేయి</translation>
         </message>
         <message>
             <source>Check the download</source>
-            <translation type="unfinished" />
+            <translation>డౌన్‌లోడ్‌ను తనిఖీ చేయి</translation>
         </message>
         <message>
             <source>Build it for this PC</source>
-            <translation type="unfinished" />
+            <translation>ఈ PC కోసం దాన్ని బిల్డ్ చేయి</translation>
         </message>
         <message>
             <source>Sign it for Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>సెక్యూర్ బూట్ కోసం దాన్ని సైన్ చేయి</translation>
         </message>
         <message>
             <source>Set it to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>PCతో పాటు ప్రారంభమయ్యేలా దాన్ని సెట్ చేయి</translation>
         </message>
         <message>
             <source>Remove NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA డ్రైవర్‌ను తీసివేయి</translation>
         </message>
         <message>
             <source>Set the open driver to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>ఓపెన్ డ్రైవర్ PCతో పాటు ప్రారంభమయ్యేలా సెట్ చేయి</translation>
         </message>
         <message>
             <source>The long step. About 5 minutes on most PCs.</source>
-            <translation type="unfinished" />
+            <translation>సుదీర్ఘ దశ. చాలా PCలలో సుమారు 5 నిమిషాలు.</translation>
         </message>
         <message>
             <source>Taking out the driver installed now first.</source>
-            <translation type="unfinished" />
+            <translation>ముందుగా ఇప్పుడు ఇన్‌స్టాల్ చేసిన డ్రైవర్‌ను తీసివేస్తోంది.</translation>
         </message>
         <message>
             <source>Updating the start-up files.</source>
-            <translation type="unfinished" />
+            <translation>ప్రారంభ ఫైళ్లను నవీకరిస్తోంది.</translation>
         </message>
         <message>
             <source>Updating Store apps for the new driver.</source>
-            <translation type="unfinished" />
+            <translation>కొత్త డ్రైవర్ కోసం Store యాప్‌లను నవీకరిస్తోంది.</translation>
         </message>
         <message>
             <source>Not needed, Secure Boot is off.</source>
-            <translation type="unfinished" />
+            <translation>అవసరం లేదు, సెక్యూర్ బూట్ ఆఫ్‌లో ఉంది.</translation>
         </message>
         <message>
             <source>Not needed again, this PC already trusts its key.</source>
-            <translation type="unfinished" />
+            <translation>మళ్లీ అవసరం లేదు, ఈ PC ఇప్పటికే దాని కీని నమ్ముతుంది.</translation>
         </message>
         <message>
             <source>Your PC asks for a code at the next restart.</source>
-            <translation type="unfinished" />
+            <translation>తదుపరి పునఃప్రారంభంలో మీ PC ఒక కోడ్ అడుగుతుంది.</translation>
         </message>
     </context>
     <context>
@@ -6599,31 +6749,31 @@
         </message>
         <message>
             <source>Going back to the open driver</source>
-            <translation type="unfinished" />
+            <translation>ఓపెన్ డ్రైవర్‌కు తిరిగి వెళ్తోంది</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver, version %1</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA డ్రైవర్, వెర్షన్ %1ను ఇన్‌స్టాల్ చేస్తోంది</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA డ్రైవర్‌ను ఇన్‌స్టాల్ చేస్తోంది</translation>
         </message>
         <message>
             <source>Step %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%2లో దశ %1</translation>
         </message>
         <message>
             <source>Save your work while this runs. Once it finishes, apps may not open until the PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>ఇది నడుస్తున్నప్పుడు మీ పనిని సేవ్ చేయండి. ఇది పూర్తయ్యాక, PC పునఃప్రారంభమయ్యే వరకు యాప్‌లు తెరుచుకోకపోవచ్చు.</translation>
         </message>
         <message>
             <source>Hide details</source>
-            <translation type="unfinished">వివరాలను దాచు</translation>
+            <translation>వివరాలను దాచు</translation>
         </message>
         <message>
             <source>Show details</source>
-            <translation type="unfinished" />
+            <translation>వివరాలను చూపించు</translation>
         </message>
     </context>
     <context>
@@ -8889,7 +9039,7 @@
         </message>
         <message>
             <source>On whenever on battery</source>
-            <translation type="unfinished" />
+            <translation>బ్యాటరీపై ఉన్నప్పుడల్లా ఆన్</translation>
         </message>
     </context>
     <context>
@@ -9168,83 +9318,83 @@
         </message>
         <message>
             <source>Chinese (Simplified, Pinyin)</source>
-            <translation type="unfinished" />
+            <translation>చైనీస్ (సరళీకృత, పిన్యిన్)</translation>
         </message>
         <message>
             <source>Chinese (Traditional, Zhuyin)</source>
-            <translation type="unfinished" />
+            <translation>చైనీస్ (సాంప్రదాయ, ఝుయిన్)</translation>
         </message>
         <message>
             <source>Japanese</source>
-            <translation type="unfinished" />
+            <translation>జపనీస్</translation>
         </message>
         <message>
             <source>Korean</source>
-            <translation type="unfinished" />
+            <translation>కొరియన్</translation>
         </message>
         <message>
             <source>Bangla (Avro Phonetic)</source>
-            <translation type="unfinished" />
+            <translation>బంగ్లా (అవ్రో ఫొనెటిక్)</translation>
         </message>
         <message>
             <source>Hindi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>హిందీ (ఫొనెటిక్)</translation>
         </message>
         <message>
             <source>Marathi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>మరాఠీ (ఫొనెటిక్)</translation>
         </message>
         <message>
             <source>Tamil (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>తమిళం (ఫొనెటిక్)</translation>
         </message>
         <message>
             <source>Telugu (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>తెలుగు (ఫొనెటిక్)</translation>
         </message>
         <message>
             <source>Letters add the accents: aa for â, s after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>అక్షరాలు యాసలను జోడిస్తాయి: â కోసం aa, అక్యూట్ యాస కోసం అచ్చు తర్వాత s</translation>
         </message>
         <message>
             <source>Numbers add the accents: a6 for â, 1 after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>అంకెలు యాసలను జోడిస్తాయి: â కోసం a6, అక్యూట్ యాస కోసం అచ్చు తర్వాత 1</translation>
         </message>
         <message>
             <source>Type a word's Pinyin, then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>ఒక పదం యొక్క పిన్యిన్‌ను టైప్ చేసి, దాని అక్షరాలను ఎంచుకోండి</translation>
         </message>
         <message>
             <source>Type Zhuyin (Bopomofo), then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>ఝుయిన్ (బొపొమొఫొ) టైప్ చేసి, దాని అక్షరాలను ఎంచుకోండి</translation>
         </message>
         <message>
             <source>Type in romaji for hiragana, with kanji to pick from</source>
-            <translation type="unfinished" />
+            <translation>హిరగానా కోసం రోమాజీలో టైప్ చేయండి, ఎంచుకోవడానికి కాంజీతో</translation>
         </message>
         <message>
             <source>Hangul on the standard two-set (Dubeolsik) layout</source>
-            <translation type="unfinished" />
+            <translation>ప్రామాణిక టూ-సెట్ (దుబెయోల్సిక్) లేఅవుట్‌లో హంగుల్</translation>
         </message>
         <message>
             <source>Type Bangla in English letters as it sounds: ami becomes আমি</source>
-            <translation type="unfinished" />
+            <translation>బంగ్లాను ఉచ్చారణ ప్రకారం ఇంగ్లీష్ అక్షరాలలో టైప్ చేయండి: ami అంటే আমি అవుతుంది</translation>
         </message>
         <message>
             <source>Type Hindi in English letters as it sounds: namaste becomes नमस्ते</source>
-            <translation type="unfinished" />
+            <translation>హిందీని ఉచ్చారణ ప్రకారం ఇంగ్లీష్ అక్షరాలలో టైప్ చేయండి: namaste అంటే नमस्ते అవుతుంది</translation>
         </message>
         <message>
             <source>Type Marathi in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>మరాఠీని ఉచ్చారణ ప్రకారం ఇంగ్లీష్ అక్షరాలలో టైప్ చేయండి</translation>
         </message>
         <message>
             <source>Type Tamil in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>తమిళాన్ని ఉచ్చారణ ప్రకారం ఇంగ్లీష్ అక్షరాలలో టైప్ చేయండి</translation>
         </message>
         <message>
             <source>Type Telugu in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>తెలుగును ఉచ్చారణ ప్రకారం ఇంగ్లీష్ అక్షరాలలో టైప్ చేయండి</translation>
         </message>
     </context>
     <context>
@@ -9578,51 +9728,51 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>టైపింగ్ పద్ధతులు</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>చైనీస్, జపనీస్, కొరియన్, బంగ్లా, హిందీ, వియత్నామీస్ మరియు మరిన్ని</translation>
         </message>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>ఒక టైపింగ్ పద్ధతికి డౌన్‌లోడ్ అవసరం</translation>
         </message>
         <message>
             <source>Keyboard light</source>
-            <translation type="unfinished" />
+            <translation>కీబోర్డ్ లైట్</translation>
         </message>
         <message>
             <source>Turn the keyboard light off</source>
-            <translation type="unfinished" />
+            <translation>కీబోర్డ్ లైట్‌ను ఆఫ్ చేయి</translation>
         </message>
         <message>
             <source>When you haven't typed or moved the pointer for a while. It comes back on at the next key press.</source>
-            <translation type="unfinished" />
+            <translation>మీరు కొంతసేపు టైప్ చేయనప్పుడు లేదా పాయింటర్‌ను కదిలించనప్పుడు. తదుపరి కీ నొక్కినప్పుడు ఇది మళ్లీ ఆన్ అవుతుంది.</translation>
         </message>
         <message>
             <source>After 5 seconds</source>
-            <translation type="unfinished" />
+            <translation>5 సెకన్ల తర్వాత</translation>
         </message>
         <message>
             <source>After 10 seconds</source>
-            <translation type="unfinished" />
+            <translation>10 సెకన్ల తర్వాత</translation>
         </message>
         <message>
             <source>After 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>30 సెకన్ల తర్వాత</translation>
         </message>
         <message>
             <source>After 1 minute</source>
-            <translation type="unfinished">1 నిమిషం తర్వాత</translation>
+            <translation>1 నిమిషం తర్వాత</translation>
         </message>
         <message>
             <source>After 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>5 నిమిషాల తర్వాత</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">ఎప్పుడూ కాదు</translation>
+            <translation>ఎప్పుడూ వద్దు</translation>
         </message>
     </context>
     <context>
@@ -9847,6 +9997,274 @@
         <message>
             <source>Stay on this page</source>
             <translation>ఈ పేజీలోనే ఉండు</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorConflictsDialog</name>
+        <message>
+            <source>Changed on both devices</source>
+            <translation>రెండు పరికరాలలోనూ మార్చబడింది</translation>
+        </message>
+        <message>
+            <source>These files were changed on two devices before they could catch up with each other, so both copies were kept. Open them to compare, then keep one or both.</source>
+            <translation>ఈ ఫైళ్లు ఒకదానితో ఒకటి సరిపోలకముందే రెండు పరికరాలలో మార్చబడ్డాయి, కాబట్టి రెండు కాపీలూ ఉంచబడ్డాయి. పోల్చడానికి వాటిని తెరిచి, ఆపై ఒకటి లేదా రెండింటినీ ఉంచుకోండి.</translation>
+        </message>
+        <message>
+            <source>The copy that kept the name</source>
+            <translation>పేరును నిలుపుకున్న కాపీ</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>తెరువు</translation>
+        </message>
+        <message>
+            <source>Keep this one</source>
+            <translation>దీన్ని ఉంచు</translation>
+        </message>
+        <message>
+            <source>The changes made on %1</source>
+            <translation>%1లో చేసిన మార్పులు</translation>
+        </message>
+        <message>
+            <source>Keep both</source>
+            <translation>రెండింటినీ ఉంచు</translation>
+        </message>
+        <message>
+            <source>Both files stay, each under its own name</source>
+            <translation>రెండు ఫైళ్లూ ఉంటాయి, ఒక్కొక్కటి దాని సొంత పేరుతో</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>మూసివేయి</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorFolderDialog</name>
+        <message>
+            <source>Change how %1 is mirrored</source>
+            <translation>%1 ఎలా మిర్రర్ అవుతుందో మార్చు</translation>
+        </message>
+        <message>
+            <source>Mirror a folder</source>
+            <translation>ఫోల్డర్‌ను మిర్రర్ చేయి</translation>
+        </message>
+        <message>
+            <source>Mirroring keeps folders the same on each device. It is not a backup.</source>
+            <translation>మిర్రరింగ్ ప్రతి పరికరంలో ఫోల్డర్‌లను ఒకేలా ఉంచుతుంది. ఇది బ్యాకప్ కాదు.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>ఫోల్డర్</translation>
+        </message>
+        <message>
+            <source>No folder chosen yet</source>
+            <translation>ఇంకా ఏ ఫోల్డర్‌నూ ఎంచుకోలేదు</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>మార్చు</translation>
+        </message>
+        <message>
+            <source>Choose</source>
+            <translation>ఎంచుకో</translation>
+        </message>
+        <message>
+            <source>On this network</source>
+            <translation>ఈ నెట్‌వర్క్‌లో</translation>
+        </message>
+        <message>
+            <source>Not on this network right now. It catches up when it is</source>
+            <translation>ప్రస్తుతం ఈ నెట్‌వర్క్‌లో లేదు. అది వచ్చినప్పుడు సరిపోలుతుంది</translation>
+        </message>
+        <message>
+            <source>Changes go</source>
+            <translation>మార్పులు వెళ్లే దిశ</translation>
+        </message>
+        <message>
+            <source>Both ways</source>
+            <translation>రెండు వైపులా</translation>
+        </message>
+        <message>
+            <source>From this PC only</source>
+            <translation>ఈ PC నుండి మాత్రమే</translation>
+        </message>
+        <message>
+            <source>To this PC only</source>
+            <translation>ఈ PCకి మాత్రమే</translation>
+        </message>
+        <message>
+            <source>Only on networks I trust</source>
+            <translation>నేను నమ్మే నెట్‌వర్క్‌లలో మాత్రమే</translation>
+        </message>
+        <message>
+            <source>Waits until this PC is on a network marked Home</source>
+            <translation>ఈ PC హోమ్‌గా గుర్తించిన నెట్‌వర్క్‌లో ఉండే వరకు వేచి ఉంటుంది</translation>
+        </message>
+        <message>
+            <source>Choose a folder to mirror</source>
+            <translation>మిర్రర్ చేయడానికి ఫోల్డర్‌ను ఎంచుకోండి</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>సేవ్ చేయి</translation>
+        </message>
+        <message>
+            <source>Mirror</source>
+            <translation>మిర్రర్ చేయి</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>రద్దు చేయి</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFolders</name>
+        <message>
+            <source>Choose a folder in your home folder.</source>
+            <translation>మీ హోమ్ ఫోల్డర్‌లోని ఒక ఫోల్డర్‌ను ఎంచుకోండి.</translation>
+        </message>
+        <message>
+            <source>Hidden folders and system folders can't be mirrored.</source>
+            <translation>దాచిన ఫోల్డర్‌లు మరియు సిస్టమ్ ఫోల్డర్‌లను మిర్రర్ చేయలేరు.</translation>
+        </message>
+        <message>
+            <source>This folder, or one inside it, is already mirrored.</source>
+            <translation>ఈ ఫోల్డర్, లేదా దాని లోపలి ఒకటి, ఇప్పటికే మిర్రర్ చేయబడింది.</translation>
+        </message>
+        <message>
+            <source>Mirrored folders isn't installed on this PC.</source>
+            <translation>మిర్రర్ చేసిన ఫోల్డర్‌లు ఈ PCలో ఇన్‌స్టాల్ చేయబడలేదు.</translation>
+        </message>
+        <message>
+            <source>That device isn't linked any more.</source>
+            <translation>ఆ పరికరం ఇప్పుడు లింక్ చేయబడి లేదు.</translation>
+        </message>
+        <message>
+            <source>The linked devices service didn't answer. Try again.</source>
+            <translation>లింక్ చేసిన పరికరాల సేవ స్పందించలేదు. మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFoldersPage</name>
+        <message>
+            <source>Not mirrored with any device</source>
+            <translation>ఏ పరికరంతోనూ మిర్రర్ చేయబడలేదు</translation>
+        </message>
+        <message>
+            <source>With %1</source>
+            <translation>%1తో</translation>
+        </message>
+        <message>
+            <source>With %1 and %2</source>
+            <translation>%1 మరియు %2తో</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>తాజాగా ఉంది</translation>
+        </message>
+        <message>
+            <source>Sending %1 of %2 files</source>
+            <translation>%2 ఫైళ్లలో %1 పంపుతోంది</translation>
+        </message>
+        <message>
+            <source>Getting %1 of %2 files</source>
+            <translation>%2 ఫైళ్లలో %1 అందుకుంటోంది</translation>
+        </message>
+        <message>
+            <source>Waiting for %1 and %2. They aren't on this network</source>
+            <translation>%1 మరియు %2 కోసం వేచి ఉంది. అవి ఈ నెట్‌వర్క్‌లో లేవు</translation>
+        </message>
+        <message>
+            <source>Waiting for %1. It isn't on this network</source>
+            <translation>%1 కోసం వేచి ఉంది. అది ఈ నెట్‌వర్క్‌లో లేదు</translation>
+        </message>
+        <message>
+            <source>Waiting for a network marked Home</source>
+            <translation>హోమ్‌గా గుర్తించిన నెట్‌వర్క్ కోసం వేచి ఉంది</translation>
+        </message>
+        <message>
+            <source>1 file was changed on both devices. Both copies were kept</source>
+            <translation>1 ఫైల్ రెండు పరికరాలలోనూ మార్చబడింది. రెండు కాపీలూ ఉంచబడ్డాయి</translation>
+        </message>
+        <message>
+            <source>%1 files were changed on both devices. Both copies were kept</source>
+            <translation>%1 ఫైళ్లు రెండు పరికరాలలోనూ మార్చబడ్డాయి. రెండు కాపీలూ ఉంచబడ్డాయి</translation>
+        </message>
+        <message>
+            <source>Checking files</source>
+            <translation>ఫైళ్లను తనిఖీ చేస్తోంది</translation>
+        </message>
+        <message>
+            <source>This folder can't be mirrored right now</source>
+            <translation>ఈ ఫోల్డర్‌ను ప్రస్తుతం మిర్రర్ చేయలేరు</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>సిద్ధమవుతోంది</translation>
+        </message>
+        <message>
+            <source>Show in Files</source>
+            <translation>ఫైళ్లలో చూపించు</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>మార్చు</translation>
+        </message>
+        <message>
+            <source>Stop mirroring</source>
+            <translation>మిర్రరింగ్ ఆపు</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>అది పని చేయలేదు</translation>
+        </message>
+        <message>
+            <source>A mirrored folder stays the same on each device you choose. Changes go straight between them over your own network, with nothing stored anywhere else.</source>
+            <translation>మిర్రర్ చేసిన ఫోల్డర్ మీరు ఎంచుకునే ప్రతి పరికరంలో ఒకేలా ఉంటుంది. మార్పులు మీ సొంత నెట్‌వర్క్ ద్వారా నేరుగా వాటి మధ్య వెళ్తాయి, మరెక్కడా ఏదీ నిల్వ చేయబడదు.</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with %1</source>
+            <translation>%1తో మిర్రర్ చేసిన ఫోల్డర్‌లు</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with this device</source>
+            <translation>ఈ పరికరంతో మిర్రర్ చేసిన ఫోల్డర్‌లు</translation>
+        </message>
+        <message>
+            <source>Show all</source>
+            <translation>అన్నీ చూపించు</translation>
+        </message>
+        <message>
+            <source>Link another PC first</source>
+            <translation>ముందుగా మరో PCని లింక్ చేయండి</translation>
+        </message>
+        <message>
+            <source>Mirrored folders works between PCs running Wild OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
+            <translation>మిర్రర్ చేసిన ఫోల్డర్‌లు లింక్ చేసిన పరికరాలలో లింక్ చేయబడిన, Wild OS నడుస్తున్న PCల మధ్య పని చేస్తుంది. లింక్ చేసిన PC అదే నెట్‌వర్క్‌లో ఉన్నప్పుడు ఇక్కడ కనిపిస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>సమీక్షించు</translation>
+        </message>
+        <message>
+            <source>Options for %1</source>
+            <translation>%1 కోసం ఎంపికలు</translation>
+        </message>
+        <message>
+            <source>Add a mirrored folder</source>
+            <translation>మిర్రర్ చేసిన ఫోల్డర్‌ను జోడించు</translation>
+        </message>
+        <message>
+            <source>Stop mirroring %1?</source>
+            <translation>%1 మిర్రరింగ్ ఆపాలా?</translation>
+        </message>
+        <message>
+            <source>The files stay where they are on every device. Changes stop going between them.</source>
+            <translation>ఫైళ్లు ప్రతి పరికరంలో ఉన్న చోటే ఉంటాయి. మార్పులు వాటి మధ్య వెళ్లడం ఆగిపోతుంది.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>రద్దు చేయి</translation>
         </message>
     </context>
     <context>
@@ -10087,7 +10505,7 @@
         <name>NavPane</name>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>నావిగేషన్‌ను తెరువు</translation>
         </message>
     </context>
     <context>
@@ -11040,19 +11458,19 @@
         </message>
         <message>
             <source>Turn on do not disturb automatically when playing a game</source>
-            <translation type="unfinished" />
+            <translation>గేమ్ ఆడుతున్నప్పుడు అంతరాయం కలిగించవద్దును ఆటోమేటిక్‌గా ఆన్ చేయి</translation>
         </message>
         <message>
             <source>Notifications wait in the list until the game closes</source>
-            <translation type="unfinished" />
+            <translation>గేమ్ మూసే వరకు నోటిఫికేషన్‌లు జాబితాలో వేచి ఉంటాయి</translation>
         </message>
         <message>
             <source>Turn on do not disturb automatically when using an app full screen</source>
-            <translation type="unfinished" />
+            <translation>యాప్‌ను పూర్తి స్క్రీన్‌లో ఉపయోగిస్తున్నప్పుడు అంతరాయం కలిగించవద్దును ఆటోమేటిక్‌గా ఆన్ చేయి</translation>
         </message>
         <message>
             <source>Videos, slideshows and anything else filling the screen</source>
-            <translation type="unfinished" />
+            <translation>వీడియోలు, స్లైడ్‌షోలు మరియు స్క్రీన్‌ను నింపే మరేదైనా</translation>
         </message>
     </context>
     <context>
@@ -11910,24 +12328,16 @@
             <translation>Steam మరియు గేమ్‌లు</translation>
         </message>
         <message>
-            <source>Phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone for notifications, texts, calls and files</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Widgets</source>
-            <translation type="unfinished" />
+            <translation>విడ్జెట్‌లు</translation>
         </message>
         <message>
             <source>Clock, weather and live readings along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>స్క్రీన్ అంచుల వెంబడి గడియారం, వాతావరణం మరియు లైవ్ రీడింగ్‌లు</translation>
         </message>
         <message>
             <source>Steam, Windows games, GameMode and the performance overlay</source>
-            <translation type="unfinished" />
+            <translation>Steam, Windows గేమ్‌లు, GameMode మరియు పనితీరు ఓవర్‌లే</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -11947,23 +12357,23 @@
         </message>
         <message>
             <source>What happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>మీరు డ్రైవ్, మెమరీ కార్డ్ లేదా ఫోన్‌ను ప్లగ్ ఇన్ చేసినప్పుడు ఏమి జరుగుతుంది</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>స్క్రీన్ సేవర్</translation>
         </message>
         <message>
             <source>Wallpapers, Aurora, Matrix and more after a while without use</source>
-            <translation type="unfinished" />
+            <translation>కొంతసేపు ఉపయోగించకపోతే వాల్‌పేపర్‌లు, అరోరా, మ్యాట్రిక్స్ మరియు మరిన్ని</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>టైపింగ్ పద్ధతులు</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>చైనీస్, జపనీస్, కొరియన్, బంగ్లా, హిందీ, వియత్నామీస్ మరియు మరిన్ని</translation>
         </message>
         <message>
             <source>Voice</source>
@@ -11973,40 +12383,48 @@
             <source>The voice that reads aloud, and how fast</source>
             <translation>బిగ్గరగా చదివే స్వరం, ఎంత వేగంగా</translation>
         </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>బ్యాకప్ మరియు రివైండ్</translation>
+        </message>
+        <message>
+            <source>Earlier versions of your files, on this PC and your backup drive</source>
+            <translation>మీ ఫైళ్ల మునుపటి వెర్షన్‌లు, ఈ PCలో మరియు మీ బ్యాకప్ డ్రైవ్‌లో</translation>
+        </message>
+        <message>
+            <source>Linked devices</source>
+            <translation>లింక్ చేసిన పరికరాలు</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC for notifications, the clipboard and files</source>
+            <translation>నోటిఫికేషన్‌లు, క్లిప్‌బోర్డ్ మరియు ఫైళ్ల కోసం మీ ఫోన్ లేదా మరో PCని లింక్ చేయండి</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>మిర్రర్ చేసిన ఫోల్డర్‌లు</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on your linked devices</source>
+            <translation>మీ లింక్ చేసిన పరికరాలలో ఒకేలా ఉంచబడే ఫోల్డర్‌లు</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
         <message>
-            <source>Pair with %1?</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Not paired</source>
-            <translation>పెయిర్ చేయలేదు</translation>
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Waiting for your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Code %1</source>
-            <translation type="unfinished" />
+            <translation>కోడ్ %1</translation>
         </message>
         <message>
             <source>Check the same code is showing on your phone</source>
-            <translation type="unfinished" />
+            <translation>మీ ఫోన్‌లో అదే కోడ్ కనిపిస్తోందో లేదో తనిఖీ చేయండి</translation>
         </message>
         <message>
             <source>Now choose Pair on your phone too</source>
-            <translation type="unfinished" />
+            <translation>ఇప్పుడు మీ ఫోన్‌లో కూడా పెయిర్ ఎంచుకోండి</translation>
         </message>
         <message>
             <source>Pairing stays between these two devices. Nothing goes through the internet, and you can unpair from either side.</source>
-            <translation type="unfinished" />
+            <translation>పెయిరింగ్ ఈ రెండు పరికరాల మధ్యే ఉంటుంది. ఏదీ ఇంటర్నెట్ ద్వారా వెళ్లదు, మరియు మీరు ఏ వైపు నుండైనా అన్‌పెయిర్ చేయవచ్చు.</translation>
         </message>
         <message>
             <source>Close</source>
@@ -12022,7 +12440,7 @@
         </message>
         <message>
             <source>Codes match, pair</source>
-            <translation type="unfinished" />
+            <translation>కోడ్‌లు సరిపోలాయి, పెయిర్ చేయి</translation>
         </message>
         <message>
             <source>Connected</source>
@@ -12030,7 +12448,43 @@
         </message>
         <message>
             <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation type="unfinished" />
+            <translation>మీ ఫోన్‌లో, సెట్టింగ్‌లు &gt; కంప్యూటర్ తెరిచి పెయిర్ ఎంచుకోండి. బ్లూటూత్‌ను ఆన్‌లో ఉంచి, రెండింటినీ ఒకే Wi-Fiలో ఉంచండి, లేదా వాటిని కేబుల్‌తో కనెక్ట్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Link with %1?</source>
+            <translation>%1తో లింక్ చేయాలా?</translation>
+        </message>
+        <message>
+            <source>Not linked</source>
+            <translation>లింక్ చేయబడలేదు</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>పరికరాన్ని లింక్ చేయి</translation>
+        </message>
+        <message>
+            <source>Waiting for your phone or another PC</source>
+            <translation>మీ ఫోన్ లేదా మరో PC కోసం వేచి ఉంది</translation>
+        </message>
+        <message>
+            <source>Check the same code is showing on the other PC</source>
+            <translation>అవతలి PCలో అదే కోడ్ కనిపిస్తోందో లేదో తనిఖీ చేయండి</translation>
+        </message>
+        <message>
+            <source>Now choose Codes match on the other PC too</source>
+            <translation>ఇప్పుడు అవతలి PCలో కూడా కోడ్‌లు సరిపోలాయి ఎంచుకోండి</translation>
+        </message>
+        <message>
+            <source>PCs nearby</source>
+            <translation>సమీపంలోని PCలు</translation>
+        </message>
+        <message>
+            <source>On another Wild OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
+            <translation>ఈ నెట్‌వర్క్‌లోని మరో Wild OS PCలో, సెట్టింగ్‌లు &gt; లింక్ చేసిన పరికరాలు తెరిచి పరికరాన్ని లింక్ చేయి ఎంచుకోండి. అది ఇక్కడ కనిపిస్తుంది. రెండు PCలలోనూ నెట్‌వర్క్ హోమ్‌గా గుర్తించబడి ఉండాలి.</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>లింక్ చేయి</translation>
         </message>
     </context>
     <context>
@@ -12272,70 +12726,70 @@
         <name>PhoneLink</name>
         <message>
             <source>Pairing was turned down on one of the screens.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not prove who it is, so it was not paired. Try again.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>No phone answered in two minutes. Try again when your phone is ready.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The connection to the phone dropped before pairing finished. Try again.</source>
-            <translation type="unfinished" />
+            <translation>స్క్రీన్‌లలో ఒకదానిపై పెయిరింగ్ తిరస్కరించబడింది.</translation>
         </message>
         <message>
             <source>Pairing could not start: %1</source>
-            <translation type="unfinished" />
+            <translation>పెయిరింగ్ ప్రారంభం కాలేదు: %1</translation>
         </message>
         <message>
             <source>The answer did not reach the phone link.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not be unpaired. Try again.</source>
-            <translation type="unfinished" />
+            <translation>సమాధానం ఫోన్ లింక్‌కు చేరలేదు.</translation>
         </message>
         <message>
             <source>That setting could not be changed. Try again.</source>
-            <translation type="unfinished" />
+            <translation>ఆ సెట్టింగ్‌ను మార్చడం సాధ్యం కాలేదు. మళ్లీ ప్రయత్నించండి.</translation>
         </message>
         <message>
             <source>Your phone is not connected, so it could not ring.</source>
-            <translation type="unfinished" />
+            <translation>మీ ఫోన్ కనెక్ట్ కాలేదు, కాబట్టి అది రింగ్ కాలేదు.</translation>
         </message>
         <message>
             <source>The files did not go. Check your phone is in reach with Files and photos on.</source>
-            <translation type="unfinished" />
+            <translation>ఫైళ్లు వెళ్లలేదు. ఫైళ్లు మరియు ఫోటోలు ఆన్‌లో ఉండి మీ ఫోన్ అందుబాటులో ఉందో లేదో తనిఖీ చేయండి.</translation>
         </message>
         <message>
             <source>Some files did not go. Check your phone is in reach and send those again.</source>
-            <translation type="unfinished" />
+            <translation>కొన్ని ఫైళ్లు వెళ్లలేదు. మీ ఫోన్ అందుబాటులో ఉందో లేదో తనిఖీ చేసి వాటిని మళ్లీ పంపండి.</translation>
+        </message>
+        <message>
+            <source>The other device could not prove who it is, so it was not linked. Try again.</source>
+            <translation>అవతలి పరికరం తానెవరో నిరూపించలేకపోయింది, కాబట్టి అది లింక్ చేయబడలేదు. మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>Nothing answered in two minutes. Try again when the other device is ready.</source>
+            <translation>రెండు నిమిషాల్లో ఏదీ స్పందించలేదు. అవతలి పరికరం సిద్ధంగా ఉన్నప్పుడు మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>The connection dropped before pairing finished. Try again.</source>
+            <translation>పెయిరింగ్ పూర్తి కాకముందే కనెక్షన్ తెగిపోయింది. మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>That PC could not be reached. Check Link a device is still open on it.</source>
+            <translation>ఆ PCని చేరుకోవడం సాధ్యం కాలేదు. దానిలో పరికరాన్ని లింక్ చేయి ఇంకా తెరిచి ఉందో లేదో తనిఖీ చేయండి.</translation>
+        </message>
+        <message>
+            <source>The device could not be unlinked. Try again.</source>
+            <translation>పరికరాన్ని అన్‌లింక్ చేయడం సాధ్యం కాలేదు. మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the PC is connected with Send files on.</source>
+            <translation>ఫైళ్లు వెళ్లలేదు. PC ఫైళ్లను పంపు ఆన్‌తో కనెక్ట్ అయి ఉందో లేదో తనిఖీ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Check the PC is connected and send those again.</source>
+            <translation>కొన్ని ఫైళ్లు వెళ్లలేదు. PC కనెక్ట్ అయి ఉందో లేదో తనిఖీ చేసి వాటిని మళ్లీ పంపండి.</translation>
         </message>
     </context>
     <context>
         <name>PhonePage</name>
         <message>
             <source>That did not work</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. It works with Wild OS Mobile, straight between the two, with no account.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
+            <translation>అది పని చేయలేదు</translation>
         </message>
         <message>
             <source>Connected nearby</source>
-            <translation type="unfinished" />
+            <translation>సమీపంలో కనెక్ట్ అయింది</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -12347,23 +12801,23 @@
         </message>
         <message>
             <source>Wild OS Mobile</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Mobile</translation>
         </message>
         <message>
             <source>Ring phone</source>
-            <translation type="unfinished" />
+            <translation>ఫోన్‌ను రింగ్ చేయి</translation>
         </message>
         <message>
             <source>Send files</source>
-            <translation type="unfinished" />
+            <translation>ఫైళ్లను పంపు</translation>
         </message>
         <message>
             <source>Unpair</source>
-            <translation type="unfinished" />
+            <translation>అన్‌పెయిర్ చేయి</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>రోజువారీ</translation>
         </message>
         <message>
             <source>Notifications</source>
@@ -12371,39 +12825,39 @@
         </message>
         <message>
             <source>Phone notifications show here, and you can reply from them</source>
-            <translation type="unfinished" />
+            <translation>ఫోన్ నోటిఫికేషన్‌లు ఇక్కడ కనిపిస్తాయి, మరియు మీరు వాటి నుండి సమాధానం ఇవ్వవచ్చు</translation>
         </message>
         <message>
             <source>Calls and texts</source>
-            <translation type="unfinished" />
+            <translation>కాల్స్ మరియు సందేశాలు</translation>
         </message>
         <message>
             <source>Answer calls with this computer's speakers and mic, and send texts</source>
-            <translation type="unfinished" />
+            <translation>ఈ కంప్యూటర్ స్పీకర్‌లు మరియు మైక్‌తో కాల్స్‌కు సమాధానం ఇవ్వండి, మరియు సందేశాలు పంపండి</translation>
         </message>
         <message>
             <source>Shared clipboard</source>
-            <translation type="unfinished" />
+            <translation>షేర్ చేసిన క్లిప్‌బోర్డ్</translation>
         </message>
         <message>
             <source>Copy on one, paste on the other. Passwords and codes stay put unless you tap</source>
-            <translation type="unfinished" />
+            <translation>ఒకదానిలో కాపీ చేయండి, మరోదానిలో పేస్ట్ చేయండి. మీరు ట్యాప్ చేస్తే తప్ప పాస్‌వర్డ్‌లు మరియు కోడ్‌లు అక్కడే ఉంటాయి</translation>
         </message>
         <message>
             <source>Files and photos</source>
-            <translation type="unfinished" />
+            <translation>ఫైళ్లు మరియు ఫోటోలు</translation>
         </message>
         <message>
             <source>New photos and downloads from your phone appear in Files</source>
-            <translation type="unfinished" />
+            <translation>మీ ఫోన్ నుండి కొత్త ఫోటోలు మరియు డౌన్‌లోడ్‌లు ఫైళ్లలో కనిపిస్తాయి</translation>
         </message>
         <message>
             <source>Instant hotspot</source>
-            <translation type="unfinished" />
+            <translation>తక్షణ హాట్‌స్పాట్</translation>
         </message>
         <message>
             <source>Your phone shows in the network list. No password needed</source>
-            <translation type="unfinished" />
+            <translation>మీ ఫోన్ నెట్‌వర్క్ జాబితాలో కనిపిస్తుంది. పాస్‌వర్డ్ అవసరం లేదు</translation>
         </message>
         <message>
             <source>On</source>
@@ -12419,31 +12873,111 @@
         </message>
         <message>
             <source>Approve with your phone</source>
-            <translation type="unfinished" />
+            <translation>మీ ఫోన్‌తో ఆమోదించండి</translation>
         </message>
         <message>
             <source>Admin prompts and sudo can ask for your fingerprint on the phone. Your password always works too.</source>
-            <translation type="unfinished" />
+            <translation>అడ్మిన్ ప్రాంప్ట్‌లు మరియు sudo ఫోన్‌లో మీ వేలిముద్రను అడగవచ్చు. మీ పాస్‌వర్డ్ కూడా ఎప్పుడూ పని చేస్తుంది.</translation>
         </message>
         <message>
             <source>Send to %1</source>
-            <translation type="unfinished" />
+            <translation>%1కు పంపు</translation>
         </message>
         <message>
             <source>Unpair %1?</source>
-            <translation type="unfinished" />
+            <translation>%1ను అన్‌పెయిర్ చేయాలా?</translation>
         </message>
         <message>
             <source>This computer and the phone forget each other, on both sides. You can pair them again at any time.</source>
-            <translation type="unfinished" />
+            <translation>ఈ కంప్యూటర్ మరియు ఫోన్ రెండు వైపులా ఒకదాన్నొకటి మర్చిపోతాయి. మీరు ఎప్పుడైనా వాటిని మళ్లీ పెయిర్ చేయవచ్చు.</translation>
         </message>
         <message>
             <source>Cancel</source>
             <translation>రద్దు చేయి</translation>
         </message>
         <message>
-            <source>Phone link is experimental. For now it only works with phones running Wild OS Mobile.</source>
-            <translation type="unfinished" />
+            <source>today</source>
+            <translation>ఈరోజు</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>నిన్న</translation>
+        </message>
+        <message>
+            <source>Connected nearby, battery %1%</source>
+            <translation>సమీపంలో కనెక్ట్ అయింది, బ్యాటరీ %1%</translation>
+        </message>
+        <message>
+            <source>Connected on this network</source>
+            <translation>ఈ నెట్‌వర్క్‌లో కనెక్ట్ అయింది</translation>
+        </message>
+        <message>
+            <source>Not connected, last seen %1</source>
+            <translation>కనెక్ట్ కాలేదు, చివరిసారి కనిపించింది %1</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC</source>
+            <translation>మీ ఫోన్ లేదా మరో PCని లింక్ చేయండి</translation>
+        </message>
+        <message>
+            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Wild OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
+            <translation>మీ ఫోన్ నోటిఫికేషన్‌లు, సందేశాలు మరియు కాల్స్‌ను ఇక్కడ చూడండి, క్లిప్‌బోర్డ్ మరియు ఫైళ్లను షేర్ చేయండి, మరియు దాన్ని హాట్‌స్పాట్‌గా ఉపయోగించండి. ఒకదానిలో కాపీ చేసి మరోదానిలో పేస్ట్ చేయడానికి, వాటి మధ్య ఫైళ్లను పంపడానికి మరో Wild OS PCని లింక్ చేయండి. ఇది ఖాతా లేకుండా, నేరుగా రెండింటి మధ్య పని చేస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
+            <translation>లింక్ చేసిన పరికరాలు ప్రయోగాత్మకం. ఫోన్‌లకు Wild OS Mobile అవసరం, మరియు PCలు హోమ్‌గా గుర్తించిన నెట్‌వర్క్‌లో ఉండాలి.</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>పరికరాన్ని లింక్ చేయి</translation>
+        </message>
+        <message>
+            <source>Your devices</source>
+            <translation>మీ పరికరాలు</translation>
+        </message>
+        <message>
+            <source>Shown below</source>
+            <translation>క్రింద చూపబడింది</translation>
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation>Wild OS</translation>
+        </message>
+        <message>
+            <source>Unlink</source>
+            <translation>అన్‌లింక్ చేయి</translation>
+        </message>
+        <message>
+            <source>Between this PC and %1</source>
+            <translation>ఈ PC మరియు %1 మధ్య</translation>
+        </message>
+        <message>
+            <source>Copy on one, paste on the other. Passwords and codes stay on the PC they were copied on</source>
+            <translation>ఒకదానిలో కాపీ చేయండి, మరోదానిలో పేస్ట్ చేయండి. పాస్‌వర్డ్‌లు మరియు కోడ్‌లు అవి కాపీ చేయబడిన PCలోనే ఉంటాయి</translation>
+        </message>
+        <message>
+            <source>No prompt between your own devices</source>
+            <translation>మీ సొంత పరికరాల మధ్య ప్రాంప్ట్ లేదు</translation>
+        </message>
+        <message>
+            <source>Show this PC's notifications on %1</source>
+            <translation>ఈ PC నోటిఫికేషన్‌లను %1లో చూపించు</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>మిర్రర్ చేసిన ఫోల్డర్‌లు</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on both PCs</source>
+            <translation>రెండు PCలలోనూ ఒకేలా ఉంచబడే ఫోల్డర్‌లు</translation>
+        </message>
+        <message>
+            <source>Unlink %1?</source>
+            <translation>%1ను అన్‌లింక్ చేయాలా?</translation>
+        </message>
+        <message>
+            <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
+            <translation>రెండు PCలు రెండు వైపులా ఒకదాన్నొకటి మర్చిపోతాయి. మీరు ఎప్పుడైనా వాటిని మళ్లీ లింక్ చేయవచ్చు.</translation>
         </message>
     </context>
     <context>
@@ -12803,39 +13337,39 @@
         </message>
         <message>
             <source>Compresses memory that hasn't been used for a while. Apps can take a moment longer to open after the PC has been idle.</source>
-            <translation type="unfinished" />
+            <translation>కొంతకాలంగా ఉపయోగించని మెమరీని కుదిస్తుంది. PC ఖాళీగా ఉన్న తర్వాత యాప్‌లు తెరుచుకోవడానికి కొంచెం ఎక్కువ సమయం పట్టవచ్చు.</translation>
         </message>
         <message>
             <source>Memory is left as it is, so apps open as fast as they can.</source>
-            <translation type="unfinished" />
+            <translation>మెమరీ అలాగే వదిలివేయబడుతుంది, కాబట్టి యాప్‌లు వీలైనంత వేగంగా తెరుచుకుంటాయి.</translation>
         </message>
         <message>
             <source>Speed first</source>
-            <translation type="unfinished" />
+            <translation>వేగం ముందు</translation>
         </message>
         <message>
             <source>Save memory</source>
-            <translation type="unfinished" />
+            <translation>మెమరీని ఆదా చేయి</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">ఎల్లప్పుడూ</translation>
+            <translation>ఎల్లప్పుడూ</translation>
         </message>
         <message>
             <source>Turn battery saver on automatically at</source>
-            <translation type="unfinished" />
+            <translation>బ్యాటరీ సేవర్‌ను ఆటోమేటిక్‌గా ఆన్ చేయి, ఈ స్థాయిలో</translation>
         </message>
         <message>
             <source>Best battery life whenever this PC runs on battery, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>ఈ PC బ్యాటరీపై నడిచినప్పుడల్లా, మీరు ప్లగ్ ఇన్ చేసే వరకు ఉత్తమ బ్యాటరీ జీవితం.</translation>
         </message>
         <message>
             <source>Battery saver stays off unless you choose Best battery life</source>
-            <translation type="unfinished" />
+            <translation>మీరు ఉత్తమ బ్యాటరీ జీవితం ఎంచుకుంటే తప్ప బ్యాటరీ సేవర్ ఆఫ్‌లోనే ఉంటుంది</translation>
         </message>
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>ఈ ఛార్జ్ కంటే తక్కువైతే, మీరు ప్లగ్ ఇన్ చేసే వరకు పవర్ మోడ్ ఉత్తమ బ్యాటరీ జీవితానికి మారుతుంది.</translation>
         </message>
     </context>
     <context>
@@ -13913,19 +14447,19 @@
         <name>ProtectApplyingPage</name>
         <message>
             <source>Finishing up</source>
-            <translation type="unfinished" />
+            <translation>పూర్తి చేస్తోంది</translation>
         </message>
         <message>
             <source>Putting it all in place</source>
-            <translation type="unfinished" />
+            <translation>అన్నింటినీ స్థానంలో పెడుతోంది</translation>
         </message>
         <message>
             <source>You can keep working while this runs. Nothing is lost if the power goes off part way: each change only takes effect once it's been checked.</source>
-            <translation type="unfinished" />
+            <translation>ఇది నడుస్తున్నప్పుడు మీరు పని కొనసాగించవచ్చు. మధ్యలో పవర్ పోయినా ఏదీ కోల్పోదు: ప్రతి మార్పు తనిఖీ చేయబడిన తర్వాతే అమలులోకి వస్తుంది.</translation>
         </message>
         <message>
             <source>Sleep cold and test</source>
-            <translation type="unfinished" />
+            <translation>కోల్డ్ స్లీప్ మరియు పరీక్ష</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -13933,47 +14467,47 @@
         </message>
         <message>
             <source>Secure Boot on</source>
-            <translation type="unfinished" />
+            <translation>సెక్యూర్ బూట్ ఆన్</translation>
         </message>
         <message>
             <source>YubiKey linked to the disk</source>
-            <translation type="unfinished" />
+            <translation>డిస్క్‌కు YubiKey లింక్ చేయబడింది</translation>
         </message>
         <message>
             <source>Backup YubiKey linked</source>
-            <translation type="unfinished" />
+            <translation>బ్యాకప్ YubiKey లింక్ చేయబడింది</translation>
         </message>
         <message>
             <source>TPM plus PIN sealed to Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>సెక్యూర్ బూట్‌కు సీల్ చేసిన TPM ప్లస్ పిన్</translation>
         </message>
         <message>
             <source>New recovery key made and checked</source>
-            <translation type="unfinished" />
+            <translation>కొత్త రికవరీ కీ తయారు చేసి తనిఖీ చేయబడింది</translation>
         </message>
         <message>
             <source>Recovery key checked</source>
-            <translation type="unfinished" />
+            <translation>రికవరీ కీ తనిఖీ చేయబడింది</translation>
         </message>
         <message>
             <source>Lockdown and lockdown password</source>
-            <translation type="unfinished" />
+            <translation>లాక్‌డౌన్ మరియు లాక్‌డౌన్ పాస్‌వర్డ్</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>లాక్‌డౌన్</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>%1 తర్వాత నిద్ర కోల్డ్‌గా మారుతుంది</translation>
         </message>
         <message>
             <source>Skipped</source>
-            <translation type="unfinished" />
+            <translation>దాటవేయబడింది</translation>
         </message>
         <message>
             <source>Setting up</source>
-            <translation type="unfinished" />
+            <translation>సెటప్ చేస్తోంది</translation>
         </message>
         <message>
             <source>Waiting</source>
@@ -13981,15 +14515,15 @@
         </message>
         <message>
             <source>Didn't work</source>
-            <translation type="unfinished" />
+            <translation>పని చేయలేదు</translation>
         </message>
         <message>
             <source>Testing cold sleep</source>
-            <translation type="unfinished" />
+            <translation>కోల్డ్ స్లీప్‌ను పరీక్షిస్తోంది</translation>
         </message>
         <message>
             <source>Test next</source>
-            <translation type="unfinished" />
+            <translation>తర్వాత పరీక్ష</translation>
         </message>
         <message>
             <source>Done</source>
@@ -13997,18 +14531,18 @@
         </message>
         <message>
             <source>The PC will go cold once to check everything works: it wipes the key from memory and sleeps. Wake it, and it asks for %1. That's exactly what waking after the cut-off looks like from now on.</source>
-            <translation type="unfinished" />
+            <translation>ప్రతిదీ పని చేస్తుందో తనిఖీ చేయడానికి PC ఒకసారి కోల్డ్ అవుతుంది: ఇది మెమరీ నుండి కీని తుడిచివేసి నిద్రపోతుంది. దాన్ని మేల్కొలపండి, అది %1 అడుగుతుంది. ఇకపై గడువు తర్వాత మేల్కొన్నప్పుడు సరిగ్గా అలాగే ఉంటుంది.</translation>
         </message>
     </context>
     <context>
         <name>ProtectCheckPage</name>
         <message>
             <source>Here is where this PC stands</source>
-            <translation type="unfinished" />
+            <translation>ఈ PC పరిస్థితి ఇది</translation>
         </message>
         <message>
             <source>We looked at the hardware and settings that decide how well your files are protected. Green is already done. Blue is something this set-up will take care of.</source>
-            <translation type="unfinished" />
+            <translation>మీ ఫైళ్లు ఎంత బాగా రక్షించబడ్డాయో నిర్ణయించే హార్డ్‌వేర్ మరియు సెట్టింగ్‌లను మేము చూశాము. ఆకుపచ్చ ఇప్పటికే పూర్తయింది. నీలం ఈ సెటప్ చూసుకునేది.</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14020,11 +14554,11 @@
         </message>
         <message>
             <source>On. %1 with a slow, memory-hard password key</source>
-            <translation type="unfinished" />
+            <translation>ఆన్. నెమ్మదైన, మెమరీ-హార్డ్ పాస్‌వర్డ్ కీతో %1</translation>
         </message>
         <message>
             <source>On. %1</source>
-            <translation type="unfinished" />
+            <translation>ఆన్. %1</translation>
         </message>
         <message>
             <source>Off</source>
@@ -14032,19 +14566,19 @@
         </message>
         <message>
             <source>Off. Anyone who takes this PC can read what's on it</source>
-            <translation type="unfinished" />
+            <translation>ఆఫ్. ఈ PCని తీసుకెళ్లే ఎవరైనా దానిలో ఉన్నది చదవగలరు</translation>
         </message>
         <message>
             <source>Security chip (TPM 2.0)</source>
-            <translation type="unfinished" />
+            <translation>సెక్యూరిటీ చిప్ (TPM 2.0)</translation>
         </message>
         <message>
             <source>Found, made by %1, ready to use</source>
-            <translation type="unfinished" />
+            <translation>కనుగొనబడింది, %1 తయారు చేసింది, ఉపయోగానికి సిద్ధంగా ఉంది</translation>
         </message>
         <message>
             <source>Found, ready to use</source>
-            <translation type="unfinished" />
+            <translation>కనుగొనబడింది, ఉపయోగానికి సిద్ధంగా ఉంది</translation>
         </message>
         <message>
             <source>Not ready</source>
@@ -14052,15 +14586,15 @@
         </message>
         <message>
             <source>Found, but it isn't ready to use. It may be switched off in the firmware</source>
-            <translation type="unfinished" />
+            <translation>కనుగొనబడింది, కానీ ఉపయోగానికి సిద్ధంగా లేదు. ఇది ఫర్మ్‌వేర్‌లో ఆఫ్ చేయబడి ఉండవచ్చు</translation>
         </message>
         <message>
             <source>Not found</source>
-            <translation type="unfinished" />
+            <translation>కనుగొనబడలేదు</translation>
         </message>
         <message>
             <source>Not found, so TPM plus PIN isn't offered</source>
-            <translation type="unfinished" />
+            <translation>కనుగొనబడలేదు, కాబట్టి TPM ప్లస్ పిన్ అందించబడదు</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14072,11 +14606,11 @@
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>చేయాల్సినది</translation>
         </message>
         <message>
             <source>Switched off in this PC's firmware</source>
-            <translation type="unfinished" />
+            <translation>ఈ PC ఫర్మ్‌వేర్‌లో ఆఫ్ చేయబడింది</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14084,7 +14618,7 @@
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>ఈ PC పాత పద్ధతిలో (లెగసీ BIOS) ప్రారంభమైంది, దానిలో సెక్యూర్ బూట్ లేదు</translation>
         </message>
         <message>
             <source>Security key</source>
@@ -14092,19 +14626,19 @@
         </message>
         <message>
             <source>%1 plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 ప్లగ్ ఇన్ చేయబడింది</translation>
         </message>
         <message>
             <source>%1 keys plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 కీలు ప్లగ్ ఇన్ చేయబడ్డాయి</translation>
         </message>
         <message>
             <source>Plug in later</source>
-            <translation type="unfinished" />
+            <translation>తర్వాత ప్లగ్ ఇన్ చేయండి</translation>
         </message>
         <message>
             <source>None plugged in. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>ఏదీ ప్లగ్ ఇన్ చేయలేదు. YubiKey 5 లేదా ఏదైనా FIDO2 కీ పని చేస్తుంది</translation>
         </message>
         <message>
             <source>Sleep</source>
@@ -14112,11 +14646,11 @@
         </message>
         <message>
             <source>Goes cold by hibernating to the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>ఎన్‌క్రిప్ట్ చేసిన డిస్క్‌కు హైబర్నేట్ అవడం ద్వారా కోల్డ్ అవుతుంది</translation>
         </message>
         <message>
             <source>Goes cold by wiping the key from memory</source>
-            <translation type="unfinished" />
+            <translation>మెమరీ నుండి కీని తుడిచివేయడం ద్వారా కోల్డ్ అవుతుంది</translation>
         </message>
         <message>
             <source>Fingerprint reader</source>
@@ -14124,7 +14658,7 @@
         </message>
         <message>
             <source>Found. Never used to open the disk</source>
-            <translation type="unfinished" />
+            <translation>కనుగొనబడింది. డిస్క్‌ను తెరవడానికి ఎప్పుడూ ఉపయోగించలేదు</translation>
         </message>
         <message>
             <source>Graphics</source>
@@ -14136,37 +14670,37 @@
         </message>
         <message>
             <source>NVIDIA's own driver needs Wild OS's key in the firmware before Secure Boot goes on</source>
-            <translation type="unfinished" />
+            <translation>సెక్యూర్ బూట్ ఆన్ కావడానికి ముందు NVIDIA సొంత డ్రైవర్‌కు ఫర్మ్‌వేర్‌లో Wild OS కీ అవసరం</translation>
         </message>
         <message>
             <source>NVIDIA, with its own driver running</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA, దాని సొంత డ్రైవర్ నడుస్తోంది</translation>
         </message>
         <message>
             <source>NVIDIA, on the open driver</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA, ఓపెన్ డ్రైవర్‌పై</translation>
         </message>
         <message>
             <source>Start-up check</source>
-            <translation type="unfinished" />
+            <translation>ప్రారంభ తనిఖీ</translation>
         </message>
         <message>
             <source>Heads up</source>
-            <translation type="unfinished" />
+            <translation>గమనించండి</translation>
         </message>
         <message>
             <source>Start-up has changed since the chip last checked it, so the next start may ask for your recovery key</source>
-            <translation type="unfinished" />
+            <translation>చిప్ చివరిసారి తనిఖీ చేసినప్పటి నుండి ప్రారంభం మారింది, కాబట్టి తదుపరి ప్రారంభంలో మీ రికవరీ కీ అడగబడవచ్చు</translation>
         </message>
         <message>
             <source>Checked in 1 second. Nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>1 సెకనులో తనిఖీ చేయబడింది. ఏదీ మార్చబడలేదు.</translation>
         </message>
         <message numerus="yes">
             <source>Checked in %n seconds. Nothing was changed.</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n సెకనులో తనిఖీ చేయబడింది. ఏదీ మార్చబడలేదు.</numerusform>
+                <numerusform>%n సెకన్లలో తనిఖీ చేయబడింది. ఏదీ మార్చబడలేదు.</numerusform>
             </translation>
         </message>
     </context>
@@ -14178,11 +14712,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>బలహీనం</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>పర్వాలేదు</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -14190,31 +14724,31 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>చాలా బలమైనది</translation>
         </message>
         <message>
             <source>All done</source>
-            <translation type="unfinished" />
+            <translation>అంతా పూర్తయింది</translation>
         </message>
         <message>
             <source>This PC now has peak protection</source>
-            <translation type="unfinished" />
+            <translation>ఈ PCకి ఇప్పుడు అత్యున్నత రక్షణ ఉంది</translation>
         </message>
         <message>
             <source>Your protection is set up</source>
-            <translation type="unfinished" />
+            <translation>మీ రక్షణ సెటప్ అయింది</translation>
         </message>
         <message>
             <source>This PC is now ready to travel</source>
-            <translation type="unfinished" />
+            <translation>ఈ PC ఇప్పుడు ప్రయాణానికి సిద్ధంగా ఉంది</translation>
         </message>
         <message>
             <source>This PC now has everyday protection</source>
-            <translation type="unfinished" />
+            <translation>ఈ PCకి ఇప్పుడు రోజువారీ రక్షణ ఉంది</translation>
         </message>
         <message>
             <source>Here's what that means in practice, including the one thing no setting can promise.</source>
-            <translation type="unfinished" />
+            <translation>ఆచరణలో దాని అర్థం ఇది, ఏ సెట్టింగ్ కూడా హామీ ఇవ్వలేని ఒక విషయంతో సహా.</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14222,19 +14756,19 @@
         </message>
         <message>
             <source>Print a summary</source>
-            <translation type="unfinished" />
+            <translation>సారాంశాన్ని ప్రింట్ చేయి</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey ప్లస్ పిన్</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM ప్లస్ పిన్</translation>
         </message>
         <message>
             <source>Takes it while switched off</source>
-            <translation type="unfinished" />
+            <translation>ఆఫ్‌లో ఉన్నప్పుడు తీసుకెళ్తే</translation>
         </message>
         <message>
             <source>Stopped</source>
@@ -14242,63 +14776,63 @@
         </message>
         <message>
             <source>Not stopped</source>
-            <translation type="unfinished" />
+            <translation>ఆపబడదు</translation>
         </message>
         <message>
             <source>The disk isn't encrypted</source>
-            <translation type="unfinished" />
+            <translation>డిస్క్ ఎన్‌క్రిప్ట్ చేయబడలేదు</translation>
         </message>
         <message>
             <source>%1, or %2</source>
-            <translation type="unfinished" />
+            <translation>%1, లేదా %2</translation>
         </message>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>మీ డిస్క్ పాస్‌వర్డ్</translation>
         </message>
         <message>
             <source>Takes it while asleep</source>
-            <translation type="unfinished" />
+            <translation>నిద్రలో ఉన్నప్పుడు తీసుకెళ్తే</translation>
         </message>
         <message>
             <source>Stopped after %1</source>
-            <translation type="unfinished" />
+            <translation>%1 తర్వాత ఆపబడుతుంది</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>నిద్ర కోల్డ్‌గా మారుతుంది</translation>
         </message>
         <message>
             <source>The key stays in memory while it sleeps</source>
-            <translation type="unfinished" />
+            <translation>నిద్రలో ఉన్నప్పుడు కీ మెమరీలో ఉంటుంది</translation>
         </message>
         <message>
             <source>Takes it while it's on and locked</source>
-            <translation type="unfinished" />
+            <translation>ఆన్‌లో ఉండి లాక్ చేయబడినప్పుడు తీసుకెళ్తే</translation>
         </message>
         <message>
             <source>Stopped by Lockdown</source>
-            <translation type="unfinished" />
+            <translation>లాక్‌డౌన్ ద్వారా ఆపబడుతుంది</translation>
         </message>
         <message>
             <source>Lock screen only</source>
-            <translation type="unfinished" />
+            <translation>లాక్ స్క్రీన్ మాత్రమే</translation>
         </message>
         <message>
             <source>Lockdown, with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>లాక్‌డౌన్, Ctrl+Alt+Endతో</translation>
         </message>
         <message>
             <source>The key is in memory behind the lock screen</source>
-            <translation type="unfinished" />
+            <translation>కీ లాక్ స్క్రీన్ వెనుక మెమరీలో ఉంది</translation>
         </message>
         <message>
             <source>Changes start-up files while you're away</source>
-            <translation type="unfinished" />
+            <translation>మీరు దూరంగా ఉన్నప్పుడు ప్రారంభ ఫైళ్లను మారిస్తే</translation>
         </message>
         <message>
             <source>Secure Boot and the security chip</source>
-            <translation type="unfinished" />
+            <translation>సెక్యూర్ బూట్ మరియు సెక్యూరిటీ చిప్</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14310,95 +14844,95 @@
         </message>
         <message>
             <source>Copies the disk to guess the password</source>
-            <translation type="unfinished" />
+            <translation>పాస్‌వర్డ్‌ను ఊహించడానికి డిస్క్‌ను కాపీ చేస్తే</translation>
         </message>
         <message>
             <source>Slowed down</source>
-            <translation type="unfinished" />
+            <translation>నెమ్మదింపజేయబడుతుంది</translation>
         </message>
         <message>
             <source>Your disk password still opens it. Each guess is slow, so a long password holds</source>
-            <translation type="unfinished" />
+            <translation>మీ డిస్క్ పాస్‌వర్డ్ ఇప్పటికీ దాన్ని తెరుస్తుంది. ప్రతి ఊహ నెమ్మదిగా ఉంటుంది, కాబట్టి పొడవైన పాస్‌వర్డ్ నిలుస్తుంది</translation>
         </message>
         <message>
             <source>Forces you to use your fingerprint</source>
-            <translation type="unfinished" />
+            <translation>మీ వేలిముద్రను ఉపయోగించమని బలవంతం చేస్తే</translation>
         </message>
         <message>
             <source>Stopped after Lockdown</source>
-            <translation type="unfinished" />
+            <translation>లాక్‌డౌన్ తర్వాత ఆపబడుతుంది</translation>
         </message>
         <message>
             <source>Only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>మీ జ్ఞాపకం మాత్రమే దాన్ని తెరుస్తుంది</translation>
         </message>
         <message>
             <source>Forces you to give up a password</source>
-            <translation type="unfinished" />
+            <translation>పాస్‌వర్డ్‌ను ఇవ్వమని బలవంతం చేస్తే</translation>
         </message>
         <message>
             <source>No software can. In the UK a court can order it</source>
-            <translation type="unfinished" />
+            <translation>ఏ సాఫ్ట్‌వేర్ కూడా ఆపలేదు. UKలో కోర్టు దాన్ని ఆదేశించగలదు</translation>
         </message>
         <message>
             <source>Reads the memory chips of a sleeping PC in a lab</source>
-            <translation type="unfinished" />
+            <translation>నిద్రలో ఉన్న PC మెమరీ చిప్‌లను ల్యాబ్‌లో చదివితే</translation>
         </message>
         <message>
             <source>Very hard</source>
-            <translation type="unfinished" />
+            <translation>చాలా కష్టం</translation>
         </message>
         <message>
             <source>What's open stays in memory while asleep. Switching off clears it</source>
-            <translation type="unfinished" />
+            <translation>తెరిచి ఉన్నది నిద్రలో ఉన్నప్పుడు మెమరీలో ఉంటుంది. ఆఫ్ చేస్తే అది క్లియర్ అవుతుంది</translation>
         </message>
         <message>
             <source>Strength: %1</source>
-            <translation type="unfinished" />
+            <translation>బలం: %1</translation>
         </message>
         <message>
             <source>If someone %1: %2. %3.</source>
-            <translation type="unfinished" />
+            <translation>ఎవరైనా %1: %2. %3.</translation>
         </message>
         <message>
             <source>You can change any part of this in Settings &gt; Privacy and security &gt; Advanced protection.</source>
-            <translation type="unfinished" />
+            <translation>దీనిలోని ఏ భాగాన్నైనా మీరు సెట్టింగ్‌లు &gt; గోప్యత మరియు భద్రత &gt; అధునాతన రక్షణలో మార్చవచ్చు.</translation>
         </message>
         <message>
             <source>If someone</source>
-            <translation type="unfinished" />
+            <translation>ఎవరైనా</translation>
         </message>
         <message>
             <source>Result</source>
-            <translation type="unfinished" />
+            <translation>ఫలితం</translation>
         </message>
         <message>
             <source>Because of</source>
-            <translation type="unfinished" />
+            <translation>కారణం</translation>
         </message>
         <message>
             <source>Keep the key off the laptop</source>
-            <translation type="unfinished" />
+            <translation>కీని ల్యాప్‌టాప్‌కు దూరంగా ఉంచండి</translation>
         </message>
         <message>
             <source>On your keys, not in the bag the laptop lives in</source>
-            <translation type="unfinished" />
+            <translation>మీ తాళాల గుత్తిలో, ల్యాప్‌టాప్ ఉండే బ్యాగ్‌లో కాదు</translation>
         </message>
         <message>
             <source>Recovery key in two places</source>
-            <translation type="unfinished" />
+            <translation>రెండు చోట్ల రికవరీ కీ</translation>
         </message>
         <message>
             <source>Paper, away from the PC</source>
-            <translation type="unfinished" />
+            <translation>కాగితంపై, PCకి దూరంగా</translation>
         </message>
         <message>
             <source>Practise Lockdown once</source>
-            <translation type="unfinished" />
+            <translation>లాక్‌డౌన్‌ను ఒకసారి సాధన చేయండి</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End, so it's second nature</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End, అలవాటయ్యే వరకు</translation>
         </message>
     </context>
     <context>
@@ -14409,31 +14943,31 @@
         </message>
         <message>
             <source>The foundation everything else builds on. Your disk was encrypted when Wild OS was installed.</source>
-            <translation type="unfinished" />
+            <translation>మిగతావన్నీ దీనిపైనే ఆధారపడతాయి. Wild OS ఇన్‌స్టాల్ చేసినప్పుడు మీ డిస్క్ ఎన్‌క్రిప్ట్ చేయబడింది.</translation>
         </message>
         <message>
             <source>The foundation everything else builds on. This PC's disk isn't encrypted.</source>
-            <translation type="unfinished" />
+            <translation>మిగతావన్నీ దీనిపైనే ఆధారపడతాయి. ఈ PC డిస్క్ ఎన్‌క్రిప్ట్ చేయబడలేదు.</translation>
         </message>
         <message>
             <source>Already on</source>
-            <translation type="unfinished" />
+            <translation>ఇప్పటికే ఆన్‌లో ఉంది</translation>
         </message>
         <message>
             <source>Not encrypted</source>
-            <translation type="unfinished" />
+            <translation>ఎన్‌క్రిప్ట్ చేయబడలేదు</translation>
         </message>
         <message>
             <source>Nothing to do here</source>
-            <translation type="unfinished" />
+            <translation>ఇక్కడ చేయాల్సింది ఏమీ లేదు</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>ఉన్న డిస్క్‌ను అక్కడికక్కడే ఎన్‌క్రిప్ట్ చేయడం ఇంకా అందుబాటులో లేదు</translation>
         </message>
         <message>
             <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Wild OS with encryption switched on protects it fully.</source>
-            <translation type="unfinished" />
+            <translation>ఈ PCని తీసుకెళ్లే ఎవరైనా దానిలో ఉన్నది చదవగలరు. ఇది ఆన్‌లో ఉన్నప్పుడు తదుపరి దశలు ఇంకా సహాయపడతాయి, మరియు ఎన్‌క్రిప్షన్ ఆన్ చేసి Wild OSను మళ్లీ ఇన్‌స్టాల్ చేస్తే దాన్ని పూర్తిగా రక్షిస్తుంది.</translation>
         </message>
         <message>
             <source>Status</source>
@@ -14441,74 +14975,74 @@
         </message>
         <message>
             <source>On, for Wild OS and everything you save</source>
-            <translation type="unfinished" />
+            <translation>ఆన్, Wild OS మరియు మీరు సేవ్ చేసే ప్రతిదాని కోసం</translation>
         </message>
         <message>
             <source>Cipher</source>
-            <translation type="unfinished" />
+            <translation>సైఫర్</translation>
         </message>
         <message>
             <source>Password to key</source>
-            <translation type="unfinished" />
+            <translation>పాస్‌వర్డ్ నుండి కీ</translation>
         </message>
         <message>
             <source>%1, slow and memory-hard</source>
-            <translation type="unfinished" />
+            <translation>%1, నెమ్మదైనది మరియు మెమరీ-హార్డ్</translation>
         </message>
         <message>
             <source>Swap and hibernate</source>
-            <translation type="unfinished" />
+            <translation>స్వాప్ మరియు హైబర్నేట్</translation>
         </message>
         <message>
             <source>Swap</source>
-            <translation type="unfinished" />
+            <translation>స్వాప్</translation>
         </message>
         <message>
             <source>Inside the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>ఎన్‌క్రిప్ట్ చేసిన డిస్క్ లోపల</translation>
         </message>
         <message>
             <source>In memory only, never written to disk</source>
-            <translation type="unfinished" />
+            <translation>మెమరీలో మాత్రమే, ఎప్పుడూ డిస్క్‌కు వ్రాయబడదు</translation>
         </message>
         <message>
             <source>A thief who takes the PC while it's switched off and reads the disk in another computer</source>
-            <translation type="unfinished" />
+            <translation>PC ఆఫ్‌లో ఉన్నప్పుడు దాన్ని తీసుకెళ్లి, డిస్క్‌ను మరో కంప్యూటర్‌లో చదివే దొంగ</translation>
         </message>
         <message>
             <source>Someone pulling the drive out to copy your files</source>
-            <translation type="unfinished" />
+            <translation>మీ ఫైళ్లను కాపీ చేయడానికి డ్రైవ్‌ను బయటకు తీసే వ్యక్తి</translation>
         </message>
         <message>
             <source>Selling or recycling the PC without wiping it</source>
-            <translation type="unfinished" />
+            <translation>PCని తుడిచివేయకుండా అమ్మడం లేదా రీసైకిల్ చేయడం</translation>
         </message>
         <message>
             <source>Every file is scrambled with a key that only your unlock method can open. Without it, the disk is random noise. There is no known shortcut for AES-256, including with quantum computers.</source>
-            <translation type="unfinished" />
+            <translation>ప్రతి ఫైల్ మీ అన్‌లాక్ పద్ధతి మాత్రమే తెరవగల కీతో గజిబిజి చేయబడుతుంది. అది లేకుండా, డిస్క్ యాదృచ్ఛిక శబ్దం మాత్రమే. క్వాంటం కంప్యూటర్‌లతో సహా, AES-256కు తెలిసిన అడ్డదారి లేదు.</translation>
         </message>
         <message>
             <source>Encryption protects a PC that is cold. Asleep or locked, the key is still in memory, which is what Lockdown and cold sleep fix later.</source>
-            <translation type="unfinished" />
+            <translation>ఎన్‌క్రిప్షన్ కోల్డ్‌గా ఉన్న PCని రక్షిస్తుంది. నిద్రలో లేదా లాక్ చేసి ఉన్నప్పుడు కీ ఇంకా మెమరీలో ఉంటుంది, దాన్నే లాక్‌డౌన్ మరియు కోల్డ్ స్లీప్ తర్వాత సరిచేస్తాయి.</translation>
         </message>
     </context>
     <context>
         <name>ProtectHomePage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>కేవలం ఇంటి PC</translation>
         </message>
         <message>
             <source>Just a home PC: are you sure?</source>
-            <translation type="unfinished" />
+            <translation>కేవలం ఇంటి PC: మీకు ఖచ్చితంగా తెలుసా?</translation>
         </message>
         <message>
             <source>That's a fair choice for a desktop that never leaves the house. Here's exactly what changes, so it's a decision and not a surprise.</source>
-            <translation type="unfinished" />
+            <translation>ఇల్లు వదిలి వెళ్లని డెస్క్‌టాప్‌కు అది సరైన ఎంపికే. ఏమి మారుతుందో ఖచ్చితంగా ఇక్కడ ఉంది, కాబట్టి ఇది ఆశ్చర్యం కాదు, నిర్ణయం.</translation>
         </message>
         <message>
             <source>Keep encryption on</source>
-            <translation type="unfinished" />
+            <translation>ఎన్‌క్రిప్షన్‌ను ఆన్‌లో ఉంచు</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14516,121 +15050,121 @@
         </message>
         <message>
             <source>Turn encryption off</source>
-            <translation type="unfinished" />
+            <translation>ఎన్‌క్రిప్షన్‌ను ఆఫ్ చేయి</translation>
         </message>
         <message>
             <source>You keep</source>
-            <translation type="unfinished" />
+            <translation>మీకు ఉండేవి</translation>
         </message>
         <message>
             <source>Lock screen, password and fingerprint sign-in</source>
-            <translation type="unfinished" />
+            <translation>లాక్ స్క్రీన్, పాస్‌వర్డ్ మరియు వేలిముద్ర సైన్-ఇన్</translation>
         </message>
         <message>
             <source>Panic key, firewall and everything else in Wild OS</source>
-            <translation type="unfinished" />
+            <translation>పానిక్ కీ, ఫైర్‌వాల్ మరియు Wild OSలోని మిగతావన్నీ</translation>
         </message>
         <message>
             <source>Starts straight to the desktop, no disk password</source>
-            <translation type="unfinished" />
+            <translation>డిస్క్ పాస్‌వర్డ్ లేకుండా నేరుగా డెస్క్‌టాప్‌కు ప్రారంభమవుతుంది</translation>
         </message>
         <message>
             <source>You give up</source>
-            <translation type="unfinished" />
+            <translation>మీరు వదులుకునేవి</translation>
         </message>
         <message>
             <source>Anyone who takes the PC can read every file on it by plugging the drive into another computer</source>
-            <translation type="unfinished" />
+            <translation>PCని తీసుకెళ్లే ఎవరైనా డ్రైవ్‌ను మరో కంప్యూటర్‌కు ప్లగ్ చేసి దానిలోని ప్రతి ఫైల్‌ను చదవగలరు</translation>
         </message>
         <message>
             <source>Saved passwords in your browser and app sign-ins can be lifted the same way</source>
-            <translation type="unfinished" />
+            <translation>మీ బ్రౌజర్‌లో సేవ్ చేసిన పాస్‌వర్డ్‌లు మరియు యాప్ సైన్-ఇన్‌లను కూడా అదే విధంగా తీసుకోవచ్చు</translation>
         </message>
         <message>
             <source>Selling or recycling the PC means wiping it properly first</source>
-            <translation type="unfinished" />
+            <translation>PCని అమ్మడం లేదా రీసైకిల్ చేయడానికి ముందు దాన్ని సరిగ్గా తుడిచివేయాలి</translation>
         </message>
         <message>
             <source>I understand anyone with this PC in their hands could read my files</source>
-            <translation type="unfinished" />
+            <translation>ఈ PC చేతిలో ఉన్న ఎవరైనా నా ఫైళ్లను చదవగలరని నేను అర్థం చేసుకున్నాను</translation>
         </message>
         <message>
             <source>This PC's disk isn't encrypted,</source>
-            <translation type="unfinished" />
+            <translation>ఈ PC డిస్క్ ఎన్‌క్రిప్ట్ చేయబడలేదు,</translation>
         </message>
         <message>
             <source>so there's nothing to turn off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>కాబట్టి ఆఫ్ చేయడానికి ఏమీ లేదు. లాక్ స్క్రీన్, పానిక్ కీ మరియు ఫైర్‌వాల్ అలాగే ఉంటాయి.</translation>
         </message>
         <message>
             <source>Turning encryption off isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>ఎన్‌క్రిప్షన్‌ను ఆఫ్ చేయడం ఇంకా అందుబాటులో లేదు.</translation>
         </message>
         <message>
             <source>Until it is, the disk stays encrypted. Day to day that costs nothing but typing your password at start-up.</source>
-            <translation type="unfinished" />
+            <translation>అది వచ్చే వరకు, డిస్క్ ఎన్‌క్రిప్ట్ చేయబడే ఉంటుంది. రోజువారీగా దాని ఖర్చు ప్రారంభంలో మీ పాస్‌వర్డ్ టైప్ చేయడం మాత్రమే.</translation>
         </message>
         <message>
             <source>Turning encryption off has started.</source>
-            <translation type="unfinished" />
+            <translation>ఎన్‌క్రిప్షన్‌ను ఆఫ్ చేయడం ప్రారంభమైంది.</translation>
         </message>
         <message>
             <source>It runs in the background, and you can keep using the PC while it does.</source>
-            <translation type="unfinished" />
+            <translation>ఇది నేపథ్యంలో నడుస్తుంది, అది నడుస్తున్నప్పుడు మీరు PCని ఉపయోగించవచ్చు.</translation>
         </message>
         <message>
             <source>Turning encryption off takes a while</source>
-            <translation type="unfinished" />
+            <translation>ఎన్‌క్రిప్షన్‌ను ఆఫ్ చేయడానికి కొంత సమయం పడుతుంది</translation>
         </message>
         <message>
             <source>and runs in the background. Turning it back on later means encrypting the disk in place, which this set-up can't do yet.</source>
-            <translation type="unfinished" />
+            <translation>మరియు నేపథ్యంలో నడుస్తుంది. తర్వాత దాన్ని మళ్లీ ఆన్ చేయడం అంటే డిస్క్‌ను అక్కడికక్కడే ఎన్‌క్రిప్ట్ చేయడం, అది ఈ సెటప్ ఇంకా చేయలేదు.</translation>
         </message>
     </context>
     <context>
         <name>ProtectInfoPanel</name>
         <message>
             <source>What this protects you from</source>
-            <translation type="unfinished" />
+            <translation>ఇది మిమ్మల్ని దేని నుండి రక్షిస్తుంది</translation>
         </message>
         <message>
             <source>How it works</source>
-            <translation type="unfinished" />
+            <translation>ఇది ఎలా పని చేస్తుంది</translation>
         </message>
     </context>
     <context>
         <name>ProtectLockdownPage</name>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>లాక్‌డౌన్</translation>
         </message>
         <message>
             <source>One move that makes the PC need your memory again, for the moments when there's no time to switch off.</source>
-            <translation type="unfinished" />
+            <translation>PCకి మళ్లీ మీ జ్ఞాపకం అవసరమయ్యేలా చేసే ఒకే కదలిక, ఆఫ్ చేయడానికి సమయం లేని క్షణాల కోసం.</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>Works on the desktop and the lock screen</source>
-            <translation type="unfinished" />
+            <translation>డెస్క్‌టాప్‌లో మరియు లాక్ స్క్రీన్‌లో పని చేస్తుంది</translation>
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+Endతో లాక్‌డౌన్</translation>
         </message>
         <message>
             <source>How it goes cold</source>
-            <translation type="unfinished" />
+            <translation>ఇది ఎలా కోల్డ్ అవుతుంది</translation>
         </message>
         <message>
             <source>Keep my apps open</source>
-            <translation type="unfinished" />
+            <translation>నా యాప్‌లను తెరిచి ఉంచు</translation>
         </message>
         <message>
             <source>Sleeps with the key wiped. Back where you were once you unlock</source>
-            <translation type="unfinished" />
+            <translation>కీ తుడిచివేయబడి నిద్రపోతుంది. అన్‌లాక్ చేసిన తర్వాత మీరు ఉన్న చోటికే తిరిగి వస్తారు</translation>
         </message>
         <message>
             <source>Hibernate</source>
@@ -14638,19 +15172,19 @@
         </message>
         <message>
             <source>Saves everything to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>ప్రతిదాన్నీ ఎన్‌క్రిప్ట్ చేసిన డిస్క్‌కు సేవ్ చేసి పవర్ ఆఫ్ చేస్తుంది</translation>
         </message>
         <message>
             <source>Lockdown password</source>
-            <translation type="unfinished" />
+            <translation>లాక్‌డౌన్ పాస్‌వర్డ్</translation>
         </message>
         <message>
             <source>A long password that is the only way back after a lockdown. Your everyday PIN stays short.</source>
-            <translation type="unfinished" />
+            <translation>లాక్‌డౌన్ తర్వాత తిరిగి రావడానికి ఏకైక మార్గమైన పొడవైన పాస్‌వర్డ్. మీ రోజువారీ పిన్ చిన్నగానే ఉంటుంది.</translation>
         </message>
         <message>
             <source>Set</source>
-            <translation type="unfinished" />
+            <translation>సెట్ చేయబడింది</translation>
         </message>
         <message>
             <source>Change</source>
@@ -14658,15 +15192,15 @@
         </message>
         <message>
             <source>Set password</source>
-            <translation type="unfinished" />
+            <translation>పాస్‌వర్డ్ సెట్ చేయి</translation>
         </message>
         <message>
             <source>Lockdown password, at least 12 characters</source>
-            <translation type="unfinished" />
+            <translation>లాక్‌డౌన్ పాస్‌వర్డ్, కనీసం 12 అక్షరాలు</translation>
         </message>
         <message>
             <source>Type it again</source>
-            <translation type="unfinished" />
+            <translation>మళ్లీ టైప్ చేయండి</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -14674,78 +15208,78 @@
         </message>
         <message>
             <source>When you trigger it</source>
-            <translation type="unfinished" />
+            <translation>మీరు దాన్ని ట్రిగ్గర్ చేసినప్పుడు</translation>
         </message>
         <message>
             <source>Locks the screen and clears the clipboard</source>
-            <translation type="unfinished" />
+            <translation>స్క్రీన్‌ను లాక్ చేసి క్లిప్‌బోర్డ్‌ను క్లియర్ చేస్తుంది</translation>
         </message>
         <message>
             <source>Cuts Wi-Fi, network and Bluetooth</source>
-            <translation type="unfinished" />
+            <translation>Wi-Fi, నెట్‌వర్క్ మరియు బ్లూటూత్‌ను కట్ చేస్తుంది</translation>
         </message>
         <message>
             <source>Turns off fingerprint and security keys</source>
-            <translation type="unfinished" />
+            <translation>వేలిముద్ర మరియు సెక్యూరిటీ కీలను ఆఫ్ చేస్తుంది</translation>
         </message>
         <message>
             <source>Saves your apps to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>మీ యాప్‌లను ఎన్‌క్రిప్ట్ చేసిన డిస్క్‌కు సేవ్ చేసి పవర్ ఆఫ్ చేస్తుంది</translation>
         </message>
         <message>
             <source>Wipes the key from memory and sleeps</source>
-            <translation type="unfinished" />
+            <translation>మెమరీ నుండి కీని తుడిచివేసి నిద్రపోతుంది</translation>
         </message>
         <message>
             <source>Waking needs your lockdown password</source>
-            <translation type="unfinished" />
+            <translation>మేల్కొలపడానికి మీ లాక్‌డౌన్ పాస్‌వర్డ్ అవసరం</translation>
         </message>
         <message>
             <source>Waking needs %1</source>
-            <translation type="unfinished" />
+            <translation>మేల్కొలపడానికి %1 అవసరం</translation>
         </message>
         <message>
             <source>Someone grabbing the laptop while it's open in front of you</source>
-            <translation type="unfinished" />
+            <translation>ల్యాప్‌టాప్ మీ ముందు తెరిచి ఉన్నప్పుడు దాన్ని లాక్కునే వ్యక్తి</translation>
         </message>
         <message>
             <source>Being made to unlock with your finger: after Lockdown, only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>మీ వేలితో అన్‌లాక్ చేయమని బలవంతం చేయడం: లాక్‌డౌన్ తర్వాత, మీ జ్ఞాపకం మాత్రమే దాన్ని తెరుస్తుంది</translation>
         </message>
         <message>
             <source>It takes the PC from warm, where the key is in memory, to cold in about two seconds.</source>
-            <translation type="unfinished" />
+            <translation>ఇది PCని వార్మ్ స్థితి నుండి, అంటే కీ మెమరీలో ఉన్న స్థితి నుండి, సుమారు రెండు సెకన్లలో కోల్డ్‌కు తీసుకెళ్తుంది.</translation>
         </message>
     </context>
     <context>
         <name>ProtectNeedsPage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>కేవలం ఇంటి PC</translation>
         </message>
         <message>
             <source>A desktop that stays in the house, with nothing on it you would worry about.</source>
-            <translation type="unfinished" />
+            <translation>ఇంట్లోనే ఉండే డెస్క్‌టాప్, దానిలో మీరు ఆందోళన చెందాల్సినది ఏదీ లేదు.</translation>
         </message>
         <message>
             <source>Nothing added at start-up</source>
-            <translation type="unfinished" />
+            <translation>ప్రారంభంలో ఏదీ జోడించబడదు</translation>
         </message>
         <message>
             <source>Lock screen and panic key</source>
-            <translation type="unfinished" />
+            <translation>లాక్ స్క్రీన్ మరియు పానిక్ కీ</translation>
         </message>
         <message>
             <source>Firewall and sign-in stay as they are</source>
-            <translation type="unfinished" />
+            <translation>ఫైర్‌వాల్ మరియు సైన్-ఇన్ అలాగే ఉంటాయి</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>రోజువారీ</translation>
         </message>
         <message>
             <source>Most people. Your files, photos and accounts stay private if the PC is stolen.</source>
-            <translation type="unfinished" />
+            <translation>చాలా మంది. PC దొంగిలించబడినా మీ ఫైళ్లు, ఫోటోలు మరియు ఖాతాలు ప్రైవేట్‌గా ఉంటాయి.</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14753,109 +15287,109 @@
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+Endతో లాక్‌డౌన్</translation>
         </message>
         <message>
             <source>Goes cold after 3 hours asleep</source>
-            <translation type="unfinished" />
+            <translation>3 గంటల నిద్ర తర్వాత కోల్డ్ అవుతుంది</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>ప్రయాణంలో</translation>
         </message>
         <message>
             <source>Laptops that travel, work machines, anything with client or company data.</source>
-            <translation type="unfinished" />
+            <translation>ప్రయాణించే ల్యాప్‌టాప్‌లు, పని యంత్రాలు, క్లయింట్ లేదా కంపెనీ డేటా ఉన్న ఏదైనా.</translation>
         </message>
         <message>
             <source>Everything in Everyday</source>
-            <translation type="unfinished" />
+            <translation>రోజువారీ స్థాయిలోని అన్నీ</translation>
         </message>
         <message>
             <source>Secure Boot and TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>సెక్యూర్ బూట్ మరియు TPM ప్లస్ పిన్</translation>
         </message>
         <message>
             <source>Goes cold after 1 hour asleep</source>
-            <translation type="unfinished" />
+            <translation>1 గంట నిద్ర తర్వాత కోల్డ్ అవుతుంది</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>అత్యున్నత రక్షణ</translation>
         </message>
         <message>
             <source>Journalists, people at real risk, or anyone who just wants the strongest set-up there is.</source>
-            <translation type="unfinished" />
+            <translation>జర్నలిస్టులు, నిజమైన ప్రమాదంలో ఉన్నవారు, లేదా అందుబాటులో ఉన్న అత్యంత బలమైన సెటప్ కోరుకునే ఎవరైనా.</translation>
         </message>
         <message>
             <source>Everything in On the move</source>
-            <translation type="unfinished" />
+            <translation>ప్రయాణంలో స్థాయిలోని అన్నీ</translation>
         </message>
         <message>
             <source>YubiKey plus PIN to start</source>
-            <translation type="unfinished" />
+            <translation>ప్రారంభించడానికి YubiKey ప్లస్ పిన్</translation>
         </message>
         <message>
             <source>Goes cold after 15 minutes asleep</source>
-            <translation type="unfinished" />
+            <translation>15 నిమిషాల నిద్ర తర్వాత కోల్డ్ అవుతుంది</translation>
         </message>
         <message>
             <source>What does this PC need protecting from?</source>
-            <translation type="unfinished" />
+            <translation>ఈ PCని దేని నుండి రక్షించాలి?</translation>
         </message>
         <message>
             <source>Encryption only matters when someone else has your PC in their hands. How likely that is, and who they might be, decides how far to go. You can change this any time.</source>
-            <translation type="unfinished" />
+            <translation>మీ PC వేరొకరి చేతిలో ఉన్నప్పుడు మాత్రమే ఎన్‌క్రిప్షన్ ముఖ్యం. అది ఎంత సంభవం, వారు ఎవరు కావచ్చు అనేది ఎంత దూరం వెళ్లాలో నిర్ణయిస్తుంది. మీరు దీన్ని ఎప్పుడైనా మార్చవచ్చు.</translation>
         </message>
         <message>
             <source>Rather pick each setting yourself?</source>
-            <translation type="unfinished" />
+            <translation>ప్రతి సెట్టింగ్‌ను మీరే ఎంచుకోవాలనుకుంటున్నారా?</translation>
         </message>
         <message>
             <source>Choose settings one by one</source>
-            <translation type="unfinished" />
+            <translation>సెట్టింగ్‌లను ఒక్కొక్కటిగా ఎంచుకోండి</translation>
         </message>
         <message>
             <source>%1 changes nothing on this PC unless you ask it to turn disk encryption off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>డిస్క్ ఎన్‌క్రిప్షన్‌ను ఆఫ్ చేయమని మీరు అడిగితే తప్ప %1 ఈ PCలో ఏదీ మార్చదు. లాక్ స్క్రీన్, పానిక్ కీ మరియు ఫైర్‌వాల్ అలాగే ఉంటాయి.</translation>
         </message>
         <message>
             <source>Working out what %1 needs on this PC.</source>
-            <translation type="unfinished" />
+            <translation>ఈ PCలో %1కి ఏమి అవసరమో లెక్కిస్తోంది.</translation>
         </message>
         <message>
             <source>Everything is already in place.</source>
-            <translation type="unfinished" />
+            <translation>ప్రతిదీ ఇప్పటికే స్థానంలో ఉంది.</translation>
         </message>
         <message>
             <source>About %1 minutes, with no restart.</source>
-            <translation type="unfinished" />
+            <translation>సుమారు %1 నిమిషాలు, పునఃప్రారంభం లేకుండా.</translation>
         </message>
         <message>
             <source>About %1 minutes and one restart.</source>
-            <translation type="unfinished" />
+            <translation>సుమారు %1 నిమిషాలు మరియు ఒక పునఃప్రారంభం.</translation>
         </message>
         <message>
             <source>%1 sets up %2 things. We check this PC first and only ask you for the parts a computer can't do for you, like plugging in a key or choosing a PIN.</source>
-            <translation type="unfinished" />
+            <translation>%1 %2 విషయాలను సెటప్ చేస్తుంది. మేము ముందుగా ఈ PCని తనిఖీ చేసి, కీని ప్లగ్ ఇన్ చేయడం లేదా పిన్ ఎంచుకోవడం వంటి కంప్యూటర్ మీ కోసం చేయలేని భాగాలను మాత్రమే మిమ్మల్ని అడుగుతాము.</translation>
         </message>
     </context>
     <context>
         <name>ProtectPC</name>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>అడ్మినిస్ట్రేటర్ పాస్‌వర్డ్ ఇవ్వబడలేదు, కాబట్టి ఏదీ మార్చబడలేదు.</translation>
         </message>
         <message>
             <source>Protect this PC didn't answer, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>ఈ PCని రక్షించు స్పందించలేదు, కాబట్టి ఏదీ మార్చబడలేదు.</translation>
         </message>
     </context>
     <context>
         <name>ProtectPage</name>
         <message>
             <source>Step %1 of 10</source>
-            <translation type="unfinished" />
+            <translation>10లో దశ %1</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -14863,7 +15397,7 @@
         </message>
         <message>
             <source>Skip this step</source>
-            <translation type="unfinished" />
+            <translation>ఈ దశను దాటవేయి</translation>
         </message>
         <message>
             <source>Back</source>
@@ -14874,18 +15408,18 @@
         <name>ProtectPinBoxes</name>
         <message>
             <source>Start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>ప్రారంభ పిన్</translation>
         </message>
     </context>
     <context>
         <name>ProtectPlanPage</name>
         <message>
             <source>Your plan for %1</source>
-            <translation type="unfinished" />
+            <translation>%1 కోసం మీ ప్లాన్</translation>
         </message>
         <message>
             <source>Everything below is switched on for %1. Turn off anything you don't want, and we'll explain what that leaves open before you move on.</source>
-            <translation type="unfinished" />
+            <translation>క్రింద ఉన్నవన్నీ %1 కోసం ఆన్ చేయబడ్డాయి. మీకు వద్దనుకున్నది ఏదైనా ఆఫ్ చేయండి, మీరు ముందుకు వెళ్లే ముందు అది ఏమి తెరిచి వదులుతుందో మేము వివరిస్తాము.</translation>
         </message>
         <message>
             <source>Start</source>
@@ -14893,19 +15427,19 @@
         </message>
         <message>
             <source>Nothing left to set up.</source>
-            <translation type="unfinished" />
+            <translation>సెటప్ చేయడానికి ఏమీ మిగలలేదు.</translation>
         </message>
         <message>
             <source>About %1 minutes, 1 restart. Save your work first.</source>
-            <translation type="unfinished" />
+            <translation>సుమారు %1 నిమిషాలు, 1 పునఃప్రారంభం. ముందుగా మీ పనిని సేవ్ చేయండి.</translation>
         </message>
         <message>
             <source>About %1 minutes, no restarts.</source>
-            <translation type="unfinished" />
+            <translation>సుమారు %1 నిమిషాలు, పునఃప్రారంభాలు లేవు.</translation>
         </message>
         <message>
             <source>Keep disk encryption on</source>
-            <translation type="unfinished" />
+            <translation>డిస్క్ ఎన్‌క్రిప్షన్‌ను ఆన్‌లో ఉంచు</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14917,67 +15451,67 @@
         </message>
         <message>
             <source>Open the disk with a YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey ప్లస్ పిన్‌తో డిస్క్‌ను తెరువు</translation>
         </message>
         <message>
             <source>Also tie the disk to this PC's chip</source>
-            <translation type="unfinished" />
+            <translation>డిస్క్‌ను ఈ PC చిప్‌కు కూడా కట్టు</translation>
         </message>
         <message>
             <source>Open the disk with this PC's chip plus a PIN</source>
-            <translation type="unfinished" />
+            <translation>ఈ PC చిప్ ప్లస్ పిన్‌తో డిస్క్‌ను తెరువు</translation>
         </message>
         <message>
             <source>Check your recovery key</source>
-            <translation type="unfinished" />
+            <translation>మీ రికవరీ కీని తనిఖీ చేయండి</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>లాక్‌డౌన్</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>%1 తర్వాత నిద్ర కోల్డ్‌గా మారుతుంది</translation>
         </message>
         <message>
             <source>Already done. Stops anyone reading a PC they took switched off</source>
-            <translation type="unfinished" />
+            <translation>ఇప్పటికే పూర్తయింది. ఆఫ్‌లో ఉన్నప్పుడు తీసుకెళ్లిన PCని ఎవరూ చదవకుండా ఆపుతుంది</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>ఉన్న డిస్క్‌ను అక్కడికక్కడే ఎన్‌క్రిప్ట్ చేయడం ఇంకా అందుబాటులో లేదు</translation>
         </message>
         <message>
             <source>Stops start-up files being swapped while you're away</source>
-            <translation type="unfinished" />
+            <translation>మీరు దూరంగా ఉన్నప్పుడు ప్రారంభ ఫైళ్లు మార్చబడకుండా ఆపుతుంది</translation>
         </message>
         <message>
             <source>Needs the key and your memory together, not just one</source>
-            <translation type="unfinished" />
+            <translation>కేవలం ఒకటి కాదు, కీ మరియు మీ జ్ఞాపకం రెండూ కలిసి అవసరం</translation>
         </message>
         <message>
             <source>TPM plus PIN as your second way in, if the key is lost</source>
-            <translation type="unfinished" />
+            <translation>కీ పోతే, మీ రెండవ మార్గంగా TPM ప్లస్ పిన్</translation>
         </message>
         <message>
             <source>A short PIN, checked by the chip, and only on this PC</source>
-            <translation type="unfinished" />
+            <translation>చిప్ తనిఖీ చేసే, ఈ PCలో మాత్రమే పని చేసే చిన్న పిన్</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. On paper, never sent anywhere</source>
-            <translation type="unfinished" />
+            <translation>మిగతావన్నీ పోతే తిరిగి లోపలికి వచ్చే మార్గం. కాగితంపై, ఎక్కడికీ పంపబడదు</translation>
         </message>
         <message>
             <source>One gesture throws the key out of memory and blocks fingerprint</source>
-            <translation type="unfinished" />
+            <translation>ఒకే సంజ్ఞ కీని మెమరీ నుండి తొలగించి వేలిముద్రను నిరోధిస్తుంది</translation>
         </message>
         <message>
             <source>A sleeping laptop stops being an easy target</source>
-            <translation type="unfinished" />
+            <translation>నిద్రలో ఉన్న ల్యాప్‌టాప్ సులభమైన లక్ష్యంగా ఉండదు</translation>
         </message>
         <message>
             <source>Nothing to do</source>
-            <translation type="unfinished" />
+            <translation>చేయాల్సింది ఏమీ లేదు</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14985,15 +15519,15 @@
         </message>
         <message>
             <source>No TPM chip</source>
-            <translation type="unfinished" />
+            <translation>TPM చిప్ లేదు</translation>
         </message>
         <message>
             <source>Already done</source>
-            <translation type="unfinished" />
+            <translation>ఇప్పటికే పూర్తయింది</translation>
         </message>
         <message>
             <source>1 restart, %1 min</source>
-            <translation type="unfinished" />
+            <translation>1 పునఃప్రారంభం, %1 నిమి.</translation>
         </message>
         <message>
             <source>%1 min</source>
@@ -15001,47 +15535,47 @@
         </message>
         <message>
             <source>To turn encryption off, choose Just a home PC in Your needs.</source>
-            <translation type="unfinished" />
+            <translation>ఎన్‌క్రిప్షన్‌ను ఆఫ్ చేయడానికి, మీ అవసరాలు దశలో కేవలం ఇంటి PC ఎంచుకోండి.</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>ఉన్న డిస్క్‌ను అక్కడికక్కడే ఎన్‌క్రిప్ట్ చేయడం ఇంకా అందుబాటులో లేదు.</translation>
         </message>
         <message>
             <source>This PC has no TPM chip.</source>
-            <translation type="unfinished" />
+            <translation>ఈ PCలో TPM చిప్ లేదు.</translation>
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot.</source>
-            <translation type="unfinished" />
+            <translation>ఈ PC పాత పద్ధతిలో (లెగసీ BIOS) ప్రారంభమైంది, దానిలో సెక్యూర్ బూట్ లేదు.</translation>
         </message>
         <message>
             <source>Working out the plan for this PC</source>
-            <translation type="unfinished" />
+            <translation>ఈ PC కోసం ప్లాన్‌ను సిద్ధం చేస్తోంది</translation>
         </message>
         <message>
             <source>Without Secure Boot, someone with this PC could change how it starts and catch your password the next time you type it. TPM plus PIN needs it too.</source>
-            <translation type="unfinished" />
+            <translation>సెక్యూర్ బూట్ లేకుండా, ఈ PC చేతిలో ఉన్న ఎవరైనా అది ఎలా ప్రారంభమవుతుందో మార్చి, మీరు తదుపరిసారి టైప్ చేసినప్పుడు మీ పాస్‌వర్డ్‌ను పట్టుకోగలరు. TPM ప్లస్ పిన్‌కు కూడా అది అవసరం.</translation>
         </message>
         <message>
             <source>Without a YubiKey, a copied disk can be guessed at for as long as someone likes, so your password has to be long.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey లేకుండా, కాపీ చేసిన డిస్క్‌పై ఎవరైనా ఎంతసేపైనా ఊహించే ప్రయత్నం చేయవచ్చు, కాబట్టి మీ పాస్‌వర్డ్ పొడవుగా ఉండాలి.</translation>
         </message>
         <message>
             <source>Without TPM plus PIN, there's no short PIN that only works on this PC.</source>
-            <translation type="unfinished" />
+            <translation>TPM ప్లస్ పిన్ లేకుండా, ఈ PCలో మాత్రమే పని చేసే చిన్న పిన్ ఉండదు.</translation>
         </message>
         <message>
             <source>Without checking your recovery key, you won't know it still works until the day you need it.</source>
-            <translation type="unfinished" />
+            <translation>మీ రికవరీ కీని తనిఖీ చేయకపోతే, మీకు అది అవసరమైన రోజు వరకు అది ఇంకా పని చేస్తుందో లేదో మీకు తెలియదు.</translation>
         </message>
         <message>
             <source>Without Lockdown, a PC taken while it's on is only behind the lock screen.</source>
-            <translation type="unfinished" />
+            <translation>లాక్‌డౌన్ లేకుండా, ఆన్‌లో ఉన్నప్పుడు తీసుకెళ్లిన PC లాక్ స్క్రీన్ వెనుక మాత్రమే ఉంటుంది.</translation>
         </message>
         <message>
             <source>Without cold sleep, a sleeping laptop keeps its key in memory for as long as it sleeps.</source>
-            <translation type="unfinished" />
+            <translation>కోల్డ్ స్లీప్ లేకుండా, నిద్రలో ఉన్న ల్యాప్‌టాప్ నిద్రపోయినంత సేపు తన కీని మెమరీలో ఉంచుకుంటుంది.</translation>
         </message>
     </context>
     <context>
@@ -15055,26 +15589,26 @@
         <name>ProtectRail</name>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>ఈ PCని రక్షించు</translation>
         </message>
         <message>
             <source>You can stop at any point. Nothing changes until you confirm each step.</source>
-            <translation type="unfinished" />
+            <translation>మీరు ఎప్పుడైనా ఆపవచ్చు. మీరు ప్రతి దశను నిర్ధారించే వరకు ఏదీ మారదు.</translation>
         </message>
     </context>
     <context>
         <name>ProtectRecoveryPage</name>
         <message>
             <source>Check you still have your recovery key</source>
-            <translation type="unfinished" />
+            <translation>మీ వద్ద ఇంకా మీ రికవరీ కీ ఉందో లేదో తనిఖీ చేయండి</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. Wild OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
-            <translation type="unfinished" />
+            <translation>మిగతావన్నీ పోతే తిరిగి లోపలికి వచ్చే మార్గం. Wild OS ఇన్‌స్టాల్ అయినప్పుడు దాన్ని తయారు చేసి ఒకసారి చూపించింది. అది ఈ PCలో ఎక్కడా ఉంచబడలేదు, కాబట్టి మీ కాపీ మాత్రమే లెక్కలోకి వస్తుంది.</translation>
         </message>
         <message>
             <source>I've saved it</source>
-            <translation type="unfinished" />
+            <translation>నేను దాన్ని సేవ్ చేశాను</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15082,19 +15616,19 @@
         </message>
         <message>
             <source>Type your recovery key</source>
-            <translation type="unfinished" />
+            <translation>మీ రికవరీ కీని టైప్ చేయండి</translation>
         </message>
         <message>
             <source>Six groups of five letters and numbers, from your copy. Capitals and dashes are added for you.</source>
-            <translation type="unfinished" />
+            <translation>మీ కాపీ నుండి, ఐదు అక్షరాలు మరియు అంకెల ఆరు సమూహాలు. క్యాపిటల్స్ మరియు హైఫన్‌లు మీ కోసం జోడించబడతాయి.</translation>
         </message>
         <message>
             <source>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</source>
-            <translation type="unfinished" />
+            <translation>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</translation>
         </message>
         <message>
             <source>Recovery key</source>
-            <translation type="unfinished" />
+            <translation>రికవరీ కీ</translation>
         </message>
         <message>
             <source>Check</source>
@@ -15102,35 +15636,35 @@
         </message>
         <message>
             <source>That key opens the disk. Keep your copy where it is.</source>
-            <translation type="unfinished" />
+            <translation>ఆ కీ డిస్క్‌ను తెరుస్తుంది. మీ కాపీని అది ఉన్న చోటే ఉంచండి.</translation>
         </message>
         <message>
             <source>That key doesn't open the disk. Check each group against your copy, or make a new key below.</source>
-            <translation type="unfinished" />
+            <translation>ఆ కీ డిస్క్‌ను తెరవదు. ప్రతి సమూహాన్ని మీ కాపీతో సరిపోల్చండి, లేదా క్రింద కొత్త కీని తయారు చేయండి.</translation>
         </message>
         <message>
             <source>Lost it, or has someone else seen it?</source>
-            <translation type="unfinished" />
+            <translation>దాన్ని పోగొట్టుకున్నారా, లేదా వేరొకరు దాన్ని చూశారా?</translation>
         </message>
         <message>
             <source>Make a new one. The old key stops working once the new one has opened the disk.</source>
-            <translation type="unfinished" />
+            <translation>కొత్తది తయారు చేయండి. కొత్తది డిస్క్‌ను తెరిచిన తర్వాత పాత కీ పని చేయడం ఆగిపోతుంది.</translation>
         </message>
         <message>
             <source>Make a new recovery key</source>
-            <translation type="unfinished" />
+            <translation>కొత్త రికవరీ కీని తయారు చేయి</translation>
         </message>
         <message>
             <source>Your disk password or current recovery key</source>
-            <translation type="unfinished" />
+            <translation>మీ డిస్క్ పాస్‌వర్డ్ లేదా ప్రస్తుత రికవరీ కీ</translation>
         </message>
         <message>
             <source>Needed to add the new key to the disk</source>
-            <translation type="unfinished" />
+            <translation>డిస్క్‌కు కొత్త కీని జోడించడానికి అవసరం</translation>
         </message>
         <message>
             <source>Make key</source>
-            <translation type="unfinished" />
+            <translation>కీని తయారు చేయి</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15138,7 +15672,7 @@
         </message>
         <message>
             <source>Your new recovery key</source>
-            <translation type="unfinished" />
+            <translation>మీ కొత్త రికవరీ కీ</translation>
         </message>
         <message>
             <source>Print</source>
@@ -15146,102 +15680,102 @@
         </message>
         <message>
             <source>Wild OS recovery key</source>
-            <translation type="unfinished" />
+            <translation>Wild OS రికవరీ కీ</translation>
         </message>
         <message>
             <source>Hide QR</source>
-            <translation type="unfinished" />
+            <translation>QR దాచు</translation>
         </message>
         <message>
             <source>Show as QR</source>
-            <translation type="unfinished" />
+            <translation>QRగా చూపించు</translation>
         </message>
         <message>
             <source>Check you have it</source>
-            <translation type="unfinished" />
+            <translation>అది మీ వద్ద ఉందో లేదో తనిఖీ చేయండి</translation>
         </message>
         <message>
             <source>Type groups 3 and 6 from your copy, not from the screen.</source>
-            <translation type="unfinished" />
+            <translation>స్క్రీన్ నుండి కాదు, మీ కాపీ నుండి 3 మరియు 6 సమూహాలను టైప్ చేయండి.</translation>
         </message>
         <message>
             <source>Group 3</source>
-            <translation type="unfinished" />
+            <translation>సమూహం 3</translation>
         </message>
         <message>
             <source>Group 6</source>
-            <translation type="unfinished" />
+            <translation>సమూహం 6</translation>
         </message>
         <message>
             <source>Losing your YubiKey and forgetting your PIN</source>
-            <translation type="unfinished" />
+            <translation>మీ YubiKeyని పోగొట్టుకోవడం మరియు మీ పిన్‌ను మర్చిపోవడం</translation>
         </message>
         <message>
             <source>A motherboard repair that wipes the security chip</source>
-            <translation type="unfinished" />
+            <translation>సెక్యూరిటీ చిప్‌ను తుడిచివేసే మదర్‌బోర్డ్ మరమ్మతు</translation>
         </message>
         <message>
             <source>Being locked out after too many wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>చాలా తప్పు పిన్‌ల తర్వాత లాక్ అయిపోవడం</translation>
         </message>
         <message>
             <source>Forgetting your PIN and your password</source>
-            <translation type="unfinished" />
+            <translation>మీ పిన్ మరియు మీ పాస్‌వర్డ్‌ను మర్చిపోవడం</translation>
         </message>
         <message>
             <source>Forgetting your disk password</source>
-            <translation type="unfinished" />
+            <translation>మీ డిస్క్ పాస్‌వర్డ్‌ను మర్చిపోవడం</translation>
         </message>
         <message>
             <source>30 characters, 150 random bits, too many combinations to guess, quantum computers included. It opens the disk on its own. It's made on this PC, shown once, and never sent anywhere.</source>
-            <translation type="unfinished" />
+            <translation>30 అక్షరాలు, 150 యాదృచ్ఛిక బిట్‌లు, క్వాంటం కంప్యూటర్‌లతో సహా ఊహించడానికి చాలా ఎక్కువ కలయికలు. ఇది స్వయంగా డిస్క్‌ను తెరుస్తుంది. ఇది ఈ PCలో తయారవుతుంది, ఒకసారి చూపబడుతుంది, మరియు ఎక్కడికీ పంపబడదు.</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and your key, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>దీన్ని కనుగొన్న ఎవరైనా మీ డిస్క్‌ను తెరవగలరు. దాన్ని వ్రాసి PCకి దూరంగా ఉంచండి, వీలైతే రెండు చోట్ల. మీరు దీన్ని మరియు మీ కీని పోగొట్టుకుంటే, మాతో సహా ఎవరూ మీ ఫైళ్లను తిరిగి పొందలేరు.</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and forget your password, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>దీన్ని కనుగొన్న ఎవరైనా మీ డిస్క్‌ను తెరవగలరు. దాన్ని వ్రాసి PCకి దూరంగా ఉంచండి, వీలైతే రెండు చోట్ల. మీరు దీన్ని పోగొట్టుకుని మీ పాస్‌వర్డ్‌ను మర్చిపోతే, మాతో సహా ఎవరూ మీ ఫైళ్లను తిరిగి పొందలేరు.</translation>
         </message>
         <message>
             <source>For: %1</source>
-            <translation type="unfinished" />
+            <translation>దీని కోసం: %1</translation>
         </message>
         <message>
             <source>Made on %1.</source>
-            <translation type="unfinished" />
+            <translation>%1న తయారు చేయబడింది.</translation>
         </message>
         <message>
             <source>This key opens the encrypted disk on its own. Keep it away from the PC, ideally in two places, and don't photograph it.</source>
-            <translation type="unfinished" />
+            <translation>ఈ కీ ఎన్‌క్రిప్ట్ చేసిన డిస్క్‌ను స్వయంగా తెరుస్తుంది. దీన్ని PCకి దూరంగా ఉంచండి, వీలైతే రెండు చోట్ల, మరియు దాన్ని ఫోటో తీయకండి.</translation>
         </message>
     </context>
     <context>
         <name>ProtectSecureBootPage</name>
         <message>
             <source>Boot Configuration &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot Configuration &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Advanced &gt; Secure Boot Configuration</source>
-            <translation type="unfinished" />
+            <translation>Advanced &gt; Secure Boot Configuration</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot (set a supervisor password first)</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot (ముందుగా supervisor password సెట్ చేయండి)</translation>
         </message>
         <message>
             <source>Settings &gt; Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Settings &gt; Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Turn on Secure Boot</source>
@@ -15249,7 +15783,7 @@
         </message>
         <message>
             <source>Makes sure only Wild OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS సొంత ప్రారంభ ఫైళ్లు మాత్రమే నడిచేలా చూస్తుంది, కాబట్టి మీరు దూరంగా ఉన్నప్పుడు ఎవరూ వాటిని రహస్యంగా మార్చలేరు.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15257,19 +15791,19 @@
         </message>
         <message>
             <source>I've switched it on</source>
-            <translation type="unfinished" />
+            <translation>నేను దాన్ని ఆన్ చేశాను</translation>
         </message>
         <message>
             <source>Secure Boot still reads as off. Restart into the firmware and switch it on, or skip this step.</source>
-            <translation type="unfinished" />
+            <translation>సెక్యూర్ బూట్ ఇంకా ఆఫ్‌గానే చూపిస్తోంది. ఫర్మ్‌వేర్‌లోకి పునఃప్రారంభించి దాన్ని ఆన్ చేయండి, లేదా ఈ దశను దాటవేయండి.</translation>
         </message>
         <message>
             <source>Done for you</source>
-            <translation type="unfinished" />
+            <translation>మీ కోసం చేయబడింది</translation>
         </message>
         <message>
             <source>Wild OS start-up files are signed</source>
-            <translation type="unfinished" />
+            <translation>Wild OS ప్రారంభ ఫైళ్లు సైన్ చేయబడ్డాయి</translation>
         </message>
         <message>
             <source>Done</source>
@@ -15277,19 +15811,19 @@
         </message>
         <message>
             <source>Wild OS key added to this PC's firmware list</source>
-            <translation type="unfinished" />
+            <translation>ఈ PC ఫర్మ్‌వేర్ జాబితాకు Wild OS కీ జోడించబడింది</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>చేయాల్సినది</translation>
         </message>
         <message>
             <source>Switch Secure Boot on in the firmware</source>
-            <translation type="unfinished" />
+            <translation>ఫర్మ్‌వేర్‌లో సెక్యూర్ బూట్‌ను ఆన్ చేయండి</translation>
         </message>
         <message>
             <source>Your turn</source>
-            <translation type="unfinished" />
+            <translation>మీ వంతు</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -15297,19 +15831,19 @@
         </message>
         <message>
             <source>One thing we can't do from here</source>
-            <translation type="unfinished" />
+            <translation>మేము ఇక్కడి నుండి చేయలేని ఒక పని</translation>
         </message>
         <message>
             <source>This PC can't use Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>ఈ PC సెక్యూర్ బూట్‌ను ఉపయోగించలేదు</translation>
         </message>
         <message>
             <source>It started the old way (legacy BIOS), which has no Secure Boot. Skip this step; everything else still works.</source>
-            <translation type="unfinished" />
+            <translation>ఇది పాత పద్ధతిలో (లెగసీ BIOS) ప్రారంభమైంది, దానిలో సెక్యూర్ బూట్ లేదు. ఈ దశను దాటవేయండి; మిగతావన్నీ ఇంకా పని చేస్తాయి.</translation>
         </message>
         <message>
             <source>This PC restarts straight away. Save anything open first.</source>
-            <translation type="unfinished" />
+            <translation>ఈ PC వెంటనే పునఃప్రారంభమవుతుంది. ముందుగా తెరిచి ఉన్నవాటిని సేవ్ చేయండి.</translation>
         </message>
         <message>
             <source>Restart now</source>
@@ -15317,7 +15851,7 @@
         </message>
         <message>
             <source>Restart into firmware</source>
-            <translation type="unfinished" />
+            <translation>ఫర్మ్‌వేర్‌లోకి పునఃప్రారంభించు</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15325,62 +15859,62 @@
         </message>
         <message>
             <source>Where to find it</source>
-            <translation type="unfinished" />
+            <translation>దాన్ని ఎక్కడ కనుగొనాలి</translation>
         </message>
         <message>
             <source>Someone changing the start-up files while the PC is out of your sight, so the next time you type your password, they get a copy of it</source>
-            <translation type="unfinished" />
+            <translation>PC మీ కంటికి దూరంగా ఉన్నప్పుడు ఎవరైనా ప్రారంభ ఫైళ్లను మార్చడం, తద్వారా మీరు తదుపరిసారి పాస్‌వర్డ్ టైప్ చేసినప్పుడు వారికి దాని కాపీ అందుతుంది</translation>
         </message>
         <message>
             <source>Malware that hides below Wild OS and loads before it</source>
-            <translation type="unfinished" />
+            <translation>Wild OS కింద దాక్కుని దానికంటే ముందే లోడ్ అయ్యే మాల్‌వేర్</translation>
         </message>
         <message>
             <source>When the PC starts, the firmware checks every start-up file carries a trusted signature before running it. A changed file has no valid signature, so it never runs. It also lets the security chip check start-up later in this set-up.</source>
-            <translation type="unfinished" />
+            <translation>PC ప్రారంభమైనప్పుడు, ప్రతి ప్రారంభ ఫైల్‌ను నడపడానికి ముందు దానికి నమ్మదగిన సంతకం ఉందో లేదో ఫర్మ్‌వేర్ తనిఖీ చేస్తుంది. మార్చిన ఫైల్‌కు చెల్లుబాటయ్యే సంతకం ఉండదు, కాబట్టి అది ఎప్పటికీ నడవదు. ఈ సెటప్‌లో తర్వాత సెక్యూరిటీ చిప్ ప్రారంభాన్ని తనిఖీ చేయడానికి కూడా ఇది వీలు కల్పిస్తుంది.</translation>
         </message>
         <message>
             <source>Rare and targeted, but it's the one attack that beats a strong password. Without Secure Boot, the TPM step later is not offered.</source>
-            <translation type="unfinished" />
+            <translation>అరుదైనది మరియు లక్ష్యంగా చేసుకున్నది, కానీ బలమైన పాస్‌వర్డ్‌ను ఓడించే ఏకైక దాడి ఇదే. సెక్యూర్ బూట్ లేకుండా, తర్వాతి TPM దశ అందించబడదు.</translation>
         </message>
         <message>
             <source>PC makers only let you switch Secure Boot on in the firmware screen. We'll restart straight into it.</source>
-            <translation type="unfinished" />
+            <translation>PC తయారీదారులు సెక్యూర్ బూట్‌ను ఫర్మ్‌వేర్ స్క్రీన్‌లో మాత్రమే ఆన్ చేయనిస్తారు. మేము నేరుగా దానిలోకి పునఃప్రారంభిస్తాము.</translation>
         </message>
         <message>
             <source>On this PC (%1) it's under %2.</source>
-            <translation type="unfinished" />
+            <translation>ఈ PCలో (%1) అది %2 కింద ఉంది.</translation>
         </message>
         <message>
             <source>On this PC it's under %1.</source>
-            <translation type="unfinished" />
+            <translation>ఈ PCలో అది %1 కింద ఉంది.</translation>
         </message>
         <message>
             <source>It's usually under Security or Boot, and called Secure Boot. Some PCs need a firmware password set before it can be changed.</source>
-            <translation type="unfinished" />
+            <translation>ఇది సాధారణంగా Security లేదా Boot కింద, Secure Boot అనే పేరుతో ఉంటుంది. కొన్ని PCలలో దాన్ని మార్చడానికి ముందు ఫర్మ్‌వేర్ పాస్‌వర్డ్ సెట్ చేయాలి.</translation>
         </message>
         <message>
             <source>Switch it on, choose Save and Exit, then open Protect this PC again to carry on.</source>
-            <translation type="unfinished" />
+            <translation>దాన్ని ఆన్ చేసి, Save and Exit ఎంచుకోండి, ఆపై కొనసాగించడానికి ఈ PCని రక్షించును మళ్లీ తెరవండి.</translation>
         </message>
     </context>
     <context>
         <name>ProtectSleepPage</name>
         <message>
             <source>15 minutes</source>
-            <translation type="unfinished" />
+            <translation>15 నిమిషాలు</translation>
         </message>
         <message>
             <source>15 min</source>
-            <translation type="unfinished" />
+            <translation>15 నిమి.</translation>
         </message>
         <message>
             <source>30 minutes</source>
-            <translation type="unfinished" />
+            <translation>30 నిమిషాలు</translation>
         </message>
         <message>
             <source>30 min</source>
-            <translation type="unfinished" />
+            <translation>30 నిమి.</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15388,7 +15922,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 గంటలు</translation>
         </message>
         <message>
             <source>Never</source>
@@ -15396,86 +15930,86 @@
         </message>
         <message>
             <source>Sleep that turns cold</source>
-            <translation type="unfinished" />
+            <translation>కోల్డ్‌గా మారే నిద్ర</translation>
         </message>
         <message>
             <source>Most laptops are taken asleep, not switched off. This makes a sleeping laptop just as hard to get into as one that's off.</source>
-            <translation type="unfinished" />
+            <translation>చాలా ల్యాప్‌టాప్‌లు ఆఫ్‌లో కాదు, నిద్రలో ఉన్నప్పుడు తీసుకెళ్లబడతాయి. ఇది నిద్రలో ఉన్న ల్యాప్‌టాప్‌ను ఆఫ్‌లో ఉన్నదాని లాగే లోపలికి చొరబడటం కష్టంగా చేస్తుంది.</translation>
         </message>
         <message>
             <source>After sleeping for</source>
-            <translation type="unfinished" />
+            <translation>ఇంత సేపు నిద్ర తర్వాత</translation>
         </message>
         <message>
             <source>Lid closed</source>
-            <translation type="unfinished" />
+            <translation>మూత మూసి ఉంది</translation>
         </message>
         <message>
             <source>Key in memory</source>
-            <translation type="unfinished" />
+            <translation>కీ మెమరీలో ఉంది</translation>
         </message>
         <message>
             <source>Key wiped, unlock needed</source>
-            <translation type="unfinished" />
+            <translation>కీ తుడిచివేయబడింది, అన్‌లాక్ అవసరం</translation>
         </message>
         <message>
             <source>Set up for you</source>
-            <translation type="unfinished" />
+            <translation>మీ కోసం సెటప్ చేయబడింది</translation>
         </message>
         <message>
             <source>Wake alarm set for the time you choose</source>
-            <translation type="unfinished" />
+            <translation>మీరు ఎంచుకున్న సమయానికి మేల్కొలుపు అలారం సెట్ చేయబడింది</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>చేయాల్సినది</translation>
         </message>
         <message>
             <source>Critical battery shuts down instead of sleeping on</source>
-            <translation type="unfinished" />
+            <translation>క్లిష్టమైన బ్యాటరీ వద్ద నిద్రలో కొనసాగకుండా షట్ డౌన్ అవుతుంది</translation>
         </message>
         <message>
             <source>The most common case: a laptop taken from a bag, a car or a hotel room while asleep</source>
-            <translation type="unfinished" />
+            <translation>అత్యంత సాధారణ సందర్భం: నిద్రలో ఉన్నప్పుడు బ్యాగ్, కారు లేదా హోటల్ గది నుండి తీసుకెళ్లిన ల్యాప్‌టాప్</translation>
         </message>
         <message>
             <source>Reading the key out of memory from a sleeping PC</source>
-            <translation type="unfinished" />
+            <translation>నిద్రలో ఉన్న PC మెమరీ నుండి కీని చదవడం</translation>
         </message>
         <message>
             <source>Sleep as normal, so a quick break costs nothing. Once the laptop has been asleep for the time you choose, it wakes for a moment, wipes the key from memory and goes back to sleep.</source>
-            <translation type="unfinished" />
+            <translation>మామూలుగా నిద్రపోతుంది, కాబట్టి చిన్న విరామానికి ఏ నష్టం లేదు. మీరు ఎంచుకున్న సమయం పాటు ల్యాప్‌టాప్ నిద్రలో ఉన్న తర్వాత, అది ఒక క్షణం మేల్కొని, మెమరీ నుండి కీని తుడిచివేసి, మళ్లీ నిద్రపోతుంది.</translation>
         </message>
         <message>
             <source>Waking after the cut-off takes a few seconds longer and asks for %1. Your apps are still where you left them.</source>
-            <translation type="unfinished" />
+            <translation>గడువు తర్వాత మేల్కొలపడానికి కొన్ని సెకన్లు ఎక్కువ పడుతుంది మరియు %1 అడుగుతుంది. మీ యాప్‌లు మీరు వదిలిన చోటే ఉంటాయి.</translation>
         </message>
     </context>
     <context>
         <name>ProtectTpmPage</name>
         <message>
             <source>Step 6 of 10, part 2 of 2</source>
-            <translation type="unfinished" />
+            <translation>10లో దశ 6, 2లో భాగం 2</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>10లో దశ 6</translation>
         </message>
         <message>
             <source>Your second way in: TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>మీ రెండవ మార్గం: TPM ప్లస్ పిన్</translation>
         </message>
         <message>
             <source>Open the disk with TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM ప్లస్ పిన్‌తో డిస్క్‌ను తెరువు</translation>
         </message>
         <message>
             <source>If your YubiKey is lost or at home, this PC's own security chip and a PIN still let you in, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>మీ YubiKey పోయినా లేదా ఇంట్లో ఉన్నా, ఈ PC సొంత సెక్యూరిటీ చిప్ మరియు పిన్ మిమ్మల్ని లోపలికి అనుమతిస్తాయి, అదీ ఈ PCలో మాత్రమే.</translation>
         </message>
         <message>
             <source>This PC's own security chip and a short PIN open the disk, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>ఈ PC సొంత సెక్యూరిటీ చిప్ మరియు చిన్న పిన్ డిస్క్‌ను తెరుస్తాయి, అదీ ఈ PCలో మాత్రమే.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15483,97 +16017,97 @@
         </message>
         <message>
             <source>Change PIN</source>
-            <translation type="unfinished" />
+            <translation>పిన్ మార్చు</translation>
         </message>
         <message>
             <source>Set PIN</source>
-            <translation type="unfinished" />
+            <translation>పిన్ సెట్ చేయి</translation>
         </message>
         <message>
             <source>TPM plus PIN needs Secure Boot on, so this PC can't use it yet. Turn on Secure Boot first, then come back to this step, or carry on without it.</source>
-            <translation type="unfinished" />
+            <translation>TPM ప్లస్ పిన్‌కు సెక్యూర్ బూట్ ఆన్‌లో ఉండాలి, కాబట్టి ఈ PC దీన్ని ఇంకా ఉపయోగించలేదు. ముందుగా సెక్యూర్ బూట్‌ను ఆన్ చేసి, ఈ దశకు తిరిగి రండి, లేదా అది లేకుండా కొనసాగండి.</translation>
         </message>
         <message>
             <source>Your start-up PIN is set and opened the disk when checked.</source>
-            <translation type="unfinished" />
+            <translation>మీ ప్రారంభ పిన్ సెట్ చేయబడింది మరియు తనిఖీ చేసినప్పుడు డిస్క్‌ను తెరిచింది.</translation>
         </message>
         <message>
             <source>Choose a start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>ప్రారంభ పిన్‌ను ఎంచుకోండి</translation>
         </message>
         <message>
             <source>6 to 20 digits. It can be short because the chip, not the disk, checks it. Don't reuse your phone PIN.</source>
-            <translation type="unfinished" />
+            <translation>6 నుండి 20 అంకెలు. డిస్క్ కాకుండా చిప్ దాన్ని తనిఖీ చేస్తుంది కాబట్టి ఇది చిన్నదిగా ఉండవచ్చు. మీ ఫోన్ పిన్‌ను మళ్లీ ఉపయోగించవద్దు.</translation>
         </message>
         <message>
             <source>Letters allowed too, if you'd rather</source>
-            <translation type="unfinished" />
+            <translation>మీకు కావాలంటే అక్షరాలు కూడా అనుమతించబడతాయి</translation>
         </message>
         <message>
             <source>Wrong tries</source>
-            <translation type="unfinished" />
+            <translation>తప్పు ప్రయత్నాలు</translation>
         </message>
         <message>
             <source>The chip makes you wait longer after each one</source>
-            <translation type="unfinished" />
+            <translation>ప్రతి దాని తర్వాత చిప్ మిమ్మల్ని ఎక్కువసేపు వేచి ఉంచుతుంది</translation>
         </message>
         <message>
             <source>Opens only if</source>
-            <translation type="unfinished" />
+            <translation>ఇలా ఉంటేనే తెరుచుకుంటుంది</translation>
         </message>
         <message>
             <source>Secure Boot is on, with the same keys as today</source>
-            <translation type="unfinished" />
+            <translation>ఈరోజు ఉన్న అవే కీలతో సెక్యూర్ బూట్ ఆన్‌లో ఉంటే</translation>
         </message>
         <message>
             <source>After an update</source>
-            <translation type="unfinished" />
+            <translation>నవీకరణ తర్వాత</translation>
         </message>
         <message>
             <source>Keeps working, nothing to redo</source>
-            <translation type="unfinished" />
+            <translation>పని చేస్తూనే ఉంటుంది, మళ్లీ చేయాల్సింది ఏమీ లేదు</translation>
         </message>
         <message>
             <source>Taking the drive out and guessing the PIN on another computer: the disk won't open anywhere but here</source>
-            <translation type="unfinished" />
+            <translation>డ్రైవ్‌ను బయటకు తీసి మరో కంప్యూటర్‌లో పిన్‌ను ఊహించడం: డిస్క్ ఇక్కడ తప్ప ఎక్కడా తెరుచుకోదు</translation>
         </message>
         <message>
             <source>Endless guessing on this PC: the chip counts wrong tries and locks out</source>
-            <translation type="unfinished" />
+            <translation>ఈ PCలో అంతులేని ఊహలు: చిప్ తప్పు ప్రయత్నాలను లెక్కించి లాక్ చేస్తుంది</translation>
         </message>
         <message>
             <source>Start-up files changed while you were away: the chip spots it and keeps the key</source>
-            <translation type="unfinished" />
+            <translation>మీరు దూరంగా ఉన్నప్పుడు ప్రారంభ ఫైళ్లు మార్చబడితే: చిప్ దాన్ని గుర్తించి కీని ఇవ్వదు</translation>
         </message>
         <message>
             <source>The security chip on the motherboard holds a copy of the disk key. It hands it over only when the PIN is right and start-up matches what Secure Boot allows.</source>
-            <translation type="unfinished" />
+            <translation>మదర్‌బోర్డ్‌లోని సెక్యూరిటీ చిప్ డిస్క్ కీ యొక్క కాపీని కలిగి ఉంటుంది. పిన్ సరైనదై, ప్రారంభం సెక్యూర్ బూట్ అనుమతించేదానికి సరిపోలినప్పుడు మాత్రమే అది దాన్ని అందజేస్తుంది.</translation>
         </message>
         <message>
             <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>పిన్ లేకుండా ఎప్పుడూ ఉపయోగించబడదు. పిన్ లేని చిప్ PCని ఆన్ చేసే ఎవరికైనా డిస్క్‌ను తెరుస్తుంది.</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockField</name>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>మీ డిస్క్ పాస్‌వర్డ్</translation>
         </message>
         <message>
             <source>The password you type when this PC starts</source>
-            <translation type="unfinished" />
+            <translation>ఈ PC ప్రారంభమైనప్పుడు మీరు టైప్ చేసే పాస్‌వర్డ్</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockPage</name>
         <message>
             <source>How should the disk open at start-up?</source>
-            <translation type="unfinished" />
+            <translation>ప్రారంభంలో డిస్క్ ఎలా తెరుచుకోవాలి?</translation>
         </message>
         <message>
             <source>This is what someone would need to get past if they took your PC while it was switched off. Fingerprint is never used here: it can be taken from you.</source>
-            <translation type="unfinished" />
+            <translation>PC ఆఫ్‌లో ఉన్నప్పుడు ఎవరైనా దాన్ని తీసుకెళ్తే వారు దాటాల్సింది ఇదే. వేలిముద్ర ఇక్కడ ఎప్పుడూ ఉపయోగించబడదు: దాన్ని మీ నుండి బలవంతంగా తీసుకోవచ్చు.</translation>
         </message>
         <message>
             <source>Password</source>
@@ -15581,19 +16115,19 @@
         </message>
         <message>
             <source>Strong with 5 or 6 random words</source>
-            <translation type="unfinished" />
+            <translation>5 లేదా 6 యాదృచ్ఛిక పదాలతో బలమైనది</translation>
         </message>
         <message>
             <source>Works on any PC</source>
-            <translation type="unfinished" />
+            <translation>ఏ PCలోనైనా పని చేస్తుంది</translation>
         </message>
         <message>
             <source>Only as strong as the password. A copied disk can be guessed at forever</source>
-            <translation type="unfinished" />
+            <translation>పాస్‌వర్డ్ ఎంత బలమైనదో అంతే బలం. కాపీ చేసిన డిస్క్‌పై శాశ్వతంగా ఊహించవచ్చు</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM ప్లస్ పిన్</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -15601,98 +16135,98 @@
         </message>
         <message>
             <source>A short PIN is safe: the chip locks out after a few wrong tries</source>
-            <translation type="unfinished" />
+            <translation>చిన్న పిన్ సురక్షితం: కొన్ని తప్పు ప్రయత్నాల తర్వాత చిప్ లాక్ అవుతుంది</translation>
         </message>
         <message>
             <source>Only opens on this PC, and only if start-up wasn't changed</source>
-            <translation type="unfinished" />
+            <translation>ఈ PCలో మాత్రమే తెరుచుకుంటుంది, అదీ ప్రారంభం మార్చబడకపోతేనే</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey ప్లస్ పిన్</translation>
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>చాలా బలమైనది</translation>
         </message>
         <message>
             <source>Needs the key in your hand and the PIN in your head</source>
-            <translation type="unfinished" />
+            <translation>మీ చేతిలో కీ మరియు మీ తలలో పిన్ అవసరం</translation>
         </message>
         <message>
             <source>The key locks itself after 8 wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>8 తప్పు పిన్‌ల తర్వాత కీ తనంతట తానే లాక్ అవుతుంది</translation>
         </message>
         <message>
             <source>Not on this PC: no TPM chip</source>
-            <translation type="unfinished" />
+            <translation>ఈ PCలో కాదు: TPM చిప్ లేదు</translation>
         </message>
         <message>
             <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>అందించబడదు: పిన్ లేని సెక్యూరిటీ చిప్ (Windows డిఫాల్ట్). ఇది PCని ఆన్ చేసే ఎవరికైనా డిస్క్‌ను తెరుస్తుంది.</translation>
         </message>
         <message>
             <source>%1 uses all three, in this order.</source>
-            <translation type="unfinished" />
+            <translation>%1 ఈ క్రమంలో మూడింటినీ ఉపయోగిస్తుంది.</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. TPM plus PIN is your way in if the key is lost or left at home. Your password still works after both, as the long way in.</source>
-            <translation type="unfinished" />
+            <translation>YubiKeyతో మీరు రోజువారీ PCని ప్రారంభిస్తారు. కీ పోయినా లేదా ఇంట్లో వదిలేసినా TPM ప్లస్ పిన్ మీ మార్గం. ఆ రెండింటి తర్వాత కూడా మీ పాస్‌వర్డ్ పొడవైన మార్గంగా పని చేస్తుంది.</translation>
         </message>
         <message>
             <source>YubiKey first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>ముందుగా YubiKey, ఆపై మీ పాస్‌వర్డ్.</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. Your password still works if the key is lost or left at home.</source>
-            <translation type="unfinished" />
+            <translation>YubiKeyతో మీరు రోజువారీ PCని ప్రారంభిస్తారు. కీ పోయినా లేదా ఇంట్లో వదిలేసినా మీ పాస్‌వర్డ్ ఇంకా పని చేస్తుంది.</translation>
         </message>
         <message>
             <source>PIN first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>ముందుగా పిన్, ఆపై మీ పాస్‌వర్డ్.</translation>
         </message>
         <message>
             <source>Start-up asks for your PIN, checked by this PC's chip. Your password still works if the chip won't open the disk.</source>
-            <translation type="unfinished" />
+            <translation>ప్రారంభం మీ పిన్‌ను అడుగుతుంది, దాన్ని ఈ PC చిప్ తనిఖీ చేస్తుంది. చిప్ డిస్క్‌ను తెరవకపోతే మీ పాస్‌వర్డ్ ఇంకా పని చేస్తుంది.</translation>
         </message>
         <message>
             <source>Password only.</source>
-            <translation type="unfinished" />
+            <translation>పాస్‌వర్డ్ మాత్రమే.</translation>
         </message>
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
-            <translation type="unfinished" />
+            <translation>ప్రారంభం ఇప్పటిలాగే మీ డిస్క్ పాస్‌వర్డ్‌ను అడుగుతూనే ఉంటుంది.</translation>
         </message>
     </context>
     <context>
         <name>ProtectWindow</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>కేవలం ఇంటి PC</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>రోజువారీ</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>ప్రయాణంలో</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>అత్యున్నత రక్షణ</translation>
         </message>
         <message>
             <source>Your needs</source>
-            <translation type="unfinished" />
+            <translation>మీ అవసరాలు</translation>
         </message>
         <message>
             <source>Check this PC</source>
-            <translation type="unfinished" />
+            <translation>ఈ PCని తనిఖీ చేయండి</translation>
         </message>
         <message>
             <source>Your plan</source>
-            <translation type="unfinished" />
+            <translation>మీ ప్లాన్</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -15704,7 +16238,7 @@
         </message>
         <message>
             <source>Start-up unlock</source>
-            <translation type="unfinished" />
+            <translation>ప్రారంభ అన్‌లాక్</translation>
         </message>
         <message>
             <source>Recovery</source>
@@ -15712,31 +16246,31 @@
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>లాక్‌డౌన్</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>నిద్ర కోల్డ్‌గా మారుతుంది</translation>
         </message>
         <message>
             <source>Finish</source>
-            <translation type="unfinished" />
+            <translation>పూర్తి చేయి</translation>
         </message>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>ఈ PCని రక్షించు</translation>
         </message>
         <message>
             <source>your YubiKey and PIN</source>
-            <translation type="unfinished" />
+            <translation>మీ YubiKey మరియు పిన్</translation>
         </message>
         <message>
             <source>your start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>మీ ప్రారంభ పిన్</translation>
         </message>
         <message>
             <source>your disk password</source>
-            <translation type="unfinished" />
+            <translation>మీ డిస్క్ పాస్‌వర్డ్</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15744,7 +16278,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 గంటలు</translation>
         </message>
         <message>
             <source>%1 minutes</source>
@@ -15756,30 +16290,30 @@
         </message>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>అడ్మినిస్ట్రేటర్ పాస్‌వర్డ్ ఇవ్వబడలేదు, కాబట్టి ఏదీ మార్చబడలేదు.</translation>
         </message>
     </context>
     <context>
         <name>ProtectYubiKeyPage</name>
         <message>
             <source>Step 6 of 10, part 1 of 2</source>
-            <translation type="unfinished" />
+            <translation>10లో దశ 6, 2లో భాగం 1</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>10లో దశ 6</translation>
         </message>
         <message>
             <source>Add a backup YubiKey</source>
-            <translation type="unfinished" />
+            <translation>బ్యాకప్ YubiKeyని జోడించు</translation>
         </message>
         <message>
             <source>Set up your YubiKey</source>
-            <translation type="unfinished" />
+            <translation>మీ YubiKeyని సెటప్ చేయండి</translation>
         </message>
         <message>
             <source>Two parts together: a key you carry and a PIN only you know. Either one alone opens nothing.</source>
-            <translation type="unfinished" />
+            <translation>రెండు భాగాలు కలిసి: మీరు తీసుకెళ్లే కీ మరియు మీకు మాత్రమే తెలిసిన పిన్. వాటిలో ఏ ఒక్కటీ ఒంటరిగా ఏదీ తెరవదు.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15787,55 +16321,55 @@
         </message>
         <message>
             <source>Link the key</source>
-            <translation type="unfinished" />
+            <translation>కీని లింక్ చేయి</translation>
         </message>
         <message>
             <source>Plug in your backup key</source>
-            <translation type="unfinished" />
+            <translation>మీ బ్యాకప్ కీని ప్లగ్ ఇన్ చేయండి</translation>
         </message>
         <message>
             <source>Plug in your key</source>
-            <translation type="unfinished" />
+            <translation>మీ కీని ప్లగ్ ఇన్ చేయండి</translation>
         </message>
         <message>
             <source>Type the key's PIN</source>
-            <translation type="unfinished" />
+            <translation>కీ యొక్క పిన్‌ను టైప్ చేయండి</translation>
         </message>
         <message>
             <source>Touch the key</source>
-            <translation type="unfinished" />
+            <translation>కీని తాకండి</translation>
         </message>
         <message>
             <source>Add a backup key (recommended)</source>
-            <translation type="unfinished" />
+            <translation>బ్యాకప్ కీని జోడించు (సిఫార్సు చేయబడింది)</translation>
         </message>
         <message>
             <source>%1 found</source>
-            <translation type="unfinished" />
+            <translation>%1 కనుగొనబడింది</translation>
         </message>
         <message>
             <source>%1 keys found. Leave only the one to link plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 కీలు కనుగొనబడ్డాయి. లింక్ చేయాల్సిన దాన్ని మాత్రమే ప్లగ్ ఇన్ చేసి ఉంచండి</translation>
         </message>
         <message>
             <source>Unplug the first key, then plug in the backup one</source>
-            <translation type="unfinished" />
+            <translation>మొదటి కీని తీసివేసి, ఆపై బ్యాకప్ కీని ప్లగ్ ఇన్ చేయండి</translation>
         </message>
         <message>
             <source>Any USB port. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>ఏ USB పోర్ట్ అయినా. YubiKey 5 లేదా ఏదైనా FIDO2 కీ పని చేస్తుంది</translation>
         </message>
         <message>
             <source>Kept on the key itself, so it works on any PC. A new key with no PIN takes this one</source>
-            <translation type="unfinished" />
+            <translation>కీలోనే ఉంచబడుతుంది, కాబట్టి ఇది ఏ PCలోనైనా పని చేస్తుంది. పిన్ లేని కొత్త కీ దీన్ని తీసుకుంటుంది</translation>
         </message>
         <message>
             <source>The key flashes. Touch it to link it to this disk, then once more to check</source>
-            <translation type="unfinished" />
+            <translation>కీ మెరుస్తుంది. దీన్ని ఈ డిస్క్‌కు లింక్ చేయడానికి తాకండి, ఆపై తనిఖీ చేయడానికి మరోసారి తాకండి</translation>
         </message>
         <message>
             <source>A second key kept somewhere safe, in case this one is lost</source>
-            <translation type="unfinished" />
+            <translation>ఇది పోయిన సందర్భంలో, ఎక్కడైనా సురక్షితంగా ఉంచిన రెండవ కీ</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -15843,39 +16377,39 @@
         </message>
         <message>
             <source>Key PIN</source>
-            <translation type="unfinished" />
+            <translation>కీ పిన్</translation>
         </message>
         <message>
             <source>Add a backup key</source>
-            <translation type="unfinished" />
+            <translation>బ్యాకప్ కీని జోడించు</translation>
         </message>
         <message>
             <source>Touch your key now</source>
-            <translation type="unfinished" />
+            <translation>ఇప్పుడు మీ కీని తాకండి</translation>
         </message>
         <message>
             <source>Waiting for the key</source>
-            <translation type="unfinished" />
+            <translation>కీ కోసం వేచి ఉంది</translation>
         </message>
         <message>
             <source>A thief who has the PC and has watched you type your PIN</source>
-            <translation type="unfinished" />
+            <translation>PC చేతిలో ఉండి, మీరు పిన్ టైప్ చేయడం చూసిన దొంగ</translation>
         </message>
         <message>
             <source>Someone who has stolen your key but doesn't know the PIN</source>
-            <translation type="unfinished" />
+            <translation>మీ కీని దొంగిలించినా పిన్ తెలియని వ్యక్తి</translation>
         </message>
         <message>
             <source>Guessing on another computer: the key itself counts wrong PINs and locks after 8</source>
-            <translation type="unfinished" />
+            <translation>మరో కంప్యూటర్‌లో ఊహించడం: కీ స్వయంగా తప్పు పిన్‌లను లెక్కించి 8 తర్వాత లాక్ అవుతుంది</translation>
         </message>
         <message>
             <source>The disk key is sealed with a secret that never leaves the YubiKey. At start-up the PC asks the key to unseal it, and the key only answers after the right PIN and a touch from a real finger.</source>
-            <translation type="unfinished" />
+            <translation>డిస్క్ కీ YubiKeyని ఎప్పటికీ వదిలి వెళ్లని రహస్యంతో సీల్ చేయబడింది. ప్రారంభంలో PC దాన్ని అన్‌సీల్ చేయమని కీని అడుగుతుంది, మరియు సరైన పిన్ మరియు నిజమైన వేలి స్పర్శ తర్వాత మాత్రమే కీ సమాధానం ఇస్తుంది.</translation>
         </message>
         <message>
             <source>Keep the backup key and recovery key apart from the PC. If someone takes the laptop and its bag, the key in the bag goes with it.</source>
-            <translation type="unfinished" />
+            <translation>బ్యాకప్ కీ మరియు రికవరీ కీని PCకి దూరంగా ఉంచండి. ఎవరైనా ల్యాప్‌టాప్‌ను దాని బ్యాగ్‌తో సహా తీసుకెళ్తే, బ్యాగ్‌లోని కీ కూడా దానితో వెళ్తుంది.</translation>
         </message>
     </context>
     <context>
@@ -16402,22 +16936,6 @@
             <translation>పాత వెర్షన్‌లు, సేఫ్ మోడ్ మరియు మరమ్మతు సాధనాలు. ఈ PCలో Wild OS కాపీ ఉన్న తర్వాత అందుబాటులో ఉంటాయి.</translation>
         </message>
         <message>
-            <source>Back up your files</source>
-            <translation>మీ ఫైళ్లను బ్యాకప్ చేయండి</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files, last done %1 at %2.</source>
-            <translation>పునరుద్ధరణ పాయింట్‌లు సిస్టమ్‌ను మాత్రమే కవర్ చేస్తాయి. బ్యాకప్ మీ ఫైళ్లను ఉంచుతుంది, చివరిసారి %1 %2కు చేయబడింది.</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files.</source>
-            <translation>పునరుద్ధరణ పాయింట్‌లు సిస్టమ్‌ను మాత్రమే కవర్ చేస్తాయి. బ్యాకప్ మీ ఫైళ్లను ఉంచుతుంది.</translation>
-        </message>
-        <message>
-            <source>Open Backup</source>
-            <translation>బ్యాకప్‌ను తెరువు</translation>
-        </message>
-        <message>
             <source>Restore points stay on this PC, inside the encrypted disk.</source>
             <translation>పునరుద్ధరణ పాయింట్‌లు ఈ PCలో, ఎన్‌క్రిప్ట్ చేసిన డిస్క్ లోపల ఉంటాయి.</translation>
         </message>
@@ -16460,6 +16978,18 @@
         <message>
             <source>Save</source>
             <translation>సేవ్ చేయి</translation>
+        </message>
+        <message>
+            <source>Your own files</source>
+            <translation>మీ సొంత ఫైళ్లు</translation>
+        </message>
+        <message>
+            <source>Restore points cover the system only. Rewind and Backup keep earlier versions of your files.</source>
+            <translation>పునరుద్ధరణ పాయింట్‌లు సిస్టమ్‌ను మాత్రమే కవర్ చేస్తాయి. రివైండ్ మరియు బ్యాకప్ మీ ఫైళ్ల మునుపటి వెర్షన్‌లను ఉంచుతాయి.</translation>
+        </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>బ్యాకప్ మరియు రివైండ్</translation>
         </message>
     </context>
     <context>
@@ -16683,223 +17213,223 @@
         <name>ScreenSaverPage</name>
         <message>
             <source>30 seconds</source>
-            <translation type="unfinished">30 సెకన్లు</translation>
+            <translation>30 సెకన్లు</translation>
         </message>
         <message>
             <source>1 minute</source>
-            <translation type="unfinished">1 నిమిషం</translation>
+            <translation>1 నిమిషం</translation>
         </message>
         <message>
             <source>2 minutes</source>
-            <translation type="unfinished" />
+            <translation>2 నిమిషాలు</translation>
         </message>
         <message>
             <source>5 minutes</source>
-            <translation type="unfinished" />
+            <translation>5 నిమిషాలు</translation>
         </message>
         <message>
             <source>Slow</source>
-            <translation type="unfinished" />
+            <translation>నెమ్మది</translation>
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished">సాధారణం</translation>
+            <translation>సాధారణ</translation>
         </message>
         <message>
             <source>Fast</source>
-            <translation type="unfinished" />
+            <translation>వేగం</translation>
         </message>
         <message>
             <source>Follow the theme</source>
-            <translation type="unfinished" />
+            <translation>థీమ్‌ను అనుసరించు</translation>
         </message>
         <message>
             <source>Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Sunset</source>
-            <translation type="unfinished" />
+            <translation>సూర్యాస్తమయం</translation>
         </message>
         <message>
             <source>Ocean</source>
-            <translation type="unfinished" />
+            <translation>సముద్రం</translation>
         </message>
         <message>
             <source>Forest</source>
-            <translation type="unfinished" />
+            <translation>అడవి</translation>
         </message>
         <message>
             <source>Pictures</source>
-            <translation type="unfinished">చిత్రాలు</translation>
+            <translation>చిత్రాలు</translation>
         </message>
         <message>
             <source>All Wild OS wallpapers</source>
-            <translation type="unfinished" />
+            <translation>అన్ని Wild OS వాల్‌పేపర్‌లు</translation>
         </message>
         <message>
             <source>Only the one in use</source>
-            <translation type="unfinished" />
+            <translation>ఉపయోగంలో ఉన్నది మాత్రమే</translation>
         </message>
         <message>
             <source>Change every</source>
-            <translation type="unfinished" />
+            <translation>ఇంత తరచుగా మార్చు</translation>
         </message>
         <message>
             <source>Clock</source>
-            <translation type="unfinished">గడియారం</translation>
+            <translation>గడియారం</translation>
         </message>
         <message>
             <source>Folder</source>
-            <translation type="unfinished" />
+            <translation>ఫోల్డర్</translation>
         </message>
         <message>
             <source>Lights up</source>
-            <translation type="unfinished" />
+            <translation>వెలిగే తీరు</translation>
         </message>
         <message>
             <source>Every 20 seconds</source>
-            <translation type="unfinished" />
+            <translation>ప్రతి 20 సెకన్లకు</translation>
         </message>
         <message>
             <source>Every 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>ప్రతి 30 సెకన్లకు</translation>
         </message>
         <message>
             <source>Every minute</source>
-            <translation type="unfinished" />
+            <translation>ప్రతి నిమిషానికి</translation>
         </message>
         <message>
             <source>Every 2 minutes</source>
-            <translation type="unfinished" />
+            <translation>ప్రతి 2 నిమిషాలకు</translation>
         </message>
         <message>
             <source>Every 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>ప్రతి 5 నిమిషాలకు</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">ఎప్పుడూ కాదు</translation>
+            <translation>ఎప్పుడూ వద్దు</translation>
         </message>
         <message>
             <source>Grid</source>
-            <translation type="unfinished" />
+            <translation>గ్రిడ్</translation>
         </message>
         <message>
             <source>Colours</source>
-            <translation type="unfinished">రంగులు</translation>
+            <translation>రంగులు</translation>
         </message>
         <message>
             <source>Speed</source>
-            <translation type="unfinished">వేగం</translation>
+            <translation>వేగం</translation>
         </message>
         <message>
             <source>Colour</source>
-            <translation type="unfinished">రంగు</translation>
+            <translation>రంగు</translation>
         </message>
         <message>
             <source>Green</source>
-            <translation type="unfinished">ఆకుపచ్చ</translation>
+            <translation>ఆకుపచ్చ</translation>
         </message>
         <message>
             <source>Theme colour</source>
-            <translation type="unfinished" />
+            <translation>థీమ్ రంగు</translation>
         </message>
         <message>
             <source>Amount</source>
-            <translation type="unfinished" />
+            <translation>పరిమాణం</translation>
         </message>
         <message>
             <source>Sparse to dense</source>
-            <translation type="unfinished" />
+            <translation>పలుచన నుండి దట్టంగా</translation>
         </message>
         <message>
             <source>Rainbow</source>
-            <translation type="unfinished" />
+            <translation>ఇంద్రధనుస్సు</translation>
         </message>
         <message>
             <source>Temperatures</source>
-            <translation type="unfinished" />
+            <translation>ఉష్ణోగ్రతలు</translation>
         </message>
         <message>
             <source>Processor, graphics card and liquid cooler</source>
-            <translation type="unfinished" />
+            <translation>ప్రాసెసర్, గ్రాఫిక్స్ కార్డ్ మరియు లిక్విడ్ కూలర్</translation>
         </message>
         <message>
             <source>%1 minutes</source>
-            <translation type="unfinished">%1 నిమిషాలు</translation>
+            <translation>%1 నిమిషాలు</translation>
         </message>
         <message>
             <source>Preview</source>
-            <translation type="unfinished" />
+            <translation>ప్రివ్యూ</translation>
         </message>
         <message>
             <source>Shows the screen saver now, until you press a key or move the mouse</source>
-            <translation type="unfinished" />
+            <translation>మీరు కీ నొక్కే వరకు లేదా మౌస్‌ను కదిలించే వరకు స్క్రీన్ సేవర్‌ను ఇప్పుడు చూపిస్తుంది</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>స్క్రీన్ సేవర్</translation>
         </message>
         <message>
             <source>Shows after a while without using the keyboard or mouse, never over a video or a game</source>
-            <translation type="unfinished" />
+            <translation>కీబోర్డ్ లేదా మౌస్ ఉపయోగించకుండా కొంతసేపు తర్వాత కనిపిస్తుంది, వీడియో లేదా గేమ్ పైన ఎప్పుడూ కాదు</translation>
         </message>
         <message>
             <source>On</source>
-            <translation type="unfinished">ఆన్</translation>
+            <translation>ఆన్</translation>
         </message>
         <message>
             <source>Off</source>
-            <translation type="unfinished">ఆఫ్</translation>
+            <translation>ఆఫ్</translation>
         </message>
         <message>
             <source>Start after</source>
-            <translation type="unfinished" />
+            <translation>ఇంత సేపు తర్వాత ప్రారంభించు</translation>
         </message>
         <message>
             <source>Ask for my password when I come back</source>
-            <translation type="unfinished" />
+            <translation>నేను తిరిగి వచ్చినప్పుడు నా పాస్‌వర్డ్ అడుగు</translation>
         </message>
         <message>
             <source>The lock screen shows instead of the desktop</source>
-            <translation type="unfinished" />
+            <translation>డెస్క్‌టాప్‌కు బదులుగా లాక్ స్క్రీన్ కనిపిస్తుంది</translation>
         </message>
         <message>
             <source>Screen savers</source>
-            <translation type="unfinished" />
+            <translation>స్క్రీన్ సేవర్‌లు</translation>
         </message>
         <message>
             <source>No folder chosen yet</source>
-            <translation type="unfinished" />
+            <translation>ఇంకా ఏ ఫోల్డర్‌నూ ఎంచుకోలేదు</translation>
         </message>
         <message>
             <source>Change folder</source>
-            <translation type="unfinished" />
+            <translation>ఫోల్డర్‌ను మార్చు</translation>
         </message>
         <message>
             <source>Choose a folder</source>
-            <translation type="unfinished" />
+            <translation>ఫోల్డర్‌ను ఎంచుకోండి</translation>
         </message>
         <message>
             <source>Screen and sleep</source>
-            <translation type="unfinished">స్క్రీన్ మరియు నిద్ర</translation>
+            <translation>స్క్రీన్ మరియు నిద్ర</translation>
         </message>
         <message>
             <source>When the screen turns off, which ends the screen saver</source>
-            <translation type="unfinished" />
+            <translation>స్క్రీన్ ఆఫ్ అయినప్పుడు, అది స్క్రీన్ సేవర్‌ను ముగిస్తుంది</translation>
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">స్క్రీన్ లాక్</translation>
+            <translation>స్క్రీన్ లాక్</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished">స్క్రీన్ ఎప్పుడు లాక్ అయి మీ పాస్‌వర్డ్ అడుగుతుంది</translation>
+            <translation>స్క్రీన్ లాక్ అయి మీ పాస్‌వర్డ్ అడిగినప్పుడు</translation>
         </message>
         <message>
             <source>Choose a folder of pictures</source>
-            <translation type="unfinished" />
+            <translation>చిత్రాల ఫోల్డర్‌ను ఎంచుకోండి</translation>
         </message>
     </context>
     <context>
@@ -17144,6 +17674,13 @@
         </message>
     </context>
     <context>
+        <name>SecurityKeys</name>
+        <message>
+            <source>Wild OS couldn't change your security keys.</source>
+            <translation>Wild OS మీ సెక్యూరిటీ కీలను మార్చలేకపోయింది.</translation>
+        </message>
+    </context>
+    <context>
         <name>Shortcuts</name>
         <message>
             <source>Desktop</source>
@@ -17291,39 +17828,39 @@
         </message>
         <message>
             <source>Open the Start button's menu</source>
-            <translation type="unfinished" />
+            <translation>ప్రారంభ బటన్ మెనూను తెరువు</translation>
         </message>
         <message>
             <source>Open quick settings</source>
-            <translation type="unfinished" />
+            <translation>త్వరిత సెట్టింగ్‌లను తెరువు</translation>
         </message>
         <message>
             <source>Open the calendar and notifications</source>
-            <translation type="unfinished" />
+            <translation>క్యాలెండర్ మరియు నోటిఫికేషన్‌లను తెరువు</translation>
         </message>
         <message>
             <source>Maximise the window, or snap it up</source>
-            <translation type="unfinished" />
+            <translation>విండోను గరిష్టీకరించు, లేదా పైకి స్నాప్ చేయి</translation>
         </message>
         <message>
             <source>Restore or minimise the window, or snap it down</source>
-            <translation type="unfinished" />
+            <translation>విండోను పునరుద్ధరించు లేదా కనిష్టీకరించు, లేదా కిందికి స్నాప్ చేయి</translation>
         </message>
         <message>
             <source>Minimise every window but the one in use</source>
-            <translation type="unfinished" />
+            <translation>ఉపయోగంలో ఉన్నది తప్ప ప్రతి విండోను కనిష్టీకరించు</translation>
         </message>
         <message>
             <source>Minimise every window</source>
-            <translation type="unfinished" />
+            <translation>ప్రతి విండోను కనిష్టీకరించు</translation>
         </message>
         <message>
             <source>Bring back the minimised windows</source>
-            <translation type="unfinished" />
+            <translation>కనిష్టీకరించిన విండోలను తిరిగి తీసుకురా</translation>
         </message>
         <message>
             <source>Save a screenshot of the whole screen</source>
-            <translation type="unfinished" />
+            <translation>మొత్తం స్క్రీన్ యొక్క స్క్రీన్‌షాట్‌ను సేవ్ చేయి</translation>
         </message>
         <message>
             <source>Open notifications</source>
@@ -17645,24 +18182,12 @@
             <translation>పిన్</translation>
         </message>
         <message>
-            <source>Signs you in and unlocks the lock screen. Your password still works.</source>
-            <translation>మిమ్మల్ని సైన్ ఇన్ చేసి లాక్ స్క్రీన్‌ను అన్‌లాక్ చేస్తుంది. మీ పాస్‌వర్డ్ ఇప్పటికీ పని చేస్తుంది.</translation>
-        </message>
-        <message>
-            <source>A short number that signs you in and unlocks the lock screen instead of your password</source>
-            <translation>మీ పాస్‌వర్డ్‌కు బదులుగా మిమ్మల్ని సైన్ ఇన్ చేసి లాక్ స్క్రీన్‌ను అన్‌లాక్ చేసే చిన్న సంఖ్య</translation>
-        </message>
-        <message>
             <source>Remove</source>
             <translation>తీసివేయి</translation>
         </message>
         <message>
             <source>Security key</source>
             <translation>సెక్యూరిటీ కీ</translation>
-        </message>
-        <message>
-            <source>Sign in with a USB or NFC key, like a YubiKey</source>
-            <translation>YubiKey వంటి USB లేదా NFC కీతో సైన్ ఇన్ చేయండి</translation>
         </message>
         <message>
             <source>Add</source>
@@ -17775,18 +18300,6 @@
         <message>
             <source>Close</source>
             <translation>మూసివేయి</translation>
-        </message>
-        <message>
-            <source>Security keys aren't ready yet</source>
-            <translation>సెక్యూరిటీ కీలు ఇంకా సిద్ధంగా లేవు</translation>
-        </message>
-        <message>
-            <source>Wild OS can't sign in with a USB or NFC security key yet. Your password, and your fingerprint if you set one up, keep working as they do now.</source>
-            <translation>Wild OS ఇంకా USB లేదా NFC సెక్యూరిటీ కీతో సైన్ ఇన్ చేయలేదు. మీ పాస్‌వర్డ్, మరియు మీరు సెటప్ చేసి ఉంటే మీ వేలిముద్ర, ఇప్పటిలాగే పని చేస్తూనే ఉంటాయి.</translation>
-        </message>
-        <message>
-            <source>OK</source>
-            <translation>సరే</translation>
         </message>
         <message>
             <source>Open your saved passwords</source>
@@ -17915,6 +18428,78 @@
         <message>
             <source>Unlocks the lock screen. The sign-in screen asks for your password while Advanced protection's "Fingerprint and PIN need your password sometimes" is on.</source>
             <translation>లాక్ స్క్రీన్‌ను అన్‌లాక్ చేస్తుంది. అధునాతన రక్షణలో "వేలిముద్ర, PIN కు అప్పుడప్పుడు మీ పాస్‌వర్డ్ కావాలి" ఆన్‌లో ఉన్నంతవరకు సైన్-ఇన్ స్క్రీన్ మీ పాస్‌వర్డ్ అడుగుతుంది.</translation>
+        </message>
+        <message>
+            <source>Signs you in, unlocks the lock screen and approves admin prompts. Your password still works.</source>
+            <translation>మిమ్మల్ని సైన్ ఇన్ చేస్తుంది, లాక్ స్క్రీన్‌ను అన్‌లాక్ చేస్తుంది మరియు అడ్మిన్ ప్రాంప్ట్‌లను ఆమోదిస్తుంది. మీ పాస్‌వర్డ్ ఇంకా పని చేస్తుంది.</translation>
+        </message>
+        <message>
+            <source>A short number that signs you in, unlocks the lock screen and approves admin prompts instead of your password</source>
+            <translation>మీ పాస్‌వర్డ్‌కు బదులుగా మిమ్మల్ని సైన్ ఇన్ చేసే, లాక్ స్క్రీన్‌ను అన్‌లాక్ చేసే మరియు అడ్మిన్ ప్రాంప్ట్‌లను ఆమోదించే చిన్న సంఖ్య</translation>
+        </message>
+        <message>
+            <source>Sign in with a USB key, like a YubiKey</source>
+            <translation>YubiKey వంటి USB కీతో సైన్ ఇన్ చేయండి</translation>
+        </message>
+        <message>
+            <source>Plug in your key, leave the password empty and press Enter, then touch the key. Works at sign-in, the lock screen and admin prompts.</source>
+            <translation>మీ కీని ప్లగ్ ఇన్ చేసి, పాస్‌వర్డ్‌ను ఖాళీగా వదిలి Enter నొక్కండి, ఆపై కీని తాకండి. సైన్-ఇన్, లాక్ స్క్రీన్ మరియు అడ్మిన్ ప్రాంప్ట్‌లలో పని చేస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Security key added</source>
+            <translation>సెక్యూరిటీ కీ జోడించబడింది</translation>
+        </message>
+        <message>
+            <source>To sign in with %1, plug it in, leave the password empty, press Enter and touch the key. It also gets past USB protection on any port.</source>
+            <translation>%1తో సైన్ ఇన్ చేయడానికి, దాన్ని ప్లగ్ ఇన్ చేసి, పాస్‌వర్డ్‌ను ఖాళీగా వదిలి, Enter నొక్కి కీని తాకండి. ఇది ఏ పోర్ట్‌లోనైనా USB రక్షణను కూడా దాటుతుంది.</translation>
+        </message>
+        <message>
+            <source>Security key removed</source>
+            <translation>సెక్యూరిటీ కీ తీసివేయబడింది</translation>
+        </message>
+        <message>
+            <source>%1 no longer signs you in.</source>
+            <translation>%1 ఇకపై మిమ్మల్ని సైన్ ఇన్ చేయదు.</translation>
+        </message>
+        <message>
+            <source>The security key was not removed</source>
+            <translation>సెక్యూరిటీ కీ తీసివేయబడలేదు</translation>
+        </message>
+        <message>
+            <source>Add a security key</source>
+            <translation>సెక్యూరిటీ కీని జోడించు</translation>
+        </message>
+        <message>
+            <source>Touch your security key now. It blinks while it waits.</source>
+            <translation>ఇప్పుడు మీ సెక్యూరిటీ కీని తాకండి. అది వేచి ఉన్నప్పుడు మెరుస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Your key is plugged in. Select Add, approve with your password, then touch the key when it blinks.</source>
+            <translation>మీ కీ ప్లగ్ ఇన్ చేయబడింది. జోడించు ఎంచుకుని, మీ పాస్‌వర్డ్‌తో ఆమోదించి, కీ మెరిసినప్పుడు దాన్ని తాకండి.</translation>
+        </message>
+        <message>
+            <source>Plug your security key into any USB port. A YubiKey or any FIDO2 key works.</source>
+            <translation>మీ సెక్యూరిటీ కీని ఏదైనా USB పోర్ట్‌లో ప్లగ్ చేయండి. YubiKey లేదా ఏదైనా FIDO2 కీ పని చేస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Your password, PIN and fingerprint keep working. A key that is lost can be removed here.</source>
+            <translation>మీ పాస్‌వర్డ్, పిన్ మరియు వేలిముద్ర పని చేస్తూనే ఉంటాయి. పోయిన కీని ఇక్కడ తీసివేయవచ్చు.</translation>
+        </message>
+        <message>
+            <source>Your security keys</source>
+            <translation>మీ సెక్యూరిటీ కీలు</translation>
+        </message>
+        <message>
+            <source>Each one signs you in on its own. Remove any you no longer have; your password always works.</source>
+            <translation>ఒక్కొక్కటి స్వయంగా మిమ్మల్ని సైన్ ఇన్ చేస్తుంది. మీ వద్ద ఇక లేని వాటిని తీసివేయండి; మీ పాస్‌వర్డ్ ఎప్పుడూ పని చేస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Added %1</source>
+            <translation>%1న జోడించబడింది</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1ను తీసివేయి</translation>
         </message>
     </context>
     <context>
@@ -18188,31 +18773,31 @@
         </message>
         <message>
             <source>Left channel</source>
-            <translation type="unfinished" />
+            <translation>ఎడమ ఛానెల్</translation>
         </message>
         <message>
             <source>Balance for the left speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>ఎడమ స్పీకర్ లేదా ఇయర్‌బడ్ కోసం బ్యాలెన్స్</translation>
         </message>
         <message>
             <source>Right channel</source>
-            <translation type="unfinished" />
+            <translation>కుడి ఛానెల్</translation>
         </message>
         <message>
             <source>Balance for the right speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>కుడి స్పీకర్ లేదా ఇయర్‌బడ్ కోసం బ్యాలెన్స్</translation>
         </message>
         <message>
             <source>Show media controls with the volume</source>
-            <translation type="unfinished" />
+            <translation>వాల్యూమ్‌తో పాటు మీడియా నియంత్రణలను చూపించు</translation>
         </message>
         <message>
             <source>When you change the volume while something is playing, show what is playing above the volume bar</source>
-            <translation type="unfinished" />
+            <translation>ఏదైనా ప్లే అవుతున్నప్పుడు మీరు వాల్యూమ్ మార్చితే, వాల్యూమ్ బార్ పైన ఏమి ప్లే అవుతోందో చూపించు</translation>
         </message>
         <message>
             <source>Input volume</source>
-            <translation type="unfinished" />
+            <translation>ఇన్‌పుట్ వాల్యూమ్</translation>
         </message>
     </context>
     <context>
@@ -18498,35 +19083,35 @@
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">తీసివేయి</translation>
+            <translation>తీసివేయి</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished" />
+            <translation>%1ను తీసివేయి</translation>
         </message>
         <message>
             <source>Apps that offer to start with Wild OS appear here, each with a switch. Add an app to start one yourself.</source>
-            <translation type="unfinished" />
+            <translation>Wild OSతో ప్రారంభమవుతామని అందించే యాప్‌లు ఇక్కడ కనిపిస్తాయి, ఒక్కొక్కటి ఒక స్విచ్‌తో. ఒకదాన్ని మీరే ప్రారంభించడానికి యాప్‌ను జోడించండి.</translation>
         </message>
         <message>
             <source>Add an app</source>
-            <translation type="unfinished">యాప్‌ను జోడించు</translation>
+            <translation>యాప్‌ను జోడించు</translation>
         </message>
         <message>
             <source>Add an app to start when you sign in</source>
-            <translation type="unfinished" />
+            <translation>మీరు సైన్ ఇన్ చేసినప్పుడు ప్రారంభించడానికి యాప్‌ను జోడించండి</translation>
         </message>
         <message>
             <source>Search apps</source>
-            <translation type="unfinished">యాప్‌లను శోధించు</translation>
+            <translation>యాప్‌లను శోధించు</translation>
         </message>
         <message>
             <source>No apps match</source>
-            <translation type="unfinished">సరిపోలే యాప్‌లు లేవు</translation>
+            <translation>ఏ యాప్‌లూ సరిపోలలేదు</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished">రద్దు చేయి</translation>
+            <translation>రద్దు చేయి</translation>
         </message>
     </context>
     <context>
@@ -18781,23 +19366,23 @@
         </message>
         <message>
             <source>%1, %2 free</source>
-            <translation type="unfinished" />
+            <translation>%1, %2 ఖాళీ</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>పెన్ మరియు టచ్</translation>
         </message>
         <message>
             <source>Touch</source>
-            <translation type="unfinished">టచ్</translation>
+            <translation>టచ్</translation>
         </message>
         <message>
             <source>Pen</source>
-            <translation type="unfinished" />
+            <translation>పెన్</translation>
         </message>
         <message>
             <source>No pen or touch input</source>
-            <translation type="unfinished" />
+            <translation>పెన్ లేదా టచ్ ఇన్‌పుట్ లేదు</translation>
         </message>
     </context>
     <context>
@@ -19330,11 +19915,11 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>టైపింగ్ పద్ధతులు</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>చైనీస్, జపనీస్, కొరియన్, బంగ్లా, హిందీ, వియత్నామీస్ మరియు మరిన్ని</translation>
         </message>
     </context>
     <context>
@@ -19667,7 +20252,7 @@
         </message>
         <message>
             <source>Scrolling speed</source>
-            <translation type="unfinished" />
+            <translation>స్క్రోలింగ్ వేగం</translation>
         </message>
     </context>
     <context>
@@ -19721,51 +20306,51 @@
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>ఒక టైపింగ్ పద్ధతికి డౌన్‌లోడ్ అవసరం</translation>
         </message>
         <message>
             <source>This takes a minute.</source>
-            <translation type="unfinished">దీనికి ఒక నిమిషం పడుతుంది.</translation>
+            <translation>దీనికి ఒక నిమిషం పడుతుంది.</translation>
         </message>
         <message>
             <source>Wild OS downloads it once, then Windows key + Space switches to it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS దీన్ని ఒకసారి డౌన్‌లోడ్ చేస్తుంది, ఆ తర్వాత Windows కీ + Space దానికి మారుస్తుంది.</translation>
         </message>
         <message>
             <source>Download</source>
-            <translation type="unfinished">డౌన్‌లోడ్ చేయి</translation>
+            <translation>డౌన్‌లోడ్ చేయి</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>టైపింగ్ పద్ధతులు</translation>
         </message>
         <message>
             <source>For languages typed on the English keys. Add one and Windows key + Space switches to it, like any keyboard layout.</source>
-            <translation type="unfinished" />
+            <translation>ఇంగ్లీష్ కీలపై టైప్ చేసే భాషల కోసం. ఒకదాన్ని జోడిస్తే, ఏ కీబోర్డ్ లేఅవుట్ లాగానైనా Windows కీ + Space దానికి మారుస్తుంది.</translation>
         </message>
         <message>
             <source>Added</source>
-            <translation type="unfinished" />
+            <translation>జోడించబడింది</translation>
         </message>
         <message>
             <source>Needs a download</source>
-            <translation type="unfinished" />
+            <translation>డౌన్‌లోడ్ అవసరం</translation>
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">తీసివేయి</translation>
+            <translation>తీసివేయి</translation>
         </message>
         <message>
             <source>Add</source>
-            <translation type="unfinished">జోడించు</translation>
+            <translation>జోడించు</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished" />
+            <translation>%1ను తీసివేయి</translation>
         </message>
         <message>
             <source>Add %1</source>
-            <translation type="unfinished" />
+            <translation>%1ను జోడించు</translation>
         </message>
     </context>
     <context>
@@ -20307,94 +20892,94 @@
         </message>
         <message>
             <source>Updates are paused</source>
-            <translation type="unfinished" />
+            <translation>నవీకరణలు పాజ్ చేయబడ్డాయి</translation>
         </message>
         <message>
             <source>Updates will resume on %1.</source>
-            <translation type="unfinished" />
+            <translation>నవీకరణలు %1న మళ్లీ ప్రారంభమవుతాయి.</translation>
         </message>
         <message>
             <source>Resume updates</source>
-            <translation type="unfinished" />
+            <translation>నవీకరణలను మళ్లీ ప్రారంభించు</translation>
         </message>
         <message>
             <source>Pause updates</source>
-            <translation type="unfinished" />
+            <translation>నవీకరణలను పాజ్ చేయి</translation>
         </message>
         <message>
             <source>Paused until %1</source>
-            <translation type="unfinished" />
+            <translation>%1 వరకు పాజ్ చేయబడింది</translation>
         </message>
         <message>
             <source>Stop checking for and installing updates for a while</source>
-            <translation type="unfinished" />
+            <translation>కొంతకాలం నవీకరణల కోసం తనిఖీ చేయడం మరియు వాటిని ఇన్‌స్టాల్ చేయడం ఆపండి</translation>
         </message>
         <message>
             <source>Pause for 1 week</source>
-            <translation type="unfinished" />
+            <translation>1 వారం పాజ్ చేయి</translation>
         </message>
         <message numerus="yes">
             <source>Pause for %n weeks</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n వారం పాజ్ చేయి</numerusform>
+                <numerusform>%n వారాలు పాజ్ చేయి</numerusform>
             </translation>
         </message>
         <message>
             <source>Install updates automatically</source>
-            <translation type="unfinished" />
+            <translation>నవీకరణలను ఆటోమేటిక్‌గా ఇన్‌స్టాల్ చేయి</translation>
         </message>
         <message>
             <source>Wild OS updates download and install in the background. You only choose when to restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS నవీకరణలు నేపథ్యంలో డౌన్‌లోడ్ అయి ఇన్‌స్టాల్ అవుతాయి. ఎప్పుడు పునఃప్రారంభించాలో మాత్రమే మీరు ఎంచుకుంటారు.</translation>
         </message>
         <message>
             <source>Wild OS finds updates and waits for you to install them.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS నవీకరణలను కనుగొని, మీరు వాటిని ఇన్‌స్టాల్ చేసే వరకు వేచి ఉంటుంది.</translation>
         </message>
         <message>
             <source>Active hours</source>
-            <translation type="unfinished" />
+            <translation>యాక్టివ్ గంటలు</translation>
         </message>
         <message>
             <source>Wild OS won't restart for updates between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>%1 మరియు %2 మధ్య Wild OS నవీకరణల కోసం పునఃప్రారంభించదు.</translation>
         </message>
         <message>
             <source>Set from when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>మీరు ఈ PCని ఉపయోగించే సమయం నుండి సెట్ చేయబడింది.</translation>
         </message>
         <message>
             <source>These change once Wild OS learns when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>మీరు ఈ PCని ఎప్పుడు ఉపయోగిస్తారో Wild OS తెలుసుకున్న తర్వాత ఇవి మారుతాయి.</translation>
         </message>
         <message>
             <source>Adjust active hours</source>
-            <translation type="unfinished" />
+            <translation>యాక్టివ్ గంటలను సర్దుబాటు చేయి</translation>
         </message>
         <message>
             <source>Automatically</source>
-            <translation type="unfinished">ఆటోమేటిక్‌గా</translation>
+            <translation>ఆటోమేటిక్‌గా</translation>
         </message>
         <message>
             <source>Manually</source>
-            <translation type="unfinished" />
+            <translation>మాన్యువల్‌గా</translation>
         </message>
         <message>
             <source>Start and end time</source>
-            <translation type="unfinished" />
+            <translation>ప్రారంభ మరియు ముగింపు సమయం</translation>
         </message>
         <message>
             <source>Start time</source>
-            <translation type="unfinished" />
+            <translation>ప్రారంభ సమయం</translation>
         </message>
         <message>
             <source>to</source>
-            <translation type="unfinished" />
+            <translation>నుండి</translation>
         </message>
         <message>
             <source>End time</source>
-            <translation type="unfinished" />
+            <translation>ముగింపు సమయం</translation>
         </message>
     </context>
     <context>
@@ -20549,7 +21134,7 @@
         </message>
         <message>
             <source>Something already installed on this PC is in the way of the updates. The technical details below name it.</source>
-            <translation type="unfinished" />
+            <translation>ఈ PCలో ఇప్పటికే ఇన్‌స్టాల్ చేసిన ఏదో నవీకరణలకు అడ్డుగా ఉంది. క్రింది సాంకేతిక వివరాలు దాని పేరు చెబుతాయి.</translation>
         </message>
     </context>
     <context>
@@ -20859,7 +21444,7 @@
         <name>WindowsGames</name>
         <message>
             <source>Windows drive</source>
-            <translation type="unfinished" />
+            <translation>Windows డ్రైవ్</translation>
         </message>
         <message>
             <source>Drive</source>
@@ -20867,7 +21452,7 @@
         </message>
         <message>
             <source>%1 (%2 GB)</source>
-            <translation type="unfinished" />
+            <translation>%1 (%2 GB)</translation>
         </message>
         <message>
             <source>The setting could not be changed.</source>
@@ -20875,23 +21460,23 @@
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>ముందుగా Store నుండి Steamను ఇన్‌స్టాల్ చేసి ఒకసారి తెరవండి.</translation>
         </message>
         <message>
             <source>The download did not match what Wild OS expects, so it was not used. Try again later.</source>
-            <translation type="unfinished" />
+            <translation>డౌన్‌లోడ్ Wild OS ఆశించినదానికి సరిపోలలేదు, కాబట్టి అది ఉపయోగించబడలేదు. తర్వాత మళ్లీ ప్రయత్నించండి.</translation>
         </message>
         <message>
             <source>Wild OS Proton could not be downloaded. Check you're online and try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Protonను డౌన్‌లోడ్ చేయడం సాధ్యం కాలేదు. మీరు ఆన్‌లైన్‌లో ఉన్నారో లేదో తనిఖీ చేసి మళ్లీ ప్రయత్నించండి.</translation>
         </message>
         <message>
             <source>Windows left this drive hibernated, because Fast Startup is on. In Windows, open Control Panel, Power Options, "Choose what the power buttons do", untick "Turn on fast startup" and shut down. Then try again.</source>
-            <translation type="unfinished" />
+            <translation>Fast Startup ఆన్‌లో ఉన్నందున Windows ఈ డ్రైవ్‌ను హైబర్నేట్ స్థితిలో వదిలింది. Windowsలో, Control Panel, Power Options, "Choose what the power buttons do" తెరిచి, "Turn on fast startup" టిక్ తీసివేసి షట్ డౌన్ చేయండి. ఆపై మళ్లీ ప్రయత్నించండి.</translation>
         </message>
         <message>
             <source>Windows did not shut down cleanly last time. Start Windows, shut it down normally, then try again.</source>
-            <translation type="unfinished" />
+            <translation>గతసారి Windows సరిగ్గా షట్ డౌన్ కాలేదు. Windowsను ప్రారంభించి, మామూలుగా షట్ డౌన్ చేసి, మళ్లీ ప్రయత్నించండి.</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
@@ -20899,42 +21484,42 @@
         </message>
         <message>
             <source>The drive could not be set up.</source>
-            <translation type="unfinished" />
+            <translation>డ్రైవ్‌ను సెటప్ చేయడం సాధ్యం కాలేదు.</translation>
         </message>
         <message>
             <source>The drive could not be changed.</source>
-            <translation type="unfinished" />
+            <translation>డ్రైవ్‌ను మార్చడం సాధ్యం కాలేదు.</translation>
         </message>
     </context>
     <context>
         <name>WindowsGamesSection</name>
         <message>
             <source>Windows games</source>
-            <translation type="unfinished" />
+            <translation>Windows గేమ్‌లు</translation>
         </message>
         <message>
             <source>Wild OS Proton</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Proton</translation>
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>ముందుగా Store నుండి Steamను ఇన్‌స్టాల్ చేసి ఒకసారి తెరవండి.</translation>
         </message>
         <message>
             <source>Setting it up…</source>
-            <translation type="unfinished" />
+            <translation>సెటప్ చేస్తోంది…</translation>
         </message>
         <message>
             <source>Downloading… %1%</source>
-            <translation type="unfinished" />
+            <translation>డౌన్‌లోడ్ చేస్తోంది… %1%</translation>
         </message>
         <message>
             <source>Installed. Mods load, games start with a current Microsoft C++ runtime, and HDR works on an HDR screen, with nothing to type in Steam.</source>
-            <translation type="unfinished" />
+            <translation>ఇన్‌స్టాల్ అయింది. మోడ్‌లు లోడ్ అవుతాయి, గేమ్‌లు ప్రస్తుత Microsoft C++ రన్‌టైమ్‌తో ప్రారంభమవుతాయి, మరియు HDR స్క్రీన్‌పై HDR పని చేస్తుంది, Steamలో ఏమీ టైప్ చేయాల్సిన అవసరం లేకుండా.</translation>
         </message>
         <message>
             <source>Runs Windows games the way they run on Windows: mods load, HDR works on an HDR screen, and known problems are fixed for you. A %1 MB download.</source>
-            <translation type="unfinished" />
+            <translation>Windows గేమ్‌లు Windowsలో నడిచే విధంగానే వాటిని నడుపుతుంది: మోడ్‌లు లోడ్ అవుతాయి, HDR స్క్రీన్‌పై HDR పని చేస్తుంది, మరియు తెలిసిన సమస్యలు మీ కోసం సరిచేయబడతాయి. %1 MB డౌన్‌లోడ్.</translation>
         </message>
         <message>
             <source>Installed</source>
@@ -20942,19 +21527,19 @@
         </message>
         <message>
             <source>Install</source>
-            <translation type="unfinished" />
+            <translation>ఇన్‌స్టాల్ చేయి</translation>
         </message>
         <message>
             <source>Use it for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>ప్రతి Windows గేమ్ కోసం దీన్ని ఉపయోగించు</translation>
         </message>
         <message>
             <source>Steam picks this up once you close it.</source>
-            <translation type="unfinished" />
+            <translation>మీరు Steamను మూసివేసిన తర్వాత అది దీన్ని గుర్తిస్తుంది.</translation>
         </message>
         <message>
             <source>Steam runs every Windows game with Wild OS Proton unless you choose another in a game's Properties.</source>
-            <translation type="unfinished" />
+            <translation>మీరు గేమ్ యొక్క Propertiesలో వేరొకటి ఎంచుకుంటే తప్ప, Steam ప్రతి Windows గేమ్‌ను Wild OS Protonతో నడుపుతుంది.</translation>
         </message>
         <message>
             <source>On</source>
@@ -20966,46 +21551,46 @@
         </message>
         <message>
             <source>Use Wild OS Proton for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>ప్రతి Windows గేమ్ కోసం Wild OS Protonను ఉపయోగించు</translation>
         </message>
         <message>
             <source>HDR in games</source>
-            <translation type="unfinished" />
+            <translation>గేమ్‌లలో HDR</translation>
         </message>
         <message>
             <source>While HDR is on in Display, games that support it can use it. Turn HDR on in the game's own settings too.</source>
-            <translation type="unfinished" />
+            <translation>డిస్‌ప్లేలో HDR ఆన్‌లో ఉన్నప్పుడు, దానికి మద్దతు ఇచ్చే గేమ్‌లు దాన్ని ఉపయోగించగలవు. గేమ్ సొంత సెట్టింగ్‌లలో కూడా HDRను ఆన్ చేయండి.</translation>
         </message>
         <message>
             <source>Games installed in Windows</source>
-            <translation type="unfinished" />
+            <translation>Windowsలో ఇన్‌స్టాల్ చేసిన గేమ్‌లు</translation>
         </message>
         <message>
             <source>Steam plays the games on these drives without copying them, with their Windows settings and saves. Games you install or remove in Windows show up here the next time you sign in.</source>
-            <translation type="unfinished" />
+            <translation>Steam ఈ డ్రైవ్‌లలోని గేమ్‌లను కాపీ చేయకుండా, వాటి Windows సెట్టింగ్‌లు మరియు సేవ్‌లతో ఆడుతుంది. మీరు Windowsలో ఇన్‌స్టాల్ చేసే లేదా తీసివేసే గేమ్‌లు మీరు తదుపరిసారి సైన్ ఇన్ చేసినప్పుడు ఇక్కడ కనిపిస్తాయి.</translation>
         </message>
         <message>
             <source>Not used for games.</source>
-            <translation type="unfinished" />
+            <translation>గేమ్‌ల కోసం ఉపయోగించబడదు.</translation>
         </message>
         <message>
             <source>No Steam games installed on it.</source>
-            <translation type="unfinished" />
+            <translation>దీనిలో Steam గేమ్‌లు ఏవీ ఇన్‌స్టాల్ చేయబడలేదు.</translation>
         </message>
         <message numerus="yes">
             <source>%n game(s) in Steam</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Steamలో %n గేమ్</numerusform>
+                <numerusform>Steamలో %n గేమ్‌లు</numerusform>
             </translation>
         </message>
         <message>
             <source>Stop using</source>
-            <translation type="unfinished" />
+            <translation>ఉపయోగించడం ఆపు</translation>
         </message>
         <message>
             <source>Use for games</source>
-            <translation type="unfinished" />
+            <translation>గేమ్‌ల కోసం ఉపయోగించు</translation>
         </message>
     </context>
     <context>
@@ -21707,51 +22292,51 @@
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>Intel అంతర్నిర్మిత గ్రాఫిక్స్</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>గ్రాఫిక్స్ కార్డ్</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows కోసం గ్రాఫిక్స్</translation>
         </message>
         <message>
             <source>Off. Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>ఆఫ్. Windows ప్రాసెసర్‌పై గీస్తుంది.</translation>
         </message>
         <message>
             <source>Windows gets it after this PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>ఈ PC పునఃప్రారంభమైన తర్వాత Windowsకు అది లభిస్తుంది.</translation>
         </message>
         <message>
             <source>Windows has a share of the built-in graphics.</source>
-            <translation type="unfinished" />
+            <translation>Windowsకు అంతర్నిర్మిత గ్రాఫిక్స్‌లో ఒక వాటా ఉంది.</translation>
         </message>
         <message>
             <source>Windows has the %1. Wild OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>Windowsకు %1 ఉంది. ఈలోగా Wild OS దాన్ని ఉపయోగించలేదు, మరియు Windows డిస్క్‌కు సేవ్ చేయడానికి బదులుగా షట్ డౌన్ అవుతుంది.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>Windows యాప్ ఏదీ తెరిచి లేనప్పుడు, Windows తదుపరిసారి ప్రారంభమైనప్పుడు దానికి అంతర్నిర్మిత గ్రాఫిక్స్‌లో ఒక వాటా లభిస్తుంది.</translation>
         </message>
         <message>
             <source>Windows gets the %1 when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>Windows యాప్ ఏదీ తెరిచి లేనప్పుడు, Windows తదుపరిసారి ప్రారంభమైనప్పుడు దానికి %1 లభిస్తుంది.</translation>
         </message>
         <message>
             <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>ఈ PCలో ఏదీ ఆటోమేటిక్‌గా షేర్ చేయబడదు. Windowsకు ఇవ్వడానికి Wild OS ఉపయోగించని గ్రాఫిక్స్ పరికరాన్ని ఎంచుకోండి.</translation>
         </message>
         <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>ఈ PCలో Windows షేర్ చేసుకోగల గ్రాఫిక్స్ లేదు, కాబట్టి Windows ప్రాసెసర్‌పై గీస్తుంది.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>Windowsకు %1ను ఇవ్వు</translation>
         </message>
     </context>
     <context>

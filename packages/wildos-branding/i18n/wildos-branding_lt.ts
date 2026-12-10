@@ -242,13 +242,6 @@
         </message>
     </context>
     <context>
-        <name>AppTile</name>
-        <message>
-            <source>Folder %1</source>
-            <translation>Aplankas %1</translation>
-        </message>
-    </context>
-    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -747,9 +740,6 @@
         </message>
     </context>
     <context>
-        <name>EncryptedChip</name>
-    </context>
-    <context>
         <name>Flyout</name>
         <message>
             <source>Or drag a window to a screen edge.</source>
@@ -1097,12 +1087,61 @@
             <source>More keyboard settings</source>
             <translation>Daugiau klaviatūros nustatymų</translation>
         </message>
-    </context>
-    <context>
-        <name>FolderView</name>
         <message>
-            <source>Folder name</source>
-            <translation>Aplanko pavadinimas</translation>
+            <source>just now</source>
+            <translation>ką tik</translation>
+        </message>
+        <message>
+            <source>1 min ago</source>
+            <translation>prieš 1 min.</translation>
+        </message>
+        <message>
+            <source>%1 min ago</source>
+            <translation>prieš %1 min.</translation>
+        </message>
+        <message>
+            <source>1 hr ago</source>
+            <translation>prieš 1 val.</translation>
+        </message>
+        <message>
+            <source>%1 hr ago</source>
+            <translation>prieš %1 val.</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>vakar</translation>
+        </message>
+        <message>
+            <source>%1 days ago</source>
+            <translation>prieš %1 d.</translation>
+        </message>
+        <message>
+            <source>%1%, charging</source>
+            <translation>%1%, kraunama</translation>
+        </message>
+        <message>
+            <source>Phone settings</source>
+            <translation>Telefono nustatymai</translation>
+        </message>
+        <message>
+            <source>Hotspot</source>
+            <translation>Prieigos taškas</translation>
+        </message>
+        <message>
+            <source>Ring</source>
+            <translation>Suskambinti</translation>
+        </message>
+        <message>
+            <source>From your phone</source>
+            <translation>Iš jūsų telefono</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Atidaryti Failuose</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Naujinimai pristabdyti</translation>
         </message>
     </context>
     <context>
@@ -1509,6 +1548,10 @@
             <source>Power</source>
             <translation>Maitinimas</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>Palieskite saugos raktą</translation>
+        </message>
     </context>
     <context>
         <name>Logout</name>
@@ -1711,6 +1754,10 @@
             <source>Sign in with</source>
             <translation>Prisijungti naudojant</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>Palieskite saugos raktą</translation>
+        </message>
     </context>
     <context>
         <name>MainBlock</name>
@@ -1815,6 +1862,37 @@
         <message>
             <source>Next track</source>
             <translation>Kitas kūrinys</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaFlyout</name>
+        <message>
+            <source>Now playing</source>
+            <translation>Dabar groja</translation>
+        </message>
+        <message>
+            <source>Untitled</source>
+            <translation>Be pavadinimo</translation>
+        </message>
+        <message>
+            <source>Nothing playing</source>
+            <translation>Niekas negroja</translation>
+        </message>
+        <message>
+            <source>Previous track</source>
+            <translation>Ankstesnis takelis</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Pristabdyti</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Groti</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>Kitas takelis</translation>
         </message>
     </context>
     <context>
@@ -1974,10 +2052,6 @@
     <context>
         <name>NotificationsCard</name>
         <message>
-            <source>Turn off notifications from %1</source>
-            <translation>Išjungti %1 pranešimus</translation>
-        </message>
-        <message>
             <source>Notification settings</source>
             <translation>Pranešimų nustatymai</translation>
         </message>
@@ -2016,6 +2090,61 @@
         <message>
             <source>New notifications from your apps will appear here.</source>
             <translation>Nauji jūsų programų pranešimai atsiras čia.</translation>
+        </message>
+    </context>
+    <context>
+        <name>OpenMeteoReport</name>
+        <message>
+            <source>Clear</source>
+            <translation>Giedra</translation>
+        </message>
+        <message>
+            <source>Mostly clear</source>
+            <translation>Daugiausia giedra</translation>
+        </message>
+        <message>
+            <source>Partly cloudy</source>
+            <translation>Mažai debesuota</translation>
+        </message>
+        <message>
+            <source>Cloudy</source>
+            <translation>Debesuota</translation>
+        </message>
+        <message>
+            <source>Fog</source>
+            <translation>Rūkas</translation>
+        </message>
+        <message>
+            <source>Drizzle</source>
+            <translation>Dulksna</translation>
+        </message>
+        <message>
+            <source>Freezing rain</source>
+            <translation>Lijundra</translation>
+        </message>
+        <message>
+            <source>Light rain</source>
+            <translation>Silpnas lietus</translation>
+        </message>
+        <message>
+            <source>Rain</source>
+            <translation>Lietus</translation>
+        </message>
+        <message>
+            <source>Light snow</source>
+            <translation>Silpnas sniegas</translation>
+        </message>
+        <message>
+            <source>Snow</source>
+            <translation>Sniegas</translation>
+        </message>
+        <message>
+            <source>Thunderstorms</source>
+            <translation>Perkūnija</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Šiandien</translation>
         </message>
     </context>
     <context>
@@ -2091,6 +2220,14 @@
         <message>
             <source>Best performance</source>
             <translation>Geriausias našumas</translation>
+        </message>
+        <message>
+            <source>Camera on</source>
+            <translation>Kamera įjungta</translation>
+        </message>
+        <message>
+            <source>Camera off</source>
+            <translation>Kamera išjungta</translation>
         </message>
     </context>
     <context>
@@ -2213,6 +2350,17 @@
         <message>
             <source>Use the arrow keys to pick a zone, then press Enter.</source>
             <translation>Rodyklių klavišais pasirinkite zoną, tada paspauskite Enter.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PinnedArea</name>
+        <message>
+            <source>Folder</source>
+            <translation>Aplankas</translation>
+        </message>
+        <message>
+            <source>Folder name</source>
+            <translation>Aplanko pavadinimas</translation>
         </message>
     </context>
     <context>
@@ -2452,6 +2600,13 @@
         </message>
     </context>
     <context>
+        <name>Splash</name>
+        <message>
+            <source>Welcome</source>
+            <translation>Sveiki</translation>
+        </message>
+    </context>
+    <context>
         <name>StartButton</name>
         <message>
             <source>Start</source>
@@ -2547,6 +2702,17 @@
         <message>
             <source>Shut down</source>
             <translation>Išjungti</translation>
+        </message>
+    </context>
+    <context>
+        <name>StartingCard</name>
+        <message>
+            <source>Starting %1</source>
+            <translation>Paleidžiama %1</translation>
+        </message>
+        <message>
+            <source>Starting</source>
+            <translation>Paleidžiama</translation>
         </message>
     </context>
     <context>
@@ -2927,6 +3093,17 @@
         </message>
     </context>
     <context>
+        <name>VietnamPlaces</name>
+        <message>
+            <source>before July 2025</source>
+            <translation>iki 2025 m. liepos</translation>
+        </message>
+        <message>
+            <source>Vietnam</source>
+            <translation>Vietnamas</translation>
+        </message>
+    </context>
+    <context>
         <name>VpnPage</name>
         <message>
             <source>Connected</source>
@@ -3041,6 +3218,14 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>Vietų nerasta. Patikrinkite rašybą arba išbandykite didesnį netoliese esantį miestą.</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>Ieškoma žemėlapyje</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>Šios vietos žemėlapyje dar nėra. Pabandykite nurodyti jos rajoną arba provinciją.</translation>
         </message>
     </context>
     <context>
@@ -3184,6 +3369,14 @@
         <message>
             <source>Network settings</source>
             <translation>Tinklo nustatymai</translation>
+        </message>
+        <message>
+            <source>Asking your phone to share its connection</source>
+            <translation>Telefono prašoma bendrinti ryšį</translation>
+        </message>
+        <message>
+            <source>Instant hotspot, no password needed</source>
+            <translation>Akimirksniu veikiantis prieigos taškas, slaptažodžio nereikia</translation>
         </message>
     </context>
     <context>
@@ -4521,6 +4714,94 @@
         <message>
             <source>To switch, press Windows key + Space</source>
             <translation>Norėdami perjungti, paspauskite „Windows“ klavišą + tarpą</translation>
+        </message>
+        <message>
+            <source>Turn off notifications from %1</source>
+            <translation>Išjungti %1 pranešimus</translation>
+        </message>
+        <message>
+            <source>Notification settings</source>
+            <translation>Pranešimų nustatymai</translation>
+        </message>
+        <message>
+            <source>Downloading %1</source>
+            <translation>Atsisiunčiama %1</translation>
+        </message>
+        <message>
+            <source>Setting up %1</source>
+            <translation>Nustatoma %1</translation>
+        </message>
+        <message>
+            <source>%1's installer is asking something</source>
+            <translation>%1 diegimo programa kažko klausia</translation>
+        </message>
+        <message>
+            <source>%1 needs your password to carry on</source>
+            <translation>%1 reikia jūsų slaptažodžio, kad galėtų tęsti</translation>
+        </message>
+        <message>
+            <source>Installing %1</source>
+            <translation>Diegiama %1</translation>
+        </message>
+        <message>
+            <source>Waiting for you. Click to show.</source>
+            <translation>Laukiama jūsų. Spustelėkite, kad būtų parodyta.</translation>
+        </message>
+        <message>
+            <source>%1. Click to show.</source>
+            <translation>%1. Spustelėkite, kad būtų parodyta.</translation>
+        </message>
+        <message>
+            <source>Click to show.</source>
+            <translation>Spustelėkite, kad būtų parodyta.</translation>
+        </message>
+        <message>
+            <source>Installs</source>
+            <translation>Diegimai</translation>
+        </message>
+        <message>
+            <source>No phone linked</source>
+            <translation>Nėra susieto telefono</translation>
+        </message>
+        <message>
+            <source>%1, not connected</source>
+            <translation>%1, neprisijungęs</translation>
+        </message>
+        <message>
+            <source>%1, %2% battery</source>
+            <translation>%1, akumuliatorius %2%</translation>
+        </message>
+        <message>
+            <source>%1, connected</source>
+            <translation>%1, prisijungęs</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Telefonas</translation>
+        </message>
+        <message>
+            <source>Desktop %1</source>
+            <translation>Darbalaukis %1</translation>
+        </message>
+        <message>
+            <source>New desktop</source>
+            <translation>Naujas darbalaukis</translation>
+        </message>
+        <message>
+            <source>Move to</source>
+            <translation>Perkelti į</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>Naujinimai bus tęsiami %1.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Naujinimai pristabdyti</translation>
+        </message>
+        <message>
+            <source>Wild OS updates install by themselves. You can keep working.</source>
+            <translation>Wild OS naujinimai įdiegiami patys. Galite toliau dirbti.</translation>
         </message>
     </context>
     <context>

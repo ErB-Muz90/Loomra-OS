@@ -137,87 +137,87 @@
         </message>
         <message>
             <source>Graphics card</source>
-            <translation type="unfinished" />
+            <translation>Grafična kartica</translation>
         </message>
         <message>
             <source>Storage</source>
-            <translation type="unfinished">Shramba</translation>
+            <translation>Shramba</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>Pero in dotik</translation>
         </message>
         <message>
             <source>Installed on</source>
-            <translation type="unfinished" />
+            <translation>Nameščeno</translation>
         </message>
         <message>
             <source>Version %1</source>
-            <translation type="unfinished" />
+            <translation>Različica %1</translation>
         </message>
         <message>
             <source>Wild OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS je brezplačen in odprtokoden. Lahko ga uporabljate, delite in spreminjate pod pogoji njegovih licenc.</translation>
         </message>
         <message>
             <source>Licence terms</source>
-            <translation type="unfinished" />
+            <translation>Licenčni pogoji</translation>
         </message>
         <message>
             <source>Open source licences</source>
-            <translation type="unfinished" />
+            <translation>Odprtokodne licence</translation>
         </message>
         <message>
             <source>Related</source>
-            <translation type="unfinished" />
+            <translation>Sorodno</translation>
         </message>
         <message>
             <source>Devices</source>
-            <translation type="unfinished">Naprave</translation>
+            <translation>Naprave</translation>
         </message>
         <message>
             <source>Everything inside and plugged into this PC, and its drivers</source>
-            <translation type="unfinished" />
+            <translation>Vse v tem računalniku in priključeno nanj ter njegovi gonilniki</translation>
         </message>
         <message>
             <source>Recovery</source>
-            <translation type="unfinished">Obnovitev</translation>
+            <translation>Obnovitev</translation>
         </message>
         <message>
             <source>Restore points, going back and resetting this PC</source>
-            <translation type="unfinished" />
+            <translation>Obnovitvene točke, vrnitev nazaj in ponastavitev tega računalnika</translation>
         </message>
         <message>
             <source>Support</source>
-            <translation type="unfinished" />
+            <translation>Podpora</translation>
         </message>
         <message>
             <source>Get help</source>
-            <translation type="unfinished" />
+            <translation>Poišči pomoč</translation>
         </message>
         <message>
             <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation type="unfinished" />
+            <translation>Vodniki za uporabo in odpravljanje težav sistema Wild OS na help.wildos.io</translation>
         </message>
         <message>
             <source>Report a problem</source>
-            <translation type="unfinished">Prijavi težavo</translation>
+            <translation>Prijavi težavo</translation>
         </message>
         <message>
             <source>Tell us what went wrong so it can be fixed</source>
-            <translation type="unfinished" />
+            <translation>Povejte nam, kaj je šlo narobe, da se lahko popravi</translation>
         </message>
         <message>
             <source>Wild OS website</source>
-            <translation type="unfinished" />
+            <translation>Spletno mesto Wild OS</translation>
         </message>
         <message>
             <source>Source code</source>
-            <translation type="unfinished" />
+            <translation>Izvorna koda</translation>
         </message>
         <message>
             <source>Read it, build it or take part on GitHub</source>
-            <translation type="unfinished" />
+            <translation>Preberite jo, zgradite jo ali sodelujte na GitHubu</translation>
         </message>
     </context>
     <context>
@@ -585,11 +585,11 @@
         </message>
         <message>
             <source>Shake to find the pointer</source>
-            <translation type="unfinished" />
+            <translation>Stresite za iskanje kazalca</translation>
         </message>
         <message>
             <source>Shaking the mouse makes the pointer bigger for a moment</source>
-            <translation type="unfinished" />
+            <translation>Ko stresete miško, se kazalec za trenutek poveča</translation>
         </message>
     </context>
     <context>
@@ -1068,11 +1068,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>Šibko</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>Zmerno</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -1080,59 +1080,59 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Zelo močno</translation>
         </message>
         <message>
             <source>Your disk isn't encrypted, so anyone who takes this PC can read everything on it.</source>
-            <translation type="unfinished" />
+            <translation>Vaš disk ni šifriran, zato lahko vsakdo, ki vzame ta računalnik, prebere vse na njem.</translation>
         </message>
         <message>
             <source>Your disk opens by itself when the PC is switched on. Adding a PIN means it doesn't.</source>
-            <translation type="unfinished" />
+            <translation>Vaš disk se odpre sam, ko vklopite računalnik. Če dodate PIN, se ne bo več.</translation>
         </message>
         <message>
             <source>Your disk is encrypted and opens with a password. While the PC is asleep, though, the key stays in memory, so only the lock screen stands in the way. A few minutes of set-up closes that gap.</source>
-            <translation type="unfinished" />
+            <translation>Vaš disk je šifriran in se odpre z geslom. Medtem ko računalnik spi, pa ključ ostane v pomnilniku, zato vmes stoji le zaklenjeni zaslon. Nekaj minut nastavljanja zapre to vrzel.</translation>
         </message>
         <message>
             <source>Secure Boot is off, so someone with this PC could change how it starts and catch your password the next time you type it.</source>
-            <translation type="unfinished" />
+            <translation>Varni zagon je izklopljen, zato bi lahko nekdo s tem računalnikom spremenil, kako se zažene, in prestregel vaše geslo, ko ga boste naslednjič vnesli.</translation>
         </message>
         <message>
             <source>Your disk opens with a password alone. A YubiKey or the TPM chip with a PIN limits guessing, so a short PIN is enough and a copied disk is no use.</source>
-            <translation type="unfinished" />
+            <translation>Vaš disk se odpre samo z geslom. YubiKey ali čip TPM s PIN-om omeji ugibanje, zato zadostuje kratek PIN, kopiran disk pa je neuporaben.</translation>
         </message>
         <message>
             <source>A PC left asleep keeps its key in memory. Letting it go cold after a while means a lost PC soon needs your PIN again.</source>
-            <translation type="unfinished" />
+            <translation>Računalnik, ki ostane v spanju, hrani ključ v pomnilniku. Če se po nekaj časa ohladi, izgubljen računalnik kmalu spet zahteva vaš PIN.</translation>
         </message>
         <message>
             <source>Add a second YubiKey and keep it somewhere safe, in case you lose the first.</source>
-            <translation type="unfinished" />
+            <translation>Dodajte drugi YubiKey in ga hranite na varnem, če izgubite prvega.</translation>
         </message>
         <message>
             <source>This PC has everything Protect this PC can set up.</source>
-            <translation type="unfinished" />
+            <translation>Ta računalnik ima vse, kar lahko nastavi Zaščiti ta računalnik.</translation>
         </message>
         <message>
             <source>How strong is this PC?</source>
-            <translation type="unfinished" />
+            <translation>Kako močan je ta računalnik?</translation>
         </message>
         <message>
             <source>If someone else got hold of it while it was switched off</source>
-            <translation type="unfinished" />
+            <translation>Če bi ga kdo drug dobil v roke, ko je bil izklopljen</translation>
         </message>
         <message>
             <source>Start guided set-up</source>
-            <translation type="unfinished" />
+            <translation>Začni vodeno nastavitev</translation>
         </message>
         <message>
             <source>Test going cold</source>
-            <translation type="unfinished" />
+            <translation>Preizkusi ohladitev</translation>
         </message>
         <message>
             <source>What each level means</source>
-            <translation type="unfinished" />
+            <translation>Kaj pomeni posamezna raven</translation>
         </message>
     </context>
     <context>
@@ -1179,31 +1179,31 @@
         </message>
         <message>
             <source>Updating the start-up settings</source>
-            <translation type="unfinished" />
+            <translation>Posodabljanje zagonskih nastavitev</translation>
         </message>
         <message>
             <source>Installing Easy Anti-Cheat from Epic</source>
-            <translation type="unfinished" />
+            <translation>Nameščanje Easy Anti-Cheat od Epica</translation>
         </message>
         <message>
             <source>Updating the start-up files. This takes a minute or two.</source>
-            <translation type="unfinished" />
+            <translation>Posodabljanje zagonskih datotek. To traja minuto ali dve.</translation>
         </message>
         <message>
             <source>The setting could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Nastavitve ni bilo mogoče spremeniti. Poglejte /var/log/wildos/anticheat.log.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be downloaded from Epic. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat ni bilo mogoče prenesti od Epica. Preverite internetno povezavo in poskusite znova.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be installed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat ni bilo mogoče namestiti. Poglejte /var/log/wildos/anticheat.log.</translation>
         </message>
         <message>
             <source>The start-up settings could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Zagonskih nastavitev ni bilo mogoče spremeniti. Poglejte /var/log/wildos/anticheat.log.</translation>
         </message>
     </context>
     <context>
@@ -1972,111 +1972,111 @@
         </message>
         <message>
             <source>If you see %1 or %2, set it to %3 too. Wild OS needs it to start.</source>
-            <translation type="unfinished" />
+            <translation>Če vidite %1 ali %2, tudi to nastavite na %3. Wild OS to potrebuje za zagon.</translation>
         </message>
         <message>
             <source>The start-up settings were not changed</source>
-            <translation type="unfinished" />
+            <translation>Zagonske nastavitve niso bile spremenjene</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat was not installed</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat ni bil nameščen</translation>
         </message>
         <message>
             <source>The setting was not changed</source>
-            <translation type="unfinished" />
+            <translation>Nastavitev ni bila spremenjena</translation>
         </message>
         <message>
             <source>This PC's TPM is the older version 1.2. Some firmware can switch it to 2.0. If yours cannot, these games will not start on this PC.</source>
-            <translation type="unfinished" />
+            <translation>TPM tega računalnika je starejša različica 1.2. Nekatere vdelane programske opreme ga lahko preklopijo na 2.0. Če vaša ne more, se te igre na tem računalniku ne bodo zagnale.</translation>
         </message>
         <message>
             <source>Version 1.2</source>
-            <translation type="unfinished" />
+            <translation>Različica 1.2</translation>
         </message>
         <message>
             <source>Game checks</source>
-            <translation type="unfinished" />
+            <translation>Preverjanja iger</translation>
         </message>
         <message>
             <source>Anti-cheat can look at the game it protects.</source>
-            <translation type="unfinished" />
+            <translation>Zaščita pred goljufanjem lahko pregleda igro, ki jo ščiti.</translation>
         </message>
         <message>
             <source>Set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>Nastavljeno. Znova zaženite računalnik, da dokončate.</translation>
         </message>
         <message>
             <source>Wild OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS programom preprečuje, da bi pregledovali drug drugega, zaščita pred goljufanjem pa mora pregledati igro. To programu dovoli pregledovati tiste, ki jih je zagnal sam, kot to počneta Debian in Ubuntu.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat service</source>
-            <translation type="unfinished" />
+            <translation>Storitev Easy Anti-Cheat</translation>
         </message>
         <message>
             <source>Installed from Epic, for every game that uses it.</source>
-            <translation type="unfinished" />
+            <translation>Nameščeno od Epica, za vsako igro, ki jo uporablja.</translation>
         </message>
         <message>
             <source>Installed, but your account is not allowed to use it yet. Wild OS can sort that.</source>
-            <translation type="unfinished" />
+            <translation>Nameščeno, vendar je vaš račun še ne sme uporabljati. Wild OS lahko to uredi.</translation>
         </message>
         <message>
             <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Wild OS can install it now.</source>
-            <translation type="unfinished" />
+            <translation>Igre to namestijo od Epica ob prvem zagonu. Brez tega se ustavijo z nepričakovano napako. Wild OS lahko to namesti zdaj.</translation>
         </message>
         <message>
             <source>Installed</source>
-            <translation type="unfinished">Nameščeno</translation>
+            <translation>Nameščeno</translation>
         </message>
         <message>
             <source>Not allowed yet</source>
-            <translation type="unfinished" />
+            <translation>Še ni dovoljeno</translation>
         </message>
         <message>
             <source>Not installed</source>
-            <translation type="unfinished">Ni nameščeno</translation>
+            <translation>Ni nameščeno</translation>
         </message>
         <message>
             <source>Start-up settings</source>
-            <translation type="unfinished" />
+            <translation>Zagonske nastavitve</translation>
         </message>
         <message>
             <source>Wild OS sets these up once everything above is done.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS jih nastavi, ko je vse zgoraj opravljeno.</translation>
         </message>
         <message>
             <source>The settings Easy Anti-Cheat checks when the PC starts, as Epic sets them up for Debian.</source>
-            <translation type="unfinished" />
+            <translation>Nastavitve, ki jih Easy Anti-Cheat preveri ob zagonu računalnika, kot jih Epic nastavi za Debian.</translation>
         </message>
         <message>
             <source>Last step</source>
-            <translation type="unfinished" />
+            <translation>Zadnji korak</translation>
         </message>
         <message>
             <source>Restart the PC to finish setting it up.</source>
-            <translation type="unfinished" />
+            <translation>Znova zaženite računalnik, da dokončate nastavitev.</translation>
         </message>
         <message>
             <source>Wild OS can change this setting for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS lahko to nastavitev spremeni namesto vas. Potreben je vnovični zagon.</translation>
         </message>
         <message>
             <source>One is Easy Anti-Cheat's own service, which Wild OS can install for you. The others are below.</source>
-            <translation type="unfinished" />
+            <translation>Ena je lastna storitev Easy Anti-Cheat, ki jo Wild OS lahko namesti namesto vas. Ostale so spodaj.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat's own service is missing. Wild OS can install it for you from Epic.</source>
-            <translation type="unfinished" />
+            <translation>Lastna storitev Easy Anti-Cheat manjka. Wild OS jo lahko namesti namesto vas od Epica.</translation>
         </message>
         <message>
             <source>The start-up settings are set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>Zagonske nastavitve so nastavljene. Znova zaženite računalnik, da dokončate.</translation>
         </message>
         <message>
             <source>Wild OS can change the start-up settings for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS lahko zagonske nastavitve spremeni namesto vas. Potreben je vnovični zagon.</translation>
         </message>
     </context>
     <context>
@@ -2789,51 +2789,51 @@
         </message>
         <message>
             <source>Ask me every time</source>
-            <translation type="unfinished" />
+            <translation>Vsakič me vprašaj</translation>
         </message>
         <message>
             <source>Open device to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>Odpri napravo za ogled datotek (Datoteke)</translation>
         </message>
         <message>
             <source>Open folder to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>Odpri mapo za ogled datotek (Datoteke)</translation>
         </message>
         <message>
             <source>Import photos and videos</source>
-            <translation type="unfinished" />
+            <translation>Uvozi fotografije in videoposnetke</translation>
         </message>
         <message>
             <source>Take no action</source>
-            <translation type="unfinished" />
+            <translation>Ne naredi ničesar</translation>
         </message>
         <message>
             <source>Choose what happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>Izberite, kaj se zgodi, ko priključite pogon, pomnilniško kartico ali telefon</translation>
         </message>
         <message>
             <source>Choose AutoPlay defaults</source>
-            <translation type="unfinished" />
+            <translation>Izberite privzete nastavitve samodejnega predvajanja</translation>
         </message>
         <message>
             <source>Removable drive</source>
-            <translation type="unfinished" />
+            <translation>Izmenljivi pogon</translation>
         </message>
         <message>
             <source>Memory card</source>
-            <translation type="unfinished">Pomnilniška kartica</translation>
+            <translation>Pomnilniška kartica</translation>
         </message>
         <message>
             <source>Phone or camera</source>
-            <translation type="unfinished">Telefon ali kamera</translation>
+            <translation>Telefon ali fotoaparat</translation>
         </message>
         <message>
             <source>Ready in Files</source>
-            <translation type="unfinished" />
+            <translation>Pripravljeno v Datotekah</translation>
         </message>
         <message>
             <source>It's ready in Files without a click</source>
-            <translation type="unfinished" />
+            <translation>V Datotekah je pripravljeno brez klika</translation>
         </message>
     </context>
     <context>
@@ -2857,6 +2857,156 @@
         <message>
             <source>Pictures (*.jpg *.jpeg *.png *.webp)</source>
             <translation>Slike (*.jpg *.jpeg *.png *.webp)</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewind</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Nekaj je šlo narobe. Nič ni bilo spremenjeno.</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewindPage</name>
+        <message>
+            <source>Today only</source>
+            <translation>Samo danes</translation>
+        </message>
+        <message>
+            <source>1 day back</source>
+            <translation>1 dan nazaj</translation>
+        </message>
+        <message>
+            <source>%1 days back</source>
+            <translation>%1 dni nazaj</translation>
+        </message>
+        <message>
+            <source>%1 weeks back</source>
+            <translation>%1 tednov nazaj</translation>
+        </message>
+        <message>
+            <source>%1 months back</source>
+            <translation>%1 mesecev nazaj</translation>
+        </message>
+        <message>
+            <source>%1 years back</source>
+            <translation>%1 let nazaj</translation>
+        </message>
+        <message>
+            <source>Install Backup from the Store to keep copies on another drive</source>
+            <translation>Namestite Varnostno kopiranje iz trgovine Store, da hranite kopije na drugem pogonu</translation>
+        </message>
+        <message>
+            <source>Not set up yet</source>
+            <translation>Še ni nastavljeno</translation>
+        </message>
+        <message>
+            <source>Last backed up %1</source>
+            <translation>Zadnja varnostna kopija: %1</translation>
+        </message>
+        <message>
+            <source>No backup yet</source>
+            <translation>Še ni varnostne kopije</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Nič ni bilo spremenjeno</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Previjanje</translation>
+        </message>
+        <message>
+            <source>Keeps earlier versions of your files on this PC</source>
+            <translation>Hrani starejše različice vaših datotek v tem računalniku</translation>
+        </message>
+        <message>
+            <source>This PC's disk can't keep versions, so Rewind uses your backups only</source>
+            <translation>Disk tega računalnika ne more hraniti različic, zato Previjanje uporablja samo vaše varnostne kopije</translation>
+        </message>
+        <message>
+            <source>Save a version</source>
+            <translation>Shrani različico</translation>
+        </message>
+        <message>
+            <source>Every hour</source>
+            <translation>Vsako uro</translation>
+        </message>
+        <message>
+            <source>Every 15 minutes</source>
+            <translation>Vsakih 15 minut</translation>
+        </message>
+        <message>
+            <source>Once a day</source>
+            <translation>Enkrat na dan</translation>
+        </message>
+        <message>
+            <source>Space for earlier versions</source>
+            <translation>Prostor za starejše različice</translation>
+        </message>
+        <message>
+            <source>The oldest go first when it fills up</source>
+            <translation>Ko se zapolni, najprej izginejo najstarejše</translation>
+        </message>
+        <message>
+            <source>Up to %1 GB</source>
+            <translation>Do %1 GB</translation>
+        </message>
+        <message>
+            <source>Backup drive</source>
+            <translation>Pogon za varnostne kopije</translation>
+        </message>
+        <message>
+            <source>Open Backup</source>
+            <translation>Odpri Varnostno kopiranje</translation>
+        </message>
+        <message>
+            <source>How far back you can go</source>
+            <translation>Kako daleč nazaj lahko greste</translation>
+        </message>
+        <message>
+            <source>On this PC</source>
+            <translation>V tem računalniku</translation>
+        </message>
+        <message>
+            <source>%1 of %2 GB</source>
+            <translation>%1 od %2 GB</translation>
+        </message>
+        <message>
+            <source>The first version is saved within the hour</source>
+            <translation>Prva različica se shrani v eni uri</translation>
+        </message>
+        <message>
+            <source>Rewind is off</source>
+            <translation>Previjanje je izklopljeno</translation>
+        </message>
+        <message>
+            <source>On the drive</source>
+            <translation>Na pogonu</translation>
+        </message>
+        <message>
+            <source>%1 isn't plugged in, so this is as it was last seen</source>
+            <translation>%1 ni priključen, zato je to stanje ob zadnjem ogledu</translation>
+        </message>
+        <message>
+            <source>The drive</source>
+            <translation>Pogon</translation>
+        </message>
+        <message>
+            <source>No backup drive</source>
+            <translation>Ni pogona za varnostne kopije</translation>
+        </message>
+        <message>
+            <source>%1% of the drive used</source>
+            <translation>Uporabljeno %1 % pogona</translation>
+        </message>
+        <message>
+            <source>No backups yet</source>
+            <translation>Še ni varnostnih kopij</translation>
+        </message>
+        <message>
+            <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
+            <translation>V Datotekah z desno tipko kliknite datoteko in izberite Previjanje ali pa v ukazni vrstici izberite Previjanje, da vidite mapo, kakršna je bila.</translation>
         </message>
     </context>
     <context>
@@ -4395,11 +4545,11 @@
         <name>EdgeWidgetsPage</name>
         <message>
             <source>Show widgets</source>
-            <translation type="unfinished" />
+            <translation>Pokaži pripomočke</translation>
         </message>
         <message>
             <source>Clock, weather, your calendar and live readings in stacks along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>Ura, vreme, vaš koledar in sprotni podatki v skladih ob robovih zaslona</translation>
         </message>
         <message>
             <source>On</source>
@@ -4411,55 +4561,55 @@
         </message>
         <message>
             <source>Choose widgets</source>
-            <translation type="unfinished" />
+            <translation>Izberi pripomočke</translation>
         </message>
         <message>
             <source>Drag widgets onto any edge, move them between edges or take them away. You can also right-click the desktop and choose Edit widgets.</source>
-            <translation type="unfinished" />
+            <translation>Povlecite pripomočke na kateri koli rob, jih premikajte med robovi ali jih odstranite. Lahko tudi z desno tipko kliknete namizje in izberete Uredi pripomočke.</translation>
         </message>
         <message>
             <source>Edit widgets</source>
-            <translation type="unfinished" />
+            <translation>Uredi pripomočke</translation>
         </message>
         <message>
             <source>Look and place</source>
-            <translation type="unfinished" />
+            <translation>Videz in postavitev</translation>
         </message>
         <message>
             <source>Style</source>
-            <translation type="unfinished" />
+            <translation>Slog</translation>
         </message>
         <message>
             <source>Cards sit on a backing plate like the rest of Wild OS; bare widgets sit straight on the wallpaper</source>
-            <translation type="unfinished" />
+            <translation>Kartice so na podlagi kot preostali Wild OS; goli pripomočki so neposredno na ozadju</translation>
         </message>
         <message>
             <source>Cards</source>
-            <translation type="unfinished" />
+            <translation>Kartice</translation>
         </message>
         <message>
             <source>Bare</source>
-            <translation type="unfinished" />
+            <translation>Golo</translation>
         </message>
         <message>
             <source>Windows and widgets</source>
-            <translation type="unfinished" />
+            <translation>Okna in pripomočki</translation>
         </message>
         <message>
             <source>Windows can go over the widgets, or stop at them so the widgets always show</source>
-            <translation type="unfinished" />
+            <translation>Okna lahko prekrijejo pripomočke ali se ustavijo ob njih, da so pripomočki vedno vidni</translation>
         </message>
         <message>
             <source>Windows cover them</source>
-            <translation type="unfinished" />
+            <translation>Okna jih prekrijejo</translation>
         </message>
         <message>
             <source>Windows stop at them</source>
-            <translation type="unfinished" />
+            <translation>Okna se ustavijo ob njih</translation>
         </message>
         <message>
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
-            <translation type="unfinished" />
+            <translation>Podatki prihajajo iz tega računalnika in lastnih aplikacij sistema Wild OS. Na splet gre samo Vreme, da pridobi napoved za kraj, ki ga vnesete.</translation>
         </message>
     </context>
     <context>
@@ -6078,11 +6228,11 @@
         <name>GameOverlaySection</name>
         <message>
             <source>Performance overlay</source>
-            <translation type="unfinished" />
+            <translation>Prekrivni prikaz zmogljivosti</translation>
         </message>
         <message>
             <source>Show a performance overlay in games</source>
-            <translation type="unfinished">Prikaži prekrivni prikaz zmogljivosti v igrah</translation>
+            <translation>Pokaži prekrivni prikaz zmogljivosti v igrah</translation>
         </message>
         <message>
             <source>Turning it off…</source>
@@ -6090,15 +6240,15 @@
         </message>
         <message>
             <source>Downloading the overlay…</source>
-            <translation type="unfinished">Prenašanje prekrivnega prikaza …</translation>
+            <translation>Prenašanje prekrivnega prikaza …</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation type="unfinished" />
+            <translation>Hitrost sličic, čas sličice ter podatki procesorja in grafike v igrah Vulkan in Proton. Najprej namestite Steam iz trgovine Store.</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
-            <translation type="unfinished" />
+            <translation>Hitrost sličic, čas sličice ter podatki procesorja in grafike v igrah Vulkan in Proton.</translation>
         </message>
         <message>
             <source>On</source>
@@ -6110,19 +6260,19 @@
         </message>
         <message>
             <source>Detail</source>
-            <translation type="unfinished" />
+            <translation>Podrobnosti</translation>
         </message>
         <message>
             <source>How much the overlay shows when a game starts.</source>
-            <translation type="unfinished" />
+            <translation>Koliko prekrivni prikaz pokaže ob zagonu igre.</translation>
         </message>
         <message>
             <source>Frame rate</source>
-            <translation type="unfinished" />
+            <translation>Hitrost sličic</translation>
         </message>
         <message>
             <source>Bar</source>
-            <translation type="unfinished" />
+            <translation>Vrstica</translation>
         </message>
         <message>
             <source>Standard</source>
@@ -6130,19 +6280,19 @@
         </message>
         <message>
             <source>Detailed</source>
-            <translation type="unfinished" />
+            <translation>Podrobno</translation>
         </message>
         <message>
             <source>Corner</source>
-            <translation type="unfinished" />
+            <translation>Kot</translation>
         </message>
         <message>
             <source>Where it sits on screen.</source>
-            <translation type="unfinished" />
+            <translation>Kje na zaslonu je.</translation>
         </message>
         <message>
             <source>Top left</source>
-            <translation type="unfinished" />
+            <translation>Zgoraj levo</translation>
         </message>
         <message>
             <source>Top right</source>
@@ -6150,7 +6300,7 @@
         </message>
         <message>
             <source>Bottom left</source>
-            <translation type="unfinished" />
+            <translation>Spodaj levo</translation>
         </message>
         <message>
             <source>Bottom right</source>
@@ -6158,11 +6308,11 @@
         </message>
         <message>
             <source>Transparency</source>
-            <translation type="unfinished" />
+            <translation>Prosojnost</translation>
         </message>
         <message>
             <source>How much of the game shows through the panel.</source>
-            <translation type="unfinished" />
+            <translation>Koliko igre se vidi skozi ploščo.</translation>
         </message>
         <message>
             <source>%1%</source>
@@ -6170,15 +6320,15 @@
         </message>
         <message>
             <source>Frame rate cap</source>
-            <translation type="unfinished" />
+            <translation>Omejitev hitrosti sličic</translation>
         </message>
         <message>
             <source>Holds games at this rate to keep the PC cooler and quieter.</source>
-            <translation type="unfinished" />
+            <translation>Igre drži pri tej hitrosti, da je računalnik hladnejši in tišji.</translation>
         </message>
         <message>
             <source>%1 FPS</source>
-            <translation type="unfinished" />
+            <translation>%1 FPS</translation>
         </message>
         <message>
             <source>Keys</source>
@@ -6186,51 +6336,51 @@
         </message>
         <message>
             <source>Change the overlay without leaving the game.</source>
-            <translation type="unfinished" />
+            <translation>Spremenite prekrivni prikaz, ne da bi zapustili igro.</translation>
         </message>
         <message>
             <source>Show keys</source>
-            <translation type="unfinished" />
+            <translation>Pokaži tipke</translation>
         </message>
         <message>
             <source> plus </source>
-            <translation type="unfinished" />
+            <translation> plus </translation>
         </message>
         <message>
             <source>Show or hide the overlay</source>
-            <translation type="unfinished" />
+            <translation>Pokaži ali skrij prekrivni prikaz</translation>
         </message>
         <message>
             <source>Right Shift</source>
-            <translation type="unfinished" />
+            <translation>Desna tipka Shift</translation>
         </message>
         <message>
             <source>Move it to another corner</source>
-            <translation type="unfinished" />
+            <translation>Premakni ga v drug kot</translation>
         </message>
         <message>
             <source>Switch between detail levels</source>
-            <translation type="unfinished" />
+            <translation>Preklapljaj med ravnmi podrobnosti</translation>
         </message>
         <message>
             <source>Turn the frame rate cap on or off</source>
-            <translation type="unfinished" />
+            <translation>Vklopi ali izklopi omejitev hitrosti sličic</translation>
         </message>
         <message>
             <source>Left Shift</source>
-            <translation type="unfinished" />
+            <translation>Leva tipka Shift</translation>
         </message>
         <message>
             <source>Start or stop logging to a file</source>
-            <translation type="unfinished" />
+            <translation>Začni ali ustavi beleženje v datoteko</translation>
         </message>
         <message>
             <source>Reload the settings</source>
-            <translation type="unfinished" />
+            <translation>Znova naloži nastavitve</translation>
         </message>
         <message>
             <source>While a game is running</source>
-            <translation type="unfinished" />
+            <translation>Med izvajanjem igre</translation>
         </message>
     </context>
     <context>
@@ -6420,67 +6570,67 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%1 od %2</translation>
         </message>
         <message>
             <source>%1 of %2 files</source>
-            <translation type="unfinished" />
+            <translation>%1 od %2 datotek</translation>
         </message>
         <message>
             <source>Download the driver</source>
-            <translation type="unfinished" />
+            <translation>Prenesi gonilnik</translation>
         </message>
         <message>
             <source>Check the download</source>
-            <translation type="unfinished" />
+            <translation>Preveri prenos</translation>
         </message>
         <message>
             <source>Build it for this PC</source>
-            <translation type="unfinished" />
+            <translation>Zgradi ga za ta računalnik</translation>
         </message>
         <message>
             <source>Sign it for Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Podpiši ga za varni zagon</translation>
         </message>
         <message>
             <source>Set it to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>Nastavi ga, da se zažene z računalnikom</translation>
         </message>
         <message>
             <source>Remove NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>Odstrani gonilnik NVIDIA</translation>
         </message>
         <message>
             <source>Set the open driver to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>Nastavi odprti gonilnik, da se zažene z računalnikom</translation>
         </message>
         <message>
             <source>The long step. About 5 minutes on most PCs.</source>
-            <translation type="unfinished" />
+            <translation>Dolgi korak. Na večini računalnikov približno 5 minut.</translation>
         </message>
         <message>
             <source>Taking out the driver installed now first.</source>
-            <translation type="unfinished" />
+            <translation>Najprej odstranjevanje trenutno nameščenega gonilnika.</translation>
         </message>
         <message>
             <source>Updating the start-up files.</source>
-            <translation type="unfinished" />
+            <translation>Posodabljanje zagonskih datotek.</translation>
         </message>
         <message>
             <source>Updating Store apps for the new driver.</source>
-            <translation type="unfinished" />
+            <translation>Posodabljanje aplikacij iz trgovine Store za novi gonilnik.</translation>
         </message>
         <message>
             <source>Not needed, Secure Boot is off.</source>
-            <translation type="unfinished" />
+            <translation>Ni potrebno, varni zagon je izklopljen.</translation>
         </message>
         <message>
             <source>Not needed again, this PC already trusts its key.</source>
-            <translation type="unfinished" />
+            <translation>Ni več potrebno, ta računalnik že zaupa svojemu ključu.</translation>
         </message>
         <message>
             <source>Your PC asks for a code at the next restart.</source>
-            <translation type="unfinished" />
+            <translation>Računalnik bo ob naslednjem zagonu zahteval kodo.</translation>
         </message>
     </context>
     <context>
@@ -6607,31 +6757,31 @@
         </message>
         <message>
             <source>Going back to the open driver</source>
-            <translation type="unfinished" />
+            <translation>Vračanje na odprti gonilnik</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver, version %1</source>
-            <translation type="unfinished" />
+            <translation>Nameščanje gonilnika NVIDIA, različica %1</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>Nameščanje gonilnika NVIDIA</translation>
         </message>
         <message>
             <source>Step %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>Korak %1 od %2</translation>
         </message>
         <message>
             <source>Save your work while this runs. Once it finishes, apps may not open until the PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>Med tem shranite svoje delo. Ko se konča, se aplikacije morda ne bodo odprle, dokler računalnika znova ne zaženete.</translation>
         </message>
         <message>
             <source>Hide details</source>
-            <translation type="unfinished">Skrij podrobnosti</translation>
+            <translation>Skrij podrobnosti</translation>
         </message>
         <message>
             <source>Show details</source>
-            <translation type="unfinished" />
+            <translation>Pokaži podrobnosti</translation>
         </message>
     </context>
     <context>
@@ -8905,7 +9055,7 @@
         </message>
         <message>
             <source>On whenever on battery</source>
-            <translation type="unfinished" />
+            <translation>Vklopljeno vedno, ko se napaja iz baterije</translation>
         </message>
     </context>
     <context>
@@ -9184,83 +9334,83 @@
         </message>
         <message>
             <source>Chinese (Simplified, Pinyin)</source>
-            <translation type="unfinished" />
+            <translation>kitajščina (poenostavljena, pinjin)</translation>
         </message>
         <message>
             <source>Chinese (Traditional, Zhuyin)</source>
-            <translation type="unfinished" />
+            <translation>kitajščina (tradicionalna, zhuyin)</translation>
         </message>
         <message>
             <source>Japanese</source>
-            <translation type="unfinished" />
+            <translation>japonščina</translation>
         </message>
         <message>
             <source>Korean</source>
-            <translation type="unfinished" />
+            <translation>korejščina</translation>
         </message>
         <message>
             <source>Bangla (Avro Phonetic)</source>
-            <translation type="unfinished" />
+            <translation>bengalščina (fonetična Avro)</translation>
         </message>
         <message>
             <source>Hindi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>hindijščina (fonetična)</translation>
         </message>
         <message>
             <source>Marathi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>maratščina (fonetična)</translation>
         </message>
         <message>
             <source>Tamil (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>tamilščina (fonetična)</translation>
         </message>
         <message>
             <source>Telugu (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>telugijščina (fonetična)</translation>
         </message>
         <message>
             <source>Letters add the accents: aa for â, s after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>Črke dodajo naglase: aa za â, s za samoglasnikom za ostrivec</translation>
         </message>
         <message>
             <source>Numbers add the accents: a6 for â, 1 after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>Številke dodajo naglase: a6 za â, 1 za samoglasnikom za ostrivec</translation>
         </message>
         <message>
             <source>Type a word's Pinyin, then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>Vnesite pinjin besede in nato izberite njene znake</translation>
         </message>
         <message>
             <source>Type Zhuyin (Bopomofo), then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>Vnesite zhuyin (bopomofo) in nato izberite njegove znake</translation>
         </message>
         <message>
             <source>Type in romaji for hiragana, with kanji to pick from</source>
-            <translation type="unfinished" />
+            <translation>Tipkajte v romaji za hiragano, s kanjiji za izbiro</translation>
         </message>
         <message>
             <source>Hangul on the standard two-set (Dubeolsik) layout</source>
-            <translation type="unfinished" />
+            <translation>Hangul na standardni dvonizni postavitvi (Dubeolsik)</translation>
         </message>
         <message>
             <source>Type Bangla in English letters as it sounds: ami becomes আমি</source>
-            <translation type="unfinished" />
+            <translation>Bengalščino tipkajte z angleškimi črkami, kot se sliši: ami postane আমি</translation>
         </message>
         <message>
             <source>Type Hindi in English letters as it sounds: namaste becomes नमस्ते</source>
-            <translation type="unfinished" />
+            <translation>Hindijščino tipkajte z angleškimi črkami, kot se sliši: namaste postane नमस्ते</translation>
         </message>
         <message>
             <source>Type Marathi in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Maratščino tipkajte z angleškimi črkami, kot se sliši</translation>
         </message>
         <message>
             <source>Type Tamil in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Tamilščino tipkajte z angleškimi črkami, kot se sliši</translation>
         </message>
         <message>
             <source>Type Telugu in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Telugijščino tipkajte z angleškimi črkami, kot se sliši</translation>
         </message>
     </context>
     <context>
@@ -9594,51 +9744,51 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Načini vnosa</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Kitajščina, japonščina, korejščina, bengalščina, hindijščina, vietnamščina in drugi</translation>
         </message>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>Način vnosa zahteva prenos</translation>
         </message>
         <message>
             <source>Keyboard light</source>
-            <translation type="unfinished" />
+            <translation>Osvetlitev tipkovnice</translation>
         </message>
         <message>
             <source>Turn the keyboard light off</source>
-            <translation type="unfinished" />
+            <translation>Izklopi osvetlitev tipkovnice</translation>
         </message>
         <message>
             <source>When you haven't typed or moved the pointer for a while. It comes back on at the next key press.</source>
-            <translation type="unfinished" />
+            <translation>Ko nekaj časa ne tipkate ali premikate kazalca. Ob naslednjem pritisku tipke se spet vklopi.</translation>
         </message>
         <message>
             <source>After 5 seconds</source>
-            <translation type="unfinished" />
+            <translation>Po 5 sekundah</translation>
         </message>
         <message>
             <source>After 10 seconds</source>
-            <translation type="unfinished" />
+            <translation>Po 10 sekundah</translation>
         </message>
         <message>
             <source>After 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>Po 30 sekundah</translation>
         </message>
         <message>
             <source>After 1 minute</source>
-            <translation type="unfinished">Po 1 minuti</translation>
+            <translation>Po 1 minuti</translation>
         </message>
         <message>
             <source>After 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>Po 5 minutah</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">Nikoli</translation>
+            <translation>Nikoli</translation>
         </message>
     </context>
     <context>
@@ -9863,6 +10013,274 @@
         <message>
             <source>Stay on this page</source>
             <translation>Ostani na tej strani</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorConflictsDialog</name>
+        <message>
+            <source>Changed on both devices</source>
+            <translation>Spremenjeno na obeh napravah</translation>
+        </message>
+        <message>
+            <source>These files were changed on two devices before they could catch up with each other, so both copies were kept. Open them to compare, then keep one or both.</source>
+            <translation>Te datoteke so bile spremenjene na dveh napravah, preden sta se lahko uskladili, zato sta bili ohranjeni obe kopiji. Odprite ju za primerjavo, nato obdržite eno ali obe.</translation>
+        </message>
+        <message>
+            <source>The copy that kept the name</source>
+            <translation>Kopija, ki je obdržala ime</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Odpri</translation>
+        </message>
+        <message>
+            <source>Keep this one</source>
+            <translation>Obdrži to</translation>
+        </message>
+        <message>
+            <source>The changes made on %1</source>
+            <translation>Spremembe, narejene na %1</translation>
+        </message>
+        <message>
+            <source>Keep both</source>
+            <translation>Obdrži obe</translation>
+        </message>
+        <message>
+            <source>Both files stay, each under its own name</source>
+            <translation>Obe datoteki ostaneta, vsaka s svojim imenom</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Zapri</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorFolderDialog</name>
+        <message>
+            <source>Change how %1 is mirrored</source>
+            <translation>Spremeni zrcaljenje mape %1</translation>
+        </message>
+        <message>
+            <source>Mirror a folder</source>
+            <translation>Zrcali mapo</translation>
+        </message>
+        <message>
+            <source>Mirroring keeps folders the same on each device. It is not a backup.</source>
+            <translation>Zrcaljenje ohranja mape enake na vsaki napravi. To ni varnostna kopija.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Mapa</translation>
+        </message>
+        <message>
+            <source>No folder chosen yet</source>
+            <translation>Mapa še ni izbrana</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Spremeni</translation>
+        </message>
+        <message>
+            <source>Choose</source>
+            <translation>Izberi</translation>
+        </message>
+        <message>
+            <source>On this network</source>
+            <translation>V tem omrežju</translation>
+        </message>
+        <message>
+            <source>Not on this network right now. It catches up when it is</source>
+            <translation>Trenutno ni v tem omrežju. Uskladi se, ko bo</translation>
+        </message>
+        <message>
+            <source>Changes go</source>
+            <translation>Spremembe gredo</translation>
+        </message>
+        <message>
+            <source>Both ways</source>
+            <translation>V obe smeri</translation>
+        </message>
+        <message>
+            <source>From this PC only</source>
+            <translation>Samo iz tega računalnika</translation>
+        </message>
+        <message>
+            <source>To this PC only</source>
+            <translation>Samo v ta računalnik</translation>
+        </message>
+        <message>
+            <source>Only on networks I trust</source>
+            <translation>Samo v omrežjih, ki jim zaupam</translation>
+        </message>
+        <message>
+            <source>Waits until this PC is on a network marked Home</source>
+            <translation>Čaka, da bo ta računalnik v omrežju, označenem kot Domače</translation>
+        </message>
+        <message>
+            <source>Choose a folder to mirror</source>
+            <translation>Izberite mapo za zrcaljenje</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Shrani</translation>
+        </message>
+        <message>
+            <source>Mirror</source>
+            <translation>Zrcali</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Prekliči</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFolders</name>
+        <message>
+            <source>Choose a folder in your home folder.</source>
+            <translation>Izberite mapo v svoji domači mapi.</translation>
+        </message>
+        <message>
+            <source>Hidden folders and system folders can't be mirrored.</source>
+            <translation>Skritih in sistemskih map ni mogoče zrcaliti.</translation>
+        </message>
+        <message>
+            <source>This folder, or one inside it, is already mirrored.</source>
+            <translation>Ta mapa ali mapa v njej je že zrcaljena.</translation>
+        </message>
+        <message>
+            <source>Mirrored folders isn't installed on this PC.</source>
+            <translation>Zrcaljene mape niso nameščene v tem računalniku.</translation>
+        </message>
+        <message>
+            <source>That device isn't linked any more.</source>
+            <translation>Ta naprava ni več povezana.</translation>
+        </message>
+        <message>
+            <source>The linked devices service didn't answer. Try again.</source>
+            <translation>Storitev povezanih naprav se ni odzvala. Poskusite znova.</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFoldersPage</name>
+        <message>
+            <source>Not mirrored with any device</source>
+            <translation>Ni zrcaljena z nobeno napravo</translation>
+        </message>
+        <message>
+            <source>With %1</source>
+            <translation>Z napravo %1</translation>
+        </message>
+        <message>
+            <source>With %1 and %2</source>
+            <translation>Z napravama %1 in %2</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>Posodobljeno</translation>
+        </message>
+        <message>
+            <source>Sending %1 of %2 files</source>
+            <translation>Pošiljanje datotek: %1 od %2</translation>
+        </message>
+        <message>
+            <source>Getting %1 of %2 files</source>
+            <translation>Prejemanje datotek: %1 od %2</translation>
+        </message>
+        <message>
+            <source>Waiting for %1 and %2. They aren't on this network</source>
+            <translation>Čakanje na %1 in %2. Nista v tem omrežju</translation>
+        </message>
+        <message>
+            <source>Waiting for %1. It isn't on this network</source>
+            <translation>Čakanje na %1. Ni v tem omrežju</translation>
+        </message>
+        <message>
+            <source>Waiting for a network marked Home</source>
+            <translation>Čakanje na omrežje, označeno kot Domače</translation>
+        </message>
+        <message>
+            <source>1 file was changed on both devices. Both copies were kept</source>
+            <translation>1 datoteka je bila spremenjena na obeh napravah. Ohranjeni sta obe kopiji</translation>
+        </message>
+        <message>
+            <source>%1 files were changed on both devices. Both copies were kept</source>
+            <translation>Datoteke, spremenjene na obeh napravah: %1. Ohranjeni sta obe kopiji</translation>
+        </message>
+        <message>
+            <source>Checking files</source>
+            <translation>Preverjanje datotek</translation>
+        </message>
+        <message>
+            <source>This folder can't be mirrored right now</source>
+            <translation>Te mape trenutno ni mogoče zrcaliti</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>Pripravljanje</translation>
+        </message>
+        <message>
+            <source>Show in Files</source>
+            <translation>Pokaži v Datotekah</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Spremeni</translation>
+        </message>
+        <message>
+            <source>Stop mirroring</source>
+            <translation>Ustavi zrcaljenje</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>To ni uspelo</translation>
+        </message>
+        <message>
+            <source>A mirrored folder stays the same on each device you choose. Changes go straight between them over your own network, with nothing stored anywhere else.</source>
+            <translation>Zrcaljena mapa ostane enaka na vsaki napravi, ki jo izberete. Spremembe gredo neposredno med njimi prek vašega omrežja, nič pa se ne shrani nikjer drugje.</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with %1</source>
+            <translation>Mape, zrcaljene z napravo %1</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with this device</source>
+            <translation>Mape, zrcaljene s to napravo</translation>
+        </message>
+        <message>
+            <source>Show all</source>
+            <translation>Pokaži vse</translation>
+        </message>
+        <message>
+            <source>Link another PC first</source>
+            <translation>Najprej povežite drug računalnik</translation>
+        </message>
+        <message>
+            <source>Mirrored folders works between PCs running Wild OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
+            <translation>Zrcaljene mape delujejo med računalniki s sistemom Wild OS, ki so povezani v Povezanih napravah. Povezan računalnik se tu prikaže, ko je v istem omrežju.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>Preglej</translation>
+        </message>
+        <message>
+            <source>Options for %1</source>
+            <translation>Možnosti za %1</translation>
+        </message>
+        <message>
+            <source>Add a mirrored folder</source>
+            <translation>Dodaj zrcaljeno mapo</translation>
+        </message>
+        <message>
+            <source>Stop mirroring %1?</source>
+            <translation>Želite ustaviti zrcaljenje mape %1?</translation>
+        </message>
+        <message>
+            <source>The files stay where they are on every device. Changes stop going between them.</source>
+            <translation>Datoteke ostanejo, kjer so, na vsaki napravi. Spremembe se med njimi ne prenašajo več.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Prekliči</translation>
         </message>
     </context>
     <context>
@@ -10103,7 +10521,7 @@
         <name>NavPane</name>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>Odpri krmarjenje</translation>
         </message>
     </context>
     <context>
@@ -11056,19 +11474,19 @@
         </message>
         <message>
             <source>Turn on do not disturb automatically when playing a game</source>
-            <translation type="unfinished" />
+            <translation>Samodejno vklopi ne moti med igranjem igre</translation>
         </message>
         <message>
             <source>Notifications wait in the list until the game closes</source>
-            <translation type="unfinished" />
+            <translation>Obvestila čakajo na seznamu, dokler se igra ne zapre</translation>
         </message>
         <message>
             <source>Turn on do not disturb automatically when using an app full screen</source>
-            <translation type="unfinished" />
+            <translation>Samodejno vklopi ne moti, ko je aplikacija v celozaslonskem načinu</translation>
         </message>
         <message>
             <source>Videos, slideshows and anything else filling the screen</source>
-            <translation type="unfinished" />
+            <translation>Videoposnetki, diaprojekcije in vse drugo, kar zapolni zaslon</translation>
         </message>
     </context>
     <context>
@@ -11926,24 +12344,16 @@
             <translation>Steam in igre</translation>
         </message>
         <message>
-            <source>Phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone for notifications, texts, calls and files</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Widgets</source>
-            <translation type="unfinished" />
+            <translation>Pripomočki</translation>
         </message>
         <message>
             <source>Clock, weather and live readings along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>Ura, vreme in sprotni podatki ob robovih zaslona</translation>
         </message>
         <message>
             <source>Steam, Windows games, GameMode and the performance overlay</source>
-            <translation type="unfinished" />
+            <translation>Steam, igre za Windows, GameMode in prekrivni prikaz zmogljivosti</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -11963,23 +12373,23 @@
         </message>
         <message>
             <source>What happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>Kaj se zgodi, ko priključite pogon, pomnilniško kartico ali telefon</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>Ohranjevalnik zaslona</translation>
         </message>
         <message>
             <source>Wallpapers, Aurora, Matrix and more after a while without use</source>
-            <translation type="unfinished" />
+            <translation>Ozadja, Aurora, Matrix in drugo po nekaj časa neuporabe</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Načini vnosa</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Kitajščina, japonščina, korejščina, bengalščina, hindijščina, vietnamščina in drugi</translation>
         </message>
         <message>
             <source>Voice</source>
@@ -11989,40 +12399,48 @@
             <source>The voice that reads aloud, and how fast</source>
             <translation>Glas, ki bere na glas, in kako hitro</translation>
         </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>Varnostno kopiranje in Previjanje</translation>
+        </message>
+        <message>
+            <source>Earlier versions of your files, on this PC and your backup drive</source>
+            <translation>Starejše različice vaših datotek v tem računalniku in na pogonu za varnostne kopije</translation>
+        </message>
+        <message>
+            <source>Linked devices</source>
+            <translation>Povezane naprave</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC for notifications, the clipboard and files</source>
+            <translation>Povežite telefon ali drug računalnik za obvestila, odložišče in datoteke</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>Zrcaljene mape</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on your linked devices</source>
+            <translation>Mape, ki ostanejo enake na vaših povezanih napravah</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
         <message>
-            <source>Pair with %1?</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Not paired</source>
-            <translation>Ni seznanjeno</translation>
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Waiting for your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Code %1</source>
-            <translation type="unfinished" />
+            <translation>Koda %1</translation>
         </message>
         <message>
             <source>Check the same code is showing on your phone</source>
-            <translation type="unfinished" />
+            <translation>Preverite, ali se na telefonu prikazuje enaka koda</translation>
         </message>
         <message>
             <source>Now choose Pair on your phone too</source>
-            <translation type="unfinished" />
+            <translation>Zdaj tudi na telefonu izberite Seznani</translation>
         </message>
         <message>
             <source>Pairing stays between these two devices. Nothing goes through the internet, and you can unpair from either side.</source>
-            <translation type="unfinished" />
+            <translation>Seznanitev ostane med tema napravama. Nič ne gre prek interneta, seznanitev pa lahko prekličete na kateri koli strani.</translation>
         </message>
         <message>
             <source>Close</source>
@@ -12038,7 +12456,7 @@
         </message>
         <message>
             <source>Codes match, pair</source>
-            <translation type="unfinished" />
+            <translation>Kodi se ujemata, seznani</translation>
         </message>
         <message>
             <source>Connected</source>
@@ -12046,7 +12464,43 @@
         </message>
         <message>
             <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation type="unfinished" />
+            <translation>Na telefonu odprite Nastavitve &gt; Računalnik in izberite Seznani. Pustite Bluetooth vklopljen in obe napravi v istem omrežju Wi-Fi ali ju povežite s kablom.</translation>
+        </message>
+        <message>
+            <source>Link with %1?</source>
+            <translation>Želite povezati z napravo %1?</translation>
+        </message>
+        <message>
+            <source>Not linked</source>
+            <translation>Ni povezano</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>Poveži napravo</translation>
+        </message>
+        <message>
+            <source>Waiting for your phone or another PC</source>
+            <translation>Čakanje na telefon ali drug računalnik</translation>
+        </message>
+        <message>
+            <source>Check the same code is showing on the other PC</source>
+            <translation>Preverite, ali se na drugem računalniku prikazuje enaka koda</translation>
+        </message>
+        <message>
+            <source>Now choose Codes match on the other PC too</source>
+            <translation>Zdaj tudi na drugem računalniku izberite Kodi se ujemata</translation>
+        </message>
+        <message>
+            <source>PCs nearby</source>
+            <translation>Računalniki v bližini</translation>
+        </message>
+        <message>
+            <source>On another Wild OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
+            <translation>Na drugem računalniku s sistemom Wild OS v tem omrežju odprite Nastavitve &gt; Povezane naprave in izberite Poveži napravo. Tu se bo prikazal. Oba računalnika potrebujeta omrežje, označeno kot Domače.</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>Poveži</translation>
         </message>
     </context>
     <context>
@@ -12288,70 +12742,70 @@
         <name>PhoneLink</name>
         <message>
             <source>Pairing was turned down on one of the screens.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not prove who it is, so it was not paired. Try again.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>No phone answered in two minutes. Try again when your phone is ready.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The connection to the phone dropped before pairing finished. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Seznanitev je bila zavrnjena na enem od zaslonov.</translation>
         </message>
         <message>
             <source>Pairing could not start: %1</source>
-            <translation type="unfinished" />
+            <translation>Seznanitve ni bilo mogoče začeti: %1</translation>
         </message>
         <message>
             <source>The answer did not reach the phone link.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not be unpaired. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Odgovor ni dosegel povezave s telefonom.</translation>
         </message>
         <message>
             <source>That setting could not be changed. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Te nastavitve ni bilo mogoče spremeniti. Poskusite znova.</translation>
         </message>
         <message>
             <source>Your phone is not connected, so it could not ring.</source>
-            <translation type="unfinished" />
+            <translation>Telefon ni povezan, zato ni mogel pozvoniti.</translation>
         </message>
         <message>
             <source>The files did not go. Check your phone is in reach with Files and photos on.</source>
-            <translation type="unfinished" />
+            <translation>Datoteke niso bile poslane. Preverite, ali je telefon v dosegu in ima vklopljeno Datoteke in fotografije.</translation>
         </message>
         <message>
             <source>Some files did not go. Check your phone is in reach and send those again.</source>
-            <translation type="unfinished" />
+            <translation>Nekatere datoteke niso bile poslane. Preverite, ali je telefon v dosegu, in jih pošljite znova.</translation>
+        </message>
+        <message>
+            <source>The other device could not prove who it is, so it was not linked. Try again.</source>
+            <translation>Druga naprava ni mogla dokazati, kdo je, zato ni bila povezana. Poskusite znova.</translation>
+        </message>
+        <message>
+            <source>Nothing answered in two minutes. Try again when the other device is ready.</source>
+            <translation>V dveh minutah se ni nič odzvalo. Poskusite znova, ko bo druga naprava pripravljena.</translation>
+        </message>
+        <message>
+            <source>The connection dropped before pairing finished. Try again.</source>
+            <translation>Povezava se je prekinila, preden se je seznanitev končala. Poskusite znova.</translation>
+        </message>
+        <message>
+            <source>That PC could not be reached. Check Link a device is still open on it.</source>
+            <translation>Tega računalnika ni bilo mogoče doseči. Preverite, ali je na njem še odprto Poveži napravo.</translation>
+        </message>
+        <message>
+            <source>The device could not be unlinked. Try again.</source>
+            <translation>Naprave ni bilo mogoče odklopiti. Poskusite znova.</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the PC is connected with Send files on.</source>
+            <translation>Datoteke niso bile poslane. Preverite, ali je računalnik povezan in ima vklopljeno Pošiljanje datotek.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Check the PC is connected and send those again.</source>
+            <translation>Nekatere datoteke niso bile poslane. Preverite, ali je računalnik povezan, in jih pošljite znova.</translation>
         </message>
     </context>
     <context>
         <name>PhonePage</name>
         <message>
             <source>That did not work</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. It works with Wild OS Mobile, straight between the two, with no account.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
+            <translation>To ni uspelo</translation>
         </message>
         <message>
             <source>Connected nearby</source>
-            <translation type="unfinished" />
+            <translation>Povezan v bližini</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -12363,23 +12817,23 @@
         </message>
         <message>
             <source>Wild OS Mobile</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Mobile</translation>
         </message>
         <message>
             <source>Ring phone</source>
-            <translation type="unfinished" />
+            <translation>Pozvoni telefon</translation>
         </message>
         <message>
             <source>Send files</source>
-            <translation type="unfinished" />
+            <translation>Pošlji datoteke</translation>
         </message>
         <message>
             <source>Unpair</source>
-            <translation type="unfinished" />
+            <translation>Prekliči seznanitev</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Vsakdanje</translation>
         </message>
         <message>
             <source>Notifications</source>
@@ -12387,39 +12841,39 @@
         </message>
         <message>
             <source>Phone notifications show here, and you can reply from them</source>
-            <translation type="unfinished" />
+            <translation>Obvestila telefona se prikažejo tu in nanje lahko odgovorite</translation>
         </message>
         <message>
             <source>Calls and texts</source>
-            <translation type="unfinished" />
+            <translation>Klici in sporočila</translation>
         </message>
         <message>
             <source>Answer calls with this computer's speakers and mic, and send texts</source>
-            <translation type="unfinished" />
+            <translation>Sprejemajte klice z zvočniki in mikrofonom tega računalnika ter pošiljajte sporočila</translation>
         </message>
         <message>
             <source>Shared clipboard</source>
-            <translation type="unfinished" />
+            <translation>Skupno odložišče</translation>
         </message>
         <message>
             <source>Copy on one, paste on the other. Passwords and codes stay put unless you tap</source>
-            <translation type="unfinished" />
+            <translation>Kopirajte na eni, prilepite na drugi. Gesla in kode ostanejo na mestu, razen če tapnete</translation>
         </message>
         <message>
             <source>Files and photos</source>
-            <translation type="unfinished" />
+            <translation>Datoteke in fotografije</translation>
         </message>
         <message>
             <source>New photos and downloads from your phone appear in Files</source>
-            <translation type="unfinished" />
+            <translation>Nove fotografije in prenosi iz telefona se prikažejo v Datotekah</translation>
         </message>
         <message>
             <source>Instant hotspot</source>
-            <translation type="unfinished" />
+            <translation>Takojšnja dostopna točka</translation>
         </message>
         <message>
             <source>Your phone shows in the network list. No password needed</source>
-            <translation type="unfinished" />
+            <translation>Telefon se prikaže na seznamu omrežij. Geslo ni potrebno</translation>
         </message>
         <message>
             <source>On</source>
@@ -12435,31 +12889,111 @@
         </message>
         <message>
             <source>Approve with your phone</source>
-            <translation type="unfinished" />
+            <translation>Odobri s telefonom</translation>
         </message>
         <message>
             <source>Admin prompts and sudo can ask for your fingerprint on the phone. Your password always works too.</source>
-            <translation type="unfinished" />
+            <translation>Skrbniški pozivi in sudo lahko zahtevajo prstni odtis na telefonu. Vaše geslo vedno deluje.</translation>
         </message>
         <message>
             <source>Send to %1</source>
-            <translation type="unfinished" />
+            <translation>Pošlji v %1</translation>
         </message>
         <message>
             <source>Unpair %1?</source>
-            <translation type="unfinished" />
+            <translation>Želite preklicati seznanitev z napravo %1?</translation>
         </message>
         <message>
             <source>This computer and the phone forget each other, on both sides. You can pair them again at any time.</source>
-            <translation type="unfinished" />
+            <translation>Ta računalnik in telefon pozabita drug drugega, na obeh straneh. Kadar koli ju lahko znova seznanite.</translation>
         </message>
         <message>
             <source>Cancel</source>
             <translation>Prekliči</translation>
         </message>
         <message>
-            <source>Phone link is experimental. For now it only works with phones running Wild OS Mobile.</source>
-            <translation type="unfinished" />
+            <source>today</source>
+            <translation>danes</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>včeraj</translation>
+        </message>
+        <message>
+            <source>Connected nearby, battery %1%</source>
+            <translation>Povezan v bližini, baterija %1 %</translation>
+        </message>
+        <message>
+            <source>Connected on this network</source>
+            <translation>Povezan v tem omrežju</translation>
+        </message>
+        <message>
+            <source>Not connected, last seen %1</source>
+            <translation>Ni povezan, nazadnje viden %1</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC</source>
+            <translation>Povežite telefon ali drug računalnik</translation>
+        </message>
+        <message>
+            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Wild OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
+            <translation>Tu si oglejte obvestila, sporočila in klice telefona, delite odložišče in datoteke ter ga uporabite kot dostopno točko. Povežite drug računalnik s sistemom Wild OS, da kopirate na enem in prilepite na drugem ter pošiljate datoteke med njima. Deluje neposredno med obema, brez računa.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
+            <translation>Povezane naprave so preizkusna funkcija. Telefoni potrebujejo Wild OS Mobile, računalniki pa morajo biti v omrežju, označenem kot Domače.</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>Poveži napravo</translation>
+        </message>
+        <message>
+            <source>Your devices</source>
+            <translation>Vaše naprave</translation>
+        </message>
+        <message>
+            <source>Shown below</source>
+            <translation>Prikazano spodaj</translation>
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation>Wild OS</translation>
+        </message>
+        <message>
+            <source>Unlink</source>
+            <translation>Prekini povezavo</translation>
+        </message>
+        <message>
+            <source>Between this PC and %1</source>
+            <translation>Med tem računalnikom in napravo %1</translation>
+        </message>
+        <message>
+            <source>Copy on one, paste on the other. Passwords and codes stay on the PC they were copied on</source>
+            <translation>Kopirajte na enem, prilepite na drugem. Gesla in kode ostanejo v računalniku, v katerem so bili kopirani</translation>
+        </message>
+        <message>
+            <source>No prompt between your own devices</source>
+            <translation>Brez poziva med vašimi napravami</translation>
+        </message>
+        <message>
+            <source>Show this PC's notifications on %1</source>
+            <translation>Prikaži obvestila tega računalnika na napravi %1</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>Zrcaljene mape</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on both PCs</source>
+            <translation>Mape, ki ostanejo enake na obeh računalnikih</translation>
+        </message>
+        <message>
+            <source>Unlink %1?</source>
+            <translation>Želite prekiniti povezavo z napravo %1?</translation>
+        </message>
+        <message>
+            <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
+            <translation>Računalnika pozabita drug drugega, na obeh straneh. Kadar koli ju lahko znova povežete.</translation>
         </message>
     </context>
     <context>
@@ -12827,39 +13361,39 @@
         </message>
         <message>
             <source>Compresses memory that hasn't been used for a while. Apps can take a moment longer to open after the PC has been idle.</source>
-            <translation type="unfinished" />
+            <translation>Stisne pomnilnik, ki nekaj časa ni bil uporabljen. Aplikacije se lahko po mirovanju računalnika odpirajo malo dlje.</translation>
         </message>
         <message>
             <source>Memory is left as it is, so apps open as fast as they can.</source>
-            <translation type="unfinished" />
+            <translation>Pomnilnik ostane, kakršen je, zato se aplikacije odprejo čim hitreje.</translation>
         </message>
         <message>
             <source>Speed first</source>
-            <translation type="unfinished" />
+            <translation>Najprej hitrost</translation>
         </message>
         <message>
             <source>Save memory</source>
-            <translation type="unfinished" />
+            <translation>Varčuj s pomnilnikom</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">Vedno</translation>
+            <translation>Vedno</translation>
         </message>
         <message>
             <source>Turn battery saver on automatically at</source>
-            <translation type="unfinished" />
+            <translation>Samodejno vklopi varčevanje z baterijo pri</translation>
         </message>
         <message>
             <source>Best battery life whenever this PC runs on battery, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>Najdaljša avtonomija baterije vedno, ko ta računalnik deluje na baterijo, dokler ga ne priključite.</translation>
         </message>
         <message>
             <source>Battery saver stays off unless you choose Best battery life</source>
-            <translation type="unfinished" />
+            <translation>Varčevanje z baterijo ostane izklopljeno, razen če izberete Najdaljša avtonomija baterije</translation>
         </message>
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>Pod to napolnjenostjo se način porabe energije preklopi na Najdaljša avtonomija baterije, dokler računalnika ne priključite.</translation>
         </message>
     </context>
     <context>
@@ -13937,19 +14471,19 @@
         <name>ProtectApplyingPage</name>
         <message>
             <source>Finishing up</source>
-            <translation type="unfinished" />
+            <translation>Zaključevanje</translation>
         </message>
         <message>
             <source>Putting it all in place</source>
-            <translation type="unfinished" />
+            <translation>Postavljanje vsega na svoje mesto</translation>
         </message>
         <message>
             <source>You can keep working while this runs. Nothing is lost if the power goes off part way: each change only takes effect once it's been checked.</source>
-            <translation type="unfinished" />
+            <translation>Med tem lahko nadaljujete z delom. Če zmanjka elektrike, se nič ne izgubi: vsaka sprememba začne veljati šele, ko je preverjena.</translation>
         </message>
         <message>
             <source>Sleep cold and test</source>
-            <translation type="unfinished" />
+            <translation>Hladno spanje in preizkus</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -13957,47 +14491,47 @@
         </message>
         <message>
             <source>Secure Boot on</source>
-            <translation type="unfinished" />
+            <translation>Varni zagon vklopljen</translation>
         </message>
         <message>
             <source>YubiKey linked to the disk</source>
-            <translation type="unfinished" />
+            <translation>YubiKey povezan z diskom</translation>
         </message>
         <message>
             <source>Backup YubiKey linked</source>
-            <translation type="unfinished" />
+            <translation>Rezervni YubiKey povezan</translation>
         </message>
         <message>
             <source>TPM plus PIN sealed to Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>TPM s PIN-om, vezan na varni zagon</translation>
         </message>
         <message>
             <source>New recovery key made and checked</source>
-            <translation type="unfinished" />
+            <translation>Nov obnovitveni ključ ustvarjen in preverjen</translation>
         </message>
         <message>
             <source>Recovery key checked</source>
-            <translation type="unfinished" />
+            <translation>Obnovitveni ključ preverjen</translation>
         </message>
         <message>
             <source>Lockdown and lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Zaklep in geslo za zaklep</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Zaklep</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>Spanje postane hladno po %1</translation>
         </message>
         <message>
             <source>Skipped</source>
-            <translation type="unfinished" />
+            <translation>Preskočeno</translation>
         </message>
         <message>
             <source>Setting up</source>
-            <translation type="unfinished" />
+            <translation>Nastavljanje</translation>
         </message>
         <message>
             <source>Waiting</source>
@@ -14005,15 +14539,15 @@
         </message>
         <message>
             <source>Didn't work</source>
-            <translation type="unfinished" />
+            <translation>Ni uspelo</translation>
         </message>
         <message>
             <source>Testing cold sleep</source>
-            <translation type="unfinished" />
+            <translation>Preizkušanje hladnega spanja</translation>
         </message>
         <message>
             <source>Test next</source>
-            <translation type="unfinished" />
+            <translation>Naslednji preizkus</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14021,18 +14555,18 @@
         </message>
         <message>
             <source>The PC will go cold once to check everything works: it wipes the key from memory and sleeps. Wake it, and it asks for %1. That's exactly what waking after the cut-off looks like from now on.</source>
-            <translation type="unfinished" />
+            <translation>Računalnik se bo enkrat ohladil, da preveri, ali vse deluje: izbriše ključ iz pomnilnika in zaspi. Ko ga zbudite, bo zahteval %1. Prav tako bo odslej videti bujenje po izteku časa.</translation>
         </message>
     </context>
     <context>
         <name>ProtectCheckPage</name>
         <message>
             <source>Here is where this PC stands</source>
-            <translation type="unfinished" />
+            <translation>Takšno je stanje tega računalnika</translation>
         </message>
         <message>
             <source>We looked at the hardware and settings that decide how well your files are protected. Green is already done. Blue is something this set-up will take care of.</source>
-            <translation type="unfinished" />
+            <translation>Pregledali smo strojno opremo in nastavitve, ki odločajo, kako dobro so zaščitene vaše datoteke. Zeleno je že urejeno. Modro bo uredila ta nastavitev.</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14044,11 +14578,11 @@
         </message>
         <message>
             <source>On. %1 with a slow, memory-hard password key</source>
-            <translation type="unfinished" />
+            <translation>Vklopljeno. %1 s počasnim, pomnilniško zahtevnim ključem iz gesla</translation>
         </message>
         <message>
             <source>On. %1</source>
-            <translation type="unfinished" />
+            <translation>Vklopljeno. %1</translation>
         </message>
         <message>
             <source>Off</source>
@@ -14056,19 +14590,19 @@
         </message>
         <message>
             <source>Off. Anyone who takes this PC can read what's on it</source>
-            <translation type="unfinished" />
+            <translation>Izklopljeno. Vsakdo, ki vzame ta računalnik, lahko prebere, kar je na njem</translation>
         </message>
         <message>
             <source>Security chip (TPM 2.0)</source>
-            <translation type="unfinished" />
+            <translation>Varnostni čip (TPM 2.0)</translation>
         </message>
         <message>
             <source>Found, made by %1, ready to use</source>
-            <translation type="unfinished" />
+            <translation>Najden, izdelal %1, pripravljen za uporabo</translation>
         </message>
         <message>
             <source>Found, ready to use</source>
-            <translation type="unfinished" />
+            <translation>Najden, pripravljen za uporabo</translation>
         </message>
         <message>
             <source>Not ready</source>
@@ -14076,15 +14610,15 @@
         </message>
         <message>
             <source>Found, but it isn't ready to use. It may be switched off in the firmware</source>
-            <translation type="unfinished" />
+            <translation>Najden, vendar ni pripravljen za uporabo. Morda je izklopljen v vdelani programski opremi</translation>
         </message>
         <message>
             <source>Not found</source>
-            <translation type="unfinished" />
+            <translation>Ni najden</translation>
         </message>
         <message>
             <source>Not found, so TPM plus PIN isn't offered</source>
-            <translation type="unfinished" />
+            <translation>Ni najden, zato TPM s PIN-om ni na voljo</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14096,11 +14630,11 @@
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Za urediti</translation>
         </message>
         <message>
             <source>Switched off in this PC's firmware</source>
-            <translation type="unfinished" />
+            <translation>Izklopljeno v vdelani programski opremi tega računalnika</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14108,7 +14642,7 @@
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Ta računalnik se je zagnal na stari način (zastareli BIOS), ki nima varnega zagona</translation>
         </message>
         <message>
             <source>Security key</source>
@@ -14116,19 +14650,19 @@
         </message>
         <message>
             <source>%1 plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 priključen</translation>
         </message>
         <message>
             <source>%1 keys plugged in</source>
-            <translation type="unfinished" />
+            <translation>Priključeni ključi: %1</translation>
         </message>
         <message>
             <source>Plug in later</source>
-            <translation type="unfinished" />
+            <translation>Priključi pozneje</translation>
         </message>
         <message>
             <source>None plugged in. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>Noben ni priključen. Deluje YubiKey 5 ali kateri koli ključ FIDO2</translation>
         </message>
         <message>
             <source>Sleep</source>
@@ -14136,11 +14670,11 @@
         </message>
         <message>
             <source>Goes cold by hibernating to the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>Ohladi se s preklopom v mirovanje na šifrirani disk</translation>
         </message>
         <message>
             <source>Goes cold by wiping the key from memory</source>
-            <translation type="unfinished" />
+            <translation>Ohladi se z brisanjem ključa iz pomnilnika</translation>
         </message>
         <message>
             <source>Fingerprint reader</source>
@@ -14148,7 +14682,7 @@
         </message>
         <message>
             <source>Found. Never used to open the disk</source>
-            <translation type="unfinished" />
+            <translation>Najden. Nikoli uporabljen za odpiranje diska</translation>
         </message>
         <message>
             <source>Graphics</source>
@@ -14160,39 +14694,39 @@
         </message>
         <message>
             <source>NVIDIA's own driver needs Wild OS's key in the firmware before Secure Boot goes on</source>
-            <translation type="unfinished" />
+            <translation>Lastni gonilnik NVIDIA potrebuje ključ sistema Wild OS v vdelani programski opremi, preden se vklopi varni zagon</translation>
         </message>
         <message>
             <source>NVIDIA, with its own driver running</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA, z lastnim gonilnikom</translation>
         </message>
         <message>
             <source>NVIDIA, on the open driver</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA, z odprtim gonilnikom</translation>
         </message>
         <message>
             <source>Start-up check</source>
-            <translation type="unfinished" />
+            <translation>Preverjanje zagona</translation>
         </message>
         <message>
             <source>Heads up</source>
-            <translation type="unfinished" />
+            <translation>Pozor</translation>
         </message>
         <message>
             <source>Start-up has changed since the chip last checked it, so the next start may ask for your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Zagon se je spremenil, odkar ga je čip nazadnje preveril, zato lahko naslednji zagon zahteva obnovitveni ključ</translation>
         </message>
         <message>
             <source>Checked in 1 second. Nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Preverjeno v 1 sekundi. Nič ni bilo spremenjeno.</translation>
         </message>
         <message numerus="yes">
             <source>Checked in %n seconds. Nothing was changed.</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Preverjeno v %n sekundi. Nič ni bilo spremenjeno.</numerusform>
+                <numerusform>Preverjeno v %n sekundah. Nič ni bilo spremenjeno.</numerusform>
+                <numerusform>Preverjeno v %n sekundah. Nič ni bilo spremenjeno.</numerusform>
+                <numerusform>Preverjeno v %n sekundah. Nič ni bilo spremenjeno.</numerusform>
             </translation>
         </message>
     </context>
@@ -14204,11 +14738,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>Šibko</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>Zmerno</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -14216,31 +14750,31 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Zelo močno</translation>
         </message>
         <message>
             <source>All done</source>
-            <translation type="unfinished" />
+            <translation>Končano</translation>
         </message>
         <message>
             <source>This PC now has peak protection</source>
-            <translation type="unfinished" />
+            <translation>Ta računalnik ima zdaj največjo zaščito</translation>
         </message>
         <message>
             <source>Your protection is set up</source>
-            <translation type="unfinished" />
+            <translation>Vaša zaščita je nastavljena</translation>
         </message>
         <message>
             <source>This PC is now ready to travel</source>
-            <translation type="unfinished" />
+            <translation>Ta računalnik je zdaj pripravljen na pot</translation>
         </message>
         <message>
             <source>This PC now has everyday protection</source>
-            <translation type="unfinished" />
+            <translation>Ta računalnik ima zdaj vsakdanjo zaščito</translation>
         </message>
         <message>
             <source>Here's what that means in practice, including the one thing no setting can promise.</source>
-            <translation type="unfinished" />
+            <translation>To pomeni v praksi, vključno z eno stvarjo, ki je nobena nastavitev ne more obljubiti.</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14248,19 +14782,19 @@
         </message>
         <message>
             <source>Print a summary</source>
-            <translation type="unfinished" />
+            <translation>Natisni povzetek</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey s PIN-om</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM s PIN-om</translation>
         </message>
         <message>
             <source>Takes it while switched off</source>
-            <translation type="unfinished" />
+            <translation>Ga vzame, ko je izklopljen</translation>
         </message>
         <message>
             <source>Stopped</source>
@@ -14268,63 +14802,63 @@
         </message>
         <message>
             <source>Not stopped</source>
-            <translation type="unfinished" />
+            <translation>Ni preprečeno</translation>
         </message>
         <message>
             <source>The disk isn't encrypted</source>
-            <translation type="unfinished" />
+            <translation>Disk ni šifriran</translation>
         </message>
         <message>
             <source>%1, or %2</source>
-            <translation type="unfinished" />
+            <translation>%1 ali %2</translation>
         </message>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>Geslo vašega diska</translation>
         </message>
         <message>
             <source>Takes it while asleep</source>
-            <translation type="unfinished" />
+            <translation>Ga vzame, ko spi</translation>
         </message>
         <message>
             <source>Stopped after %1</source>
-            <translation type="unfinished" />
+            <translation>Preprečeno po %1</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>Spanje postane hladno</translation>
         </message>
         <message>
             <source>The key stays in memory while it sleeps</source>
-            <translation type="unfinished" />
+            <translation>Ključ ostane v pomnilniku, medtem ko spi</translation>
         </message>
         <message>
             <source>Takes it while it's on and locked</source>
-            <translation type="unfinished" />
+            <translation>Ga vzame, ko je vklopljen in zaklenjen</translation>
         </message>
         <message>
             <source>Stopped by Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Preprečeno z Zaklepom</translation>
         </message>
         <message>
             <source>Lock screen only</source>
-            <translation type="unfinished" />
+            <translation>Samo zaklenjeni zaslon</translation>
         </message>
         <message>
             <source>Lockdown, with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Zaklep s Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>The key is in memory behind the lock screen</source>
-            <translation type="unfinished" />
+            <translation>Ključ je v pomnilniku za zaklenjenim zaslonom</translation>
         </message>
         <message>
             <source>Changes start-up files while you're away</source>
-            <translation type="unfinished" />
+            <translation>Spremeni zagonske datoteke, ko vas ni</translation>
         </message>
         <message>
             <source>Secure Boot and the security chip</source>
-            <translation type="unfinished" />
+            <translation>Varni zagon in varnostni čip</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14336,95 +14870,95 @@
         </message>
         <message>
             <source>Copies the disk to guess the password</source>
-            <translation type="unfinished" />
+            <translation>Kopira disk, da bi uganil geslo</translation>
         </message>
         <message>
             <source>Slowed down</source>
-            <translation type="unfinished" />
+            <translation>Upočasnjeno</translation>
         </message>
         <message>
             <source>Your disk password still opens it. Each guess is slow, so a long password holds</source>
-            <translation type="unfinished" />
+            <translation>Vaše geslo diska ga še vedno odpre. Vsako ugibanje je počasno, zato dolgo geslo zdrži</translation>
         </message>
         <message>
             <source>Forces you to use your fingerprint</source>
-            <translation type="unfinished" />
+            <translation>Vas prisili, da uporabite prstni odtis</translation>
         </message>
         <message>
             <source>Stopped after Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Preprečeno po Zaklepu</translation>
         </message>
         <message>
             <source>Only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>Odpre ga samo vaš spomin</translation>
         </message>
         <message>
             <source>Forces you to give up a password</source>
-            <translation type="unfinished" />
+            <translation>Vas prisili, da izdate geslo</translation>
         </message>
         <message>
             <source>No software can. In the UK a court can order it</source>
-            <translation type="unfinished" />
+            <translation>Nobena programska oprema tega ne more. V Združenem kraljestvu lahko to odredi sodišče</translation>
         </message>
         <message>
             <source>Reads the memory chips of a sleeping PC in a lab</source>
-            <translation type="unfinished" />
+            <translation>V laboratoriju prebere pomnilniške čipe spečega računalnika</translation>
         </message>
         <message>
             <source>Very hard</source>
-            <translation type="unfinished" />
+            <translation>Zelo težko</translation>
         </message>
         <message>
             <source>What's open stays in memory while asleep. Switching off clears it</source>
-            <translation type="unfinished" />
+            <translation>Kar je odprto, ostane med spanjem v pomnilniku. Izklop to počisti</translation>
         </message>
         <message>
             <source>Strength: %1</source>
-            <translation type="unfinished" />
+            <translation>Moč: %1</translation>
         </message>
         <message>
             <source>If someone %1: %2. %3.</source>
-            <translation type="unfinished" />
+            <translation>Če nekdo %1: %2. %3.</translation>
         </message>
         <message>
             <source>You can change any part of this in Settings &gt; Privacy and security &gt; Advanced protection.</source>
-            <translation type="unfinished" />
+            <translation>Kar koli od tega lahko spremenite v Nastavitve &gt; Zasebnost in varnost &gt; Napredna zaščita.</translation>
         </message>
         <message>
             <source>If someone</source>
-            <translation type="unfinished" />
+            <translation>Če nekdo</translation>
         </message>
         <message>
             <source>Result</source>
-            <translation type="unfinished" />
+            <translation>Rezultat</translation>
         </message>
         <message>
             <source>Because of</source>
-            <translation type="unfinished" />
+            <translation>Zaradi</translation>
         </message>
         <message>
             <source>Keep the key off the laptop</source>
-            <translation type="unfinished" />
+            <translation>Ključa ne hranite pri prenosniku</translation>
         </message>
         <message>
             <source>On your keys, not in the bag the laptop lives in</source>
-            <translation type="unfinished" />
+            <translation>Na obesku s ključi, ne v torbi, v kateri je prenosnik</translation>
         </message>
         <message>
             <source>Recovery key in two places</source>
-            <translation type="unfinished" />
+            <translation>Obnovitveni ključ na dveh mestih</translation>
         </message>
         <message>
             <source>Paper, away from the PC</source>
-            <translation type="unfinished" />
+            <translation>Na papirju, stran od računalnika</translation>
         </message>
         <message>
             <source>Practise Lockdown once</source>
-            <translation type="unfinished" />
+            <translation>Enkrat preizkusite Zaklep</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End, so it's second nature</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End, da vam pride v kri</translation>
         </message>
     </context>
     <context>
@@ -14435,31 +14969,31 @@
         </message>
         <message>
             <source>The foundation everything else builds on. Your disk was encrypted when Wild OS was installed.</source>
-            <translation type="unfinished" />
+            <translation>Temelj, na katerem gradi vse drugo. Vaš disk je bil šifriran ob namestitvi sistema Wild OS.</translation>
         </message>
         <message>
             <source>The foundation everything else builds on. This PC's disk isn't encrypted.</source>
-            <translation type="unfinished" />
+            <translation>Temelj, na katerem gradi vse drugo. Disk tega računalnika ni šifriran.</translation>
         </message>
         <message>
             <source>Already on</source>
-            <translation type="unfinished" />
+            <translation>Že vklopljeno</translation>
         </message>
         <message>
             <source>Not encrypted</source>
-            <translation type="unfinished" />
+            <translation>Ni šifrirano</translation>
         </message>
         <message>
             <source>Nothing to do here</source>
-            <translation type="unfinished" />
+            <translation>Tu ni ničesar za narediti</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>Šifriranje obstoječega diska še ni na voljo</translation>
         </message>
         <message>
             <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Wild OS with encryption switched on protects it fully.</source>
-            <translation type="unfinished" />
+            <translation>Vsakdo, ki vzame ta računalnik, lahko prebere, kar je na njem. Naslednji koraki še vedno pomagajo, ko je vklopljen, ponovna namestitev sistema Wild OS z vklopljenim šifriranjem pa ga v celoti zaščiti.</translation>
         </message>
         <message>
             <source>Status</source>
@@ -14467,74 +15001,74 @@
         </message>
         <message>
             <source>On, for Wild OS and everything you save</source>
-            <translation type="unfinished" />
+            <translation>Vklopljeno, za Wild OS in vse, kar shranite</translation>
         </message>
         <message>
             <source>Cipher</source>
-            <translation type="unfinished" />
+            <translation>Šifra</translation>
         </message>
         <message>
             <source>Password to key</source>
-            <translation type="unfinished" />
+            <translation>Ključ iz gesla</translation>
         </message>
         <message>
             <source>%1, slow and memory-hard</source>
-            <translation type="unfinished" />
+            <translation>%1, počasno in pomnilniško zahtevno</translation>
         </message>
         <message>
             <source>Swap and hibernate</source>
-            <translation type="unfinished" />
+            <translation>Izmenjalni prostor in mirovanje</translation>
         </message>
         <message>
             <source>Swap</source>
-            <translation type="unfinished" />
+            <translation>Izmenjalni prostor</translation>
         </message>
         <message>
             <source>Inside the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>Znotraj šifriranega diska</translation>
         </message>
         <message>
             <source>In memory only, never written to disk</source>
-            <translation type="unfinished" />
+            <translation>Samo v pomnilniku, nikoli zapisano na disk</translation>
         </message>
         <message>
             <source>A thief who takes the PC while it's switched off and reads the disk in another computer</source>
-            <translation type="unfinished" />
+            <translation>Tat, ki vzame izklopljen računalnik in prebere disk v drugem računalniku</translation>
         </message>
         <message>
             <source>Someone pulling the drive out to copy your files</source>
-            <translation type="unfinished" />
+            <translation>Nekdo, ki izvleče pogon, da bi kopiral vaše datoteke</translation>
         </message>
         <message>
             <source>Selling or recycling the PC without wiping it</source>
-            <translation type="unfinished" />
+            <translation>Prodaja ali recikliranje računalnika brez brisanja</translation>
         </message>
         <message>
             <source>Every file is scrambled with a key that only your unlock method can open. Without it, the disk is random noise. There is no known shortcut for AES-256, including with quantum computers.</source>
-            <translation type="unfinished" />
+            <translation>Vsaka datoteka je premešana s ključem, ki ga lahko odpre samo vaš način odklepanja. Brez njega je disk naključni šum. Za AES-256 ni znane bližnjice, tudi s kvantnimi računalniki ne.</translation>
         </message>
         <message>
             <source>Encryption protects a PC that is cold. Asleep or locked, the key is still in memory, which is what Lockdown and cold sleep fix later.</source>
-            <translation type="unfinished" />
+            <translation>Šifriranje ščiti hladen računalnik. Ko spi ali je zaklenjen, je ključ še vedno v pomnilniku, kar pozneje odpravita Zaklep in hladno spanje.</translation>
         </message>
     </context>
     <context>
         <name>ProtectHomePage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Samo domači računalnik</translation>
         </message>
         <message>
             <source>Just a home PC: are you sure?</source>
-            <translation type="unfinished" />
+            <translation>Samo domači računalnik: ste prepričani?</translation>
         </message>
         <message>
             <source>That's a fair choice for a desktop that never leaves the house. Here's exactly what changes, so it's a decision and not a surprise.</source>
-            <translation type="unfinished" />
+            <translation>To je smiselna izbira za namizni računalnik, ki nikoli ne zapusti hiše. Tu je natančno, kaj se spremeni, da bo to odločitev in ne presenečenje.</translation>
         </message>
         <message>
             <source>Keep encryption on</source>
-            <translation type="unfinished" />
+            <translation>Pusti šifriranje vklopljeno</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14542,121 +15076,121 @@
         </message>
         <message>
             <source>Turn encryption off</source>
-            <translation type="unfinished" />
+            <translation>Izklopi šifriranje</translation>
         </message>
         <message>
             <source>You keep</source>
-            <translation type="unfinished" />
+            <translation>Obdržite</translation>
         </message>
         <message>
             <source>Lock screen, password and fingerprint sign-in</source>
-            <translation type="unfinished" />
+            <translation>Zaklenjeni zaslon, geslo in prijavo s prstnim odtisom</translation>
         </message>
         <message>
             <source>Panic key, firewall and everything else in Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Tipko za paniko, požarni zid in vse drugo v sistemu Wild OS</translation>
         </message>
         <message>
             <source>Starts straight to the desktop, no disk password</source>
-            <translation type="unfinished" />
+            <translation>Zagon naravnost na namizje, brez gesla diska</translation>
         </message>
         <message>
             <source>You give up</source>
-            <translation type="unfinished" />
+            <translation>Odpoveste se</translation>
         </message>
         <message>
             <source>Anyone who takes the PC can read every file on it by plugging the drive into another computer</source>
-            <translation type="unfinished" />
+            <translation>Vsakdo, ki vzame računalnik, lahko prebere vsako datoteko na njem, tako da pogon priključi v drug računalnik</translation>
         </message>
         <message>
             <source>Saved passwords in your browser and app sign-ins can be lifted the same way</source>
-            <translation type="unfinished" />
+            <translation>Shranjena gesla v brskalniku in prijave v aplikacije je mogoče odnesti na enak način</translation>
         </message>
         <message>
             <source>Selling or recycling the PC means wiping it properly first</source>
-            <translation type="unfinished" />
+            <translation>Pred prodajo ali recikliranjem je treba računalnik najprej temeljito izbrisati</translation>
         </message>
         <message>
             <source>I understand anyone with this PC in their hands could read my files</source>
-            <translation type="unfinished" />
+            <translation>Razumem, da bi lahko kdor koli s tem računalnikom v rokah prebral moje datoteke</translation>
         </message>
         <message>
             <source>This PC's disk isn't encrypted,</source>
-            <translation type="unfinished" />
+            <translation>Disk tega računalnika ni šifriran,</translation>
         </message>
         <message>
             <source>so there's nothing to turn off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>zato ni ničesar za izklopiti. Zaklenjeni zaslon, tipka za paniko in požarni zid ostanejo, kakršni so.</translation>
         </message>
         <message>
             <source>Turning encryption off isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>Izklop šifriranja še ni na voljo.</translation>
         </message>
         <message>
             <source>Until it is, the disk stays encrypted. Day to day that costs nothing but typing your password at start-up.</source>
-            <translation type="unfinished" />
+            <translation>Dokler ne bo, disk ostane šifriran. V vsakdanji rabi to ne stane nič razen vnosa gesla ob zagonu.</translation>
         </message>
         <message>
             <source>Turning encryption off has started.</source>
-            <translation type="unfinished" />
+            <translation>Izklop šifriranja se je začel.</translation>
         </message>
         <message>
             <source>It runs in the background, and you can keep using the PC while it does.</source>
-            <translation type="unfinished" />
+            <translation>Poteka v ozadju, med tem pa lahko računalnik še naprej uporabljate.</translation>
         </message>
         <message>
             <source>Turning encryption off takes a while</source>
-            <translation type="unfinished" />
+            <translation>Izklop šifriranja traja nekaj časa</translation>
         </message>
         <message>
             <source>and runs in the background. Turning it back on later means encrypting the disk in place, which this set-up can't do yet.</source>
-            <translation type="unfinished" />
+            <translation>in poteka v ozadju. Poznejši vnovični vklop pomeni šifriranje obstoječega diska, česar ta nastavitev še ne zmore.</translation>
         </message>
     </context>
     <context>
         <name>ProtectInfoPanel</name>
         <message>
             <source>What this protects you from</source>
-            <translation type="unfinished" />
+            <translation>Pred čim vas to ščiti</translation>
         </message>
         <message>
             <source>How it works</source>
-            <translation type="unfinished" />
+            <translation>Kako deluje</translation>
         </message>
     </context>
     <context>
         <name>ProtectLockdownPage</name>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Zaklep</translation>
         </message>
         <message>
             <source>One move that makes the PC need your memory again, for the moments when there's no time to switch off.</source>
-            <translation type="unfinished" />
+            <translation>En poteg, zaradi katerega računalnik spet potrebuje vaš spomin, za trenutke, ko ni časa za izklop.</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>Works on the desktop and the lock screen</source>
-            <translation type="unfinished" />
+            <translation>Deluje na namizju in na zaklenjenem zaslonu</translation>
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Zaklep s Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>How it goes cold</source>
-            <translation type="unfinished" />
+            <translation>Kako se ohladi</translation>
         </message>
         <message>
             <source>Keep my apps open</source>
-            <translation type="unfinished" />
+            <translation>Obdrži moje aplikacije odprte</translation>
         </message>
         <message>
             <source>Sleeps with the key wiped. Back where you were once you unlock</source>
-            <translation type="unfinished" />
+            <translation>Zaspi z izbrisanim ključem. Ko odklenete, ste spet tam, kjer ste bili</translation>
         </message>
         <message>
             <source>Hibernate</source>
@@ -14664,19 +15198,19 @@
         </message>
         <message>
             <source>Saves everything to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>Vse shrani na šifrirani disk in se izklopi</translation>
         </message>
         <message>
             <source>Lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Geslo za zaklep</translation>
         </message>
         <message>
             <source>A long password that is the only way back after a lockdown. Your everyday PIN stays short.</source>
-            <translation type="unfinished" />
+            <translation>Dolgo geslo, ki je edina pot nazaj po zaklepu. Vaš vsakdanji PIN ostane kratek.</translation>
         </message>
         <message>
             <source>Set</source>
-            <translation type="unfinished" />
+            <translation>Nastavljeno</translation>
         </message>
         <message>
             <source>Change</source>
@@ -14684,15 +15218,15 @@
         </message>
         <message>
             <source>Set password</source>
-            <translation type="unfinished" />
+            <translation>Nastavi geslo</translation>
         </message>
         <message>
             <source>Lockdown password, at least 12 characters</source>
-            <translation type="unfinished" />
+            <translation>Geslo za zaklep, vsaj 12 znakov</translation>
         </message>
         <message>
             <source>Type it again</source>
-            <translation type="unfinished" />
+            <translation>Vnesite ga znova</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -14700,78 +15234,78 @@
         </message>
         <message>
             <source>When you trigger it</source>
-            <translation type="unfinished" />
+            <translation>Ko ga sprožite</translation>
         </message>
         <message>
             <source>Locks the screen and clears the clipboard</source>
-            <translation type="unfinished" />
+            <translation>Zaklene zaslon in počisti odložišče</translation>
         </message>
         <message>
             <source>Cuts Wi-Fi, network and Bluetooth</source>
-            <translation type="unfinished" />
+            <translation>Prekine Wi-Fi, omrežje in Bluetooth</translation>
         </message>
         <message>
             <source>Turns off fingerprint and security keys</source>
-            <translation type="unfinished" />
+            <translation>Izklopi prstni odtis in varnostne ključe</translation>
         </message>
         <message>
             <source>Saves your apps to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>Shrani vaše aplikacije na šifrirani disk in se izklopi</translation>
         </message>
         <message>
             <source>Wipes the key from memory and sleeps</source>
-            <translation type="unfinished" />
+            <translation>Izbriše ključ iz pomnilnika in zaspi</translation>
         </message>
         <message>
             <source>Waking needs your lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Bujenje zahteva geslo za zaklep</translation>
         </message>
         <message>
             <source>Waking needs %1</source>
-            <translation type="unfinished" />
+            <translation>Bujenje zahteva %1</translation>
         </message>
         <message>
             <source>Someone grabbing the laptop while it's open in front of you</source>
-            <translation type="unfinished" />
+            <translation>Nekdo, ki zgrabi prenosnik, ko je odprt pred vami</translation>
         </message>
         <message>
             <source>Being made to unlock with your finger: after Lockdown, only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>Prisila, da odklenete s prstom: po Zaklepu ga odpre samo vaš spomin</translation>
         </message>
         <message>
             <source>It takes the PC from warm, where the key is in memory, to cold in about two seconds.</source>
-            <translation type="unfinished" />
+            <translation>Računalnik iz toplega stanja, ko je ključ v pomnilniku, v približno dveh sekundah spravi v hladno.</translation>
         </message>
     </context>
     <context>
         <name>ProtectNeedsPage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Samo domači računalnik</translation>
         </message>
         <message>
             <source>A desktop that stays in the house, with nothing on it you would worry about.</source>
-            <translation type="unfinished" />
+            <translation>Namizni računalnik, ki ostane doma, brez česar koli, kar bi vas skrbelo.</translation>
         </message>
         <message>
             <source>Nothing added at start-up</source>
-            <translation type="unfinished" />
+            <translation>Ob zagonu nič dodatnega</translation>
         </message>
         <message>
             <source>Lock screen and panic key</source>
-            <translation type="unfinished" />
+            <translation>Zaklenjeni zaslon in tipka za paniko</translation>
         </message>
         <message>
             <source>Firewall and sign-in stay as they are</source>
-            <translation type="unfinished" />
+            <translation>Požarni zid in prijava ostaneta, kakršna sta</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Vsakdanja</translation>
         </message>
         <message>
             <source>Most people. Your files, photos and accounts stay private if the PC is stolen.</source>
-            <translation type="unfinished" />
+            <translation>Večina ljudi. Vaše datoteke, fotografije in računi ostanejo zasebni, če je računalnik ukraden.</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14779,109 +15313,109 @@
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Zaklep s Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>Goes cold after 3 hours asleep</source>
-            <translation type="unfinished" />
+            <translation>Ohladi se po 3 urah spanja</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>Na poti</translation>
         </message>
         <message>
             <source>Laptops that travel, work machines, anything with client or company data.</source>
-            <translation type="unfinished" />
+            <translation>Prenosniki, ki potujejo, službeni računalniki, vse s podatki strank ali podjetja.</translation>
         </message>
         <message>
             <source>Everything in Everyday</source>
-            <translation type="unfinished" />
+            <translation>Vse iz Vsakdanje</translation>
         </message>
         <message>
             <source>Secure Boot and TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Varni zagon in TPM s PIN-om</translation>
         </message>
         <message>
             <source>Goes cold after 1 hour asleep</source>
-            <translation type="unfinished" />
+            <translation>Ohladi se po 1 uri spanja</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>Največja zaščita</translation>
         </message>
         <message>
             <source>Journalists, people at real risk, or anyone who just wants the strongest set-up there is.</source>
-            <translation type="unfinished" />
+            <translation>Novinarji, ljudje v resni nevarnosti ali kdor koli, ki želi najmočnejšo možno nastavitev.</translation>
         </message>
         <message>
             <source>Everything in On the move</source>
-            <translation type="unfinished" />
+            <translation>Vse iz Na poti</translation>
         </message>
         <message>
             <source>YubiKey plus PIN to start</source>
-            <translation type="unfinished" />
+            <translation>YubiKey s PIN-om za zagon</translation>
         </message>
         <message>
             <source>Goes cold after 15 minutes asleep</source>
-            <translation type="unfinished" />
+            <translation>Ohladi se po 15 minutah spanja</translation>
         </message>
         <message>
             <source>What does this PC need protecting from?</source>
-            <translation type="unfinished" />
+            <translation>Pred čim je treba zaščititi ta računalnik?</translation>
         </message>
         <message>
             <source>Encryption only matters when someone else has your PC in their hands. How likely that is, and who they might be, decides how far to go. You can change this any time.</source>
-            <translation type="unfinished" />
+            <translation>Šifriranje je pomembno samo, ko ima vaš računalnik v rokah nekdo drug. Kako verjetno je to in kdo bi to lahko bil, odloča, kako daleč iti. To lahko kadar koli spremenite.</translation>
         </message>
         <message>
             <source>Rather pick each setting yourself?</source>
-            <translation type="unfinished" />
+            <translation>Bi raje sami izbrali vsako nastavitev?</translation>
         </message>
         <message>
             <source>Choose settings one by one</source>
-            <translation type="unfinished" />
+            <translation>Izberi nastavitve eno za drugo</translation>
         </message>
         <message>
             <source>%1 changes nothing on this PC unless you ask it to turn disk encryption off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>%1 v tem računalniku ne spremeni ničesar, razen če zahtevate izklop šifriranja diska. Zaklenjeni zaslon, tipka za paniko in požarni zid ostanejo, kakršni so.</translation>
         </message>
         <message>
             <source>Working out what %1 needs on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Ugotavljanje, kaj %1 potrebuje v tem računalniku.</translation>
         </message>
         <message>
             <source>Everything is already in place.</source>
-            <translation type="unfinished" />
+            <translation>Vse je že na mestu.</translation>
         </message>
         <message>
             <source>About %1 minutes, with no restart.</source>
-            <translation type="unfinished" />
+            <translation>Približno %1 minut, brez vnovičnega zagona.</translation>
         </message>
         <message>
             <source>About %1 minutes and one restart.</source>
-            <translation type="unfinished" />
+            <translation>Približno %1 minut in en vnovični zagon.</translation>
         </message>
         <message>
             <source>%1 sets up %2 things. We check this PC first and only ask you for the parts a computer can't do for you, like plugging in a key or choosing a PIN.</source>
-            <translation type="unfinished" />
+            <translation>%1 nastavi %2 stvari. Najprej preverimo ta računalnik in vas vprašamo samo za dele, ki jih računalnik ne more narediti namesto vas, na primer priključitev ključa ali izbiro PIN-a.</translation>
         </message>
     </context>
     <context>
         <name>ProtectPC</name>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Skrbniško geslo ni bilo vneseno, zato ni bilo nič spremenjeno.</translation>
         </message>
         <message>
             <source>Protect this PC didn't answer, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Zaščiti ta računalnik se ni odzval, zato ni bilo nič spremenjeno.</translation>
         </message>
     </context>
     <context>
         <name>ProtectPage</name>
         <message>
             <source>Step %1 of 10</source>
-            <translation type="unfinished" />
+            <translation>Korak %1 od 10</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -14889,7 +15423,7 @@
         </message>
         <message>
             <source>Skip this step</source>
-            <translation type="unfinished" />
+            <translation>Preskoči ta korak</translation>
         </message>
         <message>
             <source>Back</source>
@@ -14900,18 +15434,18 @@
         <name>ProtectPinBoxes</name>
         <message>
             <source>Start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>PIN za zagon</translation>
         </message>
     </context>
     <context>
         <name>ProtectPlanPage</name>
         <message>
             <source>Your plan for %1</source>
-            <translation type="unfinished" />
+            <translation>Vaš načrt za %1</translation>
         </message>
         <message>
             <source>Everything below is switched on for %1. Turn off anything you don't want, and we'll explain what that leaves open before you move on.</source>
-            <translation type="unfinished" />
+            <translation>Vse spodaj je vklopljeno za %1. Izklopite, česar ne želite, in pred nadaljevanjem vam bomo pojasnili, kaj s tem ostane odprto.</translation>
         </message>
         <message>
             <source>Start</source>
@@ -14919,19 +15453,19 @@
         </message>
         <message>
             <source>Nothing left to set up.</source>
-            <translation type="unfinished" />
+            <translation>Ničesar ni več za nastaviti.</translation>
         </message>
         <message>
             <source>About %1 minutes, 1 restart. Save your work first.</source>
-            <translation type="unfinished" />
+            <translation>Približno %1 minut, 1 vnovični zagon. Najprej shranite svoje delo.</translation>
         </message>
         <message>
             <source>About %1 minutes, no restarts.</source>
-            <translation type="unfinished" />
+            <translation>Približno %1 minut, brez vnovičnih zagonov.</translation>
         </message>
         <message>
             <source>Keep disk encryption on</source>
-            <translation type="unfinished" />
+            <translation>Pusti šifriranje diska vklopljeno</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14943,67 +15477,67 @@
         </message>
         <message>
             <source>Open the disk with a YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Odpiraj disk z YubiKeyjem in PIN-om</translation>
         </message>
         <message>
             <source>Also tie the disk to this PC's chip</source>
-            <translation type="unfinished" />
+            <translation>Disk veži tudi na čip tega računalnika</translation>
         </message>
         <message>
             <source>Open the disk with this PC's chip plus a PIN</source>
-            <translation type="unfinished" />
+            <translation>Odpiraj disk s čipom tega računalnika in PIN-om</translation>
         </message>
         <message>
             <source>Check your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Preveri obnovitveni ključ</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Zaklep</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>Spanje postane hladno po %1</translation>
         </message>
         <message>
             <source>Already done. Stops anyone reading a PC they took switched off</source>
-            <translation type="unfinished" />
+            <translation>Že urejeno. Prepreči, da bi kdor koli bral računalnik, ki ga je vzel izklopljenega</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>Šifriranje obstoječega diska še ni na voljo</translation>
         </message>
         <message>
             <source>Stops start-up files being swapped while you're away</source>
-            <translation type="unfinished" />
+            <translation>Prepreči, da bi kdo zamenjal zagonske datoteke, ko vas ni</translation>
         </message>
         <message>
             <source>Needs the key and your memory together, not just one</source>
-            <translation type="unfinished" />
+            <translation>Potrebuje ključ in vaš spomin skupaj, ne samo enega od njiju</translation>
         </message>
         <message>
             <source>TPM plus PIN as your second way in, if the key is lost</source>
-            <translation type="unfinished" />
+            <translation>TPM s PIN-om kot vaš drugi način vstopa, če izgubite ključ</translation>
         </message>
         <message>
             <source>A short PIN, checked by the chip, and only on this PC</source>
-            <translation type="unfinished" />
+            <translation>Kratek PIN, ki ga preveri čip, in samo v tem računalniku</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. On paper, never sent anywhere</source>
-            <translation type="unfinished" />
+            <translation>Pot nazaj, če je vse drugo izgubljeno. Na papirju, nikoli nikamor poslan</translation>
         </message>
         <message>
             <source>One gesture throws the key out of memory and blocks fingerprint</source>
-            <translation type="unfinished" />
+            <translation>Ena poteza vrže ključ iz pomnilnika in blokira prstni odtis</translation>
         </message>
         <message>
             <source>A sleeping laptop stops being an easy target</source>
-            <translation type="unfinished" />
+            <translation>Speči prenosnik ni več lahka tarča</translation>
         </message>
         <message>
             <source>Nothing to do</source>
-            <translation type="unfinished" />
+            <translation>Ničesar za narediti</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -15011,15 +15545,15 @@
         </message>
         <message>
             <source>No TPM chip</source>
-            <translation type="unfinished" />
+            <translation>Ni čipa TPM</translation>
         </message>
         <message>
             <source>Already done</source>
-            <translation type="unfinished" />
+            <translation>Že urejeno</translation>
         </message>
         <message>
             <source>1 restart, %1 min</source>
-            <translation type="unfinished" />
+            <translation>1 vnovični zagon, %1 min</translation>
         </message>
         <message>
             <source>%1 min</source>
@@ -15027,47 +15561,47 @@
         </message>
         <message>
             <source>To turn encryption off, choose Just a home PC in Your needs.</source>
-            <translation type="unfinished" />
+            <translation>Za izklop šifriranja izberite Samo domači računalnik v razdelku Vaše potrebe.</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>Šifriranje obstoječega diska še ni na voljo.</translation>
         </message>
         <message>
             <source>This PC has no TPM chip.</source>
-            <translation type="unfinished" />
+            <translation>Ta računalnik nima čipa TPM.</translation>
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot.</source>
-            <translation type="unfinished" />
+            <translation>Ta računalnik se je zagnal na stari način (zastareli BIOS), ki nima varnega zagona.</translation>
         </message>
         <message>
             <source>Working out the plan for this PC</source>
-            <translation type="unfinished" />
+            <translation>Pripravljanje načrta za ta računalnik</translation>
         </message>
         <message>
             <source>Without Secure Boot, someone with this PC could change how it starts and catch your password the next time you type it. TPM plus PIN needs it too.</source>
-            <translation type="unfinished" />
+            <translation>Brez varnega zagona bi lahko nekdo s tem računalnikom spremenil, kako se zažene, in prestregel vaše geslo, ko ga boste naslednjič vnesli. Tudi TPM s PIN-om ga potrebuje.</translation>
         </message>
         <message>
             <source>Without a YubiKey, a copied disk can be guessed at for as long as someone likes, so your password has to be long.</source>
-            <translation type="unfinished" />
+            <translation>Brez YubiKeyja je mogoče kopiran disk ugibati poljubno dolgo, zato mora biti vaše geslo dolgo.</translation>
         </message>
         <message>
             <source>Without TPM plus PIN, there's no short PIN that only works on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Brez TPM s PIN-om ni kratkega PIN-a, ki bi deloval samo v tem računalniku.</translation>
         </message>
         <message>
             <source>Without checking your recovery key, you won't know it still works until the day you need it.</source>
-            <translation type="unfinished" />
+            <translation>Če obnovitvenega ključa ne preverite, ne boste vedeli, ali še deluje, dokler ga ne boste potrebovali.</translation>
         </message>
         <message>
             <source>Without Lockdown, a PC taken while it's on is only behind the lock screen.</source>
-            <translation type="unfinished" />
+            <translation>Brez Zaklepa je računalnik, vzet med delovanjem, zaščiten samo z zaklenjenim zaslonom.</translation>
         </message>
         <message>
             <source>Without cold sleep, a sleeping laptop keeps its key in memory for as long as it sleeps.</source>
-            <translation type="unfinished" />
+            <translation>Brez hladnega spanja speči prenosnik hrani ključ v pomnilniku ves čas, ko spi.</translation>
         </message>
     </context>
     <context>
@@ -15081,26 +15615,26 @@
         <name>ProtectRail</name>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>Zaščiti ta računalnik</translation>
         </message>
         <message>
             <source>You can stop at any point. Nothing changes until you confirm each step.</source>
-            <translation type="unfinished" />
+            <translation>Ustavite se lahko kadar koli. Nič se ne spremeni, dokler ne potrdite vsakega koraka.</translation>
         </message>
     </context>
     <context>
         <name>ProtectRecoveryPage</name>
         <message>
             <source>Check you still have your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Preverite, ali še imate obnovitveni ključ</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. Wild OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
-            <translation type="unfinished" />
+            <translation>Pot nazaj, če je vse drugo izgubljeno. Wild OS ga je ustvaril ob namestitvi in ga enkrat prikazal. V tem računalniku ni nikjer shranjen, zato šteje samo vaša kopija.</translation>
         </message>
         <message>
             <source>I've saved it</source>
-            <translation type="unfinished" />
+            <translation>Ključ je shranjen</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15108,19 +15642,19 @@
         </message>
         <message>
             <source>Type your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Vnesite obnovitveni ključ</translation>
         </message>
         <message>
             <source>Six groups of five letters and numbers, from your copy. Capitals and dashes are added for you.</source>
-            <translation type="unfinished" />
+            <translation>Šest skupin po pet črk in številk iz vaše kopije. Velike črke in vezaje dodamo namesto vas.</translation>
         </message>
         <message>
             <source>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</source>
-            <translation type="unfinished" />
+            <translation>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</translation>
         </message>
         <message>
             <source>Recovery key</source>
-            <translation type="unfinished" />
+            <translation>Obnovitveni ključ</translation>
         </message>
         <message>
             <source>Check</source>
@@ -15128,35 +15662,35 @@
         </message>
         <message>
             <source>That key opens the disk. Keep your copy where it is.</source>
-            <translation type="unfinished" />
+            <translation>Ta ključ odpre disk. Svojo kopijo pustite, kjer je.</translation>
         </message>
         <message>
             <source>That key doesn't open the disk. Check each group against your copy, or make a new key below.</source>
-            <translation type="unfinished" />
+            <translation>Ta ključ ne odpre diska. Vsako skupino primerjajte s svojo kopijo ali spodaj ustvarite nov ključ.</translation>
         </message>
         <message>
             <source>Lost it, or has someone else seen it?</source>
-            <translation type="unfinished" />
+            <translation>Ste ga izgubili ali ga je videl kdo drug?</translation>
         </message>
         <message>
             <source>Make a new one. The old key stops working once the new one has opened the disk.</source>
-            <translation type="unfinished" />
+            <translation>Ustvarite novega. Stari ključ preneha delovati, ko novi prvič odpre disk.</translation>
         </message>
         <message>
             <source>Make a new recovery key</source>
-            <translation type="unfinished" />
+            <translation>Ustvari nov obnovitveni ključ</translation>
         </message>
         <message>
             <source>Your disk password or current recovery key</source>
-            <translation type="unfinished" />
+            <translation>Vaše geslo diska ali trenutni obnovitveni ključ</translation>
         </message>
         <message>
             <source>Needed to add the new key to the disk</source>
-            <translation type="unfinished" />
+            <translation>Potrebno za dodajanje novega ključa na disk</translation>
         </message>
         <message>
             <source>Make key</source>
-            <translation type="unfinished" />
+            <translation>Ustvari ključ</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15164,7 +15698,7 @@
         </message>
         <message>
             <source>Your new recovery key</source>
-            <translation type="unfinished" />
+            <translation>Vaš novi obnovitveni ključ</translation>
         </message>
         <message>
             <source>Print</source>
@@ -15172,102 +15706,102 @@
         </message>
         <message>
             <source>Wild OS recovery key</source>
-            <translation type="unfinished" />
+            <translation>Obnovitveni ključ za Wild OS</translation>
         </message>
         <message>
             <source>Hide QR</source>
-            <translation type="unfinished" />
+            <translation>Skrij QR</translation>
         </message>
         <message>
             <source>Show as QR</source>
-            <translation type="unfinished" />
+            <translation>Pokaži kot QR</translation>
         </message>
         <message>
             <source>Check you have it</source>
-            <translation type="unfinished" />
+            <translation>Preverite, ali ga imate</translation>
         </message>
         <message>
             <source>Type groups 3 and 6 from your copy, not from the screen.</source>
-            <translation type="unfinished" />
+            <translation>Vnesite skupini 3 in 6 iz svoje kopije, ne z zaslona.</translation>
         </message>
         <message>
             <source>Group 3</source>
-            <translation type="unfinished" />
+            <translation>Skupina 3</translation>
         </message>
         <message>
             <source>Group 6</source>
-            <translation type="unfinished" />
+            <translation>Skupina 6</translation>
         </message>
         <message>
             <source>Losing your YubiKey and forgetting your PIN</source>
-            <translation type="unfinished" />
+            <translation>Izguba YubiKeyja in pozabljen PIN</translation>
         </message>
         <message>
             <source>A motherboard repair that wipes the security chip</source>
-            <translation type="unfinished" />
+            <translation>Popravilo matične plošče, ki izbriše varnostni čip</translation>
         </message>
         <message>
             <source>Being locked out after too many wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>Zaklenitev po preveč napačnih PIN-ih</translation>
         </message>
         <message>
             <source>Forgetting your PIN and your password</source>
-            <translation type="unfinished" />
+            <translation>Pozabljen PIN in geslo</translation>
         </message>
         <message>
             <source>Forgetting your disk password</source>
-            <translation type="unfinished" />
+            <translation>Pozabljeno geslo diska</translation>
         </message>
         <message>
             <source>30 characters, 150 random bits, too many combinations to guess, quantum computers included. It opens the disk on its own. It's made on this PC, shown once, and never sent anywhere.</source>
-            <translation type="unfinished" />
+            <translation>30 znakov, 150 naključnih bitov, preveč kombinacij za ugibanje, tudi s kvantnimi računalniki. Disk odpre sam. Ustvarjen je v tem računalniku, prikazan enkrat in nikoli nikamor poslan.</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and your key, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>Kdor ga najde, lahko odpre vaš disk. Zapišite ga in ga hranite stran od računalnika, najbolje na dveh mestih. Če izgubite njega in svoj ključ, vaših datotek ne more vrniti nihče, tudi mi ne.</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and forget your password, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>Kdor ga najde, lahko odpre vaš disk. Zapišite ga in ga hranite stran od računalnika, najbolje na dveh mestih. Če ga izgubite in pozabite geslo, vaših datotek ne more vrniti nihče, tudi mi ne.</translation>
         </message>
         <message>
             <source>For: %1</source>
-            <translation type="unfinished" />
+            <translation>Za: %1</translation>
         </message>
         <message>
             <source>Made on %1.</source>
-            <translation type="unfinished" />
+            <translation>Ustvarjeno %1.</translation>
         </message>
         <message>
             <source>This key opens the encrypted disk on its own. Keep it away from the PC, ideally in two places, and don't photograph it.</source>
-            <translation type="unfinished" />
+            <translation>Ta ključ sam odpre šifrirani disk. Hranite ga stran od računalnika, najbolje na dveh mestih, in ga ne fotografirajte.</translation>
         </message>
     </context>
     <context>
         <name>ProtectSecureBootPage</name>
         <message>
             <source>Boot Configuration &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot Configuration &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Advanced &gt; Secure Boot Configuration</source>
-            <translation type="unfinished" />
+            <translation>Advanced &gt; Secure Boot Configuration</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot (set a supervisor password first)</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot (najprej nastavite geslo nadzornika)</translation>
         </message>
         <message>
             <source>Settings &gt; Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Settings &gt; Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Turn on Secure Boot</source>
@@ -15275,7 +15809,7 @@
         </message>
         <message>
             <source>Makes sure only Wild OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
-            <translation type="unfinished" />
+            <translation>Poskrbi, da se lahko izvajajo samo zagonske datoteke sistema Wild OS, tako da jih nihče ne more neopazno zamenjati, ko vas ni.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15283,19 +15817,19 @@
         </message>
         <message>
             <source>I've switched it on</source>
-            <translation type="unfinished" />
+            <translation>Vklopljen je</translation>
         </message>
         <message>
             <source>Secure Boot still reads as off. Restart into the firmware and switch it on, or skip this step.</source>
-            <translation type="unfinished" />
+            <translation>Varni zagon je še vedno izklopljen. Znova zaženite v vdelano programsko opremo in ga vklopite ali preskočite ta korak.</translation>
         </message>
         <message>
             <source>Done for you</source>
-            <translation type="unfinished" />
+            <translation>Urejeno namesto vas</translation>
         </message>
         <message>
             <source>Wild OS start-up files are signed</source>
-            <translation type="unfinished" />
+            <translation>Zagonske datoteke sistema Wild OS so podpisane</translation>
         </message>
         <message>
             <source>Done</source>
@@ -15303,19 +15837,19 @@
         </message>
         <message>
             <source>Wild OS key added to this PC's firmware list</source>
-            <translation type="unfinished" />
+            <translation>Ključ sistema Wild OS je dodan na seznam vdelane programske opreme tega računalnika</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Za urediti</translation>
         </message>
         <message>
             <source>Switch Secure Boot on in the firmware</source>
-            <translation type="unfinished" />
+            <translation>Vklopite varni zagon v vdelani programski opremi</translation>
         </message>
         <message>
             <source>Your turn</source>
-            <translation type="unfinished" />
+            <translation>Vi ste na vrsti</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -15323,19 +15857,19 @@
         </message>
         <message>
             <source>One thing we can't do from here</source>
-            <translation type="unfinished" />
+            <translation>Ena stvar, ki je od tu ne moremo narediti</translation>
         </message>
         <message>
             <source>This PC can't use Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Ta računalnik ne more uporabljati varnega zagona</translation>
         </message>
         <message>
             <source>It started the old way (legacy BIOS), which has no Secure Boot. Skip this step; everything else still works.</source>
-            <translation type="unfinished" />
+            <translation>Zagnal se je na stari način (zastareli BIOS), ki nima varnega zagona. Preskočite ta korak; vse drugo še vedno deluje.</translation>
         </message>
         <message>
             <source>This PC restarts straight away. Save anything open first.</source>
-            <translation type="unfinished" />
+            <translation>Ta računalnik se takoj znova zažene. Najprej shranite vse odprto.</translation>
         </message>
         <message>
             <source>Restart now</source>
@@ -15343,7 +15877,7 @@
         </message>
         <message>
             <source>Restart into firmware</source>
-            <translation type="unfinished" />
+            <translation>Znova zaženi v vdelano programsko opremo</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15351,62 +15885,62 @@
         </message>
         <message>
             <source>Where to find it</source>
-            <translation type="unfinished" />
+            <translation>Kje ga najdete</translation>
         </message>
         <message>
             <source>Someone changing the start-up files while the PC is out of your sight, so the next time you type your password, they get a copy of it</source>
-            <translation type="unfinished" />
+            <translation>Nekdo, ki spremeni zagonske datoteke, ko računalnika nimate na očeh, tako da ob naslednjem vnosu gesla dobi njegovo kopijo</translation>
         </message>
         <message>
             <source>Malware that hides below Wild OS and loads before it</source>
-            <translation type="unfinished" />
+            <translation>Zlonamerna programska oprema, ki se skriva pod sistemom Wild OS in se naloži pred njim</translation>
         </message>
         <message>
             <source>When the PC starts, the firmware checks every start-up file carries a trusted signature before running it. A changed file has no valid signature, so it never runs. It also lets the security chip check start-up later in this set-up.</source>
-            <translation type="unfinished" />
+            <translation>Ob zagonu računalnika vdelana programska oprema pred izvajanjem preveri, ali ima vsaka zagonska datoteka zaupanja vreden podpis. Spremenjena datoteka nima veljavnega podpisa, zato se nikoli ne izvede. Varnostnemu čipu tudi omogoča, da pozneje v tej nastavitvi preveri zagon.</translation>
         </message>
         <message>
             <source>Rare and targeted, but it's the one attack that beats a strong password. Without Secure Boot, the TPM step later is not offered.</source>
-            <translation type="unfinished" />
+            <translation>Redko in ciljano, vendar je to edini napad, ki premaga močno geslo. Brez varnega zagona poznejši korak TPM ni na voljo.</translation>
         </message>
         <message>
             <source>PC makers only let you switch Secure Boot on in the firmware screen. We'll restart straight into it.</source>
-            <translation type="unfinished" />
+            <translation>Proizvajalci računalnikov dovolijo vklop varnega zagona samo na zaslonu vdelane programske opreme. Znova bomo zagnali naravnost vanj.</translation>
         </message>
         <message>
             <source>On this PC (%1) it's under %2.</source>
-            <translation type="unfinished" />
+            <translation>V tem računalniku (%1) je pod %2.</translation>
         </message>
         <message>
             <source>On this PC it's under %1.</source>
-            <translation type="unfinished" />
+            <translation>V tem računalniku je pod %1.</translation>
         </message>
         <message>
             <source>It's usually under Security or Boot, and called Secure Boot. Some PCs need a firmware password set before it can be changed.</source>
-            <translation type="unfinished" />
+            <translation>Običajno je pod Security ali Boot in se imenuje Secure Boot. Nekateri računalniki zahtevajo nastavljeno geslo vdelane programske opreme, preden ga je mogoče spremeniti.</translation>
         </message>
         <message>
             <source>Switch it on, choose Save and Exit, then open Protect this PC again to carry on.</source>
-            <translation type="unfinished" />
+            <translation>Vklopite ga, izberite Save and Exit in nato znova odprite Zaščiti ta računalnik za nadaljevanje.</translation>
         </message>
     </context>
     <context>
         <name>ProtectSleepPage</name>
         <message>
             <source>15 minutes</source>
-            <translation type="unfinished" />
+            <translation>15 minut</translation>
         </message>
         <message>
             <source>15 min</source>
-            <translation type="unfinished" />
+            <translation>15 min</translation>
         </message>
         <message>
             <source>30 minutes</source>
-            <translation type="unfinished" />
+            <translation>30 minut</translation>
         </message>
         <message>
             <source>30 min</source>
-            <translation type="unfinished" />
+            <translation>30 min</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15414,7 +15948,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 ure</translation>
         </message>
         <message>
             <source>Never</source>
@@ -15422,86 +15956,86 @@
         </message>
         <message>
             <source>Sleep that turns cold</source>
-            <translation type="unfinished" />
+            <translation>Spanje, ki postane hladno</translation>
         </message>
         <message>
             <source>Most laptops are taken asleep, not switched off. This makes a sleeping laptop just as hard to get into as one that's off.</source>
-            <translation type="unfinished" />
+            <translation>Večino prenosnikov ukradejo med spanjem, ne izklopljenih. S tem je v speči prenosnik enako težko vdreti kot v izklopljenega.</translation>
         </message>
         <message>
             <source>After sleeping for</source>
-            <translation type="unfinished" />
+            <translation>Po spanju, ki traja</translation>
         </message>
         <message>
             <source>Lid closed</source>
-            <translation type="unfinished" />
+            <translation>Pokrov zaprt</translation>
         </message>
         <message>
             <source>Key in memory</source>
-            <translation type="unfinished" />
+            <translation>Ključ v pomnilniku</translation>
         </message>
         <message>
             <source>Key wiped, unlock needed</source>
-            <translation type="unfinished" />
+            <translation>Ključ izbrisan, potrebno odklepanje</translation>
         </message>
         <message>
             <source>Set up for you</source>
-            <translation type="unfinished" />
+            <translation>Nastavljeno namesto vas</translation>
         </message>
         <message>
             <source>Wake alarm set for the time you choose</source>
-            <translation type="unfinished" />
+            <translation>Alarm za bujenje nastavljen na čas, ki ga izberete</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Za urediti</translation>
         </message>
         <message>
             <source>Critical battery shuts down instead of sleeping on</source>
-            <translation type="unfinished" />
+            <translation>Kritično nizka baterija izklopi računalnik, namesto da bi spal naprej</translation>
         </message>
         <message>
             <source>The most common case: a laptop taken from a bag, a car or a hotel room while asleep</source>
-            <translation type="unfinished" />
+            <translation>Najpogostejši primer: prenosnik, vzet iz torbe, avtomobila ali hotelske sobe, medtem ko spi</translation>
         </message>
         <message>
             <source>Reading the key out of memory from a sleeping PC</source>
-            <translation type="unfinished" />
+            <translation>Branje ključa iz pomnilnika spečega računalnika</translation>
         </message>
         <message>
             <source>Sleep as normal, so a quick break costs nothing. Once the laptop has been asleep for the time you choose, it wakes for a moment, wipes the key from memory and goes back to sleep.</source>
-            <translation type="unfinished" />
+            <translation>Spanje kot običajno, zato kratek premor ne stane nič. Ko prenosnik spi izbrani čas, se za trenutek zbudi, izbriše ključ iz pomnilnika in spet zaspi.</translation>
         </message>
         <message>
             <source>Waking after the cut-off takes a few seconds longer and asks for %1. Your apps are still where you left them.</source>
-            <translation type="unfinished" />
+            <translation>Bujenje po izteku časa traja nekaj sekund dlje in zahteva %1. Vaše aplikacije so še vedno tam, kjer ste jih pustili.</translation>
         </message>
     </context>
     <context>
         <name>ProtectTpmPage</name>
         <message>
             <source>Step 6 of 10, part 2 of 2</source>
-            <translation type="unfinished" />
+            <translation>Korak 6 od 10, del 2 od 2</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>Korak 6 od 10</translation>
         </message>
         <message>
             <source>Your second way in: TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Vaš drugi način vstopa: TPM s PIN-om</translation>
         </message>
         <message>
             <source>Open the disk with TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Odpiraj disk s TPM in PIN-om</translation>
         </message>
         <message>
             <source>If your YubiKey is lost or at home, this PC's own security chip and a PIN still let you in, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Če je vaš YubiKey izgubljen ali doma, vas lastni varnostni čip tega računalnika in PIN še vedno spustita noter, in to samo v tem računalniku.</translation>
         </message>
         <message>
             <source>This PC's own security chip and a short PIN open the disk, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Lastni varnostni čip tega računalnika in kratek PIN odpreta disk, in to samo v tem računalniku.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15509,97 +16043,97 @@
         </message>
         <message>
             <source>Change PIN</source>
-            <translation type="unfinished" />
+            <translation>Spremeni PIN</translation>
         </message>
         <message>
             <source>Set PIN</source>
-            <translation type="unfinished" />
+            <translation>Nastavi PIN</translation>
         </message>
         <message>
             <source>TPM plus PIN needs Secure Boot on, so this PC can't use it yet. Turn on Secure Boot first, then come back to this step, or carry on without it.</source>
-            <translation type="unfinished" />
+            <translation>TPM s PIN-om potrebuje vklopljen varni zagon, zato ga ta računalnik še ne more uporabljati. Najprej vklopite varni zagon in se vrnite na ta korak ali nadaljujte brez njega.</translation>
         </message>
         <message>
             <source>Your start-up PIN is set and opened the disk when checked.</source>
-            <translation type="unfinished" />
+            <translation>PIN za zagon je nastavljen in je ob preverjanju odprl disk.</translation>
         </message>
         <message>
             <source>Choose a start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>Izberite PIN za zagon</translation>
         </message>
         <message>
             <source>6 to 20 digits. It can be short because the chip, not the disk, checks it. Don't reuse your phone PIN.</source>
-            <translation type="unfinished" />
+            <translation>Od 6 do 20 števk. Lahko je kratek, ker ga preverja čip, ne disk. Ne uporabite znova PIN-a telefona.</translation>
         </message>
         <message>
             <source>Letters allowed too, if you'd rather</source>
-            <translation type="unfinished" />
+            <translation>Če želite, so dovoljene tudi črke</translation>
         </message>
         <message>
             <source>Wrong tries</source>
-            <translation type="unfinished" />
+            <translation>Napačni poskusi</translation>
         </message>
         <message>
             <source>The chip makes you wait longer after each one</source>
-            <translation type="unfinished" />
+            <translation>Čip vas po vsakem pusti čakati dlje</translation>
         </message>
         <message>
             <source>Opens only if</source>
-            <translation type="unfinished" />
+            <translation>Odpre se samo, če</translation>
         </message>
         <message>
             <source>Secure Boot is on, with the same keys as today</source>
-            <translation type="unfinished" />
+            <translation>Je varni zagon vklopljen, z enakimi ključi kot danes</translation>
         </message>
         <message>
             <source>After an update</source>
-            <translation type="unfinished" />
+            <translation>Po posodobitvi</translation>
         </message>
         <message>
             <source>Keeps working, nothing to redo</source>
-            <translation type="unfinished" />
+            <translation>Deluje naprej, nič ni treba ponoviti</translation>
         </message>
         <message>
             <source>Taking the drive out and guessing the PIN on another computer: the disk won't open anywhere but here</source>
-            <translation type="unfinished" />
+            <translation>Odstranitev pogona in ugibanje PIN-a v drugem računalniku: disk se ne odpre nikjer drugje kot tu</translation>
         </message>
         <message>
             <source>Endless guessing on this PC: the chip counts wrong tries and locks out</source>
-            <translation type="unfinished" />
+            <translation>Neskončno ugibanje v tem računalniku: čip šteje napačne poskuse in zaklene</translation>
         </message>
         <message>
             <source>Start-up files changed while you were away: the chip spots it and keeps the key</source>
-            <translation type="unfinished" />
+            <translation>Zagonske datoteke spremenjene, ko vas ni bilo: čip to opazi in obdrži ključ</translation>
         </message>
         <message>
             <source>The security chip on the motherboard holds a copy of the disk key. It hands it over only when the PIN is right and start-up matches what Secure Boot allows.</source>
-            <translation type="unfinished" />
+            <translation>Varnostni čip na matični plošči hrani kopijo ključa diska. Izroči jo samo, če je PIN pravilen in se zagon ujema s tem, kar dovoljuje varni zagon.</translation>
         </message>
         <message>
             <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>Nikoli brez PIN-a. Čip brez PIN-a odpre disk vsakomur, ki vklopi računalnik.</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockField</name>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>Geslo vašega diska</translation>
         </message>
         <message>
             <source>The password you type when this PC starts</source>
-            <translation type="unfinished" />
+            <translation>Geslo, ki ga vnesete ob zagonu tega računalnika</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockPage</name>
         <message>
             <source>How should the disk open at start-up?</source>
-            <translation type="unfinished" />
+            <translation>Kako naj se disk odpre ob zagonu?</translation>
         </message>
         <message>
             <source>This is what someone would need to get past if they took your PC while it was switched off. Fingerprint is never used here: it can be taken from you.</source>
-            <translation type="unfinished" />
+            <translation>To bi moral nekdo premagati, če bi vzel vaš računalnik, ko je bil izklopljen. Prstni odtis se tu nikoli ne uporablja: lahko vam ga vzamejo.</translation>
         </message>
         <message>
             <source>Password</source>
@@ -15607,19 +16141,19 @@
         </message>
         <message>
             <source>Strong with 5 or 6 random words</source>
-            <translation type="unfinished" />
+            <translation>Močno s 5 ali 6 naključnimi besedami</translation>
         </message>
         <message>
             <source>Works on any PC</source>
-            <translation type="unfinished" />
+            <translation>Deluje v vsakem računalniku</translation>
         </message>
         <message>
             <source>Only as strong as the password. A copied disk can be guessed at forever</source>
-            <translation type="unfinished" />
+            <translation>Močno le toliko kot geslo. Kopiran disk je mogoče ugibati v nedogled</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM s PIN-om</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -15627,98 +16161,98 @@
         </message>
         <message>
             <source>A short PIN is safe: the chip locks out after a few wrong tries</source>
-            <translation type="unfinished" />
+            <translation>Kratek PIN je varen: čip po nekaj napačnih poskusih zaklene</translation>
         </message>
         <message>
             <source>Only opens on this PC, and only if start-up wasn't changed</source>
-            <translation type="unfinished" />
+            <translation>Odpre se samo v tem računalniku in samo, če zagon ni bil spremenjen</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey s PIN-om</translation>
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Zelo močno</translation>
         </message>
         <message>
             <source>Needs the key in your hand and the PIN in your head</source>
-            <translation type="unfinished" />
+            <translation>Potrebuje ključ v roki in PIN v glavi</translation>
         </message>
         <message>
             <source>The key locks itself after 8 wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>Ključ se zaklene po 8 napačnih PIN-ih</translation>
         </message>
         <message>
             <source>Not on this PC: no TPM chip</source>
-            <translation type="unfinished" />
+            <translation>Ne v tem računalniku: ni čipa TPM</translation>
         </message>
         <message>
             <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>Ni na voljo: varnostni čip brez PIN-a (privzeto v sistemu Windows). Disk odpre vsakomur, ki vklopi računalnik.</translation>
         </message>
         <message>
             <source>%1 uses all three, in this order.</source>
-            <translation type="unfinished" />
+            <translation>%1 uporablja vse tri, v tem vrstnem redu.</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. TPM plus PIN is your way in if the key is lost or left at home. Your password still works after both, as the long way in.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey je vaš vsakdanji način zagona računalnika. TPM s PIN-om je vaša pot noter, če ključ izgubite ali ga pustite doma. Vaše geslo po obeh še vedno deluje, kot dolga pot noter.</translation>
         </message>
         <message>
             <source>YubiKey first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>Najprej YubiKey, nato vaše geslo.</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. Your password still works if the key is lost or left at home.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey je vaš vsakdanji način zagona računalnika. Vaše geslo še vedno deluje, če ključ izgubite ali ga pustite doma.</translation>
         </message>
         <message>
             <source>PIN first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>Najprej PIN, nato vaše geslo.</translation>
         </message>
         <message>
             <source>Start-up asks for your PIN, checked by this PC's chip. Your password still works if the chip won't open the disk.</source>
-            <translation type="unfinished" />
+            <translation>Zagon zahteva PIN, ki ga preveri čip tega računalnika. Vaše geslo še vedno deluje, če čip ne odpre diska.</translation>
         </message>
         <message>
             <source>Password only.</source>
-            <translation type="unfinished" />
+            <translation>Samo geslo.</translation>
         </message>
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
-            <translation type="unfinished" />
+            <translation>Zagon še naprej zahteva geslo diska, kot zdaj.</translation>
         </message>
     </context>
     <context>
         <name>ProtectWindow</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Samo domači računalnik</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Vsakdanja</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>Na poti</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>Največja zaščita</translation>
         </message>
         <message>
             <source>Your needs</source>
-            <translation type="unfinished" />
+            <translation>Vaše potrebe</translation>
         </message>
         <message>
             <source>Check this PC</source>
-            <translation type="unfinished" />
+            <translation>Preverite ta računalnik</translation>
         </message>
         <message>
             <source>Your plan</source>
-            <translation type="unfinished" />
+            <translation>Vaš načrt</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -15730,7 +16264,7 @@
         </message>
         <message>
             <source>Start-up unlock</source>
-            <translation type="unfinished" />
+            <translation>Odklepanje ob zagonu</translation>
         </message>
         <message>
             <source>Recovery</source>
@@ -15738,31 +16272,31 @@
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Zaklep</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>Spanje postane hladno</translation>
         </message>
         <message>
             <source>Finish</source>
-            <translation type="unfinished" />
+            <translation>Dokončaj</translation>
         </message>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>Zaščiti ta računalnik</translation>
         </message>
         <message>
             <source>your YubiKey and PIN</source>
-            <translation type="unfinished" />
+            <translation>vaš YubiKey in PIN</translation>
         </message>
         <message>
             <source>your start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>vaš PIN za zagon</translation>
         </message>
         <message>
             <source>your disk password</source>
-            <translation type="unfinished" />
+            <translation>vaše geslo diska</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15770,7 +16304,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 ure</translation>
         </message>
         <message>
             <source>%1 minutes</source>
@@ -15782,30 +16316,30 @@
         </message>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Skrbniško geslo ni bilo vneseno, zato ni bilo nič spremenjeno.</translation>
         </message>
     </context>
     <context>
         <name>ProtectYubiKeyPage</name>
         <message>
             <source>Step 6 of 10, part 1 of 2</source>
-            <translation type="unfinished" />
+            <translation>Korak 6 od 10, del 1 od 2</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>Korak 6 od 10</translation>
         </message>
         <message>
             <source>Add a backup YubiKey</source>
-            <translation type="unfinished" />
+            <translation>Dodaj rezervni YubiKey</translation>
         </message>
         <message>
             <source>Set up your YubiKey</source>
-            <translation type="unfinished" />
+            <translation>Nastavite svoj YubiKey</translation>
         </message>
         <message>
             <source>Two parts together: a key you carry and a PIN only you know. Either one alone opens nothing.</source>
-            <translation type="unfinished" />
+            <translation>Dva dela skupaj: ključ, ki ga nosite s seboj, in PIN, ki ga poznate samo vi. Vsak zase ne odpre ničesar.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15813,55 +16347,55 @@
         </message>
         <message>
             <source>Link the key</source>
-            <translation type="unfinished" />
+            <translation>Poveži ključ</translation>
         </message>
         <message>
             <source>Plug in your backup key</source>
-            <translation type="unfinished" />
+            <translation>Priključite rezervni ključ</translation>
         </message>
         <message>
             <source>Plug in your key</source>
-            <translation type="unfinished" />
+            <translation>Priključite ključ</translation>
         </message>
         <message>
             <source>Type the key's PIN</source>
-            <translation type="unfinished" />
+            <translation>Vnesite PIN ključa</translation>
         </message>
         <message>
             <source>Touch the key</source>
-            <translation type="unfinished" />
+            <translation>Dotaknite se ključa</translation>
         </message>
         <message>
             <source>Add a backup key (recommended)</source>
-            <translation type="unfinished" />
+            <translation>Dodaj rezervni ključ (priporočeno)</translation>
         </message>
         <message>
             <source>%1 found</source>
-            <translation type="unfinished" />
+            <translation>Najden: %1</translation>
         </message>
         <message>
             <source>%1 keys found. Leave only the one to link plugged in</source>
-            <translation type="unfinished" />
+            <translation>Najdeni ključi: %1. Priključen pustite samo tistega, ki ga želite povezati</translation>
         </message>
         <message>
             <source>Unplug the first key, then plug in the backup one</source>
-            <translation type="unfinished" />
+            <translation>Odklopite prvi ključ in nato priključite rezervnega</translation>
         </message>
         <message>
             <source>Any USB port. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>Katera koli vrata USB. Deluje YubiKey 5 ali kateri koli ključ FIDO2</translation>
         </message>
         <message>
             <source>Kept on the key itself, so it works on any PC. A new key with no PIN takes this one</source>
-            <translation type="unfinished" />
+            <translation>Shranjen je na samem ključu, zato deluje v vsakem računalniku. Nov ključ brez PIN-a prevzame tega</translation>
         </message>
         <message>
             <source>The key flashes. Touch it to link it to this disk, then once more to check</source>
-            <translation type="unfinished" />
+            <translation>Ključ utripa. Dotaknite se ga, da ga povežete s tem diskom, nato še enkrat za preverjanje</translation>
         </message>
         <message>
             <source>A second key kept somewhere safe, in case this one is lost</source>
-            <translation type="unfinished" />
+            <translation>Drugi ključ, shranjen na varnem, če izgubite tega</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -15869,39 +16403,39 @@
         </message>
         <message>
             <source>Key PIN</source>
-            <translation type="unfinished" />
+            <translation>PIN ključa</translation>
         </message>
         <message>
             <source>Add a backup key</source>
-            <translation type="unfinished" />
+            <translation>Dodaj rezervni ključ</translation>
         </message>
         <message>
             <source>Touch your key now</source>
-            <translation type="unfinished" />
+            <translation>Zdaj se dotaknite ključa</translation>
         </message>
         <message>
             <source>Waiting for the key</source>
-            <translation type="unfinished" />
+            <translation>Čakanje na ključ</translation>
         </message>
         <message>
             <source>A thief who has the PC and has watched you type your PIN</source>
-            <translation type="unfinished" />
+            <translation>Tat, ki ima računalnik in vas je videl vnašati PIN</translation>
         </message>
         <message>
             <source>Someone who has stolen your key but doesn't know the PIN</source>
-            <translation type="unfinished" />
+            <translation>Nekdo, ki je ukradel vaš ključ, vendar ne pozna PIN-a</translation>
         </message>
         <message>
             <source>Guessing on another computer: the key itself counts wrong PINs and locks after 8</source>
-            <translation type="unfinished" />
+            <translation>Ugibanje v drugem računalniku: ključ sam šteje napačne PIN-e in se po 8 zaklene</translation>
         </message>
         <message>
             <source>The disk key is sealed with a secret that never leaves the YubiKey. At start-up the PC asks the key to unseal it, and the key only answers after the right PIN and a touch from a real finger.</source>
-            <translation type="unfinished" />
+            <translation>Ključ diska je zapečaten s skrivnostjo, ki nikoli ne zapusti YubiKeyja. Ob zagonu računalnik prosi ključ, naj ga odpečati, ključ pa odgovori šele po pravilnem PIN-u in dotiku pravega prsta.</translation>
         </message>
         <message>
             <source>Keep the backup key and recovery key apart from the PC. If someone takes the laptop and its bag, the key in the bag goes with it.</source>
-            <translation type="unfinished" />
+            <translation>Rezervni ključ in obnovitveni ključ hranite ločeno od računalnika. Če nekdo vzame prenosnik in njegovo torbo, gre ključ v torbi z njima.</translation>
         </message>
     </context>
     <context>
@@ -16428,22 +16962,6 @@
             <translation>Prejšnje različice, varni način in orodja za popravilo. Na voljo, ko je kopija sistema Wild OS v tem računalniku.</translation>
         </message>
         <message>
-            <source>Back up your files</source>
-            <translation>Varnostno kopirajte datoteke</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files, last done %1 at %2.</source>
-            <translation>Obnovitvene točke zajemajo samo sistem. Varnostno kopiranje hrani vaše datoteke, nazadnje opravljeno %1 ob %2.</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files.</source>
-            <translation>Obnovitvene točke zajemajo samo sistem. Varnostno kopiranje hrani vaše datoteke.</translation>
-        </message>
-        <message>
-            <source>Open Backup</source>
-            <translation>Odpri Varnostno kopiranje</translation>
-        </message>
-        <message>
             <source>Restore points stay on this PC, inside the encrypted disk.</source>
             <translation>Obnovitvene točke ostanejo v tem računalniku, znotraj šifriranega diska.</translation>
         </message>
@@ -16486,6 +17004,18 @@
         <message>
             <source>Save</source>
             <translation>Shrani</translation>
+        </message>
+        <message>
+            <source>Your own files</source>
+            <translation>Vaše datoteke</translation>
+        </message>
+        <message>
+            <source>Restore points cover the system only. Rewind and Backup keep earlier versions of your files.</source>
+            <translation>Obnovitvene točke zajemajo samo sistem. Previjanje in Varnostno kopiranje hranita starejše različice vaših datotek.</translation>
+        </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>Varnostno kopiranje in Previjanje</translation>
         </message>
     </context>
     <context>
@@ -16709,223 +17239,223 @@
         <name>ScreenSaverPage</name>
         <message>
             <source>30 seconds</source>
-            <translation type="unfinished">30 sekund</translation>
+            <translation>30 sekund</translation>
         </message>
         <message>
             <source>1 minute</source>
-            <translation type="unfinished">1 minuta</translation>
+            <translation>1 minuta</translation>
         </message>
         <message>
             <source>2 minutes</source>
-            <translation type="unfinished" />
+            <translation>2 minuti</translation>
         </message>
         <message>
             <source>5 minutes</source>
-            <translation type="unfinished" />
+            <translation>5 minut</translation>
         </message>
         <message>
             <source>Slow</source>
-            <translation type="unfinished" />
+            <translation>Počasi</translation>
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished">Običajna</translation>
+            <translation>Običajno</translation>
         </message>
         <message>
             <source>Fast</source>
-            <translation type="unfinished" />
+            <translation>Hitro</translation>
         </message>
         <message>
             <source>Follow the theme</source>
-            <translation type="unfinished" />
+            <translation>Sledi temi</translation>
         </message>
         <message>
             <source>Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Sunset</source>
-            <translation type="unfinished" />
+            <translation>Sončni zahod</translation>
         </message>
         <message>
             <source>Ocean</source>
-            <translation type="unfinished" />
+            <translation>Ocean</translation>
         </message>
         <message>
             <source>Forest</source>
-            <translation type="unfinished" />
+            <translation>Gozd</translation>
         </message>
         <message>
             <source>Pictures</source>
-            <translation type="unfinished">Slike</translation>
+            <translation>Slike</translation>
         </message>
         <message>
             <source>All Wild OS wallpapers</source>
-            <translation type="unfinished" />
+            <translation>Vsa ozadja Wild OS</translation>
         </message>
         <message>
             <source>Only the one in use</source>
-            <translation type="unfinished" />
+            <translation>Samo trenutno uporabljeno</translation>
         </message>
         <message>
             <source>Change every</source>
-            <translation type="unfinished" />
+            <translation>Zamenjaj vsakih</translation>
         </message>
         <message>
             <source>Clock</source>
-            <translation type="unfinished">Ura</translation>
+            <translation>Ura</translation>
         </message>
         <message>
             <source>Folder</source>
-            <translation type="unfinished" />
+            <translation>Mapa</translation>
         </message>
         <message>
             <source>Lights up</source>
-            <translation type="unfinished" />
+            <translation>Zasveti</translation>
         </message>
         <message>
             <source>Every 20 seconds</source>
-            <translation type="unfinished" />
+            <translation>Vsakih 20 sekund</translation>
         </message>
         <message>
             <source>Every 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>Vsakih 30 sekund</translation>
         </message>
         <message>
             <source>Every minute</source>
-            <translation type="unfinished" />
+            <translation>Vsako minuto</translation>
         </message>
         <message>
             <source>Every 2 minutes</source>
-            <translation type="unfinished" />
+            <translation>Vsaki 2 minuti</translation>
         </message>
         <message>
             <source>Every 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>Vsakih 5 minut</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">Nikoli</translation>
+            <translation>Nikoli</translation>
         </message>
         <message>
             <source>Grid</source>
-            <translation type="unfinished" />
+            <translation>Mreža</translation>
         </message>
         <message>
             <source>Colours</source>
-            <translation type="unfinished">Barve</translation>
+            <translation>Barve</translation>
         </message>
         <message>
             <source>Speed</source>
-            <translation type="unfinished">Hitrost</translation>
+            <translation>Hitrost</translation>
         </message>
         <message>
             <source>Colour</source>
-            <translation type="unfinished">Barvno</translation>
+            <translation>Barva</translation>
         </message>
         <message>
             <source>Green</source>
-            <translation type="unfinished">Zelena</translation>
+            <translation>Zelena</translation>
         </message>
         <message>
             <source>Theme colour</source>
-            <translation type="unfinished" />
+            <translation>Barva teme</translation>
         </message>
         <message>
             <source>Amount</source>
-            <translation type="unfinished" />
+            <translation>Količina</translation>
         </message>
         <message>
             <source>Sparse to dense</source>
-            <translation type="unfinished" />
+            <translation>Od redkega do gostega</translation>
         </message>
         <message>
             <source>Rainbow</source>
-            <translation type="unfinished" />
+            <translation>Mavrica</translation>
         </message>
         <message>
             <source>Temperatures</source>
-            <translation type="unfinished" />
+            <translation>Temperature</translation>
         </message>
         <message>
             <source>Processor, graphics card and liquid cooler</source>
-            <translation type="unfinished" />
+            <translation>Procesor, grafična kartica in tekočinski hladilnik</translation>
         </message>
         <message>
             <source>%1 minutes</source>
-            <translation type="unfinished">%1 min</translation>
+            <translation>%1 minut</translation>
         </message>
         <message>
             <source>Preview</source>
-            <translation type="unfinished" />
+            <translation>Predogled</translation>
         </message>
         <message>
             <source>Shows the screen saver now, until you press a key or move the mouse</source>
-            <translation type="unfinished" />
+            <translation>Ohranjevalnik zaslona prikaže takoj, dokler ne pritisnete tipke ali premaknete miške</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>Ohranjevalnik zaslona</translation>
         </message>
         <message>
             <source>Shows after a while without using the keyboard or mouse, never over a video or a game</source>
-            <translation type="unfinished" />
+            <translation>Prikaže se po nekaj časa brez uporabe tipkovnice ali miške, nikoli čez videoposnetek ali igro</translation>
         </message>
         <message>
             <source>On</source>
-            <translation type="unfinished">Vklopljeno</translation>
+            <translation>Vklopljeno</translation>
         </message>
         <message>
             <source>Off</source>
-            <translation type="unfinished">Izklopljeno</translation>
+            <translation>Izklopljeno</translation>
         </message>
         <message>
             <source>Start after</source>
-            <translation type="unfinished" />
+            <translation>Začni po</translation>
         </message>
         <message>
             <source>Ask for my password when I come back</source>
-            <translation type="unfinished" />
+            <translation>Ob vrnitvi zahtevaj moje geslo</translation>
         </message>
         <message>
             <source>The lock screen shows instead of the desktop</source>
-            <translation type="unfinished" />
+            <translation>Namesto namizja se prikaže zaklenjeni zaslon</translation>
         </message>
         <message>
             <source>Screen savers</source>
-            <translation type="unfinished" />
+            <translation>Ohranjevalniki zaslona</translation>
         </message>
         <message>
             <source>No folder chosen yet</source>
-            <translation type="unfinished" />
+            <translation>Mapa še ni izbrana</translation>
         </message>
         <message>
             <source>Change folder</source>
-            <translation type="unfinished" />
+            <translation>Zamenjaj mapo</translation>
         </message>
         <message>
             <source>Choose a folder</source>
-            <translation type="unfinished" />
+            <translation>Izberi mapo</translation>
         </message>
         <message>
             <source>Screen and sleep</source>
-            <translation type="unfinished">Zaslon in spanje</translation>
+            <translation>Zaslon in spanje</translation>
         </message>
         <message>
             <source>When the screen turns off, which ends the screen saver</source>
-            <translation type="unfinished" />
+            <translation>Ko se zaslon izklopi, kar konča ohranjevalnik zaslona</translation>
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">Zaklepanje zaslona</translation>
+            <translation>Zaklepanje zaslona</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished">Ko se zaslon zaklene in zahteva geslo</translation>
+            <translation>Ko se zaslon zaklene in zahteva vaše geslo</translation>
         </message>
         <message>
             <source>Choose a folder of pictures</source>
-            <translation type="unfinished" />
+            <translation>Izberite mapo s slikami</translation>
         </message>
     </context>
     <context>
@@ -17170,6 +17700,13 @@
         </message>
     </context>
     <context>
+        <name>SecurityKeys</name>
+        <message>
+            <source>Wild OS couldn't change your security keys.</source>
+            <translation>Wild OS ni mogel spremeniti vaših varnostnih ključev.</translation>
+        </message>
+    </context>
+    <context>
         <name>Shortcuts</name>
         <message>
             <source>Desktop</source>
@@ -17317,39 +17854,39 @@
         </message>
         <message>
             <source>Open the Start button's menu</source>
-            <translation type="unfinished" />
+            <translation>Odpri meni gumba Start</translation>
         </message>
         <message>
             <source>Open quick settings</source>
-            <translation type="unfinished" />
+            <translation>Odpri hitre nastavitve</translation>
         </message>
         <message>
             <source>Open the calendar and notifications</source>
-            <translation type="unfinished" />
+            <translation>Odpri koledar in obvestila</translation>
         </message>
         <message>
             <source>Maximise the window, or snap it up</source>
-            <translation type="unfinished" />
+            <translation>Maksimiraj okno ali ga pripni navzgor</translation>
         </message>
         <message>
             <source>Restore or minimise the window, or snap it down</source>
-            <translation type="unfinished" />
+            <translation>Obnovi ali minimiraj okno ali ga pripni navzdol</translation>
         </message>
         <message>
             <source>Minimise every window but the one in use</source>
-            <translation type="unfinished" />
+            <translation>Minimiraj vsa okna razen trenutno uporabljenega</translation>
         </message>
         <message>
             <source>Minimise every window</source>
-            <translation type="unfinished" />
+            <translation>Minimiraj vsa okna</translation>
         </message>
         <message>
             <source>Bring back the minimised windows</source>
-            <translation type="unfinished" />
+            <translation>Vrni minimirana okna</translation>
         </message>
         <message>
             <source>Save a screenshot of the whole screen</source>
-            <translation type="unfinished" />
+            <translation>Shrani posnetek celotnega zaslona</translation>
         </message>
         <message>
             <source>Open notifications</source>
@@ -17671,24 +18208,12 @@
             <translation>PIN</translation>
         </message>
         <message>
-            <source>Signs you in and unlocks the lock screen. Your password still works.</source>
-            <translation>Prijavi vas in odklene zaklenjen zaslon. Geslo še vedno deluje.</translation>
-        </message>
-        <message>
-            <source>A short number that signs you in and unlocks the lock screen instead of your password</source>
-            <translation>Kratko število, ki vas prijavi in odklene zaklenjen zaslon namesto gesla</translation>
-        </message>
-        <message>
             <source>Remove</source>
             <translation>Odstrani</translation>
         </message>
         <message>
             <source>Security key</source>
             <translation>Varnostni ključ</translation>
-        </message>
-        <message>
-            <source>Sign in with a USB or NFC key, like a YubiKey</source>
-            <translation>Prijava s ključem USB ali NFC, kot je YubiKey</translation>
         </message>
         <message>
             <source>Add</source>
@@ -17801,18 +18326,6 @@
         <message>
             <source>Close</source>
             <translation>Zapri</translation>
-        </message>
-        <message>
-            <source>Security keys aren't ready yet</source>
-            <translation>Varnostni ključi še niso pripravljeni</translation>
-        </message>
-        <message>
-            <source>Wild OS can't sign in with a USB or NFC security key yet. Your password, and your fingerprint if you set one up, keep working as they do now.</source>
-            <translation>Wild OS se še ne more prijaviti z varnostnim ključem USB ali NFC. Geslo in prstni odtis, če ste ga nastavili, še naprej delujeta kot doslej.</translation>
-        </message>
-        <message>
-            <source>OK</source>
-            <translation>V redu</translation>
         </message>
         <message>
             <source>Open your saved passwords</source>
@@ -17941,6 +18454,78 @@
         <message>
             <source>Unlocks the lock screen. The sign-in screen asks for your password while Advanced protection's "Fingerprint and PIN need your password sometimes" is on.</source>
             <translation>Odklene zaklenjeni zaslon. Zaslon za prijavo zahteva geslo, dokler je v Napredni zaščiti vklopljeno »Prstni odtis in PIN včasih zahtevata geslo«.</translation>
+        </message>
+        <message>
+            <source>Signs you in, unlocks the lock screen and approves admin prompts. Your password still works.</source>
+            <translation>Vas prijavi, odklene zaklenjeni zaslon in odobri skrbniške pozive. Vaše geslo še vedno deluje.</translation>
+        </message>
+        <message>
+            <source>A short number that signs you in, unlocks the lock screen and approves admin prompts instead of your password</source>
+            <translation>Kratka številka, ki vas namesto gesla prijavi, odklene zaklenjeni zaslon in odobri skrbniške pozive</translation>
+        </message>
+        <message>
+            <source>Sign in with a USB key, like a YubiKey</source>
+            <translation>Prijava s ključem USB, kot je YubiKey</translation>
+        </message>
+        <message>
+            <source>Plug in your key, leave the password empty and press Enter, then touch the key. Works at sign-in, the lock screen and admin prompts.</source>
+            <translation>Priključite ključ, pustite geslo prazno in pritisnite Enter, nato se dotaknite ključa. Deluje ob prijavi, na zaklenjenem zaslonu in pri skrbniških pozivih.</translation>
+        </message>
+        <message>
+            <source>Security key added</source>
+            <translation>Varnostni ključ dodan</translation>
+        </message>
+        <message>
+            <source>To sign in with %1, plug it in, leave the password empty, press Enter and touch the key. It also gets past USB protection on any port.</source>
+            <translation>Za prijavo s ključem %1 ga priključite, pustite geslo prazno, pritisnite Enter in se dotaknite ključa. Prav tako obide zaščito USB na katerih koli vratih.</translation>
+        </message>
+        <message>
+            <source>Security key removed</source>
+            <translation>Varnostni ključ odstranjen</translation>
+        </message>
+        <message>
+            <source>%1 no longer signs you in.</source>
+            <translation>%1 vas ne prijavi več.</translation>
+        </message>
+        <message>
+            <source>The security key was not removed</source>
+            <translation>Varnostni ključ ni bil odstranjen</translation>
+        </message>
+        <message>
+            <source>Add a security key</source>
+            <translation>Dodaj varnostni ključ</translation>
+        </message>
+        <message>
+            <source>Touch your security key now. It blinks while it waits.</source>
+            <translation>Zdaj se dotaknite varnostnega ključa. Med čakanjem utripa.</translation>
+        </message>
+        <message>
+            <source>Your key is plugged in. Select Add, approve with your password, then touch the key when it blinks.</source>
+            <translation>Ključ je priključen. Izberite Dodaj, odobrite z geslom in se dotaknite ključa, ko utripa.</translation>
+        </message>
+        <message>
+            <source>Plug your security key into any USB port. A YubiKey or any FIDO2 key works.</source>
+            <translation>Varnostni ključ priključite v katera koli vrata USB. Deluje YubiKey ali kateri koli ključ FIDO2.</translation>
+        </message>
+        <message>
+            <source>Your password, PIN and fingerprint keep working. A key that is lost can be removed here.</source>
+            <translation>Vaše geslo, PIN in prstni odtis še naprej delujejo. Izgubljeni ključ lahko odstranite tu.</translation>
+        </message>
+        <message>
+            <source>Your security keys</source>
+            <translation>Vaši varnostni ključi</translation>
+        </message>
+        <message>
+            <source>Each one signs you in on its own. Remove any you no longer have; your password always works.</source>
+            <translation>Vsak vas prijavi sam. Odstranite tiste, ki jih nimate več; vaše geslo vedno deluje.</translation>
+        </message>
+        <message>
+            <source>Added %1</source>
+            <translation>Dodano %1</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Odstrani %1</translation>
         </message>
     </context>
     <context>
@@ -18214,31 +18799,31 @@
         </message>
         <message>
             <source>Left channel</source>
-            <translation type="unfinished" />
+            <translation>Levi kanal</translation>
         </message>
         <message>
             <source>Balance for the left speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>Ravnovesje za levi zvočnik ali slušalko</translation>
         </message>
         <message>
             <source>Right channel</source>
-            <translation type="unfinished" />
+            <translation>Desni kanal</translation>
         </message>
         <message>
             <source>Balance for the right speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>Ravnovesje za desni zvočnik ali slušalko</translation>
         </message>
         <message>
             <source>Show media controls with the volume</source>
-            <translation type="unfinished" />
+            <translation>Pokaži kontrolnike predstavnosti z glasnostjo</translation>
         </message>
         <message>
             <source>When you change the volume while something is playing, show what is playing above the volume bar</source>
-            <translation type="unfinished" />
+            <translation>Ko med predvajanjem spremenite glasnost, nad vrstico glasnosti pokaži, kaj se predvaja</translation>
         </message>
         <message>
             <source>Input volume</source>
-            <translation type="unfinished" />
+            <translation>Vhodna glasnost</translation>
         </message>
     </context>
     <context>
@@ -18524,35 +19109,35 @@
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">Odstrani</translation>
+            <translation>Odstrani</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished">Odstrani %1</translation>
+            <translation>Odstrani %1</translation>
         </message>
         <message>
             <source>Apps that offer to start with Wild OS appear here, each with a switch. Add an app to start one yourself.</source>
-            <translation type="unfinished" />
+            <translation>Tu se prikažejo aplikacije, ki se ponujajo za zagon s sistemom Wild OS, vsaka s stikalom. Dodajte aplikacijo, da jo zaženete sami.</translation>
         </message>
         <message>
             <source>Add an app</source>
-            <translation type="unfinished">Dodaj aplikacijo</translation>
+            <translation>Dodaj aplikacijo</translation>
         </message>
         <message>
             <source>Add an app to start when you sign in</source>
-            <translation type="unfinished" />
+            <translation>Dodajte aplikacijo, ki se zažene ob prijavi</translation>
         </message>
         <message>
             <source>Search apps</source>
-            <translation type="unfinished">Išči aplikacije</translation>
+            <translation>Išči aplikacije</translation>
         </message>
         <message>
             <source>No apps match</source>
-            <translation type="unfinished">Nobena aplikacija se ne ujema</translation>
+            <translation>Nobena aplikacija se ne ujema</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished">Prekliči</translation>
+            <translation>Prekliči</translation>
         </message>
     </context>
     <context>
@@ -18807,23 +19392,23 @@
         </message>
         <message>
             <source>%1, %2 free</source>
-            <translation type="unfinished" />
+            <translation>%1, prosto %2</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>Pero in dotik</translation>
         </message>
         <message>
             <source>Touch</source>
-            <translation type="unfinished">Dotik</translation>
+            <translation>Dotik</translation>
         </message>
         <message>
             <source>Pen</source>
-            <translation type="unfinished" />
+            <translation>Pero</translation>
         </message>
         <message>
             <source>No pen or touch input</source>
-            <translation type="unfinished" />
+            <translation>Ni vnosa s peresom ali dotikom</translation>
         </message>
     </context>
     <context>
@@ -19356,11 +19941,11 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Načini vnosa</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Kitajščina, japonščina, korejščina, bengalščina, hindijščina, vietnamščina in drugi</translation>
         </message>
     </context>
     <context>
@@ -19693,7 +20278,7 @@
         </message>
         <message>
             <source>Scrolling speed</source>
-            <translation type="unfinished" />
+            <translation>Hitrost drsenja</translation>
         </message>
     </context>
     <context>
@@ -19747,51 +20332,51 @@
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>Način vnosa zahteva prenos</translation>
         </message>
         <message>
             <source>This takes a minute.</source>
-            <translation type="unfinished">To traja minuto.</translation>
+            <translation>To traja minuto.</translation>
         </message>
         <message>
             <source>Wild OS downloads it once, then Windows key + Space switches to it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS ga prenese enkrat, nato preklopite nanj s tipko Windows + preslednica.</translation>
         </message>
         <message>
             <source>Download</source>
-            <translation type="unfinished">Prenesi</translation>
+            <translation>Prenesi</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Načini vnosa</translation>
         </message>
         <message>
             <source>For languages typed on the English keys. Add one and Windows key + Space switches to it, like any keyboard layout.</source>
-            <translation type="unfinished" />
+            <translation>Za jezike, ki se tipkajo na angleških tipkah. Dodajte enega in s tipko Windows + preslednica preklopite nanj, kot na katero koli razporeditev tipkovnice.</translation>
         </message>
         <message>
             <source>Added</source>
-            <translation type="unfinished" />
+            <translation>Dodano</translation>
         </message>
         <message>
             <source>Needs a download</source>
-            <translation type="unfinished" />
+            <translation>Zahteva prenos</translation>
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">Odstrani</translation>
+            <translation>Odstrani</translation>
         </message>
         <message>
             <source>Add</source>
-            <translation type="unfinished">Dodaj</translation>
+            <translation>Dodaj</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished">Odstrani %1</translation>
+            <translation>Odstrani %1</translation>
         </message>
         <message>
             <source>Add %1</source>
-            <translation type="unfinished" />
+            <translation>Dodaj %1</translation>
         </message>
     </context>
     <context>
@@ -20333,96 +20918,96 @@
         </message>
         <message>
             <source>Updates are paused</source>
-            <translation type="unfinished" />
+            <translation>Posodobitve so začasno ustavljene</translation>
         </message>
         <message>
             <source>Updates will resume on %1.</source>
-            <translation type="unfinished" />
+            <translation>Posodobitve se bodo nadaljevale %1.</translation>
         </message>
         <message>
             <source>Resume updates</source>
-            <translation type="unfinished" />
+            <translation>Nadaljuj posodobitve</translation>
         </message>
         <message>
             <source>Pause updates</source>
-            <translation type="unfinished" />
+            <translation>Začasno ustavi posodobitve</translation>
         </message>
         <message>
             <source>Paused until %1</source>
-            <translation type="unfinished" />
+            <translation>Ustavljeno do %1</translation>
         </message>
         <message>
             <source>Stop checking for and installing updates for a while</source>
-            <translation type="unfinished" />
+            <translation>Za nekaj časa ustavi iskanje in nameščanje posodobitev</translation>
         </message>
         <message>
             <source>Pause for 1 week</source>
-            <translation type="unfinished" />
+            <translation>Ustavi za 1 teden</translation>
         </message>
         <message numerus="yes">
             <source>Pause for %n weeks</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Ustavi za %n teden</numerusform>
+                <numerusform>Ustavi za %n tedna</numerusform>
+                <numerusform>Ustavi za %n tedne</numerusform>
+                <numerusform>Ustavi za %n tednov</numerusform>
             </translation>
         </message>
         <message>
             <source>Install updates automatically</source>
-            <translation type="unfinished" />
+            <translation>Samodejno nameščaj posodobitve</translation>
         </message>
         <message>
             <source>Wild OS updates download and install in the background. You only choose when to restart.</source>
-            <translation type="unfinished" />
+            <translation>Posodobitve sistema Wild OS se prenesejo in namestijo v ozadju. Izberete le, kdaj znova zaženete.</translation>
         </message>
         <message>
             <source>Wild OS finds updates and waits for you to install them.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS poišče posodobitve in počaka, da jih namestite.</translation>
         </message>
         <message>
             <source>Active hours</source>
-            <translation type="unfinished" />
+            <translation>Aktivne ure</translation>
         </message>
         <message>
             <source>Wild OS won't restart for updates between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS se zaradi posodobitev ne bo znova zagnal med %1 in %2.</translation>
         </message>
         <message>
             <source>Set from when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>Nastavljeno glede na to, kdaj uporabljate ta računalnik.</translation>
         </message>
         <message>
             <source>These change once Wild OS learns when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>Te se spremenijo, ko Wild OS ugotovi, kdaj uporabljate ta računalnik.</translation>
         </message>
         <message>
             <source>Adjust active hours</source>
-            <translation type="unfinished" />
+            <translation>Prilagodi aktivne ure</translation>
         </message>
         <message>
             <source>Automatically</source>
-            <translation type="unfinished">Samodejno</translation>
+            <translation>Samodejno</translation>
         </message>
         <message>
             <source>Manually</source>
-            <translation type="unfinished" />
+            <translation>Ročno</translation>
         </message>
         <message>
             <source>Start and end time</source>
-            <translation type="unfinished" />
+            <translation>Začetni in končni čas</translation>
         </message>
         <message>
             <source>Start time</source>
-            <translation type="unfinished" />
+            <translation>Začetni čas</translation>
         </message>
         <message>
             <source>to</source>
-            <translation type="unfinished" />
+            <translation>do</translation>
         </message>
         <message>
             <source>End time</source>
-            <translation type="unfinished" />
+            <translation>Končni čas</translation>
         </message>
     </context>
     <context>
@@ -20577,7 +21162,7 @@
         </message>
         <message>
             <source>Something already installed on this PC is in the way of the updates. The technical details below name it.</source>
-            <translation type="unfinished" />
+            <translation>Nekaj, kar je že nameščeno v tem računalniku, ovira posodobitve. Spodnje tehnične podrobnosti to navajajo.</translation>
         </message>
     </context>
     <context>
@@ -20887,7 +21472,7 @@
         <name>WindowsGames</name>
         <message>
             <source>Windows drive</source>
-            <translation type="unfinished" />
+            <translation>Pogon Windows</translation>
         </message>
         <message>
             <source>Drive</source>
@@ -20895,7 +21480,7 @@
         </message>
         <message>
             <source>%1 (%2 GB)</source>
-            <translation type="unfinished" />
+            <translation>%1 (%2 GB)</translation>
         </message>
         <message>
             <source>The setting could not be changed.</source>
@@ -20903,23 +21488,23 @@
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>Najprej namestite Steam iz trgovine Store in ga enkrat odprite.</translation>
         </message>
         <message>
             <source>The download did not match what Wild OS expects, so it was not used. Try again later.</source>
-            <translation type="unfinished" />
+            <translation>Prenos se ni ujemal s tem, kar pričakuje Wild OS, zato ni bil uporabljen. Poskusite znova pozneje.</translation>
         </message>
         <message>
             <source>Wild OS Proton could not be downloaded. Check you're online and try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Proton ni bilo mogoče prenesti. Preverite, ali ste povezani v splet, in poskusite znova.</translation>
         </message>
         <message>
             <source>Windows left this drive hibernated, because Fast Startup is on. In Windows, open Control Panel, Power Options, "Choose what the power buttons do", untick "Turn on fast startup" and shut down. Then try again.</source>
-            <translation type="unfinished" />
+            <translation>Windows je ta pogon pustil v mirovanju, ker je vklopljen hitri zagon. V sistemu Windows odprite Nadzorna plošča, Možnosti porabe energije, »Izberite delovanje gumbov za vklop«, počistite »Vklopi hitri zagon« in zaustavite sistem. Nato poskusite znova.</translation>
         </message>
         <message>
             <source>Windows did not shut down cleanly last time. Start Windows, shut it down normally, then try again.</source>
-            <translation type="unfinished" />
+            <translation>Windows se zadnjič ni pravilno zaustavil. Zaženite Windows, ga običajno zaustavite in poskusite znova.</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
@@ -20927,42 +21512,42 @@
         </message>
         <message>
             <source>The drive could not be set up.</source>
-            <translation type="unfinished" />
+            <translation>Pogona ni bilo mogoče nastaviti.</translation>
         </message>
         <message>
             <source>The drive could not be changed.</source>
-            <translation type="unfinished" />
+            <translation>Pogona ni bilo mogoče spremeniti.</translation>
         </message>
     </context>
     <context>
         <name>WindowsGamesSection</name>
         <message>
             <source>Windows games</source>
-            <translation type="unfinished" />
+            <translation>Igre za Windows</translation>
         </message>
         <message>
             <source>Wild OS Proton</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Proton</translation>
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>Najprej namestite Steam iz trgovine Store in ga enkrat odprite.</translation>
         </message>
         <message>
             <source>Setting it up…</source>
-            <translation type="unfinished" />
+            <translation>Nastavljanje …</translation>
         </message>
         <message>
             <source>Downloading… %1%</source>
-            <translation type="unfinished" />
+            <translation>Prenašanje … %1 %</translation>
         </message>
         <message>
             <source>Installed. Mods load, games start with a current Microsoft C++ runtime, and HDR works on an HDR screen, with nothing to type in Steam.</source>
-            <translation type="unfinished" />
+            <translation>Nameščeno. Modifikacije se naložijo, igre se zaženejo s trenutnim izvajalnim okoljem Microsoft C++, HDR pa deluje na zaslonu HDR, ne da bi bilo treba kar koli vnesti v Steam.</translation>
         </message>
         <message>
             <source>Runs Windows games the way they run on Windows: mods load, HDR works on an HDR screen, and known problems are fixed for you. A %1 MB download.</source>
-            <translation type="unfinished" />
+            <translation>Igre za Windows izvaja tako, kot delujejo v sistemu Windows: modifikacije se naložijo, HDR deluje na zaslonu HDR, znane težave pa so odpravljene namesto vas. Prenos velikosti %1 MB.</translation>
         </message>
         <message>
             <source>Installed</source>
@@ -20970,19 +21555,19 @@
         </message>
         <message>
             <source>Install</source>
-            <translation type="unfinished" />
+            <translation>Namesti</translation>
         </message>
         <message>
             <source>Use it for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>Uporabi za vse igre za Windows</translation>
         </message>
         <message>
             <source>Steam picks this up once you close it.</source>
-            <translation type="unfinished" />
+            <translation>Steam to upošteva, ko ga zaprete.</translation>
         </message>
         <message>
             <source>Steam runs every Windows game with Wild OS Proton unless you choose another in a game's Properties.</source>
-            <translation type="unfinished" />
+            <translation>Steam vse igre za Windows izvaja z Wild OS Proton, razen če v lastnostih igre izberete drugega.</translation>
         </message>
         <message>
             <source>On</source>
@@ -20994,48 +21579,48 @@
         </message>
         <message>
             <source>Use Wild OS Proton for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>Uporabi Wild OS Proton za vse igre za Windows</translation>
         </message>
         <message>
             <source>HDR in games</source>
-            <translation type="unfinished" />
+            <translation>HDR v igrah</translation>
         </message>
         <message>
             <source>While HDR is on in Display, games that support it can use it. Turn HDR on in the game's own settings too.</source>
-            <translation type="unfinished" />
+            <translation>Ko je HDR vklopljen v razdelku Zaslon, ga lahko uporabljajo igre, ki ga podpirajo. HDR vklopite tudi v nastavitvah same igre.</translation>
         </message>
         <message>
             <source>Games installed in Windows</source>
-            <translation type="unfinished" />
+            <translation>Igre, nameščene v sistemu Windows</translation>
         </message>
         <message>
             <source>Steam plays the games on these drives without copying them, with their Windows settings and saves. Games you install or remove in Windows show up here the next time you sign in.</source>
-            <translation type="unfinished" />
+            <translation>Steam igra igre na teh pogonih, ne da bi jih kopiral, z njihovimi nastavitvami in shranjenimi igrami iz sistema Windows. Igre, ki jih namestite ali odstranite v sistemu Windows, se tu prikažejo ob naslednji prijavi.</translation>
         </message>
         <message>
             <source>Not used for games.</source>
-            <translation type="unfinished" />
+            <translation>Ni uporabljen za igre.</translation>
         </message>
         <message>
             <source>No Steam games installed on it.</source>
-            <translation type="unfinished" />
+            <translation>Na njem ni nameščenih iger Steam.</translation>
         </message>
         <message numerus="yes">
             <source>%n game(s) in Steam</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n igra v Steamu</numerusform>
+                <numerusform>%n igri v Steamu</numerusform>
+                <numerusform>%n igre v Steamu</numerusform>
+                <numerusform>%n iger v Steamu</numerusform>
             </translation>
         </message>
         <message>
             <source>Stop using</source>
-            <translation type="unfinished" />
+            <translation>Prenehaj uporabljati</translation>
         </message>
         <message>
             <source>Use for games</source>
-            <translation type="unfinished" />
+            <translation>Uporabi za igre</translation>
         </message>
     </context>
     <context>
@@ -21737,51 +22322,51 @@
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>Vgrajena grafika Intel</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>grafično kartico</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Grafika za Windows</translation>
         </message>
         <message>
             <source>Off. Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>Izklopljeno. Windows riše s procesorjem.</translation>
         </message>
         <message>
             <source>Windows gets it after this PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>Windows jo dobi po vnovičnem zagonu tega računalnika.</translation>
         </message>
         <message>
             <source>Windows has a share of the built-in graphics.</source>
-            <translation type="unfinished" />
+            <translation>Windows ima del vgrajene grafike.</translation>
         </message>
         <message>
             <source>Windows has the %1. Wild OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>Windows ima %1. Wild OS je medtem ne more uporabljati, Windows pa se namesto shranjevanja na disk zaustavi.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>Windows ob naslednjem zagonu dobi del vgrajene grafike, ko ni odprta nobena aplikacija za Windows.</translation>
         </message>
         <message>
             <source>Windows gets the %1 when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>Windows ob naslednjem zagonu dobi %1, ko ni odprta nobena aplikacija za Windows.</translation>
         </message>
         <message>
             <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>V tem računalniku se nič ne deli samodejno. Izberite grafično napravo, ki je Wild OS ne uporablja, da jo daste sistemu Windows.</translation>
         </message>
         <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>Ta računalnik nima grafike, ki bi jo Windows lahko delil, zato Windows riše s procesorjem.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>Daj sistemu Windows %1</translation>
         </message>
     </context>
     <context>

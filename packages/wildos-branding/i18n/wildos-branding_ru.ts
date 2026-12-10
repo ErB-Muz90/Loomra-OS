@@ -242,13 +242,6 @@
         </message>
     </context>
     <context>
-        <name>AppTile</name>
-        <message>
-            <source>Folder %1</source>
-            <translation>Папка %1</translation>
-        </message>
-    </context>
-    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -747,9 +740,6 @@
         </message>
     </context>
     <context>
-        <name>EncryptedChip</name>
-    </context>
-    <context>
         <name>Flyout</name>
         <message>
             <source>Or drag a window to a screen edge.</source>
@@ -1097,12 +1087,61 @@
             <source>More keyboard settings</source>
             <translation>Другие параметры клавиатуры</translation>
         </message>
-    </context>
-    <context>
-        <name>FolderView</name>
         <message>
-            <source>Folder name</source>
-            <translation>Название папки</translation>
+            <source>just now</source>
+            <translation>только что</translation>
+        </message>
+        <message>
+            <source>1 min ago</source>
+            <translation>1 мин назад</translation>
+        </message>
+        <message>
+            <source>%1 min ago</source>
+            <translation>%1 мин назад</translation>
+        </message>
+        <message>
+            <source>1 hr ago</source>
+            <translation>1 ч назад</translation>
+        </message>
+        <message>
+            <source>%1 hr ago</source>
+            <translation>%1 ч назад</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>вчера</translation>
+        </message>
+        <message>
+            <source>%1 days ago</source>
+            <translation>%1 дн. назад</translation>
+        </message>
+        <message>
+            <source>%1%, charging</source>
+            <translation>%1%, заряжается</translation>
+        </message>
+        <message>
+            <source>Phone settings</source>
+            <translation>Параметры телефона</translation>
+        </message>
+        <message>
+            <source>Hotspot</source>
+            <translation>Точка доступа</translation>
+        </message>
+        <message>
+            <source>Ring</source>
+            <translation>Подать сигнал</translation>
+        </message>
+        <message>
+            <source>From your phone</source>
+            <translation>С вашего телефона</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Открыть в «Файлах»</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Обновления приостановлены</translation>
         </message>
     </context>
     <context>
@@ -1509,6 +1548,10 @@
             <source>Power</source>
             <translation>Питание</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>Коснитесь ключа безопасности</translation>
+        </message>
     </context>
     <context>
         <name>Logout</name>
@@ -1711,6 +1754,10 @@
             <source>Sign in with</source>
             <translation>Способ входа</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>Коснитесь ключа безопасности</translation>
+        </message>
     </context>
     <context>
         <name>MainBlock</name>
@@ -1807,6 +1854,37 @@
         <message>
             <source>Pause</source>
             <translation>Приостановить</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Воспроизвести</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>Следующий трек</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaFlyout</name>
+        <message>
+            <source>Now playing</source>
+            <translation>Сейчас играет</translation>
+        </message>
+        <message>
+            <source>Untitled</source>
+            <translation>Без названия</translation>
+        </message>
+        <message>
+            <source>Nothing playing</source>
+            <translation>Ничего не воспроизводится</translation>
+        </message>
+        <message>
+            <source>Previous track</source>
+            <translation>Предыдущий трек</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Пауза</translation>
         </message>
         <message>
             <source>Play</source>
@@ -1974,10 +2052,6 @@
     <context>
         <name>NotificationsCard</name>
         <message>
-            <source>Turn off notifications from %1</source>
-            <translation>Отключить уведомления от %1</translation>
-        </message>
-        <message>
             <source>Notification settings</source>
             <translation>Параметры уведомлений</translation>
         </message>
@@ -2016,6 +2090,61 @@
         <message>
             <source>New notifications from your apps will appear here.</source>
             <translation>Новые уведомления от ваших приложений появятся здесь.</translation>
+        </message>
+    </context>
+    <context>
+        <name>OpenMeteoReport</name>
+        <message>
+            <source>Clear</source>
+            <translation>Ясно</translation>
+        </message>
+        <message>
+            <source>Mostly clear</source>
+            <translation>Преимущественно ясно</translation>
+        </message>
+        <message>
+            <source>Partly cloudy</source>
+            <translation>Переменная облачность</translation>
+        </message>
+        <message>
+            <source>Cloudy</source>
+            <translation>Облачно</translation>
+        </message>
+        <message>
+            <source>Fog</source>
+            <translation>Туман</translation>
+        </message>
+        <message>
+            <source>Drizzle</source>
+            <translation>Морось</translation>
+        </message>
+        <message>
+            <source>Freezing rain</source>
+            <translation>Ледяной дождь</translation>
+        </message>
+        <message>
+            <source>Light rain</source>
+            <translation>Небольшой дождь</translation>
+        </message>
+        <message>
+            <source>Rain</source>
+            <translation>Дождь</translation>
+        </message>
+        <message>
+            <source>Light snow</source>
+            <translation>Небольшой снег</translation>
+        </message>
+        <message>
+            <source>Snow</source>
+            <translation>Снег</translation>
+        </message>
+        <message>
+            <source>Thunderstorms</source>
+            <translation>Грозы</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Сегодня</translation>
         </message>
     </context>
     <context>
@@ -2091,6 +2220,14 @@
         <message>
             <source>Best performance</source>
             <translation>Максимальная производительность</translation>
+        </message>
+        <message>
+            <source>Camera on</source>
+            <translation>Камера включена</translation>
+        </message>
+        <message>
+            <source>Camera off</source>
+            <translation>Камера выключена</translation>
         </message>
     </context>
     <context>
@@ -2213,6 +2350,17 @@
         <message>
             <source>Use the arrow keys to pick a zone, then press Enter.</source>
             <translation>Выберите зону клавишами со стрелками и нажмите Enter.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PinnedArea</name>
+        <message>
+            <source>Folder</source>
+            <translation>Папка</translation>
+        </message>
+        <message>
+            <source>Folder name</source>
+            <translation>Имя папки</translation>
         </message>
     </context>
     <context>
@@ -2452,6 +2600,13 @@
         </message>
     </context>
     <context>
+        <name>Splash</name>
+        <message>
+            <source>Welcome</source>
+            <translation>Добро пожаловать</translation>
+        </message>
+    </context>
+    <context>
         <name>StartButton</name>
         <message>
             <source>Start</source>
@@ -2547,6 +2702,17 @@
         <message>
             <source>Shut down</source>
             <translation>Завершение работы</translation>
+        </message>
+    </context>
+    <context>
+        <name>StartingCard</name>
+        <message>
+            <source>Starting %1</source>
+            <translation>Запуск %1</translation>
+        </message>
+        <message>
+            <source>Starting</source>
+            <translation>Запуск</translation>
         </message>
     </context>
     <context>
@@ -2927,6 +3093,17 @@
         </message>
     </context>
     <context>
+        <name>VietnamPlaces</name>
+        <message>
+            <source>before July 2025</source>
+            <translation>до июля 2025 г.</translation>
+        </message>
+        <message>
+            <source>Vietnam</source>
+            <translation>Вьетнам</translation>
+        </message>
+    </context>
+    <context>
         <name>VpnPage</name>
         <message>
             <source>Connected</source>
@@ -3041,6 +3218,14 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>Места не найдены. Проверьте написание или попробуйте крупный город поблизости.</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>Поиск на карте</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>Этого места пока нет на карте. Попробуйте указать его район или провинцию.</translation>
         </message>
     </context>
     <context>
@@ -3184,6 +3369,14 @@
         <message>
             <source>Network settings</source>
             <translation>Параметры сети</translation>
+        </message>
+        <message>
+            <source>Asking your phone to share its connection</source>
+            <translation>Телефон получает запрос на раздачу подключения</translation>
+        </message>
+        <message>
+            <source>Instant hotspot, no password needed</source>
+            <translation>Мгновенная точка доступа, пароль не нужен</translation>
         </message>
     </context>
     <context>
@@ -4521,6 +4714,94 @@
         <message>
             <source>To switch, press Windows key + Space</source>
             <translation>Для переключения нажмите клавишу Windows + Пробел</translation>
+        </message>
+        <message>
+            <source>Turn off notifications from %1</source>
+            <translation>Отключить уведомления от %1</translation>
+        </message>
+        <message>
+            <source>Notification settings</source>
+            <translation>Параметры уведомлений</translation>
+        </message>
+        <message>
+            <source>Downloading %1</source>
+            <translation>Скачивание %1</translation>
+        </message>
+        <message>
+            <source>Setting up %1</source>
+            <translation>Настройка %1</translation>
+        </message>
+        <message>
+            <source>%1's installer is asking something</source>
+            <translation>Установщик %1 задаёт вопрос</translation>
+        </message>
+        <message>
+            <source>%1 needs your password to carry on</source>
+            <translation>Для продолжения %1 нужен ваш пароль</translation>
+        </message>
+        <message>
+            <source>Installing %1</source>
+            <translation>Установка %1</translation>
+        </message>
+        <message>
+            <source>Waiting for you. Click to show.</source>
+            <translation>Ожидает вас. Нажмите, чтобы показать.</translation>
+        </message>
+        <message>
+            <source>%1. Click to show.</source>
+            <translation>%1. Нажмите, чтобы показать.</translation>
+        </message>
+        <message>
+            <source>Click to show.</source>
+            <translation>Нажмите, чтобы показать.</translation>
+        </message>
+        <message>
+            <source>Installs</source>
+            <translation>Установки</translation>
+        </message>
+        <message>
+            <source>No phone linked</source>
+            <translation>Телефон не связан</translation>
+        </message>
+        <message>
+            <source>%1, not connected</source>
+            <translation>%1, не подключён</translation>
+        </message>
+        <message>
+            <source>%1, %2% battery</source>
+            <translation>%1, заряд %2%</translation>
+        </message>
+        <message>
+            <source>%1, connected</source>
+            <translation>%1, подключён</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Телефон</translation>
+        </message>
+        <message>
+            <source>Desktop %1</source>
+            <translation>Рабочий стол %1</translation>
+        </message>
+        <message>
+            <source>New desktop</source>
+            <translation>Новый рабочий стол</translation>
+        </message>
+        <message>
+            <source>Move to</source>
+            <translation>Переместить на</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>Обновления возобновятся %1.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Обновления приостановлены</translation>
+        </message>
+        <message>
+            <source>Wild OS updates install by themselves. You can keep working.</source>
+            <translation>Обновления Wild OS устанавливаются сами. Можно продолжать работу.</translation>
         </message>
     </context>
     <context>

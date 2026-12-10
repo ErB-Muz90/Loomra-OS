@@ -912,6 +912,21 @@
         </message>
     </context>
     <context>
+        <name>RewindCli</name>
+        <message>
+            <source>There is already something called %1 there.</source>
+            <translation>Sudah ada sesuatu bernama %1 di situ.</translation>
+        </message>
+        <message>
+            <source>Couldn't write to %1.</source>
+            <translation>Tidak dapat menulis ke %1.</translation>
+        </message>
+        <message>
+            <source>%1 isn't in that backup.</source>
+            <translation>%1 tiada dalam sandaran itu.</translation>
+        </message>
+    </context>
+    <context>
         <name>Runner</name>
         <message>
             <source>The backup drive isn't plugged in.</source>
@@ -1239,6 +1254,14 @@
         <message>
             <source>Settings</source>
             <translation>Tetapan</translation>
+        </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Tutup navigasi</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Buka navigasi</translation>
         </message>
     </context>
     <context>

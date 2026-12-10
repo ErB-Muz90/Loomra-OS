@@ -98,6 +98,10 @@
             <source>Details</source>
             <translation>விவரங்கள்</translation>
         </message>
+        <message>
+            <source>Rewind</source>
+            <translation>பின்னோக்கு</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -171,6 +175,13 @@
         <message>
             <source>Created</source>
             <translation>உருவாக்கப்பட்டது</translation>
+        </message>
+    </context>
+    <context>
+        <name>DetailsView</name>
+        <message>
+            <source>Select all</source>
+            <translation>அனைத்தையும் தேர்ந்தெடு</translation>
         </message>
     </context>
     <context>
@@ -278,6 +289,18 @@
             <source>Type the address as \\computer\folder, such as \\nas\Media</source>
             <translation>முகவரியை \\computer\folder என உள்ளிடவும், எடுத்துக்காட்டாக \\nas\Media</translation>
         </message>
+        <message>
+            <source>Disc image</source>
+            <translation>வட்டுப் படிமம்</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. Check that you can read it, then try again.</source>
+            <translation>இந்த வட்டுப் படிமத்தைத் திறக்க முடியவில்லை. அதைப் படிக்க உங்களுக்கு அனுமதி உள்ளதா எனச் சரிபார்த்து, மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
+            <translation>இந்த வட்டுப் படிமத்தைத் திறக்க முடியவில்லை. அது சேதமடைந்திருக்கலாம், அல்லது Wild OS படிக்கக்கூடிய வட்டுப் படிம வகையாக இல்லாமல் இருக்கலாம்.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -307,11 +330,11 @@
         </message>
         <message>
             <source>Select Continue to open it as an administrator. You will be asked for your password.</source>
-            <translation type="unfinished" />
+            <translation>நிர்வாகியாகத் திறக்க தொடர் என்பதைத் தேர்ந்தெடுக்கவும். உங்கள் கடவுச்சொல் கேட்கப்படும்.</translation>
         </message>
         <message>
             <source>Continue</source>
-            <translation type="unfinished">தொடர்</translation>
+            <translation>தொடர்</translation>
         </message>
     </context>
     <context>
@@ -371,34 +394,6 @@
         <message>
             <source>Network sharing did not change. Your account may need to be allowed to share folders (the sambashare group).</source>
             <translation>நெட்வொர்க் பகிர்வு மாறவில்லை. கோப்புறைகளைப் பகிர உங்கள் கணக்குக்கு அனுமதி தேவைப்படலாம் (sambashare குழு).</translation>
-        </message>
-        <message>
-            <source>%1, changed %2</source>
-            <translation>%1, %2 அன்று மாற்றப்பட்டது</translation>
-        </message>
-        <message>
-            <source>Restore this version?</source>
-            <translation>இந்தப் பதிப்பை மீட்டெடுக்கவா?</translation>
-        </message>
-        <message>
-            <source>%1 will be replaced with the earlier copy. You cannot undo this.</source>
-            <translation>%1 முந்தைய நகலால் மாற்றப்படும். இதைச் செயல்தவிர்க்க முடியாது.</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>மீட்டெடு</translation>
-        </message>
-        <message>
-            <source>restore this</source>
-            <translation>இதை மீட்டெடுக்க</translation>
-        </message>
-        <message>
-            <source>Copy made: %1</source>
-            <translation>நகல் உருவாக்கப்பட்டது: %1</translation>
-        </message>
-        <message>
-            <source>copy this</source>
-            <translation>இதை நகலெடுக்க</translation>
         </message>
         <message>
             <source>A name cannot contain /. Try a different name.</source>
@@ -756,6 +751,42 @@
             <source>Open in safe box</source>
             <translation>பாதுகாப்புப் பெட்டியில் திற</translation>
         </message>
+        <message>
+            <source>PC nearby…</source>
+            <translation>அருகிலுள்ள கணினி…</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the device is connected with Send files on.</source>
+            <translation>கோப்புகள் அனுப்பப்படவில்லை. கோப்புகளை அனுப்பு இயக்கத்தில் உள்ள நிலையில் சாதனம் இணைக்கப்பட்டுள்ளதா எனச் சரிபார்க்கவும்.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Only files on this PC can be sent.</source>
+            <translation>சில கோப்புகள் அனுப்பப்படவில்லை. இந்தக் கணினியில் உள்ள கோப்புகளை மட்டுமே அனுப்ப முடியும்.</translation>
+        </message>
+        <message>
+            <source>Redo move</source>
+            <translation>நகர்த்தலை மீண்டும் செய்</translation>
+        </message>
+        <message>
+            <source>Redo copy</source>
+            <translation>நகலெடுத்ததை மீண்டும் செய்</translation>
+        </message>
+        <message>
+            <source>Redo rename</source>
+            <translation>மறுபெயரிடலை மீண்டும் செய்</translation>
+        </message>
+        <message>
+            <source>Redo delete</source>
+            <translation>நீக்கத்தை மீண்டும் செய்</translation>
+        </message>
+        <message>
+            <source>Redo new folder</source>
+            <translation>புதிய கோப்புறையை மீண்டும் செய்</translation>
+        </message>
+        <message>
+            <source>Redo</source>
+            <translation>மீண்டும் செய்</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1079,6 +1110,130 @@
             <source>Disconnect</source>
             <translation>துண்டி</translation>
         </message>
+        <message>
+            <source>Saved versions of %1</source>
+            <translation>%1 இன் சேமித்த பதிப்புகள்</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>இப்போது</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>நகலாகத் திரும்ப வை</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>திரும்ப வை</translation>
+        </message>
+        <message>
+            <source>Looking on the backup drive…</source>
+            <translation>காப்புப் பிரதி டிரைவில் தேடுகிறது…</translation>
+        </message>
+        <message>
+            <source>No earlier versions yet.</source>
+            <translation>இன்னும் முந்தைய பதிப்புகள் இல்லை.</translation>
+        </message>
+        <message>
+            <source>Item check boxes</source>
+            <translation>உருப்படித் தேர்வுப் பெட்டிகள்</translation>
+        </message>
+        <message>
+            <source>Group by</source>
+            <translation>இதன்படி குழுவாக்கு</translation>
+        </message>
+        <message>
+            <source>(None)</source>
+            <translation>(எதுவுமில்லை)</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>பெயர்</translation>
+        </message>
+        <message>
+            <source>Date modified</source>
+            <translation>மாற்றிய தேதி</translation>
+        </message>
+        <message>
+            <source>Type</source>
+            <translation>வகை</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>அளவு</translation>
+        </message>
+        <message>
+            <source>Apply to all folders</source>
+            <translation>எல்லாக் கோப்புறைகளுக்கும் பொருத்து</translation>
+        </message>
+        <message>
+            <source>Reset all folders</source>
+            <translation>எல்லாக் கோப்புறைகளையும் மீட்டமை</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>தனியுரிமை</translation>
+        </message>
+        <message>
+            <source>Show recently used files</source>
+            <translation>சமீபத்தில் பயன்படுத்திய கோப்புகளைக் காட்டு</translation>
+        </message>
+        <message>
+            <source>Show frequently used folders</source>
+            <translation>அடிக்கடி பயன்படுத்தும் கோப்புறைகளைக் காட்டு</translation>
+        </message>
+        <message>
+            <source>Clear Files history</source>
+            <translation>கோப்புகள் வரலாற்றை அழி</translation>
+        </message>
+        <message>
+            <source>Mount</source>
+            <translation>மவுண்ட் செய்</translation>
+        </message>
+        <message>
+            <source>Remove from Favourites</source>
+            <translation>பிடித்தவையிலிருந்து அகற்று</translation>
+        </message>
+        <message>
+            <source>Add to Favourites</source>
+            <translation>பிடித்தவையில் சேர்</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>பின்னோக்கு</translation>
+        </message>
+        <message>
+            <source>Open file location</source>
+            <translation>கோப்பின் இருப்பிடத்தைத் திற</translation>
+        </message>
+        <message>
+            <source>Remove from list</source>
+            <translation>பட்டியலிலிருந்து அகற்று</translation>
+        </message>
+        <message>
+            <source>Unpin from Quick access</source>
+            <translation>விரைவு அணுகலிலிருந்து பின் நீக்கு</translation>
+        </message>
+        <message>
+            <source>Pin to Quick access</source>
+            <translation>விரைவு அணுகலில் பின் செய்</translation>
+        </message>
+        <message>
+            <source>Remove from Quick access</source>
+            <translation>விரைவு அணுகலிலிருந்து அகற்று</translation>
+        </message>
+        <message>
+            <source>Clear Files history?</source>
+            <translation>கோப்புகள் வரலாற்றை அழிக்கவா?</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
+            <translation>நீங்கள் சமீபத்தில் திறந்த கோப்புகளையும் அதிகம் திறக்கும் கோப்புறைகளையும் முகப்பு மறந்துவிடும். தொடக்கத்தில் பரிந்துரைக்கப்படும் கோப்புகளும் அழிக்கப்படும். உங்கள் கோப்புகளும் பிடித்தவையும் அப்படியே இருக்கும்.</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>அழி</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>
@@ -1220,15 +1375,115 @@
         </message>
         <message>
             <source>Administrator</source>
-            <translation type="unfinished" />
+            <translation>நிர்வாகி</translation>
         </message>
         <message>
             <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கோப்புறையை நிர்வாகியாகத் திறந்துள்ளீர்கள். இங்கே நீங்கள் மாற்றும் எதுவும் Wild OS ஐயே மாற்றும், எனவே கவனமாக இருக்கவும்.</translation>
         </message>
         <message>
             <source>Network drive</source>
             <translation>நெட்வொர்க் டிரைவ்</translation>
+        </message>
+        <message>
+            <source>Date created</source>
+            <translation>உருவாக்கிய தேதி</translation>
+        </message>
+        <message>
+            <source>Dimensions</source>
+            <translation>பரிமாணங்கள்</translation>
+        </message>
+        <message>
+            <source>Length</source>
+            <translation>நீளம்</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>ஆசிரியர்கள்</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>இன்று</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>நேற்று</translation>
+        </message>
+        <message>
+            <source>Earlier this week</source>
+            <translation>இந்த வாரம் முன்னதாக</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>கடந்த வாரம்</translation>
+        </message>
+        <message>
+            <source>Earlier this month</source>
+            <translation>இந்த மாதம் முன்னதாக</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>கடந்த மாதம்</translation>
+        </message>
+        <message>
+            <source>Earlier this year</source>
+            <translation>இந்த ஆண்டு முன்னதாக</translation>
+        </message>
+        <message>
+            <source>A long time ago</source>
+            <translation>வெகு காலத்திற்கு முன்</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>காலி</translation>
+        </message>
+        <message>
+            <source>Tiny (under 16 KB)</source>
+            <translation>மிகச் சிறியது (16 KB க்குக் கீழ்)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>சிறியது (16 KB முதல் 1 MB வரை)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>நடுத்தரம் (1 முதல் 128 MB வரை)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>பெரியது (128 MB முதல் 1 GB வரை)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>மிகப் பெரியது (1 முதல் 4 GB வரை)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>பிரம்மாண்டம் (4 GB க்கு மேல்)</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>மற்றவை</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>தேதி</translation>
+        </message>
+        <message>
+            <source>File location</source>
+            <translation>கோப்பின் இருப்பிடம்</translation>
+        </message>
+        <message>
+            <source>Folders</source>
+            <translation>கோப்புறைகள்</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>பிடித்தவை</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>சமீபத்தியவை</translation>
         </message>
     </context>
     <context>
@@ -1471,10 +1726,28 @@
         </message>
     </context>
     <context>
+        <name>GroupHeader</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+    </context>
+    <context>
         <name>ImageProviders</name>
         <message>
             <source>No preview</source>
             <translation>முன்னோட்டம் இல்லை</translation>
+        </message>
+    </context>
+    <context>
+        <name>ItemCheck</name>
+        <message>
+            <source>Select %1</source>
+            <translation>%1 ஐத் தேர்ந்தெடு</translation>
         </message>
     </context>
     <context>
@@ -1538,6 +1811,21 @@
         </message>
     </context>
     <context>
+        <name>LinkedDevices</name>
+        <message>
+            <source>Phone</source>
+            <translation>ஃபோன்</translation>
+        </message>
+        <message>
+            <source>PC</source>
+            <translation>கணினி</translation>
+        </message>
+        <message>
+            <source>%1 (not connected)</source>
+            <translation>%1 (இணைக்கப்படவில்லை)</translation>
+        </message>
+    </context>
+    <context>
         <name>MapDriveDialog</name>
         <message>
             <source>Map network drive</source>
@@ -1593,6 +1881,29 @@
         <message>
             <source>Search</source>
             <translation>தேடு</translation>
+        </message>
+    </context>
+    <context>
+        <name>NearbyDialog</name>
+        <message>
+            <source>Send to a PC nearby</source>
+            <translation>அருகிலுள்ள கணினிக்கு அனுப்பு</translation>
+        </message>
+        <message>
+            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>இந்த நெட்வொர்க்கில் உள்ள, இந்தக் கணினியுடன் இணைக்கப்படாத Wild OS கணினிகள். எதுவும் வருவதற்கு முன் மற்றக் கணினி கேட்கும்.</translation>
+        </message>
+        <message>
+            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
+            <translation>அருகிலுள்ள கணினிகளைத் தேடுகிறது. அவற்றுக்கு Wild OS தேவை, மேலும் இரண்டிலும் இந்த நெட்வொர்க் தனிப்பட்ட எனக் குறிக்கப்பட்டிருக்க வேண்டும்.</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>அனுப்பு</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ரத்துசெய்</translation>
         </message>
     </context>
     <context>
@@ -1658,7 +1969,7 @@
         </message>
         <message>
             <source>Phone</source>
-            <translation type="unfinished" />
+            <translation>ஃபோன்</translation>
         </message>
     </context>
     <context>
@@ -1720,10 +2031,6 @@
         <message>
             <source>Details</source>
             <translation>விவரங்கள்</translation>
-        </message>
-        <message>
-            <source>Previous versions</source>
-            <translation>முந்தைய பதிப்புகள்</translation>
         </message>
         <message>
             <source>Name</source>
@@ -1870,40 +2177,27 @@
             <translation>இந்தக் கோப்பில் ஆசிரியர் அல்லது கேமரா போன்ற வேறு விவரங்கள் எதுவும் இல்லை.</translation>
         </message>
         <message>
-            <source>Earlier copies kept by the drive's snapshots, newest first.</source>
-            <translation>டிரைவின் ஸ்னாப்ஷாட்கள் வைத்திருக்கும் முந்தைய நகல்கள், புதியது முதலில்.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>திற</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>மீட்டெடு</translation>
-        </message>
-        <message>
-            <source>No previous versions</source>
-            <translation>முந்தைய பதிப்புகள் இல்லை</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this folder. Make a copy now to keep one by hand.</source>
-            <translation>இந்த டிரைவ் ஸ்னாப்ஷாட்களை வைத்திருக்காது, அதனால் இந்தக் கோப்புறையின் முந்தைய நகல்கள் இல்லை. ஒன்றைக் கையால் வைத்திருக்க இப்போது ஒரு நகலை உருவாக்கவும்.</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this file. Make a copy now to keep one by hand.</source>
-            <translation>இந்த டிரைவ் ஸ்னாப்ஷாட்களை வைத்திருக்காது, அதனால் இந்தக் கோப்பின் முந்தைய நகல்கள் இல்லை. ஒன்றைக் கையால் வைத்திருக்க இப்போது ஒரு நகலை உருவாக்கவும்.</translation>
-        </message>
-        <message>
-            <source>Make a copy now</source>
-            <translation>இப்போது நகலை உருவாக்கு</translation>
-        </message>
-        <message>
             <source>Cancel</source>
             <translation>ரத்துசெய்</translation>
         </message>
         <message>
             <source>OK</source>
             <translation>சரி</translation>
+        </message>
+    </context>
+    <context>
+        <name>QuickAccess</name>
+        <message>
+            <source>Quick access</source>
+            <translation>விரைவு அணுகல்</translation>
+        </message>
+        <message>
+            <source>Files you open will show here, and files you add to Favourites from their menu.</source>
+            <translation>நீங்கள் திறக்கும் கோப்புகளும், அவற்றின் மெனுவிலிருந்து பிடித்தவையில் சேர்க்கும் கோப்புகளும் இங்கே காட்டப்படும்.</translation>
+        </message>
+        <message>
+            <source>Files you add to Favourites from their menu will show here.</source>
+            <translation>அவற்றின் மெனுவிலிருந்து பிடித்தவையில் சேர்க்கும் கோப்புகள் இங்கே காட்டப்படும்.</translation>
         </message>
     </context>
     <context>
@@ -1993,6 +2287,203 @@
         <message>
             <source>New name</source>
             <translation>புதிய பெயர்</translation>
+        </message>
+    </context>
+    <context>
+        <name>Rewind</name>
+        <message>
+            <source>Plug in your backup drive to go back this far.</source>
+            <translation>இவ்வளவு பின்னோக்கிச் செல்ல உங்கள் காப்புப் பிரதி டிரைவைச் செருகவும்.</translation>
+        </message>
+        <message>
+            <source>Open Backup and type its password to go back this far.</source>
+            <translation>இவ்வளவு பின்னோக்கிச் செல்ல காப்புப் பிரதியைத் திறந்து அதன் கடவுச்சொல்லை உள்ளிடவும்.</translation>
+        </message>
+        <message>
+            <source>The backup drive is busy. Try again in a few minutes.</source>
+            <translation>காப்புப் பிரதி டிரைவ் வேலையாக உள்ளது. சில நிமிடங்களில் மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>The backup drive couldn't be read.</source>
+            <translation>காப்புப் பிரதி டிரைவைப் படிக்க முடியவில்லை.</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>இப்போது</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minute(s) ago</source>
+            <translation>
+                <numerusform>%n நிமிடத்திற்கு முன்</numerusform>
+                <numerusform>%n நிமிடங்களுக்கு முன்</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n hour(s) ago</source>
+            <translation>
+                <numerusform>%n மணிநேரத்திற்கு முன்</numerusform>
+                <numerusform>%n மணிநேரங்களுக்கு முன்</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>நேற்று</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n day(s) ago</source>
+            <translation>
+                <numerusform>%n நாளுக்கு முன்</numerusform>
+                <numerusform>%n நாட்களுக்கு முன்</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n week(s) ago</source>
+            <translation>
+                <numerusform>%n வாரத்திற்கு முன்</numerusform>
+                <numerusform>%n வாரங்களுக்கு முன்</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n month(s) ago</source>
+            <translation>
+                <numerusform>%n மாதத்திற்கு முன்</numerusform>
+                <numerusform>%n மாதங்களுக்கு முன்</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n year(s) ago</source>
+            <translation>
+                <numerusform>%n ஆண்டுக்கு முன்</numerusform>
+                <numerusform>%n ஆண்டுகளுக்கு முன்</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Your backup drive keeps one each day.</source>
+            <translation>உங்கள் காப்புப் பிரதி டிரைவ் தினமும் ஒன்றை வைத்திருக்கும்.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one every 15 minutes that a file has changed.</source>
+            <translation>ஒரு கோப்பு மாறிய ஒவ்வொரு 15 நிமிடத்திற்கும் பின்னோக்கு ஒன்றைச் சேமிக்கும்.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each day that a file has changed.</source>
+            <translation>ஒரு கோப்பு மாறிய ஒவ்வொரு நாளும் பின்னோக்கு ஒன்றைச் சேமிக்கும்.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each hour that a file has changed.</source>
+            <translation>ஒரு கோப்பு மாறிய ஒவ்வொரு மணிநேரமும் பின்னோக்கு ஒன்றைச் சேமிக்கும்.</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Backup isn't installed.</source>
+            <translation>காப்புப் பிரதி நிறுவப்படவில்லை.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be opened.</source>
+            <translation>அந்தப் பதிப்பைத் திறக்க முடியவில்லை.</translation>
+        </message>
+        <message>
+            <source>The copy couldn't be made.</source>
+            <translation>நகலை உருவாக்க முடியவில்லை.</translation>
+        </message>
+        <message>
+            <source>Copy made: %1</source>
+            <translation>நகல் உருவாக்கப்பட்டது: %1</translation>
+        </message>
+        <message>
+            <source>Today's version couldn't be kept, so nothing was put back.</source>
+            <translation>இன்றைய பதிப்பை வைத்திருக்க முடியவில்லை, எனவே எதுவும் திரும்ப வைக்கப்படவில்லை.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be put back.</source>
+            <translation>அந்தப் பதிப்பைத் திரும்ப வைக்க முடியவில்லை.</translation>
+        </message>
+        <message>
+            <source>%1 is back to how it was %2.</source>
+            <translation>%1, %2 இருந்த நிலைக்குத் திரும்பியது.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindBar</name>
+        <message>
+            <source>This is the folder as it is now. Nothing here can be changed while Rewind is open.</source>
+            <translation>இது இப்போதுள்ள கோப்புறை. பின்னோக்கு திறந்திருக்கும்போது இங்கே எதையும் மாற்ற முடியாது.</translation>
+        </message>
+        <message>
+            <source>This is how the folder was. Nothing here can be changed.</source>
+            <translation>கோப்புறை முன்பு இப்படி இருந்தது. இங்கே எதையும் மாற்ற முடியாது.</translation>
+        </message>
+        <message>
+            <source>Back to now</source>
+            <translation>இப்போதைக்குத் திரும்பு</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindDock</name>
+        <message>
+            <source>Drag the timeline back to see earlier versions.</source>
+            <translation>முந்தைய பதிப்புகளைப் பார்க்க காலவரிசையைப் பின்னால் இழுக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Pick a file to put it back.</source>
+            <translation>திரும்ப வைக்க ஒரு கோப்பைத் தேர்ந்தெடுக்கவும்.</translation>
+        </message>
+        <message>
+            <source>%1 comes back to this folder.</source>
+            <translation>%1 இந்தக் கோப்புறைக்குத் திரும்பும்.</translation>
+        </message>
+        <message>
+            <source>%1 is the same now as it was then.</source>
+            <translation>%1 அப்போது இருந்தது போலவே இப்போதும் உள்ளது.</translation>
+        </message>
+        <message>
+            <source>%1 can come back as a copy from %2.</source>
+            <translation>%1, %2 இலிருந்து நகலாகத் திரும்பலாம்.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version is kept in Rewind.</source>
+            <translation>%1, %2 இருந்த நிலைக்குத் திரும்பும். இன்றைய பதிப்பு பின்னோக்கில் வைக்கப்படும்.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version goes to the Recycle Bin.</source>
+            <translation>%1, %2 இருந்த நிலைக்குத் திரும்பும். இன்றைய பதிப்பு மறுசுழற்சி தொட்டிக்குச் செல்லும்.</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>காலவரிசை</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>நகலாகத் திரும்ப வை</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>திரும்ப வை</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindFolder</name>
+        <message>
+            <source>This folder wasn't in that backup.</source>
+            <translation>இந்தக் கோப்புறை அந்தக் காப்புப் பிரதியில் இல்லை.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindView</name>
+        <message>
+            <source>Deleted since</source>
+            <translation>அதன் பிறகு நீக்கப்பட்டது</translation>
+        </message>
+        <message>
+            <source>Different from now</source>
+            <translation>இப்போதிலிருந்து வேறுபட்டது</translation>
+        </message>
+        <message>
+            <source>This folder was empty then.</source>
+            <translation>அப்போது இந்தக் கோப்புறை காலியாக இருந்தது.</translation>
         </message>
     </context>
     <context>

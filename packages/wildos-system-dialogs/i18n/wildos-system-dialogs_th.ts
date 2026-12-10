@@ -91,6 +91,10 @@
             <source>Approve on your phone</source>
             <translation>อนุมัติบนโทรศัพท์</translation>
         </message>
+        <message>
+            <source>Touch your security key.</source>
+            <translation>แตะที่คีย์ความปลอดภัยของคุณ</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -708,6 +712,22 @@
         <message>
             <source>No</source>
             <translation>ไม่</translation>
+        </message>
+        <message>
+            <source>Your password or PIN (%1)</source>
+            <translation>รหัสผ่านหรือ PIN ของคุณ (%1)</translation>
+        </message>
+        <message>
+            <source>Password or PIN for %1</source>
+            <translation>รหัสผ่านหรือ PIN สำหรับ %1</translation>
+        </message>
+        <message>
+            <source>Administrator password or PIN (%1)</source>
+            <translation>รหัสผ่านหรือ PIN ของผู้ดูแลระบบ (%1)</translation>
+        </message>
+        <message>
+            <source>Or plug in your security key, leave this empty and select Yes.</source>
+            <translation>หรือเสียบคีย์ความปลอดภัยของคุณ ปล่อยช่องนี้ว่างไว้ แล้วเลือกใช่</translation>
         </message>
     </context>
     <context>

@@ -98,6 +98,10 @@
             <source>Details</source>
             <translation>Information</translation>
         </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Återspolning</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -171,6 +175,13 @@
         <message>
             <source>Created</source>
             <translation>Skapad</translation>
+        </message>
+    </context>
+    <context>
+        <name>DetailsView</name>
+        <message>
+            <source>Select all</source>
+            <translation>Markera alla</translation>
         </message>
     </context>
     <context>
@@ -278,6 +289,18 @@
             <source>Type the address as \\computer\folder, such as \\nas\Media</source>
             <translation>Skriv adressen som \\computer\folder, till exempel \\nas\Media</translation>
         </message>
+        <message>
+            <source>Disc image</source>
+            <translation>Skivavbildning</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. Check that you can read it, then try again.</source>
+            <translation>Den här skivavbildningen kunde inte öppnas. Kontrollera att du kan läsa den och försök igen.</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
+            <translation>Den här skivavbildningen kunde inte öppnas. Den kan vara skadad eller av en typ som Wild OS inte kan läsa.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -307,11 +330,11 @@
         </message>
         <message>
             <source>Select Continue to open it as an administrator. You will be asked for your password.</source>
-            <translation type="unfinished" />
+            <translation>Välj Fortsätt för att öppna den som administratör. Du blir ombedd att ange ditt lösenord.</translation>
         </message>
         <message>
             <source>Continue</source>
-            <translation type="unfinished">Fortsätt</translation>
+            <translation>Fortsätt</translation>
         </message>
     </context>
     <context>
@@ -371,34 +394,6 @@
         <message>
             <source>Network sharing did not change. Your account may need to be allowed to share folders (the sambashare group).</source>
             <translation>Nätverksdelningen ändrades inte. Ditt konto kan behöva tillåtelse att dela mappar (gruppen sambashare).</translation>
-        </message>
-        <message>
-            <source>%1, changed %2</source>
-            <translation>%1, ändrad %2</translation>
-        </message>
-        <message>
-            <source>Restore this version?</source>
-            <translation>Vill du återställa den här versionen?</translation>
-        </message>
-        <message>
-            <source>%1 will be replaced with the earlier copy. You cannot undo this.</source>
-            <translation>%1 ersätts med den tidigare kopian. Du kan inte ångra detta.</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>Återställ</translation>
-        </message>
-        <message>
-            <source>restore this</source>
-            <translation>återställa det här</translation>
-        </message>
-        <message>
-            <source>Copy made: %1</source>
-            <translation>Kopia skapad: %1</translation>
-        </message>
-        <message>
-            <source>copy this</source>
-            <translation>kopiera det här</translation>
         </message>
         <message>
             <source>A name cannot contain /. Try a different name.</source>
@@ -756,6 +751,42 @@
             <source>Open in safe box</source>
             <translation>Öppna i säkert fack</translation>
         </message>
+        <message>
+            <source>PC nearby…</source>
+            <translation>Dator i närheten…</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the device is connected with Send files on.</source>
+            <translation>Filerna skickades inte. Kontrollera att enheten är ansluten och har Skicka filer på.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Only files on this PC can be sent.</source>
+            <translation>Vissa filer skickades inte. Bara filer på den här datorn kan skickas.</translation>
+        </message>
+        <message>
+            <source>Redo move</source>
+            <translation>Gör om flytt</translation>
+        </message>
+        <message>
+            <source>Redo copy</source>
+            <translation>Gör om kopiering</translation>
+        </message>
+        <message>
+            <source>Redo rename</source>
+            <translation>Gör om namnbyte</translation>
+        </message>
+        <message>
+            <source>Redo delete</source>
+            <translation>Gör om borttagning</translation>
+        </message>
+        <message>
+            <source>Redo new folder</source>
+            <translation>Gör om ny mapp</translation>
+        </message>
+        <message>
+            <source>Redo</source>
+            <translation>Gör om</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1079,6 +1110,130 @@
             <source>Disconnect</source>
             <translation>Koppla från</translation>
         </message>
+        <message>
+            <source>Saved versions of %1</source>
+            <translation>Sparade versioner av %1</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Nu</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>Lägg tillbaka som kopia</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>Lägg tillbaka</translation>
+        </message>
+        <message>
+            <source>Looking on the backup drive…</source>
+            <translation>Letar på säkerhetskopieringsenheten…</translation>
+        </message>
+        <message>
+            <source>No earlier versions yet.</source>
+            <translation>Inga tidigare versioner än.</translation>
+        </message>
+        <message>
+            <source>Item check boxes</source>
+            <translation>Kryssrutor för objekt</translation>
+        </message>
+        <message>
+            <source>Group by</source>
+            <translation>Gruppera efter</translation>
+        </message>
+        <message>
+            <source>(None)</source>
+            <translation>(Ingen)</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Namn</translation>
+        </message>
+        <message>
+            <source>Date modified</source>
+            <translation>Ändringsdatum</translation>
+        </message>
+        <message>
+            <source>Type</source>
+            <translation>Typ</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>Storlek</translation>
+        </message>
+        <message>
+            <source>Apply to all folders</source>
+            <translation>Använd för alla mappar</translation>
+        </message>
+        <message>
+            <source>Reset all folders</source>
+            <translation>Återställ alla mappar</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>Sekretess</translation>
+        </message>
+        <message>
+            <source>Show recently used files</source>
+            <translation>Visa senast använda filer</translation>
+        </message>
+        <message>
+            <source>Show frequently used folders</source>
+            <translation>Visa ofta använda mappar</translation>
+        </message>
+        <message>
+            <source>Clear Files history</source>
+            <translation>Rensa historiken i Filer</translation>
+        </message>
+        <message>
+            <source>Mount</source>
+            <translation>Montera</translation>
+        </message>
+        <message>
+            <source>Remove from Favourites</source>
+            <translation>Ta bort från Favoriter</translation>
+        </message>
+        <message>
+            <source>Add to Favourites</source>
+            <translation>Lägg till i Favoriter</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Återspolning</translation>
+        </message>
+        <message>
+            <source>Open file location</source>
+            <translation>Öppna filens plats</translation>
+        </message>
+        <message>
+            <source>Remove from list</source>
+            <translation>Ta bort från listan</translation>
+        </message>
+        <message>
+            <source>Unpin from Quick access</source>
+            <translation>Lossa från Snabbåtkomst</translation>
+        </message>
+        <message>
+            <source>Pin to Quick access</source>
+            <translation>Fäst på Snabbåtkomst</translation>
+        </message>
+        <message>
+            <source>Remove from Quick access</source>
+            <translation>Ta bort från Snabbåtkomst</translation>
+        </message>
+        <message>
+            <source>Clear Files history?</source>
+            <translation>Vill du rensa historiken i Filer?</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
+            <translation>Hem glömmer filerna du har öppnat nyligen och mapparna du öppnar mest. De rekommenderade filerna i Start rensas också. Dina filer och favoriter förblir som de är.</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Rensa</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>
@@ -1220,15 +1375,115 @@
         </message>
         <message>
             <source>Administrator</source>
-            <translation type="unfinished" />
+            <translation>Administratör</translation>
         </message>
         <message>
             <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation type="unfinished" />
+            <translation>Du öppnade den här mappen som administratör. Allt du ändrar här ändrar Wild OS självt, så var försiktig.</translation>
         </message>
         <message>
             <source>Network drive</source>
             <translation>Nätverksenhet</translation>
+        </message>
+        <message>
+            <source>Date created</source>
+            <translation>Skapad</translation>
+        </message>
+        <message>
+            <source>Dimensions</source>
+            <translation>Mått</translation>
+        </message>
+        <message>
+            <source>Length</source>
+            <translation>Längd</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>Författare</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>I dag</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>I går</translation>
+        </message>
+        <message>
+            <source>Earlier this week</source>
+            <translation>Tidigare i veckan</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>Förra veckan</translation>
+        </message>
+        <message>
+            <source>Earlier this month</source>
+            <translation>Tidigare i månaden</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>Förra månaden</translation>
+        </message>
+        <message>
+            <source>Earlier this year</source>
+            <translation>Tidigare i år</translation>
+        </message>
+        <message>
+            <source>A long time ago</source>
+            <translation>För länge sedan</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>Tom</translation>
+        </message>
+        <message>
+            <source>Tiny (under 16 KB)</source>
+            <translation>Pytteliten (under 16 kB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>Liten (16 kB till 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>Medel (1 till 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>Stor (128 MB till 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>Enorm (1 till 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>Gigantisk (över 4 GB)</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Annat</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Datum</translation>
+        </message>
+        <message>
+            <source>File location</source>
+            <translation>Filens plats</translation>
+        </message>
+        <message>
+            <source>Folders</source>
+            <translation>Mappar</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>Favoriter</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Senaste</translation>
         </message>
     </context>
     <context>
@@ -1471,10 +1726,28 @@
         </message>
     </context>
     <context>
+        <name>GroupHeader</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+    </context>
+    <context>
         <name>ImageProviders</name>
         <message>
             <source>No preview</source>
             <translation>Ingen förhandsvisning</translation>
+        </message>
+    </context>
+    <context>
+        <name>ItemCheck</name>
+        <message>
+            <source>Select %1</source>
+            <translation>Markera %1</translation>
         </message>
     </context>
     <context>
@@ -1538,6 +1811,21 @@
         </message>
     </context>
     <context>
+        <name>LinkedDevices</name>
+        <message>
+            <source>Phone</source>
+            <translation>Telefon</translation>
+        </message>
+        <message>
+            <source>PC</source>
+            <translation>Dator</translation>
+        </message>
+        <message>
+            <source>%1 (not connected)</source>
+            <translation>%1 (inte ansluten)</translation>
+        </message>
+    </context>
+    <context>
         <name>MapDriveDialog</name>
         <message>
             <source>Map network drive</source>
@@ -1593,6 +1881,29 @@
         <message>
             <source>Search</source>
             <translation>Sök</translation>
+        </message>
+    </context>
+    <context>
+        <name>NearbyDialog</name>
+        <message>
+            <source>Send to a PC nearby</source>
+            <translation>Skicka till en dator i närheten</translation>
+        </message>
+        <message>
+            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>Wild OS-datorer på det här nätverket som inte är länkade till den här. Den andra datorn frågar innan något tas emot.</translation>
+        </message>
+        <message>
+            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
+            <translation>Letar efter datorer i närheten. De behöver Wild OS, och det här nätverket markerat som Hem på båda.</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Skicka</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Avbryt</translation>
         </message>
     </context>
     <context>
@@ -1658,7 +1969,7 @@
         </message>
         <message>
             <source>Phone</source>
-            <translation type="unfinished" />
+            <translation>Telefon</translation>
         </message>
     </context>
     <context>
@@ -1720,10 +2031,6 @@
         <message>
             <source>Details</source>
             <translation>Information</translation>
-        </message>
-        <message>
-            <source>Previous versions</source>
-            <translation>Tidigare versioner</translation>
         </message>
         <message>
             <source>Name</source>
@@ -1870,40 +2177,27 @@
             <translation>Den här filen innehåller inga andra uppgifter, till exempel upphovsperson eller kamera.</translation>
         </message>
         <message>
-            <source>Earlier copies kept by the drive's snapshots, newest first.</source>
-            <translation>Tidigare kopior som sparats av enhetens ögonblicksbilder, de senaste först.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Öppna</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>Återställ</translation>
-        </message>
-        <message>
-            <source>No previous versions</source>
-            <translation>Inga tidigare versioner</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this folder. Make a copy now to keep one by hand.</source>
-            <translation>Den här enheten sparar inga ögonblicksbilder, så det finns inga tidigare kopior av den här mappen. Gör en kopia nu för att behålla en själv.</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this file. Make a copy now to keep one by hand.</source>
-            <translation>Den här enheten sparar inga ögonblicksbilder, så det finns inga tidigare kopior av den här filen. Gör en kopia nu för att behålla en själv.</translation>
-        </message>
-        <message>
-            <source>Make a copy now</source>
-            <translation>Gör en kopia nu</translation>
-        </message>
-        <message>
             <source>Cancel</source>
             <translation>Avbryt</translation>
         </message>
         <message>
             <source>OK</source>
             <translation>OK</translation>
+        </message>
+    </context>
+    <context>
+        <name>QuickAccess</name>
+        <message>
+            <source>Quick access</source>
+            <translation>Snabbåtkomst</translation>
+        </message>
+        <message>
+            <source>Files you open will show here, and files you add to Favourites from their menu.</source>
+            <translation>Filer du öppnar visas här, och filer du lägger till i Favoriter från deras meny.</translation>
+        </message>
+        <message>
+            <source>Files you add to Favourites from their menu will show here.</source>
+            <translation>Filer du lägger till i Favoriter från deras meny visas här.</translation>
         </message>
     </context>
     <context>
@@ -1993,6 +2287,203 @@
         <message>
             <source>New name</source>
             <translation>Nytt namn</translation>
+        </message>
+    </context>
+    <context>
+        <name>Rewind</name>
+        <message>
+            <source>Plug in your backup drive to go back this far.</source>
+            <translation>Anslut din säkerhetskopieringsenhet för att gå tillbaka så här långt.</translation>
+        </message>
+        <message>
+            <source>Open Backup and type its password to go back this far.</source>
+            <translation>Öppna Säkerhetskopiering och ange dess lösenord för att gå tillbaka så här långt.</translation>
+        </message>
+        <message>
+            <source>The backup drive is busy. Try again in a few minutes.</source>
+            <translation>Säkerhetskopieringsenheten är upptagen. Försök igen om några minuter.</translation>
+        </message>
+        <message>
+            <source>The backup drive couldn't be read.</source>
+            <translation>Säkerhetskopieringsenheten kunde inte läsas.</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Nu</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minute(s) ago</source>
+            <translation>
+                <numerusform>för %n minut sedan</numerusform>
+                <numerusform>för %n minuter sedan</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n hour(s) ago</source>
+            <translation>
+                <numerusform>för %n timme sedan</numerusform>
+                <numerusform>för %n timmar sedan</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>I går</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n day(s) ago</source>
+            <translation>
+                <numerusform>för %n dag sedan</numerusform>
+                <numerusform>för %n dagar sedan</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n week(s) ago</source>
+            <translation>
+                <numerusform>för %n vecka sedan</numerusform>
+                <numerusform>för %n veckor sedan</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n month(s) ago</source>
+            <translation>
+                <numerusform>för %n månad sedan</numerusform>
+                <numerusform>för %n månader sedan</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n year(s) ago</source>
+            <translation>
+                <numerusform>för %n år sedan</numerusform>
+                <numerusform>för %n år sedan</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Your backup drive keeps one each day.</source>
+            <translation>Din säkerhetskopieringsenhet sparar en varje dag.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one every 15 minutes that a file has changed.</source>
+            <translation>Återspolning sparar en var 15:e minut som en fil har ändrats.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each day that a file has changed.</source>
+            <translation>Återspolning sparar en varje dag som en fil har ändrats.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each hour that a file has changed.</source>
+            <translation>Återspolning sparar en varje timme som en fil har ändrats.</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Backup isn't installed.</source>
+            <translation>Säkerhetskopiering är inte installerat.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be opened.</source>
+            <translation>Den versionen kunde inte öppnas.</translation>
+        </message>
+        <message>
+            <source>The copy couldn't be made.</source>
+            <translation>Kopian kunde inte skapas.</translation>
+        </message>
+        <message>
+            <source>Copy made: %1</source>
+            <translation>Kopia skapad: %1</translation>
+        </message>
+        <message>
+            <source>Today's version couldn't be kept, so nothing was put back.</source>
+            <translation>Dagens version kunde inte behållas, så ingenting lades tillbaka.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be put back.</source>
+            <translation>Den versionen kunde inte läggas tillbaka.</translation>
+        </message>
+        <message>
+            <source>%1 is back to how it was %2.</source>
+            <translation>%1 är tillbaka som den var %2.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindBar</name>
+        <message>
+            <source>This is the folder as it is now. Nothing here can be changed while Rewind is open.</source>
+            <translation>Det här är mappen som den är nu. Ingenting här kan ändras medan Återspolning är öppen.</translation>
+        </message>
+        <message>
+            <source>This is how the folder was. Nothing here can be changed.</source>
+            <translation>Så här såg mappen ut. Ingenting här kan ändras.</translation>
+        </message>
+        <message>
+            <source>Back to now</source>
+            <translation>Tillbaka till nu</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindDock</name>
+        <message>
+            <source>Drag the timeline back to see earlier versions.</source>
+            <translation>Dra tidslinjen bakåt för att se tidigare versioner.</translation>
+        </message>
+        <message>
+            <source>Pick a file to put it back.</source>
+            <translation>Välj en fil för att lägga tillbaka den.</translation>
+        </message>
+        <message>
+            <source>%1 comes back to this folder.</source>
+            <translation>%1 kommer tillbaka till den här mappen.</translation>
+        </message>
+        <message>
+            <source>%1 is the same now as it was then.</source>
+            <translation>%1 är likadan nu som då.</translation>
+        </message>
+        <message>
+            <source>%1 can come back as a copy from %2.</source>
+            <translation>%1 kan komma tillbaka som en kopia från %2.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version is kept in Rewind.</source>
+            <translation>%1 går tillbaka till hur den var %2. Dagens version sparas i Återspolning.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version goes to the Recycle Bin.</source>
+            <translation>%1 går tillbaka till hur den var %2. Dagens version hamnar i Papperskorgen.</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>Tidslinje</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>Lägg tillbaka som kopia</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>Lägg tillbaka</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindFolder</name>
+        <message>
+            <source>This folder wasn't in that backup.</source>
+            <translation>Den här mappen fanns inte i den säkerhetskopian.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindView</name>
+        <message>
+            <source>Deleted since</source>
+            <translation>Borttagna sedan dess</translation>
+        </message>
+        <message>
+            <source>Different from now</source>
+            <translation>Skiljer sig från nu</translation>
+        </message>
+        <message>
+            <source>This folder was empty then.</source>
+            <translation>Den här mappen var tom då.</translation>
         </message>
     </context>
     <context>

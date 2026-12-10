@@ -912,6 +912,21 @@
         </message>
     </context>
     <context>
+        <name>RewindCli</name>
+        <message>
+            <source>There is already something called %1 there.</source>
+            <translation>Det finnes allerede noe som heter %1 der.</translation>
+        </message>
+        <message>
+            <source>Couldn't write to %1.</source>
+            <translation>Kunne ikke skrive til %1.</translation>
+        </message>
+        <message>
+            <source>%1 isn't in that backup.</source>
+            <translation>%1 finnes ikke i den sikkerhetskopien.</translation>
+        </message>
+    </context>
+    <context>
         <name>Runner</name>
         <message>
             <source>The backup drive isn't plugged in.</source>
@@ -1239,6 +1254,14 @@
         <message>
             <source>Settings</source>
             <translation>Innstillinger</translation>
+        </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Lukk navigasjon</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Åpne navigasjon</translation>
         </message>
     </context>
     <context>

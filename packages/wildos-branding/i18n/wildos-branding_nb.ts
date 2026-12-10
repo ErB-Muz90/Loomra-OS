@@ -242,13 +242,6 @@
         </message>
     </context>
     <context>
-        <name>AppTile</name>
-        <message>
-            <source>Folder %1</source>
-            <translation>Mappe %1</translation>
-        </message>
-    </context>
-    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -747,9 +740,6 @@
         </message>
     </context>
     <context>
-        <name>EncryptedChip</name>
-    </context>
-    <context>
         <name>Flyout</name>
         <message>
             <source>Or drag a window to a screen edge.</source>
@@ -1097,12 +1087,61 @@
             <source>More keyboard settings</source>
             <translation>Flere tastaturinnstillinger</translation>
         </message>
-    </context>
-    <context>
-        <name>FolderView</name>
         <message>
-            <source>Folder name</source>
-            <translation>Mappenavn</translation>
+            <source>just now</source>
+            <translation>akkurat nå</translation>
+        </message>
+        <message>
+            <source>1 min ago</source>
+            <translation>1 min siden</translation>
+        </message>
+        <message>
+            <source>%1 min ago</source>
+            <translation>%1 min siden</translation>
+        </message>
+        <message>
+            <source>1 hr ago</source>
+            <translation>1 t siden</translation>
+        </message>
+        <message>
+            <source>%1 hr ago</source>
+            <translation>%1 t siden</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>i går</translation>
+        </message>
+        <message>
+            <source>%1 days ago</source>
+            <translation>%1 dager siden</translation>
+        </message>
+        <message>
+            <source>%1%, charging</source>
+            <translation>%1%, lader</translation>
+        </message>
+        <message>
+            <source>Phone settings</source>
+            <translation>Telefoninnstillinger</translation>
+        </message>
+        <message>
+            <source>Hotspot</source>
+            <translation>Wi-Fi-sone</translation>
+        </message>
+        <message>
+            <source>Ring</source>
+            <translation>Ring</translation>
+        </message>
+        <message>
+            <source>From your phone</source>
+            <translation>Fra telefonen din</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Åpne i Filer</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Oppdateringer er satt på pause</translation>
         </message>
     </context>
     <context>
@@ -1508,6 +1547,10 @@
             <source>Power</source>
             <translation>Strøm</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>Trykk på sikkerhetsnøkkelen</translation>
+        </message>
     </context>
     <context>
         <name>Logout</name>
@@ -1710,6 +1753,10 @@
             <source>Sign in with</source>
             <translation>Logg på med</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>Trykk på sikkerhetsnøkkelen</translation>
+        </message>
     </context>
     <context>
         <name>MainBlock</name>
@@ -1806,6 +1853,37 @@
         <message>
             <source>Pause</source>
             <translation>Sett på pause</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Spill av</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>Neste spor</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaFlyout</name>
+        <message>
+            <source>Now playing</source>
+            <translation>Spilles nå</translation>
+        </message>
+        <message>
+            <source>Untitled</source>
+            <translation>Uten tittel</translation>
+        </message>
+        <message>
+            <source>Nothing playing</source>
+            <translation>Ingenting spilles</translation>
+        </message>
+        <message>
+            <source>Previous track</source>
+            <translation>Forrige spor</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Pause</translation>
         </message>
         <message>
             <source>Play</source>
@@ -1973,10 +2051,6 @@
     <context>
         <name>NotificationsCard</name>
         <message>
-            <source>Turn off notifications from %1</source>
-            <translation>Slå av varsler fra %1</translation>
-        </message>
-        <message>
             <source>Notification settings</source>
             <translation>Varselinnstillinger</translation>
         </message>
@@ -2015,6 +2089,61 @@
         <message>
             <source>New notifications from your apps will appear here.</source>
             <translation>Nye varsler fra appene dine vises her.</translation>
+        </message>
+    </context>
+    <context>
+        <name>OpenMeteoReport</name>
+        <message>
+            <source>Clear</source>
+            <translation>Klart</translation>
+        </message>
+        <message>
+            <source>Mostly clear</source>
+            <translation>Stort sett klart</translation>
+        </message>
+        <message>
+            <source>Partly cloudy</source>
+            <translation>Delvis skyet</translation>
+        </message>
+        <message>
+            <source>Cloudy</source>
+            <translation>Skyet</translation>
+        </message>
+        <message>
+            <source>Fog</source>
+            <translation>Tåke</translation>
+        </message>
+        <message>
+            <source>Drizzle</source>
+            <translation>Yr</translation>
+        </message>
+        <message>
+            <source>Freezing rain</source>
+            <translation>Underkjølt regn</translation>
+        </message>
+        <message>
+            <source>Light rain</source>
+            <translation>Lett regn</translation>
+        </message>
+        <message>
+            <source>Rain</source>
+            <translation>Regn</translation>
+        </message>
+        <message>
+            <source>Light snow</source>
+            <translation>Lett snø</translation>
+        </message>
+        <message>
+            <source>Snow</source>
+            <translation>Snø</translation>
+        </message>
+        <message>
+            <source>Thunderstorms</source>
+            <translation>Tordenvær</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>I dag</translation>
         </message>
     </context>
     <context>
@@ -2090,6 +2219,14 @@
         <message>
             <source>Best performance</source>
             <translation>Best ytelse</translation>
+        </message>
+        <message>
+            <source>Camera on</source>
+            <translation>Kamera på</translation>
+        </message>
+        <message>
+            <source>Camera off</source>
+            <translation>Kamera av</translation>
         </message>
     </context>
     <context>
@@ -2212,6 +2349,17 @@
         <message>
             <source>Use the arrow keys to pick a zone, then press Enter.</source>
             <translation>Bruk piltastene for å velge en sone, og trykk deretter Enter.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PinnedArea</name>
+        <message>
+            <source>Folder</source>
+            <translation>Mappe</translation>
+        </message>
+        <message>
+            <source>Folder name</source>
+            <translation>Mappenavn</translation>
         </message>
     </context>
     <context>
@@ -2451,6 +2599,13 @@
         </message>
     </context>
     <context>
+        <name>Splash</name>
+        <message>
+            <source>Welcome</source>
+            <translation>Velkommen</translation>
+        </message>
+    </context>
+    <context>
         <name>StartButton</name>
         <message>
             <source>Start</source>
@@ -2546,6 +2701,17 @@
         <message>
             <source>Shut down</source>
             <translation>Slå av</translation>
+        </message>
+    </context>
+    <context>
+        <name>StartingCard</name>
+        <message>
+            <source>Starting %1</source>
+            <translation>Starter %1</translation>
+        </message>
+        <message>
+            <source>Starting</source>
+            <translation>Starter</translation>
         </message>
     </context>
     <context>
@@ -2925,6 +3091,17 @@
         </message>
     </context>
     <context>
+        <name>VietnamPlaces</name>
+        <message>
+            <source>before July 2025</source>
+            <translation>før juli 2025</translation>
+        </message>
+        <message>
+            <source>Vietnam</source>
+            <translation>Vietnam</translation>
+        </message>
+    </context>
+    <context>
         <name>VpnPage</name>
         <message>
             <source>Connected</source>
@@ -3039,6 +3216,14 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>Fant ingen steder. Sjekk stavemåten, eller prøv en større by i nærheten.</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>Finner det på kartet</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>Det stedet er ikke på kartet ennå. Prøv distriktet eller provinsen.</translation>
         </message>
     </context>
     <context>
@@ -3182,6 +3367,14 @@
         <message>
             <source>Network settings</source>
             <translation>Nettverksinnstillinger</translation>
+        </message>
+        <message>
+            <source>Asking your phone to share its connection</source>
+            <translation>Ber telefonen om å dele tilkoblingen sin</translation>
+        </message>
+        <message>
+            <source>Instant hotspot, no password needed</source>
+            <translation>Umiddelbar Wi-Fi-sone, uten passord</translation>
         </message>
     </context>
     <context>
@@ -4519,6 +4712,94 @@
         <message>
             <source>To switch, press Windows key + Space</source>
             <translation>Trykk Windows-tasten + mellomrom for å bytte</translation>
+        </message>
+        <message>
+            <source>Turn off notifications from %1</source>
+            <translation>Slå av varsler fra %1</translation>
+        </message>
+        <message>
+            <source>Notification settings</source>
+            <translation>Varslingsinnstillinger</translation>
+        </message>
+        <message>
+            <source>Downloading %1</source>
+            <translation>Laster ned %1</translation>
+        </message>
+        <message>
+            <source>Setting up %1</source>
+            <translation>Konfigurerer %1</translation>
+        </message>
+        <message>
+            <source>%1's installer is asking something</source>
+            <translation>Installasjonsprogrammet for %1 spør om noe</translation>
+        </message>
+        <message>
+            <source>%1 needs your password to carry on</source>
+            <translation>%1 trenger passordet ditt for å fortsette</translation>
+        </message>
+        <message>
+            <source>Installing %1</source>
+            <translation>Installerer %1</translation>
+        </message>
+        <message>
+            <source>Waiting for you. Click to show.</source>
+            <translation>Venter på deg. Klikk for å vise.</translation>
+        </message>
+        <message>
+            <source>%1. Click to show.</source>
+            <translation>%1. Klikk for å vise.</translation>
+        </message>
+        <message>
+            <source>Click to show.</source>
+            <translation>Klikk for å vise.</translation>
+        </message>
+        <message>
+            <source>Installs</source>
+            <translation>Installasjoner</translation>
+        </message>
+        <message>
+            <source>No phone linked</source>
+            <translation>Ingen telefon tilkoblet</translation>
+        </message>
+        <message>
+            <source>%1, not connected</source>
+            <translation>%1, ikke tilkoblet</translation>
+        </message>
+        <message>
+            <source>%1, %2% battery</source>
+            <translation>%1, %2 % batteri</translation>
+        </message>
+        <message>
+            <source>%1, connected</source>
+            <translation>%1, tilkoblet</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Telefon</translation>
+        </message>
+        <message>
+            <source>Desktop %1</source>
+            <translation>Skrivebord %1</translation>
+        </message>
+        <message>
+            <source>New desktop</source>
+            <translation>Nytt skrivebord</translation>
+        </message>
+        <message>
+            <source>Move to</source>
+            <translation>Flytt til</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>Oppdateringer fortsetter %1.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Oppdateringer er satt på pause</translation>
+        </message>
+        <message>
+            <source>Wild OS updates install by themselves. You can keep working.</source>
+            <translation>Wild OS-oppdateringer installeres av seg selv. Du kan fortsette å jobbe.</translation>
         </message>
     </context>
     <context>

@@ -242,13 +242,6 @@
         </message>
     </context>
     <context>
-        <name>AppTile</name>
-        <message>
-            <source>Folder %1</source>
-            <translation>資料夾 %1</translation>
-        </message>
-    </context>
-    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -747,9 +740,6 @@
         </message>
     </context>
     <context>
-        <name>EncryptedChip</name>
-    </context>
-    <context>
         <name>Flyout</name>
         <message>
             <source>Or drag a window to a screen edge.</source>
@@ -1097,12 +1087,61 @@
             <source>More keyboard settings</source>
             <translation>更多鍵盤設定</translation>
         </message>
-    </context>
-    <context>
-        <name>FolderView</name>
         <message>
-            <source>Folder name</source>
-            <translation>資料夾名稱</translation>
+            <source>just now</source>
+            <translation>剛剛</translation>
+        </message>
+        <message>
+            <source>1 min ago</source>
+            <translation>1 分鐘前</translation>
+        </message>
+        <message>
+            <source>%1 min ago</source>
+            <translation>%1 分鐘前</translation>
+        </message>
+        <message>
+            <source>1 hr ago</source>
+            <translation>1 小時前</translation>
+        </message>
+        <message>
+            <source>%1 hr ago</source>
+            <translation>%1 小時前</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>昨天</translation>
+        </message>
+        <message>
+            <source>%1 days ago</source>
+            <translation>%1 天前</translation>
+        </message>
+        <message>
+            <source>%1%, charging</source>
+            <translation>%1%，充電中</translation>
+        </message>
+        <message>
+            <source>Phone settings</source>
+            <translation>手機設定</translation>
+        </message>
+        <message>
+            <source>Hotspot</source>
+            <translation>行動熱點</translation>
+        </message>
+        <message>
+            <source>Ring</source>
+            <translation>響鈴</translation>
+        </message>
+        <message>
+            <source>From your phone</source>
+            <translation>來自您的手機</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>在檔案中開啟</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>更新已暫停</translation>
         </message>
     </context>
     <context>
@@ -1507,6 +1546,10 @@
             <source>Power</source>
             <translation>電源</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>請觸碰您的安全性金鑰</translation>
+        </message>
     </context>
     <context>
         <name>Logout</name>
@@ -1709,6 +1752,10 @@
             <source>Sign in with</source>
             <translation>登入方式</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>請觸碰您的安全性金鑰</translation>
+        </message>
     </context>
     <context>
         <name>MainBlock</name>
@@ -1797,6 +1844,37 @@
         <message>
             <source>Nothing playing</source>
             <translation>未在播放</translation>
+        </message>
+        <message>
+            <source>Previous track</source>
+            <translation>上一首</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>暫停</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>播放</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>下一首</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaFlyout</name>
+        <message>
+            <source>Now playing</source>
+            <translation>正在播放</translation>
+        </message>
+        <message>
+            <source>Untitled</source>
+            <translation>未命名</translation>
+        </message>
+        <message>
+            <source>Nothing playing</source>
+            <translation>沒有正在播放的內容</translation>
         </message>
         <message>
             <source>Previous track</source>
@@ -1972,10 +2050,6 @@
     <context>
         <name>NotificationsCard</name>
         <message>
-            <source>Turn off notifications from %1</source>
-            <translation>關閉 %1 的通知</translation>
-        </message>
-        <message>
             <source>Notification settings</source>
             <translation>通知設定</translation>
         </message>
@@ -2014,6 +2088,61 @@
         <message>
             <source>New notifications from your apps will appear here.</source>
             <translation>您的應用程式傳來的新通知會顯示在這裡。</translation>
+        </message>
+    </context>
+    <context>
+        <name>OpenMeteoReport</name>
+        <message>
+            <source>Clear</source>
+            <translation>晴朗</translation>
+        </message>
+        <message>
+            <source>Mostly clear</source>
+            <translation>大致晴朗</translation>
+        </message>
+        <message>
+            <source>Partly cloudy</source>
+            <translation>局部多雲</translation>
+        </message>
+        <message>
+            <source>Cloudy</source>
+            <translation>多雲</translation>
+        </message>
+        <message>
+            <source>Fog</source>
+            <translation>霧</translation>
+        </message>
+        <message>
+            <source>Drizzle</source>
+            <translation>毛毛雨</translation>
+        </message>
+        <message>
+            <source>Freezing rain</source>
+            <translation>凍雨</translation>
+        </message>
+        <message>
+            <source>Light rain</source>
+            <translation>小雨</translation>
+        </message>
+        <message>
+            <source>Rain</source>
+            <translation>雨</translation>
+        </message>
+        <message>
+            <source>Light snow</source>
+            <translation>小雪</translation>
+        </message>
+        <message>
+            <source>Snow</source>
+            <translation>雪</translation>
+        </message>
+        <message>
+            <source>Thunderstorms</source>
+            <translation>雷雨</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>今天</translation>
         </message>
     </context>
     <context>
@@ -2089,6 +2218,14 @@
         <message>
             <source>Best performance</source>
             <translation>最佳效能</translation>
+        </message>
+        <message>
+            <source>Camera on</source>
+            <translation>相機已開啟</translation>
+        </message>
+        <message>
+            <source>Camera off</source>
+            <translation>相機已關閉</translation>
         </message>
     </context>
     <context>
@@ -2211,6 +2348,17 @@
         <message>
             <source>Use the arrow keys to pick a zone, then press Enter.</source>
             <translation>使用方向鍵選擇區域，然後按 Enter。</translation>
+        </message>
+    </context>
+    <context>
+        <name>PinnedArea</name>
+        <message>
+            <source>Folder</source>
+            <translation>資料夾</translation>
+        </message>
+        <message>
+            <source>Folder name</source>
+            <translation>資料夾名稱</translation>
         </message>
     </context>
     <context>
@@ -2450,6 +2598,13 @@
         </message>
     </context>
     <context>
+        <name>Splash</name>
+        <message>
+            <source>Welcome</source>
+            <translation>歡迎</translation>
+        </message>
+    </context>
+    <context>
         <name>StartButton</name>
         <message>
             <source>Start</source>
@@ -2545,6 +2700,17 @@
         <message>
             <source>Shut down</source>
             <translation>關機</translation>
+        </message>
+    </context>
+    <context>
+        <name>StartingCard</name>
+        <message>
+            <source>Starting %1</source>
+            <translation>正在啟動 %1</translation>
+        </message>
+        <message>
+            <source>Starting</source>
+            <translation>正在啟動</translation>
         </message>
     </context>
     <context>
@@ -2923,6 +3089,17 @@
         </message>
     </context>
     <context>
+        <name>VietnamPlaces</name>
+        <message>
+            <source>before July 2025</source>
+            <translation>2025 年 7 月以前</translation>
+        </message>
+        <message>
+            <source>Vietnam</source>
+            <translation>越南</translation>
+        </message>
+    </context>
+    <context>
         <name>VpnPage</name>
         <message>
             <source>Connected</source>
@@ -3037,6 +3214,14 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>找不到地點。請檢查拼字，或嘗試附近較大的城鎮。</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>正在地圖上尋找</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>地圖上還找不到這個地點。請試試它所在的區或省。</translation>
         </message>
     </context>
     <context>
@@ -3180,6 +3365,14 @@
         <message>
             <source>Network settings</source>
             <translation>網路設定</translation>
+        </message>
+        <message>
+            <source>Asking your phone to share its connection</source>
+            <translation>正在要求您的手機分享其連線</translation>
+        </message>
+        <message>
+            <source>Instant hotspot, no password needed</source>
+            <translation>即時熱點，不需要密碼</translation>
         </message>
     </context>
     <context>
@@ -4517,6 +4710,94 @@
         <message>
             <source>To switch, press Windows key + Space</source>
             <translation>按 Windows 鍵 + 空白鍵切換</translation>
+        </message>
+        <message>
+            <source>Turn off notifications from %1</source>
+            <translation>關閉來自 %1 的通知</translation>
+        </message>
+        <message>
+            <source>Notification settings</source>
+            <translation>通知設定</translation>
+        </message>
+        <message>
+            <source>Downloading %1</source>
+            <translation>正在下載 %1</translation>
+        </message>
+        <message>
+            <source>Setting up %1</source>
+            <translation>正在設定 %1</translation>
+        </message>
+        <message>
+            <source>%1's installer is asking something</source>
+            <translation>%1 的安裝程式有問題要問您</translation>
+        </message>
+        <message>
+            <source>%1 needs your password to carry on</source>
+            <translation>%1 需要您的密碼才能繼續</translation>
+        </message>
+        <message>
+            <source>Installing %1</source>
+            <translation>正在安裝 %1</translation>
+        </message>
+        <message>
+            <source>Waiting for you. Click to show.</source>
+            <translation>正在等候您。按一下即可顯示。</translation>
+        </message>
+        <message>
+            <source>%1. Click to show.</source>
+            <translation>%1。按一下即可顯示。</translation>
+        </message>
+        <message>
+            <source>Click to show.</source>
+            <translation>按一下即可顯示。</translation>
+        </message>
+        <message>
+            <source>Installs</source>
+            <translation>安裝</translation>
+        </message>
+        <message>
+            <source>No phone linked</source>
+            <translation>未連結手機</translation>
+        </message>
+        <message>
+            <source>%1, not connected</source>
+            <translation>%1，未連線</translation>
+        </message>
+        <message>
+            <source>%1, %2% battery</source>
+            <translation>%1，電池 %2%</translation>
+        </message>
+        <message>
+            <source>%1, connected</source>
+            <translation>%1，已連線</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>手機</translation>
+        </message>
+        <message>
+            <source>Desktop %1</source>
+            <translation>桌面 %1</translation>
+        </message>
+        <message>
+            <source>New desktop</source>
+            <translation>新增桌面</translation>
+        </message>
+        <message>
+            <source>Move to</source>
+            <translation>移至</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>更新將於 %1 恢復。</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>更新已暫停</translation>
+        </message>
+        <message>
+            <source>Wild OS updates install by themselves. You can keep working.</source>
+            <translation>Wild OS 更新會自動安裝。您可以繼續工作。</translation>
         </message>
     </context>
     <context>

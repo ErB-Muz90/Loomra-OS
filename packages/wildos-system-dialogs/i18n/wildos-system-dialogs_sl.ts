@@ -91,6 +91,10 @@
             <source>Approve on your phone</source>
             <translation>Odobrite v telefonu</translation>
         </message>
+        <message>
+            <source>Touch your security key.</source>
+            <translation>Dotaknite se varnostnega ključa.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -711,6 +715,22 @@
         <message>
             <source>No</source>
             <translation>Ne</translation>
+        </message>
+        <message>
+            <source>Your password or PIN (%1)</source>
+            <translation>Vaše geslo ali PIN (%1)</translation>
+        </message>
+        <message>
+            <source>Password or PIN for %1</source>
+            <translation>Geslo ali PIN za %1</translation>
+        </message>
+        <message>
+            <source>Administrator password or PIN (%1)</source>
+            <translation>Skrbniško geslo ali PIN (%1)</translation>
+        </message>
+        <message>
+            <source>Or plug in your security key, leave this empty and select Yes.</source>
+            <translation>Ali pa priključite varnostni ključ, pustite to prazno in izberite Da.</translation>
         </message>
     </context>
     <context>

@@ -98,6 +98,10 @@
             <source>Details</source>
             <translation>Ayrıntılar</translation>
         </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Geri Sarma</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -171,6 +175,13 @@
         <message>
             <source>Created</source>
             <translation>Oluşturulma</translation>
+        </message>
+    </context>
+    <context>
+        <name>DetailsView</name>
+        <message>
+            <source>Select all</source>
+            <translation>Tümünü seç</translation>
         </message>
     </context>
     <context>
@@ -278,6 +289,18 @@
             <source>Type the address as \\computer\folder, such as \\nas\Media</source>
             <translation>Adresi \\computer\folder biçiminde yazın, örneğin \\nas\Media</translation>
         </message>
+        <message>
+            <source>Disc image</source>
+            <translation>Disk görüntüsü</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. Check that you can read it, then try again.</source>
+            <translation>Bu disk görüntüsü açılamadı. Okuyabildiğinizden emin olun ve tekrar deneyin.</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
+            <translation>Bu disk görüntüsü açılamadı. Hasarlı olabilir ya da Wild OS'un okuyabildiği bir disk görüntüsü türü olmayabilir.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -307,11 +330,11 @@
         </message>
         <message>
             <source>Select Continue to open it as an administrator. You will be asked for your password.</source>
-            <translation type="unfinished" />
+            <translation>Yönetici olarak açmak için Devam'ı seçin. Parolanız sorulacak.</translation>
         </message>
         <message>
             <source>Continue</source>
-            <translation type="unfinished">Devam</translation>
+            <translation>Devam</translation>
         </message>
     </context>
     <context>
@@ -371,34 +394,6 @@
         <message>
             <source>Network sharing did not change. Your account may need to be allowed to share folders (the sambashare group).</source>
             <translation>Ağ paylaşımı değişmedi. Hesabınızın klasör paylaşmasına izin verilmesi gerekebilir (sambashare grubu).</translation>
-        </message>
-        <message>
-            <source>%1, changed %2</source>
-            <translation>%1, değiştirilme: %2</translation>
-        </message>
-        <message>
-            <source>Restore this version?</source>
-            <translation>Bu sürüm geri yüklensin mi?</translation>
-        </message>
-        <message>
-            <source>%1 will be replaced with the earlier copy. You cannot undo this.</source>
-            <translation>%1 önceki kopyayla değiştirilecek. Bunu geri alamazsınız.</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>Geri yükle</translation>
-        </message>
-        <message>
-            <source>restore this</source>
-            <translation>bunu geri yüklemek</translation>
-        </message>
-        <message>
-            <source>Copy made: %1</source>
-            <translation>Kopya oluşturuldu: %1</translation>
-        </message>
-        <message>
-            <source>copy this</source>
-            <translation>bunu kopyalamak</translation>
         </message>
         <message>
             <source>A name cannot contain /. Try a different name.</source>
@@ -756,6 +751,42 @@
             <source>Open in safe box</source>
             <translation>Güvenli kutuda aç</translation>
         </message>
+        <message>
+            <source>PC nearby…</source>
+            <translation>Yakındaki bilgisayar…</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the device is connected with Send files on.</source>
+            <translation>Dosyalar gönderilemedi. Cihazın Dosya gönder açık olarak bağlı olduğundan emin olun.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Only files on this PC can be sent.</source>
+            <translation>Bazı dosyalar gönderilemedi. Yalnızca bu bilgisayardaki dosyalar gönderilebilir.</translation>
+        </message>
+        <message>
+            <source>Redo move</source>
+            <translation>Taşımayı yinele</translation>
+        </message>
+        <message>
+            <source>Redo copy</source>
+            <translation>Kopyalamayı yinele</translation>
+        </message>
+        <message>
+            <source>Redo rename</source>
+            <translation>Yeniden adlandırmayı yinele</translation>
+        </message>
+        <message>
+            <source>Redo delete</source>
+            <translation>Silmeyi yinele</translation>
+        </message>
+        <message>
+            <source>Redo new folder</source>
+            <translation>Yeni klasörü yinele</translation>
+        </message>
+        <message>
+            <source>Redo</source>
+            <translation>Yinele</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1079,6 +1110,130 @@
             <source>Disconnect</source>
             <translation>Bağlantıyı kes</translation>
         </message>
+        <message>
+            <source>Saved versions of %1</source>
+            <translation>%1 öğesinin kayıtlı sürümleri</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Şimdi</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>Kopya olarak geri koy</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>Geri koy</translation>
+        </message>
+        <message>
+            <source>Looking on the backup drive…</source>
+            <translation>Yedekleme sürücüsünde aranıyor…</translation>
+        </message>
+        <message>
+            <source>No earlier versions yet.</source>
+            <translation>Henüz önceki sürüm yok.</translation>
+        </message>
+        <message>
+            <source>Item check boxes</source>
+            <translation>Öğe onay kutuları</translation>
+        </message>
+        <message>
+            <source>Group by</source>
+            <translation>Gruplandır</translation>
+        </message>
+        <message>
+            <source>(None)</source>
+            <translation>(Yok)</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Ad</translation>
+        </message>
+        <message>
+            <source>Date modified</source>
+            <translation>Değiştirilme tarihi</translation>
+        </message>
+        <message>
+            <source>Type</source>
+            <translation>Tür</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>Boyut</translation>
+        </message>
+        <message>
+            <source>Apply to all folders</source>
+            <translation>Tüm klasörlere uygula</translation>
+        </message>
+        <message>
+            <source>Reset all folders</source>
+            <translation>Tüm klasörleri sıfırla</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>Gizlilik</translation>
+        </message>
+        <message>
+            <source>Show recently used files</source>
+            <translation>Son kullanılan dosyaları göster</translation>
+        </message>
+        <message>
+            <source>Show frequently used folders</source>
+            <translation>Sık kullanılan klasörleri göster</translation>
+        </message>
+        <message>
+            <source>Clear Files history</source>
+            <translation>Dosyalar geçmişini temizle</translation>
+        </message>
+        <message>
+            <source>Mount</source>
+            <translation>Bağla</translation>
+        </message>
+        <message>
+            <source>Remove from Favourites</source>
+            <translation>Sık Kullanılanlar'dan kaldır</translation>
+        </message>
+        <message>
+            <source>Add to Favourites</source>
+            <translation>Sık Kullanılanlar'a ekle</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Geri Sarma</translation>
+        </message>
+        <message>
+            <source>Open file location</source>
+            <translation>Dosya konumunu aç</translation>
+        </message>
+        <message>
+            <source>Remove from list</source>
+            <translation>Listeden kaldır</translation>
+        </message>
+        <message>
+            <source>Unpin from Quick access</source>
+            <translation>Hızlı erişimden çıkar</translation>
+        </message>
+        <message>
+            <source>Pin to Quick access</source>
+            <translation>Hızlı erişime sabitle</translation>
+        </message>
+        <message>
+            <source>Remove from Quick access</source>
+            <translation>Hızlı erişimden kaldır</translation>
+        </message>
+        <message>
+            <source>Clear Files history?</source>
+            <translation>Dosyalar geçmişi temizlensin mi?</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
+            <translation>Ana sayfa son açtığınız dosyaları ve en çok açtığınız klasörleri unutur. Başlat'ın önerilen dosyaları da temizlenir. Dosyalarınız ve sık kullanılanlarınız olduğu gibi kalır.</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Temizle</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>
@@ -1220,15 +1375,115 @@
         </message>
         <message>
             <source>Administrator</source>
-            <translation type="unfinished" />
+            <translation>Yönetici</translation>
         </message>
         <message>
             <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation type="unfinished" />
+            <translation>Bu klasörü yönetici olarak açtınız. Burada değiştirdiğiniz her şey Wild OS'un kendisini değiştirir, bu yüzden dikkatli olun.</translation>
         </message>
         <message>
             <source>Network drive</source>
             <translation>Ağ sürücüsü</translation>
+        </message>
+        <message>
+            <source>Date created</source>
+            <translation>Oluşturulma tarihi</translation>
+        </message>
+        <message>
+            <source>Dimensions</source>
+            <translation>Boyutlar</translation>
+        </message>
+        <message>
+            <source>Length</source>
+            <translation>Uzunluk</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>Yazarlar</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Bugün</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Dün</translation>
+        </message>
+        <message>
+            <source>Earlier this week</source>
+            <translation>Bu haftanın başlarında</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>Geçen hafta</translation>
+        </message>
+        <message>
+            <source>Earlier this month</source>
+            <translation>Bu ayın başlarında</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>Geçen ay</translation>
+        </message>
+        <message>
+            <source>Earlier this year</source>
+            <translation>Bu yılın başlarında</translation>
+        </message>
+        <message>
+            <source>A long time ago</source>
+            <translation>Uzun zaman önce</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>Boş</translation>
+        </message>
+        <message>
+            <source>Tiny (under 16 KB)</source>
+            <translation>Çok küçük (16 KB'tan az)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>Küçük (16 KB ile 1 MB arası)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>Orta (1 ile 128 MB arası)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>Büyük (128 MB ile 1 GB arası)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>Çok büyük (1 ile 4 GB arası)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>Devasa (4 GB'tan fazla)</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Diğer</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Tarih</translation>
+        </message>
+        <message>
+            <source>File location</source>
+            <translation>Dosya konumu</translation>
+        </message>
+        <message>
+            <source>Folders</source>
+            <translation>Klasörler</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>Sık Kullanılanlar</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Son kullanılanlar</translation>
         </message>
     </context>
     <context>
@@ -1471,10 +1726,28 @@
         </message>
     </context>
     <context>
+        <name>GroupHeader</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+    </context>
+    <context>
         <name>ImageProviders</name>
         <message>
             <source>No preview</source>
             <translation>Önizleme yok</translation>
+        </message>
+    </context>
+    <context>
+        <name>ItemCheck</name>
+        <message>
+            <source>Select %1</source>
+            <translation>%1 öğesini seç</translation>
         </message>
     </context>
     <context>
@@ -1535,6 +1808,21 @@
         </message>
     </context>
     <context>
+        <name>LinkedDevices</name>
+        <message>
+            <source>Phone</source>
+            <translation>Telefon</translation>
+        </message>
+        <message>
+            <source>PC</source>
+            <translation>Bilgisayar</translation>
+        </message>
+        <message>
+            <source>%1 (not connected)</source>
+            <translation>%1 (bağlı değil)</translation>
+        </message>
+    </context>
+    <context>
         <name>MapDriveDialog</name>
         <message>
             <source>Map network drive</source>
@@ -1590,6 +1878,29 @@
         <message>
             <source>Search</source>
             <translation>Ara</translation>
+        </message>
+    </context>
+    <context>
+        <name>NearbyDialog</name>
+        <message>
+            <source>Send to a PC nearby</source>
+            <translation>Yakındaki bir bilgisayara gönder</translation>
+        </message>
+        <message>
+            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>Bu ağdaki, bu bilgisayara bağlantılı olmayan Wild OS bilgisayarları. Diğer bilgisayar bir şey gelmeden önce sorar.</translation>
+        </message>
+        <message>
+            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
+            <translation>Yakındaki bilgisayarlar aranıyor. Her ikisinde de Wild OS olmalı ve bu ağ Ev olarak işaretlenmeli.</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Gönder</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>İptal</translation>
         </message>
     </context>
     <context>
@@ -1655,7 +1966,7 @@
         </message>
         <message>
             <source>Phone</source>
-            <translation type="unfinished" />
+            <translation>Telefon</translation>
         </message>
     </context>
     <context>
@@ -1717,10 +2028,6 @@
         <message>
             <source>Details</source>
             <translation>Ayrıntılar</translation>
-        </message>
-        <message>
-            <source>Previous versions</source>
-            <translation>Önceki sürümler</translation>
         </message>
         <message>
             <source>Name</source>
@@ -1867,40 +2174,27 @@
             <translation>Bu dosyada yazar ya da kamera gibi başka bir ayrıntı yok.</translation>
         </message>
         <message>
-            <source>Earlier copies kept by the drive's snapshots, newest first.</source>
-            <translation>Sürücünün anlık görüntülerinde tutulan önceki kopyalar, en yeniler önce.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Aç</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>Geri yükle</translation>
-        </message>
-        <message>
-            <source>No previous versions</source>
-            <translation>Önceki sürüm yok</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this folder. Make a copy now to keep one by hand.</source>
-            <translation>Bu sürücü anlık görüntü tutmuyor, bu yüzden bu klasörün önceki kopyaları yok. Elle bir tane saklamak için şimdi bir kopya oluşturun.</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this file. Make a copy now to keep one by hand.</source>
-            <translation>Bu sürücü anlık görüntü tutmuyor, bu yüzden bu dosyanın önceki kopyaları yok. Elle bir tane saklamak için şimdi bir kopya oluşturun.</translation>
-        </message>
-        <message>
-            <source>Make a copy now</source>
-            <translation>Şimdi kopya oluştur</translation>
-        </message>
-        <message>
             <source>Cancel</source>
             <translation>İptal</translation>
         </message>
         <message>
             <source>OK</source>
             <translation>Tamam</translation>
+        </message>
+    </context>
+    <context>
+        <name>QuickAccess</name>
+        <message>
+            <source>Quick access</source>
+            <translation>Hızlı erişim</translation>
+        </message>
+        <message>
+            <source>Files you open will show here, and files you add to Favourites from their menu.</source>
+            <translation>Açtığınız dosyalar ve menülerinden Sık Kullanılanlar'a eklediğiniz dosyalar burada görünür.</translation>
+        </message>
+        <message>
+            <source>Files you add to Favourites from their menu will show here.</source>
+            <translation>Menülerinden Sık Kullanılanlar'a eklediğiniz dosyalar burada görünür.</translation>
         </message>
     </context>
     <context>
@@ -1990,6 +2284,197 @@
         <message>
             <source>New name</source>
             <translation>Yeni ad</translation>
+        </message>
+    </context>
+    <context>
+        <name>Rewind</name>
+        <message>
+            <source>Plug in your backup drive to go back this far.</source>
+            <translation>Bu kadar geriye gitmek için yedekleme sürücünüzü takın.</translation>
+        </message>
+        <message>
+            <source>Open Backup and type its password to go back this far.</source>
+            <translation>Bu kadar geriye gitmek için Yedekleme'yi açın ve parolasını yazın.</translation>
+        </message>
+        <message>
+            <source>The backup drive is busy. Try again in a few minutes.</source>
+            <translation>Yedekleme sürücüsü meşgul. Birkaç dakika sonra tekrar deneyin.</translation>
+        </message>
+        <message>
+            <source>The backup drive couldn't be read.</source>
+            <translation>Yedekleme sürücüsü okunamadı.</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Şimdi</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minute(s) ago</source>
+            <translation>
+                <numerusform>%n dakika önce</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n hour(s) ago</source>
+            <translation>
+                <numerusform>%n saat önce</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Dün</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n day(s) ago</source>
+            <translation>
+                <numerusform>%n gün önce</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n week(s) ago</source>
+            <translation>
+                <numerusform>%n hafta önce</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n month(s) ago</source>
+            <translation>
+                <numerusform>%n ay önce</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n year(s) ago</source>
+            <translation>
+                <numerusform>%n yıl önce</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Your backup drive keeps one each day.</source>
+            <translation>Yedekleme sürücünüz her gün bir tane tutar.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one every 15 minutes that a file has changed.</source>
+            <translation>Geri Sarma, bir dosya değiştiğinde her 15 dakikada bir tane kaydeder.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each day that a file has changed.</source>
+            <translation>Geri Sarma, bir dosya değiştiğinde her gün bir tane kaydeder.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each hour that a file has changed.</source>
+            <translation>Geri Sarma, bir dosya değiştiğinde her saat bir tane kaydeder.</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Backup isn't installed.</source>
+            <translation>Yedekleme yüklü değil.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be opened.</source>
+            <translation>O sürüm açılamadı.</translation>
+        </message>
+        <message>
+            <source>The copy couldn't be made.</source>
+            <translation>Kopya oluşturulamadı.</translation>
+        </message>
+        <message>
+            <source>Copy made: %1</source>
+            <translation>Kopya oluşturuldu: %1</translation>
+        </message>
+        <message>
+            <source>Today's version couldn't be kept, so nothing was put back.</source>
+            <translation>Bugünkü sürüm saklanamadı, bu yüzden hiçbir şey geri konmadı.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be put back.</source>
+            <translation>O sürüm geri konamadı.</translation>
+        </message>
+        <message>
+            <source>%1 is back to how it was %2.</source>
+            <translation>%1, %2 olduğu haline döndü.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindBar</name>
+        <message>
+            <source>This is the folder as it is now. Nothing here can be changed while Rewind is open.</source>
+            <translation>Bu, klasörün şu anki hali. Geri Sarma açıkken burada hiçbir şey değiştirilemez.</translation>
+        </message>
+        <message>
+            <source>This is how the folder was. Nothing here can be changed.</source>
+            <translation>Klasör böyleydi. Burada hiçbir şey değiştirilemez.</translation>
+        </message>
+        <message>
+            <source>Back to now</source>
+            <translation>Şimdiye dön</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindDock</name>
+        <message>
+            <source>Drag the timeline back to see earlier versions.</source>
+            <translation>Önceki sürümleri görmek için zaman çizelgesini geriye sürükleyin.</translation>
+        </message>
+        <message>
+            <source>Pick a file to put it back.</source>
+            <translation>Geri koymak için bir dosya seçin.</translation>
+        </message>
+        <message>
+            <source>%1 comes back to this folder.</source>
+            <translation>%1 bu klasöre geri gelir.</translation>
+        </message>
+        <message>
+            <source>%1 is the same now as it was then.</source>
+            <translation>%1 şu anda o zamanki haliyle aynı.</translation>
+        </message>
+        <message>
+            <source>%1 can come back as a copy from %2.</source>
+            <translation>%1, %2 tarihinden bir kopya olarak geri gelebilir.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version is kept in Rewind.</source>
+            <translation>%1, %2 olduğu haline döner. Bugünkü sürüm Geri Sarma'da saklanır.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version goes to the Recycle Bin.</source>
+            <translation>%1, %2 olduğu haline döner. Bugünkü sürüm Geri Dönüşüm Kutusu'na gider.</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>Zaman çizelgesi</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>Kopya olarak geri koy</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>Geri koy</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindFolder</name>
+        <message>
+            <source>This folder wasn't in that backup.</source>
+            <translation>Bu klasör o yedekte yoktu.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindView</name>
+        <message>
+            <source>Deleted since</source>
+            <translation>O zamandan beri silinenler</translation>
+        </message>
+        <message>
+            <source>Different from now</source>
+            <translation>Şimdikinden farklı</translation>
+        </message>
+        <message>
+            <source>This folder was empty then.</source>
+            <translation>Bu klasör o zaman boştu.</translation>
         </message>
     </context>
     <context>

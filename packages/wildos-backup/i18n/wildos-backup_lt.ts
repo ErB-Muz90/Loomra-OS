@@ -912,6 +912,21 @@
         </message>
     </context>
     <context>
+        <name>RewindCli</name>
+        <message>
+            <source>There is already something called %1 there.</source>
+            <translation>Ten jau yra kažkas, pavadinta %1.</translation>
+        </message>
+        <message>
+            <source>Couldn't write to %1.</source>
+            <translation>Nepavyko įrašyti į %1.</translation>
+        </message>
+        <message>
+            <source>%1 isn't in that backup.</source>
+            <translation>%1 šioje atsarginėje kopijoje nėra.</translation>
+        </message>
+    </context>
+    <context>
         <name>Runner</name>
         <message>
             <source>The backup drive isn't plugged in.</source>
@@ -1239,6 +1254,14 @@
         <message>
             <source>Settings</source>
             <translation>Nustatymai</translation>
+        </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Uždaryti naršymo skydelį</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Atidaryti naršymo skydelį</translation>
         </message>
     </context>
     <context>

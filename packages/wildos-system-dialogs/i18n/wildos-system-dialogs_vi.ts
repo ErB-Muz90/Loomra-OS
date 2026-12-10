@@ -91,6 +91,10 @@
             <source>Approve on your phone</source>
             <translation>Phê duyệt trên điện thoại</translation>
         </message>
+        <message>
+            <source>Touch your security key.</source>
+            <translation>Chạm vào khóa bảo mật của bạn.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -708,6 +712,22 @@
         <message>
             <source>No</source>
             <translation>Không</translation>
+        </message>
+        <message>
+            <source>Your password or PIN (%1)</source>
+            <translation>Mật khẩu hoặc mã PIN của bạn (%1)</translation>
+        </message>
+        <message>
+            <source>Password or PIN for %1</source>
+            <translation>Mật khẩu hoặc mã PIN cho %1</translation>
+        </message>
+        <message>
+            <source>Administrator password or PIN (%1)</source>
+            <translation>Mật khẩu hoặc mã PIN quản trị viên (%1)</translation>
+        </message>
+        <message>
+            <source>Or plug in your security key, leave this empty and select Yes.</source>
+            <translation>Hoặc cắm khóa bảo mật, để trống ô này và chọn Có.</translation>
         </message>
     </context>
     <context>

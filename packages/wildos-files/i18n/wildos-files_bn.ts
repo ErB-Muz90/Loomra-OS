@@ -98,6 +98,10 @@
             <source>Details</source>
             <translation>বিবরণ</translation>
         </message>
+        <message>
+            <source>Rewind</source>
+            <translation>ফিরে দেখা</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -171,6 +175,13 @@
         <message>
             <source>Created</source>
             <translation>তৈরির তারিখ</translation>
+        </message>
+    </context>
+    <context>
+        <name>DetailsView</name>
+        <message>
+            <source>Select all</source>
+            <translation>সব নির্বাচন করুন</translation>
         </message>
     </context>
     <context>
@@ -278,6 +289,18 @@
             <source>Type the address as \\computer\folder, such as \\nas\Media</source>
             <translation>ঠিকানাটি \\computer\folder হিসেবে লিখুন, যেমন \\nas\Media</translation>
         </message>
+        <message>
+            <source>Disc image</source>
+            <translation>ডিস্ক ইমেজ</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. Check that you can read it, then try again.</source>
+            <translation>এই ডিস্ক ইমেজ খোলা যায়নি। এটি পড়ার অনুমতি আছে কি না দেখে আবার চেষ্টা করুন।</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
+            <translation>এই ডিস্ক ইমেজ খোলা যায়নি। এটি হয়তো ক্ষতিগ্রস্ত, অথবা এমন ধরনের ডিস্ক ইমেজ যা Wild OS পড়তে পারে না।</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -307,11 +330,11 @@
         </message>
         <message>
             <source>Select Continue to open it as an administrator. You will be asked for your password.</source>
-            <translation type="unfinished" />
+            <translation>অ্যাডমিনিস্ট্রেটর হিসেবে খুলতে চালিয়ে যান বেছে নিন। আপনার পাসওয়ার্ড চাওয়া হবে।</translation>
         </message>
         <message>
             <source>Continue</source>
-            <translation type="unfinished">চালিয়ে যান</translation>
+            <translation>চালিয়ে যান</translation>
         </message>
     </context>
     <context>
@@ -371,34 +394,6 @@
         <message>
             <source>Network sharing did not change. Your account may need to be allowed to share folders (the sambashare group).</source>
             <translation>নেটওয়ার্ক শেয়ারিং বদলায়নি। ফোল্ডার শেয়ার করতে আপনার অ্যাকাউন্টকে অনুমতি দিতে হতে পারে (sambashare গ্রুপ)।</translation>
-        </message>
-        <message>
-            <source>%1, changed %2</source>
-            <translation>%1, পরিবর্তিত %2</translation>
-        </message>
-        <message>
-            <source>Restore this version?</source>
-            <translation>এই সংস্করণ পুনরুদ্ধার করবেন?</translation>
-        </message>
-        <message>
-            <source>%1 will be replaced with the earlier copy. You cannot undo this.</source>
-            <translation>%1 আগের কপি দিয়ে প্রতিস্থাপিত হবে। এটি আর ফেরানো যাবে না।</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>পুনরুদ্ধার করুন</translation>
-        </message>
-        <message>
-            <source>restore this</source>
-            <translation>এটি পুনরুদ্ধার করা</translation>
-        </message>
-        <message>
-            <source>Copy made: %1</source>
-            <translation>কপি তৈরি হয়েছে: %1</translation>
-        </message>
-        <message>
-            <source>copy this</source>
-            <translation>এটি কপি করা</translation>
         </message>
         <message>
             <source>A name cannot contain /. Try a different name.</source>
@@ -756,6 +751,42 @@
             <source>Open in safe box</source>
             <translation>সেফ বক্সে খুলুন</translation>
         </message>
+        <message>
+            <source>PC nearby…</source>
+            <translation>কাছের পিসি…</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the device is connected with Send files on.</source>
+            <translation>ফাইলগুলো যায়নি। ফাইল পাঠান চালু রেখে ডিভাইসটি সংযুক্ত আছে কি না দেখুন।</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Only files on this PC can be sent.</source>
+            <translation>কিছু ফাইল যায়নি। শুধু এই পিসির ফাইল পাঠানো যায়।</translation>
+        </message>
+        <message>
+            <source>Redo move</source>
+            <translation>আবার সরান</translation>
+        </message>
+        <message>
+            <source>Redo copy</source>
+            <translation>আবার কপি করুন</translation>
+        </message>
+        <message>
+            <source>Redo rename</source>
+            <translation>আবার নাম বদলান</translation>
+        </message>
+        <message>
+            <source>Redo delete</source>
+            <translation>আবার মুছুন</translation>
+        </message>
+        <message>
+            <source>Redo new folder</source>
+            <translation>আবার নতুন ফোল্ডার তৈরি করুন</translation>
+        </message>
+        <message>
+            <source>Redo</source>
+            <translation>আবার করুন</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1079,6 +1110,130 @@
             <source>Disconnect</source>
             <translation>সংযোগ বিচ্ছিন্ন করুন</translation>
         </message>
+        <message>
+            <source>Saved versions of %1</source>
+            <translation>%1-এর সংরক্ষিত সংস্করণ</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>এখন</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>কপি হিসেবে ফিরিয়ে আনুন</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>ফিরিয়ে আনুন</translation>
+        </message>
+        <message>
+            <source>Looking on the backup drive…</source>
+            <translation>ব্যাকআপ ড্রাইভে খোঁজা হচ্ছে…</translation>
+        </message>
+        <message>
+            <source>No earlier versions yet.</source>
+            <translation>এখনও কোনো আগের সংস্করণ নেই।</translation>
+        </message>
+        <message>
+            <source>Item check boxes</source>
+            <translation>আইটেম চেক বক্স</translation>
+        </message>
+        <message>
+            <source>Group by</source>
+            <translation>গ্রুপ করুন</translation>
+        </message>
+        <message>
+            <source>(None)</source>
+            <translation>(কিছু না)</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>নাম</translation>
+        </message>
+        <message>
+            <source>Date modified</source>
+            <translation>পরিবর্তনের তারিখ</translation>
+        </message>
+        <message>
+            <source>Type</source>
+            <translation>ধরন</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>আকার</translation>
+        </message>
+        <message>
+            <source>Apply to all folders</source>
+            <translation>সব ফোল্ডারে প্রয়োগ করুন</translation>
+        </message>
+        <message>
+            <source>Reset all folders</source>
+            <translation>সব ফোল্ডার রিসেট করুন</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>গোপনীয়তা</translation>
+        </message>
+        <message>
+            <source>Show recently used files</source>
+            <translation>সম্প্রতি ব্যবহৃত ফাইল দেখান</translation>
+        </message>
+        <message>
+            <source>Show frequently used folders</source>
+            <translation>প্রায়ই ব্যবহৃত ফোল্ডার দেখান</translation>
+        </message>
+        <message>
+            <source>Clear Files history</source>
+            <translation>ফাইলের ইতিহাস মুছুন</translation>
+        </message>
+        <message>
+            <source>Mount</source>
+            <translation>মাউন্ট করুন</translation>
+        </message>
+        <message>
+            <source>Remove from Favourites</source>
+            <translation>প্রিয় থেকে সরান</translation>
+        </message>
+        <message>
+            <source>Add to Favourites</source>
+            <translation>প্রিয়তে যোগ করুন</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>ফিরে দেখা</translation>
+        </message>
+        <message>
+            <source>Open file location</source>
+            <translation>ফাইলের অবস্থান খুলুন</translation>
+        </message>
+        <message>
+            <source>Remove from list</source>
+            <translation>তালিকা থেকে সরান</translation>
+        </message>
+        <message>
+            <source>Unpin from Quick access</source>
+            <translation>দ্রুত অ্যাক্সেস থেকে আনপিন করুন</translation>
+        </message>
+        <message>
+            <source>Pin to Quick access</source>
+            <translation>দ্রুত অ্যাক্সেসে পিন করুন</translation>
+        </message>
+        <message>
+            <source>Remove from Quick access</source>
+            <translation>দ্রুত অ্যাক্সেস থেকে সরান</translation>
+        </message>
+        <message>
+            <source>Clear Files history?</source>
+            <translation>ফাইলের ইতিহাস মুছবেন?</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
+            <translation>হোম আপনার সম্প্রতি খোলা ফাইল ও সবচেয়ে বেশি খোলা ফোল্ডার ভুলে যাবে। শুরুর প্রস্তাবিত ফাইলও মুছে যাবে। আপনার ফাইল ও প্রিয় যেমন আছে তেমনই থাকবে।</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>মুছুন</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>
@@ -1220,15 +1375,115 @@
         </message>
         <message>
             <source>Administrator</source>
-            <translation type="unfinished" />
+            <translation>অ্যাডমিনিস্ট্রেটর</translation>
         </message>
         <message>
             <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation type="unfinished" />
+            <translation>আপনি এই ফোল্ডার অ্যাডমিনিস্ট্রেটর হিসেবে খুলেছেন। এখানে যা বদলাবেন তা Wild OS নিজেকেই বদলায়, তাই সাবধান থাকুন।</translation>
         </message>
         <message>
             <source>Network drive</source>
             <translation>নেটওয়ার্ক ড্রাইভ</translation>
+        </message>
+        <message>
+            <source>Date created</source>
+            <translation>তৈরির তারিখ</translation>
+        </message>
+        <message>
+            <source>Dimensions</source>
+            <translation>মাপ</translation>
+        </message>
+        <message>
+            <source>Length</source>
+            <translation>দৈর্ঘ্য</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>লেখক</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>আজ</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>গতকাল</translation>
+        </message>
+        <message>
+            <source>Earlier this week</source>
+            <translation>এই সপ্তাহের শুরুতে</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>গত সপ্তাহে</translation>
+        </message>
+        <message>
+            <source>Earlier this month</source>
+            <translation>এই মাসের শুরুতে</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>গত মাসে</translation>
+        </message>
+        <message>
+            <source>Earlier this year</source>
+            <translation>এই বছরের শুরুতে</translation>
+        </message>
+        <message>
+            <source>A long time ago</source>
+            <translation>অনেক আগে</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>খালি</translation>
+        </message>
+        <message>
+            <source>Tiny (under 16 KB)</source>
+            <translation>অতি ছোট (16 KB-এর কম)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>ছোট (16 KB থেকে 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>মাঝারি (1 থেকে 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>বড় (128 MB থেকে 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>বিশাল (1 থেকে 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>অতি বিশাল (4 GB-এর বেশি)</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>অন্যান্য</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>তারিখ</translation>
+        </message>
+        <message>
+            <source>File location</source>
+            <translation>ফাইলের অবস্থান</translation>
+        </message>
+        <message>
+            <source>Folders</source>
+            <translation>ফোল্ডার</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>প্রিয়</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>সাম্প্রতিক</translation>
         </message>
     </context>
     <context>
@@ -1471,10 +1726,28 @@
         </message>
     </context>
     <context>
+        <name>GroupHeader</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+    </context>
+    <context>
         <name>ImageProviders</name>
         <message>
             <source>No preview</source>
             <translation>প্রিভিউ নেই</translation>
+        </message>
+    </context>
+    <context>
+        <name>ItemCheck</name>
+        <message>
+            <source>Select %1</source>
+            <translation>%1 নির্বাচন করুন</translation>
         </message>
     </context>
     <context>
@@ -1538,6 +1811,21 @@
         </message>
     </context>
     <context>
+        <name>LinkedDevices</name>
+        <message>
+            <source>Phone</source>
+            <translation>ফোন</translation>
+        </message>
+        <message>
+            <source>PC</source>
+            <translation>পিসি</translation>
+        </message>
+        <message>
+            <source>%1 (not connected)</source>
+            <translation>%1 (সংযুক্ত নয়)</translation>
+        </message>
+    </context>
+    <context>
         <name>MapDriveDialog</name>
         <message>
             <source>Map network drive</source>
@@ -1593,6 +1881,29 @@
         <message>
             <source>Search</source>
             <translation>অনুসন্ধান</translation>
+        </message>
+    </context>
+    <context>
+        <name>NearbyDialog</name>
+        <message>
+            <source>Send to a PC nearby</source>
+            <translation>কাছের একটি পিসিতে পাঠান</translation>
+        </message>
+        <message>
+            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>এই নেটওয়ার্কের যেসব Wild OS পিসি এটির সঙ্গে লিঙ্ক করা নয়। কিছু আসার আগে অন্য পিসি জিজ্ঞেস করে নেয়।</translation>
+        </message>
+        <message>
+            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
+            <translation>কাছের পিসি খোঁজা হচ্ছে। সেগুলোতে Wild OS লাগবে, আর দুটোতেই এই নেটওয়ার্ক ব্যক্তিগত হিসেবে চিহ্নিত থাকতে হবে।</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>পাঠান</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>বাতিল করুন</translation>
         </message>
     </context>
     <context>
@@ -1658,7 +1969,7 @@
         </message>
         <message>
             <source>Phone</source>
-            <translation type="unfinished" />
+            <translation>ফোন</translation>
         </message>
     </context>
     <context>
@@ -1720,10 +2031,6 @@
         <message>
             <source>Details</source>
             <translation>বিবরণ</translation>
-        </message>
-        <message>
-            <source>Previous versions</source>
-            <translation>আগের সংস্করণ</translation>
         </message>
         <message>
             <source>Name</source>
@@ -1870,40 +2177,27 @@
             <translation>এই ফাইলে লেখক বা ক্যামেরার মতো অন্য কোনো বিবরণ নেই।</translation>
         </message>
         <message>
-            <source>Earlier copies kept by the drive's snapshots, newest first.</source>
-            <translation>ড্রাইভের স্ন্যাপশটে রাখা আগের কপি, নতুনটি আগে।</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>খুলুন</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>পুনরুদ্ধার করুন</translation>
-        </message>
-        <message>
-            <source>No previous versions</source>
-            <translation>কোনো আগের সংস্করণ নেই</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this folder. Make a copy now to keep one by hand.</source>
-            <translation>এই ড্রাইভ স্ন্যাপশট রাখে না, তাই এই ফোল্ডারের কোনো আগের কপি নেই। নিজে হাতে রাখতে এখনই একটি কপি করুন।</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this file. Make a copy now to keep one by hand.</source>
-            <translation>এই ড্রাইভ স্ন্যাপশট রাখে না, তাই এই ফাইলের কোনো আগের কপি নেই। নিজে হাতে রাখতে এখনই একটি কপি করুন।</translation>
-        </message>
-        <message>
-            <source>Make a copy now</source>
-            <translation>এখনই একটি কপি করুন</translation>
-        </message>
-        <message>
             <source>Cancel</source>
             <translation>বাতিল</translation>
         </message>
         <message>
             <source>OK</source>
             <translation>ঠিক আছে</translation>
+        </message>
+    </context>
+    <context>
+        <name>QuickAccess</name>
+        <message>
+            <source>Quick access</source>
+            <translation>দ্রুত অ্যাক্সেস</translation>
+        </message>
+        <message>
+            <source>Files you open will show here, and files you add to Favourites from their menu.</source>
+            <translation>আপনি যেসব ফাইল খোলেন সেগুলো এখানে দেখা যাবে, আর যেসব ফাইল তাদের মেনু থেকে প্রিয়তে যোগ করেন সেগুলোও।</translation>
+        </message>
+        <message>
+            <source>Files you add to Favourites from their menu will show here.</source>
+            <translation>যেসব ফাইল তাদের মেনু থেকে প্রিয়তে যোগ করেন সেগুলো এখানে দেখা যাবে।</translation>
         </message>
     </context>
     <context>
@@ -1993,6 +2287,203 @@
         <message>
             <source>New name</source>
             <translation>নতুন নাম</translation>
+        </message>
+    </context>
+    <context>
+        <name>Rewind</name>
+        <message>
+            <source>Plug in your backup drive to go back this far.</source>
+            <translation>এতদূর পিছনে যেতে আপনার ব্যাকআপ ড্রাইভ লাগান।</translation>
+        </message>
+        <message>
+            <source>Open Backup and type its password to go back this far.</source>
+            <translation>এতদূর পিছনে যেতে ব্যাকআপ খুলে এর পাসওয়ার্ড টাইপ করুন।</translation>
+        </message>
+        <message>
+            <source>The backup drive is busy. Try again in a few minutes.</source>
+            <translation>ব্যাকআপ ড্রাইভ ব্যস্ত। কয়েক মিনিট পরে আবার চেষ্টা করুন।</translation>
+        </message>
+        <message>
+            <source>The backup drive couldn't be read.</source>
+            <translation>ব্যাকআপ ড্রাইভ পড়া যায়নি।</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>এখন</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minute(s) ago</source>
+            <translation>
+                <numerusform>%n মিনিট আগে</numerusform>
+                <numerusform>%n মিনিট আগে</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n hour(s) ago</source>
+            <translation>
+                <numerusform>%n ঘণ্টা আগে</numerusform>
+                <numerusform>%n ঘণ্টা আগে</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>গতকাল</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n day(s) ago</source>
+            <translation>
+                <numerusform>%n দিন আগে</numerusform>
+                <numerusform>%n দিন আগে</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n week(s) ago</source>
+            <translation>
+                <numerusform>%n সপ্তাহ আগে</numerusform>
+                <numerusform>%n সপ্তাহ আগে</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n month(s) ago</source>
+            <translation>
+                <numerusform>%n মাস আগে</numerusform>
+                <numerusform>%n মাস আগে</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n year(s) ago</source>
+            <translation>
+                <numerusform>%n বছর আগে</numerusform>
+                <numerusform>%n বছর আগে</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Your backup drive keeps one each day.</source>
+            <translation>আপনার ব্যাকআপ ড্রাইভ প্রতিদিন একটি রাখে।</translation>
+        </message>
+        <message>
+            <source>Rewind saves one every 15 minutes that a file has changed.</source>
+            <translation>কোনো ফাইল বদলালে ফিরে দেখা প্রতি 15 মিনিটে একটি সংরক্ষণ করে।</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each day that a file has changed.</source>
+            <translation>কোনো ফাইল বদলালে ফিরে দেখা প্রতিদিন একটি সংরক্ষণ করে।</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each hour that a file has changed.</source>
+            <translation>কোনো ফাইল বদলালে ফিরে দেখা প্রতি ঘণ্টায় একটি সংরক্ষণ করে।</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Backup isn't installed.</source>
+            <translation>ব্যাকআপ ইনস্টল করা নেই।</translation>
+        </message>
+        <message>
+            <source>That version couldn't be opened.</source>
+            <translation>সেই সংস্করণ খোলা যায়নি।</translation>
+        </message>
+        <message>
+            <source>The copy couldn't be made.</source>
+            <translation>কপি তৈরি করা যায়নি।</translation>
+        </message>
+        <message>
+            <source>Copy made: %1</source>
+            <translation>কপি তৈরি হয়েছে: %1</translation>
+        </message>
+        <message>
+            <source>Today's version couldn't be kept, so nothing was put back.</source>
+            <translation>আজকের সংস্করণ রাখা যায়নি, তাই কিছুই ফিরিয়ে আনা হয়নি।</translation>
+        </message>
+        <message>
+            <source>That version couldn't be put back.</source>
+            <translation>সেই সংস্করণ ফিরিয়ে আনা যায়নি।</translation>
+        </message>
+        <message>
+            <source>%1 is back to how it was %2.</source>
+            <translation>%1 আবার %2-এর মতো অবস্থায় ফিরেছে।</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindBar</name>
+        <message>
+            <source>This is the folder as it is now. Nothing here can be changed while Rewind is open.</source>
+            <translation>এটি ফোল্ডারটির এখনকার অবস্থা। ফিরে দেখা খোলা থাকা অবস্থায় এখানে কিছুই বদলানো যাবে না।</translation>
+        </message>
+        <message>
+            <source>This is how the folder was. Nothing here can be changed.</source>
+            <translation>ফোল্ডারটি আগে এমন ছিল। এখানে কিছুই বদলানো যাবে না।</translation>
+        </message>
+        <message>
+            <source>Back to now</source>
+            <translation>বর্তমানে ফিরুন</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindDock</name>
+        <message>
+            <source>Drag the timeline back to see earlier versions.</source>
+            <translation>আগের সংস্করণ দেখতে টাইমলাইন পিছনে টানুন।</translation>
+        </message>
+        <message>
+            <source>Pick a file to put it back.</source>
+            <translation>ফিরিয়ে আনতে একটি ফাইল বেছে নিন।</translation>
+        </message>
+        <message>
+            <source>%1 comes back to this folder.</source>
+            <translation>%1 এই ফোল্ডারে ফিরে আসবে।</translation>
+        </message>
+        <message>
+            <source>%1 is the same now as it was then.</source>
+            <translation>%1 এখন যেমন, তখনও তেমনই ছিল।</translation>
+        </message>
+        <message>
+            <source>%1 can come back as a copy from %2.</source>
+            <translation>%1 %2 থেকে কপি হিসেবে ফিরে আসতে পারে।</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version is kept in Rewind.</source>
+            <translation>%1 %2-এর মতো অবস্থায় ফিরে যাবে। আজকের সংস্করণ ফিরে দেখায় রাখা থাকবে।</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version goes to the Recycle Bin.</source>
+            <translation>%1 %2-এর মতো অবস্থায় ফিরে যাবে। আজকের সংস্করণ রিসাইকেল বিনে যাবে।</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>টাইমলাইন</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>কপি হিসেবে ফিরিয়ে আনুন</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>ফিরিয়ে আনুন</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindFolder</name>
+        <message>
+            <source>This folder wasn't in that backup.</source>
+            <translation>এই ফোল্ডার সেই ব্যাকআপে ছিল না।</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindView</name>
+        <message>
+            <source>Deleted since</source>
+            <translation>তারপর থেকে মুছে ফেলা</translation>
+        </message>
+        <message>
+            <source>Different from now</source>
+            <translation>এখনকার থেকে আলাদা</translation>
+        </message>
+        <message>
+            <source>This folder was empty then.</source>
+            <translation>তখন এই ফোল্ডার খালি ছিল।</translation>
         </message>
     </context>
     <context>

@@ -91,6 +91,10 @@
             <source>Approve on your phone</source>
             <translation>உங்கள் தொலைபேசியில் அனுமதிக்கவும்</translation>
         </message>
+        <message>
+            <source>Touch your security key.</source>
+            <translation>உங்கள் பாதுகாப்புச் சாவியைத் தொடவும்.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -709,6 +713,22 @@
         <message>
             <source>No</source>
             <translation>இல்லை</translation>
+        </message>
+        <message>
+            <source>Your password or PIN (%1)</source>
+            <translation>உங்கள் கடவுச்சொல் அல்லது PIN (%1)</translation>
+        </message>
+        <message>
+            <source>Password or PIN for %1</source>
+            <translation>%1 க்கான கடவுச்சொல் அல்லது PIN</translation>
+        </message>
+        <message>
+            <source>Administrator password or PIN (%1)</source>
+            <translation>நிர்வாகி கடவுச்சொல் அல்லது PIN (%1)</translation>
+        </message>
+        <message>
+            <source>Or plug in your security key, leave this empty and select Yes.</source>
+            <translation>அல்லது உங்கள் பாதுகாப்புச் சாவியைச் செருகி, இதைக் காலியாக விட்டு, ஆம் என்பதைத் தேர்ந்தெடுக்கவும்.</translation>
         </message>
     </context>
     <context>

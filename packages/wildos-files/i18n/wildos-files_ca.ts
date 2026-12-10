@@ -98,6 +98,10 @@
             <source>Details</source>
             <translation>Detalls</translation>
         </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Retrocés</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -171,6 +175,13 @@
         <message>
             <source>Created</source>
             <translation>Data de creació</translation>
+        </message>
+    </context>
+    <context>
+        <name>DetailsView</name>
+        <message>
+            <source>Select all</source>
+            <translation>Selecciona-ho tot</translation>
         </message>
     </context>
     <context>
@@ -278,6 +289,18 @@
             <source>Type the address as \\computer\folder, such as \\nas\Media</source>
             <translation>Escriu l'adreça com a \\computer\folder, per exemple \\nas\Media</translation>
         </message>
+        <message>
+            <source>Disc image</source>
+            <translation>Imatge de disc</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. Check that you can read it, then try again.</source>
+            <translation>No s'ha pogut obrir aquesta imatge de disc. Comprova que la pots llegir i torna-ho a provar.</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
+            <translation>No s'ha pogut obrir aquesta imatge de disc. Pot estar malmesa o no ser un tipus d'imatge de disc que Wild OS pugui llegir.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -307,11 +330,11 @@
         </message>
         <message>
             <source>Select Continue to open it as an administrator. You will be asked for your password.</source>
-            <translation type="unfinished" />
+            <translation>Selecciona Continua per obrir-la com a administrador. Se't demanarà la contrasenya.</translation>
         </message>
         <message>
             <source>Continue</source>
-            <translation type="unfinished">Continua</translation>
+            <translation>Continua</translation>
         </message>
     </context>
     <context>
@@ -371,34 +394,6 @@
         <message>
             <source>Network sharing did not change. Your account may need to be allowed to share folders (the sambashare group).</source>
             <translation>La compartició de xarxa no ha canviat. Pot ser que al teu compte se li hagi de permetre compartir carpetes (el grup sambashare).</translation>
-        </message>
-        <message>
-            <source>%1, changed %2</source>
-            <translation>%1, canviat %2</translation>
-        </message>
-        <message>
-            <source>Restore this version?</source>
-            <translation>Vols restaurar aquesta versió?</translation>
-        </message>
-        <message>
-            <source>%1 will be replaced with the earlier copy. You cannot undo this.</source>
-            <translation>%1 se substituirà per la còpia anterior. Això no es pot desfer.</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>Restaura</translation>
-        </message>
-        <message>
-            <source>restore this</source>
-            <translation>restaurar això</translation>
-        </message>
-        <message>
-            <source>Copy made: %1</source>
-            <translation>Còpia feta: %1</translation>
-        </message>
-        <message>
-            <source>copy this</source>
-            <translation>copiar això</translation>
         </message>
         <message>
             <source>A name cannot contain /. Try a different name.</source>
@@ -756,6 +751,42 @@
             <source>Open in safe box</source>
             <translation>Obre a la caixa segura</translation>
         </message>
+        <message>
+            <source>PC nearby…</source>
+            <translation>PC proper…</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the device is connected with Send files on.</source>
+            <translation>Els fitxers no s'han enviat. Comprova que el dispositiu estigui connectat amb Envia fitxers activat.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Only files on this PC can be sent.</source>
+            <translation>Alguns fitxers no s'han enviat. Només es poden enviar fitxers d'aquest PC.</translation>
+        </message>
+        <message>
+            <source>Redo move</source>
+            <translation>Refés el moviment</translation>
+        </message>
+        <message>
+            <source>Redo copy</source>
+            <translation>Refés la còpia</translation>
+        </message>
+        <message>
+            <source>Redo rename</source>
+            <translation>Refés el canvi de nom</translation>
+        </message>
+        <message>
+            <source>Redo delete</source>
+            <translation>Refés la supressió</translation>
+        </message>
+        <message>
+            <source>Redo new folder</source>
+            <translation>Refés la carpeta nova</translation>
+        </message>
+        <message>
+            <source>Redo</source>
+            <translation>Refés</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1079,6 +1110,130 @@
             <source>Disconnect</source>
             <translation>Desconnecta</translation>
         </message>
+        <message>
+            <source>Saved versions of %1</source>
+            <translation>Versions desades de %1</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Ara</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>Restaura com a còpia</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>Restaura</translation>
+        </message>
+        <message>
+            <source>Looking on the backup drive…</source>
+            <translation>S'està cercant a la unitat de còpia de seguretat…</translation>
+        </message>
+        <message>
+            <source>No earlier versions yet.</source>
+            <translation>Encara no hi ha versions anteriors.</translation>
+        </message>
+        <message>
+            <source>Item check boxes</source>
+            <translation>Caselles de selecció dels elements</translation>
+        </message>
+        <message>
+            <source>Group by</source>
+            <translation>Agrupa per</translation>
+        </message>
+        <message>
+            <source>(None)</source>
+            <translation>(Cap)</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Nom</translation>
+        </message>
+        <message>
+            <source>Date modified</source>
+            <translation>Data de modificació</translation>
+        </message>
+        <message>
+            <source>Type</source>
+            <translation>Tipus</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>Mida</translation>
+        </message>
+        <message>
+            <source>Apply to all folders</source>
+            <translation>Aplica a totes les carpetes</translation>
+        </message>
+        <message>
+            <source>Reset all folders</source>
+            <translation>Restableix totes les carpetes</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>Privadesa</translation>
+        </message>
+        <message>
+            <source>Show recently used files</source>
+            <translation>Mostra els fitxers utilitzats recentment</translation>
+        </message>
+        <message>
+            <source>Show frequently used folders</source>
+            <translation>Mostra les carpetes utilitzades sovint</translation>
+        </message>
+        <message>
+            <source>Clear Files history</source>
+            <translation>Esborra l'historial de Fitxers</translation>
+        </message>
+        <message>
+            <source>Mount</source>
+            <translation>Munta</translation>
+        </message>
+        <message>
+            <source>Remove from Favourites</source>
+            <translation>Treu de Preferits</translation>
+        </message>
+        <message>
+            <source>Add to Favourites</source>
+            <translation>Afegeix a Preferits</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Retrocés</translation>
+        </message>
+        <message>
+            <source>Open file location</source>
+            <translation>Obre la ubicació del fitxer</translation>
+        </message>
+        <message>
+            <source>Remove from list</source>
+            <translation>Treu de la llista</translation>
+        </message>
+        <message>
+            <source>Unpin from Quick access</source>
+            <translation>Desancora d'Accés ràpid</translation>
+        </message>
+        <message>
+            <source>Pin to Quick access</source>
+            <translation>Ancora a Accés ràpid</translation>
+        </message>
+        <message>
+            <source>Remove from Quick access</source>
+            <translation>Treu d'Accés ràpid</translation>
+        </message>
+        <message>
+            <source>Clear Files history?</source>
+            <translation>Vols esborrar l'historial de Fitxers?</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
+            <translation>Inici oblidarà els fitxers que has obert recentment i les carpetes que obres més. També s'esborren els fitxers recomanats d'Inici. Els teus fitxers i preferits es queden com estan.</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Esborra</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>
@@ -1220,15 +1375,115 @@
         </message>
         <message>
             <source>Administrator</source>
-            <translation type="unfinished" />
+            <translation>Administrador</translation>
         </message>
         <message>
             <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation type="unfinished" />
+            <translation>Has obert aquesta carpeta com a administrador. Qualsevol canvi que facis aquí canvia el mateix Wild OS, així que vés amb compte.</translation>
         </message>
         <message>
             <source>Network drive</source>
             <translation>Unitat de xarxa</translation>
+        </message>
+        <message>
+            <source>Date created</source>
+            <translation>Data de creació</translation>
+        </message>
+        <message>
+            <source>Dimensions</source>
+            <translation>Dimensions</translation>
+        </message>
+        <message>
+            <source>Length</source>
+            <translation>Durada</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>Autors</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Avui</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Ahir</translation>
+        </message>
+        <message>
+            <source>Earlier this week</source>
+            <translation>A principis d'aquesta setmana</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>La setmana passada</translation>
+        </message>
+        <message>
+            <source>Earlier this month</source>
+            <translation>A principis d'aquest mes</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>El mes passat</translation>
+        </message>
+        <message>
+            <source>Earlier this year</source>
+            <translation>A principis d'aquest any</translation>
+        </message>
+        <message>
+            <source>A long time ago</source>
+            <translation>Fa molt de temps</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>Buit</translation>
+        </message>
+        <message>
+            <source>Tiny (under 16 KB)</source>
+            <translation>Minúscul (menys de 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>Petit (de 16 KB a 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>Mitjà (d'1 a 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>Gran (de 128 MB a 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>Enorme (d'1 a 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>Gegantí (més de 4 GB)</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Altres</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Data</translation>
+        </message>
+        <message>
+            <source>File location</source>
+            <translation>Ubicació del fitxer</translation>
+        </message>
+        <message>
+            <source>Folders</source>
+            <translation>Carpetes</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>Preferits</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Recents</translation>
         </message>
     </context>
     <context>
@@ -1471,10 +1726,28 @@
         </message>
     </context>
     <context>
+        <name>GroupHeader</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+    </context>
+    <context>
         <name>ImageProviders</name>
         <message>
             <source>No preview</source>
             <translation>Sense vista prèvia</translation>
+        </message>
+    </context>
+    <context>
+        <name>ItemCheck</name>
+        <message>
+            <source>Select %1</source>
+            <translation>Selecciona %1</translation>
         </message>
     </context>
     <context>
@@ -1538,6 +1811,21 @@
         </message>
     </context>
     <context>
+        <name>LinkedDevices</name>
+        <message>
+            <source>Phone</source>
+            <translation>Telèfon</translation>
+        </message>
+        <message>
+            <source>PC</source>
+            <translation>PC</translation>
+        </message>
+        <message>
+            <source>%1 (not connected)</source>
+            <translation>%1 (no connectat)</translation>
+        </message>
+    </context>
+    <context>
         <name>MapDriveDialog</name>
         <message>
             <source>Map network drive</source>
@@ -1593,6 +1881,29 @@
         <message>
             <source>Search</source>
             <translation>Cerca</translation>
+        </message>
+    </context>
+    <context>
+        <name>NearbyDialog</name>
+        <message>
+            <source>Send to a PC nearby</source>
+            <translation>Envia a un PC proper</translation>
+        </message>
+        <message>
+            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>PC amb Wild OS d'aquesta xarxa que no estan vinculats a aquest. L'altre PC pregunta abans que arribi res.</translation>
+        </message>
+        <message>
+            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
+            <translation>S'estan cercant PC propers. Necessiten Wild OS i aquesta xarxa marcada com a Privada a tots dos.</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Envia</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancel·la</translation>
         </message>
     </context>
     <context>
@@ -1658,7 +1969,7 @@
         </message>
         <message>
             <source>Phone</source>
-            <translation type="unfinished" />
+            <translation>Telèfon</translation>
         </message>
     </context>
     <context>
@@ -1720,10 +2031,6 @@
         <message>
             <source>Details</source>
             <translation>Detalls</translation>
-        </message>
-        <message>
-            <source>Previous versions</source>
-            <translation>Versions anteriors</translation>
         </message>
         <message>
             <source>Name</source>
@@ -1870,40 +2177,27 @@
             <translation>Aquest fitxer no conté cap altre detall, com ara un autor o una càmera.</translation>
         </message>
         <message>
-            <source>Earlier copies kept by the drive's snapshots, newest first.</source>
-            <translation>Còpies anteriors conservades per les instantànies de la unitat, de la més recent a la més antiga.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Obre</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>Restaura</translation>
-        </message>
-        <message>
-            <source>No previous versions</source>
-            <translation>No hi ha versions anteriors</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this folder. Make a copy now to keep one by hand.</source>
-            <translation>Aquesta unitat no conserva instantànies, per tant no hi ha còpies anteriors d'aquesta carpeta. Fes-ne una còpia ara per conservar-ne una manualment.</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this file. Make a copy now to keep one by hand.</source>
-            <translation>Aquesta unitat no conserva instantànies, per tant no hi ha còpies anteriors d'aquest fitxer. Fes-ne una còpia ara per conservar-ne una manualment.</translation>
-        </message>
-        <message>
-            <source>Make a copy now</source>
-            <translation>Fes una còpia ara</translation>
-        </message>
-        <message>
             <source>Cancel</source>
             <translation>Cancel·la</translation>
         </message>
         <message>
             <source>OK</source>
             <translation>D'acord</translation>
+        </message>
+    </context>
+    <context>
+        <name>QuickAccess</name>
+        <message>
+            <source>Quick access</source>
+            <translation>Accés ràpid</translation>
+        </message>
+        <message>
+            <source>Files you open will show here, and files you add to Favourites from their menu.</source>
+            <translation>Aquí es mostraran els fitxers que obris i els que afegeixis a Preferits des del seu menú.</translation>
+        </message>
+        <message>
+            <source>Files you add to Favourites from their menu will show here.</source>
+            <translation>Aquí es mostraran els fitxers que afegeixis a Preferits des del seu menú.</translation>
         </message>
     </context>
     <context>
@@ -1993,6 +2287,203 @@
         <message>
             <source>New name</source>
             <translation>Nom nou</translation>
+        </message>
+    </context>
+    <context>
+        <name>Rewind</name>
+        <message>
+            <source>Plug in your backup drive to go back this far.</source>
+            <translation>Connecta la unitat de còpia de seguretat per tornar tan enrere.</translation>
+        </message>
+        <message>
+            <source>Open Backup and type its password to go back this far.</source>
+            <translation>Obre Còpia de seguretat i escriu-ne la contrasenya per tornar tan enrere.</translation>
+        </message>
+        <message>
+            <source>The backup drive is busy. Try again in a few minutes.</source>
+            <translation>La unitat de còpia de seguretat està ocupada. Torna-ho a provar d'aquí a uns minuts.</translation>
+        </message>
+        <message>
+            <source>The backup drive couldn't be read.</source>
+            <translation>No s'ha pogut llegir la unitat de còpia de seguretat.</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Ara</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minute(s) ago</source>
+            <translation>
+                <numerusform>Fa %n minut</numerusform>
+                <numerusform>Fa %n minuts</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n hour(s) ago</source>
+            <translation>
+                <numerusform>Fa %n hora</numerusform>
+                <numerusform>Fa %n hores</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Ahir</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n day(s) ago</source>
+            <translation>
+                <numerusform>Fa %n dia</numerusform>
+                <numerusform>Fa %n dies</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n week(s) ago</source>
+            <translation>
+                <numerusform>Fa %n setmana</numerusform>
+                <numerusform>Fa %n setmanes</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n month(s) ago</source>
+            <translation>
+                <numerusform>Fa %n mes</numerusform>
+                <numerusform>Fa %n mesos</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n year(s) ago</source>
+            <translation>
+                <numerusform>Fa %n any</numerusform>
+                <numerusform>Fa %n anys</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Your backup drive keeps one each day.</source>
+            <translation>La unitat de còpia de seguretat en conserva una cada dia.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one every 15 minutes that a file has changed.</source>
+            <translation>Retrocés en desa una cada 15 minuts en què un fitxer ha canviat.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each day that a file has changed.</source>
+            <translation>Retrocés en desa una cada dia en què un fitxer ha canviat.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each hour that a file has changed.</source>
+            <translation>Retrocés en desa una cada hora en què un fitxer ha canviat.</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Backup isn't installed.</source>
+            <translation>Còpia de seguretat no està instal·lat.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be opened.</source>
+            <translation>No s'ha pogut obrir aquesta versió.</translation>
+        </message>
+        <message>
+            <source>The copy couldn't be made.</source>
+            <translation>No s'ha pogut fer la còpia.</translation>
+        </message>
+        <message>
+            <source>Copy made: %1</source>
+            <translation>Còpia feta: %1</translation>
+        </message>
+        <message>
+            <source>Today's version couldn't be kept, so nothing was put back.</source>
+            <translation>No s'ha pogut conservar la versió d'avui, així que no s'ha restaurat res.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be put back.</source>
+            <translation>No s'ha pogut restaurar aquesta versió.</translation>
+        </message>
+        <message>
+            <source>%1 is back to how it was %2.</source>
+            <translation>%1 torna a estar com estava %2.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindBar</name>
+        <message>
+            <source>This is the folder as it is now. Nothing here can be changed while Rewind is open.</source>
+            <translation>Aquesta és la carpeta tal com és ara. Aquí no es pot canviar res mentre Retrocés estigui obert.</translation>
+        </message>
+        <message>
+            <source>This is how the folder was. Nothing here can be changed.</source>
+            <translation>Així era la carpeta. Aquí no es pot canviar res.</translation>
+        </message>
+        <message>
+            <source>Back to now</source>
+            <translation>Torna a ara</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindDock</name>
+        <message>
+            <source>Drag the timeline back to see earlier versions.</source>
+            <translation>Arrossega la línia de temps enrere per veure versions anteriors.</translation>
+        </message>
+        <message>
+            <source>Pick a file to put it back.</source>
+            <translation>Tria un fitxer per restaurar-lo.</translation>
+        </message>
+        <message>
+            <source>%1 comes back to this folder.</source>
+            <translation>%1 torna a aquesta carpeta.</translation>
+        </message>
+        <message>
+            <source>%1 is the same now as it was then.</source>
+            <translation>%1 és igual ara que aleshores.</translation>
+        </message>
+        <message>
+            <source>%1 can come back as a copy from %2.</source>
+            <translation>%1 pot tornar com a còpia de %2.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version is kept in Rewind.</source>
+            <translation>%1 torna a estar com estava %2. La versió d'avui es conserva a Retrocés.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version goes to the Recycle Bin.</source>
+            <translation>%1 torna a estar com estava %2. La versió d'avui va a la Paperera de reciclatge.</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>Línia de temps</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>Restaura com a còpia</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>Restaura</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindFolder</name>
+        <message>
+            <source>This folder wasn't in that backup.</source>
+            <translation>Aquesta carpeta no era en aquesta còpia de seguretat.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindView</name>
+        <message>
+            <source>Deleted since</source>
+            <translation>Suprimit des d'aleshores</translation>
+        </message>
+        <message>
+            <source>Different from now</source>
+            <translation>Diferent d'ara</translation>
+        </message>
+        <message>
+            <source>This folder was empty then.</source>
+            <translation>Aleshores aquesta carpeta era buida.</translation>
         </message>
     </context>
     <context>

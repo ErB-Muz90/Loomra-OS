@@ -137,87 +137,87 @@
         </message>
         <message>
             <source>Graphics card</source>
-            <translation type="unfinished" />
+            <translation>Placă video</translation>
         </message>
         <message>
             <source>Storage</source>
-            <translation type="unfinished">Stocare</translation>
+            <translation>Stocare</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>Stilou și atingere</translation>
         </message>
         <message>
             <source>Installed on</source>
-            <translation type="unfinished" />
+            <translation>Instalat pe</translation>
         </message>
         <message>
             <source>Version %1</source>
-            <translation type="unfinished" />
+            <translation>Versiunea %1</translation>
         </message>
         <message>
             <source>Wild OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS este gratuit și open source. Sunteți liber să îl folosiți, să îl distribuiți și să îl modificați conform termenilor licențelor sale.</translation>
         </message>
         <message>
             <source>Licence terms</source>
-            <translation type="unfinished" />
+            <translation>Termenii licenței</translation>
         </message>
         <message>
             <source>Open source licences</source>
-            <translation type="unfinished" />
+            <translation>Licențe open source</translation>
         </message>
         <message>
             <source>Related</source>
-            <translation type="unfinished" />
+            <translation>Asociate</translation>
         </message>
         <message>
             <source>Devices</source>
-            <translation type="unfinished">Dispozitive</translation>
+            <translation>Dispozitive</translation>
         </message>
         <message>
             <source>Everything inside and plugged into this PC, and its drivers</source>
-            <translation type="unfinished" />
+            <translation>Tot ce se află în acest PC și este conectat la el, plus driverele</translation>
         </message>
         <message>
             <source>Recovery</source>
-            <translation type="unfinished">Recuperare</translation>
+            <translation>Recuperare</translation>
         </message>
         <message>
             <source>Restore points, going back and resetting this PC</source>
-            <translation type="unfinished" />
+            <translation>Puncte de restaurare, revenire și resetarea acestui PC</translation>
         </message>
         <message>
             <source>Support</source>
-            <translation type="unfinished" />
+            <translation>Asistență</translation>
         </message>
         <message>
             <source>Get help</source>
-            <translation type="unfinished" />
+            <translation>Obțineți ajutor</translation>
         </message>
         <message>
             <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation type="unfinished" />
+            <translation>Ghiduri pentru utilizarea și repararea Wild OS pe help.wildos.io</translation>
         </message>
         <message>
             <source>Report a problem</source>
-            <translation type="unfinished">Raportați o problemă</translation>
+            <translation>Raportați o problemă</translation>
         </message>
         <message>
             <source>Tell us what went wrong so it can be fixed</source>
-            <translation type="unfinished" />
+            <translation>Spuneți-ne ce nu a mers, ca să poată fi reparat</translation>
         </message>
         <message>
             <source>Wild OS website</source>
-            <translation type="unfinished" />
+            <translation>Site-ul Wild OS</translation>
         </message>
         <message>
             <source>Source code</source>
-            <translation type="unfinished" />
+            <translation>Cod sursă</translation>
         </message>
         <message>
             <source>Read it, build it or take part on GitHub</source>
-            <translation type="unfinished" />
+            <translation>Citiți-l, compilați-l sau contribuiți pe GitHub</translation>
         </message>
     </context>
     <context>
@@ -585,11 +585,11 @@
         </message>
         <message>
             <source>Shake to find the pointer</source>
-            <translation type="unfinished" />
+            <translation>Scuturați pentru a găsi indicatorul</translation>
         </message>
         <message>
             <source>Shaking the mouse makes the pointer bigger for a moment</source>
-            <translation type="unfinished" />
+            <translation>Scuturarea mouse-ului mărește indicatorul pentru o clipă</translation>
         </message>
     </context>
     <context>
@@ -1068,11 +1068,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>Slab</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>Acceptabil</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -1080,59 +1080,59 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Foarte puternic</translation>
         </message>
         <message>
             <source>Your disk isn't encrypted, so anyone who takes this PC can read everything on it.</source>
-            <translation type="unfinished" />
+            <translation>Discul nu este criptat, deci oricine ia acest PC poate citi tot ce se află pe el.</translation>
         </message>
         <message>
             <source>Your disk opens by itself when the PC is switched on. Adding a PIN means it doesn't.</source>
-            <translation type="unfinished" />
+            <translation>Discul se deschide singur când PC-ul este pornit. Adăugarea unui PIN schimbă asta.</translation>
         </message>
         <message>
             <source>Your disk is encrypted and opens with a password. While the PC is asleep, though, the key stays in memory, so only the lock screen stands in the way. A few minutes of set-up closes that gap.</source>
-            <translation type="unfinished" />
+            <translation>Discul este criptat și se deschide cu o parolă. Totuși, cât timp PC-ul este în repaus, cheia rămâne în memorie, deci doar ecranul de blocare stă în cale. Câteva minute de configurare închid această breșă.</translation>
         </message>
         <message>
             <source>Secure Boot is off, so someone with this PC could change how it starts and catch your password the next time you type it.</source>
-            <translation type="unfinished" />
+            <translation>Boot securizat este dezactivat, deci cineva care are acest PC ar putea schimba modul în care pornește și ar putea prinde parola data viitoare când o tastați.</translation>
         </message>
         <message>
             <source>Your disk opens with a password alone. A YubiKey or the TPM chip with a PIN limits guessing, so a short PIN is enough and a copied disk is no use.</source>
-            <translation type="unfinished" />
+            <translation>Discul se deschide doar cu o parolă. Un YubiKey sau cipul TPM cu un PIN limitează ghicirea, deci un PIN scurt ajunge, iar un disc copiat nu folosește la nimic.</translation>
         </message>
         <message>
             <source>A PC left asleep keeps its key in memory. Letting it go cold after a while means a lost PC soon needs your PIN again.</source>
-            <translation type="unfinished" />
+            <translation>Un PC lăsat în repaus își păstrează cheia în memorie. Dacă îl lăsați să intre în somn rece după un timp, un PC pierdut va cere curând din nou PIN-ul.</translation>
         </message>
         <message>
             <source>Add a second YubiKey and keep it somewhere safe, in case you lose the first.</source>
-            <translation type="unfinished" />
+            <translation>Adăugați un al doilea YubiKey și păstrați-l într-un loc sigur, în caz că îl pierdeți pe primul.</translation>
         </message>
         <message>
             <source>This PC has everything Protect this PC can set up.</source>
-            <translation type="unfinished" />
+            <translation>Acest PC are tot ce poate configura Protejarea acestui PC.</translation>
         </message>
         <message>
             <source>How strong is this PC?</source>
-            <translation type="unfinished" />
+            <translation>Cât de bine este protejat acest PC?</translation>
         </message>
         <message>
             <source>If someone else got hold of it while it was switched off</source>
-            <translation type="unfinished" />
+            <translation>Dacă altcineva ar pune mâna pe el cât timp este oprit</translation>
         </message>
         <message>
             <source>Start guided set-up</source>
-            <translation type="unfinished" />
+            <translation>Pornire configurare ghidată</translation>
         </message>
         <message>
             <source>Test going cold</source>
-            <translation type="unfinished" />
+            <translation>Testare somn rece</translation>
         </message>
         <message>
             <source>What each level means</source>
-            <translation type="unfinished" />
+            <translation>Ce înseamnă fiecare nivel</translation>
         </message>
     </context>
     <context>
@@ -1179,31 +1179,31 @@
         </message>
         <message>
             <source>Updating the start-up settings</source>
-            <translation type="unfinished" />
+            <translation>Se actualizează setările de pornire</translation>
         </message>
         <message>
             <source>Installing Easy Anti-Cheat from Epic</source>
-            <translation type="unfinished" />
+            <translation>Se instalează Easy Anti-Cheat de la Epic</translation>
         </message>
         <message>
             <source>Updating the start-up files. This takes a minute or two.</source>
-            <translation type="unfinished" />
+            <translation>Se actualizează fișierele de pornire. Durează un minut sau două.</translation>
         </message>
         <message>
             <source>The setting could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Setarea nu a putut fi modificată. Consultați /var/log/wildos/anticheat.log.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be downloaded from Epic. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat nu a putut fi descărcat de la Epic. Verificați conexiunea la internet și încercați din nou.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be installed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat nu a putut fi instalat. Consultați /var/log/wildos/anticheat.log.</translation>
         </message>
         <message>
             <source>The start-up settings could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Setările de pornire nu au putut fi modificate. Consultați /var/log/wildos/anticheat.log.</translation>
         </message>
     </context>
     <context>
@@ -1970,111 +1970,111 @@
         </message>
         <message>
             <source>If you see %1 or %2, set it to %3 too. Wild OS needs it to start.</source>
-            <translation type="unfinished" />
+            <translation>Dacă vedeți %1 sau %2, setați-l și pe acesta la %3. Wild OS are nevoie de el pentru a porni.</translation>
         </message>
         <message>
             <source>The start-up settings were not changed</source>
-            <translation type="unfinished" />
+            <translation>Setările de pornire nu au fost modificate</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat was not installed</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat nu a fost instalat</translation>
         </message>
         <message>
             <source>The setting was not changed</source>
-            <translation type="unfinished" />
+            <translation>Setarea nu a fost modificată</translation>
         </message>
         <message>
             <source>This PC's TPM is the older version 1.2. Some firmware can switch it to 2.0. If yours cannot, these games will not start on this PC.</source>
-            <translation type="unfinished" />
+            <translation>TPM-ul acestui PC este versiunea mai veche 1.2. Unele firmware-uri îl pot comuta la 2.0. Dacă al dvs. nu poate, aceste jocuri nu vor porni pe acest PC.</translation>
         </message>
         <message>
             <source>Version 1.2</source>
-            <translation type="unfinished" />
+            <translation>Versiunea 1.2</translation>
         </message>
         <message>
             <source>Game checks</source>
-            <translation type="unfinished" />
+            <translation>Verificări pentru jocuri</translation>
         </message>
         <message>
             <source>Anti-cheat can look at the game it protects.</source>
-            <translation type="unfinished" />
+            <translation>Anti-cheat poate examina jocul pe care îl protejează.</translation>
         </message>
         <message>
             <source>Set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>Configurat. Reporniți PC-ul pentru a finaliza.</translation>
         </message>
         <message>
             <source>Wild OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS împiedică programele să se examineze între ele, iar anti-cheat trebuie să examineze jocul. Această setare permite unui program să le examineze pe cele pornite de el, la fel ca în Debian și Ubuntu.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat service</source>
-            <translation type="unfinished" />
+            <translation>Serviciul Easy Anti-Cheat</translation>
         </message>
         <message>
             <source>Installed from Epic, for every game that uses it.</source>
-            <translation type="unfinished" />
+            <translation>Instalat de la Epic, pentru fiecare joc care îl folosește.</translation>
         </message>
         <message>
             <source>Installed, but your account is not allowed to use it yet. Wild OS can sort that.</source>
-            <translation type="unfinished" />
+            <translation>Instalat, dar contul dvs. nu are încă voie să îl folosească. Wild OS poate rezolva asta.</translation>
         </message>
         <message>
             <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Wild OS can install it now.</source>
-            <translation type="unfinished" />
+            <translation>Jocurile îl instalează de la Epic la prima pornire. Fără el, se opresc cu o eroare neașteptată. Wild OS îl poate instala acum.</translation>
         </message>
         <message>
             <source>Installed</source>
-            <translation type="unfinished">Instalat</translation>
+            <translation>Instalat</translation>
         </message>
         <message>
             <source>Not allowed yet</source>
-            <translation type="unfinished" />
+            <translation>Nepermis încă</translation>
         </message>
         <message>
             <source>Not installed</source>
-            <translation type="unfinished">Neinstalat</translation>
+            <translation>Neinstalat</translation>
         </message>
         <message>
             <source>Start-up settings</source>
-            <translation type="unfinished" />
+            <translation>Setări de pornire</translation>
         </message>
         <message>
             <source>Wild OS sets these up once everything above is done.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS le configurează după ce tot ce este mai sus este gata.</translation>
         </message>
         <message>
             <source>The settings Easy Anti-Cheat checks when the PC starts, as Epic sets them up for Debian.</source>
-            <translation type="unfinished" />
+            <translation>Setările pe care Easy Anti-Cheat le verifică la pornirea PC-ului, așa cum le configurează Epic pentru Debian.</translation>
         </message>
         <message>
             <source>Last step</source>
-            <translation type="unfinished" />
+            <translation>Ultimul pas</translation>
         </message>
         <message>
             <source>Restart the PC to finish setting it up.</source>
-            <translation type="unfinished" />
+            <translation>Reporniți PC-ul pentru a finaliza configurarea.</translation>
         </message>
         <message>
             <source>Wild OS can change this setting for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS poate modifica această setare pentru dvs. Necesită o repornire.</translation>
         </message>
         <message>
             <source>One is Easy Anti-Cheat's own service, which Wild OS can install for you. The others are below.</source>
-            <translation type="unfinished" />
+            <translation>Unul este serviciul propriu Easy Anti-Cheat, pe care Wild OS îl poate instala pentru dvs. Celelalte sunt mai jos.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat's own service is missing. Wild OS can install it for you from Epic.</source>
-            <translation type="unfinished" />
+            <translation>Serviciul propriu Easy Anti-Cheat lipsește. Wild OS îl poate instala pentru dvs. de la Epic.</translation>
         </message>
         <message>
             <source>The start-up settings are set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>Setările de pornire sunt configurate. Reporniți PC-ul pentru a finaliza.</translation>
         </message>
         <message>
             <source>Wild OS can change the start-up settings for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS poate modifica setările de pornire pentru dvs. Necesită o repornire.</translation>
         </message>
     </context>
     <context>
@@ -2787,51 +2787,51 @@
         </message>
         <message>
             <source>Ask me every time</source>
-            <translation type="unfinished" />
+            <translation>Întreabă-mă de fiecare dată</translation>
         </message>
         <message>
             <source>Open device to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>Deschidere dispozitiv pentru vizualizarea fișierelor (Fișiere)</translation>
         </message>
         <message>
             <source>Open folder to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>Deschidere folder pentru vizualizarea fișierelor (Fișiere)</translation>
         </message>
         <message>
             <source>Import photos and videos</source>
-            <translation type="unfinished" />
+            <translation>Importare fotografii și videoclipuri</translation>
         </message>
         <message>
             <source>Take no action</source>
-            <translation type="unfinished" />
+            <translation>Nicio acțiune</translation>
         </message>
         <message>
             <source>Choose what happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>Alegeți ce se întâmplă când conectați o unitate, un card de memorie sau un telefon</translation>
         </message>
         <message>
             <source>Choose AutoPlay defaults</source>
-            <translation type="unfinished" />
+            <translation>Alegeți setările implicite pentru Redare automată</translation>
         </message>
         <message>
             <source>Removable drive</source>
-            <translation type="unfinished" />
+            <translation>Unitate amovibilă</translation>
         </message>
         <message>
             <source>Memory card</source>
-            <translation type="unfinished">Card de memorie</translation>
+            <translation>Card de memorie</translation>
         </message>
         <message>
             <source>Phone or camera</source>
-            <translation type="unfinished">Telefon sau cameră</translation>
+            <translation>Telefon sau cameră foto</translation>
         </message>
         <message>
             <source>Ready in Files</source>
-            <translation type="unfinished" />
+            <translation>Gata în Fișiere</translation>
         </message>
         <message>
             <source>It's ready in Files without a click</source>
-            <translation type="unfinished" />
+            <translation>Este gata în Fișiere fără niciun clic</translation>
         </message>
     </context>
     <context>
@@ -2855,6 +2855,156 @@
         <message>
             <source>Pictures (*.jpg *.jpeg *.png *.webp)</source>
             <translation>Imagini (*.jpg *.jpeg *.png *.webp)</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewind</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Ceva nu a mers. Nu s-a modificat nimic.</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewindPage</name>
+        <message>
+            <source>Today only</source>
+            <translation>Doar astăzi</translation>
+        </message>
+        <message>
+            <source>1 day back</source>
+            <translation>1 zi în urmă</translation>
+        </message>
+        <message>
+            <source>%1 days back</source>
+            <translation>%1 zile în urmă</translation>
+        </message>
+        <message>
+            <source>%1 weeks back</source>
+            <translation>%1 săptămâni în urmă</translation>
+        </message>
+        <message>
+            <source>%1 months back</source>
+            <translation>%1 luni în urmă</translation>
+        </message>
+        <message>
+            <source>%1 years back</source>
+            <translation>%1 ani în urmă</translation>
+        </message>
+        <message>
+            <source>Install Backup from the Store to keep copies on another drive</source>
+            <translation>Instalați Copie de rezervă din Store pentru a păstra copii pe altă unitate</translation>
+        </message>
+        <message>
+            <source>Not set up yet</source>
+            <translation>Neconfigurat încă</translation>
+        </message>
+        <message>
+            <source>Last backed up %1</source>
+            <translation>Ultima copie de rezervă: %1</translation>
+        </message>
+        <message>
+            <source>No backup yet</source>
+            <translation>Nicio copie de rezervă încă</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Nu s-a modificat nimic</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Derulare înapoi</translation>
+        </message>
+        <message>
+            <source>Keeps earlier versions of your files on this PC</source>
+            <translation>Păstrează versiuni anterioare ale fișierelor pe acest PC</translation>
+        </message>
+        <message>
+            <source>This PC's disk can't keep versions, so Rewind uses your backups only</source>
+            <translation>Discul acestui PC nu poate păstra versiuni, deci Derulare înapoi folosește doar copiile de rezervă</translation>
+        </message>
+        <message>
+            <source>Save a version</source>
+            <translation>Salvare versiune</translation>
+        </message>
+        <message>
+            <source>Every hour</source>
+            <translation>În fiecare oră</translation>
+        </message>
+        <message>
+            <source>Every 15 minutes</source>
+            <translation>La fiecare 15 minute</translation>
+        </message>
+        <message>
+            <source>Once a day</source>
+            <translation>O dată pe zi</translation>
+        </message>
+        <message>
+            <source>Space for earlier versions</source>
+            <translation>Spațiu pentru versiunile anterioare</translation>
+        </message>
+        <message>
+            <source>The oldest go first when it fills up</source>
+            <translation>Cele mai vechi pleacă primele când se umple</translation>
+        </message>
+        <message>
+            <source>Up to %1 GB</source>
+            <translation>Până la %1 GB</translation>
+        </message>
+        <message>
+            <source>Backup drive</source>
+            <translation>Unitate de copii de rezervă</translation>
+        </message>
+        <message>
+            <source>Open Backup</source>
+            <translation>Deschidere Copie de rezervă</translation>
+        </message>
+        <message>
+            <source>How far back you can go</source>
+            <translation>Cât de departe puteți merge înapoi</translation>
+        </message>
+        <message>
+            <source>On this PC</source>
+            <translation>Pe acest PC</translation>
+        </message>
+        <message>
+            <source>%1 of %2 GB</source>
+            <translation>%1 din %2 GB</translation>
+        </message>
+        <message>
+            <source>The first version is saved within the hour</source>
+            <translation>Prima versiune se salvează în decurs de o oră</translation>
+        </message>
+        <message>
+            <source>Rewind is off</source>
+            <translation>Derulare înapoi este dezactivată</translation>
+        </message>
+        <message>
+            <source>On the drive</source>
+            <translation>Pe unitate</translation>
+        </message>
+        <message>
+            <source>%1 isn't plugged in, so this is as it was last seen</source>
+            <translation>%1 nu este conectată, deci aceasta este starea de la ultima vedere</translation>
+        </message>
+        <message>
+            <source>The drive</source>
+            <translation>Unitatea</translation>
+        </message>
+        <message>
+            <source>No backup drive</source>
+            <translation>Nicio unitate de copii de rezervă</translation>
+        </message>
+        <message>
+            <source>%1% of the drive used</source>
+            <translation>%1% din unitate folosit</translation>
+        </message>
+        <message>
+            <source>No backups yet</source>
+            <translation>Nicio copie de rezervă încă</translation>
+        </message>
+        <message>
+            <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
+            <translation>În Fișiere, faceți clic dreapta pe un fișier și alegeți Derulare înapoi sau alegeți Derulare înapoi din bara de comenzi pentru a vedea un folder așa cum era.</translation>
         </message>
     </context>
     <context>
@@ -4392,11 +4542,11 @@
         <name>EdgeWidgetsPage</name>
         <message>
             <source>Show widgets</source>
-            <translation type="unfinished" />
+            <translation>Afișare widgeturi</translation>
         </message>
         <message>
             <source>Clock, weather, your calendar and live readings in stacks along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>Ceas, vreme, calendarul dvs. și valori în timp real, în stive de-a lungul marginilor ecranului</translation>
         </message>
         <message>
             <source>On</source>
@@ -4408,55 +4558,55 @@
         </message>
         <message>
             <source>Choose widgets</source>
-            <translation type="unfinished" />
+            <translation>Alegere widgeturi</translation>
         </message>
         <message>
             <source>Drag widgets onto any edge, move them between edges or take them away. You can also right-click the desktop and choose Edit widgets.</source>
-            <translation type="unfinished" />
+            <translation>Trageți widgeturi pe orice margine, mutați-le între margini sau eliminați-le. Puteți și să faceți clic dreapta pe desktop și să alegeți Editare widgeturi.</translation>
         </message>
         <message>
             <source>Edit widgets</source>
-            <translation type="unfinished" />
+            <translation>Editare widgeturi</translation>
         </message>
         <message>
             <source>Look and place</source>
-            <translation type="unfinished" />
+            <translation>Aspect și poziție</translation>
         </message>
         <message>
             <source>Style</source>
-            <translation type="unfinished" />
+            <translation>Stil</translation>
         </message>
         <message>
             <source>Cards sit on a backing plate like the rest of Wild OS; bare widgets sit straight on the wallpaper</source>
-            <translation type="unfinished" />
+            <translation>Cardurile stau pe un fundal, ca restul Wild OS; widgeturile simple stau direct pe imaginea de fundal</translation>
         </message>
         <message>
             <source>Cards</source>
-            <translation type="unfinished" />
+            <translation>Carduri</translation>
         </message>
         <message>
             <source>Bare</source>
-            <translation type="unfinished" />
+            <translation>Simple</translation>
         </message>
         <message>
             <source>Windows and widgets</source>
-            <translation type="unfinished" />
+            <translation>Ferestre și widgeturi</translation>
         </message>
         <message>
             <source>Windows can go over the widgets, or stop at them so the widgets always show</source>
-            <translation type="unfinished" />
+            <translation>Ferestrele pot trece peste widgeturi sau se pot opri la ele, ca widgeturile să fie mereu vizibile</translation>
         </message>
         <message>
             <source>Windows cover them</source>
-            <translation type="unfinished" />
+            <translation>Ferestrele le acoperă</translation>
         </message>
         <message>
             <source>Windows stop at them</source>
-            <translation type="unfinished" />
+            <translation>Ferestrele se opresc la ele</translation>
         </message>
         <message>
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
-            <translation type="unfinished" />
+            <translation>Valorile provin de la acest PC și de la aplicațiile proprii Wild OS. Doar Vremea se conectează la internet, pentru a obține prognoza locului pe care îl tastați.</translation>
         </message>
     </context>
     <context>
@@ -6075,11 +6225,11 @@
         <name>GameOverlaySection</name>
         <message>
             <source>Performance overlay</source>
-            <translation type="unfinished" />
+            <translation>Suprapunere de performanță</translation>
         </message>
         <message>
             <source>Show a performance overlay in games</source>
-            <translation type="unfinished">Afișare suprapunere de performanță în jocuri</translation>
+            <translation>Afișare suprapunere de performanță în jocuri</translation>
         </message>
         <message>
             <source>Turning it off…</source>
@@ -6087,15 +6237,15 @@
         </message>
         <message>
             <source>Downloading the overlay…</source>
-            <translation type="unfinished">Se descarcă suprapunerea…</translation>
+            <translation>Se descarcă suprapunerea…</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation type="unfinished" />
+            <translation>Rata de cadre, timpul pe cadru și valorile procesorului și plăcii video, în jocurile Vulkan și Proton. Instalați mai întâi Steam din Store.</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
-            <translation type="unfinished" />
+            <translation>Rata de cadre, timpul pe cadru și valorile procesorului și plăcii video, în jocurile Vulkan și Proton.</translation>
         </message>
         <message>
             <source>On</source>
@@ -6107,19 +6257,19 @@
         </message>
         <message>
             <source>Detail</source>
-            <translation type="unfinished" />
+            <translation>Detaliu</translation>
         </message>
         <message>
             <source>How much the overlay shows when a game starts.</source>
-            <translation type="unfinished" />
+            <translation>Cât afișează suprapunerea când pornește un joc.</translation>
         </message>
         <message>
             <source>Frame rate</source>
-            <translation type="unfinished" />
+            <translation>Rata de cadre</translation>
         </message>
         <message>
             <source>Bar</source>
-            <translation type="unfinished" />
+            <translation>Bară</translation>
         </message>
         <message>
             <source>Standard</source>
@@ -6127,19 +6277,19 @@
         </message>
         <message>
             <source>Detailed</source>
-            <translation type="unfinished" />
+            <translation>Detaliat</translation>
         </message>
         <message>
             <source>Corner</source>
-            <translation type="unfinished" />
+            <translation>Colț</translation>
         </message>
         <message>
             <source>Where it sits on screen.</source>
-            <translation type="unfinished" />
+            <translation>Unde stă pe ecran.</translation>
         </message>
         <message>
             <source>Top left</source>
-            <translation type="unfinished" />
+            <translation>Stânga sus</translation>
         </message>
         <message>
             <source>Top right</source>
@@ -6147,7 +6297,7 @@
         </message>
         <message>
             <source>Bottom left</source>
-            <translation type="unfinished" />
+            <translation>Stânga jos</translation>
         </message>
         <message>
             <source>Bottom right</source>
@@ -6155,11 +6305,11 @@
         </message>
         <message>
             <source>Transparency</source>
-            <translation type="unfinished" />
+            <translation>Transparență</translation>
         </message>
         <message>
             <source>How much of the game shows through the panel.</source>
-            <translation type="unfinished" />
+            <translation>Cât din joc se vede prin panou.</translation>
         </message>
         <message>
             <source>%1%</source>
@@ -6167,15 +6317,15 @@
         </message>
         <message>
             <source>Frame rate cap</source>
-            <translation type="unfinished" />
+            <translation>Limită rată de cadre</translation>
         </message>
         <message>
             <source>Holds games at this rate to keep the PC cooler and quieter.</source>
-            <translation type="unfinished" />
+            <translation>Menține jocurile la această rată pentru ca PC-ul să fie mai rece și mai silențios.</translation>
         </message>
         <message>
             <source>%1 FPS</source>
-            <translation type="unfinished" />
+            <translation>%1 FPS</translation>
         </message>
         <message>
             <source>Keys</source>
@@ -6183,51 +6333,51 @@
         </message>
         <message>
             <source>Change the overlay without leaving the game.</source>
-            <translation type="unfinished" />
+            <translation>Modificați suprapunerea fără să părăsiți jocul.</translation>
         </message>
         <message>
             <source>Show keys</source>
-            <translation type="unfinished" />
+            <translation>Afișare taste</translation>
         </message>
         <message>
             <source> plus </source>
-            <translation type="unfinished" />
+            <translation> plus </translation>
         </message>
         <message>
             <source>Show or hide the overlay</source>
-            <translation type="unfinished" />
+            <translation>Afișare sau ascundere suprapunere</translation>
         </message>
         <message>
             <source>Right Shift</source>
-            <translation type="unfinished" />
+            <translation>Shift dreapta</translation>
         </message>
         <message>
             <source>Move it to another corner</source>
-            <translation type="unfinished" />
+            <translation>Mutare în alt colț</translation>
         </message>
         <message>
             <source>Switch between detail levels</source>
-            <translation type="unfinished" />
+            <translation>Comutare între nivelurile de detaliu</translation>
         </message>
         <message>
             <source>Turn the frame rate cap on or off</source>
-            <translation type="unfinished" />
+            <translation>Activare sau dezactivare limită rată de cadre</translation>
         </message>
         <message>
             <source>Left Shift</source>
-            <translation type="unfinished" />
+            <translation>Shift stânga</translation>
         </message>
         <message>
             <source>Start or stop logging to a file</source>
-            <translation type="unfinished" />
+            <translation>Pornire sau oprire înregistrare într-un fișier</translation>
         </message>
         <message>
             <source>Reload the settings</source>
-            <translation type="unfinished" />
+            <translation>Reîncărcare setări</translation>
         </message>
         <message>
             <source>While a game is running</source>
-            <translation type="unfinished" />
+            <translation>Cât timp rulează un joc</translation>
         </message>
     </context>
     <context>
@@ -6416,67 +6566,67 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%1 din %2</translation>
         </message>
         <message>
             <source>%1 of %2 files</source>
-            <translation type="unfinished" />
+            <translation>%1 din %2 fișiere</translation>
         </message>
         <message>
             <source>Download the driver</source>
-            <translation type="unfinished" />
+            <translation>Descărcare driver</translation>
         </message>
         <message>
             <source>Check the download</source>
-            <translation type="unfinished" />
+            <translation>Verificare descărcare</translation>
         </message>
         <message>
             <source>Build it for this PC</source>
-            <translation type="unfinished" />
+            <translation>Compilare pentru acest PC</translation>
         </message>
         <message>
             <source>Sign it for Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Semnare pentru Boot securizat</translation>
         </message>
         <message>
             <source>Set it to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>Setare pentru pornire odată cu PC-ul</translation>
         </message>
         <message>
             <source>Remove NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>Eliminare driver NVIDIA</translation>
         </message>
         <message>
             <source>Set the open driver to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>Setare driver deschis pentru pornire odată cu PC-ul</translation>
         </message>
         <message>
             <source>The long step. About 5 minutes on most PCs.</source>
-            <translation type="unfinished" />
+            <translation>Pasul lung. Aproximativ 5 minute pe majoritatea PC-urilor.</translation>
         </message>
         <message>
             <source>Taking out the driver installed now first.</source>
-            <translation type="unfinished" />
+            <translation>Mai întâi se elimină driverul instalat acum.</translation>
         </message>
         <message>
             <source>Updating the start-up files.</source>
-            <translation type="unfinished" />
+            <translation>Se actualizează fișierele de pornire.</translation>
         </message>
         <message>
             <source>Updating Store apps for the new driver.</source>
-            <translation type="unfinished" />
+            <translation>Se actualizează aplicațiile din Store pentru noul driver.</translation>
         </message>
         <message>
             <source>Not needed, Secure Boot is off.</source>
-            <translation type="unfinished" />
+            <translation>Nu este necesar, Boot securizat este dezactivat.</translation>
         </message>
         <message>
             <source>Not needed again, this PC already trusts its key.</source>
-            <translation type="unfinished" />
+            <translation>Nu mai este necesar, acest PC are deja încredere în cheia sa.</translation>
         </message>
         <message>
             <source>Your PC asks for a code at the next restart.</source>
-            <translation type="unfinished" />
+            <translation>PC-ul va cere un cod la următoarea repornire.</translation>
         </message>
     </context>
     <context>
@@ -6603,31 +6753,31 @@
         </message>
         <message>
             <source>Going back to the open driver</source>
-            <translation type="unfinished" />
+            <translation>Se revine la driverul deschis</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver, version %1</source>
-            <translation type="unfinished" />
+            <translation>Se instalează driverul NVIDIA, versiunea %1</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>Se instalează driverul NVIDIA</translation>
         </message>
         <message>
             <source>Step %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>Pasul %1 din %2</translation>
         </message>
         <message>
             <source>Save your work while this runs. Once it finishes, apps may not open until the PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>Salvați-vă lucrările cât timp rulează. După ce se termină, este posibil ca aplicațiile să nu se deschidă până la repornirea PC-ului.</translation>
         </message>
         <message>
             <source>Hide details</source>
-            <translation type="unfinished">Ascundere detalii</translation>
+            <translation>Ascundere detalii</translation>
         </message>
         <message>
             <source>Show details</source>
-            <translation type="unfinished" />
+            <translation>Afișare detalii</translation>
         </message>
     </context>
     <context>
@@ -8897,7 +9047,7 @@
         </message>
         <message>
             <source>On whenever on battery</source>
-            <translation type="unfinished" />
+            <translation>Activat oricând funcționează pe baterie</translation>
         </message>
     </context>
     <context>
@@ -9176,83 +9326,83 @@
         </message>
         <message>
             <source>Chinese (Simplified, Pinyin)</source>
-            <translation type="unfinished" />
+            <translation>Chineză (simplificată, Pinyin)</translation>
         </message>
         <message>
             <source>Chinese (Traditional, Zhuyin)</source>
-            <translation type="unfinished" />
+            <translation>Chineză (tradițională, Zhuyin)</translation>
         </message>
         <message>
             <source>Japanese</source>
-            <translation type="unfinished" />
+            <translation>Japoneză</translation>
         </message>
         <message>
             <source>Korean</source>
-            <translation type="unfinished" />
+            <translation>Coreeană</translation>
         </message>
         <message>
             <source>Bangla (Avro Phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Bengaleză (fonetic Avro)</translation>
         </message>
         <message>
             <source>Hindi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Hindi (fonetic)</translation>
         </message>
         <message>
             <source>Marathi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Marathi (fonetic)</translation>
         </message>
         <message>
             <source>Tamil (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Tamilă (fonetic)</translation>
         </message>
         <message>
             <source>Telugu (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Telugu (fonetic)</translation>
         </message>
         <message>
             <source>Letters add the accents: aa for â, s after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>Literele adaugă diacriticele: aa pentru â, s după o vocală pentru accent ascuțit</translation>
         </message>
         <message>
             <source>Numbers add the accents: a6 for â, 1 after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>Cifrele adaugă diacriticele: a6 pentru â, 1 după o vocală pentru accent ascuțit</translation>
         </message>
         <message>
             <source>Type a word's Pinyin, then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>Tastați Pinyin-ul unui cuvânt, apoi alegeți caracterele</translation>
         </message>
         <message>
             <source>Type Zhuyin (Bopomofo), then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>Tastați Zhuyin (Bopomofo), apoi alegeți caracterele</translation>
         </message>
         <message>
             <source>Type in romaji for hiragana, with kanji to pick from</source>
-            <translation type="unfinished" />
+            <translation>Tastați în romaji pentru hiragana, cu kanji din care să alegeți</translation>
         </message>
         <message>
             <source>Hangul on the standard two-set (Dubeolsik) layout</source>
-            <translation type="unfinished" />
+            <translation>Hangul pe aspectul standard cu două seturi (Dubeolsik)</translation>
         </message>
         <message>
             <source>Type Bangla in English letters as it sounds: ami becomes আমি</source>
-            <translation type="unfinished" />
+            <translation>Tastați bengaleză cu litere latine, așa cum sună: ami devine আমি</translation>
         </message>
         <message>
             <source>Type Hindi in English letters as it sounds: namaste becomes नमस्ते</source>
-            <translation type="unfinished" />
+            <translation>Tastați hindi cu litere latine, așa cum sună: namaste devine नमस्ते</translation>
         </message>
         <message>
             <source>Type Marathi in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Tastați marathi cu litere latine, așa cum sună</translation>
         </message>
         <message>
             <source>Type Tamil in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Tastați tamilă cu litere latine, așa cum sună</translation>
         </message>
         <message>
             <source>Type Telugu in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Tastați telugu cu litere latine, așa cum sună</translation>
         </message>
     </context>
     <context>
@@ -9586,51 +9736,51 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Metode de introducere</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Chineză, japoneză, coreeană, bengaleză, hindi, vietnameză și altele</translation>
         </message>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>O metodă de introducere necesită o descărcare</translation>
         </message>
         <message>
             <source>Keyboard light</source>
-            <translation type="unfinished" />
+            <translation>Iluminare tastatură</translation>
         </message>
         <message>
             <source>Turn the keyboard light off</source>
-            <translation type="unfinished" />
+            <translation>Oprire iluminare tastatură</translation>
         </message>
         <message>
             <source>When you haven't typed or moved the pointer for a while. It comes back on at the next key press.</source>
-            <translation type="unfinished" />
+            <translation>Când nu ați tastat și nu ați mișcat indicatorul de ceva timp. Se reaprinde la următoarea apăsare de tastă.</translation>
         </message>
         <message>
             <source>After 5 seconds</source>
-            <translation type="unfinished" />
+            <translation>După 5 secunde</translation>
         </message>
         <message>
             <source>After 10 seconds</source>
-            <translation type="unfinished" />
+            <translation>După 10 secunde</translation>
         </message>
         <message>
             <source>After 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>După 30 de secunde</translation>
         </message>
         <message>
             <source>After 1 minute</source>
-            <translation type="unfinished">După 1 minut</translation>
+            <translation>După 1 minut</translation>
         </message>
         <message>
             <source>After 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>După 5 minute</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">Niciodată</translation>
+            <translation>Niciodată</translation>
         </message>
     </context>
     <context>
@@ -9855,6 +10005,274 @@
         <message>
             <source>Stay on this page</source>
             <translation>Rămâneți pe această pagină</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorConflictsDialog</name>
+        <message>
+            <source>Changed on both devices</source>
+            <translation>Modificat pe ambele dispozitive</translation>
+        </message>
+        <message>
+            <source>These files were changed on two devices before they could catch up with each other, so both copies were kept. Open them to compare, then keep one or both.</source>
+            <translation>Aceste fișiere au fost modificate pe două dispozitive înainte ca acestea să se sincronizeze, deci s-au păstrat ambele copii. Deschideți-le pentru a le compara, apoi păstrați una sau pe amândouă.</translation>
+        </message>
+        <message>
+            <source>The copy that kept the name</source>
+            <translation>Copia care a păstrat numele</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Deschidere</translation>
+        </message>
+        <message>
+            <source>Keep this one</source>
+            <translation>Păstrare aceasta</translation>
+        </message>
+        <message>
+            <source>The changes made on %1</source>
+            <translation>Modificările făcute pe %1</translation>
+        </message>
+        <message>
+            <source>Keep both</source>
+            <translation>Păstrare ambele</translation>
+        </message>
+        <message>
+            <source>Both files stay, each under its own name</source>
+            <translation>Ambele fișiere rămân, fiecare cu numele lui</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Închidere</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorFolderDialog</name>
+        <message>
+            <source>Change how %1 is mirrored</source>
+            <translation>Modificați modul în care este oglindit %1</translation>
+        </message>
+        <message>
+            <source>Mirror a folder</source>
+            <translation>Oglindire folder</translation>
+        </message>
+        <message>
+            <source>Mirroring keeps folders the same on each device. It is not a backup.</source>
+            <translation>Oglindirea păstrează folderele la fel pe fiecare dispozitiv. Nu este o copie de rezervă.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Folder</translation>
+        </message>
+        <message>
+            <source>No folder chosen yet</source>
+            <translation>Niciun folder ales încă</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Modificare</translation>
+        </message>
+        <message>
+            <source>Choose</source>
+            <translation>Alegere</translation>
+        </message>
+        <message>
+            <source>On this network</source>
+            <translation>În această rețea</translation>
+        </message>
+        <message>
+            <source>Not on this network right now. It catches up when it is</source>
+            <translation>Nu este în această rețea acum. Se sincronizează când va fi</translation>
+        </message>
+        <message>
+            <source>Changes go</source>
+            <translation>Modificările merg</translation>
+        </message>
+        <message>
+            <source>Both ways</source>
+            <translation>În ambele sensuri</translation>
+        </message>
+        <message>
+            <source>From this PC only</source>
+            <translation>Doar de la acest PC</translation>
+        </message>
+        <message>
+            <source>To this PC only</source>
+            <translation>Doar către acest PC</translation>
+        </message>
+        <message>
+            <source>Only on networks I trust</source>
+            <translation>Doar în rețelele în care am încredere</translation>
+        </message>
+        <message>
+            <source>Waits until this PC is on a network marked Home</source>
+            <translation>Așteaptă până când acest PC este într-o rețea marcată ca Privată</translation>
+        </message>
+        <message>
+            <source>Choose a folder to mirror</source>
+            <translation>Alegeți un folder de oglindit</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Salvare</translation>
+        </message>
+        <message>
+            <source>Mirror</source>
+            <translation>Oglindire</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Anulare</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFolders</name>
+        <message>
+            <source>Choose a folder in your home folder.</source>
+            <translation>Alegeți un folder din folderul personal.</translation>
+        </message>
+        <message>
+            <source>Hidden folders and system folders can't be mirrored.</source>
+            <translation>Folderele ascunse și folderele de sistem nu pot fi oglindite.</translation>
+        </message>
+        <message>
+            <source>This folder, or one inside it, is already mirrored.</source>
+            <translation>Acest folder, sau unul din interiorul lui, este deja oglindit.</translation>
+        </message>
+        <message>
+            <source>Mirrored folders isn't installed on this PC.</source>
+            <translation>Foldere oglindite nu este instalat pe acest PC.</translation>
+        </message>
+        <message>
+            <source>That device isn't linked any more.</source>
+            <translation>Acel dispozitiv nu mai este legat.</translation>
+        </message>
+        <message>
+            <source>The linked devices service didn't answer. Try again.</source>
+            <translation>Serviciul de dispozitive legate nu a răspuns. Încercați din nou.</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFoldersPage</name>
+        <message>
+            <source>Not mirrored with any device</source>
+            <translation>Neoglindit cu niciun dispozitiv</translation>
+        </message>
+        <message>
+            <source>With %1</source>
+            <translation>Cu %1</translation>
+        </message>
+        <message>
+            <source>With %1 and %2</source>
+            <translation>Cu %1 și %2</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>La zi</translation>
+        </message>
+        <message>
+            <source>Sending %1 of %2 files</source>
+            <translation>Se trimit %1 din %2 fișiere</translation>
+        </message>
+        <message>
+            <source>Getting %1 of %2 files</source>
+            <translation>Se primesc %1 din %2 fișiere</translation>
+        </message>
+        <message>
+            <source>Waiting for %1 and %2. They aren't on this network</source>
+            <translation>Se așteaptă %1 și %2. Nu sunt în această rețea</translation>
+        </message>
+        <message>
+            <source>Waiting for %1. It isn't on this network</source>
+            <translation>Se așteaptă %1. Nu este în această rețea</translation>
+        </message>
+        <message>
+            <source>Waiting for a network marked Home</source>
+            <translation>Se așteaptă o rețea marcată ca Privată</translation>
+        </message>
+        <message>
+            <source>1 file was changed on both devices. Both copies were kept</source>
+            <translation>1 fișier a fost modificat pe ambele dispozitive. S-au păstrat ambele copii</translation>
+        </message>
+        <message>
+            <source>%1 files were changed on both devices. Both copies were kept</source>
+            <translation>%1 fișiere au fost modificate pe ambele dispozitive. S-au păstrat ambele copii</translation>
+        </message>
+        <message>
+            <source>Checking files</source>
+            <translation>Se verifică fișierele</translation>
+        </message>
+        <message>
+            <source>This folder can't be mirrored right now</source>
+            <translation>Acest folder nu poate fi oglindit acum</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>Se pregătește</translation>
+        </message>
+        <message>
+            <source>Show in Files</source>
+            <translation>Afișare în Fișiere</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Modificare</translation>
+        </message>
+        <message>
+            <source>Stop mirroring</source>
+            <translation>Oprire oglindire</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>Nu a funcționat</translation>
+        </message>
+        <message>
+            <source>A mirrored folder stays the same on each device you choose. Changes go straight between them over your own network, with nothing stored anywhere else.</source>
+            <translation>Un folder oglindit rămâne la fel pe fiecare dispozitiv pe care îl alegeți. Modificările merg direct între ele prin propria rețea, fără să fie stocate în altă parte.</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with %1</source>
+            <translation>Foldere oglindite cu %1</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with this device</source>
+            <translation>Foldere oglindite cu acest dispozitiv</translation>
+        </message>
+        <message>
+            <source>Show all</source>
+            <translation>Afișare toate</translation>
+        </message>
+        <message>
+            <source>Link another PC first</source>
+            <translation>Legați mai întâi alt PC</translation>
+        </message>
+        <message>
+            <source>Mirrored folders works between PCs running Wild OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
+            <translation>Foldere oglindite funcționează între PC-uri cu Wild OS legate în Dispozitive legate. Un PC legat apare aici când este în aceeași rețea.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>Examinare</translation>
+        </message>
+        <message>
+            <source>Options for %1</source>
+            <translation>Opțiuni pentru %1</translation>
+        </message>
+        <message>
+            <source>Add a mirrored folder</source>
+            <translation>Adăugare folder oglindit</translation>
+        </message>
+        <message>
+            <source>Stop mirroring %1?</source>
+            <translation>Opriți oglindirea %1?</translation>
+        </message>
+        <message>
+            <source>The files stay where they are on every device. Changes stop going between them.</source>
+            <translation>Fișierele rămân unde sunt pe fiecare dispozitiv. Modificările nu mai circulă între ele.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Anulare</translation>
         </message>
     </context>
     <context>
@@ -10095,7 +10513,7 @@
         <name>NavPane</name>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>Deschidere navigare</translation>
         </message>
     </context>
     <context>
@@ -11048,19 +11466,19 @@
         </message>
         <message>
             <source>Turn on do not disturb automatically when playing a game</source>
-            <translation type="unfinished" />
+            <translation>Activare automată Nu deranja în timpul jocurilor</translation>
         </message>
         <message>
             <source>Notifications wait in the list until the game closes</source>
-            <translation type="unfinished" />
+            <translation>Notificările așteaptă în listă până se închide jocul</translation>
         </message>
         <message>
             <source>Turn on do not disturb automatically when using an app full screen</source>
-            <translation type="unfinished" />
+            <translation>Activare automată Nu deranja când o aplicație rulează pe tot ecranul</translation>
         </message>
         <message>
             <source>Videos, slideshows and anything else filling the screen</source>
-            <translation type="unfinished" />
+            <translation>Videoclipuri, prezentări și orice altceva care umple ecranul</translation>
         </message>
     </context>
     <context>
@@ -11918,24 +12336,16 @@
             <translation>Steam și jocuri</translation>
         </message>
         <message>
-            <source>Phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone for notifications, texts, calls and files</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Widgets</source>
-            <translation type="unfinished" />
+            <translation>Widgeturi</translation>
         </message>
         <message>
             <source>Clock, weather and live readings along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>Ceas, vreme și valori în timp real de-a lungul marginilor ecranului</translation>
         </message>
         <message>
             <source>Steam, Windows games, GameMode and the performance overlay</source>
-            <translation type="unfinished" />
+            <translation>Steam, jocuri Windows, GameMode și suprapunerea de performanță</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -11955,23 +12365,23 @@
         </message>
         <message>
             <source>What happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>Ce se întâmplă când conectați o unitate, un card de memorie sau un telefon</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>Economizor de ecran</translation>
         </message>
         <message>
             <source>Wallpapers, Aurora, Matrix and more after a while without use</source>
-            <translation type="unfinished" />
+            <translation>Imagini de fundal, Auroră, Matrix și altele după o perioadă de inactivitate</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Metode de introducere</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Chineză, japoneză, coreeană, bengaleză, hindi, vietnameză și altele</translation>
         </message>
         <message>
             <source>Voice</source>
@@ -11981,40 +12391,48 @@
             <source>The voice that reads aloud, and how fast</source>
             <translation>Vocea care citește cu voce tare și cât de repede</translation>
         </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>Copie de rezervă și Derulare înapoi</translation>
+        </message>
+        <message>
+            <source>Earlier versions of your files, on this PC and your backup drive</source>
+            <translation>Versiuni anterioare ale fișierelor, pe acest PC și pe unitatea de copii de rezervă</translation>
+        </message>
+        <message>
+            <source>Linked devices</source>
+            <translation>Dispozitive legate</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC for notifications, the clipboard and files</source>
+            <translation>Legați telefonul sau alt PC pentru notificări, clipboard și fișiere</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>Foldere oglindite</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on your linked devices</source>
+            <translation>Foldere păstrate la fel pe dispozitivele legate</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
         <message>
-            <source>Pair with %1?</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Not paired</source>
-            <translation>Neasociat</translation>
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Waiting for your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Code %1</source>
-            <translation type="unfinished" />
+            <translation>Codul %1</translation>
         </message>
         <message>
             <source>Check the same code is showing on your phone</source>
-            <translation type="unfinished" />
+            <translation>Verificați dacă același cod apare pe telefon</translation>
         </message>
         <message>
             <source>Now choose Pair on your phone too</source>
-            <translation type="unfinished" />
+            <translation>Acum alegeți Asociere și pe telefon</translation>
         </message>
         <message>
             <source>Pairing stays between these two devices. Nothing goes through the internet, and you can unpair from either side.</source>
-            <translation type="unfinished" />
+            <translation>Asocierea rămâne între aceste două dispozitive. Nimic nu trece prin internet și puteți anula asocierea din oricare parte.</translation>
         </message>
         <message>
             <source>Close</source>
@@ -12030,7 +12448,7 @@
         </message>
         <message>
             <source>Codes match, pair</source>
-            <translation type="unfinished" />
+            <translation>Codurile se potrivesc, asociere</translation>
         </message>
         <message>
             <source>Connected</source>
@@ -12038,7 +12456,43 @@
         </message>
         <message>
             <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation type="unfinished" />
+            <translation>Pe telefon, deschideți Setări &gt; Computer și alegeți Asociere. Păstrați Bluetooth activat și ambele în aceeași rețea Wi-Fi sau conectați-le cu un cablu.</translation>
+        </message>
+        <message>
+            <source>Link with %1?</source>
+            <translation>Legați cu %1?</translation>
+        </message>
+        <message>
+            <source>Not linked</source>
+            <translation>Nelegat</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>Legare dispozitiv</translation>
+        </message>
+        <message>
+            <source>Waiting for your phone or another PC</source>
+            <translation>Se așteaptă telefonul sau alt PC</translation>
+        </message>
+        <message>
+            <source>Check the same code is showing on the other PC</source>
+            <translation>Verificați dacă același cod apare pe celălalt PC</translation>
+        </message>
+        <message>
+            <source>Now choose Codes match on the other PC too</source>
+            <translation>Acum alegeți Codurile se potrivesc și pe celălalt PC</translation>
+        </message>
+        <message>
+            <source>PCs nearby</source>
+            <translation>PC-uri din apropiere</translation>
+        </message>
+        <message>
+            <source>On another Wild OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
+            <translation>Pe alt PC cu Wild OS din această rețea, deschideți Setări &gt; Dispozitive legate și alegeți Legare dispozitiv. Apare aici. Ambele PC-uri au nevoie ca rețeaua să fie marcată ca Privată.</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>Legare</translation>
         </message>
     </context>
     <context>
@@ -12280,70 +12734,70 @@
         <name>PhoneLink</name>
         <message>
             <source>Pairing was turned down on one of the screens.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not prove who it is, so it was not paired. Try again.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>No phone answered in two minutes. Try again when your phone is ready.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The connection to the phone dropped before pairing finished. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Asocierea a fost refuzată pe unul dintre ecrane.</translation>
         </message>
         <message>
             <source>Pairing could not start: %1</source>
-            <translation type="unfinished" />
+            <translation>Asocierea nu a putut porni: %1</translation>
         </message>
         <message>
             <source>The answer did not reach the phone link.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not be unpaired. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Răspunsul nu a ajuns la legătura cu telefonul.</translation>
         </message>
         <message>
             <source>That setting could not be changed. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Acea setare nu a putut fi modificată. Încercați din nou.</translation>
         </message>
         <message>
             <source>Your phone is not connected, so it could not ring.</source>
-            <translation type="unfinished" />
+            <translation>Telefonul nu este conectat, deci nu a putut suna.</translation>
         </message>
         <message>
             <source>The files did not go. Check your phone is in reach with Files and photos on.</source>
-            <translation type="unfinished" />
+            <translation>Fișierele nu au plecat. Verificați dacă telefonul este în raza de acțiune și are Fișiere și fotografii activat.</translation>
         </message>
         <message>
             <source>Some files did not go. Check your phone is in reach and send those again.</source>
-            <translation type="unfinished" />
+            <translation>Unele fișiere nu au plecat. Verificați dacă telefonul este în raza de acțiune și trimiteți-le din nou.</translation>
+        </message>
+        <message>
+            <source>The other device could not prove who it is, so it was not linked. Try again.</source>
+            <translation>Celălalt dispozitiv nu a putut dovedi cine este, deci nu a fost legat. Încercați din nou.</translation>
+        </message>
+        <message>
+            <source>Nothing answered in two minutes. Try again when the other device is ready.</source>
+            <translation>Nimic nu a răspuns în două minute. Încercați din nou când celălalt dispozitiv este pregătit.</translation>
+        </message>
+        <message>
+            <source>The connection dropped before pairing finished. Try again.</source>
+            <translation>Conexiunea s-a întrerupt înainte de finalizarea asocierii. Încercați din nou.</translation>
+        </message>
+        <message>
+            <source>That PC could not be reached. Check Link a device is still open on it.</source>
+            <translation>Acel PC nu a putut fi contactat. Verificați dacă Legare dispozitiv este încă deschis pe el.</translation>
+        </message>
+        <message>
+            <source>The device could not be unlinked. Try again.</source>
+            <translation>Dispozitivul nu a putut fi dezlegat. Încercați din nou.</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the PC is connected with Send files on.</source>
+            <translation>Fișierele nu au plecat. Verificați dacă PC-ul este conectat și are Trimitere fișiere activat.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Check the PC is connected and send those again.</source>
+            <translation>Unele fișiere nu au plecat. Verificați dacă PC-ul este conectat și trimiteți-le din nou.</translation>
         </message>
     </context>
     <context>
         <name>PhonePage</name>
         <message>
             <source>That did not work</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. It works with Wild OS Mobile, straight between the two, with no account.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
+            <translation>Nu a funcționat</translation>
         </message>
         <message>
             <source>Connected nearby</source>
-            <translation type="unfinished" />
+            <translation>Conectat în apropiere</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -12355,23 +12809,23 @@
         </message>
         <message>
             <source>Wild OS Mobile</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Mobile</translation>
         </message>
         <message>
             <source>Ring phone</source>
-            <translation type="unfinished" />
+            <translation>Sunare telefon</translation>
         </message>
         <message>
             <source>Send files</source>
-            <translation type="unfinished" />
+            <translation>Trimitere fișiere</translation>
         </message>
         <message>
             <source>Unpair</source>
-            <translation type="unfinished" />
+            <translation>Anulare asociere</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Zilnic</translation>
         </message>
         <message>
             <source>Notifications</source>
@@ -12379,39 +12833,39 @@
         </message>
         <message>
             <source>Phone notifications show here, and you can reply from them</source>
-            <translation type="unfinished" />
+            <translation>Notificările telefonului apar aici și puteți răspunde din ele</translation>
         </message>
         <message>
             <source>Calls and texts</source>
-            <translation type="unfinished" />
+            <translation>Apeluri și mesaje</translation>
         </message>
         <message>
             <source>Answer calls with this computer's speakers and mic, and send texts</source>
-            <translation type="unfinished" />
+            <translation>Răspundeți la apeluri cu difuzoarele și microfonul acestui computer și trimiteți mesaje</translation>
         </message>
         <message>
             <source>Shared clipboard</source>
-            <translation type="unfinished" />
+            <translation>Clipboard partajat</translation>
         </message>
         <message>
             <source>Copy on one, paste on the other. Passwords and codes stay put unless you tap</source>
-            <translation type="unfinished" />
+            <translation>Copiați pe unul, lipiți pe celălalt. Parolele și codurile rămân pe loc dacă nu atingeți</translation>
         </message>
         <message>
             <source>Files and photos</source>
-            <translation type="unfinished" />
+            <translation>Fișiere și fotografii</translation>
         </message>
         <message>
             <source>New photos and downloads from your phone appear in Files</source>
-            <translation type="unfinished" />
+            <translation>Fotografiile și descărcările noi de pe telefon apar în Fișiere</translation>
         </message>
         <message>
             <source>Instant hotspot</source>
-            <translation type="unfinished" />
+            <translation>Hotspot instantaneu</translation>
         </message>
         <message>
             <source>Your phone shows in the network list. No password needed</source>
-            <translation type="unfinished" />
+            <translation>Telefonul apare în lista de rețele. Nu este necesară nicio parolă</translation>
         </message>
         <message>
             <source>On</source>
@@ -12427,31 +12881,111 @@
         </message>
         <message>
             <source>Approve with your phone</source>
-            <translation type="unfinished" />
+            <translation>Aprobare cu telefonul</translation>
         </message>
         <message>
             <source>Admin prompts and sudo can ask for your fingerprint on the phone. Your password always works too.</source>
-            <translation type="unfinished" />
+            <translation>Solicitările de administrator și sudo pot cere amprenta pe telefon. Parola funcționează mereu și ea.</translation>
         </message>
         <message>
             <source>Send to %1</source>
-            <translation type="unfinished" />
+            <translation>Trimitere la %1</translation>
         </message>
         <message>
             <source>Unpair %1?</source>
-            <translation type="unfinished" />
+            <translation>Anulați asocierea cu %1?</translation>
         </message>
         <message>
             <source>This computer and the phone forget each other, on both sides. You can pair them again at any time.</source>
-            <translation type="unfinished" />
+            <translation>Acest computer și telefonul se uită reciproc, pe ambele părți. Le puteți asocia din nou oricând.</translation>
         </message>
         <message>
             <source>Cancel</source>
             <translation>Anulare</translation>
         </message>
         <message>
-            <source>Phone link is experimental. For now it only works with phones running Wild OS Mobile.</source>
-            <translation type="unfinished" />
+            <source>today</source>
+            <translation>astăzi</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>ieri</translation>
+        </message>
+        <message>
+            <source>Connected nearby, battery %1%</source>
+            <translation>Conectat în apropiere, baterie %1%</translation>
+        </message>
+        <message>
+            <source>Connected on this network</source>
+            <translation>Conectat în această rețea</translation>
+        </message>
+        <message>
+            <source>Not connected, last seen %1</source>
+            <translation>Neconectat, văzut ultima dată %1</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC</source>
+            <translation>Legați telefonul sau alt PC</translation>
+        </message>
+        <message>
+            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Wild OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
+            <translation>Vedeți aici notificările, mesajele și apelurile telefonului, partajați clipboard-ul și fișierele și folosiți-l ca hotspot. Legați alt PC cu Wild OS pentru a copia pe unul și a lipi pe celălalt și pentru a trimite fișiere între ele. Funcționează direct între cele două, fără cont.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
+            <translation>Dispozitive legate este experimental. Telefoanele au nevoie de Wild OS Mobile, iar PC-urile trebuie să fie într-o rețea marcată ca Privată.</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>Legare dispozitiv</translation>
+        </message>
+        <message>
+            <source>Your devices</source>
+            <translation>Dispozitivele dvs.</translation>
+        </message>
+        <message>
+            <source>Shown below</source>
+            <translation>Afișate mai jos</translation>
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation>Wild OS</translation>
+        </message>
+        <message>
+            <source>Unlink</source>
+            <translation>Dezlegare</translation>
+        </message>
+        <message>
+            <source>Between this PC and %1</source>
+            <translation>Între acest PC și %1</translation>
+        </message>
+        <message>
+            <source>Copy on one, paste on the other. Passwords and codes stay on the PC they were copied on</source>
+            <translation>Copiați pe unul, lipiți pe celălalt. Parolele și codurile rămân pe PC-ul pe care au fost copiate</translation>
+        </message>
+        <message>
+            <source>No prompt between your own devices</source>
+            <translation>Fără confirmare între propriile dispozitive</translation>
+        </message>
+        <message>
+            <source>Show this PC's notifications on %1</source>
+            <translation>Afișare notificări de pe acest PC pe %1</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>Foldere oglindite</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on both PCs</source>
+            <translation>Foldere păstrate la fel pe ambele PC-uri</translation>
+        </message>
+        <message>
+            <source>Unlink %1?</source>
+            <translation>Dezlegați %1?</translation>
+        </message>
+        <message>
+            <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
+            <translation>Cele două PC-uri se uită reciproc, pe ambele părți. Le puteți lega din nou oricând.</translation>
         </message>
     </context>
     <context>
@@ -12815,39 +13349,39 @@
         </message>
         <message>
             <source>Compresses memory that hasn't been used for a while. Apps can take a moment longer to open after the PC has been idle.</source>
-            <translation type="unfinished" />
+            <translation>Comprimă memoria nefolosită de ceva timp. Aplicațiile se pot deschide puțin mai greu după ce PC-ul a stat inactiv.</translation>
         </message>
         <message>
             <source>Memory is left as it is, so apps open as fast as they can.</source>
-            <translation type="unfinished" />
+            <translation>Memoria este lăsată așa cum este, deci aplicațiile se deschid cât de repede pot.</translation>
         </message>
         <message>
             <source>Speed first</source>
-            <translation type="unfinished" />
+            <translation>Viteza întâi</translation>
         </message>
         <message>
             <source>Save memory</source>
-            <translation type="unfinished" />
+            <translation>Economisire memorie</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">Mereu</translation>
+            <translation>Întotdeauna</translation>
         </message>
         <message>
             <source>Turn battery saver on automatically at</source>
-            <translation type="unfinished" />
+            <translation>Activare automată economizor de baterie la</translation>
         </message>
         <message>
             <source>Best battery life whenever this PC runs on battery, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>Cea mai bună autonomie a bateriei oricând acest PC funcționează pe baterie, până îl conectați la priză.</translation>
         </message>
         <message>
             <source>Battery saver stays off unless you choose Best battery life</source>
-            <translation type="unfinished" />
+            <translation>Economizorul de baterie rămâne dezactivat dacă nu alegeți Cea mai bună autonomie a bateriei</translation>
         </message>
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>Sub acest nivel de încărcare, modul de alimentare trece la Cea mai bună autonomie a bateriei, până îl conectați la priză.</translation>
         </message>
     </context>
     <context>
@@ -13925,19 +14459,19 @@
         <name>ProtectApplyingPage</name>
         <message>
             <source>Finishing up</source>
-            <translation type="unfinished" />
+            <translation>Se finalizează</translation>
         </message>
         <message>
             <source>Putting it all in place</source>
-            <translation type="unfinished" />
+            <translation>Se pune totul la locul lui</translation>
         </message>
         <message>
             <source>You can keep working while this runs. Nothing is lost if the power goes off part way: each change only takes effect once it's been checked.</source>
-            <translation type="unfinished" />
+            <translation>Puteți lucra în continuare cât timp rulează. Nu se pierde nimic dacă se oprește curentul la jumătate: fiecare modificare intră în vigoare doar după ce a fost verificată.</translation>
         </message>
         <message>
             <source>Sleep cold and test</source>
-            <translation type="unfinished" />
+            <translation>Somn rece și test</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -13945,47 +14479,47 @@
         </message>
         <message>
             <source>Secure Boot on</source>
-            <translation type="unfinished" />
+            <translation>Boot securizat activat</translation>
         </message>
         <message>
             <source>YubiKey linked to the disk</source>
-            <translation type="unfinished" />
+            <translation>YubiKey legat de disc</translation>
         </message>
         <message>
             <source>Backup YubiKey linked</source>
-            <translation type="unfinished" />
+            <translation>YubiKey de rezervă legat</translation>
         </message>
         <message>
             <source>TPM plus PIN sealed to Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>TPM plus PIN legat de Boot securizat</translation>
         </message>
         <message>
             <source>New recovery key made and checked</source>
-            <translation type="unfinished" />
+            <translation>Cheie de recuperare nouă creată și verificată</translation>
         </message>
         <message>
             <source>Recovery key checked</source>
-            <translation type="unfinished" />
+            <translation>Cheie de recuperare verificată</translation>
         </message>
         <message>
             <source>Lockdown and lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Blocare totală și parola de blocare totală</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Blocare totală</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>Repausul devine rece după %1</translation>
         </message>
         <message>
             <source>Skipped</source>
-            <translation type="unfinished" />
+            <translation>Omis</translation>
         </message>
         <message>
             <source>Setting up</source>
-            <translation type="unfinished" />
+            <translation>Se configurează</translation>
         </message>
         <message>
             <source>Waiting</source>
@@ -13993,15 +14527,15 @@
         </message>
         <message>
             <source>Didn't work</source>
-            <translation type="unfinished" />
+            <translation>Nu a funcționat</translation>
         </message>
         <message>
             <source>Testing cold sleep</source>
-            <translation type="unfinished" />
+            <translation>Se testează somnul rece</translation>
         </message>
         <message>
             <source>Test next</source>
-            <translation type="unfinished" />
+            <translation>Urmează testul</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14009,18 +14543,18 @@
         </message>
         <message>
             <source>The PC will go cold once to check everything works: it wipes the key from memory and sleeps. Wake it, and it asks for %1. That's exactly what waking after the cut-off looks like from now on.</source>
-            <translation type="unfinished" />
+            <translation>PC-ul va intra o dată în somn rece pentru a verifica dacă totul funcționează: șterge cheia din memorie și intră în repaus. Treziți-l și vă va cere %1. Exact așa va arăta de acum trezirea după limită.</translation>
         </message>
     </context>
     <context>
         <name>ProtectCheckPage</name>
         <message>
             <source>Here is where this PC stands</source>
-            <translation type="unfinished" />
+            <translation>Iată unde se află acest PC</translation>
         </message>
         <message>
             <source>We looked at the hardware and settings that decide how well your files are protected. Green is already done. Blue is something this set-up will take care of.</source>
-            <translation type="unfinished" />
+            <translation>Am examinat hardware-ul și setările care decid cât de bine sunt protejate fișierele dvs. Verde înseamnă deja făcut. Albastru este ceva de care se va ocupa această configurare.</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14032,11 +14566,11 @@
         </message>
         <message>
             <source>On. %1 with a slow, memory-hard password key</source>
-            <translation type="unfinished" />
+            <translation>Activat. %1 cu o cheie de parolă lentă, care consumă multă memorie</translation>
         </message>
         <message>
             <source>On. %1</source>
-            <translation type="unfinished" />
+            <translation>Activat. %1</translation>
         </message>
         <message>
             <source>Off</source>
@@ -14044,19 +14578,19 @@
         </message>
         <message>
             <source>Off. Anyone who takes this PC can read what's on it</source>
-            <translation type="unfinished" />
+            <translation>Dezactivat. Oricine ia acest PC poate citi ce se află pe el</translation>
         </message>
         <message>
             <source>Security chip (TPM 2.0)</source>
-            <translation type="unfinished" />
+            <translation>Cip de securitate (TPM 2.0)</translation>
         </message>
         <message>
             <source>Found, made by %1, ready to use</source>
-            <translation type="unfinished" />
+            <translation>Găsit, fabricat de %1, gata de utilizare</translation>
         </message>
         <message>
             <source>Found, ready to use</source>
-            <translation type="unfinished" />
+            <translation>Găsit, gata de utilizare</translation>
         </message>
         <message>
             <source>Not ready</source>
@@ -14064,15 +14598,15 @@
         </message>
         <message>
             <source>Found, but it isn't ready to use. It may be switched off in the firmware</source>
-            <translation type="unfinished" />
+            <translation>Găsit, dar nu este gata de utilizare. Poate fi dezactivat în firmware</translation>
         </message>
         <message>
             <source>Not found</source>
-            <translation type="unfinished" />
+            <translation>Negăsit</translation>
         </message>
         <message>
             <source>Not found, so TPM plus PIN isn't offered</source>
-            <translation type="unfinished" />
+            <translation>Negăsit, deci TPM plus PIN nu este oferit</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14084,11 +14618,11 @@
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>De făcut</translation>
         </message>
         <message>
             <source>Switched off in this PC's firmware</source>
-            <translation type="unfinished" />
+            <translation>Dezactivat în firmware-ul acestui PC</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14096,7 +14630,7 @@
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Acest PC a pornit în modul vechi (BIOS legacy), care nu are Boot securizat</translation>
         </message>
         <message>
             <source>Security key</source>
@@ -14104,19 +14638,19 @@
         </message>
         <message>
             <source>%1 plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 conectat</translation>
         </message>
         <message>
             <source>%1 keys plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 chei conectate</translation>
         </message>
         <message>
             <source>Plug in later</source>
-            <translation type="unfinished" />
+            <translation>Conectare mai târziu</translation>
         </message>
         <message>
             <source>None plugged in. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>Niciuna conectată. Funcționează un YubiKey 5 sau orice cheie FIDO2</translation>
         </message>
         <message>
             <source>Sleep</source>
@@ -14124,11 +14658,11 @@
         </message>
         <message>
             <source>Goes cold by hibernating to the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>Intră în somn rece prin hibernare pe discul criptat</translation>
         </message>
         <message>
             <source>Goes cold by wiping the key from memory</source>
-            <translation type="unfinished" />
+            <translation>Intră în somn rece prin ștergerea cheii din memorie</translation>
         </message>
         <message>
             <source>Fingerprint reader</source>
@@ -14136,7 +14670,7 @@
         </message>
         <message>
             <source>Found. Never used to open the disk</source>
-            <translation type="unfinished" />
+            <translation>Găsită. Nu a fost folosită niciodată pentru deschiderea discului</translation>
         </message>
         <message>
             <source>Graphics</source>
@@ -14148,38 +14682,38 @@
         </message>
         <message>
             <source>NVIDIA's own driver needs Wild OS's key in the firmware before Secure Boot goes on</source>
-            <translation type="unfinished" />
+            <translation>Driverul propriu NVIDIA are nevoie de cheia Wild OS în firmware înainte de activarea Boot securizat</translation>
         </message>
         <message>
             <source>NVIDIA, with its own driver running</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA, cu driverul propriu în funcțiune</translation>
         </message>
         <message>
             <source>NVIDIA, on the open driver</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA, pe driverul deschis</translation>
         </message>
         <message>
             <source>Start-up check</source>
-            <translation type="unfinished" />
+            <translation>Verificare la pornire</translation>
         </message>
         <message>
             <source>Heads up</source>
-            <translation type="unfinished" />
+            <translation>Atenție</translation>
         </message>
         <message>
             <source>Start-up has changed since the chip last checked it, so the next start may ask for your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Pornirea s-a schimbat de când cipul a verificat-o ultima dată, deci următoarea pornire poate cere cheia de recuperare</translation>
         </message>
         <message>
             <source>Checked in 1 second. Nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Verificat în 1 secundă. Nu s-a modificat nimic.</translation>
         </message>
         <message numerus="yes">
             <source>Checked in %n seconds. Nothing was changed.</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Verificat în %n secundă. Nu s-a modificat nimic.</numerusform>
+                <numerusform>Verificat în %n secunde. Nu s-a modificat nimic.</numerusform>
+                <numerusform>Verificat în %n de secunde. Nu s-a modificat nimic.</numerusform>
             </translation>
         </message>
     </context>
@@ -14191,11 +14725,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>Slab</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>Acceptabil</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -14203,31 +14737,31 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Foarte puternic</translation>
         </message>
         <message>
             <source>All done</source>
-            <translation type="unfinished" />
+            <translation>Gata</translation>
         </message>
         <message>
             <source>This PC now has peak protection</source>
-            <translation type="unfinished" />
+            <translation>Acest PC are acum protecție maximă</translation>
         </message>
         <message>
             <source>Your protection is set up</source>
-            <translation type="unfinished" />
+            <translation>Protecția este configurată</translation>
         </message>
         <message>
             <source>This PC is now ready to travel</source>
-            <translation type="unfinished" />
+            <translation>Acest PC este acum gata de călătorie</translation>
         </message>
         <message>
             <source>This PC now has everyday protection</source>
-            <translation type="unfinished" />
+            <translation>Acest PC are acum protecție de zi cu zi</translation>
         </message>
         <message>
             <source>Here's what that means in practice, including the one thing no setting can promise.</source>
-            <translation type="unfinished" />
+            <translation>Iată ce înseamnă asta în practică, inclusiv singurul lucru pe care nicio setare nu îl poate promite.</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14235,19 +14769,19 @@
         </message>
         <message>
             <source>Print a summary</source>
-            <translation type="unfinished" />
+            <translation>Tipărire rezumat</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey plus PIN</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM plus PIN</translation>
         </message>
         <message>
             <source>Takes it while switched off</source>
-            <translation type="unfinished" />
+            <translation>Îl ia cât timp este oprit</translation>
         </message>
         <message>
             <source>Stopped</source>
@@ -14255,63 +14789,63 @@
         </message>
         <message>
             <source>Not stopped</source>
-            <translation type="unfinished" />
+            <translation>Neoprit</translation>
         </message>
         <message>
             <source>The disk isn't encrypted</source>
-            <translation type="unfinished" />
+            <translation>Discul nu este criptat</translation>
         </message>
         <message>
             <source>%1, or %2</source>
-            <translation type="unfinished" />
+            <translation>%1 sau %2</translation>
         </message>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>Parola discului</translation>
         </message>
         <message>
             <source>Takes it while asleep</source>
-            <translation type="unfinished" />
+            <translation>Îl ia cât timp este în repaus</translation>
         </message>
         <message>
             <source>Stopped after %1</source>
-            <translation type="unfinished" />
+            <translation>Oprit după %1</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>Repausul devine rece</translation>
         </message>
         <message>
             <source>The key stays in memory while it sleeps</source>
-            <translation type="unfinished" />
+            <translation>Cheia rămâne în memorie cât timp este în repaus</translation>
         </message>
         <message>
             <source>Takes it while it's on and locked</source>
-            <translation type="unfinished" />
+            <translation>Îl ia cât timp este pornit și blocat</translation>
         </message>
         <message>
             <source>Stopped by Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Oprit de Blocare totală</translation>
         </message>
         <message>
             <source>Lock screen only</source>
-            <translation type="unfinished" />
+            <translation>Doar ecranul de blocare</translation>
         </message>
         <message>
             <source>Lockdown, with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Blocare totală, cu Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>The key is in memory behind the lock screen</source>
-            <translation type="unfinished" />
+            <translation>Cheia este în memorie, în spatele ecranului de blocare</translation>
         </message>
         <message>
             <source>Changes start-up files while you're away</source>
-            <translation type="unfinished" />
+            <translation>Modifică fișierele de pornire cât sunteți plecat</translation>
         </message>
         <message>
             <source>Secure Boot and the security chip</source>
-            <translation type="unfinished" />
+            <translation>Boot securizat și cipul de securitate</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14323,95 +14857,95 @@
         </message>
         <message>
             <source>Copies the disk to guess the password</source>
-            <translation type="unfinished" />
+            <translation>Copiază discul pentru a ghici parola</translation>
         </message>
         <message>
             <source>Slowed down</source>
-            <translation type="unfinished" />
+            <translation>Încetinit</translation>
         </message>
         <message>
             <source>Your disk password still opens it. Each guess is slow, so a long password holds</source>
-            <translation type="unfinished" />
+            <translation>Parola discului încă îl deschide. Fiecare încercare este lentă, deci o parolă lungă rezistă</translation>
         </message>
         <message>
             <source>Forces you to use your fingerprint</source>
-            <translation type="unfinished" />
+            <translation>Vă forțează să folosiți amprenta</translation>
         </message>
         <message>
             <source>Stopped after Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Oprit după Blocare totală</translation>
         </message>
         <message>
             <source>Only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>Doar memoria dvs. îl deschide</translation>
         </message>
         <message>
             <source>Forces you to give up a password</source>
-            <translation type="unfinished" />
+            <translation>Vă forțează să dați o parolă</translation>
         </message>
         <message>
             <source>No software can. In the UK a court can order it</source>
-            <translation type="unfinished" />
+            <translation>Niciun software nu poate. În Regatul Unit, o instanță o poate ordona</translation>
         </message>
         <message>
             <source>Reads the memory chips of a sleeping PC in a lab</source>
-            <translation type="unfinished" />
+            <translation>Citește cipurile de memorie ale unui PC în repaus, într-un laborator</translation>
         </message>
         <message>
             <source>Very hard</source>
-            <translation type="unfinished" />
+            <translation>Foarte dificil</translation>
         </message>
         <message>
             <source>What's open stays in memory while asleep. Switching off clears it</source>
-            <translation type="unfinished" />
+            <translation>Ce este deschis rămâne în memorie în repaus. Oprirea îl șterge</translation>
         </message>
         <message>
             <source>Strength: %1</source>
-            <translation type="unfinished" />
+            <translation>Nivel: %1</translation>
         </message>
         <message>
             <source>If someone %1: %2. %3.</source>
-            <translation type="unfinished" />
+            <translation>Dacă cineva %1: %2. %3.</translation>
         </message>
         <message>
             <source>You can change any part of this in Settings &gt; Privacy and security &gt; Advanced protection.</source>
-            <translation type="unfinished" />
+            <translation>Puteți modifica orice parte din acestea în Setări &gt; Confidențialitate și securitate &gt; Protecție avansată.</translation>
         </message>
         <message>
             <source>If someone</source>
-            <translation type="unfinished" />
+            <translation>Dacă cineva</translation>
         </message>
         <message>
             <source>Result</source>
-            <translation type="unfinished" />
+            <translation>Rezultat</translation>
         </message>
         <message>
             <source>Because of</source>
-            <translation type="unfinished" />
+            <translation>Datorită</translation>
         </message>
         <message>
             <source>Keep the key off the laptop</source>
-            <translation type="unfinished" />
+            <translation>Țineți cheia departe de laptop</translation>
         </message>
         <message>
             <source>On your keys, not in the bag the laptop lives in</source>
-            <translation type="unfinished" />
+            <translation>Pe brelocul dvs., nu în geanta în care stă laptopul</translation>
         </message>
         <message>
             <source>Recovery key in two places</source>
-            <translation type="unfinished" />
+            <translation>Cheia de recuperare în două locuri</translation>
         </message>
         <message>
             <source>Paper, away from the PC</source>
-            <translation type="unfinished" />
+            <translation>Pe hârtie, departe de PC</translation>
         </message>
         <message>
             <source>Practise Lockdown once</source>
-            <translation type="unfinished" />
+            <translation>Exersați o dată Blocare totală</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End, so it's second nature</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End, ca să devină un reflex</translation>
         </message>
     </context>
     <context>
@@ -14422,31 +14956,31 @@
         </message>
         <message>
             <source>The foundation everything else builds on. Your disk was encrypted when Wild OS was installed.</source>
-            <translation type="unfinished" />
+            <translation>Fundația pe care se construiește tot restul. Discul a fost criptat când a fost instalat Wild OS.</translation>
         </message>
         <message>
             <source>The foundation everything else builds on. This PC's disk isn't encrypted.</source>
-            <translation type="unfinished" />
+            <translation>Fundația pe care se construiește tot restul. Discul acestui PC nu este criptat.</translation>
         </message>
         <message>
             <source>Already on</source>
-            <translation type="unfinished" />
+            <translation>Deja activat</translation>
         </message>
         <message>
             <source>Not encrypted</source>
-            <translation type="unfinished" />
+            <translation>Necriptat</translation>
         </message>
         <message>
             <source>Nothing to do here</source>
-            <translation type="unfinished" />
+            <translation>Nimic de făcut aici</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>Criptarea unui disc pe loc nu este încă disponibilă</translation>
         </message>
         <message>
             <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Wild OS with encryption switched on protects it fully.</source>
-            <translation type="unfinished" />
+            <translation>Oricine ia acest PC poate citi ce se află pe el. Pașii următori ajută în continuare cât timp este pornit, iar reinstalarea Wild OS cu criptarea activată îl protejează complet.</translation>
         </message>
         <message>
             <source>Status</source>
@@ -14454,74 +14988,74 @@
         </message>
         <message>
             <source>On, for Wild OS and everything you save</source>
-            <translation type="unfinished" />
+            <translation>Activată, pentru Wild OS și tot ce salvați</translation>
         </message>
         <message>
             <source>Cipher</source>
-            <translation type="unfinished" />
+            <translation>Cifru</translation>
         </message>
         <message>
             <source>Password to key</source>
-            <translation type="unfinished" />
+            <translation>Cheie din parolă</translation>
         </message>
         <message>
             <source>%1, slow and memory-hard</source>
-            <translation type="unfinished" />
+            <translation>%1, lent și consumator de memorie</translation>
         </message>
         <message>
             <source>Swap and hibernate</source>
-            <translation type="unfinished" />
+            <translation>Swap și hibernare</translation>
         </message>
         <message>
             <source>Swap</source>
-            <translation type="unfinished" />
+            <translation>Swap</translation>
         </message>
         <message>
             <source>Inside the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>În interiorul discului criptat</translation>
         </message>
         <message>
             <source>In memory only, never written to disk</source>
-            <translation type="unfinished" />
+            <translation>Doar în memorie, niciodată scris pe disc</translation>
         </message>
         <message>
             <source>A thief who takes the PC while it's switched off and reads the disk in another computer</source>
-            <translation type="unfinished" />
+            <translation>Un hoț care ia PC-ul cât este oprit și citește discul în alt computer</translation>
         </message>
         <message>
             <source>Someone pulling the drive out to copy your files</source>
-            <translation type="unfinished" />
+            <translation>Cineva care scoate unitatea pentru a vă copia fișierele</translation>
         </message>
         <message>
             <source>Selling or recycling the PC without wiping it</source>
-            <translation type="unfinished" />
+            <translation>Vânzarea sau reciclarea PC-ului fără a-l șterge</translation>
         </message>
         <message>
             <source>Every file is scrambled with a key that only your unlock method can open. Without it, the disk is random noise. There is no known shortcut for AES-256, including with quantum computers.</source>
-            <translation type="unfinished" />
+            <translation>Fiecare fișier este amestecat cu o cheie pe care doar metoda dvs. de deblocare o poate deschide. Fără ea, discul este zgomot aleatoriu. Nu se cunoaște nicio scurtătură pentru AES-256, nici măcar cu calculatoare cuantice.</translation>
         </message>
         <message>
             <source>Encryption protects a PC that is cold. Asleep or locked, the key is still in memory, which is what Lockdown and cold sleep fix later.</source>
-            <translation type="unfinished" />
+            <translation>Criptarea protejează un PC rece. În repaus sau blocat, cheia este încă în memorie, iar asta rezolvă mai târziu Blocare totală și somnul rece.</translation>
         </message>
     </context>
     <context>
         <name>ProtectHomePage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Doar un PC de acasă</translation>
         </message>
         <message>
             <source>Just a home PC: are you sure?</source>
-            <translation type="unfinished" />
+            <translation>Doar un PC de acasă: sigur?</translation>
         </message>
         <message>
             <source>That's a fair choice for a desktop that never leaves the house. Here's exactly what changes, so it's a decision and not a surprise.</source>
-            <translation type="unfinished" />
+            <translation>Este o alegere rezonabilă pentru un desktop care nu iese niciodată din casă. Iată exact ce se schimbă, ca să fie o decizie și nu o surpriză.</translation>
         </message>
         <message>
             <source>Keep encryption on</source>
-            <translation type="unfinished" />
+            <translation>Păstrare criptare activată</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14529,121 +15063,121 @@
         </message>
         <message>
             <source>Turn encryption off</source>
-            <translation type="unfinished" />
+            <translation>Dezactivare criptare</translation>
         </message>
         <message>
             <source>You keep</source>
-            <translation type="unfinished" />
+            <translation>Păstrați</translation>
         </message>
         <message>
             <source>Lock screen, password and fingerprint sign-in</source>
-            <translation type="unfinished" />
+            <translation>Ecranul de blocare, parola și conectarea cu amprenta</translation>
         </message>
         <message>
             <source>Panic key, firewall and everything else in Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Tasta de panică, firewall-ul și tot restul din Wild OS</translation>
         </message>
         <message>
             <source>Starts straight to the desktop, no disk password</source>
-            <translation type="unfinished" />
+            <translation>Pornește direct la desktop, fără parola discului</translation>
         </message>
         <message>
             <source>You give up</source>
-            <translation type="unfinished" />
+            <translation>Renunțați la</translation>
         </message>
         <message>
             <source>Anyone who takes the PC can read every file on it by plugging the drive into another computer</source>
-            <translation type="unfinished" />
+            <translation>Oricine ia PC-ul poate citi fiecare fișier conectând unitatea la alt computer</translation>
         </message>
         <message>
             <source>Saved passwords in your browser and app sign-ins can be lifted the same way</source>
-            <translation type="unfinished" />
+            <translation>Parolele salvate în browser și conectările din aplicații pot fi preluate la fel</translation>
         </message>
         <message>
             <source>Selling or recycling the PC means wiping it properly first</source>
-            <translation type="unfinished" />
+            <translation>Vânzarea sau reciclarea PC-ului înseamnă mai întâi ștergerea lui corectă</translation>
         </message>
         <message>
             <source>I understand anyone with this PC in their hands could read my files</source>
-            <translation type="unfinished" />
+            <translation>Înțeleg că oricine are acest PC în mâini mi-ar putea citi fișierele</translation>
         </message>
         <message>
             <source>This PC's disk isn't encrypted,</source>
-            <translation type="unfinished" />
+            <translation>Discul acestui PC nu este criptat,</translation>
         </message>
         <message>
             <source>so there's nothing to turn off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>deci nu este nimic de dezactivat. Ecranul de blocare, tasta de panică și firewall-ul rămân așa cum sunt.</translation>
         </message>
         <message>
             <source>Turning encryption off isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>Dezactivarea criptării nu este încă disponibilă.</translation>
         </message>
         <message>
             <source>Until it is, the disk stays encrypted. Day to day that costs nothing but typing your password at start-up.</source>
-            <translation type="unfinished" />
+            <translation>Până atunci, discul rămâne criptat. Zi de zi, asta nu costă decât tastarea parolei la pornire.</translation>
         </message>
         <message>
             <source>Turning encryption off has started.</source>
-            <translation type="unfinished" />
+            <translation>Dezactivarea criptării a început.</translation>
         </message>
         <message>
             <source>It runs in the background, and you can keep using the PC while it does.</source>
-            <translation type="unfinished" />
+            <translation>Rulează în fundal și puteți folosi în continuare PC-ul între timp.</translation>
         </message>
         <message>
             <source>Turning encryption off takes a while</source>
-            <translation type="unfinished" />
+            <translation>Dezactivarea criptării durează ceva timp</translation>
         </message>
         <message>
             <source>and runs in the background. Turning it back on later means encrypting the disk in place, which this set-up can't do yet.</source>
-            <translation type="unfinished" />
+            <translation>și rulează în fundal. Reactivarea ulterioară înseamnă criptarea discului pe loc, lucru pe care această configurare nu îl poate face încă.</translation>
         </message>
     </context>
     <context>
         <name>ProtectInfoPanel</name>
         <message>
             <source>What this protects you from</source>
-            <translation type="unfinished" />
+            <translation>De ce vă protejează</translation>
         </message>
         <message>
             <source>How it works</source>
-            <translation type="unfinished" />
+            <translation>Cum funcționează</translation>
         </message>
     </context>
     <context>
         <name>ProtectLockdownPage</name>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Blocare totală</translation>
         </message>
         <message>
             <source>One move that makes the PC need your memory again, for the moments when there's no time to switch off.</source>
-            <translation type="unfinished" />
+            <translation>O singură mișcare care face ca PC-ul să aibă din nou nevoie de memoria dvs., pentru momentele în care nu este timp de oprire.</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>Works on the desktop and the lock screen</source>
-            <translation type="unfinished" />
+            <translation>Funcționează pe desktop și pe ecranul de blocare</translation>
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Blocare totală cu Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>How it goes cold</source>
-            <translation type="unfinished" />
+            <translation>Cum intră în somn rece</translation>
         </message>
         <message>
             <source>Keep my apps open</source>
-            <translation type="unfinished" />
+            <translation>Păstrare aplicații deschise</translation>
         </message>
         <message>
             <source>Sleeps with the key wiped. Back where you were once you unlock</source>
-            <translation type="unfinished" />
+            <translation>Intră în repaus cu cheia ștearsă. Reveniți unde erați după deblocare</translation>
         </message>
         <message>
             <source>Hibernate</source>
@@ -14651,19 +15185,19 @@
         </message>
         <message>
             <source>Saves everything to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>Salvează totul pe discul criptat și se oprește</translation>
         </message>
         <message>
             <source>Lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Parolă de blocare totală</translation>
         </message>
         <message>
             <source>A long password that is the only way back after a lockdown. Your everyday PIN stays short.</source>
-            <translation type="unfinished" />
+            <translation>O parolă lungă, singura cale de revenire după o blocare totală. PIN-ul de zi cu zi rămâne scurt.</translation>
         </message>
         <message>
             <source>Set</source>
-            <translation type="unfinished" />
+            <translation>Setată</translation>
         </message>
         <message>
             <source>Change</source>
@@ -14671,15 +15205,15 @@
         </message>
         <message>
             <source>Set password</source>
-            <translation type="unfinished" />
+            <translation>Setare parolă</translation>
         </message>
         <message>
             <source>Lockdown password, at least 12 characters</source>
-            <translation type="unfinished" />
+            <translation>Parolă de blocare totală, cel puțin 12 caractere</translation>
         </message>
         <message>
             <source>Type it again</source>
-            <translation type="unfinished" />
+            <translation>Tastați-o din nou</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -14687,78 +15221,78 @@
         </message>
         <message>
             <source>When you trigger it</source>
-            <translation type="unfinished" />
+            <translation>Când o declanșați</translation>
         </message>
         <message>
             <source>Locks the screen and clears the clipboard</source>
-            <translation type="unfinished" />
+            <translation>Blochează ecranul și golește clipboard-ul</translation>
         </message>
         <message>
             <source>Cuts Wi-Fi, network and Bluetooth</source>
-            <translation type="unfinished" />
+            <translation>Întrerupe Wi-Fi, rețeaua și Bluetooth</translation>
         </message>
         <message>
             <source>Turns off fingerprint and security keys</source>
-            <translation type="unfinished" />
+            <translation>Dezactivează amprenta și cheile de securitate</translation>
         </message>
         <message>
             <source>Saves your apps to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>Salvează aplicațiile pe discul criptat și se oprește</translation>
         </message>
         <message>
             <source>Wipes the key from memory and sleeps</source>
-            <translation type="unfinished" />
+            <translation>Șterge cheia din memorie și intră în repaus</translation>
         </message>
         <message>
             <source>Waking needs your lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Trezirea necesită parola de blocare totală</translation>
         </message>
         <message>
             <source>Waking needs %1</source>
-            <translation type="unfinished" />
+            <translation>Trezirea necesită %1</translation>
         </message>
         <message>
             <source>Someone grabbing the laptop while it's open in front of you</source>
-            <translation type="unfinished" />
+            <translation>Cineva care smulge laptopul cât este deschis în fața dvs.</translation>
         </message>
         <message>
             <source>Being made to unlock with your finger: after Lockdown, only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>Constrângerea de a debloca cu degetul: după Blocare totală, doar memoria dvs. îl deschide</translation>
         </message>
         <message>
             <source>It takes the PC from warm, where the key is in memory, to cold in about two seconds.</source>
-            <translation type="unfinished" />
+            <translation>Duce PC-ul din starea caldă, cu cheia în memorie, în starea rece în aproximativ două secunde.</translation>
         </message>
     </context>
     <context>
         <name>ProtectNeedsPage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Doar un PC de acasă</translation>
         </message>
         <message>
             <source>A desktop that stays in the house, with nothing on it you would worry about.</source>
-            <translation type="unfinished" />
+            <translation>Un desktop care rămâne în casă, fără nimic pe el care v-ar îngrijora.</translation>
         </message>
         <message>
             <source>Nothing added at start-up</source>
-            <translation type="unfinished" />
+            <translation>Nimic adăugat la pornire</translation>
         </message>
         <message>
             <source>Lock screen and panic key</source>
-            <translation type="unfinished" />
+            <translation>Ecranul de blocare și tasta de panică</translation>
         </message>
         <message>
             <source>Firewall and sign-in stay as they are</source>
-            <translation type="unfinished" />
+            <translation>Firewall-ul și conectarea rămân așa cum sunt</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>De zi cu zi</translation>
         </message>
         <message>
             <source>Most people. Your files, photos and accounts stay private if the PC is stolen.</source>
-            <translation type="unfinished" />
+            <translation>Majoritatea oamenilor. Fișierele, fotografiile și conturile rămân private dacă PC-ul este furat.</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14766,109 +15300,109 @@
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Blocare totală cu Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>Goes cold after 3 hours asleep</source>
-            <translation type="unfinished" />
+            <translation>Intră în somn rece după 3 ore de repaus</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>În deplasare</translation>
         </message>
         <message>
             <source>Laptops that travel, work machines, anything with client or company data.</source>
-            <translation type="unfinished" />
+            <translation>Laptopuri care călătoresc, calculatoare de serviciu, orice cu date ale clienților sau ale companiei.</translation>
         </message>
         <message>
             <source>Everything in Everyday</source>
-            <translation type="unfinished" />
+            <translation>Tot ce include De zi cu zi</translation>
         </message>
         <message>
             <source>Secure Boot and TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Boot securizat și TPM plus PIN</translation>
         </message>
         <message>
             <source>Goes cold after 1 hour asleep</source>
-            <translation type="unfinished" />
+            <translation>Intră în somn rece după 1 oră de repaus</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>Protecție maximă</translation>
         </message>
         <message>
             <source>Journalists, people at real risk, or anyone who just wants the strongest set-up there is.</source>
-            <translation type="unfinished" />
+            <translation>Jurnaliști, persoane cu adevărat în pericol sau oricine vrea pur și simplu cea mai puternică configurare.</translation>
         </message>
         <message>
             <source>Everything in On the move</source>
-            <translation type="unfinished" />
+            <translation>Tot ce include În deplasare</translation>
         </message>
         <message>
             <source>YubiKey plus PIN to start</source>
-            <translation type="unfinished" />
+            <translation>YubiKey plus PIN la pornire</translation>
         </message>
         <message>
             <source>Goes cold after 15 minutes asleep</source>
-            <translation type="unfinished" />
+            <translation>Intră în somn rece după 15 minute de repaus</translation>
         </message>
         <message>
             <source>What does this PC need protecting from?</source>
-            <translation type="unfinished" />
+            <translation>De ce trebuie protejat acest PC?</translation>
         </message>
         <message>
             <source>Encryption only matters when someone else has your PC in their hands. How likely that is, and who they might be, decides how far to go. You can change this any time.</source>
-            <translation type="unfinished" />
+            <translation>Criptarea contează doar când altcineva are PC-ul dvs. în mâini. Cât de probabil este asta și cine ar putea fi decid cât de departe să mergeți. Puteți schimba oricând.</translation>
         </message>
         <message>
             <source>Rather pick each setting yourself?</source>
-            <translation type="unfinished" />
+            <translation>Preferați să alegeți fiecare setare singur?</translation>
         </message>
         <message>
             <source>Choose settings one by one</source>
-            <translation type="unfinished" />
+            <translation>Alegere setări una câte una</translation>
         </message>
         <message>
             <source>%1 changes nothing on this PC unless you ask it to turn disk encryption off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>%1 nu modifică nimic pe acest PC dacă nu îi cereți să dezactiveze criptarea discului. Ecranul de blocare, tasta de panică și firewall-ul rămân așa cum sunt.</translation>
         </message>
         <message>
             <source>Working out what %1 needs on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Se stabilește de ce are nevoie %1 pe acest PC.</translation>
         </message>
         <message>
             <source>Everything is already in place.</source>
-            <translation type="unfinished" />
+            <translation>Totul este deja la locul lui.</translation>
         </message>
         <message>
             <source>About %1 minutes, with no restart.</source>
-            <translation type="unfinished" />
+            <translation>Aproximativ %1 minute, fără repornire.</translation>
         </message>
         <message>
             <source>About %1 minutes and one restart.</source>
-            <translation type="unfinished" />
+            <translation>Aproximativ %1 minute și o repornire.</translation>
         </message>
         <message>
             <source>%1 sets up %2 things. We check this PC first and only ask you for the parts a computer can't do for you, like plugging in a key or choosing a PIN.</source>
-            <translation type="unfinished" />
+            <translation>%1 configurează %2 lucruri. Verificăm mai întâi acest PC și vă cerem doar părțile pe care un computer nu le poate face în locul dvs., cum ar fi conectarea unei chei sau alegerea unui PIN.</translation>
         </message>
     </context>
     <context>
         <name>ProtectPC</name>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Parola de administrator nu a fost introdusă, deci nu s-a modificat nimic.</translation>
         </message>
         <message>
             <source>Protect this PC didn't answer, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Protejarea acestui PC nu a răspuns, deci nu s-a modificat nimic.</translation>
         </message>
     </context>
     <context>
         <name>ProtectPage</name>
         <message>
             <source>Step %1 of 10</source>
-            <translation type="unfinished" />
+            <translation>Pasul %1 din 10</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -14876,7 +15410,7 @@
         </message>
         <message>
             <source>Skip this step</source>
-            <translation type="unfinished" />
+            <translation>Omitere pas</translation>
         </message>
         <message>
             <source>Back</source>
@@ -14887,18 +15421,18 @@
         <name>ProtectPinBoxes</name>
         <message>
             <source>Start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>PIN de pornire</translation>
         </message>
     </context>
     <context>
         <name>ProtectPlanPage</name>
         <message>
             <source>Your plan for %1</source>
-            <translation type="unfinished" />
+            <translation>Planul dvs. pentru %1</translation>
         </message>
         <message>
             <source>Everything below is switched on for %1. Turn off anything you don't want, and we'll explain what that leaves open before you move on.</source>
-            <translation type="unfinished" />
+            <translation>Tot ce este mai jos este activat pentru %1. Dezactivați orice nu doriți și vă vom explica ce rămâne descoperit înainte să continuați.</translation>
         </message>
         <message>
             <source>Start</source>
@@ -14906,19 +15440,19 @@
         </message>
         <message>
             <source>Nothing left to set up.</source>
-            <translation type="unfinished" />
+            <translation>Nu a mai rămas nimic de configurat.</translation>
         </message>
         <message>
             <source>About %1 minutes, 1 restart. Save your work first.</source>
-            <translation type="unfinished" />
+            <translation>Aproximativ %1 minute, 1 repornire. Salvați mai întâi lucrările.</translation>
         </message>
         <message>
             <source>About %1 minutes, no restarts.</source>
-            <translation type="unfinished" />
+            <translation>Aproximativ %1 minute, fără reporniri.</translation>
         </message>
         <message>
             <source>Keep disk encryption on</source>
-            <translation type="unfinished" />
+            <translation>Păstrare criptare disc activată</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14930,67 +15464,67 @@
         </message>
         <message>
             <source>Open the disk with a YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Deschidere disc cu YubiKey plus PIN</translation>
         </message>
         <message>
             <source>Also tie the disk to this PC's chip</source>
-            <translation type="unfinished" />
+            <translation>Legați discul și de cipul acestui PC</translation>
         </message>
         <message>
             <source>Open the disk with this PC's chip plus a PIN</source>
-            <translation type="unfinished" />
+            <translation>Deschidere disc cu cipul acestui PC plus un PIN</translation>
         </message>
         <message>
             <source>Check your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Verificare cheie de recuperare</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Blocare totală</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>Repausul devine rece după %1</translation>
         </message>
         <message>
             <source>Already done. Stops anyone reading a PC they took switched off</source>
-            <translation type="unfinished" />
+            <translation>Deja făcut. Împiedică pe oricine să citească un PC luat cât era oprit</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>Criptarea unui disc pe loc nu este încă disponibilă</translation>
         </message>
         <message>
             <source>Stops start-up files being swapped while you're away</source>
-            <translation type="unfinished" />
+            <translation>Împiedică înlocuirea fișierelor de pornire cât sunteți plecat</translation>
         </message>
         <message>
             <source>Needs the key and your memory together, not just one</source>
-            <translation type="unfinished" />
+            <translation>Necesită cheia și memoria dvs. împreună, nu doar una dintre ele</translation>
         </message>
         <message>
             <source>TPM plus PIN as your second way in, if the key is lost</source>
-            <translation type="unfinished" />
+            <translation>TPM plus PIN ca a doua cale de acces, dacă pierdeți cheia</translation>
         </message>
         <message>
             <source>A short PIN, checked by the chip, and only on this PC</source>
-            <translation type="unfinished" />
+            <translation>Un PIN scurt, verificat de cip și doar pe acest PC</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. On paper, never sent anywhere</source>
-            <translation type="unfinished" />
+            <translation>Calea de revenire dacă se pierde tot restul. Pe hârtie, niciodată trimisă nicăieri</translation>
         </message>
         <message>
             <source>One gesture throws the key out of memory and blocks fingerprint</source>
-            <translation type="unfinished" />
+            <translation>Un singur gest scoate cheia din memorie și blochează amprenta</translation>
         </message>
         <message>
             <source>A sleeping laptop stops being an easy target</source>
-            <translation type="unfinished" />
+            <translation>Un laptop în repaus nu mai este o țintă ușoară</translation>
         </message>
         <message>
             <source>Nothing to do</source>
-            <translation type="unfinished" />
+            <translation>Nimic de făcut</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14998,15 +15532,15 @@
         </message>
         <message>
             <source>No TPM chip</source>
-            <translation type="unfinished" />
+            <translation>Fără cip TPM</translation>
         </message>
         <message>
             <source>Already done</source>
-            <translation type="unfinished" />
+            <translation>Deja făcut</translation>
         </message>
         <message>
             <source>1 restart, %1 min</source>
-            <translation type="unfinished" />
+            <translation>1 repornire, %1 min</translation>
         </message>
         <message>
             <source>%1 min</source>
@@ -15014,47 +15548,47 @@
         </message>
         <message>
             <source>To turn encryption off, choose Just a home PC in Your needs.</source>
-            <translation type="unfinished" />
+            <translation>Pentru a dezactiva criptarea, alegeți Doar un PC de acasă în Nevoile dvs.</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>Criptarea unui disc pe loc nu este încă disponibilă.</translation>
         </message>
         <message>
             <source>This PC has no TPM chip.</source>
-            <translation type="unfinished" />
+            <translation>Acest PC nu are cip TPM.</translation>
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot.</source>
-            <translation type="unfinished" />
+            <translation>Acest PC a pornit în modul vechi (BIOS legacy), care nu are Boot securizat.</translation>
         </message>
         <message>
             <source>Working out the plan for this PC</source>
-            <translation type="unfinished" />
+            <translation>Se stabilește planul pentru acest PC</translation>
         </message>
         <message>
             <source>Without Secure Boot, someone with this PC could change how it starts and catch your password the next time you type it. TPM plus PIN needs it too.</source>
-            <translation type="unfinished" />
+            <translation>Fără Boot securizat, cineva care are acest PC ar putea schimba modul în care pornește și ar putea prinde parola data viitoare când o tastați. TPM plus PIN are și el nevoie de el.</translation>
         </message>
         <message>
             <source>Without a YubiKey, a copied disk can be guessed at for as long as someone likes, so your password has to be long.</source>
-            <translation type="unfinished" />
+            <translation>Fără un YubiKey, un disc copiat poate fi supus ghicirii oricât de mult timp vrea cineva, deci parola trebuie să fie lungă.</translation>
         </message>
         <message>
             <source>Without TPM plus PIN, there's no short PIN that only works on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Fără TPM plus PIN, nu există un PIN scurt care funcționează doar pe acest PC.</translation>
         </message>
         <message>
             <source>Without checking your recovery key, you won't know it still works until the day you need it.</source>
-            <translation type="unfinished" />
+            <translation>Fără verificarea cheii de recuperare, nu veți ști dacă mai funcționează până în ziua în care aveți nevoie de ea.</translation>
         </message>
         <message>
             <source>Without Lockdown, a PC taken while it's on is only behind the lock screen.</source>
-            <translation type="unfinished" />
+            <translation>Fără Blocare totală, un PC luat cât este pornit este protejat doar de ecranul de blocare.</translation>
         </message>
         <message>
             <source>Without cold sleep, a sleeping laptop keeps its key in memory for as long as it sleeps.</source>
-            <translation type="unfinished" />
+            <translation>Fără somn rece, un laptop în repaus își păstrează cheia în memorie cât timp doarme.</translation>
         </message>
     </context>
     <context>
@@ -15068,26 +15602,26 @@
         <name>ProtectRail</name>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>Protejarea acestui PC</translation>
         </message>
         <message>
             <source>You can stop at any point. Nothing changes until you confirm each step.</source>
-            <translation type="unfinished" />
+            <translation>Vă puteți opri în orice moment. Nimic nu se schimbă până nu confirmați fiecare pas.</translation>
         </message>
     </context>
     <context>
         <name>ProtectRecoveryPage</name>
         <message>
             <source>Check you still have your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Verificați dacă mai aveți cheia de recuperare</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. Wild OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
-            <translation type="unfinished" />
+            <translation>Calea de revenire dacă se pierde tot restul. Wild OS a creat-o la instalare și a afișat-o o singură dată. Nu este păstrată nicăieri pe acest PC, deci contează doar copia dvs.</translation>
         </message>
         <message>
             <source>I've saved it</source>
-            <translation type="unfinished" />
+            <translation>Am salvat-o</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15095,19 +15629,19 @@
         </message>
         <message>
             <source>Type your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Tastați cheia de recuperare</translation>
         </message>
         <message>
             <source>Six groups of five letters and numbers, from your copy. Capitals and dashes are added for you.</source>
-            <translation type="unfinished" />
+            <translation>Șase grupuri de câte cinci litere și cifre, din copia dvs. Majusculele și cratimele sunt adăugate automat.</translation>
         </message>
         <message>
             <source>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</source>
-            <translation type="unfinished" />
+            <translation>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</translation>
         </message>
         <message>
             <source>Recovery key</source>
-            <translation type="unfinished" />
+            <translation>Cheie de recuperare</translation>
         </message>
         <message>
             <source>Check</source>
@@ -15115,35 +15649,35 @@
         </message>
         <message>
             <source>That key opens the disk. Keep your copy where it is.</source>
-            <translation type="unfinished" />
+            <translation>Acea cheie deschide discul. Păstrați copia unde este.</translation>
         </message>
         <message>
             <source>That key doesn't open the disk. Check each group against your copy, or make a new key below.</source>
-            <translation type="unfinished" />
+            <translation>Acea cheie nu deschide discul. Verificați fiecare grup cu copia dvs. sau creați o cheie nouă mai jos.</translation>
         </message>
         <message>
             <source>Lost it, or has someone else seen it?</source>
-            <translation type="unfinished" />
+            <translation>Ați pierdut-o sau a văzut-o altcineva?</translation>
         </message>
         <message>
             <source>Make a new one. The old key stops working once the new one has opened the disk.</source>
-            <translation type="unfinished" />
+            <translation>Creați una nouă. Cheia veche nu mai funcționează după ce cea nouă a deschis discul.</translation>
         </message>
         <message>
             <source>Make a new recovery key</source>
-            <translation type="unfinished" />
+            <translation>Creare cheie de recuperare nouă</translation>
         </message>
         <message>
             <source>Your disk password or current recovery key</source>
-            <translation type="unfinished" />
+            <translation>Parola discului sau cheia de recuperare actuală</translation>
         </message>
         <message>
             <source>Needed to add the new key to the disk</source>
-            <translation type="unfinished" />
+            <translation>Necesară pentru a adăuga cheia nouă pe disc</translation>
         </message>
         <message>
             <source>Make key</source>
-            <translation type="unfinished" />
+            <translation>Creare cheie</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15151,7 +15685,7 @@
         </message>
         <message>
             <source>Your new recovery key</source>
-            <translation type="unfinished" />
+            <translation>Noua cheie de recuperare</translation>
         </message>
         <message>
             <source>Print</source>
@@ -15159,102 +15693,102 @@
         </message>
         <message>
             <source>Wild OS recovery key</source>
-            <translation type="unfinished" />
+            <translation>Cheie de recuperare Wild OS</translation>
         </message>
         <message>
             <source>Hide QR</source>
-            <translation type="unfinished" />
+            <translation>Ascundere QR</translation>
         </message>
         <message>
             <source>Show as QR</source>
-            <translation type="unfinished" />
+            <translation>Afișare ca QR</translation>
         </message>
         <message>
             <source>Check you have it</source>
-            <translation type="unfinished" />
+            <translation>Verificați dacă o aveți</translation>
         </message>
         <message>
             <source>Type groups 3 and 6 from your copy, not from the screen.</source>
-            <translation type="unfinished" />
+            <translation>Tastați grupurile 3 și 6 din copia dvs., nu de pe ecran.</translation>
         </message>
         <message>
             <source>Group 3</source>
-            <translation type="unfinished" />
+            <translation>Grupul 3</translation>
         </message>
         <message>
             <source>Group 6</source>
-            <translation type="unfinished" />
+            <translation>Grupul 6</translation>
         </message>
         <message>
             <source>Losing your YubiKey and forgetting your PIN</source>
-            <translation type="unfinished" />
+            <translation>Pierderea YubiKey-ului și uitarea PIN-ului</translation>
         </message>
         <message>
             <source>A motherboard repair that wipes the security chip</source>
-            <translation type="unfinished" />
+            <translation>O reparație a plăcii de bază care șterge cipul de securitate</translation>
         </message>
         <message>
             <source>Being locked out after too many wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>Blocarea după prea multe PIN-uri greșite</translation>
         </message>
         <message>
             <source>Forgetting your PIN and your password</source>
-            <translation type="unfinished" />
+            <translation>Uitarea PIN-ului și a parolei</translation>
         </message>
         <message>
             <source>Forgetting your disk password</source>
-            <translation type="unfinished" />
+            <translation>Uitarea parolei discului</translation>
         </message>
         <message>
             <source>30 characters, 150 random bits, too many combinations to guess, quantum computers included. It opens the disk on its own. It's made on this PC, shown once, and never sent anywhere.</source>
-            <translation type="unfinished" />
+            <translation>30 de caractere, 150 de biți aleatorii, prea multe combinații pentru a fi ghicite, inclusiv de calculatoare cuantice. Deschide singură discul. Este creată pe acest PC, afișată o singură dată și niciodată trimisă nicăieri.</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and your key, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>Oricine o găsește vă poate deschide discul. Notați-o și păstrați-o departe de PC, ideal în două locuri. Dacă o pierdeți pe ea și cheia, nimeni nu vă poate recupera fișierele, nici măcar noi.</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and forget your password, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>Oricine o găsește vă poate deschide discul. Notați-o și păstrați-o departe de PC, ideal în două locuri. Dacă o pierdeți și uitați parola, nimeni nu vă poate recupera fișierele, nici măcar noi.</translation>
         </message>
         <message>
             <source>For: %1</source>
-            <translation type="unfinished" />
+            <translation>Pentru: %1</translation>
         </message>
         <message>
             <source>Made on %1.</source>
-            <translation type="unfinished" />
+            <translation>Creată pe %1.</translation>
         </message>
         <message>
             <source>This key opens the encrypted disk on its own. Keep it away from the PC, ideally in two places, and don't photograph it.</source>
-            <translation type="unfinished" />
+            <translation>Această cheie deschide singură discul criptat. Păstrați-o departe de PC, ideal în două locuri, și nu o fotografiați.</translation>
         </message>
     </context>
     <context>
         <name>ProtectSecureBootPage</name>
         <message>
             <source>Boot Configuration &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot Configuration &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Advanced &gt; Secure Boot Configuration</source>
-            <translation type="unfinished" />
+            <translation>Advanced &gt; Secure Boot Configuration</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot (set a supervisor password first)</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot (setați mai întâi o parolă de supervizor)</translation>
         </message>
         <message>
             <source>Settings &gt; Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Settings &gt; Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Turn on Secure Boot</source>
@@ -15262,7 +15796,7 @@
         </message>
         <message>
             <source>Makes sure only Wild OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
-            <translation type="unfinished" />
+            <translation>Se asigură că doar fișierele de pornire proprii Wild OS pot rula, ca nimeni să nu le poată înlocui pe ascuns cât sunteți plecat.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15270,19 +15804,19 @@
         </message>
         <message>
             <source>I've switched it on</source>
-            <translation type="unfinished" />
+            <translation>L-am activat</translation>
         </message>
         <message>
             <source>Secure Boot still reads as off. Restart into the firmware and switch it on, or skip this step.</source>
-            <translation type="unfinished" />
+            <translation>Boot securizat apare tot ca dezactivat. Reporniți în firmware și activați-l sau omiteți acest pas.</translation>
         </message>
         <message>
             <source>Done for you</source>
-            <translation type="unfinished" />
+            <translation>Făcut pentru dvs.</translation>
         </message>
         <message>
             <source>Wild OS start-up files are signed</source>
-            <translation type="unfinished" />
+            <translation>Fișierele de pornire Wild OS sunt semnate</translation>
         </message>
         <message>
             <source>Done</source>
@@ -15290,19 +15824,19 @@
         </message>
         <message>
             <source>Wild OS key added to this PC's firmware list</source>
-            <translation type="unfinished" />
+            <translation>Cheia Wild OS a fost adăugată în lista din firmware-ul acestui PC</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>De făcut</translation>
         </message>
         <message>
             <source>Switch Secure Boot on in the firmware</source>
-            <translation type="unfinished" />
+            <translation>Activați Boot securizat în firmware</translation>
         </message>
         <message>
             <source>Your turn</source>
-            <translation type="unfinished" />
+            <translation>Rândul dvs.</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -15310,19 +15844,19 @@
         </message>
         <message>
             <source>One thing we can't do from here</source>
-            <translation type="unfinished" />
+            <translation>Un lucru pe care nu îl putem face de aici</translation>
         </message>
         <message>
             <source>This PC can't use Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Acest PC nu poate folosi Boot securizat</translation>
         </message>
         <message>
             <source>It started the old way (legacy BIOS), which has no Secure Boot. Skip this step; everything else still works.</source>
-            <translation type="unfinished" />
+            <translation>A pornit în modul vechi (BIOS legacy), care nu are Boot securizat. Omiteți acest pas; tot restul funcționează în continuare.</translation>
         </message>
         <message>
             <source>This PC restarts straight away. Save anything open first.</source>
-            <translation type="unfinished" />
+            <translation>Acest PC repornește imediat. Salvați mai întâi tot ce este deschis.</translation>
         </message>
         <message>
             <source>Restart now</source>
@@ -15330,7 +15864,7 @@
         </message>
         <message>
             <source>Restart into firmware</source>
-            <translation type="unfinished" />
+            <translation>Repornire în firmware</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15338,62 +15872,62 @@
         </message>
         <message>
             <source>Where to find it</source>
-            <translation type="unfinished" />
+            <translation>Unde îl găsiți</translation>
         </message>
         <message>
             <source>Someone changing the start-up files while the PC is out of your sight, so the next time you type your password, they get a copy of it</source>
-            <translation type="unfinished" />
+            <translation>Cineva care modifică fișierele de pornire cât PC-ul nu este sub ochii dvs., astfel încât data viitoare când tastați parola, primește o copie a ei</translation>
         </message>
         <message>
             <source>Malware that hides below Wild OS and loads before it</source>
-            <translation type="unfinished" />
+            <translation>Programe malware care se ascund sub Wild OS și se încarcă înaintea lui</translation>
         </message>
         <message>
             <source>When the PC starts, the firmware checks every start-up file carries a trusted signature before running it. A changed file has no valid signature, so it never runs. It also lets the security chip check start-up later in this set-up.</source>
-            <translation type="unfinished" />
+            <translation>La pornirea PC-ului, firmware-ul verifică dacă fiecare fișier de pornire are o semnătură de încredere înainte de a-l rula. Un fișier modificat nu are o semnătură validă, deci nu rulează niciodată. De asemenea, permite cipului de securitate să verifice pornirea mai târziu în această configurare.</translation>
         </message>
         <message>
             <source>Rare and targeted, but it's the one attack that beats a strong password. Without Secure Boot, the TPM step later is not offered.</source>
-            <translation type="unfinished" />
+            <translation>Rar și țintit, dar este singurul atac care învinge o parolă puternică. Fără Boot securizat, pasul TPM de mai târziu nu este oferit.</translation>
         </message>
         <message>
             <source>PC makers only let you switch Secure Boot on in the firmware screen. We'll restart straight into it.</source>
-            <translation type="unfinished" />
+            <translation>Producătorii de PC-uri permit activarea Boot securizat doar din ecranul firmware. Vom reporni direct în el.</translation>
         </message>
         <message>
             <source>On this PC (%1) it's under %2.</source>
-            <translation type="unfinished" />
+            <translation>Pe acest PC (%1) se află la %2.</translation>
         </message>
         <message>
             <source>On this PC it's under %1.</source>
-            <translation type="unfinished" />
+            <translation>Pe acest PC se află la %1.</translation>
         </message>
         <message>
             <source>It's usually under Security or Boot, and called Secure Boot. Some PCs need a firmware password set before it can be changed.</source>
-            <translation type="unfinished" />
+            <translation>De obicei se află la Security sau Boot și se numește Secure Boot. Unele PC-uri necesită setarea unei parole de firmware înainte de a putea fi modificat.</translation>
         </message>
         <message>
             <source>Switch it on, choose Save and Exit, then open Protect this PC again to carry on.</source>
-            <translation type="unfinished" />
+            <translation>Activați-l, alegeți Save and Exit, apoi deschideți din nou Protejarea acestui PC pentru a continua.</translation>
         </message>
     </context>
     <context>
         <name>ProtectSleepPage</name>
         <message>
             <source>15 minutes</source>
-            <translation type="unfinished" />
+            <translation>15 minute</translation>
         </message>
         <message>
             <source>15 min</source>
-            <translation type="unfinished" />
+            <translation>15 min</translation>
         </message>
         <message>
             <source>30 minutes</source>
-            <translation type="unfinished" />
+            <translation>30 de minute</translation>
         </message>
         <message>
             <source>30 min</source>
-            <translation type="unfinished" />
+            <translation>30 min</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15401,7 +15935,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 ore</translation>
         </message>
         <message>
             <source>Never</source>
@@ -15409,86 +15943,86 @@
         </message>
         <message>
             <source>Sleep that turns cold</source>
-            <translation type="unfinished" />
+            <translation>Repaus care devine rece</translation>
         </message>
         <message>
             <source>Most laptops are taken asleep, not switched off. This makes a sleeping laptop just as hard to get into as one that's off.</source>
-            <translation type="unfinished" />
+            <translation>Majoritatea laptopurilor sunt luate în repaus, nu oprite. Asta face un laptop în repaus la fel de greu de accesat ca unul oprit.</translation>
         </message>
         <message>
             <source>After sleeping for</source>
-            <translation type="unfinished" />
+            <translation>După un repaus de</translation>
         </message>
         <message>
             <source>Lid closed</source>
-            <translation type="unfinished" />
+            <translation>Capac închis</translation>
         </message>
         <message>
             <source>Key in memory</source>
-            <translation type="unfinished" />
+            <translation>Cheia în memorie</translation>
         </message>
         <message>
             <source>Key wiped, unlock needed</source>
-            <translation type="unfinished" />
+            <translation>Cheia ștearsă, necesită deblocare</translation>
         </message>
         <message>
             <source>Set up for you</source>
-            <translation type="unfinished" />
+            <translation>Configurat pentru dvs.</translation>
         </message>
         <message>
             <source>Wake alarm set for the time you choose</source>
-            <translation type="unfinished" />
+            <translation>Alarmă de trezire setată la ora pe care o alegeți</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>De făcut</translation>
         </message>
         <message>
             <source>Critical battery shuts down instead of sleeping on</source>
-            <translation type="unfinished" />
+            <translation>La baterie critică se oprește în loc să rămână în repaus</translation>
         </message>
         <message>
             <source>The most common case: a laptop taken from a bag, a car or a hotel room while asleep</source>
-            <translation type="unfinished" />
+            <translation>Cel mai frecvent caz: un laptop luat dintr-o geantă, o mașină sau o cameră de hotel cât era în repaus</translation>
         </message>
         <message>
             <source>Reading the key out of memory from a sleeping PC</source>
-            <translation type="unfinished" />
+            <translation>Citirea cheii din memoria unui PC în repaus</translation>
         </message>
         <message>
             <source>Sleep as normal, so a quick break costs nothing. Once the laptop has been asleep for the time you choose, it wakes for a moment, wipes the key from memory and goes back to sleep.</source>
-            <translation type="unfinished" />
+            <translation>Repaus ca de obicei, deci o pauză scurtă nu costă nimic. După ce laptopul a stat în repaus cât timp alegeți, se trezește pentru o clipă, șterge cheia din memorie și revine în repaus.</translation>
         </message>
         <message>
             <source>Waking after the cut-off takes a few seconds longer and asks for %1. Your apps are still where you left them.</source>
-            <translation type="unfinished" />
+            <translation>Trezirea după limită durează câteva secunde în plus și cere %1. Aplicațiile sunt tot acolo unde le-ați lăsat.</translation>
         </message>
     </context>
     <context>
         <name>ProtectTpmPage</name>
         <message>
             <source>Step 6 of 10, part 2 of 2</source>
-            <translation type="unfinished" />
+            <translation>Pasul 6 din 10, partea 2 din 2</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>Pasul 6 din 10</translation>
         </message>
         <message>
             <source>Your second way in: TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>A doua cale de acces: TPM plus PIN</translation>
         </message>
         <message>
             <source>Open the disk with TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Deschidere disc cu TPM plus PIN</translation>
         </message>
         <message>
             <source>If your YubiKey is lost or at home, this PC's own security chip and a PIN still let you in, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Dacă YubiKey-ul este pierdut sau a rămas acasă, cipul de securitate propriu al acestui PC și un PIN vă permit totuși accesul, și doar pe acest PC.</translation>
         </message>
         <message>
             <source>This PC's own security chip and a short PIN open the disk, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Cipul de securitate propriu al acestui PC și un PIN scurt deschid discul, și doar pe acest PC.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15496,97 +16030,97 @@
         </message>
         <message>
             <source>Change PIN</source>
-            <translation type="unfinished" />
+            <translation>Schimbare PIN</translation>
         </message>
         <message>
             <source>Set PIN</source>
-            <translation type="unfinished" />
+            <translation>Setare PIN</translation>
         </message>
         <message>
             <source>TPM plus PIN needs Secure Boot on, so this PC can't use it yet. Turn on Secure Boot first, then come back to this step, or carry on without it.</source>
-            <translation type="unfinished" />
+            <translation>TPM plus PIN necesită Boot securizat activat, deci acest PC nu îl poate folosi încă. Activați mai întâi Boot securizat, apoi reveniți la acest pas sau continuați fără el.</translation>
         </message>
         <message>
             <source>Your start-up PIN is set and opened the disk when checked.</source>
-            <translation type="unfinished" />
+            <translation>PIN-ul de pornire este setat și a deschis discul la verificare.</translation>
         </message>
         <message>
             <source>Choose a start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>Alegeți un PIN de pornire</translation>
         </message>
         <message>
             <source>6 to 20 digits. It can be short because the chip, not the disk, checks it. Don't reuse your phone PIN.</source>
-            <translation type="unfinished" />
+            <translation>Între 6 și 20 de cifre. Poate fi scurt deoarece îl verifică cipul, nu discul. Nu refolosiți PIN-ul telefonului.</translation>
         </message>
         <message>
             <source>Letters allowed too, if you'd rather</source>
-            <translation type="unfinished" />
+            <translation>Sunt permise și litere, dacă preferați</translation>
         </message>
         <message>
             <source>Wrong tries</source>
-            <translation type="unfinished" />
+            <translation>Încercări greșite</translation>
         </message>
         <message>
             <source>The chip makes you wait longer after each one</source>
-            <translation type="unfinished" />
+            <translation>Cipul vă face să așteptați mai mult după fiecare</translation>
         </message>
         <message>
             <source>Opens only if</source>
-            <translation type="unfinished" />
+            <translation>Se deschide doar dacă</translation>
         </message>
         <message>
             <source>Secure Boot is on, with the same keys as today</source>
-            <translation type="unfinished" />
+            <translation>Boot securizat este activat, cu aceleași chei ca astăzi</translation>
         </message>
         <message>
             <source>After an update</source>
-            <translation type="unfinished" />
+            <translation>După o actualizare</translation>
         </message>
         <message>
             <source>Keeps working, nothing to redo</source>
-            <translation type="unfinished" />
+            <translation>Funcționează în continuare, nimic de refăcut</translation>
         </message>
         <message>
             <source>Taking the drive out and guessing the PIN on another computer: the disk won't open anywhere but here</source>
-            <translation type="unfinished" />
+            <translation>Scoaterea unității și ghicirea PIN-ului pe alt computer: discul nu se deschide nicăieri în afară de aici</translation>
         </message>
         <message>
             <source>Endless guessing on this PC: the chip counts wrong tries and locks out</source>
-            <translation type="unfinished" />
+            <translation>Ghicirea la nesfârșit pe acest PC: cipul numără încercările greșite și se blochează</translation>
         </message>
         <message>
             <source>Start-up files changed while you were away: the chip spots it and keeps the key</source>
-            <translation type="unfinished" />
+            <translation>Fișiere de pornire modificate cât erați plecat: cipul observă și păstrează cheia</translation>
         </message>
         <message>
             <source>The security chip on the motherboard holds a copy of the disk key. It hands it over only when the PIN is right and start-up matches what Secure Boot allows.</source>
-            <translation type="unfinished" />
+            <translation>Cipul de securitate de pe placa de bază păstrează o copie a cheii discului. O predă doar când PIN-ul este corect și pornirea se potrivește cu ce permite Boot securizat.</translation>
         </message>
         <message>
             <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>Niciodată folosit fără PIN. Un cip fără PIN deschide discul pentru oricine pornește PC-ul.</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockField</name>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>Parola discului</translation>
         </message>
         <message>
             <source>The password you type when this PC starts</source>
-            <translation type="unfinished" />
+            <translation>Parola pe care o tastați când pornește acest PC</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockPage</name>
         <message>
             <source>How should the disk open at start-up?</source>
-            <translation type="unfinished" />
+            <translation>Cum să se deschidă discul la pornire?</translation>
         </message>
         <message>
             <source>This is what someone would need to get past if they took your PC while it was switched off. Fingerprint is never used here: it can be taken from you.</source>
-            <translation type="unfinished" />
+            <translation>Iată de ce ar trebui să treacă cineva dacă v-ar lua PC-ul cât este oprit. Amprenta nu este folosită niciodată aici: vă poate fi luată.</translation>
         </message>
         <message>
             <source>Password</source>
@@ -15594,19 +16128,19 @@
         </message>
         <message>
             <source>Strong with 5 or 6 random words</source>
-            <translation type="unfinished" />
+            <translation>Puternică, cu 5 sau 6 cuvinte aleatorii</translation>
         </message>
         <message>
             <source>Works on any PC</source>
-            <translation type="unfinished" />
+            <translation>Funcționează pe orice PC</translation>
         </message>
         <message>
             <source>Only as strong as the password. A copied disk can be guessed at forever</source>
-            <translation type="unfinished" />
+            <translation>Doar atât de puternică cât parola. Un disc copiat poate fi supus ghicirii la nesfârșit</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM plus PIN</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -15614,98 +16148,98 @@
         </message>
         <message>
             <source>A short PIN is safe: the chip locks out after a few wrong tries</source>
-            <translation type="unfinished" />
+            <translation>Un PIN scurt este sigur: cipul se blochează după câteva încercări greșite</translation>
         </message>
         <message>
             <source>Only opens on this PC, and only if start-up wasn't changed</source>
-            <translation type="unfinished" />
+            <translation>Se deschide doar pe acest PC și doar dacă pornirea nu a fost modificată</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey plus PIN</translation>
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Foarte puternic</translation>
         </message>
         <message>
             <source>Needs the key in your hand and the PIN in your head</source>
-            <translation type="unfinished" />
+            <translation>Necesită cheia în mână și PIN-ul în minte</translation>
         </message>
         <message>
             <source>The key locks itself after 8 wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>Cheia se blochează singură după 8 PIN-uri greșite</translation>
         </message>
         <message>
             <source>Not on this PC: no TPM chip</source>
-            <translation type="unfinished" />
+            <translation>Nu pe acest PC: fără cip TPM</translation>
         </message>
         <message>
             <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>Neoferit: cipul de securitate fără PIN (implicit în Windows). Deschide discul pentru oricine pornește PC-ul.</translation>
         </message>
         <message>
             <source>%1 uses all three, in this order.</source>
-            <translation type="unfinished" />
+            <translation>%1 le folosește pe toate trei, în această ordine.</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. TPM plus PIN is your way in if the key is lost or left at home. Your password still works after both, as the long way in.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey-ul este modul în care porniți PC-ul zi de zi. TPM plus PIN este calea de acces dacă cheia este pierdută sau a rămas acasă. Parola funcționează în continuare după ambele, ca drum lung.</translation>
         </message>
         <message>
             <source>YubiKey first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>Întâi YubiKey, apoi parola.</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. Your password still works if the key is lost or left at home.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey-ul este modul în care porniți PC-ul zi de zi. Parola funcționează în continuare dacă cheia este pierdută sau a rămas acasă.</translation>
         </message>
         <message>
             <source>PIN first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>Întâi PIN-ul, apoi parola.</translation>
         </message>
         <message>
             <source>Start-up asks for your PIN, checked by this PC's chip. Your password still works if the chip won't open the disk.</source>
-            <translation type="unfinished" />
+            <translation>La pornire se cere PIN-ul, verificat de cipul acestui PC. Parola funcționează în continuare dacă cipul nu deschide discul.</translation>
         </message>
         <message>
             <source>Password only.</source>
-            <translation type="unfinished" />
+            <translation>Doar parola.</translation>
         </message>
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
-            <translation type="unfinished" />
+            <translation>La pornire se cere în continuare parola discului, ca acum.</translation>
         </message>
     </context>
     <context>
         <name>ProtectWindow</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Doar un PC de acasă</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>De zi cu zi</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>În deplasare</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>Protecție maximă</translation>
         </message>
         <message>
             <source>Your needs</source>
-            <translation type="unfinished" />
+            <translation>Nevoile dvs.</translation>
         </message>
         <message>
             <source>Check this PC</source>
-            <translation type="unfinished" />
+            <translation>Verificare PC</translation>
         </message>
         <message>
             <source>Your plan</source>
-            <translation type="unfinished" />
+            <translation>Planul dvs.</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -15717,7 +16251,7 @@
         </message>
         <message>
             <source>Start-up unlock</source>
-            <translation type="unfinished" />
+            <translation>Deblocare la pornire</translation>
         </message>
         <message>
             <source>Recovery</source>
@@ -15725,31 +16259,31 @@
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Blocare totală</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>Repausul devine rece</translation>
         </message>
         <message>
             <source>Finish</source>
-            <translation type="unfinished" />
+            <translation>Finalizare</translation>
         </message>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>Protejarea acestui PC</translation>
         </message>
         <message>
             <source>your YubiKey and PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey-ul și PIN-ul dvs.</translation>
         </message>
         <message>
             <source>your start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>PIN-ul de pornire</translation>
         </message>
         <message>
             <source>your disk password</source>
-            <translation type="unfinished" />
+            <translation>parola discului</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15757,7 +16291,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 ore</translation>
         </message>
         <message>
             <source>%1 minutes</source>
@@ -15769,30 +16303,30 @@
         </message>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Parola de administrator nu a fost introdusă, deci nu s-a modificat nimic.</translation>
         </message>
     </context>
     <context>
         <name>ProtectYubiKeyPage</name>
         <message>
             <source>Step 6 of 10, part 1 of 2</source>
-            <translation type="unfinished" />
+            <translation>Pasul 6 din 10, partea 1 din 2</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>Pasul 6 din 10</translation>
         </message>
         <message>
             <source>Add a backup YubiKey</source>
-            <translation type="unfinished" />
+            <translation>Adăugare YubiKey de rezervă</translation>
         </message>
         <message>
             <source>Set up your YubiKey</source>
-            <translation type="unfinished" />
+            <translation>Configurați YubiKey-ul</translation>
         </message>
         <message>
             <source>Two parts together: a key you carry and a PIN only you know. Either one alone opens nothing.</source>
-            <translation type="unfinished" />
+            <translation>Două părți împreună: o cheie pe care o purtați și un PIN pe care doar dvs. îl știți. Oricare dintre ele singură nu deschide nimic.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15800,55 +16334,55 @@
         </message>
         <message>
             <source>Link the key</source>
-            <translation type="unfinished" />
+            <translation>Legare cheie</translation>
         </message>
         <message>
             <source>Plug in your backup key</source>
-            <translation type="unfinished" />
+            <translation>Conectați cheia de rezervă</translation>
         </message>
         <message>
             <source>Plug in your key</source>
-            <translation type="unfinished" />
+            <translation>Conectați cheia</translation>
         </message>
         <message>
             <source>Type the key's PIN</source>
-            <translation type="unfinished" />
+            <translation>Tastați PIN-ul cheii</translation>
         </message>
         <message>
             <source>Touch the key</source>
-            <translation type="unfinished" />
+            <translation>Atingeți cheia</translation>
         </message>
         <message>
             <source>Add a backup key (recommended)</source>
-            <translation type="unfinished" />
+            <translation>Adăugare cheie de rezervă (recomandat)</translation>
         </message>
         <message>
             <source>%1 found</source>
-            <translation type="unfinished" />
+            <translation>%1 găsit</translation>
         </message>
         <message>
             <source>%1 keys found. Leave only the one to link plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 chei găsite. Lăsați conectată doar cea de legat</translation>
         </message>
         <message>
             <source>Unplug the first key, then plug in the backup one</source>
-            <translation type="unfinished" />
+            <translation>Deconectați prima cheie, apoi conectați-o pe cea de rezervă</translation>
         </message>
         <message>
             <source>Any USB port. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>Orice port USB. Funcționează un YubiKey 5 sau orice cheie FIDO2</translation>
         </message>
         <message>
             <source>Kept on the key itself, so it works on any PC. A new key with no PIN takes this one</source>
-            <translation type="unfinished" />
+            <translation>Păstrat pe cheia însăși, deci funcționează pe orice PC. O cheie nouă fără PIN îl preia pe acesta</translation>
         </message>
         <message>
             <source>The key flashes. Touch it to link it to this disk, then once more to check</source>
-            <translation type="unfinished" />
+            <translation>Cheia clipește. Atingeți-o pentru a o lega de acest disc, apoi încă o dată pentru verificare</translation>
         </message>
         <message>
             <source>A second key kept somewhere safe, in case this one is lost</source>
-            <translation type="unfinished" />
+            <translation>O a doua cheie păstrată într-un loc sigur, în caz că o pierdeți pe aceasta</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -15856,39 +16390,39 @@
         </message>
         <message>
             <source>Key PIN</source>
-            <translation type="unfinished" />
+            <translation>PIN-ul cheii</translation>
         </message>
         <message>
             <source>Add a backup key</source>
-            <translation type="unfinished" />
+            <translation>Adăugare cheie de rezervă</translation>
         </message>
         <message>
             <source>Touch your key now</source>
-            <translation type="unfinished" />
+            <translation>Atingeți cheia acum</translation>
         </message>
         <message>
             <source>Waiting for the key</source>
-            <translation type="unfinished" />
+            <translation>Se așteaptă cheia</translation>
         </message>
         <message>
             <source>A thief who has the PC and has watched you type your PIN</source>
-            <translation type="unfinished" />
+            <translation>Un hoț care are PC-ul și v-a văzut tastând PIN-ul</translation>
         </message>
         <message>
             <source>Someone who has stolen your key but doesn't know the PIN</source>
-            <translation type="unfinished" />
+            <translation>Cineva care v-a furat cheia, dar nu știe PIN-ul</translation>
         </message>
         <message>
             <source>Guessing on another computer: the key itself counts wrong PINs and locks after 8</source>
-            <translation type="unfinished" />
+            <translation>Ghicirea pe alt computer: cheia însăși numără PIN-urile greșite și se blochează după 8</translation>
         </message>
         <message>
             <source>The disk key is sealed with a secret that never leaves the YubiKey. At start-up the PC asks the key to unseal it, and the key only answers after the right PIN and a touch from a real finger.</source>
-            <translation type="unfinished" />
+            <translation>Cheia discului este sigilată cu un secret care nu părăsește niciodată YubiKey-ul. La pornire, PC-ul cere cheii să o desigileze, iar cheia răspunde doar după PIN-ul corect și atingerea unui deget real.</translation>
         </message>
         <message>
             <source>Keep the backup key and recovery key apart from the PC. If someone takes the laptop and its bag, the key in the bag goes with it.</source>
-            <translation type="unfinished" />
+            <translation>Păstrați cheia de rezervă și cheia de recuperare separat de PC. Dacă cineva ia laptopul și geanta lui, cheia din geantă pleacă odată cu el.</translation>
         </message>
     </context>
     <context>
@@ -16415,22 +16949,6 @@
             <translation>Versiuni anterioare, mod sigur și instrumente de reparare. Disponibile după ce copia Wild OS se află pe acest PC.</translation>
         </message>
         <message>
-            <source>Back up your files</source>
-            <translation>Creați o copie de rezervă a fișierelor</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files, last done %1 at %2.</source>
-            <translation>Punctele de restaurare acoperă doar sistemul. Copie de rezervă păstrează fișierele dvs., ultima copie: %1 la %2.</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files.</source>
-            <translation>Punctele de restaurare acoperă doar sistemul. Copie de rezervă păstrează fișierele dvs.</translation>
-        </message>
-        <message>
-            <source>Open Backup</source>
-            <translation>Deschidere Copie de rezervă</translation>
-        </message>
-        <message>
             <source>Restore points stay on this PC, inside the encrypted disk.</source>
             <translation>Punctele de restaurare rămân pe acest PC, în discul criptat.</translation>
         </message>
@@ -16473,6 +16991,18 @@
         <message>
             <source>Save</source>
             <translation>Salvare</translation>
+        </message>
+        <message>
+            <source>Your own files</source>
+            <translation>Fișierele dvs.</translation>
+        </message>
+        <message>
+            <source>Restore points cover the system only. Rewind and Backup keep earlier versions of your files.</source>
+            <translation>Punctele de restaurare acoperă doar sistemul. Derulare înapoi și Copie de rezervă păstrează versiuni anterioare ale fișierelor.</translation>
+        </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>Copie de rezervă și Derulare înapoi</translation>
         </message>
     </context>
     <context>
@@ -16696,223 +17226,223 @@
         <name>ScreenSaverPage</name>
         <message>
             <source>30 seconds</source>
-            <translation type="unfinished">30 de secunde</translation>
+            <translation>30 de secunde</translation>
         </message>
         <message>
             <source>1 minute</source>
-            <translation type="unfinished">1 minut</translation>
+            <translation>1 minut</translation>
         </message>
         <message>
             <source>2 minutes</source>
-            <translation type="unfinished" />
+            <translation>2 minute</translation>
         </message>
         <message>
             <source>5 minutes</source>
-            <translation type="unfinished" />
+            <translation>5 minute</translation>
         </message>
         <message>
             <source>Slow</source>
-            <translation type="unfinished" />
+            <translation>Lent</translation>
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished">Normală</translation>
+            <translation>Normal</translation>
         </message>
         <message>
             <source>Fast</source>
-            <translation type="unfinished" />
+            <translation>Rapid</translation>
         </message>
         <message>
             <source>Follow the theme</source>
-            <translation type="unfinished" />
+            <translation>Conform temei</translation>
         </message>
         <message>
             <source>Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Sunset</source>
-            <translation type="unfinished" />
+            <translation>Apus</translation>
         </message>
         <message>
             <source>Ocean</source>
-            <translation type="unfinished" />
+            <translation>Ocean</translation>
         </message>
         <message>
             <source>Forest</source>
-            <translation type="unfinished" />
+            <translation>Pădure</translation>
         </message>
         <message>
             <source>Pictures</source>
-            <translation type="unfinished">Imagini</translation>
+            <translation>Imagini</translation>
         </message>
         <message>
             <source>All Wild OS wallpapers</source>
-            <translation type="unfinished" />
+            <translation>Toate imaginile de fundal Wild OS</translation>
         </message>
         <message>
             <source>Only the one in use</source>
-            <translation type="unfinished" />
+            <translation>Doar cea folosită</translation>
         </message>
         <message>
             <source>Change every</source>
-            <translation type="unfinished" />
+            <translation>Schimbare la fiecare</translation>
         </message>
         <message>
             <source>Clock</source>
-            <translation type="unfinished">Ceas</translation>
+            <translation>Ceas</translation>
         </message>
         <message>
             <source>Folder</source>
-            <translation type="unfinished" />
+            <translation>Folder</translation>
         </message>
         <message>
             <source>Lights up</source>
-            <translation type="unfinished" />
+            <translation>Se aprinde</translation>
         </message>
         <message>
             <source>Every 20 seconds</source>
-            <translation type="unfinished" />
+            <translation>La fiecare 20 de secunde</translation>
         </message>
         <message>
             <source>Every 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>La fiecare 30 de secunde</translation>
         </message>
         <message>
             <source>Every minute</source>
-            <translation type="unfinished" />
+            <translation>În fiecare minut</translation>
         </message>
         <message>
             <source>Every 2 minutes</source>
-            <translation type="unfinished" />
+            <translation>La fiecare 2 minute</translation>
         </message>
         <message>
             <source>Every 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>La fiecare 5 minute</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">Niciodată</translation>
+            <translation>Niciodată</translation>
         </message>
         <message>
             <source>Grid</source>
-            <translation type="unfinished" />
+            <translation>Grilă</translation>
         </message>
         <message>
             <source>Colours</source>
-            <translation type="unfinished">Culori</translation>
+            <translation>Culori</translation>
         </message>
         <message>
             <source>Speed</source>
-            <translation type="unfinished">Viteză</translation>
+            <translation>Viteză</translation>
         </message>
         <message>
             <source>Colour</source>
-            <translation type="unfinished">Color</translation>
+            <translation>Culoare</translation>
         </message>
         <message>
             <source>Green</source>
-            <translation type="unfinished">Verde</translation>
+            <translation>Verde</translation>
         </message>
         <message>
             <source>Theme colour</source>
-            <translation type="unfinished" />
+            <translation>Culoarea temei</translation>
         </message>
         <message>
             <source>Amount</source>
-            <translation type="unfinished" />
+            <translation>Cantitate</translation>
         </message>
         <message>
             <source>Sparse to dense</source>
-            <translation type="unfinished" />
+            <translation>De la rar la dens</translation>
         </message>
         <message>
             <source>Rainbow</source>
-            <translation type="unfinished" />
+            <translation>Curcubeu</translation>
         </message>
         <message>
             <source>Temperatures</source>
-            <translation type="unfinished" />
+            <translation>Temperaturi</translation>
         </message>
         <message>
             <source>Processor, graphics card and liquid cooler</source>
-            <translation type="unfinished" />
+            <translation>Procesor, placă video și răcire cu lichid</translation>
         </message>
         <message>
             <source>%1 minutes</source>
-            <translation type="unfinished">%1 minute</translation>
+            <translation>%1 minute</translation>
         </message>
         <message>
             <source>Preview</source>
-            <translation type="unfinished" />
+            <translation>Previzualizare</translation>
         </message>
         <message>
             <source>Shows the screen saver now, until you press a key or move the mouse</source>
-            <translation type="unfinished" />
+            <translation>Afișează economizorul de ecran acum, până apăsați o tastă sau mișcați mouse-ul</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>Economizor de ecran</translation>
         </message>
         <message>
             <source>Shows after a while without using the keyboard or mouse, never over a video or a game</source>
-            <translation type="unfinished" />
+            <translation>Apare după o perioadă fără folosirea tastaturii sau a mouse-ului, niciodată peste un videoclip sau un joc</translation>
         </message>
         <message>
             <source>On</source>
-            <translation type="unfinished">Activat</translation>
+            <translation>Activat</translation>
         </message>
         <message>
             <source>Off</source>
-            <translation type="unfinished">Dezactivat</translation>
+            <translation>Dezactivat</translation>
         </message>
         <message>
             <source>Start after</source>
-            <translation type="unfinished" />
+            <translation>Pornire după</translation>
         </message>
         <message>
             <source>Ask for my password when I come back</source>
-            <translation type="unfinished" />
+            <translation>Cere-mi parola când revin</translation>
         </message>
         <message>
             <source>The lock screen shows instead of the desktop</source>
-            <translation type="unfinished" />
+            <translation>Apare ecranul de blocare în loc de desktop</translation>
         </message>
         <message>
             <source>Screen savers</source>
-            <translation type="unfinished" />
+            <translation>Economizoare de ecran</translation>
         </message>
         <message>
             <source>No folder chosen yet</source>
-            <translation type="unfinished" />
+            <translation>Niciun folder ales încă</translation>
         </message>
         <message>
             <source>Change folder</source>
-            <translation type="unfinished" />
+            <translation>Schimbare folder</translation>
         </message>
         <message>
             <source>Choose a folder</source>
-            <translation type="unfinished" />
+            <translation>Alegeți un folder</translation>
         </message>
         <message>
             <source>Screen and sleep</source>
-            <translation type="unfinished">Ecran și repaus</translation>
+            <translation>Ecran și repaus</translation>
         </message>
         <message>
             <source>When the screen turns off, which ends the screen saver</source>
-            <translation type="unfinished" />
+            <translation>Când ecranul se oprește, ceea ce încheie economizorul de ecran</translation>
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">Blocare ecran</translation>
+            <translation>Blocare ecran</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished">Când ecranul se blochează și cere parola</translation>
+            <translation>Când ecranul se blochează și cere parola</translation>
         </message>
         <message>
             <source>Choose a folder of pictures</source>
-            <translation type="unfinished" />
+            <translation>Alegeți un folder cu imagini</translation>
         </message>
     </context>
     <context>
@@ -17157,6 +17687,13 @@
         </message>
     </context>
     <context>
+        <name>SecurityKeys</name>
+        <message>
+            <source>Wild OS couldn't change your security keys.</source>
+            <translation>Wild OS nu a putut modifica cheile de securitate.</translation>
+        </message>
+    </context>
+    <context>
         <name>Shortcuts</name>
         <message>
             <source>Desktop</source>
@@ -17304,39 +17841,39 @@
         </message>
         <message>
             <source>Open the Start button's menu</source>
-            <translation type="unfinished" />
+            <translation>Deschide meniul butonului Start</translation>
         </message>
         <message>
             <source>Open quick settings</source>
-            <translation type="unfinished" />
+            <translation>Deschide setările rapide</translation>
         </message>
         <message>
             <source>Open the calendar and notifications</source>
-            <translation type="unfinished" />
+            <translation>Deschide calendarul și notificările</translation>
         </message>
         <message>
             <source>Maximise the window, or snap it up</source>
-            <translation type="unfinished" />
+            <translation>Maximizează fereastra sau o fixează sus</translation>
         </message>
         <message>
             <source>Restore or minimise the window, or snap it down</source>
-            <translation type="unfinished" />
+            <translation>Restabilește sau minimizează fereastra sau o fixează jos</translation>
         </message>
         <message>
             <source>Minimise every window but the one in use</source>
-            <translation type="unfinished" />
+            <translation>Minimizează toate ferestrele, în afară de cea folosită</translation>
         </message>
         <message>
             <source>Minimise every window</source>
-            <translation type="unfinished" />
+            <translation>Minimizează toate ferestrele</translation>
         </message>
         <message>
             <source>Bring back the minimised windows</source>
-            <translation type="unfinished" />
+            <translation>Readuce ferestrele minimizate</translation>
         </message>
         <message>
             <source>Save a screenshot of the whole screen</source>
-            <translation type="unfinished" />
+            <translation>Salvează o captură a întregului ecran</translation>
         </message>
         <message>
             <source>Open notifications</source>
@@ -17658,24 +18195,12 @@
             <translation>PIN</translation>
         </message>
         <message>
-            <source>Signs you in and unlocks the lock screen. Your password still works.</source>
-            <translation>Vă conectează și deblochează ecranul de blocare. Parola dvs. funcționează în continuare.</translation>
-        </message>
-        <message>
-            <source>A short number that signs you in and unlocks the lock screen instead of your password</source>
-            <translation>Un număr scurt care vă conectează și deblochează ecranul de blocare în locul parolei</translation>
-        </message>
-        <message>
             <source>Remove</source>
             <translation>Eliminare</translation>
         </message>
         <message>
             <source>Security key</source>
             <translation>Cheie de securitate</translation>
-        </message>
-        <message>
-            <source>Sign in with a USB or NFC key, like a YubiKey</source>
-            <translation>Conectați-vă cu o cheie USB sau NFC, precum YubiKey</translation>
         </message>
         <message>
             <source>Add</source>
@@ -17788,18 +18313,6 @@
         <message>
             <source>Close</source>
             <translation>Închidere</translation>
-        </message>
-        <message>
-            <source>Security keys aren't ready yet</source>
-            <translation>Cheile de securitate nu sunt încă gata</translation>
-        </message>
-        <message>
-            <source>Wild OS can't sign in with a USB or NFC security key yet. Your password, and your fingerprint if you set one up, keep working as they do now.</source>
-            <translation>Wild OS nu vă poate conecta încă cu o cheie de securitate USB sau NFC. Parola dvs. și amprenta, dacă ați configurat una, continuă să funcționeze ca acum.</translation>
-        </message>
-        <message>
-            <source>OK</source>
-            <translation>OK</translation>
         </message>
         <message>
             <source>Open your saved passwords</source>
@@ -17928,6 +18441,78 @@
         <message>
             <source>Unlocks the lock screen. The sign-in screen asks for your password while Advanced protection's "Fingerprint and PIN need your password sometimes" is on.</source>
             <translation>Deblochează ecranul de blocare. Ecranul de conectare cere parola cât timp „Amprenta și codul PIN cer uneori parola” din Protecția avansată este activat.</translation>
+        </message>
+        <message>
+            <source>Signs you in, unlocks the lock screen and approves admin prompts. Your password still works.</source>
+            <translation>Vă conectează, deblochează ecranul de blocare și aprobă solicitările de administrator. Parola funcționează în continuare.</translation>
+        </message>
+        <message>
+            <source>A short number that signs you in, unlocks the lock screen and approves admin prompts instead of your password</source>
+            <translation>Un număr scurt care vă conectează, deblochează ecranul de blocare și aprobă solicitările de administrator în locul parolei</translation>
+        </message>
+        <message>
+            <source>Sign in with a USB key, like a YubiKey</source>
+            <translation>Conectare cu o cheie USB, cum ar fi un YubiKey</translation>
+        </message>
+        <message>
+            <source>Plug in your key, leave the password empty and press Enter, then touch the key. Works at sign-in, the lock screen and admin prompts.</source>
+            <translation>Conectați cheia, lăsați parola goală și apăsați Enter, apoi atingeți cheia. Funcționează la conectare, pe ecranul de blocare și la solicitările de administrator.</translation>
+        </message>
+        <message>
+            <source>Security key added</source>
+            <translation>Cheie de securitate adăugată</translation>
+        </message>
+        <message>
+            <source>To sign in with %1, plug it in, leave the password empty, press Enter and touch the key. It also gets past USB protection on any port.</source>
+            <translation>Pentru a vă conecta cu %1, introduceți-o, lăsați parola goală, apăsați Enter și atingeți cheia. Trece și de protecția USB pe orice port.</translation>
+        </message>
+        <message>
+            <source>Security key removed</source>
+            <translation>Cheie de securitate eliminată</translation>
+        </message>
+        <message>
+            <source>%1 no longer signs you in.</source>
+            <translation>%1 nu vă mai conectează.</translation>
+        </message>
+        <message>
+            <source>The security key was not removed</source>
+            <translation>Cheia de securitate nu a fost eliminată</translation>
+        </message>
+        <message>
+            <source>Add a security key</source>
+            <translation>Adăugare cheie de securitate</translation>
+        </message>
+        <message>
+            <source>Touch your security key now. It blinks while it waits.</source>
+            <translation>Atingeți acum cheia de securitate. Clipește cât așteaptă.</translation>
+        </message>
+        <message>
+            <source>Your key is plugged in. Select Add, approve with your password, then touch the key when it blinks.</source>
+            <translation>Cheia este conectată. Selectați Adăugare, aprobați cu parola, apoi atingeți cheia când clipește.</translation>
+        </message>
+        <message>
+            <source>Plug your security key into any USB port. A YubiKey or any FIDO2 key works.</source>
+            <translation>Conectați cheia de securitate la orice port USB. Funcționează un YubiKey sau orice cheie FIDO2.</translation>
+        </message>
+        <message>
+            <source>Your password, PIN and fingerprint keep working. A key that is lost can be removed here.</source>
+            <translation>Parola, PIN-ul și amprenta funcționează în continuare. O cheie pierdută poate fi eliminată aici.</translation>
+        </message>
+        <message>
+            <source>Your security keys</source>
+            <translation>Cheile dvs. de securitate</translation>
+        </message>
+        <message>
+            <source>Each one signs you in on its own. Remove any you no longer have; your password always works.</source>
+            <translation>Fiecare vă conectează singură. Eliminați-le pe cele pe care nu le mai aveți; parola funcționează întotdeauna.</translation>
+        </message>
+        <message>
+            <source>Added %1</source>
+            <translation>Adăugată %1</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Eliminare %1</translation>
         </message>
     </context>
     <context>
@@ -18201,31 +18786,31 @@
         </message>
         <message>
             <source>Left channel</source>
-            <translation type="unfinished" />
+            <translation>Canalul stâng</translation>
         </message>
         <message>
             <source>Balance for the left speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>Balansul pentru difuzorul sau casca stângă</translation>
         </message>
         <message>
             <source>Right channel</source>
-            <translation type="unfinished" />
+            <translation>Canalul drept</translation>
         </message>
         <message>
             <source>Balance for the right speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>Balansul pentru difuzorul sau casca dreaptă</translation>
         </message>
         <message>
             <source>Show media controls with the volume</source>
-            <translation type="unfinished" />
+            <translation>Afișare comenzi media cu volumul</translation>
         </message>
         <message>
             <source>When you change the volume while something is playing, show what is playing above the volume bar</source>
-            <translation type="unfinished" />
+            <translation>Când modificați volumul în timp ce se redă ceva, afișează ce se redă deasupra barei de volum</translation>
         </message>
         <message>
             <source>Input volume</source>
-            <translation type="unfinished" />
+            <translation>Volum intrare</translation>
         </message>
     </context>
     <context>
@@ -18511,35 +19096,35 @@
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">Eliminare</translation>
+            <translation>Eliminare</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished" />
+            <translation>Eliminare %1</translation>
         </message>
         <message>
             <source>Apps that offer to start with Wild OS appear here, each with a switch. Add an app to start one yourself.</source>
-            <translation type="unfinished" />
+            <translation>Aplicațiile care se oferă să pornească odată cu Wild OS apar aici, fiecare cu un comutator. Adăugați o aplicație pentru a porni una dvs.</translation>
         </message>
         <message>
             <source>Add an app</source>
-            <translation type="unfinished">Adăugare aplicație</translation>
+            <translation>Adăugare aplicație</translation>
         </message>
         <message>
             <source>Add an app to start when you sign in</source>
-            <translation type="unfinished" />
+            <translation>Adăugați o aplicație care să pornească la conectare</translation>
         </message>
         <message>
             <source>Search apps</source>
-            <translation type="unfinished">Căutare aplicații</translation>
+            <translation>Căutare aplicații</translation>
         </message>
         <message>
             <source>No apps match</source>
-            <translation type="unfinished">Nicio aplicație nu se potrivește</translation>
+            <translation>Nicio aplicație potrivită</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished">Anulare</translation>
+            <translation>Anulare</translation>
         </message>
     </context>
     <context>
@@ -18794,23 +19379,23 @@
         </message>
         <message>
             <source>%1, %2 free</source>
-            <translation type="unfinished" />
+            <translation>%1, %2 liber</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>Stilou și atingere</translation>
         </message>
         <message>
             <source>Touch</source>
-            <translation type="unfinished">Atingere</translation>
+            <translation>Atingere</translation>
         </message>
         <message>
             <source>Pen</source>
-            <translation type="unfinished" />
+            <translation>Stilou</translation>
         </message>
         <message>
             <source>No pen or touch input</source>
-            <translation type="unfinished" />
+            <translation>Fără intrare de la stilou sau atingere</translation>
         </message>
     </context>
     <context>
@@ -19343,11 +19928,11 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Metode de introducere</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Chineză, japoneză, coreeană, bengaleză, hindi, vietnameză și altele</translation>
         </message>
     </context>
     <context>
@@ -19680,7 +20265,7 @@
         </message>
         <message>
             <source>Scrolling speed</source>
-            <translation type="unfinished" />
+            <translation>Viteza de derulare</translation>
         </message>
     </context>
     <context>
@@ -19734,51 +20319,51 @@
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>O metodă de introducere necesită o descărcare</translation>
         </message>
         <message>
             <source>This takes a minute.</source>
-            <translation type="unfinished">Durează un minut.</translation>
+            <translation>Durează un minut.</translation>
         </message>
         <message>
             <source>Wild OS downloads it once, then Windows key + Space switches to it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS o descarcă o singură dată, apoi tasta Windows + Spațiu comută la ea.</translation>
         </message>
         <message>
             <source>Download</source>
-            <translation type="unfinished">Descărcare</translation>
+            <translation>Descărcare</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Metode de introducere</translation>
         </message>
         <message>
             <source>For languages typed on the English keys. Add one and Windows key + Space switches to it, like any keyboard layout.</source>
-            <translation type="unfinished" />
+            <translation>Pentru limbile tastate cu tastele în engleză. Adăugați una și tasta Windows + Spațiu comută la ea, ca la orice aspect de tastatură.</translation>
         </message>
         <message>
             <source>Added</source>
-            <translation type="unfinished" />
+            <translation>Adăugată</translation>
         </message>
         <message>
             <source>Needs a download</source>
-            <translation type="unfinished" />
+            <translation>Necesită o descărcare</translation>
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">Eliminare</translation>
+            <translation>Eliminare</translation>
         </message>
         <message>
             <source>Add</source>
-            <translation type="unfinished">Adăugare</translation>
+            <translation>Adăugare</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished" />
+            <translation>Eliminare %1</translation>
         </message>
         <message>
             <source>Add %1</source>
-            <translation type="unfinished" />
+            <translation>Adăugare %1</translation>
         </message>
     </context>
     <context>
@@ -20320,95 +20905,95 @@
         </message>
         <message>
             <source>Updates are paused</source>
-            <translation type="unfinished" />
+            <translation>Actualizările sunt întrerupte</translation>
         </message>
         <message>
             <source>Updates will resume on %1.</source>
-            <translation type="unfinished" />
+            <translation>Actualizările se reiau pe %1.</translation>
         </message>
         <message>
             <source>Resume updates</source>
-            <translation type="unfinished" />
+            <translation>Reluare actualizări</translation>
         </message>
         <message>
             <source>Pause updates</source>
-            <translation type="unfinished" />
+            <translation>Întrerupere actualizări</translation>
         </message>
         <message>
             <source>Paused until %1</source>
-            <translation type="unfinished" />
+            <translation>Întrerupte până pe %1</translation>
         </message>
         <message>
             <source>Stop checking for and installing updates for a while</source>
-            <translation type="unfinished" />
+            <translation>Opriți pentru o vreme căutarea și instalarea actualizărilor</translation>
         </message>
         <message>
             <source>Pause for 1 week</source>
-            <translation type="unfinished" />
+            <translation>Întrerupere pentru 1 săptămână</translation>
         </message>
         <message numerus="yes">
             <source>Pause for %n weeks</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Întrerupere pentru %n săptămână</numerusform>
+                <numerusform>Întrerupere pentru %n săptămâni</numerusform>
+                <numerusform>Întrerupere pentru %n de săptămâni</numerusform>
             </translation>
         </message>
         <message>
             <source>Install updates automatically</source>
-            <translation type="unfinished" />
+            <translation>Instalare automată a actualizărilor</translation>
         </message>
         <message>
             <source>Wild OS updates download and install in the background. You only choose when to restart.</source>
-            <translation type="unfinished" />
+            <translation>Actualizările Wild OS se descarcă și se instalează în fundal. Alegeți doar când să reporniți.</translation>
         </message>
         <message>
             <source>Wild OS finds updates and waits for you to install them.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS găsește actualizările și așteaptă să le instalați dvs.</translation>
         </message>
         <message>
             <source>Active hours</source>
-            <translation type="unfinished" />
+            <translation>Ore active</translation>
         </message>
         <message>
             <source>Wild OS won't restart for updates between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS nu va reporni pentru actualizări între %1 și %2.</translation>
         </message>
         <message>
             <source>Set from when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>Stabilite după când folosiți acest PC.</translation>
         </message>
         <message>
             <source>These change once Wild OS learns when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>Acestea se schimbă după ce Wild OS învață când folosiți acest PC.</translation>
         </message>
         <message>
             <source>Adjust active hours</source>
-            <translation type="unfinished" />
+            <translation>Ajustare ore active</translation>
         </message>
         <message>
             <source>Automatically</source>
-            <translation type="unfinished">Automat</translation>
+            <translation>Automat</translation>
         </message>
         <message>
             <source>Manually</source>
-            <translation type="unfinished" />
+            <translation>Manual</translation>
         </message>
         <message>
             <source>Start and end time</source>
-            <translation type="unfinished" />
+            <translation>Ora de început și de sfârșit</translation>
         </message>
         <message>
             <source>Start time</source>
-            <translation type="unfinished" />
+            <translation>Ora de început</translation>
         </message>
         <message>
             <source>to</source>
-            <translation type="unfinished" />
+            <translation>până la</translation>
         </message>
         <message>
             <source>End time</source>
-            <translation type="unfinished" />
+            <translation>Ora de sfârșit</translation>
         </message>
     </context>
     <context>
@@ -20563,7 +21148,7 @@
         </message>
         <message>
             <source>Something already installed on this PC is in the way of the updates. The technical details below name it.</source>
-            <translation type="unfinished" />
+            <translation>Ceva deja instalat pe acest PC blochează actualizările. Detaliile tehnice de mai jos îl numesc.</translation>
         </message>
     </context>
     <context>
@@ -20873,7 +21458,7 @@
         <name>WindowsGames</name>
         <message>
             <source>Windows drive</source>
-            <translation type="unfinished" />
+            <translation>Unitate Windows</translation>
         </message>
         <message>
             <source>Drive</source>
@@ -20881,7 +21466,7 @@
         </message>
         <message>
             <source>%1 (%2 GB)</source>
-            <translation type="unfinished" />
+            <translation>%1 (%2 GB)</translation>
         </message>
         <message>
             <source>The setting could not be changed.</source>
@@ -20889,23 +21474,23 @@
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>Instalați Steam din Store și deschideți-l mai întâi o dată.</translation>
         </message>
         <message>
             <source>The download did not match what Wild OS expects, so it was not used. Try again later.</source>
-            <translation type="unfinished" />
+            <translation>Descărcarea nu corespunde cu ce așteaptă Wild OS, deci nu a fost folosită. Încercați din nou mai târziu.</translation>
         </message>
         <message>
             <source>Wild OS Proton could not be downloaded. Check you're online and try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Proton nu a putut fi descărcat. Verificați dacă sunteți online și încercați din nou.</translation>
         </message>
         <message>
             <source>Windows left this drive hibernated, because Fast Startup is on. In Windows, open Control Panel, Power Options, "Choose what the power buttons do", untick "Turn on fast startup" and shut down. Then try again.</source>
-            <translation type="unfinished" />
+            <translation>Windows a lăsat această unitate în hibernare, deoarece Pornirea rapidă este activată. În Windows, deschideți Panou de control, Opțiuni de alimentare, „Alegeți ce fac butoanele de alimentare”, debifați „Activați pornirea rapidă” și închideți computerul. Apoi încercați din nou.</translation>
         </message>
         <message>
             <source>Windows did not shut down cleanly last time. Start Windows, shut it down normally, then try again.</source>
-            <translation type="unfinished" />
+            <translation>Windows nu s-a închis corect data trecută. Porniți Windows, închideți-l normal, apoi încercați din nou.</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
@@ -20913,42 +21498,42 @@
         </message>
         <message>
             <source>The drive could not be set up.</source>
-            <translation type="unfinished" />
+            <translation>Unitatea nu a putut fi configurată.</translation>
         </message>
         <message>
             <source>The drive could not be changed.</source>
-            <translation type="unfinished" />
+            <translation>Unitatea nu a putut fi modificată.</translation>
         </message>
     </context>
     <context>
         <name>WindowsGamesSection</name>
         <message>
             <source>Windows games</source>
-            <translation type="unfinished" />
+            <translation>Jocuri Windows</translation>
         </message>
         <message>
             <source>Wild OS Proton</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Proton</translation>
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>Instalați Steam din Store și deschideți-l mai întâi o dată.</translation>
         </message>
         <message>
             <source>Setting it up…</source>
-            <translation type="unfinished" />
+            <translation>Se configurează…</translation>
         </message>
         <message>
             <source>Downloading… %1%</source>
-            <translation type="unfinished" />
+            <translation>Se descarcă… %1%</translation>
         </message>
         <message>
             <source>Installed. Mods load, games start with a current Microsoft C++ runtime, and HDR works on an HDR screen, with nothing to type in Steam.</source>
-            <translation type="unfinished" />
+            <translation>Instalat. Modurile se încarcă, jocurile pornesc cu un runtime Microsoft C++ actual, iar HDR funcționează pe un ecran HDR, fără nimic de tastat în Steam.</translation>
         </message>
         <message>
             <source>Runs Windows games the way they run on Windows: mods load, HDR works on an HDR screen, and known problems are fixed for you. A %1 MB download.</source>
-            <translation type="unfinished" />
+            <translation>Rulează jocurile Windows cum rulează în Windows: modurile se încarcă, HDR funcționează pe un ecran HDR, iar problemele cunoscute sunt rezolvate pentru dvs. O descărcare de %1 MB.</translation>
         </message>
         <message>
             <source>Installed</source>
@@ -20956,19 +21541,19 @@
         </message>
         <message>
             <source>Install</source>
-            <translation type="unfinished" />
+            <translation>Instalare</translation>
         </message>
         <message>
             <source>Use it for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>Folosire pentru toate jocurile Windows</translation>
         </message>
         <message>
             <source>Steam picks this up once you close it.</source>
-            <translation type="unfinished" />
+            <translation>Steam preia modificarea după ce îl închideți.</translation>
         </message>
         <message>
             <source>Steam runs every Windows game with Wild OS Proton unless you choose another in a game's Properties.</source>
-            <translation type="unfinished" />
+            <translation>Steam rulează toate jocurile Windows cu Wild OS Proton, dacă nu alegeți altceva în Proprietățile unui joc.</translation>
         </message>
         <message>
             <source>On</source>
@@ -20980,47 +21565,47 @@
         </message>
         <message>
             <source>Use Wild OS Proton for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>Folosire Wild OS Proton pentru toate jocurile Windows</translation>
         </message>
         <message>
             <source>HDR in games</source>
-            <translation type="unfinished" />
+            <translation>HDR în jocuri</translation>
         </message>
         <message>
             <source>While HDR is on in Display, games that support it can use it. Turn HDR on in the game's own settings too.</source>
-            <translation type="unfinished" />
+            <translation>Cât timp HDR este activat în Afișaj, jocurile care îl acceptă îl pot folosi. Activați HDR și în setările proprii ale jocului.</translation>
         </message>
         <message>
             <source>Games installed in Windows</source>
-            <translation type="unfinished" />
+            <translation>Jocuri instalate în Windows</translation>
         </message>
         <message>
             <source>Steam plays the games on these drives without copying them, with their Windows settings and saves. Games you install or remove in Windows show up here the next time you sign in.</source>
-            <translation type="unfinished" />
+            <translation>Steam rulează jocurile de pe aceste unități fără să le copieze, cu setările și salvările lor din Windows. Jocurile pe care le instalați sau le eliminați în Windows apar aici la următoarea conectare.</translation>
         </message>
         <message>
             <source>Not used for games.</source>
-            <translation type="unfinished" />
+            <translation>Nu este folosită pentru jocuri.</translation>
         </message>
         <message>
             <source>No Steam games installed on it.</source>
-            <translation type="unfinished" />
+            <translation>Niciun joc Steam instalat pe ea.</translation>
         </message>
         <message numerus="yes">
             <source>%n game(s) in Steam</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n joc în Steam</numerusform>
+                <numerusform>%n jocuri în Steam</numerusform>
+                <numerusform>%n de jocuri în Steam</numerusform>
             </translation>
         </message>
         <message>
             <source>Stop using</source>
-            <translation type="unfinished" />
+            <translation>Oprire folosire</translation>
         </message>
         <message>
             <source>Use for games</source>
-            <translation type="unfinished" />
+            <translation>Folosire pentru jocuri</translation>
         </message>
     </context>
     <context>
@@ -21722,51 +22307,51 @@
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>placa grafică integrată Intel</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>placa video</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Grafică pentru Windows</translation>
         </message>
         <message>
             <source>Off. Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>Dezactivat. Windows desenează pe procesor.</translation>
         </message>
         <message>
             <source>Windows gets it after this PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>Windows o primește după repornirea acestui PC.</translation>
         </message>
         <message>
             <source>Windows has a share of the built-in graphics.</source>
-            <translation type="unfinished" />
+            <translation>Windows are o parte din placa grafică integrată.</translation>
         </message>
         <message>
             <source>Windows has the %1. Wild OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>Windows are %1. Wild OS nu o poate folosi între timp, iar Windows se închide în loc să salveze pe disc.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>Windows primește o parte din placa grafică integrată la următoarea pornire, după ce nu mai este deschisă nicio aplicație Windows.</translation>
         </message>
         <message>
             <source>Windows gets the %1 when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>Windows primește %1 la următoarea pornire, după ce nu mai este deschisă nicio aplicație Windows.</translation>
         </message>
         <message>
             <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>Pe acest PC nu se partajează nimic automat. Alegeți un dispozitiv grafic pe care Wild OS nu îl folosește pentru a-l da lui Windows.</translation>
         </message>
         <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>Acest PC nu are grafică pe care Windows o poate partaja, deci Windows desenează pe procesor.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>Dați lui Windows %1</translation>
         </message>
     </context>
     <context>

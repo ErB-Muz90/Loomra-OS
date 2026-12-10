@@ -912,6 +912,21 @@
         </message>
     </context>
     <context>
+        <name>RewindCli</name>
+        <message>
+            <source>There is already something called %1 there.</source>
+            <translation>มีสิ่งที่ชื่อ %1 อยู่ที่นั่นแล้ว</translation>
+        </message>
+        <message>
+            <source>Couldn't write to %1.</source>
+            <translation>เขียนไปยัง %1 ไม่ได้</translation>
+        </message>
+        <message>
+            <source>%1 isn't in that backup.</source>
+            <translation>%1 ไม่อยู่ในข้อมูลสำรองนั้น</translation>
+        </message>
+    </context>
+    <context>
         <name>Runner</name>
         <message>
             <source>The backup drive isn't plugged in.</source>
@@ -1239,6 +1254,14 @@
         <message>
             <source>Settings</source>
             <translation>การตั้งค่า</translation>
+        </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>ปิดการนำทาง</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>เปิดการนำทาง</translation>
         </message>
     </context>
     <context>

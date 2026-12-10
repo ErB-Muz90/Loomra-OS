@@ -91,6 +91,10 @@
             <source>Approve on your phone</source>
             <translation>Schváľte to v telefóne</translation>
         </message>
+        <message>
+            <source>Touch your security key.</source>
+            <translation>Dotknite sa bezpečnostného kľúča.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -710,6 +714,22 @@
         <message>
             <source>No</source>
             <translation>Nie</translation>
+        </message>
+        <message>
+            <source>Your password or PIN (%1)</source>
+            <translation>Vaše heslo alebo PIN (%1)</translation>
+        </message>
+        <message>
+            <source>Password or PIN for %1</source>
+            <translation>Heslo alebo PIN pre %1</translation>
+        </message>
+        <message>
+            <source>Administrator password or PIN (%1)</source>
+            <translation>Heslo alebo PIN správcu (%1)</translation>
+        </message>
+        <message>
+            <source>Or plug in your security key, leave this empty and select Yes.</source>
+            <translation>Alebo zapojte bezpečnostný kľúč, nechajte toto pole prázdne a vyberte Áno.</translation>
         </message>
     </context>
     <context>

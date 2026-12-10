@@ -242,13 +242,6 @@
         </message>
     </context>
     <context>
-        <name>AppTile</name>
-        <message>
-            <source>Folder %1</source>
-            <translation>Folder %1</translation>
-        </message>
-    </context>
-    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -747,9 +740,6 @@
         </message>
     </context>
     <context>
-        <name>EncryptedChip</name>
-    </context>
-    <context>
         <name>Flyout</name>
         <message>
             <source>Or drag a window to a screen edge.</source>
@@ -1097,12 +1087,61 @@
             <source>More keyboard settings</source>
             <translation>Mai multe setări pentru tastatură</translation>
         </message>
-    </context>
-    <context>
-        <name>FolderView</name>
         <message>
-            <source>Folder name</source>
-            <translation>Numele folderului</translation>
+            <source>just now</source>
+            <translation>chiar acum</translation>
+        </message>
+        <message>
+            <source>1 min ago</source>
+            <translation>acum 1 min</translation>
+        </message>
+        <message>
+            <source>%1 min ago</source>
+            <translation>acum %1 min</translation>
+        </message>
+        <message>
+            <source>1 hr ago</source>
+            <translation>acum 1 oră</translation>
+        </message>
+        <message>
+            <source>%1 hr ago</source>
+            <translation>acum %1 ore</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>ieri</translation>
+        </message>
+        <message>
+            <source>%1 days ago</source>
+            <translation>acum %1 zile</translation>
+        </message>
+        <message>
+            <source>%1%, charging</source>
+            <translation>%1%, se încarcă</translation>
+        </message>
+        <message>
+            <source>Phone settings</source>
+            <translation>Setări telefon</translation>
+        </message>
+        <message>
+            <source>Hotspot</source>
+            <translation>Hotspot</translation>
+        </message>
+        <message>
+            <source>Ring</source>
+            <translation>Sună</translation>
+        </message>
+        <message>
+            <source>From your phone</source>
+            <translation>De pe telefon</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Deschidere în Fișiere</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Actualizările sunt întrerupte</translation>
         </message>
     </context>
     <context>
@@ -1509,6 +1548,10 @@
             <source>Power</source>
             <translation>Alimentare</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>Atingeți cheia de securitate</translation>
+        </message>
     </context>
     <context>
         <name>Logout</name>
@@ -1711,6 +1754,10 @@
             <source>Sign in with</source>
             <translation>Conectare cu</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>Atingeți cheia de securitate</translation>
+        </message>
     </context>
     <context>
         <name>MainBlock</name>
@@ -1792,6 +1839,37 @@
     </context>
     <context>
         <name>MediaControls</name>
+        <message>
+            <source>Untitled</source>
+            <translation>Fără titlu</translation>
+        </message>
+        <message>
+            <source>Nothing playing</source>
+            <translation>Nu se redă nimic</translation>
+        </message>
+        <message>
+            <source>Previous track</source>
+            <translation>Piesa anterioară</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Pauză</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Redare</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>Piesa următoare</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaFlyout</name>
+        <message>
+            <source>Now playing</source>
+            <translation>Se redă acum</translation>
+        </message>
         <message>
             <source>Untitled</source>
             <translation>Fără titlu</translation>
@@ -1974,10 +2052,6 @@
     <context>
         <name>NotificationsCard</name>
         <message>
-            <source>Turn off notifications from %1</source>
-            <translation>Dezactivare notificări de la %1</translation>
-        </message>
-        <message>
             <source>Notification settings</source>
             <translation>Setări notificări</translation>
         </message>
@@ -2016,6 +2090,61 @@
         <message>
             <source>New notifications from your apps will appear here.</source>
             <translation>Notificările noi de la aplicațiile dvs. vor apărea aici.</translation>
+        </message>
+    </context>
+    <context>
+        <name>OpenMeteoReport</name>
+        <message>
+            <source>Clear</source>
+            <translation>Senin</translation>
+        </message>
+        <message>
+            <source>Mostly clear</source>
+            <translation>Predominant senin</translation>
+        </message>
+        <message>
+            <source>Partly cloudy</source>
+            <translation>Parțial noros</translation>
+        </message>
+        <message>
+            <source>Cloudy</source>
+            <translation>Noros</translation>
+        </message>
+        <message>
+            <source>Fog</source>
+            <translation>Ceață</translation>
+        </message>
+        <message>
+            <source>Drizzle</source>
+            <translation>Burniță</translation>
+        </message>
+        <message>
+            <source>Freezing rain</source>
+            <translation>Ploaie înghețată</translation>
+        </message>
+        <message>
+            <source>Light rain</source>
+            <translation>Ploaie slabă</translation>
+        </message>
+        <message>
+            <source>Rain</source>
+            <translation>Ploaie</translation>
+        </message>
+        <message>
+            <source>Light snow</source>
+            <translation>Ninsoare slabă</translation>
+        </message>
+        <message>
+            <source>Snow</source>
+            <translation>Ninsoare</translation>
+        </message>
+        <message>
+            <source>Thunderstorms</source>
+            <translation>Furtuni</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Astăzi</translation>
         </message>
     </context>
     <context>
@@ -2091,6 +2220,14 @@
         <message>
             <source>Best performance</source>
             <translation>Performanță maximă</translation>
+        </message>
+        <message>
+            <source>Camera on</source>
+            <translation>Cameră pornită</translation>
+        </message>
+        <message>
+            <source>Camera off</source>
+            <translation>Cameră oprită</translation>
         </message>
     </context>
     <context>
@@ -2213,6 +2350,17 @@
         <message>
             <source>Use the arrow keys to pick a zone, then press Enter.</source>
             <translation>Folosiți tastele săgeți pentru a alege o zonă, apoi apăsați Enter.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PinnedArea</name>
+        <message>
+            <source>Folder</source>
+            <translation>Folder</translation>
+        </message>
+        <message>
+            <source>Folder name</source>
+            <translation>Numele folderului</translation>
         </message>
     </context>
     <context>
@@ -2452,6 +2600,13 @@
         </message>
     </context>
     <context>
+        <name>Splash</name>
+        <message>
+            <source>Welcome</source>
+            <translation>Bun venit</translation>
+        </message>
+    </context>
+    <context>
         <name>StartButton</name>
         <message>
             <source>Start</source>
@@ -2547,6 +2702,17 @@
         <message>
             <source>Shut down</source>
             <translation>Închidere</translation>
+        </message>
+    </context>
+    <context>
+        <name>StartingCard</name>
+        <message>
+            <source>Starting %1</source>
+            <translation>Se pornește %1</translation>
+        </message>
+        <message>
+            <source>Starting</source>
+            <translation>Se pornește</translation>
         </message>
     </context>
     <context>
@@ -2927,6 +3093,17 @@
         </message>
     </context>
     <context>
+        <name>VietnamPlaces</name>
+        <message>
+            <source>before July 2025</source>
+            <translation>înainte de iulie 2025</translation>
+        </message>
+        <message>
+            <source>Vietnam</source>
+            <translation>Vietnam</translation>
+        </message>
+    </context>
+    <context>
         <name>VpnPage</name>
         <message>
             <source>Connected</source>
@@ -3041,6 +3218,14 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>Nu s-au găsit locuri. Verificați ortografia sau încercați un oraș mai mare din apropiere.</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>Se caută pe hartă</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>Acel loc nu este încă pe hartă. Încercați districtul sau provincia.</translation>
         </message>
     </context>
     <context>
@@ -3184,6 +3369,14 @@
         <message>
             <source>Network settings</source>
             <translation>Setări de rețea</translation>
+        </message>
+        <message>
+            <source>Asking your phone to share its connection</source>
+            <translation>Se cere telefonului să-și partajeze conexiunea</translation>
+        </message>
+        <message>
+            <source>Instant hotspot, no password needed</source>
+            <translation>Hotspot instantaneu, fără parolă</translation>
         </message>
     </context>
     <context>
@@ -4521,6 +4714,94 @@
         <message>
             <source>To switch, press Windows key + Space</source>
             <translation>Pentru a comuta, apăsați tasta Windows + Spațiu</translation>
+        </message>
+        <message>
+            <source>Turn off notifications from %1</source>
+            <translation>Dezactivare notificări de la %1</translation>
+        </message>
+        <message>
+            <source>Notification settings</source>
+            <translation>Setări notificări</translation>
+        </message>
+        <message>
+            <source>Downloading %1</source>
+            <translation>Se descarcă %1</translation>
+        </message>
+        <message>
+            <source>Setting up %1</source>
+            <translation>Se configurează %1</translation>
+        </message>
+        <message>
+            <source>%1's installer is asking something</source>
+            <translation>Programul de instalare %1 întreabă ceva</translation>
+        </message>
+        <message>
+            <source>%1 needs your password to carry on</source>
+            <translation>%1 are nevoie de parola dvs. pentru a continua</translation>
+        </message>
+        <message>
+            <source>Installing %1</source>
+            <translation>Se instalează %1</translation>
+        </message>
+        <message>
+            <source>Waiting for you. Click to show.</source>
+            <translation>Vă așteaptă. Faceți clic pentru afișare.</translation>
+        </message>
+        <message>
+            <source>%1. Click to show.</source>
+            <translation>%1. Faceți clic pentru afișare.</translation>
+        </message>
+        <message>
+            <source>Click to show.</source>
+            <translation>Faceți clic pentru afișare.</translation>
+        </message>
+        <message>
+            <source>Installs</source>
+            <translation>Instalări</translation>
+        </message>
+        <message>
+            <source>No phone linked</source>
+            <translation>Niciun telefon legat</translation>
+        </message>
+        <message>
+            <source>%1, not connected</source>
+            <translation>%1, neconectat</translation>
+        </message>
+        <message>
+            <source>%1, %2% battery</source>
+            <translation>%1, baterie %2%</translation>
+        </message>
+        <message>
+            <source>%1, connected</source>
+            <translation>%1, conectat</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Telefon</translation>
+        </message>
+        <message>
+            <source>Desktop %1</source>
+            <translation>Desktop %1</translation>
+        </message>
+        <message>
+            <source>New desktop</source>
+            <translation>Desktop nou</translation>
+        </message>
+        <message>
+            <source>Move to</source>
+            <translation>Mutare în</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>Actualizările se reiau pe %1.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Actualizările sunt întrerupte</translation>
+        </message>
+        <message>
+            <source>Wild OS updates install by themselves. You can keep working.</source>
+            <translation>Actualizările Wild OS se instalează singure. Puteți lucra în continuare.</translation>
         </message>
     </context>
     <context>

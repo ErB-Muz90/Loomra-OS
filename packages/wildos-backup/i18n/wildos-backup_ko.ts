@@ -912,6 +912,21 @@
         </message>
     </context>
     <context>
+        <name>RewindCli</name>
+        <message>
+            <source>There is already something called %1 there.</source>
+            <translation>이미 %1(이)라는 항목이 있습니다.</translation>
+        </message>
+        <message>
+            <source>Couldn't write to %1.</source>
+            <translation>%1에 쓸 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>%1 isn't in that backup.</source>
+            <translation>%1은(는) 그 백업에 없습니다.</translation>
+        </message>
+    </context>
+    <context>
         <name>Runner</name>
         <message>
             <source>The backup drive isn't plugged in.</source>
@@ -1239,6 +1254,14 @@
         <message>
             <source>Settings</source>
             <translation>설정</translation>
+        </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>탐색 닫기</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>탐색 열기</translation>
         </message>
     </context>
     <context>

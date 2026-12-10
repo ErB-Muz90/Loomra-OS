@@ -91,6 +91,10 @@
             <source>Approve on your phone</source>
             <translation>Hyväksy puhelimessasi</translation>
         </message>
+        <message>
+            <source>Touch your security key.</source>
+            <translation>Kosketa suojausavaintasi.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -709,6 +713,22 @@
         <message>
             <source>No</source>
             <translation>Ei</translation>
+        </message>
+        <message>
+            <source>Your password or PIN (%1)</source>
+            <translation>Salasanasi tai PIN-koodisi (%1)</translation>
+        </message>
+        <message>
+            <source>Password or PIN for %1</source>
+            <translation>Käyttäjän %1 salasana tai PIN-koodi</translation>
+        </message>
+        <message>
+            <source>Administrator password or PIN (%1)</source>
+            <translation>Järjestelmänvalvojan salasana tai PIN-koodi (%1)</translation>
+        </message>
+        <message>
+            <source>Or plug in your security key, leave this empty and select Yes.</source>
+            <translation>Tai liitä suojausavaimesi, jätä tämä tyhjäksi ja valitse Kyllä.</translation>
         </message>
     </context>
     <context>

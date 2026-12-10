@@ -91,6 +91,10 @@
             <source>Approve on your phone</source>
             <translation>휴대폰에서 승인</translation>
         </message>
+        <message>
+            <source>Touch your security key.</source>
+            <translation>보안 키를 터치하세요.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -708,6 +712,22 @@
         <message>
             <source>No</source>
             <translation>아니요</translation>
+        </message>
+        <message>
+            <source>Your password or PIN (%1)</source>
+            <translation>내 암호 또는 PIN(%1)</translation>
+        </message>
+        <message>
+            <source>Password or PIN for %1</source>
+            <translation>%1의 암호 또는 PIN</translation>
+        </message>
+        <message>
+            <source>Administrator password or PIN (%1)</source>
+            <translation>관리자 암호 또는 PIN(%1)</translation>
+        </message>
+        <message>
+            <source>Or plug in your security key, leave this empty and select Yes.</source>
+            <translation>또는 보안 키를 꽂고 이 칸을 비워 둔 채 예를 선택하세요.</translation>
         </message>
     </context>
     <context>

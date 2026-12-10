@@ -137,87 +137,87 @@
         </message>
         <message>
             <source>Graphics card</source>
-            <translation type="unfinished" />
+            <translation>顯示卡</translation>
         </message>
         <message>
             <source>Storage</source>
-            <translation type="unfinished">儲存體</translation>
+            <translation>儲存體</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>手寫筆與觸控</translation>
         </message>
         <message>
             <source>Installed on</source>
-            <translation type="unfinished" />
+            <translation>安裝日期</translation>
         </message>
         <message>
             <source>Version %1</source>
-            <translation type="unfinished" />
+            <translation>版本 %1</translation>
         </message>
         <message>
             <source>Wild OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS 是免費的開放原始碼軟體。您可以依其授權條款自由使用、分享和修改。</translation>
         </message>
         <message>
             <source>Licence terms</source>
-            <translation type="unfinished" />
+            <translation>授權條款</translation>
         </message>
         <message>
             <source>Open source licences</source>
-            <translation type="unfinished" />
+            <translation>開放原始碼授權</translation>
         </message>
         <message>
             <source>Related</source>
-            <translation type="unfinished" />
+            <translation>相關</translation>
         </message>
         <message>
             <source>Devices</source>
-            <translation type="unfinished">裝置</translation>
+            <translation>裝置</translation>
         </message>
         <message>
             <source>Everything inside and plugged into this PC, and its drivers</source>
-            <translation type="unfinished" />
+            <translation>這部電腦內部和連接的所有裝置，以及其驅動程式</translation>
         </message>
         <message>
             <source>Recovery</source>
-            <translation type="unfinished">復原</translation>
+            <translation>復原</translation>
         </message>
         <message>
             <source>Restore points, going back and resetting this PC</source>
-            <translation type="unfinished" />
+            <translation>還原點、回到先前狀態和重設這部電腦</translation>
         </message>
         <message>
             <source>Support</source>
-            <translation type="unfinished" />
+            <translation>支援</translation>
         </message>
         <message>
             <source>Get help</source>
-            <translation type="unfinished" />
+            <translation>取得協助</translation>
         </message>
         <message>
             <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation type="unfinished" />
+            <translation>在 help.wildos.io 上使用和修正 Wild OS 的指南</translation>
         </message>
         <message>
             <source>Report a problem</source>
-            <translation type="unfinished">回報問題</translation>
+            <translation>回報問題</translation>
         </message>
         <message>
             <source>Tell us what went wrong so it can be fixed</source>
-            <translation type="unfinished" />
+            <translation>告訴我們哪裡出了問題，以便修正</translation>
         </message>
         <message>
             <source>Wild OS website</source>
-            <translation type="unfinished" />
+            <translation>Wild OS 網站</translation>
         </message>
         <message>
             <source>Source code</source>
-            <translation type="unfinished" />
+            <translation>原始程式碼</translation>
         </message>
         <message>
             <source>Read it, build it or take part on GitHub</source>
-            <translation type="unfinished" />
+            <translation>在 GitHub 上閱讀、建置或參與</translation>
         </message>
     </context>
     <context>
@@ -585,11 +585,11 @@
         </message>
         <message>
             <source>Shake to find the pointer</source>
-            <translation type="unfinished" />
+            <translation>搖動以尋找指標</translation>
         </message>
         <message>
             <source>Shaking the mouse makes the pointer bigger for a moment</source>
-            <translation type="unfinished" />
+            <translation>搖動滑鼠時，指標會暫時變大</translation>
         </message>
     </context>
     <context>
@@ -1068,11 +1068,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>弱</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>普通</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -1080,59 +1080,59 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>非常強</translation>
         </message>
         <message>
             <source>Your disk isn't encrypted, so anyone who takes this PC can read everything on it.</source>
-            <translation type="unfinished" />
+            <translation>您的磁碟未加密，任何拿走這部電腦的人都能讀取其中所有內容。</translation>
         </message>
         <message>
             <source>Your disk opens by itself when the PC is switched on. Adding a PIN means it doesn't.</source>
-            <translation type="unfinished" />
+            <translation>電腦開機時，您的磁碟會自動解鎖。加上 PIN 就不會這樣。</translation>
         </message>
         <message>
             <source>Your disk is encrypted and opens with a password. While the PC is asleep, though, the key stays in memory, so only the lock screen stands in the way. A few minutes of set-up closes that gap.</source>
-            <translation type="unfinished" />
+            <translation>您的磁碟已加密，並以密碼解鎖。但電腦睡眠時，金鑰會留在記憶體中，只剩鎖定畫面擋著。花幾分鐘設定即可補上這個漏洞。</translation>
         </message>
         <message>
             <source>Secure Boot is off, so someone with this PC could change how it starts and catch your password the next time you type it.</source>
-            <translation type="unfinished" />
+            <translation>安全開機已關閉，因此拿到這部電腦的人可以變更它的啟動方式，並在您下次輸入密碼時竊取密碼。</translation>
         </message>
         <message>
             <source>Your disk opens with a password alone. A YubiKey or the TPM chip with a PIN limits guessing, so a short PIN is enough and a copied disk is no use.</source>
-            <translation type="unfinished" />
+            <translation>您的磁碟只用密碼解鎖。YubiKey 或搭配 PIN 的 TPM 晶片可限制猜測次數，因此短 PIN 就足夠，而且複製的磁碟也無法使用。</translation>
         </message>
         <message>
             <source>A PC left asleep keeps its key in memory. Letting it go cold after a while means a lost PC soon needs your PIN again.</source>
-            <translation type="unfinished" />
+            <translation>睡眠中的電腦會將金鑰保留在記憶體中。讓它在一段時間後進入冷狀態，遺失的電腦很快就會再次需要您的 PIN。</translation>
         </message>
         <message>
             <source>Add a second YubiKey and keep it somewhere safe, in case you lose the first.</source>
-            <translation type="unfinished" />
+            <translation>再新增一把 YubiKey 並存放在安全的地方，以防遺失第一把。</translation>
         </message>
         <message>
             <source>This PC has everything Protect this PC can set up.</source>
-            <translation type="unfinished" />
+            <translation>這部電腦已具備「保護這部電腦」能設定的所有項目。</translation>
         </message>
         <message>
             <source>How strong is this PC?</source>
-            <translation type="unfinished" />
+            <translation>這部電腦有多安全？</translation>
         </message>
         <message>
             <source>If someone else got hold of it while it was switched off</source>
-            <translation type="unfinished" />
+            <translation>如果有人在關機狀態下拿到它</translation>
         </message>
         <message>
             <source>Start guided set-up</source>
-            <translation type="unfinished" />
+            <translation>開始引導式設定</translation>
         </message>
         <message>
             <source>Test going cold</source>
-            <translation type="unfinished" />
+            <translation>測試進入冷狀態</translation>
         </message>
         <message>
             <source>What each level means</source>
-            <translation type="unfinished" />
+            <translation>各等級的意義</translation>
         </message>
     </context>
     <context>
@@ -1179,31 +1179,31 @@
         </message>
         <message>
             <source>Updating the start-up settings</source>
-            <translation type="unfinished" />
+            <translation>正在更新開機設定</translation>
         </message>
         <message>
             <source>Installing Easy Anti-Cheat from Epic</source>
-            <translation type="unfinished" />
+            <translation>正在從 Epic 安裝 Easy Anti-Cheat</translation>
         </message>
         <message>
             <source>Updating the start-up files. This takes a minute or two.</source>
-            <translation type="unfinished" />
+            <translation>正在更新開機檔案。這需要一兩分鐘。</translation>
         </message>
         <message>
             <source>The setting could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>無法變更此設定。請查看 /var/log/wildos/anticheat.log。</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be downloaded from Epic. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>無法從 Epic 下載 Easy Anti-Cheat。請檢查網際網路連線，然後再試一次。</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be installed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>無法安裝 Easy Anti-Cheat。請查看 /var/log/wildos/anticheat.log。</translation>
         </message>
         <message>
             <source>The start-up settings could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>無法變更開機設定。請查看 /var/log/wildos/anticheat.log。</translation>
         </message>
     </context>
     <context>
@@ -1966,111 +1966,111 @@
         </message>
         <message>
             <source>If you see %1 or %2, set it to %3 too. Wild OS needs it to start.</source>
-            <translation type="unfinished" />
+            <translation>如果您看到 %1 或 %2，也請將它設為 %3。Wild OS 需要它才能啟動。</translation>
         </message>
         <message>
             <source>The start-up settings were not changed</source>
-            <translation type="unfinished" />
+            <translation>開機設定未變更</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat was not installed</source>
-            <translation type="unfinished" />
+            <translation>未安裝 Easy Anti-Cheat</translation>
         </message>
         <message>
             <source>The setting was not changed</source>
-            <translation type="unfinished" />
+            <translation>設定未變更</translation>
         </message>
         <message>
             <source>This PC's TPM is the older version 1.2. Some firmware can switch it to 2.0. If yours cannot, these games will not start on this PC.</source>
-            <translation type="unfinished" />
+            <translation>這部電腦的 TPM 是較舊的 1.2 版。部分韌體可以將它切換為 2.0。如果您的無法切換，這些遊戲將無法在這部電腦上啟動。</translation>
         </message>
         <message>
             <source>Version 1.2</source>
-            <translation type="unfinished" />
+            <translation>1.2 版</translation>
         </message>
         <message>
             <source>Game checks</source>
-            <translation type="unfinished" />
+            <translation>遊戲檢查</translation>
         </message>
         <message>
             <source>Anti-cheat can look at the game it protects.</source>
-            <translation type="unfinished" />
+            <translation>反作弊可以檢查它所保護的遊戲。</translation>
         </message>
         <message>
             <source>Set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>已設定。請重新啟動電腦以完成。</translation>
         </message>
         <message>
             <source>Wild OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS 會禁止程式互相檢查，但反作弊必須檢查遊戲。這項設定讓程式可以檢查由它啟動的程式，與 Debian 和 Ubuntu 的做法相同。</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat service</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat 服務</translation>
         </message>
         <message>
             <source>Installed from Epic, for every game that uses it.</source>
-            <translation type="unfinished" />
+            <translation>從 Epic 安裝，供所有使用它的遊戲使用。</translation>
         </message>
         <message>
             <source>Installed, but your account is not allowed to use it yet. Wild OS can sort that.</source>
-            <translation type="unfinished" />
+            <translation>已安裝，但您的帳戶尚未獲准使用。Wild OS 可以處理這個問題。</translation>
         </message>
         <message>
             <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Wild OS can install it now.</source>
-            <translation type="unfinished" />
+            <translation>遊戲第一次啟動時會從 Epic 安裝它。沒有它，遊戲會因未預期的錯誤而停止。Wild OS 現在就可以安裝。</translation>
         </message>
         <message>
             <source>Installed</source>
-            <translation type="unfinished">已安裝</translation>
+            <translation>已安裝</translation>
         </message>
         <message>
             <source>Not allowed yet</source>
-            <translation type="unfinished" />
+            <translation>尚未獲准</translation>
         </message>
         <message>
             <source>Not installed</source>
-            <translation type="unfinished">未安裝</translation>
+            <translation>未安裝</translation>
         </message>
         <message>
             <source>Start-up settings</source>
-            <translation type="unfinished" />
+            <translation>開機設定</translation>
         </message>
         <message>
             <source>Wild OS sets these up once everything above is done.</source>
-            <translation type="unfinished" />
+            <translation>以上項目都完成後，Wild OS 會設定這些項目。</translation>
         </message>
         <message>
             <source>The settings Easy Anti-Cheat checks when the PC starts, as Epic sets them up for Debian.</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat 在電腦啟動時檢查的設定，與 Epic 為 Debian 所做的設定相同。</translation>
         </message>
         <message>
             <source>Last step</source>
-            <translation type="unfinished" />
+            <translation>最後一步</translation>
         </message>
         <message>
             <source>Restart the PC to finish setting it up.</source>
-            <translation type="unfinished" />
+            <translation>請重新啟動電腦以完成設定。</translation>
         </message>
         <message>
             <source>Wild OS can change this setting for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS 可以為您變更此設定，需要重新啟動。</translation>
         </message>
         <message>
             <source>One is Easy Anti-Cheat's own service, which Wild OS can install for you. The others are below.</source>
-            <translation type="unfinished" />
+            <translation>其中一項是 Easy Anti-Cheat 本身的服務，Wild OS 可以為您安裝。其他項目如下。</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat's own service is missing. Wild OS can install it for you from Epic.</source>
-            <translation type="unfinished" />
+            <translation>缺少 Easy Anti-Cheat 本身的服務。Wild OS 可以為您從 Epic 安裝。</translation>
         </message>
         <message>
             <source>The start-up settings are set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>開機設定已完成。請重新啟動電腦以完成。</translation>
         </message>
         <message>
             <source>Wild OS can change the start-up settings for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS 可以為您變更開機設定，需要重新啟動。</translation>
         </message>
     </context>
     <context>
@@ -2783,51 +2783,51 @@
         </message>
         <message>
             <source>Ask me every time</source>
-            <translation type="unfinished" />
+            <translation>每次都詢問我</translation>
         </message>
         <message>
             <source>Open device to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>開啟裝置以檢視檔案 (檔案)</translation>
         </message>
         <message>
             <source>Open folder to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>開啟資料夾以檢視檔案 (檔案)</translation>
         </message>
         <message>
             <source>Import photos and videos</source>
-            <translation type="unfinished" />
+            <translation>匯入相片和影片</translation>
         </message>
         <message>
             <source>Take no action</source>
-            <translation type="unfinished" />
+            <translation>不採取任何動作</translation>
         </message>
         <message>
             <source>Choose what happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>選擇插入磁碟機、記憶卡或手機時要執行的動作</translation>
         </message>
         <message>
             <source>Choose AutoPlay defaults</source>
-            <translation type="unfinished" />
+            <translation>選擇自動播放預設值</translation>
         </message>
         <message>
             <source>Removable drive</source>
-            <translation type="unfinished" />
+            <translation>卸除式磁碟機</translation>
         </message>
         <message>
             <source>Memory card</source>
-            <translation type="unfinished">記憶卡</translation>
+            <translation>記憶卡</translation>
         </message>
         <message>
             <source>Phone or camera</source>
-            <translation type="unfinished">手機或相機</translation>
+            <translation>手機或相機</translation>
         </message>
         <message>
             <source>Ready in Files</source>
-            <translation type="unfinished" />
+            <translation>在檔案中備妥</translation>
         </message>
         <message>
             <source>It's ready in Files without a click</source>
-            <translation type="unfinished" />
+            <translation>不用按一下就會在檔案中備妥</translation>
         </message>
     </context>
     <context>
@@ -2851,6 +2851,156 @@
         <message>
             <source>Pictures (*.jpg *.jpeg *.png *.webp)</source>
             <translation>圖片 (*.jpg *.jpeg *.png *.webp)</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewind</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>發生錯誤。未進行任何變更。</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewindPage</name>
+        <message>
+            <source>Today only</source>
+            <translation>僅限今天</translation>
+        </message>
+        <message>
+            <source>1 day back</source>
+            <translation>往回 1 天</translation>
+        </message>
+        <message>
+            <source>%1 days back</source>
+            <translation>往回 %1 天</translation>
+        </message>
+        <message>
+            <source>%1 weeks back</source>
+            <translation>往回 %1 週</translation>
+        </message>
+        <message>
+            <source>%1 months back</source>
+            <translation>往回 %1 個月</translation>
+        </message>
+        <message>
+            <source>%1 years back</source>
+            <translation>往回 %1 年</translation>
+        </message>
+        <message>
+            <source>Install Backup from the Store to keep copies on another drive</source>
+            <translation>從 Store 安裝備份，即可在另一部磁碟機上保留複本</translation>
+        </message>
+        <message>
+            <source>Not set up yet</source>
+            <translation>尚未設定</translation>
+        </message>
+        <message>
+            <source>Last backed up %1</source>
+            <translation>上次備份時間：%1</translation>
+        </message>
+        <message>
+            <source>No backup yet</source>
+            <translation>尚無備份</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>未進行任何變更</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>回溯</translation>
+        </message>
+        <message>
+            <source>Keeps earlier versions of your files on this PC</source>
+            <translation>在這部電腦上保留檔案的較早版本</translation>
+        </message>
+        <message>
+            <source>This PC's disk can't keep versions, so Rewind uses your backups only</source>
+            <translation>這部電腦的磁碟無法保留版本，因此回溯只使用您的備份</translation>
+        </message>
+        <message>
+            <source>Save a version</source>
+            <translation>儲存版本</translation>
+        </message>
+        <message>
+            <source>Every hour</source>
+            <translation>每小時</translation>
+        </message>
+        <message>
+            <source>Every 15 minutes</source>
+            <translation>每 15 分鐘</translation>
+        </message>
+        <message>
+            <source>Once a day</source>
+            <translation>每天一次</translation>
+        </message>
+        <message>
+            <source>Space for earlier versions</source>
+            <translation>較早版本的空間</translation>
+        </message>
+        <message>
+            <source>The oldest go first when it fills up</source>
+            <translation>空間用完時，最舊的版本會先刪除</translation>
+        </message>
+        <message>
+            <source>Up to %1 GB</source>
+            <translation>最多 %1 GB</translation>
+        </message>
+        <message>
+            <source>Backup drive</source>
+            <translation>備份磁碟機</translation>
+        </message>
+        <message>
+            <source>Open Backup</source>
+            <translation>開啟備份</translation>
+        </message>
+        <message>
+            <source>How far back you can go</source>
+            <translation>可以回溯多久以前</translation>
+        </message>
+        <message>
+            <source>On this PC</source>
+            <translation>在這部電腦上</translation>
+        </message>
+        <message>
+            <source>%1 of %2 GB</source>
+            <translation>%1 / %2 GB</translation>
+        </message>
+        <message>
+            <source>The first version is saved within the hour</source>
+            <translation>第一個版本會在一小時內儲存</translation>
+        </message>
+        <message>
+            <source>Rewind is off</source>
+            <translation>回溯已關閉</translation>
+        </message>
+        <message>
+            <source>On the drive</source>
+            <translation>在磁碟機上</translation>
+        </message>
+        <message>
+            <source>%1 isn't plugged in, so this is as it was last seen</source>
+            <translation>%1 未插入，因此顯示的是上次看到的狀態</translation>
+        </message>
+        <message>
+            <source>The drive</source>
+            <translation>磁碟機</translation>
+        </message>
+        <message>
+            <source>No backup drive</source>
+            <translation>沒有備份磁碟機</translation>
+        </message>
+        <message>
+            <source>%1% of the drive used</source>
+            <translation>已使用磁碟機的 %1%</translation>
+        </message>
+        <message>
+            <source>No backups yet</source>
+            <translation>尚無備份</translation>
+        </message>
+        <message>
+            <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
+            <translation>在檔案中，以滑鼠右鍵按一下檔案並選擇「回溯」，或在命令列上選擇「回溯」，即可查看資料夾當時的樣子。</translation>
         </message>
     </context>
     <context>
@@ -4386,11 +4536,11 @@
         <name>EdgeWidgetsPage</name>
         <message>
             <source>Show widgets</source>
-            <translation type="unfinished" />
+            <translation>顯示小工具</translation>
         </message>
         <message>
             <source>Clock, weather, your calendar and live readings in stacks along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>時鐘、天氣、您的行事曆和即時讀數，沿著螢幕邊緣堆疊顯示</translation>
         </message>
         <message>
             <source>On</source>
@@ -4402,55 +4552,55 @@
         </message>
         <message>
             <source>Choose widgets</source>
-            <translation type="unfinished" />
+            <translation>選擇小工具</translation>
         </message>
         <message>
             <source>Drag widgets onto any edge, move them between edges or take them away. You can also right-click the desktop and choose Edit widgets.</source>
-            <translation type="unfinished" />
+            <translation>將小工具拖曳到任一邊緣、在邊緣之間移動，或將其移除。您也可以在桌面上按一下滑鼠右鍵，然後選擇「編輯小工具」。</translation>
         </message>
         <message>
             <source>Edit widgets</source>
-            <translation type="unfinished" />
+            <translation>編輯小工具</translation>
         </message>
         <message>
             <source>Look and place</source>
-            <translation type="unfinished" />
+            <translation>外觀與位置</translation>
         </message>
         <message>
             <source>Style</source>
-            <translation type="unfinished" />
+            <translation>樣式</translation>
         </message>
         <message>
             <source>Cards sit on a backing plate like the rest of Wild OS; bare widgets sit straight on the wallpaper</source>
-            <translation type="unfinished" />
+            <translation>卡片會像 Wild OS 其他部分一樣放在底板上，無邊框小工具則直接放在桌布上</translation>
         </message>
         <message>
             <source>Cards</source>
-            <translation type="unfinished" />
+            <translation>卡片</translation>
         </message>
         <message>
             <source>Bare</source>
-            <translation type="unfinished" />
+            <translation>無邊框</translation>
         </message>
         <message>
             <source>Windows and widgets</source>
-            <translation type="unfinished" />
+            <translation>視窗與小工具</translation>
         </message>
         <message>
             <source>Windows can go over the widgets, or stop at them so the widgets always show</source>
-            <translation type="unfinished" />
+            <translation>視窗可以蓋住小工具，或停在小工具旁讓小工具一律顯示</translation>
         </message>
         <message>
             <source>Windows cover them</source>
-            <translation type="unfinished" />
+            <translation>視窗蓋住小工具</translation>
         </message>
         <message>
             <source>Windows stop at them</source>
-            <translation type="unfinished" />
+            <translation>視窗停在小工具旁</translation>
         </message>
         <message>
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
-            <translation type="unfinished" />
+            <translation>讀數來自這部電腦和 Wild OS 自己的應用程式。只有天氣會連線，以取得您輸入地點的天氣預報。</translation>
         </message>
     </context>
     <context>
@@ -6069,11 +6219,11 @@
         <name>GameOverlaySection</name>
         <message>
             <source>Performance overlay</source>
-            <translation type="unfinished" />
+            <translation>效能覆疊</translation>
         </message>
         <message>
             <source>Show a performance overlay in games</source>
-            <translation type="unfinished">在遊戲中顯示效能覆疊</translation>
+            <translation>在遊戲中顯示效能覆疊</translation>
         </message>
         <message>
             <source>Turning it off…</source>
@@ -6081,15 +6231,15 @@
         </message>
         <message>
             <source>Downloading the overlay…</source>
-            <translation type="unfinished">正在下載覆疊…</translation>
+            <translation>正在下載覆疊…</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation type="unfinished" />
+            <translation>Vulkan 和 Proton 遊戲中的畫面播放速率、畫面時間，以及處理器和顯示卡讀數。請先從 Store 安裝 Steam。</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
-            <translation type="unfinished" />
+            <translation>Vulkan 和 Proton 遊戲中的畫面播放速率、畫面時間，以及處理器和顯示卡讀數。</translation>
         </message>
         <message>
             <source>On</source>
@@ -6101,19 +6251,19 @@
         </message>
         <message>
             <source>Detail</source>
-            <translation type="unfinished" />
+            <translation>詳細程度</translation>
         </message>
         <message>
             <source>How much the overlay shows when a game starts.</source>
-            <translation type="unfinished" />
+            <translation>遊戲啟動時覆疊顯示的內容多寡。</translation>
         </message>
         <message>
             <source>Frame rate</source>
-            <translation type="unfinished" />
+            <translation>畫面播放速率</translation>
         </message>
         <message>
             <source>Bar</source>
-            <translation type="unfinished" />
+            <translation>列</translation>
         </message>
         <message>
             <source>Standard</source>
@@ -6121,19 +6271,19 @@
         </message>
         <message>
             <source>Detailed</source>
-            <translation type="unfinished" />
+            <translation>詳細</translation>
         </message>
         <message>
             <source>Corner</source>
-            <translation type="unfinished" />
+            <translation>角落</translation>
         </message>
         <message>
             <source>Where it sits on screen.</source>
-            <translation type="unfinished" />
+            <translation>在螢幕上的位置。</translation>
         </message>
         <message>
             <source>Top left</source>
-            <translation type="unfinished" />
+            <translation>左上</translation>
         </message>
         <message>
             <source>Top right</source>
@@ -6141,7 +6291,7 @@
         </message>
         <message>
             <source>Bottom left</source>
-            <translation type="unfinished" />
+            <translation>左下</translation>
         </message>
         <message>
             <source>Bottom right</source>
@@ -6149,11 +6299,11 @@
         </message>
         <message>
             <source>Transparency</source>
-            <translation type="unfinished" />
+            <translation>透明度</translation>
         </message>
         <message>
             <source>How much of the game shows through the panel.</source>
-            <translation type="unfinished" />
+            <translation>面板能透出多少遊戲畫面。</translation>
         </message>
         <message>
             <source>%1%</source>
@@ -6161,15 +6311,15 @@
         </message>
         <message>
             <source>Frame rate cap</source>
-            <translation type="unfinished" />
+            <translation>畫面播放速率上限</translation>
         </message>
         <message>
             <source>Holds games at this rate to keep the PC cooler and quieter.</source>
-            <translation type="unfinished" />
+            <translation>將遊戲維持在此速率，讓電腦更涼爽、更安靜。</translation>
         </message>
         <message>
             <source>%1 FPS</source>
-            <translation type="unfinished" />
+            <translation>%1 FPS</translation>
         </message>
         <message>
             <source>Keys</source>
@@ -6177,51 +6327,51 @@
         </message>
         <message>
             <source>Change the overlay without leaving the game.</source>
-            <translation type="unfinished" />
+            <translation>不用離開遊戲即可變更覆疊。</translation>
         </message>
         <message>
             <source>Show keys</source>
-            <translation type="unfinished" />
+            <translation>顯示按鍵</translation>
         </message>
         <message>
             <source> plus </source>
-            <translation type="unfinished" />
+            <translation> 加 </translation>
         </message>
         <message>
             <source>Show or hide the overlay</source>
-            <translation type="unfinished" />
+            <translation>顯示或隱藏覆疊</translation>
         </message>
         <message>
             <source>Right Shift</source>
-            <translation type="unfinished" />
+            <translation>右 Shift</translation>
         </message>
         <message>
             <source>Move it to another corner</source>
-            <translation type="unfinished" />
+            <translation>移到另一個角落</translation>
         </message>
         <message>
             <source>Switch between detail levels</source>
-            <translation type="unfinished" />
+            <translation>切換詳細程度</translation>
         </message>
         <message>
             <source>Turn the frame rate cap on or off</source>
-            <translation type="unfinished" />
+            <translation>開啟或關閉畫面播放速率上限</translation>
         </message>
         <message>
             <source>Left Shift</source>
-            <translation type="unfinished" />
+            <translation>左 Shift</translation>
         </message>
         <message>
             <source>Start or stop logging to a file</source>
-            <translation type="unfinished" />
+            <translation>開始或停止記錄到檔案</translation>
         </message>
         <message>
             <source>Reload the settings</source>
-            <translation type="unfinished" />
+            <translation>重新載入設定</translation>
         </message>
         <message>
             <source>While a game is running</source>
-            <translation type="unfinished" />
+            <translation>遊戲執行時</translation>
         </message>
     </context>
     <context>
@@ -6408,67 +6558,67 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%1 / %2</translation>
         </message>
         <message>
             <source>%1 of %2 files</source>
-            <translation type="unfinished" />
+            <translation>%1 / %2 個檔案</translation>
         </message>
         <message>
             <source>Download the driver</source>
-            <translation type="unfinished" />
+            <translation>下載驅動程式</translation>
         </message>
         <message>
             <source>Check the download</source>
-            <translation type="unfinished" />
+            <translation>檢查下載內容</translation>
         </message>
         <message>
             <source>Build it for this PC</source>
-            <translation type="unfinished" />
+            <translation>為這部電腦建置</translation>
         </message>
         <message>
             <source>Sign it for Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>為安全開機簽署</translation>
         </message>
         <message>
             <source>Set it to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>設定為隨電腦啟動</translation>
         </message>
         <message>
             <source>Remove NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>移除 NVIDIA 的驅動程式</translation>
         </message>
         <message>
             <source>Set the open driver to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>將開放驅動程式設定為隨電腦啟動</translation>
         </message>
         <message>
             <source>The long step. About 5 minutes on most PCs.</source>
-            <translation type="unfinished" />
+            <translation>這是較久的步驟。大多數電腦約需 5 分鐘。</translation>
         </message>
         <message>
             <source>Taking out the driver installed now first.</source>
-            <translation type="unfinished" />
+            <translation>先移除目前安裝的驅動程式。</translation>
         </message>
         <message>
             <source>Updating the start-up files.</source>
-            <translation type="unfinished" />
+            <translation>正在更新開機檔案。</translation>
         </message>
         <message>
             <source>Updating Store apps for the new driver.</source>
-            <translation type="unfinished" />
+            <translation>正在為新驅動程式更新 Store 應用程式。</translation>
         </message>
         <message>
             <source>Not needed, Secure Boot is off.</source>
-            <translation type="unfinished" />
+            <translation>不需要，安全開機已關閉。</translation>
         </message>
         <message>
             <source>Not needed again, this PC already trusts its key.</source>
-            <translation type="unfinished" />
+            <translation>不需要再做一次，這部電腦已信任其金鑰。</translation>
         </message>
         <message>
             <source>Your PC asks for a code at the next restart.</source>
-            <translation type="unfinished" />
+            <translation>您的電腦會在下次重新啟動時要求輸入代碼。</translation>
         </message>
     </context>
     <context>
@@ -6595,31 +6745,31 @@
         </message>
         <message>
             <source>Going back to the open driver</source>
-            <translation type="unfinished" />
+            <translation>正在改回開放驅動程式</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver, version %1</source>
-            <translation type="unfinished" />
+            <translation>正在安裝 NVIDIA 的驅動程式，版本 %1</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>正在安裝 NVIDIA 的驅動程式</translation>
         </message>
         <message>
             <source>Step %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>步驟 %1 / %2</translation>
         </message>
         <message>
             <source>Save your work while this runs. Once it finishes, apps may not open until the PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>執行期間請儲存您的工作。完成後，在電腦重新啟動之前，應用程式可能無法開啟。</translation>
         </message>
         <message>
             <source>Hide details</source>
-            <translation type="unfinished">隱藏詳細資料</translation>
+            <translation>隱藏詳細資料</translation>
         </message>
         <message>
             <source>Show details</source>
-            <translation type="unfinished" />
+            <translation>顯示詳細資料</translation>
         </message>
     </context>
     <context>
@@ -8881,7 +9031,7 @@
         </message>
         <message>
             <source>On whenever on battery</source>
-            <translation type="unfinished" />
+            <translation>使用電池時一律開啟</translation>
         </message>
     </context>
     <context>
@@ -9160,83 +9310,83 @@
         </message>
         <message>
             <source>Chinese (Simplified, Pinyin)</source>
-            <translation type="unfinished" />
+            <translation>中文（簡體，拼音）</translation>
         </message>
         <message>
             <source>Chinese (Traditional, Zhuyin)</source>
-            <translation type="unfinished" />
+            <translation>中文（繁體，注音）</translation>
         </message>
         <message>
             <source>Japanese</source>
-            <translation type="unfinished" />
+            <translation>日文</translation>
         </message>
         <message>
             <source>Korean</source>
-            <translation type="unfinished" />
+            <translation>韓文</translation>
         </message>
         <message>
             <source>Bangla (Avro Phonetic)</source>
-            <translation type="unfinished" />
+            <translation>孟加拉文（Avro 拼音）</translation>
         </message>
         <message>
             <source>Hindi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>印地文（拼音）</translation>
         </message>
         <message>
             <source>Marathi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>馬拉地文（拼音）</translation>
         </message>
         <message>
             <source>Tamil (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>坦米爾文（拼音）</translation>
         </message>
         <message>
             <source>Telugu (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>泰盧固文（拼音）</translation>
         </message>
         <message>
             <source>Letters add the accents: aa for â, s after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>以字母加上聲調符號：aa 代表 â，母音後加 s 代表銳音符</translation>
         </message>
         <message>
             <source>Numbers add the accents: a6 for â, 1 after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>以數字加上聲調符號：a6 代表 â，母音後加 1 代表銳音符</translation>
         </message>
         <message>
             <source>Type a word's Pinyin, then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>輸入字詞的拼音，然後挑選字元</translation>
         </message>
         <message>
             <source>Type Zhuyin (Bopomofo), then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>輸入注音符號，然後挑選字元</translation>
         </message>
         <message>
             <source>Type in romaji for hiragana, with kanji to pick from</source>
-            <translation type="unfinished" />
+            <translation>以羅馬拼音輸入平假名，並可挑選漢字</translation>
         </message>
         <message>
             <source>Hangul on the standard two-set (Dubeolsik) layout</source>
-            <translation type="unfinished" />
+            <translation>標準兩套式 (Dubeolsik) 配置的韓文</translation>
         </message>
         <message>
             <source>Type Bangla in English letters as it sounds: ami becomes আমি</source>
-            <translation type="unfinished" />
+            <translation>以英文字母依發音輸入孟加拉文：ami 會變成 আমি</translation>
         </message>
         <message>
             <source>Type Hindi in English letters as it sounds: namaste becomes नमस्ते</source>
-            <translation type="unfinished" />
+            <translation>以英文字母依發音輸入印地文：namaste 會變成 नमस्ते</translation>
         </message>
         <message>
             <source>Type Marathi in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>以英文字母依發音輸入馬拉地文</translation>
         </message>
         <message>
             <source>Type Tamil in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>以英文字母依發音輸入坦米爾文</translation>
         </message>
         <message>
             <source>Type Telugu in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>以英文字母依發音輸入泰盧固文</translation>
         </message>
     </context>
     <context>
@@ -9570,51 +9720,51 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>輸入法</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>中文、日文、韓文、孟加拉文、印地文、越南文等</translation>
         </message>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>輸入法需要下載</translation>
         </message>
         <message>
             <source>Keyboard light</source>
-            <translation type="unfinished" />
+            <translation>鍵盤背光</translation>
         </message>
         <message>
             <source>Turn the keyboard light off</source>
-            <translation type="unfinished" />
+            <translation>關閉鍵盤背光</translation>
         </message>
         <message>
             <source>When you haven't typed or moved the pointer for a while. It comes back on at the next key press.</source>
-            <translation type="unfinished" />
+            <translation>在您一段時間沒有輸入或移動指標時。下次按鍵時會重新亮起。</translation>
         </message>
         <message>
             <source>After 5 seconds</source>
-            <translation type="unfinished" />
+            <translation>5 秒後</translation>
         </message>
         <message>
             <source>After 10 seconds</source>
-            <translation type="unfinished" />
+            <translation>10 秒後</translation>
         </message>
         <message>
             <source>After 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>30 秒後</translation>
         </message>
         <message>
             <source>After 1 minute</source>
-            <translation type="unfinished">1 分鐘後</translation>
+            <translation>1 分鐘後</translation>
         </message>
         <message>
             <source>After 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>5 分鐘後</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">永不</translation>
+            <translation>永不</translation>
         </message>
     </context>
     <context>
@@ -9839,6 +9989,274 @@
         <message>
             <source>Stay on this page</source>
             <translation>停留在此頁面</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorConflictsDialog</name>
+        <message>
+            <source>Changed on both devices</source>
+            <translation>在兩部裝置上都有變更</translation>
+        </message>
+        <message>
+            <source>These files were changed on two devices before they could catch up with each other, so both copies were kept. Open them to compare, then keep one or both.</source>
+            <translation>這些檔案在兩部裝置同步之前都有變更，因此兩份複本都已保留。請開啟比較，然後保留其中一份或兩份。</translation>
+        </message>
+        <message>
+            <source>The copy that kept the name</source>
+            <translation>保留原名稱的複本</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>開啟</translation>
+        </message>
+        <message>
+            <source>Keep this one</source>
+            <translation>保留這份</translation>
+        </message>
+        <message>
+            <source>The changes made on %1</source>
+            <translation>在 %1 上所做的變更</translation>
+        </message>
+        <message>
+            <source>Keep both</source>
+            <translation>兩份都保留</translation>
+        </message>
+        <message>
+            <source>Both files stay, each under its own name</source>
+            <translation>兩個檔案都會保留，各自使用自己的名稱</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>關閉</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorFolderDialog</name>
+        <message>
+            <source>Change how %1 is mirrored</source>
+            <translation>變更 %1 的鏡像方式</translation>
+        </message>
+        <message>
+            <source>Mirror a folder</source>
+            <translation>鏡像資料夾</translation>
+        </message>
+        <message>
+            <source>Mirroring keeps folders the same on each device. It is not a backup.</source>
+            <translation>鏡像會讓各裝置上的資料夾保持相同。這不是備份。</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>資料夾</translation>
+        </message>
+        <message>
+            <source>No folder chosen yet</source>
+            <translation>尚未選擇資料夾</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>變更</translation>
+        </message>
+        <message>
+            <source>Choose</source>
+            <translation>選擇</translation>
+        </message>
+        <message>
+            <source>On this network</source>
+            <translation>在此網路上</translation>
+        </message>
+        <message>
+            <source>Not on this network right now. It catches up when it is</source>
+            <translation>目前不在此網路上。連上時就會同步</translation>
+        </message>
+        <message>
+            <source>Changes go</source>
+            <translation>變更的方向</translation>
+        </message>
+        <message>
+            <source>Both ways</source>
+            <translation>雙向</translation>
+        </message>
+        <message>
+            <source>From this PC only</source>
+            <translation>僅從這部電腦</translation>
+        </message>
+        <message>
+            <source>To this PC only</source>
+            <translation>僅到這部電腦</translation>
+        </message>
+        <message>
+            <source>Only on networks I trust</source>
+            <translation>僅限我信任的網路</translation>
+        </message>
+        <message>
+            <source>Waits until this PC is on a network marked Home</source>
+            <translation>等到這部電腦連上標示為「家用」的網路</translation>
+        </message>
+        <message>
+            <source>Choose a folder to mirror</source>
+            <translation>選擇要鏡像的資料夾</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>儲存</translation>
+        </message>
+        <message>
+            <source>Mirror</source>
+            <translation>鏡像</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>取消</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFolders</name>
+        <message>
+            <source>Choose a folder in your home folder.</source>
+            <translation>請選擇主資料夾中的資料夾。</translation>
+        </message>
+        <message>
+            <source>Hidden folders and system folders can't be mirrored.</source>
+            <translation>無法鏡像隱藏資料夾和系統資料夾。</translation>
+        </message>
+        <message>
+            <source>This folder, or one inside it, is already mirrored.</source>
+            <translation>此資料夾或其中的資料夾已在鏡像中。</translation>
+        </message>
+        <message>
+            <source>Mirrored folders isn't installed on this PC.</source>
+            <translation>這部電腦未安裝鏡像資料夾。</translation>
+        </message>
+        <message>
+            <source>That device isn't linked any more.</source>
+            <translation>該裝置已不再連結。</translation>
+        </message>
+        <message>
+            <source>The linked devices service didn't answer. Try again.</source>
+            <translation>已連結的裝置服務沒有回應。請再試一次。</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFoldersPage</name>
+        <message>
+            <source>Not mirrored with any device</source>
+            <translation>未與任何裝置鏡像</translation>
+        </message>
+        <message>
+            <source>With %1</source>
+            <translation>與 %1</translation>
+        </message>
+        <message>
+            <source>With %1 and %2</source>
+            <translation>與 %1 和 %2</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>最新狀態</translation>
+        </message>
+        <message>
+            <source>Sending %1 of %2 files</source>
+            <translation>正在傳送 %1 / %2 個檔案</translation>
+        </message>
+        <message>
+            <source>Getting %1 of %2 files</source>
+            <translation>正在接收 %1 / %2 個檔案</translation>
+        </message>
+        <message>
+            <source>Waiting for %1 and %2. They aren't on this network</source>
+            <translation>正在等候 %1 和 %2。它們不在此網路上</translation>
+        </message>
+        <message>
+            <source>Waiting for %1. It isn't on this network</source>
+            <translation>正在等候 %1。它不在此網路上</translation>
+        </message>
+        <message>
+            <source>Waiting for a network marked Home</source>
+            <translation>正在等候標示為「家用」的網路</translation>
+        </message>
+        <message>
+            <source>1 file was changed on both devices. Both copies were kept</source>
+            <translation>有 1 個檔案在兩部裝置上都有變更。兩份複本都已保留</translation>
+        </message>
+        <message>
+            <source>%1 files were changed on both devices. Both copies were kept</source>
+            <translation>有 %1 個檔案在兩部裝置上都有變更。兩份複本都已保留</translation>
+        </message>
+        <message>
+            <source>Checking files</source>
+            <translation>正在檢查檔案</translation>
+        </message>
+        <message>
+            <source>This folder can't be mirrored right now</source>
+            <translation>目前無法鏡像此資料夾</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>正在準備</translation>
+        </message>
+        <message>
+            <source>Show in Files</source>
+            <translation>在檔案中顯示</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>變更</translation>
+        </message>
+        <message>
+            <source>Stop mirroring</source>
+            <translation>停止鏡像</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>操作失敗</translation>
+        </message>
+        <message>
+            <source>A mirrored folder stays the same on each device you choose. Changes go straight between them over your own network, with nothing stored anywhere else.</source>
+            <translation>鏡像資料夾會在您選擇的每部裝置上保持相同。變更會透過您自己的網路直接在裝置間傳送，不會儲存在其他任何地方。</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with %1</source>
+            <translation>與 %1 鏡像的資料夾</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with this device</source>
+            <translation>與此裝置鏡像的資料夾</translation>
+        </message>
+        <message>
+            <source>Show all</source>
+            <translation>全部顯示</translation>
+        </message>
+        <message>
+            <source>Link another PC first</source>
+            <translation>請先連結另一部電腦</translation>
+        </message>
+        <message>
+            <source>Mirrored folders works between PCs running Wild OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
+            <translation>鏡像資料夾適用於在「已連結的裝置」中連結且執行 Wild OS 的電腦。已連結的電腦在同一個網路上時會顯示在這裡。</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>檢閱</translation>
+        </message>
+        <message>
+            <source>Options for %1</source>
+            <translation>%1 的選項</translation>
+        </message>
+        <message>
+            <source>Add a mirrored folder</source>
+            <translation>新增鏡像資料夾</translation>
+        </message>
+        <message>
+            <source>Stop mirroring %1?</source>
+            <translation>要停止鏡像 %1 嗎？</translation>
+        </message>
+        <message>
+            <source>The files stay where they are on every device. Changes stop going between them.</source>
+            <translation>檔案會留在每部裝置上的原處。變更將不再於裝置間傳送。</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>取消</translation>
         </message>
     </context>
     <context>
@@ -10079,7 +10497,7 @@
         <name>NavPane</name>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>開啟導覽</translation>
         </message>
     </context>
     <context>
@@ -11032,19 +11450,19 @@
         </message>
         <message>
             <source>Turn on do not disturb automatically when playing a game</source>
-            <translation type="unfinished" />
+            <translation>玩遊戲時自動開啟請勿打擾</translation>
         </message>
         <message>
             <source>Notifications wait in the list until the game closes</source>
-            <translation type="unfinished" />
+            <translation>通知會在清單中等候，直到遊戲關閉</translation>
         </message>
         <message>
             <source>Turn on do not disturb automatically when using an app full screen</source>
-            <translation type="unfinished" />
+            <translation>以全螢幕使用應用程式時自動開啟請勿打擾</translation>
         </message>
         <message>
             <source>Videos, slideshows and anything else filling the screen</source>
-            <translation type="unfinished" />
+            <translation>影片、投影片放映和其他佔滿螢幕的內容</translation>
         </message>
     </context>
     <context>
@@ -11902,24 +12320,16 @@
             <translation>Steam 與遊戲</translation>
         </message>
         <message>
-            <source>Phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone for notifications, texts, calls and files</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Widgets</source>
-            <translation type="unfinished" />
+            <translation>小工具</translation>
         </message>
         <message>
             <source>Clock, weather and live readings along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>沿著螢幕邊緣顯示時鐘、天氣和即時讀數</translation>
         </message>
         <message>
             <source>Steam, Windows games, GameMode and the performance overlay</source>
-            <translation type="unfinished" />
+            <translation>Steam、Windows 遊戲、GameMode 和效能覆疊</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -11939,23 +12349,23 @@
         </message>
         <message>
             <source>What happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>插入磁碟機、記憶卡或手機時的動作</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>螢幕保護程式</translation>
         </message>
         <message>
             <source>Wallpapers, Aurora, Matrix and more after a while without use</source>
-            <translation type="unfinished" />
+            <translation>閒置一段時間後顯示桌布、極光、Matrix 等</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>輸入法</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>中文、日文、韓文、孟加拉文、印地文、越南文等</translation>
         </message>
         <message>
             <source>Voice</source>
@@ -11965,40 +12375,48 @@
             <source>The voice that reads aloud, and how fast</source>
             <translation>朗讀所用的語音及語速</translation>
         </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>備份與回溯</translation>
+        </message>
+        <message>
+            <source>Earlier versions of your files, on this PC and your backup drive</source>
+            <translation>您檔案的較早版本，存放在這部電腦和備份磁碟機上</translation>
+        </message>
+        <message>
+            <source>Linked devices</source>
+            <translation>已連結的裝置</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC for notifications, the clipboard and files</source>
+            <translation>連結您的手機或另一部電腦，以共用通知、剪貼簿和檔案</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>鏡像資料夾</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on your linked devices</source>
+            <translation>在已連結的裝置上保持相同的資料夾</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
         <message>
-            <source>Pair with %1?</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Not paired</source>
-            <translation>未配對</translation>
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Waiting for your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Code %1</source>
-            <translation type="unfinished" />
+            <translation>代碼 %1</translation>
         </message>
         <message>
             <source>Check the same code is showing on your phone</source>
-            <translation type="unfinished" />
+            <translation>請確認您的手機上顯示相同的代碼</translation>
         </message>
         <message>
             <source>Now choose Pair on your phone too</source>
-            <translation type="unfinished" />
+            <translation>現在也請在手機上選擇「配對」</translation>
         </message>
         <message>
             <source>Pairing stays between these two devices. Nothing goes through the internet, and you can unpair from either side.</source>
-            <translation type="unfinished" />
+            <translation>配對只存在於這兩部裝置之間。不會經過網際網路，而且您可以從任一端解除配對。</translation>
         </message>
         <message>
             <source>Close</source>
@@ -12014,7 +12432,7 @@
         </message>
         <message>
             <source>Codes match, pair</source>
-            <translation type="unfinished" />
+            <translation>代碼相符，配對</translation>
         </message>
         <message>
             <source>Connected</source>
@@ -12022,7 +12440,43 @@
         </message>
         <message>
             <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation type="unfinished" />
+            <translation>在您的手機上開啟「設定」&gt;「電腦」，然後選擇「配對」。請保持 Bluetooth 開啟並連上同一個 Wi-Fi，或用傳輸線連接兩者。</translation>
+        </message>
+        <message>
+            <source>Link with %1?</source>
+            <translation>要與 %1 連結嗎？</translation>
+        </message>
+        <message>
+            <source>Not linked</source>
+            <translation>未連結</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>連結裝置</translation>
+        </message>
+        <message>
+            <source>Waiting for your phone or another PC</source>
+            <translation>正在等候您的手機或另一部電腦</translation>
+        </message>
+        <message>
+            <source>Check the same code is showing on the other PC</source>
+            <translation>請確認另一部電腦上顯示相同的代碼</translation>
+        </message>
+        <message>
+            <source>Now choose Codes match on the other PC too</source>
+            <translation>現在也請在另一部電腦上選擇「代碼相符」</translation>
+        </message>
+        <message>
+            <source>PCs nearby</source>
+            <translation>附近的電腦</translation>
+        </message>
+        <message>
+            <source>On another Wild OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
+            <translation>在此網路上的另一部 Wild OS 電腦上，開啟「設定」&gt;「已連結的裝置」，然後選擇「連結裝置」。它就會顯示在這裡。兩部電腦都需要將網路標示為「家用」。</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>連結</translation>
         </message>
     </context>
     <context>
@@ -12264,70 +12718,70 @@
         <name>PhoneLink</name>
         <message>
             <source>Pairing was turned down on one of the screens.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not prove who it is, so it was not paired. Try again.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>No phone answered in two minutes. Try again when your phone is ready.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The connection to the phone dropped before pairing finished. Try again.</source>
-            <translation type="unfinished" />
+            <translation>其中一個畫面拒絕了配對。</translation>
         </message>
         <message>
             <source>Pairing could not start: %1</source>
-            <translation type="unfinished" />
+            <translation>無法開始配對：%1</translation>
         </message>
         <message>
             <source>The answer did not reach the phone link.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not be unpaired. Try again.</source>
-            <translation type="unfinished" />
+            <translation>回應未傳達到手機連結。</translation>
         </message>
         <message>
             <source>That setting could not be changed. Try again.</source>
-            <translation type="unfinished" />
+            <translation>無法變更該設定。請再試一次。</translation>
         </message>
         <message>
             <source>Your phone is not connected, so it could not ring.</source>
-            <translation type="unfinished" />
+            <translation>您的手機未連線，因此無法響鈴。</translation>
         </message>
         <message>
             <source>The files did not go. Check your phone is in reach with Files and photos on.</source>
-            <translation type="unfinished" />
+            <translation>檔案未傳送。請確認您的手機在範圍內，且已開啟「檔案和相片」。</translation>
         </message>
         <message>
             <source>Some files did not go. Check your phone is in reach and send those again.</source>
-            <translation type="unfinished" />
+            <translation>部分檔案未傳送。請確認您的手機在範圍內，然後再次傳送這些檔案。</translation>
+        </message>
+        <message>
+            <source>The other device could not prove who it is, so it was not linked. Try again.</source>
+            <translation>另一部裝置無法證明其身分，因此未連結。請再試一次。</translation>
+        </message>
+        <message>
+            <source>Nothing answered in two minutes. Try again when the other device is ready.</source>
+            <translation>兩分鐘內沒有回應。請在另一部裝置準備好時再試一次。</translation>
+        </message>
+        <message>
+            <source>The connection dropped before pairing finished. Try again.</source>
+            <translation>連線在配對完成前中斷。請再試一次。</translation>
+        </message>
+        <message>
+            <source>That PC could not be reached. Check Link a device is still open on it.</source>
+            <translation>無法連上該電腦。請確認其上的「連結裝置」仍開啟。</translation>
+        </message>
+        <message>
+            <source>The device could not be unlinked. Try again.</source>
+            <translation>無法解除連結裝置。請再試一次。</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the PC is connected with Send files on.</source>
+            <translation>檔案未傳送。請確認電腦已連線，且已開啟「傳送檔案」。</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Check the PC is connected and send those again.</source>
+            <translation>部分檔案未傳送。請確認電腦已連線，然後再次傳送這些檔案。</translation>
         </message>
     </context>
     <context>
         <name>PhonePage</name>
         <message>
             <source>That did not work</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. It works with Wild OS Mobile, straight between the two, with no account.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
+            <translation>操作失敗</translation>
         </message>
         <message>
             <source>Connected nearby</source>
-            <translation type="unfinished" />
+            <translation>已在附近連線</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -12339,23 +12793,23 @@
         </message>
         <message>
             <source>Wild OS Mobile</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Mobile</translation>
         </message>
         <message>
             <source>Ring phone</source>
-            <translation type="unfinished" />
+            <translation>讓手機響鈴</translation>
         </message>
         <message>
             <source>Send files</source>
-            <translation type="unfinished" />
+            <translation>傳送檔案</translation>
         </message>
         <message>
             <source>Unpair</source>
-            <translation type="unfinished" />
+            <translation>解除配對</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>日常</translation>
         </message>
         <message>
             <source>Notifications</source>
@@ -12363,39 +12817,39 @@
         </message>
         <message>
             <source>Phone notifications show here, and you can reply from them</source>
-            <translation type="unfinished" />
+            <translation>手機通知會顯示在這裡，您也可以直接回覆</translation>
         </message>
         <message>
             <source>Calls and texts</source>
-            <translation type="unfinished" />
+            <translation>通話和簡訊</translation>
         </message>
         <message>
             <source>Answer calls with this computer's speakers and mic, and send texts</source>
-            <translation type="unfinished" />
+            <translation>使用這部電腦的喇叭和麥克風接聽電話，並傳送簡訊</translation>
         </message>
         <message>
             <source>Shared clipboard</source>
-            <translation type="unfinished" />
+            <translation>共用剪貼簿</translation>
         </message>
         <message>
             <source>Copy on one, paste on the other. Passwords and codes stay put unless you tap</source>
-            <translation type="unfinished" />
+            <translation>在一部裝置上複製，在另一部上貼上。除非您點選，否則密碼和驗證碼會留在原處</translation>
         </message>
         <message>
             <source>Files and photos</source>
-            <translation type="unfinished" />
+            <translation>檔案和相片</translation>
         </message>
         <message>
             <source>New photos and downloads from your phone appear in Files</source>
-            <translation type="unfinished" />
+            <translation>手機上的新相片和下載內容會顯示在檔案中</translation>
         </message>
         <message>
             <source>Instant hotspot</source>
-            <translation type="unfinished" />
+            <translation>即時熱點</translation>
         </message>
         <message>
             <source>Your phone shows in the network list. No password needed</source>
-            <translation type="unfinished" />
+            <translation>您的手機會顯示在網路清單中。不需要密碼</translation>
         </message>
         <message>
             <source>On</source>
@@ -12411,31 +12865,111 @@
         </message>
         <message>
             <source>Approve with your phone</source>
-            <translation type="unfinished" />
+            <translation>用手機核准</translation>
         </message>
         <message>
             <source>Admin prompts and sudo can ask for your fingerprint on the phone. Your password always works too.</source>
-            <translation type="unfinished" />
+            <translation>系統管理員提示和 sudo 可以要求在手機上驗證指紋。您的密碼也一律可用。</translation>
         </message>
         <message>
             <source>Send to %1</source>
-            <translation type="unfinished" />
+            <translation>傳送到 %1</translation>
         </message>
         <message>
             <source>Unpair %1?</source>
-            <translation type="unfinished" />
+            <translation>要解除與 %1 的配對嗎？</translation>
         </message>
         <message>
             <source>This computer and the phone forget each other, on both sides. You can pair them again at any time.</source>
-            <translation type="unfinished" />
+            <translation>這部電腦和手機會在雙方都忘記彼此。您隨時可以重新配對。</translation>
         </message>
         <message>
             <source>Cancel</source>
             <translation>取消</translation>
         </message>
         <message>
-            <source>Phone link is experimental. For now it only works with phones running Wild OS Mobile.</source>
-            <translation type="unfinished" />
+            <source>today</source>
+            <translation>今天</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>昨天</translation>
+        </message>
+        <message>
+            <source>Connected nearby, battery %1%</source>
+            <translation>已在附近連線，電池 %1%</translation>
+        </message>
+        <message>
+            <source>Connected on this network</source>
+            <translation>已在此網路上連線</translation>
+        </message>
+        <message>
+            <source>Not connected, last seen %1</source>
+            <translation>未連線，上次出現時間：%1</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC</source>
+            <translation>連結您的手機或另一部電腦</translation>
+        </message>
+        <message>
+            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Wild OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
+            <translation>在這裡查看手機的通知、簡訊和通話，共用剪貼簿和檔案，並將手機當作熱點使用。連結另一部 Wild OS 電腦，即可在一部上複製、在另一部上貼上，並在兩者之間傳送檔案。兩者直接連線，不需要帳戶。</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
+            <translation>已連結的裝置為實驗性功能。手機需要 Wild OS Mobile，電腦需要連上標示為「家用」的網路。</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>連結裝置</translation>
+        </message>
+        <message>
+            <source>Your devices</source>
+            <translation>您的裝置</translation>
+        </message>
+        <message>
+            <source>Shown below</source>
+            <translation>如下所示</translation>
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation>Wild OS</translation>
+        </message>
+        <message>
+            <source>Unlink</source>
+            <translation>解除連結</translation>
+        </message>
+        <message>
+            <source>Between this PC and %1</source>
+            <translation>這部電腦與 %1 之間</translation>
+        </message>
+        <message>
+            <source>Copy on one, paste on the other. Passwords and codes stay on the PC they were copied on</source>
+            <translation>在一部上複製，在另一部上貼上。密碼和驗證碼會留在複製它們的電腦上</translation>
+        </message>
+        <message>
+            <source>No prompt between your own devices</source>
+            <translation>自己的裝置之間不顯示提示</translation>
+        </message>
+        <message>
+            <source>Show this PC's notifications on %1</source>
+            <translation>在 %1 上顯示這部電腦的通知</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>鏡像資料夾</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on both PCs</source>
+            <translation>在兩部電腦上保持相同的資料夾</translation>
+        </message>
+        <message>
+            <source>Unlink %1?</source>
+            <translation>要解除與 %1 的連結嗎？</translation>
+        </message>
+        <message>
+            <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
+            <translation>兩部電腦會在雙方都忘記彼此。您隨時可以重新連結。</translation>
         </message>
     </context>
     <context>
@@ -12791,39 +13325,39 @@
         </message>
         <message>
             <source>Compresses memory that hasn't been used for a while. Apps can take a moment longer to open after the PC has been idle.</source>
-            <translation type="unfinished" />
+            <translation>壓縮一段時間未使用的記憶體。電腦閒置後，應用程式開啟可能稍慢。</translation>
         </message>
         <message>
             <source>Memory is left as it is, so apps open as fast as they can.</source>
-            <translation type="unfinished" />
+            <translation>記憶體保持原狀，讓應用程式盡快開啟。</translation>
         </message>
         <message>
             <source>Speed first</source>
-            <translation type="unfinished" />
+            <translation>速度優先</translation>
         </message>
         <message>
             <source>Save memory</source>
-            <translation type="unfinished" />
+            <translation>節省記憶體</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">一律</translation>
+            <translation>一律</translation>
         </message>
         <message>
             <source>Turn battery saver on automatically at</source>
-            <translation type="unfinished" />
+            <translation>在電量低於此值時自動開啟省電模式</translation>
         </message>
         <message>
             <source>Best battery life whenever this PC runs on battery, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>只要這部電腦使用電池，就採用最佳電池續航力，直到插上電源。</translation>
         </message>
         <message>
             <source>Battery saver stays off unless you choose Best battery life</source>
-            <translation type="unfinished" />
+            <translation>除非您選擇最佳電池續航力，否則省電模式會保持關閉</translation>
         </message>
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>電量低於此值時，電源模式會切換為最佳電池續航力，直到插上電源。</translation>
         </message>
     </context>
     <context>
@@ -13901,19 +14435,19 @@
         <name>ProtectApplyingPage</name>
         <message>
             <source>Finishing up</source>
-            <translation type="unfinished" />
+            <translation>正在完成</translation>
         </message>
         <message>
             <source>Putting it all in place</source>
-            <translation type="unfinished" />
+            <translation>正在全部套用</translation>
         </message>
         <message>
             <source>You can keep working while this runs. Nothing is lost if the power goes off part way: each change only takes effect once it's been checked.</source>
-            <translation type="unfinished" />
+            <translation>執行期間您可以繼續工作。即使中途斷電也不會遺失任何內容：每項變更都會在檢查完成後才生效。</translation>
         </message>
         <message>
             <source>Sleep cold and test</source>
-            <translation type="unfinished" />
+            <translation>冷睡眠並測試</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -13921,47 +14455,47 @@
         </message>
         <message>
             <source>Secure Boot on</source>
-            <translation type="unfinished" />
+            <translation>安全開機已開啟</translation>
         </message>
         <message>
             <source>YubiKey linked to the disk</source>
-            <translation type="unfinished" />
+            <translation>YubiKey 已連結到磁碟</translation>
         </message>
         <message>
             <source>Backup YubiKey linked</source>
-            <translation type="unfinished" />
+            <translation>備用 YubiKey 已連結</translation>
         </message>
         <message>
             <source>TPM plus PIN sealed to Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>TPM 加 PIN 已綁定安全開機</translation>
         </message>
         <message>
             <source>New recovery key made and checked</source>
-            <translation type="unfinished" />
+            <translation>已建立並檢查新的復原金鑰</translation>
         </message>
         <message>
             <source>Recovery key checked</source>
-            <translation type="unfinished" />
+            <translation>已檢查復原金鑰</translation>
         </message>
         <message>
             <source>Lockdown and lockdown password</source>
-            <translation type="unfinished" />
+            <translation>鎖定和鎖定密碼</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>鎖定</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>睡眠在 %1 後轉為冷狀態</translation>
         </message>
         <message>
             <source>Skipped</source>
-            <translation type="unfinished" />
+            <translation>已略過</translation>
         </message>
         <message>
             <source>Setting up</source>
-            <translation type="unfinished" />
+            <translation>正在設定</translation>
         </message>
         <message>
             <source>Waiting</source>
@@ -13969,15 +14503,15 @@
         </message>
         <message>
             <source>Didn't work</source>
-            <translation type="unfinished" />
+            <translation>失敗</translation>
         </message>
         <message>
             <source>Testing cold sleep</source>
-            <translation type="unfinished" />
+            <translation>正在測試冷睡眠</translation>
         </message>
         <message>
             <source>Test next</source>
-            <translation type="unfinished" />
+            <translation>接著測試</translation>
         </message>
         <message>
             <source>Done</source>
@@ -13985,18 +14519,18 @@
         </message>
         <message>
             <source>The PC will go cold once to check everything works: it wipes the key from memory and sleeps. Wake it, and it asks for %1. That's exactly what waking after the cut-off looks like from now on.</source>
-            <translation type="unfinished" />
+            <translation>電腦會進入一次冷狀態，以確認一切正常：它會從記憶體中清除金鑰並睡眠。喚醒它時，它會要求輸入 %1。從現在起，超過時限後喚醒就會是這個樣子。</translation>
         </message>
     </context>
     <context>
         <name>ProtectCheckPage</name>
         <message>
             <source>Here is where this PC stands</source>
-            <translation type="unfinished" />
+            <translation>這部電腦目前的狀態</translation>
         </message>
         <message>
             <source>We looked at the hardware and settings that decide how well your files are protected. Green is already done. Blue is something this set-up will take care of.</source>
-            <translation type="unfinished" />
+            <translation>我們檢查了決定您檔案受保護程度的硬體和設定。綠色表示已完成。藍色表示此設定會處理的項目。</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14008,11 +14542,11 @@
         </message>
         <message>
             <source>On. %1 with a slow, memory-hard password key</source>
-            <translation type="unfinished" />
+            <translation>已開啟。%1，使用緩慢且耗用大量記憶體的密碼金鑰</translation>
         </message>
         <message>
             <source>On. %1</source>
-            <translation type="unfinished" />
+            <translation>已開啟。%1</translation>
         </message>
         <message>
             <source>Off</source>
@@ -14020,19 +14554,19 @@
         </message>
         <message>
             <source>Off. Anyone who takes this PC can read what's on it</source>
-            <translation type="unfinished" />
+            <translation>已關閉。任何拿走這部電腦的人都能讀取其中的內容</translation>
         </message>
         <message>
             <source>Security chip (TPM 2.0)</source>
-            <translation type="unfinished" />
+            <translation>安全性晶片 (TPM 2.0)</translation>
         </message>
         <message>
             <source>Found, made by %1, ready to use</source>
-            <translation type="unfinished" />
+            <translation>已找到，由 %1 製造，可以使用</translation>
         </message>
         <message>
             <source>Found, ready to use</source>
-            <translation type="unfinished" />
+            <translation>已找到，可以使用</translation>
         </message>
         <message>
             <source>Not ready</source>
@@ -14040,15 +14574,15 @@
         </message>
         <message>
             <source>Found, but it isn't ready to use. It may be switched off in the firmware</source>
-            <translation type="unfinished" />
+            <translation>已找到，但無法使用。它可能在韌體中被關閉了</translation>
         </message>
         <message>
             <source>Not found</source>
-            <translation type="unfinished" />
+            <translation>找不到</translation>
         </message>
         <message>
             <source>Not found, so TPM plus PIN isn't offered</source>
-            <translation type="unfinished" />
+            <translation>找不到，因此不提供 TPM 加 PIN</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14060,11 +14594,11 @@
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>待辦</translation>
         </message>
         <message>
             <source>Switched off in this PC's firmware</source>
-            <translation type="unfinished" />
+            <translation>已在這部電腦的韌體中關閉</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14072,7 +14606,7 @@
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>這部電腦以舊方式 (傳統 BIOS) 啟動，沒有安全開機</translation>
         </message>
         <message>
             <source>Security key</source>
@@ -14080,19 +14614,19 @@
         </message>
         <message>
             <source>%1 plugged in</source>
-            <translation type="unfinished" />
+            <translation>已插入 %1</translation>
         </message>
         <message>
             <source>%1 keys plugged in</source>
-            <translation type="unfinished" />
+            <translation>已插入 %1 把金鑰</translation>
         </message>
         <message>
             <source>Plug in later</source>
-            <translation type="unfinished" />
+            <translation>稍後再插入</translation>
         </message>
         <message>
             <source>None plugged in. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>未插入任何金鑰。YubiKey 5 或任何 FIDO2 金鑰皆可</translation>
         </message>
         <message>
             <source>Sleep</source>
@@ -14100,11 +14634,11 @@
         </message>
         <message>
             <source>Goes cold by hibernating to the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>以休眠到加密磁碟的方式進入冷狀態</translation>
         </message>
         <message>
             <source>Goes cold by wiping the key from memory</source>
-            <translation type="unfinished" />
+            <translation>以從記憶體清除金鑰的方式進入冷狀態</translation>
         </message>
         <message>
             <source>Fingerprint reader</source>
@@ -14112,7 +14646,7 @@
         </message>
         <message>
             <source>Found. Never used to open the disk</source>
-            <translation type="unfinished" />
+            <translation>已找到。從未用來解鎖磁碟</translation>
         </message>
         <message>
             <source>Graphics</source>
@@ -14124,36 +14658,36 @@
         </message>
         <message>
             <source>NVIDIA's own driver needs Wild OS's key in the firmware before Secure Boot goes on</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA 自家驅動程式需要在開啟安全開機前，先將 Wild OS 的金鑰加入韌體</translation>
         </message>
         <message>
             <source>NVIDIA, with its own driver running</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA，正在執行其自家驅動程式</translation>
         </message>
         <message>
             <source>NVIDIA, on the open driver</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA，使用開放驅動程式</translation>
         </message>
         <message>
             <source>Start-up check</source>
-            <translation type="unfinished" />
+            <translation>開機檢查</translation>
         </message>
         <message>
             <source>Heads up</source>
-            <translation type="unfinished" />
+            <translation>請注意</translation>
         </message>
         <message>
             <source>Start-up has changed since the chip last checked it, so the next start may ask for your recovery key</source>
-            <translation type="unfinished" />
+            <translation>自晶片上次檢查以來開機內容已變更，因此下次開機可能會要求輸入您的復原金鑰</translation>
         </message>
         <message>
             <source>Checked in 1 second. Nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>已在 1 秒內完成檢查。未進行任何變更。</translation>
         </message>
         <message numerus="yes">
             <source>Checked in %n seconds. Nothing was changed.</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>已在 %n 秒內完成檢查。未進行任何變更。</numerusform>
             </translation>
         </message>
     </context>
@@ -14165,11 +14699,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>弱</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>普通</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -14177,31 +14711,31 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>非常強</translation>
         </message>
         <message>
             <source>All done</source>
-            <translation type="unfinished" />
+            <translation>全部完成</translation>
         </message>
         <message>
             <source>This PC now has peak protection</source>
-            <translation type="unfinished" />
+            <translation>這部電腦現在具備最高防護</translation>
         </message>
         <message>
             <source>Your protection is set up</source>
-            <translation type="unfinished" />
+            <translation>您的保護已設定完成</translation>
         </message>
         <message>
             <source>This PC is now ready to travel</source>
-            <translation type="unfinished" />
+            <translation>這部電腦現在已準備好外出</translation>
         </message>
         <message>
             <source>This PC now has everyday protection</source>
-            <translation type="unfinished" />
+            <translation>這部電腦現在具備日常防護</translation>
         </message>
         <message>
             <source>Here's what that means in practice, including the one thing no setting can promise.</source>
-            <translation type="unfinished" />
+            <translation>以下是實際上的意義，包括任何設定都無法保證的一件事。</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14209,19 +14743,19 @@
         </message>
         <message>
             <source>Print a summary</source>
-            <translation type="unfinished" />
+            <translation>列印摘要</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey 加 PIN</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM 加 PIN</translation>
         </message>
         <message>
             <source>Takes it while switched off</source>
-            <translation type="unfinished" />
+            <translation>在關機時拿走</translation>
         </message>
         <message>
             <source>Stopped</source>
@@ -14229,63 +14763,63 @@
         </message>
         <message>
             <source>Not stopped</source>
-            <translation type="unfinished" />
+            <translation>無法阻止</translation>
         </message>
         <message>
             <source>The disk isn't encrypted</source>
-            <translation type="unfinished" />
+            <translation>磁碟未加密</translation>
         </message>
         <message>
             <source>%1, or %2</source>
-            <translation type="unfinished" />
+            <translation>%1 或 %2</translation>
         </message>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>您的磁碟密碼</translation>
         </message>
         <message>
             <source>Takes it while asleep</source>
-            <translation type="unfinished" />
+            <translation>在睡眠時拿走</translation>
         </message>
         <message>
             <source>Stopped after %1</source>
-            <translation type="unfinished" />
+            <translation>%1 後阻止</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>睡眠轉為冷狀態</translation>
         </message>
         <message>
             <source>The key stays in memory while it sleeps</source>
-            <translation type="unfinished" />
+            <translation>睡眠時金鑰會留在記憶體中</translation>
         </message>
         <message>
             <source>Takes it while it's on and locked</source>
-            <translation type="unfinished" />
+            <translation>在開機並鎖定時拿走</translation>
         </message>
         <message>
             <source>Stopped by Lockdown</source>
-            <translation type="unfinished" />
+            <translation>由鎖定阻止</translation>
         </message>
         <message>
             <source>Lock screen only</source>
-            <translation type="unfinished" />
+            <translation>僅有鎖定畫面</translation>
         </message>
         <message>
             <source>Lockdown, with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>鎖定，使用 Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>The key is in memory behind the lock screen</source>
-            <translation type="unfinished" />
+            <translation>金鑰在鎖定畫面後方的記憶體中</translation>
         </message>
         <message>
             <source>Changes start-up files while you're away</source>
-            <translation type="unfinished" />
+            <translation>趁您不在時變更開機檔案</translation>
         </message>
         <message>
             <source>Secure Boot and the security chip</source>
-            <translation type="unfinished" />
+            <translation>安全開機和安全性晶片</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14297,95 +14831,95 @@
         </message>
         <message>
             <source>Copies the disk to guess the password</source>
-            <translation type="unfinished" />
+            <translation>複製磁碟以猜測密碼</translation>
         </message>
         <message>
             <source>Slowed down</source>
-            <translation type="unfinished" />
+            <translation>延緩</translation>
         </message>
         <message>
             <source>Your disk password still opens it. Each guess is slow, so a long password holds</source>
-            <translation type="unfinished" />
+            <translation>您的磁碟密碼仍可解鎖。每次猜測都很慢，因此長密碼撐得住</translation>
         </message>
         <message>
             <source>Forces you to use your fingerprint</source>
-            <translation type="unfinished" />
+            <translation>強迫您使用指紋</translation>
         </message>
         <message>
             <source>Stopped after Lockdown</source>
-            <translation type="unfinished" />
+            <translation>鎖定後阻止</translation>
         </message>
         <message>
             <source>Only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>只有您記住的內容能解鎖</translation>
         </message>
         <message>
             <source>Forces you to give up a password</source>
-            <translation type="unfinished" />
+            <translation>強迫您交出密碼</translation>
         </message>
         <message>
             <source>No software can. In the UK a court can order it</source>
-            <translation type="unfinished" />
+            <translation>任何軟體都辦不到。在英國，法院可以下令要求</translation>
         </message>
         <message>
             <source>Reads the memory chips of a sleeping PC in a lab</source>
-            <translation type="unfinished" />
+            <translation>在實驗室中讀取睡眠中電腦的記憶體晶片</translation>
         </message>
         <message>
             <source>Very hard</source>
-            <translation type="unfinished" />
+            <translation>非常困難</translation>
         </message>
         <message>
             <source>What's open stays in memory while asleep. Switching off clears it</source>
-            <translation type="unfinished" />
+            <translation>睡眠時，開啟中的內容會留在記憶體中。關機即可清除</translation>
         </message>
         <message>
             <source>Strength: %1</source>
-            <translation type="unfinished" />
+            <translation>強度：%1</translation>
         </message>
         <message>
             <source>If someone %1: %2. %3.</source>
-            <translation type="unfinished" />
+            <translation>如果有人%1：%2。%3。</translation>
         </message>
         <message>
             <source>You can change any part of this in Settings &gt; Privacy and security &gt; Advanced protection.</source>
-            <translation type="unfinished" />
+            <translation>您可以在「設定」&gt;「隱私權與安全性」&gt;「進階保護」中變更任何部分。</translation>
         </message>
         <message>
             <source>If someone</source>
-            <translation type="unfinished" />
+            <translation>如果有人</translation>
         </message>
         <message>
             <source>Result</source>
-            <translation type="unfinished" />
+            <translation>結果</translation>
         </message>
         <message>
             <source>Because of</source>
-            <translation type="unfinished" />
+            <translation>原因</translation>
         </message>
         <message>
             <source>Keep the key off the laptop</source>
-            <translation type="unfinished" />
+            <translation>不要把金鑰和筆電放在一起</translation>
         </message>
         <message>
             <source>On your keys, not in the bag the laptop lives in</source>
-            <translation type="unfinished" />
+            <translation>放在鑰匙圈上，而不是放筆電的包包裡</translation>
         </message>
         <message>
             <source>Recovery key in two places</source>
-            <translation type="unfinished" />
+            <translation>復原金鑰存放兩處</translation>
         </message>
         <message>
             <source>Paper, away from the PC</source>
-            <translation type="unfinished" />
+            <translation>紙本，遠離電腦</translation>
         </message>
         <message>
             <source>Practise Lockdown once</source>
-            <translation type="unfinished" />
+            <translation>練習一次鎖定</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End, so it's second nature</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End，讓它成為直覺</translation>
         </message>
     </context>
     <context>
@@ -14396,31 +14930,31 @@
         </message>
         <message>
             <source>The foundation everything else builds on. Your disk was encrypted when Wild OS was installed.</source>
-            <translation type="unfinished" />
+            <translation>其他一切的基礎。您的磁碟在安裝 Wild OS 時已加密。</translation>
         </message>
         <message>
             <source>The foundation everything else builds on. This PC's disk isn't encrypted.</source>
-            <translation type="unfinished" />
+            <translation>其他一切的基礎。這部電腦的磁碟未加密。</translation>
         </message>
         <message>
             <source>Already on</source>
-            <translation type="unfinished" />
+            <translation>已開啟</translation>
         </message>
         <message>
             <source>Not encrypted</source>
-            <translation type="unfinished" />
+            <translation>未加密</translation>
         </message>
         <message>
             <source>Nothing to do here</source>
-            <translation type="unfinished" />
+            <translation>這裡沒有需要做的事</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>尚無法就地加密磁碟</translation>
         </message>
         <message>
             <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Wild OS with encryption switched on protects it fully.</source>
-            <translation type="unfinished" />
+            <translation>任何拿走這部電腦的人都能讀取其中的內容。後續步驟在開機時仍有幫助，而在開啟加密的情況下重新安裝 Wild OS 才能完整保護。</translation>
         </message>
         <message>
             <source>Status</source>
@@ -14428,74 +14962,74 @@
         </message>
         <message>
             <source>On, for Wild OS and everything you save</source>
-            <translation type="unfinished" />
+            <translation>已開啟，涵蓋 Wild OS 和您儲存的所有內容</translation>
         </message>
         <message>
             <source>Cipher</source>
-            <translation type="unfinished" />
+            <translation>加密演算法</translation>
         </message>
         <message>
             <source>Password to key</source>
-            <translation type="unfinished" />
+            <translation>密碼轉金鑰</translation>
         </message>
         <message>
             <source>%1, slow and memory-hard</source>
-            <translation type="unfinished" />
+            <translation>%1，緩慢且耗用大量記憶體</translation>
         </message>
         <message>
             <source>Swap and hibernate</source>
-            <translation type="unfinished" />
+            <translation>交換空間和休眠</translation>
         </message>
         <message>
             <source>Swap</source>
-            <translation type="unfinished" />
+            <translation>交換空間</translation>
         </message>
         <message>
             <source>Inside the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>在加密磁碟內</translation>
         </message>
         <message>
             <source>In memory only, never written to disk</source>
-            <translation type="unfinished" />
+            <translation>僅在記憶體中，從不寫入磁碟</translation>
         </message>
         <message>
             <source>A thief who takes the PC while it's switched off and reads the disk in another computer</source>
-            <translation type="unfinished" />
+            <translation>在關機時拿走電腦，並在另一部電腦上讀取磁碟的竊賊</translation>
         </message>
         <message>
             <source>Someone pulling the drive out to copy your files</source>
-            <translation type="unfinished" />
+            <translation>拔出磁碟機以複製您檔案的人</translation>
         </message>
         <message>
             <source>Selling or recycling the PC without wiping it</source>
-            <translation type="unfinished" />
+            <translation>在未清除資料的情況下出售或回收電腦</translation>
         </message>
         <message>
             <source>Every file is scrambled with a key that only your unlock method can open. Without it, the disk is random noise. There is no known shortcut for AES-256, including with quantum computers.</source>
-            <translation type="unfinished" />
+            <translation>每個檔案都以只有您的解鎖方式才能開啟的金鑰加密。沒有它，磁碟就只是隨機雜訊。目前沒有已知的 AES-256 捷徑，量子電腦也不例外。</translation>
         </message>
         <message>
             <source>Encryption protects a PC that is cold. Asleep or locked, the key is still in memory, which is what Lockdown and cold sleep fix later.</source>
-            <translation type="unfinished" />
+            <translation>加密保護的是處於冷狀態的電腦。睡眠或鎖定時，金鑰仍在記憶體中，這正是之後由鎖定和冷睡眠處理的部分。</translation>
         </message>
     </context>
     <context>
         <name>ProtectHomePage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>僅家用電腦</translation>
         </message>
         <message>
             <source>Just a home PC: are you sure?</source>
-            <translation type="unfinished" />
+            <translation>僅家用電腦：確定嗎？</translation>
         </message>
         <message>
             <source>That's a fair choice for a desktop that never leaves the house. Here's exactly what changes, so it's a decision and not a surprise.</source>
-            <translation type="unfinished" />
+            <translation>對於從不離開家裡的桌上型電腦，這是合理的選擇。以下是確切會變更的項目，讓這成為您的決定，而不是意外。</translation>
         </message>
         <message>
             <source>Keep encryption on</source>
-            <translation type="unfinished" />
+            <translation>保持加密開啟</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14503,121 +15037,121 @@
         </message>
         <message>
             <source>Turn encryption off</source>
-            <translation type="unfinished" />
+            <translation>關閉加密</translation>
         </message>
         <message>
             <source>You keep</source>
-            <translation type="unfinished" />
+            <translation>您會保留</translation>
         </message>
         <message>
             <source>Lock screen, password and fingerprint sign-in</source>
-            <translation type="unfinished" />
+            <translation>鎖定畫面、密碼和指紋登入</translation>
         </message>
         <message>
             <source>Panic key, firewall and everything else in Wild OS</source>
-            <translation type="unfinished" />
+            <translation>緊急鍵、防火牆和 Wild OS 中的其他所有功能</translation>
         </message>
         <message>
             <source>Starts straight to the desktop, no disk password</source>
-            <translation type="unfinished" />
+            <translation>直接啟動到桌面，不需要磁碟密碼</translation>
         </message>
         <message>
             <source>You give up</source>
-            <translation type="unfinished" />
+            <translation>您會放棄</translation>
         </message>
         <message>
             <source>Anyone who takes the PC can read every file on it by plugging the drive into another computer</source>
-            <translation type="unfinished" />
+            <translation>任何拿走電腦的人，只要將磁碟機接到另一部電腦，就能讀取其中每個檔案</translation>
         </message>
         <message>
             <source>Saved passwords in your browser and app sign-ins can be lifted the same way</source>
-            <translation type="unfinished" />
+            <translation>瀏覽器中儲存的密碼和應用程式登入資訊也可能以相同方式被竊取</translation>
         </message>
         <message>
             <source>Selling or recycling the PC means wiping it properly first</source>
-            <translation type="unfinished" />
+            <translation>出售或回收電腦前，必須先徹底清除資料</translation>
         </message>
         <message>
             <source>I understand anyone with this PC in their hands could read my files</source>
-            <translation type="unfinished" />
+            <translation>我了解任何拿到這部電腦的人都可能讀取我的檔案</translation>
         </message>
         <message>
             <source>This PC's disk isn't encrypted,</source>
-            <translation type="unfinished" />
+            <translation>這部電腦的磁碟未加密，</translation>
         </message>
         <message>
             <source>so there's nothing to turn off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>因此沒有需要關閉的項目。鎖定畫面、緊急鍵和防火牆會維持原樣。</translation>
         </message>
         <message>
             <source>Turning encryption off isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>尚無法關閉加密。</translation>
         </message>
         <message>
             <source>Until it is, the disk stays encrypted. Day to day that costs nothing but typing your password at start-up.</source>
-            <translation type="unfinished" />
+            <translation>在可以關閉之前，磁碟會保持加密。日常使用只需在開機時輸入密碼，沒有其他代價。</translation>
         </message>
         <message>
             <source>Turning encryption off has started.</source>
-            <translation type="unfinished" />
+            <translation>已開始關閉加密。</translation>
         </message>
         <message>
             <source>It runs in the background, and you can keep using the PC while it does.</source>
-            <translation type="unfinished" />
+            <translation>它會在背景執行，您可以在執行期間繼續使用電腦。</translation>
         </message>
         <message>
             <source>Turning encryption off takes a while</source>
-            <translation type="unfinished" />
+            <translation>關閉加密需要一段時間</translation>
         </message>
         <message>
             <source>and runs in the background. Turning it back on later means encrypting the disk in place, which this set-up can't do yet.</source>
-            <translation type="unfinished" />
+            <translation>並會在背景執行。之後若要重新開啟，就必須就地加密磁碟，而此設定目前還辦不到。</translation>
         </message>
     </context>
     <context>
         <name>ProtectInfoPanel</name>
         <message>
             <source>What this protects you from</source>
-            <translation type="unfinished" />
+            <translation>這能保護您免受什麼威脅</translation>
         </message>
         <message>
             <source>How it works</source>
-            <translation type="unfinished" />
+            <translation>運作方式</translation>
         </message>
     </context>
     <context>
         <name>ProtectLockdownPage</name>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>鎖定</translation>
         </message>
         <message>
             <source>One move that makes the PC need your memory again, for the moments when there's no time to switch off.</source>
-            <translation type="unfinished" />
+            <translation>一個動作就讓電腦再次需要您記住的內容，適用於來不及關機的時候。</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>Works on the desktop and the lock screen</source>
-            <translation type="unfinished" />
+            <translation>可在桌面和鎖定畫面上使用</translation>
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>使用 Ctrl+Alt+End 鎖定</translation>
         </message>
         <message>
             <source>How it goes cold</source>
-            <translation type="unfinished" />
+            <translation>進入冷狀態的方式</translation>
         </message>
         <message>
             <source>Keep my apps open</source>
-            <translation type="unfinished" />
+            <translation>保持我的應用程式開啟</translation>
         </message>
         <message>
             <source>Sleeps with the key wiped. Back where you were once you unlock</source>
-            <translation type="unfinished" />
+            <translation>清除金鑰後睡眠。解鎖後回到原本的狀態</translation>
         </message>
         <message>
             <source>Hibernate</source>
@@ -14625,19 +15159,19 @@
         </message>
         <message>
             <source>Saves everything to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>將所有內容儲存到加密磁碟並關機</translation>
         </message>
         <message>
             <source>Lockdown password</source>
-            <translation type="unfinished" />
+            <translation>鎖定密碼</translation>
         </message>
         <message>
             <source>A long password that is the only way back after a lockdown. Your everyday PIN stays short.</source>
-            <translation type="unfinished" />
+            <translation>一組長密碼，是鎖定後唯一的解鎖方式。您日常使用的 PIN 可以維持簡短。</translation>
         </message>
         <message>
             <source>Set</source>
-            <translation type="unfinished" />
+            <translation>設定</translation>
         </message>
         <message>
             <source>Change</source>
@@ -14645,15 +15179,15 @@
         </message>
         <message>
             <source>Set password</source>
-            <translation type="unfinished" />
+            <translation>設定密碼</translation>
         </message>
         <message>
             <source>Lockdown password, at least 12 characters</source>
-            <translation type="unfinished" />
+            <translation>鎖定密碼，至少 12 個字元</translation>
         </message>
         <message>
             <source>Type it again</source>
-            <translation type="unfinished" />
+            <translation>再輸入一次</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -14661,78 +15195,78 @@
         </message>
         <message>
             <source>When you trigger it</source>
-            <translation type="unfinished" />
+            <translation>觸發時</translation>
         </message>
         <message>
             <source>Locks the screen and clears the clipboard</source>
-            <translation type="unfinished" />
+            <translation>鎖定螢幕並清除剪貼簿</translation>
         </message>
         <message>
             <source>Cuts Wi-Fi, network and Bluetooth</source>
-            <translation type="unfinished" />
+            <translation>切斷 Wi-Fi、網路和 Bluetooth</translation>
         </message>
         <message>
             <source>Turns off fingerprint and security keys</source>
-            <translation type="unfinished" />
+            <translation>關閉指紋和安全性金鑰</translation>
         </message>
         <message>
             <source>Saves your apps to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>將您的應用程式儲存到加密磁碟並關機</translation>
         </message>
         <message>
             <source>Wipes the key from memory and sleeps</source>
-            <translation type="unfinished" />
+            <translation>從記憶體清除金鑰並睡眠</translation>
         </message>
         <message>
             <source>Waking needs your lockdown password</source>
-            <translation type="unfinished" />
+            <translation>喚醒時需要您的鎖定密碼</translation>
         </message>
         <message>
             <source>Waking needs %1</source>
-            <translation type="unfinished" />
+            <translation>喚醒時需要 %1</translation>
         </message>
         <message>
             <source>Someone grabbing the laptop while it's open in front of you</source>
-            <translation type="unfinished" />
+            <translation>有人在您面前搶走開啟中的筆電</translation>
         </message>
         <message>
             <source>Being made to unlock with your finger: after Lockdown, only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>被迫用手指解鎖：鎖定後，只有您記住的內容能解鎖</translation>
         </message>
         <message>
             <source>It takes the PC from warm, where the key is in memory, to cold in about two seconds.</source>
-            <translation type="unfinished" />
+            <translation>它會在約兩秒內讓電腦從金鑰在記憶體中的熱狀態，轉為冷狀態。</translation>
         </message>
     </context>
     <context>
         <name>ProtectNeedsPage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>僅家用電腦</translation>
         </message>
         <message>
             <source>A desktop that stays in the house, with nothing on it you would worry about.</source>
-            <translation type="unfinished" />
+            <translation>留在家裡的桌上型電腦，裡面沒有任何讓您擔心的內容。</translation>
         </message>
         <message>
             <source>Nothing added at start-up</source>
-            <translation type="unfinished" />
+            <translation>開機時不新增任何步驟</translation>
         </message>
         <message>
             <source>Lock screen and panic key</source>
-            <translation type="unfinished" />
+            <translation>鎖定畫面和緊急鍵</translation>
         </message>
         <message>
             <source>Firewall and sign-in stay as they are</source>
-            <translation type="unfinished" />
+            <translation>防火牆和登入維持原樣</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>日常</translation>
         </message>
         <message>
             <source>Most people. Your files, photos and accounts stay private if the PC is stolen.</source>
-            <translation type="unfinished" />
+            <translation>大多數人。即使電腦遭竊，您的檔案、相片和帳戶仍保持私密。</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14740,109 +15274,109 @@
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>使用 Ctrl+Alt+End 鎖定</translation>
         </message>
         <message>
             <source>Goes cold after 3 hours asleep</source>
-            <translation type="unfinished" />
+            <translation>睡眠 3 小時後進入冷狀態</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>外出移動</translation>
         </message>
         <message>
             <source>Laptops that travel, work machines, anything with client or company data.</source>
-            <translation type="unfinished" />
+            <translation>會帶出門的筆電、工作用電腦，以及任何存有客戶或公司資料的電腦。</translation>
         </message>
         <message>
             <source>Everything in Everyday</source>
-            <translation type="unfinished" />
+            <translation>包含「日常」的所有項目</translation>
         </message>
         <message>
             <source>Secure Boot and TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>安全開機和 TPM 加 PIN</translation>
         </message>
         <message>
             <source>Goes cold after 1 hour asleep</source>
-            <translation type="unfinished" />
+            <translation>睡眠 1 小時後進入冷狀態</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>最高防護</translation>
         </message>
         <message>
             <source>Journalists, people at real risk, or anyone who just wants the strongest set-up there is.</source>
-            <translation type="unfinished" />
+            <translation>記者、面臨真實風險的人，或任何只想要最強設定的人。</translation>
         </message>
         <message>
             <source>Everything in On the move</source>
-            <translation type="unfinished" />
+            <translation>包含「外出移動」的所有項目</translation>
         </message>
         <message>
             <source>YubiKey plus PIN to start</source>
-            <translation type="unfinished" />
+            <translation>以 YubiKey 加 PIN 啟動</translation>
         </message>
         <message>
             <source>Goes cold after 15 minutes asleep</source>
-            <translation type="unfinished" />
+            <translation>睡眠 15 分鐘後進入冷狀態</translation>
         </message>
         <message>
             <source>What does this PC need protecting from?</source>
-            <translation type="unfinished" />
+            <translation>這部電腦需要防範什麼？</translation>
         </message>
         <message>
             <source>Encryption only matters when someone else has your PC in their hands. How likely that is, and who they might be, decides how far to go. You can change this any time.</source>
-            <translation type="unfinished" />
+            <translation>只有在別人拿到您的電腦時，加密才有意義。這種情況發生的可能性，以及對方可能是誰，決定了要做到什麼程度。您隨時可以變更。</translation>
         </message>
         <message>
             <source>Rather pick each setting yourself?</source>
-            <translation type="unfinished" />
+            <translation>想自己挑選每項設定嗎？</translation>
         </message>
         <message>
             <source>Choose settings one by one</source>
-            <translation type="unfinished" />
+            <translation>逐一選擇設定</translation>
         </message>
         <message>
             <source>%1 changes nothing on this PC unless you ask it to turn disk encryption off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>除非您要求關閉磁碟加密，否則「%1」不會變更這部電腦上的任何內容。鎖定畫面、緊急鍵和防火牆會維持原樣。</translation>
         </message>
         <message>
             <source>Working out what %1 needs on this PC.</source>
-            <translation type="unfinished" />
+            <translation>正在判斷「%1」在這部電腦上需要的項目。</translation>
         </message>
         <message>
             <source>Everything is already in place.</source>
-            <translation type="unfinished" />
+            <translation>所有項目都已就緒。</translation>
         </message>
         <message>
             <source>About %1 minutes, with no restart.</source>
-            <translation type="unfinished" />
+            <translation>約 %1 分鐘，不需要重新啟動。</translation>
         </message>
         <message>
             <source>About %1 minutes and one restart.</source>
-            <translation type="unfinished" />
+            <translation>約 %1 分鐘，需要重新啟動一次。</translation>
         </message>
         <message>
             <source>%1 sets up %2 things. We check this PC first and only ask you for the parts a computer can't do for you, like plugging in a key or choosing a PIN.</source>
-            <translation type="unfinished" />
+            <translation>「%1」會設定 %2 個項目。我們會先檢查這部電腦，只在電腦無法代勞的部分詢問您，例如插入金鑰或選擇 PIN。</translation>
         </message>
     </context>
     <context>
         <name>ProtectPC</name>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>未提供系統管理員密碼，因此未進行任何變更。</translation>
         </message>
         <message>
             <source>Protect this PC didn't answer, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>「保護這部電腦」沒有回應，因此未進行任何變更。</translation>
         </message>
     </context>
     <context>
         <name>ProtectPage</name>
         <message>
             <source>Step %1 of 10</source>
-            <translation type="unfinished" />
+            <translation>步驟 %1 / 10</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -14850,7 +15384,7 @@
         </message>
         <message>
             <source>Skip this step</source>
-            <translation type="unfinished" />
+            <translation>略過此步驟</translation>
         </message>
         <message>
             <source>Back</source>
@@ -14861,18 +15395,18 @@
         <name>ProtectPinBoxes</name>
         <message>
             <source>Start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>開機 PIN</translation>
         </message>
     </context>
     <context>
         <name>ProtectPlanPage</name>
         <message>
             <source>Your plan for %1</source>
-            <translation type="unfinished" />
+            <translation>您的「%1」計畫</translation>
         </message>
         <message>
             <source>Everything below is switched on for %1. Turn off anything you don't want, and we'll explain what that leaves open before you move on.</source>
-            <translation type="unfinished" />
+            <translation>以下所有項目都已為「%1」開啟。關閉任何您不想要的項目，我們會在您繼續之前說明這樣會留下哪些漏洞。</translation>
         </message>
         <message>
             <source>Start</source>
@@ -14880,19 +15414,19 @@
         </message>
         <message>
             <source>Nothing left to set up.</source>
-            <translation type="unfinished" />
+            <translation>沒有需要設定的項目了。</translation>
         </message>
         <message>
             <source>About %1 minutes, 1 restart. Save your work first.</source>
-            <translation type="unfinished" />
+            <translation>約 %1 分鐘，重新啟動 1 次。請先儲存您的工作。</translation>
         </message>
         <message>
             <source>About %1 minutes, no restarts.</source>
-            <translation type="unfinished" />
+            <translation>約 %1 分鐘，不需要重新啟動。</translation>
         </message>
         <message>
             <source>Keep disk encryption on</source>
-            <translation type="unfinished" />
+            <translation>保持磁碟加密開啟</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14904,67 +15438,67 @@
         </message>
         <message>
             <source>Open the disk with a YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>使用 YubiKey 加 PIN 解鎖磁碟</translation>
         </message>
         <message>
             <source>Also tie the disk to this PC's chip</source>
-            <translation type="unfinished" />
+            <translation>同時將磁碟綁定到這部電腦的晶片</translation>
         </message>
         <message>
             <source>Open the disk with this PC's chip plus a PIN</source>
-            <translation type="unfinished" />
+            <translation>使用這部電腦的晶片加 PIN 解鎖磁碟</translation>
         </message>
         <message>
             <source>Check your recovery key</source>
-            <translation type="unfinished" />
+            <translation>檢查您的復原金鑰</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>鎖定</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>睡眠在 %1 後轉為冷狀態</translation>
         </message>
         <message>
             <source>Already done. Stops anyone reading a PC they took switched off</source>
-            <translation type="unfinished" />
+            <translation>已完成。防止任何人讀取在關機時拿走的電腦</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>尚無法就地加密磁碟</translation>
         </message>
         <message>
             <source>Stops start-up files being swapped while you're away</source>
-            <translation type="unfinished" />
+            <translation>防止開機檔案趁您不在時被替換</translation>
         </message>
         <message>
             <source>Needs the key and your memory together, not just one</source>
-            <translation type="unfinished" />
+            <translation>需要金鑰和您記住的內容兩者兼具，而非只要其一</translation>
         </message>
         <message>
             <source>TPM plus PIN as your second way in, if the key is lost</source>
-            <translation type="unfinished" />
+            <translation>以 TPM 加 PIN 作為第二種解鎖方式，以防金鑰遺失</translation>
         </message>
         <message>
             <source>A short PIN, checked by the chip, and only on this PC</source>
-            <translation type="unfinished" />
+            <translation>簡短的 PIN，由晶片檢查，而且只在這部電腦上有效</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. On paper, never sent anywhere</source>
-            <translation type="unfinished" />
+            <translation>在其他一切都遺失時的解鎖方式。寫在紙上，從不傳送到任何地方</translation>
         </message>
         <message>
             <source>One gesture throws the key out of memory and blocks fingerprint</source>
-            <translation type="unfinished" />
+            <translation>一個手勢就能將金鑰清出記憶體並封鎖指紋</translation>
         </message>
         <message>
             <source>A sleeping laptop stops being an easy target</source>
-            <translation type="unfinished" />
+            <translation>睡眠中的筆電不再是容易下手的目標</translation>
         </message>
         <message>
             <source>Nothing to do</source>
-            <translation type="unfinished" />
+            <translation>不需要做任何事</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14972,15 +15506,15 @@
         </message>
         <message>
             <source>No TPM chip</source>
-            <translation type="unfinished" />
+            <translation>沒有 TPM 晶片</translation>
         </message>
         <message>
             <source>Already done</source>
-            <translation type="unfinished" />
+            <translation>已完成</translation>
         </message>
         <message>
             <source>1 restart, %1 min</source>
-            <translation type="unfinished" />
+            <translation>重新啟動 1 次，%1 分鐘</translation>
         </message>
         <message>
             <source>%1 min</source>
@@ -14988,47 +15522,47 @@
         </message>
         <message>
             <source>To turn encryption off, choose Just a home PC in Your needs.</source>
-            <translation type="unfinished" />
+            <translation>若要關閉加密，請在「您的需求」中選擇「僅家用電腦」。</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>尚無法就地加密磁碟。</translation>
         </message>
         <message>
             <source>This PC has no TPM chip.</source>
-            <translation type="unfinished" />
+            <translation>這部電腦沒有 TPM 晶片。</translation>
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot.</source>
-            <translation type="unfinished" />
+            <translation>這部電腦以舊方式 (傳統 BIOS) 啟動，沒有安全開機。</translation>
         </message>
         <message>
             <source>Working out the plan for this PC</source>
-            <translation type="unfinished" />
+            <translation>正在為這部電腦擬定計畫</translation>
         </message>
         <message>
             <source>Without Secure Boot, someone with this PC could change how it starts and catch your password the next time you type it. TPM plus PIN needs it too.</source>
-            <translation type="unfinished" />
+            <translation>沒有安全開機，拿到這部電腦的人就能變更它的啟動方式，並在您下次輸入密碼時竊取密碼。TPM 加 PIN 也需要它。</translation>
         </message>
         <message>
             <source>Without a YubiKey, a copied disk can be guessed at for as long as someone likes, so your password has to be long.</source>
-            <translation type="unfinished" />
+            <translation>沒有 YubiKey，複製的磁碟可以被無限次猜測，因此您的密碼必須夠長。</translation>
         </message>
         <message>
             <source>Without TPM plus PIN, there's no short PIN that only works on this PC.</source>
-            <translation type="unfinished" />
+            <translation>沒有 TPM 加 PIN，就沒有只在這部電腦上有效的簡短 PIN。</translation>
         </message>
         <message>
             <source>Without checking your recovery key, you won't know it still works until the day you need it.</source>
-            <translation type="unfinished" />
+            <translation>不檢查您的復原金鑰，就要等到需要它的那天才知道它是否仍然有效。</translation>
         </message>
         <message>
             <source>Without Lockdown, a PC taken while it's on is only behind the lock screen.</source>
-            <translation type="unfinished" />
+            <translation>沒有鎖定，在開機時被拿走的電腦就只有鎖定畫面保護。</translation>
         </message>
         <message>
             <source>Without cold sleep, a sleeping laptop keeps its key in memory for as long as it sleeps.</source>
-            <translation type="unfinished" />
+            <translation>沒有冷睡眠，睡眠中的筆電在整個睡眠期間都會將金鑰保留在記憶體中。</translation>
         </message>
     </context>
     <context>
@@ -15042,26 +15576,26 @@
         <name>ProtectRail</name>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>保護這部電腦</translation>
         </message>
         <message>
             <source>You can stop at any point. Nothing changes until you confirm each step.</source>
-            <translation type="unfinished" />
+            <translation>您可以隨時停止。在您確認每個步驟之前，不會變更任何內容。</translation>
         </message>
     </context>
     <context>
         <name>ProtectRecoveryPage</name>
         <message>
             <source>Check you still have your recovery key</source>
-            <translation type="unfinished" />
+            <translation>確認您仍保有復原金鑰</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. Wild OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
-            <translation type="unfinished" />
+            <translation>在其他一切都遺失時的解鎖方式。Wild OS 在安裝時建立了它，並只顯示過一次。它沒有存放在這部電腦的任何地方，因此只有您的複本才算數。</translation>
         </message>
         <message>
             <source>I've saved it</source>
-            <translation type="unfinished" />
+            <translation>我已儲存</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15069,19 +15603,19 @@
         </message>
         <message>
             <source>Type your recovery key</source>
-            <translation type="unfinished" />
+            <translation>輸入您的復原金鑰</translation>
         </message>
         <message>
             <source>Six groups of five letters and numbers, from your copy. Capitals and dashes are added for you.</source>
-            <translation type="unfinished" />
+            <translation>您複本上的六組五個字母和數字。大寫和連字號會自動加上。</translation>
         </message>
         <message>
             <source>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</source>
-            <translation type="unfinished" />
+            <translation>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</translation>
         </message>
         <message>
             <source>Recovery key</source>
-            <translation type="unfinished" />
+            <translation>復原金鑰</translation>
         </message>
         <message>
             <source>Check</source>
@@ -15089,35 +15623,35 @@
         </message>
         <message>
             <source>That key opens the disk. Keep your copy where it is.</source>
-            <translation type="unfinished" />
+            <translation>該金鑰可以解鎖磁碟。請將您的複本保留在原處。</translation>
         </message>
         <message>
             <source>That key doesn't open the disk. Check each group against your copy, or make a new key below.</source>
-            <translation type="unfinished" />
+            <translation>該金鑰無法解鎖磁碟。請對照您的複本逐組檢查，或在下方建立新的金鑰。</translation>
         </message>
         <message>
             <source>Lost it, or has someone else seen it?</source>
-            <translation type="unfinished" />
+            <translation>遺失了，或被別人看到了？</translation>
         </message>
         <message>
             <source>Make a new one. The old key stops working once the new one has opened the disk.</source>
-            <translation type="unfinished" />
+            <translation>建立新的金鑰。新金鑰解鎖磁碟後，舊金鑰就會失效。</translation>
         </message>
         <message>
             <source>Make a new recovery key</source>
-            <translation type="unfinished" />
+            <translation>建立新的復原金鑰</translation>
         </message>
         <message>
             <source>Your disk password or current recovery key</source>
-            <translation type="unfinished" />
+            <translation>您的磁碟密碼或目前的復原金鑰</translation>
         </message>
         <message>
             <source>Needed to add the new key to the disk</source>
-            <translation type="unfinished" />
+            <translation>需要它才能將新金鑰加入磁碟</translation>
         </message>
         <message>
             <source>Make key</source>
-            <translation type="unfinished" />
+            <translation>建立金鑰</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15125,7 +15659,7 @@
         </message>
         <message>
             <source>Your new recovery key</source>
-            <translation type="unfinished" />
+            <translation>您的新復原金鑰</translation>
         </message>
         <message>
             <source>Print</source>
@@ -15133,102 +15667,102 @@
         </message>
         <message>
             <source>Wild OS recovery key</source>
-            <translation type="unfinished" />
+            <translation>Wild OS 復原金鑰</translation>
         </message>
         <message>
             <source>Hide QR</source>
-            <translation type="unfinished" />
+            <translation>隱藏 QR 碼</translation>
         </message>
         <message>
             <source>Show as QR</source>
-            <translation type="unfinished" />
+            <translation>以 QR 碼顯示</translation>
         </message>
         <message>
             <source>Check you have it</source>
-            <translation type="unfinished" />
+            <translation>確認您已保存</translation>
         </message>
         <message>
             <source>Type groups 3 and 6 from your copy, not from the screen.</source>
-            <translation type="unfinished" />
+            <translation>請從您的複本 (而非螢幕) 輸入第 3 組和第 6 組。</translation>
         </message>
         <message>
             <source>Group 3</source>
-            <translation type="unfinished" />
+            <translation>第 3 組</translation>
         </message>
         <message>
             <source>Group 6</source>
-            <translation type="unfinished" />
+            <translation>第 6 組</translation>
         </message>
         <message>
             <source>Losing your YubiKey and forgetting your PIN</source>
-            <translation type="unfinished" />
+            <translation>遺失 YubiKey 又忘記 PIN</translation>
         </message>
         <message>
             <source>A motherboard repair that wipes the security chip</source>
-            <translation type="unfinished" />
+            <translation>主機板維修時清除了安全性晶片</translation>
         </message>
         <message>
             <source>Being locked out after too many wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>PIN 錯誤次數過多而遭到鎖定</translation>
         </message>
         <message>
             <source>Forgetting your PIN and your password</source>
-            <translation type="unfinished" />
+            <translation>忘記 PIN 和密碼</translation>
         </message>
         <message>
             <source>Forgetting your disk password</source>
-            <translation type="unfinished" />
+            <translation>忘記磁碟密碼</translation>
         </message>
         <message>
             <source>30 characters, 150 random bits, too many combinations to guess, quantum computers included. It opens the disk on its own. It's made on this PC, shown once, and never sent anywhere.</source>
-            <translation type="unfinished" />
+            <translation>30 個字元、150 個隨機位元，組合多到無法猜測，量子電腦也不例外。它本身就能解鎖磁碟。它在這部電腦上建立，只顯示一次，從不傳送到任何地方。</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and your key, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>任何找到它的人都能解鎖您的磁碟。請將它寫下來並遠離電腦存放，最好存放在兩處。如果您遺失它和金鑰，沒有人能找回您的檔案，包括我們。</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and forget your password, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>任何找到它的人都能解鎖您的磁碟。請將它寫下來並遠離電腦存放，最好存放在兩處。如果您遺失它又忘記密碼，沒有人能找回您的檔案，包括我們。</translation>
         </message>
         <message>
             <source>For: %1</source>
-            <translation type="unfinished" />
+            <translation>用於：%1</translation>
         </message>
         <message>
             <source>Made on %1.</source>
-            <translation type="unfinished" />
+            <translation>建立於 %1。</translation>
         </message>
         <message>
             <source>This key opens the encrypted disk on its own. Keep it away from the PC, ideally in two places, and don't photograph it.</source>
-            <translation type="unfinished" />
+            <translation>此金鑰本身就能解鎖加密磁碟。請遠離電腦存放，最好存放在兩處，而且不要拍照。</translation>
         </message>
     </context>
     <context>
         <name>ProtectSecureBootPage</name>
         <message>
             <source>Boot Configuration &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot Configuration &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Advanced &gt; Secure Boot Configuration</source>
-            <translation type="unfinished" />
+            <translation>Advanced &gt; Secure Boot Configuration</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot (set a supervisor password first)</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot (請先設定 supervisor password)</translation>
         </message>
         <message>
             <source>Settings &gt; Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Settings &gt; Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Turn on Secure Boot</source>
@@ -15236,7 +15770,7 @@
         </message>
         <message>
             <source>Makes sure only Wild OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
-            <translation type="unfinished" />
+            <translation>確保只有 Wild OS 自己的開機檔案能執行，讓任何人都無法趁您不在時偷偷替換。</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15244,19 +15778,19 @@
         </message>
         <message>
             <source>I've switched it on</source>
-            <translation type="unfinished" />
+            <translation>我已開啟</translation>
         </message>
         <message>
             <source>Secure Boot still reads as off. Restart into the firmware and switch it on, or skip this step.</source>
-            <translation type="unfinished" />
+            <translation>安全開機仍顯示為關閉。請重新啟動進入韌體並開啟它，或略過此步驟。</translation>
         </message>
         <message>
             <source>Done for you</source>
-            <translation type="unfinished" />
+            <translation>已為您完成</translation>
         </message>
         <message>
             <source>Wild OS start-up files are signed</source>
-            <translation type="unfinished" />
+            <translation>Wild OS 開機檔案已簽署</translation>
         </message>
         <message>
             <source>Done</source>
@@ -15264,19 +15798,19 @@
         </message>
         <message>
             <source>Wild OS key added to this PC's firmware list</source>
-            <translation type="unfinished" />
+            <translation>Wild OS 金鑰已加入這部電腦的韌體清單</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>待辦</translation>
         </message>
         <message>
             <source>Switch Secure Boot on in the firmware</source>
-            <translation type="unfinished" />
+            <translation>在韌體中開啟安全開機</translation>
         </message>
         <message>
             <source>Your turn</source>
-            <translation type="unfinished" />
+            <translation>換您了</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -15284,19 +15818,19 @@
         </message>
         <message>
             <source>One thing we can't do from here</source>
-            <translation type="unfinished" />
+            <translation>有一件事我們無法在這裡完成</translation>
         </message>
         <message>
             <source>This PC can't use Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>這部電腦無法使用安全開機</translation>
         </message>
         <message>
             <source>It started the old way (legacy BIOS), which has no Secure Boot. Skip this step; everything else still works.</source>
-            <translation type="unfinished" />
+            <translation>它以舊方式 (傳統 BIOS) 啟動，沒有安全開機。請略過此步驟，其他一切仍可正常運作。</translation>
         </message>
         <message>
             <source>This PC restarts straight away. Save anything open first.</source>
-            <translation type="unfinished" />
+            <translation>這部電腦會立即重新啟動。請先儲存所有開啟中的內容。</translation>
         </message>
         <message>
             <source>Restart now</source>
@@ -15304,7 +15838,7 @@
         </message>
         <message>
             <source>Restart into firmware</source>
-            <translation type="unfinished" />
+            <translation>重新啟動進入韌體</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15312,62 +15846,62 @@
         </message>
         <message>
             <source>Where to find it</source>
-            <translation type="unfinished" />
+            <translation>在哪裡找到它</translation>
         </message>
         <message>
             <source>Someone changing the start-up files while the PC is out of your sight, so the next time you type your password, they get a copy of it</source>
-            <translation type="unfinished" />
+            <translation>有人趁電腦不在您視線內時變更開機檔案，讓您下次輸入密碼時，他們就能取得一份副本</translation>
         </message>
         <message>
             <source>Malware that hides below Wild OS and loads before it</source>
-            <translation type="unfinished" />
+            <translation>隱藏在 Wild OS 底層並在它之前載入的惡意軟體</translation>
         </message>
         <message>
             <source>When the PC starts, the firmware checks every start-up file carries a trusted signature before running it. A changed file has no valid signature, so it never runs. It also lets the security chip check start-up later in this set-up.</source>
-            <translation type="unfinished" />
+            <translation>電腦啟動時，韌體會先確認每個開機檔案都帶有受信任的簽章，才會執行。遭變更的檔案沒有有效簽章，因此永遠不會執行。它也讓安全性晶片能在此設定的後續步驟中檢查開機內容。</translation>
         </message>
         <message>
             <source>Rare and targeted, but it's the one attack that beats a strong password. Without Secure Boot, the TPM step later is not offered.</source>
-            <translation type="unfinished" />
+            <translation>這種攻擊罕見且具針對性，但它是唯一能突破強密碼的攻擊。沒有安全開機，就不會提供後續的 TPM 步驟。</translation>
         </message>
         <message>
             <source>PC makers only let you switch Secure Boot on in the firmware screen. We'll restart straight into it.</source>
-            <translation type="unfinished" />
+            <translation>電腦製造商只允許在韌體畫面中開啟安全開機。我們會直接重新啟動進入該畫面。</translation>
         </message>
         <message>
             <source>On this PC (%1) it's under %2.</source>
-            <translation type="unfinished" />
+            <translation>在這部電腦 (%1) 上，它位於 %2。</translation>
         </message>
         <message>
             <source>On this PC it's under %1.</source>
-            <translation type="unfinished" />
+            <translation>在這部電腦上，它位於 %1。</translation>
         </message>
         <message>
             <source>It's usually under Security or Boot, and called Secure Boot. Some PCs need a firmware password set before it can be changed.</source>
-            <translation type="unfinished" />
+            <translation>它通常位於 Security 或 Boot 底下，名稱為 Secure Boot。部分電腦需要先設定韌體密碼才能變更。</translation>
         </message>
         <message>
             <source>Switch it on, choose Save and Exit, then open Protect this PC again to carry on.</source>
-            <translation type="unfinished" />
+            <translation>開啟它，選擇 Save and Exit，然後再次開啟「保護這部電腦」以繼續。</translation>
         </message>
     </context>
     <context>
         <name>ProtectSleepPage</name>
         <message>
             <source>15 minutes</source>
-            <translation type="unfinished" />
+            <translation>15 分鐘</translation>
         </message>
         <message>
             <source>15 min</source>
-            <translation type="unfinished" />
+            <translation>15 分鐘</translation>
         </message>
         <message>
             <source>30 minutes</source>
-            <translation type="unfinished" />
+            <translation>30 分鐘</translation>
         </message>
         <message>
             <source>30 min</source>
-            <translation type="unfinished" />
+            <translation>30 分鐘</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15375,7 +15909,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 小時</translation>
         </message>
         <message>
             <source>Never</source>
@@ -15383,86 +15917,86 @@
         </message>
         <message>
             <source>Sleep that turns cold</source>
-            <translation type="unfinished" />
+            <translation>會轉為冷狀態的睡眠</translation>
         </message>
         <message>
             <source>Most laptops are taken asleep, not switched off. This makes a sleeping laptop just as hard to get into as one that's off.</source>
-            <translation type="unfinished" />
+            <translation>大多數筆電是在睡眠時被拿走，而不是關機時。這會讓睡眠中的筆電和關機的筆電一樣難以入侵。</translation>
         </message>
         <message>
             <source>After sleeping for</source>
-            <translation type="unfinished" />
+            <translation>睡眠多久之後</translation>
         </message>
         <message>
             <source>Lid closed</source>
-            <translation type="unfinished" />
+            <translation>蓋上螢幕</translation>
         </message>
         <message>
             <source>Key in memory</source>
-            <translation type="unfinished" />
+            <translation>金鑰在記憶體中</translation>
         </message>
         <message>
             <source>Key wiped, unlock needed</source>
-            <translation type="unfinished" />
+            <translation>金鑰已清除，需要解鎖</translation>
         </message>
         <message>
             <source>Set up for you</source>
-            <translation type="unfinished" />
+            <translation>已為您設定</translation>
         </message>
         <message>
             <source>Wake alarm set for the time you choose</source>
-            <translation type="unfinished" />
+            <translation>已在您選擇的時間設定喚醒鬧鐘</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>待辦</translation>
         </message>
         <message>
             <source>Critical battery shuts down instead of sleeping on</source>
-            <translation type="unfinished" />
+            <translation>電量極低時改為關機，而不是繼續睡眠</translation>
         </message>
         <message>
             <source>The most common case: a laptop taken from a bag, a car or a hotel room while asleep</source>
-            <translation type="unfinished" />
+            <translation>最常見的情況：筆電在睡眠中從包包、車上或飯店房間被拿走</translation>
         </message>
         <message>
             <source>Reading the key out of memory from a sleeping PC</source>
-            <translation type="unfinished" />
+            <translation>從睡眠中的電腦讀取記憶體中的金鑰</translation>
         </message>
         <message>
             <source>Sleep as normal, so a quick break costs nothing. Once the laptop has been asleep for the time you choose, it wakes for a moment, wipes the key from memory and goes back to sleep.</source>
-            <translation type="unfinished" />
+            <translation>一般睡眠，因此短暫休息不受影響。筆電睡眠達到您選擇的時間後，會短暫喚醒、從記憶體清除金鑰，然後再次睡眠。</translation>
         </message>
         <message>
             <source>Waking after the cut-off takes a few seconds longer and asks for %1. Your apps are still where you left them.</source>
-            <translation type="unfinished" />
+            <translation>超過時限後喚醒會多花幾秒，並要求輸入 %1。您的應用程式仍會保持原樣。</translation>
         </message>
     </context>
     <context>
         <name>ProtectTpmPage</name>
         <message>
             <source>Step 6 of 10, part 2 of 2</source>
-            <translation type="unfinished" />
+            <translation>步驟 6 / 10，第 2 部分 / 共 2 部分</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>步驟 6 / 10</translation>
         </message>
         <message>
             <source>Your second way in: TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>您的第二種解鎖方式：TPM 加 PIN</translation>
         </message>
         <message>
             <source>Open the disk with TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>使用 TPM 加 PIN 解鎖磁碟</translation>
         </message>
         <message>
             <source>If your YubiKey is lost or at home, this PC's own security chip and a PIN still let you in, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>如果您的 YubiKey 遺失或留在家裡，這部電腦自己的安全性晶片和 PIN 仍可讓您解鎖，而且只在這部電腦上有效。</translation>
         </message>
         <message>
             <source>This PC's own security chip and a short PIN open the disk, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>這部電腦自己的安全性晶片和簡短的 PIN 即可解鎖磁碟，而且只在這部電腦上有效。</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15470,97 +16004,97 @@
         </message>
         <message>
             <source>Change PIN</source>
-            <translation type="unfinished" />
+            <translation>變更 PIN</translation>
         </message>
         <message>
             <source>Set PIN</source>
-            <translation type="unfinished" />
+            <translation>設定 PIN</translation>
         </message>
         <message>
             <source>TPM plus PIN needs Secure Boot on, so this PC can't use it yet. Turn on Secure Boot first, then come back to this step, or carry on without it.</source>
-            <translation type="unfinished" />
+            <translation>TPM 加 PIN 需要開啟安全開機，因此這部電腦目前還無法使用。請先開啟安全開機再回到此步驟，或不使用它繼續。</translation>
         </message>
         <message>
             <source>Your start-up PIN is set and opened the disk when checked.</source>
-            <translation type="unfinished" />
+            <translation>您的開機 PIN 已設定，並在檢查時成功解鎖磁碟。</translation>
         </message>
         <message>
             <source>Choose a start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>選擇開機 PIN</translation>
         </message>
         <message>
             <source>6 to 20 digits. It can be short because the chip, not the disk, checks it. Don't reuse your phone PIN.</source>
-            <translation type="unfinished" />
+            <translation>6 到 20 位數字。由於是由晶片而非磁碟檢查，所以可以很短。請勿重複使用手機的 PIN。</translation>
         </message>
         <message>
             <source>Letters allowed too, if you'd rather</source>
-            <translation type="unfinished" />
+            <translation>如果您想要，也可以使用字母</translation>
         </message>
         <message>
             <source>Wrong tries</source>
-            <translation type="unfinished" />
+            <translation>錯誤嘗試</translation>
         </message>
         <message>
             <source>The chip makes you wait longer after each one</source>
-            <translation type="unfinished" />
+            <translation>每次錯誤後，晶片都會讓您等待更久</translation>
         </message>
         <message>
             <source>Opens only if</source>
-            <translation type="unfinished" />
+            <translation>只有在以下情況才會解鎖</translation>
         </message>
         <message>
             <source>Secure Boot is on, with the same keys as today</source>
-            <translation type="unfinished" />
+            <translation>安全開機已開啟，且使用與現在相同的金鑰</translation>
         </message>
         <message>
             <source>After an update</source>
-            <translation type="unfinished" />
+            <translation>更新之後</translation>
         </message>
         <message>
             <source>Keeps working, nothing to redo</source>
-            <translation type="unfinished" />
+            <translation>繼續運作，不需要重做任何事</translation>
         </message>
         <message>
             <source>Taking the drive out and guessing the PIN on another computer: the disk won't open anywhere but here</source>
-            <translation type="unfinished" />
+            <translation>拆下磁碟機並在另一部電腦上猜測 PIN：磁碟只會在這裡解鎖</translation>
         </message>
         <message>
             <source>Endless guessing on this PC: the chip counts wrong tries and locks out</source>
-            <translation type="unfinished" />
+            <translation>在這部電腦上無限猜測：晶片會計算錯誤次數並鎖定</translation>
         </message>
         <message>
             <source>Start-up files changed while you were away: the chip spots it and keeps the key</source>
-            <translation type="unfinished" />
+            <translation>趁您不在時變更開機檔案：晶片會察覺並保留金鑰</translation>
         </message>
         <message>
             <source>The security chip on the motherboard holds a copy of the disk key. It hands it over only when the PIN is right and start-up matches what Secure Boot allows.</source>
-            <translation type="unfinished" />
+            <translation>主機板上的安全性晶片保存著磁碟金鑰的副本。只有在 PIN 正確且開機內容符合安全開機允許的狀態時，它才會交出金鑰。</translation>
         </message>
         <message>
             <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>從不在沒有 PIN 的情況下使用。沒有 PIN 的晶片會為任何開機的人解鎖磁碟。</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockField</name>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>您的磁碟密碼</translation>
         </message>
         <message>
             <source>The password you type when this PC starts</source>
-            <translation type="unfinished" />
+            <translation>這部電腦啟動時您輸入的密碼</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockPage</name>
         <message>
             <source>How should the disk open at start-up?</source>
-            <translation type="unfinished" />
+            <translation>開機時磁碟要如何解鎖？</translation>
         </message>
         <message>
             <source>This is what someone would need to get past if they took your PC while it was switched off. Fingerprint is never used here: it can be taken from you.</source>
-            <translation type="unfinished" />
+            <translation>這是有人在關機時拿走您的電腦後必須突破的關卡。這裡從不使用指紋：指紋可能被強行取得。</translation>
         </message>
         <message>
             <source>Password</source>
@@ -15568,19 +16102,19 @@
         </message>
         <message>
             <source>Strong with 5 or 6 random words</source>
-            <translation type="unfinished" />
+            <translation>使用 5 或 6 個隨機字詞時很強</translation>
         </message>
         <message>
             <source>Works on any PC</source>
-            <translation type="unfinished" />
+            <translation>可在任何電腦上使用</translation>
         </message>
         <message>
             <source>Only as strong as the password. A copied disk can be guessed at forever</source>
-            <translation type="unfinished" />
+            <translation>強度僅取決於密碼。複製的磁碟可以被無限次猜測</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM 加 PIN</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -15588,98 +16122,98 @@
         </message>
         <message>
             <source>A short PIN is safe: the chip locks out after a few wrong tries</source>
-            <translation type="unfinished" />
+            <translation>簡短的 PIN 也很安全：晶片會在幾次錯誤嘗試後鎖定</translation>
         </message>
         <message>
             <source>Only opens on this PC, and only if start-up wasn't changed</source>
-            <translation type="unfinished" />
+            <translation>只在這部電腦上解鎖，且開機內容未遭變更時才會解鎖</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey 加 PIN</translation>
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>非常強</translation>
         </message>
         <message>
             <source>Needs the key in your hand and the PIN in your head</source>
-            <translation type="unfinished" />
+            <translation>需要手上有金鑰，腦中記得 PIN</translation>
         </message>
         <message>
             <source>The key locks itself after 8 wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>金鑰會在 PIN 錯誤 8 次後自行鎖定</translation>
         </message>
         <message>
             <source>Not on this PC: no TPM chip</source>
-            <translation type="unfinished" />
+            <translation>這部電腦無法使用：沒有 TPM 晶片</translation>
         </message>
         <message>
             <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>不提供：沒有 PIN 的安全性晶片 (Windows 的預設)。它會為任何開機的人解鎖磁碟。</translation>
         </message>
         <message>
             <source>%1 uses all three, in this order.</source>
-            <translation type="unfinished" />
+            <translation>「%1」會依此順序使用全部三種。</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. TPM plus PIN is your way in if the key is lost or left at home. Your password still works after both, as the long way in.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey 是您日常啟動電腦的方式。TPM 加 PIN 是金鑰遺失或留在家裡時的解鎖方式。兩者之後，您的密碼仍可作為較長的備用方式。</translation>
         </message>
         <message>
             <source>YubiKey first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>先用 YubiKey，再用您的密碼。</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. Your password still works if the key is lost or left at home.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey 是您日常啟動電腦的方式。如果金鑰遺失或留在家裡，您的密碼仍然有效。</translation>
         </message>
         <message>
             <source>PIN first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>先用 PIN，再用您的密碼。</translation>
         </message>
         <message>
             <source>Start-up asks for your PIN, checked by this PC's chip. Your password still works if the chip won't open the disk.</source>
-            <translation type="unfinished" />
+            <translation>開機時會要求輸入 PIN，由這部電腦的晶片檢查。如果晶片無法解鎖磁碟，您的密碼仍然有效。</translation>
         </message>
         <message>
             <source>Password only.</source>
-            <translation type="unfinished" />
+            <translation>僅使用密碼。</translation>
         </message>
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
-            <translation type="unfinished" />
+            <translation>開機時會和現在一樣，繼續要求輸入您的磁碟密碼。</translation>
         </message>
     </context>
     <context>
         <name>ProtectWindow</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>僅家用電腦</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>日常</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>外出移動</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>最高防護</translation>
         </message>
         <message>
             <source>Your needs</source>
-            <translation type="unfinished" />
+            <translation>您的需求</translation>
         </message>
         <message>
             <source>Check this PC</source>
-            <translation type="unfinished" />
+            <translation>檢查這部電腦</translation>
         </message>
         <message>
             <source>Your plan</source>
-            <translation type="unfinished" />
+            <translation>您的計畫</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -15691,7 +16225,7 @@
         </message>
         <message>
             <source>Start-up unlock</source>
-            <translation type="unfinished" />
+            <translation>開機解鎖</translation>
         </message>
         <message>
             <source>Recovery</source>
@@ -15699,31 +16233,31 @@
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>鎖定</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>睡眠轉為冷狀態</translation>
         </message>
         <message>
             <source>Finish</source>
-            <translation type="unfinished" />
+            <translation>完成</translation>
         </message>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>保護這部電腦</translation>
         </message>
         <message>
             <source>your YubiKey and PIN</source>
-            <translation type="unfinished" />
+            <translation>您的 YubiKey 和 PIN</translation>
         </message>
         <message>
             <source>your start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>您的開機 PIN</translation>
         </message>
         <message>
             <source>your disk password</source>
-            <translation type="unfinished" />
+            <translation>您的磁碟密碼</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15731,7 +16265,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 小時</translation>
         </message>
         <message>
             <source>%1 minutes</source>
@@ -15743,30 +16277,30 @@
         </message>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>未提供系統管理員密碼，因此未進行任何變更。</translation>
         </message>
     </context>
     <context>
         <name>ProtectYubiKeyPage</name>
         <message>
             <source>Step 6 of 10, part 1 of 2</source>
-            <translation type="unfinished" />
+            <translation>步驟 6 / 10，第 1 部分 / 共 2 部分</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>步驟 6 / 10</translation>
         </message>
         <message>
             <source>Add a backup YubiKey</source>
-            <translation type="unfinished" />
+            <translation>新增備用 YubiKey</translation>
         </message>
         <message>
             <source>Set up your YubiKey</source>
-            <translation type="unfinished" />
+            <translation>設定您的 YubiKey</translation>
         </message>
         <message>
             <source>Two parts together: a key you carry and a PIN only you know. Either one alone opens nothing.</source>
-            <translation type="unfinished" />
+            <translation>兩個部分搭配使用：您隨身攜帶的金鑰，以及只有您知道的 PIN。單獨任何一個都無法解鎖。</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15774,55 +16308,55 @@
         </message>
         <message>
             <source>Link the key</source>
-            <translation type="unfinished" />
+            <translation>連結金鑰</translation>
         </message>
         <message>
             <source>Plug in your backup key</source>
-            <translation type="unfinished" />
+            <translation>插入您的備用金鑰</translation>
         </message>
         <message>
             <source>Plug in your key</source>
-            <translation type="unfinished" />
+            <translation>插入您的金鑰</translation>
         </message>
         <message>
             <source>Type the key's PIN</source>
-            <translation type="unfinished" />
+            <translation>輸入金鑰的 PIN</translation>
         </message>
         <message>
             <source>Touch the key</source>
-            <translation type="unfinished" />
+            <translation>觸碰金鑰</translation>
         </message>
         <message>
             <source>Add a backup key (recommended)</source>
-            <translation type="unfinished" />
+            <translation>新增備用金鑰 (建議)</translation>
         </message>
         <message>
             <source>%1 found</source>
-            <translation type="unfinished" />
+            <translation>找到 %1</translation>
         </message>
         <message>
             <source>%1 keys found. Leave only the one to link plugged in</source>
-            <translation type="unfinished" />
+            <translation>找到 %1 把金鑰。請只保留要連結的那一把插著</translation>
         </message>
         <message>
             <source>Unplug the first key, then plug in the backup one</source>
-            <translation type="unfinished" />
+            <translation>拔下第一把金鑰，然後插入備用金鑰</translation>
         </message>
         <message>
             <source>Any USB port. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>任何 USB 連接埠皆可。YubiKey 5 或任何 FIDO2 金鑰皆可</translation>
         </message>
         <message>
             <source>Kept on the key itself, so it works on any PC. A new key with no PIN takes this one</source>
-            <translation type="unfinished" />
+            <translation>儲存在金鑰本身，因此可在任何電腦上使用。沒有 PIN 的新金鑰會使用這組 PIN</translation>
         </message>
         <message>
             <source>The key flashes. Touch it to link it to this disk, then once more to check</source>
-            <translation type="unfinished" />
+            <translation>金鑰會閃爍。觸碰它以將它連結到此磁碟，然後再觸碰一次以確認</translation>
         </message>
         <message>
             <source>A second key kept somewhere safe, in case this one is lost</source>
-            <translation type="unfinished" />
+            <translation>存放在安全地方的第二把金鑰，以防這把遺失</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -15830,39 +16364,39 @@
         </message>
         <message>
             <source>Key PIN</source>
-            <translation type="unfinished" />
+            <translation>金鑰 PIN</translation>
         </message>
         <message>
             <source>Add a backup key</source>
-            <translation type="unfinished" />
+            <translation>新增備用金鑰</translation>
         </message>
         <message>
             <source>Touch your key now</source>
-            <translation type="unfinished" />
+            <translation>請立即觸碰您的金鑰</translation>
         </message>
         <message>
             <source>Waiting for the key</source>
-            <translation type="unfinished" />
+            <translation>正在等候金鑰</translation>
         </message>
         <message>
             <source>A thief who has the PC and has watched you type your PIN</source>
-            <translation type="unfinished" />
+            <translation>拿到電腦並看過您輸入 PIN 的竊賊</translation>
         </message>
         <message>
             <source>Someone who has stolen your key but doesn't know the PIN</source>
-            <translation type="unfinished" />
+            <translation>偷走您的金鑰但不知道 PIN 的人</translation>
         </message>
         <message>
             <source>Guessing on another computer: the key itself counts wrong PINs and locks after 8</source>
-            <translation type="unfinished" />
+            <translation>在另一部電腦上猜測：金鑰本身會計算 PIN 錯誤次數，並在 8 次後鎖定</translation>
         </message>
         <message>
             <source>The disk key is sealed with a secret that never leaves the YubiKey. At start-up the PC asks the key to unseal it, and the key only answers after the right PIN and a touch from a real finger.</source>
-            <translation type="unfinished" />
+            <translation>磁碟金鑰以一個從不離開 YubiKey 的密鑰封存。開機時電腦會要求金鑰解封，而金鑰只有在 PIN 正確且有真實手指觸碰後才會回應。</translation>
         </message>
         <message>
             <source>Keep the backup key and recovery key apart from the PC. If someone takes the laptop and its bag, the key in the bag goes with it.</source>
-            <translation type="unfinished" />
+            <translation>請將備用金鑰和復原金鑰與電腦分開存放。如果有人拿走筆電和它的包包，包包裡的金鑰也會一起被拿走。</translation>
         </message>
     </context>
     <context>
@@ -16389,22 +16923,6 @@
             <translation>較早的版本、安全模式和修復工具。Wild OS 的複本存在於這部電腦後即可使用。</translation>
         </message>
         <message>
-            <source>Back up your files</source>
-            <translation>備份您的檔案</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files, last done %1 at %2.</source>
-            <translation>還原點僅涵蓋系統。備份會保留您的檔案，上次備份時間為 %1 %2。</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files.</source>
-            <translation>還原點僅涵蓋系統。備份會保留您的檔案。</translation>
-        </message>
-        <message>
-            <source>Open Backup</source>
-            <translation>開啟備份</translation>
-        </message>
-        <message>
             <source>Restore points stay on this PC, inside the encrypted disk.</source>
             <translation>還原點會保留在這部電腦上，位於加密磁碟內。</translation>
         </message>
@@ -16447,6 +16965,18 @@
         <message>
             <source>Save</source>
             <translation>儲存</translation>
+        </message>
+        <message>
+            <source>Your own files</source>
+            <translation>您自己的檔案</translation>
+        </message>
+        <message>
+            <source>Restore points cover the system only. Rewind and Backup keep earlier versions of your files.</source>
+            <translation>還原點只涵蓋系統。回溯和備份會保留您檔案的較早版本。</translation>
+        </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>備份與回溯</translation>
         </message>
     </context>
     <context>
@@ -16670,223 +17200,223 @@
         <name>ScreenSaverPage</name>
         <message>
             <source>30 seconds</source>
-            <translation type="unfinished">30 秒</translation>
+            <translation>30 秒</translation>
         </message>
         <message>
             <source>1 minute</source>
-            <translation type="unfinished">1 分鐘</translation>
+            <translation>1 分鐘</translation>
         </message>
         <message>
             <source>2 minutes</source>
-            <translation type="unfinished" />
+            <translation>2 分鐘</translation>
         </message>
         <message>
             <source>5 minutes</source>
-            <translation type="unfinished" />
+            <translation>5 分鐘</translation>
         </message>
         <message>
             <source>Slow</source>
-            <translation type="unfinished" />
+            <translation>慢</translation>
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished">正常</translation>
+            <translation>正常</translation>
         </message>
         <message>
             <source>Fast</source>
-            <translation type="unfinished" />
+            <translation>快</translation>
         </message>
         <message>
             <source>Follow the theme</source>
-            <translation type="unfinished" />
+            <translation>跟隨佈景主題</translation>
         </message>
         <message>
             <source>Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Sunset</source>
-            <translation type="unfinished" />
+            <translation>夕陽</translation>
         </message>
         <message>
             <source>Ocean</source>
-            <translation type="unfinished" />
+            <translation>海洋</translation>
         </message>
         <message>
             <source>Forest</source>
-            <translation type="unfinished" />
+            <translation>森林</translation>
         </message>
         <message>
             <source>Pictures</source>
-            <translation type="unfinished">圖片</translation>
+            <translation>圖片</translation>
         </message>
         <message>
             <source>All Wild OS wallpapers</source>
-            <translation type="unfinished" />
+            <translation>所有 Wild OS 桌布</translation>
         </message>
         <message>
             <source>Only the one in use</source>
-            <translation type="unfinished" />
+            <translation>僅目前使用的桌布</translation>
         </message>
         <message>
             <source>Change every</source>
-            <translation type="unfinished" />
+            <translation>變更間隔</translation>
         </message>
         <message>
             <source>Clock</source>
-            <translation type="unfinished">時鐘</translation>
+            <translation>時鐘</translation>
         </message>
         <message>
             <source>Folder</source>
-            <translation type="unfinished" />
+            <translation>資料夾</translation>
         </message>
         <message>
             <source>Lights up</source>
-            <translation type="unfinished" />
+            <translation>亮起頻率</translation>
         </message>
         <message>
             <source>Every 20 seconds</source>
-            <translation type="unfinished" />
+            <translation>每 20 秒</translation>
         </message>
         <message>
             <source>Every 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>每 30 秒</translation>
         </message>
         <message>
             <source>Every minute</source>
-            <translation type="unfinished" />
+            <translation>每分鐘</translation>
         </message>
         <message>
             <source>Every 2 minutes</source>
-            <translation type="unfinished" />
+            <translation>每 2 分鐘</translation>
         </message>
         <message>
             <source>Every 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>每 5 分鐘</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">永不</translation>
+            <translation>永不</translation>
         </message>
         <message>
             <source>Grid</source>
-            <translation type="unfinished" />
+            <translation>格線</translation>
         </message>
         <message>
             <source>Colours</source>
-            <translation type="unfinished">色彩</translation>
+            <translation>色彩</translation>
         </message>
         <message>
             <source>Speed</source>
-            <translation type="unfinished">速度</translation>
+            <translation>速度</translation>
         </message>
         <message>
             <source>Colour</source>
-            <translation type="unfinished">彩色</translation>
+            <translation>色彩</translation>
         </message>
         <message>
             <source>Green</source>
-            <translation type="unfinished">綠色</translation>
+            <translation>綠色</translation>
         </message>
         <message>
             <source>Theme colour</source>
-            <translation type="unfinished" />
+            <translation>佈景主題色彩</translation>
         </message>
         <message>
             <source>Amount</source>
-            <translation type="unfinished" />
+            <translation>數量</translation>
         </message>
         <message>
             <source>Sparse to dense</source>
-            <translation type="unfinished" />
+            <translation>稀疏到密集</translation>
         </message>
         <message>
             <source>Rainbow</source>
-            <translation type="unfinished" />
+            <translation>彩虹</translation>
         </message>
         <message>
             <source>Temperatures</source>
-            <translation type="unfinished" />
+            <translation>溫度</translation>
         </message>
         <message>
             <source>Processor, graphics card and liquid cooler</source>
-            <translation type="unfinished" />
+            <translation>處理器、顯示卡和水冷散熱器</translation>
         </message>
         <message>
             <source>%1 minutes</source>
-            <translation type="unfinished">%1 分鐘</translation>
+            <translation>%1 分鐘</translation>
         </message>
         <message>
             <source>Preview</source>
-            <translation type="unfinished" />
+            <translation>預覽</translation>
         </message>
         <message>
             <source>Shows the screen saver now, until you press a key or move the mouse</source>
-            <translation type="unfinished" />
+            <translation>立即顯示螢幕保護程式，直到您按下按鍵或移動滑鼠</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>螢幕保護程式</translation>
         </message>
         <message>
             <source>Shows after a while without using the keyboard or mouse, never over a video or a game</source>
-            <translation type="unfinished" />
+            <translation>在一段時間未使用鍵盤或滑鼠後顯示，絕不會蓋住影片或遊戲</translation>
         </message>
         <message>
             <source>On</source>
-            <translation type="unfinished" />
+            <translation>開啟</translation>
         </message>
         <message>
             <source>Off</source>
-            <translation type="unfinished" />
+            <translation>關閉</translation>
         </message>
         <message>
             <source>Start after</source>
-            <translation type="unfinished" />
+            <translation>啟動時間</translation>
         </message>
         <message>
             <source>Ask for my password when I come back</source>
-            <translation type="unfinished" />
+            <translation>回來時要求輸入我的密碼</translation>
         </message>
         <message>
             <source>The lock screen shows instead of the desktop</source>
-            <translation type="unfinished" />
+            <translation>改為顯示鎖定畫面，而不是桌面</translation>
         </message>
         <message>
             <source>Screen savers</source>
-            <translation type="unfinished" />
+            <translation>螢幕保護程式</translation>
         </message>
         <message>
             <source>No folder chosen yet</source>
-            <translation type="unfinished" />
+            <translation>尚未選擇資料夾</translation>
         </message>
         <message>
             <source>Change folder</source>
-            <translation type="unfinished" />
+            <translation>變更資料夾</translation>
         </message>
         <message>
             <source>Choose a folder</source>
-            <translation type="unfinished" />
+            <translation>選擇資料夾</translation>
         </message>
         <message>
             <source>Screen and sleep</source>
-            <translation type="unfinished">螢幕和睡眠</translation>
+            <translation>螢幕與睡眠</translation>
         </message>
         <message>
             <source>When the screen turns off, which ends the screen saver</source>
-            <translation type="unfinished" />
+            <translation>螢幕關閉時，螢幕保護程式也會結束</translation>
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">螢幕鎖定</translation>
+            <translation>螢幕鎖定</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished">螢幕何時鎖定並要求輸入密碼</translation>
+            <translation>螢幕鎖定並要求輸入密碼時</translation>
         </message>
         <message>
             <source>Choose a folder of pictures</source>
-            <translation type="unfinished" />
+            <translation>選擇圖片資料夾</translation>
         </message>
     </context>
     <context>
@@ -17131,6 +17661,13 @@
         </message>
     </context>
     <context>
+        <name>SecurityKeys</name>
+        <message>
+            <source>Wild OS couldn't change your security keys.</source>
+            <translation>Wild OS 無法變更您的安全性金鑰。</translation>
+        </message>
+    </context>
+    <context>
         <name>Shortcuts</name>
         <message>
             <source>Desktop</source>
@@ -17278,39 +17815,39 @@
         </message>
         <message>
             <source>Open the Start button's menu</source>
-            <translation type="unfinished" />
+            <translation>開啟「開始」按鈕的選單</translation>
         </message>
         <message>
             <source>Open quick settings</source>
-            <translation type="unfinished" />
+            <translation>開啟快速設定</translation>
         </message>
         <message>
             <source>Open the calendar and notifications</source>
-            <translation type="unfinished" />
+            <translation>開啟行事曆和通知</translation>
         </message>
         <message>
             <source>Maximise the window, or snap it up</source>
-            <translation type="unfinished" />
+            <translation>最大化視窗，或向上貼齊</translation>
         </message>
         <message>
             <source>Restore or minimise the window, or snap it down</source>
-            <translation type="unfinished" />
+            <translation>還原或最小化視窗，或向下貼齊</translation>
         </message>
         <message>
             <source>Minimise every window but the one in use</source>
-            <translation type="unfinished" />
+            <translation>最小化使用中視窗以外的所有視窗</translation>
         </message>
         <message>
             <source>Minimise every window</source>
-            <translation type="unfinished" />
+            <translation>最小化所有視窗</translation>
         </message>
         <message>
             <source>Bring back the minimised windows</source>
-            <translation type="unfinished" />
+            <translation>還原已最小化的視窗</translation>
         </message>
         <message>
             <source>Save a screenshot of the whole screen</source>
-            <translation type="unfinished" />
+            <translation>儲存整個螢幕的螢幕擷取畫面</translation>
         </message>
         <message>
             <source>Open notifications</source>
@@ -17632,24 +18169,12 @@
             <translation>PIN</translation>
         </message>
         <message>
-            <source>Signs you in and unlocks the lock screen. Your password still works.</source>
-            <translation>可登入並解除鎖定畫面。您的密碼仍然有效。</translation>
-        </message>
-        <message>
-            <source>A short number that signs you in and unlocks the lock screen instead of your password</source>
-            <translation>一組簡短的數字，可取代密碼進行登入和解除鎖定畫面</translation>
-        </message>
-        <message>
             <source>Remove</source>
             <translation>移除</translation>
         </message>
         <message>
             <source>Security key</source>
             <translation>安全性金鑰</translation>
-        </message>
-        <message>
-            <source>Sign in with a USB or NFC key, like a YubiKey</source>
-            <translation>使用 USB 或 NFC 金鑰登入，例如 YubiKey</translation>
         </message>
         <message>
             <source>Add</source>
@@ -17762,18 +18287,6 @@
         <message>
             <source>Close</source>
             <translation>關閉</translation>
-        </message>
-        <message>
-            <source>Security keys aren't ready yet</source>
-            <translation>安全性金鑰尚未就緒</translation>
-        </message>
-        <message>
-            <source>Wild OS can't sign in with a USB or NFC security key yet. Your password, and your fingerprint if you set one up, keep working as they do now.</source>
-            <translation>Wild OS 目前還無法使用 USB 或 NFC 安全性金鑰登入。您的密碼，以及您設定的指紋，仍會照常運作。</translation>
-        </message>
-        <message>
-            <source>OK</source>
-            <translation>確定</translation>
         </message>
         <message>
             <source>Open your saved passwords</source>
@@ -17902,6 +18415,78 @@
         <message>
             <source>Unlocks the lock screen. The sign-in screen asks for your password while Advanced protection's "Fingerprint and PIN need your password sometimes" is on.</source>
             <translation>解除鎖定畫面。進階保護中的「指紋和 PIN 有時需要密碼」開啟時，登入畫面會要求輸入密碼。</translation>
+        </message>
+        <message>
+            <source>Signs you in, unlocks the lock screen and approves admin prompts. Your password still works.</source>
+            <translation>讓您登入、解除鎖定畫面並核准系統管理員提示。您的密碼仍然有效。</translation>
+        </message>
+        <message>
+            <source>A short number that signs you in, unlocks the lock screen and approves admin prompts instead of your password</source>
+            <translation>一組簡短的數字，可代替密碼讓您登入、解除鎖定畫面並核准系統管理員提示</translation>
+        </message>
+        <message>
+            <source>Sign in with a USB key, like a YubiKey</source>
+            <translation>使用 USB 金鑰 (例如 YubiKey) 登入</translation>
+        </message>
+        <message>
+            <source>Plug in your key, leave the password empty and press Enter, then touch the key. Works at sign-in, the lock screen and admin prompts.</source>
+            <translation>插入金鑰，密碼留空並按 Enter，然後觸碰金鑰。適用於登入、鎖定畫面和系統管理員提示。</translation>
+        </message>
+        <message>
+            <source>Security key added</source>
+            <translation>已新增安全性金鑰</translation>
+        </message>
+        <message>
+            <source>To sign in with %1, plug it in, leave the password empty, press Enter and touch the key. It also gets past USB protection on any port.</source>
+            <translation>若要使用 %1 登入，請插入金鑰，密碼留空，按 Enter 並觸碰金鑰。它也能在任何連接埠上通過 USB 保護。</translation>
+        </message>
+        <message>
+            <source>Security key removed</source>
+            <translation>已移除安全性金鑰</translation>
+        </message>
+        <message>
+            <source>%1 no longer signs you in.</source>
+            <translation>%1 已無法再讓您登入。</translation>
+        </message>
+        <message>
+            <source>The security key was not removed</source>
+            <translation>未移除安全性金鑰</translation>
+        </message>
+        <message>
+            <source>Add a security key</source>
+            <translation>新增安全性金鑰</translation>
+        </message>
+        <message>
+            <source>Touch your security key now. It blinks while it waits.</source>
+            <translation>請立即觸碰您的安全性金鑰。等候期間它會閃爍。</translation>
+        </message>
+        <message>
+            <source>Your key is plugged in. Select Add, approve with your password, then touch the key when it blinks.</source>
+            <translation>您的金鑰已插入。請選取「新增」，以密碼核准，然後在金鑰閃爍時觸碰它。</translation>
+        </message>
+        <message>
+            <source>Plug your security key into any USB port. A YubiKey or any FIDO2 key works.</source>
+            <translation>將您的安全性金鑰插入任何 USB 連接埠。YubiKey 或任何 FIDO2 金鑰皆可。</translation>
+        </message>
+        <message>
+            <source>Your password, PIN and fingerprint keep working. A key that is lost can be removed here.</source>
+            <translation>您的密碼、PIN 和指紋仍可繼續使用。遺失的金鑰可以在這裡移除。</translation>
+        </message>
+        <message>
+            <source>Your security keys</source>
+            <translation>您的安全性金鑰</translation>
+        </message>
+        <message>
+            <source>Each one signs you in on its own. Remove any you no longer have; your password always works.</source>
+            <translation>每把金鑰都能單獨讓您登入。請移除您已不再持有的金鑰；您的密碼一律有效。</translation>
+        </message>
+        <message>
+            <source>Added %1</source>
+            <translation>新增於 %1</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>移除 %1</translation>
         </message>
     </context>
     <context>
@@ -18175,31 +18760,31 @@
         </message>
         <message>
             <source>Left channel</source>
-            <translation type="unfinished" />
+            <translation>左聲道</translation>
         </message>
         <message>
             <source>Balance for the left speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>左側喇叭或耳塞式耳機的平衡</translation>
         </message>
         <message>
             <source>Right channel</source>
-            <translation type="unfinished" />
+            <translation>右聲道</translation>
         </message>
         <message>
             <source>Balance for the right speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>右側喇叭或耳塞式耳機的平衡</translation>
         </message>
         <message>
             <source>Show media controls with the volume</source>
-            <translation type="unfinished" />
+            <translation>隨音量顯示媒體控制項</translation>
         </message>
         <message>
             <source>When you change the volume while something is playing, show what is playing above the volume bar</source>
-            <translation type="unfinished" />
+            <translation>播放內容時變更音量，會在音量列上方顯示正在播放的內容</translation>
         </message>
         <message>
             <source>Input volume</source>
-            <translation type="unfinished" />
+            <translation>輸入音量</translation>
         </message>
     </context>
     <context>
@@ -18485,35 +19070,35 @@
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">移除</translation>
+            <translation>移除</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished">移除 %1</translation>
+            <translation>移除 %1</translation>
         </message>
         <message>
             <source>Apps that offer to start with Wild OS appear here, each with a switch. Add an app to start one yourself.</source>
-            <translation type="unfinished" />
+            <translation>提供隨 Wild OS 啟動的應用程式會顯示在這裡，每個都有開關。新增應用程式即可自行設定啟動。</translation>
         </message>
         <message>
             <source>Add an app</source>
-            <translation type="unfinished">新增應用程式</translation>
+            <translation>新增應用程式</translation>
         </message>
         <message>
             <source>Add an app to start when you sign in</source>
-            <translation type="unfinished" />
+            <translation>新增登入時要啟動的應用程式</translation>
         </message>
         <message>
             <source>Search apps</source>
-            <translation type="unfinished">搜尋應用程式</translation>
+            <translation>搜尋應用程式</translation>
         </message>
         <message>
             <source>No apps match</source>
-            <translation type="unfinished">沒有相符的應用程式</translation>
+            <translation>沒有相符的應用程式</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished">取消</translation>
+            <translation>取消</translation>
         </message>
     </context>
     <context>
@@ -18768,23 +19353,23 @@
         </message>
         <message>
             <source>%1, %2 free</source>
-            <translation type="unfinished" />
+            <translation>%1，可用 %2</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>手寫筆與觸控</translation>
         </message>
         <message>
             <source>Touch</source>
-            <translation type="unfinished">觸控</translation>
+            <translation>觸控</translation>
         </message>
         <message>
             <source>Pen</source>
-            <translation type="unfinished" />
+            <translation>手寫筆</translation>
         </message>
         <message>
             <source>No pen or touch input</source>
-            <translation type="unfinished" />
+            <translation>沒有手寫筆或觸控輸入</translation>
         </message>
     </context>
     <context>
@@ -19317,11 +19902,11 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>輸入法</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>中文、日文、韓文、孟加拉文、印地文、越南文等</translation>
         </message>
     </context>
     <context>
@@ -19654,7 +20239,7 @@
         </message>
         <message>
             <source>Scrolling speed</source>
-            <translation type="unfinished" />
+            <translation>捲動速度</translation>
         </message>
     </context>
     <context>
@@ -19708,51 +20293,51 @@
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>輸入法需要下載</translation>
         </message>
         <message>
             <source>This takes a minute.</source>
-            <translation type="unfinished">這需要大約一分鐘。</translation>
+            <translation>這需要一分鐘。</translation>
         </message>
         <message>
             <source>Wild OS downloads it once, then Windows key + Space switches to it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS 只會下載一次，之後按 Windows 鍵 + Space 即可切換到它。</translation>
         </message>
         <message>
             <source>Download</source>
-            <translation type="unfinished">下載</translation>
+            <translation>下載</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>輸入法</translation>
         </message>
         <message>
             <source>For languages typed on the English keys. Add one and Windows key + Space switches to it, like any keyboard layout.</source>
-            <translation type="unfinished" />
+            <translation>適用於以英文按鍵輸入的語言。新增後，按 Windows 鍵 + Space 即可像切換其他鍵盤配置一樣切換到它。</translation>
         </message>
         <message>
             <source>Added</source>
-            <translation type="unfinished" />
+            <translation>已新增</translation>
         </message>
         <message>
             <source>Needs a download</source>
-            <translation type="unfinished" />
+            <translation>需要下載</translation>
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">移除</translation>
+            <translation>移除</translation>
         </message>
         <message>
             <source>Add</source>
-            <translation type="unfinished">新增</translation>
+            <translation>新增</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished">移除 %1</translation>
+            <translation>移除 %1</translation>
         </message>
         <message>
             <source>Add %1</source>
-            <translation type="unfinished" />
+            <translation>新增 %1</translation>
         </message>
     </context>
     <context>
@@ -20294,93 +20879,93 @@
         </message>
         <message>
             <source>Updates are paused</source>
-            <translation type="unfinished" />
+            <translation>更新已暫停</translation>
         </message>
         <message>
             <source>Updates will resume on %1.</source>
-            <translation type="unfinished" />
+            <translation>更新將於 %1 恢復。</translation>
         </message>
         <message>
             <source>Resume updates</source>
-            <translation type="unfinished" />
+            <translation>繼續更新</translation>
         </message>
         <message>
             <source>Pause updates</source>
-            <translation type="unfinished" />
+            <translation>暫停更新</translation>
         </message>
         <message>
             <source>Paused until %1</source>
-            <translation type="unfinished" />
+            <translation>已暫停到 %1</translation>
         </message>
         <message>
             <source>Stop checking for and installing updates for a while</source>
-            <translation type="unfinished" />
+            <translation>暫時停止檢查和安裝更新</translation>
         </message>
         <message>
             <source>Pause for 1 week</source>
-            <translation type="unfinished" />
+            <translation>暫停 1 週</translation>
         </message>
         <message numerus="yes">
             <source>Pause for %n weeks</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>暫停 %n 週</numerusform>
             </translation>
         </message>
         <message>
             <source>Install updates automatically</source>
-            <translation type="unfinished" />
+            <translation>自動安裝更新</translation>
         </message>
         <message>
             <source>Wild OS updates download and install in the background. You only choose when to restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS 更新會在背景下載並安裝。您只需選擇何時重新啟動。</translation>
         </message>
         <message>
             <source>Wild OS finds updates and waits for you to install them.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS 會尋找更新，並等候您安裝。</translation>
         </message>
         <message>
             <source>Active hours</source>
-            <translation type="unfinished" />
+            <translation>使用時段</translation>
         </message>
         <message>
             <source>Wild OS won't restart for updates between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS 不會在 %1 到 %2 之間為了更新而重新啟動。</translation>
         </message>
         <message>
             <source>Set from when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>根據您使用這部電腦的時間設定。</translation>
         </message>
         <message>
             <source>These change once Wild OS learns when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS 了解您使用這部電腦的時間後，這些時間就會變更。</translation>
         </message>
         <message>
             <source>Adjust active hours</source>
-            <translation type="unfinished" />
+            <translation>調整使用時段</translation>
         </message>
         <message>
             <source>Automatically</source>
-            <translation type="unfinished">自動</translation>
+            <translation>自動</translation>
         </message>
         <message>
             <source>Manually</source>
-            <translation type="unfinished" />
+            <translation>手動</translation>
         </message>
         <message>
             <source>Start and end time</source>
-            <translation type="unfinished" />
+            <translation>開始和結束時間</translation>
         </message>
         <message>
             <source>Start time</source>
-            <translation type="unfinished" />
+            <translation>開始時間</translation>
         </message>
         <message>
             <source>to</source>
-            <translation type="unfinished" />
+            <translation>到</translation>
         </message>
         <message>
             <source>End time</source>
-            <translation type="unfinished" />
+            <translation>結束時間</translation>
         </message>
     </context>
     <context>
@@ -20535,7 +21120,7 @@
         </message>
         <message>
             <source>Something already installed on this PC is in the way of the updates. The technical details below name it.</source>
-            <translation type="unfinished" />
+            <translation>這部電腦上已安裝的某些項目妨礙了更新。下方的技術詳細資料會列出其名稱。</translation>
         </message>
     </context>
     <context>
@@ -20845,7 +21430,7 @@
         <name>WindowsGames</name>
         <message>
             <source>Windows drive</source>
-            <translation type="unfinished" />
+            <translation>Windows 磁碟機</translation>
         </message>
         <message>
             <source>Drive</source>
@@ -20853,7 +21438,7 @@
         </message>
         <message>
             <source>%1 (%2 GB)</source>
-            <translation type="unfinished" />
+            <translation>%1 (%2 GB)</translation>
         </message>
         <message>
             <source>The setting could not be changed.</source>
@@ -20861,23 +21446,23 @@
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>請先從 Store 安裝 Steam，並開啟一次。</translation>
         </message>
         <message>
             <source>The download did not match what Wild OS expects, so it was not used. Try again later.</source>
-            <translation type="unfinished" />
+            <translation>下載內容與 Wild OS 預期的不符，因此未使用。請稍後再試一次。</translation>
         </message>
         <message>
             <source>Wild OS Proton could not be downloaded. Check you're online and try again.</source>
-            <translation type="unfinished" />
+            <translation>無法下載 Wild OS Proton。請確認您已連線到網際網路，然後再試一次。</translation>
         </message>
         <message>
             <source>Windows left this drive hibernated, because Fast Startup is on. In Windows, open Control Panel, Power Options, "Choose what the power buttons do", untick "Turn on fast startup" and shut down. Then try again.</source>
-            <translation type="unfinished" />
+            <translation>由於快速啟動已開啟，Windows 讓此磁碟機保持休眠狀態。請在 Windows 中開啟「控制台」&gt;「電源選項」&gt;「選擇按下電源按鈕時的行為」，取消勾選「開啟快速啟動」並關機。然後再試一次。</translation>
         </message>
         <message>
             <source>Windows did not shut down cleanly last time. Start Windows, shut it down normally, then try again.</source>
-            <translation type="unfinished" />
+            <translation>Windows 上次未正常關機。請啟動 Windows 並正常關機，然後再試一次。</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
@@ -20885,42 +21470,42 @@
         </message>
         <message>
             <source>The drive could not be set up.</source>
-            <translation type="unfinished" />
+            <translation>無法設定此磁碟機。</translation>
         </message>
         <message>
             <source>The drive could not be changed.</source>
-            <translation type="unfinished" />
+            <translation>無法變更此磁碟機。</translation>
         </message>
     </context>
     <context>
         <name>WindowsGamesSection</name>
         <message>
             <source>Windows games</source>
-            <translation type="unfinished" />
+            <translation>Windows 遊戲</translation>
         </message>
         <message>
             <source>Wild OS Proton</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Proton</translation>
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>請先從 Store 安裝 Steam，並開啟一次。</translation>
         </message>
         <message>
             <source>Setting it up…</source>
-            <translation type="unfinished" />
+            <translation>正在設定…</translation>
         </message>
         <message>
             <source>Downloading… %1%</source>
-            <translation type="unfinished" />
+            <translation>正在下載… %1%</translation>
         </message>
         <message>
             <source>Installed. Mods load, games start with a current Microsoft C++ runtime, and HDR works on an HDR screen, with nothing to type in Steam.</source>
-            <translation type="unfinished" />
+            <translation>已安裝。模組可以載入，遊戲會以最新的 Microsoft C++ 執行階段啟動，且 HDR 可在 HDR 螢幕上運作，不需要在 Steam 中輸入任何內容。</translation>
         </message>
         <message>
             <source>Runs Windows games the way they run on Windows: mods load, HDR works on an HDR screen, and known problems are fixed for you. A %1 MB download.</source>
-            <translation type="unfinished" />
+            <translation>以 Windows 上的方式執行 Windows 遊戲：模組可以載入，HDR 可在 HDR 螢幕上運作，已知問題也會為您修正。需下載 %1 MB。</translation>
         </message>
         <message>
             <source>Installed</source>
@@ -20928,19 +21513,19 @@
         </message>
         <message>
             <source>Install</source>
-            <translation type="unfinished" />
+            <translation>安裝</translation>
         </message>
         <message>
             <source>Use it for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>用於所有 Windows 遊戲</translation>
         </message>
         <message>
             <source>Steam picks this up once you close it.</source>
-            <translation type="unfinished" />
+            <translation>關閉 Steam 後，它就會套用此設定。</translation>
         </message>
         <message>
             <source>Steam runs every Windows game with Wild OS Proton unless you choose another in a game's Properties.</source>
-            <translation type="unfinished" />
+            <translation>除非您在遊戲的「內容」中選擇其他版本，否則 Steam 會以 Wild OS Proton 執行所有 Windows 遊戲。</translation>
         </message>
         <message>
             <source>On</source>
@@ -20952,45 +21537,45 @@
         </message>
         <message>
             <source>Use Wild OS Proton for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>所有 Windows 遊戲都使用 Wild OS Proton</translation>
         </message>
         <message>
             <source>HDR in games</source>
-            <translation type="unfinished" />
+            <translation>遊戲中的 HDR</translation>
         </message>
         <message>
             <source>While HDR is on in Display, games that support it can use it. Turn HDR on in the game's own settings too.</source>
-            <translation type="unfinished" />
+            <translation>在「顯示器」中開啟 HDR 時，支援的遊戲就能使用它。也請在遊戲本身的設定中開啟 HDR。</translation>
         </message>
         <message>
             <source>Games installed in Windows</source>
-            <translation type="unfinished" />
+            <translation>安裝在 Windows 中的遊戲</translation>
         </message>
         <message>
             <source>Steam plays the games on these drives without copying them, with their Windows settings and saves. Games you install or remove in Windows show up here the next time you sign in.</source>
-            <translation type="unfinished" />
+            <translation>Steam 會直接執行這些磁碟機上的遊戲而不複製，並沿用其 Windows 設定和存檔。您在 Windows 中安裝或移除的遊戲，會在您下次登入時顯示在這裡。</translation>
         </message>
         <message>
             <source>Not used for games.</source>
-            <translation type="unfinished" />
+            <translation>未用於遊戲。</translation>
         </message>
         <message>
             <source>No Steam games installed on it.</source>
-            <translation type="unfinished" />
+            <translation>上面沒有安裝 Steam 遊戲。</translation>
         </message>
         <message numerus="yes">
             <source>%n game(s) in Steam</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>Steam 中有 %n 款遊戲</numerusform>
             </translation>
         </message>
         <message>
             <source>Stop using</source>
-            <translation type="unfinished" />
+            <translation>停止使用</translation>
         </message>
         <message>
             <source>Use for games</source>
-            <translation type="unfinished" />
+            <translation>用於遊戲</translation>
         </message>
     </context>
     <context>
@@ -21692,51 +22277,51 @@
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>Intel 內建顯示晶片</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>顯示卡</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows 的圖形</translation>
         </message>
         <message>
             <source>Off. Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>關閉。Windows 使用處理器繪圖。</translation>
         </message>
         <message>
             <source>Windows gets it after this PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>這部電腦重新啟動後，Windows 就會取得它。</translation>
         </message>
         <message>
             <source>Windows has a share of the built-in graphics.</source>
-            <translation type="unfinished" />
+            <translation>Windows 使用部分內建顯示晶片。</translation>
         </message>
         <message>
             <source>Windows has the %1. Wild OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>Windows 擁有 %1。這段期間 Wild OS 無法使用它，而且 Windows 會直接關機，而不是儲存到磁碟。</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>在沒有開啟任何 Windows 應用程式的情況下，Windows 下次啟動時會取得部分內建顯示晶片。</translation>
         </message>
         <message>
             <source>Windows gets the %1 when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>在沒有開啟任何 Windows 應用程式的情況下，Windows 下次啟動時會取得 %1。</translation>
         </message>
         <message>
             <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>這部電腦不會自動共用任何項目。請選擇 Wild OS 未使用的圖形裝置，將它交給 Windows。</translation>
         </message>
         <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>這部電腦沒有可與 Windows 共用的圖形裝置，因此 Windows 會使用處理器繪圖。</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>將 %1 交給 Windows</translation>
         </message>
     </context>
     <context>

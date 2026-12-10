@@ -242,13 +242,6 @@
         </message>
     </context>
     <context>
-        <name>AppTile</name>
-        <message>
-            <source>Folder %1</source>
-            <translation>المجلد %1</translation>
-        </message>
-    </context>
-    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -747,9 +740,6 @@
         </message>
     </context>
     <context>
-        <name>EncryptedChip</name>
-    </context>
-    <context>
         <name>Flyout</name>
         <message>
             <source>Or drag a window to a screen edge.</source>
@@ -1097,12 +1087,61 @@
             <source>More keyboard settings</source>
             <translation>المزيد من إعدادات لوحة المفاتيح</translation>
         </message>
-    </context>
-    <context>
-        <name>FolderView</name>
         <message>
-            <source>Folder name</source>
-            <translation>اسم المجلد</translation>
+            <source>just now</source>
+            <translation>الآن</translation>
+        </message>
+        <message>
+            <source>1 min ago</source>
+            <translation>قبل دقيقة</translation>
+        </message>
+        <message>
+            <source>%1 min ago</source>
+            <translation>قبل %1 د</translation>
+        </message>
+        <message>
+            <source>1 hr ago</source>
+            <translation>قبل ساعة</translation>
+        </message>
+        <message>
+            <source>%1 hr ago</source>
+            <translation>قبل %1 س</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>أمس</translation>
+        </message>
+        <message>
+            <source>%1 days ago</source>
+            <translation>قبل %1 يوم</translation>
+        </message>
+        <message>
+            <source>%1%, charging</source>
+            <translation>%1%، قيد الشحن</translation>
+        </message>
+        <message>
+            <source>Phone settings</source>
+            <translation>إعدادات الهاتف</translation>
+        </message>
+        <message>
+            <source>Hotspot</source>
+            <translation>نقطة اتصال</translation>
+        </message>
+        <message>
+            <source>Ring</source>
+            <translation>رنين</translation>
+        </message>
+        <message>
+            <source>From your phone</source>
+            <translation>من هاتفك</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>فتح في الملفات</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>التحديثات متوقفة مؤقتًا</translation>
         </message>
     </context>
     <context>
@@ -1512,6 +1551,10 @@
             <source>Power</source>
             <translation>الطاقة</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>المس مفتاح الأمان</translation>
+        </message>
     </context>
     <context>
         <name>Logout</name>
@@ -1714,6 +1757,10 @@
             <source>Sign in with</source>
             <translation>تسجيل الدخول باستخدام</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>المس مفتاح الأمان</translation>
+        </message>
     </context>
     <context>
         <name>MainBlock</name>
@@ -1802,6 +1849,37 @@
         <message>
             <source>Nothing playing</source>
             <translation>لا شيء قيد التشغيل</translation>
+        </message>
+        <message>
+            <source>Previous track</source>
+            <translation>المقطع السابق</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>إيقاف مؤقت</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>تشغيل</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>المقطع التالي</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaFlyout</name>
+        <message>
+            <source>Now playing</source>
+            <translation>قيد التشغيل الآن</translation>
+        </message>
+        <message>
+            <source>Untitled</source>
+            <translation>بلا عنوان</translation>
+        </message>
+        <message>
+            <source>Nothing playing</source>
+            <translation>لا يوجد شيء قيد التشغيل</translation>
         </message>
         <message>
             <source>Previous track</source>
@@ -1977,10 +2055,6 @@
     <context>
         <name>NotificationsCard</name>
         <message>
-            <source>Turn off notifications from %1</source>
-            <translation>إيقاف الإشعارات من %1</translation>
-        </message>
-        <message>
             <source>Notification settings</source>
             <translation>إعدادات الإشعارات</translation>
         </message>
@@ -2019,6 +2093,61 @@
         <message>
             <source>New notifications from your apps will appear here.</source>
             <translation>ستظهر هنا الإشعارات الجديدة من تطبيقاتك.</translation>
+        </message>
+    </context>
+    <context>
+        <name>OpenMeteoReport</name>
+        <message>
+            <source>Clear</source>
+            <translation>صافٍ</translation>
+        </message>
+        <message>
+            <source>Mostly clear</source>
+            <translation>صافٍ غالبًا</translation>
+        </message>
+        <message>
+            <source>Partly cloudy</source>
+            <translation>غائم جزئيًا</translation>
+        </message>
+        <message>
+            <source>Cloudy</source>
+            <translation>غائم</translation>
+        </message>
+        <message>
+            <source>Fog</source>
+            <translation>ضباب</translation>
+        </message>
+        <message>
+            <source>Drizzle</source>
+            <translation>رذاذ</translation>
+        </message>
+        <message>
+            <source>Freezing rain</source>
+            <translation>مطر متجمد</translation>
+        </message>
+        <message>
+            <source>Light rain</source>
+            <translation>مطر خفيف</translation>
+        </message>
+        <message>
+            <source>Rain</source>
+            <translation>مطر</translation>
+        </message>
+        <message>
+            <source>Light snow</source>
+            <translation>ثلج خفيف</translation>
+        </message>
+        <message>
+            <source>Snow</source>
+            <translation>ثلج</translation>
+        </message>
+        <message>
+            <source>Thunderstorms</source>
+            <translation>عواصف رعدية</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>اليوم</translation>
         </message>
     </context>
     <context>
@@ -2094,6 +2223,14 @@
         <message>
             <source>Best performance</source>
             <translation>أفضل أداء</translation>
+        </message>
+        <message>
+            <source>Camera on</source>
+            <translation>الكاميرا قيد التشغيل</translation>
+        </message>
+        <message>
+            <source>Camera off</source>
+            <translation>الكاميرا متوقفة</translation>
         </message>
     </context>
     <context>
@@ -2216,6 +2353,17 @@
         <message>
             <source>Use the arrow keys to pick a zone, then press Enter.</source>
             <translation>استخدم مفاتيح الأسهم لاختيار منطقة، ثم اضغط Enter.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PinnedArea</name>
+        <message>
+            <source>Folder</source>
+            <translation>مجلد</translation>
+        </message>
+        <message>
+            <source>Folder name</source>
+            <translation>اسم المجلد</translation>
         </message>
     </context>
     <context>
@@ -2455,6 +2603,13 @@
         </message>
     </context>
     <context>
+        <name>Splash</name>
+        <message>
+            <source>Welcome</source>
+            <translation>مرحبًا</translation>
+        </message>
+    </context>
+    <context>
         <name>StartButton</name>
         <message>
             <source>Start</source>
@@ -2550,6 +2705,17 @@
         <message>
             <source>Shut down</source>
             <translation>إيقاف التشغيل</translation>
+        </message>
+    </context>
+    <context>
+        <name>StartingCard</name>
+        <message>
+            <source>Starting %1</source>
+            <translation>جارٍ بدء %1</translation>
+        </message>
+        <message>
+            <source>Starting</source>
+            <translation>جارٍ البدء</translation>
         </message>
     </context>
     <context>
@@ -2933,6 +3099,17 @@
         </message>
     </context>
     <context>
+        <name>VietnamPlaces</name>
+        <message>
+            <source>before July 2025</source>
+            <translation>قبل يوليو 2025</translation>
+        </message>
+        <message>
+            <source>Vietnam</source>
+            <translation>فيتنام</translation>
+        </message>
+    </context>
+    <context>
         <name>VpnPage</name>
         <message>
             <source>Connected</source>
@@ -3047,6 +3224,14 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>لم يتم العثور على أماكن. تحقق من الإملاء أو جرّب بلدة أكبر قريبة.</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>جارٍ البحث عنه على الخريطة</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>هذا المكان غير موجود على الخريطة بعد. جرّب المنطقة أو المحافظة التابع لها.</translation>
         </message>
     </context>
     <context>
@@ -3190,6 +3375,14 @@
         <message>
             <source>Network settings</source>
             <translation>إعدادات الشبكة</translation>
+        </message>
+        <message>
+            <source>Asking your phone to share its connection</source>
+            <translation>جارٍ مطالبة هاتفك بمشاركة اتصاله</translation>
+        </message>
+        <message>
+            <source>Instant hotspot, no password needed</source>
+            <translation>نقطة اتصال فورية، بدون كلمة مرور</translation>
         </message>
     </context>
     <context>
@@ -4527,6 +4720,94 @@
         <message>
             <source>To switch, press Windows key + Space</source>
             <translation>للتبديل، اضغط مفتاح Windows + مسافة</translation>
+        </message>
+        <message>
+            <source>Turn off notifications from %1</source>
+            <translation>إيقاف الإشعارات من %1</translation>
+        </message>
+        <message>
+            <source>Notification settings</source>
+            <translation>إعدادات الإشعارات</translation>
+        </message>
+        <message>
+            <source>Downloading %1</source>
+            <translation>جارٍ تنزيل %1</translation>
+        </message>
+        <message>
+            <source>Setting up %1</source>
+            <translation>جارٍ إعداد %1</translation>
+        </message>
+        <message>
+            <source>%1's installer is asking something</source>
+            <translation>مثبّت %1 يطرح سؤالًا</translation>
+        </message>
+        <message>
+            <source>%1 needs your password to carry on</source>
+            <translation>يحتاج %1 إلى كلمة المرور للمتابعة</translation>
+        </message>
+        <message>
+            <source>Installing %1</source>
+            <translation>جارٍ تثبيت %1</translation>
+        </message>
+        <message>
+            <source>Waiting for you. Click to show.</source>
+            <translation>في انتظارك. انقر للعرض.</translation>
+        </message>
+        <message>
+            <source>%1. Click to show.</source>
+            <translation>%1. انقر للعرض.</translation>
+        </message>
+        <message>
+            <source>Click to show.</source>
+            <translation>انقر للعرض.</translation>
+        </message>
+        <message>
+            <source>Installs</source>
+            <translation>عمليات التثبيت</translation>
+        </message>
+        <message>
+            <source>No phone linked</source>
+            <translation>لا يوجد هاتف مرتبط</translation>
+        </message>
+        <message>
+            <source>%1, not connected</source>
+            <translation>%1، غير متصل</translation>
+        </message>
+        <message>
+            <source>%1, %2% battery</source>
+            <translation>%1، البطارية %2%</translation>
+        </message>
+        <message>
+            <source>%1, connected</source>
+            <translation>%1، متصل</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>الهاتف</translation>
+        </message>
+        <message>
+            <source>Desktop %1</source>
+            <translation>سطح المكتب %1</translation>
+        </message>
+        <message>
+            <source>New desktop</source>
+            <translation>سطح مكتب جديد</translation>
+        </message>
+        <message>
+            <source>Move to</source>
+            <translation>نقل إلى</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>ستُستأنف التحديثات في %1.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>التحديثات متوقفة مؤقتًا</translation>
+        </message>
+        <message>
+            <source>Wild OS updates install by themselves. You can keep working.</source>
+            <translation>تُثبَّت تحديثات Wild OS تلقائيًا. يمكنك مواصلة العمل.</translation>
         </message>
     </context>
     <context>

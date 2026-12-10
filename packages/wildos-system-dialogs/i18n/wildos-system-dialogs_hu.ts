@@ -91,6 +91,10 @@
             <source>Approve on your phone</source>
             <translation>Jóváhagyás a telefonon</translation>
         </message>
+        <message>
+            <source>Touch your security key.</source>
+            <translation>Érintse meg a biztonsági kulcsot.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -708,6 +712,22 @@
         <message>
             <source>No</source>
             <translation>Nem</translation>
+        </message>
+        <message>
+            <source>Your password or PIN (%1)</source>
+            <translation>A jelszava vagy PIN-kódja (%1)</translation>
+        </message>
+        <message>
+            <source>Password or PIN for %1</source>
+            <translation>Jelszó vagy PIN-kód ehhez: %1</translation>
+        </message>
+        <message>
+            <source>Administrator password or PIN (%1)</source>
+            <translation>Rendszergazdai jelszó vagy PIN-kód (%1)</translation>
+        </message>
+        <message>
+            <source>Or plug in your security key, leave this empty and select Yes.</source>
+            <translation>Vagy csatlakoztassa a biztonsági kulcsot, hagyja ezt üresen, és válassza az Igen lehetőséget.</translation>
         </message>
     </context>
     <context>

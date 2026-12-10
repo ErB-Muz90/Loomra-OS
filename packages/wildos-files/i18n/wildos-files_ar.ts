@@ -98,6 +98,10 @@
             <source>Details</source>
             <translation>التفاصيل</translation>
         </message>
+        <message>
+            <source>Rewind</source>
+            <translation>الرجوع بالزمن</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -171,6 +175,13 @@
         <message>
             <source>Created</source>
             <translation>تاريخ الإنشاء</translation>
+        </message>
+    </context>
+    <context>
+        <name>DetailsView</name>
+        <message>
+            <source>Select all</source>
+            <translation>تحديد الكل</translation>
         </message>
     </context>
     <context>
@@ -278,6 +289,18 @@
             <source>Type the address as \\computer\folder, such as \\nas\Media</source>
             <translation>اكتب العنوان بالشكل \\computer\folder، مثل \\nas\Media</translation>
         </message>
+        <message>
+            <source>Disc image</source>
+            <translation>صورة قرص</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. Check that you can read it, then try again.</source>
+            <translation>تعذر فتح صورة القرص هذه. تحقق من أن لديك إذن قراءتها، ثم حاول مرة أخرى.</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
+            <translation>تعذر فتح صورة القرص هذه. قد تكون تالفة، أو ليست من أنواع صور الأقراص التي يستطيع Wild OS قراءتها.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -307,11 +330,11 @@
         </message>
         <message>
             <source>Select Continue to open it as an administrator. You will be asked for your password.</source>
-            <translation type="unfinished" />
+            <translation>اختر متابعة لفتحه كمسؤول. سيُطلب منك إدخال كلمة المرور.</translation>
         </message>
         <message>
             <source>Continue</source>
-            <translation type="unfinished">متابعة</translation>
+            <translation>متابعة</translation>
         </message>
     </context>
     <context>
@@ -371,34 +394,6 @@
         <message>
             <source>Network sharing did not change. Your account may need to be allowed to share folders (the sambashare group).</source>
             <translation>لم تتغير مشاركة الشبكة. قد يحتاج حسابك إلى إذن لمشاركة المجلدات (مجموعة sambashare).</translation>
-        </message>
-        <message>
-            <source>%1, changed %2</source>
-            <translation>%1، تاريخ التغيير %2</translation>
-        </message>
-        <message>
-            <source>Restore this version?</source>
-            <translation>هل تريد استعادة هذا الإصدار؟</translation>
-        </message>
-        <message>
-            <source>%1 will be replaced with the earlier copy. You cannot undo this.</source>
-            <translation>سيُستبدل %1 بالنسخة الأقدم. لا يمكنك التراجع عن هذا.</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>استعادة</translation>
-        </message>
-        <message>
-            <source>restore this</source>
-            <translation>استعادة هذا</translation>
-        </message>
-        <message>
-            <source>Copy made: %1</source>
-            <translation>تم إنشاء نسخة: %1</translation>
-        </message>
-        <message>
-            <source>copy this</source>
-            <translation>نسخ هذا</translation>
         </message>
         <message>
             <source>A name cannot contain /. Try a different name.</source>
@@ -756,6 +751,42 @@
             <source>Open in safe box</source>
             <translation>الفتح في الصندوق الآمن</translation>
         </message>
+        <message>
+            <source>PC nearby…</source>
+            <translation>كمبيوتر قريب…</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the device is connected with Send files on.</source>
+            <translation>لم تُرسل الملفات. تحقق من أن الجهاز متصل وأن إرسال الملفات قيد التشغيل.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Only files on this PC can be sent.</source>
+            <translation>لم تُرسل بعض الملفات. لا يمكن إرسال سوى الملفات الموجودة على هذا الكمبيوتر.</translation>
+        </message>
+        <message>
+            <source>Redo move</source>
+            <translation>إعادة النقل</translation>
+        </message>
+        <message>
+            <source>Redo copy</source>
+            <translation>إعادة النسخ</translation>
+        </message>
+        <message>
+            <source>Redo rename</source>
+            <translation>إعادة إعادة التسمية</translation>
+        </message>
+        <message>
+            <source>Redo delete</source>
+            <translation>إعادة الحذف</translation>
+        </message>
+        <message>
+            <source>Redo new folder</source>
+            <translation>إعادة إنشاء المجلد الجديد</translation>
+        </message>
+        <message>
+            <source>Redo</source>
+            <translation>إعادة</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1079,6 +1110,130 @@
             <source>Disconnect</source>
             <translation>قطع الاتصال</translation>
         </message>
+        <message>
+            <source>Saved versions of %1</source>
+            <translation>الإصدارات المحفوظة من %1</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>الآن</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>إرجاع كنسخة</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>إرجاع</translation>
+        </message>
+        <message>
+            <source>Looking on the backup drive…</source>
+            <translation>جارٍ البحث في محرك النسخ الاحتياطي…</translation>
+        </message>
+        <message>
+            <source>No earlier versions yet.</source>
+            <translation>لا توجد إصدارات سابقة بعد.</translation>
+        </message>
+        <message>
+            <source>Item check boxes</source>
+            <translation>خانات اختيار العناصر</translation>
+        </message>
+        <message>
+            <source>Group by</source>
+            <translation>تجميع حسب</translation>
+        </message>
+        <message>
+            <source>(None)</source>
+            <translation>(بلا)</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>الاسم</translation>
+        </message>
+        <message>
+            <source>Date modified</source>
+            <translation>تاريخ التعديل</translation>
+        </message>
+        <message>
+            <source>Type</source>
+            <translation>النوع</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>الحجم</translation>
+        </message>
+        <message>
+            <source>Apply to all folders</source>
+            <translation>تطبيق على كل المجلدات</translation>
+        </message>
+        <message>
+            <source>Reset all folders</source>
+            <translation>إعادة تعيين كل المجلدات</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>الخصوصية</translation>
+        </message>
+        <message>
+            <source>Show recently used files</source>
+            <translation>إظهار الملفات المستخدمة مؤخرًا</translation>
+        </message>
+        <message>
+            <source>Show frequently used folders</source>
+            <translation>إظهار المجلدات المستخدمة كثيرًا</translation>
+        </message>
+        <message>
+            <source>Clear Files history</source>
+            <translation>مسح سجل الملفات</translation>
+        </message>
+        <message>
+            <source>Mount</source>
+            <translation>تحميل</translation>
+        </message>
+        <message>
+            <source>Remove from Favourites</source>
+            <translation>إزالة من المفضلة</translation>
+        </message>
+        <message>
+            <source>Add to Favourites</source>
+            <translation>إضافة إلى المفضلة</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>الرجوع بالزمن</translation>
+        </message>
+        <message>
+            <source>Open file location</source>
+            <translation>فتح موقع الملف</translation>
+        </message>
+        <message>
+            <source>Remove from list</source>
+            <translation>إزالة من القائمة</translation>
+        </message>
+        <message>
+            <source>Unpin from Quick access</source>
+            <translation>إلغاء التثبيت من الوصول السريع</translation>
+        </message>
+        <message>
+            <source>Pin to Quick access</source>
+            <translation>تثبيت في الوصول السريع</translation>
+        </message>
+        <message>
+            <source>Remove from Quick access</source>
+            <translation>إزالة من الوصول السريع</translation>
+        </message>
+        <message>
+            <source>Clear Files history?</source>
+            <translation>هل تريد مسح سجل الملفات؟</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
+            <translation>ستنسى الرئيسية الملفات التي فتحتها مؤخرًا والمجلدات التي تفتحها أكثر من غيرها. وتُمسح الملفات الموصى بها في ابدأ أيضًا. تبقى ملفاتك ومفضلتك كما هي.</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>مسح</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>
@@ -1220,15 +1375,115 @@
         </message>
         <message>
             <source>Administrator</source>
-            <translation type="unfinished" />
+            <translation>المسؤول</translation>
         </message>
         <message>
             <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation type="unfinished" />
+            <translation>فتحت هذا المجلد كمسؤول. أي تغيير هنا يغيّر Wild OS نفسه، لذا كن حذرًا.</translation>
         </message>
         <message>
             <source>Network drive</source>
             <translation>محرك أقراص الشبكة</translation>
+        </message>
+        <message>
+            <source>Date created</source>
+            <translation>تاريخ الإنشاء</translation>
+        </message>
+        <message>
+            <source>Dimensions</source>
+            <translation>الأبعاد</translation>
+        </message>
+        <message>
+            <source>Length</source>
+            <translation>المدة</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>المؤلفون</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>اليوم</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>أمس</translation>
+        </message>
+        <message>
+            <source>Earlier this week</source>
+            <translation>في وقت سابق من هذا الأسبوع</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>الأسبوع الماضي</translation>
+        </message>
+        <message>
+            <source>Earlier this month</source>
+            <translation>في وقت سابق من هذا الشهر</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>الشهر الماضي</translation>
+        </message>
+        <message>
+            <source>Earlier this year</source>
+            <translation>في وقت سابق من هذا العام</translation>
+        </message>
+        <message>
+            <source>A long time ago</source>
+            <translation>منذ وقت طويل</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>فارغ</translation>
+        </message>
+        <message>
+            <source>Tiny (under 16 KB)</source>
+            <translation>صغير جدًا (أقل من 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>صغير (16 KB إلى 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>متوسط (1 إلى 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>كبير (128 MB إلى 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>ضخم (1 إلى 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>هائل (أكثر من 4 GB)</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>أخرى</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>التاريخ</translation>
+        </message>
+        <message>
+            <source>File location</source>
+            <translation>موقع الملف</translation>
+        </message>
+        <message>
+            <source>Folders</source>
+            <translation>المجلدات</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>المفضلة</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>الأخيرة</translation>
         </message>
     </context>
     <context>
@@ -1471,10 +1726,28 @@
         </message>
     </context>
     <context>
+        <name>GroupHeader</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1، %2</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+    </context>
+    <context>
         <name>ImageProviders</name>
         <message>
             <source>No preview</source>
             <translation>لا توجد معاينة</translation>
+        </message>
+    </context>
+    <context>
+        <name>ItemCheck</name>
+        <message>
+            <source>Select %1</source>
+            <translation>تحديد %1</translation>
         </message>
     </context>
     <context>
@@ -1550,6 +1823,21 @@
         </message>
     </context>
     <context>
+        <name>LinkedDevices</name>
+        <message>
+            <source>Phone</source>
+            <translation>الهاتف</translation>
+        </message>
+        <message>
+            <source>PC</source>
+            <translation>الكمبيوتر</translation>
+        </message>
+        <message>
+            <source>%1 (not connected)</source>
+            <translation>%1 (غير متصل)</translation>
+        </message>
+    </context>
+    <context>
         <name>MapDriveDialog</name>
         <message>
             <source>Map network drive</source>
@@ -1605,6 +1893,29 @@
         <message>
             <source>Search</source>
             <translation>بحث</translation>
+        </message>
+    </context>
+    <context>
+        <name>NearbyDialog</name>
+        <message>
+            <source>Send to a PC nearby</source>
+            <translation>إرسال إلى كمبيوتر قريب</translation>
+        </message>
+        <message>
+            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>أجهزة كمبيوتر تعمل بنظام Wild OS على هذه الشبكة وغير مرتبطة بهذا الكمبيوتر. يسأل الكمبيوتر الآخر قبل وصول أي شيء.</translation>
+        </message>
+        <message>
+            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
+            <translation>جارٍ البحث عن أجهزة كمبيوتر قريبة. يجب أن تعمل بنظام Wild OS، وأن تكون هذه الشبكة معيّنة كشبكة منزلية على كليهما.</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>إرسال</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>إلغاء</translation>
         </message>
     </context>
     <context>
@@ -1670,7 +1981,7 @@
         </message>
         <message>
             <source>Phone</source>
-            <translation type="unfinished" />
+            <translation>الهاتف</translation>
         </message>
     </context>
     <context>
@@ -1732,10 +2043,6 @@
         <message>
             <source>Details</source>
             <translation>التفاصيل</translation>
-        </message>
-        <message>
-            <source>Previous versions</source>
-            <translation>الإصدارات السابقة</translation>
         </message>
         <message>
             <source>Name</source>
@@ -1882,40 +2189,27 @@
             <translation>لا يحمل هذا الملف أي تفاصيل أخرى، مثل المؤلف أو الكاميرا.</translation>
         </message>
         <message>
-            <source>Earlier copies kept by the drive's snapshots, newest first.</source>
-            <translation>النسخ الأقدم التي تحتفظ بها لقطات محرك الأقراص، الأحدث أولًا.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>فتح</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>استعادة</translation>
-        </message>
-        <message>
-            <source>No previous versions</source>
-            <translation>لا توجد إصدارات سابقة</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this folder. Make a copy now to keep one by hand.</source>
-            <translation>لا يحتفظ محرك الأقراص هذا بلقطات، لذلك لا توجد نسخ أقدم من هذا المجلد. أنشئ نسخة الآن للاحتفاظ بواحدة يدويًا.</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this file. Make a copy now to keep one by hand.</source>
-            <translation>لا يحتفظ محرك الأقراص هذا بلقطات، لذلك لا توجد نسخ أقدم من هذا الملف. أنشئ نسخة الآن للاحتفاظ بواحدة يدويًا.</translation>
-        </message>
-        <message>
-            <source>Make a copy now</source>
-            <translation>إنشاء نسخة الآن</translation>
-        </message>
-        <message>
             <source>Cancel</source>
             <translation>إلغاء الأمر</translation>
         </message>
         <message>
             <source>OK</source>
             <translation>موافق</translation>
+        </message>
+    </context>
+    <context>
+        <name>QuickAccess</name>
+        <message>
+            <source>Quick access</source>
+            <translation>الوصول السريع</translation>
+        </message>
+        <message>
+            <source>Files you open will show here, and files you add to Favourites from their menu.</source>
+            <translation>ستظهر هنا الملفات التي تفتحها، والملفات التي تضيفها إلى المفضلة من قائمتها.</translation>
+        </message>
+        <message>
+            <source>Files you add to Favourites from their menu will show here.</source>
+            <translation>ستظهر هنا الملفات التي تضيفها إلى المفضلة من قائمتها.</translation>
         </message>
     </context>
     <context>
@@ -2005,6 +2299,227 @@
         <message>
             <source>New name</source>
             <translation>الاسم الجديد</translation>
+        </message>
+    </context>
+    <context>
+        <name>Rewind</name>
+        <message>
+            <source>Plug in your backup drive to go back this far.</source>
+            <translation>صِل محرك النسخ الاحتياطي للرجوع إلى هذا الحد.</translation>
+        </message>
+        <message>
+            <source>Open Backup and type its password to go back this far.</source>
+            <translation>افتح النسخ الاحتياطي واكتب كلمة المرور الخاصة به للرجوع إلى هذا الحد.</translation>
+        </message>
+        <message>
+            <source>The backup drive is busy. Try again in a few minutes.</source>
+            <translation>محرك النسخ الاحتياطي مشغول. حاول مرة أخرى بعد بضع دقائق.</translation>
+        </message>
+        <message>
+            <source>The backup drive couldn't be read.</source>
+            <translation>تعذرت قراءة محرك النسخ الاحتياطي.</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>الآن</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minute(s) ago</source>
+            <translation>
+                <numerusform>قبل %n دقيقة</numerusform>
+                <numerusform>قبل %n دقيقة</numerusform>
+                <numerusform>قبل %n دقيقتين</numerusform>
+                <numerusform>قبل %n دقائق</numerusform>
+                <numerusform>قبل %n دقيقة</numerusform>
+                <numerusform>قبل %n دقيقة</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n hour(s) ago</source>
+            <translation>
+                <numerusform>قبل %n ساعة</numerusform>
+                <numerusform>قبل %n ساعة</numerusform>
+                <numerusform>قبل %n ساعتين</numerusform>
+                <numerusform>قبل %n ساعات</numerusform>
+                <numerusform>قبل %n ساعة</numerusform>
+                <numerusform>قبل %n ساعة</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>أمس</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n day(s) ago</source>
+            <translation>
+                <numerusform>قبل %n يوم</numerusform>
+                <numerusform>قبل %n يوم</numerusform>
+                <numerusform>قبل %n يومين</numerusform>
+                <numerusform>قبل %n أيام</numerusform>
+                <numerusform>قبل %n يومًا</numerusform>
+                <numerusform>قبل %n يوم</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n week(s) ago</source>
+            <translation>
+                <numerusform>قبل %n أسبوع</numerusform>
+                <numerusform>قبل %n أسبوع</numerusform>
+                <numerusform>قبل %n أسبوعين</numerusform>
+                <numerusform>قبل %n أسابيع</numerusform>
+                <numerusform>قبل %n أسبوعًا</numerusform>
+                <numerusform>قبل %n أسبوع</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n month(s) ago</source>
+            <translation>
+                <numerusform>قبل %n شهر</numerusform>
+                <numerusform>قبل %n شهر</numerusform>
+                <numerusform>قبل %n شهرين</numerusform>
+                <numerusform>قبل %n أشهر</numerusform>
+                <numerusform>قبل %n شهرًا</numerusform>
+                <numerusform>قبل %n شهر</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n year(s) ago</source>
+            <translation>
+                <numerusform>قبل %n سنة</numerusform>
+                <numerusform>قبل %n سنة</numerusform>
+                <numerusform>قبل %n سنتين</numerusform>
+                <numerusform>قبل %n سنوات</numerusform>
+                <numerusform>قبل %n سنة</numerusform>
+                <numerusform>قبل %n سنة</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Your backup drive keeps one each day.</source>
+            <translation>يحتفظ محرك النسخ الاحتياطي بنسخة واحدة كل يوم.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one every 15 minutes that a file has changed.</source>
+            <translation>يحفظ الرجوع بالزمن نسخة كل 15 دقيقة يتغير فيها الملف.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each day that a file has changed.</source>
+            <translation>يحفظ الرجوع بالزمن نسخة كل يوم يتغير فيه الملف.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each hour that a file has changed.</source>
+            <translation>يحفظ الرجوع بالزمن نسخة كل ساعة يتغير فيها الملف.</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Backup isn't installed.</source>
+            <translation>النسخ الاحتياطي غير مثبت.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be opened.</source>
+            <translation>تعذر فتح ذلك الإصدار.</translation>
+        </message>
+        <message>
+            <source>The copy couldn't be made.</source>
+            <translation>تعذر إنشاء النسخة.</translation>
+        </message>
+        <message>
+            <source>Copy made: %1</source>
+            <translation>تم إنشاء نسخة: %1</translation>
+        </message>
+        <message>
+            <source>Today's version couldn't be kept, so nothing was put back.</source>
+            <translation>تعذر الاحتفاظ بإصدار اليوم، لذلك لم يُرجَع أي شيء.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be put back.</source>
+            <translation>تعذر إرجاع ذلك الإصدار.</translation>
+        </message>
+        <message>
+            <source>%1 is back to how it was %2.</source>
+            <translation>عاد %1 إلى ما كان عليه %2.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindBar</name>
+        <message>
+            <source>This is the folder as it is now. Nothing here can be changed while Rewind is open.</source>
+            <translation>هذا هو المجلد كما هو الآن. لا يمكن تغيير أي شيء هنا ما دام الرجوع بالزمن مفتوحًا.</translation>
+        </message>
+        <message>
+            <source>This is how the folder was. Nothing here can be changed.</source>
+            <translation>هكذا كان المجلد. لا يمكن تغيير أي شيء هنا.</translation>
+        </message>
+        <message>
+            <source>Back to now</source>
+            <translation>العودة إلى الآن</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindDock</name>
+        <message>
+            <source>Drag the timeline back to see earlier versions.</source>
+            <translation>اسحب الخط الزمني إلى الوراء لرؤية الإصدارات السابقة.</translation>
+        </message>
+        <message>
+            <source>Pick a file to put it back.</source>
+            <translation>اختر ملفًا لإرجاعه.</translation>
+        </message>
+        <message>
+            <source>%1 comes back to this folder.</source>
+            <translation>سيعود %1 إلى هذا المجلد.</translation>
+        </message>
+        <message>
+            <source>%1 is the same now as it was then.</source>
+            <translation>%1 هو نفسه الآن كما كان حينها.</translation>
+        </message>
+        <message>
+            <source>%1 can come back as a copy from %2.</source>
+            <translation>يمكن إرجاع %1 كنسخة من %2.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version is kept in Rewind.</source>
+            <translation>سيعود %1 إلى ما كان عليه %2. يُحتفظ بإصدار اليوم في الرجوع بالزمن.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version goes to the Recycle Bin.</source>
+            <translation>سيعود %1 إلى ما كان عليه %2. ينتقل إصدار اليوم إلى سلة المحذوفات.</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>الخط الزمني</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>إرجاع كنسخة</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>إرجاع</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindFolder</name>
+        <message>
+            <source>This folder wasn't in that backup.</source>
+            <translation>لم يكن هذا المجلد في تلك النسخة الاحتياطية.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindView</name>
+        <message>
+            <source>Deleted since</source>
+            <translation>محذوف منذ ذلك الحين</translation>
+        </message>
+        <message>
+            <source>Different from now</source>
+            <translation>مختلف عن الآن</translation>
+        </message>
+        <message>
+            <source>This folder was empty then.</source>
+            <translation>كان هذا المجلد فارغًا حينها.</translation>
         </message>
     </context>
     <context>

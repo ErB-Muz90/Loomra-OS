@@ -91,6 +91,10 @@
             <source>Approve on your phone</source>
             <translation>I-approve sa phone mo</translation>
         </message>
+        <message>
+            <source>Touch your security key.</source>
+            <translation>Tapikin ang iyong security key.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -709,6 +713,22 @@
         <message>
             <source>No</source>
             <translation>Hindi</translation>
+        </message>
+        <message>
+            <source>Your password or PIN (%1)</source>
+            <translation>Ang password o PIN mo (%1)</translation>
+        </message>
+        <message>
+            <source>Password or PIN for %1</source>
+            <translation>Password o PIN para sa %1</translation>
+        </message>
+        <message>
+            <source>Administrator password or PIN (%1)</source>
+            <translation>Password o PIN ng administrator (%1)</translation>
+        </message>
+        <message>
+            <source>Or plug in your security key, leave this empty and select Yes.</source>
+            <translation>O isaksak ang iyong security key, iwanang blangko ito at piliin ang Oo.</translation>
         </message>
     </context>
     <context>

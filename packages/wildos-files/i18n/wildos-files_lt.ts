@@ -98,6 +98,10 @@
             <source>Details</source>
             <translation>Išsamiau</translation>
         </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Atsukimas</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -171,6 +175,13 @@
         <message>
             <source>Created</source>
             <translation>Sukurta</translation>
+        </message>
+    </context>
+    <context>
+        <name>DetailsView</name>
+        <message>
+            <source>Select all</source>
+            <translation>Pasirinkti viską</translation>
         </message>
     </context>
     <context>
@@ -278,6 +289,18 @@
             <source>Type the address as \\computer\folder, such as \\nas\Media</source>
             <translation>Įveskite adresą kaip \\computer\folder, pavyzdžiui, \\nas\Media</translation>
         </message>
+        <message>
+            <source>Disc image</source>
+            <translation>Disko vaizdas</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. Check that you can read it, then try again.</source>
+            <translation>Šio disko vaizdo nepavyko atidaryti. Patikrinkite, ar galite jį skaityti, ir bandykite dar kartą.</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
+            <translation>Šio disko vaizdo nepavyko atidaryti. Jis gali būti sugadintas arba tokio disko vaizdo Wild OS perskaityti negali.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -307,11 +330,11 @@
         </message>
         <message>
             <source>Select Continue to open it as an administrator. You will be asked for your password.</source>
-            <translation type="unfinished" />
+            <translation>Pasirinkite Tęsti, kad atidarytumėte kaip administratorius. Bus paprašyta jūsų slaptažodžio.</translation>
         </message>
         <message>
             <source>Continue</source>
-            <translation type="unfinished">Tęsti</translation>
+            <translation>Tęsti</translation>
         </message>
     </context>
     <context>
@@ -371,34 +394,6 @@
         <message>
             <source>Network sharing did not change. Your account may need to be allowed to share folders (the sambashare group).</source>
             <translation>Tinklo bendrinimas nepasikeitė. Gali reikėti leisti jūsų paskyrai bendrinti aplankus (grupė sambashare).</translation>
-        </message>
-        <message>
-            <source>%1, changed %2</source>
-            <translation>%1, pakeista %2</translation>
-        </message>
-        <message>
-            <source>Restore this version?</source>
-            <translation>Atkurti šią versiją?</translation>
-        </message>
-        <message>
-            <source>%1 will be replaced with the earlier copy. You cannot undo this.</source>
-            <translation>%1 bus pakeistas ankstesne kopija. To anuliuoti negalima.</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>Atkurti</translation>
-        </message>
-        <message>
-            <source>restore this</source>
-            <translation>atkurti tai</translation>
-        </message>
-        <message>
-            <source>Copy made: %1</source>
-            <translation>Kopija sukurta: %1</translation>
-        </message>
-        <message>
-            <source>copy this</source>
-            <translation>kopijuoti tai</translation>
         </message>
         <message>
             <source>A name cannot contain /. Try a different name.</source>
@@ -756,6 +751,42 @@
             <source>Open in safe box</source>
             <translation>Atidaryti saugioje dėžėje</translation>
         </message>
+        <message>
+            <source>PC nearby…</source>
+            <translation>Netoliese esantis kompiuteris…</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the device is connected with Send files on.</source>
+            <translation>Failai neišsiųsti. Patikrinkite, ar įrenginys prijungtas ir įjungtas failų siuntimas.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Only files on this PC can be sent.</source>
+            <translation>Kai kurie failai neišsiųsti. Siųsti galima tik šiame kompiuteryje esančius failus.</translation>
+        </message>
+        <message>
+            <source>Redo move</source>
+            <translation>Perdaryti perkėlimą</translation>
+        </message>
+        <message>
+            <source>Redo copy</source>
+            <translation>Perdaryti kopijavimą</translation>
+        </message>
+        <message>
+            <source>Redo rename</source>
+            <translation>Perdaryti pervadinimą</translation>
+        </message>
+        <message>
+            <source>Redo delete</source>
+            <translation>Perdaryti naikinimą</translation>
+        </message>
+        <message>
+            <source>Redo new folder</source>
+            <translation>Perdaryti naują aplanką</translation>
+        </message>
+        <message>
+            <source>Redo</source>
+            <translation>Perdaryti</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1079,6 +1110,130 @@
             <source>Disconnect</source>
             <translation>Atjungti</translation>
         </message>
+        <message>
+            <source>Saved versions of %1</source>
+            <translation>Įrašytos %1 versijos</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Dabar</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>Grąžinti kaip kopiją</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>Grąžinti</translation>
+        </message>
+        <message>
+            <source>Looking on the backup drive…</source>
+            <translation>Ieškoma atsarginių kopijų diske…</translation>
+        </message>
+        <message>
+            <source>No earlier versions yet.</source>
+            <translation>Ankstesnių versijų dar nėra.</translation>
+        </message>
+        <message>
+            <source>Item check boxes</source>
+            <translation>Elementų žymimieji langeliai</translation>
+        </message>
+        <message>
+            <source>Group by</source>
+            <translation>Grupuoti pagal</translation>
+        </message>
+        <message>
+            <source>(None)</source>
+            <translation>(Nėra)</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Pavadinimas</translation>
+        </message>
+        <message>
+            <source>Date modified</source>
+            <translation>Keitimo data</translation>
+        </message>
+        <message>
+            <source>Type</source>
+            <translation>Tipas</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>Dydis</translation>
+        </message>
+        <message>
+            <source>Apply to all folders</source>
+            <translation>Taikyti visiems aplankams</translation>
+        </message>
+        <message>
+            <source>Reset all folders</source>
+            <translation>Atstatyti visus aplankus</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>Privatumas</translation>
+        </message>
+        <message>
+            <source>Show recently used files</source>
+            <translation>Rodyti neseniai naudotus failus</translation>
+        </message>
+        <message>
+            <source>Show frequently used folders</source>
+            <translation>Rodyti dažnai naudojamus aplankus</translation>
+        </message>
+        <message>
+            <source>Clear Files history</source>
+            <translation>Išvalyti Failų istoriją</translation>
+        </message>
+        <message>
+            <source>Mount</source>
+            <translation>Prijungti</translation>
+        </message>
+        <message>
+            <source>Remove from Favourites</source>
+            <translation>Pašalinti iš Mėgstamiausių</translation>
+        </message>
+        <message>
+            <source>Add to Favourites</source>
+            <translation>Įtraukti į Mėgstamiausius</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Atsukimas</translation>
+        </message>
+        <message>
+            <source>Open file location</source>
+            <translation>Atidaryti failo vietą</translation>
+        </message>
+        <message>
+            <source>Remove from list</source>
+            <translation>Pašalinti iš sąrašo</translation>
+        </message>
+        <message>
+            <source>Unpin from Quick access</source>
+            <translation>Atsegti nuo Sparčiosios prieigos</translation>
+        </message>
+        <message>
+            <source>Pin to Quick access</source>
+            <translation>Prisegti prie Sparčiosios prieigos</translation>
+        </message>
+        <message>
+            <source>Remove from Quick access</source>
+            <translation>Pašalinti iš Sparčiosios prieigos</translation>
+        </message>
+        <message>
+            <source>Clear Files history?</source>
+            <translation>Išvalyti Failų istoriją?</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
+            <translation>Pradžia pamirš neseniai atidarytus failus ir dažniausiai atidaromus aplankus. Taip pat išvalomi meniu Pradžia rekomenduojami failai. Jūsų failai ir mėgstamiausi lieka tokie, kokie yra.</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Išvalyti</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>
@@ -1220,15 +1375,115 @@
         </message>
         <message>
             <source>Administrator</source>
-            <translation type="unfinished" />
+            <translation>Administratorius</translation>
         </message>
         <message>
             <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation type="unfinished" />
+            <translation>Atidarėte šį aplanką kaip administratorius. Viskas, ką čia pakeisite, keičia pačią Wild OS, todėl būkite atsargūs.</translation>
         </message>
         <message>
             <source>Network drive</source>
             <translation>Tinklo diskas</translation>
+        </message>
+        <message>
+            <source>Date created</source>
+            <translation>Sukūrimo data</translation>
+        </message>
+        <message>
+            <source>Dimensions</source>
+            <translation>Matmenys</translation>
+        </message>
+        <message>
+            <source>Length</source>
+            <translation>Trukmė</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>Autoriai</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Šiandien</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Vakar</translation>
+        </message>
+        <message>
+            <source>Earlier this week</source>
+            <translation>Anksčiau šią savaitę</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>Praėjusią savaitę</translation>
+        </message>
+        <message>
+            <source>Earlier this month</source>
+            <translation>Anksčiau šį mėnesį</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>Praėjusį mėnesį</translation>
+        </message>
+        <message>
+            <source>Earlier this year</source>
+            <translation>Anksčiau šiais metais</translation>
+        </message>
+        <message>
+            <source>A long time ago</source>
+            <translation>Seniai</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>Tuščias</translation>
+        </message>
+        <message>
+            <source>Tiny (under 16 KB)</source>
+            <translation>Mažytis (mažiau nei 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>Mažas (nuo 16 KB iki 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>Vidutinis (nuo 1 iki 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>Didelis (nuo 128 MB iki 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>Labai didelis (nuo 1 iki 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>Milžiniškas (daugiau nei 4 GB)</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Kita</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Data</translation>
+        </message>
+        <message>
+            <source>File location</source>
+            <translation>Failo vieta</translation>
+        </message>
+        <message>
+            <source>Folders</source>
+            <translation>Aplankai</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>Mėgstamiausi</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Naujausi</translation>
         </message>
     </context>
     <context>
@@ -1471,10 +1726,28 @@
         </message>
     </context>
     <context>
+        <name>GroupHeader</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+    </context>
+    <context>
         <name>ImageProviders</name>
         <message>
             <source>No preview</source>
             <translation>Peržiūros nėra</translation>
+        </message>
+    </context>
+    <context>
+        <name>ItemCheck</name>
+        <message>
+            <source>Select %1</source>
+            <translation>Pasirinkti %1</translation>
         </message>
     </context>
     <context>
@@ -1541,6 +1814,21 @@
         </message>
     </context>
     <context>
+        <name>LinkedDevices</name>
+        <message>
+            <source>Phone</source>
+            <translation>Telefonas</translation>
+        </message>
+        <message>
+            <source>PC</source>
+            <translation>Kompiuteris</translation>
+        </message>
+        <message>
+            <source>%1 (not connected)</source>
+            <translation>%1 (neprisijungęs)</translation>
+        </message>
+    </context>
+    <context>
         <name>MapDriveDialog</name>
         <message>
             <source>Map network drive</source>
@@ -1596,6 +1884,29 @@
         <message>
             <source>Search</source>
             <translation>Ieškoti</translation>
+        </message>
+    </context>
+    <context>
+        <name>NearbyDialog</name>
+        <message>
+            <source>Send to a PC nearby</source>
+            <translation>Siųsti į netoliese esantį kompiuterį</translation>
+        </message>
+        <message>
+            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>Šiame tinkle esantys Wild OS kompiuteriai, nesusieti su šiuo. Kitas kompiuteris paklausia, prieš ką nors priimdamas.</translation>
+        </message>
+        <message>
+            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
+            <translation>Ieškoma netoliese esančių kompiuterių. Juose turi būti Wild OS, o šis tinklas abiejuose pažymėtas kaip Privatusis.</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Siųsti</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atšaukti</translation>
         </message>
     </context>
     <context>
@@ -1661,7 +1972,7 @@
         </message>
         <message>
             <source>Phone</source>
-            <translation type="unfinished" />
+            <translation>Telefonas</translation>
         </message>
     </context>
     <context>
@@ -1723,10 +2034,6 @@
         <message>
             <source>Details</source>
             <translation>Išsamiau</translation>
-        </message>
-        <message>
-            <source>Previous versions</source>
-            <translation>Ankstesnės versijos</translation>
         </message>
         <message>
             <source>Name</source>
@@ -1873,40 +2180,27 @@
             <translation>Šiame faile nėra kitos informacijos, pavyzdžiui, autoriaus ar kameros.</translation>
         </message>
         <message>
-            <source>Earlier copies kept by the drive's snapshots, newest first.</source>
-            <translation>Ankstesnės kopijos, saugomos disko momentinėse kopijose, naujausios pirmos.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Atidaryti</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>Atkurti</translation>
-        </message>
-        <message>
-            <source>No previous versions</source>
-            <translation>Ankstesnių versijų nėra</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this folder. Make a copy now to keep one by hand.</source>
-            <translation>Šis diskas nesaugo momentinių kopijų, todėl ankstesnių šio aplanko kopijų nėra. Sukurkite kopiją dabar, kad išsaugotumėte ją rankiniu būdu.</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this file. Make a copy now to keep one by hand.</source>
-            <translation>Šis diskas nesaugo momentinių kopijų, todėl ankstesnių šio failo kopijų nėra. Sukurkite kopiją dabar, kad išsaugotumėte ją rankiniu būdu.</translation>
-        </message>
-        <message>
-            <source>Make a copy now</source>
-            <translation>Sukurti kopiją dabar</translation>
-        </message>
-        <message>
             <source>Cancel</source>
             <translation>Atšaukti</translation>
         </message>
         <message>
             <source>OK</source>
             <translation>Gerai</translation>
+        </message>
+    </context>
+    <context>
+        <name>QuickAccess</name>
+        <message>
+            <source>Quick access</source>
+            <translation>Sparčioji prieiga</translation>
+        </message>
+        <message>
+            <source>Files you open will show here, and files you add to Favourites from their menu.</source>
+            <translation>Čia bus rodomi jūsų atidaryti failai ir failai, kuriuos įtrauksite į Mėgstamiausius iš jų meniu.</translation>
+        </message>
+        <message>
+            <source>Files you add to Favourites from their menu will show here.</source>
+            <translation>Čia bus rodomi failai, kuriuos įtrauksite į Mėgstamiausius iš jų meniu.</translation>
         </message>
     </context>
     <context>
@@ -1996,6 +2290,209 @@
         <message>
             <source>New name</source>
             <translation>Naujas pavadinimas</translation>
+        </message>
+    </context>
+    <context>
+        <name>Rewind</name>
+        <message>
+            <source>Plug in your backup drive to go back this far.</source>
+            <translation>Prijunkite atsarginių kopijų diską, kad grįžtumėte taip toli.</translation>
+        </message>
+        <message>
+            <source>Open Backup and type its password to go back this far.</source>
+            <translation>Atidarykite Atsarginę kopiją ir įveskite jos slaptažodį, kad grįžtumėte taip toli.</translation>
+        </message>
+        <message>
+            <source>The backup drive is busy. Try again in a few minutes.</source>
+            <translation>Atsarginių kopijų diskas užimtas. Bandykite dar kartą po kelių minučių.</translation>
+        </message>
+        <message>
+            <source>The backup drive couldn't be read.</source>
+            <translation>Nepavyko perskaityti atsarginių kopijų disko.</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Dabar</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minute(s) ago</source>
+            <translation>
+                <numerusform>prieš %n minutę</numerusform>
+                <numerusform>prieš %n minutes</numerusform>
+                <numerusform>prieš %n minučių</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n hour(s) ago</source>
+            <translation>
+                <numerusform>prieš %n valandą</numerusform>
+                <numerusform>prieš %n valandas</numerusform>
+                <numerusform>prieš %n valandų</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Vakar</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n day(s) ago</source>
+            <translation>
+                <numerusform>prieš %n dieną</numerusform>
+                <numerusform>prieš %n dienas</numerusform>
+                <numerusform>prieš %n dienų</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n week(s) ago</source>
+            <translation>
+                <numerusform>prieš %n savaitę</numerusform>
+                <numerusform>prieš %n savaites</numerusform>
+                <numerusform>prieš %n savaičių</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n month(s) ago</source>
+            <translation>
+                <numerusform>prieš %n mėnesį</numerusform>
+                <numerusform>prieš %n mėnesius</numerusform>
+                <numerusform>prieš %n mėnesių</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n year(s) ago</source>
+            <translation>
+                <numerusform>prieš %n metus</numerusform>
+                <numerusform>prieš %n metus</numerusform>
+                <numerusform>prieš %n metų</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Your backup drive keeps one each day.</source>
+            <translation>Jūsų atsarginių kopijų diskas laiko po vieną kiekvieną dieną.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one every 15 minutes that a file has changed.</source>
+            <translation>Atsukimas įrašo po vieną kas 15 minučių, kai failas pasikeičia.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each day that a file has changed.</source>
+            <translation>Atsukimas įrašo po vieną kiekvieną dieną, kai failas pasikeičia.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each hour that a file has changed.</source>
+            <translation>Atsukimas įrašo po vieną kiekvieną valandą, kai failas pasikeičia.</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Backup isn't installed.</source>
+            <translation>Atsarginė kopija neįdiegta.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be opened.</source>
+            <translation>Tos versijos nepavyko atidaryti.</translation>
+        </message>
+        <message>
+            <source>The copy couldn't be made.</source>
+            <translation>Nepavyko padaryti kopijos.</translation>
+        </message>
+        <message>
+            <source>Copy made: %1</source>
+            <translation>Kopija padaryta: %1</translation>
+        </message>
+        <message>
+            <source>Today's version couldn't be kept, so nothing was put back.</source>
+            <translation>Šiandienos versijos nepavyko išsaugoti, todėl niekas negrąžinta.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be put back.</source>
+            <translation>Tos versijos nepavyko grąžinti.</translation>
+        </message>
+        <message>
+            <source>%1 is back to how it was %2.</source>
+            <translation>%1 grąžintas į būseną, kokia buvo %2.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindBar</name>
+        <message>
+            <source>This is the folder as it is now. Nothing here can be changed while Rewind is open.</source>
+            <translation>Tai aplankas, koks jis yra dabar. Kol atidarytas Atsukimas, čia nieko pakeisti negalima.</translation>
+        </message>
+        <message>
+            <source>This is how the folder was. Nothing here can be changed.</source>
+            <translation>Toks aplankas buvo. Čia nieko pakeisti negalima.</translation>
+        </message>
+        <message>
+            <source>Back to now</source>
+            <translation>Atgal į dabartį</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindDock</name>
+        <message>
+            <source>Drag the timeline back to see earlier versions.</source>
+            <translation>Vilkite laiko juostą atgal, kad pamatytumėte ankstesnes versijas.</translation>
+        </message>
+        <message>
+            <source>Pick a file to put it back.</source>
+            <translation>Pasirinkite failą, kad jį grąžintumėte.</translation>
+        </message>
+        <message>
+            <source>%1 comes back to this folder.</source>
+            <translation>%1 grįžta į šį aplanką.</translation>
+        </message>
+        <message>
+            <source>%1 is the same now as it was then.</source>
+            <translation>%1 dabar toks pat, koks buvo tada.</translation>
+        </message>
+        <message>
+            <source>%1 can come back as a copy from %2.</source>
+            <translation>%1 galima grąžinti kaip kopiją iš %2.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version is kept in Rewind.</source>
+            <translation>%1 grįžta į būseną, kokia buvo %2. Šiandienos versija lieka Atsukime.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version goes to the Recycle Bin.</source>
+            <translation>%1 grįžta į būseną, kokia buvo %2. Šiandienos versija perkeliama į šiukšlinę.</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>Laiko juosta</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>Grąžinti kaip kopiją</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>Grąžinti</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindFolder</name>
+        <message>
+            <source>This folder wasn't in that backup.</source>
+            <translation>Šio aplanko toje atsarginėje kopijoje nebuvo.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindView</name>
+        <message>
+            <source>Deleted since</source>
+            <translation>Ištrinta nuo tada</translation>
+        </message>
+        <message>
+            <source>Different from now</source>
+            <translation>Skiriasi nuo dabartinio</translation>
+        </message>
+        <message>
+            <source>This folder was empty then.</source>
+            <translation>Šis aplankas tada buvo tuščias.</translation>
         </message>
     </context>
     <context>

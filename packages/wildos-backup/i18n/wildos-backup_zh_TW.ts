@@ -912,6 +912,21 @@
         </message>
     </context>
     <context>
+        <name>RewindCli</name>
+        <message>
+            <source>There is already something called %1 there.</source>
+            <translation>那裡已經有名為 %1 的項目。</translation>
+        </message>
+        <message>
+            <source>Couldn't write to %1.</source>
+            <translation>無法寫入 %1。</translation>
+        </message>
+        <message>
+            <source>%1 isn't in that backup.</source>
+            <translation>該備份中沒有 %1。</translation>
+        </message>
+    </context>
+    <context>
         <name>Runner</name>
         <message>
             <source>The backup drive isn't plugged in.</source>
@@ -1239,6 +1254,14 @@
         <message>
             <source>Settings</source>
             <translation>設定</translation>
+        </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>關閉導覽</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>開啟導覽</translation>
         </message>
     </context>
     <context>

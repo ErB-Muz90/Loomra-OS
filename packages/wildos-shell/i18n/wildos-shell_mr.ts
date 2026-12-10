@@ -17,6 +17,29 @@
         </message>
     </context>
     <context>
+        <name>HiveSaver</name>
+        <message>
+            <source>CPU</source>
+            <translation>CPU</translation>
+        </message>
+        <message>
+            <source>GPU</source>
+            <translation>GPU</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>GPU %1°</source>
+            <translation>GPU %1°</translation>
+        </message>
+        <message>
+            <source>LIQ %1°</source>
+            <translation>LIQ %1°</translation>
+        </message>
+    </context>
+    <context>
         <name>HotCorners</name>
         <message>
             <source>Keep awake on</source>
@@ -44,6 +67,42 @@
         <message>
             <source>Vietnamese (VNI)</source>
             <translation>व्हिएतनामी (VNI)</translation>
+        </message>
+        <message>
+            <source>Chinese (Simplified, Pinyin)</source>
+            <translation>चिनी (सरलीकृत, पिनयिन)</translation>
+        </message>
+        <message>
+            <source>Chinese (Traditional, Zhuyin)</source>
+            <translation>चिनी (पारंपरिक, झुयिन)</translation>
+        </message>
+        <message>
+            <source>Japanese</source>
+            <translation>जपानी</translation>
+        </message>
+        <message>
+            <source>Korean</source>
+            <translation>कोरियन</translation>
+        </message>
+        <message>
+            <source>Bangla (Avro Phonetic)</source>
+            <translation>बांग्ला (Avro फोनेटिक)</translation>
+        </message>
+        <message>
+            <source>Hindi (phonetic)</source>
+            <translation>हिंदी (फोनेटिक)</translation>
+        </message>
+        <message>
+            <source>Marathi (phonetic)</source>
+            <translation>मराठी (फोनेटिक)</translation>
+        </message>
+        <message>
+            <source>Tamil (phonetic)</source>
+            <translation>तमिळ (फोनेटिक)</translation>
+        </message>
+        <message>
+            <source>Telugu (phonetic)</source>
+            <translation>तेलुगू (फोनेटिक)</translation>
         </message>
     </context>
     <context>
@@ -91,6 +150,81 @@
         <message>
             <source>Step out</source>
             <translation>गटातून बाहेर या</translation>
+        </message>
+    </context>
+    <context>
+        <name>Savers</name>
+        <message>
+            <source>Wallpapers</source>
+            <translation>वॉलपेपर्स</translation>
+        </message>
+        <message>
+            <source>A slow drift across the wallpapers that come with Wild OS, each one fading into the next.</source>
+            <translation>Wild OS सोबत येणाऱ्या वॉलपेपर्सवरून हळूवार सरकणे, प्रत्येक पुढच्यात मिसळत जातो.</translation>
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation>Wild OS</translation>
+        </message>
+        <message>
+            <source>The W in glass, standing on a grid that runs to the horizon. Points of light lap its outline, and every so often the whole mark lights up.</source>
+            <translation>काचेचा W, क्षितिजापर्यंत पसरलेल्या ग्रिडवर उभा. प्रकाशाचे ठिपके त्याच्या बाह्यरेषेवरून फिरतात, आणि अधूनमधून संपूर्ण चिन्ह उजळून निघते.</translation>
+        </message>
+        <message>
+            <source>Aurora</source>
+            <translation>अरोरा</translation>
+        </message>
+        <message>
+            <source>Soft colour that moves like light through fog.</source>
+            <translation>धुक्यातून जाणाऱ्या प्रकाशासारखे हलणारे सौम्य रंग.</translation>
+        </message>
+        <message>
+            <source>Mist</source>
+            <translation>धुके</translation>
+        </message>
+        <message>
+            <source>Pale colour drifting on a near-white screen, for rooms and themes where a black screen looks wrong.</source>
+            <translation>जवळजवळ पांढऱ्या स्क्रीनवर तरंगणारे फिकट रंग, अशा खोल्या आणि थीम्ससाठी जिथे काळी स्क्रीन विचित्र दिसते.</translation>
+        </message>
+        <message>
+            <source>Matrix</source>
+            <translation>मॅट्रिक्स</translation>
+        </message>
+        <message>
+            <source>Falling green code.</source>
+            <translation>खाली पडणारा हिरवा कोड.</translation>
+        </message>
+        <message>
+            <source>Hive</source>
+            <translation>पोळे</translation>
+        </message>
+        <message>
+            <source>A honeycomb of moving colour with the PC's temperatures in the middle, as on Cooler's Hive face.</source>
+            <translation>हलत्या रंगांचे मधमाशांचे पोळे, मध्यभागी PC चे तापमान, Cooler च्या Hive चेहऱ्याप्रमाणे.</translation>
+        </message>
+        <message>
+            <source>Warp</source>
+            <translation>वॉर्प</translation>
+        </message>
+        <message>
+            <source>Beams of light flying out from a dark centre, as on the Overclock theme's Warp wallpaper.</source>
+            <translation>अंधाऱ्या केंद्रातून बाहेर उडणारे प्रकाशाचे किरण, Overclock थीमच्या Warp वॉलपेपरप्रमाणे.</translation>
+        </message>
+        <message>
+            <source>Your pictures</source>
+            <translation>तुमची चित्रे</translation>
+        </message>
+        <message>
+            <source>The same slow drift as Wallpapers, through a folder of your own pictures.</source>
+            <translation>वॉलपेपर्ससारखेच हळूवार सरकणे, तुमच्या स्वतःच्या चित्रांच्या फोल्डरमधून.</translation>
+        </message>
+        <message>
+            <source>Blank</source>
+            <translation>रिकामे</translation>
+        </message>
+        <message>
+            <source>A black screen.</source>
+            <translation>काळी स्क्रीन.</translation>
         </message>
     </context>
     <context>

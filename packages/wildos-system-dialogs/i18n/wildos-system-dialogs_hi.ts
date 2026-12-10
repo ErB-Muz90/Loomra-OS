@@ -91,6 +91,10 @@
             <source>Approve on your phone</source>
             <translation>अपने फ़ोन पर स्वीकृत करें</translation>
         </message>
+        <message>
+            <source>Touch your security key.</source>
+            <translation>अपनी सिक्योरिटी की को छुएँ।</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -709,6 +713,22 @@
         <message>
             <source>No</source>
             <translation>नहीं</translation>
+        </message>
+        <message>
+            <source>Your password or PIN (%1)</source>
+            <translation>आपका पासवर्ड या PIN (%1)</translation>
+        </message>
+        <message>
+            <source>Password or PIN for %1</source>
+            <translation>%1 के लिए पासवर्ड या PIN</translation>
+        </message>
+        <message>
+            <source>Administrator password or PIN (%1)</source>
+            <translation>व्यवस्थापक का पासवर्ड या PIN (%1)</translation>
+        </message>
+        <message>
+            <source>Or plug in your security key, leave this empty and select Yes.</source>
+            <translation>या अपनी सिक्योरिटी की प्लग इन करें, इसे खाली छोड़ें और हाँ चुनें।</translation>
         </message>
     </context>
     <context>

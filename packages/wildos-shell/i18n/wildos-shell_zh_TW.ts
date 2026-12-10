@@ -17,6 +17,29 @@
         </message>
     </context>
     <context>
+        <name>HiveSaver</name>
+        <message>
+            <source>CPU</source>
+            <translation>CPU</translation>
+        </message>
+        <message>
+            <source>GPU</source>
+            <translation>GPU</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>GPU %1°</source>
+            <translation>GPU %1°</translation>
+        </message>
+        <message>
+            <source>LIQ %1°</source>
+            <translation>LIQ %1°</translation>
+        </message>
+    </context>
+    <context>
         <name>HotCorners</name>
         <message>
             <source>Keep awake on</source>
@@ -44,6 +67,42 @@
         <message>
             <source>Vietnamese (VNI)</source>
             <translation>越南文 (VNI)</translation>
+        </message>
+        <message>
+            <source>Chinese (Simplified, Pinyin)</source>
+            <translation>中文（簡體，拼音）</translation>
+        </message>
+        <message>
+            <source>Chinese (Traditional, Zhuyin)</source>
+            <translation>中文（繁體，注音）</translation>
+        </message>
+        <message>
+            <source>Japanese</source>
+            <translation>日文</translation>
+        </message>
+        <message>
+            <source>Korean</source>
+            <translation>韓文</translation>
+        </message>
+        <message>
+            <source>Bangla (Avro Phonetic)</source>
+            <translation>孟加拉文（Avro 拼音）</translation>
+        </message>
+        <message>
+            <source>Hindi (phonetic)</source>
+            <translation>印地文（拼音）</translation>
+        </message>
+        <message>
+            <source>Marathi (phonetic)</source>
+            <translation>馬拉地文（拼音）</translation>
+        </message>
+        <message>
+            <source>Tamil (phonetic)</source>
+            <translation>坦米爾文（拼音）</translation>
+        </message>
+        <message>
+            <source>Telugu (phonetic)</source>
+            <translation>泰盧固文（拼音）</translation>
         </message>
     </context>
     <context>
@@ -91,6 +150,81 @@
         <message>
             <source>Step out</source>
             <translation>離開群組</translation>
+        </message>
+    </context>
+    <context>
+        <name>Savers</name>
+        <message>
+            <source>Wallpapers</source>
+            <translation>桌布</translation>
+        </message>
+        <message>
+            <source>A slow drift across the wallpapers that come with Wild OS, each one fading into the next.</source>
+            <translation>在 Wild OS 內建的桌布之間緩緩飄移，每張都會淡入下一張。</translation>
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation>Wild OS</translation>
+        </message>
+        <message>
+            <source>The W in glass, standing on a grid that runs to the horizon. Points of light lap its outline, and every so often the whole mark lights up.</source>
+            <translation>玻璃質感的 W 立在延伸到地平線的網格上。光點沿著它的輪廓流動，整個標誌不時會亮起。</translation>
+        </message>
+        <message>
+            <source>Aurora</source>
+            <translation>極光</translation>
+        </message>
+        <message>
+            <source>Soft colour that moves like light through fog.</source>
+            <translation>像光線穿過霧氣般流動的柔和色彩。</translation>
+        </message>
+        <message>
+            <source>Mist</source>
+            <translation>薄霧</translation>
+        </message>
+        <message>
+            <source>Pale colour drifting on a near-white screen, for rooms and themes where a black screen looks wrong.</source>
+            <translation>淡淡的色彩在近乎白色的螢幕上飄動，適合黑色螢幕顯得突兀的房間和佈景主題。</translation>
+        </message>
+        <message>
+            <source>Matrix</source>
+            <translation>Matrix</translation>
+        </message>
+        <message>
+            <source>Falling green code.</source>
+            <translation>落下的綠色程式碼。</translation>
+        </message>
+        <message>
+            <source>Hive</source>
+            <translation>蜂巢</translation>
+        </message>
+        <message>
+            <source>A honeycomb of moving colour with the PC's temperatures in the middle, as on Cooler's Hive face.</source>
+            <translation>流動色彩組成的蜂巢，中央顯示電腦的溫度，就像 Cooler 的蜂巢畫面。</translation>
+        </message>
+        <message>
+            <source>Warp</source>
+            <translation>曲速</translation>
+        </message>
+        <message>
+            <source>Beams of light flying out from a dark centre, as on the Overclock theme's Warp wallpaper.</source>
+            <translation>光束從黑暗的中心向外飛射，就像超頻佈景主題的曲速桌布。</translation>
+        </message>
+        <message>
+            <source>Your pictures</source>
+            <translation>您的圖片</translation>
+        </message>
+        <message>
+            <source>The same slow drift as Wallpapers, through a folder of your own pictures.</source>
+            <translation>與「桌布」相同的緩慢飄移，但使用您自己的圖片資料夾。</translation>
+        </message>
+        <message>
+            <source>Blank</source>
+            <translation>空白</translation>
+        </message>
+        <message>
+            <source>A black screen.</source>
+            <translation>黑色螢幕。</translation>
         </message>
     </context>
     <context>

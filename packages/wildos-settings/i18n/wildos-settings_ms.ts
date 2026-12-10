@@ -137,87 +137,87 @@
         </message>
         <message>
             <source>Graphics card</source>
-            <translation type="unfinished" />
+            <translation>Kad grafik</translation>
         </message>
         <message>
             <source>Storage</source>
-            <translation type="unfinished">Storan</translation>
+            <translation>Storan</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>Pen dan sentuhan</translation>
         </message>
         <message>
             <source>Installed on</source>
-            <translation type="unfinished" />
+            <translation>Dipasang pada</translation>
         </message>
         <message>
             <source>Version %1</source>
-            <translation type="unfinished" />
+            <translation>Versi %1</translation>
         </message>
         <message>
             <source>Wild OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS adalah percuma dan sumber terbuka. Anda bebas menggunakan, berkongsi dan mengubahnya di bawah terma lesennya.</translation>
         </message>
         <message>
             <source>Licence terms</source>
-            <translation type="unfinished" />
+            <translation>Terma lesen</translation>
         </message>
         <message>
             <source>Open source licences</source>
-            <translation type="unfinished" />
+            <translation>Lesen sumber terbuka</translation>
         </message>
         <message>
             <source>Related</source>
-            <translation type="unfinished" />
+            <translation>Berkaitan</translation>
         </message>
         <message>
             <source>Devices</source>
-            <translation type="unfinished">Peranti</translation>
+            <translation>Peranti</translation>
         </message>
         <message>
             <source>Everything inside and plugged into this PC, and its drivers</source>
-            <translation type="unfinished" />
+            <translation>Semua yang ada di dalam dan dipalamkan pada PC ini, serta pemacunya</translation>
         </message>
         <message>
             <source>Recovery</source>
-            <translation type="unfinished">Pemulihan</translation>
+            <translation>Pemulihan</translation>
         </message>
         <message>
             <source>Restore points, going back and resetting this PC</source>
-            <translation type="unfinished" />
+            <translation>Titik pemulihan, kembali semula dan menetapkan semula PC ini</translation>
         </message>
         <message>
             <source>Support</source>
-            <translation type="unfinished" />
+            <translation>Sokongan</translation>
         </message>
         <message>
             <source>Get help</source>
-            <translation type="unfinished" />
+            <translation>Dapatkan bantuan</translation>
         </message>
         <message>
             <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation type="unfinished" />
+            <translation>Panduan untuk menggunakan dan membaiki Wild OS di help.wildos.io</translation>
         </message>
         <message>
             <source>Report a problem</source>
-            <translation type="unfinished">Laporkan masalah</translation>
+            <translation>Laporkan masalah</translation>
         </message>
         <message>
             <source>Tell us what went wrong so it can be fixed</source>
-            <translation type="unfinished" />
+            <translation>Beritahu kami apa yang tidak kena supaya ia boleh dibaiki</translation>
         </message>
         <message>
             <source>Wild OS website</source>
-            <translation type="unfinished" />
+            <translation>Laman web Wild OS</translation>
         </message>
         <message>
             <source>Source code</source>
-            <translation type="unfinished" />
+            <translation>Kod sumber</translation>
         </message>
         <message>
             <source>Read it, build it or take part on GitHub</source>
-            <translation type="unfinished" />
+            <translation>Baca, bina atau sertai di GitHub</translation>
         </message>
     </context>
     <context>
@@ -585,11 +585,11 @@
         </message>
         <message>
             <source>Shake to find the pointer</source>
-            <translation type="unfinished" />
+            <translation>Goncang untuk mencari penuding</translation>
         </message>
         <message>
             <source>Shaking the mouse makes the pointer bigger for a moment</source>
-            <translation type="unfinished" />
+            <translation>Menggoncang tetikus membesarkan penuding seketika</translation>
         </message>
     </context>
     <context>
@@ -1068,11 +1068,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>Lemah</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>Sederhana</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -1080,59 +1080,59 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Sangat kuat</translation>
         </message>
         <message>
             <source>Your disk isn't encrypted, so anyone who takes this PC can read everything on it.</source>
-            <translation type="unfinished" />
+            <translation>Cakera anda tidak disulitkan, jadi sesiapa yang mengambil PC ini boleh membaca semua yang ada padanya.</translation>
         </message>
         <message>
             <source>Your disk opens by itself when the PC is switched on. Adding a PIN means it doesn't.</source>
-            <translation type="unfinished" />
+            <translation>Cakera anda terbuka dengan sendirinya apabila PC dihidupkan. Menambah PIN bermakna ia tidak lagi begitu.</translation>
         </message>
         <message>
             <source>Your disk is encrypted and opens with a password. While the PC is asleep, though, the key stays in memory, so only the lock screen stands in the way. A few minutes of set-up closes that gap.</source>
-            <translation type="unfinished" />
+            <translation>Cakera anda disulitkan dan dibuka dengan kata laluan. Namun semasa PC tidur, kuncinya kekal dalam memori, jadi hanya skrin kunci yang menghalang. Beberapa minit persediaan menutup jurang itu.</translation>
         </message>
         <message>
             <source>Secure Boot is off, so someone with this PC could change how it starts and catch your password the next time you type it.</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot dimatikan, jadi seseorang yang memegang PC ini boleh mengubah cara ia bermula dan menangkap kata laluan anda apabila anda menaipnya nanti.</translation>
         </message>
         <message>
             <source>Your disk opens with a password alone. A YubiKey or the TPM chip with a PIN limits guessing, so a short PIN is enough and a copied disk is no use.</source>
-            <translation type="unfinished" />
+            <translation>Cakera anda dibuka dengan kata laluan sahaja. YubiKey atau cip TPM dengan PIN mengehadkan tekaan, jadi PIN pendek sudah memadai dan cakera yang disalin tidak berguna.</translation>
         </message>
         <message>
             <source>A PC left asleep keeps its key in memory. Letting it go cold after a while means a lost PC soon needs your PIN again.</source>
-            <translation type="unfinished" />
+            <translation>PC yang dibiarkan tidur menyimpan kuncinya dalam memori. Membiarkannya menjadi sejuk selepas seketika bermakna PC yang hilang akan memerlukan PIN anda semula tidak lama kemudian.</translation>
         </message>
         <message>
             <source>Add a second YubiKey and keep it somewhere safe, in case you lose the first.</source>
-            <translation type="unfinished" />
+            <translation>Tambah YubiKey kedua dan simpan di tempat selamat, sekiranya anda kehilangan yang pertama.</translation>
         </message>
         <message>
             <source>This PC has everything Protect this PC can set up.</source>
-            <translation type="unfinished" />
+            <translation>PC ini mempunyai semua yang boleh disediakan oleh Lindungi PC ini.</translation>
         </message>
         <message>
             <source>How strong is this PC?</source>
-            <translation type="unfinished" />
+            <translation>Sejauh manakah kekuatan PC ini?</translation>
         </message>
         <message>
             <source>If someone else got hold of it while it was switched off</source>
-            <translation type="unfinished" />
+            <translation>Jika orang lain mendapatkannya semasa ia dimatikan</translation>
         </message>
         <message>
             <source>Start guided set-up</source>
-            <translation type="unfinished" />
+            <translation>Mulakan persediaan berpandu</translation>
         </message>
         <message>
             <source>Test going cold</source>
-            <translation type="unfinished" />
+            <translation>Uji menjadi sejuk</translation>
         </message>
         <message>
             <source>What each level means</source>
-            <translation type="unfinished" />
+            <translation>Maksud setiap tahap</translation>
         </message>
     </context>
     <context>
@@ -1179,31 +1179,31 @@
         </message>
         <message>
             <source>Updating the start-up settings</source>
-            <translation type="unfinished" />
+            <translation>Mengemas kini tetapan permulaan</translation>
         </message>
         <message>
             <source>Installing Easy Anti-Cheat from Epic</source>
-            <translation type="unfinished" />
+            <translation>Memasang Easy Anti-Cheat daripada Epic</translation>
         </message>
         <message>
             <source>Updating the start-up files. This takes a minute or two.</source>
-            <translation type="unfinished" />
+            <translation>Mengemas kini fail permulaan. Ini mengambil masa satu atau dua minit.</translation>
         </message>
         <message>
             <source>The setting could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Tetapan tidak dapat diubah. Lihat /var/log/wildos/anticheat.log.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be downloaded from Epic. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat tidak dapat dimuat turun daripada Epic. Semak sambungan internet dan cuba lagi.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be installed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat tidak dapat dipasang. Lihat /var/log/wildos/anticheat.log.</translation>
         </message>
         <message>
             <source>The start-up settings could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Tetapan permulaan tidak dapat diubah. Lihat /var/log/wildos/anticheat.log.</translation>
         </message>
     </context>
     <context>
@@ -1966,111 +1966,111 @@
         </message>
         <message>
             <source>If you see %1 or %2, set it to %3 too. Wild OS needs it to start.</source>
-            <translation type="unfinished" />
+            <translation>Jika anda melihat %1 atau %2, tetapkannya kepada %3 juga. Wild OS memerlukannya untuk bermula.</translation>
         </message>
         <message>
             <source>The start-up settings were not changed</source>
-            <translation type="unfinished" />
+            <translation>Tetapan permulaan tidak diubah</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat was not installed</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat tidak dipasang</translation>
         </message>
         <message>
             <source>The setting was not changed</source>
-            <translation type="unfinished" />
+            <translation>Tetapan tidak diubah</translation>
         </message>
         <message>
             <source>This PC's TPM is the older version 1.2. Some firmware can switch it to 2.0. If yours cannot, these games will not start on this PC.</source>
-            <translation type="unfinished" />
+            <translation>TPM PC ini ialah versi lama 1.2. Sesetengah perisian tegar boleh menukarnya kepada 2.0. Jika anda tidak boleh, permainan ini tidak akan bermula pada PC ini.</translation>
         </message>
         <message>
             <source>Version 1.2</source>
-            <translation type="unfinished" />
+            <translation>Versi 1.2</translation>
         </message>
         <message>
             <source>Game checks</source>
-            <translation type="unfinished" />
+            <translation>Semakan permainan</translation>
         </message>
         <message>
             <source>Anti-cheat can look at the game it protects.</source>
-            <translation type="unfinished" />
+            <translation>Anti-cheat boleh melihat permainan yang dilindunginya.</translation>
         </message>
         <message>
             <source>Set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>Sudah disediakan. Mulakan semula PC untuk selesai.</translation>
         </message>
         <message>
             <source>Wild OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS menghalang program daripada melihat satu sama lain, dan anti-cheat perlu melihat permainan. Ini membenarkan program melihat program yang dimulakannya, seperti yang dilakukan Debian dan Ubuntu.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat service</source>
-            <translation type="unfinished" />
+            <translation>Perkhidmatan Easy Anti-Cheat</translation>
         </message>
         <message>
             <source>Installed from Epic, for every game that uses it.</source>
-            <translation type="unfinished" />
+            <translation>Dipasang daripada Epic, untuk setiap permainan yang menggunakannya.</translation>
         </message>
         <message>
             <source>Installed, but your account is not allowed to use it yet. Wild OS can sort that.</source>
-            <translation type="unfinished" />
+            <translation>Dipasang, tetapi akaun anda belum dibenarkan menggunakannya. Wild OS boleh menguruskannya.</translation>
         </message>
         <message>
             <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Wild OS can install it now.</source>
-            <translation type="unfinished" />
+            <translation>Permainan memasang ini daripada Epic kali pertama ia bermula. Tanpanya, permainan berhenti dengan ralat yang tidak dijangka. Wild OS boleh memasangnya sekarang.</translation>
         </message>
         <message>
             <source>Installed</source>
-            <translation type="unfinished">Dipasang</translation>
+            <translation>Dipasang</translation>
         </message>
         <message>
             <source>Not allowed yet</source>
-            <translation type="unfinished" />
+            <translation>Belum dibenarkan</translation>
         </message>
         <message>
             <source>Not installed</source>
-            <translation type="unfinished">Tidak dipasang</translation>
+            <translation>Tidak dipasang</translation>
         </message>
         <message>
             <source>Start-up settings</source>
-            <translation type="unfinished" />
+            <translation>Tetapan permulaan</translation>
         </message>
         <message>
             <source>Wild OS sets these up once everything above is done.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS menyediakan ini sebaik sahaja semua di atas selesai.</translation>
         </message>
         <message>
             <source>The settings Easy Anti-Cheat checks when the PC starts, as Epic sets them up for Debian.</source>
-            <translation type="unfinished" />
+            <translation>Tetapan yang disemak oleh Easy Anti-Cheat apabila PC bermula, seperti yang disediakan oleh Epic untuk Debian.</translation>
         </message>
         <message>
             <source>Last step</source>
-            <translation type="unfinished" />
+            <translation>Langkah terakhir</translation>
         </message>
         <message>
             <source>Restart the PC to finish setting it up.</source>
-            <translation type="unfinished" />
+            <translation>Mulakan semula PC untuk selesai menyediakannya.</translation>
         </message>
         <message>
             <source>Wild OS can change this setting for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS boleh mengubah tetapan ini untuk anda. Ia memerlukan mula semula.</translation>
         </message>
         <message>
             <source>One is Easy Anti-Cheat's own service, which Wild OS can install for you. The others are below.</source>
-            <translation type="unfinished" />
+            <translation>Satu ialah perkhidmatan Easy Anti-Cheat sendiri, yang boleh dipasang oleh Wild OS untuk anda. Yang lain ada di bawah.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat's own service is missing. Wild OS can install it for you from Epic.</source>
-            <translation type="unfinished" />
+            <translation>Perkhidmatan Easy Anti-Cheat sendiri tiada. Wild OS boleh memasangnya untuk anda daripada Epic.</translation>
         </message>
         <message>
             <source>The start-up settings are set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>Tetapan permulaan sudah disediakan. Mulakan semula PC untuk selesai.</translation>
         </message>
         <message>
             <source>Wild OS can change the start-up settings for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS boleh mengubah tetapan permulaan untuk anda. Ia memerlukan mula semula.</translation>
         </message>
     </context>
     <context>
@@ -2783,51 +2783,51 @@
         </message>
         <message>
             <source>Ask me every time</source>
-            <translation type="unfinished" />
+            <translation>Tanya saya setiap kali</translation>
         </message>
         <message>
             <source>Open device to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>Buka peranti untuk melihat fail (Fail)</translation>
         </message>
         <message>
             <source>Open folder to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>Buka folder untuk melihat fail (Fail)</translation>
         </message>
         <message>
             <source>Import photos and videos</source>
-            <translation type="unfinished" />
+            <translation>Import foto dan video</translation>
         </message>
         <message>
             <source>Take no action</source>
-            <translation type="unfinished" />
+            <translation>Jangan buat apa-apa</translation>
         </message>
         <message>
             <source>Choose what happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>Pilih apa yang berlaku apabila anda memalamkan pemacu, kad memori atau telefon</translation>
         </message>
         <message>
             <source>Choose AutoPlay defaults</source>
-            <translation type="unfinished" />
+            <translation>Pilih lalai Main Automatik</translation>
         </message>
         <message>
             <source>Removable drive</source>
-            <translation type="unfinished" />
+            <translation>Pemacu boleh tanggal</translation>
         </message>
         <message>
             <source>Memory card</source>
-            <translation type="unfinished">Kad memori</translation>
+            <translation>Kad memori</translation>
         </message>
         <message>
             <source>Phone or camera</source>
-            <translation type="unfinished">Telefon atau kamera</translation>
+            <translation>Telefon atau kamera</translation>
         </message>
         <message>
             <source>Ready in Files</source>
-            <translation type="unfinished" />
+            <translation>Sedia dalam Fail</translation>
         </message>
         <message>
             <source>It's ready in Files without a click</source>
-            <translation type="unfinished" />
+            <translation>Ia sedia dalam Fail tanpa perlu klik</translation>
         </message>
     </context>
     <context>
@@ -2851,6 +2851,156 @@
         <message>
             <source>Pictures (*.jpg *.jpeg *.png *.webp)</source>
             <translation>Gambar (*.jpg *.jpeg *.png *.webp)</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewind</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Sesuatu tidak kena. Tiada apa-apa diubah.</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewindPage</name>
+        <message>
+            <source>Today only</source>
+            <translation>Hari ini sahaja</translation>
+        </message>
+        <message>
+            <source>1 day back</source>
+            <translation>1 hari ke belakang</translation>
+        </message>
+        <message>
+            <source>%1 days back</source>
+            <translation>%1 hari ke belakang</translation>
+        </message>
+        <message>
+            <source>%1 weeks back</source>
+            <translation>%1 minggu ke belakang</translation>
+        </message>
+        <message>
+            <source>%1 months back</source>
+            <translation>%1 bulan ke belakang</translation>
+        </message>
+        <message>
+            <source>%1 years back</source>
+            <translation>%1 tahun ke belakang</translation>
+        </message>
+        <message>
+            <source>Install Backup from the Store to keep copies on another drive</source>
+            <translation>Pasang Sandaran daripada Store untuk menyimpan salinan pada pemacu lain</translation>
+        </message>
+        <message>
+            <source>Not set up yet</source>
+            <translation>Belum disediakan</translation>
+        </message>
+        <message>
+            <source>Last backed up %1</source>
+            <translation>Kali terakhir disandarkan %1</translation>
+        </message>
+        <message>
+            <source>No backup yet</source>
+            <translation>Belum ada sandaran</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Tiada apa-apa diubah</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Putar Balik</translation>
+        </message>
+        <message>
+            <source>Keeps earlier versions of your files on this PC</source>
+            <translation>Menyimpan versi terdahulu fail anda pada PC ini</translation>
+        </message>
+        <message>
+            <source>This PC's disk can't keep versions, so Rewind uses your backups only</source>
+            <translation>Cakera PC ini tidak boleh menyimpan versi, jadi Putar Balik menggunakan sandaran anda sahaja</translation>
+        </message>
+        <message>
+            <source>Save a version</source>
+            <translation>Simpan versi</translation>
+        </message>
+        <message>
+            <source>Every hour</source>
+            <translation>Setiap jam</translation>
+        </message>
+        <message>
+            <source>Every 15 minutes</source>
+            <translation>Setiap 15 minit</translation>
+        </message>
+        <message>
+            <source>Once a day</source>
+            <translation>Sekali sehari</translation>
+        </message>
+        <message>
+            <source>Space for earlier versions</source>
+            <translation>Ruang untuk versi terdahulu</translation>
+        </message>
+        <message>
+            <source>The oldest go first when it fills up</source>
+            <translation>Yang paling lama dibuang dahulu apabila ia penuh</translation>
+        </message>
+        <message>
+            <source>Up to %1 GB</source>
+            <translation>Sehingga %1 GB</translation>
+        </message>
+        <message>
+            <source>Backup drive</source>
+            <translation>Pemacu sandaran</translation>
+        </message>
+        <message>
+            <source>Open Backup</source>
+            <translation>Buka Sandaran</translation>
+        </message>
+        <message>
+            <source>How far back you can go</source>
+            <translation>Sejauh mana anda boleh kembali</translation>
+        </message>
+        <message>
+            <source>On this PC</source>
+            <translation>Pada PC ini</translation>
+        </message>
+        <message>
+            <source>%1 of %2 GB</source>
+            <translation>%1 daripada %2 GB</translation>
+        </message>
+        <message>
+            <source>The first version is saved within the hour</source>
+            <translation>Versi pertama disimpan dalam masa sejam</translation>
+        </message>
+        <message>
+            <source>Rewind is off</source>
+            <translation>Putar Balik dimatikan</translation>
+        </message>
+        <message>
+            <source>On the drive</source>
+            <translation>Pada pemacu</translation>
+        </message>
+        <message>
+            <source>%1 isn't plugged in, so this is as it was last seen</source>
+            <translation>%1 tidak dipalamkan, jadi ini seperti kali terakhir ia dilihat</translation>
+        </message>
+        <message>
+            <source>The drive</source>
+            <translation>Pemacu</translation>
+        </message>
+        <message>
+            <source>No backup drive</source>
+            <translation>Tiada pemacu sandaran</translation>
+        </message>
+        <message>
+            <source>%1% of the drive used</source>
+            <translation>%1% pemacu digunakan</translation>
+        </message>
+        <message>
+            <source>No backups yet</source>
+            <translation>Belum ada sandaran</translation>
+        </message>
+        <message>
+            <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
+            <translation>Dalam Fail, klik kanan fail dan pilih Putar Balik, atau pilih Putar Balik pada bar perintah untuk melihat folder seperti keadaannya dahulu.</translation>
         </message>
     </context>
     <context>
@@ -4386,11 +4536,11 @@
         <name>EdgeWidgetsPage</name>
         <message>
             <source>Show widgets</source>
-            <translation type="unfinished" />
+            <translation>Tunjukkan widget</translation>
         </message>
         <message>
             <source>Clock, weather, your calendar and live readings in stacks along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>Jam, cuaca, kalendar anda dan bacaan langsung dalam tindanan di sepanjang tepi skrin</translation>
         </message>
         <message>
             <source>On</source>
@@ -4402,55 +4552,55 @@
         </message>
         <message>
             <source>Choose widgets</source>
-            <translation type="unfinished" />
+            <translation>Pilih widget</translation>
         </message>
         <message>
             <source>Drag widgets onto any edge, move them between edges or take them away. You can also right-click the desktop and choose Edit widgets.</source>
-            <translation type="unfinished" />
+            <translation>Seret widget ke mana-mana tepi, alihkannya antara tepi atau keluarkannya. Anda juga boleh klik kanan desktop dan pilih Edit widget.</translation>
         </message>
         <message>
             <source>Edit widgets</source>
-            <translation type="unfinished" />
+            <translation>Edit widget</translation>
         </message>
         <message>
             <source>Look and place</source>
-            <translation type="unfinished" />
+            <translation>Rupa dan kedudukan</translation>
         </message>
         <message>
             <source>Style</source>
-            <translation type="unfinished" />
+            <translation>Gaya</translation>
         </message>
         <message>
             <source>Cards sit on a backing plate like the rest of Wild OS; bare widgets sit straight on the wallpaper</source>
-            <translation type="unfinished" />
+            <translation>Kad terletak di atas plat sandaran seperti bahagian lain Wild OS; widget polos terletak terus di atas kertas dinding</translation>
         </message>
         <message>
             <source>Cards</source>
-            <translation type="unfinished" />
+            <translation>Kad</translation>
         </message>
         <message>
             <source>Bare</source>
-            <translation type="unfinished" />
+            <translation>Polos</translation>
         </message>
         <message>
             <source>Windows and widgets</source>
-            <translation type="unfinished" />
+            <translation>Tetingkap dan widget</translation>
         </message>
         <message>
             <source>Windows can go over the widgets, or stop at them so the widgets always show</source>
-            <translation type="unfinished" />
+            <translation>Tetingkap boleh menutupi widget, atau berhenti di situ supaya widget sentiasa kelihatan</translation>
         </message>
         <message>
             <source>Windows cover them</source>
-            <translation type="unfinished" />
+            <translation>Tetingkap menutupinya</translation>
         </message>
         <message>
             <source>Windows stop at them</source>
-            <translation type="unfinished" />
+            <translation>Tetingkap berhenti di situ</translation>
         </message>
         <message>
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
-            <translation type="unfinished" />
+            <translation>Bacaan datang daripada PC ini dan apl Wild OS sendiri. Hanya Cuaca yang pergi ke dalam talian, untuk mendapatkan ramalan bagi tempat yang anda taip.</translation>
         </message>
     </context>
     <context>
@@ -6069,11 +6219,11 @@
         <name>GameOverlaySection</name>
         <message>
             <source>Performance overlay</source>
-            <translation type="unfinished" />
+            <translation>Tindihan prestasi</translation>
         </message>
         <message>
             <source>Show a performance overlay in games</source>
-            <translation type="unfinished">Tunjukkan tindanan prestasi dalam permainan</translation>
+            <translation>Tunjukkan tindihan prestasi dalam permainan</translation>
         </message>
         <message>
             <source>Turning it off…</source>
@@ -6081,15 +6231,15 @@
         </message>
         <message>
             <source>Downloading the overlay…</source>
-            <translation type="unfinished">Memuat turun tindanan…</translation>
+            <translation>Memuat turun tindihan…</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation type="unfinished" />
+            <translation>Kadar bingkai, masa bingkai, serta bacaan pemproses dan grafik, dalam permainan Vulkan dan Proton. Pasang Steam daripada Store dahulu.</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
-            <translation type="unfinished" />
+            <translation>Kadar bingkai, masa bingkai, serta bacaan pemproses dan grafik, dalam permainan Vulkan dan Proton.</translation>
         </message>
         <message>
             <source>On</source>
@@ -6101,19 +6251,19 @@
         </message>
         <message>
             <source>Detail</source>
-            <translation type="unfinished" />
+            <translation>Perincian</translation>
         </message>
         <message>
             <source>How much the overlay shows when a game starts.</source>
-            <translation type="unfinished" />
+            <translation>Berapa banyak yang ditunjukkan oleh tindihan apabila permainan bermula.</translation>
         </message>
         <message>
             <source>Frame rate</source>
-            <translation type="unfinished" />
+            <translation>Kadar bingkai</translation>
         </message>
         <message>
             <source>Bar</source>
-            <translation type="unfinished" />
+            <translation>Bar</translation>
         </message>
         <message>
             <source>Standard</source>
@@ -6121,19 +6271,19 @@
         </message>
         <message>
             <source>Detailed</source>
-            <translation type="unfinished" />
+            <translation>Terperinci</translation>
         </message>
         <message>
             <source>Corner</source>
-            <translation type="unfinished" />
+            <translation>Penjuru</translation>
         </message>
         <message>
             <source>Where it sits on screen.</source>
-            <translation type="unfinished" />
+            <translation>Kedudukannya pada skrin.</translation>
         </message>
         <message>
             <source>Top left</source>
-            <translation type="unfinished" />
+            <translation>Kiri atas</translation>
         </message>
         <message>
             <source>Top right</source>
@@ -6141,7 +6291,7 @@
         </message>
         <message>
             <source>Bottom left</source>
-            <translation type="unfinished" />
+            <translation>Kiri bawah</translation>
         </message>
         <message>
             <source>Bottom right</source>
@@ -6149,11 +6299,11 @@
         </message>
         <message>
             <source>Transparency</source>
-            <translation type="unfinished" />
+            <translation>Kelutsinaran</translation>
         </message>
         <message>
             <source>How much of the game shows through the panel.</source>
-            <translation type="unfinished" />
+            <translation>Berapa banyak permainan kelihatan menembusi panel.</translation>
         </message>
         <message>
             <source>%1%</source>
@@ -6161,15 +6311,15 @@
         </message>
         <message>
             <source>Frame rate cap</source>
-            <translation type="unfinished" />
+            <translation>Had kadar bingkai</translation>
         </message>
         <message>
             <source>Holds games at this rate to keep the PC cooler and quieter.</source>
-            <translation type="unfinished" />
+            <translation>Mengekalkan permainan pada kadar ini supaya PC lebih sejuk dan senyap.</translation>
         </message>
         <message>
             <source>%1 FPS</source>
-            <translation type="unfinished" />
+            <translation>%1 FPS</translation>
         </message>
         <message>
             <source>Keys</source>
@@ -6177,51 +6327,51 @@
         </message>
         <message>
             <source>Change the overlay without leaving the game.</source>
-            <translation type="unfinished" />
+            <translation>Ubah tindihan tanpa meninggalkan permainan.</translation>
         </message>
         <message>
             <source>Show keys</source>
-            <translation type="unfinished" />
+            <translation>Tunjukkan kekunci</translation>
         </message>
         <message>
             <source> plus </source>
-            <translation type="unfinished" />
+            <translation> tambah </translation>
         </message>
         <message>
             <source>Show or hide the overlay</source>
-            <translation type="unfinished" />
+            <translation>Tunjukkan atau sembunyikan tindihan</translation>
         </message>
         <message>
             <source>Right Shift</source>
-            <translation type="unfinished" />
+            <translation>Shift Kanan</translation>
         </message>
         <message>
             <source>Move it to another corner</source>
-            <translation type="unfinished" />
+            <translation>Alihkan ke penjuru lain</translation>
         </message>
         <message>
             <source>Switch between detail levels</source>
-            <translation type="unfinished" />
+            <translation>Tukar antara tahap perincian</translation>
         </message>
         <message>
             <source>Turn the frame rate cap on or off</source>
-            <translation type="unfinished" />
+            <translation>Hidupkan atau matikan had kadar bingkai</translation>
         </message>
         <message>
             <source>Left Shift</source>
-            <translation type="unfinished" />
+            <translation>Shift Kiri</translation>
         </message>
         <message>
             <source>Start or stop logging to a file</source>
-            <translation type="unfinished" />
+            <translation>Mula atau henti mengelog ke fail</translation>
         </message>
         <message>
             <source>Reload the settings</source>
-            <translation type="unfinished" />
+            <translation>Muat semula tetapan</translation>
         </message>
         <message>
             <source>While a game is running</source>
-            <translation type="unfinished" />
+            <translation>Semasa permainan sedang berjalan</translation>
         </message>
     </context>
     <context>
@@ -6408,67 +6558,67 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%1 daripada %2</translation>
         </message>
         <message>
             <source>%1 of %2 files</source>
-            <translation type="unfinished" />
+            <translation>%1 daripada %2 fail</translation>
         </message>
         <message>
             <source>Download the driver</source>
-            <translation type="unfinished" />
+            <translation>Muat turun pemacu</translation>
         </message>
         <message>
             <source>Check the download</source>
-            <translation type="unfinished" />
+            <translation>Semak muat turun</translation>
         </message>
         <message>
             <source>Build it for this PC</source>
-            <translation type="unfinished" />
+            <translation>Binanya untuk PC ini</translation>
         </message>
         <message>
             <source>Sign it for Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Tandatanganinya untuk Secure Boot</translation>
         </message>
         <message>
             <source>Set it to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>Tetapkannya untuk bermula bersama PC</translation>
         </message>
         <message>
             <source>Remove NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>Alih keluar pemacu NVIDIA</translation>
         </message>
         <message>
             <source>Set the open driver to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>Tetapkan pemacu terbuka untuk bermula bersama PC</translation>
         </message>
         <message>
             <source>The long step. About 5 minutes on most PCs.</source>
-            <translation type="unfinished" />
+            <translation>Langkah yang panjang. Kira-kira 5 minit pada kebanyakan PC.</translation>
         </message>
         <message>
             <source>Taking out the driver installed now first.</source>
-            <translation type="unfinished" />
+            <translation>Mengeluarkan pemacu yang dipasang sekarang dahulu.</translation>
         </message>
         <message>
             <source>Updating the start-up files.</source>
-            <translation type="unfinished" />
+            <translation>Mengemas kini fail permulaan.</translation>
         </message>
         <message>
             <source>Updating Store apps for the new driver.</source>
-            <translation type="unfinished" />
+            <translation>Mengemas kini apl Store untuk pemacu baharu.</translation>
         </message>
         <message>
             <source>Not needed, Secure Boot is off.</source>
-            <translation type="unfinished" />
+            <translation>Tidak diperlukan, Secure Boot dimatikan.</translation>
         </message>
         <message>
             <source>Not needed again, this PC already trusts its key.</source>
-            <translation type="unfinished" />
+            <translation>Tidak diperlukan lagi, PC ini sudah mempercayai kuncinya.</translation>
         </message>
         <message>
             <source>Your PC asks for a code at the next restart.</source>
-            <translation type="unfinished" />
+            <translation>PC anda akan meminta kod pada mula semula seterusnya.</translation>
         </message>
     </context>
     <context>
@@ -6595,31 +6745,31 @@
         </message>
         <message>
             <source>Going back to the open driver</source>
-            <translation type="unfinished" />
+            <translation>Kembali ke pemacu terbuka</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver, version %1</source>
-            <translation type="unfinished" />
+            <translation>Memasang pemacu NVIDIA, versi %1</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>Memasang pemacu NVIDIA</translation>
         </message>
         <message>
             <source>Step %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>Langkah %1 daripada %2</translation>
         </message>
         <message>
             <source>Save your work while this runs. Once it finishes, apps may not open until the PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>Simpan kerja anda semasa ini berjalan. Selepas ia selesai, apl mungkin tidak dibuka sehingga PC dimulakan semula.</translation>
         </message>
         <message>
             <source>Hide details</source>
-            <translation type="unfinished">Sembunyikan butiran</translation>
+            <translation>Sembunyikan butiran</translation>
         </message>
         <message>
             <source>Show details</source>
-            <translation type="unfinished" />
+            <translation>Tunjukkan butiran</translation>
         </message>
     </context>
     <context>
@@ -8881,7 +9031,7 @@
         </message>
         <message>
             <source>On whenever on battery</source>
-            <translation type="unfinished" />
+            <translation>Hidup setiap kali menggunakan bateri</translation>
         </message>
     </context>
     <context>
@@ -9160,83 +9310,83 @@
         </message>
         <message>
             <source>Chinese (Simplified, Pinyin)</source>
-            <translation type="unfinished" />
+            <translation>Cina (Ringkas, Pinyin)</translation>
         </message>
         <message>
             <source>Chinese (Traditional, Zhuyin)</source>
-            <translation type="unfinished" />
+            <translation>Cina (Tradisional, Zhuyin)</translation>
         </message>
         <message>
             <source>Japanese</source>
-            <translation type="unfinished" />
+            <translation>Jepun</translation>
         </message>
         <message>
             <source>Korean</source>
-            <translation type="unfinished" />
+            <translation>Korea</translation>
         </message>
         <message>
             <source>Bangla (Avro Phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Bangla (Fonetik Avro)</translation>
         </message>
         <message>
             <source>Hindi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Hindi (fonetik)</translation>
         </message>
         <message>
             <source>Marathi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Marathi (fonetik)</translation>
         </message>
         <message>
             <source>Tamil (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Tamil (fonetik)</translation>
         </message>
         <message>
             <source>Telugu (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Telugu (fonetik)</translation>
         </message>
         <message>
             <source>Letters add the accents: aa for â, s after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>Huruf menambah tanda: aa untuk â, s selepas vokal untuk tanda akut</translation>
         </message>
         <message>
             <source>Numbers add the accents: a6 for â, 1 after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>Nombor menambah tanda: a6 untuk â, 1 selepas vokal untuk tanda akut</translation>
         </message>
         <message>
             <source>Type a word's Pinyin, then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>Taip Pinyin sesuatu perkataan, kemudian pilih aksaranya</translation>
         </message>
         <message>
             <source>Type Zhuyin (Bopomofo), then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>Taip Zhuyin (Bopomofo), kemudian pilih aksaranya</translation>
         </message>
         <message>
             <source>Type in romaji for hiragana, with kanji to pick from</source>
-            <translation type="unfinished" />
+            <translation>Taip dalam romaji untuk hiragana, dengan kanji untuk dipilih</translation>
         </message>
         <message>
             <source>Hangul on the standard two-set (Dubeolsik) layout</source>
-            <translation type="unfinished" />
+            <translation>Hangul pada susun atur dua set standard (Dubeolsik)</translation>
         </message>
         <message>
             <source>Type Bangla in English letters as it sounds: ami becomes আমি</source>
-            <translation type="unfinished" />
+            <translation>Taip Bangla dalam huruf Inggeris seperti bunyinya: ami menjadi আমি</translation>
         </message>
         <message>
             <source>Type Hindi in English letters as it sounds: namaste becomes नमस्ते</source>
-            <translation type="unfinished" />
+            <translation>Taip Hindi dalam huruf Inggeris seperti bunyinya: namaste menjadi नमस्ते</translation>
         </message>
         <message>
             <source>Type Marathi in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Taip Marathi dalam huruf Inggeris seperti bunyinya</translation>
         </message>
         <message>
             <source>Type Tamil in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Taip Tamil dalam huruf Inggeris seperti bunyinya</translation>
         </message>
         <message>
             <source>Type Telugu in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Taip Telugu dalam huruf Inggeris seperti bunyinya</translation>
         </message>
     </context>
     <context>
@@ -9570,51 +9720,51 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Kaedah menaip</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Cina, Jepun, Korea, Bangla, Hindi, Vietnam dan banyak lagi</translation>
         </message>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>Kaedah menaip memerlukan muat turun</translation>
         </message>
         <message>
             <source>Keyboard light</source>
-            <translation type="unfinished" />
+            <translation>Lampu papan kekunci</translation>
         </message>
         <message>
             <source>Turn the keyboard light off</source>
-            <translation type="unfinished" />
+            <translation>Matikan lampu papan kekunci</translation>
         </message>
         <message>
             <source>When you haven't typed or moved the pointer for a while. It comes back on at the next key press.</source>
-            <translation type="unfinished" />
+            <translation>Apabila anda tidak menaip atau menggerakkan penuding untuk seketika. Ia menyala semula pada tekanan kekunci seterusnya.</translation>
         </message>
         <message>
             <source>After 5 seconds</source>
-            <translation type="unfinished" />
+            <translation>Selepas 5 saat</translation>
         </message>
         <message>
             <source>After 10 seconds</source>
-            <translation type="unfinished" />
+            <translation>Selepas 10 saat</translation>
         </message>
         <message>
             <source>After 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>Selepas 30 saat</translation>
         </message>
         <message>
             <source>After 1 minute</source>
-            <translation type="unfinished">Selepas 1 minit</translation>
+            <translation>Selepas 1 minit</translation>
         </message>
         <message>
             <source>After 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>Selepas 5 minit</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">Tidak pernah</translation>
+            <translation>Tidak pernah</translation>
         </message>
     </context>
     <context>
@@ -9839,6 +9989,274 @@
         <message>
             <source>Stay on this page</source>
             <translation>Kekal pada halaman ini</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorConflictsDialog</name>
+        <message>
+            <source>Changed on both devices</source>
+            <translation>Diubah pada kedua-dua peranti</translation>
+        </message>
+        <message>
+            <source>These files were changed on two devices before they could catch up with each other, so both copies were kept. Open them to compare, then keep one or both.</source>
+            <translation>Fail ini diubah pada dua peranti sebelum ia sempat menyamai satu sama lain, jadi kedua-dua salinan disimpan. Bukanya untuk membandingkan, kemudian simpan satu atau kedua-duanya.</translation>
+        </message>
+        <message>
+            <source>The copy that kept the name</source>
+            <translation>Salinan yang mengekalkan nama</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Buka</translation>
+        </message>
+        <message>
+            <source>Keep this one</source>
+            <translation>Simpan yang ini</translation>
+        </message>
+        <message>
+            <source>The changes made on %1</source>
+            <translation>Perubahan yang dibuat pada %1</translation>
+        </message>
+        <message>
+            <source>Keep both</source>
+            <translation>Simpan kedua-duanya</translation>
+        </message>
+        <message>
+            <source>Both files stay, each under its own name</source>
+            <translation>Kedua-dua fail kekal, masing-masing dengan namanya sendiri</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Tutup</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorFolderDialog</name>
+        <message>
+            <source>Change how %1 is mirrored</source>
+            <translation>Ubah cara %1 dicerminkan</translation>
+        </message>
+        <message>
+            <source>Mirror a folder</source>
+            <translation>Cerminkan folder</translation>
+        </message>
+        <message>
+            <source>Mirroring keeps folders the same on each device. It is not a backup.</source>
+            <translation>Pencerminan memastikan folder sama pada setiap peranti. Ia bukan sandaran.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Folder</translation>
+        </message>
+        <message>
+            <source>No folder chosen yet</source>
+            <translation>Belum ada folder dipilih</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Ubah</translation>
+        </message>
+        <message>
+            <source>Choose</source>
+            <translation>Pilih</translation>
+        </message>
+        <message>
+            <source>On this network</source>
+            <translation>Pada rangkaian ini</translation>
+        </message>
+        <message>
+            <source>Not on this network right now. It catches up when it is</source>
+            <translation>Tiada pada rangkaian ini sekarang. Ia akan menyusul apabila ada</translation>
+        </message>
+        <message>
+            <source>Changes go</source>
+            <translation>Arah perubahan</translation>
+        </message>
+        <message>
+            <source>Both ways</source>
+            <translation>Kedua-dua arah</translation>
+        </message>
+        <message>
+            <source>From this PC only</source>
+            <translation>Dari PC ini sahaja</translation>
+        </message>
+        <message>
+            <source>To this PC only</source>
+            <translation>Ke PC ini sahaja</translation>
+        </message>
+        <message>
+            <source>Only on networks I trust</source>
+            <translation>Hanya pada rangkaian yang saya percayai</translation>
+        </message>
+        <message>
+            <source>Waits until this PC is on a network marked Home</source>
+            <translation>Menunggu sehingga PC ini berada pada rangkaian bertanda Peribadi</translation>
+        </message>
+        <message>
+            <source>Choose a folder to mirror</source>
+            <translation>Pilih folder untuk dicerminkan</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Simpan</translation>
+        </message>
+        <message>
+            <source>Mirror</source>
+            <translation>Cerminkan</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Batal</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFolders</name>
+        <message>
+            <source>Choose a folder in your home folder.</source>
+            <translation>Pilih folder dalam folder utama anda.</translation>
+        </message>
+        <message>
+            <source>Hidden folders and system folders can't be mirrored.</source>
+            <translation>Folder tersembunyi dan folder sistem tidak boleh dicerminkan.</translation>
+        </message>
+        <message>
+            <source>This folder, or one inside it, is already mirrored.</source>
+            <translation>Folder ini, atau folder di dalamnya, sudah dicerminkan.</translation>
+        </message>
+        <message>
+            <source>Mirrored folders isn't installed on this PC.</source>
+            <translation>Folder dicerminkan tidak dipasang pada PC ini.</translation>
+        </message>
+        <message>
+            <source>That device isn't linked any more.</source>
+            <translation>Peranti itu tidak lagi dipautkan.</translation>
+        </message>
+        <message>
+            <source>The linked devices service didn't answer. Try again.</source>
+            <translation>Perkhidmatan peranti dipautkan tidak menjawab. Cuba lagi.</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFoldersPage</name>
+        <message>
+            <source>Not mirrored with any device</source>
+            <translation>Tidak dicerminkan dengan mana-mana peranti</translation>
+        </message>
+        <message>
+            <source>With %1</source>
+            <translation>Dengan %1</translation>
+        </message>
+        <message>
+            <source>With %1 and %2</source>
+            <translation>Dengan %1 dan %2</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>Terkini</translation>
+        </message>
+        <message>
+            <source>Sending %1 of %2 files</source>
+            <translation>Menghantar %1 daripada %2 fail</translation>
+        </message>
+        <message>
+            <source>Getting %1 of %2 files</source>
+            <translation>Menerima %1 daripada %2 fail</translation>
+        </message>
+        <message>
+            <source>Waiting for %1 and %2. They aren't on this network</source>
+            <translation>Menunggu %1 dan %2. Mereka tiada pada rangkaian ini</translation>
+        </message>
+        <message>
+            <source>Waiting for %1. It isn't on this network</source>
+            <translation>Menunggu %1. Ia tiada pada rangkaian ini</translation>
+        </message>
+        <message>
+            <source>Waiting for a network marked Home</source>
+            <translation>Menunggu rangkaian bertanda Peribadi</translation>
+        </message>
+        <message>
+            <source>1 file was changed on both devices. Both copies were kept</source>
+            <translation>1 fail diubah pada kedua-dua peranti. Kedua-dua salinan disimpan</translation>
+        </message>
+        <message>
+            <source>%1 files were changed on both devices. Both copies were kept</source>
+            <translation>%1 fail diubah pada kedua-dua peranti. Kedua-dua salinan disimpan</translation>
+        </message>
+        <message>
+            <source>Checking files</source>
+            <translation>Menyemak fail</translation>
+        </message>
+        <message>
+            <source>This folder can't be mirrored right now</source>
+            <translation>Folder ini tidak boleh dicerminkan sekarang</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>Bersedia</translation>
+        </message>
+        <message>
+            <source>Show in Files</source>
+            <translation>Tunjukkan dalam Fail</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Ubah</translation>
+        </message>
+        <message>
+            <source>Stop mirroring</source>
+            <translation>Berhenti mencerminkan</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>Itu tidak berjaya</translation>
+        </message>
+        <message>
+            <source>A mirrored folder stays the same on each device you choose. Changes go straight between them over your own network, with nothing stored anywhere else.</source>
+            <translation>Folder dicerminkan kekal sama pada setiap peranti yang anda pilih. Perubahan bergerak terus antara peranti melalui rangkaian anda sendiri, tanpa disimpan di tempat lain.</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with %1</source>
+            <translation>Folder yang dicerminkan dengan %1</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with this device</source>
+            <translation>Folder yang dicerminkan dengan peranti ini</translation>
+        </message>
+        <message>
+            <source>Show all</source>
+            <translation>Tunjukkan semua</translation>
+        </message>
+        <message>
+            <source>Link another PC first</source>
+            <translation>Pautkan PC lain dahulu</translation>
+        </message>
+        <message>
+            <source>Mirrored folders works between PCs running Wild OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
+            <translation>Folder dicerminkan berfungsi antara PC yang menjalankan Wild OS dan dipautkan dalam Peranti dipautkan. PC yang dipautkan dipaparkan di sini apabila berada pada rangkaian yang sama.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>Semak</translation>
+        </message>
+        <message>
+            <source>Options for %1</source>
+            <translation>Pilihan untuk %1</translation>
+        </message>
+        <message>
+            <source>Add a mirrored folder</source>
+            <translation>Tambah folder dicerminkan</translation>
+        </message>
+        <message>
+            <source>Stop mirroring %1?</source>
+            <translation>Berhenti mencerminkan %1?</translation>
+        </message>
+        <message>
+            <source>The files stay where they are on every device. Changes stop going between them.</source>
+            <translation>Fail kekal di tempatnya pada setiap peranti. Perubahan tidak lagi bergerak antara peranti.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Batal</translation>
         </message>
     </context>
     <context>
@@ -10079,7 +10497,7 @@
         <name>NavPane</name>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>Buka navigasi</translation>
         </message>
     </context>
     <context>
@@ -11032,19 +11450,19 @@
         </message>
         <message>
             <source>Turn on do not disturb automatically when playing a game</source>
-            <translation type="unfinished" />
+            <translation>Hidupkan jangan ganggu secara automatik semasa bermain permainan</translation>
         </message>
         <message>
             <source>Notifications wait in the list until the game closes</source>
-            <translation type="unfinished" />
+            <translation>Pemberitahuan menunggu dalam senarai sehingga permainan ditutup</translation>
         </message>
         <message>
             <source>Turn on do not disturb automatically when using an app full screen</source>
-            <translation type="unfinished" />
+            <translation>Hidupkan jangan ganggu secara automatik semasa menggunakan apl dalam skrin penuh</translation>
         </message>
         <message>
             <source>Videos, slideshows and anything else filling the screen</source>
-            <translation type="unfinished" />
+            <translation>Video, tayangan slaid dan apa sahaja yang memenuhi skrin</translation>
         </message>
     </context>
     <context>
@@ -11902,24 +12320,16 @@
             <translation>Steam dan permainan</translation>
         </message>
         <message>
-            <source>Phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone for notifications, texts, calls and files</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Widgets</source>
-            <translation type="unfinished" />
+            <translation>Widget</translation>
         </message>
         <message>
             <source>Clock, weather and live readings along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>Jam, cuaca dan bacaan langsung di sepanjang tepi skrin</translation>
         </message>
         <message>
             <source>Steam, Windows games, GameMode and the performance overlay</source>
-            <translation type="unfinished" />
+            <translation>Steam, permainan Windows, GameMode dan tindihan prestasi</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -11939,23 +12349,23 @@
         </message>
         <message>
             <source>What happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>Apa yang berlaku apabila anda memalamkan pemacu, kad memori atau telefon</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>Penyelamat skrin</translation>
         </message>
         <message>
             <source>Wallpapers, Aurora, Matrix and more after a while without use</source>
-            <translation type="unfinished" />
+            <translation>Kertas dinding, Aurora, Matriks dan banyak lagi selepas seketika tidak digunakan</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Kaedah menaip</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Cina, Jepun, Korea, Bangla, Hindi, Vietnam dan banyak lagi</translation>
         </message>
         <message>
             <source>Voice</source>
@@ -11965,40 +12375,48 @@
             <source>The voice that reads aloud, and how fast</source>
             <translation>Suara yang membaca dengan kuat, dan sepantas mana</translation>
         </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>Sandaran dan Putar Balik</translation>
+        </message>
+        <message>
+            <source>Earlier versions of your files, on this PC and your backup drive</source>
+            <translation>Versi terdahulu fail anda, pada PC ini dan pemacu sandaran anda</translation>
+        </message>
+        <message>
+            <source>Linked devices</source>
+            <translation>Peranti dipautkan</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC for notifications, the clipboard and files</source>
+            <translation>Pautkan telefon anda atau PC lain untuk pemberitahuan, papan keratan dan fail</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>Folder dicerminkan</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on your linked devices</source>
+            <translation>Folder yang kekal sama pada peranti dipautkan anda</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
         <message>
-            <source>Pair with %1?</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Not paired</source>
-            <translation>Tidak dipasangkan</translation>
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Waiting for your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Code %1</source>
-            <translation type="unfinished" />
+            <translation>Kod %1</translation>
         </message>
         <message>
             <source>Check the same code is showing on your phone</source>
-            <translation type="unfinished" />
+            <translation>Semak kod yang sama dipaparkan pada telefon anda</translation>
         </message>
         <message>
             <source>Now choose Pair on your phone too</source>
-            <translation type="unfinished" />
+            <translation>Sekarang pilih Pasangkan pada telefon anda juga</translation>
         </message>
         <message>
             <source>Pairing stays between these two devices. Nothing goes through the internet, and you can unpair from either side.</source>
-            <translation type="unfinished" />
+            <translation>Pasangan kekal antara dua peranti ini sahaja. Tiada apa-apa melalui internet, dan anda boleh nyahpasang dari mana-mana pihak.</translation>
         </message>
         <message>
             <source>Close</source>
@@ -12014,7 +12432,7 @@
         </message>
         <message>
             <source>Codes match, pair</source>
-            <translation type="unfinished" />
+            <translation>Kod sepadan, pasangkan</translation>
         </message>
         <message>
             <source>Connected</source>
@@ -12022,7 +12440,43 @@
         </message>
         <message>
             <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation type="unfinished" />
+            <translation>Pada telefon anda, buka Tetapan &gt; Komputer dan pilih Pasangkan. Kekalkan Bluetooth hidup dan kedua-duanya pada Wi-Fi yang sama, atau sambungkannya dengan kabel.</translation>
+        </message>
+        <message>
+            <source>Link with %1?</source>
+            <translation>Pautkan dengan %1?</translation>
+        </message>
+        <message>
+            <source>Not linked</source>
+            <translation>Tidak dipautkan</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>Pautkan peranti</translation>
+        </message>
+        <message>
+            <source>Waiting for your phone or another PC</source>
+            <translation>Menunggu telefon anda atau PC lain</translation>
+        </message>
+        <message>
+            <source>Check the same code is showing on the other PC</source>
+            <translation>Semak kod yang sama dipaparkan pada PC yang satu lagi</translation>
+        </message>
+        <message>
+            <source>Now choose Codes match on the other PC too</source>
+            <translation>Sekarang pilih Kod sepadan pada PC yang satu lagi juga</translation>
+        </message>
+        <message>
+            <source>PCs nearby</source>
+            <translation>PC berdekatan</translation>
+        </message>
+        <message>
+            <source>On another Wild OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
+            <translation>Pada PC Wild OS lain di rangkaian ini, buka Tetapan &gt; Peranti dipautkan dan pilih Pautkan peranti. Ia akan dipaparkan di sini. Kedua-dua PC memerlukan rangkaian bertanda Peribadi.</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>Pautkan</translation>
         </message>
     </context>
     <context>
@@ -12264,70 +12718,70 @@
         <name>PhoneLink</name>
         <message>
             <source>Pairing was turned down on one of the screens.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not prove who it is, so it was not paired. Try again.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>No phone answered in two minutes. Try again when your phone is ready.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The connection to the phone dropped before pairing finished. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Pasangan ditolak pada salah satu skrin.</translation>
         </message>
         <message>
             <source>Pairing could not start: %1</source>
-            <translation type="unfinished" />
+            <translation>Pasangan tidak dapat dimulakan: %1</translation>
         </message>
         <message>
             <source>The answer did not reach the phone link.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not be unpaired. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Jawapan tidak sampai ke pautan telefon.</translation>
         </message>
         <message>
             <source>That setting could not be changed. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Tetapan itu tidak dapat diubah. Cuba lagi.</translation>
         </message>
         <message>
             <source>Your phone is not connected, so it could not ring.</source>
-            <translation type="unfinished" />
+            <translation>Telefon anda tidak disambungkan, jadi ia tidak dapat berdering.</translation>
         </message>
         <message>
             <source>The files did not go. Check your phone is in reach with Files and photos on.</source>
-            <translation type="unfinished" />
+            <translation>Fail tidak dihantar. Semak telefon anda berada dalam jangkauan dengan Fail dan foto dihidupkan.</translation>
         </message>
         <message>
             <source>Some files did not go. Check your phone is in reach and send those again.</source>
-            <translation type="unfinished" />
+            <translation>Sesetengah fail tidak dihantar. Semak telefon anda berada dalam jangkauan dan hantar fail itu semula.</translation>
+        </message>
+        <message>
+            <source>The other device could not prove who it is, so it was not linked. Try again.</source>
+            <translation>Peranti yang satu lagi tidak dapat membuktikan identitinya, jadi ia tidak dipautkan. Cuba lagi.</translation>
+        </message>
+        <message>
+            <source>Nothing answered in two minutes. Try again when the other device is ready.</source>
+            <translation>Tiada jawapan dalam dua minit. Cuba lagi apabila peranti yang satu lagi sudah sedia.</translation>
+        </message>
+        <message>
+            <source>The connection dropped before pairing finished. Try again.</source>
+            <translation>Sambungan terputus sebelum pasangan selesai. Cuba lagi.</translation>
+        </message>
+        <message>
+            <source>That PC could not be reached. Check Link a device is still open on it.</source>
+            <translation>PC itu tidak dapat dihubungi. Semak Pautkan peranti masih dibuka padanya.</translation>
+        </message>
+        <message>
+            <source>The device could not be unlinked. Try again.</source>
+            <translation>Peranti tidak dapat dinyahpautkan. Cuba lagi.</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the PC is connected with Send files on.</source>
+            <translation>Fail tidak dihantar. Semak PC disambungkan dengan Hantar fail dihidupkan.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Check the PC is connected and send those again.</source>
+            <translation>Sesetengah fail tidak dihantar. Semak PC disambungkan dan hantar fail itu semula.</translation>
         </message>
     </context>
     <context>
         <name>PhonePage</name>
         <message>
             <source>That did not work</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. It works with Wild OS Mobile, straight between the two, with no account.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
+            <translation>Itu tidak berjaya</translation>
         </message>
         <message>
             <source>Connected nearby</source>
-            <translation type="unfinished" />
+            <translation>Disambungkan berdekatan</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -12339,23 +12793,23 @@
         </message>
         <message>
             <source>Wild OS Mobile</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Mobile</translation>
         </message>
         <message>
             <source>Ring phone</source>
-            <translation type="unfinished" />
+            <translation>Deringkan telefon</translation>
         </message>
         <message>
             <source>Send files</source>
-            <translation type="unfinished" />
+            <translation>Hantar fail</translation>
         </message>
         <message>
             <source>Unpair</source>
-            <translation type="unfinished" />
+            <translation>Nyahpasang</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Harian</translation>
         </message>
         <message>
             <source>Notifications</source>
@@ -12363,39 +12817,39 @@
         </message>
         <message>
             <source>Phone notifications show here, and you can reply from them</source>
-            <translation type="unfinished" />
+            <translation>Pemberitahuan telefon dipaparkan di sini, dan anda boleh membalas daripadanya</translation>
         </message>
         <message>
             <source>Calls and texts</source>
-            <translation type="unfinished" />
+            <translation>Panggilan dan teks</translation>
         </message>
         <message>
             <source>Answer calls with this computer's speakers and mic, and send texts</source>
-            <translation type="unfinished" />
+            <translation>Jawab panggilan dengan pembesar suara dan mikrofon komputer ini, dan hantar teks</translation>
         </message>
         <message>
             <source>Shared clipboard</source>
-            <translation type="unfinished" />
+            <translation>Papan keratan dikongsi</translation>
         </message>
         <message>
             <source>Copy on one, paste on the other. Passwords and codes stay put unless you tap</source>
-            <translation type="unfinished" />
+            <translation>Salin pada satu, tampal pada yang lain. Kata laluan dan kod kekal di tempatnya melainkan anda ketik</translation>
         </message>
         <message>
             <source>Files and photos</source>
-            <translation type="unfinished" />
+            <translation>Fail dan foto</translation>
         </message>
         <message>
             <source>New photos and downloads from your phone appear in Files</source>
-            <translation type="unfinished" />
+            <translation>Foto baharu dan muat turun daripada telefon anda muncul dalam Fail</translation>
         </message>
         <message>
             <source>Instant hotspot</source>
-            <translation type="unfinished" />
+            <translation>Titik panas segera</translation>
         </message>
         <message>
             <source>Your phone shows in the network list. No password needed</source>
-            <translation type="unfinished" />
+            <translation>Telefon anda dipaparkan dalam senarai rangkaian. Tiada kata laluan diperlukan</translation>
         </message>
         <message>
             <source>On</source>
@@ -12411,31 +12865,111 @@
         </message>
         <message>
             <source>Approve with your phone</source>
-            <translation type="unfinished" />
+            <translation>Luluskan dengan telefon anda</translation>
         </message>
         <message>
             <source>Admin prompts and sudo can ask for your fingerprint on the phone. Your password always works too.</source>
-            <translation type="unfinished" />
+            <translation>Gesaan pentadbir dan sudo boleh meminta cap jari anda pada telefon. Kata laluan anda sentiasa berfungsi juga.</translation>
         </message>
         <message>
             <source>Send to %1</source>
-            <translation type="unfinished" />
+            <translation>Hantar ke %1</translation>
         </message>
         <message>
             <source>Unpair %1?</source>
-            <translation type="unfinished" />
+            <translation>Nyahpasang %1?</translation>
         </message>
         <message>
             <source>This computer and the phone forget each other, on both sides. You can pair them again at any time.</source>
-            <translation type="unfinished" />
+            <translation>Komputer ini dan telefon akan melupakan satu sama lain, pada kedua-dua pihak. Anda boleh memasangkannya semula pada bila-bila masa.</translation>
         </message>
         <message>
             <source>Cancel</source>
             <translation>Batal</translation>
         </message>
         <message>
-            <source>Phone link is experimental. For now it only works with phones running Wild OS Mobile.</source>
-            <translation type="unfinished" />
+            <source>today</source>
+            <translation>hari ini</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>semalam</translation>
+        </message>
+        <message>
+            <source>Connected nearby, battery %1%</source>
+            <translation>Disambungkan berdekatan, bateri %1%</translation>
+        </message>
+        <message>
+            <source>Connected on this network</source>
+            <translation>Disambungkan pada rangkaian ini</translation>
+        </message>
+        <message>
+            <source>Not connected, last seen %1</source>
+            <translation>Tidak disambungkan, kali terakhir dilihat %1</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC</source>
+            <translation>Pautkan telefon anda atau PC lain</translation>
+        </message>
+        <message>
+            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Wild OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
+            <translation>Lihat pemberitahuan, teks dan panggilan telefon anda di sini, kongsi papan keratan dan fail, dan gunakannya sebagai titik panas. Pautkan PC Wild OS lain untuk menyalin pada satu dan menampal pada yang lain, dan menghantar fail antara keduanya. Ia berfungsi terus antara kedua-duanya, tanpa akaun.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
+            <translation>Peranti dipautkan masih dalam percubaan. Telefon memerlukan Wild OS Mobile, dan PC perlu berada pada rangkaian bertanda Peribadi.</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>Pautkan peranti</translation>
+        </message>
+        <message>
+            <source>Your devices</source>
+            <translation>Peranti anda</translation>
+        </message>
+        <message>
+            <source>Shown below</source>
+            <translation>Dipaparkan di bawah</translation>
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation>Wild OS</translation>
+        </message>
+        <message>
+            <source>Unlink</source>
+            <translation>Nyahpaut</translation>
+        </message>
+        <message>
+            <source>Between this PC and %1</source>
+            <translation>Antara PC ini dan %1</translation>
+        </message>
+        <message>
+            <source>Copy on one, paste on the other. Passwords and codes stay on the PC they were copied on</source>
+            <translation>Salin pada satu, tampal pada yang lain. Kata laluan dan kod kekal pada PC tempat ia disalin</translation>
+        </message>
+        <message>
+            <source>No prompt between your own devices</source>
+            <translation>Tiada gesaan antara peranti anda sendiri</translation>
+        </message>
+        <message>
+            <source>Show this PC's notifications on %1</source>
+            <translation>Tunjukkan pemberitahuan PC ini pada %1</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>Folder dicerminkan</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on both PCs</source>
+            <translation>Folder yang kekal sama pada kedua-dua PC</translation>
+        </message>
+        <message>
+            <source>Unlink %1?</source>
+            <translation>Nyahpaut %1?</translation>
+        </message>
+        <message>
+            <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
+            <translation>Kedua-dua PC akan melupakan satu sama lain, pada kedua-dua pihak. Anda boleh memautkannya semula pada bila-bila masa.</translation>
         </message>
     </context>
     <context>
@@ -12791,39 +13325,39 @@
         </message>
         <message>
             <source>Compresses memory that hasn't been used for a while. Apps can take a moment longer to open after the PC has been idle.</source>
-            <translation type="unfinished" />
+            <translation>Memampatkan memori yang sudah lama tidak digunakan. Apl mungkin mengambil masa lebih sedikit untuk dibuka selepas PC melahu.</translation>
         </message>
         <message>
             <source>Memory is left as it is, so apps open as fast as they can.</source>
-            <translation type="unfinished" />
+            <translation>Memori dibiarkan seperti sedia ada, jadi apl dibuka sepantas mungkin.</translation>
         </message>
         <message>
             <source>Speed first</source>
-            <translation type="unfinished" />
+            <translation>Kelajuan dahulu</translation>
         </message>
         <message>
             <source>Save memory</source>
-            <translation type="unfinished" />
+            <translation>Jimatkan memori</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">Sentiasa</translation>
+            <translation>Sentiasa</translation>
         </message>
         <message>
             <source>Turn battery saver on automatically at</source>
-            <translation type="unfinished" />
+            <translation>Hidupkan penjimat bateri secara automatik pada</translation>
         </message>
         <message>
             <source>Best battery life whenever this PC runs on battery, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>Hayat bateri terbaik setiap kali PC ini menggunakan bateri, sehingga anda memalamkannya.</translation>
         </message>
         <message>
             <source>Battery saver stays off unless you choose Best battery life</source>
-            <translation type="unfinished" />
+            <translation>Penjimat bateri kekal mati melainkan anda memilih Hayat bateri terbaik</translation>
         </message>
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>Di bawah cas ini, mod kuasa bertukar kepada Hayat bateri terbaik, sehingga anda memalamkannya.</translation>
         </message>
     </context>
     <context>
@@ -13901,19 +14435,19 @@
         <name>ProtectApplyingPage</name>
         <message>
             <source>Finishing up</source>
-            <translation type="unfinished" />
+            <translation>Menyelesaikan</translation>
         </message>
         <message>
             <source>Putting it all in place</source>
-            <translation type="unfinished" />
+            <translation>Meletakkan semuanya di tempatnya</translation>
         </message>
         <message>
             <source>You can keep working while this runs. Nothing is lost if the power goes off part way: each change only takes effect once it's been checked.</source>
-            <translation type="unfinished" />
+            <translation>Anda boleh terus bekerja semasa ini berjalan. Tiada apa-apa hilang jika kuasa terputus di tengah jalan: setiap perubahan hanya berkuat kuasa selepas ia disemak.</translation>
         </message>
         <message>
             <source>Sleep cold and test</source>
-            <translation type="unfinished" />
+            <translation>Tidur sejuk dan uji</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -13921,47 +14455,47 @@
         </message>
         <message>
             <source>Secure Boot on</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot hidup</translation>
         </message>
         <message>
             <source>YubiKey linked to the disk</source>
-            <translation type="unfinished" />
+            <translation>YubiKey dipautkan ke cakera</translation>
         </message>
         <message>
             <source>Backup YubiKey linked</source>
-            <translation type="unfinished" />
+            <translation>YubiKey sandaran dipautkan</translation>
         </message>
         <message>
             <source>TPM plus PIN sealed to Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>TPM dengan PIN dimeterai kepada Secure Boot</translation>
         </message>
         <message>
             <source>New recovery key made and checked</source>
-            <translation type="unfinished" />
+            <translation>Kunci pemulihan baharu dibuat dan disemak</translation>
         </message>
         <message>
             <source>Recovery key checked</source>
-            <translation type="unfinished" />
+            <translation>Kunci pemulihan disemak</translation>
         </message>
         <message>
             <source>Lockdown and lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Kunci rapat dan kata laluan kunci rapat</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Kunci rapat</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>Tidur menjadi sejuk selepas %1</translation>
         </message>
         <message>
             <source>Skipped</source>
-            <translation type="unfinished" />
+            <translation>Dilangkau</translation>
         </message>
         <message>
             <source>Setting up</source>
-            <translation type="unfinished" />
+            <translation>Menyediakan</translation>
         </message>
         <message>
             <source>Waiting</source>
@@ -13969,15 +14503,15 @@
         </message>
         <message>
             <source>Didn't work</source>
-            <translation type="unfinished" />
+            <translation>Tidak berjaya</translation>
         </message>
         <message>
             <source>Testing cold sleep</source>
-            <translation type="unfinished" />
+            <translation>Menguji tidur sejuk</translation>
         </message>
         <message>
             <source>Test next</source>
-            <translation type="unfinished" />
+            <translation>Uji seterusnya</translation>
         </message>
         <message>
             <source>Done</source>
@@ -13985,18 +14519,18 @@
         </message>
         <message>
             <source>The PC will go cold once to check everything works: it wipes the key from memory and sleeps. Wake it, and it asks for %1. That's exactly what waking after the cut-off looks like from now on.</source>
-            <translation type="unfinished" />
+            <translation>PC akan menjadi sejuk sekali untuk menyemak semuanya berfungsi: ia memadam kunci daripada memori dan tidur. Bangunkannya, dan ia akan meminta %1. Beginilah rupa bangun selepas had masa mulai sekarang.</translation>
         </message>
     </context>
     <context>
         <name>ProtectCheckPage</name>
         <message>
             <source>Here is where this PC stands</source>
-            <translation type="unfinished" />
+            <translation>Inilah kedudukan PC ini</translation>
         </message>
         <message>
             <source>We looked at the hardware and settings that decide how well your files are protected. Green is already done. Blue is something this set-up will take care of.</source>
-            <translation type="unfinished" />
+            <translation>Kami melihat perkakasan dan tetapan yang menentukan sejauh mana fail anda dilindungi. Hijau sudah selesai. Biru ialah perkara yang akan diuruskan oleh persediaan ini.</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14008,11 +14542,11 @@
         </message>
         <message>
             <source>On. %1 with a slow, memory-hard password key</source>
-            <translation type="unfinished" />
+            <translation>Hidup. %1 dengan kunci kata laluan yang perlahan dan berat memori</translation>
         </message>
         <message>
             <source>On. %1</source>
-            <translation type="unfinished" />
+            <translation>Hidup. %1</translation>
         </message>
         <message>
             <source>Off</source>
@@ -14020,19 +14554,19 @@
         </message>
         <message>
             <source>Off. Anyone who takes this PC can read what's on it</source>
-            <translation type="unfinished" />
+            <translation>Mati. Sesiapa yang mengambil PC ini boleh membaca kandungannya</translation>
         </message>
         <message>
             <source>Security chip (TPM 2.0)</source>
-            <translation type="unfinished" />
+            <translation>Cip keselamatan (TPM 2.0)</translation>
         </message>
         <message>
             <source>Found, made by %1, ready to use</source>
-            <translation type="unfinished" />
+            <translation>Ditemui, dibuat oleh %1, sedia digunakan</translation>
         </message>
         <message>
             <source>Found, ready to use</source>
-            <translation type="unfinished" />
+            <translation>Ditemui, sedia digunakan</translation>
         </message>
         <message>
             <source>Not ready</source>
@@ -14040,15 +14574,15 @@
         </message>
         <message>
             <source>Found, but it isn't ready to use. It may be switched off in the firmware</source>
-            <translation type="unfinished" />
+            <translation>Ditemui, tetapi belum sedia digunakan. Ia mungkin dimatikan dalam perisian tegar</translation>
         </message>
         <message>
             <source>Not found</source>
-            <translation type="unfinished" />
+            <translation>Tidak ditemui</translation>
         </message>
         <message>
             <source>Not found, so TPM plus PIN isn't offered</source>
-            <translation type="unfinished" />
+            <translation>Tidak ditemui, jadi TPM dengan PIN tidak ditawarkan</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14060,11 +14594,11 @@
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Perlu dibuat</translation>
         </message>
         <message>
             <source>Switched off in this PC's firmware</source>
-            <translation type="unfinished" />
+            <translation>Dimatikan dalam perisian tegar PC ini</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14072,7 +14606,7 @@
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>PC ini bermula dengan cara lama (legacy BIOS), yang tiada Secure Boot</translation>
         </message>
         <message>
             <source>Security key</source>
@@ -14080,19 +14614,19 @@
         </message>
         <message>
             <source>%1 plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 dipalamkan</translation>
         </message>
         <message>
             <source>%1 keys plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 kunci dipalamkan</translation>
         </message>
         <message>
             <source>Plug in later</source>
-            <translation type="unfinished" />
+            <translation>Palamkan kemudian</translation>
         </message>
         <message>
             <source>None plugged in. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>Tiada yang dipalamkan. YubiKey 5 atau mana-mana kunci FIDO2 boleh digunakan</translation>
         </message>
         <message>
             <source>Sleep</source>
@@ -14100,11 +14634,11 @@
         </message>
         <message>
             <source>Goes cold by hibernating to the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>Menjadi sejuk dengan berhibernasi ke cakera yang disulitkan</translation>
         </message>
         <message>
             <source>Goes cold by wiping the key from memory</source>
-            <translation type="unfinished" />
+            <translation>Menjadi sejuk dengan memadam kunci daripada memori</translation>
         </message>
         <message>
             <source>Fingerprint reader</source>
@@ -14112,7 +14646,7 @@
         </message>
         <message>
             <source>Found. Never used to open the disk</source>
-            <translation type="unfinished" />
+            <translation>Ditemui. Tidak pernah digunakan untuk membuka cakera</translation>
         </message>
         <message>
             <source>Graphics</source>
@@ -14124,36 +14658,36 @@
         </message>
         <message>
             <source>NVIDIA's own driver needs Wild OS's key in the firmware before Secure Boot goes on</source>
-            <translation type="unfinished" />
+            <translation>Pemacu NVIDIA sendiri memerlukan kunci Wild OS dalam perisian tegar sebelum Secure Boot dihidupkan</translation>
         </message>
         <message>
             <source>NVIDIA, with its own driver running</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA, dengan pemacunya sendiri berjalan</translation>
         </message>
         <message>
             <source>NVIDIA, on the open driver</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA, pada pemacu terbuka</translation>
         </message>
         <message>
             <source>Start-up check</source>
-            <translation type="unfinished" />
+            <translation>Semakan permulaan</translation>
         </message>
         <message>
             <source>Heads up</source>
-            <translation type="unfinished" />
+            <translation>Perhatian</translation>
         </message>
         <message>
             <source>Start-up has changed since the chip last checked it, so the next start may ask for your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Permulaan telah berubah sejak cip terakhir menyemaknya, jadi permulaan seterusnya mungkin meminta kunci pemulihan anda</translation>
         </message>
         <message>
             <source>Checked in 1 second. Nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Disemak dalam 1 saat. Tiada apa-apa diubah.</translation>
         </message>
         <message numerus="yes">
             <source>Checked in %n seconds. Nothing was changed.</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>Disemak dalam %n saat. Tiada apa-apa diubah.</numerusform>
             </translation>
         </message>
     </context>
@@ -14165,11 +14699,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>Lemah</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>Sederhana</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -14177,31 +14711,31 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Sangat kuat</translation>
         </message>
         <message>
             <source>All done</source>
-            <translation type="unfinished" />
+            <translation>Semua selesai</translation>
         </message>
         <message>
             <source>This PC now has peak protection</source>
-            <translation type="unfinished" />
+            <translation>PC ini kini mempunyai perlindungan tertinggi</translation>
         </message>
         <message>
             <source>Your protection is set up</source>
-            <translation type="unfinished" />
+            <translation>Perlindungan anda sudah disediakan</translation>
         </message>
         <message>
             <source>This PC is now ready to travel</source>
-            <translation type="unfinished" />
+            <translation>PC ini kini sedia untuk dibawa mengembara</translation>
         </message>
         <message>
             <source>This PC now has everyday protection</source>
-            <translation type="unfinished" />
+            <translation>PC ini kini mempunyai perlindungan harian</translation>
         </message>
         <message>
             <source>Here's what that means in practice, including the one thing no setting can promise.</source>
-            <translation type="unfinished" />
+            <translation>Inilah maksudnya secara praktikal, termasuk satu perkara yang tidak dapat dijanjikan oleh mana-mana tetapan.</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14209,19 +14743,19 @@
         </message>
         <message>
             <source>Print a summary</source>
-            <translation type="unfinished" />
+            <translation>Cetak ringkasan</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey dengan PIN</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM dengan PIN</translation>
         </message>
         <message>
             <source>Takes it while switched off</source>
-            <translation type="unfinished" />
+            <translation>Mengambilnya semasa dimatikan</translation>
         </message>
         <message>
             <source>Stopped</source>
@@ -14229,63 +14763,63 @@
         </message>
         <message>
             <source>Not stopped</source>
-            <translation type="unfinished" />
+            <translation>Tidak dihalang</translation>
         </message>
         <message>
             <source>The disk isn't encrypted</source>
-            <translation type="unfinished" />
+            <translation>Cakera tidak disulitkan</translation>
         </message>
         <message>
             <source>%1, or %2</source>
-            <translation type="unfinished" />
+            <translation>%1, atau %2</translation>
         </message>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>Kata laluan cakera anda</translation>
         </message>
         <message>
             <source>Takes it while asleep</source>
-            <translation type="unfinished" />
+            <translation>Mengambilnya semasa tidur</translation>
         </message>
         <message>
             <source>Stopped after %1</source>
-            <translation type="unfinished" />
+            <translation>Dihalang selepas %1</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>Tidur menjadi sejuk</translation>
         </message>
         <message>
             <source>The key stays in memory while it sleeps</source>
-            <translation type="unfinished" />
+            <translation>Kunci kekal dalam memori semasa ia tidur</translation>
         </message>
         <message>
             <source>Takes it while it's on and locked</source>
-            <translation type="unfinished" />
+            <translation>Mengambilnya semasa hidup dan dikunci</translation>
         </message>
         <message>
             <source>Stopped by Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Dihalang oleh Kunci rapat</translation>
         </message>
         <message>
             <source>Lock screen only</source>
-            <translation type="unfinished" />
+            <translation>Skrin kunci sahaja</translation>
         </message>
         <message>
             <source>Lockdown, with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Kunci rapat, dengan Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>The key is in memory behind the lock screen</source>
-            <translation type="unfinished" />
+            <translation>Kunci berada dalam memori di sebalik skrin kunci</translation>
         </message>
         <message>
             <source>Changes start-up files while you're away</source>
-            <translation type="unfinished" />
+            <translation>Mengubah fail permulaan semasa anda tiada</translation>
         </message>
         <message>
             <source>Secure Boot and the security chip</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot dan cip keselamatan</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14297,95 +14831,95 @@
         </message>
         <message>
             <source>Copies the disk to guess the password</source>
-            <translation type="unfinished" />
+            <translation>Menyalin cakera untuk meneka kata laluan</translation>
         </message>
         <message>
             <source>Slowed down</source>
-            <translation type="unfinished" />
+            <translation>Diperlahankan</translation>
         </message>
         <message>
             <source>Your disk password still opens it. Each guess is slow, so a long password holds</source>
-            <translation type="unfinished" />
+            <translation>Kata laluan cakera anda masih membukanya. Setiap tekaan perlahan, jadi kata laluan yang panjang dapat bertahan</translation>
         </message>
         <message>
             <source>Forces you to use your fingerprint</source>
-            <translation type="unfinished" />
+            <translation>Memaksa anda menggunakan cap jari anda</translation>
         </message>
         <message>
             <source>Stopped after Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Dihalang selepas Kunci rapat</translation>
         </message>
         <message>
             <source>Only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>Hanya ingatan anda yang membukanya</translation>
         </message>
         <message>
             <source>Forces you to give up a password</source>
-            <translation type="unfinished" />
+            <translation>Memaksa anda menyerahkan kata laluan</translation>
         </message>
         <message>
             <source>No software can. In the UK a court can order it</source>
-            <translation type="unfinished" />
+            <translation>Tiada perisian yang mampu. Di UK, mahkamah boleh memerintahkannya</translation>
         </message>
         <message>
             <source>Reads the memory chips of a sleeping PC in a lab</source>
-            <translation type="unfinished" />
+            <translation>Membaca cip memori PC yang sedang tidur di makmal</translation>
         </message>
         <message>
             <source>Very hard</source>
-            <translation type="unfinished" />
+            <translation>Sangat sukar</translation>
         </message>
         <message>
             <source>What's open stays in memory while asleep. Switching off clears it</source>
-            <translation type="unfinished" />
+            <translation>Apa yang terbuka kekal dalam memori semasa tidur. Mematikan PC mengosongkannya</translation>
         </message>
         <message>
             <source>Strength: %1</source>
-            <translation type="unfinished" />
+            <translation>Kekuatan: %1</translation>
         </message>
         <message>
             <source>If someone %1: %2. %3.</source>
-            <translation type="unfinished" />
+            <translation>Jika seseorang %1: %2. %3.</translation>
         </message>
         <message>
             <source>You can change any part of this in Settings &gt; Privacy and security &gt; Advanced protection.</source>
-            <translation type="unfinished" />
+            <translation>Anda boleh mengubah mana-mana bahagian ini dalam Tetapan &gt; Privasi dan keselamatan &gt; Perlindungan lanjutan.</translation>
         </message>
         <message>
             <source>If someone</source>
-            <translation type="unfinished" />
+            <translation>Jika seseorang</translation>
         </message>
         <message>
             <source>Result</source>
-            <translation type="unfinished" />
+            <translation>Hasil</translation>
         </message>
         <message>
             <source>Because of</source>
-            <translation type="unfinished" />
+            <translation>Disebabkan</translation>
         </message>
         <message>
             <source>Keep the key off the laptop</source>
-            <translation type="unfinished" />
+            <translation>Jauhkan kunci daripada komputer riba</translation>
         </message>
         <message>
             <source>On your keys, not in the bag the laptop lives in</source>
-            <translation type="unfinished" />
+            <translation>Pada kumpulan kunci anda, bukan dalam beg komputer riba</translation>
         </message>
         <message>
             <source>Recovery key in two places</source>
-            <translation type="unfinished" />
+            <translation>Kunci pemulihan di dua tempat</translation>
         </message>
         <message>
             <source>Paper, away from the PC</source>
-            <translation type="unfinished" />
+            <translation>Kertas, jauh daripada PC</translation>
         </message>
         <message>
             <source>Practise Lockdown once</source>
-            <translation type="unfinished" />
+            <translation>Berlatih Kunci rapat sekali</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End, so it's second nature</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End, supaya ia menjadi kebiasaan</translation>
         </message>
     </context>
     <context>
@@ -14396,31 +14930,31 @@
         </message>
         <message>
             <source>The foundation everything else builds on. Your disk was encrypted when Wild OS was installed.</source>
-            <translation type="unfinished" />
+            <translation>Asas bagi semua yang lain. Cakera anda disulitkan semasa Wild OS dipasang.</translation>
         </message>
         <message>
             <source>The foundation everything else builds on. This PC's disk isn't encrypted.</source>
-            <translation type="unfinished" />
+            <translation>Asas bagi semua yang lain. Cakera PC ini tidak disulitkan.</translation>
         </message>
         <message>
             <source>Already on</source>
-            <translation type="unfinished" />
+            <translation>Sudah hidup</translation>
         </message>
         <message>
             <source>Not encrypted</source>
-            <translation type="unfinished" />
+            <translation>Tidak disulitkan</translation>
         </message>
         <message>
             <source>Nothing to do here</source>
-            <translation type="unfinished" />
+            <translation>Tiada apa-apa perlu dibuat di sini</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>Menyulitkan cakera di tempatnya belum tersedia</translation>
         </message>
         <message>
             <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Wild OS with encryption switched on protects it fully.</source>
-            <translation type="unfinished" />
+            <translation>Sesiapa yang mengambil PC ini boleh membaca kandungannya. Langkah seterusnya masih membantu semasa ia hidup, dan memasang semula Wild OS dengan penyulitan dihidupkan melindunginya sepenuhnya.</translation>
         </message>
         <message>
             <source>Status</source>
@@ -14428,74 +14962,74 @@
         </message>
         <message>
             <source>On, for Wild OS and everything you save</source>
-            <translation type="unfinished" />
+            <translation>Hidup, untuk Wild OS dan semua yang anda simpan</translation>
         </message>
         <message>
             <source>Cipher</source>
-            <translation type="unfinished" />
+            <translation>Sifer</translation>
         </message>
         <message>
             <source>Password to key</source>
-            <translation type="unfinished" />
+            <translation>Kata laluan kepada kunci</translation>
         </message>
         <message>
             <source>%1, slow and memory-hard</source>
-            <translation type="unfinished" />
+            <translation>%1, perlahan dan berat memori</translation>
         </message>
         <message>
             <source>Swap and hibernate</source>
-            <translation type="unfinished" />
+            <translation>Swap dan hibernasi</translation>
         </message>
         <message>
             <source>Swap</source>
-            <translation type="unfinished" />
+            <translation>Swap</translation>
         </message>
         <message>
             <source>Inside the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>Di dalam cakera yang disulitkan</translation>
         </message>
         <message>
             <source>In memory only, never written to disk</source>
-            <translation type="unfinished" />
+            <translation>Dalam memori sahaja, tidak pernah ditulis ke cakera</translation>
         </message>
         <message>
             <source>A thief who takes the PC while it's switched off and reads the disk in another computer</source>
-            <translation type="unfinished" />
+            <translation>Pencuri yang mengambil PC semasa ia dimatikan dan membaca cakera dalam komputer lain</translation>
         </message>
         <message>
             <source>Someone pulling the drive out to copy your files</source>
-            <translation type="unfinished" />
+            <translation>Seseorang yang mencabut pemacu untuk menyalin fail anda</translation>
         </message>
         <message>
             <source>Selling or recycling the PC without wiping it</source>
-            <translation type="unfinished" />
+            <translation>Menjual atau mengitar semula PC tanpa memadamnya</translation>
         </message>
         <message>
             <source>Every file is scrambled with a key that only your unlock method can open. Without it, the disk is random noise. There is no known shortcut for AES-256, including with quantum computers.</source>
-            <translation type="unfinished" />
+            <translation>Setiap fail diacak dengan kunci yang hanya boleh dibuka oleh kaedah buka kunci anda. Tanpanya, cakera hanyalah hingar rawak. Tiada jalan pintas yang diketahui untuk AES-256, termasuk dengan komputer kuantum.</translation>
         </message>
         <message>
             <source>Encryption protects a PC that is cold. Asleep or locked, the key is still in memory, which is what Lockdown and cold sleep fix later.</source>
-            <translation type="unfinished" />
+            <translation>Penyulitan melindungi PC yang sejuk. Semasa tidur atau dikunci, kunci masih dalam memori, dan itulah yang dibaiki oleh Kunci rapat dan tidur sejuk kemudian.</translation>
         </message>
     </context>
     <context>
         <name>ProtectHomePage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>PC rumah sahaja</translation>
         </message>
         <message>
             <source>Just a home PC: are you sure?</source>
-            <translation type="unfinished" />
+            <translation>PC rumah sahaja: anda pasti?</translation>
         </message>
         <message>
             <source>That's a fair choice for a desktop that never leaves the house. Here's exactly what changes, so it's a decision and not a surprise.</source>
-            <translation type="unfinished" />
+            <translation>Itu pilihan yang wajar untuk desktop yang tidak pernah keluar dari rumah. Inilah tepatnya apa yang berubah, supaya ia satu keputusan dan bukan kejutan.</translation>
         </message>
         <message>
             <source>Keep encryption on</source>
-            <translation type="unfinished" />
+            <translation>Kekalkan penyulitan</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14503,121 +15037,121 @@
         </message>
         <message>
             <source>Turn encryption off</source>
-            <translation type="unfinished" />
+            <translation>Matikan penyulitan</translation>
         </message>
         <message>
             <source>You keep</source>
-            <translation type="unfinished" />
+            <translation>Anda kekalkan</translation>
         </message>
         <message>
             <source>Lock screen, password and fingerprint sign-in</source>
-            <translation type="unfinished" />
+            <translation>Skrin kunci, kata laluan dan daftar masuk cap jari</translation>
         </message>
         <message>
             <source>Panic key, firewall and everything else in Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Kekunci panik, tembok api dan semua yang lain dalam Wild OS</translation>
         </message>
         <message>
             <source>Starts straight to the desktop, no disk password</source>
-            <translation type="unfinished" />
+            <translation>Bermula terus ke desktop, tanpa kata laluan cakera</translation>
         </message>
         <message>
             <source>You give up</source>
-            <translation type="unfinished" />
+            <translation>Anda lepaskan</translation>
         </message>
         <message>
             <source>Anyone who takes the PC can read every file on it by plugging the drive into another computer</source>
-            <translation type="unfinished" />
+            <translation>Sesiapa yang mengambil PC boleh membaca setiap fail padanya dengan memalamkan pemacu ke komputer lain</translation>
         </message>
         <message>
             <source>Saved passwords in your browser and app sign-ins can be lifted the same way</source>
-            <translation type="unfinished" />
+            <translation>Kata laluan tersimpan dalam pelayar anda dan daftar masuk apl boleh diambil dengan cara yang sama</translation>
         </message>
         <message>
             <source>Selling or recycling the PC means wiping it properly first</source>
-            <translation type="unfinished" />
+            <translation>Menjual atau mengitar semula PC bermakna memadamnya dengan betul dahulu</translation>
         </message>
         <message>
             <source>I understand anyone with this PC in their hands could read my files</source>
-            <translation type="unfinished" />
+            <translation>Saya faham sesiapa yang memegang PC ini boleh membaca fail saya</translation>
         </message>
         <message>
             <source>This PC's disk isn't encrypted,</source>
-            <translation type="unfinished" />
+            <translation>Cakera PC ini tidak disulitkan,</translation>
         </message>
         <message>
             <source>so there's nothing to turn off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>jadi tiada apa-apa untuk dimatikan. Skrin kunci, kekunci panik dan tembok api kekal seperti sedia ada.</translation>
         </message>
         <message>
             <source>Turning encryption off isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>Mematikan penyulitan belum tersedia.</translation>
         </message>
         <message>
             <source>Until it is, the disk stays encrypted. Day to day that costs nothing but typing your password at start-up.</source>
-            <translation type="unfinished" />
+            <translation>Sehingga itu, cakera kekal disulitkan. Setiap hari, kosnya hanyalah menaip kata laluan anda semasa permulaan.</translation>
         </message>
         <message>
             <source>Turning encryption off has started.</source>
-            <translation type="unfinished" />
+            <translation>Mematikan penyulitan telah bermula.</translation>
         </message>
         <message>
             <source>It runs in the background, and you can keep using the PC while it does.</source>
-            <translation type="unfinished" />
+            <translation>Ia berjalan di latar belakang, dan anda boleh terus menggunakan PC sementara itu.</translation>
         </message>
         <message>
             <source>Turning encryption off takes a while</source>
-            <translation type="unfinished" />
+            <translation>Mematikan penyulitan mengambil sedikit masa</translation>
         </message>
         <message>
             <source>and runs in the background. Turning it back on later means encrypting the disk in place, which this set-up can't do yet.</source>
-            <translation type="unfinished" />
+            <translation>dan berjalan di latar belakang. Menghidupkannya semula kemudian bermakna menyulitkan cakera di tempatnya, yang belum boleh dibuat oleh persediaan ini.</translation>
         </message>
     </context>
     <context>
         <name>ProtectInfoPanel</name>
         <message>
             <source>What this protects you from</source>
-            <translation type="unfinished" />
+            <translation>Apa yang dilindungi oleh ini</translation>
         </message>
         <message>
             <source>How it works</source>
-            <translation type="unfinished" />
+            <translation>Cara ia berfungsi</translation>
         </message>
     </context>
     <context>
         <name>ProtectLockdownPage</name>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Kunci rapat</translation>
         </message>
         <message>
             <source>One move that makes the PC need your memory again, for the moments when there's no time to switch off.</source>
-            <translation type="unfinished" />
+            <translation>Satu langkah yang membuatkan PC memerlukan ingatan anda semula, untuk saat-saat apabila tiada masa untuk mematikannya.</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>Works on the desktop and the lock screen</source>
-            <translation type="unfinished" />
+            <translation>Berfungsi pada desktop dan skrin kunci</translation>
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Kunci rapat dengan Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>How it goes cold</source>
-            <translation type="unfinished" />
+            <translation>Cara ia menjadi sejuk</translation>
         </message>
         <message>
             <source>Keep my apps open</source>
-            <translation type="unfinished" />
+            <translation>Biarkan apl saya terbuka</translation>
         </message>
         <message>
             <source>Sleeps with the key wiped. Back where you were once you unlock</source>
-            <translation type="unfinished" />
+            <translation>Tidur dengan kunci dipadam. Kembali ke tempat anda tadi sebaik sahaja anda membuka kunci</translation>
         </message>
         <message>
             <source>Hibernate</source>
@@ -14625,19 +15159,19 @@
         </message>
         <message>
             <source>Saves everything to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>Menyimpan semuanya ke cakera yang disulitkan dan mematikan kuasa</translation>
         </message>
         <message>
             <source>Lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Kata laluan kunci rapat</translation>
         </message>
         <message>
             <source>A long password that is the only way back after a lockdown. Your everyday PIN stays short.</source>
-            <translation type="unfinished" />
+            <translation>Kata laluan panjang yang menjadi satu-satunya jalan kembali selepas kunci rapat. PIN harian anda kekal pendek.</translation>
         </message>
         <message>
             <source>Set</source>
-            <translation type="unfinished" />
+            <translation>Ditetapkan</translation>
         </message>
         <message>
             <source>Change</source>
@@ -14645,15 +15179,15 @@
         </message>
         <message>
             <source>Set password</source>
-            <translation type="unfinished" />
+            <translation>Tetapkan kata laluan</translation>
         </message>
         <message>
             <source>Lockdown password, at least 12 characters</source>
-            <translation type="unfinished" />
+            <translation>Kata laluan kunci rapat, sekurang-kurangnya 12 aksara</translation>
         </message>
         <message>
             <source>Type it again</source>
-            <translation type="unfinished" />
+            <translation>Taip sekali lagi</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -14661,78 +15195,78 @@
         </message>
         <message>
             <source>When you trigger it</source>
-            <translation type="unfinished" />
+            <translation>Apabila anda mencetuskannya</translation>
         </message>
         <message>
             <source>Locks the screen and clears the clipboard</source>
-            <translation type="unfinished" />
+            <translation>Mengunci skrin dan mengosongkan papan keratan</translation>
         </message>
         <message>
             <source>Cuts Wi-Fi, network and Bluetooth</source>
-            <translation type="unfinished" />
+            <translation>Memutuskan Wi-Fi, rangkaian dan Bluetooth</translation>
         </message>
         <message>
             <source>Turns off fingerprint and security keys</source>
-            <translation type="unfinished" />
+            <translation>Mematikan cap jari dan kunci keselamatan</translation>
         </message>
         <message>
             <source>Saves your apps to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>Menyimpan apl anda ke cakera yang disulitkan dan mematikan kuasa</translation>
         </message>
         <message>
             <source>Wipes the key from memory and sleeps</source>
-            <translation type="unfinished" />
+            <translation>Memadam kunci daripada memori dan tidur</translation>
         </message>
         <message>
             <source>Waking needs your lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Bangun memerlukan kata laluan kunci rapat anda</translation>
         </message>
         <message>
             <source>Waking needs %1</source>
-            <translation type="unfinished" />
+            <translation>Bangun memerlukan %1</translation>
         </message>
         <message>
             <source>Someone grabbing the laptop while it's open in front of you</source>
-            <translation type="unfinished" />
+            <translation>Seseorang merampas komputer riba semasa ia terbuka di hadapan anda</translation>
         </message>
         <message>
             <source>Being made to unlock with your finger: after Lockdown, only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>Dipaksa membuka kunci dengan jari anda: selepas Kunci rapat, hanya ingatan anda yang membukanya</translation>
         </message>
         <message>
             <source>It takes the PC from warm, where the key is in memory, to cold in about two seconds.</source>
-            <translation type="unfinished" />
+            <translation>Ia membawa PC daripada panas, di mana kunci berada dalam memori, kepada sejuk dalam kira-kira dua saat.</translation>
         </message>
     </context>
     <context>
         <name>ProtectNeedsPage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>PC rumah sahaja</translation>
         </message>
         <message>
             <source>A desktop that stays in the house, with nothing on it you would worry about.</source>
-            <translation type="unfinished" />
+            <translation>Desktop yang kekal di rumah, tanpa apa-apa padanya yang anda risaukan.</translation>
         </message>
         <message>
             <source>Nothing added at start-up</source>
-            <translation type="unfinished" />
+            <translation>Tiada apa-apa ditambah semasa permulaan</translation>
         </message>
         <message>
             <source>Lock screen and panic key</source>
-            <translation type="unfinished" />
+            <translation>Skrin kunci dan kekunci panik</translation>
         </message>
         <message>
             <source>Firewall and sign-in stay as they are</source>
-            <translation type="unfinished" />
+            <translation>Tembok api dan daftar masuk kekal seperti sedia ada</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Harian</translation>
         </message>
         <message>
             <source>Most people. Your files, photos and accounts stay private if the PC is stolen.</source>
-            <translation type="unfinished" />
+            <translation>Kebanyakan orang. Fail, foto dan akaun anda kekal peribadi jika PC dicuri.</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14740,109 +15274,109 @@
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Kunci rapat dengan Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>Goes cold after 3 hours asleep</source>
-            <translation type="unfinished" />
+            <translation>Menjadi sejuk selepas 3 jam tidur</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>Dalam perjalanan</translation>
         </message>
         <message>
             <source>Laptops that travel, work machines, anything with client or company data.</source>
-            <translation type="unfinished" />
+            <translation>Komputer riba yang dibawa mengembara, mesin kerja, apa sahaja dengan data pelanggan atau syarikat.</translation>
         </message>
         <message>
             <source>Everything in Everyday</source>
-            <translation type="unfinished" />
+            <translation>Semua dalam Harian</translation>
         </message>
         <message>
             <source>Secure Boot and TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot dan TPM dengan PIN</translation>
         </message>
         <message>
             <source>Goes cold after 1 hour asleep</source>
-            <translation type="unfinished" />
+            <translation>Menjadi sejuk selepas 1 jam tidur</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>Perlindungan tertinggi</translation>
         </message>
         <message>
             <source>Journalists, people at real risk, or anyone who just wants the strongest set-up there is.</source>
-            <translation type="unfinished" />
+            <translation>Wartawan, orang yang benar-benar berisiko, atau sesiapa yang mahukan persediaan terkuat yang ada.</translation>
         </message>
         <message>
             <source>Everything in On the move</source>
-            <translation type="unfinished" />
+            <translation>Semua dalam Dalam perjalanan</translation>
         </message>
         <message>
             <source>YubiKey plus PIN to start</source>
-            <translation type="unfinished" />
+            <translation>YubiKey dengan PIN untuk bermula</translation>
         </message>
         <message>
             <source>Goes cold after 15 minutes asleep</source>
-            <translation type="unfinished" />
+            <translation>Menjadi sejuk selepas 15 minit tidur</translation>
         </message>
         <message>
             <source>What does this PC need protecting from?</source>
-            <translation type="unfinished" />
+            <translation>Daripada apa PC ini perlu dilindungi?</translation>
         </message>
         <message>
             <source>Encryption only matters when someone else has your PC in their hands. How likely that is, and who they might be, decides how far to go. You can change this any time.</source>
-            <translation type="unfinished" />
+            <translation>Penyulitan hanya penting apabila orang lain memegang PC anda. Sejauh mana kemungkinannya, dan siapa mereka, menentukan sejauh mana anda perlu pergi. Anda boleh mengubahnya pada bila-bila masa.</translation>
         </message>
         <message>
             <source>Rather pick each setting yourself?</source>
-            <translation type="unfinished" />
+            <translation>Lebih suka memilih setiap tetapan sendiri?</translation>
         </message>
         <message>
             <source>Choose settings one by one</source>
-            <translation type="unfinished" />
+            <translation>Pilih tetapan satu demi satu</translation>
         </message>
         <message>
             <source>%1 changes nothing on this PC unless you ask it to turn disk encryption off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>%1 tidak mengubah apa-apa pada PC ini melainkan anda memintanya mematikan penyulitan cakera. Skrin kunci, kekunci panik dan tembok api kekal seperti sedia ada.</translation>
         </message>
         <message>
             <source>Working out what %1 needs on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Menentukan apa yang diperlukan oleh %1 pada PC ini.</translation>
         </message>
         <message>
             <source>Everything is already in place.</source>
-            <translation type="unfinished" />
+            <translation>Semuanya sudah tersedia.</translation>
         </message>
         <message>
             <source>About %1 minutes, with no restart.</source>
-            <translation type="unfinished" />
+            <translation>Kira-kira %1 minit, tanpa mula semula.</translation>
         </message>
         <message>
             <source>About %1 minutes and one restart.</source>
-            <translation type="unfinished" />
+            <translation>Kira-kira %1 minit dan satu mula semula.</translation>
         </message>
         <message>
             <source>%1 sets up %2 things. We check this PC first and only ask you for the parts a computer can't do for you, like plugging in a key or choosing a PIN.</source>
-            <translation type="unfinished" />
+            <translation>%1 menyediakan %2 perkara. Kami menyemak PC ini dahulu dan hanya meminta anda melakukan bahagian yang tidak boleh dibuat oleh komputer untuk anda, seperti memalamkan kunci atau memilih PIN.</translation>
         </message>
     </context>
     <context>
         <name>ProtectPC</name>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Kata laluan pentadbir tidak diberikan, jadi tiada apa-apa diubah.</translation>
         </message>
         <message>
             <source>Protect this PC didn't answer, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Lindungi PC ini tidak menjawab, jadi tiada apa-apa diubah.</translation>
         </message>
     </context>
     <context>
         <name>ProtectPage</name>
         <message>
             <source>Step %1 of 10</source>
-            <translation type="unfinished" />
+            <translation>Langkah %1 daripada 10</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -14850,7 +15384,7 @@
         </message>
         <message>
             <source>Skip this step</source>
-            <translation type="unfinished" />
+            <translation>Langkau langkah ini</translation>
         </message>
         <message>
             <source>Back</source>
@@ -14861,18 +15395,18 @@
         <name>ProtectPinBoxes</name>
         <message>
             <source>Start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>PIN permulaan</translation>
         </message>
     </context>
     <context>
         <name>ProtectPlanPage</name>
         <message>
             <source>Your plan for %1</source>
-            <translation type="unfinished" />
+            <translation>Pelan anda untuk %1</translation>
         </message>
         <message>
             <source>Everything below is switched on for %1. Turn off anything you don't want, and we'll explain what that leaves open before you move on.</source>
-            <translation type="unfinished" />
+            <translation>Semua di bawah dihidupkan untuk %1. Matikan apa sahaja yang anda tidak mahu, dan kami akan terangkan apa yang dibiarkan terbuka sebelum anda teruskan.</translation>
         </message>
         <message>
             <source>Start</source>
@@ -14880,19 +15414,19 @@
         </message>
         <message>
             <source>Nothing left to set up.</source>
-            <translation type="unfinished" />
+            <translation>Tiada apa-apa lagi untuk disediakan.</translation>
         </message>
         <message>
             <source>About %1 minutes, 1 restart. Save your work first.</source>
-            <translation type="unfinished" />
+            <translation>Kira-kira %1 minit, 1 mula semula. Simpan kerja anda dahulu.</translation>
         </message>
         <message>
             <source>About %1 minutes, no restarts.</source>
-            <translation type="unfinished" />
+            <translation>Kira-kira %1 minit, tanpa mula semula.</translation>
         </message>
         <message>
             <source>Keep disk encryption on</source>
-            <translation type="unfinished" />
+            <translation>Kekalkan penyulitan cakera</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14904,67 +15438,67 @@
         </message>
         <message>
             <source>Open the disk with a YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Buka cakera dengan YubiKey dan PIN</translation>
         </message>
         <message>
             <source>Also tie the disk to this PC's chip</source>
-            <translation type="unfinished" />
+            <translation>Ikat juga cakera kepada cip PC ini</translation>
         </message>
         <message>
             <source>Open the disk with this PC's chip plus a PIN</source>
-            <translation type="unfinished" />
+            <translation>Buka cakera dengan cip PC ini dan PIN</translation>
         </message>
         <message>
             <source>Check your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Semak kunci pemulihan anda</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Kunci rapat</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>Tidur menjadi sejuk selepas %1</translation>
         </message>
         <message>
             <source>Already done. Stops anyone reading a PC they took switched off</source>
-            <translation type="unfinished" />
+            <translation>Sudah selesai. Menghalang sesiapa daripada membaca PC yang diambil semasa dimatikan</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>Menyulitkan cakera di tempatnya belum tersedia</translation>
         </message>
         <message>
             <source>Stops start-up files being swapped while you're away</source>
-            <translation type="unfinished" />
+            <translation>Menghalang fail permulaan daripada ditukar semasa anda tiada</translation>
         </message>
         <message>
             <source>Needs the key and your memory together, not just one</source>
-            <translation type="unfinished" />
+            <translation>Memerlukan kunci dan ingatan anda bersama-sama, bukan salah satu sahaja</translation>
         </message>
         <message>
             <source>TPM plus PIN as your second way in, if the key is lost</source>
-            <translation type="unfinished" />
+            <translation>TPM dengan PIN sebagai jalan masuk kedua anda, jika kunci hilang</translation>
         </message>
         <message>
             <source>A short PIN, checked by the chip, and only on this PC</source>
-            <translation type="unfinished" />
+            <translation>PIN pendek, disemak oleh cip, dan hanya pada PC ini</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. On paper, never sent anywhere</source>
-            <translation type="unfinished" />
+            <translation>Jalan masuk semula jika semua yang lain hilang. Di atas kertas, tidak pernah dihantar ke mana-mana</translation>
         </message>
         <message>
             <source>One gesture throws the key out of memory and blocks fingerprint</source>
-            <translation type="unfinished" />
+            <translation>Satu gerak isyarat membuang kunci daripada memori dan menyekat cap jari</translation>
         </message>
         <message>
             <source>A sleeping laptop stops being an easy target</source>
-            <translation type="unfinished" />
+            <translation>Komputer riba yang sedang tidur tidak lagi menjadi sasaran mudah</translation>
         </message>
         <message>
             <source>Nothing to do</source>
-            <translation type="unfinished" />
+            <translation>Tiada apa-apa perlu dibuat</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14972,15 +15506,15 @@
         </message>
         <message>
             <source>No TPM chip</source>
-            <translation type="unfinished" />
+            <translation>Tiada cip TPM</translation>
         </message>
         <message>
             <source>Already done</source>
-            <translation type="unfinished" />
+            <translation>Sudah selesai</translation>
         </message>
         <message>
             <source>1 restart, %1 min</source>
-            <translation type="unfinished" />
+            <translation>1 mula semula, %1 min</translation>
         </message>
         <message>
             <source>%1 min</source>
@@ -14988,47 +15522,47 @@
         </message>
         <message>
             <source>To turn encryption off, choose Just a home PC in Your needs.</source>
-            <translation type="unfinished" />
+            <translation>Untuk mematikan penyulitan, pilih PC rumah sahaja dalam Keperluan anda.</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>Menyulitkan cakera di tempatnya belum tersedia.</translation>
         </message>
         <message>
             <source>This PC has no TPM chip.</source>
-            <translation type="unfinished" />
+            <translation>PC ini tiada cip TPM.</translation>
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot.</source>
-            <translation type="unfinished" />
+            <translation>PC ini bermula dengan cara lama (legacy BIOS), yang tiada Secure Boot.</translation>
         </message>
         <message>
             <source>Working out the plan for this PC</source>
-            <translation type="unfinished" />
+            <translation>Menyusun pelan untuk PC ini</translation>
         </message>
         <message>
             <source>Without Secure Boot, someone with this PC could change how it starts and catch your password the next time you type it. TPM plus PIN needs it too.</source>
-            <translation type="unfinished" />
+            <translation>Tanpa Secure Boot, seseorang yang memegang PC ini boleh mengubah cara ia bermula dan menangkap kata laluan anda apabila anda menaipnya nanti. TPM dengan PIN juga memerlukannya.</translation>
         </message>
         <message>
             <source>Without a YubiKey, a copied disk can be guessed at for as long as someone likes, so your password has to be long.</source>
-            <translation type="unfinished" />
+            <translation>Tanpa YubiKey, cakera yang disalin boleh diteka selama mana yang dikehendaki, jadi kata laluan anda mesti panjang.</translation>
         </message>
         <message>
             <source>Without TPM plus PIN, there's no short PIN that only works on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Tanpa TPM dengan PIN, tiada PIN pendek yang hanya berfungsi pada PC ini.</translation>
         </message>
         <message>
             <source>Without checking your recovery key, you won't know it still works until the day you need it.</source>
-            <translation type="unfinished" />
+            <translation>Tanpa menyemak kunci pemulihan anda, anda tidak akan tahu ia masih berfungsi sehingga hari anda memerlukannya.</translation>
         </message>
         <message>
             <source>Without Lockdown, a PC taken while it's on is only behind the lock screen.</source>
-            <translation type="unfinished" />
+            <translation>Tanpa Kunci rapat, PC yang diambil semasa hidup hanya dilindungi oleh skrin kunci.</translation>
         </message>
         <message>
             <source>Without cold sleep, a sleeping laptop keeps its key in memory for as long as it sleeps.</source>
-            <translation type="unfinished" />
+            <translation>Tanpa tidur sejuk, komputer riba yang tidur menyimpan kuncinya dalam memori sepanjang ia tidur.</translation>
         </message>
     </context>
     <context>
@@ -15042,26 +15576,26 @@
         <name>ProtectRail</name>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>Lindungi PC ini</translation>
         </message>
         <message>
             <source>You can stop at any point. Nothing changes until you confirm each step.</source>
-            <translation type="unfinished" />
+            <translation>Anda boleh berhenti pada bila-bila masa. Tiada apa-apa berubah sehingga anda mengesahkan setiap langkah.</translation>
         </message>
     </context>
     <context>
         <name>ProtectRecoveryPage</name>
         <message>
             <source>Check you still have your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Semak anda masih mempunyai kunci pemulihan anda</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. Wild OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
-            <translation type="unfinished" />
+            <translation>Jalan masuk semula jika semua yang lain hilang. Wild OS membuatnya semasa dipasang dan menunjukkannya sekali. Ia tidak disimpan di mana-mana pada PC ini, jadi hanya salinan anda yang dikira.</translation>
         </message>
         <message>
             <source>I've saved it</source>
-            <translation type="unfinished" />
+            <translation>Saya sudah menyimpannya</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15069,19 +15603,19 @@
         </message>
         <message>
             <source>Type your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Taip kunci pemulihan anda</translation>
         </message>
         <message>
             <source>Six groups of five letters and numbers, from your copy. Capitals and dashes are added for you.</source>
-            <translation type="unfinished" />
+            <translation>Enam kumpulan lima huruf dan nombor, daripada salinan anda. Huruf besar dan sengkang ditambah untuk anda.</translation>
         </message>
         <message>
             <source>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</source>
-            <translation type="unfinished" />
+            <translation>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</translation>
         </message>
         <message>
             <source>Recovery key</source>
-            <translation type="unfinished" />
+            <translation>Kunci pemulihan</translation>
         </message>
         <message>
             <source>Check</source>
@@ -15089,35 +15623,35 @@
         </message>
         <message>
             <source>That key opens the disk. Keep your copy where it is.</source>
-            <translation type="unfinished" />
+            <translation>Kunci itu membuka cakera. Simpan salinan anda di tempatnya.</translation>
         </message>
         <message>
             <source>That key doesn't open the disk. Check each group against your copy, or make a new key below.</source>
-            <translation type="unfinished" />
+            <translation>Kunci itu tidak membuka cakera. Semak setiap kumpulan dengan salinan anda, atau buat kunci baharu di bawah.</translation>
         </message>
         <message>
             <source>Lost it, or has someone else seen it?</source>
-            <translation type="unfinished" />
+            <translation>Hilang, atau ada orang lain yang melihatnya?</translation>
         </message>
         <message>
             <source>Make a new one. The old key stops working once the new one has opened the disk.</source>
-            <translation type="unfinished" />
+            <translation>Buat yang baharu. Kunci lama berhenti berfungsi sebaik sahaja kunci baharu membuka cakera.</translation>
         </message>
         <message>
             <source>Make a new recovery key</source>
-            <translation type="unfinished" />
+            <translation>Buat kunci pemulihan baharu</translation>
         </message>
         <message>
             <source>Your disk password or current recovery key</source>
-            <translation type="unfinished" />
+            <translation>Kata laluan cakera atau kunci pemulihan semasa anda</translation>
         </message>
         <message>
             <source>Needed to add the new key to the disk</source>
-            <translation type="unfinished" />
+            <translation>Diperlukan untuk menambah kunci baharu ke cakera</translation>
         </message>
         <message>
             <source>Make key</source>
-            <translation type="unfinished" />
+            <translation>Buat kunci</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15125,7 +15659,7 @@
         </message>
         <message>
             <source>Your new recovery key</source>
-            <translation type="unfinished" />
+            <translation>Kunci pemulihan baharu anda</translation>
         </message>
         <message>
             <source>Print</source>
@@ -15133,102 +15667,102 @@
         </message>
         <message>
             <source>Wild OS recovery key</source>
-            <translation type="unfinished" />
+            <translation>Kunci pemulihan Wild OS</translation>
         </message>
         <message>
             <source>Hide QR</source>
-            <translation type="unfinished" />
+            <translation>Sembunyikan QR</translation>
         </message>
         <message>
             <source>Show as QR</source>
-            <translation type="unfinished" />
+            <translation>Tunjukkan sebagai QR</translation>
         </message>
         <message>
             <source>Check you have it</source>
-            <translation type="unfinished" />
+            <translation>Semak anda memilikinya</translation>
         </message>
         <message>
             <source>Type groups 3 and 6 from your copy, not from the screen.</source>
-            <translation type="unfinished" />
+            <translation>Taip kumpulan 3 dan 6 daripada salinan anda, bukan daripada skrin.</translation>
         </message>
         <message>
             <source>Group 3</source>
-            <translation type="unfinished" />
+            <translation>Kumpulan 3</translation>
         </message>
         <message>
             <source>Group 6</source>
-            <translation type="unfinished" />
+            <translation>Kumpulan 6</translation>
         </message>
         <message>
             <source>Losing your YubiKey and forgetting your PIN</source>
-            <translation type="unfinished" />
+            <translation>Kehilangan YubiKey dan terlupa PIN anda</translation>
         </message>
         <message>
             <source>A motherboard repair that wipes the security chip</source>
-            <translation type="unfinished" />
+            <translation>Pembaikan papan induk yang memadam cip keselamatan</translation>
         </message>
         <message>
             <source>Being locked out after too many wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>Dikunci selepas terlalu banyak PIN salah</translation>
         </message>
         <message>
             <source>Forgetting your PIN and your password</source>
-            <translation type="unfinished" />
+            <translation>Terlupa PIN dan kata laluan anda</translation>
         </message>
         <message>
             <source>Forgetting your disk password</source>
-            <translation type="unfinished" />
+            <translation>Terlupa kata laluan cakera anda</translation>
         </message>
         <message>
             <source>30 characters, 150 random bits, too many combinations to guess, quantum computers included. It opens the disk on its own. It's made on this PC, shown once, and never sent anywhere.</source>
-            <translation type="unfinished" />
+            <translation>30 aksara, 150 bit rawak, terlalu banyak kombinasi untuk diteka, termasuk dengan komputer kuantum. Ia membuka cakera dengan sendirinya. Ia dibuat pada PC ini, ditunjukkan sekali, dan tidak pernah dihantar ke mana-mana.</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and your key, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>Sesiapa yang menemuinya boleh membuka cakera anda. Tulis dan simpan jauh daripada PC, sebaik-baiknya di dua tempat. Jika anda kehilangannya dan kunci anda, tiada sesiapa dapat mendapatkan semula fail anda, termasuk kami.</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and forget your password, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>Sesiapa yang menemuinya boleh membuka cakera anda. Tulis dan simpan jauh daripada PC, sebaik-baiknya di dua tempat. Jika anda kehilangannya dan terlupa kata laluan anda, tiada sesiapa dapat mendapatkan semula fail anda, termasuk kami.</translation>
         </message>
         <message>
             <source>For: %1</source>
-            <translation type="unfinished" />
+            <translation>Untuk: %1</translation>
         </message>
         <message>
             <source>Made on %1.</source>
-            <translation type="unfinished" />
+            <translation>Dibuat pada %1.</translation>
         </message>
         <message>
             <source>This key opens the encrypted disk on its own. Keep it away from the PC, ideally in two places, and don't photograph it.</source>
-            <translation type="unfinished" />
+            <translation>Kunci ini membuka cakera yang disulitkan dengan sendirinya. Simpan jauh daripada PC, sebaik-baiknya di dua tempat, dan jangan mengambil gambarnya.</translation>
         </message>
     </context>
     <context>
         <name>ProtectSecureBootPage</name>
         <message>
             <source>Boot Configuration &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot Configuration &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Advanced &gt; Secure Boot Configuration</source>
-            <translation type="unfinished" />
+            <translation>Advanced &gt; Secure Boot Configuration</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot (set a supervisor password first)</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot (tetapkan kata laluan penyelia dahulu)</translation>
         </message>
         <message>
             <source>Settings &gt; Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Settings &gt; Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Turn on Secure Boot</source>
@@ -15236,7 +15770,7 @@
         </message>
         <message>
             <source>Makes sure only Wild OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
-            <translation type="unfinished" />
+            <translation>Memastikan hanya fail permulaan Wild OS sendiri yang boleh berjalan, supaya tiada sesiapa dapat menukarnya secara senyap semasa anda tiada.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15244,19 +15778,19 @@
         </message>
         <message>
             <source>I've switched it on</source>
-            <translation type="unfinished" />
+            <translation>Saya sudah menghidupkannya</translation>
         </message>
         <message>
             <source>Secure Boot still reads as off. Restart into the firmware and switch it on, or skip this step.</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot masih dibaca sebagai mati. Mulakan semula ke perisian tegar dan hidupkannya, atau langkau langkah ini.</translation>
         </message>
         <message>
             <source>Done for you</source>
-            <translation type="unfinished" />
+            <translation>Dibuat untuk anda</translation>
         </message>
         <message>
             <source>Wild OS start-up files are signed</source>
-            <translation type="unfinished" />
+            <translation>Fail permulaan Wild OS ditandatangani</translation>
         </message>
         <message>
             <source>Done</source>
@@ -15264,19 +15798,19 @@
         </message>
         <message>
             <source>Wild OS key added to this PC's firmware list</source>
-            <translation type="unfinished" />
+            <translation>Kunci Wild OS ditambah ke senarai perisian tegar PC ini</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Perlu dibuat</translation>
         </message>
         <message>
             <source>Switch Secure Boot on in the firmware</source>
-            <translation type="unfinished" />
+            <translation>Hidupkan Secure Boot dalam perisian tegar</translation>
         </message>
         <message>
             <source>Your turn</source>
-            <translation type="unfinished" />
+            <translation>Giliran anda</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -15284,19 +15818,19 @@
         </message>
         <message>
             <source>One thing we can't do from here</source>
-            <translation type="unfinished" />
+            <translation>Satu perkara yang tidak dapat kami lakukan dari sini</translation>
         </message>
         <message>
             <source>This PC can't use Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>PC ini tidak boleh menggunakan Secure Boot</translation>
         </message>
         <message>
             <source>It started the old way (legacy BIOS), which has no Secure Boot. Skip this step; everything else still works.</source>
-            <translation type="unfinished" />
+            <translation>Ia bermula dengan cara lama (legacy BIOS), yang tiada Secure Boot. Langkau langkah ini; semua yang lain masih berfungsi.</translation>
         </message>
         <message>
             <source>This PC restarts straight away. Save anything open first.</source>
-            <translation type="unfinished" />
+            <translation>PC ini akan dimulakan semula serta-merta. Simpan apa sahaja yang terbuka dahulu.</translation>
         </message>
         <message>
             <source>Restart now</source>
@@ -15304,7 +15838,7 @@
         </message>
         <message>
             <source>Restart into firmware</source>
-            <translation type="unfinished" />
+            <translation>Mulakan semula ke perisian tegar</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15312,62 +15846,62 @@
         </message>
         <message>
             <source>Where to find it</source>
-            <translation type="unfinished" />
+            <translation>Di mana untuk menemuinya</translation>
         </message>
         <message>
             <source>Someone changing the start-up files while the PC is out of your sight, so the next time you type your password, they get a copy of it</source>
-            <translation type="unfinished" />
+            <translation>Seseorang mengubah fail permulaan semasa PC tidak dalam pandangan anda, supaya apabila anda menaip kata laluan nanti, mereka mendapat salinannya</translation>
         </message>
         <message>
             <source>Malware that hides below Wild OS and loads before it</source>
-            <translation type="unfinished" />
+            <translation>Perisian hasad yang bersembunyi di bawah Wild OS dan dimuatkan sebelumnya</translation>
         </message>
         <message>
             <source>When the PC starts, the firmware checks every start-up file carries a trusted signature before running it. A changed file has no valid signature, so it never runs. It also lets the security chip check start-up later in this set-up.</source>
-            <translation type="unfinished" />
+            <translation>Apabila PC bermula, perisian tegar menyemak setiap fail permulaan mempunyai tandatangan yang dipercayai sebelum menjalankannya. Fail yang diubah tiada tandatangan yang sah, jadi ia tidak pernah berjalan. Ia juga membolehkan cip keselamatan menyemak permulaan kemudian dalam persediaan ini.</translation>
         </message>
         <message>
             <source>Rare and targeted, but it's the one attack that beats a strong password. Without Secure Boot, the TPM step later is not offered.</source>
-            <translation type="unfinished" />
+            <translation>Jarang dan disasarkan, tetapi inilah satu-satunya serangan yang mengalahkan kata laluan yang kuat. Tanpa Secure Boot, langkah TPM kemudian tidak ditawarkan.</translation>
         </message>
         <message>
             <source>PC makers only let you switch Secure Boot on in the firmware screen. We'll restart straight into it.</source>
-            <translation type="unfinished" />
+            <translation>Pembuat PC hanya membenarkan anda menghidupkan Secure Boot dalam skrin perisian tegar. Kami akan memulakan semula terus ke sana.</translation>
         </message>
         <message>
             <source>On this PC (%1) it's under %2.</source>
-            <translation type="unfinished" />
+            <translation>Pada PC ini (%1), ia berada di bawah %2.</translation>
         </message>
         <message>
             <source>On this PC it's under %1.</source>
-            <translation type="unfinished" />
+            <translation>Pada PC ini, ia berada di bawah %1.</translation>
         </message>
         <message>
             <source>It's usually under Security or Boot, and called Secure Boot. Some PCs need a firmware password set before it can be changed.</source>
-            <translation type="unfinished" />
+            <translation>Ia biasanya di bawah Security atau Boot, dan dipanggil Secure Boot. Sesetengah PC memerlukan kata laluan perisian tegar ditetapkan sebelum ia boleh diubah.</translation>
         </message>
         <message>
             <source>Switch it on, choose Save and Exit, then open Protect this PC again to carry on.</source>
-            <translation type="unfinished" />
+            <translation>Hidupkannya, pilih Save and Exit, kemudian buka Lindungi PC ini semula untuk meneruskan.</translation>
         </message>
     </context>
     <context>
         <name>ProtectSleepPage</name>
         <message>
             <source>15 minutes</source>
-            <translation type="unfinished" />
+            <translation>15 minit</translation>
         </message>
         <message>
             <source>15 min</source>
-            <translation type="unfinished" />
+            <translation>15 min</translation>
         </message>
         <message>
             <source>30 minutes</source>
-            <translation type="unfinished" />
+            <translation>30 minit</translation>
         </message>
         <message>
             <source>30 min</source>
-            <translation type="unfinished" />
+            <translation>30 min</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15375,7 +15909,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 jam</translation>
         </message>
         <message>
             <source>Never</source>
@@ -15383,86 +15917,86 @@
         </message>
         <message>
             <source>Sleep that turns cold</source>
-            <translation type="unfinished" />
+            <translation>Tidur yang menjadi sejuk</translation>
         </message>
         <message>
             <source>Most laptops are taken asleep, not switched off. This makes a sleeping laptop just as hard to get into as one that's off.</source>
-            <translation type="unfinished" />
+            <translation>Kebanyakan komputer riba diambil semasa tidur, bukan semasa dimatikan. Ini menjadikan komputer riba yang tidur sama sukar untuk dimasuki seperti yang dimatikan.</translation>
         </message>
         <message>
             <source>After sleeping for</source>
-            <translation type="unfinished" />
+            <translation>Selepas tidur selama</translation>
         </message>
         <message>
             <source>Lid closed</source>
-            <translation type="unfinished" />
+            <translation>Penutup ditutup</translation>
         </message>
         <message>
             <source>Key in memory</source>
-            <translation type="unfinished" />
+            <translation>Kunci dalam memori</translation>
         </message>
         <message>
             <source>Key wiped, unlock needed</source>
-            <translation type="unfinished" />
+            <translation>Kunci dipadam, perlu buka kunci</translation>
         </message>
         <message>
             <source>Set up for you</source>
-            <translation type="unfinished" />
+            <translation>Disediakan untuk anda</translation>
         </message>
         <message>
             <source>Wake alarm set for the time you choose</source>
-            <translation type="unfinished" />
+            <translation>Penggera bangun ditetapkan untuk masa yang anda pilih</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Perlu dibuat</translation>
         </message>
         <message>
             <source>Critical battery shuts down instead of sleeping on</source>
-            <translation type="unfinished" />
+            <translation>Bateri kritikal mematikan PC dan bukannya terus tidur</translation>
         </message>
         <message>
             <source>The most common case: a laptop taken from a bag, a car or a hotel room while asleep</source>
-            <translation type="unfinished" />
+            <translation>Kes paling biasa: komputer riba diambil dari beg, kereta atau bilik hotel semasa tidur</translation>
         </message>
         <message>
             <source>Reading the key out of memory from a sleeping PC</source>
-            <translation type="unfinished" />
+            <translation>Membaca kunci daripada memori PC yang sedang tidur</translation>
         </message>
         <message>
             <source>Sleep as normal, so a quick break costs nothing. Once the laptop has been asleep for the time you choose, it wakes for a moment, wipes the key from memory and goes back to sleep.</source>
-            <translation type="unfinished" />
+            <translation>Tidur seperti biasa, jadi rehat sebentar tidak menjejaskan apa-apa. Setelah komputer riba tidur selama masa yang anda pilih, ia bangun seketika, memadam kunci daripada memori dan tidur semula.</translation>
         </message>
         <message>
             <source>Waking after the cut-off takes a few seconds longer and asks for %1. Your apps are still where you left them.</source>
-            <translation type="unfinished" />
+            <translation>Bangun selepas had masa mengambil beberapa saat lebih lama dan meminta %1. Apl anda masih di tempat anda tinggalkannya.</translation>
         </message>
     </context>
     <context>
         <name>ProtectTpmPage</name>
         <message>
             <source>Step 6 of 10, part 2 of 2</source>
-            <translation type="unfinished" />
+            <translation>Langkah 6 daripada 10, bahagian 2 daripada 2</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>Langkah 6 daripada 10</translation>
         </message>
         <message>
             <source>Your second way in: TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Jalan masuk kedua anda: TPM dengan PIN</translation>
         </message>
         <message>
             <source>Open the disk with TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Buka cakera dengan TPM dan PIN</translation>
         </message>
         <message>
             <source>If your YubiKey is lost or at home, this PC's own security chip and a PIN still let you in, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Jika YubiKey anda hilang atau tertinggal di rumah, cip keselamatan PC ini sendiri dan PIN masih membolehkan anda masuk, dan hanya pada PC ini.</translation>
         </message>
         <message>
             <source>This PC's own security chip and a short PIN open the disk, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Cip keselamatan PC ini sendiri dan PIN pendek membuka cakera, dan hanya pada PC ini.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15470,97 +16004,97 @@
         </message>
         <message>
             <source>Change PIN</source>
-            <translation type="unfinished" />
+            <translation>Tukar PIN</translation>
         </message>
         <message>
             <source>Set PIN</source>
-            <translation type="unfinished" />
+            <translation>Tetapkan PIN</translation>
         </message>
         <message>
             <source>TPM plus PIN needs Secure Boot on, so this PC can't use it yet. Turn on Secure Boot first, then come back to this step, or carry on without it.</source>
-            <translation type="unfinished" />
+            <translation>TPM dengan PIN memerlukan Secure Boot dihidupkan, jadi PC ini belum boleh menggunakannya. Hidupkan Secure Boot dahulu, kemudian kembali ke langkah ini, atau teruskan tanpanya.</translation>
         </message>
         <message>
             <source>Your start-up PIN is set and opened the disk when checked.</source>
-            <translation type="unfinished" />
+            <translation>PIN permulaan anda sudah ditetapkan dan berjaya membuka cakera semasa disemak.</translation>
         </message>
         <message>
             <source>Choose a start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>Pilih PIN permulaan</translation>
         </message>
         <message>
             <source>6 to 20 digits. It can be short because the chip, not the disk, checks it. Don't reuse your phone PIN.</source>
-            <translation type="unfinished" />
+            <translation>6 hingga 20 digit. Ia boleh pendek kerana cip, bukan cakera, yang menyemaknya. Jangan guna semula PIN telefon anda.</translation>
         </message>
         <message>
             <source>Letters allowed too, if you'd rather</source>
-            <translation type="unfinished" />
+            <translation>Huruf juga dibenarkan, jika anda mahu</translation>
         </message>
         <message>
             <source>Wrong tries</source>
-            <translation type="unfinished" />
+            <translation>Cubaan salah</translation>
         </message>
         <message>
             <source>The chip makes you wait longer after each one</source>
-            <translation type="unfinished" />
+            <translation>Cip membuat anda menunggu lebih lama selepas setiap satu</translation>
         </message>
         <message>
             <source>Opens only if</source>
-            <translation type="unfinished" />
+            <translation>Hanya dibuka jika</translation>
         </message>
         <message>
             <source>Secure Boot is on, with the same keys as today</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot hidup, dengan kunci yang sama seperti hari ini</translation>
         </message>
         <message>
             <source>After an update</source>
-            <translation type="unfinished" />
+            <translation>Selepas kemas kini</translation>
         </message>
         <message>
             <source>Keeps working, nothing to redo</source>
-            <translation type="unfinished" />
+            <translation>Terus berfungsi, tiada apa-apa perlu dibuat semula</translation>
         </message>
         <message>
             <source>Taking the drive out and guessing the PIN on another computer: the disk won't open anywhere but here</source>
-            <translation type="unfinished" />
+            <translation>Mengeluarkan pemacu dan meneka PIN pada komputer lain: cakera tidak akan dibuka di mana-mana selain di sini</translation>
         </message>
         <message>
             <source>Endless guessing on this PC: the chip counts wrong tries and locks out</source>
-            <translation type="unfinished" />
+            <translation>Meneka tanpa henti pada PC ini: cip mengira cubaan salah dan mengunci</translation>
         </message>
         <message>
             <source>Start-up files changed while you were away: the chip spots it and keeps the key</source>
-            <translation type="unfinished" />
+            <translation>Fail permulaan diubah semasa anda tiada: cip mengesannya dan menyimpan kunci</translation>
         </message>
         <message>
             <source>The security chip on the motherboard holds a copy of the disk key. It hands it over only when the PIN is right and start-up matches what Secure Boot allows.</source>
-            <translation type="unfinished" />
+            <translation>Cip keselamatan pada papan induk menyimpan salinan kunci cakera. Ia hanya menyerahkannya apabila PIN betul dan permulaan sepadan dengan apa yang dibenarkan oleh Secure Boot.</translation>
         </message>
         <message>
             <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>Tidak pernah digunakan tanpa PIN. Cip tanpa PIN membuka cakera untuk sesiapa yang menghidupkan PC.</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockField</name>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>Kata laluan cakera anda</translation>
         </message>
         <message>
             <source>The password you type when this PC starts</source>
-            <translation type="unfinished" />
+            <translation>Kata laluan yang anda taip apabila PC ini bermula</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockPage</name>
         <message>
             <source>How should the disk open at start-up?</source>
-            <translation type="unfinished" />
+            <translation>Bagaimanakah cakera patut dibuka semasa permulaan?</translation>
         </message>
         <message>
             <source>This is what someone would need to get past if they took your PC while it was switched off. Fingerprint is never used here: it can be taken from you.</source>
-            <translation type="unfinished" />
+            <translation>Inilah yang perlu dilepasi oleh seseorang jika mereka mengambil PC anda semasa ia dimatikan. Cap jari tidak pernah digunakan di sini: ia boleh diambil daripada anda.</translation>
         </message>
         <message>
             <source>Password</source>
@@ -15568,19 +16102,19 @@
         </message>
         <message>
             <source>Strong with 5 or 6 random words</source>
-            <translation type="unfinished" />
+            <translation>Kuat dengan 5 atau 6 perkataan rawak</translation>
         </message>
         <message>
             <source>Works on any PC</source>
-            <translation type="unfinished" />
+            <translation>Berfungsi pada mana-mana PC</translation>
         </message>
         <message>
             <source>Only as strong as the password. A copied disk can be guessed at forever</source>
-            <translation type="unfinished" />
+            <translation>Hanya sekuat kata laluan. Cakera yang disalin boleh diteka selama-lamanya</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM dengan PIN</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -15588,98 +16122,98 @@
         </message>
         <message>
             <source>A short PIN is safe: the chip locks out after a few wrong tries</source>
-            <translation type="unfinished" />
+            <translation>PIN pendek selamat: cip mengunci selepas beberapa cubaan salah</translation>
         </message>
         <message>
             <source>Only opens on this PC, and only if start-up wasn't changed</source>
-            <translation type="unfinished" />
+            <translation>Hanya dibuka pada PC ini, dan hanya jika permulaan tidak diubah</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey dengan PIN</translation>
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Sangat kuat</translation>
         </message>
         <message>
             <source>Needs the key in your hand and the PIN in your head</source>
-            <translation type="unfinished" />
+            <translation>Memerlukan kunci di tangan anda dan PIN dalam kepala anda</translation>
         </message>
         <message>
             <source>The key locks itself after 8 wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>Kunci mengunci dirinya selepas 8 PIN salah</translation>
         </message>
         <message>
             <source>Not on this PC: no TPM chip</source>
-            <translation type="unfinished" />
+            <translation>Tiada pada PC ini: tiada cip TPM</translation>
         </message>
         <message>
             <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>Tidak ditawarkan: cip keselamatan tanpa PIN (lalai Windows). Ia membuka cakera untuk sesiapa yang menghidupkan PC.</translation>
         </message>
         <message>
             <source>%1 uses all three, in this order.</source>
-            <translation type="unfinished" />
+            <translation>%1 menggunakan ketiga-tiganya, mengikut susunan ini.</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. TPM plus PIN is your way in if the key is lost or left at home. Your password still works after both, as the long way in.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey ialah cara anda memulakan PC setiap hari. TPM dengan PIN ialah jalan masuk anda jika kunci hilang atau tertinggal di rumah. Kata laluan anda masih berfungsi selepas kedua-duanya, sebagai jalan panjang.</translation>
         </message>
         <message>
             <source>YubiKey first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey dahulu, kemudian kata laluan anda.</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. Your password still works if the key is lost or left at home.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey ialah cara anda memulakan PC setiap hari. Kata laluan anda masih berfungsi jika kunci hilang atau tertinggal di rumah.</translation>
         </message>
         <message>
             <source>PIN first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>PIN dahulu, kemudian kata laluan anda.</translation>
         </message>
         <message>
             <source>Start-up asks for your PIN, checked by this PC's chip. Your password still works if the chip won't open the disk.</source>
-            <translation type="unfinished" />
+            <translation>Permulaan meminta PIN anda, disemak oleh cip PC ini. Kata laluan anda masih berfungsi jika cip tidak membuka cakera.</translation>
         </message>
         <message>
             <source>Password only.</source>
-            <translation type="unfinished" />
+            <translation>Kata laluan sahaja.</translation>
         </message>
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
-            <translation type="unfinished" />
+            <translation>Permulaan terus meminta kata laluan cakera anda, seperti sekarang.</translation>
         </message>
     </context>
     <context>
         <name>ProtectWindow</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>PC rumah sahaja</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Harian</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>Dalam perjalanan</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>Perlindungan tertinggi</translation>
         </message>
         <message>
             <source>Your needs</source>
-            <translation type="unfinished" />
+            <translation>Keperluan anda</translation>
         </message>
         <message>
             <source>Check this PC</source>
-            <translation type="unfinished" />
+            <translation>Semak PC ini</translation>
         </message>
         <message>
             <source>Your plan</source>
-            <translation type="unfinished" />
+            <translation>Pelan anda</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -15691,7 +16225,7 @@
         </message>
         <message>
             <source>Start-up unlock</source>
-            <translation type="unfinished" />
+            <translation>Buka kunci permulaan</translation>
         </message>
         <message>
             <source>Recovery</source>
@@ -15699,31 +16233,31 @@
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Kunci rapat</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>Tidur menjadi sejuk</translation>
         </message>
         <message>
             <source>Finish</source>
-            <translation type="unfinished" />
+            <translation>Selesai</translation>
         </message>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>Lindungi PC ini</translation>
         </message>
         <message>
             <source>your YubiKey and PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey dan PIN anda</translation>
         </message>
         <message>
             <source>your start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>PIN permulaan anda</translation>
         </message>
         <message>
             <source>your disk password</source>
-            <translation type="unfinished" />
+            <translation>kata laluan cakera anda</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15731,7 +16265,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 jam</translation>
         </message>
         <message>
             <source>%1 minutes</source>
@@ -15743,30 +16277,30 @@
         </message>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Kata laluan pentadbir tidak diberikan, jadi tiada apa-apa diubah.</translation>
         </message>
     </context>
     <context>
         <name>ProtectYubiKeyPage</name>
         <message>
             <source>Step 6 of 10, part 1 of 2</source>
-            <translation type="unfinished" />
+            <translation>Langkah 6 daripada 10, bahagian 1 daripada 2</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>Langkah 6 daripada 10</translation>
         </message>
         <message>
             <source>Add a backup YubiKey</source>
-            <translation type="unfinished" />
+            <translation>Tambah YubiKey sandaran</translation>
         </message>
         <message>
             <source>Set up your YubiKey</source>
-            <translation type="unfinished" />
+            <translation>Sediakan YubiKey anda</translation>
         </message>
         <message>
             <source>Two parts together: a key you carry and a PIN only you know. Either one alone opens nothing.</source>
-            <translation type="unfinished" />
+            <translation>Dua bahagian bersama: kunci yang anda bawa dan PIN yang hanya anda tahu. Salah satu sahaja tidak membuka apa-apa.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15774,55 +16308,55 @@
         </message>
         <message>
             <source>Link the key</source>
-            <translation type="unfinished" />
+            <translation>Pautkan kunci</translation>
         </message>
         <message>
             <source>Plug in your backup key</source>
-            <translation type="unfinished" />
+            <translation>Palamkan kunci sandaran anda</translation>
         </message>
         <message>
             <source>Plug in your key</source>
-            <translation type="unfinished" />
+            <translation>Palamkan kunci anda</translation>
         </message>
         <message>
             <source>Type the key's PIN</source>
-            <translation type="unfinished" />
+            <translation>Taip PIN kunci</translation>
         </message>
         <message>
             <source>Touch the key</source>
-            <translation type="unfinished" />
+            <translation>Sentuh kunci</translation>
         </message>
         <message>
             <source>Add a backup key (recommended)</source>
-            <translation type="unfinished" />
+            <translation>Tambah kunci sandaran (disyorkan)</translation>
         </message>
         <message>
             <source>%1 found</source>
-            <translation type="unfinished" />
+            <translation>%1 ditemui</translation>
         </message>
         <message>
             <source>%1 keys found. Leave only the one to link plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 kunci ditemui. Biarkan hanya kunci yang hendak dipautkan dipalamkan</translation>
         </message>
         <message>
             <source>Unplug the first key, then plug in the backup one</source>
-            <translation type="unfinished" />
+            <translation>Cabut kunci pertama, kemudian palamkan kunci sandaran</translation>
         </message>
         <message>
             <source>Any USB port. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>Mana-mana port USB. YubiKey 5 atau mana-mana kunci FIDO2 boleh digunakan</translation>
         </message>
         <message>
             <source>Kept on the key itself, so it works on any PC. A new key with no PIN takes this one</source>
-            <translation type="unfinished" />
+            <translation>Disimpan pada kunci itu sendiri, jadi ia berfungsi pada mana-mana PC. Kunci baharu tanpa PIN akan menggunakan PIN ini</translation>
         </message>
         <message>
             <source>The key flashes. Touch it to link it to this disk, then once more to check</source>
-            <translation type="unfinished" />
+            <translation>Kunci berkelip. Sentuhnya untuk memautkannya ke cakera ini, kemudian sekali lagi untuk menyemak</translation>
         </message>
         <message>
             <source>A second key kept somewhere safe, in case this one is lost</source>
-            <translation type="unfinished" />
+            <translation>Kunci kedua yang disimpan di tempat selamat, sekiranya yang ini hilang</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -15830,39 +16364,39 @@
         </message>
         <message>
             <source>Key PIN</source>
-            <translation type="unfinished" />
+            <translation>PIN kunci</translation>
         </message>
         <message>
             <source>Add a backup key</source>
-            <translation type="unfinished" />
+            <translation>Tambah kunci sandaran</translation>
         </message>
         <message>
             <source>Touch your key now</source>
-            <translation type="unfinished" />
+            <translation>Sentuh kunci anda sekarang</translation>
         </message>
         <message>
             <source>Waiting for the key</source>
-            <translation type="unfinished" />
+            <translation>Menunggu kunci</translation>
         </message>
         <message>
             <source>A thief who has the PC and has watched you type your PIN</source>
-            <translation type="unfinished" />
+            <translation>Pencuri yang memiliki PC dan telah melihat anda menaip PIN anda</translation>
         </message>
         <message>
             <source>Someone who has stolen your key but doesn't know the PIN</source>
-            <translation type="unfinished" />
+            <translation>Seseorang yang telah mencuri kunci anda tetapi tidak tahu PIN</translation>
         </message>
         <message>
             <source>Guessing on another computer: the key itself counts wrong PINs and locks after 8</source>
-            <translation type="unfinished" />
+            <translation>Meneka pada komputer lain: kunci itu sendiri mengira PIN salah dan mengunci selepas 8</translation>
         </message>
         <message>
             <source>The disk key is sealed with a secret that never leaves the YubiKey. At start-up the PC asks the key to unseal it, and the key only answers after the right PIN and a touch from a real finger.</source>
-            <translation type="unfinished" />
+            <translation>Kunci cakera dimeterai dengan rahsia yang tidak pernah meninggalkan YubiKey. Semasa permulaan, PC meminta kunci membuka meterainya, dan kunci hanya menjawab selepas PIN yang betul dan sentuhan daripada jari sebenar.</translation>
         </message>
         <message>
             <source>Keep the backup key and recovery key apart from the PC. If someone takes the laptop and its bag, the key in the bag goes with it.</source>
-            <translation type="unfinished" />
+            <translation>Simpan kunci sandaran dan kunci pemulihan berasingan daripada PC. Jika seseorang mengambil komputer riba dan begnya, kunci di dalam beg turut dibawa.</translation>
         </message>
     </context>
     <context>
@@ -16389,22 +16923,6 @@
             <translation>Versi terdahulu, mod selamat dan alat pembaikan. Tersedia setelah salinan Wild OS berada pada PC ini.</translation>
         </message>
         <message>
-            <source>Back up your files</source>
-            <translation>Sandarkan fail anda</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files, last done %1 at %2.</source>
-            <translation>Titik pemulihan meliputi sistem sahaja. Sandaran menyimpan fail anda, terakhir dibuat %1 pada %2.</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files.</source>
-            <translation>Titik pemulihan meliputi sistem sahaja. Sandaran menyimpan fail anda.</translation>
-        </message>
-        <message>
-            <source>Open Backup</source>
-            <translation>Buka Sandaran</translation>
-        </message>
-        <message>
             <source>Restore points stay on this PC, inside the encrypted disk.</source>
             <translation>Titik pemulihan kekal pada PC ini, di dalam cakera yang disulitkan.</translation>
         </message>
@@ -16447,6 +16965,18 @@
         <message>
             <source>Save</source>
             <translation>Simpan</translation>
+        </message>
+        <message>
+            <source>Your own files</source>
+            <translation>Fail anda sendiri</translation>
+        </message>
+        <message>
+            <source>Restore points cover the system only. Rewind and Backup keep earlier versions of your files.</source>
+            <translation>Titik pemulihan meliputi sistem sahaja. Putar Balik dan Sandaran menyimpan versi terdahulu fail anda.</translation>
+        </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>Sandaran dan Putar Balik</translation>
         </message>
     </context>
     <context>
@@ -16670,223 +17200,223 @@
         <name>ScreenSaverPage</name>
         <message>
             <source>30 seconds</source>
-            <translation type="unfinished">30 saat</translation>
+            <translation>30 saat</translation>
         </message>
         <message>
             <source>1 minute</source>
-            <translation type="unfinished">1 minit</translation>
+            <translation>1 minit</translation>
         </message>
         <message>
             <source>2 minutes</source>
-            <translation type="unfinished" />
+            <translation>2 minit</translation>
         </message>
         <message>
             <source>5 minutes</source>
-            <translation type="unfinished" />
+            <translation>5 minit</translation>
         </message>
         <message>
             <source>Slow</source>
-            <translation type="unfinished" />
+            <translation>Perlahan</translation>
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished">Biasa</translation>
+            <translation>Biasa</translation>
         </message>
         <message>
             <source>Fast</source>
-            <translation type="unfinished" />
+            <translation>Pantas</translation>
         </message>
         <message>
             <source>Follow the theme</source>
-            <translation type="unfinished" />
+            <translation>Ikut tema</translation>
         </message>
         <message>
             <source>Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Sunset</source>
-            <translation type="unfinished" />
+            <translation>Matahari terbenam</translation>
         </message>
         <message>
             <source>Ocean</source>
-            <translation type="unfinished" />
+            <translation>Lautan</translation>
         </message>
         <message>
             <source>Forest</source>
-            <translation type="unfinished" />
+            <translation>Hutan</translation>
         </message>
         <message>
             <source>Pictures</source>
-            <translation type="unfinished">Gambar</translation>
+            <translation>Gambar</translation>
         </message>
         <message>
             <source>All Wild OS wallpapers</source>
-            <translation type="unfinished" />
+            <translation>Semua kertas dinding Wild OS</translation>
         </message>
         <message>
             <source>Only the one in use</source>
-            <translation type="unfinished" />
+            <translation>Hanya yang sedang digunakan</translation>
         </message>
         <message>
             <source>Change every</source>
-            <translation type="unfinished" />
+            <translation>Tukar setiap</translation>
         </message>
         <message>
             <source>Clock</source>
-            <translation type="unfinished">Jam</translation>
+            <translation>Jam</translation>
         </message>
         <message>
             <source>Folder</source>
-            <translation type="unfinished" />
+            <translation>Folder</translation>
         </message>
         <message>
             <source>Lights up</source>
-            <translation type="unfinished" />
+            <translation>Menyala</translation>
         </message>
         <message>
             <source>Every 20 seconds</source>
-            <translation type="unfinished" />
+            <translation>Setiap 20 saat</translation>
         </message>
         <message>
             <source>Every 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>Setiap 30 saat</translation>
         </message>
         <message>
             <source>Every minute</source>
-            <translation type="unfinished" />
+            <translation>Setiap minit</translation>
         </message>
         <message>
             <source>Every 2 minutes</source>
-            <translation type="unfinished" />
+            <translation>Setiap 2 minit</translation>
         </message>
         <message>
             <source>Every 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>Setiap 5 minit</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">Tidak pernah</translation>
+            <translation>Tidak pernah</translation>
         </message>
         <message>
             <source>Grid</source>
-            <translation type="unfinished" />
+            <translation>Grid</translation>
         </message>
         <message>
             <source>Colours</source>
-            <translation type="unfinished">Warna</translation>
+            <translation>Warna</translation>
         </message>
         <message>
             <source>Speed</source>
-            <translation type="unfinished">Kelajuan</translation>
+            <translation>Kelajuan</translation>
         </message>
         <message>
             <source>Colour</source>
-            <translation type="unfinished">Warna</translation>
+            <translation>Warna</translation>
         </message>
         <message>
             <source>Green</source>
-            <translation type="unfinished">Hijau</translation>
+            <translation>Hijau</translation>
         </message>
         <message>
             <source>Theme colour</source>
-            <translation type="unfinished" />
+            <translation>Warna tema</translation>
         </message>
         <message>
             <source>Amount</source>
-            <translation type="unfinished" />
+            <translation>Jumlah</translation>
         </message>
         <message>
             <source>Sparse to dense</source>
-            <translation type="unfinished" />
+            <translation>Jarang hingga padat</translation>
         </message>
         <message>
             <source>Rainbow</source>
-            <translation type="unfinished" />
+            <translation>Pelangi</translation>
         </message>
         <message>
             <source>Temperatures</source>
-            <translation type="unfinished" />
+            <translation>Suhu</translation>
         </message>
         <message>
             <source>Processor, graphics card and liquid cooler</source>
-            <translation type="unfinished" />
+            <translation>Pemproses, kad grafik dan penyejuk cecair</translation>
         </message>
         <message>
             <source>%1 minutes</source>
-            <translation type="unfinished">%1 minit</translation>
+            <translation>%1 minit</translation>
         </message>
         <message>
             <source>Preview</source>
-            <translation type="unfinished" />
+            <translation>Pratonton</translation>
         </message>
         <message>
             <source>Shows the screen saver now, until you press a key or move the mouse</source>
-            <translation type="unfinished" />
+            <translation>Menunjukkan penyelamat skrin sekarang, sehingga anda menekan kekunci atau menggerakkan tetikus</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>Penyelamat skrin</translation>
         </message>
         <message>
             <source>Shows after a while without using the keyboard or mouse, never over a video or a game</source>
-            <translation type="unfinished" />
+            <translation>Dipaparkan selepas seketika tidak menggunakan papan kekunci atau tetikus, tidak pernah di atas video atau permainan</translation>
         </message>
         <message>
             <source>On</source>
-            <translation type="unfinished">Hidup</translation>
+            <translation>Hidup</translation>
         </message>
         <message>
             <source>Off</source>
-            <translation type="unfinished">Mati</translation>
+            <translation>Mati</translation>
         </message>
         <message>
             <source>Start after</source>
-            <translation type="unfinished" />
+            <translation>Mula selepas</translation>
         </message>
         <message>
             <source>Ask for my password when I come back</source>
-            <translation type="unfinished" />
+            <translation>Minta kata laluan saya apabila saya kembali</translation>
         </message>
         <message>
             <source>The lock screen shows instead of the desktop</source>
-            <translation type="unfinished" />
+            <translation>Skrin kunci dipaparkan dan bukannya desktop</translation>
         </message>
         <message>
             <source>Screen savers</source>
-            <translation type="unfinished" />
+            <translation>Penyelamat skrin</translation>
         </message>
         <message>
             <source>No folder chosen yet</source>
-            <translation type="unfinished" />
+            <translation>Belum ada folder dipilih</translation>
         </message>
         <message>
             <source>Change folder</source>
-            <translation type="unfinished" />
+            <translation>Tukar folder</translation>
         </message>
         <message>
             <source>Choose a folder</source>
-            <translation type="unfinished" />
+            <translation>Pilih folder</translation>
         </message>
         <message>
             <source>Screen and sleep</source>
-            <translation type="unfinished">Skrin dan tidur</translation>
+            <translation>Skrin dan tidur</translation>
         </message>
         <message>
             <source>When the screen turns off, which ends the screen saver</source>
-            <translation type="unfinished" />
+            <translation>Apabila skrin dimatikan, yang menamatkan penyelamat skrin</translation>
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">Kunci skrin</translation>
+            <translation>Kunci skrin</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished">Apabila skrin dikunci dan meminta kata laluan anda</translation>
+            <translation>Apabila skrin dikunci dan meminta kata laluan anda</translation>
         </message>
         <message>
             <source>Choose a folder of pictures</source>
-            <translation type="unfinished" />
+            <translation>Pilih folder gambar</translation>
         </message>
     </context>
     <context>
@@ -17131,6 +17661,13 @@
         </message>
     </context>
     <context>
+        <name>SecurityKeys</name>
+        <message>
+            <source>Wild OS couldn't change your security keys.</source>
+            <translation>Wild OS tidak dapat mengubah kunci keselamatan anda.</translation>
+        </message>
+    </context>
+    <context>
         <name>Shortcuts</name>
         <message>
             <source>Desktop</source>
@@ -17278,39 +17815,39 @@
         </message>
         <message>
             <source>Open the Start button's menu</source>
-            <translation type="unfinished" />
+            <translation>Buka menu butang Mula</translation>
         </message>
         <message>
             <source>Open quick settings</source>
-            <translation type="unfinished" />
+            <translation>Buka tetapan pantas</translation>
         </message>
         <message>
             <source>Open the calendar and notifications</source>
-            <translation type="unfinished" />
+            <translation>Buka kalendar dan pemberitahuan</translation>
         </message>
         <message>
             <source>Maximise the window, or snap it up</source>
-            <translation type="unfinished" />
+            <translation>Maksimumkan tetingkap, atau lekapkannya ke atas</translation>
         </message>
         <message>
             <source>Restore or minimise the window, or snap it down</source>
-            <translation type="unfinished" />
+            <translation>Pulihkan atau minimumkan tetingkap, atau lekapkannya ke bawah</translation>
         </message>
         <message>
             <source>Minimise every window but the one in use</source>
-            <translation type="unfinished" />
+            <translation>Minimumkan setiap tetingkap kecuali yang sedang digunakan</translation>
         </message>
         <message>
             <source>Minimise every window</source>
-            <translation type="unfinished" />
+            <translation>Minimumkan setiap tetingkap</translation>
         </message>
         <message>
             <source>Bring back the minimised windows</source>
-            <translation type="unfinished" />
+            <translation>Kembalikan tetingkap yang diminimumkan</translation>
         </message>
         <message>
             <source>Save a screenshot of the whole screen</source>
-            <translation type="unfinished" />
+            <translation>Simpan tangkapan skrin seluruh skrin</translation>
         </message>
         <message>
             <source>Open notifications</source>
@@ -17632,24 +18169,12 @@
             <translation>PIN</translation>
         </message>
         <message>
-            <source>Signs you in and unlocks the lock screen. Your password still works.</source>
-            <translation>Mendaftarkan anda masuk dan membuka kunci skrin kunci. Kata laluan anda masih berfungsi.</translation>
-        </message>
-        <message>
-            <source>A short number that signs you in and unlocks the lock screen instead of your password</source>
-            <translation>Nombor pendek yang mendaftarkan anda masuk dan membuka kunci skrin kunci sebagai ganti kata laluan anda</translation>
-        </message>
-        <message>
             <source>Remove</source>
             <translation>Alih keluar</translation>
         </message>
         <message>
             <source>Security key</source>
             <translation>Kunci keselamatan</translation>
-        </message>
-        <message>
-            <source>Sign in with a USB or NFC key, like a YubiKey</source>
-            <translation>Daftar masuk dengan kunci USB atau NFC, seperti YubiKey</translation>
         </message>
         <message>
             <source>Add</source>
@@ -17762,18 +18287,6 @@
         <message>
             <source>Close</source>
             <translation>Tutup</translation>
-        </message>
-        <message>
-            <source>Security keys aren't ready yet</source>
-            <translation>Kunci keselamatan belum sedia</translation>
-        </message>
-        <message>
-            <source>Wild OS can't sign in with a USB or NFC security key yet. Your password, and your fingerprint if you set one up, keep working as they do now.</source>
-            <translation>Wild OS belum dapat mendaftarkan masuk dengan kunci keselamatan USB atau NFC. Kata laluan anda, dan cap jari anda jika anda menyediakannya, terus berfungsi seperti sekarang.</translation>
-        </message>
-        <message>
-            <source>OK</source>
-            <translation>OK</translation>
         </message>
         <message>
             <source>Open your saved passwords</source>
@@ -17902,6 +18415,78 @@
         <message>
             <source>Unlocks the lock screen. The sign-in screen asks for your password while Advanced protection's "Fingerprint and PIN need your password sometimes" is on.</source>
             <translation>Membuka skrin kunci. Skrin daftar masuk meminta kata laluan anda selagi "Cap jari dan PIN kadangkala memerlukan kata laluan anda" dalam Perlindungan lanjutan dihidupkan.</translation>
+        </message>
+        <message>
+            <source>Signs you in, unlocks the lock screen and approves admin prompts. Your password still works.</source>
+            <translation>Mendaftar masuk anda, membuka skrin kunci dan meluluskan gesaan pentadbir. Kata laluan anda masih berfungsi.</translation>
+        </message>
+        <message>
+            <source>A short number that signs you in, unlocks the lock screen and approves admin prompts instead of your password</source>
+            <translation>Nombor pendek yang mendaftar masuk anda, membuka skrin kunci dan meluluskan gesaan pentadbir sebagai ganti kata laluan anda</translation>
+        </message>
+        <message>
+            <source>Sign in with a USB key, like a YubiKey</source>
+            <translation>Daftar masuk dengan kunci USB, seperti YubiKey</translation>
+        </message>
+        <message>
+            <source>Plug in your key, leave the password empty and press Enter, then touch the key. Works at sign-in, the lock screen and admin prompts.</source>
+            <translation>Palamkan kunci anda, biarkan kata laluan kosong dan tekan Enter, kemudian sentuh kunci. Berfungsi semasa daftar masuk, pada skrin kunci dan gesaan pentadbir.</translation>
+        </message>
+        <message>
+            <source>Security key added</source>
+            <translation>Kunci keselamatan ditambah</translation>
+        </message>
+        <message>
+            <source>To sign in with %1, plug it in, leave the password empty, press Enter and touch the key. It also gets past USB protection on any port.</source>
+            <translation>Untuk daftar masuk dengan %1, palamkannya, biarkan kata laluan kosong, tekan Enter dan sentuh kunci. Ia juga melepasi perlindungan USB pada mana-mana port.</translation>
+        </message>
+        <message>
+            <source>Security key removed</source>
+            <translation>Kunci keselamatan dialih keluar</translation>
+        </message>
+        <message>
+            <source>%1 no longer signs you in.</source>
+            <translation>%1 tidak lagi mendaftar masuk anda.</translation>
+        </message>
+        <message>
+            <source>The security key was not removed</source>
+            <translation>Kunci keselamatan tidak dialih keluar</translation>
+        </message>
+        <message>
+            <source>Add a security key</source>
+            <translation>Tambah kunci keselamatan</translation>
+        </message>
+        <message>
+            <source>Touch your security key now. It blinks while it waits.</source>
+            <translation>Sentuh kunci keselamatan anda sekarang. Ia berkelip semasa menunggu.</translation>
+        </message>
+        <message>
+            <source>Your key is plugged in. Select Add, approve with your password, then touch the key when it blinks.</source>
+            <translation>Kunci anda sudah dipalamkan. Pilih Tambah, luluskan dengan kata laluan anda, kemudian sentuh kunci apabila ia berkelip.</translation>
+        </message>
+        <message>
+            <source>Plug your security key into any USB port. A YubiKey or any FIDO2 key works.</source>
+            <translation>Palamkan kunci keselamatan anda ke mana-mana port USB. YubiKey atau mana-mana kunci FIDO2 boleh digunakan.</translation>
+        </message>
+        <message>
+            <source>Your password, PIN and fingerprint keep working. A key that is lost can be removed here.</source>
+            <translation>Kata laluan, PIN dan cap jari anda terus berfungsi. Kunci yang hilang boleh dialih keluar di sini.</translation>
+        </message>
+        <message>
+            <source>Your security keys</source>
+            <translation>Kunci keselamatan anda</translation>
+        </message>
+        <message>
+            <source>Each one signs you in on its own. Remove any you no longer have; your password always works.</source>
+            <translation>Setiap satu mendaftar masuk anda dengan sendirinya. Alih keluar mana-mana yang anda tidak miliki lagi; kata laluan anda sentiasa berfungsi.</translation>
+        </message>
+        <message>
+            <source>Added %1</source>
+            <translation>Ditambah %1</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Alih keluar %1</translation>
         </message>
     </context>
     <context>
@@ -18175,31 +18760,31 @@
         </message>
         <message>
             <source>Left channel</source>
-            <translation type="unfinished" />
+            <translation>Saluran kiri</translation>
         </message>
         <message>
             <source>Balance for the left speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>Imbangan untuk pembesar suara atau fon telinga kiri</translation>
         </message>
         <message>
             <source>Right channel</source>
-            <translation type="unfinished" />
+            <translation>Saluran kanan</translation>
         </message>
         <message>
             <source>Balance for the right speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>Imbangan untuk pembesar suara atau fon telinga kanan</translation>
         </message>
         <message>
             <source>Show media controls with the volume</source>
-            <translation type="unfinished" />
+            <translation>Tunjukkan kawalan media bersama kelantangan</translation>
         </message>
         <message>
             <source>When you change the volume while something is playing, show what is playing above the volume bar</source>
-            <translation type="unfinished" />
+            <translation>Apabila anda menukar kelantangan semasa sesuatu sedang dimainkan, tunjukkan apa yang dimainkan di atas bar kelantangan</translation>
         </message>
         <message>
             <source>Input volume</source>
-            <translation type="unfinished" />
+            <translation>Kelantangan input</translation>
         </message>
     </context>
     <context>
@@ -18485,35 +19070,35 @@
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">Alih keluar</translation>
+            <translation>Alih keluar</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished">Alih keluar %1</translation>
+            <translation>Alih keluar %1</translation>
         </message>
         <message>
             <source>Apps that offer to start with Wild OS appear here, each with a switch. Add an app to start one yourself.</source>
-            <translation type="unfinished" />
+            <translation>Apl yang menawarkan untuk bermula bersama Wild OS dipaparkan di sini, masing-masing dengan suis. Tambah apl untuk memulakannya sendiri.</translation>
         </message>
         <message>
             <source>Add an app</source>
-            <translation type="unfinished">Tambah apl</translation>
+            <translation>Tambah apl</translation>
         </message>
         <message>
             <source>Add an app to start when you sign in</source>
-            <translation type="unfinished" />
+            <translation>Tambah apl untuk bermula apabila anda daftar masuk</translation>
         </message>
         <message>
             <source>Search apps</source>
-            <translation type="unfinished">Cari apl</translation>
+            <translation>Cari apl</translation>
         </message>
         <message>
             <source>No apps match</source>
-            <translation type="unfinished">Tiada apl sepadan</translation>
+            <translation>Tiada apl yang sepadan</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished">Batal</translation>
+            <translation>Batal</translation>
         </message>
     </context>
     <context>
@@ -18768,23 +19353,23 @@
         </message>
         <message>
             <source>%1, %2 free</source>
-            <translation type="unfinished" />
+            <translation>%1, %2 kosong</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>Pen dan sentuhan</translation>
         </message>
         <message>
             <source>Touch</source>
-            <translation type="unfinished">Sentuh</translation>
+            <translation>Sentuhan</translation>
         </message>
         <message>
             <source>Pen</source>
-            <translation type="unfinished" />
+            <translation>Pen</translation>
         </message>
         <message>
             <source>No pen or touch input</source>
-            <translation type="unfinished" />
+            <translation>Tiada input pen atau sentuhan</translation>
         </message>
     </context>
     <context>
@@ -19317,11 +19902,11 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Kaedah menaip</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Cina, Jepun, Korea, Bangla, Hindi, Vietnam dan banyak lagi</translation>
         </message>
     </context>
     <context>
@@ -19654,7 +20239,7 @@
         </message>
         <message>
             <source>Scrolling speed</source>
-            <translation type="unfinished" />
+            <translation>Kelajuan menatal</translation>
         </message>
     </context>
     <context>
@@ -19708,51 +20293,51 @@
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>Kaedah menaip memerlukan muat turun</translation>
         </message>
         <message>
             <source>This takes a minute.</source>
-            <translation type="unfinished">Ini mengambil masa seminit.</translation>
+            <translation>Ini mengambil masa seminit.</translation>
         </message>
         <message>
             <source>Wild OS downloads it once, then Windows key + Space switches to it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS memuat turunnya sekali, kemudian kekunci Windows + Space bertukar kepadanya.</translation>
         </message>
         <message>
             <source>Download</source>
-            <translation type="unfinished">Muat turun</translation>
+            <translation>Muat turun</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Kaedah menaip</translation>
         </message>
         <message>
             <source>For languages typed on the English keys. Add one and Windows key + Space switches to it, like any keyboard layout.</source>
-            <translation type="unfinished" />
+            <translation>Untuk bahasa yang ditaip pada kekunci Inggeris. Tambah satu dan kekunci Windows + Space bertukar kepadanya, seperti mana-mana susun atur papan kekunci.</translation>
         </message>
         <message>
             <source>Added</source>
-            <translation type="unfinished" />
+            <translation>Ditambah</translation>
         </message>
         <message>
             <source>Needs a download</source>
-            <translation type="unfinished" />
+            <translation>Memerlukan muat turun</translation>
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">Alih keluar</translation>
+            <translation>Alih keluar</translation>
         </message>
         <message>
             <source>Add</source>
-            <translation type="unfinished">Tambah</translation>
+            <translation>Tambah</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished">Alih keluar %1</translation>
+            <translation>Alih keluar %1</translation>
         </message>
         <message>
             <source>Add %1</source>
-            <translation type="unfinished" />
+            <translation>Tambah %1</translation>
         </message>
     </context>
     <context>
@@ -20294,93 +20879,93 @@
         </message>
         <message>
             <source>Updates are paused</source>
-            <translation type="unfinished" />
+            <translation>Kemas kini dijeda</translation>
         </message>
         <message>
             <source>Updates will resume on %1.</source>
-            <translation type="unfinished" />
+            <translation>Kemas kini akan disambung semula pada %1.</translation>
         </message>
         <message>
             <source>Resume updates</source>
-            <translation type="unfinished" />
+            <translation>Sambung semula kemas kini</translation>
         </message>
         <message>
             <source>Pause updates</source>
-            <translation type="unfinished" />
+            <translation>Jeda kemas kini</translation>
         </message>
         <message>
             <source>Paused until %1</source>
-            <translation type="unfinished" />
+            <translation>Dijeda sehingga %1</translation>
         </message>
         <message>
             <source>Stop checking for and installing updates for a while</source>
-            <translation type="unfinished" />
+            <translation>Berhenti menyemak dan memasang kemas kini untuk seketika</translation>
         </message>
         <message>
             <source>Pause for 1 week</source>
-            <translation type="unfinished" />
+            <translation>Jeda selama 1 minggu</translation>
         </message>
         <message numerus="yes">
             <source>Pause for %n weeks</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>Jeda selama %n minggu</numerusform>
             </translation>
         </message>
         <message>
             <source>Install updates automatically</source>
-            <translation type="unfinished" />
+            <translation>Pasang kemas kini secara automatik</translation>
         </message>
         <message>
             <source>Wild OS updates download and install in the background. You only choose when to restart.</source>
-            <translation type="unfinished" />
+            <translation>Kemas kini Wild OS dimuat turun dan dipasang di latar belakang. Anda hanya memilih bila untuk memulakan semula.</translation>
         </message>
         <message>
             <source>Wild OS finds updates and waits for you to install them.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS mencari kemas kini dan menunggu anda memasangnya.</translation>
         </message>
         <message>
             <source>Active hours</source>
-            <translation type="unfinished" />
+            <translation>Waktu aktif</translation>
         </message>
         <message>
             <source>Wild OS won't restart for updates between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS tidak akan dimulakan semula untuk kemas kini antara %1 dan %2.</translation>
         </message>
         <message>
             <source>Set from when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>Ditetapkan mengikut masa anda menggunakan PC ini.</translation>
         </message>
         <message>
             <source>These change once Wild OS learns when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>Ini berubah sebaik sahaja Wild OS mengetahui bila anda menggunakan PC ini.</translation>
         </message>
         <message>
             <source>Adjust active hours</source>
-            <translation type="unfinished" />
+            <translation>Laraskan waktu aktif</translation>
         </message>
         <message>
             <source>Automatically</source>
-            <translation type="unfinished">Secara automatik</translation>
+            <translation>Secara automatik</translation>
         </message>
         <message>
             <source>Manually</source>
-            <translation type="unfinished" />
+            <translation>Secara manual</translation>
         </message>
         <message>
             <source>Start and end time</source>
-            <translation type="unfinished" />
+            <translation>Masa mula dan tamat</translation>
         </message>
         <message>
             <source>Start time</source>
-            <translation type="unfinished" />
+            <translation>Masa mula</translation>
         </message>
         <message>
             <source>to</source>
-            <translation type="unfinished" />
+            <translation>hingga</translation>
         </message>
         <message>
             <source>End time</source>
-            <translation type="unfinished" />
+            <translation>Masa tamat</translation>
         </message>
     </context>
     <context>
@@ -20535,7 +21120,7 @@
         </message>
         <message>
             <source>Something already installed on this PC is in the way of the updates. The technical details below name it.</source>
-            <translation type="unfinished" />
+            <translation>Sesuatu yang sudah dipasang pada PC ini menghalang kemas kini. Butiran teknikal di bawah menamakannya.</translation>
         </message>
     </context>
     <context>
@@ -20845,7 +21430,7 @@
         <name>WindowsGames</name>
         <message>
             <source>Windows drive</source>
-            <translation type="unfinished" />
+            <translation>Pemacu Windows</translation>
         </message>
         <message>
             <source>Drive</source>
@@ -20853,7 +21438,7 @@
         </message>
         <message>
             <source>%1 (%2 GB)</source>
-            <translation type="unfinished" />
+            <translation>%1 (%2 GB)</translation>
         </message>
         <message>
             <source>The setting could not be changed.</source>
@@ -20861,23 +21446,23 @@
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>Pasang Steam daripada Store dan bukanya sekali dahulu.</translation>
         </message>
         <message>
             <source>The download did not match what Wild OS expects, so it was not used. Try again later.</source>
-            <translation type="unfinished" />
+            <translation>Muat turun tidak sepadan dengan apa yang dijangka oleh Wild OS, jadi ia tidak digunakan. Cuba lagi kemudian.</translation>
         </message>
         <message>
             <source>Wild OS Proton could not be downloaded. Check you're online and try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Proton tidak dapat dimuat turun. Semak anda dalam talian dan cuba lagi.</translation>
         </message>
         <message>
             <source>Windows left this drive hibernated, because Fast Startup is on. In Windows, open Control Panel, Power Options, "Choose what the power buttons do", untick "Turn on fast startup" and shut down. Then try again.</source>
-            <translation type="unfinished" />
+            <translation>Windows membiarkan pemacu ini dalam keadaan hibernasi, kerana Fast Startup dihidupkan. Dalam Windows, buka Control Panel, Power Options, "Choose what the power buttons do", nyahtanda "Turn on fast startup" dan matikan. Kemudian cuba lagi.</translation>
         </message>
         <message>
             <source>Windows did not shut down cleanly last time. Start Windows, shut it down normally, then try again.</source>
-            <translation type="unfinished" />
+            <translation>Windows tidak dimatikan dengan betul kali terakhir. Mulakan Windows, matikannya seperti biasa, kemudian cuba lagi.</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
@@ -20885,42 +21470,42 @@
         </message>
         <message>
             <source>The drive could not be set up.</source>
-            <translation type="unfinished" />
+            <translation>Pemacu tidak dapat disediakan.</translation>
         </message>
         <message>
             <source>The drive could not be changed.</source>
-            <translation type="unfinished" />
+            <translation>Pemacu tidak dapat diubah.</translation>
         </message>
     </context>
     <context>
         <name>WindowsGamesSection</name>
         <message>
             <source>Windows games</source>
-            <translation type="unfinished" />
+            <translation>Permainan Windows</translation>
         </message>
         <message>
             <source>Wild OS Proton</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Proton</translation>
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>Pasang Steam daripada Store dan bukanya sekali dahulu.</translation>
         </message>
         <message>
             <source>Setting it up…</source>
-            <translation type="unfinished" />
+            <translation>Menyediakannya…</translation>
         </message>
         <message>
             <source>Downloading… %1%</source>
-            <translation type="unfinished" />
+            <translation>Memuat turun… %1%</translation>
         </message>
         <message>
             <source>Installed. Mods load, games start with a current Microsoft C++ runtime, and HDR works on an HDR screen, with nothing to type in Steam.</source>
-            <translation type="unfinished" />
+            <translation>Dipasang. Mod dimuatkan, permainan bermula dengan masa jalan Microsoft C++ terkini, dan HDR berfungsi pada skrin HDR, tanpa perlu menaip apa-apa dalam Steam.</translation>
         </message>
         <message>
             <source>Runs Windows games the way they run on Windows: mods load, HDR works on an HDR screen, and known problems are fixed for you. A %1 MB download.</source>
-            <translation type="unfinished" />
+            <translation>Menjalankan permainan Windows seperti ia berjalan pada Windows: mod dimuatkan, HDR berfungsi pada skrin HDR, dan masalah yang diketahui dibaiki untuk anda. Muat turun %1 MB.</translation>
         </message>
         <message>
             <source>Installed</source>
@@ -20928,19 +21513,19 @@
         </message>
         <message>
             <source>Install</source>
-            <translation type="unfinished" />
+            <translation>Pasang</translation>
         </message>
         <message>
             <source>Use it for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>Gunakannya untuk setiap permainan Windows</translation>
         </message>
         <message>
             <source>Steam picks this up once you close it.</source>
-            <translation type="unfinished" />
+            <translation>Steam akan menggunakannya selepas anda menutupnya.</translation>
         </message>
         <message>
             <source>Steam runs every Windows game with Wild OS Proton unless you choose another in a game's Properties.</source>
-            <translation type="unfinished" />
+            <translation>Steam menjalankan setiap permainan Windows dengan Wild OS Proton melainkan anda memilih yang lain dalam Properties permainan.</translation>
         </message>
         <message>
             <source>On</source>
@@ -20952,45 +21537,45 @@
         </message>
         <message>
             <source>Use Wild OS Proton for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>Gunakan Wild OS Proton untuk setiap permainan Windows</translation>
         </message>
         <message>
             <source>HDR in games</source>
-            <translation type="unfinished" />
+            <translation>HDR dalam permainan</translation>
         </message>
         <message>
             <source>While HDR is on in Display, games that support it can use it. Turn HDR on in the game's own settings too.</source>
-            <translation type="unfinished" />
+            <translation>Semasa HDR dihidupkan dalam Paparan, permainan yang menyokongnya boleh menggunakannya. Hidupkan HDR dalam tetapan permainan itu sendiri juga.</translation>
         </message>
         <message>
             <source>Games installed in Windows</source>
-            <translation type="unfinished" />
+            <translation>Permainan yang dipasang dalam Windows</translation>
         </message>
         <message>
             <source>Steam plays the games on these drives without copying them, with their Windows settings and saves. Games you install or remove in Windows show up here the next time you sign in.</source>
-            <translation type="unfinished" />
+            <translation>Steam memainkan permainan pada pemacu ini tanpa menyalinnya, dengan tetapan dan simpanan Windows mereka. Permainan yang anda pasang atau alih keluar dalam Windows dipaparkan di sini apabila anda daftar masuk seterusnya.</translation>
         </message>
         <message>
             <source>Not used for games.</source>
-            <translation type="unfinished" />
+            <translation>Tidak digunakan untuk permainan.</translation>
         </message>
         <message>
             <source>No Steam games installed on it.</source>
-            <translation type="unfinished" />
+            <translation>Tiada permainan Steam dipasang padanya.</translation>
         </message>
         <message numerus="yes">
             <source>%n game(s) in Steam</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>%n permainan dalam Steam</numerusform>
             </translation>
         </message>
         <message>
             <source>Stop using</source>
-            <translation type="unfinished" />
+            <translation>Berhenti menggunakan</translation>
         </message>
         <message>
             <source>Use for games</source>
-            <translation type="unfinished" />
+            <translation>Gunakan untuk permainan</translation>
         </message>
     </context>
     <context>
@@ -21692,51 +22277,51 @@
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>Grafik terbina dalam Intel</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>kad grafik</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Grafik untuk Windows</translation>
         </message>
         <message>
             <source>Off. Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>Mati. Windows melukis menggunakan pemproses.</translation>
         </message>
         <message>
             <source>Windows gets it after this PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>Windows mendapatnya selepas PC ini dimulakan semula.</translation>
         </message>
         <message>
             <source>Windows has a share of the built-in graphics.</source>
-            <translation type="unfinished" />
+            <translation>Windows mempunyai sebahagian grafik terbina dalam.</translation>
         </message>
         <message>
             <source>Windows has the %1. Wild OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>Windows mempunyai %1. Wild OS tidak boleh menggunakannya sementara itu, dan Windows dimatikan dan bukannya menyimpan ke cakera.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>Windows mendapat sebahagian grafik terbina dalam apabila ia bermula seterusnya, sebaik sahaja tiada apl Windows dibuka.</translation>
         </message>
         <message>
             <source>Windows gets the %1 when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>Windows mendapat %1 apabila ia bermula seterusnya, sebaik sahaja tiada apl Windows dibuka.</translation>
         </message>
         <message>
             <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>Tiada apa-apa dikongsi secara automatik pada PC ini. Pilih peranti grafik yang tidak digunakan oleh Wild OS untuk diberikan kepada Windows.</translation>
         </message>
         <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>PC ini tiada grafik yang boleh dikongsi dengan Windows, jadi Windows melukis menggunakan pemproses.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>Berikan %1 kepada Windows</translation>
         </message>
     </context>
     <context>

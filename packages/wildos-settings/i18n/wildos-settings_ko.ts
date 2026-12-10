@@ -137,87 +137,87 @@
         </message>
         <message>
             <source>Graphics card</source>
-            <translation type="unfinished" />
+            <translation>그래픽 카드</translation>
         </message>
         <message>
             <source>Storage</source>
-            <translation type="unfinished">저장소</translation>
+            <translation>저장소</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>펜 및 터치</translation>
         </message>
         <message>
             <source>Installed on</source>
-            <translation type="unfinished" />
+            <translation>설치 날짜</translation>
         </message>
         <message>
             <source>Version %1</source>
-            <translation type="unfinished" />
+            <translation>버전 %1</translation>
         </message>
         <message>
             <source>Wild OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS는 무료 오픈 소스입니다. 라이선스 조건에 따라 자유롭게 사용, 공유, 수정할 수 있습니다.</translation>
         </message>
         <message>
             <source>Licence terms</source>
-            <translation type="unfinished" />
+            <translation>라이선스 조건</translation>
         </message>
         <message>
             <source>Open source licences</source>
-            <translation type="unfinished" />
+            <translation>오픈 소스 라이선스</translation>
         </message>
         <message>
             <source>Related</source>
-            <translation type="unfinished" />
+            <translation>관련 항목</translation>
         </message>
         <message>
             <source>Devices</source>
-            <translation type="unfinished">장치</translation>
+            <translation>장치</translation>
         </message>
         <message>
             <source>Everything inside and plugged into this PC, and its drivers</source>
-            <translation type="unfinished" />
+            <translation>이 PC 내부와 연결된 모든 장치 및 드라이버</translation>
         </message>
         <message>
             <source>Recovery</source>
-            <translation type="unfinished">복구</translation>
+            <translation>복구</translation>
         </message>
         <message>
             <source>Restore points, going back and resetting this PC</source>
-            <translation type="unfinished" />
+            <translation>복원 지점, 이전 상태로 되돌리기 및 이 PC 초기화</translation>
         </message>
         <message>
             <source>Support</source>
-            <translation type="unfinished" />
+            <translation>지원</translation>
         </message>
         <message>
             <source>Get help</source>
-            <translation type="unfinished" />
+            <translation>도움말 보기</translation>
         </message>
         <message>
             <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation type="unfinished" />
+            <translation>help.wildos.io의 Wild OS 사용 및 문제 해결 가이드</translation>
         </message>
         <message>
             <source>Report a problem</source>
-            <translation type="unfinished">문제 보고</translation>
+            <translation>문제 신고</translation>
         </message>
         <message>
             <source>Tell us what went wrong so it can be fixed</source>
-            <translation type="unfinished" />
+            <translation>무엇이 잘못되었는지 알려 주시면 고칠 수 있습니다</translation>
         </message>
         <message>
             <source>Wild OS website</source>
-            <translation type="unfinished" />
+            <translation>Wild OS 웹사이트</translation>
         </message>
         <message>
             <source>Source code</source>
-            <translation type="unfinished" />
+            <translation>소스 코드</translation>
         </message>
         <message>
             <source>Read it, build it or take part on GitHub</source>
-            <translation type="unfinished" />
+            <translation>GitHub에서 읽고, 빌드하고, 참여하세요</translation>
         </message>
     </context>
     <context>
@@ -585,11 +585,11 @@
         </message>
         <message>
             <source>Shake to find the pointer</source>
-            <translation type="unfinished" />
+            <translation>흔들어서 포인터 찾기</translation>
         </message>
         <message>
             <source>Shaking the mouse makes the pointer bigger for a moment</source>
-            <translation type="unfinished" />
+            <translation>마우스를 흔들면 잠시 포인터가 커집니다</translation>
         </message>
     </context>
     <context>
@@ -1068,11 +1068,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>약함</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>보통</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -1080,59 +1080,59 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>매우 강함</translation>
         </message>
         <message>
             <source>Your disk isn't encrypted, so anyone who takes this PC can read everything on it.</source>
-            <translation type="unfinished" />
+            <translation>디스크가 암호화되어 있지 않아 이 PC를 가져간 사람은 누구나 모든 내용을 읽을 수 있습니다.</translation>
         </message>
         <message>
             <source>Your disk opens by itself when the PC is switched on. Adding a PIN means it doesn't.</source>
-            <translation type="unfinished" />
+            <translation>PC를 켜면 디스크가 자동으로 열립니다. PIN을 추가하면 그렇지 않습니다.</translation>
         </message>
         <message>
             <source>Your disk is encrypted and opens with a password. While the PC is asleep, though, the key stays in memory, so only the lock screen stands in the way. A few minutes of set-up closes that gap.</source>
-            <translation type="unfinished" />
+            <translation>디스크가 암호화되어 있고 암호로 열립니다. 하지만 PC가 절전 모드인 동안에는 키가 메모리에 남아 있어 잠금 화면만이 막고 있습니다. 몇 분만 설정하면 이 빈틈을 막을 수 있습니다.</translation>
         </message>
         <message>
             <source>Secure Boot is off, so someone with this PC could change how it starts and catch your password the next time you type it.</source>
-            <translation type="unfinished" />
+            <translation>보안 부팅이 꺼져 있어서 이 PC를 손에 넣은 사람이 시작 방식을 바꾸고 다음에 입력하는 암호를 가로챌 수 있습니다.</translation>
         </message>
         <message>
             <source>Your disk opens with a password alone. A YubiKey or the TPM chip with a PIN limits guessing, so a short PIN is enough and a copied disk is no use.</source>
-            <translation type="unfinished" />
+            <translation>디스크가 암호만으로 열립니다. YubiKey나 TPM 칩과 PIN을 함께 쓰면 추측 시도가 제한되므로 짧은 PIN으로도 충분하고 복사한 디스크는 쓸모가 없어집니다.</translation>
         </message>
         <message>
             <source>A PC left asleep keeps its key in memory. Letting it go cold after a while means a lost PC soon needs your PIN again.</source>
-            <translation type="unfinished" />
+            <translation>절전 모드로 둔 PC는 키를 메모리에 보관합니다. 일정 시간 후 콜드 상태로 전환하면 분실한 PC에서 곧 PIN을 다시 요구합니다.</translation>
         </message>
         <message>
             <source>Add a second YubiKey and keep it somewhere safe, in case you lose the first.</source>
-            <translation type="unfinished" />
+            <translation>첫 번째 키를 잃어버릴 경우에 대비해 두 번째 YubiKey를 추가하고 안전한 곳에 보관하세요.</translation>
         </message>
         <message>
             <source>This PC has everything Protect this PC can set up.</source>
-            <translation type="unfinished" />
+            <translation>이 PC에는 이 PC 보호에서 설정할 수 있는 모든 항목이 있습니다.</translation>
         </message>
         <message>
             <source>How strong is this PC?</source>
-            <translation type="unfinished" />
+            <translation>이 PC는 얼마나 안전한가요?</translation>
         </message>
         <message>
             <source>If someone else got hold of it while it was switched off</source>
-            <translation type="unfinished" />
+            <translation>꺼져 있는 동안 다른 사람이 이 PC를 손에 넣었을 경우</translation>
         </message>
         <message>
             <source>Start guided set-up</source>
-            <translation type="unfinished" />
+            <translation>단계별 설정 시작</translation>
         </message>
         <message>
             <source>Test going cold</source>
-            <translation type="unfinished" />
+            <translation>콜드 상태 전환 테스트</translation>
         </message>
         <message>
             <source>What each level means</source>
-            <translation type="unfinished" />
+            <translation>각 수준의 의미</translation>
         </message>
     </context>
     <context>
@@ -1179,31 +1179,31 @@
         </message>
         <message>
             <source>Updating the start-up settings</source>
-            <translation type="unfinished" />
+            <translation>시작 설정을 업데이트하는 중</translation>
         </message>
         <message>
             <source>Installing Easy Anti-Cheat from Epic</source>
-            <translation type="unfinished" />
+            <translation>Epic에서 Easy Anti-Cheat 설치 중</translation>
         </message>
         <message>
             <source>Updating the start-up files. This takes a minute or two.</source>
-            <translation type="unfinished" />
+            <translation>시작 파일을 업데이트하는 중입니다. 1~2분 정도 걸립니다.</translation>
         </message>
         <message>
             <source>The setting could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>설정을 변경할 수 없습니다. /var/log/wildos/anticheat.log를 참조하세요.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be downloaded from Epic. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>Epic에서 Easy Anti-Cheat를 다운로드할 수 없습니다. 인터넷 연결을 확인하고 다시 시도하세요.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be installed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat를 설치할 수 없습니다. /var/log/wildos/anticheat.log를 참조하세요.</translation>
         </message>
         <message>
             <source>The start-up settings could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>시작 설정을 변경할 수 없습니다. /var/log/wildos/anticheat.log를 참조하세요.</translation>
         </message>
     </context>
     <context>
@@ -1966,111 +1966,111 @@
         </message>
         <message>
             <source>If you see %1 or %2, set it to %3 too. Wild OS needs it to start.</source>
-            <translation type="unfinished" />
+            <translation>%1 또는 %2가 보이면 그것도 %3(으)로 설정하세요. Wild OS를 시작하는 데 필요합니다.</translation>
         </message>
         <message>
             <source>The start-up settings were not changed</source>
-            <translation type="unfinished" />
+            <translation>시작 설정이 변경되지 않았습니다</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat was not installed</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat가 설치되지 않았습니다</translation>
         </message>
         <message>
             <source>The setting was not changed</source>
-            <translation type="unfinished" />
+            <translation>설정이 변경되지 않았습니다</translation>
         </message>
         <message>
             <source>This PC's TPM is the older version 1.2. Some firmware can switch it to 2.0. If yours cannot, these games will not start on this PC.</source>
-            <translation type="unfinished" />
+            <translation>이 PC의 TPM은 이전 버전인 1.2입니다. 일부 펌웨어에서는 2.0으로 전환할 수 있습니다. 전환할 수 없으면 이 게임들은 이 PC에서 시작되지 않습니다.</translation>
         </message>
         <message>
             <source>Version 1.2</source>
-            <translation type="unfinished" />
+            <translation>버전 1.2</translation>
         </message>
         <message>
             <source>Game checks</source>
-            <translation type="unfinished" />
+            <translation>게임 검사</translation>
         </message>
         <message>
             <source>Anti-cheat can look at the game it protects.</source>
-            <translation type="unfinished" />
+            <translation>안티치트가 보호하는 게임을 검사할 수 있습니다.</translation>
         </message>
         <message>
             <source>Set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>설정되었습니다. 완료하려면 PC를 다시 시작하세요.</translation>
         </message>
         <message>
             <source>Wild OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS는 프로그램끼리 서로 들여다보지 못하게 하지만 안티치트는 게임을 들여다봐야 합니다. 이 설정은 Debian과 Ubuntu처럼 프로그램이 자신이 시작한 프로그램을 들여다볼 수 있게 합니다.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat service</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat 서비스</translation>
         </message>
         <message>
             <source>Installed from Epic, for every game that uses it.</source>
-            <translation type="unfinished" />
+            <translation>Epic에서 설치되었으며 이를 사용하는 모든 게임에 적용됩니다.</translation>
         </message>
         <message>
             <source>Installed, but your account is not allowed to use it yet. Wild OS can sort that.</source>
-            <translation type="unfinished" />
+            <translation>설치되었지만 내 계정에서 아직 사용할 수 없습니다. Wild OS가 해결할 수 있습니다.</translation>
         </message>
         <message>
             <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Wild OS can install it now.</source>
-            <translation type="unfinished" />
+            <translation>게임은 처음 시작할 때 Epic에서 이것을 설치합니다. 없으면 예기치 않은 오류로 중지됩니다. Wild OS가 지금 설치할 수 있습니다.</translation>
         </message>
         <message>
             <source>Installed</source>
-            <translation type="unfinished">설치됨</translation>
+            <translation>설치됨</translation>
         </message>
         <message>
             <source>Not allowed yet</source>
-            <translation type="unfinished" />
+            <translation>아직 허용되지 않음</translation>
         </message>
         <message>
             <source>Not installed</source>
-            <translation type="unfinished">설치 안 됨</translation>
+            <translation>설치되지 않음</translation>
         </message>
         <message>
             <source>Start-up settings</source>
-            <translation type="unfinished" />
+            <translation>시작 설정</translation>
         </message>
         <message>
             <source>Wild OS sets these up once everything above is done.</source>
-            <translation type="unfinished" />
+            <translation>위의 모든 작업이 끝나면 Wild OS가 설정합니다.</translation>
         </message>
         <message>
             <source>The settings Easy Anti-Cheat checks when the PC starts, as Epic sets them up for Debian.</source>
-            <translation type="unfinished" />
+            <translation>PC가 시작할 때 Easy Anti-Cheat가 확인하는 설정으로, Epic이 Debian용으로 설정하는 방식과 같습니다.</translation>
         </message>
         <message>
             <source>Last step</source>
-            <translation type="unfinished" />
+            <translation>마지막 단계</translation>
         </message>
         <message>
             <source>Restart the PC to finish setting it up.</source>
-            <translation type="unfinished" />
+            <translation>설정을 완료하려면 PC를 다시 시작하세요.</translation>
         </message>
         <message>
             <source>Wild OS can change this setting for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS가 이 설정을 대신 변경할 수 있습니다. 다시 시작해야 합니다.</translation>
         </message>
         <message>
             <source>One is Easy Anti-Cheat's own service, which Wild OS can install for you. The others are below.</source>
-            <translation type="unfinished" />
+            <translation>하나는 Easy Anti-Cheat 자체 서비스이며 Wild OS가 대신 설치할 수 있습니다. 나머지는 아래에 있습니다.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat's own service is missing. Wild OS can install it for you from Epic.</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat 자체 서비스가 없습니다. Wild OS가 Epic에서 대신 설치할 수 있습니다.</translation>
         </message>
         <message>
             <source>The start-up settings are set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>시작 설정이 완료되었습니다. 완료하려면 PC를 다시 시작하세요.</translation>
         </message>
         <message>
             <source>Wild OS can change the start-up settings for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS가 시작 설정을 대신 변경할 수 있습니다. 다시 시작해야 합니다.</translation>
         </message>
     </context>
     <context>
@@ -2783,51 +2783,51 @@
         </message>
         <message>
             <source>Ask me every time</source>
-            <translation type="unfinished" />
+            <translation>항상 확인</translation>
         </message>
         <message>
             <source>Open device to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>장치를 열어 파일 보기(파일)</translation>
         </message>
         <message>
             <source>Open folder to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>폴더를 열어 파일 보기(파일)</translation>
         </message>
         <message>
             <source>Import photos and videos</source>
-            <translation type="unfinished" />
+            <translation>사진 및 비디오 가져오기</translation>
         </message>
         <message>
             <source>Take no action</source>
-            <translation type="unfinished" />
+            <translation>아무 작업도 안 함</translation>
         </message>
         <message>
             <source>Choose what happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>드라이브, 메모리 카드 또는 휴대폰을 연결할 때 수행할 작업을 선택하세요</translation>
         </message>
         <message>
             <source>Choose AutoPlay defaults</source>
-            <translation type="unfinished" />
+            <translation>자동 실행 기본값 선택</translation>
         </message>
         <message>
             <source>Removable drive</source>
-            <translation type="unfinished" />
+            <translation>이동식 드라이브</translation>
         </message>
         <message>
             <source>Memory card</source>
-            <translation type="unfinished">메모리 카드</translation>
+            <translation>메모리 카드</translation>
         </message>
         <message>
             <source>Phone or camera</source>
-            <translation type="unfinished">휴대폰 또는 카메라</translation>
+            <translation>휴대폰 또는 카메라</translation>
         </message>
         <message>
             <source>Ready in Files</source>
-            <translation type="unfinished" />
+            <translation>파일에서 준비됨</translation>
         </message>
         <message>
             <source>It's ready in Files without a click</source>
-            <translation type="unfinished" />
+            <translation>클릭하지 않아도 파일에서 바로 사용할 수 있습니다</translation>
         </message>
     </context>
     <context>
@@ -2851,6 +2851,156 @@
         <message>
             <source>Pictures (*.jpg *.jpeg *.png *.webp)</source>
             <translation>사진(*.jpg *.jpeg *.png *.webp)</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewind</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>문제가 발생했습니다. 아무것도 변경되지 않았습니다.</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewindPage</name>
+        <message>
+            <source>Today only</source>
+            <translation>오늘만</translation>
+        </message>
+        <message>
+            <source>1 day back</source>
+            <translation>1일 전까지</translation>
+        </message>
+        <message>
+            <source>%1 days back</source>
+            <translation>%1일 전까지</translation>
+        </message>
+        <message>
+            <source>%1 weeks back</source>
+            <translation>%1주 전까지</translation>
+        </message>
+        <message>
+            <source>%1 months back</source>
+            <translation>%1개월 전까지</translation>
+        </message>
+        <message>
+            <source>%1 years back</source>
+            <translation>%1년 전까지</translation>
+        </message>
+        <message>
+            <source>Install Backup from the Store to keep copies on another drive</source>
+            <translation>Store에서 백업을 설치하면 다른 드라이브에 사본을 보관할 수 있습니다</translation>
+        </message>
+        <message>
+            <source>Not set up yet</source>
+            <translation>아직 설정되지 않음</translation>
+        </message>
+        <message>
+            <source>Last backed up %1</source>
+            <translation>마지막 백업: %1</translation>
+        </message>
+        <message>
+            <source>No backup yet</source>
+            <translation>아직 백업이 없습니다</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>아무것도 변경되지 않았습니다</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>되감기</translation>
+        </message>
+        <message>
+            <source>Keeps earlier versions of your files on this PC</source>
+            <translation>이 PC에 파일의 이전 버전을 보관합니다</translation>
+        </message>
+        <message>
+            <source>This PC's disk can't keep versions, so Rewind uses your backups only</source>
+            <translation>이 PC의 디스크는 버전을 보관할 수 없어서 되감기는 백업만 사용합니다</translation>
+        </message>
+        <message>
+            <source>Save a version</source>
+            <translation>버전 저장</translation>
+        </message>
+        <message>
+            <source>Every hour</source>
+            <translation>매시간</translation>
+        </message>
+        <message>
+            <source>Every 15 minutes</source>
+            <translation>15분마다</translation>
+        </message>
+        <message>
+            <source>Once a day</source>
+            <translation>하루에 한 번</translation>
+        </message>
+        <message>
+            <source>Space for earlier versions</source>
+            <translation>이전 버전용 공간</translation>
+        </message>
+        <message>
+            <source>The oldest go first when it fills up</source>
+            <translation>공간이 가득 차면 가장 오래된 버전부터 삭제됩니다</translation>
+        </message>
+        <message>
+            <source>Up to %1 GB</source>
+            <translation>최대 %1GB</translation>
+        </message>
+        <message>
+            <source>Backup drive</source>
+            <translation>백업 드라이브</translation>
+        </message>
+        <message>
+            <source>Open Backup</source>
+            <translation>백업 열기</translation>
+        </message>
+        <message>
+            <source>How far back you can go</source>
+            <translation>되돌아갈 수 있는 기간</translation>
+        </message>
+        <message>
+            <source>On this PC</source>
+            <translation>이 PC</translation>
+        </message>
+        <message>
+            <source>%1 of %2 GB</source>
+            <translation>%2GB 중 %1GB</translation>
+        </message>
+        <message>
+            <source>The first version is saved within the hour</source>
+            <translation>첫 번째 버전은 1시간 이내에 저장됩니다</translation>
+        </message>
+        <message>
+            <source>Rewind is off</source>
+            <translation>되감기가 꺼져 있음</translation>
+        </message>
+        <message>
+            <source>On the drive</source>
+            <translation>드라이브</translation>
+        </message>
+        <message>
+            <source>%1 isn't plugged in, so this is as it was last seen</source>
+            <translation>%1이(가) 연결되어 있지 않아 마지막으로 확인한 상태를 표시합니다</translation>
+        </message>
+        <message>
+            <source>The drive</source>
+            <translation>드라이브</translation>
+        </message>
+        <message>
+            <source>No backup drive</source>
+            <translation>백업 드라이브 없음</translation>
+        </message>
+        <message>
+            <source>%1% of the drive used</source>
+            <translation>드라이브의 %1% 사용됨</translation>
+        </message>
+        <message>
+            <source>No backups yet</source>
+            <translation>아직 백업이 없습니다</translation>
+        </message>
+        <message>
+            <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
+            <translation>파일에서 파일을 마우스 오른쪽 단추로 클릭하고 되감기를 선택하거나, 명령 모음에서 되감기를 선택하면 폴더의 이전 상태를 볼 수 있습니다.</translation>
         </message>
     </context>
     <context>
@@ -4386,11 +4536,11 @@
         <name>EdgeWidgetsPage</name>
         <message>
             <source>Show widgets</source>
-            <translation type="unfinished" />
+            <translation>위젯 표시</translation>
         </message>
         <message>
             <source>Clock, weather, your calendar and live readings in stacks along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>시계, 날씨, 일정 및 실시간 수치를 화면 가장자리에 쌓아 표시합니다</translation>
         </message>
         <message>
             <source>On</source>
@@ -4402,55 +4552,55 @@
         </message>
         <message>
             <source>Choose widgets</source>
-            <translation type="unfinished" />
+            <translation>위젯 선택</translation>
         </message>
         <message>
             <source>Drag widgets onto any edge, move them between edges or take them away. You can also right-click the desktop and choose Edit widgets.</source>
-            <translation type="unfinished" />
+            <translation>위젯을 원하는 가장자리로 끌어 놓거나, 가장자리 사이에서 옮기거나, 제거하세요. 바탕 화면을 마우스 오른쪽 단추로 클릭하고 위젯 편집을 선택할 수도 있습니다.</translation>
         </message>
         <message>
             <source>Edit widgets</source>
-            <translation type="unfinished" />
+            <translation>위젯 편집</translation>
         </message>
         <message>
             <source>Look and place</source>
-            <translation type="unfinished" />
+            <translation>모양 및 위치</translation>
         </message>
         <message>
             <source>Style</source>
-            <translation type="unfinished" />
+            <translation>스타일</translation>
         </message>
         <message>
             <source>Cards sit on a backing plate like the rest of Wild OS; bare widgets sit straight on the wallpaper</source>
-            <translation type="unfinished" />
+            <translation>카드는 Wild OS의 다른 부분처럼 배경 판 위에 놓이고, 기본 위젯은 배경 화면 위에 바로 놓입니다</translation>
         </message>
         <message>
             <source>Cards</source>
-            <translation type="unfinished" />
+            <translation>카드</translation>
         </message>
         <message>
             <source>Bare</source>
-            <translation type="unfinished" />
+            <translation>기본</translation>
         </message>
         <message>
             <source>Windows and widgets</source>
-            <translation type="unfinished" />
+            <translation>창 및 위젯</translation>
         </message>
         <message>
             <source>Windows can go over the widgets, or stop at them so the widgets always show</source>
-            <translation type="unfinished" />
+            <translation>창이 위젯을 덮거나, 위젯이 항상 보이도록 위젯 앞에서 멈출 수 있습니다</translation>
         </message>
         <message>
             <source>Windows cover them</source>
-            <translation type="unfinished" />
+            <translation>창이 위젯을 덮음</translation>
         </message>
         <message>
             <source>Windows stop at them</source>
-            <translation type="unfinished" />
+            <translation>창이 위젯 앞에서 멈춤</translation>
         </message>
         <message>
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
-            <translation type="unfinished" />
+            <translation>수치는 이 PC와 Wild OS 자체 앱에서 가져옵니다. 날씨만 입력한 장소의 예보를 가져오기 위해 온라인에 연결합니다.</translation>
         </message>
     </context>
     <context>
@@ -6069,11 +6219,11 @@
         <name>GameOverlaySection</name>
         <message>
             <source>Performance overlay</source>
-            <translation type="unfinished" />
+            <translation>성능 오버레이</translation>
         </message>
         <message>
             <source>Show a performance overlay in games</source>
-            <translation type="unfinished">게임에서 성능 오버레이 표시</translation>
+            <translation>게임에서 성능 오버레이 표시</translation>
         </message>
         <message>
             <source>Turning it off…</source>
@@ -6081,15 +6231,15 @@
         </message>
         <message>
             <source>Downloading the overlay…</source>
-            <translation type="unfinished">오버레이를 다운로드하는 중…</translation>
+            <translation>오버레이 다운로드 중…</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation type="unfinished" />
+            <translation>Vulkan 및 Proton 게임에서 프레임 속도, 프레임 시간, 프로세서 및 그래픽 수치를 표시합니다. 먼저 Store에서 Steam을 설치하세요.</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
-            <translation type="unfinished" />
+            <translation>Vulkan 및 Proton 게임에서 프레임 속도, 프레임 시간, 프로세서 및 그래픽 수치를 표시합니다.</translation>
         </message>
         <message>
             <source>On</source>
@@ -6101,19 +6251,19 @@
         </message>
         <message>
             <source>Detail</source>
-            <translation type="unfinished" />
+            <translation>세부 정보</translation>
         </message>
         <message>
             <source>How much the overlay shows when a game starts.</source>
-            <translation type="unfinished" />
+            <translation>게임이 시작될 때 오버레이에 표시할 정보의 양입니다.</translation>
         </message>
         <message>
             <source>Frame rate</source>
-            <translation type="unfinished" />
+            <translation>프레임 속도</translation>
         </message>
         <message>
             <source>Bar</source>
-            <translation type="unfinished" />
+            <translation>막대</translation>
         </message>
         <message>
             <source>Standard</source>
@@ -6121,19 +6271,19 @@
         </message>
         <message>
             <source>Detailed</source>
-            <translation type="unfinished" />
+            <translation>자세히</translation>
         </message>
         <message>
             <source>Corner</source>
-            <translation type="unfinished" />
+            <translation>모서리</translation>
         </message>
         <message>
             <source>Where it sits on screen.</source>
-            <translation type="unfinished" />
+            <translation>화면에 표시되는 위치입니다.</translation>
         </message>
         <message>
             <source>Top left</source>
-            <translation type="unfinished" />
+            <translation>왼쪽 위</translation>
         </message>
         <message>
             <source>Top right</source>
@@ -6141,7 +6291,7 @@
         </message>
         <message>
             <source>Bottom left</source>
-            <translation type="unfinished" />
+            <translation>왼쪽 아래</translation>
         </message>
         <message>
             <source>Bottom right</source>
@@ -6149,11 +6299,11 @@
         </message>
         <message>
             <source>Transparency</source>
-            <translation type="unfinished" />
+            <translation>투명도</translation>
         </message>
         <message>
             <source>How much of the game shows through the panel.</source>
-            <translation type="unfinished" />
+            <translation>패널 뒤로 게임이 비치는 정도입니다.</translation>
         </message>
         <message>
             <source>%1%</source>
@@ -6161,15 +6311,15 @@
         </message>
         <message>
             <source>Frame rate cap</source>
-            <translation type="unfinished" />
+            <translation>프레임 속도 제한</translation>
         </message>
         <message>
             <source>Holds games at this rate to keep the PC cooler and quieter.</source>
-            <translation type="unfinished" />
+            <translation>PC를 더 시원하고 조용하게 유지하도록 게임을 이 속도로 제한합니다.</translation>
         </message>
         <message>
             <source>%1 FPS</source>
-            <translation type="unfinished" />
+            <translation>%1 FPS</translation>
         </message>
         <message>
             <source>Keys</source>
@@ -6177,51 +6327,51 @@
         </message>
         <message>
             <source>Change the overlay without leaving the game.</source>
-            <translation type="unfinished" />
+            <translation>게임을 종료하지 않고 오버레이를 변경합니다.</translation>
         </message>
         <message>
             <source>Show keys</source>
-            <translation type="unfinished" />
+            <translation>키 표시</translation>
         </message>
         <message>
             <source> plus </source>
-            <translation type="unfinished" />
+            <translation> + </translation>
         </message>
         <message>
             <source>Show or hide the overlay</source>
-            <translation type="unfinished" />
+            <translation>오버레이 표시 또는 숨기기</translation>
         </message>
         <message>
             <source>Right Shift</source>
-            <translation type="unfinished" />
+            <translation>오른쪽 Shift</translation>
         </message>
         <message>
             <source>Move it to another corner</source>
-            <translation type="unfinished" />
+            <translation>다른 모서리로 이동</translation>
         </message>
         <message>
             <source>Switch between detail levels</source>
-            <translation type="unfinished" />
+            <translation>세부 수준 전환</translation>
         </message>
         <message>
             <source>Turn the frame rate cap on or off</source>
-            <translation type="unfinished" />
+            <translation>프레임 속도 제한 켜기 또는 끄기</translation>
         </message>
         <message>
             <source>Left Shift</source>
-            <translation type="unfinished" />
+            <translation>왼쪽 Shift</translation>
         </message>
         <message>
             <source>Start or stop logging to a file</source>
-            <translation type="unfinished" />
+            <translation>파일에 기록 시작 또는 중지</translation>
         </message>
         <message>
             <source>Reload the settings</source>
-            <translation type="unfinished" />
+            <translation>설정 다시 불러오기</translation>
         </message>
         <message>
             <source>While a game is running</source>
-            <translation type="unfinished" />
+            <translation>게임 실행 중</translation>
         </message>
     </context>
     <context>
@@ -6408,67 +6558,67 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%2 중 %1</translation>
         </message>
         <message>
             <source>%1 of %2 files</source>
-            <translation type="unfinished" />
+            <translation>파일 %2개 중 %1개</translation>
         </message>
         <message>
             <source>Download the driver</source>
-            <translation type="unfinished" />
+            <translation>드라이버 다운로드</translation>
         </message>
         <message>
             <source>Check the download</source>
-            <translation type="unfinished" />
+            <translation>다운로드 확인</translation>
         </message>
         <message>
             <source>Build it for this PC</source>
-            <translation type="unfinished" />
+            <translation>이 PC용으로 빌드</translation>
         </message>
         <message>
             <source>Sign it for Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>보안 부팅용으로 서명</translation>
         </message>
         <message>
             <source>Set it to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>PC와 함께 시작되도록 설정</translation>
         </message>
         <message>
             <source>Remove NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA 드라이버 제거</translation>
         </message>
         <message>
             <source>Set the open driver to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>오픈 드라이버가 PC와 함께 시작되도록 설정</translation>
         </message>
         <message>
             <source>The long step. About 5 minutes on most PCs.</source>
-            <translation type="unfinished" />
+            <translation>오래 걸리는 단계입니다. 대부분의 PC에서 약 5분 걸립니다.</translation>
         </message>
         <message>
             <source>Taking out the driver installed now first.</source>
-            <translation type="unfinished" />
+            <translation>먼저 현재 설치된 드라이버를 제거하는 중입니다.</translation>
         </message>
         <message>
             <source>Updating the start-up files.</source>
-            <translation type="unfinished" />
+            <translation>시작 파일을 업데이트하는 중입니다.</translation>
         </message>
         <message>
             <source>Updating Store apps for the new driver.</source>
-            <translation type="unfinished" />
+            <translation>새 드라이버에 맞게 Store 앱을 업데이트하는 중입니다.</translation>
         </message>
         <message>
             <source>Not needed, Secure Boot is off.</source>
-            <translation type="unfinished" />
+            <translation>필요 없음, 보안 부팅이 꺼져 있습니다.</translation>
         </message>
         <message>
             <source>Not needed again, this PC already trusts its key.</source>
-            <translation type="unfinished" />
+            <translation>다시 할 필요 없음, 이 PC는 이미 해당 키를 신뢰합니다.</translation>
         </message>
         <message>
             <source>Your PC asks for a code at the next restart.</source>
-            <translation type="unfinished" />
+            <translation>다음에 다시 시작할 때 PC에서 코드를 요구합니다.</translation>
         </message>
     </context>
     <context>
@@ -6595,31 +6745,31 @@
         </message>
         <message>
             <source>Going back to the open driver</source>
-            <translation type="unfinished" />
+            <translation>오픈 드라이버로 되돌리는 중</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver, version %1</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA 드라이버 버전 %1 설치 중</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA 드라이버 설치 중</translation>
         </message>
         <message>
             <source>Step %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%2단계 중 %1단계</translation>
         </message>
         <message>
             <source>Save your work while this runs. Once it finishes, apps may not open until the PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>이 작업이 진행되는 동안 작업 내용을 저장하세요. 완료된 후에는 PC를 다시 시작할 때까지 앱이 열리지 않을 수 있습니다.</translation>
         </message>
         <message>
             <source>Hide details</source>
-            <translation type="unfinished">세부 정보 숨기기</translation>
+            <translation>세부 정보 숨기기</translation>
         </message>
         <message>
             <source>Show details</source>
-            <translation type="unfinished" />
+            <translation>세부 정보 표시</translation>
         </message>
     </context>
     <context>
@@ -8881,7 +9031,7 @@
         </message>
         <message>
             <source>On whenever on battery</source>
-            <translation type="unfinished" />
+            <translation>배터리 사용 중에는 항상 켜짐</translation>
         </message>
     </context>
     <context>
@@ -9160,83 +9310,83 @@
         </message>
         <message>
             <source>Chinese (Simplified, Pinyin)</source>
-            <translation type="unfinished" />
+            <translation>중국어(간체, 병음)</translation>
         </message>
         <message>
             <source>Chinese (Traditional, Zhuyin)</source>
-            <translation type="unfinished" />
+            <translation>중국어(번체, 주음)</translation>
         </message>
         <message>
             <source>Japanese</source>
-            <translation type="unfinished" />
+            <translation>일본어</translation>
         </message>
         <message>
             <source>Korean</source>
-            <translation type="unfinished" />
+            <translation>한국어</translation>
         </message>
         <message>
             <source>Bangla (Avro Phonetic)</source>
-            <translation type="unfinished" />
+            <translation>벵골어(Avro 음성)</translation>
         </message>
         <message>
             <source>Hindi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>힌디어(음성)</translation>
         </message>
         <message>
             <source>Marathi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>마라티어(음성)</translation>
         </message>
         <message>
             <source>Tamil (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>타밀어(음성)</translation>
         </message>
         <message>
             <source>Telugu (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>텔루구어(음성)</translation>
         </message>
         <message>
             <source>Letters add the accents: aa for â, s after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>문자로 악센트 추가: â는 aa, 모음 뒤 s는 양음 부호</translation>
         </message>
         <message>
             <source>Numbers add the accents: a6 for â, 1 after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>숫자로 악센트 추가: â는 a6, 모음 뒤 1은 양음 부호</translation>
         </message>
         <message>
             <source>Type a word's Pinyin, then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>단어의 병음을 입력한 다음 한자를 선택</translation>
         </message>
         <message>
             <source>Type Zhuyin (Bopomofo), then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>주음(보포모포)을 입력한 다음 한자를 선택</translation>
         </message>
         <message>
             <source>Type in romaji for hiragana, with kanji to pick from</source>
-            <translation type="unfinished" />
+            <translation>로마자로 입력하면 히라가나가 되고 한자를 선택할 수 있음</translation>
         </message>
         <message>
             <source>Hangul on the standard two-set (Dubeolsik) layout</source>
-            <translation type="unfinished" />
+            <translation>표준 두벌식 자판의 한글</translation>
         </message>
         <message>
             <source>Type Bangla in English letters as it sounds: ami becomes আমি</source>
-            <translation type="unfinished" />
+            <translation>벵골어를 소리 나는 대로 영문자로 입력: ami는 আমি가 됨</translation>
         </message>
         <message>
             <source>Type Hindi in English letters as it sounds: namaste becomes नमस्ते</source>
-            <translation type="unfinished" />
+            <translation>힌디어를 소리 나는 대로 영문자로 입력: namaste는 नमस्ते가 됨</translation>
         </message>
         <message>
             <source>Type Marathi in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>마라티어를 소리 나는 대로 영문자로 입력</translation>
         </message>
         <message>
             <source>Type Tamil in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>타밀어를 소리 나는 대로 영문자로 입력</translation>
         </message>
         <message>
             <source>Type Telugu in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>텔루구어를 소리 나는 대로 영문자로 입력</translation>
         </message>
     </context>
     <context>
@@ -9570,51 +9720,51 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>입력 방법</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>중국어, 일본어, 한국어, 벵골어, 힌디어, 베트남어 등</translation>
         </message>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>입력 방법을 다운로드해야 합니다</translation>
         </message>
         <message>
             <source>Keyboard light</source>
-            <translation type="unfinished" />
+            <translation>키보드 조명</translation>
         </message>
         <message>
             <source>Turn the keyboard light off</source>
-            <translation type="unfinished" />
+            <translation>키보드 조명 끄기</translation>
         </message>
         <message>
             <source>When you haven't typed or moved the pointer for a while. It comes back on at the next key press.</source>
-            <translation type="unfinished" />
+            <translation>한동안 입력하거나 포인터를 움직이지 않을 때 끕니다. 다음에 키를 누르면 다시 켜집니다.</translation>
         </message>
         <message>
             <source>After 5 seconds</source>
-            <translation type="unfinished" />
+            <translation>5초 후</translation>
         </message>
         <message>
             <source>After 10 seconds</source>
-            <translation type="unfinished" />
+            <translation>10초 후</translation>
         </message>
         <message>
             <source>After 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>30초 후</translation>
         </message>
         <message>
             <source>After 1 minute</source>
-            <translation type="unfinished">1분 후</translation>
+            <translation>1분 후</translation>
         </message>
         <message>
             <source>After 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>5분 후</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">안 함</translation>
+            <translation>안 함</translation>
         </message>
     </context>
     <context>
@@ -9839,6 +9989,274 @@
         <message>
             <source>Stay on this page</source>
             <translation>이 페이지에 머물기</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorConflictsDialog</name>
+        <message>
+            <source>Changed on both devices</source>
+            <translation>두 장치에서 모두 변경됨</translation>
+        </message>
+        <message>
+            <source>These files were changed on two devices before they could catch up with each other, so both copies were kept. Open them to compare, then keep one or both.</source>
+            <translation>이 파일들은 두 장치가 서로 맞춰지기 전에 양쪽에서 변경되어 두 사본을 모두 보관했습니다. 열어서 비교한 다음 하나 또는 둘 다 보관하세요.</translation>
+        </message>
+        <message>
+            <source>The copy that kept the name</source>
+            <translation>이름을 유지한 사본</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>열기</translation>
+        </message>
+        <message>
+            <source>Keep this one</source>
+            <translation>이것 보관</translation>
+        </message>
+        <message>
+            <source>The changes made on %1</source>
+            <translation>%1에서 변경한 내용</translation>
+        </message>
+        <message>
+            <source>Keep both</source>
+            <translation>둘 다 보관</translation>
+        </message>
+        <message>
+            <source>Both files stay, each under its own name</source>
+            <translation>두 파일 모두 각자의 이름으로 유지됩니다</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>닫기</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorFolderDialog</name>
+        <message>
+            <source>Change how %1 is mirrored</source>
+            <translation>%1 미러링 방식 변경</translation>
+        </message>
+        <message>
+            <source>Mirror a folder</source>
+            <translation>폴더 미러링</translation>
+        </message>
+        <message>
+            <source>Mirroring keeps folders the same on each device. It is not a backup.</source>
+            <translation>미러링은 각 장치의 폴더를 똑같이 유지합니다. 백업이 아닙니다.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>폴더</translation>
+        </message>
+        <message>
+            <source>No folder chosen yet</source>
+            <translation>아직 선택한 폴더 없음</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>변경</translation>
+        </message>
+        <message>
+            <source>Choose</source>
+            <translation>선택</translation>
+        </message>
+        <message>
+            <source>On this network</source>
+            <translation>이 네트워크에 있음</translation>
+        </message>
+        <message>
+            <source>Not on this network right now. It catches up when it is</source>
+            <translation>지금은 이 네트워크에 없습니다. 연결되면 맞춰집니다</translation>
+        </message>
+        <message>
+            <source>Changes go</source>
+            <translation>변경 방향</translation>
+        </message>
+        <message>
+            <source>Both ways</source>
+            <translation>양방향</translation>
+        </message>
+        <message>
+            <source>From this PC only</source>
+            <translation>이 PC에서 보내기만</translation>
+        </message>
+        <message>
+            <source>To this PC only</source>
+            <translation>이 PC로 받기만</translation>
+        </message>
+        <message>
+            <source>Only on networks I trust</source>
+            <translation>신뢰하는 네트워크에서만</translation>
+        </message>
+        <message>
+            <source>Waits until this PC is on a network marked Home</source>
+            <translation>이 PC가 홈으로 설정된 네트워크에 연결될 때까지 기다립니다</translation>
+        </message>
+        <message>
+            <source>Choose a folder to mirror</source>
+            <translation>미러링할 폴더 선택</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>저장</translation>
+        </message>
+        <message>
+            <source>Mirror</source>
+            <translation>미러링</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>취소</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFolders</name>
+        <message>
+            <source>Choose a folder in your home folder.</source>
+            <translation>홈 폴더 안의 폴더를 선택하세요.</translation>
+        </message>
+        <message>
+            <source>Hidden folders and system folders can't be mirrored.</source>
+            <translation>숨겨진 폴더와 시스템 폴더는 미러링할 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>This folder, or one inside it, is already mirrored.</source>
+            <translation>이 폴더나 그 안의 폴더가 이미 미러링되고 있습니다.</translation>
+        </message>
+        <message>
+            <source>Mirrored folders isn't installed on this PC.</source>
+            <translation>이 PC에 미러링된 폴더가 설치되어 있지 않습니다.</translation>
+        </message>
+        <message>
+            <source>That device isn't linked any more.</source>
+            <translation>그 장치는 더 이상 연결되어 있지 않습니다.</translation>
+        </message>
+        <message>
+            <source>The linked devices service didn't answer. Try again.</source>
+            <translation>연결된 장치 서비스가 응답하지 않았습니다. 다시 시도하세요.</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFoldersPage</name>
+        <message>
+            <source>Not mirrored with any device</source>
+            <translation>미러링된 장치 없음</translation>
+        </message>
+        <message>
+            <source>With %1</source>
+            <translation>%1과(와) 미러링</translation>
+        </message>
+        <message>
+            <source>With %1 and %2</source>
+            <translation>%1, %2과(와) 미러링</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>최신 상태</translation>
+        </message>
+        <message>
+            <source>Sending %1 of %2 files</source>
+            <translation>파일 %2개 중 %1개 보내는 중</translation>
+        </message>
+        <message>
+            <source>Getting %1 of %2 files</source>
+            <translation>파일 %2개 중 %1개 받는 중</translation>
+        </message>
+        <message>
+            <source>Waiting for %1 and %2. They aren't on this network</source>
+            <translation>%1, %2 대기 중. 이 네트워크에 없습니다</translation>
+        </message>
+        <message>
+            <source>Waiting for %1. It isn't on this network</source>
+            <translation>%1 대기 중. 이 네트워크에 없습니다</translation>
+        </message>
+        <message>
+            <source>Waiting for a network marked Home</source>
+            <translation>홈으로 설정된 네트워크 대기 중</translation>
+        </message>
+        <message>
+            <source>1 file was changed on both devices. Both copies were kept</source>
+            <translation>파일 1개가 두 장치에서 모두 변경되었습니다. 두 사본을 모두 보관했습니다</translation>
+        </message>
+        <message>
+            <source>%1 files were changed on both devices. Both copies were kept</source>
+            <translation>파일 %1개가 두 장치에서 모두 변경되었습니다. 두 사본을 모두 보관했습니다</translation>
+        </message>
+        <message>
+            <source>Checking files</source>
+            <translation>파일 확인 중</translation>
+        </message>
+        <message>
+            <source>This folder can't be mirrored right now</source>
+            <translation>지금은 이 폴더를 미러링할 수 없습니다</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>준비 중</translation>
+        </message>
+        <message>
+            <source>Show in Files</source>
+            <translation>파일에서 표시</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>변경</translation>
+        </message>
+        <message>
+            <source>Stop mirroring</source>
+            <translation>미러링 중지</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>작업을 완료하지 못했습니다</translation>
+        </message>
+        <message>
+            <source>A mirrored folder stays the same on each device you choose. Changes go straight between them over your own network, with nothing stored anywhere else.</source>
+            <translation>미러링된 폴더는 선택한 각 장치에서 똑같이 유지됩니다. 변경 내용은 내 네트워크를 통해 장치 간에 바로 전달되며 다른 곳에는 저장되지 않습니다.</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with %1</source>
+            <translation>%1과(와) 미러링된 폴더</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with this device</source>
+            <translation>이 장치와 미러링된 폴더</translation>
+        </message>
+        <message>
+            <source>Show all</source>
+            <translation>모두 표시</translation>
+        </message>
+        <message>
+            <source>Link another PC first</source>
+            <translation>먼저 다른 PC를 연결하세요</translation>
+        </message>
+        <message>
+            <source>Mirrored folders works between PCs running Wild OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
+            <translation>미러링된 폴더는 연결된 장치에서 연결한 Wild OS PC 간에 작동합니다. 연결된 PC가 같은 네트워크에 있으면 여기에 표시됩니다.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>검토</translation>
+        </message>
+        <message>
+            <source>Options for %1</source>
+            <translation>%1 옵션</translation>
+        </message>
+        <message>
+            <source>Add a mirrored folder</source>
+            <translation>미러링된 폴더 추가</translation>
+        </message>
+        <message>
+            <source>Stop mirroring %1?</source>
+            <translation>%1 미러링을 중지하시겠습니까?</translation>
+        </message>
+        <message>
+            <source>The files stay where they are on every device. Changes stop going between them.</source>
+            <translation>파일은 모든 장치에서 그대로 유지됩니다. 장치 간 변경 내용 전달이 중지됩니다.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>취소</translation>
         </message>
     </context>
     <context>
@@ -10079,7 +10497,7 @@
         <name>NavPane</name>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>탐색 열기</translation>
         </message>
     </context>
     <context>
@@ -11032,19 +11450,19 @@
         </message>
         <message>
             <source>Turn on do not disturb automatically when playing a game</source>
-            <translation type="unfinished" />
+            <translation>게임을 플레이할 때 자동으로 방해 금지 켜기</translation>
         </message>
         <message>
             <source>Notifications wait in the list until the game closes</source>
-            <translation type="unfinished" />
+            <translation>게임을 닫을 때까지 알림이 목록에서 대기합니다</translation>
         </message>
         <message>
             <source>Turn on do not disturb automatically when using an app full screen</source>
-            <translation type="unfinished" />
+            <translation>앱을 전체 화면으로 사용할 때 자동으로 방해 금지 켜기</translation>
         </message>
         <message>
             <source>Videos, slideshows and anything else filling the screen</source>
-            <translation type="unfinished" />
+            <translation>비디오, 슬라이드 쇼 등 화면을 가득 채우는 모든 것</translation>
         </message>
     </context>
     <context>
@@ -11902,24 +12320,16 @@
             <translation>Steam 및 게임</translation>
         </message>
         <message>
-            <source>Phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone for notifications, texts, calls and files</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Widgets</source>
-            <translation type="unfinished" />
+            <translation>위젯</translation>
         </message>
         <message>
             <source>Clock, weather and live readings along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>화면 가장자리의 시계, 날씨 및 실시간 수치</translation>
         </message>
         <message>
             <source>Steam, Windows games, GameMode and the performance overlay</source>
-            <translation type="unfinished" />
+            <translation>Steam, Windows 게임, GameMode 및 성능 오버레이</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -11939,23 +12349,23 @@
         </message>
         <message>
             <source>What happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>드라이브, 메모리 카드 또는 휴대폰을 연결할 때 수행할 작업</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>화면 보호기</translation>
         </message>
         <message>
             <source>Wallpapers, Aurora, Matrix and more after a while without use</source>
-            <translation type="unfinished" />
+            <translation>일정 시간 사용하지 않으면 배경 화면, 오로라, 매트릭스 등 표시</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>입력 방법</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>중국어, 일본어, 한국어, 벵골어, 힌디어, 베트남어 등</translation>
         </message>
         <message>
             <source>Voice</source>
@@ -11965,40 +12375,48 @@
             <source>The voice that reads aloud, and how fast</source>
             <translation>소리 내어 읽어 주는 음성과 속도</translation>
         </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>백업 및 되감기</translation>
+        </message>
+        <message>
+            <source>Earlier versions of your files, on this PC and your backup drive</source>
+            <translation>이 PC와 백업 드라이브에 있는 파일의 이전 버전</translation>
+        </message>
+        <message>
+            <source>Linked devices</source>
+            <translation>연결된 장치</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC for notifications, the clipboard and files</source>
+            <translation>휴대폰이나 다른 PC를 연결하여 알림, 클립보드, 파일 사용</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>미러링된 폴더</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on your linked devices</source>
+            <translation>연결된 장치에서 똑같이 유지되는 폴더</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
         <message>
-            <source>Pair with %1?</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Not paired</source>
-            <translation>페어링 안 됨</translation>
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Waiting for your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Code %1</source>
-            <translation type="unfinished" />
+            <translation>코드 %1</translation>
         </message>
         <message>
             <source>Check the same code is showing on your phone</source>
-            <translation type="unfinished" />
+            <translation>휴대폰에 같은 코드가 표시되는지 확인하세요</translation>
         </message>
         <message>
             <source>Now choose Pair on your phone too</source>
-            <translation type="unfinished" />
+            <translation>이제 휴대폰에서도 페어링을 선택하세요</translation>
         </message>
         <message>
             <source>Pairing stays between these two devices. Nothing goes through the internet, and you can unpair from either side.</source>
-            <translation type="unfinished" />
+            <translation>페어링은 이 두 장치 사이에서만 이루어집니다. 인터넷을 거치지 않으며 어느 쪽에서든 페어링을 해제할 수 있습니다.</translation>
         </message>
         <message>
             <source>Close</source>
@@ -12014,7 +12432,7 @@
         </message>
         <message>
             <source>Codes match, pair</source>
-            <translation type="unfinished" />
+            <translation>코드 일치, 페어링</translation>
         </message>
         <message>
             <source>Connected</source>
@@ -12022,7 +12440,43 @@
         </message>
         <message>
             <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation type="unfinished" />
+            <translation>휴대폰에서 설정 &gt; 컴퓨터를 열고 페어링을 선택하세요. Bluetooth를 켜고 두 장치를 같은 Wi-Fi에 연결하거나 케이블로 연결하세요.</translation>
+        </message>
+        <message>
+            <source>Link with %1?</source>
+            <translation>%1과(와) 연결하시겠습니까?</translation>
+        </message>
+        <message>
+            <source>Not linked</source>
+            <translation>연결되지 않음</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>장치 연결</translation>
+        </message>
+        <message>
+            <source>Waiting for your phone or another PC</source>
+            <translation>휴대폰이나 다른 PC를 기다리는 중</translation>
+        </message>
+        <message>
+            <source>Check the same code is showing on the other PC</source>
+            <translation>다른 PC에 같은 코드가 표시되는지 확인하세요</translation>
+        </message>
+        <message>
+            <source>Now choose Codes match on the other PC too</source>
+            <translation>이제 다른 PC에서도 코드 일치를 선택하세요</translation>
+        </message>
+        <message>
+            <source>PCs nearby</source>
+            <translation>근처 PC</translation>
+        </message>
+        <message>
+            <source>On another Wild OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
+            <translation>이 네트워크의 다른 Wild OS PC에서 설정 &gt; 연결된 장치를 열고 장치 연결을 선택하세요. 그러면 여기에 표시됩니다. 두 PC 모두 네트워크가 홈으로 설정되어 있어야 합니다.</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>연결</translation>
         </message>
     </context>
     <context>
@@ -12264,70 +12718,70 @@
         <name>PhoneLink</name>
         <message>
             <source>Pairing was turned down on one of the screens.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not prove who it is, so it was not paired. Try again.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>No phone answered in two minutes. Try again when your phone is ready.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The connection to the phone dropped before pairing finished. Try again.</source>
-            <translation type="unfinished" />
+            <translation>한쪽 화면에서 페어링이 거부되었습니다.</translation>
         </message>
         <message>
             <source>Pairing could not start: %1</source>
-            <translation type="unfinished" />
+            <translation>페어링을 시작할 수 없습니다: %1</translation>
         </message>
         <message>
             <source>The answer did not reach the phone link.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not be unpaired. Try again.</source>
-            <translation type="unfinished" />
+            <translation>응답이 휴대폰 연결에 전달되지 않았습니다.</translation>
         </message>
         <message>
             <source>That setting could not be changed. Try again.</source>
-            <translation type="unfinished" />
+            <translation>그 설정을 변경할 수 없습니다. 다시 시도하세요.</translation>
         </message>
         <message>
             <source>Your phone is not connected, so it could not ring.</source>
-            <translation type="unfinished" />
+            <translation>휴대폰이 연결되어 있지 않아 벨을 울릴 수 없습니다.</translation>
         </message>
         <message>
             <source>The files did not go. Check your phone is in reach with Files and photos on.</source>
-            <translation type="unfinished" />
+            <translation>파일을 보내지 못했습니다. 휴대폰이 범위 안에 있고 파일 및 사진이 켜져 있는지 확인하세요.</translation>
         </message>
         <message>
             <source>Some files did not go. Check your phone is in reach and send those again.</source>
-            <translation type="unfinished" />
+            <translation>일부 파일을 보내지 못했습니다. 휴대폰이 범위 안에 있는지 확인하고 해당 파일을 다시 보내세요.</translation>
+        </message>
+        <message>
+            <source>The other device could not prove who it is, so it was not linked. Try again.</source>
+            <translation>다른 장치의 신원을 확인할 수 없어서 연결하지 않았습니다. 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>Nothing answered in two minutes. Try again when the other device is ready.</source>
+            <translation>2분 동안 응답이 없었습니다. 다른 장치가 준비되면 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>The connection dropped before pairing finished. Try again.</source>
+            <translation>페어링이 끝나기 전에 연결이 끊어졌습니다. 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>That PC could not be reached. Check Link a device is still open on it.</source>
+            <translation>그 PC에 연결할 수 없습니다. 그 PC에서 장치 연결이 아직 열려 있는지 확인하세요.</translation>
+        </message>
+        <message>
+            <source>The device could not be unlinked. Try again.</source>
+            <translation>장치 연결을 해제할 수 없습니다. 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the PC is connected with Send files on.</source>
+            <translation>파일을 보내지 못했습니다. PC가 연결되어 있고 파일 보내기가 켜져 있는지 확인하세요.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Check the PC is connected and send those again.</source>
+            <translation>일부 파일을 보내지 못했습니다. PC가 연결되어 있는지 확인하고 해당 파일을 다시 보내세요.</translation>
         </message>
     </context>
     <context>
         <name>PhonePage</name>
         <message>
             <source>That did not work</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. It works with Wild OS Mobile, straight between the two, with no account.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
+            <translation>작업을 완료하지 못했습니다</translation>
         </message>
         <message>
             <source>Connected nearby</source>
-            <translation type="unfinished" />
+            <translation>근처에서 연결됨</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -12339,23 +12793,23 @@
         </message>
         <message>
             <source>Wild OS Mobile</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Mobile</translation>
         </message>
         <message>
             <source>Ring phone</source>
-            <translation type="unfinished" />
+            <translation>휴대폰 벨 울리기</translation>
         </message>
         <message>
             <source>Send files</source>
-            <translation type="unfinished" />
+            <translation>파일 보내기</translation>
         </message>
         <message>
             <source>Unpair</source>
-            <translation type="unfinished" />
+            <translation>페어링 해제</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>일상</translation>
         </message>
         <message>
             <source>Notifications</source>
@@ -12363,39 +12817,39 @@
         </message>
         <message>
             <source>Phone notifications show here, and you can reply from them</source>
-            <translation type="unfinished" />
+            <translation>휴대폰 알림이 여기에 표시되며 알림에서 바로 답장할 수 있습니다</translation>
         </message>
         <message>
             <source>Calls and texts</source>
-            <translation type="unfinished" />
+            <translation>통화 및 문자</translation>
         </message>
         <message>
             <source>Answer calls with this computer's speakers and mic, and send texts</source>
-            <translation type="unfinished" />
+            <translation>이 컴퓨터의 스피커와 마이크로 전화를 받고 문자를 보냅니다</translation>
         </message>
         <message>
             <source>Shared clipboard</source>
-            <translation type="unfinished" />
+            <translation>공유 클립보드</translation>
         </message>
         <message>
             <source>Copy on one, paste on the other. Passwords and codes stay put unless you tap</source>
-            <translation type="unfinished" />
+            <translation>한쪽에서 복사하고 다른 쪽에서 붙여넣습니다. 암호와 코드는 탭하지 않으면 전달되지 않습니다</translation>
         </message>
         <message>
             <source>Files and photos</source>
-            <translation type="unfinished" />
+            <translation>파일 및 사진</translation>
         </message>
         <message>
             <source>New photos and downloads from your phone appear in Files</source>
-            <translation type="unfinished" />
+            <translation>휴대폰의 새 사진과 다운로드가 파일에 표시됩니다</translation>
         </message>
         <message>
             <source>Instant hotspot</source>
-            <translation type="unfinished" />
+            <translation>인스턴트 핫스팟</translation>
         </message>
         <message>
             <source>Your phone shows in the network list. No password needed</source>
-            <translation type="unfinished" />
+            <translation>휴대폰이 네트워크 목록에 표시됩니다. 암호가 필요 없습니다</translation>
         </message>
         <message>
             <source>On</source>
@@ -12411,31 +12865,111 @@
         </message>
         <message>
             <source>Approve with your phone</source>
-            <translation type="unfinished" />
+            <translation>휴대폰으로 승인</translation>
         </message>
         <message>
             <source>Admin prompts and sudo can ask for your fingerprint on the phone. Your password always works too.</source>
-            <translation type="unfinished" />
+            <translation>관리자 확인 창과 sudo에서 휴대폰 지문을 요청할 수 있습니다. 암호도 항상 사용할 수 있습니다.</translation>
         </message>
         <message>
             <source>Send to %1</source>
-            <translation type="unfinished" />
+            <translation>%1(으)로 보내기</translation>
         </message>
         <message>
             <source>Unpair %1?</source>
-            <translation type="unfinished" />
+            <translation>%1 페어링을 해제하시겠습니까?</translation>
         </message>
         <message>
             <source>This computer and the phone forget each other, on both sides. You can pair them again at any time.</source>
-            <translation type="unfinished" />
+            <translation>이 컴퓨터와 휴대폰이 양쪽에서 서로를 잊습니다. 언제든지 다시 페어링할 수 있습니다.</translation>
         </message>
         <message>
             <source>Cancel</source>
             <translation>취소</translation>
         </message>
         <message>
-            <source>Phone link is experimental. For now it only works with phones running Wild OS Mobile.</source>
-            <translation type="unfinished" />
+            <source>today</source>
+            <translation>오늘</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>어제</translation>
+        </message>
+        <message>
+            <source>Connected nearby, battery %1%</source>
+            <translation>근처에서 연결됨, 배터리 %1%</translation>
+        </message>
+        <message>
+            <source>Connected on this network</source>
+            <translation>이 네트워크에서 연결됨</translation>
+        </message>
+        <message>
+            <source>Not connected, last seen %1</source>
+            <translation>연결되지 않음, 마지막 확인 %1</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC</source>
+            <translation>휴대폰이나 다른 PC 연결</translation>
+        </message>
+        <message>
+            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Wild OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
+            <translation>휴대폰의 알림, 문자, 전화를 여기에서 확인하고, 클립보드와 파일을 공유하고, 핫스팟으로 사용하세요. 다른 Wild OS PC를 연결하면 한쪽에서 복사하고 다른 쪽에서 붙여넣거나 서로 파일을 보낼 수 있습니다. 계정 없이 두 장치 간에 직접 작동합니다.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
+            <translation>연결된 장치는 실험적인 기능입니다. 휴대폰에는 Wild OS Mobile이 필요하고, PC는 홈으로 설정된 네트워크에 있어야 합니다.</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>장치 연결</translation>
+        </message>
+        <message>
+            <source>Your devices</source>
+            <translation>내 장치</translation>
+        </message>
+        <message>
+            <source>Shown below</source>
+            <translation>아래에 표시됨</translation>
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation>Wild OS</translation>
+        </message>
+        <message>
+            <source>Unlink</source>
+            <translation>연결 해제</translation>
+        </message>
+        <message>
+            <source>Between this PC and %1</source>
+            <translation>이 PC와 %1 사이</translation>
+        </message>
+        <message>
+            <source>Copy on one, paste on the other. Passwords and codes stay on the PC they were copied on</source>
+            <translation>한쪽에서 복사하고 다른 쪽에서 붙여넣습니다. 암호와 코드는 복사한 PC에만 남습니다</translation>
+        </message>
+        <message>
+            <source>No prompt between your own devices</source>
+            <translation>내 장치 간에는 확인 창 없음</translation>
+        </message>
+        <message>
+            <source>Show this PC's notifications on %1</source>
+            <translation>%1에 이 PC의 알림 표시</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>미러링된 폴더</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on both PCs</source>
+            <translation>두 PC에서 똑같이 유지되는 폴더</translation>
+        </message>
+        <message>
+            <source>Unlink %1?</source>
+            <translation>%1 연결을 해제하시겠습니까?</translation>
+        </message>
+        <message>
+            <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
+            <translation>두 PC가 양쪽에서 서로를 잊습니다. 언제든지 다시 연결할 수 있습니다.</translation>
         </message>
     </context>
     <context>
@@ -12791,39 +13325,39 @@
         </message>
         <message>
             <source>Compresses memory that hasn't been used for a while. Apps can take a moment longer to open after the PC has been idle.</source>
-            <translation type="unfinished" />
+            <translation>한동안 사용하지 않은 메모리를 압축합니다. PC가 유휴 상태였다면 앱이 열리는 데 조금 더 걸릴 수 있습니다.</translation>
         </message>
         <message>
             <source>Memory is left as it is, so apps open as fast as they can.</source>
-            <translation type="unfinished" />
+            <translation>메모리를 그대로 두어 앱이 최대한 빨리 열립니다.</translation>
         </message>
         <message>
             <source>Speed first</source>
-            <translation type="unfinished" />
+            <translation>속도 우선</translation>
         </message>
         <message>
             <source>Save memory</source>
-            <translation type="unfinished" />
+            <translation>메모리 절약</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">항상</translation>
+            <translation>항상</translation>
         </message>
         <message>
             <source>Turn battery saver on automatically at</source>
-            <translation type="unfinished" />
+            <translation>배터리 절약 모드 자동으로 켜기 기준</translation>
         </message>
         <message>
             <source>Best battery life whenever this PC runs on battery, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>이 PC가 배터리로 작동할 때마다 전원을 연결할 때까지 최고의 배터리 수명을 사용합니다.</translation>
         </message>
         <message>
             <source>Battery saver stays off unless you choose Best battery life</source>
-            <translation type="unfinished" />
+            <translation>최고의 배터리 수명을 선택하지 않으면 배터리 절약 모드가 꺼져 있습니다</translation>
         </message>
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>충전량이 이 값보다 낮으면 전원을 연결할 때까지 전원 모드가 최고의 배터리 수명으로 바뀝니다.</translation>
         </message>
     </context>
     <context>
@@ -13901,19 +14435,19 @@
         <name>ProtectApplyingPage</name>
         <message>
             <source>Finishing up</source>
-            <translation type="unfinished" />
+            <translation>마무리하는 중</translation>
         </message>
         <message>
             <source>Putting it all in place</source>
-            <translation type="unfinished" />
+            <translation>모두 적용하는 중</translation>
         </message>
         <message>
             <source>You can keep working while this runs. Nothing is lost if the power goes off part way: each change only takes effect once it's been checked.</source>
-            <translation type="unfinished" />
+            <translation>이 작업이 진행되는 동안 계속 작업할 수 있습니다. 도중에 전원이 꺼져도 잃는 것은 없습니다. 각 변경 사항은 확인된 후에만 적용됩니다.</translation>
         </message>
         <message>
             <source>Sleep cold and test</source>
-            <translation type="unfinished" />
+            <translation>콜드 절전 및 테스트</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -13921,47 +14455,47 @@
         </message>
         <message>
             <source>Secure Boot on</source>
-            <translation type="unfinished" />
+            <translation>보안 부팅 켜짐</translation>
         </message>
         <message>
             <source>YubiKey linked to the disk</source>
-            <translation type="unfinished" />
+            <translation>디스크에 YubiKey 연결됨</translation>
         </message>
         <message>
             <source>Backup YubiKey linked</source>
-            <translation type="unfinished" />
+            <translation>예비 YubiKey 연결됨</translation>
         </message>
         <message>
             <source>TPM plus PIN sealed to Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>보안 부팅에 봉인된 TPM 및 PIN</translation>
         </message>
         <message>
             <source>New recovery key made and checked</source>
-            <translation type="unfinished" />
+            <translation>새 복구 키를 만들고 확인함</translation>
         </message>
         <message>
             <source>Recovery key checked</source>
-            <translation type="unfinished" />
+            <translation>복구 키 확인됨</translation>
         </message>
         <message>
             <source>Lockdown and lockdown password</source>
-            <translation type="unfinished" />
+            <translation>긴급 잠금 및 긴급 잠금 암호</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>긴급 잠금</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>%1 후 절전이 콜드 상태로 전환됨</translation>
         </message>
         <message>
             <source>Skipped</source>
-            <translation type="unfinished" />
+            <translation>건너뜀</translation>
         </message>
         <message>
             <source>Setting up</source>
-            <translation type="unfinished" />
+            <translation>설정 중</translation>
         </message>
         <message>
             <source>Waiting</source>
@@ -13969,15 +14503,15 @@
         </message>
         <message>
             <source>Didn't work</source>
-            <translation type="unfinished" />
+            <translation>실패함</translation>
         </message>
         <message>
             <source>Testing cold sleep</source>
-            <translation type="unfinished" />
+            <translation>콜드 절전 테스트 중</translation>
         </message>
         <message>
             <source>Test next</source>
-            <translation type="unfinished" />
+            <translation>다음 테스트</translation>
         </message>
         <message>
             <source>Done</source>
@@ -13985,18 +14519,18 @@
         </message>
         <message>
             <source>The PC will go cold once to check everything works: it wipes the key from memory and sleeps. Wake it, and it asks for %1. That's exactly what waking after the cut-off looks like from now on.</source>
-            <translation type="unfinished" />
+            <translation>모든 것이 작동하는지 확인하기 위해 PC가 한 번 콜드 상태로 전환됩니다. 메모리에서 키를 지우고 절전 모드로 들어갑니다. 깨우면 %1을(를) 요구합니다. 앞으로 제한 시간이 지난 후 깨울 때 정확히 이렇게 됩니다.</translation>
         </message>
     </context>
     <context>
         <name>ProtectCheckPage</name>
         <message>
             <source>Here is where this PC stands</source>
-            <translation type="unfinished" />
+            <translation>이 PC의 현재 상태</translation>
         </message>
         <message>
             <source>We looked at the hardware and settings that decide how well your files are protected. Green is already done. Blue is something this set-up will take care of.</source>
-            <translation type="unfinished" />
+            <translation>파일이 얼마나 잘 보호되는지 결정하는 하드웨어와 설정을 살펴봤습니다. 녹색은 이미 완료된 항목입니다. 파란색은 이 설정에서 처리할 항목입니다.</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14008,11 +14542,11 @@
         </message>
         <message>
             <source>On. %1 with a slow, memory-hard password key</source>
-            <translation type="unfinished" />
+            <translation>켜짐. 느리고 메모리를 많이 쓰는 암호 키를 사용하는 %1</translation>
         </message>
         <message>
             <source>On. %1</source>
-            <translation type="unfinished" />
+            <translation>켜짐. %1</translation>
         </message>
         <message>
             <source>Off</source>
@@ -14020,19 +14554,19 @@
         </message>
         <message>
             <source>Off. Anyone who takes this PC can read what's on it</source>
-            <translation type="unfinished" />
+            <translation>꺼짐. 이 PC를 가져간 사람은 누구나 내용을 읽을 수 있습니다</translation>
         </message>
         <message>
             <source>Security chip (TPM 2.0)</source>
-            <translation type="unfinished" />
+            <translation>보안 칩(TPM 2.0)</translation>
         </message>
         <message>
             <source>Found, made by %1, ready to use</source>
-            <translation type="unfinished" />
+            <translation>찾음, %1 제조, 사용 준비됨</translation>
         </message>
         <message>
             <source>Found, ready to use</source>
-            <translation type="unfinished" />
+            <translation>찾음, 사용 준비됨</translation>
         </message>
         <message>
             <source>Not ready</source>
@@ -14040,15 +14574,15 @@
         </message>
         <message>
             <source>Found, but it isn't ready to use. It may be switched off in the firmware</source>
-            <translation type="unfinished" />
+            <translation>찾았지만 사용할 준비가 되지 않았습니다. 펌웨어에서 꺼져 있을 수 있습니다</translation>
         </message>
         <message>
             <source>Not found</source>
-            <translation type="unfinished" />
+            <translation>찾을 수 없음</translation>
         </message>
         <message>
             <source>Not found, so TPM plus PIN isn't offered</source>
-            <translation type="unfinished" />
+            <translation>찾을 수 없어서 TPM 및 PIN을 사용할 수 없습니다</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14060,11 +14594,11 @@
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>할 일</translation>
         </message>
         <message>
             <source>Switched off in this PC's firmware</source>
-            <translation type="unfinished" />
+            <translation>이 PC의 펌웨어에서 꺼져 있음</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14072,7 +14606,7 @@
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>이 PC는 예전 방식(레거시 BIOS)으로 시작되어 보안 부팅이 없습니다</translation>
         </message>
         <message>
             <source>Security key</source>
@@ -14080,19 +14614,19 @@
         </message>
         <message>
             <source>%1 plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 연결됨</translation>
         </message>
         <message>
             <source>%1 keys plugged in</source>
-            <translation type="unfinished" />
+            <translation>키 %1개 연결됨</translation>
         </message>
         <message>
             <source>Plug in later</source>
-            <translation type="unfinished" />
+            <translation>나중에 연결</translation>
         </message>
         <message>
             <source>None plugged in. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>연결된 키가 없습니다. YubiKey 5 또는 모든 FIDO2 키를 사용할 수 있습니다</translation>
         </message>
         <message>
             <source>Sleep</source>
@@ -14100,11 +14634,11 @@
         </message>
         <message>
             <source>Goes cold by hibernating to the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>암호화된 디스크로 최대 절전 모드 전환하여 콜드 상태로 전환</translation>
         </message>
         <message>
             <source>Goes cold by wiping the key from memory</source>
-            <translation type="unfinished" />
+            <translation>메모리에서 키를 지워 콜드 상태로 전환</translation>
         </message>
         <message>
             <source>Fingerprint reader</source>
@@ -14112,7 +14646,7 @@
         </message>
         <message>
             <source>Found. Never used to open the disk</source>
-            <translation type="unfinished" />
+            <translation>찾음. 디스크를 여는 데 사용한 적 없음</translation>
         </message>
         <message>
             <source>Graphics</source>
@@ -14124,36 +14658,36 @@
         </message>
         <message>
             <source>NVIDIA's own driver needs Wild OS's key in the firmware before Secure Boot goes on</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA 자체 드라이버를 쓰려면 보안 부팅을 켜기 전에 펌웨어에 Wild OS의 키가 있어야 합니다</translation>
         </message>
         <message>
             <source>NVIDIA, with its own driver running</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA, 자체 드라이버 실행 중</translation>
         </message>
         <message>
             <source>NVIDIA, on the open driver</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA, 오픈 드라이버 사용 중</translation>
         </message>
         <message>
             <source>Start-up check</source>
-            <translation type="unfinished" />
+            <translation>시작 검사</translation>
         </message>
         <message>
             <source>Heads up</source>
-            <translation type="unfinished" />
+            <translation>참고</translation>
         </message>
         <message>
             <source>Start-up has changed since the chip last checked it, so the next start may ask for your recovery key</source>
-            <translation type="unfinished" />
+            <translation>칩이 마지막으로 확인한 이후 시작 구성이 변경되어 다음 시작 시 복구 키를 요구할 수 있습니다</translation>
         </message>
         <message>
             <source>Checked in 1 second. Nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>1초 만에 확인했습니다. 아무것도 변경되지 않았습니다.</translation>
         </message>
         <message numerus="yes">
             <source>Checked in %n seconds. Nothing was changed.</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>%n초 만에 확인했습니다. 아무것도 변경되지 않았습니다.</numerusform>
             </translation>
         </message>
     </context>
@@ -14165,11 +14699,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>약함</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>보통</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -14177,31 +14711,31 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>매우 강함</translation>
         </message>
         <message>
             <source>All done</source>
-            <translation type="unfinished" />
+            <translation>모두 완료</translation>
         </message>
         <message>
             <source>This PC now has peak protection</source>
-            <translation type="unfinished" />
+            <translation>이 PC에 이제 최고 수준의 보호가 적용되었습니다</translation>
         </message>
         <message>
             <source>Your protection is set up</source>
-            <translation type="unfinished" />
+            <translation>보호 설정이 완료되었습니다</translation>
         </message>
         <message>
             <source>This PC is now ready to travel</source>
-            <translation type="unfinished" />
+            <translation>이 PC는 이제 휴대할 준비가 되었습니다</translation>
         </message>
         <message>
             <source>This PC now has everyday protection</source>
-            <translation type="unfinished" />
+            <translation>이 PC에 이제 일상 보호가 적용되었습니다</translation>
         </message>
         <message>
             <source>Here's what that means in practice, including the one thing no setting can promise.</source>
-            <translation type="unfinished" />
+            <translation>실제로 어떤 의미인지 알려 드립니다. 어떤 설정으로도 보장할 수 없는 한 가지도 포함됩니다.</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14209,19 +14743,19 @@
         </message>
         <message>
             <source>Print a summary</source>
-            <translation type="unfinished" />
+            <translation>요약 인쇄</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey 및 PIN</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM 및 PIN</translation>
         </message>
         <message>
             <source>Takes it while switched off</source>
-            <translation type="unfinished" />
+            <translation>꺼져 있을 때 가져감</translation>
         </message>
         <message>
             <source>Stopped</source>
@@ -14229,63 +14763,63 @@
         </message>
         <message>
             <source>Not stopped</source>
-            <translation type="unfinished" />
+            <translation>막지 못함</translation>
         </message>
         <message>
             <source>The disk isn't encrypted</source>
-            <translation type="unfinished" />
+            <translation>디스크가 암호화되어 있지 않습니다</translation>
         </message>
         <message>
             <source>%1, or %2</source>
-            <translation type="unfinished" />
+            <translation>%1 또는 %2</translation>
         </message>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>디스크 암호</translation>
         </message>
         <message>
             <source>Takes it while asleep</source>
-            <translation type="unfinished" />
+            <translation>절전 모드일 때 가져감</translation>
         </message>
         <message>
             <source>Stopped after %1</source>
-            <translation type="unfinished" />
+            <translation>%1 후 차단</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>절전이 콜드 상태로 전환됨</translation>
         </message>
         <message>
             <source>The key stays in memory while it sleeps</source>
-            <translation type="unfinished" />
+            <translation>절전 중에 키가 메모리에 남아 있습니다</translation>
         </message>
         <message>
             <source>Takes it while it's on and locked</source>
-            <translation type="unfinished" />
+            <translation>켜져 있고 잠긴 상태에서 가져감</translation>
         </message>
         <message>
             <source>Stopped by Lockdown</source>
-            <translation type="unfinished" />
+            <translation>긴급 잠금으로 차단</translation>
         </message>
         <message>
             <source>Lock screen only</source>
-            <translation type="unfinished" />
+            <translation>잠금 화면만</translation>
         </message>
         <message>
             <source>Lockdown, with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End로 긴급 잠금</translation>
         </message>
         <message>
             <source>The key is in memory behind the lock screen</source>
-            <translation type="unfinished" />
+            <translation>키가 잠금 화면 뒤 메모리에 있습니다</translation>
         </message>
         <message>
             <source>Changes start-up files while you're away</source>
-            <translation type="unfinished" />
+            <translation>자리를 비운 사이 시작 파일 변경</translation>
         </message>
         <message>
             <source>Secure Boot and the security chip</source>
-            <translation type="unfinished" />
+            <translation>보안 부팅 및 보안 칩</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14297,95 +14831,95 @@
         </message>
         <message>
             <source>Copies the disk to guess the password</source>
-            <translation type="unfinished" />
+            <translation>디스크를 복사해 암호 추측</translation>
         </message>
         <message>
             <source>Slowed down</source>
-            <translation type="unfinished" />
+            <translation>느려짐</translation>
         </message>
         <message>
             <source>Your disk password still opens it. Each guess is slow, so a long password holds</source>
-            <translation type="unfinished" />
+            <translation>디스크 암호로 여전히 열 수 있습니다. 추측이 하나하나 느려서 긴 암호는 버틸 수 있습니다</translation>
         </message>
         <message>
             <source>Forces you to use your fingerprint</source>
-            <translation type="unfinished" />
+            <translation>지문 사용을 강요</translation>
         </message>
         <message>
             <source>Stopped after Lockdown</source>
-            <translation type="unfinished" />
+            <translation>긴급 잠금 후 차단</translation>
         </message>
         <message>
             <source>Only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>기억하고 있는 암호로만 열림</translation>
         </message>
         <message>
             <source>Forces you to give up a password</source>
-            <translation type="unfinished" />
+            <translation>암호를 대라고 강요</translation>
         </message>
         <message>
             <source>No software can. In the UK a court can order it</source>
-            <translation type="unfinished" />
+            <translation>어떤 소프트웨어도 막을 수 없습니다. 영국에서는 법원이 명령할 수 있습니다</translation>
         </message>
         <message>
             <source>Reads the memory chips of a sleeping PC in a lab</source>
-            <translation type="unfinished" />
+            <translation>절전 중인 PC의 메모리 칩을 연구실에서 읽음</translation>
         </message>
         <message>
             <source>Very hard</source>
-            <translation type="unfinished" />
+            <translation>매우 어려움</translation>
         </message>
         <message>
             <source>What's open stays in memory while asleep. Switching off clears it</source>
-            <translation type="unfinished" />
+            <translation>열려 있는 내용은 절전 중 메모리에 남습니다. 전원을 끄면 지워집니다</translation>
         </message>
         <message>
             <source>Strength: %1</source>
-            <translation type="unfinished" />
+            <translation>강도: %1</translation>
         </message>
         <message>
             <source>If someone %1: %2. %3.</source>
-            <translation type="unfinished" />
+            <translation>누군가 %1: %2. %3.</translation>
         </message>
         <message>
             <source>You can change any part of this in Settings &gt; Privacy and security &gt; Advanced protection.</source>
-            <translation type="unfinished" />
+            <translation>설정 &gt; 개인 정보 및 보안 &gt; 고급 보호에서 언제든지 변경할 수 있습니다.</translation>
         </message>
         <message>
             <source>If someone</source>
-            <translation type="unfinished" />
+            <translation>누군가</translation>
         </message>
         <message>
             <source>Result</source>
-            <translation type="unfinished" />
+            <translation>결과</translation>
         </message>
         <message>
             <source>Because of</source>
-            <translation type="unfinished" />
+            <translation>이유</translation>
         </message>
         <message>
             <source>Keep the key off the laptop</source>
-            <translation type="unfinished" />
+            <translation>키를 노트북과 따로 보관하기</translation>
         </message>
         <message>
             <source>On your keys, not in the bag the laptop lives in</source>
-            <translation type="unfinished" />
+            <translation>노트북 가방이 아니라 열쇠 꾸러미에</translation>
         </message>
         <message>
             <source>Recovery key in two places</source>
-            <translation type="unfinished" />
+            <translation>복구 키를 두 곳에 보관</translation>
         </message>
         <message>
             <source>Paper, away from the PC</source>
-            <translation type="unfinished" />
+            <translation>PC와 떨어진 곳에 종이로</translation>
         </message>
         <message>
             <source>Practise Lockdown once</source>
-            <translation type="unfinished" />
+            <translation>긴급 잠금 한 번 연습하기</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End, so it's second nature</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End, 몸에 익도록</translation>
         </message>
     </context>
     <context>
@@ -14396,31 +14930,31 @@
         </message>
         <message>
             <source>The foundation everything else builds on. Your disk was encrypted when Wild OS was installed.</source>
-            <translation type="unfinished" />
+            <translation>다른 모든 보호의 기반입니다. Wild OS를 설치할 때 디스크가 암호화되었습니다.</translation>
         </message>
         <message>
             <source>The foundation everything else builds on. This PC's disk isn't encrypted.</source>
-            <translation type="unfinished" />
+            <translation>다른 모든 보호의 기반입니다. 이 PC의 디스크는 암호화되어 있지 않습니다.</translation>
         </message>
         <message>
             <source>Already on</source>
-            <translation type="unfinished" />
+            <translation>이미 켜짐</translation>
         </message>
         <message>
             <source>Not encrypted</source>
-            <translation type="unfinished" />
+            <translation>암호화되지 않음</translation>
         </message>
         <message>
             <source>Nothing to do here</source>
-            <translation type="unfinished" />
+            <translation>여기서 할 일 없음</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>디스크를 그대로 암호화하는 기능은 아직 제공되지 않습니다</translation>
         </message>
         <message>
             <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Wild OS with encryption switched on protects it fully.</source>
-            <translation type="unfinished" />
+            <translation>이 PC를 가져간 사람은 누구나 내용을 읽을 수 있습니다. 이어지는 단계는 PC가 켜져 있는 동안에는 도움이 되며, 암호화를 켜고 Wild OS를 다시 설치하면 완전히 보호됩니다.</translation>
         </message>
         <message>
             <source>Status</source>
@@ -14428,74 +14962,74 @@
         </message>
         <message>
             <source>On, for Wild OS and everything you save</source>
-            <translation type="unfinished" />
+            <translation>켜짐, Wild OS와 저장하는 모든 항목에 적용</translation>
         </message>
         <message>
             <source>Cipher</source>
-            <translation type="unfinished" />
+            <translation>암호화 방식</translation>
         </message>
         <message>
             <source>Password to key</source>
-            <translation type="unfinished" />
+            <translation>암호에서 키 생성</translation>
         </message>
         <message>
             <source>%1, slow and memory-hard</source>
-            <translation type="unfinished" />
+            <translation>%1, 느리고 메모리를 많이 사용</translation>
         </message>
         <message>
             <source>Swap and hibernate</source>
-            <translation type="unfinished" />
+            <translation>스왑 및 최대 절전 모드</translation>
         </message>
         <message>
             <source>Swap</source>
-            <translation type="unfinished" />
+            <translation>스왑</translation>
         </message>
         <message>
             <source>Inside the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>암호화된 디스크 안</translation>
         </message>
         <message>
             <source>In memory only, never written to disk</source>
-            <translation type="unfinished" />
+            <translation>메모리에만, 디스크에 기록되지 않음</translation>
         </message>
         <message>
             <source>A thief who takes the PC while it's switched off and reads the disk in another computer</source>
-            <translation type="unfinished" />
+            <translation>PC가 꺼져 있을 때 가져가 다른 컴퓨터에서 디스크를 읽는 도둑</translation>
         </message>
         <message>
             <source>Someone pulling the drive out to copy your files</source>
-            <translation type="unfinished" />
+            <translation>드라이브를 빼서 파일을 복사하는 사람</translation>
         </message>
         <message>
             <source>Selling or recycling the PC without wiping it</source>
-            <translation type="unfinished" />
+            <translation>지우지 않고 PC를 판매하거나 재활용하는 경우</translation>
         </message>
         <message>
             <source>Every file is scrambled with a key that only your unlock method can open. Without it, the disk is random noise. There is no known shortcut for AES-256, including with quantum computers.</source>
-            <translation type="unfinished" />
+            <translation>모든 파일이 잠금 해제 방법으로만 열 수 있는 키로 뒤섞입니다. 키가 없으면 디스크는 무작위 데이터일 뿐입니다. 양자 컴퓨터를 포함해 AES-256을 우회하는 알려진 방법은 없습니다.</translation>
         </message>
         <message>
             <source>Encryption protects a PC that is cold. Asleep or locked, the key is still in memory, which is what Lockdown and cold sleep fix later.</source>
-            <translation type="unfinished" />
+            <translation>암호화는 콜드 상태의 PC를 보호합니다. 절전 모드나 잠금 상태에서는 키가 여전히 메모리에 있으며, 이는 나중에 긴급 잠금과 콜드 절전으로 해결합니다.</translation>
         </message>
     </context>
     <context>
         <name>ProtectHomePage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>그냥 가정용 PC</translation>
         </message>
         <message>
             <source>Just a home PC: are you sure?</source>
-            <translation type="unfinished" />
+            <translation>그냥 가정용 PC: 확실한가요?</translation>
         </message>
         <message>
             <source>That's a fair choice for a desktop that never leaves the house. Here's exactly what changes, so it's a decision and not a surprise.</source>
-            <translation type="unfinished" />
+            <translation>집 밖으로 나가지 않는 데스크톱이라면 합리적인 선택입니다. 무엇이 바뀌는지 정확히 알려 드리므로 뜻밖의 일이 아니라 직접 내린 결정이 됩니다.</translation>
         </message>
         <message>
             <source>Keep encryption on</source>
-            <translation type="unfinished" />
+            <translation>암호화 유지</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14503,121 +15037,121 @@
         </message>
         <message>
             <source>Turn encryption off</source>
-            <translation type="unfinished" />
+            <translation>암호화 끄기</translation>
         </message>
         <message>
             <source>You keep</source>
-            <translation type="unfinished" />
+            <translation>유지되는 것</translation>
         </message>
         <message>
             <source>Lock screen, password and fingerprint sign-in</source>
-            <translation type="unfinished" />
+            <translation>잠금 화면, 암호 및 지문 로그인</translation>
         </message>
         <message>
             <source>Panic key, firewall and everything else in Wild OS</source>
-            <translation type="unfinished" />
+            <translation>비상 키, 방화벽 및 Wild OS의 다른 모든 기능</translation>
         </message>
         <message>
             <source>Starts straight to the desktop, no disk password</source>
-            <translation type="unfinished" />
+            <translation>디스크 암호 없이 바로 바탕 화면으로 시작</translation>
         </message>
         <message>
             <source>You give up</source>
-            <translation type="unfinished" />
+            <translation>포기하는 것</translation>
         </message>
         <message>
             <source>Anyone who takes the PC can read every file on it by plugging the drive into another computer</source>
-            <translation type="unfinished" />
+            <translation>PC를 가져간 사람은 누구나 드라이브를 다른 컴퓨터에 연결해 모든 파일을 읽을 수 있습니다</translation>
         </message>
         <message>
             <source>Saved passwords in your browser and app sign-ins can be lifted the same way</source>
-            <translation type="unfinished" />
+            <translation>브라우저에 저장된 암호와 앱 로그인 정보도 같은 방식으로 빼낼 수 있습니다</translation>
         </message>
         <message>
             <source>Selling or recycling the PC means wiping it properly first</source>
-            <translation type="unfinished" />
+            <translation>PC를 판매하거나 재활용하려면 먼저 제대로 지워야 합니다</translation>
         </message>
         <message>
             <source>I understand anyone with this PC in their hands could read my files</source>
-            <translation type="unfinished" />
+            <translation>이 PC를 손에 넣은 사람은 누구나 내 파일을 읽을 수 있다는 것을 이해합니다</translation>
         </message>
         <message>
             <source>This PC's disk isn't encrypted,</source>
-            <translation type="unfinished" />
+            <translation>이 PC의 디스크는 암호화되어 있지 않으므로</translation>
         </message>
         <message>
             <source>so there's nothing to turn off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>끌 것이 없습니다. 잠금 화면, 비상 키, 방화벽은 그대로 유지됩니다.</translation>
         </message>
         <message>
             <source>Turning encryption off isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>암호화 끄기는 아직 제공되지 않습니다.</translation>
         </message>
         <message>
             <source>Until it is, the disk stays encrypted. Day to day that costs nothing but typing your password at start-up.</source>
-            <translation type="unfinished" />
+            <translation>그때까지 디스크는 암호화된 상태로 유지됩니다. 평소에는 시작할 때 암호를 입력하는 것 외에 불편이 없습니다.</translation>
         </message>
         <message>
             <source>Turning encryption off has started.</source>
-            <translation type="unfinished" />
+            <translation>암호화 끄기가 시작되었습니다.</translation>
         </message>
         <message>
             <source>It runs in the background, and you can keep using the PC while it does.</source>
-            <translation type="unfinished" />
+            <translation>백그라운드에서 실행되며 그동안 PC를 계속 사용할 수 있습니다.</translation>
         </message>
         <message>
             <source>Turning encryption off takes a while</source>
-            <translation type="unfinished" />
+            <translation>암호화를 끄는 데는 시간이 걸리며</translation>
         </message>
         <message>
             <source>and runs in the background. Turning it back on later means encrypting the disk in place, which this set-up can't do yet.</source>
-            <translation type="unfinished" />
+            <translation>백그라운드에서 실행됩니다. 나중에 다시 켜려면 디스크를 그대로 암호화해야 하는데, 이 설정에서는 아직 할 수 없습니다.</translation>
         </message>
     </context>
     <context>
         <name>ProtectInfoPanel</name>
         <message>
             <source>What this protects you from</source>
-            <translation type="unfinished" />
+            <translation>막아 주는 위협</translation>
         </message>
         <message>
             <source>How it works</source>
-            <translation type="unfinished" />
+            <translation>작동 방식</translation>
         </message>
     </context>
     <context>
         <name>ProtectLockdownPage</name>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>긴급 잠금</translation>
         </message>
         <message>
             <source>One move that makes the PC need your memory again, for the moments when there's no time to switch off.</source>
-            <translation type="unfinished" />
+            <translation>전원을 끌 시간이 없을 때, 한 번의 동작으로 PC가 다시 기억하고 있는 암호를 요구하게 합니다.</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>Works on the desktop and the lock screen</source>
-            <translation type="unfinished" />
+            <translation>바탕 화면과 잠금 화면에서 작동</translation>
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End로 긴급 잠금</translation>
         </message>
         <message>
             <source>How it goes cold</source>
-            <translation type="unfinished" />
+            <translation>콜드 상태 전환 방식</translation>
         </message>
         <message>
             <source>Keep my apps open</source>
-            <translation type="unfinished" />
+            <translation>앱을 열어 둔 채로 유지</translation>
         </message>
         <message>
             <source>Sleeps with the key wiped. Back where you were once you unlock</source>
-            <translation type="unfinished" />
+            <translation>키를 지운 채 절전 모드로 들어갑니다. 잠금을 해제하면 하던 곳으로 돌아갑니다</translation>
         </message>
         <message>
             <source>Hibernate</source>
@@ -14625,19 +15159,19 @@
         </message>
         <message>
             <source>Saves everything to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>모든 것을 암호화된 디스크에 저장하고 전원을 끕니다</translation>
         </message>
         <message>
             <source>Lockdown password</source>
-            <translation type="unfinished" />
+            <translation>긴급 잠금 암호</translation>
         </message>
         <message>
             <source>A long password that is the only way back after a lockdown. Your everyday PIN stays short.</source>
-            <translation type="unfinished" />
+            <translation>긴급 잠금 후 다시 들어올 수 있는 유일한 방법인 긴 암호입니다. 평소 쓰는 PIN은 짧게 유지됩니다.</translation>
         </message>
         <message>
             <source>Set</source>
-            <translation type="unfinished" />
+            <translation>설정</translation>
         </message>
         <message>
             <source>Change</source>
@@ -14645,15 +15179,15 @@
         </message>
         <message>
             <source>Set password</source>
-            <translation type="unfinished" />
+            <translation>암호 설정</translation>
         </message>
         <message>
             <source>Lockdown password, at least 12 characters</source>
-            <translation type="unfinished" />
+            <translation>긴급 잠금 암호, 12자 이상</translation>
         </message>
         <message>
             <source>Type it again</source>
-            <translation type="unfinished" />
+            <translation>다시 입력</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -14661,78 +15195,78 @@
         </message>
         <message>
             <source>When you trigger it</source>
-            <translation type="unfinished" />
+            <translation>실행하면</translation>
         </message>
         <message>
             <source>Locks the screen and clears the clipboard</source>
-            <translation type="unfinished" />
+            <translation>화면을 잠그고 클립보드를 지웁니다</translation>
         </message>
         <message>
             <source>Cuts Wi-Fi, network and Bluetooth</source>
-            <translation type="unfinished" />
+            <translation>Wi-Fi, 네트워크 및 Bluetooth를 끊습니다</translation>
         </message>
         <message>
             <source>Turns off fingerprint and security keys</source>
-            <translation type="unfinished" />
+            <translation>지문과 보안 키를 끕니다</translation>
         </message>
         <message>
             <source>Saves your apps to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>앱을 암호화된 디스크에 저장하고 전원을 끕니다</translation>
         </message>
         <message>
             <source>Wipes the key from memory and sleeps</source>
-            <translation type="unfinished" />
+            <translation>메모리에서 키를 지우고 절전 모드로 들어갑니다</translation>
         </message>
         <message>
             <source>Waking needs your lockdown password</source>
-            <translation type="unfinished" />
+            <translation>깨우려면 긴급 잠금 암호가 필요합니다</translation>
         </message>
         <message>
             <source>Waking needs %1</source>
-            <translation type="unfinished" />
+            <translation>깨우려면 %1이(가) 필요합니다</translation>
         </message>
         <message>
             <source>Someone grabbing the laptop while it's open in front of you</source>
-            <translation type="unfinished" />
+            <translation>눈앞에 열려 있는 노트북을 누군가 낚아채는 경우</translation>
         </message>
         <message>
             <source>Being made to unlock with your finger: after Lockdown, only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>손가락으로 잠금을 해제하도록 강요당하는 경우: 긴급 잠금 후에는 기억하고 있는 암호로만 열립니다</translation>
         </message>
         <message>
             <source>It takes the PC from warm, where the key is in memory, to cold in about two seconds.</source>
-            <translation type="unfinished" />
+            <translation>키가 메모리에 있는 웜 상태에서 콜드 상태로 약 2초 만에 전환합니다.</translation>
         </message>
     </context>
     <context>
         <name>ProtectNeedsPage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>그냥 가정용 PC</translation>
         </message>
         <message>
             <source>A desktop that stays in the house, with nothing on it you would worry about.</source>
-            <translation type="unfinished" />
+            <translation>집에 두는 데스크톱으로, 걱정할 만한 내용이 없는 경우.</translation>
         </message>
         <message>
             <source>Nothing added at start-up</source>
-            <translation type="unfinished" />
+            <translation>시작 시 추가되는 것 없음</translation>
         </message>
         <message>
             <source>Lock screen and panic key</source>
-            <translation type="unfinished" />
+            <translation>잠금 화면 및 비상 키</translation>
         </message>
         <message>
             <source>Firewall and sign-in stay as they are</source>
-            <translation type="unfinished" />
+            <translation>방화벽과 로그인은 그대로 유지</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>일상</translation>
         </message>
         <message>
             <source>Most people. Your files, photos and accounts stay private if the PC is stolen.</source>
-            <translation type="unfinished" />
+            <translation>대부분의 사람. PC를 도난당해도 파일, 사진, 계정이 안전하게 유지됩니다.</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14740,109 +15274,109 @@
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End로 긴급 잠금</translation>
         </message>
         <message>
             <source>Goes cold after 3 hours asleep</source>
-            <translation type="unfinished" />
+            <translation>절전 3시간 후 콜드 상태로 전환</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>이동 중</translation>
         </message>
         <message>
             <source>Laptops that travel, work machines, anything with client or company data.</source>
-            <translation type="unfinished" />
+            <translation>휴대하는 노트북, 업무용 PC, 고객이나 회사 데이터가 있는 모든 기기.</translation>
         </message>
         <message>
             <source>Everything in Everyday</source>
-            <translation type="unfinished" />
+            <translation>일상의 모든 항목</translation>
         </message>
         <message>
             <source>Secure Boot and TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>보안 부팅 및 TPM과 PIN</translation>
         </message>
         <message>
             <source>Goes cold after 1 hour asleep</source>
-            <translation type="unfinished" />
+            <translation>절전 1시간 후 콜드 상태로 전환</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>최고 수준 보호</translation>
         </message>
         <message>
             <source>Journalists, people at real risk, or anyone who just wants the strongest set-up there is.</source>
-            <translation type="unfinished" />
+            <translation>기자, 실제 위험에 처한 사람, 또는 가장 강력한 설정을 원하는 누구나.</translation>
         </message>
         <message>
             <source>Everything in On the move</source>
-            <translation type="unfinished" />
+            <translation>이동 중의 모든 항목</translation>
         </message>
         <message>
             <source>YubiKey plus PIN to start</source>
-            <translation type="unfinished" />
+            <translation>시작 시 YubiKey 및 PIN</translation>
         </message>
         <message>
             <source>Goes cold after 15 minutes asleep</source>
-            <translation type="unfinished" />
+            <translation>절전 15분 후 콜드 상태로 전환</translation>
         </message>
         <message>
             <source>What does this PC need protecting from?</source>
-            <translation type="unfinished" />
+            <translation>이 PC를 무엇으로부터 보호해야 하나요?</translation>
         </message>
         <message>
             <source>Encryption only matters when someone else has your PC in their hands. How likely that is, and who they might be, decides how far to go. You can change this any time.</source>
-            <translation type="unfinished" />
+            <translation>암호화는 다른 사람이 PC를 손에 넣었을 때만 의미가 있습니다. 그럴 가능성이 얼마나 되는지, 누가 그럴 수 있는지에 따라 어디까지 할지 정하세요. 언제든지 변경할 수 있습니다.</translation>
         </message>
         <message>
             <source>Rather pick each setting yourself?</source>
-            <translation type="unfinished" />
+            <translation>설정을 하나씩 직접 고르고 싶으신가요?</translation>
         </message>
         <message>
             <source>Choose settings one by one</source>
-            <translation type="unfinished" />
+            <translation>설정 하나씩 선택</translation>
         </message>
         <message>
             <source>%1 changes nothing on this PC unless you ask it to turn disk encryption off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>%1에서는 디스크 암호화를 끄도록 요청하지 않는 한 이 PC에서 아무것도 변경하지 않습니다. 잠금 화면, 비상 키, 방화벽은 그대로 유지됩니다.</translation>
         </message>
         <message>
             <source>Working out what %1 needs on this PC.</source>
-            <translation type="unfinished" />
+            <translation>이 PC에서 %1에 필요한 항목을 확인하는 중입니다.</translation>
         </message>
         <message>
             <source>Everything is already in place.</source>
-            <translation type="unfinished" />
+            <translation>모든 항목이 이미 적용되어 있습니다.</translation>
         </message>
         <message>
             <source>About %1 minutes, with no restart.</source>
-            <translation type="unfinished" />
+            <translation>약 %1분, 다시 시작 없음.</translation>
         </message>
         <message>
             <source>About %1 minutes and one restart.</source>
-            <translation type="unfinished" />
+            <translation>약 %1분, 다시 시작 한 번.</translation>
         </message>
         <message>
             <source>%1 sets up %2 things. We check this PC first and only ask you for the parts a computer can't do for you, like plugging in a key or choosing a PIN.</source>
-            <translation type="unfinished" />
+            <translation>%1에서 %2개 항목을 설정합니다. 먼저 이 PC를 확인하고, 키를 꽂거나 PIN을 고르는 것처럼 컴퓨터가 대신 할 수 없는 부분만 요청합니다.</translation>
         </message>
     </context>
     <context>
         <name>ProtectPC</name>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>관리자 암호를 입력하지 않아 아무것도 변경되지 않았습니다.</translation>
         </message>
         <message>
             <source>Protect this PC didn't answer, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>이 PC 보호가 응답하지 않아 아무것도 변경되지 않았습니다.</translation>
         </message>
     </context>
     <context>
         <name>ProtectPage</name>
         <message>
             <source>Step %1 of 10</source>
-            <translation type="unfinished" />
+            <translation>10단계 중 %1단계</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -14850,7 +15384,7 @@
         </message>
         <message>
             <source>Skip this step</source>
-            <translation type="unfinished" />
+            <translation>이 단계 건너뛰기</translation>
         </message>
         <message>
             <source>Back</source>
@@ -14861,18 +15395,18 @@
         <name>ProtectPinBoxes</name>
         <message>
             <source>Start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>시작 PIN</translation>
         </message>
     </context>
     <context>
         <name>ProtectPlanPage</name>
         <message>
             <source>Your plan for %1</source>
-            <translation type="unfinished" />
+            <translation>%1 계획</translation>
         </message>
         <message>
             <source>Everything below is switched on for %1. Turn off anything you don't want, and we'll explain what that leaves open before you move on.</source>
-            <translation type="unfinished" />
+            <translation>아래 항목은 모두 %1에 맞게 켜져 있습니다. 원하지 않는 항목은 끄세요. 다음으로 넘어가기 전에 무엇이 열린 채로 남는지 설명해 드립니다.</translation>
         </message>
         <message>
             <source>Start</source>
@@ -14880,19 +15414,19 @@
         </message>
         <message>
             <source>Nothing left to set up.</source>
-            <translation type="unfinished" />
+            <translation>더 설정할 항목이 없습니다.</translation>
         </message>
         <message>
             <source>About %1 minutes, 1 restart. Save your work first.</source>
-            <translation type="unfinished" />
+            <translation>약 %1분, 다시 시작 1번. 먼저 작업 내용을 저장하세요.</translation>
         </message>
         <message>
             <source>About %1 minutes, no restarts.</source>
-            <translation type="unfinished" />
+            <translation>약 %1분, 다시 시작 없음.</translation>
         </message>
         <message>
             <source>Keep disk encryption on</source>
-            <translation type="unfinished" />
+            <translation>디스크 암호화 유지</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14904,67 +15438,67 @@
         </message>
         <message>
             <source>Open the disk with a YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey 및 PIN으로 디스크 열기</translation>
         </message>
         <message>
             <source>Also tie the disk to this PC's chip</source>
-            <translation type="unfinished" />
+            <translation>디스크를 이 PC의 칩에도 연결</translation>
         </message>
         <message>
             <source>Open the disk with this PC's chip plus a PIN</source>
-            <translation type="unfinished" />
+            <translation>이 PC의 칩과 PIN으로 디스크 열기</translation>
         </message>
         <message>
             <source>Check your recovery key</source>
-            <translation type="unfinished" />
+            <translation>복구 키 확인</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>긴급 잠금</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>%1 후 절전이 콜드 상태로 전환</translation>
         </message>
         <message>
             <source>Already done. Stops anyone reading a PC they took switched off</source>
-            <translation type="unfinished" />
+            <translation>이미 완료됨. 꺼진 상태로 가져간 PC를 아무도 읽지 못하게 합니다</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>디스크를 그대로 암호화하는 기능은 아직 제공되지 않습니다</translation>
         </message>
         <message>
             <source>Stops start-up files being swapped while you're away</source>
-            <translation type="unfinished" />
+            <translation>자리를 비운 사이 시작 파일이 바뀌지 않도록 막습니다</translation>
         </message>
         <message>
             <source>Needs the key and your memory together, not just one</source>
-            <translation type="unfinished" />
+            <translation>키와 기억하고 있는 PIN이 모두 필요하며 하나만으로는 열리지 않습니다</translation>
         </message>
         <message>
             <source>TPM plus PIN as your second way in, if the key is lost</source>
-            <translation type="unfinished" />
+            <translation>키를 잃어버렸을 때 두 번째 수단으로 TPM 및 PIN 사용</translation>
         </message>
         <message>
             <source>A short PIN, checked by the chip, and only on this PC</source>
-            <translation type="unfinished" />
+            <translation>칩이 확인하는 짧은 PIN, 이 PC에서만 사용</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. On paper, never sent anywhere</source>
-            <translation type="unfinished" />
+            <translation>다른 모든 수단을 잃었을 때 들어가는 방법입니다. 종이에 보관하며 어디에도 전송되지 않습니다</translation>
         </message>
         <message>
             <source>One gesture throws the key out of memory and blocks fingerprint</source>
-            <translation type="unfinished" />
+            <translation>한 번의 동작으로 메모리에서 키를 지우고 지문을 차단합니다</translation>
         </message>
         <message>
             <source>A sleeping laptop stops being an easy target</source>
-            <translation type="unfinished" />
+            <translation>절전 중인 노트북이 더 이상 쉬운 표적이 되지 않습니다</translation>
         </message>
         <message>
             <source>Nothing to do</source>
-            <translation type="unfinished" />
+            <translation>할 일 없음</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14972,15 +15506,15 @@
         </message>
         <message>
             <source>No TPM chip</source>
-            <translation type="unfinished" />
+            <translation>TPM 칩 없음</translation>
         </message>
         <message>
             <source>Already done</source>
-            <translation type="unfinished" />
+            <translation>이미 완료됨</translation>
         </message>
         <message>
             <source>1 restart, %1 min</source>
-            <translation type="unfinished" />
+            <translation>다시 시작 1번, %1분</translation>
         </message>
         <message>
             <source>%1 min</source>
@@ -14988,47 +15522,47 @@
         </message>
         <message>
             <source>To turn encryption off, choose Just a home PC in Your needs.</source>
-            <translation type="unfinished" />
+            <translation>암호화를 끄려면 내 요구 사항에서 그냥 가정용 PC를 선택하세요.</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>디스크를 그대로 암호화하는 기능은 아직 제공되지 않습니다.</translation>
         </message>
         <message>
             <source>This PC has no TPM chip.</source>
-            <translation type="unfinished" />
+            <translation>이 PC에는 TPM 칩이 없습니다.</translation>
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot.</source>
-            <translation type="unfinished" />
+            <translation>이 PC는 예전 방식(레거시 BIOS)으로 시작되어 보안 부팅이 없습니다.</translation>
         </message>
         <message>
             <source>Working out the plan for this PC</source>
-            <translation type="unfinished" />
+            <translation>이 PC에 맞는 계획을 만드는 중</translation>
         </message>
         <message>
             <source>Without Secure Boot, someone with this PC could change how it starts and catch your password the next time you type it. TPM plus PIN needs it too.</source>
-            <translation type="unfinished" />
+            <translation>보안 부팅이 없으면 이 PC를 손에 넣은 사람이 시작 방식을 바꾸고 다음에 입력하는 암호를 가로챌 수 있습니다. TPM 및 PIN에도 보안 부팅이 필요합니다.</translation>
         </message>
         <message>
             <source>Without a YubiKey, a copied disk can be guessed at for as long as someone likes, so your password has to be long.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey가 없으면 복사한 디스크를 얼마든지 추측해 볼 수 있으므로 암호가 길어야 합니다.</translation>
         </message>
         <message>
             <source>Without TPM plus PIN, there's no short PIN that only works on this PC.</source>
-            <translation type="unfinished" />
+            <translation>TPM 및 PIN이 없으면 이 PC에서만 작동하는 짧은 PIN을 쓸 수 없습니다.</translation>
         </message>
         <message>
             <source>Without checking your recovery key, you won't know it still works until the day you need it.</source>
-            <translation type="unfinished" />
+            <translation>복구 키를 확인하지 않으면 필요한 날이 올 때까지 키가 여전히 작동하는지 알 수 없습니다.</translation>
         </message>
         <message>
             <source>Without Lockdown, a PC taken while it's on is only behind the lock screen.</source>
-            <translation type="unfinished" />
+            <translation>긴급 잠금이 없으면 켜진 상태로 가져간 PC를 잠금 화면만이 막고 있습니다.</translation>
         </message>
         <message>
             <source>Without cold sleep, a sleeping laptop keeps its key in memory for as long as it sleeps.</source>
-            <translation type="unfinished" />
+            <translation>콜드 절전이 없으면 절전 중인 노트북은 절전하는 내내 키를 메모리에 보관합니다.</translation>
         </message>
     </context>
     <context>
@@ -15042,26 +15576,26 @@
         <name>ProtectRail</name>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>이 PC 보호</translation>
         </message>
         <message>
             <source>You can stop at any point. Nothing changes until you confirm each step.</source>
-            <translation type="unfinished" />
+            <translation>언제든지 중단할 수 있습니다. 각 단계를 확인하기 전까지는 아무것도 변경되지 않습니다.</translation>
         </message>
     </context>
     <context>
         <name>ProtectRecoveryPage</name>
         <message>
             <source>Check you still have your recovery key</source>
-            <translation type="unfinished" />
+            <translation>복구 키를 아직 가지고 있는지 확인</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. Wild OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
-            <translation type="unfinished" />
+            <translation>다른 모든 수단을 잃었을 때 들어가는 방법입니다. Wild OS를 설치할 때 만들어져 한 번만 표시되었습니다. 이 PC 어디에도 보관되지 않으므로 내가 가진 사본만 유효합니다.</translation>
         </message>
         <message>
             <source>I've saved it</source>
-            <translation type="unfinished" />
+            <translation>저장했습니다</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15069,19 +15603,19 @@
         </message>
         <message>
             <source>Type your recovery key</source>
-            <translation type="unfinished" />
+            <translation>복구 키 입력</translation>
         </message>
         <message>
             <source>Six groups of five letters and numbers, from your copy. Capitals and dashes are added for you.</source>
-            <translation type="unfinished" />
+            <translation>내 사본에 있는 영문자와 숫자 5개씩 6그룹입니다. 대문자와 하이픈은 자동으로 추가됩니다.</translation>
         </message>
         <message>
             <source>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</source>
-            <translation type="unfinished" />
+            <translation>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</translation>
         </message>
         <message>
             <source>Recovery key</source>
-            <translation type="unfinished" />
+            <translation>복구 키</translation>
         </message>
         <message>
             <source>Check</source>
@@ -15089,35 +15623,35 @@
         </message>
         <message>
             <source>That key opens the disk. Keep your copy where it is.</source>
-            <translation type="unfinished" />
+            <translation>이 키로 디스크가 열립니다. 사본은 지금 있는 곳에 그대로 보관하세요.</translation>
         </message>
         <message>
             <source>That key doesn't open the disk. Check each group against your copy, or make a new key below.</source>
-            <translation type="unfinished" />
+            <translation>이 키로는 디스크가 열리지 않습니다. 각 그룹을 사본과 비교해 확인하거나 아래에서 새 키를 만드세요.</translation>
         </message>
         <message>
             <source>Lost it, or has someone else seen it?</source>
-            <translation type="unfinished" />
+            <translation>잃어버렸거나 다른 사람이 봤나요?</translation>
         </message>
         <message>
             <source>Make a new one. The old key stops working once the new one has opened the disk.</source>
-            <translation type="unfinished" />
+            <translation>새 키를 만드세요. 새 키로 디스크를 연 후에는 이전 키가 작동하지 않습니다.</translation>
         </message>
         <message>
             <source>Make a new recovery key</source>
-            <translation type="unfinished" />
+            <translation>새 복구 키 만들기</translation>
         </message>
         <message>
             <source>Your disk password or current recovery key</source>
-            <translation type="unfinished" />
+            <translation>디스크 암호 또는 현재 복구 키</translation>
         </message>
         <message>
             <source>Needed to add the new key to the disk</source>
-            <translation type="unfinished" />
+            <translation>새 키를 디스크에 추가하는 데 필요합니다</translation>
         </message>
         <message>
             <source>Make key</source>
-            <translation type="unfinished" />
+            <translation>키 만들기</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15125,7 +15659,7 @@
         </message>
         <message>
             <source>Your new recovery key</source>
-            <translation type="unfinished" />
+            <translation>새 복구 키</translation>
         </message>
         <message>
             <source>Print</source>
@@ -15133,102 +15667,102 @@
         </message>
         <message>
             <source>Wild OS recovery key</source>
-            <translation type="unfinished" />
+            <translation>Wild OS 복구 키</translation>
         </message>
         <message>
             <source>Hide QR</source>
-            <translation type="unfinished" />
+            <translation>QR 숨기기</translation>
         </message>
         <message>
             <source>Show as QR</source>
-            <translation type="unfinished" />
+            <translation>QR로 표시</translation>
         </message>
         <message>
             <source>Check you have it</source>
-            <translation type="unfinished" />
+            <translation>가지고 있는지 확인</translation>
         </message>
         <message>
             <source>Type groups 3 and 6 from your copy, not from the screen.</source>
-            <translation type="unfinished" />
+            <translation>화면이 아니라 내 사본에서 3번과 6번 그룹을 입력하세요.</translation>
         </message>
         <message>
             <source>Group 3</source>
-            <translation type="unfinished" />
+            <translation>그룹 3</translation>
         </message>
         <message>
             <source>Group 6</source>
-            <translation type="unfinished" />
+            <translation>그룹 6</translation>
         </message>
         <message>
             <source>Losing your YubiKey and forgetting your PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey를 잃어버리고 PIN도 잊은 경우</translation>
         </message>
         <message>
             <source>A motherboard repair that wipes the security chip</source>
-            <translation type="unfinished" />
+            <translation>보안 칩이 초기화되는 메인보드 수리</translation>
         </message>
         <message>
             <source>Being locked out after too many wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>PIN을 너무 많이 틀려 잠긴 경우</translation>
         </message>
         <message>
             <source>Forgetting your PIN and your password</source>
-            <translation type="unfinished" />
+            <translation>PIN과 암호를 모두 잊은 경우</translation>
         </message>
         <message>
             <source>Forgetting your disk password</source>
-            <translation type="unfinished" />
+            <translation>디스크 암호를 잊은 경우</translation>
         </message>
         <message>
             <source>30 characters, 150 random bits, too many combinations to guess, quantum computers included. It opens the disk on its own. It's made on this PC, shown once, and never sent anywhere.</source>
-            <translation type="unfinished" />
+            <translation>30자, 150비트 무작위 값으로 양자 컴퓨터로도 추측할 수 없을 만큼 조합이 많습니다. 이 키 하나로 디스크가 열립니다. 이 PC에서 만들어지고, 한 번만 표시되며, 어디에도 전송되지 않습니다.</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and your key, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>이 키를 찾은 사람은 누구나 디스크를 열 수 있습니다. 적어 두고 PC와 떨어진 곳, 가능하면 두 곳에 보관하세요. 이 키와 YubiKey를 모두 잃어버리면 저희를 포함해 아무도 파일을 되찾을 수 없습니다.</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and forget your password, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>이 키를 찾은 사람은 누구나 디스크를 열 수 있습니다. 적어 두고 PC와 떨어진 곳, 가능하면 두 곳에 보관하세요. 이 키를 잃어버리고 암호도 잊으면 저희를 포함해 아무도 파일을 되찾을 수 없습니다.</translation>
         </message>
         <message>
             <source>For: %1</source>
-            <translation type="unfinished" />
+            <translation>대상: %1</translation>
         </message>
         <message>
             <source>Made on %1.</source>
-            <translation type="unfinished" />
+            <translation>%1에 만듦.</translation>
         </message>
         <message>
             <source>This key opens the encrypted disk on its own. Keep it away from the PC, ideally in two places, and don't photograph it.</source>
-            <translation type="unfinished" />
+            <translation>이 키 하나로 암호화된 디스크가 열립니다. PC와 떨어진 곳, 가능하면 두 곳에 보관하고 사진을 찍지 마세요.</translation>
         </message>
     </context>
     <context>
         <name>ProtectSecureBootPage</name>
         <message>
             <source>Boot Configuration &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot Configuration &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Advanced &gt; Secure Boot Configuration</source>
-            <translation type="unfinished" />
+            <translation>Advanced &gt; Secure Boot Configuration</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot (set a supervisor password first)</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot(먼저 supervisor password 설정)</translation>
         </message>
         <message>
             <source>Settings &gt; Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Settings &gt; Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Turn on Secure Boot</source>
@@ -15236,7 +15770,7 @@
         </message>
         <message>
             <source>Makes sure only Wild OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS 자체 시작 파일만 실행되도록 하여 자리를 비운 사이 누구도 몰래 바꿀 수 없게 합니다.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15244,19 +15778,19 @@
         </message>
         <message>
             <source>I've switched it on</source>
-            <translation type="unfinished" />
+            <translation>켰습니다</translation>
         </message>
         <message>
             <source>Secure Boot still reads as off. Restart into the firmware and switch it on, or skip this step.</source>
-            <translation type="unfinished" />
+            <translation>보안 부팅이 여전히 꺼져 있는 것으로 확인됩니다. 펌웨어로 다시 시작해서 켜거나 이 단계를 건너뛰세요.</translation>
         </message>
         <message>
             <source>Done for you</source>
-            <translation type="unfinished" />
+            <translation>자동으로 완료됨</translation>
         </message>
         <message>
             <source>Wild OS start-up files are signed</source>
-            <translation type="unfinished" />
+            <translation>Wild OS 시작 파일이 서명됨</translation>
         </message>
         <message>
             <source>Done</source>
@@ -15264,19 +15798,19 @@
         </message>
         <message>
             <source>Wild OS key added to this PC's firmware list</source>
-            <translation type="unfinished" />
+            <translation>Wild OS 키가 이 PC의 펌웨어 목록에 추가됨</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>할 일</translation>
         </message>
         <message>
             <source>Switch Secure Boot on in the firmware</source>
-            <translation type="unfinished" />
+            <translation>펌웨어에서 보안 부팅 켜기</translation>
         </message>
         <message>
             <source>Your turn</source>
-            <translation type="unfinished" />
+            <translation>내 차례</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -15284,19 +15818,19 @@
         </message>
         <message>
             <source>One thing we can't do from here</source>
-            <translation type="unfinished" />
+            <translation>여기서 할 수 없는 한 가지</translation>
         </message>
         <message>
             <source>This PC can't use Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>이 PC는 보안 부팅을 사용할 수 없습니다</translation>
         </message>
         <message>
             <source>It started the old way (legacy BIOS), which has no Secure Boot. Skip this step; everything else still works.</source>
-            <translation type="unfinished" />
+            <translation>예전 방식(레거시 BIOS)으로 시작되어 보안 부팅이 없습니다. 이 단계를 건너뛰세요. 나머지는 모두 그대로 작동합니다.</translation>
         </message>
         <message>
             <source>This PC restarts straight away. Save anything open first.</source>
-            <translation type="unfinished" />
+            <translation>이 PC가 바로 다시 시작됩니다. 열려 있는 항목을 먼저 저장하세요.</translation>
         </message>
         <message>
             <source>Restart now</source>
@@ -15304,7 +15838,7 @@
         </message>
         <message>
             <source>Restart into firmware</source>
-            <translation type="unfinished" />
+            <translation>펌웨어로 다시 시작</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15312,62 +15846,62 @@
         </message>
         <message>
             <source>Where to find it</source>
-            <translation type="unfinished" />
+            <translation>찾는 위치</translation>
         </message>
         <message>
             <source>Someone changing the start-up files while the PC is out of your sight, so the next time you type your password, they get a copy of it</source>
-            <translation type="unfinished" />
+            <translation>PC가 눈에 보이지 않는 사이 누군가 시작 파일을 바꿔서 다음에 암호를 입력할 때 그 사본을 가져가는 경우</translation>
         </message>
         <message>
             <source>Malware that hides below Wild OS and loads before it</source>
-            <translation type="unfinished" />
+            <translation>Wild OS 아래에 숨어 Wild OS보다 먼저 로드되는 악성 코드</translation>
         </message>
         <message>
             <source>When the PC starts, the firmware checks every start-up file carries a trusted signature before running it. A changed file has no valid signature, so it never runs. It also lets the security chip check start-up later in this set-up.</source>
-            <translation type="unfinished" />
+            <translation>PC가 시작될 때 펌웨어는 모든 시작 파일을 실행하기 전에 신뢰할 수 있는 서명이 있는지 확인합니다. 변경된 파일에는 유효한 서명이 없으므로 실행되지 않습니다. 또한 이 설정의 뒷부분에서 보안 칩이 시작 과정을 확인할 수 있게 됩니다.</translation>
         </message>
         <message>
             <source>Rare and targeted, but it's the one attack that beats a strong password. Without Secure Boot, the TPM step later is not offered.</source>
-            <translation type="unfinished" />
+            <translation>드물고 표적화된 공격이지만 강력한 암호를 무력화하는 유일한 공격입니다. 보안 부팅이 없으면 뒤의 TPM 단계는 제공되지 않습니다.</translation>
         </message>
         <message>
             <source>PC makers only let you switch Secure Boot on in the firmware screen. We'll restart straight into it.</source>
-            <translation type="unfinished" />
+            <translation>PC 제조업체는 펌웨어 화면에서만 보안 부팅을 켤 수 있게 합니다. 바로 그 화면으로 다시 시작합니다.</translation>
         </message>
         <message>
             <source>On this PC (%1) it's under %2.</source>
-            <translation type="unfinished" />
+            <translation>이 PC(%1)에서는 %2에 있습니다.</translation>
         </message>
         <message>
             <source>On this PC it's under %1.</source>
-            <translation type="unfinished" />
+            <translation>이 PC에서는 %1에 있습니다.</translation>
         </message>
         <message>
             <source>It's usually under Security or Boot, and called Secure Boot. Some PCs need a firmware password set before it can be changed.</source>
-            <translation type="unfinished" />
+            <translation>보통 Security 또는 Boot 아래에 Secure Boot라는 이름으로 있습니다. 일부 PC에서는 변경하기 전에 펌웨어 암호를 설정해야 합니다.</translation>
         </message>
         <message>
             <source>Switch it on, choose Save and Exit, then open Protect this PC again to carry on.</source>
-            <translation type="unfinished" />
+            <translation>켜고 Save and Exit를 선택한 다음 이 PC 보호를 다시 열어 계속하세요.</translation>
         </message>
     </context>
     <context>
         <name>ProtectSleepPage</name>
         <message>
             <source>15 minutes</source>
-            <translation type="unfinished" />
+            <translation>15분</translation>
         </message>
         <message>
             <source>15 min</source>
-            <translation type="unfinished" />
+            <translation>15분</translation>
         </message>
         <message>
             <source>30 minutes</source>
-            <translation type="unfinished" />
+            <translation>30분</translation>
         </message>
         <message>
             <source>30 min</source>
-            <translation type="unfinished" />
+            <translation>30분</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15375,7 +15909,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3시간</translation>
         </message>
         <message>
             <source>Never</source>
@@ -15383,86 +15917,86 @@
         </message>
         <message>
             <source>Sleep that turns cold</source>
-            <translation type="unfinished" />
+            <translation>콜드 상태로 전환되는 절전</translation>
         </message>
         <message>
             <source>Most laptops are taken asleep, not switched off. This makes a sleeping laptop just as hard to get into as one that's off.</source>
-            <translation type="unfinished" />
+            <translation>대부분의 노트북은 꺼진 상태가 아니라 절전 상태에서 도난당합니다. 이 설정은 절전 중인 노트북을 꺼진 노트북만큼 뚫기 어렵게 만듭니다.</translation>
         </message>
         <message>
             <source>After sleeping for</source>
-            <translation type="unfinished" />
+            <translation>절전 시간</translation>
         </message>
         <message>
             <source>Lid closed</source>
-            <translation type="unfinished" />
+            <translation>덮개 닫힘</translation>
         </message>
         <message>
             <source>Key in memory</source>
-            <translation type="unfinished" />
+            <translation>키가 메모리에 있음</translation>
         </message>
         <message>
             <source>Key wiped, unlock needed</source>
-            <translation type="unfinished" />
+            <translation>키 삭제됨, 잠금 해제 필요</translation>
         </message>
         <message>
             <source>Set up for you</source>
-            <translation type="unfinished" />
+            <translation>자동으로 설정됨</translation>
         </message>
         <message>
             <source>Wake alarm set for the time you choose</source>
-            <translation type="unfinished" />
+            <translation>선택한 시간에 깨우기 알람 설정됨</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>할 일</translation>
         </message>
         <message>
             <source>Critical battery shuts down instead of sleeping on</source>
-            <translation type="unfinished" />
+            <translation>배터리가 위험 수준이면 절전을 유지하는 대신 종료</translation>
         </message>
         <message>
             <source>The most common case: a laptop taken from a bag, a car or a hotel room while asleep</source>
-            <translation type="unfinished" />
+            <translation>가장 흔한 경우: 절전 중인 노트북을 가방, 차, 호텔 방에서 가져가는 경우</translation>
         </message>
         <message>
             <source>Reading the key out of memory from a sleeping PC</source>
-            <translation type="unfinished" />
+            <translation>절전 중인 PC의 메모리에서 키를 읽어 내는 경우</translation>
         </message>
         <message>
             <source>Sleep as normal, so a quick break costs nothing. Once the laptop has been asleep for the time you choose, it wakes for a moment, wipes the key from memory and goes back to sleep.</source>
-            <translation type="unfinished" />
+            <translation>평소처럼 절전하므로 잠깐 쉬는 데는 아무 불편이 없습니다. 노트북이 선택한 시간 동안 절전하면 잠시 깨어나 메모리에서 키를 지우고 다시 절전 모드로 들어갑니다.</translation>
         </message>
         <message>
             <source>Waking after the cut-off takes a few seconds longer and asks for %1. Your apps are still where you left them.</source>
-            <translation type="unfinished" />
+            <translation>제한 시간이 지난 후 깨우면 몇 초 더 걸리고 %1을(를) 요구합니다. 앱은 두었던 그대로 있습니다.</translation>
         </message>
     </context>
     <context>
         <name>ProtectTpmPage</name>
         <message>
             <source>Step 6 of 10, part 2 of 2</source>
-            <translation type="unfinished" />
+            <translation>10단계 중 6단계, 2부 중 2부</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>10단계 중 6단계</translation>
         </message>
         <message>
             <source>Your second way in: TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>두 번째 수단: TPM 및 PIN</translation>
         </message>
         <message>
             <source>Open the disk with TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM 및 PIN으로 디스크 열기</translation>
         </message>
         <message>
             <source>If your YubiKey is lost or at home, this PC's own security chip and a PIN still let you in, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey를 잃어버렸거나 집에 두고 왔을 때도 이 PC의 보안 칩과 PIN으로 들어갈 수 있으며, 이 PC에서만 가능합니다.</translation>
         </message>
         <message>
             <source>This PC's own security chip and a short PIN open the disk, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>이 PC의 보안 칩과 짧은 PIN으로 디스크가 열리며, 이 PC에서만 가능합니다.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15470,97 +16004,97 @@
         </message>
         <message>
             <source>Change PIN</source>
-            <translation type="unfinished" />
+            <translation>PIN 변경</translation>
         </message>
         <message>
             <source>Set PIN</source>
-            <translation type="unfinished" />
+            <translation>PIN 설정</translation>
         </message>
         <message>
             <source>TPM plus PIN needs Secure Boot on, so this PC can't use it yet. Turn on Secure Boot first, then come back to this step, or carry on without it.</source>
-            <translation type="unfinished" />
+            <translation>TPM 및 PIN에는 보안 부팅이 켜져 있어야 하므로 이 PC에서는 아직 사용할 수 없습니다. 먼저 보안 부팅을 켠 다음 이 단계로 돌아오거나, 이 기능 없이 계속하세요.</translation>
         </message>
         <message>
             <source>Your start-up PIN is set and opened the disk when checked.</source>
-            <translation type="unfinished" />
+            <translation>시작 PIN이 설정되었고 확인 시 디스크가 열렸습니다.</translation>
         </message>
         <message>
             <source>Choose a start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>시작 PIN 선택</translation>
         </message>
         <message>
             <source>6 to 20 digits. It can be short because the chip, not the disk, checks it. Don't reuse your phone PIN.</source>
-            <translation type="unfinished" />
+            <translation>6~20자리 숫자. 디스크가 아니라 칩이 확인하므로 짧아도 됩니다. 휴대폰 PIN을 다시 쓰지 마세요.</translation>
         </message>
         <message>
             <source>Letters allowed too, if you'd rather</source>
-            <translation type="unfinished" />
+            <translation>원하면 문자도 사용 가능</translation>
         </message>
         <message>
             <source>Wrong tries</source>
-            <translation type="unfinished" />
+            <translation>잘못된 시도</translation>
         </message>
         <message>
             <source>The chip makes you wait longer after each one</source>
-            <translation type="unfinished" />
+            <translation>시도가 틀릴 때마다 칩이 더 오래 기다리게 합니다</translation>
         </message>
         <message>
             <source>Opens only if</source>
-            <translation type="unfinished" />
+            <translation>열리는 조건</translation>
         </message>
         <message>
             <source>Secure Boot is on, with the same keys as today</source>
-            <translation type="unfinished" />
+            <translation>오늘과 같은 키로 보안 부팅이 켜져 있을 때</translation>
         </message>
         <message>
             <source>After an update</source>
-            <translation type="unfinished" />
+            <translation>업데이트 후</translation>
         </message>
         <message>
             <source>Keeps working, nothing to redo</source>
-            <translation type="unfinished" />
+            <translation>계속 작동하며 다시 할 일 없음</translation>
         </message>
         <message>
             <source>Taking the drive out and guessing the PIN on another computer: the disk won't open anywhere but here</source>
-            <translation type="unfinished" />
+            <translation>드라이브를 빼서 다른 컴퓨터에서 PIN 추측: 디스크는 이 PC 외에는 어디에서도 열리지 않습니다</translation>
         </message>
         <message>
             <source>Endless guessing on this PC: the chip counts wrong tries and locks out</source>
-            <translation type="unfinished" />
+            <translation>이 PC에서 끝없이 추측: 칩이 잘못된 시도를 세어 잠급니다</translation>
         </message>
         <message>
             <source>Start-up files changed while you were away: the chip spots it and keeps the key</source>
-            <translation type="unfinished" />
+            <translation>자리를 비운 사이 시작 파일 변경: 칩이 알아채고 키를 내주지 않습니다</translation>
         </message>
         <message>
             <source>The security chip on the motherboard holds a copy of the disk key. It hands it over only when the PIN is right and start-up matches what Secure Boot allows.</source>
-            <translation type="unfinished" />
+            <translation>메인보드의 보안 칩이 디스크 키 사본을 보관합니다. PIN이 맞고 시작 과정이 보안 부팅이 허용하는 것과 일치할 때만 키를 내줍니다.</translation>
         </message>
         <message>
             <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>PIN 없이는 사용하지 않습니다. PIN이 없는 칩은 PC를 켜는 누구에게나 디스크를 열어 줍니다.</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockField</name>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>디스크 암호</translation>
         </message>
         <message>
             <source>The password you type when this PC starts</source>
-            <translation type="unfinished" />
+            <translation>이 PC가 시작될 때 입력하는 암호</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockPage</name>
         <message>
             <source>How should the disk open at start-up?</source>
-            <translation type="unfinished" />
+            <translation>시작할 때 디스크를 어떻게 열까요?</translation>
         </message>
         <message>
             <source>This is what someone would need to get past if they took your PC while it was switched off. Fingerprint is never used here: it can be taken from you.</source>
-            <translation type="unfinished" />
+            <translation>PC가 꺼져 있을 때 누군가 가져갔다면 통과해야 하는 관문입니다. 지문은 여기서 사용하지 않습니다. 강제로 빼앗길 수 있기 때문입니다.</translation>
         </message>
         <message>
             <source>Password</source>
@@ -15568,19 +16102,19 @@
         </message>
         <message>
             <source>Strong with 5 or 6 random words</source>
-            <translation type="unfinished" />
+            <translation>무작위 단어 5~6개면 강력함</translation>
         </message>
         <message>
             <source>Works on any PC</source>
-            <translation type="unfinished" />
+            <translation>모든 PC에서 작동</translation>
         </message>
         <message>
             <source>Only as strong as the password. A copied disk can be guessed at forever</source>
-            <translation type="unfinished" />
+            <translation>암호만큼만 강력합니다. 복사한 디스크는 끝없이 추측할 수 있습니다</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM 및 PIN</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -15588,98 +16122,98 @@
         </message>
         <message>
             <source>A short PIN is safe: the chip locks out after a few wrong tries</source>
-            <translation type="unfinished" />
+            <translation>짧은 PIN도 안전합니다. 몇 번 틀리면 칩이 잠깁니다</translation>
         </message>
         <message>
             <source>Only opens on this PC, and only if start-up wasn't changed</source>
-            <translation type="unfinished" />
+            <translation>이 PC에서만, 시작 과정이 변경되지 않았을 때만 열림</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey 및 PIN</translation>
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>매우 강함</translation>
         </message>
         <message>
             <source>Needs the key in your hand and the PIN in your head</source>
-            <translation type="unfinished" />
+            <translation>손에 든 키와 머릿속의 PIN이 모두 필요함</translation>
         </message>
         <message>
             <source>The key locks itself after 8 wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>PIN을 8번 틀리면 키가 스스로 잠김</translation>
         </message>
         <message>
             <source>Not on this PC: no TPM chip</source>
-            <translation type="unfinished" />
+            <translation>이 PC에서는 사용 불가: TPM 칩 없음</translation>
         </message>
         <message>
             <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>제공하지 않음: PIN 없는 보안 칩(Windows 기본값). PC를 켜는 누구에게나 디스크를 열어 줍니다.</translation>
         </message>
         <message>
             <source>%1 uses all three, in this order.</source>
-            <translation type="unfinished" />
+            <translation>%1에서는 세 가지를 모두 이 순서로 사용합니다.</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. TPM plus PIN is your way in if the key is lost or left at home. Your password still works after both, as the long way in.</source>
-            <translation type="unfinished" />
+            <translation>평소에는 YubiKey로 PC를 시작합니다. 키를 잃어버렸거나 집에 두고 왔을 때는 TPM 및 PIN으로 들어갑니다. 둘 다 안 될 때도 암호로 들어갈 수 있습니다.</translation>
         </message>
         <message>
             <source>YubiKey first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey 먼저, 그다음 암호.</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. Your password still works if the key is lost or left at home.</source>
-            <translation type="unfinished" />
+            <translation>평소에는 YubiKey로 PC를 시작합니다. 키를 잃어버렸거나 집에 두고 왔을 때도 암호로 들어갈 수 있습니다.</translation>
         </message>
         <message>
             <source>PIN first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>PIN 먼저, 그다음 암호.</translation>
         </message>
         <message>
             <source>Start-up asks for your PIN, checked by this PC's chip. Your password still works if the chip won't open the disk.</source>
-            <translation type="unfinished" />
+            <translation>시작할 때 이 PC의 칩이 확인하는 PIN을 요구합니다. 칩이 디스크를 열지 못하면 암호로 들어갈 수 있습니다.</translation>
         </message>
         <message>
             <source>Password only.</source>
-            <translation type="unfinished" />
+            <translation>암호만.</translation>
         </message>
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
-            <translation type="unfinished" />
+            <translation>지금처럼 시작할 때 계속 디스크 암호를 요구합니다.</translation>
         </message>
     </context>
     <context>
         <name>ProtectWindow</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>그냥 가정용 PC</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>일상</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>이동 중</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>최고 수준 보호</translation>
         </message>
         <message>
             <source>Your needs</source>
-            <translation type="unfinished" />
+            <translation>내 요구 사항</translation>
         </message>
         <message>
             <source>Check this PC</source>
-            <translation type="unfinished" />
+            <translation>이 PC 확인</translation>
         </message>
         <message>
             <source>Your plan</source>
-            <translation type="unfinished" />
+            <translation>내 계획</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -15691,7 +16225,7 @@
         </message>
         <message>
             <source>Start-up unlock</source>
-            <translation type="unfinished" />
+            <translation>시작 시 잠금 해제</translation>
         </message>
         <message>
             <source>Recovery</source>
@@ -15699,31 +16233,31 @@
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>긴급 잠금</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>절전이 콜드 상태로 전환</translation>
         </message>
         <message>
             <source>Finish</source>
-            <translation type="unfinished" />
+            <translation>완료</translation>
         </message>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>이 PC 보호</translation>
         </message>
         <message>
             <source>your YubiKey and PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey와 PIN</translation>
         </message>
         <message>
             <source>your start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>시작 PIN</translation>
         </message>
         <message>
             <source>your disk password</source>
-            <translation type="unfinished" />
+            <translation>디스크 암호</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15731,7 +16265,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3시간</translation>
         </message>
         <message>
             <source>%1 minutes</source>
@@ -15743,30 +16277,30 @@
         </message>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>관리자 암호를 입력하지 않아 아무것도 변경되지 않았습니다.</translation>
         </message>
     </context>
     <context>
         <name>ProtectYubiKeyPage</name>
         <message>
             <source>Step 6 of 10, part 1 of 2</source>
-            <translation type="unfinished" />
+            <translation>10단계 중 6단계, 2부 중 1부</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>10단계 중 6단계</translation>
         </message>
         <message>
             <source>Add a backup YubiKey</source>
-            <translation type="unfinished" />
+            <translation>예비 YubiKey 추가</translation>
         </message>
         <message>
             <source>Set up your YubiKey</source>
-            <translation type="unfinished" />
+            <translation>YubiKey 설정</translation>
         </message>
         <message>
             <source>Two parts together: a key you carry and a PIN only you know. Either one alone opens nothing.</source>
-            <translation type="unfinished" />
+            <translation>두 가지가 함께 필요합니다: 가지고 다니는 키와 나만 아는 PIN. 하나만으로는 아무것도 열리지 않습니다.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15774,55 +16308,55 @@
         </message>
         <message>
             <source>Link the key</source>
-            <translation type="unfinished" />
+            <translation>키 연결</translation>
         </message>
         <message>
             <source>Plug in your backup key</source>
-            <translation type="unfinished" />
+            <translation>예비 키를 꽂으세요</translation>
         </message>
         <message>
             <source>Plug in your key</source>
-            <translation type="unfinished" />
+            <translation>키를 꽂으세요</translation>
         </message>
         <message>
             <source>Type the key's PIN</source>
-            <translation type="unfinished" />
+            <translation>키의 PIN 입력</translation>
         </message>
         <message>
             <source>Touch the key</source>
-            <translation type="unfinished" />
+            <translation>키 터치</translation>
         </message>
         <message>
             <source>Add a backup key (recommended)</source>
-            <translation type="unfinished" />
+            <translation>예비 키 추가(권장)</translation>
         </message>
         <message>
             <source>%1 found</source>
-            <translation type="unfinished" />
+            <translation>%1 찾음</translation>
         </message>
         <message>
             <source>%1 keys found. Leave only the one to link plugged in</source>
-            <translation type="unfinished" />
+            <translation>키 %1개를 찾았습니다. 연결할 키 하나만 꽂아 두세요</translation>
         </message>
         <message>
             <source>Unplug the first key, then plug in the backup one</source>
-            <translation type="unfinished" />
+            <translation>첫 번째 키를 뽑은 다음 예비 키를 꽂으세요</translation>
         </message>
         <message>
             <source>Any USB port. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>아무 USB 포트나 사용하세요. YubiKey 5 또는 모든 FIDO2 키를 사용할 수 있습니다</translation>
         </message>
         <message>
             <source>Kept on the key itself, so it works on any PC. A new key with no PIN takes this one</source>
-            <translation type="unfinished" />
+            <translation>키 자체에 저장되므로 모든 PC에서 작동합니다. PIN이 없는 새 키에는 이 PIN이 설정됩니다</translation>
         </message>
         <message>
             <source>The key flashes. Touch it to link it to this disk, then once more to check</source>
-            <translation type="unfinished" />
+            <translation>키가 깜박입니다. 터치하여 이 디스크에 연결한 다음 확인을 위해 한 번 더 터치하세요</translation>
         </message>
         <message>
             <source>A second key kept somewhere safe, in case this one is lost</source>
-            <translation type="unfinished" />
+            <translation>이 키를 잃어버릴 경우에 대비해 안전한 곳에 보관하는 두 번째 키</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -15830,39 +16364,39 @@
         </message>
         <message>
             <source>Key PIN</source>
-            <translation type="unfinished" />
+            <translation>키 PIN</translation>
         </message>
         <message>
             <source>Add a backup key</source>
-            <translation type="unfinished" />
+            <translation>예비 키 추가</translation>
         </message>
         <message>
             <source>Touch your key now</source>
-            <translation type="unfinished" />
+            <translation>지금 키를 터치하세요</translation>
         </message>
         <message>
             <source>Waiting for the key</source>
-            <translation type="unfinished" />
+            <translation>키를 기다리는 중</translation>
         </message>
         <message>
             <source>A thief who has the PC and has watched you type your PIN</source>
-            <translation type="unfinished" />
+            <translation>PC를 가지고 있고 PIN 입력하는 모습을 본 도둑</translation>
         </message>
         <message>
             <source>Someone who has stolen your key but doesn't know the PIN</source>
-            <translation type="unfinished" />
+            <translation>키를 훔쳤지만 PIN을 모르는 사람</translation>
         </message>
         <message>
             <source>Guessing on another computer: the key itself counts wrong PINs and locks after 8</source>
-            <translation type="unfinished" />
+            <translation>다른 컴퓨터에서 추측: 키 자체가 잘못된 PIN을 세어 8번 후 잠깁니다</translation>
         </message>
         <message>
             <source>The disk key is sealed with a secret that never leaves the YubiKey. At start-up the PC asks the key to unseal it, and the key only answers after the right PIN and a touch from a real finger.</source>
-            <translation type="unfinished" />
+            <translation>디스크 키는 YubiKey 밖으로 나가지 않는 비밀 값으로 봉인됩니다. 시작할 때 PC가 키에 봉인 해제를 요청하며, 키는 올바른 PIN과 실제 손가락의 터치가 있을 때만 응답합니다.</translation>
         </message>
         <message>
             <source>Keep the backup key and recovery key apart from the PC. If someone takes the laptop and its bag, the key in the bag goes with it.</source>
-            <translation type="unfinished" />
+            <translation>예비 키와 복구 키는 PC와 따로 보관하세요. 누군가 노트북을 가방째 가져가면 가방 속 키도 함께 사라집니다.</translation>
         </message>
     </context>
     <context>
@@ -16389,22 +16923,6 @@
             <translation>이전 버전, 안전 모드, 복구 도구입니다. 이 PC에 Wild OS 사본이 있으면 사용할 수 있습니다.</translation>
         </message>
         <message>
-            <source>Back up your files</source>
-            <translation>파일 백업</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files, last done %1 at %2.</source>
-            <translation>복원 지점은 시스템만 보호합니다. 백업은 파일을 보관하며, 마지막 백업은 %1 %2입니다.</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files.</source>
-            <translation>복원 지점은 시스템만 보호합니다. 백업은 파일을 보관합니다.</translation>
-        </message>
-        <message>
-            <source>Open Backup</source>
-            <translation>백업 열기</translation>
-        </message>
-        <message>
             <source>Restore points stay on this PC, inside the encrypted disk.</source>
             <translation>복원 지점은 암호화된 디스크 안의 이 PC에 보관됩니다.</translation>
         </message>
@@ -16447,6 +16965,18 @@
         <message>
             <source>Save</source>
             <translation>저장</translation>
+        </message>
+        <message>
+            <source>Your own files</source>
+            <translation>내 파일</translation>
+        </message>
+        <message>
+            <source>Restore points cover the system only. Rewind and Backup keep earlier versions of your files.</source>
+            <translation>복원 지점은 시스템만 다룹니다. 되감기와 백업은 파일의 이전 버전을 보관합니다.</translation>
+        </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>백업 및 되감기</translation>
         </message>
     </context>
     <context>
@@ -16670,223 +17200,223 @@
         <name>ScreenSaverPage</name>
         <message>
             <source>30 seconds</source>
-            <translation type="unfinished">30초</translation>
+            <translation>30초</translation>
         </message>
         <message>
             <source>1 minute</source>
-            <translation type="unfinished">1분</translation>
+            <translation>1분</translation>
         </message>
         <message>
             <source>2 minutes</source>
-            <translation type="unfinished" />
+            <translation>2분</translation>
         </message>
         <message>
             <source>5 minutes</source>
-            <translation type="unfinished" />
+            <translation>5분</translation>
         </message>
         <message>
             <source>Slow</source>
-            <translation type="unfinished" />
+            <translation>느리게</translation>
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished">보통</translation>
+            <translation>보통</translation>
         </message>
         <message>
             <source>Fast</source>
-            <translation type="unfinished" />
+            <translation>빠르게</translation>
         </message>
         <message>
             <source>Follow the theme</source>
-            <translation type="unfinished" />
+            <translation>테마 따르기</translation>
         </message>
         <message>
             <source>Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Sunset</source>
-            <translation type="unfinished" />
+            <translation>석양</translation>
         </message>
         <message>
             <source>Ocean</source>
-            <translation type="unfinished" />
+            <translation>바다</translation>
         </message>
         <message>
             <source>Forest</source>
-            <translation type="unfinished" />
+            <translation>숲</translation>
         </message>
         <message>
             <source>Pictures</source>
-            <translation type="unfinished">사진</translation>
+            <translation>사진</translation>
         </message>
         <message>
             <source>All Wild OS wallpapers</source>
-            <translation type="unfinished" />
+            <translation>모든 Wild OS 배경 화면</translation>
         </message>
         <message>
             <source>Only the one in use</source>
-            <translation type="unfinished" />
+            <translation>사용 중인 배경 화면만</translation>
         </message>
         <message>
             <source>Change every</source>
-            <translation type="unfinished" />
+            <translation>변경 간격</translation>
         </message>
         <message>
             <source>Clock</source>
-            <translation type="unfinished">시계</translation>
+            <translation>시계</translation>
         </message>
         <message>
             <source>Folder</source>
-            <translation type="unfinished" />
+            <translation>폴더</translation>
         </message>
         <message>
             <source>Lights up</source>
-            <translation type="unfinished" />
+            <translation>빛나는 간격</translation>
         </message>
         <message>
             <source>Every 20 seconds</source>
-            <translation type="unfinished" />
+            <translation>20초마다</translation>
         </message>
         <message>
             <source>Every 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>30초마다</translation>
         </message>
         <message>
             <source>Every minute</source>
-            <translation type="unfinished" />
+            <translation>1분마다</translation>
         </message>
         <message>
             <source>Every 2 minutes</source>
-            <translation type="unfinished" />
+            <translation>2분마다</translation>
         </message>
         <message>
             <source>Every 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>5분마다</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">안 함</translation>
+            <translation>안 함</translation>
         </message>
         <message>
             <source>Grid</source>
-            <translation type="unfinished" />
+            <translation>격자</translation>
         </message>
         <message>
             <source>Colours</source>
-            <translation type="unfinished">색</translation>
+            <translation>색</translation>
         </message>
         <message>
             <source>Speed</source>
-            <translation type="unfinished">속도</translation>
+            <translation>속도</translation>
         </message>
         <message>
             <source>Colour</source>
-            <translation type="unfinished">컬러</translation>
+            <translation>색</translation>
         </message>
         <message>
             <source>Green</source>
-            <translation type="unfinished">초록</translation>
+            <translation>녹색</translation>
         </message>
         <message>
             <source>Theme colour</source>
-            <translation type="unfinished" />
+            <translation>테마 색</translation>
         </message>
         <message>
             <source>Amount</source>
-            <translation type="unfinished" />
+            <translation>양</translation>
         </message>
         <message>
             <source>Sparse to dense</source>
-            <translation type="unfinished" />
+            <translation>적게에서 많게</translation>
         </message>
         <message>
             <source>Rainbow</source>
-            <translation type="unfinished" />
+            <translation>무지개</translation>
         </message>
         <message>
             <source>Temperatures</source>
-            <translation type="unfinished" />
+            <translation>온도</translation>
         </message>
         <message>
             <source>Processor, graphics card and liquid cooler</source>
-            <translation type="unfinished" />
+            <translation>프로세서, 그래픽 카드 및 수랭 쿨러</translation>
         </message>
         <message>
             <source>%1 minutes</source>
-            <translation type="unfinished">%1분</translation>
+            <translation>%1분</translation>
         </message>
         <message>
             <source>Preview</source>
-            <translation type="unfinished" />
+            <translation>미리 보기</translation>
         </message>
         <message>
             <source>Shows the screen saver now, until you press a key or move the mouse</source>
-            <translation type="unfinished" />
+            <translation>키를 누르거나 마우스를 움직일 때까지 지금 화면 보호기를 표시합니다</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>화면 보호기</translation>
         </message>
         <message>
             <source>Shows after a while without using the keyboard or mouse, never over a video or a game</source>
-            <translation type="unfinished" />
+            <translation>키보드나 마우스를 한동안 사용하지 않으면 표시되며, 비디오나 게임 위에는 표시되지 않습니다</translation>
         </message>
         <message>
             <source>On</source>
-            <translation type="unfinished" />
+            <translation>켬</translation>
         </message>
         <message>
             <source>Off</source>
-            <translation type="unfinished">꺼짐</translation>
+            <translation>끔</translation>
         </message>
         <message>
             <source>Start after</source>
-            <translation type="unfinished" />
+            <translation>대기 시간</translation>
         </message>
         <message>
             <source>Ask for my password when I come back</source>
-            <translation type="unfinished" />
+            <translation>돌아올 때 암호 요구</translation>
         </message>
         <message>
             <source>The lock screen shows instead of the desktop</source>
-            <translation type="unfinished" />
+            <translation>바탕 화면 대신 잠금 화면이 표시됩니다</translation>
         </message>
         <message>
             <source>Screen savers</source>
-            <translation type="unfinished" />
+            <translation>화면 보호기</translation>
         </message>
         <message>
             <source>No folder chosen yet</source>
-            <translation type="unfinished" />
+            <translation>아직 선택한 폴더 없음</translation>
         </message>
         <message>
             <source>Change folder</source>
-            <translation type="unfinished" />
+            <translation>폴더 변경</translation>
         </message>
         <message>
             <source>Choose a folder</source>
-            <translation type="unfinished" />
+            <translation>폴더 선택</translation>
         </message>
         <message>
             <source>Screen and sleep</source>
-            <translation type="unfinished">화면 및 절전</translation>
+            <translation>화면 및 절전</translation>
         </message>
         <message>
             <source>When the screen turns off, which ends the screen saver</source>
-            <translation type="unfinished" />
+            <translation>화면이 꺼지면 화면 보호기도 끝납니다</translation>
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">화면 잠금</translation>
+            <translation>화면 잠금</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished">화면이 잠기고 암호를 요구하는 시점</translation>
+            <translation>화면이 잠기고 암호를 요구하는 시점</translation>
         </message>
         <message>
             <source>Choose a folder of pictures</source>
-            <translation type="unfinished" />
+            <translation>사진 폴더 선택</translation>
         </message>
     </context>
     <context>
@@ -17131,6 +17661,13 @@
         </message>
     </context>
     <context>
+        <name>SecurityKeys</name>
+        <message>
+            <source>Wild OS couldn't change your security keys.</source>
+            <translation>Wild OS에서 보안 키를 변경할 수 없습니다.</translation>
+        </message>
+    </context>
+    <context>
         <name>Shortcuts</name>
         <message>
             <source>Desktop</source>
@@ -17278,39 +17815,39 @@
         </message>
         <message>
             <source>Open the Start button's menu</source>
-            <translation type="unfinished" />
+            <translation>시작 단추 메뉴 열기</translation>
         </message>
         <message>
             <source>Open quick settings</source>
-            <translation type="unfinished" />
+            <translation>빠른 설정 열기</translation>
         </message>
         <message>
             <source>Open the calendar and notifications</source>
-            <translation type="unfinished" />
+            <translation>달력 및 알림 열기</translation>
         </message>
         <message>
             <source>Maximise the window, or snap it up</source>
-            <translation type="unfinished" />
+            <translation>창 최대화 또는 위쪽으로 맞추기</translation>
         </message>
         <message>
             <source>Restore or minimise the window, or snap it down</source>
-            <translation type="unfinished" />
+            <translation>창 복원 또는 최소화, 또는 아래쪽으로 맞추기</translation>
         </message>
         <message>
             <source>Minimise every window but the one in use</source>
-            <translation type="unfinished" />
+            <translation>사용 중인 창을 제외한 모든 창 최소화</translation>
         </message>
         <message>
             <source>Minimise every window</source>
-            <translation type="unfinished" />
+            <translation>모든 창 최소화</translation>
         </message>
         <message>
             <source>Bring back the minimised windows</source>
-            <translation type="unfinished" />
+            <translation>최소화한 창 다시 표시</translation>
         </message>
         <message>
             <source>Save a screenshot of the whole screen</source>
-            <translation type="unfinished" />
+            <translation>전체 화면 스크린샷 저장</translation>
         </message>
         <message>
             <source>Open notifications</source>
@@ -17632,24 +18169,12 @@
             <translation>PIN</translation>
         </message>
         <message>
-            <source>Signs you in and unlocks the lock screen. Your password still works.</source>
-            <translation>로그인하고 잠금 화면을 해제합니다. 암호도 계속 사용할 수 있습니다.</translation>
-        </message>
-        <message>
-            <source>A short number that signs you in and unlocks the lock screen instead of your password</source>
-            <translation>암호 대신 로그인하고 잠금 화면을 해제하는 짧은 숫자</translation>
-        </message>
-        <message>
             <source>Remove</source>
             <translation>제거</translation>
         </message>
         <message>
             <source>Security key</source>
             <translation>보안 키</translation>
-        </message>
-        <message>
-            <source>Sign in with a USB or NFC key, like a YubiKey</source>
-            <translation>YubiKey 같은 USB 또는 NFC 키로 로그인</translation>
         </message>
         <message>
             <source>Add</source>
@@ -17762,18 +18287,6 @@
         <message>
             <source>Close</source>
             <translation>닫기</translation>
-        </message>
-        <message>
-            <source>Security keys aren't ready yet</source>
-            <translation>보안 키를 아직 사용할 수 없습니다</translation>
-        </message>
-        <message>
-            <source>Wild OS can't sign in with a USB or NFC security key yet. Your password, and your fingerprint if you set one up, keep working as they do now.</source>
-            <translation>Wild OS는 아직 USB 또는 NFC 보안 키로 로그인할 수 없습니다. 암호와 설정한 지문은 지금처럼 계속 작동합니다.</translation>
-        </message>
-        <message>
-            <source>OK</source>
-            <translation>확인</translation>
         </message>
         <message>
             <source>Open your saved passwords</source>
@@ -17902,6 +18415,78 @@
         <message>
             <source>Unlocks the lock screen. The sign-in screen asks for your password while Advanced protection's "Fingerprint and PIN need your password sometimes" is on.</source>
             <translation>잠금 화면을 해제합니다. 고급 보호의 "지문과 PIN에 가끔 암호 필요"이(가) 켜져 있는 동안 로그인 화면은 암호를 요구합니다.</translation>
+        </message>
+        <message>
+            <source>Signs you in, unlocks the lock screen and approves admin prompts. Your password still works.</source>
+            <translation>로그인, 잠금 화면 해제, 관리자 확인 창 승인에 사용합니다. 암호도 계속 사용할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>A short number that signs you in, unlocks the lock screen and approves admin prompts instead of your password</source>
+            <translation>암호 대신 로그인, 잠금 화면 해제, 관리자 확인 창 승인에 사용하는 짧은 숫자</translation>
+        </message>
+        <message>
+            <source>Sign in with a USB key, like a YubiKey</source>
+            <translation>YubiKey 같은 USB 키로 로그인</translation>
+        </message>
+        <message>
+            <source>Plug in your key, leave the password empty and press Enter, then touch the key. Works at sign-in, the lock screen and admin prompts.</source>
+            <translation>키를 꽂고 암호 칸을 비운 채 Enter 키를 누른 다음 키를 터치하세요. 로그인, 잠금 화면, 관리자 확인 창에서 작동합니다.</translation>
+        </message>
+        <message>
+            <source>Security key added</source>
+            <translation>보안 키 추가됨</translation>
+        </message>
+        <message>
+            <source>To sign in with %1, plug it in, leave the password empty, press Enter and touch the key. It also gets past USB protection on any port.</source>
+            <translation>%1(으)로 로그인하려면 키를 꽂고 암호 칸을 비운 채 Enter 키를 누르고 키를 터치하세요. 어느 포트에서든 USB 보호도 통과합니다.</translation>
+        </message>
+        <message>
+            <source>Security key removed</source>
+            <translation>보안 키 제거됨</translation>
+        </message>
+        <message>
+            <source>%1 no longer signs you in.</source>
+            <translation>%1(으)로 더 이상 로그인할 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>The security key was not removed</source>
+            <translation>보안 키가 제거되지 않았습니다</translation>
+        </message>
+        <message>
+            <source>Add a security key</source>
+            <translation>보안 키 추가</translation>
+        </message>
+        <message>
+            <source>Touch your security key now. It blinks while it waits.</source>
+            <translation>지금 보안 키를 터치하세요. 기다리는 동안 깜박입니다.</translation>
+        </message>
+        <message>
+            <source>Your key is plugged in. Select Add, approve with your password, then touch the key when it blinks.</source>
+            <translation>키가 꽂혀 있습니다. 추가를 선택하고 암호로 승인한 다음 키가 깜박이면 터치하세요.</translation>
+        </message>
+        <message>
+            <source>Plug your security key into any USB port. A YubiKey or any FIDO2 key works.</source>
+            <translation>보안 키를 아무 USB 포트에나 꽂으세요. YubiKey 또는 모든 FIDO2 키를 사용할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Your password, PIN and fingerprint keep working. A key that is lost can be removed here.</source>
+            <translation>암호, PIN, 지문은 계속 작동합니다. 잃어버린 키는 여기에서 제거할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Your security keys</source>
+            <translation>내 보안 키</translation>
+        </message>
+        <message>
+            <source>Each one signs you in on its own. Remove any you no longer have; your password always works.</source>
+            <translation>각 키만으로 로그인할 수 있습니다. 더 이상 가지고 있지 않은 키는 제거하세요. 암호는 항상 작동합니다.</translation>
+        </message>
+        <message>
+            <source>Added %1</source>
+            <translation>%1 추가됨</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1 제거</translation>
         </message>
     </context>
     <context>
@@ -18175,31 +18760,31 @@
         </message>
         <message>
             <source>Left channel</source>
-            <translation type="unfinished" />
+            <translation>왼쪽 채널</translation>
         </message>
         <message>
             <source>Balance for the left speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>왼쪽 스피커 또는 이어버드 균형</translation>
         </message>
         <message>
             <source>Right channel</source>
-            <translation type="unfinished" />
+            <translation>오른쪽 채널</translation>
         </message>
         <message>
             <source>Balance for the right speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>오른쪽 스피커 또는 이어버드 균형</translation>
         </message>
         <message>
             <source>Show media controls with the volume</source>
-            <translation type="unfinished" />
+            <translation>볼륨과 함께 미디어 컨트롤 표시</translation>
         </message>
         <message>
             <source>When you change the volume while something is playing, show what is playing above the volume bar</source>
-            <translation type="unfinished" />
+            <translation>재생 중에 볼륨을 변경하면 볼륨 막대 위에 재생 중인 항목을 표시합니다</translation>
         </message>
         <message>
             <source>Input volume</source>
-            <translation type="unfinished" />
+            <translation>입력 볼륨</translation>
         </message>
     </context>
     <context>
@@ -18485,35 +19070,35 @@
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">제거</translation>
+            <translation>제거</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished">%1 제거</translation>
+            <translation>%1 제거</translation>
         </message>
         <message>
             <source>Apps that offer to start with Wild OS appear here, each with a switch. Add an app to start one yourself.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS와 함께 시작하겠다고 제안하는 앱이 각각 스위치와 함께 여기에 표시됩니다. 직접 시작할 앱을 추가할 수도 있습니다.</translation>
         </message>
         <message>
             <source>Add an app</source>
-            <translation type="unfinished">앱 추가</translation>
+            <translation>앱 추가</translation>
         </message>
         <message>
             <source>Add an app to start when you sign in</source>
-            <translation type="unfinished" />
+            <translation>로그인할 때 시작할 앱 추가</translation>
         </message>
         <message>
             <source>Search apps</source>
-            <translation type="unfinished">앱 검색</translation>
+            <translation>앱 검색</translation>
         </message>
         <message>
             <source>No apps match</source>
-            <translation type="unfinished">일치하는 앱이 없습니다</translation>
+            <translation>일치하는 앱 없음</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished">취소</translation>
+            <translation>취소</translation>
         </message>
     </context>
     <context>
@@ -18768,23 +19353,23 @@
         </message>
         <message>
             <source>%1, %2 free</source>
-            <translation type="unfinished" />
+            <translation>%1, %2 사용 가능</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>펜 및 터치</translation>
         </message>
         <message>
             <source>Touch</source>
-            <translation type="unfinished">터치</translation>
+            <translation>터치</translation>
         </message>
         <message>
             <source>Pen</source>
-            <translation type="unfinished" />
+            <translation>펜</translation>
         </message>
         <message>
             <source>No pen or touch input</source>
-            <translation type="unfinished" />
+            <translation>펜 또는 터치 입력 없음</translation>
         </message>
     </context>
     <context>
@@ -19317,11 +19902,11 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>입력 방법</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>중국어, 일본어, 한국어, 벵골어, 힌디어, 베트남어 등</translation>
         </message>
     </context>
     <context>
@@ -19654,7 +20239,7 @@
         </message>
         <message>
             <source>Scrolling speed</source>
-            <translation type="unfinished" />
+            <translation>스크롤 속도</translation>
         </message>
     </context>
     <context>
@@ -19708,51 +20293,51 @@
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>입력 방법을 다운로드해야 합니다</translation>
         </message>
         <message>
             <source>This takes a minute.</source>
-            <translation type="unfinished">1분 정도 걸립니다.</translation>
+            <translation>1분 정도 걸립니다.</translation>
         </message>
         <message>
             <source>Wild OS downloads it once, then Windows key + Space switches to it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS에서 한 번만 다운로드하면 Windows 키 + Space로 전환할 수 있습니다.</translation>
         </message>
         <message>
             <source>Download</source>
-            <translation type="unfinished">다운로드</translation>
+            <translation>다운로드</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>입력 방법</translation>
         </message>
         <message>
             <source>For languages typed on the English keys. Add one and Windows key + Space switches to it, like any keyboard layout.</source>
-            <translation type="unfinished" />
+            <translation>영문 키로 입력하는 언어용입니다. 추가하면 다른 키보드 레이아웃처럼 Windows 키 + Space로 전환할 수 있습니다.</translation>
         </message>
         <message>
             <source>Added</source>
-            <translation type="unfinished" />
+            <translation>추가됨</translation>
         </message>
         <message>
             <source>Needs a download</source>
-            <translation type="unfinished" />
+            <translation>다운로드 필요</translation>
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">제거</translation>
+            <translation>제거</translation>
         </message>
         <message>
             <source>Add</source>
-            <translation type="unfinished">추가</translation>
+            <translation>추가</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished">%1 제거</translation>
+            <translation>%1 제거</translation>
         </message>
         <message>
             <source>Add %1</source>
-            <translation type="unfinished" />
+            <translation>%1 추가</translation>
         </message>
     </context>
     <context>
@@ -20294,93 +20879,93 @@
         </message>
         <message>
             <source>Updates are paused</source>
-            <translation type="unfinished" />
+            <translation>업데이트가 일시 중지됨</translation>
         </message>
         <message>
             <source>Updates will resume on %1.</source>
-            <translation type="unfinished" />
+            <translation>업데이트가 %1에 다시 시작됩니다.</translation>
         </message>
         <message>
             <source>Resume updates</source>
-            <translation type="unfinished" />
+            <translation>업데이트 다시 시작</translation>
         </message>
         <message>
             <source>Pause updates</source>
-            <translation type="unfinished" />
+            <translation>업데이트 일시 중지</translation>
         </message>
         <message>
             <source>Paused until %1</source>
-            <translation type="unfinished" />
+            <translation>%1까지 일시 중지됨</translation>
         </message>
         <message>
             <source>Stop checking for and installing updates for a while</source>
-            <translation type="unfinished" />
+            <translation>한동안 업데이트 확인 및 설치 중지</translation>
         </message>
         <message>
             <source>Pause for 1 week</source>
-            <translation type="unfinished" />
+            <translation>1주 동안 일시 중지</translation>
         </message>
         <message numerus="yes">
             <source>Pause for %n weeks</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>%n주 동안 일시 중지</numerusform>
             </translation>
         </message>
         <message>
             <source>Install updates automatically</source>
-            <translation type="unfinished" />
+            <translation>자동으로 업데이트 설치</translation>
         </message>
         <message>
             <source>Wild OS updates download and install in the background. You only choose when to restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS 업데이트는 백그라운드에서 다운로드되고 설치됩니다. 다시 시작할 시기만 선택하면 됩니다.</translation>
         </message>
         <message>
             <source>Wild OS finds updates and waits for you to install them.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS가 업데이트를 찾고 설치할 때까지 기다립니다.</translation>
         </message>
         <message>
             <source>Active hours</source>
-            <translation type="unfinished" />
+            <translation>사용 시간</translation>
         </message>
         <message>
             <source>Wild OS won't restart for updates between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>%1부터 %2까지는 Wild OS가 업데이트를 위해 다시 시작하지 않습니다.</translation>
         </message>
         <message>
             <source>Set from when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>이 PC를 사용하는 시간을 기준으로 설정됩니다.</translation>
         </message>
         <message>
             <source>These change once Wild OS learns when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS가 이 PC를 사용하는 시간을 파악하면 변경됩니다.</translation>
         </message>
         <message>
             <source>Adjust active hours</source>
-            <translation type="unfinished" />
+            <translation>사용 시간 조정</translation>
         </message>
         <message>
             <source>Automatically</source>
-            <translation type="unfinished">자동</translation>
+            <translation>자동</translation>
         </message>
         <message>
             <source>Manually</source>
-            <translation type="unfinished" />
+            <translation>수동</translation>
         </message>
         <message>
             <source>Start and end time</source>
-            <translation type="unfinished" />
+            <translation>시작 및 종료 시간</translation>
         </message>
         <message>
             <source>Start time</source>
-            <translation type="unfinished" />
+            <translation>시작 시간</translation>
         </message>
         <message>
             <source>to</source>
-            <translation type="unfinished" />
+            <translation>~</translation>
         </message>
         <message>
             <source>End time</source>
-            <translation type="unfinished" />
+            <translation>종료 시간</translation>
         </message>
     </context>
     <context>
@@ -20535,7 +21120,7 @@
         </message>
         <message>
             <source>Something already installed on this PC is in the way of the updates. The technical details below name it.</source>
-            <translation type="unfinished" />
+            <translation>이 PC에 이미 설치된 항목이 업데이트를 방해하고 있습니다. 아래 기술 세부 정보에 그 이름이 나와 있습니다.</translation>
         </message>
     </context>
     <context>
@@ -20845,7 +21430,7 @@
         <name>WindowsGames</name>
         <message>
             <source>Windows drive</source>
-            <translation type="unfinished" />
+            <translation>Windows 드라이브</translation>
         </message>
         <message>
             <source>Drive</source>
@@ -20853,7 +21438,7 @@
         </message>
         <message>
             <source>%1 (%2 GB)</source>
-            <translation type="unfinished" />
+            <translation>%1(%2GB)</translation>
         </message>
         <message>
             <source>The setting could not be changed.</source>
@@ -20861,23 +21446,23 @@
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>먼저 Store에서 Steam을 설치하고 한 번 여세요.</translation>
         </message>
         <message>
             <source>The download did not match what Wild OS expects, so it was not used. Try again later.</source>
-            <translation type="unfinished" />
+            <translation>다운로드한 파일이 Wild OS가 예상한 것과 일치하지 않아 사용하지 않았습니다. 나중에 다시 시도하세요.</translation>
         </message>
         <message>
             <source>Wild OS Proton could not be downloaded. Check you're online and try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Proton을 다운로드할 수 없습니다. 온라인 상태인지 확인하고 다시 시도하세요.</translation>
         </message>
         <message>
             <source>Windows left this drive hibernated, because Fast Startup is on. In Windows, open Control Panel, Power Options, "Choose what the power buttons do", untick "Turn on fast startup" and shut down. Then try again.</source>
-            <translation type="unfinished" />
+            <translation>빠른 시작이 켜져 있어서 Windows가 이 드라이브를 최대 절전 상태로 두었습니다. Windows에서 제어판, 전원 옵션, "전원 단추 작동 설정"을 열고 "빠른 시작 켜기"를 선택 해제한 다음 시스템을 종료하세요. 그런 다음 다시 시도하세요.</translation>
         </message>
         <message>
             <source>Windows did not shut down cleanly last time. Start Windows, shut it down normally, then try again.</source>
-            <translation type="unfinished" />
+            <translation>지난번에 Windows가 정상적으로 종료되지 않았습니다. Windows를 시작하고 평소처럼 종료한 다음 다시 시도하세요.</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
@@ -20885,42 +21470,42 @@
         </message>
         <message>
             <source>The drive could not be set up.</source>
-            <translation type="unfinished" />
+            <translation>드라이브를 설정할 수 없습니다.</translation>
         </message>
         <message>
             <source>The drive could not be changed.</source>
-            <translation type="unfinished" />
+            <translation>드라이브를 변경할 수 없습니다.</translation>
         </message>
     </context>
     <context>
         <name>WindowsGamesSection</name>
         <message>
             <source>Windows games</source>
-            <translation type="unfinished" />
+            <translation>Windows 게임</translation>
         </message>
         <message>
             <source>Wild OS Proton</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Proton</translation>
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>먼저 Store에서 Steam을 설치하고 한 번 여세요.</translation>
         </message>
         <message>
             <source>Setting it up…</source>
-            <translation type="unfinished" />
+            <translation>설정하는 중…</translation>
         </message>
         <message>
             <source>Downloading… %1%</source>
-            <translation type="unfinished" />
+            <translation>다운로드 중… %1%</translation>
         </message>
         <message>
             <source>Installed. Mods load, games start with a current Microsoft C++ runtime, and HDR works on an HDR screen, with nothing to type in Steam.</source>
-            <translation type="unfinished" />
+            <translation>설치되었습니다. 모드가 로드되고, 게임이 최신 Microsoft C++ 런타임으로 시작되며, HDR 화면에서 HDR이 작동합니다. Steam에서 따로 입력할 것은 없습니다.</translation>
         </message>
         <message>
             <source>Runs Windows games the way they run on Windows: mods load, HDR works on an HDR screen, and known problems are fixed for you. A %1 MB download.</source>
-            <translation type="unfinished" />
+            <translation>Windows 게임을 Windows에서처럼 실행합니다. 모드가 로드되고, HDR 화면에서 HDR이 작동하며, 알려진 문제가 자동으로 해결됩니다. %1MB 다운로드.</translation>
         </message>
         <message>
             <source>Installed</source>
@@ -20928,19 +21513,19 @@
         </message>
         <message>
             <source>Install</source>
-            <translation type="unfinished" />
+            <translation>설치</translation>
         </message>
         <message>
             <source>Use it for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>모든 Windows 게임에 사용</translation>
         </message>
         <message>
             <source>Steam picks this up once you close it.</source>
-            <translation type="unfinished" />
+            <translation>Steam을 닫으면 적용됩니다.</translation>
         </message>
         <message>
             <source>Steam runs every Windows game with Wild OS Proton unless you choose another in a game's Properties.</source>
-            <translation type="unfinished" />
+            <translation>게임 속성에서 다른 것을 선택하지 않는 한 Steam은 모든 Windows 게임을 Wild OS Proton으로 실행합니다.</translation>
         </message>
         <message>
             <source>On</source>
@@ -20952,45 +21537,45 @@
         </message>
         <message>
             <source>Use Wild OS Proton for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>모든 Windows 게임에 Wild OS Proton 사용</translation>
         </message>
         <message>
             <source>HDR in games</source>
-            <translation type="unfinished" />
+            <translation>게임의 HDR</translation>
         </message>
         <message>
             <source>While HDR is on in Display, games that support it can use it. Turn HDR on in the game's own settings too.</source>
-            <translation type="unfinished" />
+            <translation>디스플레이에서 HDR이 켜져 있는 동안 지원하는 게임에서 HDR을 사용할 수 있습니다. 게임 자체 설정에서도 HDR을 켜세요.</translation>
         </message>
         <message>
             <source>Games installed in Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows에 설치된 게임</translation>
         </message>
         <message>
             <source>Steam plays the games on these drives without copying them, with their Windows settings and saves. Games you install or remove in Windows show up here the next time you sign in.</source>
-            <translation type="unfinished" />
+            <translation>Steam은 이 드라이브의 게임을 복사하지 않고 Windows 설정과 저장 파일 그대로 실행합니다. Windows에서 설치하거나 제거한 게임은 다음에 로그인할 때 여기에 반영됩니다.</translation>
         </message>
         <message>
             <source>Not used for games.</source>
-            <translation type="unfinished" />
+            <translation>게임에 사용하지 않음.</translation>
         </message>
         <message>
             <source>No Steam games installed on it.</source>
-            <translation type="unfinished" />
+            <translation>설치된 Steam 게임이 없습니다.</translation>
         </message>
         <message numerus="yes">
             <source>%n game(s) in Steam</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>Steam의 게임 %n개</numerusform>
             </translation>
         </message>
         <message>
             <source>Stop using</source>
-            <translation type="unfinished" />
+            <translation>사용 중지</translation>
         </message>
         <message>
             <source>Use for games</source>
-            <translation type="unfinished" />
+            <translation>게임에 사용</translation>
         </message>
     </context>
     <context>
@@ -21692,51 +22277,51 @@
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>Intel 내장 그래픽</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>그래픽 카드</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows용 그래픽</translation>
         </message>
         <message>
             <source>Off. Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>꺼짐. Windows가 프로세서로 화면을 그립니다.</translation>
         </message>
         <message>
             <source>Windows gets it after this PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>이 PC를 다시 시작하면 Windows에 할당됩니다.</translation>
         </message>
         <message>
             <source>Windows has a share of the built-in graphics.</source>
-            <translation type="unfinished" />
+            <translation>Windows가 내장 그래픽의 일부를 사용합니다.</translation>
         </message>
         <message>
             <source>Windows has the %1. Wild OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>Windows가 %1을(를) 사용합니다. 그동안 Wild OS는 이를 사용할 수 없으며, Windows는 디스크에 저장하지 않고 종료됩니다.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>다음에 Windows가 시작될 때, 열려 있는 Windows 앱이 없으면 내장 그래픽의 일부가 Windows에 할당됩니다.</translation>
         </message>
         <message>
             <source>Windows gets the %1 when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>다음에 Windows가 시작될 때, 열려 있는 Windows 앱이 없으면 %1이(가) Windows에 할당됩니다.</translation>
         </message>
         <message>
             <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>이 PC에서는 자동으로 공유되는 것이 없습니다. Windows에 넘겨줄, Wild OS가 사용하지 않는 그래픽 장치를 선택하세요.</translation>
         </message>
         <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>이 PC에는 Windows가 공유할 수 있는 그래픽이 없어서 Windows가 프로세서로 화면을 그립니다.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>Windows에 %1 할당</translation>
         </message>
     </context>
     <context>

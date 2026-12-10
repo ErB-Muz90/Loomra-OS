@@ -91,6 +91,10 @@
             <source>Approve on your phone</source>
             <translation>在手機上核准</translation>
         </message>
+        <message>
+            <source>Touch your security key.</source>
+            <translation>請觸碰您的安全性金鑰。</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -708,6 +712,22 @@
         <message>
             <source>No</source>
             <translation>否</translation>
+        </message>
+        <message>
+            <source>Your password or PIN (%1)</source>
+            <translation>您的密碼或 PIN (%1)</translation>
+        </message>
+        <message>
+            <source>Password or PIN for %1</source>
+            <translation>%1 的密碼或 PIN</translation>
+        </message>
+        <message>
+            <source>Administrator password or PIN (%1)</source>
+            <translation>系統管理員密碼或 PIN (%1)</translation>
+        </message>
+        <message>
+            <source>Or plug in your security key, leave this empty and select Yes.</source>
+            <translation>或插入您的安全性金鑰，將此欄留空並選取「是」。</translation>
         </message>
     </context>
     <context>

@@ -98,6 +98,10 @@
             <source>Details</source>
             <translation>వివరాలు</translation>
         </message>
+        <message>
+            <source>Rewind</source>
+            <translation>రివైండ్</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -171,6 +175,13 @@
         <message>
             <source>Created</source>
             <translation>సృష్టించిన తేదీ</translation>
+        </message>
+    </context>
+    <context>
+        <name>DetailsView</name>
+        <message>
+            <source>Select all</source>
+            <translation>అన్నీ ఎంచుకో</translation>
         </message>
     </context>
     <context>
@@ -278,6 +289,18 @@
             <source>Type the address as \\computer\folder, such as \\nas\Media</source>
             <translation>చిరునామాను \\computer\folder లాగా టైప్ చేయండి, ఉదాహరణకు \\nas\Media</translation>
         </message>
+        <message>
+            <source>Disc image</source>
+            <translation>డిస్క్ ఇమేజ్</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. Check that you can read it, then try again.</source>
+            <translation>ఈ డిస్క్ ఇమేజ్‌ను తెరవడం సాధ్యం కాలేదు. మీరు దాన్ని చదవగలరో లేదో తనిఖీ చేసి, మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
+            <translation>ఈ డిస్క్ ఇమేజ్‌ను తెరవడం సాధ్యం కాలేదు. ఇది పాడై ఉండవచ్చు, లేదా Wild OS చదవగలిగే రకం డిస్క్ ఇమేజ్ కాకపోవచ్చు.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -307,11 +330,11 @@
         </message>
         <message>
             <source>Select Continue to open it as an administrator. You will be asked for your password.</source>
-            <translation type="unfinished" />
+            <translation>దీన్ని అడ్మినిస్ట్రేటర్‌గా తెరవడానికి కొనసాగించు ఎంచుకోండి. మిమ్మల్ని మీ పాస్‌వర్డ్ అడుగుతారు.</translation>
         </message>
         <message>
             <source>Continue</source>
-            <translation type="unfinished">కొనసాగించు</translation>
+            <translation>కొనసాగించు</translation>
         </message>
     </context>
     <context>
@@ -371,34 +394,6 @@
         <message>
             <source>Network sharing did not change. Your account may need to be allowed to share folders (the sambashare group).</source>
             <translation>నెట్‌వర్క్ షేరింగ్ మారలేదు. ఫోల్డర్‌లను షేర్ చేయడానికి మీ ఖాతాకు అనుమతి అవసరం కావచ్చు (sambashare గ్రూప్).</translation>
-        </message>
-        <message>
-            <source>%1, changed %2</source>
-            <translation>%1, %2న మార్చబడింది</translation>
-        </message>
-        <message>
-            <source>Restore this version?</source>
-            <translation>ఈ వెర్షన్‌ను పునరుద్ధరించాలా?</translation>
-        </message>
-        <message>
-            <source>%1 will be replaced with the earlier copy. You cannot undo this.</source>
-            <translation>%1 మునుపటి కాపీతో భర్తీ చేయబడుతుంది. మీరు దీన్ని చర్యరద్దు చేయలేరు.</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>పునరుద్ధరించు</translation>
-        </message>
-        <message>
-            <source>restore this</source>
-            <translation>దీన్ని పునరుద్ధరించడానికి</translation>
-        </message>
-        <message>
-            <source>Copy made: %1</source>
-            <translation>కాపీ తయారు చేయబడింది: %1</translation>
-        </message>
-        <message>
-            <source>copy this</source>
-            <translation>దీన్ని కాపీ చేయడానికి</translation>
         </message>
         <message>
             <source>A name cannot contain /. Try a different name.</source>
@@ -756,6 +751,42 @@
             <source>Open in safe box</source>
             <translation>సేఫ్ బాక్స్‌లో తెరువు</translation>
         </message>
+        <message>
+            <source>PC nearby…</source>
+            <translation>సమీపంలోని PC…</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the device is connected with Send files on.</source>
+            <translation>ఫైళ్లు వెళ్లలేదు. పరికరం ఫైళ్లను పంపు ఆన్‌తో కనెక్ట్ అయి ఉందో లేదో తనిఖీ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Only files on this PC can be sent.</source>
+            <translation>కొన్ని ఫైళ్లు వెళ్లలేదు. ఈ PCలో ఉన్న ఫైళ్లను మాత్రమే పంపవచ్చు.</translation>
+        </message>
+        <message>
+            <source>Redo move</source>
+            <translation>తరలింపును మళ్లీ చేయి</translation>
+        </message>
+        <message>
+            <source>Redo copy</source>
+            <translation>కాపీని మళ్లీ చేయి</translation>
+        </message>
+        <message>
+            <source>Redo rename</source>
+            <translation>పేరు మార్పును మళ్లీ చేయి</translation>
+        </message>
+        <message>
+            <source>Redo delete</source>
+            <translation>తొలగింపును మళ్లీ చేయి</translation>
+        </message>
+        <message>
+            <source>Redo new folder</source>
+            <translation>కొత్త ఫోల్డర్‌ను మళ్లీ చేయి</translation>
+        </message>
+        <message>
+            <source>Redo</source>
+            <translation>మళ్లీ చేయి</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1079,6 +1110,130 @@
             <source>Disconnect</source>
             <translation>డిస్‌కనెక్ట్ చేయి</translation>
         </message>
+        <message>
+            <source>Saved versions of %1</source>
+            <translation>%1 యొక్క సేవ్ చేసిన వెర్షన్‌లు</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>ఇప్పుడు</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>కాపీగా తిరిగి పెట్టు</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>తిరిగి పెట్టు</translation>
+        </message>
+        <message>
+            <source>Looking on the backup drive…</source>
+            <translation>బ్యాకప్ డ్రైవ్‌లో వెతుకుతోంది…</translation>
+        </message>
+        <message>
+            <source>No earlier versions yet.</source>
+            <translation>ఇంకా మునుపటి వెర్షన్‌లు లేవు.</translation>
+        </message>
+        <message>
+            <source>Item check boxes</source>
+            <translation>అంశాల చెక్ బాక్స్‌లు</translation>
+        </message>
+        <message>
+            <source>Group by</source>
+            <translation>ఇలా సమూహపరచు</translation>
+        </message>
+        <message>
+            <source>(None)</source>
+            <translation>(ఏదీ లేదు)</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>పేరు</translation>
+        </message>
+        <message>
+            <source>Date modified</source>
+            <translation>సవరించిన తేదీ</translation>
+        </message>
+        <message>
+            <source>Type</source>
+            <translation>రకం</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>పరిమాణం</translation>
+        </message>
+        <message>
+            <source>Apply to all folders</source>
+            <translation>అన్ని ఫోల్డర్‌లకు వర్తింపజేయి</translation>
+        </message>
+        <message>
+            <source>Reset all folders</source>
+            <translation>అన్ని ఫోల్డర్‌లను రీసెట్ చేయి</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>గోప్యత</translation>
+        </message>
+        <message>
+            <source>Show recently used files</source>
+            <translation>ఇటీవల ఉపయోగించిన ఫైళ్లను చూపించు</translation>
+        </message>
+        <message>
+            <source>Show frequently used folders</source>
+            <translation>తరచుగా ఉపయోగించే ఫోల్డర్‌లను చూపించు</translation>
+        </message>
+        <message>
+            <source>Clear Files history</source>
+            <translation>ఫైళ్ల చరిత్రను క్లియర్ చేయి</translation>
+        </message>
+        <message>
+            <source>Mount</source>
+            <translation>మౌంట్ చేయి</translation>
+        </message>
+        <message>
+            <source>Remove from Favourites</source>
+            <translation>ఇష్టమైనవి నుండి తీసివేయి</translation>
+        </message>
+        <message>
+            <source>Add to Favourites</source>
+            <translation>ఇష్టమైనవికి జోడించు</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>రివైండ్</translation>
+        </message>
+        <message>
+            <source>Open file location</source>
+            <translation>ఫైల్ స్థానాన్ని తెరువు</translation>
+        </message>
+        <message>
+            <source>Remove from list</source>
+            <translation>జాబితా నుండి తీసివేయి</translation>
+        </message>
+        <message>
+            <source>Unpin from Quick access</source>
+            <translation>త్వరిత యాక్సెస్ నుండి అన్‌పిన్ చేయి</translation>
+        </message>
+        <message>
+            <source>Pin to Quick access</source>
+            <translation>త్వరిత యాక్సెస్‌కు పిన్ చేయి</translation>
+        </message>
+        <message>
+            <source>Remove from Quick access</source>
+            <translation>త్వరిత యాక్సెస్ నుండి తీసివేయి</translation>
+        </message>
+        <message>
+            <source>Clear Files history?</source>
+            <translation>ఫైళ్ల చరిత్రను క్లియర్ చేయాలా?</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
+            <translation>మీరు ఇటీవల తెరిచిన ఫైళ్లను మరియు ఎక్కువగా తెరిచే ఫోల్డర్‌లను హోమ్ మర్చిపోతుంది. ప్రారంభం సిఫార్సు చేసే ఫైళ్లు కూడా క్లియర్ అవుతాయి. మీ ఫైళ్లు మరియు ఇష్టమైనవి అలాగే ఉంటాయి.</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>క్లియర్ చేయి</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>
@@ -1220,15 +1375,115 @@
         </message>
         <message>
             <source>Administrator</source>
-            <translation type="unfinished" />
+            <translation>అడ్మినిస్ట్రేటర్</translation>
         </message>
         <message>
             <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation type="unfinished" />
+            <translation>మీరు ఈ ఫోల్డర్‌ను అడ్మినిస్ట్రేటర్‌గా తెరిచారు. ఇక్కడ మీరు మార్చేది ఏదైనా Wild OSనే మారుస్తుంది, కాబట్టి జాగ్రత్తగా ఉండండి.</translation>
         </message>
         <message>
             <source>Network drive</source>
             <translation>నెట్‌వర్క్ డ్రైవ్</translation>
+        </message>
+        <message>
+            <source>Date created</source>
+            <translation>సృష్టించిన తేదీ</translation>
+        </message>
+        <message>
+            <source>Dimensions</source>
+            <translation>కొలతలు</translation>
+        </message>
+        <message>
+            <source>Length</source>
+            <translation>నిడివి</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>రచయితలు</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>ఈరోజు</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>నిన్న</translation>
+        </message>
+        <message>
+            <source>Earlier this week</source>
+            <translation>ఈ వారం ముందుగా</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>గత వారం</translation>
+        </message>
+        <message>
+            <source>Earlier this month</source>
+            <translation>ఈ నెల ముందుగా</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>గత నెల</translation>
+        </message>
+        <message>
+            <source>Earlier this year</source>
+            <translation>ఈ సంవత్సరం ముందుగా</translation>
+        </message>
+        <message>
+            <source>A long time ago</source>
+            <translation>చాలా కాలం క్రితం</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>ఖాళీ</translation>
+        </message>
+        <message>
+            <source>Tiny (under 16 KB)</source>
+            <translation>అతి చిన్నవి (16 KB లోపు)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>చిన్నవి (16 KB నుండి 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>మధ్యస్థం (1 నుండి 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>పెద్దవి (128 MB నుండి 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>చాలా పెద్దవి (1 నుండి 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>అతి భారీవి (4 GB పైన)</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>ఇతర</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>తేదీ</translation>
+        </message>
+        <message>
+            <source>File location</source>
+            <translation>ఫైల్ స్థానం</translation>
+        </message>
+        <message>
+            <source>Folders</source>
+            <translation>ఫోల్డర్‌లు</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>ఇష్టమైనవి</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>ఇటీవలివి</translation>
         </message>
     </context>
     <context>
@@ -1471,10 +1726,28 @@
         </message>
     </context>
     <context>
+        <name>GroupHeader</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+    </context>
+    <context>
         <name>ImageProviders</name>
         <message>
             <source>No preview</source>
             <translation>ప్రివ్యూ లేదు</translation>
+        </message>
+    </context>
+    <context>
+        <name>ItemCheck</name>
+        <message>
+            <source>Select %1</source>
+            <translation>%1 ఎంచుకో</translation>
         </message>
     </context>
     <context>
@@ -1538,6 +1811,21 @@
         </message>
     </context>
     <context>
+        <name>LinkedDevices</name>
+        <message>
+            <source>Phone</source>
+            <translation>ఫోన్</translation>
+        </message>
+        <message>
+            <source>PC</source>
+            <translation>PC</translation>
+        </message>
+        <message>
+            <source>%1 (not connected)</source>
+            <translation>%1 (కనెక్ట్ కాలేదు)</translation>
+        </message>
+    </context>
+    <context>
         <name>MapDriveDialog</name>
         <message>
             <source>Map network drive</source>
@@ -1593,6 +1881,29 @@
         <message>
             <source>Search</source>
             <translation>శోధన</translation>
+        </message>
+    </context>
+    <context>
+        <name>NearbyDialog</name>
+        <message>
+            <source>Send to a PC nearby</source>
+            <translation>సమీపంలోని PCకి పంపు</translation>
+        </message>
+        <message>
+            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>ఈ PCకి లింక్ కాని, ఈ నెట్‌వర్క్‌లోని Wild OS PCలు. ఏదైనా రాకముందు అవతలి PC అడుగుతుంది.</translation>
+        </message>
+        <message>
+            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
+            <translation>సమీపంలోని PCల కోసం వెతుకుతోంది. వాటికి Wild OS ఉండాలి, మరియు రెండింటిలోనూ ఈ నెట్‌వర్క్ హోమ్‌గా గుర్తించబడి ఉండాలి.</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>పంపు</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>రద్దు చేయి</translation>
         </message>
     </context>
     <context>
@@ -1658,7 +1969,7 @@
         </message>
         <message>
             <source>Phone</source>
-            <translation type="unfinished" />
+            <translation>ఫోన్</translation>
         </message>
     </context>
     <context>
@@ -1720,10 +2031,6 @@
         <message>
             <source>Details</source>
             <translation>వివరాలు</translation>
-        </message>
-        <message>
-            <source>Previous versions</source>
-            <translation>మునుపటి వెర్షన్‌లు</translation>
         </message>
         <message>
             <source>Name</source>
@@ -1870,40 +2177,27 @@
             <translation>ఈ ఫైళ్లో రచయిత లేదా కెమెరా వంటి ఇతర వివరాలు ఏవీ లేవు.</translation>
         </message>
         <message>
-            <source>Earlier copies kept by the drive's snapshots, newest first.</source>
-            <translation>డ్రైవ్ స్నాప్‌షాట్‌లు ఉంచిన మునుపటి కాపీలు, కొత్తవి మొదట.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>తెరువు</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>పునరుద్ధరించు</translation>
-        </message>
-        <message>
-            <source>No previous versions</source>
-            <translation>మునుపటి వెర్షన్‌లు లేవు</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this folder. Make a copy now to keep one by hand.</source>
-            <translation>ఈ డ్రైవ్ స్నాప్‌షాట్‌లను ఉంచదు, కాబట్టి ఈ ఫోల్డర్ యొక్క మునుపటి కాపీలు లేవు. ఒకదాన్ని స్వయంగా ఉంచడానికి ఇప్పుడే కాపీ చేయండి.</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this file. Make a copy now to keep one by hand.</source>
-            <translation>ఈ డ్రైవ్ స్నాప్‌షాట్‌లను ఉంచదు, కాబట్టి ఈ ఫైల్ యొక్క మునుపటి కాపీలు లేవు. ఒకదాన్ని స్వయంగా ఉంచడానికి ఇప్పుడే కాపీ చేయండి.</translation>
-        </message>
-        <message>
-            <source>Make a copy now</source>
-            <translation>ఇప్పుడే కాపీ చేయి</translation>
-        </message>
-        <message>
             <source>Cancel</source>
             <translation>రద్దు చేయి</translation>
         </message>
         <message>
             <source>OK</source>
             <translation>సరే</translation>
+        </message>
+    </context>
+    <context>
+        <name>QuickAccess</name>
+        <message>
+            <source>Quick access</source>
+            <translation>త్వరిత యాక్సెస్</translation>
+        </message>
+        <message>
+            <source>Files you open will show here, and files you add to Favourites from their menu.</source>
+            <translation>మీరు తెరిచే ఫైళ్లు, మరియు వాటి మెను నుండి ఇష్టమైనవికి జోడించే ఫైళ్లు ఇక్కడ కనిపిస్తాయి.</translation>
+        </message>
+        <message>
+            <source>Files you add to Favourites from their menu will show here.</source>
+            <translation>మీరు వాటి మెను నుండి ఇష్టమైనవికి జోడించే ఫైళ్లు ఇక్కడ కనిపిస్తాయి.</translation>
         </message>
     </context>
     <context>
@@ -1993,6 +2287,203 @@
         <message>
             <source>New name</source>
             <translation>కొత్త పేరు</translation>
+        </message>
+    </context>
+    <context>
+        <name>Rewind</name>
+        <message>
+            <source>Plug in your backup drive to go back this far.</source>
+            <translation>ఇంత వెనక్కి వెళ్లడానికి మీ బ్యాకప్ డ్రైవ్‌ను ప్లగ్ ఇన్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Open Backup and type its password to go back this far.</source>
+            <translation>ఇంత వెనక్కి వెళ్లడానికి బ్యాకప్‌ను తెరిచి దాని పాస్‌వర్డ్‌ను టైప్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>The backup drive is busy. Try again in a few minutes.</source>
+            <translation>బ్యాకప్ డ్రైవ్ బిజీగా ఉంది. కొన్ని నిమిషాల్లో మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>The backup drive couldn't be read.</source>
+            <translation>బ్యాకప్ డ్రైవ్‌ను చదవడం సాధ్యం కాలేదు.</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>ఇప్పుడు</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minute(s) ago</source>
+            <translation>
+                <numerusform>%n నిమిషం క్రితం</numerusform>
+                <numerusform>%n నిమిషాల క్రితం</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n hour(s) ago</source>
+            <translation>
+                <numerusform>%n గంట క్రితం</numerusform>
+                <numerusform>%n గంటల క్రితం</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>నిన్న</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n day(s) ago</source>
+            <translation>
+                <numerusform>%n రోజు క్రితం</numerusform>
+                <numerusform>%n రోజుల క్రితం</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n week(s) ago</source>
+            <translation>
+                <numerusform>%n వారం క్రితం</numerusform>
+                <numerusform>%n వారాల క్రితం</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n month(s) ago</source>
+            <translation>
+                <numerusform>%n నెల క్రితం</numerusform>
+                <numerusform>%n నెలల క్రితం</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n year(s) ago</source>
+            <translation>
+                <numerusform>%n సంవత్సరం క్రితం</numerusform>
+                <numerusform>%n సంవత్సరాల క్రితం</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Your backup drive keeps one each day.</source>
+            <translation>మీ బ్యాకప్ డ్రైవ్ ప్రతి రోజు ఒకటి ఉంచుకుంటుంది.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one every 15 minutes that a file has changed.</source>
+            <translation>ఫైల్ మారిన ప్రతి 15 నిమిషాలకు రివైండ్ ఒకటి సేవ్ చేస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each day that a file has changed.</source>
+            <translation>ఫైల్ మారిన ప్రతి రోజు రివైండ్ ఒకటి సేవ్ చేస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each hour that a file has changed.</source>
+            <translation>ఫైల్ మారిన ప్రతి గంటకు రివైండ్ ఒకటి సేవ్ చేస్తుంది.</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Backup isn't installed.</source>
+            <translation>బ్యాకప్ ఇన్‌స్టాల్ చేయబడలేదు.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be opened.</source>
+            <translation>ఆ వెర్షన్‌ను తెరవడం సాధ్యం కాలేదు.</translation>
+        </message>
+        <message>
+            <source>The copy couldn't be made.</source>
+            <translation>కాపీని చేయడం సాధ్యం కాలేదు.</translation>
+        </message>
+        <message>
+            <source>Copy made: %1</source>
+            <translation>కాపీ చేయబడింది: %1</translation>
+        </message>
+        <message>
+            <source>Today's version couldn't be kept, so nothing was put back.</source>
+            <translation>ఈరోజు వెర్షన్‌ను ఉంచడం సాధ్యం కాలేదు, కాబట్టి ఏదీ తిరిగి పెట్టబడలేదు.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be put back.</source>
+            <translation>ఆ వెర్షన్‌ను తిరిగి పెట్టడం సాధ్యం కాలేదు.</translation>
+        </message>
+        <message>
+            <source>%1 is back to how it was %2.</source>
+            <translation>%1 %2 ఉన్నట్లుగా తిరిగి వచ్చింది.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindBar</name>
+        <message>
+            <source>This is the folder as it is now. Nothing here can be changed while Rewind is open.</source>
+            <translation>ఇది ఇప్పుడు ఉన్నట్లుగా ఉన్న ఫోల్డర్. రివైండ్ తెరిచి ఉన్నప్పుడు ఇక్కడ ఏదీ మార్చలేరు.</translation>
+        </message>
+        <message>
+            <source>This is how the folder was. Nothing here can be changed.</source>
+            <translation>ఫోల్డర్ ఇలా ఉండేది. ఇక్కడ ఏదీ మార్చలేరు.</translation>
+        </message>
+        <message>
+            <source>Back to now</source>
+            <translation>ఇప్పటికి తిరిగి వెళ్లు</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindDock</name>
+        <message>
+            <source>Drag the timeline back to see earlier versions.</source>
+            <translation>మునుపటి వెర్షన్‌లను చూడటానికి టైమ్‌లైన్‌ను వెనక్కి లాగండి.</translation>
+        </message>
+        <message>
+            <source>Pick a file to put it back.</source>
+            <translation>తిరిగి పెట్టడానికి ఒక ఫైల్‌ను ఎంచుకోండి.</translation>
+        </message>
+        <message>
+            <source>%1 comes back to this folder.</source>
+            <translation>%1 ఈ ఫోల్డర్‌కు తిరిగి వస్తుంది.</translation>
+        </message>
+        <message>
+            <source>%1 is the same now as it was then.</source>
+            <translation>%1 అప్పుడు ఉన్నట్లుగానే ఇప్పుడూ ఉంది.</translation>
+        </message>
+        <message>
+            <source>%1 can come back as a copy from %2.</source>
+            <translation>%1 %2 నుండి కాపీగా తిరిగి రావచ్చు.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version is kept in Rewind.</source>
+            <translation>%1 %2 ఉన్నట్లుగా తిరిగి వెళ్తుంది. ఈరోజు వెర్షన్ రివైండ్‌లో ఉంచబడుతుంది.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version goes to the Recycle Bin.</source>
+            <translation>%1 %2 ఉన్నట్లుగా తిరిగి వెళ్తుంది. ఈరోజు వెర్షన్ రీసైకిల్ బిన్‌కు వెళ్తుంది.</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>టైమ్‌లైన్</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>కాపీగా తిరిగి పెట్టు</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>తిరిగి పెట్టు</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindFolder</name>
+        <message>
+            <source>This folder wasn't in that backup.</source>
+            <translation>ఈ ఫోల్డర్ ఆ బ్యాకప్‌లో లేదు.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindView</name>
+        <message>
+            <source>Deleted since</source>
+            <translation>అప్పటి నుండి తొలగించబడింది</translation>
+        </message>
+        <message>
+            <source>Different from now</source>
+            <translation>ఇప్పటికంటే భిన్నంగా ఉంది</translation>
+        </message>
+        <message>
+            <source>This folder was empty then.</source>
+            <translation>అప్పుడు ఈ ఫోల్డర్ ఖాళీగా ఉంది.</translation>
         </message>
     </context>
     <context>

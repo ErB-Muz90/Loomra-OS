@@ -137,87 +137,87 @@
         </message>
         <message>
             <source>Graphics card</source>
-            <translation type="unfinished" />
+            <translation>Graafikakaart</translation>
         </message>
         <message>
             <source>Storage</source>
-            <translation type="unfinished">Salvestusruum</translation>
+            <translation>Salvestusruum</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>Pliiats ja puude</translation>
         </message>
         <message>
             <source>Installed on</source>
-            <translation type="unfinished" />
+            <translation>Installitud</translation>
         </message>
         <message>
             <source>Version %1</source>
-            <translation type="unfinished" />
+            <translation>Versioon %1</translation>
         </message>
         <message>
             <source>Wild OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS on tasuta ja avatud lähtekoodiga. Võid seda vabalt kasutada, jagada ja muuta selle litsentside tingimuste järgi.</translation>
         </message>
         <message>
             <source>Licence terms</source>
-            <translation type="unfinished" />
+            <translation>Litsentsitingimused</translation>
         </message>
         <message>
             <source>Open source licences</source>
-            <translation type="unfinished" />
+            <translation>Avatud lähtekoodi litsentsid</translation>
         </message>
         <message>
             <source>Related</source>
-            <translation type="unfinished" />
+            <translation>Seotud</translation>
         </message>
         <message>
             <source>Devices</source>
-            <translation type="unfinished">Seadmed</translation>
+            <translation>Seadmed</translation>
         </message>
         <message>
             <source>Everything inside and plugged into this PC, and its drivers</source>
-            <translation type="unfinished" />
+            <translation>Kõik selles arvutis ja sellega ühendatu ning nende draiverid</translation>
         </message>
         <message>
             <source>Recovery</source>
-            <translation type="unfinished">Taaste</translation>
+            <translation>Taaste</translation>
         </message>
         <message>
             <source>Restore points, going back and resetting this PC</source>
-            <translation type="unfinished" />
+            <translation>Taastepunktid, tagasiminek ja selle arvuti lähtestamine</translation>
         </message>
         <message>
             <source>Support</source>
-            <translation type="unfinished" />
+            <translation>Tugi</translation>
         </message>
         <message>
             <source>Get help</source>
-            <translation type="unfinished" />
+            <translation>Abi</translation>
         </message>
         <message>
             <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation type="unfinished" />
+            <translation>Juhendid Wild OS-i kasutamiseks ja parandamiseks aadressil help.wildos.io</translation>
         </message>
         <message>
             <source>Report a problem</source>
-            <translation type="unfinished">Teata probleemist</translation>
+            <translation>Teata probleemist</translation>
         </message>
         <message>
             <source>Tell us what went wrong so it can be fixed</source>
-            <translation type="unfinished" />
+            <translation>Kirjelda, mis läks valesti, et seda saaks parandada</translation>
         </message>
         <message>
             <source>Wild OS website</source>
-            <translation type="unfinished" />
+            <translation>Wild OS-i veebisait</translation>
         </message>
         <message>
             <source>Source code</source>
-            <translation type="unfinished" />
+            <translation>Lähtekood</translation>
         </message>
         <message>
             <source>Read it, build it or take part on GitHub</source>
-            <translation type="unfinished" />
+            <translation>Loe seda, ehita seda või osale GitHubis</translation>
         </message>
     </context>
     <context>
@@ -585,11 +585,11 @@
         </message>
         <message>
             <source>Shake to find the pointer</source>
-            <translation type="unfinished" />
+            <translation>Raputa kursori leidmiseks</translation>
         </message>
         <message>
             <source>Shaking the mouse makes the pointer bigger for a moment</source>
-            <translation type="unfinished" />
+            <translation>Hiire raputamine muudab kursori hetkeks suuremaks</translation>
         </message>
     </context>
     <context>
@@ -1068,11 +1068,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>Nõrk</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>Rahuldav</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -1080,59 +1080,59 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Väga tugev</translation>
         </message>
         <message>
             <source>Your disk isn't encrypted, so anyone who takes this PC can read everything on it.</source>
-            <translation type="unfinished" />
+            <translation>Sinu ketas pole krüpteeritud, nii et igaüks, kes selle arvuti võtab, saab kõike sellel lugeda.</translation>
         </message>
         <message>
             <source>Your disk opens by itself when the PC is switched on. Adding a PIN means it doesn't.</source>
-            <translation type="unfinished" />
+            <translation>Sinu ketas avaneb arvuti sisselülitamisel iseenesest. PIN-koodi lisamisel see enam nii ei ole.</translation>
         </message>
         <message>
             <source>Your disk is encrypted and opens with a password. While the PC is asleep, though, the key stays in memory, so only the lock screen stands in the way. A few minutes of set-up closes that gap.</source>
-            <translation type="unfinished" />
+            <translation>Sinu ketas on krüpteeritud ja avaneb parooliga. Kui arvuti magab, jääb võti aga mällu, nii et ees on ainult lukustuskuva. Mõneminutiline seadistus sulgeb selle lünga.</translation>
         </message>
         <message>
             <source>Secure Boot is off, so someone with this PC could change how it starts and catch your password the next time you type it.</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot on väljas, nii et keegi selle arvutiga saaks muuta selle käivitumist ja püüda sinu parooli järgmisel sisestamisel kinni.</translation>
         </message>
         <message>
             <source>Your disk opens with a password alone. A YubiKey or the TPM chip with a PIN limits guessing, so a short PIN is enough and a copied disk is no use.</source>
-            <translation type="unfinished" />
+            <translation>Sinu ketas avaneb ainult parooliga. YubiKey või TPM-kiip koos PIN-koodiga piirab arvamist, nii et lühikesest PIN-koodist piisab ja kopeeritud kettast pole kasu.</translation>
         </message>
         <message>
             <source>A PC left asleep keeps its key in memory. Letting it go cold after a while means a lost PC soon needs your PIN again.</source>
-            <translation type="unfinished" />
+            <translation>Magama jäetud arvuti hoiab võtit mälus. Kui lased sel mõne aja pärast jahtuda, vajab kaotatud arvuti peagi jälle sinu PIN-koodi.</translation>
         </message>
         <message>
             <source>Add a second YubiKey and keep it somewhere safe, in case you lose the first.</source>
-            <translation type="unfinished" />
+            <translation>Lisa teine YubiKey ja hoia seda kindlas kohas juhuks, kui esimene kaob.</translation>
         </message>
         <message>
             <source>This PC has everything Protect this PC can set up.</source>
-            <translation type="unfinished" />
+            <translation>Selles arvutis on kõik, mida Kaitse seda arvutit seadistada saab.</translation>
         </message>
         <message>
             <source>How strong is this PC?</source>
-            <translation type="unfinished" />
+            <translation>Kui tugev see arvuti on?</translation>
         </message>
         <message>
             <source>If someone else got hold of it while it was switched off</source>
-            <translation type="unfinished" />
+            <translation>Kui keegi teine saaks selle kätte, kui see on välja lülitatud</translation>
         </message>
         <message>
             <source>Start guided set-up</source>
-            <translation type="unfinished" />
+            <translation>Alusta juhendatud seadistust</translation>
         </message>
         <message>
             <source>Test going cold</source>
-            <translation type="unfinished" />
+            <translation>Proovi jahtumist</translation>
         </message>
         <message>
             <source>What each level means</source>
-            <translation type="unfinished" />
+            <translation>Mida iga tase tähendab</translation>
         </message>
     </context>
     <context>
@@ -1179,31 +1179,31 @@
         </message>
         <message>
             <source>Updating the start-up settings</source>
-            <translation type="unfinished" />
+            <translation>Käivitussätete uuendamine</translation>
         </message>
         <message>
             <source>Installing Easy Anti-Cheat from Epic</source>
-            <translation type="unfinished" />
+            <translation>Epicu Easy Anti-Cheati installimine</translation>
         </message>
         <message>
             <source>Updating the start-up files. This takes a minute or two.</source>
-            <translation type="unfinished" />
+            <translation>Käivitusfailide uuendamine. See võtab minut või kaks.</translation>
         </message>
         <message>
             <source>The setting could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Sätet ei saanud muuta. Vaata /var/log/wildos/anticheat.log.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be downloaded from Epic. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheati ei saanud Epicust alla laadida. Kontrolli internetiühendust ja proovi uuesti.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be installed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheati ei saanud installida. Vaata /var/log/wildos/anticheat.log.</translation>
         </message>
         <message>
             <source>The start-up settings could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Käivitussätteid ei saanud muuta. Vaata /var/log/wildos/anticheat.log.</translation>
         </message>
     </context>
     <context>
@@ -1968,111 +1968,111 @@
         </message>
         <message>
             <source>If you see %1 or %2, set it to %3 too. Wild OS needs it to start.</source>
-            <translation type="unfinished" />
+            <translation>Kui näed %1 või %2, määra ka see väärtusele %3. Wild OS vajab seda käivitumiseks.</translation>
         </message>
         <message>
             <source>The start-up settings were not changed</source>
-            <translation type="unfinished" />
+            <translation>Käivitussätteid ei muudetud</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat was not installed</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheati ei installitud</translation>
         </message>
         <message>
             <source>The setting was not changed</source>
-            <translation type="unfinished" />
+            <translation>Sätet ei muudetud</translation>
         </message>
         <message>
             <source>This PC's TPM is the older version 1.2. Some firmware can switch it to 2.0. If yours cannot, these games will not start on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Selle arvuti TPM on vanem versioon 1.2. Mõni püsivara saab selle lülitada versioonile 2.0. Kui sinu oma ei saa, ei käivitu need mängud selles arvutis.</translation>
         </message>
         <message>
             <source>Version 1.2</source>
-            <translation type="unfinished" />
+            <translation>Versioon 1.2</translation>
         </message>
         <message>
             <source>Game checks</source>
-            <translation type="unfinished" />
+            <translation>Mängude kontrollid</translation>
         </message>
         <message>
             <source>Anti-cheat can look at the game it protects.</source>
-            <translation type="unfinished" />
+            <translation>Petmisvastane tarkvara saab vaadata mängu, mida see kaitseb.</translation>
         </message>
         <message>
             <source>Set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>Seadistatud. Lõpetamiseks taaskäivita arvuti.</translation>
         </message>
         <message>
             <source>Wild OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS takistab programmidel üksteist vaatamast, aga petmisvastane tarkvara peab mängu vaatama. See lubab programmil vaadata neid, mille see käivitas, nagu Debian ja Ubuntu teevad.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat service</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheati teenus</translation>
         </message>
         <message>
             <source>Installed from Epic, for every game that uses it.</source>
-            <translation type="unfinished" />
+            <translation>Installitud Epicust, iga mängu jaoks, mis seda kasutab.</translation>
         </message>
         <message>
             <source>Installed, but your account is not allowed to use it yet. Wild OS can sort that.</source>
-            <translation type="unfinished" />
+            <translation>Installitud, aga sinu kontol pole veel lubatud seda kasutada. Wild OS saab selle korda teha.</translation>
         </message>
         <message>
             <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Wild OS can install it now.</source>
-            <translation type="unfinished" />
+            <translation>Mängud installivad selle Epicust esimesel käivitamisel. Ilma selleta peatuvad need ootamatu veaga. Wild OS saab selle kohe installida.</translation>
         </message>
         <message>
             <source>Installed</source>
-            <translation type="unfinished">Installitud</translation>
+            <translation>Installitud</translation>
         </message>
         <message>
             <source>Not allowed yet</source>
-            <translation type="unfinished" />
+            <translation>Pole veel lubatud</translation>
         </message>
         <message>
             <source>Not installed</source>
-            <translation type="unfinished">Pole installitud</translation>
+            <translation>Pole installitud</translation>
         </message>
         <message>
             <source>Start-up settings</source>
-            <translation type="unfinished" />
+            <translation>Käivitussätted</translation>
         </message>
         <message>
             <source>Wild OS sets these up once everything above is done.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS seadistab need, kui kõik ülaltoodu on tehtud.</translation>
         </message>
         <message>
             <source>The settings Easy Anti-Cheat checks when the PC starts, as Epic sets them up for Debian.</source>
-            <translation type="unfinished" />
+            <translation>Sätted, mida Easy Anti-Cheat arvuti käivitumisel kontrollib, nii nagu Epic need Debiani jaoks seadistab.</translation>
         </message>
         <message>
             <source>Last step</source>
-            <translation type="unfinished" />
+            <translation>Viimane samm</translation>
         </message>
         <message>
             <source>Restart the PC to finish setting it up.</source>
-            <translation type="unfinished" />
+            <translation>Seadistuse lõpetamiseks taaskäivita arvuti.</translation>
         </message>
         <message>
             <source>Wild OS can change this setting for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS saab selle sätte sinu eest muuta. Selleks on vaja taaskäivitust.</translation>
         </message>
         <message>
             <source>One is Easy Anti-Cheat's own service, which Wild OS can install for you. The others are below.</source>
-            <translation type="unfinished" />
+            <translation>Üks on Easy Anti-Cheati enda teenus, mille Wild OS saab sinu eest installida. Teised on allpool.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat's own service is missing. Wild OS can install it for you from Epic.</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheati enda teenus puudub. Wild OS saab selle sinu eest Epicust installida.</translation>
         </message>
         <message>
             <source>The start-up settings are set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>Käivitussätted on seadistatud. Lõpetamiseks taaskäivita arvuti.</translation>
         </message>
         <message>
             <source>Wild OS can change the start-up settings for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS saab käivitussätted sinu eest muuta. Selleks on vaja taaskäivitust.</translation>
         </message>
     </context>
     <context>
@@ -2785,51 +2785,51 @@
         </message>
         <message>
             <source>Ask me every time</source>
-            <translation type="unfinished" />
+            <translation>Küsi iga kord</translation>
         </message>
         <message>
             <source>Open device to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>Ava seade failide vaatamiseks (Failid)</translation>
         </message>
         <message>
             <source>Open folder to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>Ava kaust failide vaatamiseks (Failid)</translation>
         </message>
         <message>
             <source>Import photos and videos</source>
-            <translation type="unfinished" />
+            <translation>Impordi fotod ja videod</translation>
         </message>
         <message>
             <source>Take no action</source>
-            <translation type="unfinished" />
+            <translation>Ära tee midagi</translation>
         </message>
         <message>
             <source>Choose what happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>Vali, mis juhtub, kui ühendad draivi, mälukaardi või telefoni</translation>
         </message>
         <message>
             <source>Choose AutoPlay defaults</source>
-            <translation type="unfinished" />
+            <translation>Vali automaatesituse vaikesätted</translation>
         </message>
         <message>
             <source>Removable drive</source>
-            <translation type="unfinished" />
+            <translation>Irdkandja</translation>
         </message>
         <message>
             <source>Memory card</source>
-            <translation type="unfinished">Mälukaart</translation>
+            <translation>Mälukaart</translation>
         </message>
         <message>
             <source>Phone or camera</source>
-            <translation type="unfinished">Telefon või kaamera</translation>
+            <translation>Telefon või kaamera</translation>
         </message>
         <message>
             <source>Ready in Files</source>
-            <translation type="unfinished" />
+            <translation>Valmis Failides</translation>
         </message>
         <message>
             <source>It's ready in Files without a click</source>
-            <translation type="unfinished" />
+            <translation>See on Failides valmis ilma klõpsuta</translation>
         </message>
     </context>
     <context>
@@ -2853,6 +2853,156 @@
         <message>
             <source>Pictures (*.jpg *.jpeg *.png *.webp)</source>
             <translation>Pildid (*.jpg *.jpeg *.png *.webp)</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewind</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Midagi läks valesti. Midagi ei muudetud.</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewindPage</name>
+        <message>
+            <source>Today only</source>
+            <translation>Ainult täna</translation>
+        </message>
+        <message>
+            <source>1 day back</source>
+            <translation>1 päev tagasi</translation>
+        </message>
+        <message>
+            <source>%1 days back</source>
+            <translation>%1 päeva tagasi</translation>
+        </message>
+        <message>
+            <source>%1 weeks back</source>
+            <translation>%1 nädalat tagasi</translation>
+        </message>
+        <message>
+            <source>%1 months back</source>
+            <translation>%1 kuud tagasi</translation>
+        </message>
+        <message>
+            <source>%1 years back</source>
+            <translation>%1 aastat tagasi</translation>
+        </message>
+        <message>
+            <source>Install Backup from the Store to keep copies on another drive</source>
+            <translation>Installi Store'ist Varundus, et hoida koopiaid teisel draivil</translation>
+        </message>
+        <message>
+            <source>Not set up yet</source>
+            <translation>Pole veel seadistatud</translation>
+        </message>
+        <message>
+            <source>Last backed up %1</source>
+            <translation>Viimati varundatud %1</translation>
+        </message>
+        <message>
+            <source>No backup yet</source>
+            <translation>Varukoopiat veel pole</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Midagi ei muudetud</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Tagasikerimine</translation>
+        </message>
+        <message>
+            <source>Keeps earlier versions of your files on this PC</source>
+            <translation>Hoiab sinu failide varasemaid versioone selles arvutis</translation>
+        </message>
+        <message>
+            <source>This PC's disk can't keep versions, so Rewind uses your backups only</source>
+            <translation>Selle arvuti ketas ei saa versioone hoida, nii et Tagasikerimine kasutab ainult sinu varukoopiaid</translation>
+        </message>
+        <message>
+            <source>Save a version</source>
+            <translation>Salvesta versioon</translation>
+        </message>
+        <message>
+            <source>Every hour</source>
+            <translation>Iga tund</translation>
+        </message>
+        <message>
+            <source>Every 15 minutes</source>
+            <translation>Iga 15 minuti järel</translation>
+        </message>
+        <message>
+            <source>Once a day</source>
+            <translation>Kord päevas</translation>
+        </message>
+        <message>
+            <source>Space for earlier versions</source>
+            <translation>Ruum varasematele versioonidele</translation>
+        </message>
+        <message>
+            <source>The oldest go first when it fills up</source>
+            <translation>Kui see täitub, lähevad vanimad esimesena</translation>
+        </message>
+        <message>
+            <source>Up to %1 GB</source>
+            <translation>Kuni %1 GB</translation>
+        </message>
+        <message>
+            <source>Backup drive</source>
+            <translation>Varunduse draiv</translation>
+        </message>
+        <message>
+            <source>Open Backup</source>
+            <translation>Ava Varundus</translation>
+        </message>
+        <message>
+            <source>How far back you can go</source>
+            <translation>Kui kaugele tagasi saad minna</translation>
+        </message>
+        <message>
+            <source>On this PC</source>
+            <translation>Selles arvutis</translation>
+        </message>
+        <message>
+            <source>%1 of %2 GB</source>
+            <translation>%1 / %2 GB</translation>
+        </message>
+        <message>
+            <source>The first version is saved within the hour</source>
+            <translation>Esimene versioon salvestatakse tunni jooksul</translation>
+        </message>
+        <message>
+            <source>Rewind is off</source>
+            <translation>Tagasikerimine on väljas</translation>
+        </message>
+        <message>
+            <source>On the drive</source>
+            <translation>Draivil</translation>
+        </message>
+        <message>
+            <source>%1 isn't plugged in, so this is as it was last seen</source>
+            <translation>%1 pole ühendatud, nii et see on selline, nagu seda viimati nähti</translation>
+        </message>
+        <message>
+            <source>The drive</source>
+            <translation>Draiv</translation>
+        </message>
+        <message>
+            <source>No backup drive</source>
+            <translation>Varunduse draivi pole</translation>
+        </message>
+        <message>
+            <source>%1% of the drive used</source>
+            <translation>%1% draivist kasutatud</translation>
+        </message>
+        <message>
+            <source>No backups yet</source>
+            <translation>Varukoopiaid veel pole</translation>
+        </message>
+        <message>
+            <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
+            <translation>Failides paremklõpsa faili ja vali Tagasikerimine või vali käsuribal Tagasikerimine, et näha kausta sellisena, nagu see oli.</translation>
         </message>
     </context>
     <context>
@@ -4389,11 +4539,11 @@
         <name>EdgeWidgetsPage</name>
         <message>
             <source>Show widgets</source>
-            <translation type="unfinished" />
+            <translation>Näita vidinaid</translation>
         </message>
         <message>
             <source>Clock, weather, your calendar and live readings in stacks along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>Kell, ilm, sinu kalender ja reaalajas näidud virnades ekraani servades</translation>
         </message>
         <message>
             <source>On</source>
@@ -4405,55 +4555,55 @@
         </message>
         <message>
             <source>Choose widgets</source>
-            <translation type="unfinished" />
+            <translation>Vali vidinad</translation>
         </message>
         <message>
             <source>Drag widgets onto any edge, move them between edges or take them away. You can also right-click the desktop and choose Edit widgets.</source>
-            <translation type="unfinished" />
+            <translation>Lohista vidinad mis tahes servale, liiguta neid servade vahel või eemalda need. Võid ka töölaual paremklõpsata ja valida Muuda vidinaid.</translation>
         </message>
         <message>
             <source>Edit widgets</source>
-            <translation type="unfinished" />
+            <translation>Muuda vidinaid</translation>
         </message>
         <message>
             <source>Look and place</source>
-            <translation type="unfinished" />
+            <translation>Välimus ja asukoht</translation>
         </message>
         <message>
             <source>Style</source>
-            <translation type="unfinished" />
+            <translation>Stiil</translation>
         </message>
         <message>
             <source>Cards sit on a backing plate like the rest of Wild OS; bare widgets sit straight on the wallpaper</source>
-            <translation type="unfinished" />
+            <translation>Kaardid on alusplaadil nagu ülejäänud Wild OS, paljad vidinad on otse taustapildil</translation>
         </message>
         <message>
             <source>Cards</source>
-            <translation type="unfinished" />
+            <translation>Kaardid</translation>
         </message>
         <message>
             <source>Bare</source>
-            <translation type="unfinished" />
+            <translation>Paljad</translation>
         </message>
         <message>
             <source>Windows and widgets</source>
-            <translation type="unfinished" />
+            <translation>Aknad ja vidinad</translation>
         </message>
         <message>
             <source>Windows can go over the widgets, or stop at them so the widgets always show</source>
-            <translation type="unfinished" />
+            <translation>Aknad võivad minna vidinate peale või peatuda nende juures, et vidinad oleksid alati näha</translation>
         </message>
         <message>
             <source>Windows cover them</source>
-            <translation type="unfinished" />
+            <translation>Aknad katavad need</translation>
         </message>
         <message>
             <source>Windows stop at them</source>
-            <translation type="unfinished" />
+            <translation>Aknad peatuvad nende juures</translation>
         </message>
         <message>
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
-            <translation type="unfinished" />
+            <translation>Näidud tulevad sellest arvutist ja Wild OS-i enda rakendustest. Ainult Ilm läheb võrku, et tuua ilmateade sinu sisestatud kohale.</translation>
         </message>
     </context>
     <context>
@@ -6072,11 +6222,11 @@
         <name>GameOverlaySection</name>
         <message>
             <source>Performance overlay</source>
-            <translation type="unfinished" />
+            <translation>Jõudluse ülekate</translation>
         </message>
         <message>
             <source>Show a performance overlay in games</source>
-            <translation type="unfinished">Kuva mängudes jõudluse ülekate</translation>
+            <translation>Näita mängudes jõudluse ülekatet</translation>
         </message>
         <message>
             <source>Turning it off…</source>
@@ -6084,15 +6234,15 @@
         </message>
         <message>
             <source>Downloading the overlay…</source>
-            <translation type="unfinished">Ülekatte allalaadimine…</translation>
+            <translation>Ülekatte allalaadimine…</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation type="unfinished" />
+            <translation>Kaadrisagedus, kaadriaeg ning protsessori ja graafika näidud Vulkani ja Protoni mängudes. Installi kõigepealt Store'ist Steam.</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
-            <translation type="unfinished" />
+            <translation>Kaadrisagedus, kaadriaeg ning protsessori ja graafika näidud Vulkani ja Protoni mängudes.</translation>
         </message>
         <message>
             <source>On</source>
@@ -6104,19 +6254,19 @@
         </message>
         <message>
             <source>Detail</source>
-            <translation type="unfinished" />
+            <translation>Detailsus</translation>
         </message>
         <message>
             <source>How much the overlay shows when a game starts.</source>
-            <translation type="unfinished" />
+            <translation>Kui palju ülekate mängu käivitumisel näitab.</translation>
         </message>
         <message>
             <source>Frame rate</source>
-            <translation type="unfinished" />
+            <translation>Kaadrisagedus</translation>
         </message>
         <message>
             <source>Bar</source>
-            <translation type="unfinished" />
+            <translation>Riba</translation>
         </message>
         <message>
             <source>Standard</source>
@@ -6124,19 +6274,19 @@
         </message>
         <message>
             <source>Detailed</source>
-            <translation type="unfinished" />
+            <translation>Üksikasjalik</translation>
         </message>
         <message>
             <source>Corner</source>
-            <translation type="unfinished" />
+            <translation>Nurk</translation>
         </message>
         <message>
             <source>Where it sits on screen.</source>
-            <translation type="unfinished" />
+            <translation>Kus see ekraanil asub.</translation>
         </message>
         <message>
             <source>Top left</source>
-            <translation type="unfinished" />
+            <translation>Üleval vasakul</translation>
         </message>
         <message>
             <source>Top right</source>
@@ -6144,7 +6294,7 @@
         </message>
         <message>
             <source>Bottom left</source>
-            <translation type="unfinished" />
+            <translation>All vasakul</translation>
         </message>
         <message>
             <source>Bottom right</source>
@@ -6152,11 +6302,11 @@
         </message>
         <message>
             <source>Transparency</source>
-            <translation type="unfinished" />
+            <translation>Läbipaistvus</translation>
         </message>
         <message>
             <source>How much of the game shows through the panel.</source>
-            <translation type="unfinished" />
+            <translation>Kui palju mängu paneelist läbi paistab.</translation>
         </message>
         <message>
             <source>%1%</source>
@@ -6164,15 +6314,15 @@
         </message>
         <message>
             <source>Frame rate cap</source>
-            <translation type="unfinished" />
+            <translation>Kaadrisageduse piirang</translation>
         </message>
         <message>
             <source>Holds games at this rate to keep the PC cooler and quieter.</source>
-            <translation type="unfinished" />
+            <translation>Hoiab mänge sellel sagedusel, et arvuti oleks jahedam ja vaiksem.</translation>
         </message>
         <message>
             <source>%1 FPS</source>
-            <translation type="unfinished" />
+            <translation>%1 FPS</translation>
         </message>
         <message>
             <source>Keys</source>
@@ -6180,51 +6330,51 @@
         </message>
         <message>
             <source>Change the overlay without leaving the game.</source>
-            <translation type="unfinished" />
+            <translation>Muuda ülekatet mängust lahkumata.</translation>
         </message>
         <message>
             <source>Show keys</source>
-            <translation type="unfinished" />
+            <translation>Näita klahve</translation>
         </message>
         <message>
             <source> plus </source>
-            <translation type="unfinished" />
+            <translation> pluss </translation>
         </message>
         <message>
             <source>Show or hide the overlay</source>
-            <translation type="unfinished" />
+            <translation>Näita või peida ülekate</translation>
         </message>
         <message>
             <source>Right Shift</source>
-            <translation type="unfinished" />
+            <translation>Parem Shift</translation>
         </message>
         <message>
             <source>Move it to another corner</source>
-            <translation type="unfinished" />
+            <translation>Liiguta see teise nurka</translation>
         </message>
         <message>
             <source>Switch between detail levels</source>
-            <translation type="unfinished" />
+            <translation>Vaheta detailsuse tasemeid</translation>
         </message>
         <message>
             <source>Turn the frame rate cap on or off</source>
-            <translation type="unfinished" />
+            <translation>Lülita kaadrisageduse piirang sisse või välja</translation>
         </message>
         <message>
             <source>Left Shift</source>
-            <translation type="unfinished" />
+            <translation>Vasak Shift</translation>
         </message>
         <message>
             <source>Start or stop logging to a file</source>
-            <translation type="unfinished" />
+            <translation>Alusta või lõpeta faili logimine</translation>
         </message>
         <message>
             <source>Reload the settings</source>
-            <translation type="unfinished" />
+            <translation>Laadi sätted uuesti</translation>
         </message>
         <message>
             <source>While a game is running</source>
-            <translation type="unfinished" />
+            <translation>Mängu töötamise ajal</translation>
         </message>
     </context>
     <context>
@@ -6412,67 +6562,67 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%1 / %2</translation>
         </message>
         <message>
             <source>%1 of %2 files</source>
-            <translation type="unfinished" />
+            <translation>%1 / %2 faili</translation>
         </message>
         <message>
             <source>Download the driver</source>
-            <translation type="unfinished" />
+            <translation>Laadi draiver alla</translation>
         </message>
         <message>
             <source>Check the download</source>
-            <translation type="unfinished" />
+            <translation>Kontrolli allalaadimist</translation>
         </message>
         <message>
             <source>Build it for this PC</source>
-            <translation type="unfinished" />
+            <translation>Ehita see selle arvuti jaoks</translation>
         </message>
         <message>
             <source>Sign it for Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Allkirjasta see Secure Booti jaoks</translation>
         </message>
         <message>
             <source>Set it to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>Määra see arvutiga käivituma</translation>
         </message>
         <message>
             <source>Remove NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>Eemalda NVIDIA draiver</translation>
         </message>
         <message>
             <source>Set the open driver to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>Määra avatud draiver arvutiga käivituma</translation>
         </message>
         <message>
             <source>The long step. About 5 minutes on most PCs.</source>
-            <translation type="unfinished" />
+            <translation>Pikk samm. Enamikus arvutites umbes 5 minutit.</translation>
         </message>
         <message>
             <source>Taking out the driver installed now first.</source>
-            <translation type="unfinished" />
+            <translation>Praegu installitud draiveri eemaldamine kõigepealt.</translation>
         </message>
         <message>
             <source>Updating the start-up files.</source>
-            <translation type="unfinished" />
+            <translation>Käivitusfailide uuendamine.</translation>
         </message>
         <message>
             <source>Updating Store apps for the new driver.</source>
-            <translation type="unfinished" />
+            <translation>Store'i rakenduste uuendamine uue draiveri jaoks.</translation>
         </message>
         <message>
             <source>Not needed, Secure Boot is off.</source>
-            <translation type="unfinished" />
+            <translation>Pole vaja, Secure Boot on väljas.</translation>
         </message>
         <message>
             <source>Not needed again, this PC already trusts its key.</source>
-            <translation type="unfinished" />
+            <translation>Pole uuesti vaja, see arvuti juba usaldab oma võtit.</translation>
         </message>
         <message>
             <source>Your PC asks for a code at the next restart.</source>
-            <translation type="unfinished" />
+            <translation>Sinu arvuti küsib järgmisel taaskäivitusel koodi.</translation>
         </message>
     </context>
     <context>
@@ -6599,31 +6749,31 @@
         </message>
         <message>
             <source>Going back to the open driver</source>
-            <translation type="unfinished" />
+            <translation>Avatud draiveri juurde naasmine</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver, version %1</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA draiveri installimine, versioon %1</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA draiveri installimine</translation>
         </message>
         <message>
             <source>Step %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>Samm %1/%2</translation>
         </message>
         <message>
             <source>Save your work while this runs. Once it finishes, apps may not open until the PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>Salvesta selle ajal oma töö. Kui see lõpeb, ei pruugi rakendused enne arvuti taaskäivitust avaneda.</translation>
         </message>
         <message>
             <source>Hide details</source>
-            <translation type="unfinished">Peida üksikasjad</translation>
+            <translation>Peida üksikasjad</translation>
         </message>
         <message>
             <source>Show details</source>
-            <translation type="unfinished" />
+            <translation>Näita üksikasju</translation>
         </message>
     </context>
     <context>
@@ -8889,7 +9039,7 @@
         </message>
         <message>
             <source>On whenever on battery</source>
-            <translation type="unfinished" />
+            <translation>Sees alati akutoitel</translation>
         </message>
     </context>
     <context>
@@ -9168,83 +9318,83 @@
         </message>
         <message>
             <source>Chinese (Simplified, Pinyin)</source>
-            <translation type="unfinished" />
+            <translation>Hiina (lihtsustatud, pinyin)</translation>
         </message>
         <message>
             <source>Chinese (Traditional, Zhuyin)</source>
-            <translation type="unfinished" />
+            <translation>Hiina (traditsiooniline, zhuyin)</translation>
         </message>
         <message>
             <source>Japanese</source>
-            <translation type="unfinished" />
+            <translation>Jaapani</translation>
         </message>
         <message>
             <source>Korean</source>
-            <translation type="unfinished" />
+            <translation>Korea</translation>
         </message>
         <message>
             <source>Bangla (Avro Phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Bengali (Avro foneetiline)</translation>
         </message>
         <message>
             <source>Hindi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Hindi (foneetiline)</translation>
         </message>
         <message>
             <source>Marathi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Marathi (foneetiline)</translation>
         </message>
         <message>
             <source>Tamil (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Tamili (foneetiline)</translation>
         </message>
         <message>
             <source>Telugu (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Telugu (foneetiline)</translation>
         </message>
         <message>
             <source>Letters add the accents: aa for â, s after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>Tähed lisavad diakriitikud: aa annab â, s pärast täishäälikut annab akuudi</translation>
         </message>
         <message>
             <source>Numbers add the accents: a6 for â, 1 after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>Numbrid lisavad diakriitikud: a6 annab â, 1 pärast täishäälikut annab akuudi</translation>
         </message>
         <message>
             <source>Type a word's Pinyin, then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>Sisesta sõna pinyin ja vali selle märgid</translation>
         </message>
         <message>
             <source>Type Zhuyin (Bopomofo), then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>Sisesta zhuyin (bopomofo) ja vali selle märgid</translation>
         </message>
         <message>
             <source>Type in romaji for hiragana, with kanji to pick from</source>
-            <translation type="unfinished" />
+            <translation>Kirjuta romaji abil hiraganat, valikuks kanji</translation>
         </message>
         <message>
             <source>Hangul on the standard two-set (Dubeolsik) layout</source>
-            <translation type="unfinished" />
+            <translation>Hangul standardsel kahekomplektilisel (dubeolsik) paigutusel</translation>
         </message>
         <message>
             <source>Type Bangla in English letters as it sounds: ami becomes আমি</source>
-            <translation type="unfinished" />
+            <translation>Kirjuta bengali keelt ladina tähtedega nii, nagu see kõlab: ami muutub kujule আমি</translation>
         </message>
         <message>
             <source>Type Hindi in English letters as it sounds: namaste becomes नमस्ते</source>
-            <translation type="unfinished" />
+            <translation>Kirjuta hindi keelt ladina tähtedega nii, nagu see kõlab: namaste muutub kujule नमस्ते</translation>
         </message>
         <message>
             <source>Type Marathi in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Kirjuta marathi keelt ladina tähtedega nii, nagu see kõlab</translation>
         </message>
         <message>
             <source>Type Tamil in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Kirjuta tamili keelt ladina tähtedega nii, nagu see kõlab</translation>
         </message>
         <message>
             <source>Type Telugu in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Kirjuta telugu keelt ladina tähtedega nii, nagu see kõlab</translation>
         </message>
     </context>
     <context>
@@ -9578,51 +9728,51 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Sisestusmeetodid</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Hiina, jaapani, korea, bengali, hindi, vietnami ja muud</translation>
         </message>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>Sisestusmeetod vajab allalaadimist</translation>
         </message>
         <message>
             <source>Keyboard light</source>
-            <translation type="unfinished" />
+            <translation>Klaviatuuri valgustus</translation>
         </message>
         <message>
             <source>Turn the keyboard light off</source>
-            <translation type="unfinished" />
+            <translation>Lülita klaviatuuri valgustus välja</translation>
         </message>
         <message>
             <source>When you haven't typed or moved the pointer for a while. It comes back on at the next key press.</source>
-            <translation type="unfinished" />
+            <translation>Kui sa pole mõnda aega tippinud ega kursorit liigutanud. See süttib uuesti järgmisel klahvivajutusel.</translation>
         </message>
         <message>
             <source>After 5 seconds</source>
-            <translation type="unfinished" />
+            <translation>5 sekundi pärast</translation>
         </message>
         <message>
             <source>After 10 seconds</source>
-            <translation type="unfinished" />
+            <translation>10 sekundi pärast</translation>
         </message>
         <message>
             <source>After 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>30 sekundi pärast</translation>
         </message>
         <message>
             <source>After 1 minute</source>
-            <translation type="unfinished">Pärast 1 minutit</translation>
+            <translation>1 minuti pärast</translation>
         </message>
         <message>
             <source>After 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>5 minuti pärast</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">Mitte kunagi</translation>
+            <translation>Mitte kunagi</translation>
         </message>
     </context>
     <context>
@@ -9847,6 +9997,274 @@
         <message>
             <source>Stay on this page</source>
             <translation>Jää sellele lehele</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorConflictsDialog</name>
+        <message>
+            <source>Changed on both devices</source>
+            <translation>Muudetud mõlemas seadmes</translation>
+        </message>
+        <message>
+            <source>These files were changed on two devices before they could catch up with each other, so both copies were kept. Open them to compare, then keep one or both.</source>
+            <translation>Neid faile muudeti kahes seadmes enne, kui need jõudsid üksteisega ühtlustuda, nii et alles jäeti mõlemad koopiad. Ava need võrdlemiseks ja jäta alles üks või mõlemad.</translation>
+        </message>
+        <message>
+            <source>The copy that kept the name</source>
+            <translation>Koopia, mis säilitas nime</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Ava</translation>
+        </message>
+        <message>
+            <source>Keep this one</source>
+            <translation>Jäta see alles</translation>
+        </message>
+        <message>
+            <source>The changes made on %1</source>
+            <translation>Seadmes %1 tehtud muudatused</translation>
+        </message>
+        <message>
+            <source>Keep both</source>
+            <translation>Jäta mõlemad alles</translation>
+        </message>
+        <message>
+            <source>Both files stay, each under its own name</source>
+            <translation>Mõlemad failid jäävad, kumbki oma nime all</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Sulge</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorFolderDialog</name>
+        <message>
+            <source>Change how %1 is mirrored</source>
+            <translation>Muuda, kuidas kausta %1 peegeldatakse</translation>
+        </message>
+        <message>
+            <source>Mirror a folder</source>
+            <translation>Peegelda kaust</translation>
+        </message>
+        <message>
+            <source>Mirroring keeps folders the same on each device. It is not a backup.</source>
+            <translation>Peegeldamine hoiab kaustad igas seadmes ühesugused. See pole varukoopia.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Kaust</translation>
+        </message>
+        <message>
+            <source>No folder chosen yet</source>
+            <translation>Kausta pole veel valitud</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Muuda</translation>
+        </message>
+        <message>
+            <source>Choose</source>
+            <translation>Vali</translation>
+        </message>
+        <message>
+            <source>On this network</source>
+            <translation>Selles võrgus</translation>
+        </message>
+        <message>
+            <source>Not on this network right now. It catches up when it is</source>
+            <translation>Praegu pole selles võrgus. See ühtlustub, kui on</translation>
+        </message>
+        <message>
+            <source>Changes go</source>
+            <translation>Muudatused liiguvad</translation>
+        </message>
+        <message>
+            <source>Both ways</source>
+            <translation>Mõlemas suunas</translation>
+        </message>
+        <message>
+            <source>From this PC only</source>
+            <translation>Ainult sellest arvutist</translation>
+        </message>
+        <message>
+            <source>To this PC only</source>
+            <translation>Ainult sellesse arvutisse</translation>
+        </message>
+        <message>
+            <source>Only on networks I trust</source>
+            <translation>Ainult võrkudes, mida usaldan</translation>
+        </message>
+        <message>
+            <source>Waits until this PC is on a network marked Home</source>
+            <translation>Ootab, kuni see arvuti on võrgus, mis on märgitud Koduks</translation>
+        </message>
+        <message>
+            <source>Choose a folder to mirror</source>
+            <translation>Vali peegeldatav kaust</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Salvesta</translation>
+        </message>
+        <message>
+            <source>Mirror</source>
+            <translation>Peegelda</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Loobu</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFolders</name>
+        <message>
+            <source>Choose a folder in your home folder.</source>
+            <translation>Vali kaust oma kodukaustas.</translation>
+        </message>
+        <message>
+            <source>Hidden folders and system folders can't be mirrored.</source>
+            <translation>Peidetud kaustu ja süsteemikaustu ei saa peegeldada.</translation>
+        </message>
+        <message>
+            <source>This folder, or one inside it, is already mirrored.</source>
+            <translation>See kaust või mõni selle sees olev kaust on juba peegeldatud.</translation>
+        </message>
+        <message>
+            <source>Mirrored folders isn't installed on this PC.</source>
+            <translation>Peegelkaustad pole selles arvutis installitud.</translation>
+        </message>
+        <message>
+            <source>That device isn't linked any more.</source>
+            <translation>See seade pole enam lingitud.</translation>
+        </message>
+        <message>
+            <source>The linked devices service didn't answer. Try again.</source>
+            <translation>Lingitud seadmete teenus ei vastanud. Proovi uuesti.</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFoldersPage</name>
+        <message>
+            <source>Not mirrored with any device</source>
+            <translation>Pole ühegi seadmega peegeldatud</translation>
+        </message>
+        <message>
+            <source>With %1</source>
+            <translation>Seadmega %1</translation>
+        </message>
+        <message>
+            <source>With %1 and %2</source>
+            <translation>Seadmetega %1 ja %2</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>Ajakohane</translation>
+        </message>
+        <message>
+            <source>Sending %1 of %2 files</source>
+            <translation>Saadan %1 / %2 faili</translation>
+        </message>
+        <message>
+            <source>Getting %1 of %2 files</source>
+            <translation>Võtan vastu %1 / %2 faili</translation>
+        </message>
+        <message>
+            <source>Waiting for %1 and %2. They aren't on this network</source>
+            <translation>Ootan seadmeid %1 ja %2. Need pole selles võrgus</translation>
+        </message>
+        <message>
+            <source>Waiting for %1. It isn't on this network</source>
+            <translation>Ootan seadet %1. See pole selles võrgus</translation>
+        </message>
+        <message>
+            <source>Waiting for a network marked Home</source>
+            <translation>Ootan võrku, mis on märgitud Koduks</translation>
+        </message>
+        <message>
+            <source>1 file was changed on both devices. Both copies were kept</source>
+            <translation>1 faili muudeti mõlemas seadmes. Mõlemad koopiad jäeti alles</translation>
+        </message>
+        <message>
+            <source>%1 files were changed on both devices. Both copies were kept</source>
+            <translation>%1 faili muudeti mõlemas seadmes. Mõlemad koopiad jäeti alles</translation>
+        </message>
+        <message>
+            <source>Checking files</source>
+            <translation>Failide kontrollimine</translation>
+        </message>
+        <message>
+            <source>This folder can't be mirrored right now</source>
+            <translation>Seda kausta ei saa praegu peegeldada</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>Valmistumine</translation>
+        </message>
+        <message>
+            <source>Show in Files</source>
+            <translation>Näita Failides</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Muuda</translation>
+        </message>
+        <message>
+            <source>Stop mirroring</source>
+            <translation>Lõpeta peegeldamine</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>See ei õnnestunud</translation>
+        </message>
+        <message>
+            <source>A mirrored folder stays the same on each device you choose. Changes go straight between them over your own network, with nothing stored anywhere else.</source>
+            <translation>Peegelkaust jääb igas valitud seadmes ühesuguseks. Muudatused liiguvad otse nende vahel sinu enda võrgu kaudu ja midagi ei salvestata kuhugi mujale.</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with %1</source>
+            <translation>Seadmega %1 peegeldatud kaustad</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with this device</source>
+            <translation>Selle seadmega peegeldatud kaustad</translation>
+        </message>
+        <message>
+            <source>Show all</source>
+            <translation>Näita kõiki</translation>
+        </message>
+        <message>
+            <source>Link another PC first</source>
+            <translation>Lingi kõigepealt teine arvuti</translation>
+        </message>
+        <message>
+            <source>Mirrored folders works between PCs running Wild OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
+            <translation>Peegelkaustad töötavad Wild OS-iga arvutite vahel, mis on lingitud jaotises Lingitud seadmed. Lingitud arvuti ilmub siia, kui see on samas võrgus.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>Vaata üle</translation>
+        </message>
+        <message>
+            <source>Options for %1</source>
+            <translation>Kausta %1 valikud</translation>
+        </message>
+        <message>
+            <source>Add a mirrored folder</source>
+            <translation>Lisa peegelkaust</translation>
+        </message>
+        <message>
+            <source>Stop mirroring %1?</source>
+            <translation>Kas lõpetada kausta %1 peegeldamine?</translation>
+        </message>
+        <message>
+            <source>The files stay where they are on every device. Changes stop going between them.</source>
+            <translation>Failid jäävad igas seadmes sinna, kus need on. Muudatused ei liigu enam nende vahel.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Loobu</translation>
         </message>
     </context>
     <context>
@@ -10087,7 +10505,7 @@
         <name>NavPane</name>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>Ava navigeerimine</translation>
         </message>
     </context>
     <context>
@@ -11040,19 +11458,19 @@
         </message>
         <message>
             <source>Turn on do not disturb automatically when playing a game</source>
-            <translation type="unfinished" />
+            <translation>Lülita Ära sega mängimise ajal automaatselt sisse</translation>
         </message>
         <message>
             <source>Notifications wait in the list until the game closes</source>
-            <translation type="unfinished" />
+            <translation>Teatised ootavad loendis, kuni mäng suletakse</translation>
         </message>
         <message>
             <source>Turn on do not disturb automatically when using an app full screen</source>
-            <translation type="unfinished" />
+            <translation>Lülita Ära sega rakenduse täisekraanil kasutamise ajal automaatselt sisse</translation>
         </message>
         <message>
             <source>Videos, slideshows and anything else filling the screen</source>
-            <translation type="unfinished" />
+            <translation>Videod, slaidiseansid ja kõik muu, mis täidab ekraani</translation>
         </message>
     </context>
     <context>
@@ -11910,24 +12328,16 @@
             <translation>Steam ja mängud</translation>
         </message>
         <message>
-            <source>Phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone for notifications, texts, calls and files</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Widgets</source>
-            <translation type="unfinished" />
+            <translation>Vidinad</translation>
         </message>
         <message>
             <source>Clock, weather and live readings along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>Kell, ilm ja reaalajas näidud ekraani servades</translation>
         </message>
         <message>
             <source>Steam, Windows games, GameMode and the performance overlay</source>
-            <translation type="unfinished" />
+            <translation>Steam, Windowsi mängud, GameMode ja jõudluse ülekate</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -11947,23 +12357,23 @@
         </message>
         <message>
             <source>What happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>Mis juhtub, kui ühendad draivi, mälukaardi või telefoni</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>Ekraanisäästja</translation>
         </message>
         <message>
             <source>Wallpapers, Aurora, Matrix and more after a while without use</source>
-            <translation type="unfinished" />
+            <translation>Taustapildid, Aurora, Matrix ja muud pärast mõnda aega kasutamatust</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Sisestusmeetodid</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Hiina, jaapani, korea, bengali, hindi, vietnami ja muud</translation>
         </message>
         <message>
             <source>Voice</source>
@@ -11973,40 +12383,48 @@
             <source>The voice that reads aloud, and how fast</source>
             <translation>Hääl, mis ette loeb, ja kui kiiresti</translation>
         </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>Varundus ja Tagasikerimine</translation>
+        </message>
+        <message>
+            <source>Earlier versions of your files, on this PC and your backup drive</source>
+            <translation>Sinu failide varasemad versioonid selles arvutis ja varunduse draivil</translation>
+        </message>
+        <message>
+            <source>Linked devices</source>
+            <translation>Lingitud seadmed</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC for notifications, the clipboard and files</source>
+            <translation>Lingi oma telefon või teine arvuti teatiste, lõikelaua ja failide jaoks</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>Peegelkaustad</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on your linked devices</source>
+            <translation>Kaustad, mis on sinu lingitud seadmetes ühesugused</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
         <message>
-            <source>Pair with %1?</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Not paired</source>
-            <translation>Pole seotud</translation>
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Waiting for your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Code %1</source>
-            <translation type="unfinished" />
+            <translation>Kood %1</translation>
         </message>
         <message>
             <source>Check the same code is showing on your phone</source>
-            <translation type="unfinished" />
+            <translation>Kontrolli, et sinu telefonis on näha sama kood</translation>
         </message>
         <message>
             <source>Now choose Pair on your phone too</source>
-            <translation type="unfinished" />
+            <translation>Nüüd vali ka oma telefonis Seo</translation>
         </message>
         <message>
             <source>Pairing stays between these two devices. Nothing goes through the internet, and you can unpair from either side.</source>
-            <translation type="unfinished" />
+            <translation>Sidumine jääb nende kahe seadme vahele. Midagi ei liigu interneti kaudu ja sidumise saad tühistada kummaltki poolt.</translation>
         </message>
         <message>
             <source>Close</source>
@@ -12022,7 +12440,7 @@
         </message>
         <message>
             <source>Codes match, pair</source>
-            <translation type="unfinished" />
+            <translation>Koodid klapivad, seo</translation>
         </message>
         <message>
             <source>Connected</source>
@@ -12030,7 +12448,43 @@
         </message>
         <message>
             <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation type="unfinished" />
+            <translation>Ava telefonis Sätted &gt; Arvuti ja vali Seo. Hoia Bluetooth sees ja mõlemad samas Wi-Fi-võrgus või ühenda need kaabliga.</translation>
+        </message>
+        <message>
+            <source>Link with %1?</source>
+            <translation>Kas linkida seadmega %1?</translation>
+        </message>
+        <message>
+            <source>Not linked</source>
+            <translation>Pole lingitud</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>Lingi seade</translation>
+        </message>
+        <message>
+            <source>Waiting for your phone or another PC</source>
+            <translation>Ootan sinu telefoni või teist arvutit</translation>
+        </message>
+        <message>
+            <source>Check the same code is showing on the other PC</source>
+            <translation>Kontrolli, et teises arvutis on näha sama kood</translation>
+        </message>
+        <message>
+            <source>Now choose Codes match on the other PC too</source>
+            <translation>Nüüd vali ka teises arvutis Koodid klapivad</translation>
+        </message>
+        <message>
+            <source>PCs nearby</source>
+            <translation>Lähedalasuvad arvutid</translation>
+        </message>
+        <message>
+            <source>On another Wild OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
+            <translation>Ava selle võrgu teises Wild OS-iga arvutis Sätted &gt; Lingitud seadmed ja vali Lingi seade. See ilmub siia. Mõlemad arvutid vajavad Koduks märgitud võrku.</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>Lingi</translation>
         </message>
     </context>
     <context>
@@ -12272,70 +12726,70 @@
         <name>PhoneLink</name>
         <message>
             <source>Pairing was turned down on one of the screens.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not prove who it is, so it was not paired. Try again.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>No phone answered in two minutes. Try again when your phone is ready.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The connection to the phone dropped before pairing finished. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Sidumisest keelduti ühel ekraanil.</translation>
         </message>
         <message>
             <source>Pairing could not start: %1</source>
-            <translation type="unfinished" />
+            <translation>Sidumist ei saanud alustada: %1</translation>
         </message>
         <message>
             <source>The answer did not reach the phone link.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not be unpaired. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Vastus ei jõudnud telefoniühenduseni.</translation>
         </message>
         <message>
             <source>That setting could not be changed. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Seda sätet ei saanud muuta. Proovi uuesti.</translation>
         </message>
         <message>
             <source>Your phone is not connected, so it could not ring.</source>
-            <translation type="unfinished" />
+            <translation>Sinu telefon pole ühendatud, nii et see ei saanud helistada.</translation>
         </message>
         <message>
             <source>The files did not go. Check your phone is in reach with Files and photos on.</source>
-            <translation type="unfinished" />
+            <translation>Failid ei läinud. Kontrolli, et telefon on käeulatuses ja Failid ja fotod on sees.</translation>
         </message>
         <message>
             <source>Some files did not go. Check your phone is in reach and send those again.</source>
-            <translation type="unfinished" />
+            <translation>Mõned failid ei läinud. Kontrolli, et telefon on käeulatuses, ja saada need uuesti.</translation>
+        </message>
+        <message>
+            <source>The other device could not prove who it is, so it was not linked. Try again.</source>
+            <translation>Teine seade ei suutnud tõestada, kes see on, nii et seda ei lingitud. Proovi uuesti.</translation>
+        </message>
+        <message>
+            <source>Nothing answered in two minutes. Try again when the other device is ready.</source>
+            <translation>Kahe minuti jooksul ei vastanud miski. Proovi uuesti, kui teine seade on valmis.</translation>
+        </message>
+        <message>
+            <source>The connection dropped before pairing finished. Try again.</source>
+            <translation>Ühendus katkes enne sidumise lõppu. Proovi uuesti.</translation>
+        </message>
+        <message>
+            <source>That PC could not be reached. Check Link a device is still open on it.</source>
+            <translation>Selle arvutini ei jõutud. Kontrolli, et Lingi seade on selles ikka avatud.</translation>
+        </message>
+        <message>
+            <source>The device could not be unlinked. Try again.</source>
+            <translation>Seadet ei saanud lahti linkida. Proovi uuesti.</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the PC is connected with Send files on.</source>
+            <translation>Failid ei läinud. Kontrolli, et arvuti on ühendatud ja Saada failid on sees.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Check the PC is connected and send those again.</source>
+            <translation>Mõned failid ei läinud. Kontrolli, et arvuti on ühendatud, ja saada need uuesti.</translation>
         </message>
     </context>
     <context>
         <name>PhonePage</name>
         <message>
             <source>That did not work</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. It works with Wild OS Mobile, straight between the two, with no account.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
+            <translation>See ei õnnestunud</translation>
         </message>
         <message>
             <source>Connected nearby</source>
-            <translation type="unfinished" />
+            <translation>Ühendatud lähedal</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -12347,23 +12801,23 @@
         </message>
         <message>
             <source>Wild OS Mobile</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Mobile</translation>
         </message>
         <message>
             <source>Ring phone</source>
-            <translation type="unfinished" />
+            <translation>Helista telefonile</translation>
         </message>
         <message>
             <source>Send files</source>
-            <translation type="unfinished" />
+            <translation>Saada failid</translation>
         </message>
         <message>
             <source>Unpair</source>
-            <translation type="unfinished" />
+            <translation>Tühista sidumine</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Igapäevane</translation>
         </message>
         <message>
             <source>Notifications</source>
@@ -12371,39 +12825,39 @@
         </message>
         <message>
             <source>Phone notifications show here, and you can reply from them</source>
-            <translation type="unfinished" />
+            <translation>Telefoni teatised kuvatakse siin ja saad neile vastata</translation>
         </message>
         <message>
             <source>Calls and texts</source>
-            <translation type="unfinished" />
+            <translation>Kõned ja sõnumid</translation>
         </message>
         <message>
             <source>Answer calls with this computer's speakers and mic, and send texts</source>
-            <translation type="unfinished" />
+            <translation>Vasta kõnedele selle arvuti kõlarite ja mikrofoniga ning saada sõnumeid</translation>
         </message>
         <message>
             <source>Shared clipboard</source>
-            <translation type="unfinished" />
+            <translation>Jagatud lõikelaud</translation>
         </message>
         <message>
             <source>Copy on one, paste on the other. Passwords and codes stay put unless you tap</source>
-            <translation type="unfinished" />
+            <translation>Kopeeri ühes, kleebi teises. Paroolid ja koodid jäävad paigale, kui sa ei puuduta</translation>
         </message>
         <message>
             <source>Files and photos</source>
-            <translation type="unfinished" />
+            <translation>Failid ja fotod</translation>
         </message>
         <message>
             <source>New photos and downloads from your phone appear in Files</source>
-            <translation type="unfinished" />
+            <translation>Sinu telefoni uued fotod ja allalaadimised ilmuvad Failidesse</translation>
         </message>
         <message>
             <source>Instant hotspot</source>
-            <translation type="unfinished" />
+            <translation>Kiire kuumkoht</translation>
         </message>
         <message>
             <source>Your phone shows in the network list. No password needed</source>
-            <translation type="unfinished" />
+            <translation>Sinu telefon on näha võrkude loendis. Parooli pole vaja</translation>
         </message>
         <message>
             <source>On</source>
@@ -12419,31 +12873,111 @@
         </message>
         <message>
             <source>Approve with your phone</source>
-            <translation type="unfinished" />
+            <translation>Kinnita telefoniga</translation>
         </message>
         <message>
             <source>Admin prompts and sudo can ask for your fingerprint on the phone. Your password always works too.</source>
-            <translation type="unfinished" />
+            <translation>Administraatori päringud ja sudo võivad küsida telefonis sinu sõrmejälge. Ka sinu parool töötab alati.</translation>
         </message>
         <message>
             <source>Send to %1</source>
-            <translation type="unfinished" />
+            <translation>Saada seadmesse %1</translation>
         </message>
         <message>
             <source>Unpair %1?</source>
-            <translation type="unfinished" />
+            <translation>Kas tühistada sidumine seadmega %1?</translation>
         </message>
         <message>
             <source>This computer and the phone forget each other, on both sides. You can pair them again at any time.</source>
-            <translation type="unfinished" />
+            <translation>See arvuti ja telefon unustavad teineteist mõlemal poolel. Saad need igal ajal uuesti siduda.</translation>
         </message>
         <message>
             <source>Cancel</source>
             <translation>Loobu</translation>
         </message>
         <message>
-            <source>Phone link is experimental. For now it only works with phones running Wild OS Mobile.</source>
-            <translation type="unfinished" />
+            <source>today</source>
+            <translation>täna</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>eile</translation>
+        </message>
+        <message>
+            <source>Connected nearby, battery %1%</source>
+            <translation>Ühendatud lähedal, aku %1%</translation>
+        </message>
+        <message>
+            <source>Connected on this network</source>
+            <translation>Ühendatud selles võrgus</translation>
+        </message>
+        <message>
+            <source>Not connected, last seen %1</source>
+            <translation>Pole ühendatud, viimati nähtud %1</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC</source>
+            <translation>Lingi oma telefon või teine arvuti</translation>
+        </message>
+        <message>
+            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Wild OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
+            <translation>Näe siin oma telefoni teatisi, sõnumeid ja kõnesid, jaga lõikelauda ja faile ning kasuta seda kuumkohana. Lingi teine Wild OS-iga arvuti, et kopeerida ühes ja kleepida teises ning saata faile nende vahel. See töötab otse kahe vahel, ilma kontota.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
+            <translation>Lingitud seadmed on katseline funktsioon. Telefonid vajavad Wild OS Mobile'i ja arvutid peavad olema Koduks märgitud võrgus.</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>Lingi seade</translation>
+        </message>
+        <message>
+            <source>Your devices</source>
+            <translation>Sinu seadmed</translation>
+        </message>
+        <message>
+            <source>Shown below</source>
+            <translation>Kuvatud allpool</translation>
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation>Wild OS</translation>
+        </message>
+        <message>
+            <source>Unlink</source>
+            <translation>Lahuta</translation>
+        </message>
+        <message>
+            <source>Between this PC and %1</source>
+            <translation>Selle arvuti ja seadme %1 vahel</translation>
+        </message>
+        <message>
+            <source>Copy on one, paste on the other. Passwords and codes stay on the PC they were copied on</source>
+            <translation>Kopeeri ühes, kleebi teises. Paroolid ja koodid jäävad arvutisse, kus need kopeeriti</translation>
+        </message>
+        <message>
+            <source>No prompt between your own devices</source>
+            <translation>Oma seadmete vahel päringuid pole</translation>
+        </message>
+        <message>
+            <source>Show this PC's notifications on %1</source>
+            <translation>Näita selle arvuti teatisi seadmes %1</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>Peegelkaustad</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on both PCs</source>
+            <translation>Kaustad, mis on mõlemas arvutis ühesugused</translation>
+        </message>
+        <message>
+            <source>Unlink %1?</source>
+            <translation>Kas lahutada %1?</translation>
+        </message>
+        <message>
+            <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
+            <translation>Kaks arvutit unustavad teineteist mõlemal poolel. Saad need igal ajal uuesti linkida.</translation>
         </message>
     </context>
     <context>
@@ -12803,39 +13337,39 @@
         </message>
         <message>
             <source>Compresses memory that hasn't been used for a while. Apps can take a moment longer to open after the PC has been idle.</source>
-            <translation type="unfinished" />
+            <translation>Pakib mälu, mida pole mõnda aega kasutatud. Rakendused võivad pärast arvuti jõudeolekut avaneda veidi kauem.</translation>
         </message>
         <message>
             <source>Memory is left as it is, so apps open as fast as they can.</source>
-            <translation type="unfinished" />
+            <translation>Mälu jäetakse nii, nagu see on, et rakendused avaneksid nii kiiresti kui võimalik.</translation>
         </message>
         <message>
             <source>Speed first</source>
-            <translation type="unfinished" />
+            <translation>Kiirus ennekõike</translation>
         </message>
         <message>
             <source>Save memory</source>
-            <translation type="unfinished" />
+            <translation>Säästa mälu</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">Alati</translation>
+            <translation>Alati</translation>
         </message>
         <message>
             <source>Turn battery saver on automatically at</source>
-            <translation type="unfinished" />
+            <translation>Lülita akusäästja automaatselt sisse tasemel</translation>
         </message>
         <message>
             <source>Best battery life whenever this PC runs on battery, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>Parim aku tööaeg alati, kui see arvuti töötab akutoitel, kuni ühendad vooluvõrku.</translation>
         </message>
         <message>
             <source>Battery saver stays off unless you choose Best battery life</source>
-            <translation type="unfinished" />
+            <translation>Akusäästja jääb väljas, kui sa ei vali Parim aku tööaeg</translation>
         </message>
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>Sellest laetusest allpool lülitub toiterežiim Parimale aku tööajale, kuni ühendad vooluvõrku.</translation>
         </message>
     </context>
     <context>
@@ -13913,19 +14447,19 @@
         <name>ProtectApplyingPage</name>
         <message>
             <source>Finishing up</source>
-            <translation type="unfinished" />
+            <translation>Lõpetamine</translation>
         </message>
         <message>
             <source>Putting it all in place</source>
-            <translation type="unfinished" />
+            <translation>Kõige paika panemine</translation>
         </message>
         <message>
             <source>You can keep working while this runs. Nothing is lost if the power goes off part way: each change only takes effect once it's been checked.</source>
-            <translation type="unfinished" />
+            <translation>Võid selle ajal edasi töötada. Kui vool vahepeal kaob, ei lähe midagi kaduma: iga muudatus jõustub alles pärast kontrolli.</translation>
         </message>
         <message>
             <source>Sleep cold and test</source>
-            <translation type="unfinished" />
+            <translation>Jahe uni ja proov</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -13933,47 +14467,47 @@
         </message>
         <message>
             <source>Secure Boot on</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot sees</translation>
         </message>
         <message>
             <source>YubiKey linked to the disk</source>
-            <translation type="unfinished" />
+            <translation>YubiKey kettaga seotud</translation>
         </message>
         <message>
             <source>Backup YubiKey linked</source>
-            <translation type="unfinished" />
+            <translation>Varu-YubiKey seotud</translation>
         </message>
         <message>
             <source>TPM plus PIN sealed to Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>TPM koos PIN-koodiga, pitseeritud Secure Bootiga</translation>
         </message>
         <message>
             <source>New recovery key made and checked</source>
-            <translation type="unfinished" />
+            <translation>Uus taastevõti loodud ja kontrollitud</translation>
         </message>
         <message>
             <source>Recovery key checked</source>
-            <translation type="unfinished" />
+            <translation>Taastevõti kontrollitud</translation>
         </message>
         <message>
             <source>Lockdown and lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Täislukustus ja täislukustuse parool</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Täislukustus</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>Uni muutub jahedaks pärast %1</translation>
         </message>
         <message>
             <source>Skipped</source>
-            <translation type="unfinished" />
+            <translation>Vahele jäetud</translation>
         </message>
         <message>
             <source>Setting up</source>
-            <translation type="unfinished" />
+            <translation>Seadistamine</translation>
         </message>
         <message>
             <source>Waiting</source>
@@ -13981,15 +14515,15 @@
         </message>
         <message>
             <source>Didn't work</source>
-            <translation type="unfinished" />
+            <translation>Ei õnnestunud</translation>
         </message>
         <message>
             <source>Testing cold sleep</source>
-            <translation type="unfinished" />
+            <translation>Jaheda une proovimine</translation>
         </message>
         <message>
             <source>Test next</source>
-            <translation type="unfinished" />
+            <translation>Järgmiseks proov</translation>
         </message>
         <message>
             <source>Done</source>
@@ -13997,18 +14531,18 @@
         </message>
         <message>
             <source>The PC will go cold once to check everything works: it wipes the key from memory and sleeps. Wake it, and it asks for %1. That's exactly what waking after the cut-off looks like from now on.</source>
-            <translation type="unfinished" />
+            <translation>Arvuti jahtub korra, et kontrollida, kas kõik töötab: see kustutab võtme mälust ja jääb magama. Ärata see ja see küsib %1. Täpselt nii näeb edaspidi välja ärkamine pärast tähtaega.</translation>
         </message>
     </context>
     <context>
         <name>ProtectCheckPage</name>
         <message>
             <source>Here is where this PC stands</source>
-            <translation type="unfinished" />
+            <translation>Siin on selle arvuti seis</translation>
         </message>
         <message>
             <source>We looked at the hardware and settings that decide how well your files are protected. Green is already done. Blue is something this set-up will take care of.</source>
-            <translation type="unfinished" />
+            <translation>Vaatasime riistvara ja sätteid, mis määravad, kui hästi sinu failid on kaitstud. Roheline on juba tehtud. Sinine on midagi, mille see seadistus korda teeb.</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14020,11 +14554,11 @@
         </message>
         <message>
             <source>On. %1 with a slow, memory-hard password key</source>
-            <translation type="unfinished" />
+            <translation>Sees. %1 aeglase, mälumahuka paroolivõtmega</translation>
         </message>
         <message>
             <source>On. %1</source>
-            <translation type="unfinished" />
+            <translation>Sees. %1</translation>
         </message>
         <message>
             <source>Off</source>
@@ -14032,19 +14566,19 @@
         </message>
         <message>
             <source>Off. Anyone who takes this PC can read what's on it</source>
-            <translation type="unfinished" />
+            <translation>Väljas. Igaüks, kes selle arvuti võtab, saab lugeda, mis sellel on</translation>
         </message>
         <message>
             <source>Security chip (TPM 2.0)</source>
-            <translation type="unfinished" />
+            <translation>Turvakiip (TPM 2.0)</translation>
         </message>
         <message>
             <source>Found, made by %1, ready to use</source>
-            <translation type="unfinished" />
+            <translation>Leitud, tootja %1, kasutamiseks valmis</translation>
         </message>
         <message>
             <source>Found, ready to use</source>
-            <translation type="unfinished" />
+            <translation>Leitud, kasutamiseks valmis</translation>
         </message>
         <message>
             <source>Not ready</source>
@@ -14052,15 +14586,15 @@
         </message>
         <message>
             <source>Found, but it isn't ready to use. It may be switched off in the firmware</source>
-            <translation type="unfinished" />
+            <translation>Leitud, aga pole kasutamiseks valmis. See võib olla püsivaras välja lülitatud</translation>
         </message>
         <message>
             <source>Not found</source>
-            <translation type="unfinished" />
+            <translation>Ei leitud</translation>
         </message>
         <message>
             <source>Not found, so TPM plus PIN isn't offered</source>
-            <translation type="unfinished" />
+            <translation>Ei leitud, nii et TPM koos PIN-koodiga pole pakutud</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14072,11 +14606,11 @@
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Teha</translation>
         </message>
         <message>
             <source>Switched off in this PC's firmware</source>
-            <translation type="unfinished" />
+            <translation>Selle arvuti püsivaras välja lülitatud</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14084,7 +14618,7 @@
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>See arvuti käivitus vanal viisil (pärand-BIOS), millel pole Secure Booti</translation>
         </message>
         <message>
             <source>Security key</source>
@@ -14092,19 +14626,19 @@
         </message>
         <message>
             <source>%1 plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 ühendatud</translation>
         </message>
         <message>
             <source>%1 keys plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 võtit ühendatud</translation>
         </message>
         <message>
             <source>Plug in later</source>
-            <translation type="unfinished" />
+            <translation>Ühenda hiljem</translation>
         </message>
         <message>
             <source>None plugged in. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>Ühtegi pole ühendatud. Sobib YubiKey 5 või mis tahes FIDO2-võti</translation>
         </message>
         <message>
             <source>Sleep</source>
@@ -14112,11 +14646,11 @@
         </message>
         <message>
             <source>Goes cold by hibernating to the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>Jahtub talveunega krüpteeritud kettale</translation>
         </message>
         <message>
             <source>Goes cold by wiping the key from memory</source>
-            <translation type="unfinished" />
+            <translation>Jahtub võtme mälust kustutamisega</translation>
         </message>
         <message>
             <source>Fingerprint reader</source>
@@ -14124,7 +14658,7 @@
         </message>
         <message>
             <source>Found. Never used to open the disk</source>
-            <translation type="unfinished" />
+            <translation>Leitud. Pole kunagi ketta avamiseks kasutatud</translation>
         </message>
         <message>
             <source>Graphics</source>
@@ -14136,37 +14670,37 @@
         </message>
         <message>
             <source>NVIDIA's own driver needs Wild OS's key in the firmware before Secure Boot goes on</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA enda draiver vajab enne Secure Booti sisselülitamist Wild OS-i võtit püsivaras</translation>
         </message>
         <message>
             <source>NVIDIA, with its own driver running</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA, töötab oma draiveriga</translation>
         </message>
         <message>
             <source>NVIDIA, on the open driver</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA, avatud draiveriga</translation>
         </message>
         <message>
             <source>Start-up check</source>
-            <translation type="unfinished" />
+            <translation>Käivituse kontroll</translation>
         </message>
         <message>
             <source>Heads up</source>
-            <translation type="unfinished" />
+            <translation>Tähelepanu</translation>
         </message>
         <message>
             <source>Start-up has changed since the chip last checked it, so the next start may ask for your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Käivitus on muutunud pärast seda, kui kiip seda viimati kontrollis, nii et järgmine käivitus võib küsida sinu taastevõtit</translation>
         </message>
         <message>
             <source>Checked in 1 second. Nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Kontrollitud 1 sekundiga. Midagi ei muudetud.</translation>
         </message>
         <message numerus="yes">
             <source>Checked in %n seconds. Nothing was changed.</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Kontrollitud %n sekundiga. Midagi ei muudetud.</numerusform>
+                <numerusform>Kontrollitud %n sekundiga. Midagi ei muudetud.</numerusform>
             </translation>
         </message>
     </context>
@@ -14178,11 +14712,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>Nõrk</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>Rahuldav</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -14190,31 +14724,31 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Väga tugev</translation>
         </message>
         <message>
             <source>All done</source>
-            <translation type="unfinished" />
+            <translation>Kõik tehtud</translation>
         </message>
         <message>
             <source>This PC now has peak protection</source>
-            <translation type="unfinished" />
+            <translation>Sellel arvutil on nüüd tippkaitse</translation>
         </message>
         <message>
             <source>Your protection is set up</source>
-            <translation type="unfinished" />
+            <translation>Sinu kaitse on seadistatud</translation>
         </message>
         <message>
             <source>This PC is now ready to travel</source>
-            <translation type="unfinished" />
+            <translation>See arvuti on nüüd reisiks valmis</translation>
         </message>
         <message>
             <source>This PC now has everyday protection</source>
-            <translation type="unfinished" />
+            <translation>Sellel arvutil on nüüd igapäevane kaitse</translation>
         </message>
         <message>
             <source>Here's what that means in practice, including the one thing no setting can promise.</source>
-            <translation type="unfinished" />
+            <translation>Siin on, mida see tegelikult tähendab, sealhulgas see üks asi, mida ükski säte lubada ei saa.</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14222,19 +14756,19 @@
         </message>
         <message>
             <source>Print a summary</source>
-            <translation type="unfinished" />
+            <translation>Prindi kokkuvõte</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey koos PIN-koodiga</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM koos PIN-koodiga</translation>
         </message>
         <message>
             <source>Takes it while switched off</source>
-            <translation type="unfinished" />
+            <translation>Võtab selle väljalülitatuna</translation>
         </message>
         <message>
             <source>Stopped</source>
@@ -14242,63 +14776,63 @@
         </message>
         <message>
             <source>Not stopped</source>
-            <translation type="unfinished" />
+            <translation>Ei peatata</translation>
         </message>
         <message>
             <source>The disk isn't encrypted</source>
-            <translation type="unfinished" />
+            <translation>Ketas pole krüpteeritud</translation>
         </message>
         <message>
             <source>%1, or %2</source>
-            <translation type="unfinished" />
+            <translation>%1 või %2</translation>
         </message>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>Sinu kettaparool</translation>
         </message>
         <message>
             <source>Takes it while asleep</source>
-            <translation type="unfinished" />
+            <translation>Võtab selle magavana</translation>
         </message>
         <message>
             <source>Stopped after %1</source>
-            <translation type="unfinished" />
+            <translation>Peatatakse pärast %1</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>Uni muutub jahedaks</translation>
         </message>
         <message>
             <source>The key stays in memory while it sleeps</source>
-            <translation type="unfinished" />
+            <translation>Võti jääb une ajal mällu</translation>
         </message>
         <message>
             <source>Takes it while it's on and locked</source>
-            <translation type="unfinished" />
+            <translation>Võtab selle sisselülitatuna ja lukustatuna</translation>
         </message>
         <message>
             <source>Stopped by Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Peatab täislukustus</translation>
         </message>
         <message>
             <source>Lock screen only</source>
-            <translation type="unfinished" />
+            <translation>Ainult lukustuskuva</translation>
         </message>
         <message>
             <source>Lockdown, with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Täislukustus, klahvidega Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>The key is in memory behind the lock screen</source>
-            <translation type="unfinished" />
+            <translation>Võti on mälus lukustuskuva taga</translation>
         </message>
         <message>
             <source>Changes start-up files while you're away</source>
-            <translation type="unfinished" />
+            <translation>Muudab sinu äraolekul käivitusfaile</translation>
         </message>
         <message>
             <source>Secure Boot and the security chip</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot ja turvakiip</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14310,95 +14844,95 @@
         </message>
         <message>
             <source>Copies the disk to guess the password</source>
-            <translation type="unfinished" />
+            <translation>Kopeerib ketta, et parooli ära arvata</translation>
         </message>
         <message>
             <source>Slowed down</source>
-            <translation type="unfinished" />
+            <translation>Aeglustatud</translation>
         </message>
         <message>
             <source>Your disk password still opens it. Each guess is slow, so a long password holds</source>
-            <translation type="unfinished" />
+            <translation>Sinu kettaparool avab selle endiselt. Iga arvamine on aeglane, nii et pikk parool peab vastu</translation>
         </message>
         <message>
             <source>Forces you to use your fingerprint</source>
-            <translation type="unfinished" />
+            <translation>Sunnib sind sõrmejälge kasutama</translation>
         </message>
         <message>
             <source>Stopped after Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Peatatakse pärast täislukustust</translation>
         </message>
         <message>
             <source>Only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>Selle avab ainult sinu mälu</translation>
         </message>
         <message>
             <source>Forces you to give up a password</source>
-            <translation type="unfinished" />
+            <translation>Sunnib sind parooli loovutama</translation>
         </message>
         <message>
             <source>No software can. In the UK a court can order it</source>
-            <translation type="unfinished" />
+            <translation>Ükski tarkvara ei saa. Ühendkuningriigis võib kohus seda nõuda</translation>
         </message>
         <message>
             <source>Reads the memory chips of a sleeping PC in a lab</source>
-            <translation type="unfinished" />
+            <translation>Loeb laboris magava arvuti mälukiipe</translation>
         </message>
         <message>
             <source>Very hard</source>
-            <translation type="unfinished" />
+            <translation>Väga raske</translation>
         </message>
         <message>
             <source>What's open stays in memory while asleep. Switching off clears it</source>
-            <translation type="unfinished" />
+            <translation>Avatu jääb une ajal mällu. Väljalülitamine tühjendab selle</translation>
         </message>
         <message>
             <source>Strength: %1</source>
-            <translation type="unfinished" />
+            <translation>Tugevus: %1</translation>
         </message>
         <message>
             <source>If someone %1: %2. %3.</source>
-            <translation type="unfinished" />
+            <translation>Kui keegi %1: %2. %3.</translation>
         </message>
         <message>
             <source>You can change any part of this in Settings &gt; Privacy and security &gt; Advanced protection.</source>
-            <translation type="unfinished" />
+            <translation>Saad selle mis tahes osa muuta jaotises Sätted &gt; Privaatsus ja turvalisus &gt; Täiustatud kaitse.</translation>
         </message>
         <message>
             <source>If someone</source>
-            <translation type="unfinished" />
+            <translation>Kui keegi</translation>
         </message>
         <message>
             <source>Result</source>
-            <translation type="unfinished" />
+            <translation>Tulemus</translation>
         </message>
         <message>
             <source>Because of</source>
-            <translation type="unfinished" />
+            <translation>Põhjus</translation>
         </message>
         <message>
             <source>Keep the key off the laptop</source>
-            <translation type="unfinished" />
+            <translation>Hoia võti sülearvutist eemal</translation>
         </message>
         <message>
             <source>On your keys, not in the bag the laptop lives in</source>
-            <translation type="unfinished" />
+            <translation>Oma võtmete küljes, mitte kotis, kus sülearvuti on</translation>
         </message>
         <message>
             <source>Recovery key in two places</source>
-            <translation type="unfinished" />
+            <translation>Taastevõti kahes kohas</translation>
         </message>
         <message>
             <source>Paper, away from the PC</source>
-            <translation type="unfinished" />
+            <translation>Paberil, arvutist eemal</translation>
         </message>
         <message>
             <source>Practise Lockdown once</source>
-            <translation type="unfinished" />
+            <translation>Harjuta täislukustust korra</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End, so it's second nature</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End, et see tuleks iseenesest</translation>
         </message>
     </context>
     <context>
@@ -14409,31 +14943,31 @@
         </message>
         <message>
             <source>The foundation everything else builds on. Your disk was encrypted when Wild OS was installed.</source>
-            <translation type="unfinished" />
+            <translation>Alus, millele kõik muu toetub. Sinu ketas krüpteeriti Wild OS-i installimisel.</translation>
         </message>
         <message>
             <source>The foundation everything else builds on. This PC's disk isn't encrypted.</source>
-            <translation type="unfinished" />
+            <translation>Alus, millele kõik muu toetub. Selle arvuti ketas pole krüpteeritud.</translation>
         </message>
         <message>
             <source>Already on</source>
-            <translation type="unfinished" />
+            <translation>Juba sees</translation>
         </message>
         <message>
             <source>Not encrypted</source>
-            <translation type="unfinished" />
+            <translation>Pole krüpteeritud</translation>
         </message>
         <message>
             <source>Nothing to do here</source>
-            <translation type="unfinished" />
+            <translation>Siin pole midagi teha</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>Ketta kohapeal krüpteerimine pole veel saadaval</translation>
         </message>
         <message>
             <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Wild OS with encryption switched on protects it fully.</source>
-            <translation type="unfinished" />
+            <translation>Igaüks, kes selle arvuti võtab, saab lugeda, mis sellel on. Järgmised sammud aitavad ikkagi, kui see on sees, ja Wild OS-i uuesti installimine sisselülitatud krüpteerimisega kaitseb seda täielikult.</translation>
         </message>
         <message>
             <source>Status</source>
@@ -14441,74 +14975,74 @@
         </message>
         <message>
             <source>On, for Wild OS and everything you save</source>
-            <translation type="unfinished" />
+            <translation>Sees, Wild OS-i ja kõige jaoks, mida salvestad</translation>
         </message>
         <message>
             <source>Cipher</source>
-            <translation type="unfinished" />
+            <translation>Šiffer</translation>
         </message>
         <message>
             <source>Password to key</source>
-            <translation type="unfinished" />
+            <translation>Paroolist võtmeks</translation>
         </message>
         <message>
             <source>%1, slow and memory-hard</source>
-            <translation type="unfinished" />
+            <translation>%1, aeglane ja mälumahukas</translation>
         </message>
         <message>
             <source>Swap and hibernate</source>
-            <translation type="unfinished" />
+            <translation>Saale ja talveuni</translation>
         </message>
         <message>
             <source>Swap</source>
-            <translation type="unfinished" />
+            <translation>Saale</translation>
         </message>
         <message>
             <source>Inside the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>Krüpteeritud ketta sees</translation>
         </message>
         <message>
             <source>In memory only, never written to disk</source>
-            <translation type="unfinished" />
+            <translation>Ainult mälus, kunagi kettale ei kirjutata</translation>
         </message>
         <message>
             <source>A thief who takes the PC while it's switched off and reads the disk in another computer</source>
-            <translation type="unfinished" />
+            <translation>Varas, kes võtab arvuti väljalülitatuna ja loeb ketast teises arvutis</translation>
         </message>
         <message>
             <source>Someone pulling the drive out to copy your files</source>
-            <translation type="unfinished" />
+            <translation>Keegi, kes võtab draivi välja, et sinu faile kopeerida</translation>
         </message>
         <message>
             <source>Selling or recycling the PC without wiping it</source>
-            <translation type="unfinished" />
+            <translation>Arvuti müümine või ringlussevõtt seda tühjendamata</translation>
         </message>
         <message>
             <source>Every file is scrambled with a key that only your unlock method can open. Without it, the disk is random noise. There is no known shortcut for AES-256, including with quantum computers.</source>
-            <translation type="unfinished" />
+            <translation>Iga fail segatakse võtmega, mida saab avada ainult sinu avamisviis. Ilma selleta on ketas juhuslik müra. AES-256 jaoks pole teada ühtegi otseteed, ka mitte kvantarvutitega.</translation>
         </message>
         <message>
             <source>Encryption protects a PC that is cold. Asleep or locked, the key is still in memory, which is what Lockdown and cold sleep fix later.</source>
-            <translation type="unfinished" />
+            <translation>Krüpteerimine kaitseb arvutit, mis on jahe. Magades või lukustatuna on võti ikka mälus ning seda parandavad hiljem täislukustus ja jahe uni.</translation>
         </message>
     </context>
     <context>
         <name>ProtectHomePage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Lihtsalt koduarvuti</translation>
         </message>
         <message>
             <source>Just a home PC: are you sure?</source>
-            <translation type="unfinished" />
+            <translation>Lihtsalt koduarvuti: kas oled kindel?</translation>
         </message>
         <message>
             <source>That's a fair choice for a desktop that never leaves the house. Here's exactly what changes, so it's a decision and not a surprise.</source>
-            <translation type="unfinished" />
+            <translation>See on mõistlik valik lauaarvuti jaoks, mis ei lahku kunagi kodust. Siin on täpselt, mis muutub, et see oleks otsus, mitte üllatus.</translation>
         </message>
         <message>
             <source>Keep encryption on</source>
-            <translation type="unfinished" />
+            <translation>Jäta krüpteerimine sisse</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14516,121 +15050,121 @@
         </message>
         <message>
             <source>Turn encryption off</source>
-            <translation type="unfinished" />
+            <translation>Lülita krüpteerimine välja</translation>
         </message>
         <message>
             <source>You keep</source>
-            <translation type="unfinished" />
+            <translation>Säilitad</translation>
         </message>
         <message>
             <source>Lock screen, password and fingerprint sign-in</source>
-            <translation type="unfinished" />
+            <translation>Lukustuskuva, parool ja sõrmejäljega sisselogimine</translation>
         </message>
         <message>
             <source>Panic key, firewall and everything else in Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Paanikaklahv, tulemüür ja kõik muu Wild OS-is</translation>
         </message>
         <message>
             <source>Starts straight to the desktop, no disk password</source>
-            <translation type="unfinished" />
+            <translation>Käivitub otse töölauale, ilma kettaparoolita</translation>
         </message>
         <message>
             <source>You give up</source>
-            <translation type="unfinished" />
+            <translation>Loobud</translation>
         </message>
         <message>
             <source>Anyone who takes the PC can read every file on it by plugging the drive into another computer</source>
-            <translation type="unfinished" />
+            <translation>Igaüks, kes arvuti võtab, saab lugeda kõiki selle faile, ühendades draivi teise arvutiga</translation>
         </message>
         <message>
             <source>Saved passwords in your browser and app sign-ins can be lifted the same way</source>
-            <translation type="unfinished" />
+            <translation>Brauserisse salvestatud paroolid ja rakenduste sisselogimised saab samamoodi kätte</translation>
         </message>
         <message>
             <source>Selling or recycling the PC means wiping it properly first</source>
-            <translation type="unfinished" />
+            <translation>Arvuti müümine või ringlussevõtt tähendab, et see tuleb enne korralikult tühjendada</translation>
         </message>
         <message>
             <source>I understand anyone with this PC in their hands could read my files</source>
-            <translation type="unfinished" />
+            <translation>Saan aru, et igaüks, kelle käes see arvuti on, saaks mu faile lugeda</translation>
         </message>
         <message>
             <source>This PC's disk isn't encrypted,</source>
-            <translation type="unfinished" />
+            <translation>Selle arvuti ketas pole krüpteeritud,</translation>
         </message>
         <message>
             <source>so there's nothing to turn off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>nii et pole midagi välja lülitada. Lukustuskuva, paanikaklahv ja tulemüür jäävad nii, nagu on.</translation>
         </message>
         <message>
             <source>Turning encryption off isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>Krüpteerimise väljalülitamine pole veel saadaval.</translation>
         </message>
         <message>
             <source>Until it is, the disk stays encrypted. Day to day that costs nothing but typing your password at start-up.</source>
-            <translation type="unfinished" />
+            <translation>Seni jääb ketas krüpteerituks. Igapäevaselt maksab see ainult parooli sisestamise käivitamisel.</translation>
         </message>
         <message>
             <source>Turning encryption off has started.</source>
-            <translation type="unfinished" />
+            <translation>Krüpteerimise väljalülitamine on alanud.</translation>
         </message>
         <message>
             <source>It runs in the background, and you can keep using the PC while it does.</source>
-            <translation type="unfinished" />
+            <translation>See töötab taustal ja saad arvutit selle ajal edasi kasutada.</translation>
         </message>
         <message>
             <source>Turning encryption off takes a while</source>
-            <translation type="unfinished" />
+            <translation>Krüpteerimise väljalülitamine võtab aega</translation>
         </message>
         <message>
             <source>and runs in the background. Turning it back on later means encrypting the disk in place, which this set-up can't do yet.</source>
-            <translation type="unfinished" />
+            <translation>ja töötab taustal. Hiljem uuesti sisselülitamine tähendab ketta kohapeal krüpteerimist, mida see seadistus veel teha ei oska.</translation>
         </message>
     </context>
     <context>
         <name>ProtectInfoPanel</name>
         <message>
             <source>What this protects you from</source>
-            <translation type="unfinished" />
+            <translation>Mille eest see sind kaitseb</translation>
         </message>
         <message>
             <source>How it works</source>
-            <translation type="unfinished" />
+            <translation>Kuidas see töötab</translation>
         </message>
     </context>
     <context>
         <name>ProtectLockdownPage</name>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Täislukustus</translation>
         </message>
         <message>
             <source>One move that makes the PC need your memory again, for the moments when there's no time to switch off.</source>
-            <translation type="unfinished" />
+            <translation>Üks liigutus, mis paneb arvuti jälle sinu mälu vajama, nendeks hetkedeks, kui pole aega välja lülitada.</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>Works on the desktop and the lock screen</source>
-            <translation type="unfinished" />
+            <translation>Töötab töölaual ja lukustuskuval</translation>
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Täislukustus klahvidega Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>How it goes cold</source>
-            <translation type="unfinished" />
+            <translation>Kuidas see jahtub</translation>
         </message>
         <message>
             <source>Keep my apps open</source>
-            <translation type="unfinished" />
+            <translation>Hoia mu rakendused avatuna</translation>
         </message>
         <message>
             <source>Sleeps with the key wiped. Back where you were once you unlock</source>
-            <translation type="unfinished" />
+            <translation>Magab kustutatud võtmega. Pärast avamist oled tagasi, kus olid</translation>
         </message>
         <message>
             <source>Hibernate</source>
@@ -14638,19 +15172,19 @@
         </message>
         <message>
             <source>Saves everything to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>Salvestab kõik krüpteeritud kettale ja lülitub välja</translation>
         </message>
         <message>
             <source>Lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Täislukustuse parool</translation>
         </message>
         <message>
             <source>A long password that is the only way back after a lockdown. Your everyday PIN stays short.</source>
-            <translation type="unfinished" />
+            <translation>Pikk parool, mis on ainus tee tagasi pärast täislukustust. Sinu igapäevane PIN-kood jääb lühikeseks.</translation>
         </message>
         <message>
             <source>Set</source>
-            <translation type="unfinished" />
+            <translation>Määratud</translation>
         </message>
         <message>
             <source>Change</source>
@@ -14658,15 +15192,15 @@
         </message>
         <message>
             <source>Set password</source>
-            <translation type="unfinished" />
+            <translation>Määra parool</translation>
         </message>
         <message>
             <source>Lockdown password, at least 12 characters</source>
-            <translation type="unfinished" />
+            <translation>Täislukustuse parool, vähemalt 12 märki</translation>
         </message>
         <message>
             <source>Type it again</source>
-            <translation type="unfinished" />
+            <translation>Sisesta see uuesti</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -14674,78 +15208,78 @@
         </message>
         <message>
             <source>When you trigger it</source>
-            <translation type="unfinished" />
+            <translation>Kui selle käivitad</translation>
         </message>
         <message>
             <source>Locks the screen and clears the clipboard</source>
-            <translation type="unfinished" />
+            <translation>Lukustab ekraani ja tühjendab lõikelaua</translation>
         </message>
         <message>
             <source>Cuts Wi-Fi, network and Bluetooth</source>
-            <translation type="unfinished" />
+            <translation>Katkestab Wi-Fi, võrgu ja Bluetoothi</translation>
         </message>
         <message>
             <source>Turns off fingerprint and security keys</source>
-            <translation type="unfinished" />
+            <translation>Lülitab välja sõrmejälje ja turvavõtmed</translation>
         </message>
         <message>
             <source>Saves your apps to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>Salvestab sinu rakendused krüpteeritud kettale ja lülitub välja</translation>
         </message>
         <message>
             <source>Wipes the key from memory and sleeps</source>
-            <translation type="unfinished" />
+            <translation>Kustutab võtme mälust ja jääb magama</translation>
         </message>
         <message>
             <source>Waking needs your lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Ärkamiseks on vaja täislukustuse parooli</translation>
         </message>
         <message>
             <source>Waking needs %1</source>
-            <translation type="unfinished" />
+            <translation>Ärkamiseks on vaja %1</translation>
         </message>
         <message>
             <source>Someone grabbing the laptop while it's open in front of you</source>
-            <translation type="unfinished" />
+            <translation>Keegi, kes haarab sülearvuti, kui see on sinu ees lahti</translation>
         </message>
         <message>
             <source>Being made to unlock with your finger: after Lockdown, only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>Sundimine sõrmega avama: pärast täislukustust avab selle ainult sinu mälu</translation>
         </message>
         <message>
             <source>It takes the PC from warm, where the key is in memory, to cold in about two seconds.</source>
-            <translation type="unfinished" />
+            <translation>See viib arvuti soojast olekust, kus võti on mälus, jahedasse umbes kahe sekundiga.</translation>
         </message>
     </context>
     <context>
         <name>ProtectNeedsPage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Lihtsalt koduarvuti</translation>
         </message>
         <message>
             <source>A desktop that stays in the house, with nothing on it you would worry about.</source>
-            <translation type="unfinished" />
+            <translation>Lauaarvuti, mis jääb koju ja millel pole midagi, mille pärast muretseksid.</translation>
         </message>
         <message>
             <source>Nothing added at start-up</source>
-            <translation type="unfinished" />
+            <translation>Käivitamisel ei lisandu midagi</translation>
         </message>
         <message>
             <source>Lock screen and panic key</source>
-            <translation type="unfinished" />
+            <translation>Lukustuskuva ja paanikaklahv</translation>
         </message>
         <message>
             <source>Firewall and sign-in stay as they are</source>
-            <translation type="unfinished" />
+            <translation>Tulemüür ja sisselogimine jäävad nii, nagu on</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Igapäevane</translation>
         </message>
         <message>
             <source>Most people. Your files, photos and accounts stay private if the PC is stolen.</source>
-            <translation type="unfinished" />
+            <translation>Enamik inimesi. Sinu failid, fotod ja kontod jäävad privaatseks, kui arvuti varastatakse.</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14753,109 +15287,109 @@
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Täislukustus klahvidega Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>Goes cold after 3 hours asleep</source>
-            <translation type="unfinished" />
+            <translation>Jahtub pärast 3 tundi und</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>Liikvel</translation>
         </message>
         <message>
             <source>Laptops that travel, work machines, anything with client or company data.</source>
-            <translation type="unfinished" />
+            <translation>Reisivad sülearvutid, tööarvutid, kõik, millel on kliendi- või ettevõtteandmeid.</translation>
         </message>
         <message>
             <source>Everything in Everyday</source>
-            <translation type="unfinished" />
+            <translation>Kõik, mis on Igapäevases</translation>
         </message>
         <message>
             <source>Secure Boot and TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot ning TPM koos PIN-koodiga</translation>
         </message>
         <message>
             <source>Goes cold after 1 hour asleep</source>
-            <translation type="unfinished" />
+            <translation>Jahtub pärast 1 tund und</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>Tippkaitse</translation>
         </message>
         <message>
             <source>Journalists, people at real risk, or anyone who just wants the strongest set-up there is.</source>
-            <translation type="unfinished" />
+            <translation>Ajakirjanikud, tõelises ohus inimesed või kõik, kes tahavad lihtsalt tugevaimat võimalikku seadistust.</translation>
         </message>
         <message>
             <source>Everything in On the move</source>
-            <translation type="unfinished" />
+            <translation>Kõik, mis on valikus Liikvel</translation>
         </message>
         <message>
             <source>YubiKey plus PIN to start</source>
-            <translation type="unfinished" />
+            <translation>Käivitamiseks YubiKey koos PIN-koodiga</translation>
         </message>
         <message>
             <source>Goes cold after 15 minutes asleep</source>
-            <translation type="unfinished" />
+            <translation>Jahtub pärast 15 minutit und</translation>
         </message>
         <message>
             <source>What does this PC need protecting from?</source>
-            <translation type="unfinished" />
+            <translation>Mille eest see arvuti kaitset vajab?</translation>
         </message>
         <message>
             <source>Encryption only matters when someone else has your PC in their hands. How likely that is, and who they might be, decides how far to go. You can change this any time.</source>
-            <translation type="unfinished" />
+            <translation>Krüpteerimine on oluline ainult siis, kui sinu arvuti on kellegi teise käes. Kui tõenäoline see on ja kes see võiks olla, määrab, kui kaugele minna. Saad seda igal ajal muuta.</translation>
         </message>
         <message>
             <source>Rather pick each setting yourself?</source>
-            <translation type="unfinished" />
+            <translation>Valid iga sätte pigem ise?</translation>
         </message>
         <message>
             <source>Choose settings one by one</source>
-            <translation type="unfinished" />
+            <translation>Vali sätted ükshaaval</translation>
         </message>
         <message>
             <source>%1 changes nothing on this PC unless you ask it to turn disk encryption off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>%1 ei muuda selles arvutis midagi, kui sa ei palu ketta krüpteerimist välja lülitada. Lukustuskuva, paanikaklahv ja tulemüür jäävad nii, nagu on.</translation>
         </message>
         <message>
             <source>Working out what %1 needs on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Selgitan, mida %1 selles arvutis vajab.</translation>
         </message>
         <message>
             <source>Everything is already in place.</source>
-            <translation type="unfinished" />
+            <translation>Kõik on juba paigas.</translation>
         </message>
         <message>
             <source>About %1 minutes, with no restart.</source>
-            <translation type="unfinished" />
+            <translation>Umbes %1 minutit, ilma taaskäivituseta.</translation>
         </message>
         <message>
             <source>About %1 minutes and one restart.</source>
-            <translation type="unfinished" />
+            <translation>Umbes %1 minutit ja üks taaskäivitus.</translation>
         </message>
         <message>
             <source>%1 sets up %2 things. We check this PC first and only ask you for the parts a computer can't do for you, like plugging in a key or choosing a PIN.</source>
-            <translation type="unfinished" />
+            <translation>%1 seadistab %2 asja. Kontrollime kõigepealt seda arvutit ja küsime sinult ainult neid osi, mida arvuti sinu eest teha ei saa, näiteks võtme ühendamist või PIN-koodi valimist.</translation>
         </message>
     </context>
     <context>
         <name>ProtectPC</name>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Administraatori parooli ei antud, nii et midagi ei muudetud.</translation>
         </message>
         <message>
             <source>Protect this PC didn't answer, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Kaitse seda arvutit ei vastanud, nii et midagi ei muudetud.</translation>
         </message>
     </context>
     <context>
         <name>ProtectPage</name>
         <message>
             <source>Step %1 of 10</source>
-            <translation type="unfinished" />
+            <translation>Samm %1/10</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -14863,7 +15397,7 @@
         </message>
         <message>
             <source>Skip this step</source>
-            <translation type="unfinished" />
+            <translation>Jäta see samm vahele</translation>
         </message>
         <message>
             <source>Back</source>
@@ -14874,18 +15408,18 @@
         <name>ProtectPinBoxes</name>
         <message>
             <source>Start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>Käivitus-PIN</translation>
         </message>
     </context>
     <context>
         <name>ProtectPlanPage</name>
         <message>
             <source>Your plan for %1</source>
-            <translation type="unfinished" />
+            <translation>Sinu plaan: %1</translation>
         </message>
         <message>
             <source>Everything below is switched on for %1. Turn off anything you don't want, and we'll explain what that leaves open before you move on.</source>
-            <translation type="unfinished" />
+            <translation>Kõik allpool on valiku %1 jaoks sisse lülitatud. Lülita välja kõik, mida sa ei taha, ja enne edasiliikumist selgitame, mis selle tõttu lahti jääb.</translation>
         </message>
         <message>
             <source>Start</source>
@@ -14893,19 +15427,19 @@
         </message>
         <message>
             <source>Nothing left to set up.</source>
-            <translation type="unfinished" />
+            <translation>Pole midagi enam seadistada.</translation>
         </message>
         <message>
             <source>About %1 minutes, 1 restart. Save your work first.</source>
-            <translation type="unfinished" />
+            <translation>Umbes %1 minutit, 1 taaskäivitus. Salvesta kõigepealt oma töö.</translation>
         </message>
         <message>
             <source>About %1 minutes, no restarts.</source>
-            <translation type="unfinished" />
+            <translation>Umbes %1 minutit, ilma taaskäivitusteta.</translation>
         </message>
         <message>
             <source>Keep disk encryption on</source>
-            <translation type="unfinished" />
+            <translation>Jäta ketta krüpteerimine sisse</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14917,67 +15451,67 @@
         </message>
         <message>
             <source>Open the disk with a YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Ava ketas YubiKey ja PIN-koodiga</translation>
         </message>
         <message>
             <source>Also tie the disk to this PC's chip</source>
-            <translation type="unfinished" />
+            <translation>Seo ketas ka selle arvuti kiibiga</translation>
         </message>
         <message>
             <source>Open the disk with this PC's chip plus a PIN</source>
-            <translation type="unfinished" />
+            <translation>Ava ketas selle arvuti kiibi ja PIN-koodiga</translation>
         </message>
         <message>
             <source>Check your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Kontrolli oma taastevõtit</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Täislukustus</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>Uni muutub jahedaks pärast %1</translation>
         </message>
         <message>
             <source>Already done. Stops anyone reading a PC they took switched off</source>
-            <translation type="unfinished" />
+            <translation>Juba tehtud. Takistab kõigil lugemast arvutit, mille nad võtsid väljalülitatuna</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>Ketta kohapeal krüpteerimine pole veel saadaval</translation>
         </message>
         <message>
             <source>Stops start-up files being swapped while you're away</source>
-            <translation type="unfinished" />
+            <translation>Takistab käivitusfailide vahetamist sinu äraolekul</translation>
         </message>
         <message>
             <source>Needs the key and your memory together, not just one</source>
-            <translation type="unfinished" />
+            <translation>Vajab koos võtit ja sinu mälu, mitte ainult üht</translation>
         </message>
         <message>
             <source>TPM plus PIN as your second way in, if the key is lost</source>
-            <translation type="unfinished" />
+            <translation>TPM koos PIN-koodiga sinu teise sisenemisviisina, kui võti kaob</translation>
         </message>
         <message>
             <source>A short PIN, checked by the chip, and only on this PC</source>
-            <translation type="unfinished" />
+            <translation>Lühike PIN-kood, mida kontrollib kiip, ja ainult selles arvutis</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. On paper, never sent anywhere</source>
-            <translation type="unfinished" />
+            <translation>Tee tagasi sisse, kui kõik muu on kadunud. Paberil, kunagi kuhugi saatmata</translation>
         </message>
         <message>
             <source>One gesture throws the key out of memory and blocks fingerprint</source>
-            <translation type="unfinished" />
+            <translation>Üks žest viskab võtme mälust välja ja blokeerib sõrmejälje</translation>
         </message>
         <message>
             <source>A sleeping laptop stops being an easy target</source>
-            <translation type="unfinished" />
+            <translation>Magav sülearvuti ei ole enam kerge saak</translation>
         </message>
         <message>
             <source>Nothing to do</source>
-            <translation type="unfinished" />
+            <translation>Pole midagi teha</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14985,15 +15519,15 @@
         </message>
         <message>
             <source>No TPM chip</source>
-            <translation type="unfinished" />
+            <translation>TPM-kiipi pole</translation>
         </message>
         <message>
             <source>Already done</source>
-            <translation type="unfinished" />
+            <translation>Juba tehtud</translation>
         </message>
         <message>
             <source>1 restart, %1 min</source>
-            <translation type="unfinished" />
+            <translation>1 taaskäivitus, %1 min</translation>
         </message>
         <message>
             <source>%1 min</source>
@@ -15001,47 +15535,47 @@
         </message>
         <message>
             <source>To turn encryption off, choose Just a home PC in Your needs.</source>
-            <translation type="unfinished" />
+            <translation>Krüpteerimise väljalülitamiseks vali jaotises Sinu vajadused Lihtsalt koduarvuti.</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>Ketta kohapeal krüpteerimine pole veel saadaval.</translation>
         </message>
         <message>
             <source>This PC has no TPM chip.</source>
-            <translation type="unfinished" />
+            <translation>Sellel arvutil pole TPM-kiipi.</translation>
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot.</source>
-            <translation type="unfinished" />
+            <translation>See arvuti käivitus vanal viisil (pärand-BIOS), millel pole Secure Booti.</translation>
         </message>
         <message>
             <source>Working out the plan for this PC</source>
-            <translation type="unfinished" />
+            <translation>Selle arvuti plaani koostamine</translation>
         </message>
         <message>
             <source>Without Secure Boot, someone with this PC could change how it starts and catch your password the next time you type it. TPM plus PIN needs it too.</source>
-            <translation type="unfinished" />
+            <translation>Ilma Secure Bootita saaks keegi selle arvutiga muuta selle käivitumist ja püüda sinu parooli järgmisel sisestamisel kinni. Ka TPM koos PIN-koodiga vajab seda.</translation>
         </message>
         <message>
             <source>Without a YubiKey, a copied disk can be guessed at for as long as someone likes, so your password has to be long.</source>
-            <translation type="unfinished" />
+            <translation>Ilma YubiKeyta saab kopeeritud ketast arvata nii kaua, kui keegi soovib, nii et sinu parool peab olema pikk.</translation>
         </message>
         <message>
             <source>Without TPM plus PIN, there's no short PIN that only works on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Ilma TPM-i ja PIN-koodita pole lühikest PIN-koodi, mis töötab ainult selles arvutis.</translation>
         </message>
         <message>
             <source>Without checking your recovery key, you won't know it still works until the day you need it.</source>
-            <translation type="unfinished" />
+            <translation>Kui sa taastevõtit ei kontrolli, ei tea sa enne seda päeva, mil seda vajad, kas see veel töötab.</translation>
         </message>
         <message>
             <source>Without Lockdown, a PC taken while it's on is only behind the lock screen.</source>
-            <translation type="unfinished" />
+            <translation>Ilma täislukustuseta on sisselülitatuna võetud arvuti ainult lukustuskuva taga.</translation>
         </message>
         <message>
             <source>Without cold sleep, a sleeping laptop keeps its key in memory for as long as it sleeps.</source>
-            <translation type="unfinished" />
+            <translation>Ilma jaheda uneta hoiab magav sülearvuti võtit mälus nii kaua, kui see magab.</translation>
         </message>
     </context>
     <context>
@@ -15055,26 +15589,26 @@
         <name>ProtectRail</name>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>Kaitse seda arvutit</translation>
         </message>
         <message>
             <source>You can stop at any point. Nothing changes until you confirm each step.</source>
-            <translation type="unfinished" />
+            <translation>Võid igal hetkel peatuda. Midagi ei muutu enne, kui kinnitad iga sammu.</translation>
         </message>
     </context>
     <context>
         <name>ProtectRecoveryPage</name>
         <message>
             <source>Check you still have your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Kontrolli, et sul on taastevõti alles</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. Wild OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
-            <translation type="unfinished" />
+            <translation>Tee tagasi sisse, kui kõik muu on kadunud. Wild OS lõi selle installimisel ja näitas seda üks kord. Seda ei hoita selles arvutis kuskil, nii et loeb ainult sinu koopia.</translation>
         </message>
         <message>
             <source>I've saved it</source>
-            <translation type="unfinished" />
+            <translation>Olen selle salvestanud</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15082,19 +15616,19 @@
         </message>
         <message>
             <source>Type your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Sisesta oma taastevõti</translation>
         </message>
         <message>
             <source>Six groups of five letters and numbers, from your copy. Capitals and dashes are added for you.</source>
-            <translation type="unfinished" />
+            <translation>Kuus viiest tähest ja numbrist koosnevat rühma sinu koopiast. Suurtähed ja sidekriipsud lisatakse sinu eest.</translation>
         </message>
         <message>
             <source>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</source>
-            <translation type="unfinished" />
+            <translation>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</translation>
         </message>
         <message>
             <source>Recovery key</source>
-            <translation type="unfinished" />
+            <translation>Taastevõti</translation>
         </message>
         <message>
             <source>Check</source>
@@ -15102,35 +15636,35 @@
         </message>
         <message>
             <source>That key opens the disk. Keep your copy where it is.</source>
-            <translation type="unfinished" />
+            <translation>See võti avab ketta. Hoia oma koopiat seal, kus see on.</translation>
         </message>
         <message>
             <source>That key doesn't open the disk. Check each group against your copy, or make a new key below.</source>
-            <translation type="unfinished" />
+            <translation>See võti ei ava ketast. Võrdle iga rühma oma koopiaga või loo allpool uus võti.</translation>
         </message>
         <message>
             <source>Lost it, or has someone else seen it?</source>
-            <translation type="unfinished" />
+            <translation>Kaotasid selle või on keegi teine seda näinud?</translation>
         </message>
         <message>
             <source>Make a new one. The old key stops working once the new one has opened the disk.</source>
-            <translation type="unfinished" />
+            <translation>Loo uus. Vana võti lakkab töötamast, kui uus on ketta avanud.</translation>
         </message>
         <message>
             <source>Make a new recovery key</source>
-            <translation type="unfinished" />
+            <translation>Loo uus taastevõti</translation>
         </message>
         <message>
             <source>Your disk password or current recovery key</source>
-            <translation type="unfinished" />
+            <translation>Sinu kettaparool või praegune taastevõti</translation>
         </message>
         <message>
             <source>Needed to add the new key to the disk</source>
-            <translation type="unfinished" />
+            <translation>Vajalik uue võtme lisamiseks kettale</translation>
         </message>
         <message>
             <source>Make key</source>
-            <translation type="unfinished" />
+            <translation>Loo võti</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15138,7 +15672,7 @@
         </message>
         <message>
             <source>Your new recovery key</source>
-            <translation type="unfinished" />
+            <translation>Sinu uus taastevõti</translation>
         </message>
         <message>
             <source>Print</source>
@@ -15146,102 +15680,102 @@
         </message>
         <message>
             <source>Wild OS recovery key</source>
-            <translation type="unfinished" />
+            <translation>Wild OS-i taastevõti</translation>
         </message>
         <message>
             <source>Hide QR</source>
-            <translation type="unfinished" />
+            <translation>Peida QR</translation>
         </message>
         <message>
             <source>Show as QR</source>
-            <translation type="unfinished" />
+            <translation>Näita QR-koodina</translation>
         </message>
         <message>
             <source>Check you have it</source>
-            <translation type="unfinished" />
+            <translation>Kontrolli, et see on sul olemas</translation>
         </message>
         <message>
             <source>Type groups 3 and 6 from your copy, not from the screen.</source>
-            <translation type="unfinished" />
+            <translation>Sisesta rühmad 3 ja 6 oma koopiast, mitte ekraanilt.</translation>
         </message>
         <message>
             <source>Group 3</source>
-            <translation type="unfinished" />
+            <translation>Rühm 3</translation>
         </message>
         <message>
             <source>Group 6</source>
-            <translation type="unfinished" />
+            <translation>Rühm 6</translation>
         </message>
         <message>
             <source>Losing your YubiKey and forgetting your PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey kaotamine ja PIN-koodi unustamine</translation>
         </message>
         <message>
             <source>A motherboard repair that wipes the security chip</source>
-            <translation type="unfinished" />
+            <translation>Emaplaadi parandus, mis tühjendab turvakiibi</translation>
         </message>
         <message>
             <source>Being locked out after too many wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>Väljalukustamine pärast liiga paljusid valesid PIN-koode</translation>
         </message>
         <message>
             <source>Forgetting your PIN and your password</source>
-            <translation type="unfinished" />
+            <translation>PIN-koodi ja parooli unustamine</translation>
         </message>
         <message>
             <source>Forgetting your disk password</source>
-            <translation type="unfinished" />
+            <translation>Kettaparooli unustamine</translation>
         </message>
         <message>
             <source>30 characters, 150 random bits, too many combinations to guess, quantum computers included. It opens the disk on its own. It's made on this PC, shown once, and never sent anywhere.</source>
-            <translation type="unfinished" />
+            <translation>30 märki, 150 juhuslikku bitti, liiga palju kombinatsioone arvamiseks, ka kvantarvutitega. See avab ketta üksi. See luuakse selles arvutis, näidatakse üks kord ja seda ei saadeta kunagi kuhugi.</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and your key, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>Igaüks, kes selle leiab, saab sinu ketta avada. Kirjuta see üles ja hoia arvutist eemal, ideaalis kahes kohas. Kui kaotad selle ja oma võtme, ei saa keegi sinu faile tagasi, ka mitte meie.</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and forget your password, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>Igaüks, kes selle leiab, saab sinu ketta avada. Kirjuta see üles ja hoia arvutist eemal, ideaalis kahes kohas. Kui kaotad selle ja unustad parooli, ei saa keegi sinu faile tagasi, ka mitte meie.</translation>
         </message>
         <message>
             <source>For: %1</source>
-            <translation type="unfinished" />
+            <translation>Kellele: %1</translation>
         </message>
         <message>
             <source>Made on %1.</source>
-            <translation type="unfinished" />
+            <translation>Loodud %1.</translation>
         </message>
         <message>
             <source>This key opens the encrypted disk on its own. Keep it away from the PC, ideally in two places, and don't photograph it.</source>
-            <translation type="unfinished" />
+            <translation>See võti avab krüpteeritud ketta üksi. Hoia seda arvutist eemal, ideaalis kahes kohas, ja ära pildista seda.</translation>
         </message>
     </context>
     <context>
         <name>ProtectSecureBootPage</name>
         <message>
             <source>Boot Configuration &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot Configuration &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Advanced &gt; Secure Boot Configuration</source>
-            <translation type="unfinished" />
+            <translation>Advanced &gt; Secure Boot Configuration</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot (set a supervisor password first)</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot (määra kõigepealt supervisor password)</translation>
         </message>
         <message>
             <source>Settings &gt; Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Settings &gt; Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Turn on Secure Boot</source>
@@ -15249,7 +15783,7 @@
         </message>
         <message>
             <source>Makes sure only Wild OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
-            <translation type="unfinished" />
+            <translation>Tagab, et käivituda saavad ainult Wild OS-i enda käivitusfailid, nii et keegi ei saa neid sinu äraolekul vaikselt vahetada.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15257,19 +15791,19 @@
         </message>
         <message>
             <source>I've switched it on</source>
-            <translation type="unfinished" />
+            <translation>Lülitasin selle sisse</translation>
         </message>
         <message>
             <source>Secure Boot still reads as off. Restart into the firmware and switch it on, or skip this step.</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot paistab ikka väljas olevat. Taaskäivita püsivarasse ja lülita see sisse või jäta see samm vahele.</translation>
         </message>
         <message>
             <source>Done for you</source>
-            <translation type="unfinished" />
+            <translation>Sinu eest tehtud</translation>
         </message>
         <message>
             <source>Wild OS start-up files are signed</source>
-            <translation type="unfinished" />
+            <translation>Wild OS-i käivitusfailid on allkirjastatud</translation>
         </message>
         <message>
             <source>Done</source>
@@ -15277,19 +15811,19 @@
         </message>
         <message>
             <source>Wild OS key added to this PC's firmware list</source>
-            <translation type="unfinished" />
+            <translation>Wild OS-i võti lisatud selle arvuti püsivara loendisse</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Teha</translation>
         </message>
         <message>
             <source>Switch Secure Boot on in the firmware</source>
-            <translation type="unfinished" />
+            <translation>Lülita Secure Boot püsivaras sisse</translation>
         </message>
         <message>
             <source>Your turn</source>
-            <translation type="unfinished" />
+            <translation>Sinu kord</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -15297,19 +15831,19 @@
         </message>
         <message>
             <source>One thing we can't do from here</source>
-            <translation type="unfinished" />
+            <translation>Üks asi, mida me siit teha ei saa</translation>
         </message>
         <message>
             <source>This PC can't use Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>See arvuti ei saa Secure Booti kasutada</translation>
         </message>
         <message>
             <source>It started the old way (legacy BIOS), which has no Secure Boot. Skip this step; everything else still works.</source>
-            <translation type="unfinished" />
+            <translation>See käivitus vanal viisil (pärand-BIOS), millel pole Secure Booti. Jäta see samm vahele, kõik muu töötab ikka.</translation>
         </message>
         <message>
             <source>This PC restarts straight away. Save anything open first.</source>
-            <translation type="unfinished" />
+            <translation>See arvuti taaskäivitub kohe. Salvesta enne kõik avatu.</translation>
         </message>
         <message>
             <source>Restart now</source>
@@ -15317,7 +15851,7 @@
         </message>
         <message>
             <source>Restart into firmware</source>
-            <translation type="unfinished" />
+            <translation>Taaskäivita püsivarasse</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15325,62 +15859,62 @@
         </message>
         <message>
             <source>Where to find it</source>
-            <translation type="unfinished" />
+            <translation>Kust see leida</translation>
         </message>
         <message>
             <source>Someone changing the start-up files while the PC is out of your sight, so the next time you type your password, they get a copy of it</source>
-            <translation type="unfinished" />
+            <translation>Keegi muudab käivitusfaile, kui arvuti on sinu silmist eemal, nii et järgmine kord, kui parooli sisestad, saavad nad sellest koopia</translation>
         </message>
         <message>
             <source>Malware that hides below Wild OS and loads before it</source>
-            <translation type="unfinished" />
+            <translation>Pahavara, mis peidab end Wild OS-i alla ja laadib enne seda</translation>
         </message>
         <message>
             <source>When the PC starts, the firmware checks every start-up file carries a trusted signature before running it. A changed file has no valid signature, so it never runs. It also lets the security chip check start-up later in this set-up.</source>
-            <translation type="unfinished" />
+            <translation>Arvuti käivitumisel kontrollib püsivara enne iga käivitusfaili käitamist, et sellel on usaldatud allkiri. Muudetud failil pole kehtivat allkirja, nii et see ei käivitu kunagi. Samuti laseb see turvakiibil hiljem selles seadistuses käivitust kontrollida.</translation>
         </message>
         <message>
             <source>Rare and targeted, but it's the one attack that beats a strong password. Without Secure Boot, the TPM step later is not offered.</source>
-            <translation type="unfinished" />
+            <translation>Haruldane ja sihitud, aga see on ainus rünnak, mis võidab tugeva parooli. Ilma Secure Bootita ei pakuta hilisemat TPM-i sammu.</translation>
         </message>
         <message>
             <source>PC makers only let you switch Secure Boot on in the firmware screen. We'll restart straight into it.</source>
-            <translation type="unfinished" />
+            <translation>Arvutitootjad lubavad Secure Booti sisse lülitada ainult püsivara ekraanil. Taaskäivitame otse sinna.</translation>
         </message>
         <message>
             <source>On this PC (%1) it's under %2.</source>
-            <translation type="unfinished" />
+            <translation>Selles arvutis (%1) on see all %2.</translation>
         </message>
         <message>
             <source>On this PC it's under %1.</source>
-            <translation type="unfinished" />
+            <translation>Selles arvutis on see all %1.</translation>
         </message>
         <message>
             <source>It's usually under Security or Boot, and called Secure Boot. Some PCs need a firmware password set before it can be changed.</source>
-            <translation type="unfinished" />
+            <translation>See on tavaliselt jaotises Security või Boot ja selle nimi on Secure Boot. Mõnes arvutis tuleb enne muutmist määrata püsivara parool.</translation>
         </message>
         <message>
             <source>Switch it on, choose Save and Exit, then open Protect this PC again to carry on.</source>
-            <translation type="unfinished" />
+            <translation>Lülita see sisse, vali Save and Exit ja ava siis jätkamiseks uuesti Kaitse seda arvutit.</translation>
         </message>
     </context>
     <context>
         <name>ProtectSleepPage</name>
         <message>
             <source>15 minutes</source>
-            <translation type="unfinished" />
+            <translation>15 minutit</translation>
         </message>
         <message>
             <source>15 min</source>
-            <translation type="unfinished" />
+            <translation>15 min</translation>
         </message>
         <message>
             <source>30 minutes</source>
-            <translation type="unfinished" />
+            <translation>30 minutit</translation>
         </message>
         <message>
             <source>30 min</source>
-            <translation type="unfinished" />
+            <translation>30 min</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15388,7 +15922,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 tundi</translation>
         </message>
         <message>
             <source>Never</source>
@@ -15396,86 +15930,86 @@
         </message>
         <message>
             <source>Sleep that turns cold</source>
-            <translation type="unfinished" />
+            <translation>Jahtuv uni</translation>
         </message>
         <message>
             <source>Most laptops are taken asleep, not switched off. This makes a sleeping laptop just as hard to get into as one that's off.</source>
-            <translation type="unfinished" />
+            <translation>Enamik sülearvuteid võetakse magavana, mitte väljalülitatuna. See muudab magava sülearvuti sama raskesti ligipääsetavaks kui väljalülitatu.</translation>
         </message>
         <message>
             <source>After sleeping for</source>
-            <translation type="unfinished" />
+            <translation>Pärast magamist</translation>
         </message>
         <message>
             <source>Lid closed</source>
-            <translation type="unfinished" />
+            <translation>Kaas suletud</translation>
         </message>
         <message>
             <source>Key in memory</source>
-            <translation type="unfinished" />
+            <translation>Võti mälus</translation>
         </message>
         <message>
             <source>Key wiped, unlock needed</source>
-            <translation type="unfinished" />
+            <translation>Võti kustutatud, vaja avada</translation>
         </message>
         <message>
             <source>Set up for you</source>
-            <translation type="unfinished" />
+            <translation>Sinu eest seadistatud</translation>
         </message>
         <message>
             <source>Wake alarm set for the time you choose</source>
-            <translation type="unfinished" />
+            <translation>Äratus määratud sinu valitud ajaks</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Teha</translation>
         </message>
         <message>
             <source>Critical battery shuts down instead of sleeping on</source>
-            <translation type="unfinished" />
+            <translation>Kriitiline aku lülitab arvuti välja, selle asemel et edasi magada</translation>
         </message>
         <message>
             <source>The most common case: a laptop taken from a bag, a car or a hotel room while asleep</source>
-            <translation type="unfinished" />
+            <translation>Kõige tavalisem juhtum: magav sülearvuti võetakse kotist, autost või hotellitoast</translation>
         </message>
         <message>
             <source>Reading the key out of memory from a sleeping PC</source>
-            <translation type="unfinished" />
+            <translation>Võtme lugemine magava arvuti mälust</translation>
         </message>
         <message>
             <source>Sleep as normal, so a quick break costs nothing. Once the laptop has been asleep for the time you choose, it wakes for a moment, wipes the key from memory and goes back to sleep.</source>
-            <translation type="unfinished" />
+            <translation>Magab tavapäraselt, nii et lühike paus ei maksa midagi. Kui sülearvuti on sinu valitud aja maganud, ärkab see hetkeks, kustutab võtme mälust ja jääb uuesti magama.</translation>
         </message>
         <message>
             <source>Waking after the cut-off takes a few seconds longer and asks for %1. Your apps are still where you left them.</source>
-            <translation type="unfinished" />
+            <translation>Ärkamine pärast tähtaega võtab mõne sekundi kauem ja küsib %1. Sinu rakendused on ikka seal, kuhu need jätsid.</translation>
         </message>
     </context>
     <context>
         <name>ProtectTpmPage</name>
         <message>
             <source>Step 6 of 10, part 2 of 2</source>
-            <translation type="unfinished" />
+            <translation>Samm 6/10, osa 2/2</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>Samm 6/10</translation>
         </message>
         <message>
             <source>Your second way in: TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Sinu teine sisenemisviis: TPM koos PIN-koodiga</translation>
         </message>
         <message>
             <source>Open the disk with TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Ava ketas TPM-i ja PIN-koodiga</translation>
         </message>
         <message>
             <source>If your YubiKey is lost or at home, this PC's own security chip and a PIN still let you in, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Kui sinu YubiKey on kadunud või kodus, lasevad selle arvuti enda turvakiip ja PIN-kood sind ikkagi sisse, ja ainult selles arvutis.</translation>
         </message>
         <message>
             <source>This PC's own security chip and a short PIN open the disk, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Selle arvuti enda turvakiip ja lühike PIN-kood avavad ketta, ja ainult selles arvutis.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15483,97 +16017,97 @@
         </message>
         <message>
             <source>Change PIN</source>
-            <translation type="unfinished" />
+            <translation>Muuda PIN-koodi</translation>
         </message>
         <message>
             <source>Set PIN</source>
-            <translation type="unfinished" />
+            <translation>Määra PIN-kood</translation>
         </message>
         <message>
             <source>TPM plus PIN needs Secure Boot on, so this PC can't use it yet. Turn on Secure Boot first, then come back to this step, or carry on without it.</source>
-            <translation type="unfinished" />
+            <translation>TPM koos PIN-koodiga vajab sisselülitatud Secure Booti, nii et see arvuti ei saa seda veel kasutada. Lülita kõigepealt Secure Boot sisse ja tule siis selle sammu juurde tagasi või jätka ilma selleta.</translation>
         </message>
         <message>
             <source>Your start-up PIN is set and opened the disk when checked.</source>
-            <translation type="unfinished" />
+            <translation>Sinu käivitus-PIN on määratud ja avas kontrollimisel ketta.</translation>
         </message>
         <message>
             <source>Choose a start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>Vali käivitus-PIN</translation>
         </message>
         <message>
             <source>6 to 20 digits. It can be short because the chip, not the disk, checks it. Don't reuse your phone PIN.</source>
-            <translation type="unfinished" />
+            <translation>6 kuni 20 numbrit. See võib olla lühike, sest seda kontrollib kiip, mitte ketas. Ära kasuta uuesti oma telefoni PIN-koodi.</translation>
         </message>
         <message>
             <source>Letters allowed too, if you'd rather</source>
-            <translation type="unfinished" />
+            <translation>Soovi korral on lubatud ka tähed</translation>
         </message>
         <message>
             <source>Wrong tries</source>
-            <translation type="unfinished" />
+            <translation>Valed katsed</translation>
         </message>
         <message>
             <source>The chip makes you wait longer after each one</source>
-            <translation type="unfinished" />
+            <translation>Kiip paneb sind pärast igaüht kauem ootama</translation>
         </message>
         <message>
             <source>Opens only if</source>
-            <translation type="unfinished" />
+            <translation>Avaneb ainult siis, kui</translation>
         </message>
         <message>
             <source>Secure Boot is on, with the same keys as today</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot on sees, samade võtmetega kui täna</translation>
         </message>
         <message>
             <source>After an update</source>
-            <translation type="unfinished" />
+            <translation>Pärast uuendust</translation>
         </message>
         <message>
             <source>Keeps working, nothing to redo</source>
-            <translation type="unfinished" />
+            <translation>Töötab edasi, midagi pole vaja uuesti teha</translation>
         </message>
         <message>
             <source>Taking the drive out and guessing the PIN on another computer: the disk won't open anywhere but here</source>
-            <translation type="unfinished" />
+            <translation>Draivi väljavõtmine ja PIN-koodi arvamine teises arvutis: ketas ei avane kusagil mujal kui siin</translation>
         </message>
         <message>
             <source>Endless guessing on this PC: the chip counts wrong tries and locks out</source>
-            <translation type="unfinished" />
+            <translation>Lõputu arvamine selles arvutis: kiip loeb valesid katseid ja lukustab</translation>
         </message>
         <message>
             <source>Start-up files changed while you were away: the chip spots it and keeps the key</source>
-            <translation type="unfinished" />
+            <translation>Käivitusfaile muudeti sinu äraolekul: kiip märkab seda ja hoiab võtme endale</translation>
         </message>
         <message>
             <source>The security chip on the motherboard holds a copy of the disk key. It hands it over only when the PIN is right and start-up matches what Secure Boot allows.</source>
-            <translation type="unfinished" />
+            <translation>Emaplaadil olev turvakiip hoiab ketta võtme koopiat. See annab selle välja ainult siis, kui PIN-kood on õige ja käivitus vastab sellele, mida Secure Boot lubab.</translation>
         </message>
         <message>
             <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>Ei kasutata kunagi ilma PIN-koodita. PIN-koodita kiip avab ketta igaühele, kes arvuti sisse lülitab.</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockField</name>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>Sinu kettaparool</translation>
         </message>
         <message>
             <source>The password you type when this PC starts</source>
-            <translation type="unfinished" />
+            <translation>Parool, mille sisestad selle arvuti käivitumisel</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockPage</name>
         <message>
             <source>How should the disk open at start-up?</source>
-            <translation type="unfinished" />
+            <translation>Kuidas peaks ketas käivitamisel avanema?</translation>
         </message>
         <message>
             <source>This is what someone would need to get past if they took your PC while it was switched off. Fingerprint is never used here: it can be taken from you.</source>
-            <translation type="unfinished" />
+            <translation>Sellest peaks keegi mööda saama, kui ta võtaks sinu arvuti väljalülitatuna. Sõrmejälge ei kasutata siin kunagi: selle saab sinult võtta.</translation>
         </message>
         <message>
             <source>Password</source>
@@ -15581,19 +16115,19 @@
         </message>
         <message>
             <source>Strong with 5 or 6 random words</source>
-            <translation type="unfinished" />
+            <translation>Tugev 5 või 6 juhusliku sõnaga</translation>
         </message>
         <message>
             <source>Works on any PC</source>
-            <translation type="unfinished" />
+            <translation>Töötab igas arvutis</translation>
         </message>
         <message>
             <source>Only as strong as the password. A copied disk can be guessed at forever</source>
-            <translation type="unfinished" />
+            <translation>Ainult nii tugev kui parool. Kopeeritud ketast saab arvata lõputult</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM koos PIN-koodiga</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -15601,98 +16135,98 @@
         </message>
         <message>
             <source>A short PIN is safe: the chip locks out after a few wrong tries</source>
-            <translation type="unfinished" />
+            <translation>Lühike PIN-kood on turvaline: kiip lukustub pärast mõnda valet katset</translation>
         </message>
         <message>
             <source>Only opens on this PC, and only if start-up wasn't changed</source>
-            <translation type="unfinished" />
+            <translation>Avaneb ainult selles arvutis ja ainult siis, kui käivitust pole muudetud</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey koos PIN-koodiga</translation>
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Väga tugev</translation>
         </message>
         <message>
             <source>Needs the key in your hand and the PIN in your head</source>
-            <translation type="unfinished" />
+            <translation>Vajab võtit sinu käes ja PIN-koodi sinu peas</translation>
         </message>
         <message>
             <source>The key locks itself after 8 wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>Võti lukustab ennast pärast 8 valet PIN-koodi</translation>
         </message>
         <message>
             <source>Not on this PC: no TPM chip</source>
-            <translation type="unfinished" />
+            <translation>Mitte selles arvutis: TPM-kiipi pole</translation>
         </message>
         <message>
             <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>Ei pakuta: turvakiip ilma PIN-koodita (Windowsi vaikesäte). See avab ketta igaühele, kes arvuti sisse lülitab.</translation>
         </message>
         <message>
             <source>%1 uses all three, in this order.</source>
-            <translation type="unfinished" />
+            <translation>%1 kasutab kõiki kolme, selles järjekorras.</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. TPM plus PIN is your way in if the key is lost or left at home. Your password still works after both, as the long way in.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey on see, millega igapäevaselt arvuti käivitad. TPM koos PIN-koodiga on sinu tee sisse, kui võti kaob või jääb koju. Pärast mõlemat töötab ikka sinu parool kui pikk tee sisse.</translation>
         </message>
         <message>
             <source>YubiKey first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>Kõigepealt YubiKey, siis sinu parool.</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. Your password still works if the key is lost or left at home.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey on see, millega igapäevaselt arvuti käivitad. Sinu parool töötab ikka, kui võti kaob või jääb koju.</translation>
         </message>
         <message>
             <source>PIN first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>Kõigepealt PIN-kood, siis sinu parool.</translation>
         </message>
         <message>
             <source>Start-up asks for your PIN, checked by this PC's chip. Your password still works if the chip won't open the disk.</source>
-            <translation type="unfinished" />
+            <translation>Käivitamisel küsitakse sinu PIN-koodi, mida kontrollib selle arvuti kiip. Sinu parool töötab ikka, kui kiip ketast ei ava.</translation>
         </message>
         <message>
             <source>Password only.</source>
-            <translation type="unfinished" />
+            <translation>Ainult parool.</translation>
         </message>
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
-            <translation type="unfinished" />
+            <translation>Käivitamisel küsitakse endiselt sinu kettaparooli, nagu praegu.</translation>
         </message>
     </context>
     <context>
         <name>ProtectWindow</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Lihtsalt koduarvuti</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Igapäevane</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>Liikvel</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>Tippkaitse</translation>
         </message>
         <message>
             <source>Your needs</source>
-            <translation type="unfinished" />
+            <translation>Sinu vajadused</translation>
         </message>
         <message>
             <source>Check this PC</source>
-            <translation type="unfinished" />
+            <translation>Kontrolli seda arvutit</translation>
         </message>
         <message>
             <source>Your plan</source>
-            <translation type="unfinished" />
+            <translation>Sinu plaan</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -15704,7 +16238,7 @@
         </message>
         <message>
             <source>Start-up unlock</source>
-            <translation type="unfinished" />
+            <translation>Käivitusel avamine</translation>
         </message>
         <message>
             <source>Recovery</source>
@@ -15712,31 +16246,31 @@
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Täislukustus</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>Uni muutub jahedaks</translation>
         </message>
         <message>
             <source>Finish</source>
-            <translation type="unfinished" />
+            <translation>Lõpeta</translation>
         </message>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>Kaitse seda arvutit</translation>
         </message>
         <message>
             <source>your YubiKey and PIN</source>
-            <translation type="unfinished" />
+            <translation>sinu YubiKeyd ja PIN-koodi</translation>
         </message>
         <message>
             <source>your start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>sinu käivitus-PIN-i</translation>
         </message>
         <message>
             <source>your disk password</source>
-            <translation type="unfinished" />
+            <translation>sinu kettaparooli</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15744,7 +16278,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 tundi</translation>
         </message>
         <message>
             <source>%1 minutes</source>
@@ -15756,30 +16290,30 @@
         </message>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Administraatori parooli ei antud, nii et midagi ei muudetud.</translation>
         </message>
     </context>
     <context>
         <name>ProtectYubiKeyPage</name>
         <message>
             <source>Step 6 of 10, part 1 of 2</source>
-            <translation type="unfinished" />
+            <translation>Samm 6/10, osa 1/2</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>Samm 6/10</translation>
         </message>
         <message>
             <source>Add a backup YubiKey</source>
-            <translation type="unfinished" />
+            <translation>Lisa varu-YubiKey</translation>
         </message>
         <message>
             <source>Set up your YubiKey</source>
-            <translation type="unfinished" />
+            <translation>Seadista oma YubiKey</translation>
         </message>
         <message>
             <source>Two parts together: a key you carry and a PIN only you know. Either one alone opens nothing.</source>
-            <translation type="unfinished" />
+            <translation>Kaks osa koos: võti, mida kannad kaasas, ja PIN-kood, mida tead ainult sina. Kumbki üksi ei ava midagi.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15787,55 +16321,55 @@
         </message>
         <message>
             <source>Link the key</source>
-            <translation type="unfinished" />
+            <translation>Seo võti</translation>
         </message>
         <message>
             <source>Plug in your backup key</source>
-            <translation type="unfinished" />
+            <translation>Ühenda oma varuvõti</translation>
         </message>
         <message>
             <source>Plug in your key</source>
-            <translation type="unfinished" />
+            <translation>Ühenda oma võti</translation>
         </message>
         <message>
             <source>Type the key's PIN</source>
-            <translation type="unfinished" />
+            <translation>Sisesta võtme PIN-kood</translation>
         </message>
         <message>
             <source>Touch the key</source>
-            <translation type="unfinished" />
+            <translation>Puuduta võtit</translation>
         </message>
         <message>
             <source>Add a backup key (recommended)</source>
-            <translation type="unfinished" />
+            <translation>Lisa varuvõti (soovitatav)</translation>
         </message>
         <message>
             <source>%1 found</source>
-            <translation type="unfinished" />
+            <translation>%1 leitud</translation>
         </message>
         <message>
             <source>%1 keys found. Leave only the one to link plugged in</source>
-            <translation type="unfinished" />
+            <translation>Leiti %1 võtit. Jäta ühendatuks ainult see, mida seod</translation>
         </message>
         <message>
             <source>Unplug the first key, then plug in the backup one</source>
-            <translation type="unfinished" />
+            <translation>Eemalda esimene võti ja ühenda siis varuvõti</translation>
         </message>
         <message>
             <source>Any USB port. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>Mis tahes USB-port. Sobib YubiKey 5 või mis tahes FIDO2-võti</translation>
         </message>
         <message>
             <source>Kept on the key itself, so it works on any PC. A new key with no PIN takes this one</source>
-            <translation type="unfinished" />
+            <translation>Hoitakse võtmes endas, nii et see töötab igas arvutis. Uus PIN-koodita võti võtab selle</translation>
         </message>
         <message>
             <source>The key flashes. Touch it to link it to this disk, then once more to check</source>
-            <translation type="unfinished" />
+            <translation>Võti vilgub. Puuduta seda, et siduda see selle kettaga, ja siis veel kord kontrolliks</translation>
         </message>
         <message>
             <source>A second key kept somewhere safe, in case this one is lost</source>
-            <translation type="unfinished" />
+            <translation>Teine võti, mida hoitakse kindlas kohas juhuks, kui see kaob</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -15843,39 +16377,39 @@
         </message>
         <message>
             <source>Key PIN</source>
-            <translation type="unfinished" />
+            <translation>Võtme PIN-kood</translation>
         </message>
         <message>
             <source>Add a backup key</source>
-            <translation type="unfinished" />
+            <translation>Lisa varuvõti</translation>
         </message>
         <message>
             <source>Touch your key now</source>
-            <translation type="unfinished" />
+            <translation>Puuduta nüüd oma võtit</translation>
         </message>
         <message>
             <source>Waiting for the key</source>
-            <translation type="unfinished" />
+            <translation>Võtme ootamine</translation>
         </message>
         <message>
             <source>A thief who has the PC and has watched you type your PIN</source>
-            <translation type="unfinished" />
+            <translation>Varas, kellel on arvuti ja kes on näinud sind PIN-koodi sisestamas</translation>
         </message>
         <message>
             <source>Someone who has stolen your key but doesn't know the PIN</source>
-            <translation type="unfinished" />
+            <translation>Keegi, kes on sinu võtme varastanud, aga ei tea PIN-koodi</translation>
         </message>
         <message>
             <source>Guessing on another computer: the key itself counts wrong PINs and locks after 8</source>
-            <translation type="unfinished" />
+            <translation>Arvamine teises arvutis: võti ise loeb valesid PIN-koode ja lukustub pärast 8</translation>
         </message>
         <message>
             <source>The disk key is sealed with a secret that never leaves the YubiKey. At start-up the PC asks the key to unseal it, and the key only answers after the right PIN and a touch from a real finger.</source>
-            <translation type="unfinished" />
+            <translation>Ketta võti on pitseeritud saladusega, mis ei lahku kunagi YubiKeyst. Käivitamisel palub arvuti võtmel selle lahti pitseerida ja võti vastab ainult pärast õiget PIN-koodi ja päris sõrme puudutust.</translation>
         </message>
         <message>
             <source>Keep the backup key and recovery key apart from the PC. If someone takes the laptop and its bag, the key in the bag goes with it.</source>
-            <translation type="unfinished" />
+            <translation>Hoia varuvõtit ja taastevõtit arvutist eraldi. Kui keegi võtab sülearvuti koos kotiga, läheb kotis olev võti kaasa.</translation>
         </message>
     </context>
     <context>
@@ -16402,22 +16936,6 @@
             <translation>Varasemad versioonid, turvarežiim ja parandustööriistad. Saadaval, kui Wild OS-i koopia on selles arvutis.</translation>
         </message>
         <message>
-            <source>Back up your files</source>
-            <translation>Varunda oma failid</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files, last done %1 at %2.</source>
-            <translation>Taastepunktid hõlmavad ainult süsteemi. Varundus hoiab sinu faile, viimati tehtud %1 kell %2.</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files.</source>
-            <translation>Taastepunktid hõlmavad ainult süsteemi. Varundus hoiab sinu faile.</translation>
-        </message>
-        <message>
-            <source>Open Backup</source>
-            <translation>Ava Varundus</translation>
-        </message>
-        <message>
             <source>Restore points stay on this PC, inside the encrypted disk.</source>
             <translation>Taastepunktid jäävad sellesse arvutisse, krüptitud ketta sisse.</translation>
         </message>
@@ -16460,6 +16978,18 @@
         <message>
             <source>Save</source>
             <translation>Salvesta</translation>
+        </message>
+        <message>
+            <source>Your own files</source>
+            <translation>Sinu enda failid</translation>
+        </message>
+        <message>
+            <source>Restore points cover the system only. Rewind and Backup keep earlier versions of your files.</source>
+            <translation>Taastepunktid hõlmavad ainult süsteemi. Tagasikerimine ja Varundus hoiavad sinu failide varasemaid versioone.</translation>
+        </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>Varundus ja Tagasikerimine</translation>
         </message>
     </context>
     <context>
@@ -16683,223 +17213,223 @@
         <name>ScreenSaverPage</name>
         <message>
             <source>30 seconds</source>
-            <translation type="unfinished">30 sekundit</translation>
+            <translation>30 sekundit</translation>
         </message>
         <message>
             <source>1 minute</source>
-            <translation type="unfinished">1 minut</translation>
+            <translation>1 minut</translation>
         </message>
         <message>
             <source>2 minutes</source>
-            <translation type="unfinished" />
+            <translation>2 minutit</translation>
         </message>
         <message>
             <source>5 minutes</source>
-            <translation type="unfinished" />
+            <translation>5 minutit</translation>
         </message>
         <message>
             <source>Slow</source>
-            <translation type="unfinished" />
+            <translation>Aeglane</translation>
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished">Tavaline</translation>
+            <translation>Tavaline</translation>
         </message>
         <message>
             <source>Fast</source>
-            <translation type="unfinished" />
+            <translation>Kiire</translation>
         </message>
         <message>
             <source>Follow the theme</source>
-            <translation type="unfinished" />
+            <translation>Järgi teemat</translation>
         </message>
         <message>
             <source>Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Sunset</source>
-            <translation type="unfinished" />
+            <translation>Päikeseloojang</translation>
         </message>
         <message>
             <source>Ocean</source>
-            <translation type="unfinished" />
+            <translation>Ookean</translation>
         </message>
         <message>
             <source>Forest</source>
-            <translation type="unfinished" />
+            <translation>Mets</translation>
         </message>
         <message>
             <source>Pictures</source>
-            <translation type="unfinished">Pildid</translation>
+            <translation>Pildid</translation>
         </message>
         <message>
             <source>All Wild OS wallpapers</source>
-            <translation type="unfinished" />
+            <translation>Kõik Wild OS-i taustapildid</translation>
         </message>
         <message>
             <source>Only the one in use</source>
-            <translation type="unfinished" />
+            <translation>Ainult kasutusel olev</translation>
         </message>
         <message>
             <source>Change every</source>
-            <translation type="unfinished" />
+            <translation>Vaheta iga</translation>
         </message>
         <message>
             <source>Clock</source>
-            <translation type="unfinished">Kell</translation>
+            <translation>Kell</translation>
         </message>
         <message>
             <source>Folder</source>
-            <translation type="unfinished" />
+            <translation>Kaust</translation>
         </message>
         <message>
             <source>Lights up</source>
-            <translation type="unfinished" />
+            <translation>Süttib</translation>
         </message>
         <message>
             <source>Every 20 seconds</source>
-            <translation type="unfinished" />
+            <translation>Iga 20 sekundi järel</translation>
         </message>
         <message>
             <source>Every 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>Iga 30 sekundi järel</translation>
         </message>
         <message>
             <source>Every minute</source>
-            <translation type="unfinished" />
+            <translation>Iga minuti järel</translation>
         </message>
         <message>
             <source>Every 2 minutes</source>
-            <translation type="unfinished" />
+            <translation>Iga 2 minuti järel</translation>
         </message>
         <message>
             <source>Every 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>Iga 5 minuti järel</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">Mitte kunagi</translation>
+            <translation>Mitte kunagi</translation>
         </message>
         <message>
             <source>Grid</source>
-            <translation type="unfinished" />
+            <translation>Ruudustik</translation>
         </message>
         <message>
             <source>Colours</source>
-            <translation type="unfinished">Värvid</translation>
+            <translation>Värvid</translation>
         </message>
         <message>
             <source>Speed</source>
-            <translation type="unfinished">Kiirus</translation>
+            <translation>Kiirus</translation>
         </message>
         <message>
             <source>Colour</source>
-            <translation type="unfinished">Värviline</translation>
+            <translation>Värv</translation>
         </message>
         <message>
             <source>Green</source>
-            <translation type="unfinished">Roheline</translation>
+            <translation>Roheline</translation>
         </message>
         <message>
             <source>Theme colour</source>
-            <translation type="unfinished" />
+            <translation>Teema värv</translation>
         </message>
         <message>
             <source>Amount</source>
-            <translation type="unfinished" />
+            <translation>Hulk</translation>
         </message>
         <message>
             <source>Sparse to dense</source>
-            <translation type="unfinished" />
+            <translation>Hõredast tihedani</translation>
         </message>
         <message>
             <source>Rainbow</source>
-            <translation type="unfinished" />
+            <translation>Vikerkaar</translation>
         </message>
         <message>
             <source>Temperatures</source>
-            <translation type="unfinished" />
+            <translation>Temperatuurid</translation>
         </message>
         <message>
             <source>Processor, graphics card and liquid cooler</source>
-            <translation type="unfinished" />
+            <translation>Protsessor, graafikakaart ja vedelikjahuti</translation>
         </message>
         <message>
             <source>%1 minutes</source>
-            <translation type="unfinished">%1 minutit</translation>
+            <translation>%1 minutit</translation>
         </message>
         <message>
             <source>Preview</source>
-            <translation type="unfinished" />
+            <translation>Eelvaade</translation>
         </message>
         <message>
             <source>Shows the screen saver now, until you press a key or move the mouse</source>
-            <translation type="unfinished" />
+            <translation>Näitab ekraanisäästjat kohe, kuni vajutad klahvi või liigutad hiirt</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>Ekraanisäästja</translation>
         </message>
         <message>
             <source>Shows after a while without using the keyboard or mouse, never over a video or a game</source>
-            <translation type="unfinished" />
+            <translation>Kuvatakse pärast mõnda aega ilma klaviatuuri või hiireta, mitte kunagi video või mängu peal</translation>
         </message>
         <message>
             <source>On</source>
-            <translation type="unfinished">Sees</translation>
+            <translation>Sees</translation>
         </message>
         <message>
             <source>Off</source>
-            <translation type="unfinished">Väljas</translation>
+            <translation>Väljas</translation>
         </message>
         <message>
             <source>Start after</source>
-            <translation type="unfinished" />
+            <translation>Käivita pärast</translation>
         </message>
         <message>
             <source>Ask for my password when I come back</source>
-            <translation type="unfinished" />
+            <translation>Küsi tagasi tulles mu parooli</translation>
         </message>
         <message>
             <source>The lock screen shows instead of the desktop</source>
-            <translation type="unfinished" />
+            <translation>Töölaua asemel kuvatakse lukustuskuva</translation>
         </message>
         <message>
             <source>Screen savers</source>
-            <translation type="unfinished" />
+            <translation>Ekraanisäästjad</translation>
         </message>
         <message>
             <source>No folder chosen yet</source>
-            <translation type="unfinished" />
+            <translation>Kausta pole veel valitud</translation>
         </message>
         <message>
             <source>Change folder</source>
-            <translation type="unfinished" />
+            <translation>Muuda kausta</translation>
         </message>
         <message>
             <source>Choose a folder</source>
-            <translation type="unfinished" />
+            <translation>Vali kaust</translation>
         </message>
         <message>
             <source>Screen and sleep</source>
-            <translation type="unfinished">Ekraan ja unerežiim</translation>
+            <translation>Ekraan ja unerežiim</translation>
         </message>
         <message>
             <source>When the screen turns off, which ends the screen saver</source>
-            <translation type="unfinished" />
+            <translation>Kui ekraan lülitub välja, mis lõpetab ekraanisäästja</translation>
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">Ekraani lukustus</translation>
+            <translation>Ekraani lukustus</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished">Kui ekraan lukustub ja küsib sinu parooli</translation>
+            <translation>Kui ekraan lukustub ja küsib sinu parooli</translation>
         </message>
         <message>
             <source>Choose a folder of pictures</source>
-            <translation type="unfinished" />
+            <translation>Vali piltide kaust</translation>
         </message>
     </context>
     <context>
@@ -17144,6 +17674,13 @@
         </message>
     </context>
     <context>
+        <name>SecurityKeys</name>
+        <message>
+            <source>Wild OS couldn't change your security keys.</source>
+            <translation>Wild OS ei saanud sinu turvavõtmeid muuta.</translation>
+        </message>
+    </context>
+    <context>
         <name>Shortcuts</name>
         <message>
             <source>Desktop</source>
@@ -17291,39 +17828,39 @@
         </message>
         <message>
             <source>Open the Start button's menu</source>
-            <translation type="unfinished" />
+            <translation>Ava Start-nupu menüü</translation>
         </message>
         <message>
             <source>Open quick settings</source>
-            <translation type="unfinished" />
+            <translation>Ava kiirsätted</translation>
         </message>
         <message>
             <source>Open the calendar and notifications</source>
-            <translation type="unfinished" />
+            <translation>Ava kalender ja teatised</translation>
         </message>
         <message>
             <source>Maximise the window, or snap it up</source>
-            <translation type="unfinished" />
+            <translation>Maksimeeri aken või kinnita see üles</translation>
         </message>
         <message>
             <source>Restore or minimise the window, or snap it down</source>
-            <translation type="unfinished" />
+            <translation>Taasta või minimeeri aken või kinnita see alla</translation>
         </message>
         <message>
             <source>Minimise every window but the one in use</source>
-            <translation type="unfinished" />
+            <translation>Minimeeri kõik aknad peale kasutusel oleva</translation>
         </message>
         <message>
             <source>Minimise every window</source>
-            <translation type="unfinished" />
+            <translation>Minimeeri kõik aknad</translation>
         </message>
         <message>
             <source>Bring back the minimised windows</source>
-            <translation type="unfinished" />
+            <translation>Too minimeeritud aknad tagasi</translation>
         </message>
         <message>
             <source>Save a screenshot of the whole screen</source>
-            <translation type="unfinished" />
+            <translation>Salvesta kogu ekraanist ekraanipilt</translation>
         </message>
         <message>
             <source>Open notifications</source>
@@ -17645,24 +18182,12 @@
             <translation>PIN-kood</translation>
         </message>
         <message>
-            <source>Signs you in and unlocks the lock screen. Your password still works.</source>
-            <translation>Logib sind sisse ja avab lukustuskuva. Sinu parool töötab ikka.</translation>
-        </message>
-        <message>
-            <source>A short number that signs you in and unlocks the lock screen instead of your password</source>
-            <translation>Lühike number, mis logib sind sisse ja avab lukustuskuva parooli asemel</translation>
-        </message>
-        <message>
             <source>Remove</source>
             <translation>Eemalda</translation>
         </message>
         <message>
             <source>Security key</source>
             <translation>Turvavõti</translation>
-        </message>
-        <message>
-            <source>Sign in with a USB or NFC key, like a YubiKey</source>
-            <translation>Logi sisse USB- või NFC-võtmega, näiteks YubiKey</translation>
         </message>
         <message>
             <source>Add</source>
@@ -17775,18 +18300,6 @@
         <message>
             <source>Close</source>
             <translation>Sule</translation>
-        </message>
-        <message>
-            <source>Security keys aren't ready yet</source>
-            <translation>Turvavõtmed pole veel valmis</translation>
-        </message>
-        <message>
-            <source>Wild OS can't sign in with a USB or NFC security key yet. Your password, and your fingerprint if you set one up, keep working as they do now.</source>
-            <translation>Wild OS ei saa veel USB- ega NFC-turvavõtmega sisse logida. Sinu parool ja sõrmejälg, kui selle seadistasid, töötavad nagu praegugi.</translation>
-        </message>
-        <message>
-            <source>OK</source>
-            <translation>OK</translation>
         </message>
         <message>
             <source>Open your saved passwords</source>
@@ -17915,6 +18428,78 @@
         <message>
             <source>Unlocks the lock screen. The sign-in screen asks for your password while Advanced protection's "Fingerprint and PIN need your password sometimes" is on.</source>
             <translation>Avab lukustuskuva. Sisselogimiskuva küsib parooli, kuni täiustatud kaitse valik „Sõrmejälg ja PIN-kood vajavad mõnikord parooli“ on sees.</translation>
+        </message>
+        <message>
+            <source>Signs you in, unlocks the lock screen and approves admin prompts. Your password still works.</source>
+            <translation>Logib sind sisse, avab lukustuskuva ja kinnitab administraatori päringud. Sinu parool töötab endiselt.</translation>
+        </message>
+        <message>
+            <source>A short number that signs you in, unlocks the lock screen and approves admin prompts instead of your password</source>
+            <translation>Lühike number, mis logib sind sisse, avab lukustuskuva ja kinnitab administraatori päringud sinu parooli asemel</translation>
+        </message>
+        <message>
+            <source>Sign in with a USB key, like a YubiKey</source>
+            <translation>Logi sisse USB-võtmega, näiteks YubiKeyga</translation>
+        </message>
+        <message>
+            <source>Plug in your key, leave the password empty and press Enter, then touch the key. Works at sign-in, the lock screen and admin prompts.</source>
+            <translation>Ühenda oma võti, jäta parool tühjaks ja vajuta Enter, siis puuduta võtit. Töötab sisselogimisel, lukustuskuval ja administraatori päringutes.</translation>
+        </message>
+        <message>
+            <source>Security key added</source>
+            <translation>Turvavõti lisatud</translation>
+        </message>
+        <message>
+            <source>To sign in with %1, plug it in, leave the password empty, press Enter and touch the key. It also gets past USB protection on any port.</source>
+            <translation>Võtmega %1 sisselogimiseks ühenda see, jäta parool tühjaks, vajuta Enter ja puuduta võtit. Sellega pääseb ka mööda USB-kaitsest igas pordis.</translation>
+        </message>
+        <message>
+            <source>Security key removed</source>
+            <translation>Turvavõti eemaldatud</translation>
+        </message>
+        <message>
+            <source>%1 no longer signs you in.</source>
+            <translation>%1 ei logi sind enam sisse.</translation>
+        </message>
+        <message>
+            <source>The security key was not removed</source>
+            <translation>Turvavõtit ei eemaldatud</translation>
+        </message>
+        <message>
+            <source>Add a security key</source>
+            <translation>Lisa turvavõti</translation>
+        </message>
+        <message>
+            <source>Touch your security key now. It blinks while it waits.</source>
+            <translation>Puuduta nüüd oma turvavõtit. See vilgub ootamise ajal.</translation>
+        </message>
+        <message>
+            <source>Your key is plugged in. Select Add, approve with your password, then touch the key when it blinks.</source>
+            <translation>Sinu võti on ühendatud. Vali Lisa, kinnita parooliga ja puuduta siis võtit, kui see vilgub.</translation>
+        </message>
+        <message>
+            <source>Plug your security key into any USB port. A YubiKey or any FIDO2 key works.</source>
+            <translation>Ühenda oma turvavõti mis tahes USB-porti. Sobib YubiKey või mis tahes FIDO2-võti.</translation>
+        </message>
+        <message>
+            <source>Your password, PIN and fingerprint keep working. A key that is lost can be removed here.</source>
+            <translation>Sinu parool, PIN-kood ja sõrmejälg töötavad edasi. Kadunud võtme saab siin eemaldada.</translation>
+        </message>
+        <message>
+            <source>Your security keys</source>
+            <translation>Sinu turvavõtmed</translation>
+        </message>
+        <message>
+            <source>Each one signs you in on its own. Remove any you no longer have; your password always works.</source>
+            <translation>Igaüks neist logib sind üksi sisse. Eemalda need, mida sul enam pole. Sinu parool töötab alati.</translation>
+        </message>
+        <message>
+            <source>Added %1</source>
+            <translation>Lisatud %1</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Eemalda %1</translation>
         </message>
     </context>
     <context>
@@ -18188,31 +18773,31 @@
         </message>
         <message>
             <source>Left channel</source>
-            <translation type="unfinished" />
+            <translation>Vasak kanal</translation>
         </message>
         <message>
             <source>Balance for the left speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>Vasaku kõlari või kõrvaklapi tasakaal</translation>
         </message>
         <message>
             <source>Right channel</source>
-            <translation type="unfinished" />
+            <translation>Parem kanal</translation>
         </message>
         <message>
             <source>Balance for the right speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>Parema kõlari või kõrvaklapi tasakaal</translation>
         </message>
         <message>
             <source>Show media controls with the volume</source>
-            <translation type="unfinished" />
+            <translation>Näita helitugevusega meedia juhtnuppe</translation>
         </message>
         <message>
             <source>When you change the volume while something is playing, show what is playing above the volume bar</source>
-            <translation type="unfinished" />
+            <translation>Kui muudad helitugevust millegi esitamise ajal, näita helitugevuse riba kohal, mis mängib</translation>
         </message>
         <message>
             <source>Input volume</source>
-            <translation type="unfinished" />
+            <translation>Sisendi helitugevus</translation>
         </message>
     </context>
     <context>
@@ -18498,35 +19083,35 @@
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">Eemalda</translation>
+            <translation>Eemalda</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished">Eemalda %1</translation>
+            <translation>Eemalda %1</translation>
         </message>
         <message>
             <source>Apps that offer to start with Wild OS appear here, each with a switch. Add an app to start one yourself.</source>
-            <translation type="unfinished" />
+            <translation>Rakendused, mis pakuvad Wild OS-iga käivitumist, ilmuvad siia, igaüks oma lülitiga. Lisa rakendus, et ise mõni käivitama panna.</translation>
         </message>
         <message>
             <source>Add an app</source>
-            <translation type="unfinished">Lisa rakendus</translation>
+            <translation>Lisa rakendus</translation>
         </message>
         <message>
             <source>Add an app to start when you sign in</source>
-            <translation type="unfinished" />
+            <translation>Lisa rakendus, mis käivitub sisselogimisel</translation>
         </message>
         <message>
             <source>Search apps</source>
-            <translation type="unfinished">Otsi rakendusi</translation>
+            <translation>Otsi rakendusi</translation>
         </message>
         <message>
             <source>No apps match</source>
-            <translation type="unfinished">Ühtegi rakendust ei leitud</translation>
+            <translation>Ükski rakendus ei sobi</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished">Loobu</translation>
+            <translation>Loobu</translation>
         </message>
     </context>
     <context>
@@ -18781,23 +19366,23 @@
         </message>
         <message>
             <source>%1, %2 free</source>
-            <translation type="unfinished" />
+            <translation>%1, %2 vaba</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>Pliiats ja puude</translation>
         </message>
         <message>
             <source>Touch</source>
-            <translation type="unfinished">Puuteekraan</translation>
+            <translation>Puude</translation>
         </message>
         <message>
             <source>Pen</source>
-            <translation type="unfinished" />
+            <translation>Pliiats</translation>
         </message>
         <message>
             <source>No pen or touch input</source>
-            <translation type="unfinished" />
+            <translation>Pliiatsi- ega puutesisendit pole</translation>
         </message>
     </context>
     <context>
@@ -19330,11 +19915,11 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Sisestusmeetodid</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Hiina, jaapani, korea, bengali, hindi, vietnami ja muud</translation>
         </message>
     </context>
     <context>
@@ -19667,7 +20252,7 @@
         </message>
         <message>
             <source>Scrolling speed</source>
-            <translation type="unfinished" />
+            <translation>Kerimiskiirus</translation>
         </message>
     </context>
     <context>
@@ -19721,51 +20306,51 @@
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>Sisestusmeetod vajab allalaadimist</translation>
         </message>
         <message>
             <source>This takes a minute.</source>
-            <translation type="unfinished">See võtab umbes minuti.</translation>
+            <translation>See võtab minuti.</translation>
         </message>
         <message>
             <source>Wild OS downloads it once, then Windows key + Space switches to it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS laadib selle ühe korra alla ja siis lülitab Windowsi klahv + tühik sellele.</translation>
         </message>
         <message>
             <source>Download</source>
-            <translation type="unfinished">Laadi alla</translation>
+            <translation>Laadi alla</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Sisestusmeetodid</translation>
         </message>
         <message>
             <source>For languages typed on the English keys. Add one and Windows key + Space switches to it, like any keyboard layout.</source>
-            <translation type="unfinished" />
+            <translation>Keelte jaoks, mida kirjutatakse inglise klahvidel. Lisa üks ja Windowsi klahv + tühik lülitab sellele nagu mis tahes klaviatuuripaigutusele.</translation>
         </message>
         <message>
             <source>Added</source>
-            <translation type="unfinished" />
+            <translation>Lisatud</translation>
         </message>
         <message>
             <source>Needs a download</source>
-            <translation type="unfinished" />
+            <translation>Vajab allalaadimist</translation>
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">Eemalda</translation>
+            <translation>Eemalda</translation>
         </message>
         <message>
             <source>Add</source>
-            <translation type="unfinished">Lisa</translation>
+            <translation>Lisa</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished">Eemalda %1</translation>
+            <translation>Eemalda %1</translation>
         </message>
         <message>
             <source>Add %1</source>
-            <translation type="unfinished" />
+            <translation>Lisa %1</translation>
         </message>
     </context>
     <context>
@@ -20307,94 +20892,94 @@
         </message>
         <message>
             <source>Updates are paused</source>
-            <translation type="unfinished" />
+            <translation>Värskendused on peatatud</translation>
         </message>
         <message>
             <source>Updates will resume on %1.</source>
-            <translation type="unfinished" />
+            <translation>Värskendused jätkuvad %1.</translation>
         </message>
         <message>
             <source>Resume updates</source>
-            <translation type="unfinished" />
+            <translation>Jätka värskendusi</translation>
         </message>
         <message>
             <source>Pause updates</source>
-            <translation type="unfinished" />
+            <translation>Peata värskendused</translation>
         </message>
         <message>
             <source>Paused until %1</source>
-            <translation type="unfinished" />
+            <translation>Peatatud kuni %1</translation>
         </message>
         <message>
             <source>Stop checking for and installing updates for a while</source>
-            <translation type="unfinished" />
+            <translation>Lõpeta mõneks ajaks värskenduste otsimine ja installimine</translation>
         </message>
         <message>
             <source>Pause for 1 week</source>
-            <translation type="unfinished" />
+            <translation>Peata 1 nädalaks</translation>
         </message>
         <message numerus="yes">
             <source>Pause for %n weeks</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Peata %n nädalaks</numerusform>
+                <numerusform>Peata %n nädalaks</numerusform>
             </translation>
         </message>
         <message>
             <source>Install updates automatically</source>
-            <translation type="unfinished" />
+            <translation>Installi värskendused automaatselt</translation>
         </message>
         <message>
             <source>Wild OS updates download and install in the background. You only choose when to restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS-i värskendused laaditakse alla ja installitakse taustal. Sina valid ainult, millal taaskäivitada.</translation>
         </message>
         <message>
             <source>Wild OS finds updates and waits for you to install them.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS leiab värskendused ja ootab, et sa need installiksid.</translation>
         </message>
         <message>
             <source>Active hours</source>
-            <translation type="unfinished" />
+            <translation>Aktiivsed tunnid</translation>
         </message>
         <message>
             <source>Wild OS won't restart for updates between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS ei taaskäivitu värskenduste jaoks ajavahemikus %1 kuni %2.</translation>
         </message>
         <message>
             <source>Set from when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>Määratud selle järgi, millal seda arvutit kasutad.</translation>
         </message>
         <message>
             <source>These change once Wild OS learns when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>Need muutuvad, kui Wild OS õpib, millal seda arvutit kasutad.</translation>
         </message>
         <message>
             <source>Adjust active hours</source>
-            <translation type="unfinished" />
+            <translation>Kohanda aktiivseid tunde</translation>
         </message>
         <message>
             <source>Automatically</source>
-            <translation type="unfinished">Automaatselt</translation>
+            <translation>Automaatselt</translation>
         </message>
         <message>
             <source>Manually</source>
-            <translation type="unfinished" />
+            <translation>Käsitsi</translation>
         </message>
         <message>
             <source>Start and end time</source>
-            <translation type="unfinished" />
+            <translation>Algus- ja lõpuaeg</translation>
         </message>
         <message>
             <source>Start time</source>
-            <translation type="unfinished" />
+            <translation>Algusaeg</translation>
         </message>
         <message>
             <source>to</source>
-            <translation type="unfinished" />
+            <translation>kuni</translation>
         </message>
         <message>
             <source>End time</source>
-            <translation type="unfinished" />
+            <translation>Lõpuaeg</translation>
         </message>
     </context>
     <context>
@@ -20549,7 +21134,7 @@
         </message>
         <message>
             <source>Something already installed on this PC is in the way of the updates. The technical details below name it.</source>
-            <translation type="unfinished" />
+            <translation>Midagi, mis on selles arvutis juba installitud, on värskendustel ees. Allolevad tehnilised üksikasjad nimetavad selle.</translation>
         </message>
     </context>
     <context>
@@ -20859,7 +21444,7 @@
         <name>WindowsGames</name>
         <message>
             <source>Windows drive</source>
-            <translation type="unfinished" />
+            <translation>Windowsi draiv</translation>
         </message>
         <message>
             <source>Drive</source>
@@ -20867,7 +21452,7 @@
         </message>
         <message>
             <source>%1 (%2 GB)</source>
-            <translation type="unfinished" />
+            <translation>%1 (%2 GB)</translation>
         </message>
         <message>
             <source>The setting could not be changed.</source>
@@ -20875,23 +21460,23 @@
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>Installi Store'ist Steam ja ava see kõigepealt üks kord.</translation>
         </message>
         <message>
             <source>The download did not match what Wild OS expects, so it was not used. Try again later.</source>
-            <translation type="unfinished" />
+            <translation>Allalaaditu ei vastanud sellele, mida Wild OS ootab, nii et seda ei kasutatud. Proovi hiljem uuesti.</translation>
         </message>
         <message>
             <source>Wild OS Proton could not be downloaded. Check you're online and try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Protonit ei saanud alla laadida. Kontrolli, et oled võrgus, ja proovi uuesti.</translation>
         </message>
         <message>
             <source>Windows left this drive hibernated, because Fast Startup is on. In Windows, open Control Panel, Power Options, "Choose what the power buttons do", untick "Turn on fast startup" and shut down. Then try again.</source>
-            <translation type="unfinished" />
+            <translation>Windows jättis selle draivi talveunne, sest Kiirkäivitus on sees. Ava Windowsis Juhtpaneel, Toitesuvandid, "Toitenuppude funktsiooni valimine", eemalda linnuke "Lülita sisse kiirkäivitus" ja lülita arvuti välja. Seejärel proovi uuesti.</translation>
         </message>
         <message>
             <source>Windows did not shut down cleanly last time. Start Windows, shut it down normally, then try again.</source>
-            <translation type="unfinished" />
+            <translation>Windows ei lülitunud eelmisel korral korrektselt välja. Käivita Windows, lülita see tavapäraselt välja ja proovi siis uuesti.</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
@@ -20899,42 +21484,42 @@
         </message>
         <message>
             <source>The drive could not be set up.</source>
-            <translation type="unfinished" />
+            <translation>Draivi ei saanud seadistada.</translation>
         </message>
         <message>
             <source>The drive could not be changed.</source>
-            <translation type="unfinished" />
+            <translation>Draivi ei saanud muuta.</translation>
         </message>
     </context>
     <context>
         <name>WindowsGamesSection</name>
         <message>
             <source>Windows games</source>
-            <translation type="unfinished" />
+            <translation>Windowsi mängud</translation>
         </message>
         <message>
             <source>Wild OS Proton</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Proton</translation>
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>Installi Store'ist Steam ja ava see kõigepealt üks kord.</translation>
         </message>
         <message>
             <source>Setting it up…</source>
-            <translation type="unfinished" />
+            <translation>Seadistamine…</translation>
         </message>
         <message>
             <source>Downloading… %1%</source>
-            <translation type="unfinished" />
+            <translation>Allalaadimine… %1%</translation>
         </message>
         <message>
             <source>Installed. Mods load, games start with a current Microsoft C++ runtime, and HDR works on an HDR screen, with nothing to type in Steam.</source>
-            <translation type="unfinished" />
+            <translation>Installitud. Modid laaditakse, mängud käivituvad ajakohase Microsoft C++ käituskeskkonnaga ja HDR töötab HDR-ekraanil, ilma et peaksid Steamis midagi sisestama.</translation>
         </message>
         <message>
             <source>Runs Windows games the way they run on Windows: mods load, HDR works on an HDR screen, and known problems are fixed for you. A %1 MB download.</source>
-            <translation type="unfinished" />
+            <translation>Käitab Windowsi mänge nii, nagu need Windowsis töötavad: modid laaditakse, HDR töötab HDR-ekraanil ja teadaolevad probleemid parandatakse sinu eest. Allalaadimine %1 MB.</translation>
         </message>
         <message>
             <source>Installed</source>
@@ -20942,19 +21527,19 @@
         </message>
         <message>
             <source>Install</source>
-            <translation type="unfinished" />
+            <translation>Installi</translation>
         </message>
         <message>
             <source>Use it for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>Kasuta seda iga Windowsi mängu jaoks</translation>
         </message>
         <message>
             <source>Steam picks this up once you close it.</source>
-            <translation type="unfinished" />
+            <translation>Steam võtab selle kasutusele, kui selle sulged.</translation>
         </message>
         <message>
             <source>Steam runs every Windows game with Wild OS Proton unless you choose another in a game's Properties.</source>
-            <translation type="unfinished" />
+            <translation>Steam käitab iga Windowsi mängu Wild OS Protoniga, kui sa ei vali mängu atribuutides muud.</translation>
         </message>
         <message>
             <source>On</source>
@@ -20966,46 +21551,46 @@
         </message>
         <message>
             <source>Use Wild OS Proton for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>Kasuta Wild OS Protonit iga Windowsi mängu jaoks</translation>
         </message>
         <message>
             <source>HDR in games</source>
-            <translation type="unfinished" />
+            <translation>HDR mängudes</translation>
         </message>
         <message>
             <source>While HDR is on in Display, games that support it can use it. Turn HDR on in the game's own settings too.</source>
-            <translation type="unfinished" />
+            <translation>Kui HDR on jaotises Ekraan sees, saavad seda toetavad mängud seda kasutada. Lülita HDR sisse ka mängu enda sätetes.</translation>
         </message>
         <message>
             <source>Games installed in Windows</source>
-            <translation type="unfinished" />
+            <translation>Windowsis installitud mängud</translation>
         </message>
         <message>
             <source>Steam plays the games on these drives without copying them, with their Windows settings and saves. Games you install or remove in Windows show up here the next time you sign in.</source>
-            <translation type="unfinished" />
+            <translation>Steam mängib nendel draividel olevaid mänge neid kopeerimata, koos nende Windowsi sätete ja salvestustega. Windowsis installitud või eemaldatud mängud ilmuvad siia järgmisel sisselogimisel.</translation>
         </message>
         <message>
             <source>Not used for games.</source>
-            <translation type="unfinished" />
+            <translation>Mängude jaoks ei kasutata.</translation>
         </message>
         <message>
             <source>No Steam games installed on it.</source>
-            <translation type="unfinished" />
+            <translation>Sellel pole ühtegi Steami mängu installitud.</translation>
         </message>
         <message numerus="yes">
             <source>%n game(s) in Steam</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n mäng Steamis</numerusform>
+                <numerusform>%n mängu Steamis</numerusform>
             </translation>
         </message>
         <message>
             <source>Stop using</source>
-            <translation type="unfinished" />
+            <translation>Lõpeta kasutamine</translation>
         </message>
         <message>
             <source>Use for games</source>
-            <translation type="unfinished" />
+            <translation>Kasuta mängude jaoks</translation>
         </message>
     </context>
     <context>
@@ -21707,51 +22292,51 @@
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>Inteli sisseehitatud graafika</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>graafikakaart</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Graafika Windowsi jaoks</translation>
         </message>
         <message>
             <source>Off. Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>Väljas. Windows joonistab protsessoril.</translation>
         </message>
         <message>
             <source>Windows gets it after this PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>Windows saab selle pärast selle arvuti taaskäivitust.</translation>
         </message>
         <message>
             <source>Windows has a share of the built-in graphics.</source>
-            <translation type="unfinished" />
+            <translation>Windowsil on osa sisseehitatud graafikast.</translation>
         </message>
         <message>
             <source>Windows has the %1. Wild OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>Windowsil on %1. Wild OS ei saa seda seni kasutada ja Windows lülitub välja, selle asemel et kettale salvestada.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>Windows saab osa sisseehitatud graafikast järgmisel käivitumisel, kui ükski Windowsi rakendus pole avatud.</translation>
         </message>
         <message>
             <source>Windows gets the %1 when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>Windows saab %1 järgmisel käivitumisel, kui ükski Windowsi rakendus pole avatud.</translation>
         </message>
         <message>
             <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>Selles arvutis ei jagata midagi automaatselt. Vali graafikaseade, mida Wild OS ei kasuta, et see Windowsile anda.</translation>
         </message>
         <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>Selles arvutis pole graafikat, mida Windows saaks jagada, nii et Windows joonistab protsessoril.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>Anna Windowsile %1</translation>
         </message>
     </context>
     <context>

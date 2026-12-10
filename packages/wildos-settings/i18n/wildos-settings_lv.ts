@@ -137,87 +137,87 @@
         </message>
         <message>
             <source>Graphics card</source>
-            <translation type="unfinished" />
+            <translation>Grafikas karte</translation>
         </message>
         <message>
             <source>Storage</source>
-            <translation type="unfinished">Krātuve</translation>
+            <translation>Krātuve</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>Pildspalva un skārienievade</translation>
         </message>
         <message>
             <source>Installed on</source>
-            <translation type="unfinished" />
+            <translation>Instalēšanas datums</translation>
         </message>
         <message>
             <source>Version %1</source>
-            <translation type="unfinished" />
+            <translation>Versija %1</translation>
         </message>
         <message>
             <source>Wild OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS ir bezmaksas un atvērtā koda. Jūs varat to brīvi izmantot, koplietot un mainīt saskaņā ar tās licenču noteikumiem.</translation>
         </message>
         <message>
             <source>Licence terms</source>
-            <translation type="unfinished" />
+            <translation>Licences noteikumi</translation>
         </message>
         <message>
             <source>Open source licences</source>
-            <translation type="unfinished" />
+            <translation>Atvērtā koda licences</translation>
         </message>
         <message>
             <source>Related</source>
-            <translation type="unfinished" />
+            <translation>Saistītie iestatījumi</translation>
         </message>
         <message>
             <source>Devices</source>
-            <translation type="unfinished">Ierīces</translation>
+            <translation>Ierīces</translation>
         </message>
         <message>
             <source>Everything inside and plugged into this PC, and its drivers</source>
-            <translation type="unfinished" />
+            <translation>Viss, kas ir šajā datorā un pievienots tam, un tā draiveri</translation>
         </message>
         <message>
             <source>Recovery</source>
-            <translation type="unfinished">Atkopšana</translation>
+            <translation>Atkopšana</translation>
         </message>
         <message>
             <source>Restore points, going back and resetting this PC</source>
-            <translation type="unfinished" />
+            <translation>Atjaunošanas punkti, atgriešanās un šī datora atiestatīšana</translation>
         </message>
         <message>
             <source>Support</source>
-            <translation type="unfinished" />
+            <translation>Atbalsts</translation>
         </message>
         <message>
             <source>Get help</source>
-            <translation type="unfinished" />
+            <translation>Saņemt palīdzību</translation>
         </message>
         <message>
             <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation type="unfinished" />
+            <translation>Wild OS lietošanas un labošanas ceļveži vietnē help.wildos.io</translation>
         </message>
         <message>
             <source>Report a problem</source>
-            <translation type="unfinished">Ziņot par problēmu</translation>
+            <translation>Ziņot par problēmu</translation>
         </message>
         <message>
             <source>Tell us what went wrong so it can be fixed</source>
-            <translation type="unfinished" />
+            <translation>Pastāstiet, kas nogāja greizi, lai to varētu salabot</translation>
         </message>
         <message>
             <source>Wild OS website</source>
-            <translation type="unfinished" />
+            <translation>Wild OS tīmekļa vietne</translation>
         </message>
         <message>
             <source>Source code</source>
-            <translation type="unfinished" />
+            <translation>Pirmkods</translation>
         </message>
         <message>
             <source>Read it, build it or take part on GitHub</source>
-            <translation type="unfinished" />
+            <translation>Lasiet to, būvējiet to vai piedalieties vietnē GitHub</translation>
         </message>
     </context>
     <context>
@@ -585,11 +585,11 @@
         </message>
         <message>
             <source>Shake to find the pointer</source>
-            <translation type="unfinished" />
+            <translation>Sakratīt, lai atrastu rādītāju</translation>
         </message>
         <message>
             <source>Shaking the mouse makes the pointer bigger for a moment</source>
-            <translation type="unfinished" />
+            <translation>Sakratot peli, rādītājs uz brīdi kļūst lielāks</translation>
         </message>
     </context>
     <context>
@@ -1068,11 +1068,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>Vājš</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>Vidējs</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -1080,59 +1080,59 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Ļoti spēcīgs</translation>
         </message>
         <message>
             <source>Your disk isn't encrypted, so anyone who takes this PC can read everything on it.</source>
-            <translation type="unfinished" />
+            <translation>Jūsu disks nav šifrēts, tāpēc ikviens, kas paņem šo datoru, var izlasīt visu, kas tajā ir.</translation>
         </message>
         <message>
             <source>Your disk opens by itself when the PC is switched on. Adding a PIN means it doesn't.</source>
-            <translation type="unfinished" />
+            <translation>Jūsu disks atveras pats, kad dators tiek ieslēgts. Pievienojot PIN, tas tā vairs nenotiks.</translation>
         </message>
         <message>
             <source>Your disk is encrypted and opens with a password. While the PC is asleep, though, the key stays in memory, so only the lock screen stands in the way. A few minutes of set-up closes that gap.</source>
-            <translation type="unfinished" />
+            <translation>Jūsu disks ir šifrēts un atveras ar paroli. Taču, kamēr dators ir miega režīmā, atslēga paliek atmiņā, tāpēc ceļā stāv tikai bloķēšanas ekrāns. Dažas minūtes iestatīšanas novērš šo robu.</translation>
         </message>
         <message>
             <source>Secure Boot is off, so someone with this PC could change how it starts and catch your password the next time you type it.</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot ir izslēgts, tāpēc kāds, kam ir šis dators, varētu mainīt tā startēšanu un nozagt jūsu paroli nākamajā reizē, kad to ievadīsiet.</translation>
         </message>
         <message>
             <source>Your disk opens with a password alone. A YubiKey or the TPM chip with a PIN limits guessing, so a short PIN is enough and a copied disk is no use.</source>
-            <translation type="unfinished" />
+            <translation>Jūsu disks atveras tikai ar paroli. YubiKey vai TPM mikroshēma ar PIN ierobežo minēšanu, tāpēc pietiek ar īsu PIN, un nokopēts disks nav nekam derīgs.</translation>
         </message>
         <message>
             <source>A PC left asleep keeps its key in memory. Letting it go cold after a while means a lost PC soon needs your PIN again.</source>
-            <translation type="unfinished" />
+            <translation>Miega režīmā atstāts dators glabā atslēgu atmiņā. Ja pēc kāda laika tas pāriet aukstā miegā, pazaudētam datoram drīz atkal vajag jūsu PIN.</translation>
         </message>
         <message>
             <source>Add a second YubiKey and keep it somewhere safe, in case you lose the first.</source>
-            <translation type="unfinished" />
+            <translation>Pievienojiet otru YubiKey un glabājiet to drošā vietā, ja nu pazaudējat pirmo.</translation>
         </message>
         <message>
             <source>This PC has everything Protect this PC can set up.</source>
-            <translation type="unfinished" />
+            <translation>Šajā datorā ir viss, ko var iestatīt Aizsargāt šo datoru.</translation>
         </message>
         <message>
             <source>How strong is this PC?</source>
-            <translation type="unfinished" />
+            <translation>Cik labi aizsargāts ir šis dators?</translation>
         </message>
         <message>
             <source>If someone else got hold of it while it was switched off</source>
-            <translation type="unfinished" />
+            <translation>Ja kāds cits to dabūtu savās rokās, kamēr tas ir izslēgts</translation>
         </message>
         <message>
             <source>Start guided set-up</source>
-            <translation type="unfinished" />
+            <translation>Sākt iestatīšanu ar norādījumiem</translation>
         </message>
         <message>
             <source>Test going cold</source>
-            <translation type="unfinished" />
+            <translation>Pārbaudīt auksto miegu</translation>
         </message>
         <message>
             <source>What each level means</source>
-            <translation type="unfinished" />
+            <translation>Ko nozīmē katrs līmenis</translation>
         </message>
     </context>
     <context>
@@ -1179,31 +1179,31 @@
         </message>
         <message>
             <source>Updating the start-up settings</source>
-            <translation type="unfinished" />
+            <translation>Atjaunina startēšanas iestatījumus</translation>
         </message>
         <message>
             <source>Installing Easy Anti-Cheat from Epic</source>
-            <translation type="unfinished" />
+            <translation>Instalē Easy Anti-Cheat no Epic</translation>
         </message>
         <message>
             <source>Updating the start-up files. This takes a minute or two.</source>
-            <translation type="unfinished" />
+            <translation>Atjaunina startēšanas failus. Tas aizņem minūti vai divas.</translation>
         </message>
         <message>
             <source>The setting could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Iestatījumu neizdevās mainīt. Skatiet /var/log/wildos/anticheat.log.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be downloaded from Epic. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat neizdevās lejupielādēt no Epic. Pārbaudiet interneta savienojumu un mēģiniet vēlreiz.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be installed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat neizdevās instalēt. Skatiet /var/log/wildos/anticheat.log.</translation>
         </message>
         <message>
             <source>The start-up settings could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Startēšanas iestatījumus neizdevās mainīt. Skatiet /var/log/wildos/anticheat.log.</translation>
         </message>
     </context>
     <context>
@@ -1970,111 +1970,111 @@
         </message>
         <message>
             <source>If you see %1 or %2, set it to %3 too. Wild OS needs it to start.</source>
-            <translation type="unfinished" />
+            <translation>Ja redzat %1 vai %2, arī to iestatiet uz %3. Wild OS to vajag, lai startētu.</translation>
         </message>
         <message>
             <source>The start-up settings were not changed</source>
-            <translation type="unfinished" />
+            <translation>Startēšanas iestatījumi netika mainīti</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat was not installed</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat netika instalēts</translation>
         </message>
         <message>
             <source>The setting was not changed</source>
-            <translation type="unfinished" />
+            <translation>Iestatījums netika mainīts</translation>
         </message>
         <message>
             <source>This PC's TPM is the older version 1.2. Some firmware can switch it to 2.0. If yours cannot, these games will not start on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Šī datora TPM ir vecākā versija 1.2. Dažas programmaparatūras var to pārslēgt uz 2.0. Ja jūsējā to nevar, šīs spēles šajā datorā nestartēs.</translation>
         </message>
         <message>
             <source>Version 1.2</source>
-            <translation type="unfinished" />
+            <translation>Versija 1.2</translation>
         </message>
         <message>
             <source>Game checks</source>
-            <translation type="unfinished" />
+            <translation>Spēļu pārbaudes</translation>
         </message>
         <message>
             <source>Anti-cheat can look at the game it protects.</source>
-            <translation type="unfinished" />
+            <translation>Pretkrāpšanas rīks var aplūkot spēli, ko tas aizsargā.</translation>
         </message>
         <message>
             <source>Set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>Iestatīts. Restartējiet datoru, lai pabeigtu.</translation>
         </message>
         <message>
             <source>Wild OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS neļauj programmām aplūkot citai citu, bet pretkrāpšanas rīkam jāaplūko spēle. Šis iestatījums ļauj programmai aplūkot tās palaistās programmas, kā to dara Debian un Ubuntu.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat service</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat pakalpojums</translation>
         </message>
         <message>
             <source>Installed from Epic, for every game that uses it.</source>
-            <translation type="unfinished" />
+            <translation>Instalēts no Epic visām spēlēm, kas to izmanto.</translation>
         </message>
         <message>
             <source>Installed, but your account is not allowed to use it yet. Wild OS can sort that.</source>
-            <translation type="unfinished" />
+            <translation>Instalēts, bet jūsu kontam vēl nav atļauts to izmantot. Wild OS to var sakārtot.</translation>
         </message>
         <message>
             <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Wild OS can install it now.</source>
-            <translation type="unfinished" />
+            <translation>Spēles to instalē no Epic, kad tiek startētas pirmo reizi. Bez tā tās apstājas ar negaidītu kļūdu. Wild OS var to instalēt tagad.</translation>
         </message>
         <message>
             <source>Installed</source>
-            <translation type="unfinished">Instalēts</translation>
+            <translation>Instalēts</translation>
         </message>
         <message>
             <source>Not allowed yet</source>
-            <translation type="unfinished" />
+            <translation>Vēl nav atļauts</translation>
         </message>
         <message>
             <source>Not installed</source>
-            <translation type="unfinished">Nav instalēts</translation>
+            <translation>Nav instalēts</translation>
         </message>
         <message>
             <source>Start-up settings</source>
-            <translation type="unfinished" />
+            <translation>Startēšanas iestatījumi</translation>
         </message>
         <message>
             <source>Wild OS sets these up once everything above is done.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS tos iestata, kad viss iepriekš minētais ir izdarīts.</translation>
         </message>
         <message>
             <source>The settings Easy Anti-Cheat checks when the PC starts, as Epic sets them up for Debian.</source>
-            <translation type="unfinished" />
+            <translation>Iestatījumi, ko Easy Anti-Cheat pārbauda datora startēšanas laikā, tā, kā Epic tos iestata sistēmai Debian.</translation>
         </message>
         <message>
             <source>Last step</source>
-            <translation type="unfinished" />
+            <translation>Pēdējais solis</translation>
         </message>
         <message>
             <source>Restart the PC to finish setting it up.</source>
-            <translation type="unfinished" />
+            <translation>Restartējiet datoru, lai pabeigtu iestatīšanu.</translation>
         </message>
         <message>
             <source>Wild OS can change this setting for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS var mainīt šo iestatījumu jūsu vietā. Vajadzīga restartēšana.</translation>
         </message>
         <message>
             <source>One is Easy Anti-Cheat's own service, which Wild OS can install for you. The others are below.</source>
-            <translation type="unfinished" />
+            <translation>Viens ir paša Easy Anti-Cheat pakalpojums, ko Wild OS var instalēt jūsu vietā. Pārējie ir zemāk.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat's own service is missing. Wild OS can install it for you from Epic.</source>
-            <translation type="unfinished" />
+            <translation>Trūkst paša Easy Anti-Cheat pakalpojuma. Wild OS var to instalēt jūsu vietā no Epic.</translation>
         </message>
         <message>
             <source>The start-up settings are set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>Startēšanas iestatījumi ir iestatīti. Restartējiet datoru, lai pabeigtu.</translation>
         </message>
         <message>
             <source>Wild OS can change the start-up settings for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS var mainīt startēšanas iestatījumus jūsu vietā. Vajadzīga restartēšana.</translation>
         </message>
     </context>
     <context>
@@ -2787,51 +2787,51 @@
         </message>
         <message>
             <source>Ask me every time</source>
-            <translation type="unfinished" />
+            <translation>Jautāt katru reizi</translation>
         </message>
         <message>
             <source>Open device to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>Atvērt ierīci, lai skatītu failus (Faili)</translation>
         </message>
         <message>
             <source>Open folder to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>Atvērt mapi, lai skatītu failus (Faili)</translation>
         </message>
         <message>
             <source>Import photos and videos</source>
-            <translation type="unfinished" />
+            <translation>Importēt fotoattēlus un video</translation>
         </message>
         <message>
             <source>Take no action</source>
-            <translation type="unfinished" />
+            <translation>Neveikt nekādu darbību</translation>
         </message>
         <message>
             <source>Choose what happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>Izvēlieties, kas notiek, kad pievienojat disku, atmiņas karti vai tālruni</translation>
         </message>
         <message>
             <source>Choose AutoPlay defaults</source>
-            <translation type="unfinished" />
+            <translation>Izvēlēties automātiskās atskaņošanas noklusējumus</translation>
         </message>
         <message>
             <source>Removable drive</source>
-            <translation type="unfinished" />
+            <translation>Noņemams disks</translation>
         </message>
         <message>
             <source>Memory card</source>
-            <translation type="unfinished">Atmiņas karte</translation>
+            <translation>Atmiņas karte</translation>
         </message>
         <message>
             <source>Phone or camera</source>
-            <translation type="unfinished">Tālrunis vai kamera</translation>
+            <translation>Tālrunis vai kamera</translation>
         </message>
         <message>
             <source>Ready in Files</source>
-            <translation type="unfinished" />
+            <translation>Gatavs lietotnē Faili</translation>
         </message>
         <message>
             <source>It's ready in Files without a click</source>
-            <translation type="unfinished" />
+            <translation>Tas ir gatavs lietotnē Faili bez neviena klikšķa</translation>
         </message>
     </context>
     <context>
@@ -2855,6 +2855,156 @@
         <message>
             <source>Pictures (*.jpg *.jpeg *.png *.webp)</source>
             <translation>Attēli (*.jpg *.jpeg *.png *.webp)</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewind</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Kaut kas nogāja greizi. Nekas netika mainīts.</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewindPage</name>
+        <message>
+            <source>Today only</source>
+            <translation>Tikai šodiena</translation>
+        </message>
+        <message>
+            <source>1 day back</source>
+            <translation>1 dienu atpakaļ</translation>
+        </message>
+        <message>
+            <source>%1 days back</source>
+            <translation>%1 dienas atpakaļ</translation>
+        </message>
+        <message>
+            <source>%1 weeks back</source>
+            <translation>%1 nedēļas atpakaļ</translation>
+        </message>
+        <message>
+            <source>%1 months back</source>
+            <translation>%1 mēnešus atpakaļ</translation>
+        </message>
+        <message>
+            <source>%1 years back</source>
+            <translation>%1 gadus atpakaļ</translation>
+        </message>
+        <message>
+            <source>Install Backup from the Store to keep copies on another drive</source>
+            <translation>Instalējiet Dublēšanu no Store, lai glabātu kopijas citā diskā</translation>
+        </message>
+        <message>
+            <source>Not set up yet</source>
+            <translation>Vēl nav iestatīts</translation>
+        </message>
+        <message>
+            <source>Last backed up %1</source>
+            <translation>Pēdējais dublējums %1</translation>
+        </message>
+        <message>
+            <source>No backup yet</source>
+            <translation>Vēl nav dublējuma</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Nekas netika mainīts</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Atpakaļtīšana</translation>
+        </message>
+        <message>
+            <source>Keeps earlier versions of your files on this PC</source>
+            <translation>Glabā jūsu failu agrākās versijas šajā datorā</translation>
+        </message>
+        <message>
+            <source>This PC's disk can't keep versions, so Rewind uses your backups only</source>
+            <translation>Šī datora disks nevar glabāt versijas, tāpēc Atpakaļtīšana izmanto tikai jūsu dublējumus</translation>
+        </message>
+        <message>
+            <source>Save a version</source>
+            <translation>Saglabāt versiju</translation>
+        </message>
+        <message>
+            <source>Every hour</source>
+            <translation>Katru stundu</translation>
+        </message>
+        <message>
+            <source>Every 15 minutes</source>
+            <translation>Ik pēc 15 minūtēm</translation>
+        </message>
+        <message>
+            <source>Once a day</source>
+            <translation>Reizi dienā</translation>
+        </message>
+        <message>
+            <source>Space for earlier versions</source>
+            <translation>Vieta agrākajām versijām</translation>
+        </message>
+        <message>
+            <source>The oldest go first when it fills up</source>
+            <translation>Kad tā piepildās, vispirms tiek dzēstas vecākās</translation>
+        </message>
+        <message>
+            <source>Up to %1 GB</source>
+            <translation>Līdz %1 GB</translation>
+        </message>
+        <message>
+            <source>Backup drive</source>
+            <translation>Dublēšanas disks</translation>
+        </message>
+        <message>
+            <source>Open Backup</source>
+            <translation>Atvērt Dublēšanu</translation>
+        </message>
+        <message>
+            <source>How far back you can go</source>
+            <translation>Cik tālu atpakaļ varat atgriezties</translation>
+        </message>
+        <message>
+            <source>On this PC</source>
+            <translation>Šajā datorā</translation>
+        </message>
+        <message>
+            <source>%1 of %2 GB</source>
+            <translation>%1 no %2 GB</translation>
+        </message>
+        <message>
+            <source>The first version is saved within the hour</source>
+            <translation>Pirmā versija tiek saglabāta stundas laikā</translation>
+        </message>
+        <message>
+            <source>Rewind is off</source>
+            <translation>Atpakaļtīšana ir izslēgta</translation>
+        </message>
+        <message>
+            <source>On the drive</source>
+            <translation>Diskā</translation>
+        </message>
+        <message>
+            <source>%1 isn't plugged in, so this is as it was last seen</source>
+            <translation>%1 nav pievienots, tāpēc šis ir stāvoklis, kāds tas bija pēdējo reizi redzēts</translation>
+        </message>
+        <message>
+            <source>The drive</source>
+            <translation>Disks</translation>
+        </message>
+        <message>
+            <source>No backup drive</source>
+            <translation>Nav dublēšanas diska</translation>
+        </message>
+        <message>
+            <source>%1% of the drive used</source>
+            <translation>Izmantoti %1% diska</translation>
+        </message>
+        <message>
+            <source>No backups yet</source>
+            <translation>Vēl nav dublējumu</translation>
+        </message>
+        <message>
+            <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
+            <translation>Lietotnē Faili ar peles labo pogu noklikšķiniet uz faila un izvēlieties Atpakaļtīšana vai komandjoslā izvēlieties Atpakaļtīšana, lai redzētu mapi tādu, kāda tā bija.</translation>
         </message>
     </context>
     <context>
@@ -4392,11 +4542,11 @@
         <name>EdgeWidgetsPage</name>
         <message>
             <source>Show widgets</source>
-            <translation type="unfinished" />
+            <translation>Rādīt logrīkus</translation>
         </message>
         <message>
             <source>Clock, weather, your calendar and live readings in stacks along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>Pulkstenis, laikapstākļi, jūsu kalendārs un reāllaika rādījumi kaudzēs gar ekrāna malām</translation>
         </message>
         <message>
             <source>On</source>
@@ -4408,55 +4558,55 @@
         </message>
         <message>
             <source>Choose widgets</source>
-            <translation type="unfinished" />
+            <translation>Izvēlēties logrīkus</translation>
         </message>
         <message>
             <source>Drag widgets onto any edge, move them between edges or take them away. You can also right-click the desktop and choose Edit widgets.</source>
-            <translation type="unfinished" />
+            <translation>Velciet logrīkus uz jebkuru malu, pārvietojiet tos starp malām vai noņemiet tos. Varat arī ar peles labo pogu noklikšķināt uz darbvirsmas un izvēlēties Rediģēt logrīkus.</translation>
         </message>
         <message>
             <source>Edit widgets</source>
-            <translation type="unfinished" />
+            <translation>Rediģēt logrīkus</translation>
         </message>
         <message>
             <source>Look and place</source>
-            <translation type="unfinished" />
+            <translation>Izskats un novietojums</translation>
         </message>
         <message>
             <source>Style</source>
-            <translation type="unfinished" />
+            <translation>Stils</translation>
         </message>
         <message>
             <source>Cards sit on a backing plate like the rest of Wild OS; bare widgets sit straight on the wallpaper</source>
-            <translation type="unfinished" />
+            <translation>Kartītes atrodas uz pamatnes kā pārējā Wild OS; vienkāršie logrīki atrodas tieši uz darbvirsmas fona</translation>
         </message>
         <message>
             <source>Cards</source>
-            <translation type="unfinished" />
+            <translation>Kartītes</translation>
         </message>
         <message>
             <source>Bare</source>
-            <translation type="unfinished" />
+            <translation>Vienkārši</translation>
         </message>
         <message>
             <source>Windows and widgets</source>
-            <translation type="unfinished" />
+            <translation>Logi un logrīki</translation>
         </message>
         <message>
             <source>Windows can go over the widgets, or stop at them so the widgets always show</source>
-            <translation type="unfinished" />
+            <translation>Logi var aizsegt logrīkus vai apstāties pie tiem, lai logrīki vienmēr būtu redzami</translation>
         </message>
         <message>
             <source>Windows cover them</source>
-            <translation type="unfinished" />
+            <translation>Logi tos aizsedz</translation>
         </message>
         <message>
             <source>Windows stop at them</source>
-            <translation type="unfinished" />
+            <translation>Logi apstājas pie tiem</translation>
         </message>
         <message>
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
-            <translation type="unfinished" />
+            <translation>Rādījumi nāk no šī datora un Wild OS lietotnēm. Tiešsaistē iet tikai Laikapstākļi, lai iegūtu prognozi jūsu ievadītajai vietai.</translation>
         </message>
     </context>
     <context>
@@ -6075,11 +6225,11 @@
         <name>GameOverlaySection</name>
         <message>
             <source>Performance overlay</source>
-            <translation type="unfinished" />
+            <translation>Veiktspējas pārklājums</translation>
         </message>
         <message>
             <source>Show a performance overlay in games</source>
-            <translation type="unfinished">Rādīt veiktspējas pārklājumu spēlēs</translation>
+            <translation>Rādīt veiktspējas pārklājumu spēlēs</translation>
         </message>
         <message>
             <source>Turning it off…</source>
@@ -6087,15 +6237,15 @@
         </message>
         <message>
             <source>Downloading the overlay…</source>
-            <translation type="unfinished">Notiek pārklājuma lejupielāde…</translation>
+            <translation>Lejupielādē pārklājumu…</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation type="unfinished" />
+            <translation>Kadru nomaiņas ātrums, kadra laiks un procesora un grafikas rādījumi Vulkan un Proton spēlēs. Vispirms instalējiet Steam no Store.</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
-            <translation type="unfinished" />
+            <translation>Kadru nomaiņas ātrums, kadra laiks un procesora un grafikas rādījumi Vulkan un Proton spēlēs.</translation>
         </message>
         <message>
             <source>On</source>
@@ -6107,19 +6257,19 @@
         </message>
         <message>
             <source>Detail</source>
-            <translation type="unfinished" />
+            <translation>Detalizācija</translation>
         </message>
         <message>
             <source>How much the overlay shows when a game starts.</source>
-            <translation type="unfinished" />
+            <translation>Cik daudz pārklājums rāda, kad spēle startē.</translation>
         </message>
         <message>
             <source>Frame rate</source>
-            <translation type="unfinished" />
+            <translation>Kadru nomaiņas ātrums</translation>
         </message>
         <message>
             <source>Bar</source>
-            <translation type="unfinished" />
+            <translation>Josla</translation>
         </message>
         <message>
             <source>Standard</source>
@@ -6127,19 +6277,19 @@
         </message>
         <message>
             <source>Detailed</source>
-            <translation type="unfinished" />
+            <translation>Detalizēts</translation>
         </message>
         <message>
             <source>Corner</source>
-            <translation type="unfinished" />
+            <translation>Stūris</translation>
         </message>
         <message>
             <source>Where it sits on screen.</source>
-            <translation type="unfinished" />
+            <translation>Kur tas atrodas ekrānā.</translation>
         </message>
         <message>
             <source>Top left</source>
-            <translation type="unfinished" />
+            <translation>Augšā pa kreisi</translation>
         </message>
         <message>
             <source>Top right</source>
@@ -6147,7 +6297,7 @@
         </message>
         <message>
             <source>Bottom left</source>
-            <translation type="unfinished" />
+            <translation>Apakšā pa kreisi</translation>
         </message>
         <message>
             <source>Bottom right</source>
@@ -6155,11 +6305,11 @@
         </message>
         <message>
             <source>Transparency</source>
-            <translation type="unfinished" />
+            <translation>Caurspīdīgums</translation>
         </message>
         <message>
             <source>How much of the game shows through the panel.</source>
-            <translation type="unfinished" />
+            <translation>Cik daudz spēles redzams caur paneli.</translation>
         </message>
         <message>
             <source>%1%</source>
@@ -6167,15 +6317,15 @@
         </message>
         <message>
             <source>Frame rate cap</source>
-            <translation type="unfinished" />
+            <translation>Kadru nomaiņas ātruma ierobežojums</translation>
         </message>
         <message>
             <source>Holds games at this rate to keep the PC cooler and quieter.</source>
-            <translation type="unfinished" />
+            <translation>Notur spēles pie šī ātruma, lai dators būtu vēsāks un klusāks.</translation>
         </message>
         <message>
             <source>%1 FPS</source>
-            <translation type="unfinished" />
+            <translation>%1 FPS</translation>
         </message>
         <message>
             <source>Keys</source>
@@ -6183,51 +6333,51 @@
         </message>
         <message>
             <source>Change the overlay without leaving the game.</source>
-            <translation type="unfinished" />
+            <translation>Mainiet pārklājumu, neizejot no spēles.</translation>
         </message>
         <message>
             <source>Show keys</source>
-            <translation type="unfinished" />
+            <translation>Rādīt taustiņus</translation>
         </message>
         <message>
             <source> plus </source>
-            <translation type="unfinished" />
+            <translation> + </translation>
         </message>
         <message>
             <source>Show or hide the overlay</source>
-            <translation type="unfinished" />
+            <translation>Rādīt vai paslēpt pārklājumu</translation>
         </message>
         <message>
             <source>Right Shift</source>
-            <translation type="unfinished" />
+            <translation>Labais Shift</translation>
         </message>
         <message>
             <source>Move it to another corner</source>
-            <translation type="unfinished" />
+            <translation>Pārvietot to uz citu stūri</translation>
         </message>
         <message>
             <source>Switch between detail levels</source>
-            <translation type="unfinished" />
+            <translation>Pārslēgt detalizācijas līmeņus</translation>
         </message>
         <message>
             <source>Turn the frame rate cap on or off</source>
-            <translation type="unfinished" />
+            <translation>Ieslēgt vai izslēgt kadru nomaiņas ātruma ierobežojumu</translation>
         </message>
         <message>
             <source>Left Shift</source>
-            <translation type="unfinished" />
+            <translation>Kreisais Shift</translation>
         </message>
         <message>
             <source>Start or stop logging to a file</source>
-            <translation type="unfinished" />
+            <translation>Sākt vai apturēt reģistrēšanu failā</translation>
         </message>
         <message>
             <source>Reload the settings</source>
-            <translation type="unfinished" />
+            <translation>Atkārtoti ielādēt iestatījumus</translation>
         </message>
         <message>
             <source>While a game is running</source>
-            <translation type="unfinished" />
+            <translation>Kamēr darbojas spēle</translation>
         </message>
     </context>
     <context>
@@ -6416,67 +6566,67 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%1 no %2</translation>
         </message>
         <message>
             <source>%1 of %2 files</source>
-            <translation type="unfinished" />
+            <translation>%1 no %2 failiem</translation>
         </message>
         <message>
             <source>Download the driver</source>
-            <translation type="unfinished" />
+            <translation>Lejupielādēt draiveri</translation>
         </message>
         <message>
             <source>Check the download</source>
-            <translation type="unfinished" />
+            <translation>Pārbaudīt lejupielādi</translation>
         </message>
         <message>
             <source>Build it for this PC</source>
-            <translation type="unfinished" />
+            <translation>Būvēt to šim datoram</translation>
         </message>
         <message>
             <source>Sign it for Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Parakstīt to Secure Boot vajadzībām</translation>
         </message>
         <message>
             <source>Set it to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>Iestatīt, lai tas startētu kopā ar datoru</translation>
         </message>
         <message>
             <source>Remove NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>Noņemt NVIDIA draiveri</translation>
         </message>
         <message>
             <source>Set the open driver to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>Iestatīt atvērto draiveri, lai tas startētu kopā ar datoru</translation>
         </message>
         <message>
             <source>The long step. About 5 minutes on most PCs.</source>
-            <translation type="unfinished" />
+            <translation>Garais solis. Lielākajā daļā datoru aptuveni 5 minūtes.</translation>
         </message>
         <message>
             <source>Taking out the driver installed now first.</source>
-            <translation type="unfinished" />
+            <translation>Vispirms noņem pašlaik instalēto draiveri.</translation>
         </message>
         <message>
             <source>Updating the start-up files.</source>
-            <translation type="unfinished" />
+            <translation>Atjaunina startēšanas failus.</translation>
         </message>
         <message>
             <source>Updating Store apps for the new driver.</source>
-            <translation type="unfinished" />
+            <translation>Atjaunina Store lietotnes jaunajam draiverim.</translation>
         </message>
         <message>
             <source>Not needed, Secure Boot is off.</source>
-            <translation type="unfinished" />
+            <translation>Nav vajadzīgs, Secure Boot ir izslēgts.</translation>
         </message>
         <message>
             <source>Not needed again, this PC already trusts its key.</source>
-            <translation type="unfinished" />
+            <translation>Vairs nav vajadzīgs, šis dators jau uzticas savai atslēgai.</translation>
         </message>
         <message>
             <source>Your PC asks for a code at the next restart.</source>
-            <translation type="unfinished" />
+            <translation>Nākamajā restartēšanas reizē dators prasīs kodu.</translation>
         </message>
     </context>
     <context>
@@ -6603,31 +6753,31 @@
         </message>
         <message>
             <source>Going back to the open driver</source>
-            <translation type="unfinished" />
+            <translation>Atgriežas pie atvērtā draivera</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver, version %1</source>
-            <translation type="unfinished" />
+            <translation>Instalē NVIDIA draiveri, versija %1</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>Instalē NVIDIA draiveri</translation>
         </message>
         <message>
             <source>Step %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%1. solis no %2</translation>
         </message>
         <message>
             <source>Save your work while this runs. Once it finishes, apps may not open until the PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>Kamēr tas notiek, saglabājiet savu darbu. Kad tas būs pabeigts, lietotnes var neatvērties, līdz dators tiks restartēts.</translation>
         </message>
         <message>
             <source>Hide details</source>
-            <translation type="unfinished">Paslēpt informāciju</translation>
+            <translation>Paslēpt informāciju</translation>
         </message>
         <message>
             <source>Show details</source>
-            <translation type="unfinished" />
+            <translation>Rādīt informāciju</translation>
         </message>
     </context>
     <context>
@@ -8897,7 +9047,7 @@
         </message>
         <message>
             <source>On whenever on battery</source>
-            <translation type="unfinished" />
+            <translation>Ieslēgts vienmēr, kad darbojas ar akumulatoru</translation>
         </message>
     </context>
     <context>
@@ -9176,83 +9326,83 @@
         </message>
         <message>
             <source>Chinese (Simplified, Pinyin)</source>
-            <translation type="unfinished" />
+            <translation>Ķīniešu (vienkāršotā, Pinyin)</translation>
         </message>
         <message>
             <source>Chinese (Traditional, Zhuyin)</source>
-            <translation type="unfinished" />
+            <translation>Ķīniešu (tradicionālā, Zhuyin)</translation>
         </message>
         <message>
             <source>Japanese</source>
-            <translation type="unfinished" />
+            <translation>Japāņu</translation>
         </message>
         <message>
             <source>Korean</source>
-            <translation type="unfinished" />
+            <translation>Korejiešu</translation>
         </message>
         <message>
             <source>Bangla (Avro Phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Bengāļu (Avro fonētiskā)</translation>
         </message>
         <message>
             <source>Hindi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Hindi (fonētiskā)</translation>
         </message>
         <message>
             <source>Marathi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Marathu (fonētiskā)</translation>
         </message>
         <message>
             <source>Tamil (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Tamilu (fonētiskā)</translation>
         </message>
         <message>
             <source>Telugu (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Telugu (fonētiskā)</translation>
         </message>
         <message>
             <source>Letters add the accents: aa for â, s after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>Burti pievieno diakritiskās zīmes: aa dod â, s aiz patskaņa dod akūtu</translation>
         </message>
         <message>
             <source>Numbers add the accents: a6 for â, 1 after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>Cipari pievieno diakritiskās zīmes: a6 dod â, 1 aiz patskaņa dod akūtu</translation>
         </message>
         <message>
             <source>Type a word's Pinyin, then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>Ierakstiet vārda Pinyin, pēc tam izvēlieties tā rakstzīmes</translation>
         </message>
         <message>
             <source>Type Zhuyin (Bopomofo), then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>Ierakstiet Zhuyin (Bopomofo), pēc tam izvēlieties rakstzīmes</translation>
         </message>
         <message>
             <source>Type in romaji for hiragana, with kanji to pick from</source>
-            <translation type="unfinished" />
+            <translation>Rakstiet romaji, lai iegūtu hiraganu, ar kandži izvēlei</translation>
         </message>
         <message>
             <source>Hangul on the standard two-set (Dubeolsik) layout</source>
-            <translation type="unfinished" />
+            <translation>Hangul standarta divu kopu (Dubeolsik) izkārtojumā</translation>
         </message>
         <message>
             <source>Type Bangla in English letters as it sounds: ami becomes আমি</source>
-            <translation type="unfinished" />
+            <translation>Rakstiet bengāļu valodā ar latīņu burtiem tā, kā tas izklausās: ami kļūst par আমি</translation>
         </message>
         <message>
             <source>Type Hindi in English letters as it sounds: namaste becomes नमस्ते</source>
-            <translation type="unfinished" />
+            <translation>Rakstiet hindi valodā ar latīņu burtiem tā, kā tas izklausās: namaste kļūst par नमस्ते</translation>
         </message>
         <message>
             <source>Type Marathi in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Rakstiet marathu valodā ar latīņu burtiem tā, kā tas izklausās</translation>
         </message>
         <message>
             <source>Type Tamil in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Rakstiet tamilu valodā ar latīņu burtiem tā, kā tas izklausās</translation>
         </message>
         <message>
             <source>Type Telugu in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Rakstiet telugu valodā ar latīņu burtiem tā, kā tas izklausās</translation>
         </message>
     </context>
     <context>
@@ -9586,51 +9736,51 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Ievades metodes</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Ķīniešu, japāņu, korejiešu, bengāļu, hindi, vjetnamiešu un citas</translation>
         </message>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>Ievades metodei nepieciešama lejupielāde</translation>
         </message>
         <message>
             <source>Keyboard light</source>
-            <translation type="unfinished" />
+            <translation>Tastatūras apgaismojums</translation>
         </message>
         <message>
             <source>Turn the keyboard light off</source>
-            <translation type="unfinished" />
+            <translation>Izslēgt tastatūras apgaismojumu</translation>
         </message>
         <message>
             <source>When you haven't typed or moved the pointer for a while. It comes back on at the next key press.</source>
-            <translation type="unfinished" />
+            <translation>Kad kādu laiku neesat rakstījis vai kustinājis rādītāju. Tas atkal ieslēdzas, nospiežot nākamo taustiņu.</translation>
         </message>
         <message>
             <source>After 5 seconds</source>
-            <translation type="unfinished" />
+            <translation>Pēc 5 sekundēm</translation>
         </message>
         <message>
             <source>After 10 seconds</source>
-            <translation type="unfinished" />
+            <translation>Pēc 10 sekundēm</translation>
         </message>
         <message>
             <source>After 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>Pēc 30 sekundēm</translation>
         </message>
         <message>
             <source>After 1 minute</source>
-            <translation type="unfinished">Pēc 1 minūtes</translation>
+            <translation>Pēc 1 minūtes</translation>
         </message>
         <message>
             <source>After 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>Pēc 5 minūtēm</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">Nekad</translation>
+            <translation>Nekad</translation>
         </message>
     </context>
     <context>
@@ -9855,6 +10005,274 @@
         <message>
             <source>Stay on this page</source>
             <translation>Palikt šajā lapā</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorConflictsDialog</name>
+        <message>
+            <source>Changed on both devices</source>
+            <translation>Mainīts abās ierīcēs</translation>
+        </message>
+        <message>
+            <source>These files were changed on two devices before they could catch up with each other, so both copies were kept. Open them to compare, then keep one or both.</source>
+            <translation>Šie faili tika mainīti divās ierīcēs, pirms tās paspēja sinhronizēties, tāpēc tika paturētas abas kopijas. Atveriet tās, lai salīdzinātu, un paturiet vienu vai abas.</translation>
+        </message>
+        <message>
+            <source>The copy that kept the name</source>
+            <translation>Kopija, kas saglabāja nosaukumu</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Atvērt</translation>
+        </message>
+        <message>
+            <source>Keep this one</source>
+            <translation>Paturēt šo</translation>
+        </message>
+        <message>
+            <source>The changes made on %1</source>
+            <translation>Izmaiņas, kas veiktas ierīcē %1</translation>
+        </message>
+        <message>
+            <source>Keep both</source>
+            <translation>Paturēt abas</translation>
+        </message>
+        <message>
+            <source>Both files stay, each under its own name</source>
+            <translation>Abi faili paliek, katrs ar savu nosaukumu</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Aizvērt</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorFolderDialog</name>
+        <message>
+            <source>Change how %1 is mirrored</source>
+            <translation>Mainīt, kā tiek spoguļota mape %1</translation>
+        </message>
+        <message>
+            <source>Mirror a folder</source>
+            <translation>Spoguļot mapi</translation>
+        </message>
+        <message>
+            <source>Mirroring keeps folders the same on each device. It is not a backup.</source>
+            <translation>Spoguļošana uztur mapes vienādas katrā ierīcē. Tā nav dublēšana.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Mape</translation>
+        </message>
+        <message>
+            <source>No folder chosen yet</source>
+            <translation>Mape vēl nav izvēlēta</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Mainīt</translation>
+        </message>
+        <message>
+            <source>Choose</source>
+            <translation>Izvēlēties</translation>
+        </message>
+        <message>
+            <source>On this network</source>
+            <translation>Šajā tīklā</translation>
+        </message>
+        <message>
+            <source>Not on this network right now. It catches up when it is</source>
+            <translation>Pašlaik nav šajā tīklā. Sinhronizēsies, kad būs</translation>
+        </message>
+        <message>
+            <source>Changes go</source>
+            <translation>Izmaiņas iet</translation>
+        </message>
+        <message>
+            <source>Both ways</source>
+            <translation>Abos virzienos</translation>
+        </message>
+        <message>
+            <source>From this PC only</source>
+            <translation>Tikai no šī datora</translation>
+        </message>
+        <message>
+            <source>To this PC only</source>
+            <translation>Tikai uz šo datoru</translation>
+        </message>
+        <message>
+            <source>Only on networks I trust</source>
+            <translation>Tikai tīklos, kuriem uzticos</translation>
+        </message>
+        <message>
+            <source>Waits until this PC is on a network marked Home</source>
+            <translation>Gaida, līdz šis dators ir tīklā, kas atzīmēts kā Mājas</translation>
+        </message>
+        <message>
+            <source>Choose a folder to mirror</source>
+            <translation>Izvēlieties mapi, ko spoguļot</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Saglabāt</translation>
+        </message>
+        <message>
+            <source>Mirror</source>
+            <translation>Spoguļot</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atcelt</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFolders</name>
+        <message>
+            <source>Choose a folder in your home folder.</source>
+            <translation>Izvēlieties mapi savā mājas mapē.</translation>
+        </message>
+        <message>
+            <source>Hidden folders and system folders can't be mirrored.</source>
+            <translation>Slēptās mapes un sistēmas mapes nevar spoguļot.</translation>
+        </message>
+        <message>
+            <source>This folder, or one inside it, is already mirrored.</source>
+            <translation>Šī mape vai kāda tajā esoša mape jau tiek spoguļota.</translation>
+        </message>
+        <message>
+            <source>Mirrored folders isn't installed on this PC.</source>
+            <translation>Spoguļotās mapes šajā datorā nav instalētas.</translation>
+        </message>
+        <message>
+            <source>That device isn't linked any more.</source>
+            <translation>Šī ierīce vairs nav saistīta.</translation>
+        </message>
+        <message>
+            <source>The linked devices service didn't answer. Try again.</source>
+            <translation>Saistīto ierīču pakalpojums neatbildēja. Mēģiniet vēlreiz.</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFoldersPage</name>
+        <message>
+            <source>Not mirrored with any device</source>
+            <translation>Netiek spoguļota ne ar vienu ierīci</translation>
+        </message>
+        <message>
+            <source>With %1</source>
+            <translation>Ar %1</translation>
+        </message>
+        <message>
+            <source>With %1 and %2</source>
+            <translation>Ar %1 un %2</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>Atjaunināta</translation>
+        </message>
+        <message>
+            <source>Sending %1 of %2 files</source>
+            <translation>Sūta %1 no %2 failiem</translation>
+        </message>
+        <message>
+            <source>Getting %1 of %2 files</source>
+            <translation>Saņem %1 no %2 failiem</translation>
+        </message>
+        <message>
+            <source>Waiting for %1 and %2. They aren't on this network</source>
+            <translation>Gaida %1 un %2. Tās nav šajā tīklā</translation>
+        </message>
+        <message>
+            <source>Waiting for %1. It isn't on this network</source>
+            <translation>Gaida %1. Tā nav šajā tīklā</translation>
+        </message>
+        <message>
+            <source>Waiting for a network marked Home</source>
+            <translation>Gaida tīklu, kas atzīmēts kā Mājas</translation>
+        </message>
+        <message>
+            <source>1 file was changed on both devices. Both copies were kept</source>
+            <translation>1 fails tika mainīts abās ierīcēs. Tika paturētas abas kopijas</translation>
+        </message>
+        <message>
+            <source>%1 files were changed on both devices. Both copies were kept</source>
+            <translation>Faili, kas tika mainīti abās ierīcēs: %1. Tika paturētas abas kopijas</translation>
+        </message>
+        <message>
+            <source>Checking files</source>
+            <translation>Pārbauda failus</translation>
+        </message>
+        <message>
+            <source>This folder can't be mirrored right now</source>
+            <translation>Šo mapi pašlaik nevar spoguļot</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>Sagatavo</translation>
+        </message>
+        <message>
+            <source>Show in Files</source>
+            <translation>Rādīt lietotnē Faili</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Mainīt</translation>
+        </message>
+        <message>
+            <source>Stop mirroring</source>
+            <translation>Pārtraukt spoguļošanu</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>Tas neizdevās</translation>
+        </message>
+        <message>
+            <source>A mirrored folder stays the same on each device you choose. Changes go straight between them over your own network, with nothing stored anywhere else.</source>
+            <translation>Spoguļota mape paliek vienāda katrā izvēlētajā ierīcē. Izmaiņas iet tieši starp tām pa jūsu tīklu, un nekas netiek glabāts nekur citur.</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with %1</source>
+            <translation>Ar %1 spoguļotās mapes</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with this device</source>
+            <translation>Ar šo ierīci spoguļotās mapes</translation>
+        </message>
+        <message>
+            <source>Show all</source>
+            <translation>Rādīt visas</translation>
+        </message>
+        <message>
+            <source>Link another PC first</source>
+            <translation>Vispirms saistiet citu datoru</translation>
+        </message>
+        <message>
+            <source>Mirrored folders works between PCs running Wild OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
+            <translation>Spoguļotās mapes darbojas starp datoriem ar Wild OS, kas ir saistīti sadaļā Saistītās ierīces. Saistīts dators šeit parādās, kad tas ir tajā pašā tīklā.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>Pārskatīt</translation>
+        </message>
+        <message>
+            <source>Options for %1</source>
+            <translation>%1 opcijas</translation>
+        </message>
+        <message>
+            <source>Add a mirrored folder</source>
+            <translation>Pievienot spoguļotu mapi</translation>
+        </message>
+        <message>
+            <source>Stop mirroring %1?</source>
+            <translation>Vai pārtraukt mapes %1 spoguļošanu?</translation>
+        </message>
+        <message>
+            <source>The files stay where they are on every device. Changes stop going between them.</source>
+            <translation>Faili paliek savās vietās katrā ierīcē. Izmaiņas vairs netiek pārsūtītas starp tām.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atcelt</translation>
         </message>
     </context>
     <context>
@@ -10095,7 +10513,7 @@
         <name>NavPane</name>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>Atvērt navigāciju</translation>
         </message>
     </context>
     <context>
@@ -11048,19 +11466,19 @@
         </message>
         <message>
             <source>Turn on do not disturb automatically when playing a game</source>
-            <translation type="unfinished" />
+            <translation>Automātiski ieslēgt režīmu „Netraucēt“, spēlējot spēli</translation>
         </message>
         <message>
             <source>Notifications wait in the list until the game closes</source>
-            <translation type="unfinished" />
+            <translation>Paziņojumi gaida sarakstā, līdz spēle tiek aizvērta</translation>
         </message>
         <message>
             <source>Turn on do not disturb automatically when using an app full screen</source>
-            <translation type="unfinished" />
+            <translation>Automātiski ieslēgt režīmu „Netraucēt“, izmantojot lietotni pilnekrāna režīmā</translation>
         </message>
         <message>
             <source>Videos, slideshows and anything else filling the screen</source>
-            <translation type="unfinished" />
+            <translation>Video, slaidrādes un viss cits, kas aizpilda ekrānu</translation>
         </message>
     </context>
     <context>
@@ -11918,24 +12336,16 @@
             <translation>Steam un spēles</translation>
         </message>
         <message>
-            <source>Phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone for notifications, texts, calls and files</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Widgets</source>
-            <translation type="unfinished" />
+            <translation>Logrīki</translation>
         </message>
         <message>
             <source>Clock, weather and live readings along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>Pulkstenis, laikapstākļi un reāllaika rādījumi gar ekrāna malām</translation>
         </message>
         <message>
             <source>Steam, Windows games, GameMode and the performance overlay</source>
-            <translation type="unfinished" />
+            <translation>Steam, Windows spēles, GameMode un veiktspējas pārklājums</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -11955,23 +12365,23 @@
         </message>
         <message>
             <source>What happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>Kas notiek, kad pievienojat disku, atmiņas karti vai tālruni</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>Ekrānsaudzētājs</translation>
         </message>
         <message>
             <source>Wallpapers, Aurora, Matrix and more after a while without use</source>
-            <translation type="unfinished" />
+            <translation>Darbvirsmas foni, Ziemeļblāzma, Matrica un citi pēc kāda laika bez lietošanas</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Ievades metodes</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Ķīniešu, japāņu, korejiešu, bengāļu, hindi, vjetnamiešu un citas</translation>
         </message>
         <message>
             <source>Voice</source>
@@ -11981,40 +12391,48 @@
             <source>The voice that reads aloud, and how fast</source>
             <translation>Balss, kas lasa skaļi, un cik ātri</translation>
         </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>Dublēšana un Atpakaļtīšana</translation>
+        </message>
+        <message>
+            <source>Earlier versions of your files, on this PC and your backup drive</source>
+            <translation>Jūsu failu agrākās versijas šajā datorā un dublēšanas diskā</translation>
+        </message>
+        <message>
+            <source>Linked devices</source>
+            <translation>Saistītās ierīces</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC for notifications, the clipboard and files</source>
+            <translation>Saistiet tālruni vai citu datoru paziņojumiem, starpliktuvei un failiem</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>Spoguļotās mapes</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on your linked devices</source>
+            <translation>Mapes, kas tiek uzturētas vienādas jūsu saistītajās ierīcēs</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
         <message>
-            <source>Pair with %1?</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Not paired</source>
-            <translation>Nav savienots pārī</translation>
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Waiting for your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Code %1</source>
-            <translation type="unfinished" />
+            <translation>Kods %1</translation>
         </message>
         <message>
             <source>Check the same code is showing on your phone</source>
-            <translation type="unfinished" />
+            <translation>Pārbaudiet, vai tālrunī redzams tas pats kods</translation>
         </message>
         <message>
             <source>Now choose Pair on your phone too</source>
-            <translation type="unfinished" />
+            <translation>Tagad arī tālrunī izvēlieties Savienot pārī</translation>
         </message>
         <message>
             <source>Pairing stays between these two devices. Nothing goes through the internet, and you can unpair from either side.</source>
-            <translation type="unfinished" />
+            <translation>Savienojums pārī paliek starp šīm divām ierīcēm. Nekas neiet caur internetu, un pāri var atvienot no jebkuras puses.</translation>
         </message>
         <message>
             <source>Close</source>
@@ -12030,7 +12448,7 @@
         </message>
         <message>
             <source>Codes match, pair</source>
-            <translation type="unfinished" />
+            <translation>Kodi sakrīt, savienot pārī</translation>
         </message>
         <message>
             <source>Connected</source>
@@ -12038,7 +12456,43 @@
         </message>
         <message>
             <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation type="unfinished" />
+            <translation>Tālrunī atveriet Iestatījumi &gt; Dators un izvēlieties Savienot pārī. Turiet Bluetooth ieslēgtu un abas ierīces vienā Wi-Fi tīklā vai savienojiet tās ar kabeli.</translation>
+        </message>
+        <message>
+            <source>Link with %1?</source>
+            <translation>Vai saistīt ar %1?</translation>
+        </message>
+        <message>
+            <source>Not linked</source>
+            <translation>Nav saistīts</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>Saistīt ierīci</translation>
+        </message>
+        <message>
+            <source>Waiting for your phone or another PC</source>
+            <translation>Gaida jūsu tālruni vai citu datoru</translation>
+        </message>
+        <message>
+            <source>Check the same code is showing on the other PC</source>
+            <translation>Pārbaudiet, vai otrā datorā redzams tas pats kods</translation>
+        </message>
+        <message>
+            <source>Now choose Codes match on the other PC too</source>
+            <translation>Tagad arī otrā datorā izvēlieties Kodi sakrīt</translation>
+        </message>
+        <message>
+            <source>PCs nearby</source>
+            <translation>Tuvumā esošie datori</translation>
+        </message>
+        <message>
+            <source>On another Wild OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
+            <translation>Citā Wild OS datorā šajā tīklā atveriet Iestatījumi &gt; Saistītās ierīces un izvēlieties Saistīt ierīci. Tas parādīsies šeit. Abos datoros tīklam jābūt atzīmētam kā Mājas.</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>Saistīt</translation>
         </message>
     </context>
     <context>
@@ -12280,70 +12734,70 @@
         <name>PhoneLink</name>
         <message>
             <source>Pairing was turned down on one of the screens.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not prove who it is, so it was not paired. Try again.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>No phone answered in two minutes. Try again when your phone is ready.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The connection to the phone dropped before pairing finished. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Savienošana pārī tika noraidīta vienā no ekrāniem.</translation>
         </message>
         <message>
             <source>Pairing could not start: %1</source>
-            <translation type="unfinished" />
+            <translation>Savienošanu pārī neizdevās sākt: %1</translation>
         </message>
         <message>
             <source>The answer did not reach the phone link.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not be unpaired. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Atbilde nesasniedza tālruņa saiti.</translation>
         </message>
         <message>
             <source>That setting could not be changed. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Šo iestatījumu neizdevās mainīt. Mēģiniet vēlreiz.</translation>
         </message>
         <message>
             <source>Your phone is not connected, so it could not ring.</source>
-            <translation type="unfinished" />
+            <translation>Jūsu tālrunis nav savienots, tāpēc tas nevarēja zvanīt.</translation>
         </message>
         <message>
             <source>The files did not go. Check your phone is in reach with Files and photos on.</source>
-            <translation type="unfinished" />
+            <translation>Faili netika nosūtīti. Pārbaudiet, vai tālrunis ir sasniedzams un tajā ir ieslēgts iestatījums Faili un fotoattēli.</translation>
         </message>
         <message>
             <source>Some files did not go. Check your phone is in reach and send those again.</source>
-            <translation type="unfinished" />
+            <translation>Daži faili netika nosūtīti. Pārbaudiet, vai tālrunis ir sasniedzams, un nosūtiet tos vēlreiz.</translation>
+        </message>
+        <message>
+            <source>The other device could not prove who it is, so it was not linked. Try again.</source>
+            <translation>Otra ierīce nevarēja pierādīt, kas tā ir, tāpēc tā netika saistīta. Mēģiniet vēlreiz.</translation>
+        </message>
+        <message>
+            <source>Nothing answered in two minutes. Try again when the other device is ready.</source>
+            <translation>Divu minūšu laikā nekas neatbildēja. Mēģiniet vēlreiz, kad otra ierīce būs gatava.</translation>
+        </message>
+        <message>
+            <source>The connection dropped before pairing finished. Try again.</source>
+            <translation>Savienojums pārtrūka, pirms savienošana pārī tika pabeigta. Mēģiniet vēlreiz.</translation>
+        </message>
+        <message>
+            <source>That PC could not be reached. Check Link a device is still open on it.</source>
+            <translation>Šo datoru neizdevās sasniegt. Pārbaudiet, vai tajā joprojām ir atvērts Saistīt ierīci.</translation>
+        </message>
+        <message>
+            <source>The device could not be unlinked. Try again.</source>
+            <translation>Ierīci neizdevās atsaistīt. Mēģiniet vēlreiz.</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the PC is connected with Send files on.</source>
+            <translation>Faili netika nosūtīti. Pārbaudiet, vai dators ir savienots un tajā ir ieslēgts iestatījums Sūtīt failus.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Check the PC is connected and send those again.</source>
+            <translation>Daži faili netika nosūtīti. Pārbaudiet, vai dators ir savienots, un nosūtiet tos vēlreiz.</translation>
         </message>
     </context>
     <context>
         <name>PhonePage</name>
         <message>
             <source>That did not work</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. It works with Wild OS Mobile, straight between the two, with no account.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
+            <translation>Tas neizdevās</translation>
         </message>
         <message>
             <source>Connected nearby</source>
-            <translation type="unfinished" />
+            <translation>Savienots tuvumā</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -12355,23 +12809,23 @@
         </message>
         <message>
             <source>Wild OS Mobile</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Mobile</translation>
         </message>
         <message>
             <source>Ring phone</source>
-            <translation type="unfinished" />
+            <translation>Zvanīt uz tālruni</translation>
         </message>
         <message>
             <source>Send files</source>
-            <translation type="unfinished" />
+            <translation>Sūtīt failus</translation>
         </message>
         <message>
             <source>Unpair</source>
-            <translation type="unfinished" />
+            <translation>Atvienot pāri</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Ikdiena</translation>
         </message>
         <message>
             <source>Notifications</source>
@@ -12379,39 +12833,39 @@
         </message>
         <message>
             <source>Phone notifications show here, and you can reply from them</source>
-            <translation type="unfinished" />
+            <translation>Šeit tiek rādīti tālruņa paziņojumi, un uz tiem varat atbildēt</translation>
         </message>
         <message>
             <source>Calls and texts</source>
-            <translation type="unfinished" />
+            <translation>Zvani un īsziņas</translation>
         </message>
         <message>
             <source>Answer calls with this computer's speakers and mic, and send texts</source>
-            <translation type="unfinished" />
+            <translation>Atbildiet uz zvaniem, izmantojot šī datora skaļruņus un mikrofonu, un sūtiet īsziņas</translation>
         </message>
         <message>
             <source>Shared clipboard</source>
-            <translation type="unfinished" />
+            <translation>Kopīga starpliktuve</translation>
         </message>
         <message>
             <source>Copy on one, paste on the other. Passwords and codes stay put unless you tap</source>
-            <translation type="unfinished" />
+            <translation>Kopējiet vienā, ielīmējiet otrā. Paroles un kodi paliek uz vietas, ja vien nepieskaraties</translation>
         </message>
         <message>
             <source>Files and photos</source>
-            <translation type="unfinished" />
+            <translation>Faili un fotoattēli</translation>
         </message>
         <message>
             <source>New photos and downloads from your phone appear in Files</source>
-            <translation type="unfinished" />
+            <translation>Jauni fotoattēli un lejupielādes no tālruņa parādās lietotnē Faili</translation>
         </message>
         <message>
             <source>Instant hotspot</source>
-            <translation type="unfinished" />
+            <translation>Tūlītējs tīklājs</translation>
         </message>
         <message>
             <source>Your phone shows in the network list. No password needed</source>
-            <translation type="unfinished" />
+            <translation>Jūsu tālrunis tiek rādīts tīklu sarakstā. Parole nav vajadzīga</translation>
         </message>
         <message>
             <source>On</source>
@@ -12427,31 +12881,111 @@
         </message>
         <message>
             <source>Approve with your phone</source>
-            <translation type="unfinished" />
+            <translation>Apstiprināt ar tālruni</translation>
         </message>
         <message>
             <source>Admin prompts and sudo can ask for your fingerprint on the phone. Your password always works too.</source>
-            <translation type="unfinished" />
+            <translation>Administratora uzvednes un sudo var prasīt jūsu pirkstu nospiedumu tālrunī. Jūsu parole arī vienmēr darbojas.</translation>
         </message>
         <message>
             <source>Send to %1</source>
-            <translation type="unfinished" />
+            <translation>Sūtīt uz %1</translation>
         </message>
         <message>
             <source>Unpair %1?</source>
-            <translation type="unfinished" />
+            <translation>Vai atvienot pāri ar %1?</translation>
         </message>
         <message>
             <source>This computer and the phone forget each other, on both sides. You can pair them again at any time.</source>
-            <translation type="unfinished" />
+            <translation>Šis dators un tālrunis aizmirst viens otru abās pusēs. Jebkurā laikā varat tos atkal savienot pārī.</translation>
         </message>
         <message>
             <source>Cancel</source>
             <translation>Atcelt</translation>
         </message>
         <message>
-            <source>Phone link is experimental. For now it only works with phones running Wild OS Mobile.</source>
-            <translation type="unfinished" />
+            <source>today</source>
+            <translation>šodien</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>vakar</translation>
+        </message>
+        <message>
+            <source>Connected nearby, battery %1%</source>
+            <translation>Savienots tuvumā, akumulators %1%</translation>
+        </message>
+        <message>
+            <source>Connected on this network</source>
+            <translation>Savienots šajā tīklā</translation>
+        </message>
+        <message>
+            <source>Not connected, last seen %1</source>
+            <translation>Nav savienots, pēdējoreiz redzēts %1</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC</source>
+            <translation>Saistiet tālruni vai citu datoru</translation>
+        </message>
+        <message>
+            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Wild OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
+            <translation>Skatiet tālruņa paziņojumus, īsziņas un zvanus šeit, koplietojiet starpliktuvi un failus un izmantojiet tālruni kā tīklāju. Saistiet citu Wild OS datoru, lai kopētu vienā un ielīmētu otrā un sūtītu failus starp tiem. Tas darbojas tieši starp abām ierīcēm, bez konta.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
+            <translation>Saistītās ierīces ir eksperimentāla funkcija. Tālruņiem vajag Wild OS Mobile, un datoriem jābūt tīklā, kas atzīmēts kā Mājas.</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>Saistīt ierīci</translation>
+        </message>
+        <message>
+            <source>Your devices</source>
+            <translation>Jūsu ierīces</translation>
+        </message>
+        <message>
+            <source>Shown below</source>
+            <translation>Parādīts zemāk</translation>
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation>Wild OS</translation>
+        </message>
+        <message>
+            <source>Unlink</source>
+            <translation>Atsaistīt</translation>
+        </message>
+        <message>
+            <source>Between this PC and %1</source>
+            <translation>Starp šo datoru un %1</translation>
+        </message>
+        <message>
+            <source>Copy on one, paste on the other. Passwords and codes stay on the PC they were copied on</source>
+            <translation>Kopējiet vienā, ielīmējiet otrā. Paroles un kodi paliek datorā, kurā tie tika nokopēti</translation>
+        </message>
+        <message>
+            <source>No prompt between your own devices</source>
+            <translation>Bez uzvednes starp jūsu pašu ierīcēm</translation>
+        </message>
+        <message>
+            <source>Show this PC's notifications on %1</source>
+            <translation>Rādīt šī datora paziņojumus ierīcē %1</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>Spoguļotās mapes</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on both PCs</source>
+            <translation>Mapes, kas tiek uzturētas vienādas abos datoros</translation>
+        </message>
+        <message>
+            <source>Unlink %1?</source>
+            <translation>Vai atsaistīt %1?</translation>
+        </message>
+        <message>
+            <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
+            <translation>Abi datori aizmirst viens otru abās pusēs. Jebkurā laikā varat tos atkal saistīt.</translation>
         </message>
     </context>
     <context>
@@ -12815,39 +13349,39 @@
         </message>
         <message>
             <source>Compresses memory that hasn't been used for a while. Apps can take a moment longer to open after the PC has been idle.</source>
-            <translation type="unfinished" />
+            <translation>Saspiež atmiņu, kas kādu laiku nav izmantota. Pēc dīkstāves lietotnes var atvērties mazliet lēnāk.</translation>
         </message>
         <message>
             <source>Memory is left as it is, so apps open as fast as they can.</source>
-            <translation type="unfinished" />
+            <translation>Atmiņa tiek atstāta, kā ir, tāpēc lietotnes atveras pēc iespējas ātrāk.</translation>
         </message>
         <message>
             <source>Speed first</source>
-            <translation type="unfinished" />
+            <translation>Vispirms ātrums</translation>
         </message>
         <message>
             <source>Save memory</source>
-            <translation type="unfinished" />
+            <translation>Taupīt atmiņu</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">Vienmēr</translation>
+            <translation>Vienmēr</translation>
         </message>
         <message>
             <source>Turn battery saver on automatically at</source>
-            <translation type="unfinished" />
+            <translation>Automātiski ieslēgt akumulatora taupīšanu pie</translation>
         </message>
         <message>
             <source>Best battery life whenever this PC runs on battery, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>Ilgākais akumulatora darbības laiks vienmēr, kad dators darbojas ar akumulatoru, līdz to pievienojat strāvai.</translation>
         </message>
         <message>
             <source>Battery saver stays off unless you choose Best battery life</source>
-            <translation type="unfinished" />
+            <translation>Akumulatora taupīšana paliek izslēgta, ja vien neizvēlaties Ilgākais akumulatora darbības laiks</translation>
         </message>
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>Zem šī uzlādes līmeņa barošanas režīms pārslēdzas uz Ilgākais akumulatora darbības laiks, līdz pievienojat strāvai.</translation>
         </message>
     </context>
     <context>
@@ -13925,19 +14459,19 @@
         <name>ProtectApplyingPage</name>
         <message>
             <source>Finishing up</source>
-            <translation type="unfinished" />
+            <translation>Pabeidz</translation>
         </message>
         <message>
             <source>Putting it all in place</source>
-            <translation type="unfinished" />
+            <translation>Visu ievieto vietā</translation>
         </message>
         <message>
             <source>You can keep working while this runs. Nothing is lost if the power goes off part way: each change only takes effect once it's been checked.</source>
-            <translation type="unfinished" />
+            <translation>Kamēr tas notiek, varat turpināt strādāt. Ja pa vidu pazūd strāva, nekas netiek zaudēts: katra izmaiņa stājas spēkā tikai tad, kad tā ir pārbaudīta.</translation>
         </message>
         <message>
             <source>Sleep cold and test</source>
-            <translation type="unfinished" />
+            <translation>Aukstais miegs un pārbaude</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -13945,47 +14479,47 @@
         </message>
         <message>
             <source>Secure Boot on</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot ieslēgts</translation>
         </message>
         <message>
             <source>YubiKey linked to the disk</source>
-            <translation type="unfinished" />
+            <translation>YubiKey saistīta ar disku</translation>
         </message>
         <message>
             <source>Backup YubiKey linked</source>
-            <translation type="unfinished" />
+            <translation>Rezerves YubiKey saistīta</translation>
         </message>
         <message>
             <source>TPM plus PIN sealed to Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>TPM un PIN piesaistīti Secure Boot</translation>
         </message>
         <message>
             <source>New recovery key made and checked</source>
-            <translation type="unfinished" />
+            <translation>Jauna atkopšanas atslēga izveidota un pārbaudīta</translation>
         </message>
         <message>
             <source>Recovery key checked</source>
-            <translation type="unfinished" />
+            <translation>Atkopšanas atslēga pārbaudīta</translation>
         </message>
         <message>
             <source>Lockdown and lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Ārkārtas bloķēšana un tās parole</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Ārkārtas bloķēšana</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>Miegs kļūst auksts pēc %1</translation>
         </message>
         <message>
             <source>Skipped</source>
-            <translation type="unfinished" />
+            <translation>Izlaists</translation>
         </message>
         <message>
             <source>Setting up</source>
-            <translation type="unfinished" />
+            <translation>Iestata</translation>
         </message>
         <message>
             <source>Waiting</source>
@@ -13993,15 +14527,15 @@
         </message>
         <message>
             <source>Didn't work</source>
-            <translation type="unfinished" />
+            <translation>Neizdevās</translation>
         </message>
         <message>
             <source>Testing cold sleep</source>
-            <translation type="unfinished" />
+            <translation>Pārbauda auksto miegu</translation>
         </message>
         <message>
             <source>Test next</source>
-            <translation type="unfinished" />
+            <translation>Nākamā ir pārbaude</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14009,18 +14543,18 @@
         </message>
         <message>
             <source>The PC will go cold once to check everything works: it wipes the key from memory and sleeps. Wake it, and it asks for %1. That's exactly what waking after the cut-off looks like from now on.</source>
-            <translation type="unfinished" />
+            <translation>Dators vienreiz pāries aukstā miegā, lai pārbaudītu, vai viss darbojas: tas izdzēš atslēgu no atmiņas un aizmieg. Pamodiniet to, un tas prasīs %1. Tieši tā turpmāk izskatīsies pamošanās pēc noteiktā laika.</translation>
         </message>
     </context>
     <context>
         <name>ProtectCheckPage</name>
         <message>
             <source>Here is where this PC stands</source>
-            <translation type="unfinished" />
+            <translation>Lūk, kāds ir šī datora stāvoklis</translation>
         </message>
         <message>
             <source>We looked at the hardware and settings that decide how well your files are protected. Green is already done. Blue is something this set-up will take care of.</source>
-            <translation type="unfinished" />
+            <translation>Mēs apskatījām aparatūru un iestatījumus, kas nosaka, cik labi jūsu faili ir aizsargāti. Zaļais jau ir izdarīts. Zilais ir tas, par ko parūpēsies šī iestatīšana.</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14032,11 +14566,11 @@
         </message>
         <message>
             <source>On. %1 with a slow, memory-hard password key</source>
-            <translation type="unfinished" />
+            <translation>Ieslēgts. %1 ar lēnu, atmiņietilpīgu paroles atslēgu</translation>
         </message>
         <message>
             <source>On. %1</source>
-            <translation type="unfinished" />
+            <translation>Ieslēgts. %1</translation>
         </message>
         <message>
             <source>Off</source>
@@ -14044,19 +14578,19 @@
         </message>
         <message>
             <source>Off. Anyone who takes this PC can read what's on it</source>
-            <translation type="unfinished" />
+            <translation>Izslēgts. Ikviens, kas paņem šo datoru, var izlasīt tā saturu</translation>
         </message>
         <message>
             <source>Security chip (TPM 2.0)</source>
-            <translation type="unfinished" />
+            <translation>Drošības mikroshēma (TPM 2.0)</translation>
         </message>
         <message>
             <source>Found, made by %1, ready to use</source>
-            <translation type="unfinished" />
+            <translation>Atrasta, ražotājs %1, gatava lietošanai</translation>
         </message>
         <message>
             <source>Found, ready to use</source>
-            <translation type="unfinished" />
+            <translation>Atrasta, gatava lietošanai</translation>
         </message>
         <message>
             <source>Not ready</source>
@@ -14064,15 +14598,15 @@
         </message>
         <message>
             <source>Found, but it isn't ready to use. It may be switched off in the firmware</source>
-            <translation type="unfinished" />
+            <translation>Atrasta, bet nav gatava lietošanai. Tā var būt izslēgta programmaparatūrā</translation>
         </message>
         <message>
             <source>Not found</source>
-            <translation type="unfinished" />
+            <translation>Nav atrasta</translation>
         </message>
         <message>
             <source>Not found, so TPM plus PIN isn't offered</source>
-            <translation type="unfinished" />
+            <translation>Nav atrasta, tāpēc TPM un PIN netiek piedāvāts</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14084,11 +14618,11 @@
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Jāizdara</translation>
         </message>
         <message>
             <source>Switched off in this PC's firmware</source>
-            <translation type="unfinished" />
+            <translation>Izslēgts šī datora programmaparatūrā</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14096,7 +14630,7 @@
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Šis dators startēja vecajā veidā (mantotais BIOS), kurā nav Secure Boot</translation>
         </message>
         <message>
             <source>Security key</source>
@@ -14104,19 +14638,19 @@
         </message>
         <message>
             <source>%1 plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 pievienota</translation>
         </message>
         <message>
             <source>%1 keys plugged in</source>
-            <translation type="unfinished" />
+            <translation>Pievienotās atslēgas: %1</translation>
         </message>
         <message>
             <source>Plug in later</source>
-            <translation type="unfinished" />
+            <translation>Pievienot vēlāk</translation>
         </message>
         <message>
             <source>None plugged in. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>Neviena nav pievienota. Der YubiKey 5 vai jebkura FIDO2 atslēga</translation>
         </message>
         <message>
             <source>Sleep</source>
@@ -14124,11 +14658,11 @@
         </message>
         <message>
             <source>Goes cold by hibernating to the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>Pāriet aukstā miegā, hibernējot šifrētajā diskā</translation>
         </message>
         <message>
             <source>Goes cold by wiping the key from memory</source>
-            <translation type="unfinished" />
+            <translation>Pāriet aukstā miegā, izdzēšot atslēgu no atmiņas</translation>
         </message>
         <message>
             <source>Fingerprint reader</source>
@@ -14136,7 +14670,7 @@
         </message>
         <message>
             <source>Found. Never used to open the disk</source>
-            <translation type="unfinished" />
+            <translation>Atrasta. Nekad nav izmantota diska atvēršanai</translation>
         </message>
         <message>
             <source>Graphics</source>
@@ -14148,38 +14682,38 @@
         </message>
         <message>
             <source>NVIDIA's own driver needs Wild OS's key in the firmware before Secure Boot goes on</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA draiverim vajag Wild OS atslēgu programmaparatūrā, pirms tiek ieslēgts Secure Boot</translation>
         </message>
         <message>
             <source>NVIDIA, with its own driver running</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA, darbojas tās draiveris</translation>
         </message>
         <message>
             <source>NVIDIA, on the open driver</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA, ar atvērto draiveri</translation>
         </message>
         <message>
             <source>Start-up check</source>
-            <translation type="unfinished" />
+            <translation>Startēšanas pārbaude</translation>
         </message>
         <message>
             <source>Heads up</source>
-            <translation type="unfinished" />
+            <translation>Uzmanību</translation>
         </message>
         <message>
             <source>Start-up has changed since the chip last checked it, so the next start may ask for your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Startēšana ir mainījusies kopš mikroshēmas pēdējās pārbaudes, tāpēc nākamajā startēšanas reizē var tikt prasīta atkopšanas atslēga</translation>
         </message>
         <message>
             <source>Checked in 1 second. Nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Pārbaudīts 1 sekundē. Nekas netika mainīts.</translation>
         </message>
         <message numerus="yes">
             <source>Checked in %n seconds. Nothing was changed.</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Pārbaudīts %n sekundēs. Nekas netika mainīts.</numerusform>
+                <numerusform>Pārbaudīts %n sekundē. Nekas netika mainīts.</numerusform>
+                <numerusform>Pārbaudīts %n sekundēs. Nekas netika mainīts.</numerusform>
             </translation>
         </message>
     </context>
@@ -14191,11 +14725,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>Vājš</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>Vidējs</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -14203,31 +14737,31 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Ļoti spēcīgs</translation>
         </message>
         <message>
             <source>All done</source>
-            <translation type="unfinished" />
+            <translation>Viss gatavs</translation>
         </message>
         <message>
             <source>This PC now has peak protection</source>
-            <translation type="unfinished" />
+            <translation>Šim datoram tagad ir augstākā aizsardzība</translation>
         </message>
         <message>
             <source>Your protection is set up</source>
-            <translation type="unfinished" />
+            <translation>Jūsu aizsardzība ir iestatīta</translation>
         </message>
         <message>
             <source>This PC is now ready to travel</source>
-            <translation type="unfinished" />
+            <translation>Šis dators tagad ir gatavs ceļojumiem</translation>
         </message>
         <message>
             <source>This PC now has everyday protection</source>
-            <translation type="unfinished" />
+            <translation>Šim datoram tagad ir ikdienas aizsardzība</translation>
         </message>
         <message>
             <source>Here's what that means in practice, including the one thing no setting can promise.</source>
-            <translation type="unfinished" />
+            <translation>Lūk, ko tas nozīmē praksē, ieskaitot to vienu lietu, ko neviens iestatījums nevar apsolīt.</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14235,19 +14769,19 @@
         </message>
         <message>
             <source>Print a summary</source>
-            <translation type="unfinished" />
+            <translation>Drukāt kopsavilkumu</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey un PIN</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM un PIN</translation>
         </message>
         <message>
             <source>Takes it while switched off</source>
-            <translation type="unfinished" />
+            <translation>To paņem, kamēr tas ir izslēgts</translation>
         </message>
         <message>
             <source>Stopped</source>
@@ -14255,63 +14789,63 @@
         </message>
         <message>
             <source>Not stopped</source>
-            <translation type="unfinished" />
+            <translation>Netiek apturēts</translation>
         </message>
         <message>
             <source>The disk isn't encrypted</source>
-            <translation type="unfinished" />
+            <translation>Disks nav šifrēts</translation>
         </message>
         <message>
             <source>%1, or %2</source>
-            <translation type="unfinished" />
+            <translation>%1 vai %2</translation>
         </message>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>Jūsu diska parole</translation>
         </message>
         <message>
             <source>Takes it while asleep</source>
-            <translation type="unfinished" />
+            <translation>To paņem, kamēr tas ir miega režīmā</translation>
         </message>
         <message>
             <source>Stopped after %1</source>
-            <translation type="unfinished" />
+            <translation>Apturēts pēc %1</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>Miegs kļūst auksts</translation>
         </message>
         <message>
             <source>The key stays in memory while it sleeps</source>
-            <translation type="unfinished" />
+            <translation>Miega laikā atslēga paliek atmiņā</translation>
         </message>
         <message>
             <source>Takes it while it's on and locked</source>
-            <translation type="unfinished" />
+            <translation>To paņem, kamēr tas ir ieslēgts un bloķēts</translation>
         </message>
         <message>
             <source>Stopped by Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Aptur Ārkārtas bloķēšana</translation>
         </message>
         <message>
             <source>Lock screen only</source>
-            <translation type="unfinished" />
+            <translation>Tikai bloķēšanas ekrāns</translation>
         </message>
         <message>
             <source>Lockdown, with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ārkārtas bloķēšana ar Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>The key is in memory behind the lock screen</source>
-            <translation type="unfinished" />
+            <translation>Atslēga ir atmiņā aiz bloķēšanas ekrāna</translation>
         </message>
         <message>
             <source>Changes start-up files while you're away</source>
-            <translation type="unfinished" />
+            <translation>Maina startēšanas failus, kamēr jūs neesat klāt</translation>
         </message>
         <message>
             <source>Secure Boot and the security chip</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot un drošības mikroshēma</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14323,95 +14857,95 @@
         </message>
         <message>
             <source>Copies the disk to guess the password</source>
-            <translation type="unfinished" />
+            <translation>Nokopē disku, lai minētu paroli</translation>
         </message>
         <message>
             <source>Slowed down</source>
-            <translation type="unfinished" />
+            <translation>Palēnināts</translation>
         </message>
         <message>
             <source>Your disk password still opens it. Each guess is slow, so a long password holds</source>
-            <translation type="unfinished" />
+            <translation>Jūsu diska parole joprojām to atver. Katrs minējums ir lēns, tāpēc gara parole iztur</translation>
         </message>
         <message>
             <source>Forces you to use your fingerprint</source>
-            <translation type="unfinished" />
+            <translation>Piespiež jūs izmantot pirkstu nospiedumu</translation>
         </message>
         <message>
             <source>Stopped after Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Apturēts pēc Ārkārtas bloķēšanas</translation>
         </message>
         <message>
             <source>Only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>To atver tikai jūsu atmiņa</translation>
         </message>
         <message>
             <source>Forces you to give up a password</source>
-            <translation type="unfinished" />
+            <translation>Piespiež jūs atklāt paroli</translation>
         </message>
         <message>
             <source>No software can. In the UK a court can order it</source>
-            <translation type="unfinished" />
+            <translation>To nevar novērst neviena programmatūra. Apvienotajā Karalistē to var pieprasīt tiesa</translation>
         </message>
         <message>
             <source>Reads the memory chips of a sleeping PC in a lab</source>
-            <translation type="unfinished" />
+            <translation>Laboratorijā nolasa miega režīmā esoša datora atmiņas mikroshēmas</translation>
         </message>
         <message>
             <source>Very hard</source>
-            <translation type="unfinished" />
+            <translation>Ļoti grūti</translation>
         </message>
         <message>
             <source>What's open stays in memory while asleep. Switching off clears it</source>
-            <translation type="unfinished" />
+            <translation>Tas, kas atvērts, miega laikā paliek atmiņā. Izslēgšana to notīra</translation>
         </message>
         <message>
             <source>Strength: %1</source>
-            <translation type="unfinished" />
+            <translation>Stiprums: %1</translation>
         </message>
         <message>
             <source>If someone %1: %2. %3.</source>
-            <translation type="unfinished" />
+            <translation>Ja kāds %1: %2. %3.</translation>
         </message>
         <message>
             <source>You can change any part of this in Settings &gt; Privacy and security &gt; Advanced protection.</source>
-            <translation type="unfinished" />
+            <translation>Jebkuru šī iestatījuma daļu varat mainīt sadaļā Iestatījumi &gt; Konfidencialitāte un drošība &gt; Papildu aizsardzība.</translation>
         </message>
         <message>
             <source>If someone</source>
-            <translation type="unfinished" />
+            <translation>Ja kāds</translation>
         </message>
         <message>
             <source>Result</source>
-            <translation type="unfinished" />
+            <translation>Rezultāts</translation>
         </message>
         <message>
             <source>Because of</source>
-            <translation type="unfinished" />
+            <translation>Jo</translation>
         </message>
         <message>
             <source>Keep the key off the laptop</source>
-            <translation type="unfinished" />
+            <translation>Glabājiet atslēgu atsevišķi no klēpjdatora</translation>
         </message>
         <message>
             <source>On your keys, not in the bag the laptop lives in</source>
-            <translation type="unfinished" />
+            <translation>Pie jūsu atslēgu saišķa, nevis somā, kurā atrodas klēpjdators</translation>
         </message>
         <message>
             <source>Recovery key in two places</source>
-            <translation type="unfinished" />
+            <translation>Atkopšanas atslēga divās vietās</translation>
         </message>
         <message>
             <source>Paper, away from the PC</source>
-            <translation type="unfinished" />
+            <translation>Uz papīra, prom no datora</translation>
         </message>
         <message>
             <source>Practise Lockdown once</source>
-            <translation type="unfinished" />
+            <translation>Vienreiz izmēģiniet Ārkārtas bloķēšanu</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End, so it's second nature</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End, lai tas kļūtu par ieradumu</translation>
         </message>
     </context>
     <context>
@@ -14422,31 +14956,31 @@
         </message>
         <message>
             <source>The foundation everything else builds on. Your disk was encrypted when Wild OS was installed.</source>
-            <translation type="unfinished" />
+            <translation>Pamats, uz kura balstās viss pārējais. Jūsu disks tika šifrēts, kad tika instalēta Wild OS.</translation>
         </message>
         <message>
             <source>The foundation everything else builds on. This PC's disk isn't encrypted.</source>
-            <translation type="unfinished" />
+            <translation>Pamats, uz kura balstās viss pārējais. Šī datora disks nav šifrēts.</translation>
         </message>
         <message>
             <source>Already on</source>
-            <translation type="unfinished" />
+            <translation>Jau ieslēgts</translation>
         </message>
         <message>
             <source>Not encrypted</source>
-            <translation type="unfinished" />
+            <translation>Nav šifrēts</translation>
         </message>
         <message>
             <source>Nothing to do here</source>
-            <translation type="unfinished" />
+            <translation>Šeit nekas nav jādara</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>Diska šifrēšana uz vietas vēl nav pieejama</translation>
         </message>
         <message>
             <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Wild OS with encryption switched on protects it fully.</source>
-            <translation type="unfinished" />
+            <translation>Ikviens, kas paņem šo datoru, var izlasīt tā saturu. Nākamās darbības joprojām palīdz, kamēr tas ir ieslēgts, un Wild OS pārinstalēšana ar ieslēgtu šifrēšanu to pilnībā aizsargā.</translation>
         </message>
         <message>
             <source>Status</source>
@@ -14454,74 +14988,74 @@
         </message>
         <message>
             <source>On, for Wild OS and everything you save</source>
-            <translation type="unfinished" />
+            <translation>Ieslēgts Wild OS un visam, ko saglabājat</translation>
         </message>
         <message>
             <source>Cipher</source>
-            <translation type="unfinished" />
+            <translation>Šifrs</translation>
         </message>
         <message>
             <source>Password to key</source>
-            <translation type="unfinished" />
+            <translation>Parole uz atslēgu</translation>
         </message>
         <message>
             <source>%1, slow and memory-hard</source>
-            <translation type="unfinished" />
+            <translation>%1, lēns un atmiņietilpīgs</translation>
         </message>
         <message>
             <source>Swap and hibernate</source>
-            <translation type="unfinished" />
+            <translation>Mijmaiņa un hibernācija</translation>
         </message>
         <message>
             <source>Swap</source>
-            <translation type="unfinished" />
+            <translation>Mijmaiņa</translation>
         </message>
         <message>
             <source>Inside the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>Šifrētajā diskā</translation>
         </message>
         <message>
             <source>In memory only, never written to disk</source>
-            <translation type="unfinished" />
+            <translation>Tikai atmiņā, nekad netiek ierakstīts diskā</translation>
         </message>
         <message>
             <source>A thief who takes the PC while it's switched off and reads the disk in another computer</source>
-            <translation type="unfinished" />
+            <translation>Zaglis, kas paņem datoru, kamēr tas ir izslēgts, un nolasa disku citā datorā</translation>
         </message>
         <message>
             <source>Someone pulling the drive out to copy your files</source>
-            <translation type="unfinished" />
+            <translation>Kāds, kas izņem disku, lai nokopētu jūsu failus</translation>
         </message>
         <message>
             <source>Selling or recycling the PC without wiping it</source>
-            <translation type="unfinished" />
+            <translation>Datora pārdošana vai nodošana otrreizējai pārstrādei bez tā notīrīšanas</translation>
         </message>
         <message>
             <source>Every file is scrambled with a key that only your unlock method can open. Without it, the disk is random noise. There is no known shortcut for AES-256, including with quantum computers.</source>
-            <translation type="unfinished" />
+            <translation>Katrs fails tiek sajaukts ar atslēgu, ko var atvērt tikai jūsu atbloķēšanas metode. Bez tās disks ir nejaušs troksnis. AES-256 nav zināma īsāka ceļa, arī ar kvantu datoriem.</translation>
         </message>
         <message>
             <source>Encryption protects a PC that is cold. Asleep or locked, the key is still in memory, which is what Lockdown and cold sleep fix later.</source>
-            <translation type="unfinished" />
+            <translation>Šifrēšana aizsargā datoru, kas ir auksts. Miega režīmā vai bloķētā stāvoklī atslēga joprojām ir atmiņā, un to vēlāk novērš Ārkārtas bloķēšana un aukstais miegs.</translation>
         </message>
     </context>
     <context>
         <name>ProtectHomePage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Tikai mājas dators</translation>
         </message>
         <message>
             <source>Just a home PC: are you sure?</source>
-            <translation type="unfinished" />
+            <translation>Tikai mājas dators: vai esat pārliecināts?</translation>
         </message>
         <message>
             <source>That's a fair choice for a desktop that never leaves the house. Here's exactly what changes, so it's a decision and not a surprise.</source>
-            <translation type="unfinished" />
+            <translation>Tā ir saprātīga izvēle galddatoram, kas nekad nepamet māju. Lūk, kas tieši mainās, lai tas būtu lēmums, nevis pārsteigums.</translation>
         </message>
         <message>
             <source>Keep encryption on</source>
-            <translation type="unfinished" />
+            <translation>Paturēt šifrēšanu ieslēgtu</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14529,121 +15063,121 @@
         </message>
         <message>
             <source>Turn encryption off</source>
-            <translation type="unfinished" />
+            <translation>Izslēgt šifrēšanu</translation>
         </message>
         <message>
             <source>You keep</source>
-            <translation type="unfinished" />
+            <translation>Jūs paturat</translation>
         </message>
         <message>
             <source>Lock screen, password and fingerprint sign-in</source>
-            <translation type="unfinished" />
+            <translation>Bloķēšanas ekrānu, paroli un pierakstīšanos ar pirkstu nospiedumu</translation>
         </message>
         <message>
             <source>Panic key, firewall and everything else in Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Panikas taustiņu, ugunsmūri un visu pārējo Wild OS</translation>
         </message>
         <message>
             <source>Starts straight to the desktop, no disk password</source>
-            <translation type="unfinished" />
+            <translation>Startē uzreiz uz darbvirsmu, bez diska paroles</translation>
         </message>
         <message>
             <source>You give up</source>
-            <translation type="unfinished" />
+            <translation>Jūs atsakāties no</translation>
         </message>
         <message>
             <source>Anyone who takes the PC can read every file on it by plugging the drive into another computer</source>
-            <translation type="unfinished" />
+            <translation>Ikviens, kas paņem datoru, var izlasīt katru tajā esošo failu, pievienojot disku citam datoram</translation>
         </message>
         <message>
             <source>Saved passwords in your browser and app sign-ins can be lifted the same way</source>
-            <translation type="unfinished" />
+            <translation>Tādā pašā veidā var iegūt pārlūkā saglabātās paroles un lietotņu pierakstīšanās datus</translation>
         </message>
         <message>
             <source>Selling or recycling the PC means wiping it properly first</source>
-            <translation type="unfinished" />
+            <translation>Pārdodot vai nododot datoru otrreizējai pārstrādei, vispirms tas ir kārtīgi jānotīra</translation>
         </message>
         <message>
             <source>I understand anyone with this PC in their hands could read my files</source>
-            <translation type="unfinished" />
+            <translation>Es saprotu, ka ikviens, kura rokās nonāk šis dators, varētu izlasīt manus failus</translation>
         </message>
         <message>
             <source>This PC's disk isn't encrypted,</source>
-            <translation type="unfinished" />
+            <translation>Šī datora disks nav šifrēts,</translation>
         </message>
         <message>
             <source>so there's nothing to turn off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>tāpēc nav ko izslēgt. Bloķēšanas ekrāns, panikas taustiņš un ugunsmūris paliek, kā ir.</translation>
         </message>
         <message>
             <source>Turning encryption off isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>Šifrēšanas izslēgšana vēl nav pieejama.</translation>
         </message>
         <message>
             <source>Until it is, the disk stays encrypted. Day to day that costs nothing but typing your password at start-up.</source>
-            <translation type="unfinished" />
+            <translation>Līdz tam disks paliek šifrēts. Ikdienā tas neko nemaksā, izņemot paroles ievadīšanu startēšanas laikā.</translation>
         </message>
         <message>
             <source>Turning encryption off has started.</source>
-            <translation type="unfinished" />
+            <translation>Šifrēšanas izslēgšana ir sākusies.</translation>
         </message>
         <message>
             <source>It runs in the background, and you can keep using the PC while it does.</source>
-            <translation type="unfinished" />
+            <translation>Tā notiek fonā, un tikmēr varat turpināt lietot datoru.</translation>
         </message>
         <message>
             <source>Turning encryption off takes a while</source>
-            <translation type="unfinished" />
+            <translation>Šifrēšanas izslēgšana aizņem kādu laiku</translation>
         </message>
         <message>
             <source>and runs in the background. Turning it back on later means encrypting the disk in place, which this set-up can't do yet.</source>
-            <translation type="unfinished" />
+            <translation>un notiek fonā. Lai to vēlāk atkal ieslēgtu, disks būs jāšifrē uz vietas, ko šī iestatīšana vēl nevar.</translation>
         </message>
     </context>
     <context>
         <name>ProtectInfoPanel</name>
         <message>
             <source>What this protects you from</source>
-            <translation type="unfinished" />
+            <translation>No kā tas jūs aizsargā</translation>
         </message>
         <message>
             <source>How it works</source>
-            <translation type="unfinished" />
+            <translation>Kā tas darbojas</translation>
         </message>
     </context>
     <context>
         <name>ProtectLockdownPage</name>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Ārkārtas bloķēšana</translation>
         </message>
         <message>
             <source>One move that makes the PC need your memory again, for the moments when there's no time to switch off.</source>
-            <translation type="unfinished" />
+            <translation>Viena darbība, pēc kuras datoram atkal vajag jūsu atmiņu, brīžiem, kad nav laika to izslēgt.</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>Works on the desktop and the lock screen</source>
-            <translation type="unfinished" />
+            <translation>Darbojas uz darbvirsmas un bloķēšanas ekrānā</translation>
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ārkārtas bloķēšana ar Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>How it goes cold</source>
-            <translation type="unfinished" />
+            <translation>Kā tas pāriet aukstā stāvoklī</translation>
         </message>
         <message>
             <source>Keep my apps open</source>
-            <translation type="unfinished" />
+            <translation>Paturēt manas lietotnes atvērtas</translation>
         </message>
         <message>
             <source>Sleeps with the key wiped. Back where you were once you unlock</source>
-            <translation type="unfinished" />
+            <translation>Aizmieg ar izdzēstu atslēgu. Pēc atbloķēšanas atgriežaties tur, kur bijāt</translation>
         </message>
         <message>
             <source>Hibernate</source>
@@ -14651,19 +15185,19 @@
         </message>
         <message>
             <source>Saves everything to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>Saglabā visu šifrētajā diskā un izslēdzas</translation>
         </message>
         <message>
             <source>Lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Ārkārtas bloķēšanas parole</translation>
         </message>
         <message>
             <source>A long password that is the only way back after a lockdown. Your everyday PIN stays short.</source>
-            <translation type="unfinished" />
+            <translation>Gara parole, kas ir vienīgais ceļš atpakaļ pēc ārkārtas bloķēšanas. Jūsu ikdienas PIN paliek īss.</translation>
         </message>
         <message>
             <source>Set</source>
-            <translation type="unfinished" />
+            <translation>Iestatīta</translation>
         </message>
         <message>
             <source>Change</source>
@@ -14671,15 +15205,15 @@
         </message>
         <message>
             <source>Set password</source>
-            <translation type="unfinished" />
+            <translation>Iestatīt paroli</translation>
         </message>
         <message>
             <source>Lockdown password, at least 12 characters</source>
-            <translation type="unfinished" />
+            <translation>Ārkārtas bloķēšanas parole, vismaz 12 rakstzīmes</translation>
         </message>
         <message>
             <source>Type it again</source>
-            <translation type="unfinished" />
+            <translation>Ievadiet to vēlreiz</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -14687,78 +15221,78 @@
         </message>
         <message>
             <source>When you trigger it</source>
-            <translation type="unfinished" />
+            <translation>Kad to iedarbināt</translation>
         </message>
         <message>
             <source>Locks the screen and clears the clipboard</source>
-            <translation type="unfinished" />
+            <translation>Bloķē ekrānu un notīra starpliktuvi</translation>
         </message>
         <message>
             <source>Cuts Wi-Fi, network and Bluetooth</source>
-            <translation type="unfinished" />
+            <translation>Atslēdz Wi-Fi, tīklu un Bluetooth</translation>
         </message>
         <message>
             <source>Turns off fingerprint and security keys</source>
-            <translation type="unfinished" />
+            <translation>Izslēdz pirkstu nospiedumu un drošības atslēgas</translation>
         </message>
         <message>
             <source>Saves your apps to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>Saglabā jūsu lietotnes šifrētajā diskā un izslēdzas</translation>
         </message>
         <message>
             <source>Wipes the key from memory and sleeps</source>
-            <translation type="unfinished" />
+            <translation>Izdzēš atslēgu no atmiņas un aizmieg</translation>
         </message>
         <message>
             <source>Waking needs your lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Lai pamodinātu, vajag jūsu ārkārtas bloķēšanas paroli</translation>
         </message>
         <message>
             <source>Waking needs %1</source>
-            <translation type="unfinished" />
+            <translation>Lai pamodinātu, vajag %1</translation>
         </message>
         <message>
             <source>Someone grabbing the laptop while it's open in front of you</source>
-            <translation type="unfinished" />
+            <translation>Kāds paķer klēpjdatoru, kamēr tas ir atvērts jūsu priekšā</translation>
         </message>
         <message>
             <source>Being made to unlock with your finger: after Lockdown, only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>Jūs piespiež atbloķēt ar pirkstu: pēc Ārkārtas bloķēšanas to atver tikai jūsu atmiņa</translation>
         </message>
         <message>
             <source>It takes the PC from warm, where the key is in memory, to cold in about two seconds.</source>
-            <translation type="unfinished" />
+            <translation>Tā aptuveni divās sekundēs pārslēdz datoru no silta stāvokļa, kad atslēga ir atmiņā, uz aukstu.</translation>
         </message>
     </context>
     <context>
         <name>ProtectNeedsPage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Tikai mājas dators</translation>
         </message>
         <message>
             <source>A desktop that stays in the house, with nothing on it you would worry about.</source>
-            <translation type="unfinished" />
+            <translation>Galddators, kas paliek mājās un kurā nav nekā, par ko jūs uztrauktos.</translation>
         </message>
         <message>
             <source>Nothing added at start-up</source>
-            <translation type="unfinished" />
+            <translation>Startēšanas laikā nekas netiek pievienots</translation>
         </message>
         <message>
             <source>Lock screen and panic key</source>
-            <translation type="unfinished" />
+            <translation>Bloķēšanas ekrāns un panikas taustiņš</translation>
         </message>
         <message>
             <source>Firewall and sign-in stay as they are</source>
-            <translation type="unfinished" />
+            <translation>Ugunsmūris un pierakstīšanās paliek, kā ir</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Ikdienas</translation>
         </message>
         <message>
             <source>Most people. Your files, photos and accounts stay private if the PC is stolen.</source>
-            <translation type="unfinished" />
+            <translation>Lielākajai daļai cilvēku. Jūsu faili, fotoattēli un konti paliek privāti, ja dators tiek nozagts.</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14766,109 +15300,109 @@
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ārkārtas bloķēšana ar Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>Goes cold after 3 hours asleep</source>
-            <translation type="unfinished" />
+            <translation>Pāriet aukstā miegā pēc 3 stundām miega režīmā</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>Ceļā</translation>
         </message>
         <message>
             <source>Laptops that travel, work machines, anything with client or company data.</source>
-            <translation type="unfinished" />
+            <translation>Klēpjdatori, kas ceļo, darba datori, viss ar klientu vai uzņēmuma datiem.</translation>
         </message>
         <message>
             <source>Everything in Everyday</source>
-            <translation type="unfinished" />
+            <translation>Viss no līmeņa Ikdienas</translation>
         </message>
         <message>
             <source>Secure Boot and TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot un TPM ar PIN</translation>
         </message>
         <message>
             <source>Goes cold after 1 hour asleep</source>
-            <translation type="unfinished" />
+            <translation>Pāriet aukstā miegā pēc 1 stundas miega režīmā</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>Augstākā aizsardzība</translation>
         </message>
         <message>
             <source>Journalists, people at real risk, or anyone who just wants the strongest set-up there is.</source>
-            <translation type="unfinished" />
+            <translation>Žurnālisti, cilvēki reālā apdraudējumā vai ikviens, kas vienkārši vēlas spēcīgāko iespējamo iestatījumu.</translation>
         </message>
         <message>
             <source>Everything in On the move</source>
-            <translation type="unfinished" />
+            <translation>Viss no līmeņa Ceļā</translation>
         </message>
         <message>
             <source>YubiKey plus PIN to start</source>
-            <translation type="unfinished" />
+            <translation>YubiKey un PIN startēšanai</translation>
         </message>
         <message>
             <source>Goes cold after 15 minutes asleep</source>
-            <translation type="unfinished" />
+            <translation>Pāriet aukstā miegā pēc 15 minūtēm miega režīmā</translation>
         </message>
         <message>
             <source>What does this PC need protecting from?</source>
-            <translation type="unfinished" />
+            <translation>No kā šis dators ir jāaizsargā?</translation>
         </message>
         <message>
             <source>Encryption only matters when someone else has your PC in their hands. How likely that is, and who they might be, decides how far to go. You can change this any time.</source>
-            <translation type="unfinished" />
+            <translation>Šifrēšanai ir nozīme tikai tad, ja jūsu dators nonāk kāda cita rokās. Cik tas ir ticami un kas tas varētu būt, nosaka, cik tālu iet. To var mainīt jebkurā laikā.</translation>
         </message>
         <message>
             <source>Rather pick each setting yourself?</source>
-            <translation type="unfinished" />
+            <translation>Vai vēlaties katru iestatījumu izvēlēties pats?</translation>
         </message>
         <message>
             <source>Choose settings one by one</source>
-            <translation type="unfinished" />
+            <translation>Izvēlēties iestatījumus pa vienam</translation>
         </message>
         <message>
             <source>%1 changes nothing on this PC unless you ask it to turn disk encryption off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>%1 šajā datorā neko nemaina, ja vien nelūdzat izslēgt diska šifrēšanu. Bloķēšanas ekrāns, panikas taustiņš un ugunsmūris paliek, kā ir.</translation>
         </message>
         <message>
             <source>Working out what %1 needs on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Nosaka, kas līmenim %1 vajadzīgs šajā datorā.</translation>
         </message>
         <message>
             <source>Everything is already in place.</source>
-            <translation type="unfinished" />
+            <translation>Viss jau ir savā vietā.</translation>
         </message>
         <message>
             <source>About %1 minutes, with no restart.</source>
-            <translation type="unfinished" />
+            <translation>Aptuveni %1 minūtes, bez restartēšanas.</translation>
         </message>
         <message>
             <source>About %1 minutes and one restart.</source>
-            <translation type="unfinished" />
+            <translation>Aptuveni %1 minūtes un viena restartēšana.</translation>
         </message>
         <message>
             <source>%1 sets up %2 things. We check this PC first and only ask you for the parts a computer can't do for you, like plugging in a key or choosing a PIN.</source>
-            <translation type="unfinished" />
+            <translation>%1 iestata %2 lietas. Vispirms mēs pārbaudām šo datoru un lūdzam jums tikai to, ko dators nevar izdarīt jūsu vietā, piemēram, pievienot atslēgu vai izvēlēties PIN.</translation>
         </message>
     </context>
     <context>
         <name>ProtectPC</name>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Administratora parole netika norādīta, tāpēc nekas netika mainīts.</translation>
         </message>
         <message>
             <source>Protect this PC didn't answer, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Aizsargāt šo datoru neatbildēja, tāpēc nekas netika mainīts.</translation>
         </message>
     </context>
     <context>
         <name>ProtectPage</name>
         <message>
             <source>Step %1 of 10</source>
-            <translation type="unfinished" />
+            <translation>%1. solis no 10</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -14876,7 +15410,7 @@
         </message>
         <message>
             <source>Skip this step</source>
-            <translation type="unfinished" />
+            <translation>Izlaist šo soli</translation>
         </message>
         <message>
             <source>Back</source>
@@ -14887,18 +15421,18 @@
         <name>ProtectPinBoxes</name>
         <message>
             <source>Start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>Startēšanas PIN</translation>
         </message>
     </context>
     <context>
         <name>ProtectPlanPage</name>
         <message>
             <source>Your plan for %1</source>
-            <translation type="unfinished" />
+            <translation>Jūsu plāns līmenim %1</translation>
         </message>
         <message>
             <source>Everything below is switched on for %1. Turn off anything you don't want, and we'll explain what that leaves open before you move on.</source>
-            <translation type="unfinished" />
+            <translation>Viss tālāk minētais līmenim %1 ir ieslēgts. Izslēdziet visu, ko nevēlaties, un pirms turpināšanas mēs paskaidrosim, kas tādējādi paliek neaizsargāts.</translation>
         </message>
         <message>
             <source>Start</source>
@@ -14906,19 +15440,19 @@
         </message>
         <message>
             <source>Nothing left to set up.</source>
-            <translation type="unfinished" />
+            <translation>Nav vairs ko iestatīt.</translation>
         </message>
         <message>
             <source>About %1 minutes, 1 restart. Save your work first.</source>
-            <translation type="unfinished" />
+            <translation>Aptuveni %1 minūtes, 1 restartēšana. Vispirms saglabājiet savu darbu.</translation>
         </message>
         <message>
             <source>About %1 minutes, no restarts.</source>
-            <translation type="unfinished" />
+            <translation>Aptuveni %1 minūtes, bez restartēšanas.</translation>
         </message>
         <message>
             <source>Keep disk encryption on</source>
-            <translation type="unfinished" />
+            <translation>Paturēt diska šifrēšanu ieslēgtu</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14930,67 +15464,67 @@
         </message>
         <message>
             <source>Open the disk with a YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Atvērt disku ar YubiKey un PIN</translation>
         </message>
         <message>
             <source>Also tie the disk to this PC's chip</source>
-            <translation type="unfinished" />
+            <translation>Piesaistīt disku arī šī datora mikroshēmai</translation>
         </message>
         <message>
             <source>Open the disk with this PC's chip plus a PIN</source>
-            <translation type="unfinished" />
+            <translation>Atvērt disku ar šī datora mikroshēmu un PIN</translation>
         </message>
         <message>
             <source>Check your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Pārbaudīt atkopšanas atslēgu</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Ārkārtas bloķēšana</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>Miegs kļūst auksts pēc %1</translation>
         </message>
         <message>
             <source>Already done. Stops anyone reading a PC they took switched off</source>
-            <translation type="unfinished" />
+            <translation>Jau izdarīts. Neļauj nevienam izlasīt datoru, kas paņemts izslēgts</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>Diska šifrēšana uz vietas vēl nav pieejama</translation>
         </message>
         <message>
             <source>Stops start-up files being swapped while you're away</source>
-            <translation type="unfinished" />
+            <translation>Neļauj apmainīt startēšanas failus, kamēr jūs neesat klāt</translation>
         </message>
         <message>
             <source>Needs the key and your memory together, not just one</source>
-            <translation type="unfinished" />
+            <translation>Vajag atslēgu un jūsu atmiņu kopā, nevis tikai vienu no tām</translation>
         </message>
         <message>
             <source>TPM plus PIN as your second way in, if the key is lost</source>
-            <translation type="unfinished" />
+            <translation>TPM un PIN kā jūsu otrais ceļš iekšā, ja atslēga pazūd</translation>
         </message>
         <message>
             <source>A short PIN, checked by the chip, and only on this PC</source>
-            <translation type="unfinished" />
+            <translation>Īss PIN, ko pārbauda mikroshēma, un tikai šajā datorā</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. On paper, never sent anywhere</source>
-            <translation type="unfinished" />
+            <translation>Ceļš atpakaļ, ja viss pārējais ir zaudēts. Uz papīra, nekad nekur netiek sūtīta</translation>
         </message>
         <message>
             <source>One gesture throws the key out of memory and blocks fingerprint</source>
-            <translation type="unfinished" />
+            <translation>Viens žests izmet atslēgu no atmiņas un bloķē pirkstu nospiedumu</translation>
         </message>
         <message>
             <source>A sleeping laptop stops being an easy target</source>
-            <translation type="unfinished" />
+            <translation>Miega režīmā esošs klēpjdators vairs nav viegls mērķis</translation>
         </message>
         <message>
             <source>Nothing to do</source>
-            <translation type="unfinished" />
+            <translation>Nav ko darīt</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14998,15 +15532,15 @@
         </message>
         <message>
             <source>No TPM chip</source>
-            <translation type="unfinished" />
+            <translation>Nav TPM mikroshēmas</translation>
         </message>
         <message>
             <source>Already done</source>
-            <translation type="unfinished" />
+            <translation>Jau izdarīts</translation>
         </message>
         <message>
             <source>1 restart, %1 min</source>
-            <translation type="unfinished" />
+            <translation>1 restartēšana, %1 min</translation>
         </message>
         <message>
             <source>%1 min</source>
@@ -15014,47 +15548,47 @@
         </message>
         <message>
             <source>To turn encryption off, choose Just a home PC in Your needs.</source>
-            <translation type="unfinished" />
+            <translation>Lai izslēgtu šifrēšanu, sadaļā Jūsu vajadzības izvēlieties Tikai mājas dators.</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>Diska šifrēšana uz vietas vēl nav pieejama.</translation>
         </message>
         <message>
             <source>This PC has no TPM chip.</source>
-            <translation type="unfinished" />
+            <translation>Šim datoram nav TPM mikroshēmas.</translation>
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot.</source>
-            <translation type="unfinished" />
+            <translation>Šis dators startēja vecajā veidā (mantotais BIOS), kurā nav Secure Boot.</translation>
         </message>
         <message>
             <source>Working out the plan for this PC</source>
-            <translation type="unfinished" />
+            <translation>Sagatavo plānu šim datoram</translation>
         </message>
         <message>
             <source>Without Secure Boot, someone with this PC could change how it starts and catch your password the next time you type it. TPM plus PIN needs it too.</source>
-            <translation type="unfinished" />
+            <translation>Bez Secure Boot kāds, kam ir šis dators, varētu mainīt tā startēšanu un nozagt jūsu paroli nākamajā reizē, kad to ievadīsiet. Arī TPM ar PIN to vajag.</translation>
         </message>
         <message>
             <source>Without a YubiKey, a copied disk can be guessed at for as long as someone likes, so your password has to be long.</source>
-            <translation type="unfinished" />
+            <translation>Bez YubiKey nokopētu disku var minēt tik ilgi, cik kāds vēlas, tāpēc jūsu parolei jābūt garai.</translation>
         </message>
         <message>
             <source>Without TPM plus PIN, there's no short PIN that only works on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Bez TPM ar PIN nav īsa PIN, kas darbotos tikai šajā datorā.</translation>
         </message>
         <message>
             <source>Without checking your recovery key, you won't know it still works until the day you need it.</source>
-            <translation type="unfinished" />
+            <translation>Ja nepārbaudīsiet atkopšanas atslēgu, jūs neuzzināsiet, vai tā joprojām darbojas, līdz dienai, kad tā būs vajadzīga.</translation>
         </message>
         <message>
             <source>Without Lockdown, a PC taken while it's on is only behind the lock screen.</source>
-            <translation type="unfinished" />
+            <translation>Bez Ārkārtas bloķēšanas dators, kas paņemts ieslēgts, ir aizsargāts tikai ar bloķēšanas ekrānu.</translation>
         </message>
         <message>
             <source>Without cold sleep, a sleeping laptop keeps its key in memory for as long as it sleeps.</source>
-            <translation type="unfinished" />
+            <translation>Bez aukstā miega miega režīmā esošs klēpjdators glabā atslēgu atmiņā visu miega laiku.</translation>
         </message>
     </context>
     <context>
@@ -15068,26 +15602,26 @@
         <name>ProtectRail</name>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>Aizsargāt šo datoru</translation>
         </message>
         <message>
             <source>You can stop at any point. Nothing changes until you confirm each step.</source>
-            <translation type="unfinished" />
+            <translation>Varat apstāties jebkurā brīdī. Nekas nemainās, līdz apstiprināt katru soli.</translation>
         </message>
     </context>
     <context>
         <name>ProtectRecoveryPage</name>
         <message>
             <source>Check you still have your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Pārbaudiet, vai jums joprojām ir atkopšanas atslēga</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. Wild OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
-            <translation type="unfinished" />
+            <translation>Ceļš atpakaļ, ja viss pārējais ir zaudēts. Wild OS to izveidoja instalēšanas laikā un parādīja vienreiz. Tā netiek glabāta nekur šajā datorā, tāpēc nozīme ir tikai jūsu kopijai.</translation>
         </message>
         <message>
             <source>I've saved it</source>
-            <translation type="unfinished" />
+            <translation>Esmu to saglabājis</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15095,19 +15629,19 @@
         </message>
         <message>
             <source>Type your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Ievadiet atkopšanas atslēgu</translation>
         </message>
         <message>
             <source>Six groups of five letters and numbers, from your copy. Capitals and dashes are added for you.</source>
-            <translation type="unfinished" />
+            <translation>Sešas grupas pa piecām rakstzīmēm (burti un cipari) no jūsu kopijas. Lielie burti un defises tiek pievienoti automātiski.</translation>
         </message>
         <message>
             <source>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</source>
-            <translation type="unfinished" />
+            <translation>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</translation>
         </message>
         <message>
             <source>Recovery key</source>
-            <translation type="unfinished" />
+            <translation>Atkopšanas atslēga</translation>
         </message>
         <message>
             <source>Check</source>
@@ -15115,35 +15649,35 @@
         </message>
         <message>
             <source>That key opens the disk. Keep your copy where it is.</source>
-            <translation type="unfinished" />
+            <translation>Šī atslēga atver disku. Glabājiet savu kopiju tur, kur tā ir.</translation>
         </message>
         <message>
             <source>That key doesn't open the disk. Check each group against your copy, or make a new key below.</source>
-            <translation type="unfinished" />
+            <translation>Šī atslēga neatver disku. Salīdziniet katru grupu ar savu kopiju vai zemāk izveidojiet jaunu atslēgu.</translation>
         </message>
         <message>
             <source>Lost it, or has someone else seen it?</source>
-            <translation type="unfinished" />
+            <translation>Pazaudējāt to, vai to ir redzējis kāds cits?</translation>
         </message>
         <message>
             <source>Make a new one. The old key stops working once the new one has opened the disk.</source>
-            <translation type="unfinished" />
+            <translation>Izveidojiet jaunu. Vecā atslēga pārstāj darboties, tiklīdz jaunā ir atvērusi disku.</translation>
         </message>
         <message>
             <source>Make a new recovery key</source>
-            <translation type="unfinished" />
+            <translation>Izveidot jaunu atkopšanas atslēgu</translation>
         </message>
         <message>
             <source>Your disk password or current recovery key</source>
-            <translation type="unfinished" />
+            <translation>Jūsu diska parole vai pašreizējā atkopšanas atslēga</translation>
         </message>
         <message>
             <source>Needed to add the new key to the disk</source>
-            <translation type="unfinished" />
+            <translation>Vajadzīga, lai pievienotu diskam jauno atslēgu</translation>
         </message>
         <message>
             <source>Make key</source>
-            <translation type="unfinished" />
+            <translation>Izveidot atslēgu</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15151,7 +15685,7 @@
         </message>
         <message>
             <source>Your new recovery key</source>
-            <translation type="unfinished" />
+            <translation>Jūsu jaunā atkopšanas atslēga</translation>
         </message>
         <message>
             <source>Print</source>
@@ -15159,102 +15693,102 @@
         </message>
         <message>
             <source>Wild OS recovery key</source>
-            <translation type="unfinished" />
+            <translation>Wild OS atkopšanas atslēga</translation>
         </message>
         <message>
             <source>Hide QR</source>
-            <translation type="unfinished" />
+            <translation>Paslēpt QR</translation>
         </message>
         <message>
             <source>Show as QR</source>
-            <translation type="unfinished" />
+            <translation>Rādīt kā QR</translation>
         </message>
         <message>
             <source>Check you have it</source>
-            <translation type="unfinished" />
+            <translation>Pārbaudiet, vai tā jums ir</translation>
         </message>
         <message>
             <source>Type groups 3 and 6 from your copy, not from the screen.</source>
-            <translation type="unfinished" />
+            <translation>Ievadiet 3. un 6. grupu no savas kopijas, nevis no ekrāna.</translation>
         </message>
         <message>
             <source>Group 3</source>
-            <translation type="unfinished" />
+            <translation>3. grupa</translation>
         </message>
         <message>
             <source>Group 6</source>
-            <translation type="unfinished" />
+            <translation>6. grupa</translation>
         </message>
         <message>
             <source>Losing your YubiKey and forgetting your PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey pazaudēšana un PIN aizmiršana</translation>
         </message>
         <message>
             <source>A motherboard repair that wipes the security chip</source>
-            <translation type="unfinished" />
+            <translation>Mātesplates remonts, kas notīra drošības mikroshēmu</translation>
         </message>
         <message>
             <source>Being locked out after too many wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>Bloķēšana pēc pārāk daudziem nepareiziem PIN</translation>
         </message>
         <message>
             <source>Forgetting your PIN and your password</source>
-            <translation type="unfinished" />
+            <translation>PIN un paroles aizmiršana</translation>
         </message>
         <message>
             <source>Forgetting your disk password</source>
-            <translation type="unfinished" />
+            <translation>Diska paroles aizmiršana</translation>
         </message>
         <message>
             <source>30 characters, 150 random bits, too many combinations to guess, quantum computers included. It opens the disk on its own. It's made on this PC, shown once, and never sent anywhere.</source>
-            <translation type="unfinished" />
+            <translation>30 rakstzīmes, 150 nejauši biti, pārāk daudz kombināciju, lai uzminētu, arī ar kvantu datoriem. Tā viena pati atver disku. Tā tiek izveidota šajā datorā, parādīta vienreiz un nekad nekur netiek sūtīta.</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and your key, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>Ikviens, kas to atrod, var atvērt jūsu disku. Pierakstiet to un glabājiet prom no datora, ideālā gadījumā divās vietās. Ja pazaudēsiet to un savu atslēgu, neviens nevarēs atgūt jūsu failus, arī mēs ne.</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and forget your password, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>Ikviens, kas to atrod, var atvērt jūsu disku. Pierakstiet to un glabājiet prom no datora, ideālā gadījumā divās vietās. Ja pazaudēsiet to un aizmirsīsiet paroli, neviens nevarēs atgūt jūsu failus, arī mēs ne.</translation>
         </message>
         <message>
             <source>For: %1</source>
-            <translation type="unfinished" />
+            <translation>Kam: %1</translation>
         </message>
         <message>
             <source>Made on %1.</source>
-            <translation type="unfinished" />
+            <translation>Izveidota %1.</translation>
         </message>
         <message>
             <source>This key opens the encrypted disk on its own. Keep it away from the PC, ideally in two places, and don't photograph it.</source>
-            <translation type="unfinished" />
+            <translation>Šī atslēga viena pati atver šifrēto disku. Glabājiet to prom no datora, ideālā gadījumā divās vietās, un nefotografējiet to.</translation>
         </message>
     </context>
     <context>
         <name>ProtectSecureBootPage</name>
         <message>
             <source>Boot Configuration &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot Configuration &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Advanced &gt; Secure Boot Configuration</source>
-            <translation type="unfinished" />
+            <translation>Advanced &gt; Secure Boot Configuration</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot (set a supervisor password first)</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot (vispirms iestatiet supervisor paroli)</translation>
         </message>
         <message>
             <source>Settings &gt; Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Settings &gt; Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Turn on Secure Boot</source>
@@ -15262,7 +15796,7 @@
         </message>
         <message>
             <source>Makes sure only Wild OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
-            <translation type="unfinished" />
+            <translation>Nodrošina, ka var darboties tikai paša Wild OS startēšanas faili, lai neviens tos klusi neapmainītu, kamēr jūs neesat klāt.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15270,19 +15804,19 @@
         </message>
         <message>
             <source>I've switched it on</source>
-            <translation type="unfinished" />
+            <translation>Esmu to ieslēdzis</translation>
         </message>
         <message>
             <source>Secure Boot still reads as off. Restart into the firmware and switch it on, or skip this step.</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot joprojām tiek rādīts kā izslēgts. Restartējiet programmaparatūrā un ieslēdziet to vai izlaidiet šo soli.</translation>
         </message>
         <message>
             <source>Done for you</source>
-            <translation type="unfinished" />
+            <translation>Izdarīts jūsu vietā</translation>
         </message>
         <message>
             <source>Wild OS start-up files are signed</source>
-            <translation type="unfinished" />
+            <translation>Wild OS startēšanas faili ir parakstīti</translation>
         </message>
         <message>
             <source>Done</source>
@@ -15290,19 +15824,19 @@
         </message>
         <message>
             <source>Wild OS key added to this PC's firmware list</source>
-            <translation type="unfinished" />
+            <translation>Wild OS atslēga pievienota šī datora programmaparatūras sarakstam</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Jāizdara</translation>
         </message>
         <message>
             <source>Switch Secure Boot on in the firmware</source>
-            <translation type="unfinished" />
+            <translation>Ieslēdziet Secure Boot programmaparatūrā</translation>
         </message>
         <message>
             <source>Your turn</source>
-            <translation type="unfinished" />
+            <translation>Jūsu kārta</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -15310,19 +15844,19 @@
         </message>
         <message>
             <source>One thing we can't do from here</source>
-            <translation type="unfinished" />
+            <translation>Viena lieta, ko mēs nevaram izdarīt no šejienes</translation>
         </message>
         <message>
             <source>This PC can't use Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Šis dators nevar izmantot Secure Boot</translation>
         </message>
         <message>
             <source>It started the old way (legacy BIOS), which has no Secure Boot. Skip this step; everything else still works.</source>
-            <translation type="unfinished" />
+            <translation>Tas startēja vecajā veidā (mantotais BIOS), kurā nav Secure Boot. Izlaidiet šo soli, viss pārējais joprojām darbojas.</translation>
         </message>
         <message>
             <source>This PC restarts straight away. Save anything open first.</source>
-            <translation type="unfinished" />
+            <translation>Šis dators tūlīt restartēsies. Vispirms saglabājiet visu atvērto.</translation>
         </message>
         <message>
             <source>Restart now</source>
@@ -15330,7 +15864,7 @@
         </message>
         <message>
             <source>Restart into firmware</source>
-            <translation type="unfinished" />
+            <translation>Restartēt programmaparatūrā</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15338,62 +15872,62 @@
         </message>
         <message>
             <source>Where to find it</source>
-            <translation type="unfinished" />
+            <translation>Kur to atrast</translation>
         </message>
         <message>
             <source>Someone changing the start-up files while the PC is out of your sight, so the next time you type your password, they get a copy of it</source>
-            <translation type="unfinished" />
+            <translation>Kāds maina startēšanas failus, kamēr dators nav jūsu redzeslokā, lai nākamajā reizē, kad ievadāt paroli, iegūtu tās kopiju</translation>
         </message>
         <message>
             <source>Malware that hides below Wild OS and loads before it</source>
-            <translation type="unfinished" />
+            <translation>Ļaunprogrammatūra, kas slēpjas zem Wild OS un ielādējas pirms tās</translation>
         </message>
         <message>
             <source>When the PC starts, the firmware checks every start-up file carries a trusted signature before running it. A changed file has no valid signature, so it never runs. It also lets the security chip check start-up later in this set-up.</source>
-            <translation type="unfinished" />
+            <translation>Kad dators startē, programmaparatūra pirms katra startēšanas faila palaišanas pārbauda, vai tam ir uzticams paraksts. Mainītam failam nav derīga paraksta, tāpēc tas nekad netiek palaists. Tas arī ļauj drošības mikroshēmai vēlāk šajā iestatīšanā pārbaudīt startēšanu.</translation>
         </message>
         <message>
             <source>Rare and targeted, but it's the one attack that beats a strong password. Without Secure Boot, the TPM step later is not offered.</source>
-            <translation type="unfinished" />
+            <translation>Reti un mērķtiecīgi, taču tas ir vienīgais uzbrukums, kas pārspēj spēcīgu paroli. Bez Secure Boot vēlākais TPM solis netiek piedāvāts.</translation>
         </message>
         <message>
             <source>PC makers only let you switch Secure Boot on in the firmware screen. We'll restart straight into it.</source>
-            <translation type="unfinished" />
+            <translation>Datoru ražotāji ļauj ieslēgt Secure Boot tikai programmaparatūras ekrānā. Mēs restartēsim tieši tajā.</translation>
         </message>
         <message>
             <source>On this PC (%1) it's under %2.</source>
-            <translation type="unfinished" />
+            <translation>Šajā datorā (%1) tas atrodas sadaļā %2.</translation>
         </message>
         <message>
             <source>On this PC it's under %1.</source>
-            <translation type="unfinished" />
+            <translation>Šajā datorā tas atrodas sadaļā %1.</translation>
         </message>
         <message>
             <source>It's usually under Security or Boot, and called Secure Boot. Some PCs need a firmware password set before it can be changed.</source>
-            <translation type="unfinished" />
+            <translation>Parasti tas atrodas sadaļā Security vai Boot un saucas Secure Boot. Dažos datoros pirms tā maiņas jāiestata programmaparatūras parole.</translation>
         </message>
         <message>
             <source>Switch it on, choose Save and Exit, then open Protect this PC again to carry on.</source>
-            <translation type="unfinished" />
+            <translation>Ieslēdziet to, izvēlieties Save and Exit, pēc tam vēlreiz atveriet Aizsargāt šo datoru, lai turpinātu.</translation>
         </message>
     </context>
     <context>
         <name>ProtectSleepPage</name>
         <message>
             <source>15 minutes</source>
-            <translation type="unfinished" />
+            <translation>15 minūtes</translation>
         </message>
         <message>
             <source>15 min</source>
-            <translation type="unfinished" />
+            <translation>15 min</translation>
         </message>
         <message>
             <source>30 minutes</source>
-            <translation type="unfinished" />
+            <translation>30 minūtes</translation>
         </message>
         <message>
             <source>30 min</source>
-            <translation type="unfinished" />
+            <translation>30 min</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15401,7 +15935,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 stundas</translation>
         </message>
         <message>
             <source>Never</source>
@@ -15409,86 +15943,86 @@
         </message>
         <message>
             <source>Sleep that turns cold</source>
-            <translation type="unfinished" />
+            <translation>Miegs, kas kļūst auksts</translation>
         </message>
         <message>
             <source>Most laptops are taken asleep, not switched off. This makes a sleeping laptop just as hard to get into as one that's off.</source>
-            <translation type="unfinished" />
+            <translation>Lielākā daļa klēpjdatoru tiek paņemti miega režīmā, nevis izslēgti. Šis iestatījums padara miega režīmā esošu klēpjdatoru tikpat grūti pieejamu kā izslēgtu.</translation>
         </message>
         <message>
             <source>After sleeping for</source>
-            <translation type="unfinished" />
+            <translation>Pēc miega režīmā pavadītā laika</translation>
         </message>
         <message>
             <source>Lid closed</source>
-            <translation type="unfinished" />
+            <translation>Vāks aizvērts</translation>
         </message>
         <message>
             <source>Key in memory</source>
-            <translation type="unfinished" />
+            <translation>Atslēga atmiņā</translation>
         </message>
         <message>
             <source>Key wiped, unlock needed</source>
-            <translation type="unfinished" />
+            <translation>Atslēga izdzēsta, vajadzīga atbloķēšana</translation>
         </message>
         <message>
             <source>Set up for you</source>
-            <translation type="unfinished" />
+            <translation>Iestatīts jūsu vietā</translation>
         </message>
         <message>
             <source>Wake alarm set for the time you choose</source>
-            <translation type="unfinished" />
+            <translation>Modināšanas signāls iestatīts uz jūsu izvēlēto laiku</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Jāizdara</translation>
         </message>
         <message>
             <source>Critical battery shuts down instead of sleeping on</source>
-            <translation type="unfinished" />
+            <translation>Pie kritiska akumulatora līmeņa dators izslēdzas, nevis turpina gulēt</translation>
         </message>
         <message>
             <source>The most common case: a laptop taken from a bag, a car or a hotel room while asleep</source>
-            <translation type="unfinished" />
+            <translation>Visbiežākais gadījums: klēpjdators tiek paņemts no somas, automašīnas vai viesnīcas numura, kamēr tas ir miega režīmā</translation>
         </message>
         <message>
             <source>Reading the key out of memory from a sleeping PC</source>
-            <translation type="unfinished" />
+            <translation>Atslēgas nolasīšana no miega režīmā esoša datora atmiņas</translation>
         </message>
         <message>
             <source>Sleep as normal, so a quick break costs nothing. Once the laptop has been asleep for the time you choose, it wakes for a moment, wipes the key from memory and goes back to sleep.</source>
-            <translation type="unfinished" />
+            <translation>Miegs kā parasti, tāpēc īss pārtraukums neko nemaksā. Kad klēpjdators ir bijis miega režīmā jūsu izvēlēto laiku, tas uz brīdi pamostas, izdzēš atslēgu no atmiņas un atkal aizmieg.</translation>
         </message>
         <message>
             <source>Waking after the cut-off takes a few seconds longer and asks for %1. Your apps are still where you left them.</source>
-            <translation type="unfinished" />
+            <translation>Pamošanās pēc noteiktā laika aizņem dažas sekundes ilgāk un prasa %1. Jūsu lietotnes joprojām ir tur, kur tās atstājāt.</translation>
         </message>
     </context>
     <context>
         <name>ProtectTpmPage</name>
         <message>
             <source>Step 6 of 10, part 2 of 2</source>
-            <translation type="unfinished" />
+            <translation>6. solis no 10, 2. daļa no 2</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>6. solis no 10</translation>
         </message>
         <message>
             <source>Your second way in: TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Jūsu otrais ceļš iekšā: TPM un PIN</translation>
         </message>
         <message>
             <source>Open the disk with TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Atvērt disku ar TPM un PIN</translation>
         </message>
         <message>
             <source>If your YubiKey is lost or at home, this PC's own security chip and a PIN still let you in, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Ja jūsu YubiKey ir pazaudēta vai palikusi mājās, šī datora drošības mikroshēma un PIN joprojām ļauj jums iekļūt, un tikai šajā datorā.</translation>
         </message>
         <message>
             <source>This PC's own security chip and a short PIN open the disk, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Šī datora drošības mikroshēma un īss PIN atver disku, un tikai šajā datorā.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15496,97 +16030,97 @@
         </message>
         <message>
             <source>Change PIN</source>
-            <translation type="unfinished" />
+            <translation>Mainīt PIN</translation>
         </message>
         <message>
             <source>Set PIN</source>
-            <translation type="unfinished" />
+            <translation>Iestatīt PIN</translation>
         </message>
         <message>
             <source>TPM plus PIN needs Secure Boot on, so this PC can't use it yet. Turn on Secure Boot first, then come back to this step, or carry on without it.</source>
-            <translation type="unfinished" />
+            <translation>TPM ar PIN vajag ieslēgtu Secure Boot, tāpēc šis dators to vēl nevar izmantot. Vispirms ieslēdziet Secure Boot, pēc tam atgriezieties pie šī soļa vai turpiniet bez tā.</translation>
         </message>
         <message>
             <source>Your start-up PIN is set and opened the disk when checked.</source>
-            <translation type="unfinished" />
+            <translation>Jūsu startēšanas PIN ir iestatīts, un pārbaudē tas atvēra disku.</translation>
         </message>
         <message>
             <source>Choose a start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>Izvēlieties startēšanas PIN</translation>
         </message>
         <message>
             <source>6 to 20 digits. It can be short because the chip, not the disk, checks it. Don't reuse your phone PIN.</source>
-            <translation type="unfinished" />
+            <translation>No 6 līdz 20 cipariem. Tas var būt īss, jo to pārbauda mikroshēma, nevis disks. Neizmantojiet atkārtoti tālruņa PIN.</translation>
         </message>
         <message>
             <source>Letters allowed too, if you'd rather</source>
-            <translation type="unfinished" />
+            <translation>Ja vēlaties, atļauti arī burti</translation>
         </message>
         <message>
             <source>Wrong tries</source>
-            <translation type="unfinished" />
+            <translation>Nepareizi mēģinājumi</translation>
         </message>
         <message>
             <source>The chip makes you wait longer after each one</source>
-            <translation type="unfinished" />
+            <translation>Pēc katra mikroshēma liek gaidīt ilgāk</translation>
         </message>
         <message>
             <source>Opens only if</source>
-            <translation type="unfinished" />
+            <translation>Atveras tikai tad, ja</translation>
         </message>
         <message>
             <source>Secure Boot is on, with the same keys as today</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot ir ieslēgts ar tām pašām atslēgām kā šodien</translation>
         </message>
         <message>
             <source>After an update</source>
-            <translation type="unfinished" />
+            <translation>Pēc atjauninājuma</translation>
         </message>
         <message>
             <source>Keeps working, nothing to redo</source>
-            <translation type="unfinished" />
+            <translation>Turpina darboties, nekas nav jāpārtaisa</translation>
         </message>
         <message>
             <source>Taking the drive out and guessing the PIN on another computer: the disk won't open anywhere but here</source>
-            <translation type="unfinished" />
+            <translation>Diska izņemšana un PIN minēšana citā datorā: disks neatvērsies nekur citur kā tikai šeit</translation>
         </message>
         <message>
             <source>Endless guessing on this PC: the chip counts wrong tries and locks out</source>
-            <translation type="unfinished" />
+            <translation>Bezgalīga minēšana šajā datorā: mikroshēma skaita nepareizos mēģinājumus un bloķē</translation>
         </message>
         <message>
             <source>Start-up files changed while you were away: the chip spots it and keeps the key</source>
-            <translation type="unfinished" />
+            <translation>Startēšanas faili mainīti jūsu prombūtnē: mikroshēma to pamana un patur atslēgu</translation>
         </message>
         <message>
             <source>The security chip on the motherboard holds a copy of the disk key. It hands it over only when the PIN is right and start-up matches what Secure Boot allows.</source>
-            <translation type="unfinished" />
+            <translation>Drošības mikroshēma uz mātesplates glabā diska atslēgas kopiju. Tā to izsniedz tikai tad, ja PIN ir pareizs un startēšana atbilst tam, ko atļauj Secure Boot.</translation>
         </message>
         <message>
             <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>Nekad netiek izmantota bez PIN. Mikroshēma bez PIN atver disku ikvienam, kas ieslēdz datoru.</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockField</name>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>Jūsu diska parole</translation>
         </message>
         <message>
             <source>The password you type when this PC starts</source>
-            <translation type="unfinished" />
+            <translation>Parole, ko ievadāt, kad šis dators startē</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockPage</name>
         <message>
             <source>How should the disk open at start-up?</source>
-            <translation type="unfinished" />
+            <translation>Kā diskam jāatveras startēšanas laikā?</translation>
         </message>
         <message>
             <source>This is what someone would need to get past if they took your PC while it was switched off. Fingerprint is never used here: it can be taken from you.</source>
-            <translation type="unfinished" />
+            <translation>Tas ir tas, kas kādam būtu jāpārvar, ja viņš paņemtu jūsu datoru, kamēr tas ir izslēgts. Pirkstu nospiedums šeit nekad netiek izmantots: to var no jums iegūt ar varu.</translation>
         </message>
         <message>
             <source>Password</source>
@@ -15594,19 +16128,19 @@
         </message>
         <message>
             <source>Strong with 5 or 6 random words</source>
-            <translation type="unfinished" />
+            <translation>Spēcīga ar 5 vai 6 nejaušiem vārdiem</translation>
         </message>
         <message>
             <source>Works on any PC</source>
-            <translation type="unfinished" />
+            <translation>Darbojas jebkurā datorā</translation>
         </message>
         <message>
             <source>Only as strong as the password. A copied disk can be guessed at forever</source>
-            <translation type="unfinished" />
+            <translation>Tikai tik spēcīga kā parole. Nokopētu disku var minēt bezgalīgi</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM un PIN</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -15614,98 +16148,98 @@
         </message>
         <message>
             <source>A short PIN is safe: the chip locks out after a few wrong tries</source>
-            <translation type="unfinished" />
+            <translation>Īss PIN ir drošs: mikroshēma bloķē pēc dažiem nepareiziem mēģinājumiem</translation>
         </message>
         <message>
             <source>Only opens on this PC, and only if start-up wasn't changed</source>
-            <translation type="unfinished" />
+            <translation>Atveras tikai šajā datorā un tikai tad, ja startēšana nav mainīta</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey un PIN</translation>
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Ļoti spēcīgs</translation>
         </message>
         <message>
             <source>Needs the key in your hand and the PIN in your head</source>
-            <translation type="unfinished" />
+            <translation>Vajag atslēgu jūsu rokā un PIN jūsu galvā</translation>
         </message>
         <message>
             <source>The key locks itself after 8 wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>Atslēga bloķē sevi pēc 8 nepareiziem PIN</translation>
         </message>
         <message>
             <source>Not on this PC: no TPM chip</source>
-            <translation type="unfinished" />
+            <translation>Nav šajā datorā: nav TPM mikroshēmas</translation>
         </message>
         <message>
             <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>Netiek piedāvāts: drošības mikroshēma bez PIN (Windows noklusējums). Tā atver disku ikvienam, kas ieslēdz datoru.</translation>
         </message>
         <message>
             <source>%1 uses all three, in this order.</source>
-            <translation type="unfinished" />
+            <translation>%1 izmanto visas trīs šādā secībā.</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. TPM plus PIN is your way in if the key is lost or left at home. Your password still works after both, as the long way in.</source>
-            <translation type="unfinished" />
+            <translation>Ar YubiKey jūs ikdienā startējat datoru. TPM un PIN ir jūsu ceļš iekšā, ja atslēga ir pazaudēta vai palikusi mājās. Jūsu parole joprojām darbojas pēc abām kā garais ceļš iekšā.</translation>
         </message>
         <message>
             <source>YubiKey first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>Vispirms YubiKey, tad jūsu parole.</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. Your password still works if the key is lost or left at home.</source>
-            <translation type="unfinished" />
+            <translation>Ar YubiKey jūs ikdienā startējat datoru. Jūsu parole joprojām darbojas, ja atslēga ir pazaudēta vai palikusi mājās.</translation>
         </message>
         <message>
             <source>PIN first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>Vispirms PIN, tad jūsu parole.</translation>
         </message>
         <message>
             <source>Start-up asks for your PIN, checked by this PC's chip. Your password still works if the chip won't open the disk.</source>
-            <translation type="unfinished" />
+            <translation>Startēšanas laikā tiek prasīts jūsu PIN, ko pārbauda šī datora mikroshēma. Jūsu parole joprojām darbojas, ja mikroshēma neatver disku.</translation>
         </message>
         <message>
             <source>Password only.</source>
-            <translation type="unfinished" />
+            <translation>Tikai parole.</translation>
         </message>
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
-            <translation type="unfinished" />
+            <translation>Startēšanas laikā joprojām tiek prasīta jūsu diska parole, tāpat kā tagad.</translation>
         </message>
     </context>
     <context>
         <name>ProtectWindow</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Tikai mājas dators</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Ikdienas</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>Ceļā</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>Augstākā aizsardzība</translation>
         </message>
         <message>
             <source>Your needs</source>
-            <translation type="unfinished" />
+            <translation>Jūsu vajadzības</translation>
         </message>
         <message>
             <source>Check this PC</source>
-            <translation type="unfinished" />
+            <translation>Pārbaudīt šo datoru</translation>
         </message>
         <message>
             <source>Your plan</source>
-            <translation type="unfinished" />
+            <translation>Jūsu plāns</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -15717,7 +16251,7 @@
         </message>
         <message>
             <source>Start-up unlock</source>
-            <translation type="unfinished" />
+            <translation>Atbloķēšana startēšanas laikā</translation>
         </message>
         <message>
             <source>Recovery</source>
@@ -15725,31 +16259,31 @@
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Ārkārtas bloķēšana</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>Miegs kļūst auksts</translation>
         </message>
         <message>
             <source>Finish</source>
-            <translation type="unfinished" />
+            <translation>Pabeigt</translation>
         </message>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>Aizsargāt šo datoru</translation>
         </message>
         <message>
             <source>your YubiKey and PIN</source>
-            <translation type="unfinished" />
+            <translation>jūsu YubiKey un PIN</translation>
         </message>
         <message>
             <source>your start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>jūsu startēšanas PIN</translation>
         </message>
         <message>
             <source>your disk password</source>
-            <translation type="unfinished" />
+            <translation>jūsu diska paroli</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15757,7 +16291,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 stundas</translation>
         </message>
         <message>
             <source>%1 minutes</source>
@@ -15769,30 +16303,30 @@
         </message>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Administratora parole netika norādīta, tāpēc nekas netika mainīts.</translation>
         </message>
     </context>
     <context>
         <name>ProtectYubiKeyPage</name>
         <message>
             <source>Step 6 of 10, part 1 of 2</source>
-            <translation type="unfinished" />
+            <translation>6. solis no 10, 1. daļa no 2</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>6. solis no 10</translation>
         </message>
         <message>
             <source>Add a backup YubiKey</source>
-            <translation type="unfinished" />
+            <translation>Pievienot rezerves YubiKey</translation>
         </message>
         <message>
             <source>Set up your YubiKey</source>
-            <translation type="unfinished" />
+            <translation>Iestatīt YubiKey</translation>
         </message>
         <message>
             <source>Two parts together: a key you carry and a PIN only you know. Either one alone opens nothing.</source>
-            <translation type="unfinished" />
+            <translation>Divas daļas kopā: atslēga, ko nēsājat līdzi, un PIN, ko zināt tikai jūs. Neviena no tām viena pati neko neatver.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15800,55 +16334,55 @@
         </message>
         <message>
             <source>Link the key</source>
-            <translation type="unfinished" />
+            <translation>Saistīt atslēgu</translation>
         </message>
         <message>
             <source>Plug in your backup key</source>
-            <translation type="unfinished" />
+            <translation>Pievienojiet rezerves atslēgu</translation>
         </message>
         <message>
             <source>Plug in your key</source>
-            <translation type="unfinished" />
+            <translation>Pievienojiet savu atslēgu</translation>
         </message>
         <message>
             <source>Type the key's PIN</source>
-            <translation type="unfinished" />
+            <translation>Ievadiet atslēgas PIN</translation>
         </message>
         <message>
             <source>Touch the key</source>
-            <translation type="unfinished" />
+            <translation>Pieskarieties atslēgai</translation>
         </message>
         <message>
             <source>Add a backup key (recommended)</source>
-            <translation type="unfinished" />
+            <translation>Pievienot rezerves atslēgu (ieteicams)</translation>
         </message>
         <message>
             <source>%1 found</source>
-            <translation type="unfinished" />
+            <translation>Atrasta: %1</translation>
         </message>
         <message>
             <source>%1 keys found. Leave only the one to link plugged in</source>
-            <translation type="unfinished" />
+            <translation>Atrastās atslēgas: %1. Atstājiet pievienotu tikai to, kuru saistīt</translation>
         </message>
         <message>
             <source>Unplug the first key, then plug in the backup one</source>
-            <translation type="unfinished" />
+            <translation>Atvienojiet pirmo atslēgu, pēc tam pievienojiet rezerves atslēgu</translation>
         </message>
         <message>
             <source>Any USB port. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>Jebkurš USB ports. Der YubiKey 5 vai jebkura FIDO2 atslēga</translation>
         </message>
         <message>
             <source>Kept on the key itself, so it works on any PC. A new key with no PIN takes this one</source>
-            <translation type="unfinished" />
+            <translation>Glabājas pašā atslēgā, tāpēc darbojas jebkurā datorā. Jauna atslēga bez PIN saņem šo</translation>
         </message>
         <message>
             <source>The key flashes. Touch it to link it to this disk, then once more to check</source>
-            <translation type="unfinished" />
+            <translation>Atslēga mirgo. Pieskarieties tai, lai saistītu to ar šo disku, un tad vēlreiz, lai pārbaudītu</translation>
         </message>
         <message>
             <source>A second key kept somewhere safe, in case this one is lost</source>
-            <translation type="unfinished" />
+            <translation>Otra atslēga, kas glabājas drošā vietā, ja nu šī pazūd</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -15856,39 +16390,39 @@
         </message>
         <message>
             <source>Key PIN</source>
-            <translation type="unfinished" />
+            <translation>Atslēgas PIN</translation>
         </message>
         <message>
             <source>Add a backup key</source>
-            <translation type="unfinished" />
+            <translation>Pievienot rezerves atslēgu</translation>
         </message>
         <message>
             <source>Touch your key now</source>
-            <translation type="unfinished" />
+            <translation>Pieskarieties atslēgai tagad</translation>
         </message>
         <message>
             <source>Waiting for the key</source>
-            <translation type="unfinished" />
+            <translation>Gaida atslēgu</translation>
         </message>
         <message>
             <source>A thief who has the PC and has watched you type your PIN</source>
-            <translation type="unfinished" />
+            <translation>Zaglis, kuram ir dators un kurš ir redzējis, kā ievadāt PIN</translation>
         </message>
         <message>
             <source>Someone who has stolen your key but doesn't know the PIN</source>
-            <translation type="unfinished" />
+            <translation>Kāds, kurš ir nozadzis jūsu atslēgu, bet nezina PIN</translation>
         </message>
         <message>
             <source>Guessing on another computer: the key itself counts wrong PINs and locks after 8</source>
-            <translation type="unfinished" />
+            <translation>Minēšana citā datorā: atslēga pati skaita nepareizos PIN un bloķējas pēc 8</translation>
         </message>
         <message>
             <source>The disk key is sealed with a secret that never leaves the YubiKey. At start-up the PC asks the key to unseal it, and the key only answers after the right PIN and a touch from a real finger.</source>
-            <translation type="unfinished" />
+            <translation>Diska atslēga ir aizzīmogota ar noslēpumu, kas nekad nepamet YubiKey. Startēšanas laikā dators lūdz atslēgai to atzīmogot, un atslēga atbild tikai pēc pareiza PIN un īsta pirksta pieskāriena.</translation>
         </message>
         <message>
             <source>Keep the backup key and recovery key apart from the PC. If someone takes the laptop and its bag, the key in the bag goes with it.</source>
-            <translation type="unfinished" />
+            <translation>Glabājiet rezerves atslēgu un atkopšanas atslēgu atsevišķi no datora. Ja kāds paņem klēpjdatoru un tā somu, somā esošā atslēga aiziet līdzi.</translation>
         </message>
     </context>
     <context>
@@ -16415,22 +16949,6 @@
             <translation>Iepriekšējās versijas, drošais režīms un labošanas rīki. Pieejami, kad Wild OS kopija ir šajā datorā.</translation>
         </message>
         <message>
-            <source>Back up your files</source>
-            <translation>Dublēt savus failus</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files, last done %1 at %2.</source>
-            <translation>Atjaunošanas punkti aptver tikai sistēmu. Dublēšana saglabā jūsu failus, pēdējoreiz veikta %1 plkst. %2.</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files.</source>
-            <translation>Atjaunošanas punkti aptver tikai sistēmu. Dublēšana saglabā jūsu failus.</translation>
-        </message>
-        <message>
-            <source>Open Backup</source>
-            <translation>Atvērt Dublēšanu</translation>
-        </message>
-        <message>
             <source>Restore points stay on this PC, inside the encrypted disk.</source>
             <translation>Atjaunošanas punkti paliek šajā datorā, šifrētajā diskā.</translation>
         </message>
@@ -16473,6 +16991,18 @@
         <message>
             <source>Save</source>
             <translation>Saglabāt</translation>
+        </message>
+        <message>
+            <source>Your own files</source>
+            <translation>Jūsu pašu faili</translation>
+        </message>
+        <message>
+            <source>Restore points cover the system only. Rewind and Backup keep earlier versions of your files.</source>
+            <translation>Atjaunošanas punkti aptver tikai sistēmu. Atpakaļtīšana un Dublēšana glabā jūsu failu agrākās versijas.</translation>
+        </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>Dublēšana un Atpakaļtīšana</translation>
         </message>
     </context>
     <context>
@@ -16696,223 +17226,223 @@
         <name>ScreenSaverPage</name>
         <message>
             <source>30 seconds</source>
-            <translation type="unfinished">30 sekundes</translation>
+            <translation>30 sekundes</translation>
         </message>
         <message>
             <source>1 minute</source>
-            <translation type="unfinished">1 minūte</translation>
+            <translation>1 minūte</translation>
         </message>
         <message>
             <source>2 minutes</source>
-            <translation type="unfinished" />
+            <translation>2 minūtes</translation>
         </message>
         <message>
             <source>5 minutes</source>
-            <translation type="unfinished" />
+            <translation>5 minūtes</translation>
         </message>
         <message>
             <source>Slow</source>
-            <translation type="unfinished" />
+            <translation>Lēni</translation>
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished">Parasts</translation>
+            <translation>Normāli</translation>
         </message>
         <message>
             <source>Fast</source>
-            <translation type="unfinished" />
+            <translation>Ātri</translation>
         </message>
         <message>
             <source>Follow the theme</source>
-            <translation type="unfinished" />
+            <translation>Sekot motīvam</translation>
         </message>
         <message>
             <source>Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Sunset</source>
-            <translation type="unfinished" />
+            <translation>Saulriets</translation>
         </message>
         <message>
             <source>Ocean</source>
-            <translation type="unfinished" />
+            <translation>Okeāns</translation>
         </message>
         <message>
             <source>Forest</source>
-            <translation type="unfinished" />
+            <translation>Mežs</translation>
         </message>
         <message>
             <source>Pictures</source>
-            <translation type="unfinished">Attēli</translation>
+            <translation>Attēli</translation>
         </message>
         <message>
             <source>All Wild OS wallpapers</source>
-            <translation type="unfinished" />
+            <translation>Visi Wild OS darbvirsmas foni</translation>
         </message>
         <message>
             <source>Only the one in use</source>
-            <translation type="unfinished" />
+            <translation>Tikai pašreizējais</translation>
         </message>
         <message>
             <source>Change every</source>
-            <translation type="unfinished" />
+            <translation>Mainīt ik pēc</translation>
         </message>
         <message>
             <source>Clock</source>
-            <translation type="unfinished">Pulkstenis</translation>
+            <translation>Pulkstenis</translation>
         </message>
         <message>
             <source>Folder</source>
-            <translation type="unfinished" />
+            <translation>Mape</translation>
         </message>
         <message>
             <source>Lights up</source>
-            <translation type="unfinished" />
+            <translation>Iedegas</translation>
         </message>
         <message>
             <source>Every 20 seconds</source>
-            <translation type="unfinished" />
+            <translation>Ik pēc 20 sekundēm</translation>
         </message>
         <message>
             <source>Every 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>Ik pēc 30 sekundēm</translation>
         </message>
         <message>
             <source>Every minute</source>
-            <translation type="unfinished" />
+            <translation>Katru minūti</translation>
         </message>
         <message>
             <source>Every 2 minutes</source>
-            <translation type="unfinished" />
+            <translation>Ik pēc 2 minūtēm</translation>
         </message>
         <message>
             <source>Every 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>Ik pēc 5 minūtēm</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">Nekad</translation>
+            <translation>Nekad</translation>
         </message>
         <message>
             <source>Grid</source>
-            <translation type="unfinished" />
+            <translation>Režģis</translation>
         </message>
         <message>
             <source>Colours</source>
-            <translation type="unfinished">Krāsas</translation>
+            <translation>Krāsas</translation>
         </message>
         <message>
             <source>Speed</source>
-            <translation type="unfinished">Ātrums</translation>
+            <translation>Ātrums</translation>
         </message>
         <message>
             <source>Colour</source>
-            <translation type="unfinished">Krāsa</translation>
+            <translation>Krāsa</translation>
         </message>
         <message>
             <source>Green</source>
-            <translation type="unfinished" />
+            <translation>Zaļa</translation>
         </message>
         <message>
             <source>Theme colour</source>
-            <translation type="unfinished" />
+            <translation>Motīva krāsa</translation>
         </message>
         <message>
             <source>Amount</source>
-            <translation type="unfinished" />
+            <translation>Daudzums</translation>
         </message>
         <message>
             <source>Sparse to dense</source>
-            <translation type="unfinished" />
+            <translation>No retas līdz blīvai</translation>
         </message>
         <message>
             <source>Rainbow</source>
-            <translation type="unfinished" />
+            <translation>Varavīksne</translation>
         </message>
         <message>
             <source>Temperatures</source>
-            <translation type="unfinished" />
+            <translation>Temperatūras</translation>
         </message>
         <message>
             <source>Processor, graphics card and liquid cooler</source>
-            <translation type="unfinished" />
+            <translation>Procesors, grafikas karte un šķidruma dzesētājs</translation>
         </message>
         <message>
             <source>%1 minutes</source>
-            <translation type="unfinished">%1 minūtes</translation>
+            <translation>%1 minūtes</translation>
         </message>
         <message>
             <source>Preview</source>
-            <translation type="unfinished" />
+            <translation>Priekšskatījums</translation>
         </message>
         <message>
             <source>Shows the screen saver now, until you press a key or move the mouse</source>
-            <translation type="unfinished" />
+            <translation>Rāda ekrānsaudzētāju tagad, līdz nospiežat taustiņu vai pakustināt peli</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>Ekrānsaudzētājs</translation>
         </message>
         <message>
             <source>Shows after a while without using the keyboard or mouse, never over a video or a game</source>
-            <translation type="unfinished" />
+            <translation>Tiek rādīts pēc kāda laika, kad nav lietota tastatūra vai pele, nekad pāri video vai spēlei</translation>
         </message>
         <message>
             <source>On</source>
-            <translation type="unfinished">Ieslēgts</translation>
+            <translation>Ieslēgts</translation>
         </message>
         <message>
             <source>Off</source>
-            <translation type="unfinished">Izslēgts</translation>
+            <translation>Izslēgts</translation>
         </message>
         <message>
             <source>Start after</source>
-            <translation type="unfinished" />
+            <translation>Sākt pēc</translation>
         </message>
         <message>
             <source>Ask for my password when I come back</source>
-            <translation type="unfinished" />
+            <translation>Prasīt manu paroli, kad atgriežos</translation>
         </message>
         <message>
             <source>The lock screen shows instead of the desktop</source>
-            <translation type="unfinished" />
+            <translation>Darbvirsmas vietā tiek rādīts bloķēšanas ekrāns</translation>
         </message>
         <message>
             <source>Screen savers</source>
-            <translation type="unfinished" />
+            <translation>Ekrānsaudzētāji</translation>
         </message>
         <message>
             <source>No folder chosen yet</source>
-            <translation type="unfinished" />
+            <translation>Mape vēl nav izvēlēta</translation>
         </message>
         <message>
             <source>Change folder</source>
-            <translation type="unfinished" />
+            <translation>Mainīt mapi</translation>
         </message>
         <message>
             <source>Choose a folder</source>
-            <translation type="unfinished" />
+            <translation>Izvēlēties mapi</translation>
         </message>
         <message>
             <source>Screen and sleep</source>
-            <translation type="unfinished">Ekrāns un miega režīms</translation>
+            <translation>Ekrāns un miega režīms</translation>
         </message>
         <message>
             <source>When the screen turns off, which ends the screen saver</source>
-            <translation type="unfinished" />
+            <translation>Kad ekrāns izslēdzas, kas beidz ekrānsaudzētāju</translation>
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">Ekrāna bloķēšana</translation>
+            <translation>Ekrāna bloķēšana</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished">Kad ekrāns bloķējas un pieprasa jūsu paroli</translation>
+            <translation>Kad ekrāns tiek bloķēts un prasa jūsu paroli</translation>
         </message>
         <message>
             <source>Choose a folder of pictures</source>
-            <translation type="unfinished" />
+            <translation>Izvēlieties attēlu mapi</translation>
         </message>
     </context>
     <context>
@@ -17157,6 +17687,13 @@
         </message>
     </context>
     <context>
+        <name>SecurityKeys</name>
+        <message>
+            <source>Wild OS couldn't change your security keys.</source>
+            <translation>Wild OS nevarēja mainīt jūsu drošības atslēgas.</translation>
+        </message>
+    </context>
+    <context>
         <name>Shortcuts</name>
         <message>
             <source>Desktop</source>
@@ -17304,39 +17841,39 @@
         </message>
         <message>
             <source>Open the Start button's menu</source>
-            <translation type="unfinished" />
+            <translation>Atvērt pogas Sākt izvēlni</translation>
         </message>
         <message>
             <source>Open quick settings</source>
-            <translation type="unfinished" />
+            <translation>Atvērt ātros iestatījumus</translation>
         </message>
         <message>
             <source>Open the calendar and notifications</source>
-            <translation type="unfinished" />
+            <translation>Atvērt kalendāru un paziņojumus</translation>
         </message>
         <message>
             <source>Maximise the window, or snap it up</source>
-            <translation type="unfinished" />
+            <translation>Maksimizēt logu vai piesaistīt to augšā</translation>
         </message>
         <message>
             <source>Restore or minimise the window, or snap it down</source>
-            <translation type="unfinished" />
+            <translation>Atjaunot vai minimizēt logu vai piesaistīt to lejā</translation>
         </message>
         <message>
             <source>Minimise every window but the one in use</source>
-            <translation type="unfinished" />
+            <translation>Minimizēt visus logus, izņemot izmantoto</translation>
         </message>
         <message>
             <source>Minimise every window</source>
-            <translation type="unfinished" />
+            <translation>Minimizēt visus logus</translation>
         </message>
         <message>
             <source>Bring back the minimised windows</source>
-            <translation type="unfinished" />
+            <translation>Atjaunot minimizētos logus</translation>
         </message>
         <message>
             <source>Save a screenshot of the whole screen</source>
-            <translation type="unfinished" />
+            <translation>Saglabāt visa ekrāna ekrānuzņēmumu</translation>
         </message>
         <message>
             <source>Open notifications</source>
@@ -17658,24 +18195,12 @@
             <translation>PIN</translation>
         </message>
         <message>
-            <source>Signs you in and unlocks the lock screen. Your password still works.</source>
-            <translation>Pieraksta jūs un atbloķē bloķēšanas ekrānu. Jūsu parole joprojām darbojas.</translation>
-        </message>
-        <message>
-            <source>A short number that signs you in and unlocks the lock screen instead of your password</source>
-            <translation>Īss skaitlis, kas paroles vietā pieraksta jūs un atbloķē bloķēšanas ekrānu</translation>
-        </message>
-        <message>
             <source>Remove</source>
             <translation>Noņemt</translation>
         </message>
         <message>
             <source>Security key</source>
             <translation>Drošības atslēga</translation>
-        </message>
-        <message>
-            <source>Sign in with a USB or NFC key, like a YubiKey</source>
-            <translation>Pierakstieties ar USB vai NFC atslēgu, piemēram, YubiKey</translation>
         </message>
         <message>
             <source>Add</source>
@@ -17788,18 +18313,6 @@
         <message>
             <source>Close</source>
             <translation>Aizvērt</translation>
-        </message>
-        <message>
-            <source>Security keys aren't ready yet</source>
-            <translation>Drošības atslēgas vēl nav gatavas</translation>
-        </message>
-        <message>
-            <source>Wild OS can't sign in with a USB or NFC security key yet. Your password, and your fingerprint if you set one up, keep working as they do now.</source>
-            <translation>Wild OS vēl nevar pierakstīties ar USB vai NFC drošības atslēgu. Jūsu parole un pirkstu nospiedums, ja to iestatījāt, darbojas kā līdz šim.</translation>
-        </message>
-        <message>
-            <source>OK</source>
-            <translation>Labi</translation>
         </message>
         <message>
             <source>Open your saved passwords</source>
@@ -17928,6 +18441,78 @@
         <message>
             <source>Unlocks the lock screen. The sign-in screen asks for your password while Advanced protection's "Fingerprint and PIN need your password sometimes" is on.</source>
             <translation>Atbloķē bloķēšanas ekrānu. Pierakstīšanās ekrāns prasa paroli, kamēr papildu aizsardzības iestatījums “Pirkstu nospiedumam un PIN dažreiz vajag paroli” ir ieslēgts.</translation>
+        </message>
+        <message>
+            <source>Signs you in, unlocks the lock screen and approves admin prompts. Your password still works.</source>
+            <translation>Pieraksta jūs, atbloķē bloķēšanas ekrānu un apstiprina administratora uzvednes. Jūsu parole joprojām darbojas.</translation>
+        </message>
+        <message>
+            <source>A short number that signs you in, unlocks the lock screen and approves admin prompts instead of your password</source>
+            <translation>Īss skaitlis, kas paroles vietā pieraksta jūs, atbloķē bloķēšanas ekrānu un apstiprina administratora uzvednes</translation>
+        </message>
+        <message>
+            <source>Sign in with a USB key, like a YubiKey</source>
+            <translation>Pierakstīties ar USB atslēgu, piemēram, YubiKey</translation>
+        </message>
+        <message>
+            <source>Plug in your key, leave the password empty and press Enter, then touch the key. Works at sign-in, the lock screen and admin prompts.</source>
+            <translation>Pievienojiet atslēgu, atstājiet paroles lauku tukšu un nospiediet Enter, pēc tam pieskarieties atslēgai. Darbojas pierakstoties, bloķēšanas ekrānā un administratora uzvednēs.</translation>
+        </message>
+        <message>
+            <source>Security key added</source>
+            <translation>Drošības atslēga pievienota</translation>
+        </message>
+        <message>
+            <source>To sign in with %1, plug it in, leave the password empty, press Enter and touch the key. It also gets past USB protection on any port.</source>
+            <translation>Lai pierakstītos ar %1, pievienojiet to, atstājiet paroles lauku tukšu, nospiediet Enter un pieskarieties atslēgai. Tā arī apiet USB aizsardzību jebkurā portā.</translation>
+        </message>
+        <message>
+            <source>Security key removed</source>
+            <translation>Drošības atslēga noņemta</translation>
+        </message>
+        <message>
+            <source>%1 no longer signs you in.</source>
+            <translation>%1 jūs vairs nepieraksta.</translation>
+        </message>
+        <message>
+            <source>The security key was not removed</source>
+            <translation>Drošības atslēga netika noņemta</translation>
+        </message>
+        <message>
+            <source>Add a security key</source>
+            <translation>Pievienot drošības atslēgu</translation>
+        </message>
+        <message>
+            <source>Touch your security key now. It blinks while it waits.</source>
+            <translation>Pieskarieties drošības atslēgai tagad. Kamēr tā gaida, tā mirgo.</translation>
+        </message>
+        <message>
+            <source>Your key is plugged in. Select Add, approve with your password, then touch the key when it blinks.</source>
+            <translation>Jūsu atslēga ir pievienota. Atlasiet Pievienot, apstipriniet ar paroli, pēc tam pieskarieties atslēgai, kad tā mirgo.</translation>
+        </message>
+        <message>
+            <source>Plug your security key into any USB port. A YubiKey or any FIDO2 key works.</source>
+            <translation>Pievienojiet drošības atslēgu jebkuram USB portam. Der YubiKey vai jebkura FIDO2 atslēga.</translation>
+        </message>
+        <message>
+            <source>Your password, PIN and fingerprint keep working. A key that is lost can be removed here.</source>
+            <translation>Jūsu parole, PIN un pirkstu nospiedums turpina darboties. Pazaudētu atslēgu var noņemt šeit.</translation>
+        </message>
+        <message>
+            <source>Your security keys</source>
+            <translation>Jūsu drošības atslēgas</translation>
+        </message>
+        <message>
+            <source>Each one signs you in on its own. Remove any you no longer have; your password always works.</source>
+            <translation>Katra no tām jūs pieraksta patstāvīgi. Noņemiet tās, kuru jums vairs nav; jūsu parole vienmēr darbojas.</translation>
+        </message>
+        <message>
+            <source>Added %1</source>
+            <translation>Pievienota %1</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Noņemt %1</translation>
         </message>
     </context>
     <context>
@@ -18201,31 +18786,31 @@
         </message>
         <message>
             <source>Left channel</source>
-            <translation type="unfinished" />
+            <translation>Kreisais kanāls</translation>
         </message>
         <message>
             <source>Balance for the left speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>Balanss kreisajam skaļrunim vai austiņai</translation>
         </message>
         <message>
             <source>Right channel</source>
-            <translation type="unfinished" />
+            <translation>Labais kanāls</translation>
         </message>
         <message>
             <source>Balance for the right speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>Balanss labajam skaļrunim vai austiņai</translation>
         </message>
         <message>
             <source>Show media controls with the volume</source>
-            <translation type="unfinished" />
+            <translation>Rādīt multivides vadīklas kopā ar skaļumu</translation>
         </message>
         <message>
             <source>When you change the volume while something is playing, show what is playing above the volume bar</source>
-            <translation type="unfinished" />
+            <translation>Kad maināt skaļumu, kamēr kaut kas tiek atskaņots, virs skaļuma joslas rādīt, kas tiek atskaņots</translation>
         </message>
         <message>
             <source>Input volume</source>
-            <translation type="unfinished" />
+            <translation>Ievades skaļums</translation>
         </message>
     </context>
     <context>
@@ -18511,35 +19096,35 @@
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">Noņemt</translation>
+            <translation>Noņemt</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished">Noņemt %1</translation>
+            <translation>Noņemt %1</translation>
         </message>
         <message>
             <source>Apps that offer to start with Wild OS appear here, each with a switch. Add an app to start one yourself.</source>
-            <translation type="unfinished" />
+            <translation>Šeit parādās lietotnes, kas piedāvā startēt kopā ar Wild OS, katra ar savu slēdzi. Pievienojiet lietotni, lai to startētu pats.</translation>
         </message>
         <message>
             <source>Add an app</source>
-            <translation type="unfinished">Pievienot lietotni</translation>
+            <translation>Pievienot lietotni</translation>
         </message>
         <message>
             <source>Add an app to start when you sign in</source>
-            <translation type="unfinished" />
+            <translation>Pievienojiet lietotni, kas startē, kad pierakstāties</translation>
         </message>
         <message>
             <source>Search apps</source>
-            <translation type="unfinished">Meklēt lietotnes</translation>
+            <translation>Meklēt lietotnes</translation>
         </message>
         <message>
             <source>No apps match</source>
-            <translation type="unfinished">Neviena lietotne neatbilst</translation>
+            <translation>Neviena lietotne neatbilst</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished">Atcelt</translation>
+            <translation>Atcelt</translation>
         </message>
     </context>
     <context>
@@ -18794,23 +19379,23 @@
         </message>
         <message>
             <source>%1, %2 free</source>
-            <translation type="unfinished" />
+            <translation>%1, brīvi %2</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>Pildspalva un skārienievade</translation>
         </message>
         <message>
             <source>Touch</source>
-            <translation type="unfinished">Pieskāriens</translation>
+            <translation>Skārienievade</translation>
         </message>
         <message>
             <source>Pen</source>
-            <translation type="unfinished" />
+            <translation>Pildspalva</translation>
         </message>
         <message>
             <source>No pen or touch input</source>
-            <translation type="unfinished" />
+            <translation>Nav pildspalvas vai skārienievades</translation>
         </message>
     </context>
     <context>
@@ -19343,11 +19928,11 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Ievades metodes</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Ķīniešu, japāņu, korejiešu, bengāļu, hindi, vjetnamiešu un citas</translation>
         </message>
     </context>
     <context>
@@ -19680,7 +20265,7 @@
         </message>
         <message>
             <source>Scrolling speed</source>
-            <translation type="unfinished" />
+            <translation>Ritināšanas ātrums</translation>
         </message>
     </context>
     <context>
@@ -19734,51 +20319,51 @@
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>Ievades metodei nepieciešama lejupielāde</translation>
         </message>
         <message>
             <source>This takes a minute.</source>
-            <translation type="unfinished">Tas aizņem minūti.</translation>
+            <translation>Tas aizņem minūti.</translation>
         </message>
         <message>
             <source>Wild OS downloads it once, then Windows key + Space switches to it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS to lejupielādē vienreiz, pēc tam Windows taustiņš + atstarpe pārslēdz uz to.</translation>
         </message>
         <message>
             <source>Download</source>
-            <translation type="unfinished">Lejupielādēt</translation>
+            <translation>Lejupielādēt</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Ievades metodes</translation>
         </message>
         <message>
             <source>For languages typed on the English keys. Add one and Windows key + Space switches to it, like any keyboard layout.</source>
-            <translation type="unfinished" />
+            <translation>Valodām, ko raksta ar latīņu burtu taustiņiem. Pievienojiet kādu, un Windows taustiņš + atstarpe pārslēdz uz to tāpat kā uz jebkuru tastatūras izkārtojumu.</translation>
         </message>
         <message>
             <source>Added</source>
-            <translation type="unfinished" />
+            <translation>Pievienota</translation>
         </message>
         <message>
             <source>Needs a download</source>
-            <translation type="unfinished" />
+            <translation>Vajag lejupielādi</translation>
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">Noņemt</translation>
+            <translation>Noņemt</translation>
         </message>
         <message>
             <source>Add</source>
-            <translation type="unfinished">Pievienot</translation>
+            <translation>Pievienot</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished">Noņemt %1</translation>
+            <translation>Noņemt %1</translation>
         </message>
         <message>
             <source>Add %1</source>
-            <translation type="unfinished" />
+            <translation>Pievienot %1</translation>
         </message>
     </context>
     <context>
@@ -20320,95 +20905,95 @@
         </message>
         <message>
             <source>Updates are paused</source>
-            <translation type="unfinished" />
+            <translation>Atjauninājumi ir apturēti</translation>
         </message>
         <message>
             <source>Updates will resume on %1.</source>
-            <translation type="unfinished" />
+            <translation>Atjauninājumi atsāksies %1.</translation>
         </message>
         <message>
             <source>Resume updates</source>
-            <translation type="unfinished" />
+            <translation>Atsākt atjauninājumus</translation>
         </message>
         <message>
             <source>Pause updates</source>
-            <translation type="unfinished" />
+            <translation>Pauzēt atjauninājumus</translation>
         </message>
         <message>
             <source>Paused until %1</source>
-            <translation type="unfinished" />
+            <translation>Apturēti līdz %1</translation>
         </message>
         <message>
             <source>Stop checking for and installing updates for a while</source>
-            <translation type="unfinished" />
+            <translation>Uz laiku pārtraukt atjauninājumu meklēšanu un instalēšanu</translation>
         </message>
         <message>
             <source>Pause for 1 week</source>
-            <translation type="unfinished" />
+            <translation>Pauzēt uz 1 nedēļu</translation>
         </message>
         <message numerus="yes">
             <source>Pause for %n weeks</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Pauzēt uz %n nedēļām</numerusform>
+                <numerusform>Pauzēt uz %n nedēļu</numerusform>
+                <numerusform>Pauzēt uz %n nedēļām</numerusform>
             </translation>
         </message>
         <message>
             <source>Install updates automatically</source>
-            <translation type="unfinished" />
+            <translation>Instalēt atjauninājumus automātiski</translation>
         </message>
         <message>
             <source>Wild OS updates download and install in the background. You only choose when to restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS atjauninājumi tiek lejupielādēti un instalēti fonā. Jūs izvēlaties tikai, kad restartēt.</translation>
         </message>
         <message>
             <source>Wild OS finds updates and waits for you to install them.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS atrod atjauninājumus un gaida, kad tos instalēsiet.</translation>
         </message>
         <message>
             <source>Active hours</source>
-            <translation type="unfinished" />
+            <translation>Aktīvās stundas</translation>
         </message>
         <message>
             <source>Wild OS won't restart for updates between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS nerestartēsies atjauninājumu dēļ laikā no %1 līdz %2.</translation>
         </message>
         <message>
             <source>Set from when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>Iestatīts pēc tā, kad izmantojat šo datoru.</translation>
         </message>
         <message>
             <source>These change once Wild OS learns when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>Tās mainīsies, kad Wild OS uzzinās, kad izmantojat šo datoru.</translation>
         </message>
         <message>
             <source>Adjust active hours</source>
-            <translation type="unfinished" />
+            <translation>Pielāgot aktīvās stundas</translation>
         </message>
         <message>
             <source>Automatically</source>
-            <translation type="unfinished">Automātiski</translation>
+            <translation>Automātiski</translation>
         </message>
         <message>
             <source>Manually</source>
-            <translation type="unfinished" />
+            <translation>Manuāli</translation>
         </message>
         <message>
             <source>Start and end time</source>
-            <translation type="unfinished" />
+            <translation>Sākuma un beigu laiks</translation>
         </message>
         <message>
             <source>Start time</source>
-            <translation type="unfinished" />
+            <translation>Sākuma laiks</translation>
         </message>
         <message>
             <source>to</source>
-            <translation type="unfinished" />
+            <translation>līdz</translation>
         </message>
         <message>
             <source>End time</source>
-            <translation type="unfinished" />
+            <translation>Beigu laiks</translation>
         </message>
     </context>
     <context>
@@ -20563,7 +21148,7 @@
         </message>
         <message>
             <source>Something already installed on this PC is in the way of the updates. The technical details below name it.</source>
-            <translation type="unfinished" />
+            <translation>Kaut kas, kas jau ir instalēts šajā datorā, traucē atjauninājumiem. Tālāk norādītajā tehniskajā informācijā tas ir nosaukts.</translation>
         </message>
     </context>
     <context>
@@ -20873,7 +21458,7 @@
         <name>WindowsGames</name>
         <message>
             <source>Windows drive</source>
-            <translation type="unfinished" />
+            <translation>Windows disks</translation>
         </message>
         <message>
             <source>Drive</source>
@@ -20881,7 +21466,7 @@
         </message>
         <message>
             <source>%1 (%2 GB)</source>
-            <translation type="unfinished" />
+            <translation>%1 (%2 GB)</translation>
         </message>
         <message>
             <source>The setting could not be changed.</source>
@@ -20889,23 +21474,23 @@
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>Vispirms instalējiet Steam no Store un vienreiz to atveriet.</translation>
         </message>
         <message>
             <source>The download did not match what Wild OS expects, so it was not used. Try again later.</source>
-            <translation type="unfinished" />
+            <translation>Lejupielāde neatbilda tam, ko Wild OS sagaida, tāpēc tā netika izmantota. Mēģiniet vēlreiz vēlāk.</translation>
         </message>
         <message>
             <source>Wild OS Proton could not be downloaded. Check you're online and try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Proton neizdevās lejupielādēt. Pārbaudiet, vai esat tiešsaistē, un mēģiniet vēlreiz.</translation>
         </message>
         <message>
             <source>Windows left this drive hibernated, because Fast Startup is on. In Windows, open Control Panel, Power Options, "Choose what the power buttons do", untick "Turn on fast startup" and shut down. Then try again.</source>
-            <translation type="unfinished" />
+            <translation>Windows atstāja šo disku hibernētu, jo ir ieslēgta ātrā startēšana. Sistēmā Windows atveriet Vadības panelis, Barošanas opcijas, „Izvēlēties barošanas pogu darbību“, noņemiet atzīmi no „Ieslēgt ātro startēšanu“ un izslēdziet datoru. Pēc tam mēģiniet vēlreiz.</translation>
         </message>
         <message>
             <source>Windows did not shut down cleanly last time. Start Windows, shut it down normally, then try again.</source>
-            <translation type="unfinished" />
+            <translation>Windows pēdējo reizi netika izslēgta pareizi. Startējiet Windows, izslēdziet to parastā veidā, pēc tam mēģiniet vēlreiz.</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
@@ -20913,42 +21498,42 @@
         </message>
         <message>
             <source>The drive could not be set up.</source>
-            <translation type="unfinished" />
+            <translation>Disku neizdevās iestatīt.</translation>
         </message>
         <message>
             <source>The drive could not be changed.</source>
-            <translation type="unfinished" />
+            <translation>Disku neizdevās mainīt.</translation>
         </message>
     </context>
     <context>
         <name>WindowsGamesSection</name>
         <message>
             <source>Windows games</source>
-            <translation type="unfinished" />
+            <translation>Windows spēles</translation>
         </message>
         <message>
             <source>Wild OS Proton</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Proton</translation>
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>Vispirms instalējiet Steam no Store un vienreiz to atveriet.</translation>
         </message>
         <message>
             <source>Setting it up…</source>
-            <translation type="unfinished" />
+            <translation>Iestata…</translation>
         </message>
         <message>
             <source>Downloading… %1%</source>
-            <translation type="unfinished" />
+            <translation>Lejupielādē… %1%</translation>
         </message>
         <message>
             <source>Installed. Mods load, games start with a current Microsoft C++ runtime, and HDR works on an HDR screen, with nothing to type in Steam.</source>
-            <translation type="unfinished" />
+            <translation>Instalēts. Modifikācijas ielādējas, spēles startē ar aktuālu Microsoft C++ izpildlaiku, un HDR darbojas HDR ekrānā, bez nekā, kas būtu jāievada Steam.</translation>
         </message>
         <message>
             <source>Runs Windows games the way they run on Windows: mods load, HDR works on an HDR screen, and known problems are fixed for you. A %1 MB download.</source>
-            <translation type="unfinished" />
+            <translation>Darbina Windows spēles tā, kā tās darbojas sistēmā Windows: modifikācijas ielādējas, HDR darbojas HDR ekrānā, un zināmās problēmas tiek novērstas jūsu vietā. Lejupielāde %1 MB.</translation>
         </message>
         <message>
             <source>Installed</source>
@@ -20956,19 +21541,19 @@
         </message>
         <message>
             <source>Install</source>
-            <translation type="unfinished" />
+            <translation>Instalēt</translation>
         </message>
         <message>
             <source>Use it for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>Izmantot visām Windows spēlēm</translation>
         </message>
         <message>
             <source>Steam picks this up once you close it.</source>
-            <translation type="unfinished" />
+            <translation>Steam to pamanīs, kad to aizvērsiet.</translation>
         </message>
         <message>
             <source>Steam runs every Windows game with Wild OS Proton unless you choose another in a game's Properties.</source>
-            <translation type="unfinished" />
+            <translation>Steam palaiž katru Windows spēli ar Wild OS Proton, ja vien spēles rekvizītos neizvēlaties citu.</translation>
         </message>
         <message>
             <source>On</source>
@@ -20980,47 +21565,47 @@
         </message>
         <message>
             <source>Use Wild OS Proton for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>Izmantot Wild OS Proton visām Windows spēlēm</translation>
         </message>
         <message>
             <source>HDR in games</source>
-            <translation type="unfinished" />
+            <translation>HDR spēlēs</translation>
         </message>
         <message>
             <source>While HDR is on in Display, games that support it can use it. Turn HDR on in the game's own settings too.</source>
-            <translation type="unfinished" />
+            <translation>Kamēr sadaļā Displejs ir ieslēgts HDR, spēles, kas to atbalsta, var to izmantot. Ieslēdziet HDR arī pašas spēles iestatījumos.</translation>
         </message>
         <message>
             <source>Games installed in Windows</source>
-            <translation type="unfinished" />
+            <translation>Sistēmā Windows instalētās spēles</translation>
         </message>
         <message>
             <source>Steam plays the games on these drives without copying them, with their Windows settings and saves. Games you install or remove in Windows show up here the next time you sign in.</source>
-            <translation type="unfinished" />
+            <translation>Steam spēlē spēles šajos diskos, tās nekopējot, ar to Windows iestatījumiem un saglabājumiem. Spēles, ko instalējat vai noņemat sistēmā Windows, šeit parādās nākamajā pierakstīšanās reizē.</translation>
         </message>
         <message>
             <source>Not used for games.</source>
-            <translation type="unfinished" />
+            <translation>Netiek izmantots spēlēm.</translation>
         </message>
         <message>
             <source>No Steam games installed on it.</source>
-            <translation type="unfinished" />
+            <translation>Tajā nav instalētu Steam spēļu.</translation>
         </message>
         <message numerus="yes">
             <source>%n game(s) in Steam</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n spēļu Steam</numerusform>
+                <numerusform>%n spēle Steam</numerusform>
+                <numerusform>%n spēles Steam</numerusform>
             </translation>
         </message>
         <message>
             <source>Stop using</source>
-            <translation type="unfinished" />
+            <translation>Pārtraukt izmantot</translation>
         </message>
         <message>
             <source>Use for games</source>
-            <translation type="unfinished" />
+            <translation>Izmantot spēlēm</translation>
         </message>
     </context>
     <context>
@@ -21722,51 +22307,51 @@
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>Intel iebūvētā grafika</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>grafikas karte</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Grafika operētājsistēmai Windows</translation>
         </message>
         <message>
             <source>Off. Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>Izslēgts. Windows zīmē, izmantojot procesoru.</translation>
         </message>
         <message>
             <source>Windows gets it after this PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>Windows to saņems pēc šī datora restartēšanas.</translation>
         </message>
         <message>
             <source>Windows has a share of the built-in graphics.</source>
-            <translation type="unfinished" />
+            <translation>Windows ir daļa no iebūvētās grafikas.</translation>
         </message>
         <message>
             <source>Windows has the %1. Wild OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>Windows rīcībā ir %1. Tikmēr Wild OS to nevar izmantot, un Windows izslēdzas, nevis saglabājas diskā.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>Windows saņems daļu no iebūvētās grafikas nākamajā startēšanas reizē, kad nebūs atvērta neviena Windows lietotne.</translation>
         </message>
         <message>
             <source>Windows gets the %1 when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>Nākamajā startēšanas reizē, kad nebūs atvērta neviena Windows lietotne, Windows rīcībā būs %1.</translation>
         </message>
         <message>
             <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>Šajā datorā nekas netiek koplietots automātiski. Izvēlieties grafikas ierīci, ko Wild OS neizmanto, lai to piešķirtu Windows.</translation>
         </message>
         <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>Šajā datorā nav grafikas, ko Windows varētu koplietot, tāpēc Windows zīmē, izmantojot procesoru.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>Piešķirt sistēmai Windows: %1</translation>
         </message>
     </context>
     <context>

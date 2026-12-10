@@ -98,6 +98,10 @@
             <source>Details</source>
             <translation>Сведения</translation>
         </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Перемотка</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -171,6 +175,13 @@
         <message>
             <source>Created</source>
             <translation>Создан</translation>
+        </message>
+    </context>
+    <context>
+        <name>DetailsView</name>
+        <message>
+            <source>Select all</source>
+            <translation>Выбрать все</translation>
         </message>
     </context>
     <context>
@@ -278,6 +289,18 @@
             <source>Type the address as \\computer\folder, such as \\nas\Media</source>
             <translation>Введите адрес в виде \\computer\folder, например \\nas\Media</translation>
         </message>
+        <message>
+            <source>Disc image</source>
+            <translation>Образ диска</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. Check that you can read it, then try again.</source>
+            <translation>Не удалось открыть этот образ диска. Проверьте, что у вас есть доступ к нему на чтение, и повторите попытку.</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
+            <translation>Не удалось открыть этот образ диска. Возможно, он повреждён или Wild OS не умеет читать такие образы.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -307,11 +330,11 @@
         </message>
         <message>
             <source>Select Continue to open it as an administrator. You will be asked for your password.</source>
-            <translation type="unfinished" />
+            <translation>Нажмите «Продолжить», чтобы открыть её от имени администратора. Потребуется ввести пароль.</translation>
         </message>
         <message>
             <source>Continue</source>
-            <translation type="unfinished">Продолжить</translation>
+            <translation>Продолжить</translation>
         </message>
     </context>
     <context>
@@ -371,34 +394,6 @@
         <message>
             <source>Network sharing did not change. Your account may need to be allowed to share folders (the sambashare group).</source>
             <translation>Общий доступ по сети не изменился. Возможно, вашей учётной записи нужно разрешить предоставлять общий доступ к папкам (группа sambashare).</translation>
-        </message>
-        <message>
-            <source>%1, changed %2</source>
-            <translation>%1, изменено %2</translation>
-        </message>
-        <message>
-            <source>Restore this version?</source>
-            <translation>Восстановить эту версию?</translation>
-        </message>
-        <message>
-            <source>%1 will be replaced with the earlier copy. You cannot undo this.</source>
-            <translation>%1 будет заменено предыдущей копией. Это действие нельзя отменить.</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>Восстановить</translation>
-        </message>
-        <message>
-            <source>restore this</source>
-            <translation>восстановить это</translation>
-        </message>
-        <message>
-            <source>Copy made: %1</source>
-            <translation>Копия создана: %1</translation>
-        </message>
-        <message>
-            <source>copy this</source>
-            <translation>скопировать это</translation>
         </message>
         <message>
             <source>A name cannot contain /. Try a different name.</source>
@@ -756,6 +751,42 @@
             <source>Open in safe box</source>
             <translation>Открыть в песочнице</translation>
         </message>
+        <message>
+            <source>PC nearby…</source>
+            <translation>Компьютер поблизости…</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the device is connected with Send files on.</source>
+            <translation>Файлы не отправлены. Проверьте, что устройство подключено и на нём включена отправка файлов.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Only files on this PC can be sent.</source>
+            <translation>Некоторые файлы не отправлены. Отправлять можно только файлы на этом компьютере.</translation>
+        </message>
+        <message>
+            <source>Redo move</source>
+            <translation>Повторить перемещение</translation>
+        </message>
+        <message>
+            <source>Redo copy</source>
+            <translation>Повторить копирование</translation>
+        </message>
+        <message>
+            <source>Redo rename</source>
+            <translation>Повторить переименование</translation>
+        </message>
+        <message>
+            <source>Redo delete</source>
+            <translation>Повторить удаление</translation>
+        </message>
+        <message>
+            <source>Redo new folder</source>
+            <translation>Повторить создание папки</translation>
+        </message>
+        <message>
+            <source>Redo</source>
+            <translation>Повторить</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1079,6 +1110,130 @@
             <source>Disconnect</source>
             <translation>Отключить</translation>
         </message>
+        <message>
+            <source>Saved versions of %1</source>
+            <translation>Сохранённые версии %1</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Сейчас</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>Вернуть как копию</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>Вернуть</translation>
+        </message>
+        <message>
+            <source>Looking on the backup drive…</source>
+            <translation>Поиск на диске резервного копирования…</translation>
+        </message>
+        <message>
+            <source>No earlier versions yet.</source>
+            <translation>Более ранних версий пока нет.</translation>
+        </message>
+        <message>
+            <source>Item check boxes</source>
+            <translation>Флажки элементов</translation>
+        </message>
+        <message>
+            <source>Group by</source>
+            <translation>Группировать по</translation>
+        </message>
+        <message>
+            <source>(None)</source>
+            <translation>(Нет)</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Имя</translation>
+        </message>
+        <message>
+            <source>Date modified</source>
+            <translation>Дата изменения</translation>
+        </message>
+        <message>
+            <source>Type</source>
+            <translation>Тип</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>Размер</translation>
+        </message>
+        <message>
+            <source>Apply to all folders</source>
+            <translation>Применить ко всем папкам</translation>
+        </message>
+        <message>
+            <source>Reset all folders</source>
+            <translation>Сбросить для всех папок</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>Конфиденциальность</translation>
+        </message>
+        <message>
+            <source>Show recently used files</source>
+            <translation>Показывать недавно использованные файлы</translation>
+        </message>
+        <message>
+            <source>Show frequently used folders</source>
+            <translation>Показывать часто используемые папки</translation>
+        </message>
+        <message>
+            <source>Clear Files history</source>
+            <translation>Очистить журнал «Файлов»</translation>
+        </message>
+        <message>
+            <source>Mount</source>
+            <translation>Подключить</translation>
+        </message>
+        <message>
+            <source>Remove from Favourites</source>
+            <translation>Удалить из избранного</translation>
+        </message>
+        <message>
+            <source>Add to Favourites</source>
+            <translation>Добавить в избранное</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Перемотка</translation>
+        </message>
+        <message>
+            <source>Open file location</source>
+            <translation>Открыть расположение файла</translation>
+        </message>
+        <message>
+            <source>Remove from list</source>
+            <translation>Удалить из списка</translation>
+        </message>
+        <message>
+            <source>Unpin from Quick access</source>
+            <translation>Открепить от панели быстрого доступа</translation>
+        </message>
+        <message>
+            <source>Pin to Quick access</source>
+            <translation>Закрепить на панели быстрого доступа</translation>
+        </message>
+        <message>
+            <source>Remove from Quick access</source>
+            <translation>Удалить из панели быстрого доступа</translation>
+        </message>
+        <message>
+            <source>Clear Files history?</source>
+            <translation>Очистить журнал «Файлов»?</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
+            <translation>Домашняя папка забудет недавно открытые файлы и самые часто открываемые папки. Рекомендуемые файлы в меню «Пуск» тоже очистятся. Ваши файлы и избранное останутся как есть.</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Очистить</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>
@@ -1220,15 +1375,115 @@
         </message>
         <message>
             <source>Administrator</source>
-            <translation type="unfinished" />
+            <translation>Администратор</translation>
         </message>
         <message>
             <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation type="unfinished" />
+            <translation>Вы открыли эту папку от имени администратора. Всё, что вы здесь меняете, меняет саму Wild OS, поэтому будьте осторожны.</translation>
         </message>
         <message>
             <source>Network drive</source>
             <translation>Сетевой диск</translation>
+        </message>
+        <message>
+            <source>Date created</source>
+            <translation>Дата создания</translation>
+        </message>
+        <message>
+            <source>Dimensions</source>
+            <translation>Размеры</translation>
+        </message>
+        <message>
+            <source>Length</source>
+            <translation>Длительность</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>Авторы</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Сегодня</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Вчера</translation>
+        </message>
+        <message>
+            <source>Earlier this week</source>
+            <translation>Ранее на этой неделе</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>На прошлой неделе</translation>
+        </message>
+        <message>
+            <source>Earlier this month</source>
+            <translation>Ранее в этом месяце</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>В прошлом месяце</translation>
+        </message>
+        <message>
+            <source>Earlier this year</source>
+            <translation>Ранее в этом году</translation>
+        </message>
+        <message>
+            <source>A long time ago</source>
+            <translation>Давно</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>Пустые</translation>
+        </message>
+        <message>
+            <source>Tiny (under 16 KB)</source>
+            <translation>Крошечные (до 16 КБ)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>Маленькие (от 16 КБ до 1 МБ)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>Средние (от 1 до 128 МБ)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>Большие (от 128 МБ до 1 ГБ)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>Огромные (от 1 до 4 ГБ)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>Гигантские (более 4 ГБ)</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Другое</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Дата</translation>
+        </message>
+        <message>
+            <source>File location</source>
+            <translation>Расположение файла</translation>
+        </message>
+        <message>
+            <source>Folders</source>
+            <translation>Папки</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>Избранное</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Недавние</translation>
         </message>
     </context>
     <context>
@@ -1471,10 +1726,28 @@
         </message>
     </context>
     <context>
+        <name>GroupHeader</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+    </context>
+    <context>
         <name>ImageProviders</name>
         <message>
             <source>No preview</source>
             <translation>Нет предпросмотра</translation>
+        </message>
+    </context>
+    <context>
+        <name>ItemCheck</name>
+        <message>
+            <source>Select %1</source>
+            <translation>Выбрать %1</translation>
         </message>
     </context>
     <context>
@@ -1541,6 +1814,21 @@
         </message>
     </context>
     <context>
+        <name>LinkedDevices</name>
+        <message>
+            <source>Phone</source>
+            <translation>Телефон</translation>
+        </message>
+        <message>
+            <source>PC</source>
+            <translation>Компьютер</translation>
+        </message>
+        <message>
+            <source>%1 (not connected)</source>
+            <translation>%1 (не подключено)</translation>
+        </message>
+    </context>
+    <context>
         <name>MapDriveDialog</name>
         <message>
             <source>Map network drive</source>
@@ -1596,6 +1884,29 @@
         <message>
             <source>Search</source>
             <translation>Поиск</translation>
+        </message>
+    </context>
+    <context>
+        <name>NearbyDialog</name>
+        <message>
+            <source>Send to a PC nearby</source>
+            <translation>Отправить на компьютер поблизости</translation>
+        </message>
+        <message>
+            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>Компьютеры с Wild OS в этой сети, не связанные с этим. Другой компьютер спросит разрешения, прежде чем что-либо получить.</translation>
+        </message>
+        <message>
+            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
+            <translation>Поиск компьютеров поблизости. На них должна быть Wild OS, а эта сеть должна быть отмечена как домашняя на обоих.</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Отправить</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Отмена</translation>
         </message>
     </context>
     <context>
@@ -1661,7 +1972,7 @@
         </message>
         <message>
             <source>Phone</source>
-            <translation type="unfinished" />
+            <translation>Телефон</translation>
         </message>
     </context>
     <context>
@@ -1723,10 +2034,6 @@
         <message>
             <source>Details</source>
             <translation>Сведения</translation>
-        </message>
-        <message>
-            <source>Previous versions</source>
-            <translation>Предыдущие версии</translation>
         </message>
         <message>
             <source>Name</source>
@@ -1873,40 +2180,27 @@
             <translation>В этом файле нет других сведений, например об авторе или камере.</translation>
         </message>
         <message>
-            <source>Earlier copies kept by the drive's snapshots, newest first.</source>
-            <translation>Более ранние копии, сохранённые снимками диска, сначала новые.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Открыть</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>Восстановить</translation>
-        </message>
-        <message>
-            <source>No previous versions</source>
-            <translation>Предыдущих версий нет</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this folder. Make a copy now to keep one by hand.</source>
-            <translation>Этот диск не сохраняет снимки, поэтому более ранних копий этой папки нет. Создайте копию сейчас, чтобы сохранить её вручную.</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this file. Make a copy now to keep one by hand.</source>
-            <translation>Этот диск не сохраняет снимки, поэтому более ранних копий этого файла нет. Создайте копию сейчас, чтобы сохранить её вручную.</translation>
-        </message>
-        <message>
-            <source>Make a copy now</source>
-            <translation>Создать копию сейчас</translation>
-        </message>
-        <message>
             <source>Cancel</source>
             <translation>Отмена</translation>
         </message>
         <message>
             <source>OK</source>
             <translation>ОК</translation>
+        </message>
+    </context>
+    <context>
+        <name>QuickAccess</name>
+        <message>
+            <source>Quick access</source>
+            <translation>Быстрый доступ</translation>
+        </message>
+        <message>
+            <source>Files you open will show here, and files you add to Favourites from their menu.</source>
+            <translation>Здесь появятся открываемые вами файлы, а также файлы, добавленные в избранное через их меню.</translation>
+        </message>
+        <message>
+            <source>Files you add to Favourites from their menu will show here.</source>
+            <translation>Здесь появятся файлы, добавленные в избранное через их меню.</translation>
         </message>
     </context>
     <context>
@@ -1996,6 +2290,209 @@
         <message>
             <source>New name</source>
             <translation>Новое имя</translation>
+        </message>
+    </context>
+    <context>
+        <name>Rewind</name>
+        <message>
+            <source>Plug in your backup drive to go back this far.</source>
+            <translation>Подключите диск резервного копирования, чтобы вернуться так далеко.</translation>
+        </message>
+        <message>
+            <source>Open Backup and type its password to go back this far.</source>
+            <translation>Откройте «Резервное копирование» и введите пароль, чтобы вернуться так далеко.</translation>
+        </message>
+        <message>
+            <source>The backup drive is busy. Try again in a few minutes.</source>
+            <translation>Диск резервного копирования занят. Повторите попытку через несколько минут.</translation>
+        </message>
+        <message>
+            <source>The backup drive couldn't be read.</source>
+            <translation>Не удалось прочитать диск резервного копирования.</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Сейчас</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minute(s) ago</source>
+            <translation>
+                <numerusform>%n минуту назад</numerusform>
+                <numerusform>%n минуты назад</numerusform>
+                <numerusform>%n минут назад</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n hour(s) ago</source>
+            <translation>
+                <numerusform>%n час назад</numerusform>
+                <numerusform>%n часа назад</numerusform>
+                <numerusform>%n часов назад</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Вчера</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n day(s) ago</source>
+            <translation>
+                <numerusform>%n день назад</numerusform>
+                <numerusform>%n дня назад</numerusform>
+                <numerusform>%n дней назад</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n week(s) ago</source>
+            <translation>
+                <numerusform>%n неделю назад</numerusform>
+                <numerusform>%n недели назад</numerusform>
+                <numerusform>%n недель назад</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n month(s) ago</source>
+            <translation>
+                <numerusform>%n месяц назад</numerusform>
+                <numerusform>%n месяца назад</numerusform>
+                <numerusform>%n месяцев назад</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n year(s) ago</source>
+            <translation>
+                <numerusform>%n год назад</numerusform>
+                <numerusform>%n года назад</numerusform>
+                <numerusform>%n лет назад</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Your backup drive keeps one each day.</source>
+            <translation>Диск резервного копирования хранит одну версию в день.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one every 15 minutes that a file has changed.</source>
+            <translation>Перемотка сохраняет версию каждые 15 минут, если файл изменился.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each day that a file has changed.</source>
+            <translation>Перемотка сохраняет версию каждый день, если файл изменился.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each hour that a file has changed.</source>
+            <translation>Перемотка сохраняет версию каждый час, если файл изменился.</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Backup isn't installed.</source>
+            <translation>Резервное копирование не установлено.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be opened.</source>
+            <translation>Не удалось открыть эту версию.</translation>
+        </message>
+        <message>
+            <source>The copy couldn't be made.</source>
+            <translation>Не удалось создать копию.</translation>
+        </message>
+        <message>
+            <source>Copy made: %1</source>
+            <translation>Копия создана: %1</translation>
+        </message>
+        <message>
+            <source>Today's version couldn't be kept, so nothing was put back.</source>
+            <translation>Не удалось сохранить сегодняшнюю версию, поэтому ничего не возвращено.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be put back.</source>
+            <translation>Не удалось вернуть эту версию.</translation>
+        </message>
+        <message>
+            <source>%1 is back to how it was %2.</source>
+            <translation>«%1» снова в том виде, в каком был %2.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindBar</name>
+        <message>
+            <source>This is the folder as it is now. Nothing here can be changed while Rewind is open.</source>
+            <translation>Это папка в её текущем виде. Пока открыта Перемотка, здесь ничего нельзя изменить.</translation>
+        </message>
+        <message>
+            <source>This is how the folder was. Nothing here can be changed.</source>
+            <translation>Так папка выглядела раньше. Здесь ничего нельзя изменить.</translation>
+        </message>
+        <message>
+            <source>Back to now</source>
+            <translation>Вернуться к текущему</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindDock</name>
+        <message>
+            <source>Drag the timeline back to see earlier versions.</source>
+            <translation>Перетащите временную шкалу назад, чтобы увидеть более ранние версии.</translation>
+        </message>
+        <message>
+            <source>Pick a file to put it back.</source>
+            <translation>Выберите файл, чтобы вернуть его.</translation>
+        </message>
+        <message>
+            <source>%1 comes back to this folder.</source>
+            <translation>«%1» вернётся в эту папку.</translation>
+        </message>
+        <message>
+            <source>%1 is the same now as it was then.</source>
+            <translation>«%1» сейчас такой же, каким был тогда.</translation>
+        </message>
+        <message>
+            <source>%1 can come back as a copy from %2.</source>
+            <translation>«%1» можно вернуть как копию из %2.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version is kept in Rewind.</source>
+            <translation>«%1» вернётся к виду, в котором был %2. Сегодняшняя версия сохранится в Перемотке.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version goes to the Recycle Bin.</source>
+            <translation>«%1» вернётся к виду, в котором был %2. Сегодняшняя версия отправится в корзину.</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>Временная шкала</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>Вернуть как копию</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>Вернуть</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindFolder</name>
+        <message>
+            <source>This folder wasn't in that backup.</source>
+            <translation>Этой папки не было в той резервной копии.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindView</name>
+        <message>
+            <source>Deleted since</source>
+            <translation>Удалено с тех пор</translation>
+        </message>
+        <message>
+            <source>Different from now</source>
+            <translation>Отличается от текущего</translation>
+        </message>
+        <message>
+            <source>This folder was empty then.</source>
+            <translation>Тогда эта папка была пуста.</translation>
         </message>
     </context>
     <context>

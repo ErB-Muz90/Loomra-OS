@@ -98,6 +98,10 @@
             <source>Details</source>
             <translation>तपशील</translation>
         </message>
+        <message>
+            <source>Rewind</source>
+            <translation>रिवाइंड</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -171,6 +175,13 @@
         <message>
             <source>Created</source>
             <translation>तयार केले</translation>
+        </message>
+    </context>
+    <context>
+        <name>DetailsView</name>
+        <message>
+            <source>Select all</source>
+            <translation>सर्व निवडा</translation>
         </message>
     </context>
     <context>
@@ -278,6 +289,18 @@
             <source>Type the address as \\computer\folder, such as \\nas\Media</source>
             <translation>पत्ता \\computer\folder असा टाइप करा, उदा. \\nas\Media</translation>
         </message>
+        <message>
+            <source>Disc image</source>
+            <translation>डिस्क इमेज</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. Check that you can read it, then try again.</source>
+            <translation>ही डिस्क इमेज उघडता आली नाही. तुम्ही ती वाचू शकता का ते तपासा, मग पुन्हा प्रयत्न करा.</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
+            <translation>ही डिस्क इमेज उघडता आली नाही. ती खराब झालेली असू शकते, किंवा Wild OS वाचू शकेल अशा प्रकारची डिस्क इमेज नसू शकते.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -307,11 +330,11 @@
         </message>
         <message>
             <source>Select Continue to open it as an administrator. You will be asked for your password.</source>
-            <translation type="unfinished" />
+            <translation>प्रशासक म्हणून उघडण्यासाठी पुढे जा निवडा. तुम्हाला तुमचा पासवर्ड विचारला जाईल.</translation>
         </message>
         <message>
             <source>Continue</source>
-            <translation type="unfinished">पुढे जा</translation>
+            <translation>पुढे जा</translation>
         </message>
     </context>
     <context>
@@ -371,34 +394,6 @@
         <message>
             <source>Network sharing did not change. Your account may need to be allowed to share folders (the sambashare group).</source>
             <translation>नेटवर्क शेअरिंग बदलले नाही. फोल्डर्स शेअर करण्यासाठी तुमच्या खात्याला परवानगी द्यावी लागेल (sambashare गट).</translation>
-        </message>
-        <message>
-            <source>%1, changed %2</source>
-            <translation>%1, %2 रोजी बदलले</translation>
-        </message>
-        <message>
-            <source>Restore this version?</source>
-            <translation>ही आवृत्ती पुनर्संचयित करायची?</translation>
-        </message>
-        <message>
-            <source>%1 will be replaced with the earlier copy. You cannot undo this.</source>
-            <translation>%1 आधीच्या प्रतीने बदलले जाईल. हे पूर्ववत करता येणार नाही.</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>पुनर्संचयित करा</translation>
-        </message>
-        <message>
-            <source>restore this</source>
-            <translation>हे पुनर्संचयित करण्यासाठी</translation>
-        </message>
-        <message>
-            <source>Copy made: %1</source>
-            <translation>प्रत तयार केली: %1</translation>
-        </message>
-        <message>
-            <source>copy this</source>
-            <translation>हे कॉपी करण्यासाठी</translation>
         </message>
         <message>
             <source>A name cannot contain /. Try a different name.</source>
@@ -756,6 +751,42 @@
             <source>Open in safe box</source>
             <translation>सेफ बॉक्समध्ये उघडा</translation>
         </message>
+        <message>
+            <source>PC nearby…</source>
+            <translation>जवळचा PC…</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the device is connected with Send files on.</source>
+            <translation>फाइल्स गेल्या नाहीत. फाइल्स पाठवा चालू ठेवून डिव्हाइस कनेक्ट आहे का ते तपासा.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Only files on this PC can be sent.</source>
+            <translation>काही फाइल्स गेल्या नाहीत. फक्त या PC वरील फाइल्स पाठवता येतात.</translation>
+        </message>
+        <message>
+            <source>Redo move</source>
+            <translation>हलवणे पुन्हा करा</translation>
+        </message>
+        <message>
+            <source>Redo copy</source>
+            <translation>कॉपी पुन्हा करा</translation>
+        </message>
+        <message>
+            <source>Redo rename</source>
+            <translation>नाव बदलणे पुन्हा करा</translation>
+        </message>
+        <message>
+            <source>Redo delete</source>
+            <translation>हटवणे पुन्हा करा</translation>
+        </message>
+        <message>
+            <source>Redo new folder</source>
+            <translation>नवीन फोल्डर पुन्हा करा</translation>
+        </message>
+        <message>
+            <source>Redo</source>
+            <translation>पुन्हा करा</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1079,6 +1110,130 @@
             <source>Disconnect</source>
             <translation>डिस्कनेक्ट करा</translation>
         </message>
+        <message>
+            <source>Saved versions of %1</source>
+            <translation>%1 च्या जतन केलेल्या आवृत्त्या</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>आता</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>प्रत म्हणून परत ठेवा</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>परत ठेवा</translation>
+        </message>
+        <message>
+            <source>Looking on the backup drive…</source>
+            <translation>बॅकअप ड्राइव्हवर शोधत आहे…</translation>
+        </message>
+        <message>
+            <source>No earlier versions yet.</source>
+            <translation>अजून कोणत्याही आधीच्या आवृत्त्या नाहीत.</translation>
+        </message>
+        <message>
+            <source>Item check boxes</source>
+            <translation>आयटम चेक बॉक्स</translation>
+        </message>
+        <message>
+            <source>Group by</source>
+            <translation>यानुसार गट करा</translation>
+        </message>
+        <message>
+            <source>(None)</source>
+            <translation>(काहीही नाही)</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>नाव</translation>
+        </message>
+        <message>
+            <source>Date modified</source>
+            <translation>सुधारित केल्याची तारीख</translation>
+        </message>
+        <message>
+            <source>Type</source>
+            <translation>प्रकार</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>आकार</translation>
+        </message>
+        <message>
+            <source>Apply to all folders</source>
+            <translation>सर्व फोल्डर्सना लागू करा</translation>
+        </message>
+        <message>
+            <source>Reset all folders</source>
+            <translation>सर्व फोल्डर्स रीसेट करा</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>गोपनीयता</translation>
+        </message>
+        <message>
+            <source>Show recently used files</source>
+            <translation>अलीकडे वापरलेल्या फाइल्स दाखवा</translation>
+        </message>
+        <message>
+            <source>Show frequently used folders</source>
+            <translation>वारंवार वापरलेले फोल्डर्स दाखवा</translation>
+        </message>
+        <message>
+            <source>Clear Files history</source>
+            <translation>फायलींचा इतिहास साफ करा</translation>
+        </message>
+        <message>
+            <source>Mount</source>
+            <translation>माउंट करा</translation>
+        </message>
+        <message>
+            <source>Remove from Favourites</source>
+            <translation>आवडीच्यांमधून काढा</translation>
+        </message>
+        <message>
+            <source>Add to Favourites</source>
+            <translation>आवडीच्यांमध्ये जोडा</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>रिवाइंड</translation>
+        </message>
+        <message>
+            <source>Open file location</source>
+            <translation>फाइलचे स्थान उघडा</translation>
+        </message>
+        <message>
+            <source>Remove from list</source>
+            <translation>यादीतून काढा</translation>
+        </message>
+        <message>
+            <source>Unpin from Quick access</source>
+            <translation>झटपट ॲक्सेसमधून अनपिन करा</translation>
+        </message>
+        <message>
+            <source>Pin to Quick access</source>
+            <translation>झटपट ॲक्सेसवर पिन करा</translation>
+        </message>
+        <message>
+            <source>Remove from Quick access</source>
+            <translation>झटपट ॲक्सेसमधून काढा</translation>
+        </message>
+        <message>
+            <source>Clear Files history?</source>
+            <translation>फायलींचा इतिहास साफ करायचा?</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
+            <translation>तुम्ही अलीकडे उघडलेल्या फाइल्स आणि सर्वाधिक उघडलेले फोल्डर्स होम विसरेल. स्टार्टमधील शिफारस केलेल्या फाइल्सही साफ होतात. तुमच्या फाइल्स आणि आवडीच्या आहेत तशाच राहतात.</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>साफ करा</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>
@@ -1220,15 +1375,115 @@
         </message>
         <message>
             <source>Administrator</source>
-            <translation type="unfinished" />
+            <translation>प्रशासक</translation>
         </message>
         <message>
             <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation type="unfinished" />
+            <translation>तुम्ही हा फोल्डर प्रशासक म्हणून उघडला आहे. इथे तुम्ही जे काही बदलाल ते Wild OS मध्येच बदलते, म्हणून काळजी घ्या.</translation>
         </message>
         <message>
             <source>Network drive</source>
             <translation>नेटवर्क ड्राइव्ह</translation>
+        </message>
+        <message>
+            <source>Date created</source>
+            <translation>तयार केल्याची तारीख</translation>
+        </message>
+        <message>
+            <source>Dimensions</source>
+            <translation>परिमाणे</translation>
+        </message>
+        <message>
+            <source>Length</source>
+            <translation>लांबी</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>लेखक</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>आज</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>काल</translation>
+        </message>
+        <message>
+            <source>Earlier this week</source>
+            <translation>या आठवड्यात आधी</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>मागील आठवडा</translation>
+        </message>
+        <message>
+            <source>Earlier this month</source>
+            <translation>या महिन्यात आधी</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>मागील महिना</translation>
+        </message>
+        <message>
+            <source>Earlier this year</source>
+            <translation>या वर्षात आधी</translation>
+        </message>
+        <message>
+            <source>A long time ago</source>
+            <translation>खूप पूर्वी</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>रिकामे</translation>
+        </message>
+        <message>
+            <source>Tiny (under 16 KB)</source>
+            <translation>अगदी लहान (16 KB पेक्षा कमी)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>लहान (16 KB ते 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>मध्यम (1 ते 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>मोठे (128 MB ते 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>खूप मोठे (1 ते 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>प्रचंड (4 GB पेक्षा जास्त)</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>इतर</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>तारीख</translation>
+        </message>
+        <message>
+            <source>File location</source>
+            <translation>फाइलचे स्थान</translation>
+        </message>
+        <message>
+            <source>Folders</source>
+            <translation>फोल्डर्स</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>आवडीच्या</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>अलीकडील</translation>
         </message>
     </context>
     <context>
@@ -1471,10 +1726,28 @@
         </message>
     </context>
     <context>
+        <name>GroupHeader</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+    </context>
+    <context>
         <name>ImageProviders</name>
         <message>
             <source>No preview</source>
             <translation>पूर्वावलोकन नाही</translation>
+        </message>
+    </context>
+    <context>
+        <name>ItemCheck</name>
+        <message>
+            <source>Select %1</source>
+            <translation>%1 निवडा</translation>
         </message>
     </context>
     <context>
@@ -1538,6 +1811,21 @@
         </message>
     </context>
     <context>
+        <name>LinkedDevices</name>
+        <message>
+            <source>Phone</source>
+            <translation>फोन</translation>
+        </message>
+        <message>
+            <source>PC</source>
+            <translation>PC</translation>
+        </message>
+        <message>
+            <source>%1 (not connected)</source>
+            <translation>%1 (कनेक्ट केलेले नाही)</translation>
+        </message>
+    </context>
+    <context>
         <name>MapDriveDialog</name>
         <message>
             <source>Map network drive</source>
@@ -1593,6 +1881,29 @@
         <message>
             <source>Search</source>
             <translation>शोधा</translation>
+        </message>
+    </context>
+    <context>
+        <name>NearbyDialog</name>
+        <message>
+            <source>Send to a PC nearby</source>
+            <translation>जवळच्या PC ला पाठवा</translation>
+        </message>
+        <message>
+            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>या नेटवर्कवरील Wild OS PC जे या PC शी लिंक केलेले नाहीत. काहीही येण्यापूर्वी दुसरा PC विचारतो.</translation>
+        </message>
+        <message>
+            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
+            <translation>जवळचे PC शोधत आहे. त्यांना Wild OS हवे, आणि दोन्हींवर हे नेटवर्क होम म्हणून चिन्हांकित असावे.</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>पाठवा</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>रद्द करा</translation>
         </message>
     </context>
     <context>
@@ -1658,7 +1969,7 @@
         </message>
         <message>
             <source>Phone</source>
-            <translation type="unfinished" />
+            <translation>फोन</translation>
         </message>
     </context>
     <context>
@@ -1720,10 +2031,6 @@
         <message>
             <source>Details</source>
             <translation>तपशील</translation>
-        </message>
-        <message>
-            <source>Previous versions</source>
-            <translation>मागील आवृत्त्या</translation>
         </message>
         <message>
             <source>Name</source>
@@ -1870,40 +2177,27 @@
             <translation>या फाइलमध्ये लेखक किंवा कॅमेरा यांसारखे इतर कोणतेही तपशील नाहीत.</translation>
         </message>
         <message>
-            <source>Earlier copies kept by the drive's snapshots, newest first.</source>
-            <translation>ड्राइव्हच्या स्नॅपशॉट्सनी ठेवलेल्या आधीच्या प्रती, सर्वात नवीन आधी.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>उघडा</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>पुनर्संचयित करा</translation>
-        </message>
-        <message>
-            <source>No previous versions</source>
-            <translation>मागील आवृत्त्या नाहीत</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this folder. Make a copy now to keep one by hand.</source>
-            <translation>हा ड्राइव्ह स्नॅपशॉट्स ठेवत नाही, म्हणून या फोल्डरच्या आधीच्या प्रती नाहीत. हाताने एक ठेवण्यासाठी आता प्रत तयार करा.</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this file. Make a copy now to keep one by hand.</source>
-            <translation>हा ड्राइव्ह स्नॅपशॉट्स ठेवत नाही, म्हणून या फाइलच्या आधीच्या प्रती नाहीत. हाताने एक ठेवण्यासाठी आता प्रत तयार करा.</translation>
-        </message>
-        <message>
-            <source>Make a copy now</source>
-            <translation>आता प्रत तयार करा</translation>
-        </message>
-        <message>
             <source>Cancel</source>
             <translation>रद्द करा</translation>
         </message>
         <message>
             <source>OK</source>
             <translation>ठीक आहे</translation>
+        </message>
+    </context>
+    <context>
+        <name>QuickAccess</name>
+        <message>
+            <source>Quick access</source>
+            <translation>झटपट ॲक्सेस</translation>
+        </message>
+        <message>
+            <source>Files you open will show here, and files you add to Favourites from their menu.</source>
+            <translation>तुम्ही उघडलेल्या फाइल्स, आणि त्यांच्या मेनूमधून आवडीच्यांमध्ये जोडलेल्या फाइल्स इथे दिसतील.</translation>
+        </message>
+        <message>
+            <source>Files you add to Favourites from their menu will show here.</source>
+            <translation>त्यांच्या मेनूमधून तुम्ही आवडीच्यांमध्ये जोडलेल्या फाइल्स इथे दिसतील.</translation>
         </message>
     </context>
     <context>
@@ -1993,6 +2287,203 @@
         <message>
             <source>New name</source>
             <translation>नवीन नाव</translation>
+        </message>
+    </context>
+    <context>
+        <name>Rewind</name>
+        <message>
+            <source>Plug in your backup drive to go back this far.</source>
+            <translation>इतके मागे जाण्यासाठी तुमचा बॅकअप ड्राइव्ह लावा.</translation>
+        </message>
+        <message>
+            <source>Open Backup and type its password to go back this far.</source>
+            <translation>इतके मागे जाण्यासाठी बॅकअप उघडा आणि त्याचा पासवर्ड टाइप करा.</translation>
+        </message>
+        <message>
+            <source>The backup drive is busy. Try again in a few minutes.</source>
+            <translation>बॅकअप ड्राइव्ह व्यस्त आहे. काही मिनिटांनी पुन्हा प्रयत्न करा.</translation>
+        </message>
+        <message>
+            <source>The backup drive couldn't be read.</source>
+            <translation>बॅकअप ड्राइव्ह वाचता आला नाही.</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>आता</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minute(s) ago</source>
+            <translation>
+                <numerusform>%n मिनिटापूर्वी</numerusform>
+                <numerusform>%n मिनिटांपूर्वी</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n hour(s) ago</source>
+            <translation>
+                <numerusform>%n तासापूर्वी</numerusform>
+                <numerusform>%n तासांपूर्वी</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>काल</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n day(s) ago</source>
+            <translation>
+                <numerusform>%n दिवसापूर्वी</numerusform>
+                <numerusform>%n दिवसांपूर्वी</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n week(s) ago</source>
+            <translation>
+                <numerusform>%n आठवड्यापूर्वी</numerusform>
+                <numerusform>%n आठवड्यांपूर्वी</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n month(s) ago</source>
+            <translation>
+                <numerusform>%n महिन्यापूर्वी</numerusform>
+                <numerusform>%n महिन्यांपूर्वी</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n year(s) ago</source>
+            <translation>
+                <numerusform>%n वर्षापूर्वी</numerusform>
+                <numerusform>%n वर्षांपूर्वी</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Your backup drive keeps one each day.</source>
+            <translation>तुमचा बॅकअप ड्राइव्ह दररोज एक ठेवतो.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one every 15 minutes that a file has changed.</source>
+            <translation>फाइल बदललेल्या प्रत्येक 15 मिनिटांसाठी रिवाइंड एक जतन करते.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each day that a file has changed.</source>
+            <translation>फाइल बदललेल्या प्रत्येक दिवसासाठी रिवाइंड एक जतन करते.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each hour that a file has changed.</source>
+            <translation>फाइल बदललेल्या प्रत्येक तासासाठी रिवाइंड एक जतन करते.</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Backup isn't installed.</source>
+            <translation>बॅकअप इंस्टॉल केलेला नाही.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be opened.</source>
+            <translation>ती आवृत्ती उघडता आली नाही.</translation>
+        </message>
+        <message>
+            <source>The copy couldn't be made.</source>
+            <translation>प्रत बनवता आली नाही.</translation>
+        </message>
+        <message>
+            <source>Copy made: %1</source>
+            <translation>प्रत बनवली: %1</translation>
+        </message>
+        <message>
+            <source>Today's version couldn't be kept, so nothing was put back.</source>
+            <translation>आजची आवृत्ती ठेवता आली नाही, म्हणून काहीही परत ठेवले नाही.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be put back.</source>
+            <translation>ती आवृत्ती परत ठेवता आली नाही.</translation>
+        </message>
+        <message>
+            <source>%1 is back to how it was %2.</source>
+            <translation>%1 पुन्हा %2 होते तसे झाले आहे.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindBar</name>
+        <message>
+            <source>This is the folder as it is now. Nothing here can be changed while Rewind is open.</source>
+            <translation>हा फोल्डर आत्ता जसा आहे तसा आहे. रिवाइंड उघडे असताना इथे काहीही बदलता येत नाही.</translation>
+        </message>
+        <message>
+            <source>This is how the folder was. Nothing here can be changed.</source>
+            <translation>हा फोल्डर पूर्वी असा होता. इथे काहीही बदलता येत नाही.</translation>
+        </message>
+        <message>
+            <source>Back to now</source>
+            <translation>आत्ताच्या स्थितीवर परत</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindDock</name>
+        <message>
+            <source>Drag the timeline back to see earlier versions.</source>
+            <translation>आधीच्या आवृत्त्या पाहण्यासाठी टाइमलाइन मागे ओढा.</translation>
+        </message>
+        <message>
+            <source>Pick a file to put it back.</source>
+            <translation>परत ठेवण्यासाठी फाइल निवडा.</translation>
+        </message>
+        <message>
+            <source>%1 comes back to this folder.</source>
+            <translation>%1 या फोल्डरमध्ये परत येते.</translation>
+        </message>
+        <message>
+            <source>%1 is the same now as it was then.</source>
+            <translation>%1 आता तेव्हा होती तशीच आहे.</translation>
+        </message>
+        <message>
+            <source>%1 can come back as a copy from %2.</source>
+            <translation>%1 %2 पासून प्रत म्हणून परत येऊ शकते.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version is kept in Rewind.</source>
+            <translation>%1 %2 होती तशी परत जाते. आजची आवृत्ती रिवाइंडमध्ये ठेवली जाते.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version goes to the Recycle Bin.</source>
+            <translation>%1 %2 होती तशी परत जाते. आजची आवृत्ती रीसायकल बिनमध्ये जाते.</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>टाइमलाइन</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>प्रत म्हणून परत ठेवा</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>परत ठेवा</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindFolder</name>
+        <message>
+            <source>This folder wasn't in that backup.</source>
+            <translation>हा फोल्डर त्या बॅकअपमध्ये नव्हता.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindView</name>
+        <message>
+            <source>Deleted since</source>
+            <translation>तेव्हापासून हटवलेले</translation>
+        </message>
+        <message>
+            <source>Different from now</source>
+            <translation>आतापेक्षा वेगळे</translation>
+        </message>
+        <message>
+            <source>This folder was empty then.</source>
+            <translation>तेव्हा हा फोल्डर रिकामा होता.</translation>
         </message>
     </context>
     <context>

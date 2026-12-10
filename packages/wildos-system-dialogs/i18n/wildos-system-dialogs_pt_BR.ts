@@ -91,6 +91,10 @@
             <source>Approve on your phone</source>
             <translation>Aprove no seu telefone</translation>
         </message>
+        <message>
+            <source>Touch your security key.</source>
+            <translation>Toque na sua chave de segurança.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -709,6 +713,22 @@
         <message>
             <source>No</source>
             <translation>Não</translation>
+        </message>
+        <message>
+            <source>Your password or PIN (%1)</source>
+            <translation>Sua senha ou PIN (%1)</translation>
+        </message>
+        <message>
+            <source>Password or PIN for %1</source>
+            <translation>Senha ou PIN de %1</translation>
+        </message>
+        <message>
+            <source>Administrator password or PIN (%1)</source>
+            <translation>Senha ou PIN de administrador (%1)</translation>
+        </message>
+        <message>
+            <source>Or plug in your security key, leave this empty and select Yes.</source>
+            <translation>Ou conecte sua chave de segurança, deixe isto em branco e selecione Sim.</translation>
         </message>
     </context>
     <context>

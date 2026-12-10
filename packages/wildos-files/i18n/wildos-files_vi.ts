@@ -98,6 +98,10 @@
             <source>Details</source>
             <translation>Chi tiết</translation>
         </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Tua lại</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -171,6 +175,13 @@
         <message>
             <source>Created</source>
             <translation>Ngày tạo</translation>
+        </message>
+    </context>
+    <context>
+        <name>DetailsView</name>
+        <message>
+            <source>Select all</source>
+            <translation>Chọn tất cả</translation>
         </message>
     </context>
     <context>
@@ -278,6 +289,18 @@
             <source>Type the address as \\computer\folder, such as \\nas\Media</source>
             <translation>Nhập địa chỉ theo dạng \\computer\folder, ví dụ \\nas\Media</translation>
         </message>
+        <message>
+            <source>Disc image</source>
+            <translation>Ảnh đĩa</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. Check that you can read it, then try again.</source>
+            <translation>Không mở được ảnh đĩa này. Hãy kiểm tra bạn có quyền đọc nó, rồi thử lại.</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
+            <translation>Không mở được ảnh đĩa này. Có thể nó bị hỏng, hoặc không phải loại ảnh đĩa Wild OS đọc được.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -307,11 +330,11 @@
         </message>
         <message>
             <source>Select Continue to open it as an administrator. You will be asked for your password.</source>
-            <translation type="unfinished" />
+            <translation>Chọn Tiếp tục để mở với quyền quản trị viên. Bạn sẽ được hỏi mật khẩu.</translation>
         </message>
         <message>
             <source>Continue</source>
-            <translation type="unfinished">Tiếp tục</translation>
+            <translation>Tiếp tục</translation>
         </message>
     </context>
     <context>
@@ -371,34 +394,6 @@
         <message>
             <source>Network sharing did not change. Your account may need to be allowed to share folders (the sambashare group).</source>
             <translation>Chia sẻ qua mạng không thay đổi. Tài khoản của bạn có thể cần được phép chia sẻ thư mục (nhóm sambashare).</translation>
-        </message>
-        <message>
-            <source>%1, changed %2</source>
-            <translation>%1, đã thay đổi %2</translation>
-        </message>
-        <message>
-            <source>Restore this version?</source>
-            <translation>Khôi phục phiên bản này?</translation>
-        </message>
-        <message>
-            <source>%1 will be replaced with the earlier copy. You cannot undo this.</source>
-            <translation>%1 sẽ được thay bằng bản sao trước đó. Bạn không thể hoàn tác thao tác này.</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>Khôi phục</translation>
-        </message>
-        <message>
-            <source>restore this</source>
-            <translation>khôi phục mục này</translation>
-        </message>
-        <message>
-            <source>Copy made: %1</source>
-            <translation>Đã tạo bản sao: %1</translation>
-        </message>
-        <message>
-            <source>copy this</source>
-            <translation>sao chép mục này</translation>
         </message>
         <message>
             <source>A name cannot contain /. Try a different name.</source>
@@ -756,6 +751,42 @@
             <source>Open in safe box</source>
             <translation>Mở trong hộp an toàn</translation>
         </message>
+        <message>
+            <source>PC nearby…</source>
+            <translation>PC ở gần…</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the device is connected with Send files on.</source>
+            <translation>Chưa gửi được tệp. Hãy kiểm tra thiết bị đã kết nối và đang bật Gửi tệp.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Only files on this PC can be sent.</source>
+            <translation>Một số tệp chưa được gửi. Chỉ có thể gửi các tệp trên PC này.</translation>
+        </message>
+        <message>
+            <source>Redo move</source>
+            <translation>Làm lại di chuyển</translation>
+        </message>
+        <message>
+            <source>Redo copy</source>
+            <translation>Làm lại sao chép</translation>
+        </message>
+        <message>
+            <source>Redo rename</source>
+            <translation>Làm lại đổi tên</translation>
+        </message>
+        <message>
+            <source>Redo delete</source>
+            <translation>Làm lại xóa</translation>
+        </message>
+        <message>
+            <source>Redo new folder</source>
+            <translation>Làm lại thư mục mới</translation>
+        </message>
+        <message>
+            <source>Redo</source>
+            <translation>Làm lại</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1079,6 +1110,130 @@
             <source>Disconnect</source>
             <translation>Ngắt kết nối</translation>
         </message>
+        <message>
+            <source>Saved versions of %1</source>
+            <translation>Các phiên bản đã lưu của %1</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Hiện tại</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>Khôi phục thành bản sao</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>Khôi phục</translation>
+        </message>
+        <message>
+            <source>Looking on the backup drive…</source>
+            <translation>Đang tìm trên ổ sao lưu…</translation>
+        </message>
+        <message>
+            <source>No earlier versions yet.</source>
+            <translation>Chưa có phiên bản cũ hơn.</translation>
+        </message>
+        <message>
+            <source>Item check boxes</source>
+            <translation>Hộp kiểm mục</translation>
+        </message>
+        <message>
+            <source>Group by</source>
+            <translation>Nhóm theo</translation>
+        </message>
+        <message>
+            <source>(None)</source>
+            <translation>(Không)</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Tên</translation>
+        </message>
+        <message>
+            <source>Date modified</source>
+            <translation>Ngày sửa đổi</translation>
+        </message>
+        <message>
+            <source>Type</source>
+            <translation>Loại</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>Kích thước</translation>
+        </message>
+        <message>
+            <source>Apply to all folders</source>
+            <translation>Áp dụng cho mọi thư mục</translation>
+        </message>
+        <message>
+            <source>Reset all folders</source>
+            <translation>Đặt lại mọi thư mục</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>Quyền riêng tư</translation>
+        </message>
+        <message>
+            <source>Show recently used files</source>
+            <translation>Hiện tệp dùng gần đây</translation>
+        </message>
+        <message>
+            <source>Show frequently used folders</source>
+            <translation>Hiện thư mục hay dùng</translation>
+        </message>
+        <message>
+            <source>Clear Files history</source>
+            <translation>Xóa lịch sử Tệp</translation>
+        </message>
+        <message>
+            <source>Mount</source>
+            <translation>Gắn kết</translation>
+        </message>
+        <message>
+            <source>Remove from Favourites</source>
+            <translation>Xóa khỏi Mục yêu thích</translation>
+        </message>
+        <message>
+            <source>Add to Favourites</source>
+            <translation>Thêm vào Mục yêu thích</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Tua lại</translation>
+        </message>
+        <message>
+            <source>Open file location</source>
+            <translation>Mở vị trí tệp</translation>
+        </message>
+        <message>
+            <source>Remove from list</source>
+            <translation>Xóa khỏi danh sách</translation>
+        </message>
+        <message>
+            <source>Unpin from Quick access</source>
+            <translation>Bỏ ghim khỏi Truy cập nhanh</translation>
+        </message>
+        <message>
+            <source>Pin to Quick access</source>
+            <translation>Ghim vào Truy cập nhanh</translation>
+        </message>
+        <message>
+            <source>Remove from Quick access</source>
+            <translation>Xóa khỏi Truy cập nhanh</translation>
+        </message>
+        <message>
+            <source>Clear Files history?</source>
+            <translation>Xóa lịch sử Tệp?</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
+            <translation>Trang chủ sẽ quên các tệp bạn mở gần đây và các thư mục bạn mở nhiều nhất. Các tệp đề xuất trong Bắt đầu cũng bị xóa. Tệp và mục yêu thích của bạn vẫn giữ nguyên.</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Xóa</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>
@@ -1220,15 +1375,115 @@
         </message>
         <message>
             <source>Administrator</source>
-            <translation type="unfinished" />
+            <translation>Quản trị viên</translation>
         </message>
         <message>
             <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation type="unfinished" />
+            <translation>Bạn đã mở thư mục này với quyền quản trị viên. Mọi thay đổi ở đây sẽ thay đổi chính Wild OS, nên hãy cẩn thận.</translation>
         </message>
         <message>
             <source>Network drive</source>
             <translation>Ổ đĩa mạng</translation>
+        </message>
+        <message>
+            <source>Date created</source>
+            <translation>Ngày tạo</translation>
+        </message>
+        <message>
+            <source>Dimensions</source>
+            <translation>Kích thước ảnh</translation>
+        </message>
+        <message>
+            <source>Length</source>
+            <translation>Thời lượng</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>Tác giả</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Hôm nay</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Hôm qua</translation>
+        </message>
+        <message>
+            <source>Earlier this week</source>
+            <translation>Đầu tuần này</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>Tuần trước</translation>
+        </message>
+        <message>
+            <source>Earlier this month</source>
+            <translation>Đầu tháng này</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>Tháng trước</translation>
+        </message>
+        <message>
+            <source>Earlier this year</source>
+            <translation>Đầu năm nay</translation>
+        </message>
+        <message>
+            <source>A long time ago</source>
+            <translation>Đã lâu</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>Trống</translation>
+        </message>
+        <message>
+            <source>Tiny (under 16 KB)</source>
+            <translation>Rất nhỏ (dưới 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>Nhỏ (16 KB đến 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>Vừa (1 đến 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>Lớn (128 MB đến 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>Rất lớn (1 đến 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>Khổng lồ (trên 4 GB)</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Khác</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Ngày</translation>
+        </message>
+        <message>
+            <source>File location</source>
+            <translation>Vị trí tệp</translation>
+        </message>
+        <message>
+            <source>Folders</source>
+            <translation>Thư mục</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>Mục yêu thích</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Gần đây</translation>
         </message>
     </context>
     <context>
@@ -1471,10 +1726,28 @@
         </message>
     </context>
     <context>
+        <name>GroupHeader</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+    </context>
+    <context>
         <name>ImageProviders</name>
         <message>
             <source>No preview</source>
             <translation>Không có bản xem trước</translation>
+        </message>
+    </context>
+    <context>
+        <name>ItemCheck</name>
+        <message>
+            <source>Select %1</source>
+            <translation>Chọn %1</translation>
         </message>
     </context>
     <context>
@@ -1535,6 +1808,21 @@
         </message>
     </context>
     <context>
+        <name>LinkedDevices</name>
+        <message>
+            <source>Phone</source>
+            <translation>Điện thoại</translation>
+        </message>
+        <message>
+            <source>PC</source>
+            <translation>PC</translation>
+        </message>
+        <message>
+            <source>%1 (not connected)</source>
+            <translation>%1 (chưa kết nối)</translation>
+        </message>
+    </context>
+    <context>
         <name>MapDriveDialog</name>
         <message>
             <source>Map network drive</source>
@@ -1590,6 +1878,29 @@
         <message>
             <source>Search</source>
             <translation>Tìm kiếm</translation>
+        </message>
+    </context>
+    <context>
+        <name>NearbyDialog</name>
+        <message>
+            <source>Send to a PC nearby</source>
+            <translation>Gửi tới PC ở gần</translation>
+        </message>
+        <message>
+            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>Các PC Wild OS trong mạng này chưa liên kết với PC này. PC kia sẽ hỏi trước khi nhận bất cứ thứ gì.</translation>
+        </message>
+        <message>
+            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
+            <translation>Đang tìm PC ở gần. Cả hai cần chạy Wild OS và đều đánh dấu mạng này là Riêng tư.</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Gửi</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Hủy</translation>
         </message>
     </context>
     <context>
@@ -1655,7 +1966,7 @@
         </message>
         <message>
             <source>Phone</source>
-            <translation type="unfinished" />
+            <translation>Điện thoại</translation>
         </message>
     </context>
     <context>
@@ -1717,10 +2028,6 @@
         <message>
             <source>Details</source>
             <translation>Chi tiết</translation>
-        </message>
-        <message>
-            <source>Previous versions</source>
-            <translation>Phiên bản trước</translation>
         </message>
         <message>
             <source>Name</source>
@@ -1867,40 +2174,27 @@
             <translation>Tệp này không có chi tiết nào khác, chẳng hạn tác giả hoặc máy ảnh.</translation>
         </message>
         <message>
-            <source>Earlier copies kept by the drive's snapshots, newest first.</source>
-            <translation>Các bản sao trước đó do ảnh chụp nhanh của ổ đĩa lưu giữ, mới nhất trước.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Mở</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>Khôi phục</translation>
-        </message>
-        <message>
-            <source>No previous versions</source>
-            <translation>Không có phiên bản trước</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this folder. Make a copy now to keep one by hand.</source>
-            <translation>Ổ đĩa này không lưu ảnh chụp nhanh nên không có bản sao trước của thư mục này. Hãy tạo một bản sao ngay để tự giữ một bản.</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this file. Make a copy now to keep one by hand.</source>
-            <translation>Ổ đĩa này không lưu ảnh chụp nhanh nên không có bản sao trước của tệp này. Hãy tạo một bản sao ngay để tự giữ một bản.</translation>
-        </message>
-        <message>
-            <source>Make a copy now</source>
-            <translation>Tạo bản sao ngay</translation>
-        </message>
-        <message>
             <source>Cancel</source>
             <translation>Hủy</translation>
         </message>
         <message>
             <source>OK</source>
             <translation>OK</translation>
+        </message>
+    </context>
+    <context>
+        <name>QuickAccess</name>
+        <message>
+            <source>Quick access</source>
+            <translation>Truy cập nhanh</translation>
+        </message>
+        <message>
+            <source>Files you open will show here, and files you add to Favourites from their menu.</source>
+            <translation>Các tệp bạn mở sẽ hiện ở đây, cùng các tệp bạn thêm vào Mục yêu thích từ menu của chúng.</translation>
+        </message>
+        <message>
+            <source>Files you add to Favourites from their menu will show here.</source>
+            <translation>Các tệp bạn thêm vào Mục yêu thích từ menu của chúng sẽ hiện ở đây.</translation>
         </message>
     </context>
     <context>
@@ -1990,6 +2284,197 @@
         <message>
             <source>New name</source>
             <translation>Tên mới</translation>
+        </message>
+    </context>
+    <context>
+        <name>Rewind</name>
+        <message>
+            <source>Plug in your backup drive to go back this far.</source>
+            <translation>Hãy cắm ổ sao lưu để quay lại xa đến mức này.</translation>
+        </message>
+        <message>
+            <source>Open Backup and type its password to go back this far.</source>
+            <translation>Hãy mở Sao lưu và nhập mật khẩu để quay lại xa đến mức này.</translation>
+        </message>
+        <message>
+            <source>The backup drive is busy. Try again in a few minutes.</source>
+            <translation>Ổ sao lưu đang bận. Hãy thử lại sau vài phút.</translation>
+        </message>
+        <message>
+            <source>The backup drive couldn't be read.</source>
+            <translation>Không đọc được ổ sao lưu.</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Hiện tại</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minute(s) ago</source>
+            <translation>
+                <numerusform>%n phút trước</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n hour(s) ago</source>
+            <translation>
+                <numerusform>%n giờ trước</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Hôm qua</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n day(s) ago</source>
+            <translation>
+                <numerusform>%n ngày trước</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n week(s) ago</source>
+            <translation>
+                <numerusform>%n tuần trước</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n month(s) ago</source>
+            <translation>
+                <numerusform>%n tháng trước</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n year(s) ago</source>
+            <translation>
+                <numerusform>%n năm trước</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Your backup drive keeps one each day.</source>
+            <translation>Ổ sao lưu của bạn giữ một bản mỗi ngày.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one every 15 minutes that a file has changed.</source>
+            <translation>Tua lại lưu một bản sau mỗi 15 phút tệp có thay đổi.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each day that a file has changed.</source>
+            <translation>Tua lại lưu một bản cho mỗi ngày tệp có thay đổi.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each hour that a file has changed.</source>
+            <translation>Tua lại lưu một bản cho mỗi giờ tệp có thay đổi.</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Backup isn't installed.</source>
+            <translation>Chưa cài đặt Sao lưu.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be opened.</source>
+            <translation>Không mở được phiên bản đó.</translation>
+        </message>
+        <message>
+            <source>The copy couldn't be made.</source>
+            <translation>Không tạo được bản sao.</translation>
+        </message>
+        <message>
+            <source>Copy made: %1</source>
+            <translation>Đã tạo bản sao: %1</translation>
+        </message>
+        <message>
+            <source>Today's version couldn't be kept, so nothing was put back.</source>
+            <translation>Không giữ được phiên bản hôm nay nên chưa khôi phục gì.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be put back.</source>
+            <translation>Không khôi phục được phiên bản đó.</translation>
+        </message>
+        <message>
+            <source>%1 is back to how it was %2.</source>
+            <translation>%1 đã trở về như %2.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindBar</name>
+        <message>
+            <source>This is the folder as it is now. Nothing here can be changed while Rewind is open.</source>
+            <translation>Đây là thư mục ở hiện tại. Không thể thay đổi gì ở đây khi Tua lại đang mở.</translation>
+        </message>
+        <message>
+            <source>This is how the folder was. Nothing here can be changed.</source>
+            <translation>Đây là thư mục như trước kia. Không thể thay đổi gì ở đây.</translation>
+        </message>
+        <message>
+            <source>Back to now</source>
+            <translation>Về hiện tại</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindDock</name>
+        <message>
+            <source>Drag the timeline back to see earlier versions.</source>
+            <translation>Kéo dòng thời gian lùi lại để xem các phiên bản cũ hơn.</translation>
+        </message>
+        <message>
+            <source>Pick a file to put it back.</source>
+            <translation>Chọn một tệp để khôi phục.</translation>
+        </message>
+        <message>
+            <source>%1 comes back to this folder.</source>
+            <translation>%1 sẽ quay lại thư mục này.</translation>
+        </message>
+        <message>
+            <source>%1 is the same now as it was then.</source>
+            <translation>%1 hiện giống hệt như lúc đó.</translation>
+        </message>
+        <message>
+            <source>%1 can come back as a copy from %2.</source>
+            <translation>%1 có thể quay lại dưới dạng bản sao từ %2.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version is kept in Rewind.</source>
+            <translation>%1 trở về như %2. Phiên bản hôm nay được giữ trong Tua lại.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version goes to the Recycle Bin.</source>
+            <translation>%1 trở về như %2. Phiên bản hôm nay được chuyển vào Thùng rác.</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>Dòng thời gian</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>Khôi phục thành bản sao</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>Khôi phục</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindFolder</name>
+        <message>
+            <source>This folder wasn't in that backup.</source>
+            <translation>Thư mục này không có trong bản sao lưu đó.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindView</name>
+        <message>
+            <source>Deleted since</source>
+            <translation>Đã xóa từ đó</translation>
+        </message>
+        <message>
+            <source>Different from now</source>
+            <translation>Khác với hiện tại</translation>
+        </message>
+        <message>
+            <source>This folder was empty then.</source>
+            <translation>Thư mục này lúc đó trống.</translation>
         </message>
     </context>
     <context>

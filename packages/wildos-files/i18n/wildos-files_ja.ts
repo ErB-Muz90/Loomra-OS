@@ -98,6 +98,10 @@
             <source>Details</source>
             <translation>詳細</translation>
         </message>
+        <message>
+            <source>Rewind</source>
+            <translation>巻き戻し</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -171,6 +175,13 @@
         <message>
             <source>Created</source>
             <translation>作成日時</translation>
+        </message>
+    </context>
+    <context>
+        <name>DetailsView</name>
+        <message>
+            <source>Select all</source>
+            <translation>すべて選択</translation>
         </message>
     </context>
     <context>
@@ -278,6 +289,18 @@
             <source>Type the address as \\computer\folder, such as \\nas\Media</source>
             <translation>アドレスは \\computer\folder の形式で入力してください (例: \\nas\Media)</translation>
         </message>
+        <message>
+            <source>Disc image</source>
+            <translation>ディスク イメージ</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. Check that you can read it, then try again.</source>
+            <translation>このディスク イメージを開けませんでした。読み取り権限があるか確認して、もう一度お試しください。</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
+            <translation>このディスク イメージを開けませんでした。破損しているか、Wild OS が読み取れない種類のディスク イメージの可能性があります。</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -307,11 +330,11 @@
         </message>
         <message>
             <source>Select Continue to open it as an administrator. You will be asked for your password.</source>
-            <translation type="unfinished" />
+            <translation>[続行] を選択すると、管理者として開きます。パスワードの入力を求められます。</translation>
         </message>
         <message>
             <source>Continue</source>
-            <translation type="unfinished">続行</translation>
+            <translation>続行</translation>
         </message>
     </context>
     <context>
@@ -371,34 +394,6 @@
         <message>
             <source>Network sharing did not change. Your account may need to be allowed to share folders (the sambashare group).</source>
             <translation>ネットワーク共有は変更されませんでした。フォルダーを共有するには、アカウントの許可が必要な場合があります (sambashare グループ)。</translation>
-        </message>
-        <message>
-            <source>%1, changed %2</source>
-            <translation>%1、%2 に変更</translation>
-        </message>
-        <message>
-            <source>Restore this version?</source>
-            <translation>このバージョンを復元しますか?</translation>
-        </message>
-        <message>
-            <source>%1 will be replaced with the earlier copy. You cannot undo this.</source>
-            <translation>%1 は以前のコピーで置き換えられます。この操作は元に戻せません。</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>復元</translation>
-        </message>
-        <message>
-            <source>restore this</source>
-            <translation>これを復元する</translation>
-        </message>
-        <message>
-            <source>Copy made: %1</source>
-            <translation>コピーを作成しました: %1</translation>
-        </message>
-        <message>
-            <source>copy this</source>
-            <translation>これをコピーする</translation>
         </message>
         <message>
             <source>A name cannot contain /. Try a different name.</source>
@@ -756,6 +751,42 @@
             <source>Open in safe box</source>
             <translation>セーフ ボックスで開く</translation>
         </message>
+        <message>
+            <source>PC nearby…</source>
+            <translation>近くの PC…</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the device is connected with Send files on.</source>
+            <translation>ファイルは送信されませんでした。デバイスが接続され、ファイルの送信がオンになっているか確認してください。</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Only files on this PC can be sent.</source>
+            <translation>一部のファイルは送信されませんでした。送信できるのはこの PC 上のファイルのみです。</translation>
+        </message>
+        <message>
+            <source>Redo move</source>
+            <translation>移動をやり直す</translation>
+        </message>
+        <message>
+            <source>Redo copy</source>
+            <translation>コピーをやり直す</translation>
+        </message>
+        <message>
+            <source>Redo rename</source>
+            <translation>名前の変更をやり直す</translation>
+        </message>
+        <message>
+            <source>Redo delete</source>
+            <translation>削除をやり直す</translation>
+        </message>
+        <message>
+            <source>Redo new folder</source>
+            <translation>新しいフォルダーをやり直す</translation>
+        </message>
+        <message>
+            <source>Redo</source>
+            <translation>やり直し</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1079,6 +1110,130 @@
             <source>Disconnect</source>
             <translation>切断</translation>
         </message>
+        <message>
+            <source>Saved versions of %1</source>
+            <translation>%1 の保存されたバージョン</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>現在</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>コピーとして戻す</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>戻す</translation>
+        </message>
+        <message>
+            <source>Looking on the backup drive…</source>
+            <translation>バックアップ ドライブを確認しています…</translation>
+        </message>
+        <message>
+            <source>No earlier versions yet.</source>
+            <translation>以前のバージョンはまだありません。</translation>
+        </message>
+        <message>
+            <source>Item check boxes</source>
+            <translation>項目チェック ボックス</translation>
+        </message>
+        <message>
+            <source>Group by</source>
+            <translation>グループ化</translation>
+        </message>
+        <message>
+            <source>(None)</source>
+            <translation>(なし)</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>名前</translation>
+        </message>
+        <message>
+            <source>Date modified</source>
+            <translation>更新日時</translation>
+        </message>
+        <message>
+            <source>Type</source>
+            <translation>種類</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>サイズ</translation>
+        </message>
+        <message>
+            <source>Apply to all folders</source>
+            <translation>すべてのフォルダーに適用</translation>
+        </message>
+        <message>
+            <source>Reset all folders</source>
+            <translation>すべてのフォルダーをリセット</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>プライバシー</translation>
+        </message>
+        <message>
+            <source>Show recently used files</source>
+            <translation>最近使用したファイルを表示する</translation>
+        </message>
+        <message>
+            <source>Show frequently used folders</source>
+            <translation>よく使うフォルダーを表示する</translation>
+        </message>
+        <message>
+            <source>Clear Files history</source>
+            <translation>ファイルの履歴を消去</translation>
+        </message>
+        <message>
+            <source>Mount</source>
+            <translation>マウント</translation>
+        </message>
+        <message>
+            <source>Remove from Favourites</source>
+            <translation>お気に入りから削除</translation>
+        </message>
+        <message>
+            <source>Add to Favourites</source>
+            <translation>お気に入りに追加</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>巻き戻し</translation>
+        </message>
+        <message>
+            <source>Open file location</source>
+            <translation>ファイルの場所を開く</translation>
+        </message>
+        <message>
+            <source>Remove from list</source>
+            <translation>一覧から削除</translation>
+        </message>
+        <message>
+            <source>Unpin from Quick access</source>
+            <translation>クイック アクセスからピン留めを外す</translation>
+        </message>
+        <message>
+            <source>Pin to Quick access</source>
+            <translation>クイック アクセスにピン留めする</translation>
+        </message>
+        <message>
+            <source>Remove from Quick access</source>
+            <translation>クイック アクセスから削除</translation>
+        </message>
+        <message>
+            <source>Clear Files history?</source>
+            <translation>ファイルの履歴を消去しますか?</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
+            <translation>ホームから、最近開いたファイルとよく開くフォルダーの記録が消去されます。スタートのおすすめファイルも消去されます。ファイルとお気に入りはそのまま残ります。</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>消去</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>
@@ -1220,15 +1375,115 @@
         </message>
         <message>
             <source>Administrator</source>
-            <translation type="unfinished" />
+            <translation>管理者</translation>
         </message>
         <message>
             <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation type="unfinished" />
+            <translation>このフォルダーを管理者として開いています。ここでの変更は Wild OS 自体に影響するため、注意してください。</translation>
         </message>
         <message>
             <source>Network drive</source>
             <translation>ネットワーク ドライブ</translation>
+        </message>
+        <message>
+            <source>Date created</source>
+            <translation>作成日時</translation>
+        </message>
+        <message>
+            <source>Dimensions</source>
+            <translation>大きさ</translation>
+        </message>
+        <message>
+            <source>Length</source>
+            <translation>長さ</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>作成者</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>今日</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>昨日</translation>
+        </message>
+        <message>
+            <source>Earlier this week</source>
+            <translation>今週の前半</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>先週</translation>
+        </message>
+        <message>
+            <source>Earlier this month</source>
+            <translation>今月の前半</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>先月</translation>
+        </message>
+        <message>
+            <source>Earlier this year</source>
+            <translation>今年の前半</translation>
+        </message>
+        <message>
+            <source>A long time ago</source>
+            <translation>だいぶ前</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>空</translation>
+        </message>
+        <message>
+            <source>Tiny (under 16 KB)</source>
+            <translation>極小 (16 KB 未満)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>小 (16 KB ～ 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>中 (1 ～ 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>大 (128 MB ～ 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>特大 (1 ～ 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>巨大 (4 GB 超)</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>その他</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>日付</translation>
+        </message>
+        <message>
+            <source>File location</source>
+            <translation>ファイルの場所</translation>
+        </message>
+        <message>
+            <source>Folders</source>
+            <translation>フォルダー</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>お気に入り</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>最近使用した項目</translation>
         </message>
     </context>
     <context>
@@ -1471,10 +1726,28 @@
         </message>
     </context>
     <context>
+        <name>GroupHeader</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1、%2</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+    </context>
+    <context>
         <name>ImageProviders</name>
         <message>
             <source>No preview</source>
             <translation>プレビューなし</translation>
+        </message>
+    </context>
+    <context>
+        <name>ItemCheck</name>
+        <message>
+            <source>Select %1</source>
+            <translation>%1 を選択</translation>
         </message>
     </context>
     <context>
@@ -1535,6 +1808,21 @@
         </message>
     </context>
     <context>
+        <name>LinkedDevices</name>
+        <message>
+            <source>Phone</source>
+            <translation>スマートフォン</translation>
+        </message>
+        <message>
+            <source>PC</source>
+            <translation>PC</translation>
+        </message>
+        <message>
+            <source>%1 (not connected)</source>
+            <translation>%1 (未接続)</translation>
+        </message>
+    </context>
+    <context>
         <name>MapDriveDialog</name>
         <message>
             <source>Map network drive</source>
@@ -1590,6 +1878,29 @@
         <message>
             <source>Search</source>
             <translation>検索</translation>
+        </message>
+    </context>
+    <context>
+        <name>NearbyDialog</name>
+        <message>
+            <source>Send to a PC nearby</source>
+            <translation>近くの PC に送信</translation>
+        </message>
+        <message>
+            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>このネットワーク上にある、この PC とリンクされていない Wild OS PC です。受信側の PC で受け取る前に確認されます。</translation>
+        </message>
+        <message>
+            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
+            <translation>近くの PC を探しています。両方に Wild OS が必要で、このネットワークを両方でホームに設定している必要があります。</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>送信</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>キャンセル</translation>
         </message>
     </context>
     <context>
@@ -1655,7 +1966,7 @@
         </message>
         <message>
             <source>Phone</source>
-            <translation type="unfinished" />
+            <translation>スマートフォン</translation>
         </message>
     </context>
     <context>
@@ -1717,10 +2028,6 @@
         <message>
             <source>Details</source>
             <translation>詳細</translation>
-        </message>
-        <message>
-            <source>Previous versions</source>
-            <translation>以前のバージョン</translation>
         </message>
         <message>
             <source>Name</source>
@@ -1867,40 +2174,27 @@
             <translation>このファイルには、作成者やカメラなどの他の詳細情報は含まれていません。</translation>
         </message>
         <message>
-            <source>Earlier copies kept by the drive's snapshots, newest first.</source>
-            <translation>ドライブのスナップショットに保存された以前のコピーです。新しい順に表示されます。</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>開く</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>復元</translation>
-        </message>
-        <message>
-            <source>No previous versions</source>
-            <translation>以前のバージョンはありません</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this folder. Make a copy now to keep one by hand.</source>
-            <translation>このドライブはスナップショットを保持しないため、このフォルダーの以前のコピーはありません。今すぐコピーを作成すると、手動で保存できます。</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this file. Make a copy now to keep one by hand.</source>
-            <translation>このドライブはスナップショットを保持しないため、このファイルの以前のコピーはありません。今すぐコピーを作成すると、手動で保存できます。</translation>
-        </message>
-        <message>
-            <source>Make a copy now</source>
-            <translation>今すぐコピーを作成</translation>
-        </message>
-        <message>
             <source>Cancel</source>
             <translation>キャンセル</translation>
         </message>
         <message>
             <source>OK</source>
             <translation>OK</translation>
+        </message>
+    </context>
+    <context>
+        <name>QuickAccess</name>
+        <message>
+            <source>Quick access</source>
+            <translation>クイック アクセス</translation>
+        </message>
+        <message>
+            <source>Files you open will show here, and files you add to Favourites from their menu.</source>
+            <translation>開いたファイルや、メニューからお気に入りに追加したファイルがここに表示されます。</translation>
+        </message>
+        <message>
+            <source>Files you add to Favourites from their menu will show here.</source>
+            <translation>メニューからお気に入りに追加したファイルがここに表示されます。</translation>
         </message>
     </context>
     <context>
@@ -1990,6 +2284,197 @@
         <message>
             <source>New name</source>
             <translation>新しい名前</translation>
+        </message>
+    </context>
+    <context>
+        <name>Rewind</name>
+        <message>
+            <source>Plug in your backup drive to go back this far.</source>
+            <translation>ここまで戻るには、バックアップ ドライブを接続してください。</translation>
+        </message>
+        <message>
+            <source>Open Backup and type its password to go back this far.</source>
+            <translation>ここまで戻るには、バックアップを開いてパスワードを入力してください。</translation>
+        </message>
+        <message>
+            <source>The backup drive is busy. Try again in a few minutes.</source>
+            <translation>バックアップ ドライブは使用中です。数分後にもう一度お試しください。</translation>
+        </message>
+        <message>
+            <source>The backup drive couldn't be read.</source>
+            <translation>バックアップ ドライブを読み取れませんでした。</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>現在</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minute(s) ago</source>
+            <translation>
+                <numerusform>%n 分前</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n hour(s) ago</source>
+            <translation>
+                <numerusform>%n 時間前</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>昨日</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n day(s) ago</source>
+            <translation>
+                <numerusform>%n 日前</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n week(s) ago</source>
+            <translation>
+                <numerusform>%n 週間前</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n month(s) ago</source>
+            <translation>
+                <numerusform>%n か月前</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n year(s) ago</source>
+            <translation>
+                <numerusform>%n 年前</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Your backup drive keeps one each day.</source>
+            <translation>バックアップ ドライブには 1 日 1 つずつ保存されます。</translation>
+        </message>
+        <message>
+            <source>Rewind saves one every 15 minutes that a file has changed.</source>
+            <translation>巻き戻しは、ファイルが変更されると 15 分ごとに 1 つ保存します。</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each day that a file has changed.</source>
+            <translation>巻き戻しは、ファイルが変更された日ごとに 1 つ保存します。</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each hour that a file has changed.</source>
+            <translation>巻き戻しは、ファイルが変更されると 1 時間ごとに 1 つ保存します。</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Backup isn't installed.</source>
+            <translation>バックアップがインストールされていません。</translation>
+        </message>
+        <message>
+            <source>That version couldn't be opened.</source>
+            <translation>そのバージョンを開けませんでした。</translation>
+        </message>
+        <message>
+            <source>The copy couldn't be made.</source>
+            <translation>コピーを作成できませんでした。</translation>
+        </message>
+        <message>
+            <source>Copy made: %1</source>
+            <translation>コピーを作成しました: %1</translation>
+        </message>
+        <message>
+            <source>Today's version couldn't be kept, so nothing was put back.</source>
+            <translation>今日のバージョンを保持できなかったため、何も戻されていません。</translation>
+        </message>
+        <message>
+            <source>That version couldn't be put back.</source>
+            <translation>そのバージョンを戻せませんでした。</translation>
+        </message>
+        <message>
+            <source>%1 is back to how it was %2.</source>
+            <translation>%1 を %2 の状態に戻しました。</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindBar</name>
+        <message>
+            <source>This is the folder as it is now. Nothing here can be changed while Rewind is open.</source>
+            <translation>これは現在のフォルダーです。巻き戻しを開いている間は、ここでは何も変更できません。</translation>
+        </message>
+        <message>
+            <source>This is how the folder was. Nothing here can be changed.</source>
+            <translation>これは以前のフォルダーの状態です。ここでは何も変更できません。</translation>
+        </message>
+        <message>
+            <source>Back to now</source>
+            <translation>現在に戻る</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindDock</name>
+        <message>
+            <source>Drag the timeline back to see earlier versions.</source>
+            <translation>タイムラインを過去にドラッグすると、以前のバージョンが表示されます。</translation>
+        </message>
+        <message>
+            <source>Pick a file to put it back.</source>
+            <translation>戻すファイルを選んでください。</translation>
+        </message>
+        <message>
+            <source>%1 comes back to this folder.</source>
+            <translation>%1 がこのフォルダーに戻ります。</translation>
+        </message>
+        <message>
+            <source>%1 is the same now as it was then.</source>
+            <translation>%1 は当時と現在で同じです。</translation>
+        </message>
+        <message>
+            <source>%1 can come back as a copy from %2.</source>
+            <translation>%1 を %2 のコピーとして戻せます。</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version is kept in Rewind.</source>
+            <translation>%1 は %2 の状態に戻ります。今日のバージョンは巻き戻しに保持されます。</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version goes to the Recycle Bin.</source>
+            <translation>%1 は %2 の状態に戻ります。今日のバージョンはごみ箱に移動されます。</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>タイムライン</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>コピーとして戻す</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>戻す</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindFolder</name>
+        <message>
+            <source>This folder wasn't in that backup.</source>
+            <translation>このフォルダーはそのバックアップに含まれていません。</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindView</name>
+        <message>
+            <source>Deleted since</source>
+            <translation>その後に削除</translation>
+        </message>
+        <message>
+            <source>Different from now</source>
+            <translation>現在と異なる</translation>
+        </message>
+        <message>
+            <source>This folder was empty then.</source>
+            <translation>このフォルダーは当時空でした。</translation>
         </message>
     </context>
     <context>

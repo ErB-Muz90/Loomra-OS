@@ -242,13 +242,6 @@
         </message>
     </context>
     <context>
-        <name>AppTile</name>
-        <message>
-            <source>Folder %1</source>
-            <translation>%1 mappa</translation>
-        </message>
-    </context>
-    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -747,9 +740,6 @@
         </message>
     </context>
     <context>
-        <name>EncryptedChip</name>
-    </context>
-    <context>
         <name>Flyout</name>
         <message>
             <source>Or drag a window to a screen edge.</source>
@@ -1097,12 +1087,61 @@
             <source>More keyboard settings</source>
             <translation>További billentyűzetbeállítások</translation>
         </message>
-    </context>
-    <context>
-        <name>FolderView</name>
         <message>
-            <source>Folder name</source>
-            <translation>Mappa neve</translation>
+            <source>just now</source>
+            <translation>az imént</translation>
+        </message>
+        <message>
+            <source>1 min ago</source>
+            <translation>1 perce</translation>
+        </message>
+        <message>
+            <source>%1 min ago</source>
+            <translation>%1 perce</translation>
+        </message>
+        <message>
+            <source>1 hr ago</source>
+            <translation>1 órája</translation>
+        </message>
+        <message>
+            <source>%1 hr ago</source>
+            <translation>%1 órája</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>tegnap</translation>
+        </message>
+        <message>
+            <source>%1 days ago</source>
+            <translation>%1 napja</translation>
+        </message>
+        <message>
+            <source>%1%, charging</source>
+            <translation>%1%, töltés</translation>
+        </message>
+        <message>
+            <source>Phone settings</source>
+            <translation>Telefonbeállítások</translation>
+        </message>
+        <message>
+            <source>Hotspot</source>
+            <translation>Hotspot</translation>
+        </message>
+        <message>
+            <source>Ring</source>
+            <translation>Csörgetés</translation>
+        </message>
+        <message>
+            <source>From your phone</source>
+            <translation>A telefonjáról</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Megnyitás a Fájlokban</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>A frissítések szüneteltetve</translation>
         </message>
     </context>
     <context>
@@ -1507,6 +1546,10 @@
             <source>Power</source>
             <translation>Be/ki</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>Érintse meg a biztonsági kulcsot</translation>
+        </message>
     </context>
     <context>
         <name>Logout</name>
@@ -1709,6 +1752,10 @@
             <source>Sign in with</source>
             <translation>Bejelentkezés ezzel</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>Érintse meg a biztonsági kulcsot</translation>
+        </message>
     </context>
     <context>
         <name>MainBlock</name>
@@ -1805,6 +1852,37 @@
         <message>
             <source>Pause</source>
             <translation>Szüneteltetés</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Lejátszás</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>Következő szám</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaFlyout</name>
+        <message>
+            <source>Now playing</source>
+            <translation>Most szól</translation>
+        </message>
+        <message>
+            <source>Untitled</source>
+            <translation>Névtelen</translation>
+        </message>
+        <message>
+            <source>Nothing playing</source>
+            <translation>Nincs lejátszás</translation>
+        </message>
+        <message>
+            <source>Previous track</source>
+            <translation>Előző szám</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Szünet</translation>
         </message>
         <message>
             <source>Play</source>
@@ -1972,10 +2050,6 @@
     <context>
         <name>NotificationsCard</name>
         <message>
-            <source>Turn off notifications from %1</source>
-            <translation>%1 értesítéseinek kikapcsolása</translation>
-        </message>
-        <message>
             <source>Notification settings</source>
             <translation>Értesítések beállításai</translation>
         </message>
@@ -2014,6 +2088,61 @@
         <message>
             <source>New notifications from your apps will appear here.</source>
             <translation>Az alkalmazásoktól érkező új értesítések itt jelennek meg.</translation>
+        </message>
+    </context>
+    <context>
+        <name>OpenMeteoReport</name>
+        <message>
+            <source>Clear</source>
+            <translation>Derült</translation>
+        </message>
+        <message>
+            <source>Mostly clear</source>
+            <translation>Többnyire derült</translation>
+        </message>
+        <message>
+            <source>Partly cloudy</source>
+            <translation>Részben felhős</translation>
+        </message>
+        <message>
+            <source>Cloudy</source>
+            <translation>Felhős</translation>
+        </message>
+        <message>
+            <source>Fog</source>
+            <translation>Köd</translation>
+        </message>
+        <message>
+            <source>Drizzle</source>
+            <translation>Szitálás</translation>
+        </message>
+        <message>
+            <source>Freezing rain</source>
+            <translation>Ónos eső</translation>
+        </message>
+        <message>
+            <source>Light rain</source>
+            <translation>Gyenge eső</translation>
+        </message>
+        <message>
+            <source>Rain</source>
+            <translation>Eső</translation>
+        </message>
+        <message>
+            <source>Light snow</source>
+            <translation>Gyenge havazás</translation>
+        </message>
+        <message>
+            <source>Snow</source>
+            <translation>Havazás</translation>
+        </message>
+        <message>
+            <source>Thunderstorms</source>
+            <translation>Zivatar</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Ma</translation>
         </message>
     </context>
     <context>
@@ -2089,6 +2218,14 @@
         <message>
             <source>Best performance</source>
             <translation>Legjobb teljesítmény</translation>
+        </message>
+        <message>
+            <source>Camera on</source>
+            <translation>Kamera bekapcsolva</translation>
+        </message>
+        <message>
+            <source>Camera off</source>
+            <translation>Kamera kikapcsolva</translation>
         </message>
     </context>
     <context>
@@ -2211,6 +2348,17 @@
         <message>
             <source>Use the arrow keys to pick a zone, then press Enter.</source>
             <translation>A nyílbillentyűkkel válasszon zónát, majd nyomja meg az Entert.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PinnedArea</name>
+        <message>
+            <source>Folder</source>
+            <translation>Mappa</translation>
+        </message>
+        <message>
+            <source>Folder name</source>
+            <translation>Mappa neve</translation>
         </message>
     </context>
     <context>
@@ -2450,6 +2598,13 @@
         </message>
     </context>
     <context>
+        <name>Splash</name>
+        <message>
+            <source>Welcome</source>
+            <translation>Üdvözöljük</translation>
+        </message>
+    </context>
+    <context>
         <name>StartButton</name>
         <message>
             <source>Start</source>
@@ -2545,6 +2700,17 @@
         <message>
             <source>Shut down</source>
             <translation>Leállítás</translation>
+        </message>
+    </context>
+    <context>
+        <name>StartingCard</name>
+        <message>
+            <source>Starting %1</source>
+            <translation>%1 indítása</translation>
+        </message>
+        <message>
+            <source>Starting</source>
+            <translation>Indítás</translation>
         </message>
     </context>
     <context>
@@ -2923,6 +3089,17 @@
         </message>
     </context>
     <context>
+        <name>VietnamPlaces</name>
+        <message>
+            <source>before July 2025</source>
+            <translation>2025 júliusa előtt</translation>
+        </message>
+        <message>
+            <source>Vietnam</source>
+            <translation>Vietnám</translation>
+        </message>
+    </context>
+    <context>
         <name>VpnPage</name>
         <message>
             <source>Connected</source>
@@ -3037,6 +3214,14 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>Nincs találat. A helyesírás ellenőrizhető, vagy megpróbálható egy közeli nagyobb város.</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>Keresés a térképen</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>Ez a hely még nincs a térképen. Próbálja a járását vagy a tartományát.</translation>
         </message>
     </context>
     <context>
@@ -3180,6 +3365,14 @@
         <message>
             <source>Network settings</source>
             <translation>Hálózati beállítások</translation>
+        </message>
+        <message>
+            <source>Asking your phone to share its connection</source>
+            <translation>A telefon megkérése a kapcsolata megosztására</translation>
+        </message>
+        <message>
+            <source>Instant hotspot, no password needed</source>
+            <translation>Azonnali hotspot, jelszó nélkül</translation>
         </message>
     </context>
     <context>
@@ -4517,6 +4710,94 @@
         <message>
             <source>To switch, press Windows key + Space</source>
             <translation>Váltáshoz nyomja meg a Windows billentyű + Szóköz kombinációt</translation>
+        </message>
+        <message>
+            <source>Turn off notifications from %1</source>
+            <translation>A(z) %1 értesítéseinek kikapcsolása</translation>
+        </message>
+        <message>
+            <source>Notification settings</source>
+            <translation>Értesítési beállítások</translation>
+        </message>
+        <message>
+            <source>Downloading %1</source>
+            <translation>%1 letöltése</translation>
+        </message>
+        <message>
+            <source>Setting up %1</source>
+            <translation>%1 beállítása</translation>
+        </message>
+        <message>
+            <source>%1's installer is asking something</source>
+            <translation>A(z) %1 telepítője kérdez valamit</translation>
+        </message>
+        <message>
+            <source>%1 needs your password to carry on</source>
+            <translation>A(z) %1 folytatásához a jelszavára van szükség</translation>
+        </message>
+        <message>
+            <source>Installing %1</source>
+            <translation>%1 telepítése</translation>
+        </message>
+        <message>
+            <source>Waiting for you. Click to show.</source>
+            <translation>Önre vár. Kattintson a megjelenítéshez.</translation>
+        </message>
+        <message>
+            <source>%1. Click to show.</source>
+            <translation>%1. Kattintson a megjelenítéshez.</translation>
+        </message>
+        <message>
+            <source>Click to show.</source>
+            <translation>Kattintson a megjelenítéshez.</translation>
+        </message>
+        <message>
+            <source>Installs</source>
+            <translation>Telepítések</translation>
+        </message>
+        <message>
+            <source>No phone linked</source>
+            <translation>Nincs társított telefon</translation>
+        </message>
+        <message>
+            <source>%1, not connected</source>
+            <translation>%1, nincs csatlakoztatva</translation>
+        </message>
+        <message>
+            <source>%1, %2% battery</source>
+            <translation>%1, akkumulátor: %2%</translation>
+        </message>
+        <message>
+            <source>%1, connected</source>
+            <translation>%1, csatlakoztatva</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Telefon</translation>
+        </message>
+        <message>
+            <source>Desktop %1</source>
+            <translation>%1. asztal</translation>
+        </message>
+        <message>
+            <source>New desktop</source>
+            <translation>Új asztal</translation>
+        </message>
+        <message>
+            <source>Move to</source>
+            <translation>Áthelyezés ide</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>A frissítések ekkor folytatódnak: %1.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>A frissítések szüneteltetve</translation>
+        </message>
+        <message>
+            <source>Wild OS updates install by themselves. You can keep working.</source>
+            <translation>A Wild OS-frissítések maguktól települnek. Nyugodtan dolgozhat tovább.</translation>
         </message>
     </context>
     <context>

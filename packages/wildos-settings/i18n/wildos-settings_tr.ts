@@ -137,87 +137,87 @@
         </message>
         <message>
             <source>Graphics card</source>
-            <translation type="unfinished" />
+            <translation>Ekran kartı</translation>
         </message>
         <message>
             <source>Storage</source>
-            <translation type="unfinished">Depolama</translation>
+            <translation>Depolama</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>Kalem ve dokunma</translation>
         </message>
         <message>
             <source>Installed on</source>
-            <translation type="unfinished" />
+            <translation>Yüklenme tarihi</translation>
         </message>
         <message>
             <source>Version %1</source>
-            <translation type="unfinished" />
+            <translation>Sürüm %1</translation>
         </message>
         <message>
             <source>Wild OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS ücretsiz ve açık kaynaklıdır. Lisanslarının koşulları altında onu kullanmakta, paylaşmakta ve değiştirmekte özgürsünüz.</translation>
         </message>
         <message>
             <source>Licence terms</source>
-            <translation type="unfinished" />
+            <translation>Lisans koşulları</translation>
         </message>
         <message>
             <source>Open source licences</source>
-            <translation type="unfinished" />
+            <translation>Açık kaynak lisansları</translation>
         </message>
         <message>
             <source>Related</source>
-            <translation type="unfinished" />
+            <translation>İlgili</translation>
         </message>
         <message>
             <source>Devices</source>
-            <translation type="unfinished">Cihazlar</translation>
+            <translation>Cihazlar</translation>
         </message>
         <message>
             <source>Everything inside and plugged into this PC, and its drivers</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayarın içindeki ve ona takılı her şey ile sürücüleri</translation>
         </message>
         <message>
             <source>Recovery</source>
-            <translation type="unfinished">Kurtarma</translation>
+            <translation>Kurtarma</translation>
         </message>
         <message>
             <source>Restore points, going back and resetting this PC</source>
-            <translation type="unfinished" />
+            <translation>Geri yükleme noktaları, önceki sürüme dönme ve bu bilgisayarı sıfırlama</translation>
         </message>
         <message>
             <source>Support</source>
-            <translation type="unfinished" />
+            <translation>Destek</translation>
         </message>
         <message>
             <source>Get help</source>
-            <translation type="unfinished" />
+            <translation>Yardım alın</translation>
         </message>
         <message>
             <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation type="unfinished" />
+            <translation>help.wildos.io adresinde Wild OS'u kullanma ve sorunlarını giderme kılavuzları</translation>
         </message>
         <message>
             <source>Report a problem</source>
-            <translation type="unfinished">Sorun bildir</translation>
+            <translation>Sorun bildir</translation>
         </message>
         <message>
             <source>Tell us what went wrong so it can be fixed</source>
-            <translation type="unfinished" />
+            <translation>Düzeltilebilmesi için neyin yanlış gittiğini bize anlatın</translation>
         </message>
         <message>
             <source>Wild OS website</source>
-            <translation type="unfinished" />
+            <translation>Wild OS web sitesi</translation>
         </message>
         <message>
             <source>Source code</source>
-            <translation type="unfinished" />
+            <translation>Kaynak kodu</translation>
         </message>
         <message>
             <source>Read it, build it or take part on GitHub</source>
-            <translation type="unfinished" />
+            <translation>GitHub'da okuyun, derleyin veya katkıda bulunun</translation>
         </message>
     </context>
     <context>
@@ -585,11 +585,11 @@
         </message>
         <message>
             <source>Shake to find the pointer</source>
-            <translation type="unfinished" />
+            <translation>İşaretçiyi bulmak için salla</translation>
         </message>
         <message>
             <source>Shaking the mouse makes the pointer bigger for a moment</source>
-            <translation type="unfinished" />
+            <translation>Fareyi sallamak işaretçiyi bir an için büyütür</translation>
         </message>
     </context>
     <context>
@@ -1068,11 +1068,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>Zayıf</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>Orta</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -1080,59 +1080,59 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Çok güçlü</translation>
         </message>
         <message>
             <source>Your disk isn't encrypted, so anyone who takes this PC can read everything on it.</source>
-            <translation type="unfinished" />
+            <translation>Diskiniz şifreli değil, bu yüzden bu bilgisayarı alan herkes üzerindeki her şeyi okuyabilir.</translation>
         </message>
         <message>
             <source>Your disk opens by itself when the PC is switched on. Adding a PIN means it doesn't.</source>
-            <translation type="unfinished" />
+            <translation>Diskiniz, bilgisayar açıldığında kendiliğinden açılır. Bir PIN eklemek bunu engeller.</translation>
         </message>
         <message>
             <source>Your disk is encrypted and opens with a password. While the PC is asleep, though, the key stays in memory, so only the lock screen stands in the way. A few minutes of set-up closes that gap.</source>
-            <translation type="unfinished" />
+            <translation>Diskiniz şifreli ve bir parolayla açılıyor. Ancak bilgisayar uykudayken anahtar bellekte kalır, bu yüzden önünde yalnızca kilit ekranı durur. Birkaç dakikalık kurulum bu açığı kapatır.</translation>
         </message>
         <message>
             <source>Secure Boot is off, so someone with this PC could change how it starts and catch your password the next time you type it.</source>
-            <translation type="unfinished" />
+            <translation>Güvenli Önyükleme kapalı, bu yüzden bu bilgisayarı ele geçiren biri bilgisayarın nasıl başladığını değiştirip parolanızı bir sonraki yazışınızda yakalayabilir.</translation>
         </message>
         <message>
             <source>Your disk opens with a password alone. A YubiKey or the TPM chip with a PIN limits guessing, so a short PIN is enough and a copied disk is no use.</source>
-            <translation type="unfinished" />
+            <translation>Diskiniz yalnızca bir parolayla açılıyor. Bir YubiKey veya PIN ile TPM yongası tahmin denemelerini sınırlar, böylece kısa bir PIN yeterli olur ve kopyalanan bir disk işe yaramaz.</translation>
         </message>
         <message>
             <source>A PC left asleep keeps its key in memory. Letting it go cold after a while means a lost PC soon needs your PIN again.</source>
-            <translation type="unfinished" />
+            <translation>Uykuda bırakılan bir bilgisayar anahtarını bellekte tutar. Bir süre sonra soğumasına izin vermek, kaybolan bir bilgisayarın kısa sürede yeniden PIN'inizi istemesini sağlar.</translation>
         </message>
         <message>
             <source>Add a second YubiKey and keep it somewhere safe, in case you lose the first.</source>
-            <translation type="unfinished" />
+            <translation>İkinci bir YubiKey ekleyin ve ilkini kaybetme ihtimaline karşı güvenli bir yerde saklayın.</translation>
         </message>
         <message>
             <source>This PC has everything Protect this PC can set up.</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayarda Bu bilgisayarı koru'nun kurabileceği her şey var.</translation>
         </message>
         <message>
             <source>How strong is this PC?</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayar ne kadar güçlü?</translation>
         </message>
         <message>
             <source>If someone else got hold of it while it was switched off</source>
-            <translation type="unfinished" />
+            <translation>Kapalıyken başka biri onu ele geçirirse</translation>
         </message>
         <message>
             <source>Start guided set-up</source>
-            <translation type="unfinished" />
+            <translation>Rehberli kurulumu başlat</translation>
         </message>
         <message>
             <source>Test going cold</source>
-            <translation type="unfinished" />
+            <translation>Soğumayı dene</translation>
         </message>
         <message>
             <source>What each level means</source>
-            <translation type="unfinished" />
+            <translation>Her düzeyin anlamı</translation>
         </message>
     </context>
     <context>
@@ -1179,31 +1179,31 @@
         </message>
         <message>
             <source>Updating the start-up settings</source>
-            <translation type="unfinished" />
+            <translation>Başlangıç ayarları güncelleştiriliyor</translation>
         </message>
         <message>
             <source>Installing Easy Anti-Cheat from Epic</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat, Epic'ten yükleniyor</translation>
         </message>
         <message>
             <source>Updating the start-up files. This takes a minute or two.</source>
-            <translation type="unfinished" />
+            <translation>Başlangıç dosyaları güncelleştiriliyor. Bu bir iki dakika sürer.</translation>
         </message>
         <message>
             <source>The setting could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Ayar değiştirilemedi. Bkz. /var/log/wildos/anticheat.log.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be downloaded from Epic. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat, Epic'ten indirilemedi. İnternet bağlantısını denetleyip tekrar deneyin.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be installed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat yüklenemedi. Bkz. /var/log/wildos/anticheat.log.</translation>
         </message>
         <message>
             <source>The start-up settings could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Başlangıç ayarları değiştirilemedi. Bkz. /var/log/wildos/anticheat.log.</translation>
         </message>
     </context>
     <context>
@@ -1966,111 +1966,111 @@
         </message>
         <message>
             <source>If you see %1 or %2, set it to %3 too. Wild OS needs it to start.</source>
-            <translation type="unfinished" />
+            <translation>%1 veya %2 görürseniz onu da %3 olarak ayarlayın. Wild OS'un başlaması için gerekli.</translation>
         </message>
         <message>
             <source>The start-up settings were not changed</source>
-            <translation type="unfinished" />
+            <translation>Başlangıç ayarları değiştirilmedi</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat was not installed</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat yüklenmedi</translation>
         </message>
         <message>
             <source>The setting was not changed</source>
-            <translation type="unfinished" />
+            <translation>Ayar değiştirilmedi</translation>
         </message>
         <message>
             <source>This PC's TPM is the older version 1.2. Some firmware can switch it to 2.0. If yours cannot, these games will not start on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayarın TPM'si eski 1.2 sürümü. Bazı üretici yazılımları onu 2.0'a geçirebilir. Sizinki geçiremiyorsa bu oyunlar bu bilgisayarda başlamaz.</translation>
         </message>
         <message>
             <source>Version 1.2</source>
-            <translation type="unfinished" />
+            <translation>Sürüm 1.2</translation>
         </message>
         <message>
             <source>Game checks</source>
-            <translation type="unfinished" />
+            <translation>Oyun denetimleri</translation>
         </message>
         <message>
             <source>Anti-cheat can look at the game it protects.</source>
-            <translation type="unfinished" />
+            <translation>Hile önleyici, koruduğu oyuna bakabilir.</translation>
         </message>
         <message>
             <source>Set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>Kuruldu. Bitirmek için bilgisayarı yeniden başlatın.</translation>
         </message>
         <message>
             <source>Wild OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS programların birbirine bakmasını engeller, hile önleyicinin ise oyuna bakması gerekir. Bu ayar, Debian ve Ubuntu'da olduğu gibi bir programın başlattığı programlara bakmasına izin verir.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat service</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat hizmeti</translation>
         </message>
         <message>
             <source>Installed from Epic, for every game that uses it.</source>
-            <translation type="unfinished" />
+            <translation>Onu kullanan her oyun için Epic'ten yüklendi.</translation>
         </message>
         <message>
             <source>Installed, but your account is not allowed to use it yet. Wild OS can sort that.</source>
-            <translation type="unfinished" />
+            <translation>Yüklü, ancak hesabınızın onu kullanmasına henüz izin verilmiyor. Wild OS bunu halledebilir.</translation>
         </message>
         <message>
             <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Wild OS can install it now.</source>
-            <translation type="unfinished" />
+            <translation>Oyunlar bunu ilk başladıklarında Epic'ten yükler. Bu olmadan beklenmeyen bir hatayla dururlar. Wild OS bunu şimdi yükleyebilir.</translation>
         </message>
         <message>
             <source>Installed</source>
-            <translation type="unfinished">Yüklendi</translation>
+            <translation>Yüklü</translation>
         </message>
         <message>
             <source>Not allowed yet</source>
-            <translation type="unfinished" />
+            <translation>Henüz izin verilmiyor</translation>
         </message>
         <message>
             <source>Not installed</source>
-            <translation type="unfinished">Yüklü değil</translation>
+            <translation>Yüklü değil</translation>
         </message>
         <message>
             <source>Start-up settings</source>
-            <translation type="unfinished" />
+            <translation>Başlangıç ayarları</translation>
         </message>
         <message>
             <source>Wild OS sets these up once everything above is done.</source>
-            <translation type="unfinished" />
+            <translation>Yukarıdakilerin tümü bittiğinde Wild OS bunları kurar.</translation>
         </message>
         <message>
             <source>The settings Easy Anti-Cheat checks when the PC starts, as Epic sets them up for Debian.</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat'in bilgisayar başlarken denetlediği ayarlar, Epic'in Debian için kurduğu şekilde.</translation>
         </message>
         <message>
             <source>Last step</source>
-            <translation type="unfinished" />
+            <translation>Son adım</translation>
         </message>
         <message>
             <source>Restart the PC to finish setting it up.</source>
-            <translation type="unfinished" />
+            <translation>Kurulumu bitirmek için bilgisayarı yeniden başlatın.</translation>
         </message>
         <message>
             <source>Wild OS can change this setting for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS bu ayarı sizin için değiştirebilir. Yeniden başlatma gerekir.</translation>
         </message>
         <message>
             <source>One is Easy Anti-Cheat's own service, which Wild OS can install for you. The others are below.</source>
-            <translation type="unfinished" />
+            <translation>Biri Easy Anti-Cheat'in kendi hizmetidir ve Wild OS onu sizin için yükleyebilir. Diğerleri aşağıda.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat's own service is missing. Wild OS can install it for you from Epic.</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat'in kendi hizmeti eksik. Wild OS onu sizin için Epic'ten yükleyebilir.</translation>
         </message>
         <message>
             <source>The start-up settings are set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>Başlangıç ayarları kuruldu. Bitirmek için bilgisayarı yeniden başlatın.</translation>
         </message>
         <message>
             <source>Wild OS can change the start-up settings for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS başlangıç ayarlarını sizin için değiştirebilir. Yeniden başlatma gerekir.</translation>
         </message>
     </context>
     <context>
@@ -2783,51 +2783,51 @@
         </message>
         <message>
             <source>Ask me every time</source>
-            <translation type="unfinished" />
+            <translation>Her seferinde bana sor</translation>
         </message>
         <message>
             <source>Open device to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>Dosyaları görüntülemek için cihazı aç (Dosyalar)</translation>
         </message>
         <message>
             <source>Open folder to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>Dosyaları görüntülemek için klasörü aç (Dosyalar)</translation>
         </message>
         <message>
             <source>Import photos and videos</source>
-            <translation type="unfinished" />
+            <translation>Fotoğrafları ve videoları içe aktar</translation>
         </message>
         <message>
             <source>Take no action</source>
-            <translation type="unfinished" />
+            <translation>Hiçbir şey yapma</translation>
         </message>
         <message>
             <source>Choose what happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>Bir sürücü, bellek kartı veya telefon taktığınızda ne olacağını seçin</translation>
         </message>
         <message>
             <source>Choose AutoPlay defaults</source>
-            <translation type="unfinished" />
+            <translation>Otomatik Kullan varsayılanlarını seçin</translation>
         </message>
         <message>
             <source>Removable drive</source>
-            <translation type="unfinished" />
+            <translation>Çıkarılabilir sürücü</translation>
         </message>
         <message>
             <source>Memory card</source>
-            <translation type="unfinished">Bellek kartı</translation>
+            <translation>Bellek kartı</translation>
         </message>
         <message>
             <source>Phone or camera</source>
-            <translation type="unfinished">Telefon veya kamera</translation>
+            <translation>Telefon veya kamera</translation>
         </message>
         <message>
             <source>Ready in Files</source>
-            <translation type="unfinished" />
+            <translation>Dosyalar'da hazır</translation>
         </message>
         <message>
             <source>It's ready in Files without a click</source>
-            <translation type="unfinished" />
+            <translation>Tıklamaya gerek kalmadan Dosyalar'da hazır</translation>
         </message>
     </context>
     <context>
@@ -2851,6 +2851,156 @@
         <message>
             <source>Pictures (*.jpg *.jpeg *.png *.webp)</source>
             <translation>Resimler (*.jpg *.jpeg *.png *.webp)</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewind</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Bir sorun oluştu. Hiçbir şey değiştirilmedi.</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewindPage</name>
+        <message>
+            <source>Today only</source>
+            <translation>Yalnızca bugün</translation>
+        </message>
+        <message>
+            <source>1 day back</source>
+            <translation>1 gün geriye</translation>
+        </message>
+        <message>
+            <source>%1 days back</source>
+            <translation>%1 gün geriye</translation>
+        </message>
+        <message>
+            <source>%1 weeks back</source>
+            <translation>%1 hafta geriye</translation>
+        </message>
+        <message>
+            <source>%1 months back</source>
+            <translation>%1 ay geriye</translation>
+        </message>
+        <message>
+            <source>%1 years back</source>
+            <translation>%1 yıl geriye</translation>
+        </message>
+        <message>
+            <source>Install Backup from the Store to keep copies on another drive</source>
+            <translation>Kopyaları başka bir sürücüde tutmak için Store'dan Yedekleme'yi yükleyin</translation>
+        </message>
+        <message>
+            <source>Not set up yet</source>
+            <translation>Henüz kurulmadı</translation>
+        </message>
+        <message>
+            <source>Last backed up %1</source>
+            <translation>Son yedekleme %1</translation>
+        </message>
+        <message>
+            <source>No backup yet</source>
+            <translation>Henüz yedek yok</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Hiçbir şey değiştirilmedi</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Geri Sarma</translation>
+        </message>
+        <message>
+            <source>Keeps earlier versions of your files on this PC</source>
+            <translation>Dosyalarınızın önceki sürümlerini bu bilgisayarda tutar</translation>
+        </message>
+        <message>
+            <source>This PC's disk can't keep versions, so Rewind uses your backups only</source>
+            <translation>Bu bilgisayarın diski sürüm tutamıyor, bu yüzden Geri Sarma yalnızca yedeklerinizi kullanır</translation>
+        </message>
+        <message>
+            <source>Save a version</source>
+            <translation>Sürüm kaydet</translation>
+        </message>
+        <message>
+            <source>Every hour</source>
+            <translation>Saatte bir</translation>
+        </message>
+        <message>
+            <source>Every 15 minutes</source>
+            <translation>15 dakikada bir</translation>
+        </message>
+        <message>
+            <source>Once a day</source>
+            <translation>Günde bir</translation>
+        </message>
+        <message>
+            <source>Space for earlier versions</source>
+            <translation>Önceki sürümler için alan</translation>
+        </message>
+        <message>
+            <source>The oldest go first when it fills up</source>
+            <translation>Dolduğunda en eskiler önce silinir</translation>
+        </message>
+        <message>
+            <source>Up to %1 GB</source>
+            <translation>En çok %1 GB</translation>
+        </message>
+        <message>
+            <source>Backup drive</source>
+            <translation>Yedekleme sürücüsü</translation>
+        </message>
+        <message>
+            <source>Open Backup</source>
+            <translation>Yedekleme'yi aç</translation>
+        </message>
+        <message>
+            <source>How far back you can go</source>
+            <translation>Ne kadar geriye gidebilirsiniz</translation>
+        </message>
+        <message>
+            <source>On this PC</source>
+            <translation>Bu bilgisayarda</translation>
+        </message>
+        <message>
+            <source>%1 of %2 GB</source>
+            <translation>%1 / %2 GB</translation>
+        </message>
+        <message>
+            <source>The first version is saved within the hour</source>
+            <translation>İlk sürüm bir saat içinde kaydedilir</translation>
+        </message>
+        <message>
+            <source>Rewind is off</source>
+            <translation>Geri Sarma kapalı</translation>
+        </message>
+        <message>
+            <source>On the drive</source>
+            <translation>Sürücüde</translation>
+        </message>
+        <message>
+            <source>%1 isn't plugged in, so this is as it was last seen</source>
+            <translation>%1 takılı değil, bu yüzden bu, en son görüldüğü haliyle</translation>
+        </message>
+        <message>
+            <source>The drive</source>
+            <translation>Sürücü</translation>
+        </message>
+        <message>
+            <source>No backup drive</source>
+            <translation>Yedekleme sürücüsü yok</translation>
+        </message>
+        <message>
+            <source>%1% of the drive used</source>
+            <translation>Sürücünün %%1 kadarı kullanılıyor</translation>
+        </message>
+        <message>
+            <source>No backups yet</source>
+            <translation>Henüz yedek yok</translation>
+        </message>
+        <message>
+            <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
+            <translation>Dosyalar'da bir dosyaya sağ tıklayıp Geri Sarma'yı seçin ya da bir klasörün eski halini görmek için komut çubuğunda Geri Sarma'yı seçin.</translation>
         </message>
     </context>
     <context>
@@ -4386,11 +4536,11 @@
         <name>EdgeWidgetsPage</name>
         <message>
             <source>Show widgets</source>
-            <translation type="unfinished" />
+            <translation>Pencere öğelerini göster</translation>
         </message>
         <message>
             <source>Clock, weather, your calendar and live readings in stacks along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>Saat, hava durumu, takviminiz ve canlı ölçümler, ekranın kenarları boyunca yığınlar halinde</translation>
         </message>
         <message>
             <source>On</source>
@@ -4402,55 +4552,55 @@
         </message>
         <message>
             <source>Choose widgets</source>
-            <translation type="unfinished" />
+            <translation>Pencere öğelerini seçin</translation>
         </message>
         <message>
             <source>Drag widgets onto any edge, move them between edges or take them away. You can also right-click the desktop and choose Edit widgets.</source>
-            <translation type="unfinished" />
+            <translation>Pencere öğelerini herhangi bir kenara sürükleyin, kenarlar arasında taşıyın veya kaldırın. Masaüstüne sağ tıklayıp Pencere öğelerini düzenle'yi de seçebilirsiniz.</translation>
         </message>
         <message>
             <source>Edit widgets</source>
-            <translation type="unfinished" />
+            <translation>Pencere öğelerini düzenle</translation>
         </message>
         <message>
             <source>Look and place</source>
-            <translation type="unfinished" />
+            <translation>Görünüm ve yer</translation>
         </message>
         <message>
             <source>Style</source>
-            <translation type="unfinished" />
+            <translation>Stil</translation>
         </message>
         <message>
             <source>Cards sit on a backing plate like the rest of Wild OS; bare widgets sit straight on the wallpaper</source>
-            <translation type="unfinished" />
+            <translation>Kartlar, Wild OS'un geri kalanı gibi bir arka plakanın üzerinde durur; yalın pencere öğeleri doğrudan duvar kağıdının üzerinde durur</translation>
         </message>
         <message>
             <source>Cards</source>
-            <translation type="unfinished" />
+            <translation>Kartlar</translation>
         </message>
         <message>
             <source>Bare</source>
-            <translation type="unfinished" />
+            <translation>Yalın</translation>
         </message>
         <message>
             <source>Windows and widgets</source>
-            <translation type="unfinished" />
+            <translation>Pencereler ve pencere öğeleri</translation>
         </message>
         <message>
             <source>Windows can go over the widgets, or stop at them so the widgets always show</source>
-            <translation type="unfinished" />
+            <translation>Pencereler pencere öğelerinin üzerine gelebilir ya da pencere öğeleri hep görünsün diye onlarda durabilir</translation>
         </message>
         <message>
             <source>Windows cover them</source>
-            <translation type="unfinished" />
+            <translation>Pencereler onları örter</translation>
         </message>
         <message>
             <source>Windows stop at them</source>
-            <translation type="unfinished" />
+            <translation>Pencereler onlarda durur</translation>
         </message>
         <message>
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
-            <translation type="unfinished" />
+            <translation>Ölçümler bu bilgisayardan ve Wild OS'un kendi uygulamalarından gelir. Yalnızca Hava Durumu, yazdığınız yerin tahminini almak için internete bağlanır.</translation>
         </message>
     </context>
     <context>
@@ -6069,11 +6219,11 @@
         <name>GameOverlaySection</name>
         <message>
             <source>Performance overlay</source>
-            <translation type="unfinished" />
+            <translation>Performans katmanı</translation>
         </message>
         <message>
             <source>Show a performance overlay in games</source>
-            <translation type="unfinished">Oyunlarda performans yer paylaşımı göster</translation>
+            <translation>Oyunlarda performans katmanını göster</translation>
         </message>
         <message>
             <source>Turning it off…</source>
@@ -6081,15 +6231,15 @@
         </message>
         <message>
             <source>Downloading the overlay…</source>
-            <translation type="unfinished">Yer paylaşımı indiriliyor…</translation>
+            <translation>Katman indiriliyor…</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation type="unfinished" />
+            <translation>Vulkan ve Proton oyunlarında kare hızı, kare süresi ile işlemci ve grafik ölçümleri. Önce Store'dan Steam'i yükleyin.</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
-            <translation type="unfinished" />
+            <translation>Vulkan ve Proton oyunlarında kare hızı, kare süresi ile işlemci ve grafik ölçümleri.</translation>
         </message>
         <message>
             <source>On</source>
@@ -6101,19 +6251,19 @@
         </message>
         <message>
             <source>Detail</source>
-            <translation type="unfinished" />
+            <translation>Ayrıntı</translation>
         </message>
         <message>
             <source>How much the overlay shows when a game starts.</source>
-            <translation type="unfinished" />
+            <translation>Bir oyun başladığında katmanın ne kadarını gösterdiği.</translation>
         </message>
         <message>
             <source>Frame rate</source>
-            <translation type="unfinished" />
+            <translation>Kare hızı</translation>
         </message>
         <message>
             <source>Bar</source>
-            <translation type="unfinished" />
+            <translation>Çubuk</translation>
         </message>
         <message>
             <source>Standard</source>
@@ -6121,19 +6271,19 @@
         </message>
         <message>
             <source>Detailed</source>
-            <translation type="unfinished" />
+            <translation>Ayrıntılı</translation>
         </message>
         <message>
             <source>Corner</source>
-            <translation type="unfinished" />
+            <translation>Köşe</translation>
         </message>
         <message>
             <source>Where it sits on screen.</source>
-            <translation type="unfinished" />
+            <translation>Ekranda nerede durduğu.</translation>
         </message>
         <message>
             <source>Top left</source>
-            <translation type="unfinished" />
+            <translation>Sol üst</translation>
         </message>
         <message>
             <source>Top right</source>
@@ -6141,7 +6291,7 @@
         </message>
         <message>
             <source>Bottom left</source>
-            <translation type="unfinished" />
+            <translation>Sol alt</translation>
         </message>
         <message>
             <source>Bottom right</source>
@@ -6149,11 +6299,11 @@
         </message>
         <message>
             <source>Transparency</source>
-            <translation type="unfinished" />
+            <translation>Saydamlık</translation>
         </message>
         <message>
             <source>How much of the game shows through the panel.</source>
-            <translation type="unfinished" />
+            <translation>Oyunun panelin ne kadar arkasından göründüğü.</translation>
         </message>
         <message>
             <source>%1%</source>
@@ -6161,15 +6311,15 @@
         </message>
         <message>
             <source>Frame rate cap</source>
-            <translation type="unfinished" />
+            <translation>Kare hızı sınırı</translation>
         </message>
         <message>
             <source>Holds games at this rate to keep the PC cooler and quieter.</source>
-            <translation type="unfinished" />
+            <translation>Bilgisayarı daha serin ve sessiz tutmak için oyunları bu hızda tutar.</translation>
         </message>
         <message>
             <source>%1 FPS</source>
-            <translation type="unfinished" />
+            <translation>%1 FPS</translation>
         </message>
         <message>
             <source>Keys</source>
@@ -6177,51 +6327,51 @@
         </message>
         <message>
             <source>Change the overlay without leaving the game.</source>
-            <translation type="unfinished" />
+            <translation>Oyundan çıkmadan katmanı değiştirin.</translation>
         </message>
         <message>
             <source>Show keys</source>
-            <translation type="unfinished" />
+            <translation>Tuşları göster</translation>
         </message>
         <message>
             <source> plus </source>
-            <translation type="unfinished" />
+            <translation> artı </translation>
         </message>
         <message>
             <source>Show or hide the overlay</source>
-            <translation type="unfinished" />
+            <translation>Katmanı göster veya gizle</translation>
         </message>
         <message>
             <source>Right Shift</source>
-            <translation type="unfinished" />
+            <translation>Sağ Shift</translation>
         </message>
         <message>
             <source>Move it to another corner</source>
-            <translation type="unfinished" />
+            <translation>Başka bir köşeye taşı</translation>
         </message>
         <message>
             <source>Switch between detail levels</source>
-            <translation type="unfinished" />
+            <translation>Ayrıntı düzeyleri arasında geç</translation>
         </message>
         <message>
             <source>Turn the frame rate cap on or off</source>
-            <translation type="unfinished" />
+            <translation>Kare hızı sınırını aç veya kapat</translation>
         </message>
         <message>
             <source>Left Shift</source>
-            <translation type="unfinished" />
+            <translation>Sol Shift</translation>
         </message>
         <message>
             <source>Start or stop logging to a file</source>
-            <translation type="unfinished" />
+            <translation>Bir dosyaya kaydetmeyi başlat veya durdur</translation>
         </message>
         <message>
             <source>Reload the settings</source>
-            <translation type="unfinished" />
+            <translation>Ayarları yeniden yükle</translation>
         </message>
         <message>
             <source>While a game is running</source>
-            <translation type="unfinished" />
+            <translation>Bir oyun çalışırken</translation>
         </message>
     </context>
     <context>
@@ -6408,67 +6558,67 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%1 / %2</translation>
         </message>
         <message>
             <source>%1 of %2 files</source>
-            <translation type="unfinished" />
+            <translation>%1 / %2 dosya</translation>
         </message>
         <message>
             <source>Download the driver</source>
-            <translation type="unfinished" />
+            <translation>Sürücüyü indir</translation>
         </message>
         <message>
             <source>Check the download</source>
-            <translation type="unfinished" />
+            <translation>İndirmeyi denetle</translation>
         </message>
         <message>
             <source>Build it for this PC</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayar için derle</translation>
         </message>
         <message>
             <source>Sign it for Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Güvenli Önyükleme için imzala</translation>
         </message>
         <message>
             <source>Set it to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>Bilgisayarla birlikte başlayacak şekilde ayarla</translation>
         </message>
         <message>
             <source>Remove NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA'nın sürücüsünü kaldır</translation>
         </message>
         <message>
             <source>Set the open driver to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>Açık sürücüyü bilgisayarla birlikte başlayacak şekilde ayarla</translation>
         </message>
         <message>
             <source>The long step. About 5 minutes on most PCs.</source>
-            <translation type="unfinished" />
+            <translation>Uzun adım. Çoğu bilgisayarda yaklaşık 5 dakika.</translation>
         </message>
         <message>
             <source>Taking out the driver installed now first.</source>
-            <translation type="unfinished" />
+            <translation>Önce şu anda yüklü olan sürücü kaldırılıyor.</translation>
         </message>
         <message>
             <source>Updating the start-up files.</source>
-            <translation type="unfinished" />
+            <translation>Başlangıç dosyaları güncelleştiriliyor.</translation>
         </message>
         <message>
             <source>Updating Store apps for the new driver.</source>
-            <translation type="unfinished" />
+            <translation>Store uygulamaları yeni sürücü için güncelleştiriliyor.</translation>
         </message>
         <message>
             <source>Not needed, Secure Boot is off.</source>
-            <translation type="unfinished" />
+            <translation>Gerekmiyor, Güvenli Önyükleme kapalı.</translation>
         </message>
         <message>
             <source>Not needed again, this PC already trusts its key.</source>
-            <translation type="unfinished" />
+            <translation>Yeniden gerekmiyor, bu bilgisayar anahtarına zaten güveniyor.</translation>
         </message>
         <message>
             <source>Your PC asks for a code at the next restart.</source>
-            <translation type="unfinished" />
+            <translation>Bilgisayarınız bir sonraki yeniden başlatmada bir kod ister.</translation>
         </message>
     </context>
     <context>
@@ -6595,31 +6745,31 @@
         </message>
         <message>
             <source>Going back to the open driver</source>
-            <translation type="unfinished" />
+            <translation>Açık sürücüye geri dönülüyor</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver, version %1</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA'nın sürücüsü yükleniyor, sürüm %1</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA'nın sürücüsü yükleniyor</translation>
         </message>
         <message>
             <source>Step %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>Adım %1 / %2</translation>
         </message>
         <message>
             <source>Save your work while this runs. Once it finishes, apps may not open until the PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>Bu çalışırken işinizi kaydedin. Bittiğinde, bilgisayar yeniden başlayana kadar uygulamalar açılmayabilir.</translation>
         </message>
         <message>
             <source>Hide details</source>
-            <translation type="unfinished">Ayrıntıları gizle</translation>
+            <translation>Ayrıntıları gizle</translation>
         </message>
         <message>
             <source>Show details</source>
-            <translation type="unfinished" />
+            <translation>Ayrıntıları göster</translation>
         </message>
     </context>
     <context>
@@ -8881,7 +9031,7 @@
         </message>
         <message>
             <source>On whenever on battery</source>
-            <translation type="unfinished" />
+            <translation>Pil kullanılırken her zaman açık</translation>
         </message>
     </context>
     <context>
@@ -9160,83 +9310,83 @@
         </message>
         <message>
             <source>Chinese (Simplified, Pinyin)</source>
-            <translation type="unfinished" />
+            <translation>Çince (Basitleştirilmiş, Pinyin)</translation>
         </message>
         <message>
             <source>Chinese (Traditional, Zhuyin)</source>
-            <translation type="unfinished" />
+            <translation>Çince (Geleneksel, Zhuyin)</translation>
         </message>
         <message>
             <source>Japanese</source>
-            <translation type="unfinished" />
+            <translation>Japonca</translation>
         </message>
         <message>
             <source>Korean</source>
-            <translation type="unfinished" />
+            <translation>Korece</translation>
         </message>
         <message>
             <source>Bangla (Avro Phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Bengalce (Avro Fonetik)</translation>
         </message>
         <message>
             <source>Hindi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Hintçe (fonetik)</translation>
         </message>
         <message>
             <source>Marathi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Marathi (fonetik)</translation>
         </message>
         <message>
             <source>Tamil (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Tamilce (fonetik)</translation>
         </message>
         <message>
             <source>Telugu (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Telugu (fonetik)</translation>
         </message>
         <message>
             <source>Letters add the accents: aa for â, s after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>Harfler aksan ekler: â için aa, akut aksan için ünlüden sonra s</translation>
         </message>
         <message>
             <source>Numbers add the accents: a6 for â, 1 after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>Rakamlar aksan ekler: â için a6, akut aksan için ünlüden sonra 1</translation>
         </message>
         <message>
             <source>Type a word's Pinyin, then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>Bir sözcüğün Pinyin'ini yazın, sonra karakterlerini seçin</translation>
         </message>
         <message>
             <source>Type Zhuyin (Bopomofo), then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>Zhuyin (Bopomofo) yazın, sonra karakterlerini seçin</translation>
         </message>
         <message>
             <source>Type in romaji for hiragana, with kanji to pick from</source>
-            <translation type="unfinished" />
+            <translation>Hiragana için romaji yazın, seçilecek kanjiler sunulur</translation>
         </message>
         <message>
             <source>Hangul on the standard two-set (Dubeolsik) layout</source>
-            <translation type="unfinished" />
+            <translation>Standart iki setli (Dubeolsik) düzende Hangul</translation>
         </message>
         <message>
             <source>Type Bangla in English letters as it sounds: ami becomes আমি</source>
-            <translation type="unfinished" />
+            <translation>Bengalceyi okunduğu gibi Latin harfleriyle yazın: ami, আমি olur</translation>
         </message>
         <message>
             <source>Type Hindi in English letters as it sounds: namaste becomes नमस्ते</source>
-            <translation type="unfinished" />
+            <translation>Hintçeyi okunduğu gibi Latin harfleriyle yazın: namaste, नमस्ते olur</translation>
         </message>
         <message>
             <source>Type Marathi in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Marathiyi okunduğu gibi Latin harfleriyle yazın</translation>
         </message>
         <message>
             <source>Type Tamil in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Tamilceyi okunduğu gibi Latin harfleriyle yazın</translation>
         </message>
         <message>
             <source>Type Telugu in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Telugucayı okunduğu gibi Latin harfleriyle yazın</translation>
         </message>
     </context>
     <context>
@@ -9570,51 +9720,51 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Yazma yöntemleri</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Çince, Japonca, Korece, Bengalce, Hintçe, Vietnamca ve daha fazlası</translation>
         </message>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>Bir yazma yöntemi indirme gerektiriyor</translation>
         </message>
         <message>
             <source>Keyboard light</source>
-            <translation type="unfinished" />
+            <translation>Klavye ışığı</translation>
         </message>
         <message>
             <source>Turn the keyboard light off</source>
-            <translation type="unfinished" />
+            <translation>Klavye ışığını kapat</translation>
         </message>
         <message>
             <source>When you haven't typed or moved the pointer for a while. It comes back on at the next key press.</source>
-            <translation type="unfinished" />
+            <translation>Bir süre yazmadığınızda veya işaretçiyi hareket ettirmediğinizde. Bir sonraki tuşa basışta yeniden yanar.</translation>
         </message>
         <message>
             <source>After 5 seconds</source>
-            <translation type="unfinished" />
+            <translation>5 saniye sonra</translation>
         </message>
         <message>
             <source>After 10 seconds</source>
-            <translation type="unfinished" />
+            <translation>10 saniye sonra</translation>
         </message>
         <message>
             <source>After 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>30 saniye sonra</translation>
         </message>
         <message>
             <source>After 1 minute</source>
-            <translation type="unfinished">1 dakika sonra</translation>
+            <translation>1 dakika sonra</translation>
         </message>
         <message>
             <source>After 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>5 dakika sonra</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">Hiçbir zaman</translation>
+            <translation>Hiçbir zaman</translation>
         </message>
     </context>
     <context>
@@ -9839,6 +9989,274 @@
         <message>
             <source>Stay on this page</source>
             <translation>Bu sayfada kal</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorConflictsDialog</name>
+        <message>
+            <source>Changed on both devices</source>
+            <translation>Her iki cihazda da değiştirildi</translation>
+        </message>
+        <message>
+            <source>These files were changed on two devices before they could catch up with each other, so both copies were kept. Open them to compare, then keep one or both.</source>
+            <translation>Bu dosyalar, iki cihaz birbirini yakalayamadan önce ikisinde de değiştirildi, bu yüzden iki kopya da tutuldu. Karşılaştırmak için açın, sonra birini veya ikisini tutun.</translation>
+        </message>
+        <message>
+            <source>The copy that kept the name</source>
+            <translation>Adı koruyan kopya</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Aç</translation>
+        </message>
+        <message>
+            <source>Keep this one</source>
+            <translation>Bunu tut</translation>
+        </message>
+        <message>
+            <source>The changes made on %1</source>
+            <translation>%1 üzerinde yapılan değişiklikler</translation>
+        </message>
+        <message>
+            <source>Keep both</source>
+            <translation>İkisini de tut</translation>
+        </message>
+        <message>
+            <source>Both files stay, each under its own name</source>
+            <translation>İki dosya da kendi adıyla kalır</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Kapat</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorFolderDialog</name>
+        <message>
+            <source>Change how %1 is mirrored</source>
+            <translation>%1 klasörünün nasıl yansıtıldığını değiştir</translation>
+        </message>
+        <message>
+            <source>Mirror a folder</source>
+            <translation>Bir klasörü yansıt</translation>
+        </message>
+        <message>
+            <source>Mirroring keeps folders the same on each device. It is not a backup.</source>
+            <translation>Yansıtma, klasörleri her cihazda aynı tutar. Bir yedekleme değildir.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Klasör</translation>
+        </message>
+        <message>
+            <source>No folder chosen yet</source>
+            <translation>Henüz klasör seçilmedi</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Değiştir</translation>
+        </message>
+        <message>
+            <source>Choose</source>
+            <translation>Seç</translation>
+        </message>
+        <message>
+            <source>On this network</source>
+            <translation>Bu ağda</translation>
+        </message>
+        <message>
+            <source>Not on this network right now. It catches up when it is</source>
+            <translation>Şu anda bu ağda değil. Ağa geldiğinde yetişir</translation>
+        </message>
+        <message>
+            <source>Changes go</source>
+            <translation>Değişikliklerin yönü</translation>
+        </message>
+        <message>
+            <source>Both ways</source>
+            <translation>İki yönlü</translation>
+        </message>
+        <message>
+            <source>From this PC only</source>
+            <translation>Yalnızca bu bilgisayardan</translation>
+        </message>
+        <message>
+            <source>To this PC only</source>
+            <translation>Yalnızca bu bilgisayara</translation>
+        </message>
+        <message>
+            <source>Only on networks I trust</source>
+            <translation>Yalnızca güvendiğim ağlarda</translation>
+        </message>
+        <message>
+            <source>Waits until this PC is on a network marked Home</source>
+            <translation>Bu bilgisayar Ev olarak işaretlenmiş bir ağa bağlanana kadar bekler</translation>
+        </message>
+        <message>
+            <source>Choose a folder to mirror</source>
+            <translation>Yansıtılacak bir klasör seçin</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Kaydet</translation>
+        </message>
+        <message>
+            <source>Mirror</source>
+            <translation>Yansıt</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>İptal</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFolders</name>
+        <message>
+            <source>Choose a folder in your home folder.</source>
+            <translation>Kişisel klasörünüzde bir klasör seçin.</translation>
+        </message>
+        <message>
+            <source>Hidden folders and system folders can't be mirrored.</source>
+            <translation>Gizli klasörler ve sistem klasörleri yansıtılamaz.</translation>
+        </message>
+        <message>
+            <source>This folder, or one inside it, is already mirrored.</source>
+            <translation>Bu klasör veya içindeki bir klasör zaten yansıtılıyor.</translation>
+        </message>
+        <message>
+            <source>Mirrored folders isn't installed on this PC.</source>
+            <translation>Yansıtılan klasörler bu bilgisayarda yüklü değil.</translation>
+        </message>
+        <message>
+            <source>That device isn't linked any more.</source>
+            <translation>O cihaz artık bağlantılı değil.</translation>
+        </message>
+        <message>
+            <source>The linked devices service didn't answer. Try again.</source>
+            <translation>Bağlantılı cihazlar hizmeti yanıt vermedi. Tekrar deneyin.</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFoldersPage</name>
+        <message>
+            <source>Not mirrored with any device</source>
+            <translation>Hiçbir cihazla yansıtılmıyor</translation>
+        </message>
+        <message>
+            <source>With %1</source>
+            <translation>%1 ile</translation>
+        </message>
+        <message>
+            <source>With %1 and %2</source>
+            <translation>%1 ve %2 ile</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>Güncel</translation>
+        </message>
+        <message>
+            <source>Sending %1 of %2 files</source>
+            <translation>%1 / %2 dosya gönderiliyor</translation>
+        </message>
+        <message>
+            <source>Getting %1 of %2 files</source>
+            <translation>%1 / %2 dosya alınıyor</translation>
+        </message>
+        <message>
+            <source>Waiting for %1 and %2. They aren't on this network</source>
+            <translation>%1 ve %2 bekleniyor. Bu ağda değiller</translation>
+        </message>
+        <message>
+            <source>Waiting for %1. It isn't on this network</source>
+            <translation>%1 bekleniyor. Bu ağda değil</translation>
+        </message>
+        <message>
+            <source>Waiting for a network marked Home</source>
+            <translation>Ev olarak işaretlenmiş bir ağ bekleniyor</translation>
+        </message>
+        <message>
+            <source>1 file was changed on both devices. Both copies were kept</source>
+            <translation>1 dosya iki cihazda da değiştirildi. İki kopya da tutuldu</translation>
+        </message>
+        <message>
+            <source>%1 files were changed on both devices. Both copies were kept</source>
+            <translation>%1 dosya iki cihazda da değiştirildi. İki kopya da tutuldu</translation>
+        </message>
+        <message>
+            <source>Checking files</source>
+            <translation>Dosyalar denetleniyor</translation>
+        </message>
+        <message>
+            <source>This folder can't be mirrored right now</source>
+            <translation>Bu klasör şu anda yansıtılamıyor</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>Hazırlanıyor</translation>
+        </message>
+        <message>
+            <source>Show in Files</source>
+            <translation>Dosyalar'da göster</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Değiştir</translation>
+        </message>
+        <message>
+            <source>Stop mirroring</source>
+            <translation>Yansıtmayı durdur</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>Bu işe yaramadı</translation>
+        </message>
+        <message>
+            <source>A mirrored folder stays the same on each device you choose. Changes go straight between them over your own network, with nothing stored anywhere else.</source>
+            <translation>Yansıtılan bir klasör, seçtiğiniz her cihazda aynı kalır. Değişiklikler kendi ağınız üzerinden doğrudan aralarında gider, başka hiçbir yerde saklanmaz.</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with %1</source>
+            <translation>%1 ile yansıtılan klasörler</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with this device</source>
+            <translation>Bu cihazla yansıtılan klasörler</translation>
+        </message>
+        <message>
+            <source>Show all</source>
+            <translation>Tümünü göster</translation>
+        </message>
+        <message>
+            <source>Link another PC first</source>
+            <translation>Önce başka bir bilgisayar bağlayın</translation>
+        </message>
+        <message>
+            <source>Mirrored folders works between PCs running Wild OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
+            <translation>Yansıtılan klasörler, Bağlantılı cihazlar'da birbirine bağlanmış Wild OS çalıştıran bilgisayarlar arasında çalışır. Bağlantılı bir bilgisayar aynı ağdayken burada görünür.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>Gözden geçir</translation>
+        </message>
+        <message>
+            <source>Options for %1</source>
+            <translation>%1 seçenekleri</translation>
+        </message>
+        <message>
+            <source>Add a mirrored folder</source>
+            <translation>Yansıtılan klasör ekle</translation>
+        </message>
+        <message>
+            <source>Stop mirroring %1?</source>
+            <translation>%1 yansıtılması durdurulsun mu?</translation>
+        </message>
+        <message>
+            <source>The files stay where they are on every device. Changes stop going between them.</source>
+            <translation>Dosyalar her cihazda oldukları yerde kalır. Değişiklikler artık aralarında gitmez.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>İptal</translation>
         </message>
     </context>
     <context>
@@ -10079,7 +10497,7 @@
         <name>NavPane</name>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>Gezinmeyi aç</translation>
         </message>
     </context>
     <context>
@@ -11032,19 +11450,19 @@
         </message>
         <message>
             <source>Turn on do not disturb automatically when playing a game</source>
-            <translation type="unfinished" />
+            <translation>Oyun oynarken rahatsız etmeyin modunu otomatik olarak aç</translation>
         </message>
         <message>
             <source>Notifications wait in the list until the game closes</source>
-            <translation type="unfinished" />
+            <translation>Bildirimler oyun kapanana kadar listede bekler</translation>
         </message>
         <message>
             <source>Turn on do not disturb automatically when using an app full screen</source>
-            <translation type="unfinished" />
+            <translation>Bir uygulamayı tam ekran kullanırken rahatsız etmeyin modunu otomatik olarak aç</translation>
         </message>
         <message>
             <source>Videos, slideshows and anything else filling the screen</source>
-            <translation type="unfinished" />
+            <translation>Videolar, slayt gösterileri ve ekranı dolduran diğer her şey</translation>
         </message>
     </context>
     <context>
@@ -11902,24 +12320,16 @@
             <translation>Steam ve oyunlar</translation>
         </message>
         <message>
-            <source>Phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone for notifications, texts, calls and files</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Widgets</source>
-            <translation type="unfinished" />
+            <translation>Pencere öğeleri</translation>
         </message>
         <message>
             <source>Clock, weather and live readings along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>Ekranın kenarları boyunca saat, hava durumu ve canlı ölçümler</translation>
         </message>
         <message>
             <source>Steam, Windows games, GameMode and the performance overlay</source>
-            <translation type="unfinished" />
+            <translation>Steam, Windows oyunları, GameMode ve performans katmanı</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -11939,23 +12349,23 @@
         </message>
         <message>
             <source>What happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>Bir sürücü, bellek kartı veya telefon taktığınızda ne olacağı</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>Ekran koruyucu</translation>
         </message>
         <message>
             <source>Wallpapers, Aurora, Matrix and more after a while without use</source>
-            <translation type="unfinished" />
+            <translation>Bir süre kullanılmadığında Duvar kağıtları, Aurora, Matrix ve daha fazlası</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Yazma yöntemleri</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Çince, Japonca, Korece, Bengalce, Hintçe, Vietnamca ve daha fazlası</translation>
         </message>
         <message>
             <source>Voice</source>
@@ -11965,40 +12375,48 @@
             <source>The voice that reads aloud, and how fast</source>
             <translation>Sesli okuyan ses ve hızı</translation>
         </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>Yedekleme ve Geri Sarma</translation>
+        </message>
+        <message>
+            <source>Earlier versions of your files, on this PC and your backup drive</source>
+            <translation>Dosyalarınızın önceki sürümleri, bu bilgisayarda ve yedekleme sürücünüzde</translation>
+        </message>
+        <message>
+            <source>Linked devices</source>
+            <translation>Bağlantılı cihazlar</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC for notifications, the clipboard and files</source>
+            <translation>Bildirimler, pano ve dosyalar için telefonunuzu veya başka bir bilgisayarı bağlayın</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>Yansıtılan klasörler</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on your linked devices</source>
+            <translation>Bağlantılı cihazlarınızda aynı tutulan klasörler</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
         <message>
-            <source>Pair with %1?</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Not paired</source>
-            <translation>Eşleştirilmedi</translation>
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Waiting for your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Code %1</source>
-            <translation type="unfinished" />
+            <translation>Kod %1</translation>
         </message>
         <message>
             <source>Check the same code is showing on your phone</source>
-            <translation type="unfinished" />
+            <translation>Telefonunuzda aynı kodun göründüğünü denetleyin</translation>
         </message>
         <message>
             <source>Now choose Pair on your phone too</source>
-            <translation type="unfinished" />
+            <translation>Şimdi telefonunuzda da Eşleştir'i seçin</translation>
         </message>
         <message>
             <source>Pairing stays between these two devices. Nothing goes through the internet, and you can unpair from either side.</source>
-            <translation type="unfinished" />
+            <translation>Eşleştirme bu iki cihaz arasında kalır. İnternet üzerinden hiçbir şey geçmez ve iki taraftan da eşleştirmeyi kaldırabilirsiniz.</translation>
         </message>
         <message>
             <source>Close</source>
@@ -12014,7 +12432,7 @@
         </message>
         <message>
             <source>Codes match, pair</source>
-            <translation type="unfinished" />
+            <translation>Kodlar eşleşiyor, eşleştir</translation>
         </message>
         <message>
             <source>Connected</source>
@@ -12022,7 +12440,43 @@
         </message>
         <message>
             <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation type="unfinished" />
+            <translation>Telefonunuzda Ayarlar &gt; Bilgisayar'ı açın ve Eşleştir'i seçin. Bluetooth'u açık tutun ve ikisini aynı Wi-Fi ağında tutun ya da bir kabloyla bağlayın.</translation>
+        </message>
+        <message>
+            <source>Link with %1?</source>
+            <translation>%1 ile bağlansın mı?</translation>
+        </message>
+        <message>
+            <source>Not linked</source>
+            <translation>Bağlantılı değil</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>Cihaz bağla</translation>
+        </message>
+        <message>
+            <source>Waiting for your phone or another PC</source>
+            <translation>Telefonunuz veya başka bir bilgisayar bekleniyor</translation>
+        </message>
+        <message>
+            <source>Check the same code is showing on the other PC</source>
+            <translation>Diğer bilgisayarda aynı kodun göründüğünü denetleyin</translation>
+        </message>
+        <message>
+            <source>Now choose Codes match on the other PC too</source>
+            <translation>Şimdi diğer bilgisayarda da Kodlar eşleşiyor'u seçin</translation>
+        </message>
+        <message>
+            <source>PCs nearby</source>
+            <translation>Yakındaki bilgisayarlar</translation>
+        </message>
+        <message>
+            <source>On another Wild OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
+            <translation>Bu ağdaki başka bir Wild OS bilgisayarında Ayarlar &gt; Bağlantılı cihazlar'ı açın ve Cihaz bağla'yı seçin. Burada görünür. İki bilgisayarda da ağın Ev olarak işaretlenmesi gerekir.</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>Bağla</translation>
         </message>
     </context>
     <context>
@@ -12264,70 +12718,70 @@
         <name>PhoneLink</name>
         <message>
             <source>Pairing was turned down on one of the screens.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not prove who it is, so it was not paired. Try again.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>No phone answered in two minutes. Try again when your phone is ready.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The connection to the phone dropped before pairing finished. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Ekranlardan birinde eşleştirme reddedildi.</translation>
         </message>
         <message>
             <source>Pairing could not start: %1</source>
-            <translation type="unfinished" />
+            <translation>Eşleştirme başlatılamadı: %1</translation>
         </message>
         <message>
             <source>The answer did not reach the phone link.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not be unpaired. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Yanıt telefon bağlantısına ulaşmadı.</translation>
         </message>
         <message>
             <source>That setting could not be changed. Try again.</source>
-            <translation type="unfinished" />
+            <translation>O ayar değiştirilemedi. Tekrar deneyin.</translation>
         </message>
         <message>
             <source>Your phone is not connected, so it could not ring.</source>
-            <translation type="unfinished" />
+            <translation>Telefonunuz bağlı değil, bu yüzden çaldırılamadı.</translation>
         </message>
         <message>
             <source>The files did not go. Check your phone is in reach with Files and photos on.</source>
-            <translation type="unfinished" />
+            <translation>Dosyalar gönderilemedi. Telefonunuzun yakında olduğundan ve Dosyalar ve fotoğraflar'ın açık olduğundan emin olun.</translation>
         </message>
         <message>
             <source>Some files did not go. Check your phone is in reach and send those again.</source>
-            <translation type="unfinished" />
+            <translation>Bazı dosyalar gönderilemedi. Telefonunuzun yakında olduğundan emin olun ve onları yeniden gönderin.</translation>
+        </message>
+        <message>
+            <source>The other device could not prove who it is, so it was not linked. Try again.</source>
+            <translation>Diğer cihaz kimliğini kanıtlayamadı, bu yüzden bağlanmadı. Tekrar deneyin.</translation>
+        </message>
+        <message>
+            <source>Nothing answered in two minutes. Try again when the other device is ready.</source>
+            <translation>İki dakika içinde hiçbir şey yanıt vermedi. Diğer cihaz hazır olduğunda tekrar deneyin.</translation>
+        </message>
+        <message>
+            <source>The connection dropped before pairing finished. Try again.</source>
+            <translation>Eşleştirme bitmeden bağlantı koptu. Tekrar deneyin.</translation>
+        </message>
+        <message>
+            <source>That PC could not be reached. Check Link a device is still open on it.</source>
+            <translation>O bilgisayara ulaşılamadı. Üzerinde Cihaz bağla'nın hâlâ açık olduğundan emin olun.</translation>
+        </message>
+        <message>
+            <source>The device could not be unlinked. Try again.</source>
+            <translation>Cihazın bağlantısı kaldırılamadı. Tekrar deneyin.</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the PC is connected with Send files on.</source>
+            <translation>Dosyalar gönderilemedi. Bilgisayarın Dosya gönder açık olarak bağlı olduğundan emin olun.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Check the PC is connected and send those again.</source>
+            <translation>Bazı dosyalar gönderilemedi. Bilgisayarın bağlı olduğundan emin olun ve onları yeniden gönderin.</translation>
         </message>
     </context>
     <context>
         <name>PhonePage</name>
         <message>
             <source>That did not work</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. It works with Wild OS Mobile, straight between the two, with no account.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
+            <translation>Bu işe yaramadı</translation>
         </message>
         <message>
             <source>Connected nearby</source>
-            <translation type="unfinished" />
+            <translation>Yakında bağlı</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -12339,23 +12793,23 @@
         </message>
         <message>
             <source>Wild OS Mobile</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Mobile</translation>
         </message>
         <message>
             <source>Ring phone</source>
-            <translation type="unfinished" />
+            <translation>Telefonu çaldır</translation>
         </message>
         <message>
             <source>Send files</source>
-            <translation type="unfinished" />
+            <translation>Dosya gönder</translation>
         </message>
         <message>
             <source>Unpair</source>
-            <translation type="unfinished" />
+            <translation>Eşleştirmeyi kaldır</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Günlük kullanım</translation>
         </message>
         <message>
             <source>Notifications</source>
@@ -12363,39 +12817,39 @@
         </message>
         <message>
             <source>Phone notifications show here, and you can reply from them</source>
-            <translation type="unfinished" />
+            <translation>Telefon bildirimleri burada görünür ve onları yanıtlayabilirsiniz</translation>
         </message>
         <message>
             <source>Calls and texts</source>
-            <translation type="unfinished" />
+            <translation>Aramalar ve mesajlar</translation>
         </message>
         <message>
             <source>Answer calls with this computer's speakers and mic, and send texts</source>
-            <translation type="unfinished" />
+            <translation>Aramaları bu bilgisayarın hoparlörü ve mikrofonuyla yanıtlayın, mesaj gönderin</translation>
         </message>
         <message>
             <source>Shared clipboard</source>
-            <translation type="unfinished" />
+            <translation>Paylaşılan pano</translation>
         </message>
         <message>
             <source>Copy on one, paste on the other. Passwords and codes stay put unless you tap</source>
-            <translation type="unfinished" />
+            <translation>Birinde kopyalayın, diğerinde yapıştırın. Siz dokunmadıkça parolalar ve kodlar yerinde kalır</translation>
         </message>
         <message>
             <source>Files and photos</source>
-            <translation type="unfinished" />
+            <translation>Dosyalar ve fotoğraflar</translation>
         </message>
         <message>
             <source>New photos and downloads from your phone appear in Files</source>
-            <translation type="unfinished" />
+            <translation>Telefonunuzdaki yeni fotoğraflar ve indirmeler Dosyalar'da görünür</translation>
         </message>
         <message>
             <source>Instant hotspot</source>
-            <translation type="unfinished" />
+            <translation>Anında erişim noktası</translation>
         </message>
         <message>
             <source>Your phone shows in the network list. No password needed</source>
-            <translation type="unfinished" />
+            <translation>Telefonunuz ağ listesinde görünür. Parola gerekmez</translation>
         </message>
         <message>
             <source>On</source>
@@ -12411,31 +12865,111 @@
         </message>
         <message>
             <source>Approve with your phone</source>
-            <translation type="unfinished" />
+            <translation>Telefonunuzla onaylayın</translation>
         </message>
         <message>
             <source>Admin prompts and sudo can ask for your fingerprint on the phone. Your password always works too.</source>
-            <translation type="unfinished" />
+            <translation>Yönetici istemleri ve sudo, telefondaki parmak izinizi isteyebilir. Parolanız da her zaman çalışır.</translation>
         </message>
         <message>
             <source>Send to %1</source>
-            <translation type="unfinished" />
+            <translation>%1 cihazına gönder</translation>
         </message>
         <message>
             <source>Unpair %1?</source>
-            <translation type="unfinished" />
+            <translation>%1 ile eşleştirme kaldırılsın mı?</translation>
         </message>
         <message>
             <source>This computer and the phone forget each other, on both sides. You can pair them again at any time.</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayar ve telefon, iki tarafta da birbirini unutur. Onları istediğiniz zaman yeniden eşleştirebilirsiniz.</translation>
         </message>
         <message>
             <source>Cancel</source>
             <translation>İptal</translation>
         </message>
         <message>
-            <source>Phone link is experimental. For now it only works with phones running Wild OS Mobile.</source>
-            <translation type="unfinished" />
+            <source>today</source>
+            <translation>bugün</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>dün</translation>
+        </message>
+        <message>
+            <source>Connected nearby, battery %1%</source>
+            <translation>Yakında bağlı, pil %%1</translation>
+        </message>
+        <message>
+            <source>Connected on this network</source>
+            <translation>Bu ağ üzerinden bağlı</translation>
+        </message>
+        <message>
+            <source>Not connected, last seen %1</source>
+            <translation>Bağlı değil, son görülme %1</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC</source>
+            <translation>Telefonunuzu veya başka bir bilgisayarı bağlayın</translation>
+        </message>
+        <message>
+            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Wild OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
+            <translation>Telefonunuzun bildirimlerini, mesajlarını ve aramalarını burada görün, panoyu ve dosyaları paylaşın ve onu erişim noktası olarak kullanın. Birinde kopyalayıp diğerinde yapıştırmak ve aralarında dosya göndermek için başka bir Wild OS bilgisayarı bağlayın. Hesap gerekmeden doğrudan ikisi arasında çalışır.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
+            <translation>Bağlantılı cihazlar deneyseldir. Telefonlarda Wild OS Mobile gerekir, bilgisayarların ise Ev olarak işaretlenmiş bir ağda olması gerekir.</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>Cihaz bağla</translation>
+        </message>
+        <message>
+            <source>Your devices</source>
+            <translation>Cihazlarınız</translation>
+        </message>
+        <message>
+            <source>Shown below</source>
+            <translation>Aşağıda gösteriliyor</translation>
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation>Wild OS</translation>
+        </message>
+        <message>
+            <source>Unlink</source>
+            <translation>Bağlantıyı kaldır</translation>
+        </message>
+        <message>
+            <source>Between this PC and %1</source>
+            <translation>Bu bilgisayar ile %1 arasında</translation>
+        </message>
+        <message>
+            <source>Copy on one, paste on the other. Passwords and codes stay on the PC they were copied on</source>
+            <translation>Birinde kopyalayın, diğerinde yapıştırın. Parolalar ve kodlar kopyalandıkları bilgisayarda kalır</translation>
+        </message>
+        <message>
+            <source>No prompt between your own devices</source>
+            <translation>Kendi cihazlarınız arasında istem yok</translation>
+        </message>
+        <message>
+            <source>Show this PC's notifications on %1</source>
+            <translation>Bu bilgisayarın bildirimlerini %1 üzerinde göster</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>Yansıtılan klasörler</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on both PCs</source>
+            <translation>İki bilgisayarda da aynı tutulan klasörler</translation>
+        </message>
+        <message>
+            <source>Unlink %1?</source>
+            <translation>%1 bağlantısı kaldırılsın mı?</translation>
+        </message>
+        <message>
+            <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
+            <translation>İki bilgisayar, iki tarafta da birbirini unutur. Onları istediğiniz zaman yeniden bağlayabilirsiniz.</translation>
         </message>
     </context>
     <context>
@@ -12791,39 +13325,39 @@
         </message>
         <message>
             <source>Compresses memory that hasn't been used for a while. Apps can take a moment longer to open after the PC has been idle.</source>
-            <translation type="unfinished" />
+            <translation>Bir süredir kullanılmayan belleği sıkıştırır. Bilgisayar boşta kaldıktan sonra uygulamaların açılması biraz daha uzun sürebilir.</translation>
         </message>
         <message>
             <source>Memory is left as it is, so apps open as fast as they can.</source>
-            <translation type="unfinished" />
+            <translation>Bellek olduğu gibi bırakılır, böylece uygulamalar olabildiğince hızlı açılır.</translation>
         </message>
         <message>
             <source>Speed first</source>
-            <translation type="unfinished" />
+            <translation>Önce hız</translation>
         </message>
         <message>
             <source>Save memory</source>
-            <translation type="unfinished" />
+            <translation>Bellek tasarrufu</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">Her zaman</translation>
+            <translation>Her zaman</translation>
         </message>
         <message>
             <source>Turn battery saver on automatically at</source>
-            <translation type="unfinished" />
+            <translation>Pil tasarrufunu şu düzeyde otomatik olarak aç</translation>
         </message>
         <message>
             <source>Best battery life whenever this PC runs on battery, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayar pilden çalıştığı sürece, fişe takana kadar en iyi pil ömrü.</translation>
         </message>
         <message>
             <source>Battery saver stays off unless you choose Best battery life</source>
-            <translation type="unfinished" />
+            <translation>En iyi pil ömrü'nü seçmediğiniz sürece pil tasarrufu kapalı kalır</translation>
         </message>
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>Bu şarjın altında güç modu, fişe takana kadar En iyi pil ömrü'ne geçer.</translation>
         </message>
     </context>
     <context>
@@ -13901,19 +14435,19 @@
         <name>ProtectApplyingPage</name>
         <message>
             <source>Finishing up</source>
-            <translation type="unfinished" />
+            <translation>Tamamlanıyor</translation>
         </message>
         <message>
             <source>Putting it all in place</source>
-            <translation type="unfinished" />
+            <translation>Her şey yerine yerleştiriliyor</translation>
         </message>
         <message>
             <source>You can keep working while this runs. Nothing is lost if the power goes off part way: each change only takes effect once it's been checked.</source>
-            <translation type="unfinished" />
+            <translation>Bu çalışırken çalışmaya devam edebilirsiniz. Elektrik yarıda kesilirse hiçbir şey kaybolmaz: her değişiklik ancak denetlendikten sonra etkili olur.</translation>
         </message>
         <message>
             <source>Sleep cold and test</source>
-            <translation type="unfinished" />
+            <translation>Soğuk uyku ve test</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -13921,47 +14455,47 @@
         </message>
         <message>
             <source>Secure Boot on</source>
-            <translation type="unfinished" />
+            <translation>Güvenli Önyükleme açık</translation>
         </message>
         <message>
             <source>YubiKey linked to the disk</source>
-            <translation type="unfinished" />
+            <translation>YubiKey diske bağlandı</translation>
         </message>
         <message>
             <source>Backup YubiKey linked</source>
-            <translation type="unfinished" />
+            <translation>Yedek YubiKey bağlandı</translation>
         </message>
         <message>
             <source>TPM plus PIN sealed to Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>TPM ve PIN, Güvenli Önyükleme'ye mühürlendi</translation>
         </message>
         <message>
             <source>New recovery key made and checked</source>
-            <translation type="unfinished" />
+            <translation>Yeni kurtarma anahtarı oluşturuldu ve denetlendi</translation>
         </message>
         <message>
             <source>Recovery key checked</source>
-            <translation type="unfinished" />
+            <translation>Kurtarma anahtarı denetlendi</translation>
         </message>
         <message>
             <source>Lockdown and lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Tam kilit ve tam kilit parolası</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Tam kilit</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>Uyku %1 sonra soğur</translation>
         </message>
         <message>
             <source>Skipped</source>
-            <translation type="unfinished" />
+            <translation>Atlandı</translation>
         </message>
         <message>
             <source>Setting up</source>
-            <translation type="unfinished" />
+            <translation>Kuruluyor</translation>
         </message>
         <message>
             <source>Waiting</source>
@@ -13969,15 +14503,15 @@
         </message>
         <message>
             <source>Didn't work</source>
-            <translation type="unfinished" />
+            <translation>İşe yaramadı</translation>
         </message>
         <message>
             <source>Testing cold sleep</source>
-            <translation type="unfinished" />
+            <translation>Soğuk uyku test ediliyor</translation>
         </message>
         <message>
             <source>Test next</source>
-            <translation type="unfinished" />
+            <translation>Sıradaki test</translation>
         </message>
         <message>
             <source>Done</source>
@@ -13985,18 +14519,18 @@
         </message>
         <message>
             <source>The PC will go cold once to check everything works: it wipes the key from memory and sleeps. Wake it, and it asks for %1. That's exactly what waking after the cut-off looks like from now on.</source>
-            <translation type="unfinished" />
+            <translation>Her şeyin çalıştığını denetlemek için bilgisayar bir kez soğuyacak: anahtarı bellekten siler ve uyur. Uyandırın, %1 isteyecek. Bundan sonra süre dolduktan sonra uyanmak tam olarak böyle görünecek.</translation>
         </message>
     </context>
     <context>
         <name>ProtectCheckPage</name>
         <message>
             <source>Here is where this PC stands</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayarın durumu şöyle</translation>
         </message>
         <message>
             <source>We looked at the hardware and settings that decide how well your files are protected. Green is already done. Blue is something this set-up will take care of.</source>
-            <translation type="unfinished" />
+            <translation>Dosyalarınızın ne kadar iyi korunduğunu belirleyen donanıma ve ayarlara baktık. Yeşil zaten tamamlanmış demektir. Mavi, bu kurulumun halledeceği bir şeydir.</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14008,11 +14542,11 @@
         </message>
         <message>
             <source>On. %1 with a slow, memory-hard password key</source>
-            <translation type="unfinished" />
+            <translation>Açık. Yavaş, belleği yoğun kullanan bir parola anahtarıyla %1</translation>
         </message>
         <message>
             <source>On. %1</source>
-            <translation type="unfinished" />
+            <translation>Açık. %1</translation>
         </message>
         <message>
             <source>Off</source>
@@ -14020,19 +14554,19 @@
         </message>
         <message>
             <source>Off. Anyone who takes this PC can read what's on it</source>
-            <translation type="unfinished" />
+            <translation>Kapalı. Bu bilgisayarı alan herkes üzerindekileri okuyabilir</translation>
         </message>
         <message>
             <source>Security chip (TPM 2.0)</source>
-            <translation type="unfinished" />
+            <translation>Güvenlik yongası (TPM 2.0)</translation>
         </message>
         <message>
             <source>Found, made by %1, ready to use</source>
-            <translation type="unfinished" />
+            <translation>Bulundu, üreticisi %1, kullanıma hazır</translation>
         </message>
         <message>
             <source>Found, ready to use</source>
-            <translation type="unfinished" />
+            <translation>Bulundu, kullanıma hazır</translation>
         </message>
         <message>
             <source>Not ready</source>
@@ -14040,15 +14574,15 @@
         </message>
         <message>
             <source>Found, but it isn't ready to use. It may be switched off in the firmware</source>
-            <translation type="unfinished" />
+            <translation>Bulundu, ancak kullanıma hazır değil. Üretici yazılımında kapatılmış olabilir</translation>
         </message>
         <message>
             <source>Not found</source>
-            <translation type="unfinished" />
+            <translation>Bulunamadı</translation>
         </message>
         <message>
             <source>Not found, so TPM plus PIN isn't offered</source>
-            <translation type="unfinished" />
+            <translation>Bulunamadı, bu yüzden TPM ve PIN sunulmuyor</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14060,11 +14594,11 @@
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Yapılacak</translation>
         </message>
         <message>
             <source>Switched off in this PC's firmware</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayarın üretici yazılımında kapalı</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14072,7 +14606,7 @@
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayar eski yöntemle (legacy BIOS) başladı, bunda Güvenli Önyükleme yok</translation>
         </message>
         <message>
             <source>Security key</source>
@@ -14080,19 +14614,19 @@
         </message>
         <message>
             <source>%1 plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 takılı</translation>
         </message>
         <message>
             <source>%1 keys plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 anahtar takılı</translation>
         </message>
         <message>
             <source>Plug in later</source>
-            <translation type="unfinished" />
+            <translation>Sonra takın</translation>
         </message>
         <message>
             <source>None plugged in. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>Hiçbiri takılı değil. Bir YubiKey 5 veya herhangi bir FIDO2 anahtarı çalışır</translation>
         </message>
         <message>
             <source>Sleep</source>
@@ -14100,11 +14634,11 @@
         </message>
         <message>
             <source>Goes cold by hibernating to the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>Şifreli diske hazırda bekleyerek soğur</translation>
         </message>
         <message>
             <source>Goes cold by wiping the key from memory</source>
-            <translation type="unfinished" />
+            <translation>Anahtarı bellekten silerek soğur</translation>
         </message>
         <message>
             <source>Fingerprint reader</source>
@@ -14112,7 +14646,7 @@
         </message>
         <message>
             <source>Found. Never used to open the disk</source>
-            <translation type="unfinished" />
+            <translation>Bulundu. Diski açmak için hiç kullanılmadı</translation>
         </message>
         <message>
             <source>Graphics</source>
@@ -14124,36 +14658,36 @@
         </message>
         <message>
             <source>NVIDIA's own driver needs Wild OS's key in the firmware before Secure Boot goes on</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA'nın kendi sürücüsü, Güvenli Önyükleme açılmadan önce Wild OS'un anahtarının üretici yazılımında olmasını gerektirir</translation>
         </message>
         <message>
             <source>NVIDIA, with its own driver running</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA, kendi sürücüsüyle çalışıyor</translation>
         </message>
         <message>
             <source>NVIDIA, on the open driver</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA, açık sürücüde</translation>
         </message>
         <message>
             <source>Start-up check</source>
-            <translation type="unfinished" />
+            <translation>Başlangıç denetimi</translation>
         </message>
         <message>
             <source>Heads up</source>
-            <translation type="unfinished" />
+            <translation>Dikkat</translation>
         </message>
         <message>
             <source>Start-up has changed since the chip last checked it, so the next start may ask for your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Yonga son denetlediğinden beri başlangıç değişti, bu yüzden bir sonraki başlatmada kurtarma anahtarınız istenebilir</translation>
         </message>
         <message>
             <source>Checked in 1 second. Nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>1 saniyede denetlendi. Hiçbir şey değiştirilmedi.</translation>
         </message>
         <message numerus="yes">
             <source>Checked in %n seconds. Nothing was changed.</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>%n saniyede denetlendi. Hiçbir şey değiştirilmedi.</numerusform>
             </translation>
         </message>
     </context>
@@ -14165,11 +14699,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>Zayıf</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>Orta</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -14177,31 +14711,31 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Çok güçlü</translation>
         </message>
         <message>
             <source>All done</source>
-            <translation type="unfinished" />
+            <translation>Her şey tamam</translation>
         </message>
         <message>
             <source>This PC now has peak protection</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayar artık en üst düzeyde korunuyor</translation>
         </message>
         <message>
             <source>Your protection is set up</source>
-            <translation type="unfinished" />
+            <translation>Korumanız kuruldu</translation>
         </message>
         <message>
             <source>This PC is now ready to travel</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayar artık yolculuğa hazır</translation>
         </message>
         <message>
             <source>This PC now has everyday protection</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayar artık günlük korumaya sahip</translation>
         </message>
         <message>
             <source>Here's what that means in practice, including the one thing no setting can promise.</source>
-            <translation type="unfinished" />
+            <translation>Bunun pratikte ne anlama geldiği, hiçbir ayarın söz veremeyeceği tek şey de dahil.</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14209,19 +14743,19 @@
         </message>
         <message>
             <source>Print a summary</source>
-            <translation type="unfinished" />
+            <translation>Özet yazdır</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey ve PIN</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM ve PIN</translation>
         </message>
         <message>
             <source>Takes it while switched off</source>
-            <translation type="unfinished" />
+            <translation>Kapalıyken alırsa</translation>
         </message>
         <message>
             <source>Stopped</source>
@@ -14229,63 +14763,63 @@
         </message>
         <message>
             <source>Not stopped</source>
-            <translation type="unfinished" />
+            <translation>Engellenmez</translation>
         </message>
         <message>
             <source>The disk isn't encrypted</source>
-            <translation type="unfinished" />
+            <translation>Disk şifreli değil</translation>
         </message>
         <message>
             <source>%1, or %2</source>
-            <translation type="unfinished" />
+            <translation>%1 veya %2</translation>
         </message>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>Disk parolanız</translation>
         </message>
         <message>
             <source>Takes it while asleep</source>
-            <translation type="unfinished" />
+            <translation>Uykudayken alırsa</translation>
         </message>
         <message>
             <source>Stopped after %1</source>
-            <translation type="unfinished" />
+            <translation>%1 sonra engellenir</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>Uyku soğur</translation>
         </message>
         <message>
             <source>The key stays in memory while it sleeps</source>
-            <translation type="unfinished" />
+            <translation>Uyurken anahtar bellekte kalır</translation>
         </message>
         <message>
             <source>Takes it while it's on and locked</source>
-            <translation type="unfinished" />
+            <translation>Açık ve kilitliyken alırsa</translation>
         </message>
         <message>
             <source>Stopped by Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Tam kilit ile engellenir</translation>
         </message>
         <message>
             <source>Lock screen only</source>
-            <translation type="unfinished" />
+            <translation>Yalnızca kilit ekranı</translation>
         </message>
         <message>
             <source>Lockdown, with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End ile tam kilit</translation>
         </message>
         <message>
             <source>The key is in memory behind the lock screen</source>
-            <translation type="unfinished" />
+            <translation>Anahtar, kilit ekranının arkasında bellektedir</translation>
         </message>
         <message>
             <source>Changes start-up files while you're away</source>
-            <translation type="unfinished" />
+            <translation>Siz yokken başlangıç dosyalarını değiştirirse</translation>
         </message>
         <message>
             <source>Secure Boot and the security chip</source>
-            <translation type="unfinished" />
+            <translation>Güvenli Önyükleme ve güvenlik yongası</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14297,95 +14831,95 @@
         </message>
         <message>
             <source>Copies the disk to guess the password</source>
-            <translation type="unfinished" />
+            <translation>Parolayı tahmin etmek için diski kopyalarsa</translation>
         </message>
         <message>
             <source>Slowed down</source>
-            <translation type="unfinished" />
+            <translation>Yavaşlatılır</translation>
         </message>
         <message>
             <source>Your disk password still opens it. Each guess is slow, so a long password holds</source>
-            <translation type="unfinished" />
+            <translation>Disk parolanız onu hâlâ açar. Her tahmin yavaştır, bu yüzden uzun bir parola dayanır</translation>
         </message>
         <message>
             <source>Forces you to use your fingerprint</source>
-            <translation type="unfinished" />
+            <translation>Sizi parmak izinizi kullanmaya zorlarsa</translation>
         </message>
         <message>
             <source>Stopped after Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Tam kilitten sonra engellenir</translation>
         </message>
         <message>
             <source>Only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>Onu yalnızca sizin hafızanız açar</translation>
         </message>
         <message>
             <source>Forces you to give up a password</source>
-            <translation type="unfinished" />
+            <translation>Sizi bir parolayı vermeye zorlarsa</translation>
         </message>
         <message>
             <source>No software can. In the UK a court can order it</source>
-            <translation type="unfinished" />
+            <translation>Hiçbir yazılım engelleyemez. Birleşik Krallık'ta bir mahkeme bunu emredebilir</translation>
         </message>
         <message>
             <source>Reads the memory chips of a sleeping PC in a lab</source>
-            <translation type="unfinished" />
+            <translation>Uyuyan bir bilgisayarın bellek yongalarını laboratuvarda okursa</translation>
         </message>
         <message>
             <source>Very hard</source>
-            <translation type="unfinished" />
+            <translation>Çok zor</translation>
         </message>
         <message>
             <source>What's open stays in memory while asleep. Switching off clears it</source>
-            <translation type="unfinished" />
+            <translation>Açık olanlar uykuda bellekte kalır. Kapatmak bunları temizler</translation>
         </message>
         <message>
             <source>Strength: %1</source>
-            <translation type="unfinished" />
+            <translation>Güç: %1</translation>
         </message>
         <message>
             <source>If someone %1: %2. %3.</source>
-            <translation type="unfinished" />
+            <translation>Biri %1: %2. %3.</translation>
         </message>
         <message>
             <source>You can change any part of this in Settings &gt; Privacy and security &gt; Advanced protection.</source>
-            <translation type="unfinished" />
+            <translation>Bunun herhangi bir bölümünü Ayarlar &gt; Gizlilik ve güvenlik &gt; Gelişmiş koruma'dan değiştirebilirsiniz.</translation>
         </message>
         <message>
             <source>If someone</source>
-            <translation type="unfinished" />
+            <translation>Biri şunu yaparsa</translation>
         </message>
         <message>
             <source>Result</source>
-            <translation type="unfinished" />
+            <translation>Sonuç</translation>
         </message>
         <message>
             <source>Because of</source>
-            <translation type="unfinished" />
+            <translation>Sebebi</translation>
         </message>
         <message>
             <source>Keep the key off the laptop</source>
-            <translation type="unfinished" />
+            <translation>Anahtarı dizüstü bilgisayardan ayrı tutun</translation>
         </message>
         <message>
             <source>On your keys, not in the bag the laptop lives in</source>
-            <translation type="unfinished" />
+            <translation>Anahtarlığınızda, dizüstü bilgisayarın durduğu çantada değil</translation>
         </message>
         <message>
             <source>Recovery key in two places</source>
-            <translation type="unfinished" />
+            <translation>Kurtarma anahtarı iki yerde</translation>
         </message>
         <message>
             <source>Paper, away from the PC</source>
-            <translation type="unfinished" />
+            <translation>Kağıda yazılı, bilgisayardan uzakta</translation>
         </message>
         <message>
             <source>Practise Lockdown once</source>
-            <translation type="unfinished" />
+            <translation>Tam kilidi bir kez deneyin</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End, so it's second nature</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End, alışkanlık haline gelsin diye</translation>
         </message>
     </context>
     <context>
@@ -14396,31 +14930,31 @@
         </message>
         <message>
             <source>The foundation everything else builds on. Your disk was encrypted when Wild OS was installed.</source>
-            <translation type="unfinished" />
+            <translation>Diğer her şeyin üzerine kurulduğu temel. Diskiniz Wild OS yüklenirken şifrelendi.</translation>
         </message>
         <message>
             <source>The foundation everything else builds on. This PC's disk isn't encrypted.</source>
-            <translation type="unfinished" />
+            <translation>Diğer her şeyin üzerine kurulduğu temel. Bu bilgisayarın diski şifreli değil.</translation>
         </message>
         <message>
             <source>Already on</source>
-            <translation type="unfinished" />
+            <translation>Zaten açık</translation>
         </message>
         <message>
             <source>Not encrypted</source>
-            <translation type="unfinished" />
+            <translation>Şifreli değil</translation>
         </message>
         <message>
             <source>Nothing to do here</source>
-            <translation type="unfinished" />
+            <translation>Burada yapılacak bir şey yok</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>Bir diski yerinde şifrelemek henüz kullanılamıyor</translation>
         </message>
         <message>
             <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Wild OS with encryption switched on protects it fully.</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayarı alan herkes üzerindekileri okuyabilir. Sonraki adımlar bilgisayar açıkken yine yardımcı olur ve Wild OS'u şifreleme açık olarak yeniden yüklemek onu tamamen korur.</translation>
         </message>
         <message>
             <source>Status</source>
@@ -14428,74 +14962,74 @@
         </message>
         <message>
             <source>On, for Wild OS and everything you save</source>
-            <translation type="unfinished" />
+            <translation>Açık, Wild OS ve kaydettiğiniz her şey için</translation>
         </message>
         <message>
             <source>Cipher</source>
-            <translation type="unfinished" />
+            <translation>Şifre algoritması</translation>
         </message>
         <message>
             <source>Password to key</source>
-            <translation type="unfinished" />
+            <translation>Paroladan anahtara</translation>
         </message>
         <message>
             <source>%1, slow and memory-hard</source>
-            <translation type="unfinished" />
+            <translation>%1, yavaş ve belleği yoğun kullanan</translation>
         </message>
         <message>
             <source>Swap and hibernate</source>
-            <translation type="unfinished" />
+            <translation>Takas ve hazırda bekletme</translation>
         </message>
         <message>
             <source>Swap</source>
-            <translation type="unfinished" />
+            <translation>Takas</translation>
         </message>
         <message>
             <source>Inside the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>Şifreli diskin içinde</translation>
         </message>
         <message>
             <source>In memory only, never written to disk</source>
-            <translation type="unfinished" />
+            <translation>Yalnızca bellekte, diske hiç yazılmaz</translation>
         </message>
         <message>
             <source>A thief who takes the PC while it's switched off and reads the disk in another computer</source>
-            <translation type="unfinished" />
+            <translation>Bilgisayarı kapalıyken alıp diski başka bir bilgisayarda okuyan bir hırsız</translation>
         </message>
         <message>
             <source>Someone pulling the drive out to copy your files</source>
-            <translation type="unfinished" />
+            <translation>Dosyalarınızı kopyalamak için sürücüyü söken biri</translation>
         </message>
         <message>
             <source>Selling or recycling the PC without wiping it</source>
-            <translation type="unfinished" />
+            <translation>Bilgisayarı silmeden satmak veya geri dönüşüme vermek</translation>
         </message>
         <message>
             <source>Every file is scrambled with a key that only your unlock method can open. Without it, the disk is random noise. There is no known shortcut for AES-256, including with quantum computers.</source>
-            <translation type="unfinished" />
+            <translation>Her dosya, yalnızca kilit açma yönteminizin açabileceği bir anahtarla karıştırılır. O olmadan disk rastgele gürültüden ibarettir. Kuantum bilgisayarlar dahil, AES-256 için bilinen bir kısayol yoktur.</translation>
         </message>
         <message>
             <source>Encryption protects a PC that is cold. Asleep or locked, the key is still in memory, which is what Lockdown and cold sleep fix later.</source>
-            <translation type="unfinished" />
+            <translation>Şifreleme soğuk bir bilgisayarı korur. Uykudayken veya kilitliyken anahtar hâlâ bellektedir, bunu daha sonra Tam kilit ve soğuk uyku düzeltir.</translation>
         </message>
     </context>
     <context>
         <name>ProtectHomePage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Sadece bir ev bilgisayarı</translation>
         </message>
         <message>
             <source>Just a home PC: are you sure?</source>
-            <translation type="unfinished" />
+            <translation>Sadece bir ev bilgisayarı: emin misiniz?</translation>
         </message>
         <message>
             <source>That's a fair choice for a desktop that never leaves the house. Here's exactly what changes, so it's a decision and not a surprise.</source>
-            <translation type="unfinished" />
+            <translation>Evden hiç çıkmayan bir masaüstü için makul bir seçim. Bir sürpriz değil bir karar olsun diye, tam olarak neyin değiştiği burada.</translation>
         </message>
         <message>
             <source>Keep encryption on</source>
-            <translation type="unfinished" />
+            <translation>Şifrelemeyi açık tut</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14503,121 +15037,121 @@
         </message>
         <message>
             <source>Turn encryption off</source>
-            <translation type="unfinished" />
+            <translation>Şifrelemeyi kapat</translation>
         </message>
         <message>
             <source>You keep</source>
-            <translation type="unfinished" />
+            <translation>Korunanlar</translation>
         </message>
         <message>
             <source>Lock screen, password and fingerprint sign-in</source>
-            <translation type="unfinished" />
+            <translation>Kilit ekranı, parola ve parmak iziyle oturum açma</translation>
         </message>
         <message>
             <source>Panic key, firewall and everything else in Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Panik tuşu, güvenlik duvarı ve Wild OS'taki diğer her şey</translation>
         </message>
         <message>
             <source>Starts straight to the desktop, no disk password</source>
-            <translation type="unfinished" />
+            <translation>Doğrudan masaüstüne başlar, disk parolası yok</translation>
         </message>
         <message>
             <source>You give up</source>
-            <translation type="unfinished" />
+            <translation>Vazgeçtikleriniz</translation>
         </message>
         <message>
             <source>Anyone who takes the PC can read every file on it by plugging the drive into another computer</source>
-            <translation type="unfinished" />
+            <translation>Bilgisayarı alan herkes, sürücüyü başka bir bilgisayara takarak üzerindeki her dosyayı okuyabilir</translation>
         </message>
         <message>
             <source>Saved passwords in your browser and app sign-ins can be lifted the same way</source>
-            <translation type="unfinished" />
+            <translation>Tarayıcınızda kayıtlı parolalar ve uygulama oturumları da aynı şekilde alınabilir</translation>
         </message>
         <message>
             <source>Selling or recycling the PC means wiping it properly first</source>
-            <translation type="unfinished" />
+            <translation>Bilgisayarı satmak veya geri dönüşüme vermek, önce onu düzgünce silmek anlamına gelir</translation>
         </message>
         <message>
             <source>I understand anyone with this PC in their hands could read my files</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayarı eline geçiren herkesin dosyalarımı okuyabileceğini anlıyorum</translation>
         </message>
         <message>
             <source>This PC's disk isn't encrypted,</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayarın diski şifreli değil,</translation>
         </message>
         <message>
             <source>so there's nothing to turn off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>bu yüzden kapatılacak bir şey yok. Kilit ekranı, panik tuşu ve güvenlik duvarı olduğu gibi kalır.</translation>
         </message>
         <message>
             <source>Turning encryption off isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>Şifrelemeyi kapatmak henüz kullanılamıyor.</translation>
         </message>
         <message>
             <source>Until it is, the disk stays encrypted. Day to day that costs nothing but typing your password at start-up.</source>
-            <translation type="unfinished" />
+            <translation>O zamana kadar disk şifreli kalır. Günlük kullanımda bunun tek bedeli başlangıçta parolanızı yazmaktır.</translation>
         </message>
         <message>
             <source>Turning encryption off has started.</source>
-            <translation type="unfinished" />
+            <translation>Şifrelemeyi kapatma başladı.</translation>
         </message>
         <message>
             <source>It runs in the background, and you can keep using the PC while it does.</source>
-            <translation type="unfinished" />
+            <translation>Arka planda çalışır ve bu sırada bilgisayarı kullanmaya devam edebilirsiniz.</translation>
         </message>
         <message>
             <source>Turning encryption off takes a while</source>
-            <translation type="unfinished" />
+            <translation>Şifrelemeyi kapatmak biraz zaman alır</translation>
         </message>
         <message>
             <source>and runs in the background. Turning it back on later means encrypting the disk in place, which this set-up can't do yet.</source>
-            <translation type="unfinished" />
+            <translation>ve arka planda çalışır. Daha sonra yeniden açmak, diski yerinde şifrelemek demektir ve bu kurulum bunu henüz yapamaz.</translation>
         </message>
     </context>
     <context>
         <name>ProtectInfoPanel</name>
         <message>
             <source>What this protects you from</source>
-            <translation type="unfinished" />
+            <translation>Bu sizi neye karşı korur</translation>
         </message>
         <message>
             <source>How it works</source>
-            <translation type="unfinished" />
+            <translation>Nasıl çalışır</translation>
         </message>
     </context>
     <context>
         <name>ProtectLockdownPage</name>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Tam kilit</translation>
         </message>
         <message>
             <source>One move that makes the PC need your memory again, for the moments when there's no time to switch off.</source>
-            <translation type="unfinished" />
+            <translation>Kapatmaya zaman olmadığı anlar için, bilgisayarın yeniden hafızanıza ihtiyaç duymasını sağlayan tek hareket.</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>Works on the desktop and the lock screen</source>
-            <translation type="unfinished" />
+            <translation>Masaüstünde ve kilit ekranında çalışır</translation>
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End ile tam kilit</translation>
         </message>
         <message>
             <source>How it goes cold</source>
-            <translation type="unfinished" />
+            <translation>Nasıl soğur</translation>
         </message>
         <message>
             <source>Keep my apps open</source>
-            <translation type="unfinished" />
+            <translation>Uygulamalarım açık kalsın</translation>
         </message>
         <message>
             <source>Sleeps with the key wiped. Back where you were once you unlock</source>
-            <translation type="unfinished" />
+            <translation>Anahtar silinmiş olarak uyur. Kilidi açınca kaldığınız yere dönersiniz</translation>
         </message>
         <message>
             <source>Hibernate</source>
@@ -14625,19 +15159,19 @@
         </message>
         <message>
             <source>Saves everything to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>Her şeyi şifreli diske kaydeder ve kapanır</translation>
         </message>
         <message>
             <source>Lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Tam kilit parolası</translation>
         </message>
         <message>
             <source>A long password that is the only way back after a lockdown. Your everyday PIN stays short.</source>
-            <translation type="unfinished" />
+            <translation>Tam kilitten sonra geri dönmenin tek yolu olan uzun bir parola. Günlük PIN'iniz kısa kalır.</translation>
         </message>
         <message>
             <source>Set</source>
-            <translation type="unfinished" />
+            <translation>Ayarla</translation>
         </message>
         <message>
             <source>Change</source>
@@ -14645,15 +15179,15 @@
         </message>
         <message>
             <source>Set password</source>
-            <translation type="unfinished" />
+            <translation>Parola belirle</translation>
         </message>
         <message>
             <source>Lockdown password, at least 12 characters</source>
-            <translation type="unfinished" />
+            <translation>Tam kilit parolası, en az 12 karakter</translation>
         </message>
         <message>
             <source>Type it again</source>
-            <translation type="unfinished" />
+            <translation>Yeniden yazın</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -14661,78 +15195,78 @@
         </message>
         <message>
             <source>When you trigger it</source>
-            <translation type="unfinished" />
+            <translation>Tetiklediğinizde</translation>
         </message>
         <message>
             <source>Locks the screen and clears the clipboard</source>
-            <translation type="unfinished" />
+            <translation>Ekranı kilitler ve panoyu temizler</translation>
         </message>
         <message>
             <source>Cuts Wi-Fi, network and Bluetooth</source>
-            <translation type="unfinished" />
+            <translation>Wi-Fi, ağ ve Bluetooth bağlantısını keser</translation>
         </message>
         <message>
             <source>Turns off fingerprint and security keys</source>
-            <translation type="unfinished" />
+            <translation>Parmak izini ve güvenlik anahtarlarını kapatır</translation>
         </message>
         <message>
             <source>Saves your apps to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>Uygulamalarınızı şifreli diske kaydeder ve kapanır</translation>
         </message>
         <message>
             <source>Wipes the key from memory and sleeps</source>
-            <translation type="unfinished" />
+            <translation>Anahtarı bellekten siler ve uyur</translation>
         </message>
         <message>
             <source>Waking needs your lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Uyanmak için tam kilit parolanız gerekir</translation>
         </message>
         <message>
             <source>Waking needs %1</source>
-            <translation type="unfinished" />
+            <translation>Uyanmak için %1 gerekir</translation>
         </message>
         <message>
             <source>Someone grabbing the laptop while it's open in front of you</source>
-            <translation type="unfinished" />
+            <translation>Dizüstü bilgisayarı önünüzde açıkken kapan biri</translation>
         </message>
         <message>
             <source>Being made to unlock with your finger: after Lockdown, only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>Parmağınızla kilidi açmaya zorlanmak: Tam kilitten sonra onu yalnızca sizin hafızanız açar</translation>
         </message>
         <message>
             <source>It takes the PC from warm, where the key is in memory, to cold in about two seconds.</source>
-            <translation type="unfinished" />
+            <translation>Bilgisayarı, anahtarın bellekte olduğu sıcak durumdan yaklaşık iki saniyede soğuk duruma getirir.</translation>
         </message>
     </context>
     <context>
         <name>ProtectNeedsPage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Sadece bir ev bilgisayarı</translation>
         </message>
         <message>
             <source>A desktop that stays in the house, with nothing on it you would worry about.</source>
-            <translation type="unfinished" />
+            <translation>Evde duran ve üzerinde endişe edeceğiniz hiçbir şey olmayan bir masaüstü.</translation>
         </message>
         <message>
             <source>Nothing added at start-up</source>
-            <translation type="unfinished" />
+            <translation>Başlangıçta hiçbir şey eklenmez</translation>
         </message>
         <message>
             <source>Lock screen and panic key</source>
-            <translation type="unfinished" />
+            <translation>Kilit ekranı ve panik tuşu</translation>
         </message>
         <message>
             <source>Firewall and sign-in stay as they are</source>
-            <translation type="unfinished" />
+            <translation>Güvenlik duvarı ve oturum açma olduğu gibi kalır</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Günlük</translation>
         </message>
         <message>
             <source>Most people. Your files, photos and accounts stay private if the PC is stolen.</source>
-            <translation type="unfinished" />
+            <translation>Çoğu kişi. Bilgisayar çalınırsa dosyalarınız, fotoğraflarınız ve hesaplarınız gizli kalır.</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14740,109 +15274,109 @@
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End ile tam kilit</translation>
         </message>
         <message>
             <source>Goes cold after 3 hours asleep</source>
-            <translation type="unfinished" />
+            <translation>3 saat uykudan sonra soğur</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>Hareket halinde</translation>
         </message>
         <message>
             <source>Laptops that travel, work machines, anything with client or company data.</source>
-            <translation type="unfinished" />
+            <translation>Seyahat eden dizüstü bilgisayarlar, iş makineleri, müşteri veya şirket verisi olan her şey.</translation>
         </message>
         <message>
             <source>Everything in Everyday</source>
-            <translation type="unfinished" />
+            <translation>Günlük'teki her şey</translation>
         </message>
         <message>
             <source>Secure Boot and TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Güvenli Önyükleme ve TPM ile PIN</translation>
         </message>
         <message>
             <source>Goes cold after 1 hour asleep</source>
-            <translation type="unfinished" />
+            <translation>1 saat uykudan sonra soğur</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>En üst düzey koruma</translation>
         </message>
         <message>
             <source>Journalists, people at real risk, or anyone who just wants the strongest set-up there is.</source>
-            <translation type="unfinished" />
+            <translation>Gazeteciler, gerçek risk altındaki kişiler veya sadece mümkün olan en güçlü kurulumu isteyen herkes.</translation>
         </message>
         <message>
             <source>Everything in On the move</source>
-            <translation type="unfinished" />
+            <translation>Hareket halinde'deki her şey</translation>
         </message>
         <message>
             <source>YubiKey plus PIN to start</source>
-            <translation type="unfinished" />
+            <translation>Başlatmak için YubiKey ve PIN</translation>
         </message>
         <message>
             <source>Goes cold after 15 minutes asleep</source>
-            <translation type="unfinished" />
+            <translation>15 dakika uykudan sonra soğur</translation>
         </message>
         <message>
             <source>What does this PC need protecting from?</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayarın neye karşı korunması gerekiyor?</translation>
         </message>
         <message>
             <source>Encryption only matters when someone else has your PC in their hands. How likely that is, and who they might be, decides how far to go. You can change this any time.</source>
-            <translation type="unfinished" />
+            <translation>Şifreleme yalnızca bilgisayarınız başka birinin eline geçtiğinde önemlidir. Bunun ne kadar olası olduğu ve kim olabileceği, ne kadar ileri gideceğinizi belirler. Bunu istediğiniz zaman değiştirebilirsiniz.</translation>
         </message>
         <message>
             <source>Rather pick each setting yourself?</source>
-            <translation type="unfinished" />
+            <translation>Her ayarı kendiniz mi seçmek istersiniz?</translation>
         </message>
         <message>
             <source>Choose settings one by one</source>
-            <translation type="unfinished" />
+            <translation>Ayarları tek tek seç</translation>
         </message>
         <message>
             <source>%1 changes nothing on this PC unless you ask it to turn disk encryption off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>%1, disk şifrelemesini kapatmasını istemediğiniz sürece bu bilgisayarda hiçbir şeyi değiştirmez. Kilit ekranı, panik tuşu ve güvenlik duvarı olduğu gibi kalır.</translation>
         </message>
         <message>
             <source>Working out what %1 needs on this PC.</source>
-            <translation type="unfinished" />
+            <translation>%1 için bu bilgisayarda nelerin gerektiği belirleniyor.</translation>
         </message>
         <message>
             <source>Everything is already in place.</source>
-            <translation type="unfinished" />
+            <translation>Her şey zaten yerinde.</translation>
         </message>
         <message>
             <source>About %1 minutes, with no restart.</source>
-            <translation type="unfinished" />
+            <translation>Yaklaşık %1 dakika, yeniden başlatma yok.</translation>
         </message>
         <message>
             <source>About %1 minutes and one restart.</source>
-            <translation type="unfinished" />
+            <translation>Yaklaşık %1 dakika ve bir yeniden başlatma.</translation>
         </message>
         <message>
             <source>%1 sets up %2 things. We check this PC first and only ask you for the parts a computer can't do for you, like plugging in a key or choosing a PIN.</source>
-            <translation type="unfinished" />
+            <translation>%1, %2 şey kurar. Önce bu bilgisayarı denetleriz ve sizden yalnızca bir bilgisayarın sizin yerinize yapamayacağı kısımları isteriz, örneğin bir anahtar takmak veya bir PIN seçmek.</translation>
         </message>
     </context>
     <context>
         <name>ProtectPC</name>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Yönetici parolası girilmediği için hiçbir şey değiştirilmedi.</translation>
         </message>
         <message>
             <source>Protect this PC didn't answer, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayarı koru yanıt vermedi, bu yüzden hiçbir şey değiştirilmedi.</translation>
         </message>
     </context>
     <context>
         <name>ProtectPage</name>
         <message>
             <source>Step %1 of 10</source>
-            <translation type="unfinished" />
+            <translation>Adım %1 / 10</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -14850,7 +15384,7 @@
         </message>
         <message>
             <source>Skip this step</source>
-            <translation type="unfinished" />
+            <translation>Bu adımı atla</translation>
         </message>
         <message>
             <source>Back</source>
@@ -14861,18 +15395,18 @@
         <name>ProtectPinBoxes</name>
         <message>
             <source>Start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>Başlangıç PIN'i</translation>
         </message>
     </context>
     <context>
         <name>ProtectPlanPage</name>
         <message>
             <source>Your plan for %1</source>
-            <translation type="unfinished" />
+            <translation>%1 için planınız</translation>
         </message>
         <message>
             <source>Everything below is switched on for %1. Turn off anything you don't want, and we'll explain what that leaves open before you move on.</source>
-            <translation type="unfinished" />
+            <translation>Aşağıdaki her şey %1 için açık. İstemediğiniz her şeyi kapatın, devam etmeden önce bunun neyi açık bıraktığını açıklayalım.</translation>
         </message>
         <message>
             <source>Start</source>
@@ -14880,19 +15414,19 @@
         </message>
         <message>
             <source>Nothing left to set up.</source>
-            <translation type="unfinished" />
+            <translation>Kurulacak bir şey kalmadı.</translation>
         </message>
         <message>
             <source>About %1 minutes, 1 restart. Save your work first.</source>
-            <translation type="unfinished" />
+            <translation>Yaklaşık %1 dakika, 1 yeniden başlatma. Önce işinizi kaydedin.</translation>
         </message>
         <message>
             <source>About %1 minutes, no restarts.</source>
-            <translation type="unfinished" />
+            <translation>Yaklaşık %1 dakika, yeniden başlatma yok.</translation>
         </message>
         <message>
             <source>Keep disk encryption on</source>
-            <translation type="unfinished" />
+            <translation>Disk şifrelemesini açık tut</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14904,67 +15438,67 @@
         </message>
         <message>
             <source>Open the disk with a YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Diski YubiKey ve PIN ile aç</translation>
         </message>
         <message>
             <source>Also tie the disk to this PC's chip</source>
-            <translation type="unfinished" />
+            <translation>Diski bu bilgisayarın yongasına da bağla</translation>
         </message>
         <message>
             <source>Open the disk with this PC's chip plus a PIN</source>
-            <translation type="unfinished" />
+            <translation>Diski bu bilgisayarın yongası ve bir PIN ile aç</translation>
         </message>
         <message>
             <source>Check your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Kurtarma anahtarınızı denetleyin</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Tam kilit</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>Uyku %1 sonra soğur</translation>
         </message>
         <message>
             <source>Already done. Stops anyone reading a PC they took switched off</source>
-            <translation type="unfinished" />
+            <translation>Zaten yapıldı. Kapalıyken alınan bir bilgisayarın okunmasını engeller</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>Bir diski yerinde şifrelemek henüz kullanılamıyor</translation>
         </message>
         <message>
             <source>Stops start-up files being swapped while you're away</source>
-            <translation type="unfinished" />
+            <translation>Siz yokken başlangıç dosyalarının değiştirilmesini engeller</translation>
         </message>
         <message>
             <source>Needs the key and your memory together, not just one</source>
-            <translation type="unfinished" />
+            <translation>Yalnızca birini değil, anahtarı ve hafızanızı birlikte gerektirir</translation>
         </message>
         <message>
             <source>TPM plus PIN as your second way in, if the key is lost</source>
-            <translation type="unfinished" />
+            <translation>Anahtar kaybolursa ikinci giriş yolunuz olarak TPM ve PIN</translation>
         </message>
         <message>
             <source>A short PIN, checked by the chip, and only on this PC</source>
-            <translation type="unfinished" />
+            <translation>Yonga tarafından denetlenen ve yalnızca bu bilgisayarda çalışan kısa bir PIN</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. On paper, never sent anywhere</source>
-            <translation type="unfinished" />
+            <translation>Diğer her şey kaybolursa geri dönüş yolu. Kağıt üzerinde, hiçbir yere gönderilmez</translation>
         </message>
         <message>
             <source>One gesture throws the key out of memory and blocks fingerprint</source>
-            <translation type="unfinished" />
+            <translation>Tek bir hareket anahtarı bellekten atar ve parmak izini engeller</translation>
         </message>
         <message>
             <source>A sleeping laptop stops being an easy target</source>
-            <translation type="unfinished" />
+            <translation>Uyuyan bir dizüstü bilgisayar kolay hedef olmaktan çıkar</translation>
         </message>
         <message>
             <source>Nothing to do</source>
-            <translation type="unfinished" />
+            <translation>Yapılacak bir şey yok</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14972,15 +15506,15 @@
         </message>
         <message>
             <source>No TPM chip</source>
-            <translation type="unfinished" />
+            <translation>TPM yongası yok</translation>
         </message>
         <message>
             <source>Already done</source>
-            <translation type="unfinished" />
+            <translation>Zaten yapıldı</translation>
         </message>
         <message>
             <source>1 restart, %1 min</source>
-            <translation type="unfinished" />
+            <translation>1 yeniden başlatma, %1 dk</translation>
         </message>
         <message>
             <source>%1 min</source>
@@ -14988,47 +15522,47 @@
         </message>
         <message>
             <source>To turn encryption off, choose Just a home PC in Your needs.</source>
-            <translation type="unfinished" />
+            <translation>Şifrelemeyi kapatmak için İhtiyaçlarınız bölümünde Sadece bir ev bilgisayarı'nı seçin.</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>Bir diski yerinde şifrelemek henüz kullanılamıyor.</translation>
         </message>
         <message>
             <source>This PC has no TPM chip.</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayarda TPM yongası yok.</translation>
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot.</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayar eski yöntemle (legacy BIOS) başladı, bunda Güvenli Önyükleme yok.</translation>
         </message>
         <message>
             <source>Working out the plan for this PC</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayar için plan hazırlanıyor</translation>
         </message>
         <message>
             <source>Without Secure Boot, someone with this PC could change how it starts and catch your password the next time you type it. TPM plus PIN needs it too.</source>
-            <translation type="unfinished" />
+            <translation>Güvenli Önyükleme olmadan, bu bilgisayarı ele geçiren biri bilgisayarın nasıl başladığını değiştirip parolanızı bir sonraki yazışınızda yakalayabilir. TPM ve PIN de buna ihtiyaç duyar.</translation>
         </message>
         <message>
             <source>Without a YubiKey, a copied disk can be guessed at for as long as someone likes, so your password has to be long.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey olmadan, kopyalanan bir disk üzerinde istenildiği kadar tahmin denenebilir, bu yüzden parolanızın uzun olması gerekir.</translation>
         </message>
         <message>
             <source>Without TPM plus PIN, there's no short PIN that only works on this PC.</source>
-            <translation type="unfinished" />
+            <translation>TPM ve PIN olmadan, yalnızca bu bilgisayarda çalışan kısa bir PIN olmaz.</translation>
         </message>
         <message>
             <source>Without checking your recovery key, you won't know it still works until the day you need it.</source>
-            <translation type="unfinished" />
+            <translation>Kurtarma anahtarınızı denetlemezseniz, ona ihtiyaç duyduğunuz güne kadar hâlâ çalışıp çalışmadığını bilemezsiniz.</translation>
         </message>
         <message>
             <source>Without Lockdown, a PC taken while it's on is only behind the lock screen.</source>
-            <translation type="unfinished" />
+            <translation>Tam kilit olmadan, açıkken alınan bir bilgisayar yalnızca kilit ekranının arkasındadır.</translation>
         </message>
         <message>
             <source>Without cold sleep, a sleeping laptop keeps its key in memory for as long as it sleeps.</source>
-            <translation type="unfinished" />
+            <translation>Soğuk uyku olmadan, uyuyan bir dizüstü bilgisayar uyuduğu sürece anahtarını bellekte tutar.</translation>
         </message>
     </context>
     <context>
@@ -15042,26 +15576,26 @@
         <name>ProtectRail</name>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayarı koru</translation>
         </message>
         <message>
             <source>You can stop at any point. Nothing changes until you confirm each step.</source>
-            <translation type="unfinished" />
+            <translation>İstediğiniz noktada durabilirsiniz. Her adımı onaylayana kadar hiçbir şey değişmez.</translation>
         </message>
     </context>
     <context>
         <name>ProtectRecoveryPage</name>
         <message>
             <source>Check you still have your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Kurtarma anahtarınızın hâlâ sizde olduğunu denetleyin</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. Wild OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
-            <translation type="unfinished" />
+            <translation>Diğer her şey kaybolursa geri dönüş yolu. Wild OS onu yüklenirken oluşturdu ve bir kez gösterdi. Bu bilgisayarda hiçbir yerde tutulmaz, bu yüzden yalnızca sizin kopyanız geçerlidir.</translation>
         </message>
         <message>
             <source>I've saved it</source>
-            <translation type="unfinished" />
+            <translation>Kaydettim</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15069,19 +15603,19 @@
         </message>
         <message>
             <source>Type your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Kurtarma anahtarınızı yazın</translation>
         </message>
         <message>
             <source>Six groups of five letters and numbers, from your copy. Capitals and dashes are added for you.</source>
-            <translation type="unfinished" />
+            <translation>Kopyanızdaki beşer harf ve rakamdan oluşan altı grup. Büyük harfler ve tireler sizin için eklenir.</translation>
         </message>
         <message>
             <source>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</source>
-            <translation type="unfinished" />
+            <translation>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</translation>
         </message>
         <message>
             <source>Recovery key</source>
-            <translation type="unfinished" />
+            <translation>Kurtarma anahtarı</translation>
         </message>
         <message>
             <source>Check</source>
@@ -15089,35 +15623,35 @@
         </message>
         <message>
             <source>That key opens the disk. Keep your copy where it is.</source>
-            <translation type="unfinished" />
+            <translation>Bu anahtar diski açıyor. Kopyanızı olduğu yerde tutun.</translation>
         </message>
         <message>
             <source>That key doesn't open the disk. Check each group against your copy, or make a new key below.</source>
-            <translation type="unfinished" />
+            <translation>Bu anahtar diski açmıyor. Her grubu kopyanızla karşılaştırın veya aşağıdan yeni bir anahtar oluşturun.</translation>
         </message>
         <message>
             <source>Lost it, or has someone else seen it?</source>
-            <translation type="unfinished" />
+            <translation>Kaybettiniz mi, ya da başka biri gördü mü?</translation>
         </message>
         <message>
             <source>Make a new one. The old key stops working once the new one has opened the disk.</source>
-            <translation type="unfinished" />
+            <translation>Yeni bir tane oluşturun. Yeni anahtar diski açtığı anda eski anahtar çalışmaz olur.</translation>
         </message>
         <message>
             <source>Make a new recovery key</source>
-            <translation type="unfinished" />
+            <translation>Yeni kurtarma anahtarı oluştur</translation>
         </message>
         <message>
             <source>Your disk password or current recovery key</source>
-            <translation type="unfinished" />
+            <translation>Disk parolanız veya geçerli kurtarma anahtarınız</translation>
         </message>
         <message>
             <source>Needed to add the new key to the disk</source>
-            <translation type="unfinished" />
+            <translation>Yeni anahtarı diske eklemek için gerekli</translation>
         </message>
         <message>
             <source>Make key</source>
-            <translation type="unfinished" />
+            <translation>Anahtar oluştur</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15125,7 +15659,7 @@
         </message>
         <message>
             <source>Your new recovery key</source>
-            <translation type="unfinished" />
+            <translation>Yeni kurtarma anahtarınız</translation>
         </message>
         <message>
             <source>Print</source>
@@ -15133,102 +15667,102 @@
         </message>
         <message>
             <source>Wild OS recovery key</source>
-            <translation type="unfinished" />
+            <translation>Wild OS kurtarma anahtarı</translation>
         </message>
         <message>
             <source>Hide QR</source>
-            <translation type="unfinished" />
+            <translation>QR'yi gizle</translation>
         </message>
         <message>
             <source>Show as QR</source>
-            <translation type="unfinished" />
+            <translation>QR olarak göster</translation>
         </message>
         <message>
             <source>Check you have it</source>
-            <translation type="unfinished" />
+            <translation>Sizde olduğunu denetleyin</translation>
         </message>
         <message>
             <source>Type groups 3 and 6 from your copy, not from the screen.</source>
-            <translation type="unfinished" />
+            <translation>3. ve 6. grupları ekrandan değil, kopyanızdan yazın.</translation>
         </message>
         <message>
             <source>Group 3</source>
-            <translation type="unfinished" />
+            <translation>Grup 3</translation>
         </message>
         <message>
             <source>Group 6</source>
-            <translation type="unfinished" />
+            <translation>Grup 6</translation>
         </message>
         <message>
             <source>Losing your YubiKey and forgetting your PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey'inizi kaybetmek ve PIN'inizi unutmak</translation>
         </message>
         <message>
             <source>A motherboard repair that wipes the security chip</source>
-            <translation type="unfinished" />
+            <translation>Güvenlik yongasını silen bir anakart onarımı</translation>
         </message>
         <message>
             <source>Being locked out after too many wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>Çok fazla yanlış PIN'den sonra dışarıda kalmak</translation>
         </message>
         <message>
             <source>Forgetting your PIN and your password</source>
-            <translation type="unfinished" />
+            <translation>PIN'inizi ve parolanızı unutmak</translation>
         </message>
         <message>
             <source>Forgetting your disk password</source>
-            <translation type="unfinished" />
+            <translation>Disk parolanızı unutmak</translation>
         </message>
         <message>
             <source>30 characters, 150 random bits, too many combinations to guess, quantum computers included. It opens the disk on its own. It's made on this PC, shown once, and never sent anywhere.</source>
-            <translation type="unfinished" />
+            <translation>30 karakter, 150 rastgele bit, kuantum bilgisayarlar dahil tahmin edilemeyecek kadar çok olasılık. Diski tek başına açar. Bu bilgisayarda oluşturulur, bir kez gösterilir ve hiçbir yere gönderilmez.</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and your key, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>Onu bulan herkes diskinizi açabilir. Not edin ve bilgisayardan uzakta, mümkünse iki yerde saklayın. Onu ve anahtarınızı kaybederseniz, biz dahil hiç kimse dosyalarınızı geri getiremez.</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and forget your password, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>Onu bulan herkes diskinizi açabilir. Not edin ve bilgisayardan uzakta, mümkünse iki yerde saklayın. Onu kaybeder ve parolanızı unutursanız, biz dahil hiç kimse dosyalarınızı geri getiremez.</translation>
         </message>
         <message>
             <source>For: %1</source>
-            <translation type="unfinished" />
+            <translation>Kimin için: %1</translation>
         </message>
         <message>
             <source>Made on %1.</source>
-            <translation type="unfinished" />
+            <translation>%1 tarihinde oluşturuldu.</translation>
         </message>
         <message>
             <source>This key opens the encrypted disk on its own. Keep it away from the PC, ideally in two places, and don't photograph it.</source>
-            <translation type="unfinished" />
+            <translation>Bu anahtar şifreli diski tek başına açar. Onu bilgisayardan uzakta, mümkünse iki yerde saklayın ve fotoğrafını çekmeyin.</translation>
         </message>
     </context>
     <context>
         <name>ProtectSecureBootPage</name>
         <message>
             <source>Boot Configuration &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot Configuration &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Advanced &gt; Secure Boot Configuration</source>
-            <translation type="unfinished" />
+            <translation>Advanced &gt; Secure Boot Configuration</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot (set a supervisor password first)</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot (önce bir supervisor password belirleyin)</translation>
         </message>
         <message>
             <source>Settings &gt; Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Settings &gt; Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Turn on Secure Boot</source>
@@ -15236,7 +15770,7 @@
         </message>
         <message>
             <source>Makes sure only Wild OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
-            <translation type="unfinished" />
+            <translation>Yalnızca Wild OS'un kendi başlangıç dosyalarının çalışabilmesini sağlar, böylece siz yokken kimse onları sessizce değiştiremez.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15244,19 +15778,19 @@
         </message>
         <message>
             <source>I've switched it on</source>
-            <translation type="unfinished" />
+            <translation>Açtım</translation>
         </message>
         <message>
             <source>Secure Boot still reads as off. Restart into the firmware and switch it on, or skip this step.</source>
-            <translation type="unfinished" />
+            <translation>Güvenli Önyükleme hâlâ kapalı görünüyor. Üretici yazılımına yeniden başlatıp açın veya bu adımı atlayın.</translation>
         </message>
         <message>
             <source>Done for you</source>
-            <translation type="unfinished" />
+            <translation>Sizin için yapıldı</translation>
         </message>
         <message>
             <source>Wild OS start-up files are signed</source>
-            <translation type="unfinished" />
+            <translation>Wild OS başlangıç dosyaları imzalandı</translation>
         </message>
         <message>
             <source>Done</source>
@@ -15264,19 +15798,19 @@
         </message>
         <message>
             <source>Wild OS key added to this PC's firmware list</source>
-            <translation type="unfinished" />
+            <translation>Wild OS anahtarı bu bilgisayarın üretici yazılımı listesine eklendi</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Yapılacak</translation>
         </message>
         <message>
             <source>Switch Secure Boot on in the firmware</source>
-            <translation type="unfinished" />
+            <translation>Üretici yazılımında Güvenli Önyükleme'yi açın</translation>
         </message>
         <message>
             <source>Your turn</source>
-            <translation type="unfinished" />
+            <translation>Sıra sizde</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -15284,19 +15818,19 @@
         </message>
         <message>
             <source>One thing we can't do from here</source>
-            <translation type="unfinished" />
+            <translation>Buradan yapamadığımız tek şey</translation>
         </message>
         <message>
             <source>This PC can't use Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayar Güvenli Önyükleme'yi kullanamaz</translation>
         </message>
         <message>
             <source>It started the old way (legacy BIOS), which has no Secure Boot. Skip this step; everything else still works.</source>
-            <translation type="unfinished" />
+            <translation>Eski yöntemle (legacy BIOS) başladı, bunda Güvenli Önyükleme yok. Bu adımı atlayın; diğer her şey yine çalışır.</translation>
         </message>
         <message>
             <source>This PC restarts straight away. Save anything open first.</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayar hemen yeniden başlar. Önce açık olanları kaydedin.</translation>
         </message>
         <message>
             <source>Restart now</source>
@@ -15304,7 +15838,7 @@
         </message>
         <message>
             <source>Restart into firmware</source>
-            <translation type="unfinished" />
+            <translation>Üretici yazılımına yeniden başlat</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15312,62 +15846,62 @@
         </message>
         <message>
             <source>Where to find it</source>
-            <translation type="unfinished" />
+            <translation>Nerede bulunur</translation>
         </message>
         <message>
             <source>Someone changing the start-up files while the PC is out of your sight, so the next time you type your password, they get a copy of it</source>
-            <translation type="unfinished" />
+            <translation>Bilgisayar gözünüzün önünde değilken başlangıç dosyalarını değiştiren biri, böylece parolanızı bir sonraki yazışınızda bir kopyasını alır</translation>
         </message>
         <message>
             <source>Malware that hides below Wild OS and loads before it</source>
-            <translation type="unfinished" />
+            <translation>Wild OS'un altına saklanıp ondan önce yüklenen kötü amaçlı yazılım</translation>
         </message>
         <message>
             <source>When the PC starts, the firmware checks every start-up file carries a trusted signature before running it. A changed file has no valid signature, so it never runs. It also lets the security chip check start-up later in this set-up.</source>
-            <translation type="unfinished" />
+            <translation>Bilgisayar başlarken üretici yazılımı, her başlangıç dosyasını çalıştırmadan önce güvenilir bir imza taşıdığını denetler. Değiştirilmiş bir dosyanın geçerli imzası olmaz, bu yüzden hiç çalışmaz. Ayrıca güvenlik yongasının bu kurulumun ilerleyen adımlarında başlangıcı denetlemesini sağlar.</translation>
         </message>
         <message>
             <source>Rare and targeted, but it's the one attack that beats a strong password. Without Secure Boot, the TPM step later is not offered.</source>
-            <translation type="unfinished" />
+            <translation>Nadir ve hedefli, ancak güçlü bir parolayı yenen tek saldırı budur. Güvenli Önyükleme olmadan ilerideki TPM adımı sunulmaz.</translation>
         </message>
         <message>
             <source>PC makers only let you switch Secure Boot on in the firmware screen. We'll restart straight into it.</source>
-            <translation type="unfinished" />
+            <translation>Bilgisayar üreticileri Güvenli Önyükleme'yi yalnızca üretici yazılımı ekranında açmanıza izin verir. Doğrudan oraya yeniden başlatacağız.</translation>
         </message>
         <message>
             <source>On this PC (%1) it's under %2.</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayarda (%1) %2 altında.</translation>
         </message>
         <message>
             <source>On this PC it's under %1.</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayarda %1 altında.</translation>
         </message>
         <message>
             <source>It's usually under Security or Boot, and called Secure Boot. Some PCs need a firmware password set before it can be changed.</source>
-            <translation type="unfinished" />
+            <translation>Genellikle Security veya Boot altındadır ve adı Secure Boot'tur. Bazı bilgisayarlarda değiştirmeden önce bir üretici yazılımı parolası belirlenmesi gerekir.</translation>
         </message>
         <message>
             <source>Switch it on, choose Save and Exit, then open Protect this PC again to carry on.</source>
-            <translation type="unfinished" />
+            <translation>Açın, Save and Exit'i seçin, sonra devam etmek için Bu bilgisayarı koru'yu yeniden açın.</translation>
         </message>
     </context>
     <context>
         <name>ProtectSleepPage</name>
         <message>
             <source>15 minutes</source>
-            <translation type="unfinished" />
+            <translation>15 dakika</translation>
         </message>
         <message>
             <source>15 min</source>
-            <translation type="unfinished" />
+            <translation>15 dk</translation>
         </message>
         <message>
             <source>30 minutes</source>
-            <translation type="unfinished" />
+            <translation>30 dakika</translation>
         </message>
         <message>
             <source>30 min</source>
-            <translation type="unfinished" />
+            <translation>30 dk</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15375,7 +15909,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 saat</translation>
         </message>
         <message>
             <source>Never</source>
@@ -15383,86 +15917,86 @@
         </message>
         <message>
             <source>Sleep that turns cold</source>
-            <translation type="unfinished" />
+            <translation>Soğuyan uyku</translation>
         </message>
         <message>
             <source>Most laptops are taken asleep, not switched off. This makes a sleeping laptop just as hard to get into as one that's off.</source>
-            <translation type="unfinished" />
+            <translation>Çoğu dizüstü bilgisayar kapalıyken değil, uykudayken alınır. Bu ayar, uyuyan bir dizüstü bilgisayarı kapalı olan kadar zor açılır hale getirir.</translation>
         </message>
         <message>
             <source>After sleeping for</source>
-            <translation type="unfinished" />
+            <translation>Şu kadar uyuduktan sonra</translation>
         </message>
         <message>
             <source>Lid closed</source>
-            <translation type="unfinished" />
+            <translation>Kapak kapalı</translation>
         </message>
         <message>
             <source>Key in memory</source>
-            <translation type="unfinished" />
+            <translation>Anahtar bellekte</translation>
         </message>
         <message>
             <source>Key wiped, unlock needed</source>
-            <translation type="unfinished" />
+            <translation>Anahtar silindi, kilit açma gerekli</translation>
         </message>
         <message>
             <source>Set up for you</source>
-            <translation type="unfinished" />
+            <translation>Sizin için kuruldu</translation>
         </message>
         <message>
             <source>Wake alarm set for the time you choose</source>
-            <translation type="unfinished" />
+            <translation>Seçtiğiniz süre için uyandırma alarmı kuruldu</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Yapılacak</translation>
         </message>
         <message>
             <source>Critical battery shuts down instead of sleeping on</source>
-            <translation type="unfinished" />
+            <translation>Kritik pil düzeyinde uykuda kalmak yerine kapanır</translation>
         </message>
         <message>
             <source>The most common case: a laptop taken from a bag, a car or a hotel room while asleep</source>
-            <translation type="unfinished" />
+            <translation>En yaygın durum: çantadan, arabadan veya otel odasından uykudayken alınan bir dizüstü bilgisayar</translation>
         </message>
         <message>
             <source>Reading the key out of memory from a sleeping PC</source>
-            <translation type="unfinished" />
+            <translation>Uyuyan bir bilgisayarın belleğinden anahtarı okumak</translation>
         </message>
         <message>
             <source>Sleep as normal, so a quick break costs nothing. Once the laptop has been asleep for the time you choose, it wakes for a moment, wipes the key from memory and goes back to sleep.</source>
-            <translation type="unfinished" />
+            <translation>Normal şekilde uyur, böylece kısa bir mola hiçbir şeye mal olmaz. Dizüstü bilgisayar seçtiğiniz süre boyunca uyuduktan sonra bir anlığına uyanır, anahtarı bellekten siler ve yeniden uyur.</translation>
         </message>
         <message>
             <source>Waking after the cut-off takes a few seconds longer and asks for %1. Your apps are still where you left them.</source>
-            <translation type="unfinished" />
+            <translation>Süre dolduktan sonra uyanmak birkaç saniye daha uzun sürer ve %1 ister. Uygulamalarınız bıraktığınız yerde durur.</translation>
         </message>
     </context>
     <context>
         <name>ProtectTpmPage</name>
         <message>
             <source>Step 6 of 10, part 2 of 2</source>
-            <translation type="unfinished" />
+            <translation>Adım 6 / 10, bölüm 2 / 2</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>Adım 6 / 10</translation>
         </message>
         <message>
             <source>Your second way in: TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>İkinci giriş yolunuz: TPM ve PIN</translation>
         </message>
         <message>
             <source>Open the disk with TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Diski TPM ve PIN ile aç</translation>
         </message>
         <message>
             <source>If your YubiKey is lost or at home, this PC's own security chip and a PIN still let you in, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey'iniz kaybolursa veya evde kalırsa, bu bilgisayarın kendi güvenlik yongası ve bir PIN yine de içeri girmenizi sağlar, yalnızca bu bilgisayarda.</translation>
         </message>
         <message>
             <source>This PC's own security chip and a short PIN open the disk, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayarın kendi güvenlik yongası ve kısa bir PIN diski açar, yalnızca bu bilgisayarda.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15470,97 +16004,97 @@
         </message>
         <message>
             <source>Change PIN</source>
-            <translation type="unfinished" />
+            <translation>PIN'i değiştir</translation>
         </message>
         <message>
             <source>Set PIN</source>
-            <translation type="unfinished" />
+            <translation>PIN belirle</translation>
         </message>
         <message>
             <source>TPM plus PIN needs Secure Boot on, so this PC can't use it yet. Turn on Secure Boot first, then come back to this step, or carry on without it.</source>
-            <translation type="unfinished" />
+            <translation>TPM ve PIN için Güvenli Önyükleme'nin açık olması gerekir, bu yüzden bu bilgisayar onu henüz kullanamaz. Önce Güvenli Önyükleme'yi açın, sonra bu adıma dönün ya da onsuz devam edin.</translation>
         </message>
         <message>
             <source>Your start-up PIN is set and opened the disk when checked.</source>
-            <translation type="unfinished" />
+            <translation>Başlangıç PIN'iniz belirlendi ve denetlendiğinde diski açtı.</translation>
         </message>
         <message>
             <source>Choose a start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>Bir başlangıç PIN'i seçin</translation>
         </message>
         <message>
             <source>6 to 20 digits. It can be short because the chip, not the disk, checks it. Don't reuse your phone PIN.</source>
-            <translation type="unfinished" />
+            <translation>6 ile 20 arası rakam. Kısa olabilir çünkü onu disk değil yonga denetler. Telefon PIN'inizi yeniden kullanmayın.</translation>
         </message>
         <message>
             <source>Letters allowed too, if you'd rather</source>
-            <translation type="unfinished" />
+            <translation>İsterseniz harfler de kullanılabilir</translation>
         </message>
         <message>
             <source>Wrong tries</source>
-            <translation type="unfinished" />
+            <translation>Yanlış denemeler</translation>
         </message>
         <message>
             <source>The chip makes you wait longer after each one</source>
-            <translation type="unfinished" />
+            <translation>Yonga her birinden sonra sizi daha uzun bekletir</translation>
         </message>
         <message>
             <source>Opens only if</source>
-            <translation type="unfinished" />
+            <translation>Yalnızca şu durumda açılır</translation>
         </message>
         <message>
             <source>Secure Boot is on, with the same keys as today</source>
-            <translation type="unfinished" />
+            <translation>Güvenli Önyükleme bugünkü anahtarlarla açıksa</translation>
         </message>
         <message>
             <source>After an update</source>
-            <translation type="unfinished" />
+            <translation>Bir güncelleştirmeden sonra</translation>
         </message>
         <message>
             <source>Keeps working, nothing to redo</source>
-            <translation type="unfinished" />
+            <translation>Çalışmaya devam eder, yeniden yapılacak bir şey yok</translation>
         </message>
         <message>
             <source>Taking the drive out and guessing the PIN on another computer: the disk won't open anywhere but here</source>
-            <translation type="unfinished" />
+            <translation>Sürücüyü söküp PIN'i başka bir bilgisayarda tahmin etmek: disk buradan başka hiçbir yerde açılmaz</translation>
         </message>
         <message>
             <source>Endless guessing on this PC: the chip counts wrong tries and locks out</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayarda sonsuz tahmin: yonga yanlış denemeleri sayar ve kilitler</translation>
         </message>
         <message>
             <source>Start-up files changed while you were away: the chip spots it and keeps the key</source>
-            <translation type="unfinished" />
+            <translation>Siz yokken değiştirilen başlangıç dosyaları: yonga bunu fark eder ve anahtarı vermez</translation>
         </message>
         <message>
             <source>The security chip on the motherboard holds a copy of the disk key. It hands it over only when the PIN is right and start-up matches what Secure Boot allows.</source>
-            <translation type="unfinished" />
+            <translation>Anakarttaki güvenlik yongası disk anahtarının bir kopyasını tutar. Onu yalnızca PIN doğru olduğunda ve başlangıç Güvenli Önyükleme'nin izin verdiğiyle eşleştiğinde teslim eder.</translation>
         </message>
         <message>
             <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>PIN olmadan asla kullanılmaz. PIN'siz bir yonga, bilgisayarı açan herkes için diski açar.</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockField</name>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>Disk parolanız</translation>
         </message>
         <message>
             <source>The password you type when this PC starts</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayar başlarken yazdığınız parola</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockPage</name>
         <message>
             <source>How should the disk open at start-up?</source>
-            <translation type="unfinished" />
+            <translation>Disk başlangıçta nasıl açılsın?</translation>
         </message>
         <message>
             <source>This is what someone would need to get past if they took your PC while it was switched off. Fingerprint is never used here: it can be taken from you.</source>
-            <translation type="unfinished" />
+            <translation>Bilgisayarınızı kapalıyken alan birinin aşması gereken şey budur. Parmak izi burada hiç kullanılmaz: sizden zorla alınabilir.</translation>
         </message>
         <message>
             <source>Password</source>
@@ -15568,19 +16102,19 @@
         </message>
         <message>
             <source>Strong with 5 or 6 random words</source>
-            <translation type="unfinished" />
+            <translation>5 veya 6 rastgele sözcükle güçlü</translation>
         </message>
         <message>
             <source>Works on any PC</source>
-            <translation type="unfinished" />
+            <translation>Her bilgisayarda çalışır</translation>
         </message>
         <message>
             <source>Only as strong as the password. A copied disk can be guessed at forever</source>
-            <translation type="unfinished" />
+            <translation>Yalnızca parola kadar güçlü. Kopyalanan bir disk üzerinde sonsuza kadar tahmin denenebilir</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM ve PIN</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -15588,98 +16122,98 @@
         </message>
         <message>
             <source>A short PIN is safe: the chip locks out after a few wrong tries</source>
-            <translation type="unfinished" />
+            <translation>Kısa bir PIN güvenlidir: yonga birkaç yanlış denemeden sonra kilitlenir</translation>
         </message>
         <message>
             <source>Only opens on this PC, and only if start-up wasn't changed</source>
-            <translation type="unfinished" />
+            <translation>Yalnızca bu bilgisayarda ve yalnızca başlangıç değiştirilmediyse açılır</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey ve PIN</translation>
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Çok güçlü</translation>
         </message>
         <message>
             <source>Needs the key in your hand and the PIN in your head</source>
-            <translation type="unfinished" />
+            <translation>Anahtarın elinizde, PIN'in aklınızda olmasını gerektirir</translation>
         </message>
         <message>
             <source>The key locks itself after 8 wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>Anahtar 8 yanlış PIN'den sonra kendini kilitler</translation>
         </message>
         <message>
             <source>Not on this PC: no TPM chip</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayarda yok: TPM yongası yok</translation>
         </message>
         <message>
             <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>Sunulmayan: PIN'siz güvenlik yongası (Windows'un varsayılanı). Bilgisayarı açan herkes için diski açar.</translation>
         </message>
         <message>
             <source>%1 uses all three, in this order.</source>
-            <translation type="unfinished" />
+            <translation>%1 üçünü de bu sırayla kullanır.</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. TPM plus PIN is your way in if the key is lost or left at home. Your password still works after both, as the long way in.</source>
-            <translation type="unfinished" />
+            <translation>Bilgisayarı her gün YubiKey ile başlatırsınız. Anahtar kaybolursa veya evde kalırsa TPM ve PIN giriş yolunuzdur. İkisinden sonra parolanız da uzun yol olarak çalışmaya devam eder.</translation>
         </message>
         <message>
             <source>YubiKey first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>Önce YubiKey, sonra parolanız.</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. Your password still works if the key is lost or left at home.</source>
-            <translation type="unfinished" />
+            <translation>Bilgisayarı her gün YubiKey ile başlatırsınız. Anahtar kaybolursa veya evde kalırsa parolanız yine çalışır.</translation>
         </message>
         <message>
             <source>PIN first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>Önce PIN, sonra parolanız.</translation>
         </message>
         <message>
             <source>Start-up asks for your PIN, checked by this PC's chip. Your password still works if the chip won't open the disk.</source>
-            <translation type="unfinished" />
+            <translation>Başlangıç, bu bilgisayarın yongası tarafından denetlenen PIN'inizi ister. Yonga diski açmazsa parolanız yine çalışır.</translation>
         </message>
         <message>
             <source>Password only.</source>
-            <translation type="unfinished" />
+            <translation>Yalnızca parola.</translation>
         </message>
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
-            <translation type="unfinished" />
+            <translation>Başlangıç, şu anda olduğu gibi disk parolanızı istemeye devam eder.</translation>
         </message>
     </context>
     <context>
         <name>ProtectWindow</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Sadece bir ev bilgisayarı</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Günlük</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>Hareket halinde</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>En üst düzey koruma</translation>
         </message>
         <message>
             <source>Your needs</source>
-            <translation type="unfinished" />
+            <translation>İhtiyaçlarınız</translation>
         </message>
         <message>
             <source>Check this PC</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayarı denetle</translation>
         </message>
         <message>
             <source>Your plan</source>
-            <translation type="unfinished" />
+            <translation>Planınız</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -15691,7 +16225,7 @@
         </message>
         <message>
             <source>Start-up unlock</source>
-            <translation type="unfinished" />
+            <translation>Başlangıçta kilit açma</translation>
         </message>
         <message>
             <source>Recovery</source>
@@ -15699,31 +16233,31 @@
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Tam kilit</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>Uyku soğur</translation>
         </message>
         <message>
             <source>Finish</source>
-            <translation type="unfinished" />
+            <translation>Bitir</translation>
         </message>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayarı koru</translation>
         </message>
         <message>
             <source>your YubiKey and PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey'inizi ve PIN'inizi</translation>
         </message>
         <message>
             <source>your start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>başlangıç PIN'inizi</translation>
         </message>
         <message>
             <source>your disk password</source>
-            <translation type="unfinished" />
+            <translation>disk parolanızı</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15731,7 +16265,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 saat</translation>
         </message>
         <message>
             <source>%1 minutes</source>
@@ -15743,30 +16277,30 @@
         </message>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Yönetici parolası girilmediği için hiçbir şey değiştirilmedi.</translation>
         </message>
     </context>
     <context>
         <name>ProtectYubiKeyPage</name>
         <message>
             <source>Step 6 of 10, part 1 of 2</source>
-            <translation type="unfinished" />
+            <translation>Adım 6 / 10, bölüm 1 / 2</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>Adım 6 / 10</translation>
         </message>
         <message>
             <source>Add a backup YubiKey</source>
-            <translation type="unfinished" />
+            <translation>Yedek YubiKey ekle</translation>
         </message>
         <message>
             <source>Set up your YubiKey</source>
-            <translation type="unfinished" />
+            <translation>YubiKey'inizi kurun</translation>
         </message>
         <message>
             <source>Two parts together: a key you carry and a PIN only you know. Either one alone opens nothing.</source>
-            <translation type="unfinished" />
+            <translation>İki parça birlikte: yanınızda taşıdığınız bir anahtar ve yalnızca sizin bildiğiniz bir PIN. Tek başına hiçbiri bir şey açmaz.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15774,55 +16308,55 @@
         </message>
         <message>
             <source>Link the key</source>
-            <translation type="unfinished" />
+            <translation>Anahtarı bağla</translation>
         </message>
         <message>
             <source>Plug in your backup key</source>
-            <translation type="unfinished" />
+            <translation>Yedek anahtarınızı takın</translation>
         </message>
         <message>
             <source>Plug in your key</source>
-            <translation type="unfinished" />
+            <translation>Anahtarınızı takın</translation>
         </message>
         <message>
             <source>Type the key's PIN</source>
-            <translation type="unfinished" />
+            <translation>Anahtarın PIN'ini yazın</translation>
         </message>
         <message>
             <source>Touch the key</source>
-            <translation type="unfinished" />
+            <translation>Anahtara dokunun</translation>
         </message>
         <message>
             <source>Add a backup key (recommended)</source>
-            <translation type="unfinished" />
+            <translation>Yedek anahtar ekleyin (önerilir)</translation>
         </message>
         <message>
             <source>%1 found</source>
-            <translation type="unfinished" />
+            <translation>%1 bulundu</translation>
         </message>
         <message>
             <source>%1 keys found. Leave only the one to link plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 anahtar bulundu. Yalnızca bağlanacak olanı takılı bırakın</translation>
         </message>
         <message>
             <source>Unplug the first key, then plug in the backup one</source>
-            <translation type="unfinished" />
+            <translation>İlk anahtarı çıkarın, sonra yedeği takın</translation>
         </message>
         <message>
             <source>Any USB port. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>Herhangi bir USB bağlantı noktası. Bir YubiKey 5 veya herhangi bir FIDO2 anahtarı çalışır</translation>
         </message>
         <message>
             <source>Kept on the key itself, so it works on any PC. A new key with no PIN takes this one</source>
-            <translation type="unfinished" />
+            <translation>Anahtarın kendisinde tutulur, bu yüzden her bilgisayarda çalışır. PIN'i olmayan yeni bir anahtar bunu alır</translation>
         </message>
         <message>
             <source>The key flashes. Touch it to link it to this disk, then once more to check</source>
-            <translation type="unfinished" />
+            <translation>Anahtar yanıp söner. Bu diske bağlamak için ona dokunun, sonra denetlemek için bir kez daha</translation>
         </message>
         <message>
             <source>A second key kept somewhere safe, in case this one is lost</source>
-            <translation type="unfinished" />
+            <translation>Bu kaybolursa diye güvenli bir yerde tutulan ikinci bir anahtar</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -15830,39 +16364,39 @@
         </message>
         <message>
             <source>Key PIN</source>
-            <translation type="unfinished" />
+            <translation>Anahtar PIN'i</translation>
         </message>
         <message>
             <source>Add a backup key</source>
-            <translation type="unfinished" />
+            <translation>Yedek anahtar ekle</translation>
         </message>
         <message>
             <source>Touch your key now</source>
-            <translation type="unfinished" />
+            <translation>Şimdi anahtarınıza dokunun</translation>
         </message>
         <message>
             <source>Waiting for the key</source>
-            <translation type="unfinished" />
+            <translation>Anahtar bekleniyor</translation>
         </message>
         <message>
             <source>A thief who has the PC and has watched you type your PIN</source>
-            <translation type="unfinished" />
+            <translation>Bilgisayarı ele geçiren ve PIN'inizi yazarken sizi izlemiş bir hırsız</translation>
         </message>
         <message>
             <source>Someone who has stolen your key but doesn't know the PIN</source>
-            <translation type="unfinished" />
+            <translation>Anahtarınızı çalmış ama PIN'i bilmeyen biri</translation>
         </message>
         <message>
             <source>Guessing on another computer: the key itself counts wrong PINs and locks after 8</source>
-            <translation type="unfinished" />
+            <translation>Başka bir bilgisayarda tahmin: anahtarın kendisi yanlış PIN'leri sayar ve 8'den sonra kilitlenir</translation>
         </message>
         <message>
             <source>The disk key is sealed with a secret that never leaves the YubiKey. At start-up the PC asks the key to unseal it, and the key only answers after the right PIN and a touch from a real finger.</source>
-            <translation type="unfinished" />
+            <translation>Disk anahtarı, YubiKey'den hiç çıkmayan bir sırla mühürlenir. Başlangıçta bilgisayar anahtardan mührü açmasını ister ve anahtar yalnızca doğru PIN'den ve gerçek bir parmağın dokunuşundan sonra yanıt verir.</translation>
         </message>
         <message>
             <source>Keep the backup key and recovery key apart from the PC. If someone takes the laptop and its bag, the key in the bag goes with it.</source>
-            <translation type="unfinished" />
+            <translation>Yedek anahtarı ve kurtarma anahtarını bilgisayardan ayrı tutun. Biri dizüstü bilgisayarı çantasıyla alırsa, çantadaki anahtar da onunla gider.</translation>
         </message>
     </context>
     <context>
@@ -16389,22 +16923,6 @@
             <translation>Önceki sürümler, güvenli mod ve onarım araçları. Wild OS kopyası bu bilgisayara yerleştirildiğinde kullanılabilir.</translation>
         </message>
         <message>
-            <source>Back up your files</source>
-            <translation>Dosyalarınızı yedekleyin</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files, last done %1 at %2.</source>
-            <translation>Geri yükleme noktaları yalnızca sistemi kapsar. Yedekleme dosyalarınızı korur, son yedekleme %1 %2.</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files.</source>
-            <translation>Geri yükleme noktaları yalnızca sistemi kapsar. Yedekleme dosyalarınızı korur.</translation>
-        </message>
-        <message>
-            <source>Open Backup</source>
-            <translation>Yedekleme'yi aç</translation>
-        </message>
-        <message>
             <source>Restore points stay on this PC, inside the encrypted disk.</source>
             <translation>Geri yükleme noktaları bu bilgisayarda, şifreli diskin içinde kalır.</translation>
         </message>
@@ -16447,6 +16965,18 @@
         <message>
             <source>Save</source>
             <translation>Kaydet</translation>
+        </message>
+        <message>
+            <source>Your own files</source>
+            <translation>Kendi dosyalarınız</translation>
+        </message>
+        <message>
+            <source>Restore points cover the system only. Rewind and Backup keep earlier versions of your files.</source>
+            <translation>Geri yükleme noktaları yalnızca sistemi kapsar. Geri Sarma ve Yedekleme dosyalarınızın önceki sürümlerini tutar.</translation>
+        </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>Yedekleme ve Geri Sarma</translation>
         </message>
     </context>
     <context>
@@ -16670,223 +17200,223 @@
         <name>ScreenSaverPage</name>
         <message>
             <source>30 seconds</source>
-            <translation type="unfinished">30 saniye</translation>
+            <translation>30 saniye</translation>
         </message>
         <message>
             <source>1 minute</source>
-            <translation type="unfinished">1 dakika</translation>
+            <translation>1 dakika</translation>
         </message>
         <message>
             <source>2 minutes</source>
-            <translation type="unfinished" />
+            <translation>2 dakika</translation>
         </message>
         <message>
             <source>5 minutes</source>
-            <translation type="unfinished" />
+            <translation>5 dakika</translation>
         </message>
         <message>
             <source>Slow</source>
-            <translation type="unfinished" />
+            <translation>Yavaş</translation>
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished">Normal</translation>
+            <translation>Normal</translation>
         </message>
         <message>
             <source>Fast</source>
-            <translation type="unfinished" />
+            <translation>Hızlı</translation>
         </message>
         <message>
             <source>Follow the theme</source>
-            <translation type="unfinished" />
+            <translation>Temayı izle</translation>
         </message>
         <message>
             <source>Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Sunset</source>
-            <translation type="unfinished" />
+            <translation>Gün batımı</translation>
         </message>
         <message>
             <source>Ocean</source>
-            <translation type="unfinished" />
+            <translation>Okyanus</translation>
         </message>
         <message>
             <source>Forest</source>
-            <translation type="unfinished" />
+            <translation>Orman</translation>
         </message>
         <message>
             <source>Pictures</source>
-            <translation type="unfinished">Resimler</translation>
+            <translation>Resimler</translation>
         </message>
         <message>
             <source>All Wild OS wallpapers</source>
-            <translation type="unfinished" />
+            <translation>Tüm Wild OS duvar kağıtları</translation>
         </message>
         <message>
             <source>Only the one in use</source>
-            <translation type="unfinished" />
+            <translation>Yalnızca kullanımdaki</translation>
         </message>
         <message>
             <source>Change every</source>
-            <translation type="unfinished" />
+            <translation>Değiştirme sıklığı</translation>
         </message>
         <message>
             <source>Clock</source>
-            <translation type="unfinished">Saat</translation>
+            <translation>Saat</translation>
         </message>
         <message>
             <source>Folder</source>
-            <translation type="unfinished" />
+            <translation>Klasör</translation>
         </message>
         <message>
             <source>Lights up</source>
-            <translation type="unfinished" />
+            <translation>Aydınlanma</translation>
         </message>
         <message>
             <source>Every 20 seconds</source>
-            <translation type="unfinished" />
+            <translation>20 saniyede bir</translation>
         </message>
         <message>
             <source>Every 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>30 saniyede bir</translation>
         </message>
         <message>
             <source>Every minute</source>
-            <translation type="unfinished" />
+            <translation>Dakikada bir</translation>
         </message>
         <message>
             <source>Every 2 minutes</source>
-            <translation type="unfinished" />
+            <translation>2 dakikada bir</translation>
         </message>
         <message>
             <source>Every 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>5 dakikada bir</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">Hiçbir zaman</translation>
+            <translation>Hiçbir zaman</translation>
         </message>
         <message>
             <source>Grid</source>
-            <translation type="unfinished" />
+            <translation>Izgara</translation>
         </message>
         <message>
             <source>Colours</source>
-            <translation type="unfinished">Renkler</translation>
+            <translation>Renkler</translation>
         </message>
         <message>
             <source>Speed</source>
-            <translation type="unfinished">Hız</translation>
+            <translation>Hız</translation>
         </message>
         <message>
             <source>Colour</source>
-            <translation type="unfinished">Renkli</translation>
+            <translation>Renk</translation>
         </message>
         <message>
             <source>Green</source>
-            <translation type="unfinished">Yeşil</translation>
+            <translation>Yeşil</translation>
         </message>
         <message>
             <source>Theme colour</source>
-            <translation type="unfinished" />
+            <translation>Tema rengi</translation>
         </message>
         <message>
             <source>Amount</source>
-            <translation type="unfinished" />
+            <translation>Miktar</translation>
         </message>
         <message>
             <source>Sparse to dense</source>
-            <translation type="unfinished" />
+            <translation>Seyrekten yoğuna</translation>
         </message>
         <message>
             <source>Rainbow</source>
-            <translation type="unfinished" />
+            <translation>Gökkuşağı</translation>
         </message>
         <message>
             <source>Temperatures</source>
-            <translation type="unfinished" />
+            <translation>Sıcaklıklar</translation>
         </message>
         <message>
             <source>Processor, graphics card and liquid cooler</source>
-            <translation type="unfinished" />
+            <translation>İşlemci, ekran kartı ve sıvı soğutucu</translation>
         </message>
         <message>
             <source>%1 minutes</source>
-            <translation type="unfinished">%1 dakika</translation>
+            <translation>%1 dakika</translation>
         </message>
         <message>
             <source>Preview</source>
-            <translation type="unfinished" />
+            <translation>Önizleme</translation>
         </message>
         <message>
             <source>Shows the screen saver now, until you press a key or move the mouse</source>
-            <translation type="unfinished" />
+            <translation>Bir tuşa basana veya fareyi hareket ettirene kadar ekran koruyucuyu şimdi gösterir</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>Ekran koruyucu</translation>
         </message>
         <message>
             <source>Shows after a while without using the keyboard or mouse, never over a video or a game</source>
-            <translation type="unfinished" />
+            <translation>Klavye veya fare bir süre kullanılmadığında görünür, asla bir videonun veya oyunun üzerinde görünmez</translation>
         </message>
         <message>
             <source>On</source>
-            <translation type="unfinished">Açık</translation>
+            <translation>Açık</translation>
         </message>
         <message>
             <source>Off</source>
-            <translation type="unfinished">Kapalı</translation>
+            <translation>Kapalı</translation>
         </message>
         <message>
             <source>Start after</source>
-            <translation type="unfinished" />
+            <translation>Başlama süresi</translation>
         </message>
         <message>
             <source>Ask for my password when I come back</source>
-            <translation type="unfinished" />
+            <translation>Döndüğümde parolamı sor</translation>
         </message>
         <message>
             <source>The lock screen shows instead of the desktop</source>
-            <translation type="unfinished" />
+            <translation>Masaüstü yerine kilit ekranı görünür</translation>
         </message>
         <message>
             <source>Screen savers</source>
-            <translation type="unfinished" />
+            <translation>Ekran koruyucular</translation>
         </message>
         <message>
             <source>No folder chosen yet</source>
-            <translation type="unfinished" />
+            <translation>Henüz klasör seçilmedi</translation>
         </message>
         <message>
             <source>Change folder</source>
-            <translation type="unfinished" />
+            <translation>Klasörü değiştir</translation>
         </message>
         <message>
             <source>Choose a folder</source>
-            <translation type="unfinished" />
+            <translation>Klasör seçin</translation>
         </message>
         <message>
             <source>Screen and sleep</source>
-            <translation type="unfinished">Ekran ve uyku</translation>
+            <translation>Ekran ve uyku</translation>
         </message>
         <message>
             <source>When the screen turns off, which ends the screen saver</source>
-            <translation type="unfinished" />
+            <translation>Ekranın kapandığı zaman, bu da ekran koruyucuyu sonlandırır</translation>
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">Ekran kilidi</translation>
+            <translation>Ekran kilidi</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished">Ekran ne zaman kilitlenir ve parolanızı ister</translation>
+            <translation>Ekranın kilitlenip parolanızı istediği zaman</translation>
         </message>
         <message>
             <source>Choose a folder of pictures</source>
-            <translation type="unfinished" />
+            <translation>Bir resim klasörü seçin</translation>
         </message>
     </context>
     <context>
@@ -17131,6 +17661,13 @@
         </message>
     </context>
     <context>
+        <name>SecurityKeys</name>
+        <message>
+            <source>Wild OS couldn't change your security keys.</source>
+            <translation>Wild OS güvenlik anahtarlarınızı değiştiremedi.</translation>
+        </message>
+    </context>
+    <context>
         <name>Shortcuts</name>
         <message>
             <source>Desktop</source>
@@ -17278,39 +17815,39 @@
         </message>
         <message>
             <source>Open the Start button's menu</source>
-            <translation type="unfinished" />
+            <translation>Başlat düğmesinin menüsünü aç</translation>
         </message>
         <message>
             <source>Open quick settings</source>
-            <translation type="unfinished" />
+            <translation>Hızlı ayarları aç</translation>
         </message>
         <message>
             <source>Open the calendar and notifications</source>
-            <translation type="unfinished" />
+            <translation>Takvimi ve bildirimleri aç</translation>
         </message>
         <message>
             <source>Maximise the window, or snap it up</source>
-            <translation type="unfinished" />
+            <translation>Pencereyi ekranı kaplayacak şekilde büyüt veya yukarı yasla</translation>
         </message>
         <message>
             <source>Restore or minimise the window, or snap it down</source>
-            <translation type="unfinished" />
+            <translation>Pencereyi geri yükle veya simge durumuna küçült ya da aşağı yasla</translation>
         </message>
         <message>
             <source>Minimise every window but the one in use</source>
-            <translation type="unfinished" />
+            <translation>Kullanımdaki dışında tüm pencereleri simge durumuna küçült</translation>
         </message>
         <message>
             <source>Minimise every window</source>
-            <translation type="unfinished" />
+            <translation>Tüm pencereleri simge durumuna küçült</translation>
         </message>
         <message>
             <source>Bring back the minimised windows</source>
-            <translation type="unfinished" />
+            <translation>Simge durumuna küçültülmüş pencereleri geri getir</translation>
         </message>
         <message>
             <source>Save a screenshot of the whole screen</source>
-            <translation type="unfinished" />
+            <translation>Tüm ekranın ekran görüntüsünü kaydet</translation>
         </message>
         <message>
             <source>Open notifications</source>
@@ -17632,24 +18169,12 @@
             <translation>PIN</translation>
         </message>
         <message>
-            <source>Signs you in and unlocks the lock screen. Your password still works.</source>
-            <translation>Oturum açar ve kilit ekranının kilidini açar. Parolanız yine de çalışır.</translation>
-        </message>
-        <message>
-            <source>A short number that signs you in and unlocks the lock screen instead of your password</source>
-            <translation>Parolanız yerine oturum açan ve kilit ekranının kilidini açan kısa bir sayı</translation>
-        </message>
-        <message>
             <source>Remove</source>
             <translation>Kaldır</translation>
         </message>
         <message>
             <source>Security key</source>
             <translation>Güvenlik anahtarı</translation>
-        </message>
-        <message>
-            <source>Sign in with a USB or NFC key, like a YubiKey</source>
-            <translation>YubiKey gibi bir USB veya NFC anahtarıyla oturum açın</translation>
         </message>
         <message>
             <source>Add</source>
@@ -17762,18 +18287,6 @@
         <message>
             <source>Close</source>
             <translation>Kapat</translation>
-        </message>
-        <message>
-            <source>Security keys aren't ready yet</source>
-            <translation>Güvenlik anahtarları henüz hazır değil</translation>
-        </message>
-        <message>
-            <source>Wild OS can't sign in with a USB or NFC security key yet. Your password, and your fingerprint if you set one up, keep working as they do now.</source>
-            <translation>Wild OS henüz USB veya NFC güvenlik anahtarıyla oturum açamıyor. Parolanız ve ayarladıysanız parmak iziniz şimdiki gibi çalışmaya devam eder.</translation>
-        </message>
-        <message>
-            <source>OK</source>
-            <translation>Tamam</translation>
         </message>
         <message>
             <source>Open your saved passwords</source>
@@ -17902,6 +18415,78 @@
         <message>
             <source>Unlocks the lock screen. The sign-in screen asks for your password while Advanced protection's "Fingerprint and PIN need your password sometimes" is on.</source>
             <translation>Kilit ekranını açar. Gelişmiş korumadaki "Parmak izi ve PIN bazen parolanızı ister" açık olduğu sürece oturum açma ekranı parolanızı sorar.</translation>
+        </message>
+        <message>
+            <source>Signs you in, unlocks the lock screen and approves admin prompts. Your password still works.</source>
+            <translation>Oturumunuzu açar, kilit ekranının kilidini açar ve yönetici istemlerini onaylar. Parolanız da çalışmaya devam eder.</translation>
+        </message>
+        <message>
+            <source>A short number that signs you in, unlocks the lock screen and approves admin prompts instead of your password</source>
+            <translation>Parolanız yerine oturumunuzu açan, kilit ekranının kilidini açan ve yönetici istemlerini onaylayan kısa bir sayı</translation>
+        </message>
+        <message>
+            <source>Sign in with a USB key, like a YubiKey</source>
+            <translation>YubiKey gibi bir USB anahtarıyla oturum açın</translation>
+        </message>
+        <message>
+            <source>Plug in your key, leave the password empty and press Enter, then touch the key. Works at sign-in, the lock screen and admin prompts.</source>
+            <translation>Anahtarınızı takın, parolayı boş bırakıp Enter'a basın, sonra anahtara dokunun. Oturum açmada, kilit ekranında ve yönetici istemlerinde çalışır.</translation>
+        </message>
+        <message>
+            <source>Security key added</source>
+            <translation>Güvenlik anahtarı eklendi</translation>
+        </message>
+        <message>
+            <source>To sign in with %1, plug it in, leave the password empty, press Enter and touch the key. It also gets past USB protection on any port.</source>
+            <translation>%1 ile oturum açmak için onu takın, parolayı boş bırakın, Enter'a basın ve anahtara dokunun. Ayrıca her bağlantı noktasında USB korumasını aşar.</translation>
+        </message>
+        <message>
+            <source>Security key removed</source>
+            <translation>Güvenlik anahtarı kaldırıldı</translation>
+        </message>
+        <message>
+            <source>%1 no longer signs you in.</source>
+            <translation>%1 artık oturumunuzu açmıyor.</translation>
+        </message>
+        <message>
+            <source>The security key was not removed</source>
+            <translation>Güvenlik anahtarı kaldırılmadı</translation>
+        </message>
+        <message>
+            <source>Add a security key</source>
+            <translation>Güvenlik anahtarı ekle</translation>
+        </message>
+        <message>
+            <source>Touch your security key now. It blinks while it waits.</source>
+            <translation>Şimdi güvenlik anahtarınıza dokunun. Beklerken yanıp söner.</translation>
+        </message>
+        <message>
+            <source>Your key is plugged in. Select Add, approve with your password, then touch the key when it blinks.</source>
+            <translation>Anahtarınız takılı. Ekle'yi seçin, parolanızla onaylayın, sonra anahtar yanıp söndüğünde ona dokunun.</translation>
+        </message>
+        <message>
+            <source>Plug your security key into any USB port. A YubiKey or any FIDO2 key works.</source>
+            <translation>Güvenlik anahtarınızı herhangi bir USB bağlantı noktasına takın. Bir YubiKey veya herhangi bir FIDO2 anahtarı çalışır.</translation>
+        </message>
+        <message>
+            <source>Your password, PIN and fingerprint keep working. A key that is lost can be removed here.</source>
+            <translation>Parolanız, PIN'iniz ve parmak iziniz çalışmaya devam eder. Kaybolan bir anahtar buradan kaldırılabilir.</translation>
+        </message>
+        <message>
+            <source>Your security keys</source>
+            <translation>Güvenlik anahtarlarınız</translation>
+        </message>
+        <message>
+            <source>Each one signs you in on its own. Remove any you no longer have; your password always works.</source>
+            <translation>Her biri tek başına oturumunuzu açar. Artık sizde olmayanları kaldırın; parolanız her zaman çalışır.</translation>
+        </message>
+        <message>
+            <source>Added %1</source>
+            <translation>Eklenme: %1</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1 öğesini kaldır</translation>
         </message>
     </context>
     <context>
@@ -18175,31 +18760,31 @@
         </message>
         <message>
             <source>Left channel</source>
-            <translation type="unfinished" />
+            <translation>Sol kanal</translation>
         </message>
         <message>
             <source>Balance for the left speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>Sol hoparlör veya kulaklık için denge</translation>
         </message>
         <message>
             <source>Right channel</source>
-            <translation type="unfinished" />
+            <translation>Sağ kanal</translation>
         </message>
         <message>
             <source>Balance for the right speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>Sağ hoparlör veya kulaklık için denge</translation>
         </message>
         <message>
             <source>Show media controls with the volume</source>
-            <translation type="unfinished" />
+            <translation>Ses düzeyiyle birlikte medya denetimlerini göster</translation>
         </message>
         <message>
             <source>When you change the volume while something is playing, show what is playing above the volume bar</source>
-            <translation type="unfinished" />
+            <translation>Bir şey çalarken ses düzeyini değiştirdiğinizde, çalan şeyi ses düzeyi çubuğunun üstünde göster</translation>
         </message>
         <message>
             <source>Input volume</source>
-            <translation type="unfinished" />
+            <translation>Giriş ses düzeyi</translation>
         </message>
     </context>
     <context>
@@ -18485,35 +19070,35 @@
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">Kaldır</translation>
+            <translation>Kaldır</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished">%1 öğesini kaldır</translation>
+            <translation>%1 öğesini kaldır</translation>
         </message>
         <message>
             <source>Apps that offer to start with Wild OS appear here, each with a switch. Add an app to start one yourself.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS ile başlamayı öneren uygulamalar her biri bir anahtarla burada görünür. Kendiniz başlatmak için bir uygulama ekleyin.</translation>
         </message>
         <message>
             <source>Add an app</source>
-            <translation type="unfinished">Uygulama ekle</translation>
+            <translation>Uygulama ekle</translation>
         </message>
         <message>
             <source>Add an app to start when you sign in</source>
-            <translation type="unfinished" />
+            <translation>Oturum açtığınızda başlayacak bir uygulama ekleyin</translation>
         </message>
         <message>
             <source>Search apps</source>
-            <translation type="unfinished">Uygulamalarda ara</translation>
+            <translation>Uygulama ara</translation>
         </message>
         <message>
             <source>No apps match</source>
-            <translation type="unfinished">Eşleşen uygulama yok</translation>
+            <translation>Eşleşen uygulama yok</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished">İptal</translation>
+            <translation>İptal</translation>
         </message>
     </context>
     <context>
@@ -18768,23 +19353,23 @@
         </message>
         <message>
             <source>%1, %2 free</source>
-            <translation type="unfinished" />
+            <translation>%1, %2 boş</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>Kalem ve dokunma</translation>
         </message>
         <message>
             <source>Touch</source>
-            <translation type="unfinished">Dokunma</translation>
+            <translation>Dokunma</translation>
         </message>
         <message>
             <source>Pen</source>
-            <translation type="unfinished" />
+            <translation>Kalem</translation>
         </message>
         <message>
             <source>No pen or touch input</source>
-            <translation type="unfinished" />
+            <translation>Kalem veya dokunmatik giriş yok</translation>
         </message>
     </context>
     <context>
@@ -19317,11 +19902,11 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Yazma yöntemleri</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Çince, Japonca, Korece, Bengalce, Hintçe, Vietnamca ve daha fazlası</translation>
         </message>
     </context>
     <context>
@@ -19654,7 +20239,7 @@
         </message>
         <message>
             <source>Scrolling speed</source>
-            <translation type="unfinished" />
+            <translation>Kaydırma hızı</translation>
         </message>
     </context>
     <context>
@@ -19708,51 +20293,51 @@
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>Bir yazma yöntemi indirme gerektiriyor</translation>
         </message>
         <message>
             <source>This takes a minute.</source>
-            <translation type="unfinished">Bu bir dakika sürer.</translation>
+            <translation>Bu bir dakika sürer.</translation>
         </message>
         <message>
             <source>Wild OS downloads it once, then Windows key + Space switches to it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS onu bir kez indirir, sonra Windows tuşu + Boşluk ona geçer.</translation>
         </message>
         <message>
             <source>Download</source>
-            <translation type="unfinished">İndir</translation>
+            <translation>İndir</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Yazma yöntemleri</translation>
         </message>
         <message>
             <source>For languages typed on the English keys. Add one and Windows key + Space switches to it, like any keyboard layout.</source>
-            <translation type="unfinished" />
+            <translation>İngilizce tuşlarla yazılan diller için. Birini ekleyin, Windows tuşu + Boşluk ona her klavye düzeni gibi geçer.</translation>
         </message>
         <message>
             <source>Added</source>
-            <translation type="unfinished" />
+            <translation>Eklendi</translation>
         </message>
         <message>
             <source>Needs a download</source>
-            <translation type="unfinished" />
+            <translation>İndirme gerekiyor</translation>
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">Kaldır</translation>
+            <translation>Kaldır</translation>
         </message>
         <message>
             <source>Add</source>
-            <translation type="unfinished">Ekle</translation>
+            <translation>Ekle</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished">%1 öğesini kaldır</translation>
+            <translation>%1 öğesini kaldır</translation>
         </message>
         <message>
             <source>Add %1</source>
-            <translation type="unfinished" />
+            <translation>%1 öğesini ekle</translation>
         </message>
     </context>
     <context>
@@ -20294,93 +20879,93 @@
         </message>
         <message>
             <source>Updates are paused</source>
-            <translation type="unfinished" />
+            <translation>Güncelleştirmeler duraklatıldı</translation>
         </message>
         <message>
             <source>Updates will resume on %1.</source>
-            <translation type="unfinished" />
+            <translation>Güncelleştirmeler %1 tarihinde devam edecek.</translation>
         </message>
         <message>
             <source>Resume updates</source>
-            <translation type="unfinished" />
+            <translation>Güncelleştirmeleri sürdür</translation>
         </message>
         <message>
             <source>Pause updates</source>
-            <translation type="unfinished" />
+            <translation>Güncelleştirmeleri duraklat</translation>
         </message>
         <message>
             <source>Paused until %1</source>
-            <translation type="unfinished" />
+            <translation>%1 tarihine kadar duraklatıldı</translation>
         </message>
         <message>
             <source>Stop checking for and installing updates for a while</source>
-            <translation type="unfinished" />
+            <translation>Bir süreliğine güncelleştirmeleri denetlemeyi ve yüklemeyi durdur</translation>
         </message>
         <message>
             <source>Pause for 1 week</source>
-            <translation type="unfinished" />
+            <translation>1 hafta duraklat</translation>
         </message>
         <message numerus="yes">
             <source>Pause for %n weeks</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>%n hafta duraklat</numerusform>
             </translation>
         </message>
         <message>
             <source>Install updates automatically</source>
-            <translation type="unfinished" />
+            <translation>Güncelleştirmeleri otomatik olarak yükle</translation>
         </message>
         <message>
             <source>Wild OS updates download and install in the background. You only choose when to restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS güncelleştirmeleri arka planda indirilir ve yüklenir. Yalnızca ne zaman yeniden başlatacağınızı siz seçersiniz.</translation>
         </message>
         <message>
             <source>Wild OS finds updates and waits for you to install them.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS güncelleştirmeleri bulur ve yüklemeniz için sizi bekler.</translation>
         </message>
         <message>
             <source>Active hours</source>
-            <translation type="unfinished" />
+            <translation>Etkin saatler</translation>
         </message>
         <message>
             <source>Wild OS won't restart for updates between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS, %1 ile %2 arasında güncelleştirmeler için yeniden başlamaz.</translation>
         </message>
         <message>
             <source>Set from when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayarı ne zaman kullandığınıza göre ayarlanır.</translation>
         </message>
         <message>
             <source>These change once Wild OS learns when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS bu bilgisayarı ne zaman kullandığınızı öğrendikçe bunlar değişir.</translation>
         </message>
         <message>
             <source>Adjust active hours</source>
-            <translation type="unfinished" />
+            <translation>Etkin saatleri ayarla</translation>
         </message>
         <message>
             <source>Automatically</source>
-            <translation type="unfinished">Otomatik olarak</translation>
+            <translation>Otomatik olarak</translation>
         </message>
         <message>
             <source>Manually</source>
-            <translation type="unfinished" />
+            <translation>El ile</translation>
         </message>
         <message>
             <source>Start and end time</source>
-            <translation type="unfinished" />
+            <translation>Başlangıç ve bitiş saati</translation>
         </message>
         <message>
             <source>Start time</source>
-            <translation type="unfinished" />
+            <translation>Başlangıç saati</translation>
         </message>
         <message>
             <source>to</source>
-            <translation type="unfinished" />
+            <translation>ile</translation>
         </message>
         <message>
             <source>End time</source>
-            <translation type="unfinished" />
+            <translation>Bitiş saati</translation>
         </message>
     </context>
     <context>
@@ -20535,7 +21120,7 @@
         </message>
         <message>
             <source>Something already installed on this PC is in the way of the updates. The technical details below name it.</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayarda zaten yüklü olan bir şey güncelleştirmelerin önünde duruyor. Aşağıdaki teknik ayrıntılar onun adını veriyor.</translation>
         </message>
     </context>
     <context>
@@ -20845,7 +21430,7 @@
         <name>WindowsGames</name>
         <message>
             <source>Windows drive</source>
-            <translation type="unfinished" />
+            <translation>Windows sürücüsü</translation>
         </message>
         <message>
             <source>Drive</source>
@@ -20853,7 +21438,7 @@
         </message>
         <message>
             <source>%1 (%2 GB)</source>
-            <translation type="unfinished" />
+            <translation>%1 (%2 GB)</translation>
         </message>
         <message>
             <source>The setting could not be changed.</source>
@@ -20861,23 +21446,23 @@
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>Önce Store'dan Steam'i yükleyin ve bir kez açın.</translation>
         </message>
         <message>
             <source>The download did not match what Wild OS expects, so it was not used. Try again later.</source>
-            <translation type="unfinished" />
+            <translation>İndirilen dosya Wild OS'un beklediğiyle eşleşmedi, bu yüzden kullanılmadı. Daha sonra tekrar deneyin.</translation>
         </message>
         <message>
             <source>Wild OS Proton could not be downloaded. Check you're online and try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Proton indirilemedi. Çevrimiçi olduğunuzdan emin olup tekrar deneyin.</translation>
         </message>
         <message>
             <source>Windows left this drive hibernated, because Fast Startup is on. In Windows, open Control Panel, Power Options, "Choose what the power buttons do", untick "Turn on fast startup" and shut down. Then try again.</source>
-            <translation type="unfinished" />
+            <translation>Hızlı Başlatma açık olduğu için Windows bu sürücüyü hazırda bekleme durumunda bıraktı. Windows'ta Denetim Masası, Güç Seçenekleri, "Güç düğmelerinin yapacaklarını seçin" bölümünü açın, "Hızlı başlatmayı aç" seçeneğinin işaretini kaldırın ve bilgisayarı kapatın. Sonra tekrar deneyin.</translation>
         </message>
         <message>
             <source>Windows did not shut down cleanly last time. Start Windows, shut it down normally, then try again.</source>
-            <translation type="unfinished" />
+            <translation>Windows son seferde düzgün kapanmadı. Windows'u başlatın, normal şekilde kapatın, sonra tekrar deneyin.</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
@@ -20885,42 +21470,42 @@
         </message>
         <message>
             <source>The drive could not be set up.</source>
-            <translation type="unfinished" />
+            <translation>Sürücü kurulamadı.</translation>
         </message>
         <message>
             <source>The drive could not be changed.</source>
-            <translation type="unfinished" />
+            <translation>Sürücü değiştirilemedi.</translation>
         </message>
     </context>
     <context>
         <name>WindowsGamesSection</name>
         <message>
             <source>Windows games</source>
-            <translation type="unfinished" />
+            <translation>Windows oyunları</translation>
         </message>
         <message>
             <source>Wild OS Proton</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Proton</translation>
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>Önce Store'dan Steam'i yükleyin ve bir kez açın.</translation>
         </message>
         <message>
             <source>Setting it up…</source>
-            <translation type="unfinished" />
+            <translation>Kuruluyor…</translation>
         </message>
         <message>
             <source>Downloading… %1%</source>
-            <translation type="unfinished" />
+            <translation>İndiriliyor… %%1</translation>
         </message>
         <message>
             <source>Installed. Mods load, games start with a current Microsoft C++ runtime, and HDR works on an HDR screen, with nothing to type in Steam.</source>
-            <translation type="unfinished" />
+            <translation>Yüklendi. Modlar yüklenir, oyunlar güncel bir Microsoft C++ çalışma zamanıyla başlar ve HDR bir HDR ekranda çalışır, Steam'de hiçbir şey yazmanız gerekmez.</translation>
         </message>
         <message>
             <source>Runs Windows games the way they run on Windows: mods load, HDR works on an HDR screen, and known problems are fixed for you. A %1 MB download.</source>
-            <translation type="unfinished" />
+            <translation>Windows oyunlarını Windows'ta çalıştıkları gibi çalıştırır: modlar yüklenir, HDR bir HDR ekranda çalışır ve bilinen sorunlar sizin için düzeltilir. %1 MB'lık bir indirme.</translation>
         </message>
         <message>
             <source>Installed</source>
@@ -20928,19 +21513,19 @@
         </message>
         <message>
             <source>Install</source>
-            <translation type="unfinished" />
+            <translation>Yükle</translation>
         </message>
         <message>
             <source>Use it for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>Her Windows oyunu için kullan</translation>
         </message>
         <message>
             <source>Steam picks this up once you close it.</source>
-            <translation type="unfinished" />
+            <translation>Steam bunu, siz onu kapattığınızda algılar.</translation>
         </message>
         <message>
             <source>Steam runs every Windows game with Wild OS Proton unless you choose another in a game's Properties.</source>
-            <translation type="unfinished" />
+            <translation>Bir oyunun Özellikler'inde başka birini seçmediğiniz sürece Steam her Windows oyununu Wild OS Proton ile çalıştırır.</translation>
         </message>
         <message>
             <source>On</source>
@@ -20952,45 +21537,45 @@
         </message>
         <message>
             <source>Use Wild OS Proton for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>Her Windows oyunu için Wild OS Proton'u kullan</translation>
         </message>
         <message>
             <source>HDR in games</source>
-            <translation type="unfinished" />
+            <translation>Oyunlarda HDR</translation>
         </message>
         <message>
             <source>While HDR is on in Display, games that support it can use it. Turn HDR on in the game's own settings too.</source>
-            <translation type="unfinished" />
+            <translation>Ekran'da HDR açıkken, onu destekleyen oyunlar HDR'yi kullanabilir. HDR'yi oyunun kendi ayarlarında da açın.</translation>
         </message>
         <message>
             <source>Games installed in Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows'ta yüklü oyunlar</translation>
         </message>
         <message>
             <source>Steam plays the games on these drives without copying them, with their Windows settings and saves. Games you install or remove in Windows show up here the next time you sign in.</source>
-            <translation type="unfinished" />
+            <translation>Steam bu sürücülerdeki oyunları kopyalamadan, Windows ayarları ve kayıtlarıyla oynatır. Windows'ta yüklediğiniz veya kaldırdığınız oyunlar bir sonraki oturum açışınızda burada görünür.</translation>
         </message>
         <message>
             <source>Not used for games.</source>
-            <translation type="unfinished" />
+            <translation>Oyunlar için kullanılmıyor.</translation>
         </message>
         <message>
             <source>No Steam games installed on it.</source>
-            <translation type="unfinished" />
+            <translation>Üzerinde yüklü Steam oyunu yok.</translation>
         </message>
         <message numerus="yes">
             <source>%n game(s) in Steam</source>
-            <translation type="unfinished">
-                <numerusform />
+            <translation>
+                <numerusform>Steam'de %n oyun</numerusform>
             </translation>
         </message>
         <message>
             <source>Stop using</source>
-            <translation type="unfinished" />
+            <translation>Kullanmayı bırak</translation>
         </message>
         <message>
             <source>Use for games</source>
-            <translation type="unfinished" />
+            <translation>Oyunlar için kullan</translation>
         </message>
     </context>
     <context>
@@ -21692,51 +22277,51 @@
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>Intel yerleşik grafik</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>ekran kartı</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows için grafik</translation>
         </message>
         <message>
             <source>Off. Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>Kapalı. Windows işlemciyle çizer.</translation>
         </message>
         <message>
             <source>Windows gets it after this PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>Windows bunu bu bilgisayar yeniden başladıktan sonra alır.</translation>
         </message>
         <message>
             <source>Windows has a share of the built-in graphics.</source>
-            <translation type="unfinished" />
+            <translation>Windows'un yerleşik grafikten bir payı var.</translation>
         </message>
         <message>
             <source>Windows has the %1. Wild OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>%1 Windows'ta. Bu sırada Wild OS onu kullanamaz ve Windows diske kaydetmek yerine kapanır.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>Windows, hiçbir Windows uygulaması açık değilken bir sonraki başlayışında yerleşik grafikten bir pay alır.</translation>
         </message>
         <message>
             <source>Windows gets the %1 when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>Hiçbir Windows uygulaması açık değilken Windows bir sonraki başlayışında şunu alır: %1.</translation>
         </message>
         <message>
             <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayarda hiçbir şey otomatik olarak paylaşılmaz. Windows'a vermek için Wild OS'un kullanmadığı bir grafik aygıtı seçin.</translation>
         </message>
         <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayarda Windows'un paylaşabileceği grafik yok, bu yüzden Windows işlemciyle çizer.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>Windows'a ver: %1</translation>
         </message>
     </context>
     <context>

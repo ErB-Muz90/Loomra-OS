@@ -137,87 +137,87 @@
         </message>
         <message>
             <source>Graphics card</source>
-            <translation type="unfinished" />
+            <translation>வரைகலை அட்டை</translation>
         </message>
         <message>
             <source>Storage</source>
-            <translation type="unfinished">சேமிப்பகம்</translation>
+            <translation>சேமிப்பகம்</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>பேனா மற்றும் தொடுதல்</translation>
         </message>
         <message>
             <source>Installed on</source>
-            <translation type="unfinished" />
+            <translation>நிறுவப்பட்ட தேதி</translation>
         </message>
         <message>
             <source>Version %1</source>
-            <translation type="unfinished" />
+            <translation>பதிப்பு %1</translation>
         </message>
         <message>
             <source>Wild OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS இலவசமானது மற்றும் திறந்த மூலமானது. அதன் உரிமங்களின் விதிமுறைகளின்படி அதைப் பயன்படுத்தவும், பகிரவும், மாற்றவும் உங்களுக்குச் சுதந்திரம் உண்டு.</translation>
         </message>
         <message>
             <source>Licence terms</source>
-            <translation type="unfinished" />
+            <translation>உரிம விதிமுறைகள்</translation>
         </message>
         <message>
             <source>Open source licences</source>
-            <translation type="unfinished" />
+            <translation>திறந்த மூல உரிமங்கள்</translation>
         </message>
         <message>
             <source>Related</source>
-            <translation type="unfinished" />
+            <translation>தொடர்புடையவை</translation>
         </message>
         <message>
             <source>Devices</source>
-            <translation type="unfinished">சாதனங்கள்</translation>
+            <translation>சாதனங்கள்</translation>
         </message>
         <message>
             <source>Everything inside and plugged into this PC, and its drivers</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினிக்குள் உள்ளதும் அதில் செருகப்பட்டதுமான அனைத்தும், அவற்றின் இயக்கிகளும்</translation>
         </message>
         <message>
             <source>Recovery</source>
-            <translation type="unfinished">மீட்பு</translation>
+            <translation>மீட்பு</translation>
         </message>
         <message>
             <source>Restore points, going back and resetting this PC</source>
-            <translation type="unfinished" />
+            <translation>மீட்டெடுப்புப் புள்ளிகள், பின்செல்லுதல் மற்றும் இந்தக் கணினியை மீட்டமைத்தல்</translation>
         </message>
         <message>
             <source>Support</source>
-            <translation type="unfinished" />
+            <translation>ஆதரவு</translation>
         </message>
         <message>
             <source>Get help</source>
-            <translation type="unfinished" />
+            <translation>உதவி பெறு</translation>
         </message>
         <message>
             <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation type="unfinished" />
+            <translation>help.wildos.io இல் Wild OS ஐப் பயன்படுத்தவும் சரிசெய்யவும் வழிகாட்டிகள்</translation>
         </message>
         <message>
             <source>Report a problem</source>
-            <translation type="unfinished">சிக்கலைப் புகாரளி</translation>
+            <translation>சிக்கலைப் புகாரளி</translation>
         </message>
         <message>
             <source>Tell us what went wrong so it can be fixed</source>
-            <translation type="unfinished" />
+            <translation>என்ன தவறு நடந்தது என்று சொல்லுங்கள், அதைச் சரிசெய்யலாம்</translation>
         </message>
         <message>
             <source>Wild OS website</source>
-            <translation type="unfinished" />
+            <translation>Wild OS இணையதளம்</translation>
         </message>
         <message>
             <source>Source code</source>
-            <translation type="unfinished" />
+            <translation>மூலக் குறியீடு</translation>
         </message>
         <message>
             <source>Read it, build it or take part on GitHub</source>
-            <translation type="unfinished" />
+            <translation>GitHub இல் அதைப் படிக்கவும், உருவாக்கவும் அல்லது பங்கேற்கவும்</translation>
         </message>
     </context>
     <context>
@@ -585,11 +585,11 @@
         </message>
         <message>
             <source>Shake to find the pointer</source>
-            <translation type="unfinished" />
+            <translation>சுட்டியைக் கண்டறிய அசை</translation>
         </message>
         <message>
             <source>Shaking the mouse makes the pointer bigger for a moment</source>
-            <translation type="unfinished" />
+            <translation>மவுஸை அசைத்தால் சுட்டி சிறிது நேரம் பெரிதாகும்</translation>
         </message>
     </context>
     <context>
@@ -1068,11 +1068,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>பலவீனம்</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>சுமார்</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -1080,59 +1080,59 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>மிக வலுவானது</translation>
         </message>
         <message>
             <source>Your disk isn't encrypted, so anyone who takes this PC can read everything on it.</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் வட்டு குறியாக்கப்படவில்லை, எனவே இந்தக் கணினியை எடுத்துச் செல்லும் எவரும் அதிலுள்ள அனைத்தையும் படிக்க முடியும்.</translation>
         </message>
         <message>
             <source>Your disk opens by itself when the PC is switched on. Adding a PIN means it doesn't.</source>
-            <translation type="unfinished" />
+            <translation>கணினி இயக்கப்படும்போது உங்கள் வட்டு தானாகவே திறக்கிறது. PIN ஐச் சேர்த்தால் அப்படித் திறக்காது.</translation>
         </message>
         <message>
             <source>Your disk is encrypted and opens with a password. While the PC is asleep, though, the key stays in memory, so only the lock screen stands in the way. A few minutes of set-up closes that gap.</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் வட்டு குறியாக்கப்பட்டு, கடவுச்சொல்லுடன் திறக்கிறது. ஆனால் கணினி உறக்கத்தில் இருக்கும்போது சாவி நினைவகத்திலேயே இருக்கும், எனவே பூட்டுத் திரை மட்டுமே தடையாக நிற்கும். சில நிமிட அமைப்பு அந்த இடைவெளியை மூடும்.</translation>
         </message>
         <message>
             <source>Secure Boot is off, so someone with this PC could change how it starts and catch your password the next time you type it.</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot முடக்கத்தில் உள்ளது, எனவே இந்தக் கணினியைக் கையில் வைத்திருக்கும் ஒருவர் அது தொடங்கும் விதத்தை மாற்றி, அடுத்த முறை நீங்கள் தட்டச்சு செய்யும்போது உங்கள் கடவுச்சொல்லைப் பிடிக்க முடியும்.</translation>
         </message>
         <message>
             <source>Your disk opens with a password alone. A YubiKey or the TPM chip with a PIN limits guessing, so a short PIN is enough and a copied disk is no use.</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் வட்டு கடவுச்சொல்லுடன் மட்டுமே திறக்கிறது. YubiKey அல்லது PIN உடன் கூடிய TPM சிப் ஊகிப்பதைக் கட்டுப்படுத்தும், எனவே சிறிய PIN போதும், நகலெடுத்த வட்டு பயனற்றது.</translation>
         </message>
         <message>
             <source>A PC left asleep keeps its key in memory. Letting it go cold after a while means a lost PC soon needs your PIN again.</source>
-            <translation type="unfinished" />
+            <translation>உறக்கத்தில் விடப்பட்ட கணினி அதன் சாவியை நினைவகத்தில் வைத்திருக்கும். சிறிது நேரத்திற்குப் பிறகு அதைக் குளிர விட்டால், தொலைந்த கணினிக்கு விரைவில் மீண்டும் உங்கள் PIN தேவைப்படும்.</translation>
         </message>
         <message>
             <source>Add a second YubiKey and keep it somewhere safe, in case you lose the first.</source>
-            <translation type="unfinished" />
+            <translation>முதலாவதைத் தொலைத்தால் உதவ, இரண்டாவது YubiKey ஐச் சேர்த்து பாதுகாப்பான இடத்தில் வைக்கவும்.</translation>
         </message>
         <message>
             <source>This PC has everything Protect this PC can set up.</source>
-            <translation type="unfinished" />
+            <translation>"இந்தக் கணினியைப் பாதுகா" அமைக்கக்கூடிய அனைத்தும் இந்தக் கணினியில் உள்ளன.</translation>
         </message>
         <message>
             <source>How strong is this PC?</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினி எவ்வளவு வலுவானது?</translation>
         </message>
         <message>
             <source>If someone else got hold of it while it was switched off</source>
-            <translation type="unfinished" />
+            <translation>அது அணைக்கப்பட்டிருக்கும்போது வேறொருவர் கையில் கிடைத்தால்</translation>
         </message>
         <message>
             <source>Start guided set-up</source>
-            <translation type="unfinished" />
+            <translation>வழிகாட்டப்பட்ட அமைப்பைத் தொடங்கு</translation>
         </message>
         <message>
             <source>Test going cold</source>
-            <translation type="unfinished" />
+            <translation>குளிர்வதைச் சோதி</translation>
         </message>
         <message>
             <source>What each level means</source>
-            <translation type="unfinished" />
+            <translation>ஒவ்வொரு நிலையின் பொருள்</translation>
         </message>
     </context>
     <context>
@@ -1179,31 +1179,31 @@
         </message>
         <message>
             <source>Updating the start-up settings</source>
-            <translation type="unfinished" />
+            <translation>தொடக்க அமைப்புகளைப் புதுப்பிக்கிறது</translation>
         </message>
         <message>
             <source>Installing Easy Anti-Cheat from Epic</source>
-            <translation type="unfinished" />
+            <translation>Epic இலிருந்து Easy Anti-Cheat ஐ நிறுவுகிறது</translation>
         </message>
         <message>
             <source>Updating the start-up files. This takes a minute or two.</source>
-            <translation type="unfinished" />
+            <translation>தொடக்கக் கோப்புகளைப் புதுப்பிக்கிறது. இதற்கு ஓரிரு நிமிடங்கள் ஆகும்.</translation>
         </message>
         <message>
             <source>The setting could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>அமைப்பை மாற்ற முடியவில்லை. /var/log/wildos/anticheat.log ஐப் பார்க்கவும்.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be downloaded from Epic. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>Epic இலிருந்து Easy Anti-Cheat ஐப் பதிவிறக்க முடியவில்லை. இணைய இணைப்பைச் சரிபார்த்து மீண்டும் முயலவும்.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be installed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat ஐ நிறுவ முடியவில்லை. /var/log/wildos/anticheat.log ஐப் பார்க்கவும்.</translation>
         </message>
         <message>
             <source>The start-up settings could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>தொடக்க அமைப்புகளை மாற்ற முடியவில்லை. /var/log/wildos/anticheat.log ஐப் பார்க்கவும்.</translation>
         </message>
     </context>
     <context>
@@ -1968,111 +1968,111 @@
         </message>
         <message>
             <source>If you see %1 or %2, set it to %3 too. Wild OS needs it to start.</source>
-            <translation type="unfinished" />
+            <translation>%1 அல்லது %2 தெரிந்தால், அதையும் %3 என அமைக்கவும். Wild OS தொடங்க அது தேவை.</translation>
         </message>
         <message>
             <source>The start-up settings were not changed</source>
-            <translation type="unfinished" />
+            <translation>தொடக்க அமைப்புகள் மாற்றப்படவில்லை</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat was not installed</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat நிறுவப்படவில்லை</translation>
         </message>
         <message>
             <source>The setting was not changed</source>
-            <translation type="unfinished" />
+            <translation>அமைப்பு மாற்றப்படவில்லை</translation>
         </message>
         <message>
             <source>This PC's TPM is the older version 1.2. Some firmware can switch it to 2.0. If yours cannot, these games will not start on this PC.</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினியின் TPM பழைய பதிப்பு 1.2. சில நிலைபொருள்கள் அதை 2.0 க்கு மாற்ற முடியும். உங்களுடையதால் முடியாவிட்டால், இந்தக் கேம்கள் இந்தக் கணினியில் தொடங்காது.</translation>
         </message>
         <message>
             <source>Version 1.2</source>
-            <translation type="unfinished" />
+            <translation>பதிப்பு 1.2</translation>
         </message>
         <message>
             <source>Game checks</source>
-            <translation type="unfinished" />
+            <translation>கேம் சோதனைகள்</translation>
         </message>
         <message>
             <source>Anti-cheat can look at the game it protects.</source>
-            <translation type="unfinished" />
+            <translation>ஆன்டி-சீட் தான் பாதுகாக்கும் கேமைப் பார்க்க முடியும்.</translation>
         </message>
         <message>
             <source>Set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>அமைக்கப்பட்டது. முடிக்க கணினியை மறுதொடக்கம் செய்யவும்.</translation>
         </message>
         <message>
             <source>Wild OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS நிரல்கள் ஒன்றையொன்று பார்ப்பதைத் தடுக்கிறது, ஆனால் ஆன்டி-சீட் கேமைப் பார்க்க வேண்டும். இது Debian மற்றும் Ubuntu போல, ஒரு நிரல் தான் தொடங்கியவற்றைப் பார்க்க அனுமதிக்கிறது.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat service</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat சேவை</translation>
         </message>
         <message>
             <source>Installed from Epic, for every game that uses it.</source>
-            <translation type="unfinished" />
+            <translation>அதைப் பயன்படுத்தும் ஒவ்வொரு கேமுக்கும், Epic இலிருந்து நிறுவப்பட்டது.</translation>
         </message>
         <message>
             <source>Installed, but your account is not allowed to use it yet. Wild OS can sort that.</source>
-            <translation type="unfinished" />
+            <translation>நிறுவப்பட்டது, ஆனால் உங்கள் கணக்கு இன்னும் அதைப் பயன்படுத்த அனுமதிக்கப்படவில்லை. Wild OS அதைச் சரிசெய்யலாம்.</translation>
         </message>
         <message>
             <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Wild OS can install it now.</source>
-            <translation type="unfinished" />
+            <translation>கேம்கள் முதல் முறை தொடங்கும்போது இதை Epic இலிருந்து நிறுவுகின்றன. இது இல்லாமல் அவை எதிர்பாராத பிழையுடன் நின்றுவிடும். Wild OS இதை இப்போது நிறுவலாம்.</translation>
         </message>
         <message>
             <source>Installed</source>
-            <translation type="unfinished">நிறுவப்பட்டது</translation>
+            <translation>நிறுவப்பட்டது</translation>
         </message>
         <message>
             <source>Not allowed yet</source>
-            <translation type="unfinished" />
+            <translation>இன்னும் அனுமதிக்கப்படவில்லை</translation>
         </message>
         <message>
             <source>Not installed</source>
-            <translation type="unfinished">நிறுவப்படவில்லை</translation>
+            <translation>நிறுவப்படவில்லை</translation>
         </message>
         <message>
             <source>Start-up settings</source>
-            <translation type="unfinished" />
+            <translation>தொடக்க அமைப்புகள்</translation>
         </message>
         <message>
             <source>Wild OS sets these up once everything above is done.</source>
-            <translation type="unfinished" />
+            <translation>மேலே உள்ள அனைத்தும் முடிந்ததும் Wild OS இவற்றை அமைக்கும்.</translation>
         </message>
         <message>
             <source>The settings Easy Anti-Cheat checks when the PC starts, as Epic sets them up for Debian.</source>
-            <translation type="unfinished" />
+            <translation>கணினி தொடங்கும்போது Easy Anti-Cheat சரிபார்க்கும் அமைப்புகள், Debian க்காக Epic அமைப்பது போல.</translation>
         </message>
         <message>
             <source>Last step</source>
-            <translation type="unfinished" />
+            <translation>கடைசிப் படி</translation>
         </message>
         <message>
             <source>Restart the PC to finish setting it up.</source>
-            <translation type="unfinished" />
+            <translation>அமைப்பை முடிக்க கணினியை மறுதொடக்கம் செய்யவும்.</translation>
         </message>
         <message>
             <source>Wild OS can change this setting for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS இந்த அமைப்பை உங்களுக்காக மாற்றலாம். இதற்கு மறுதொடக்கம் தேவை.</translation>
         </message>
         <message>
             <source>One is Easy Anti-Cheat's own service, which Wild OS can install for you. The others are below.</source>
-            <translation type="unfinished" />
+            <translation>ஒன்று Easy Anti-Cheat இன் சொந்த சேவை, அதை Wild OS உங்களுக்காக நிறுவலாம். மற்றவை கீழே உள்ளன.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat's own service is missing. Wild OS can install it for you from Epic.</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat இன் சொந்த சேவை இல்லை. Wild OS அதை Epic இலிருந்து உங்களுக்காக நிறுவலாம்.</translation>
         </message>
         <message>
             <source>The start-up settings are set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>தொடக்க அமைப்புகள் அமைக்கப்பட்டன. முடிக்க கணினியை மறுதொடக்கம் செய்யவும்.</translation>
         </message>
         <message>
             <source>Wild OS can change the start-up settings for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS தொடக்க அமைப்புகளை உங்களுக்காக மாற்றலாம். இதற்கு மறுதொடக்கம் தேவை.</translation>
         </message>
     </context>
     <context>
@@ -2785,51 +2785,51 @@
         </message>
         <message>
             <source>Ask me every time</source>
-            <translation type="unfinished" />
+            <translation>ஒவ்வொரு முறையும் என்னைக் கேள்</translation>
         </message>
         <message>
             <source>Open device to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>கோப்புகளைப் பார்க்கச் சாதனத்தைத் திற (கோப்புகள்)</translation>
         </message>
         <message>
             <source>Open folder to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>கோப்புகளைப் பார்க்கக் கோப்புறையைத் திற (கோப்புகள்)</translation>
         </message>
         <message>
             <source>Import photos and videos</source>
-            <translation type="unfinished" />
+            <translation>படங்களையும் வீடியோக்களையும் இறக்குமதி செய்</translation>
         </message>
         <message>
             <source>Take no action</source>
-            <translation type="unfinished" />
+            <translation>எதுவும் செய்யாதே</translation>
         </message>
         <message>
             <source>Choose what happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>டிரைவ், நினைவக அட்டை அல்லது ஃபோனைச் செருகும்போது என்ன நடக்கும் என்பதைத் தேர்வுசெய்யவும்</translation>
         </message>
         <message>
             <source>Choose AutoPlay defaults</source>
-            <translation type="unfinished" />
+            <translation>AutoPlay இயல்புநிலைகளைத் தேர்வுசெய்</translation>
         </message>
         <message>
             <source>Removable drive</source>
-            <translation type="unfinished" />
+            <translation>அகற்றக்கூடிய டிரைவ்</translation>
         </message>
         <message>
             <source>Memory card</source>
-            <translation type="unfinished">நினைவக அட்டை</translation>
+            <translation>நினைவக அட்டை</translation>
         </message>
         <message>
             <source>Phone or camera</source>
-            <translation type="unfinished">ஃபோன் அல்லது கேமரா</translation>
+            <translation>ஃபோன் அல்லது கேமரா</translation>
         </message>
         <message>
             <source>Ready in Files</source>
-            <translation type="unfinished" />
+            <translation>கோப்புகளில் தயார்</translation>
         </message>
         <message>
             <source>It's ready in Files without a click</source>
-            <translation type="unfinished" />
+            <translation>ஒரு கிளிக்கும் இல்லாமல் கோப்புகளில் தயாராக இருக்கும்</translation>
         </message>
     </context>
     <context>
@@ -2853,6 +2853,156 @@
         <message>
             <source>Pictures (*.jpg *.jpeg *.png *.webp)</source>
             <translation>படங்கள் (*.jpg *.jpeg *.png *.webp)</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewind</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>ஏதோ தவறு நடந்தது. எதுவும் மாற்றப்படவில்லை.</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewindPage</name>
+        <message>
+            <source>Today only</source>
+            <translation>இன்று மட்டும்</translation>
+        </message>
+        <message>
+            <source>1 day back</source>
+            <translation>1 நாள் பின்னால்</translation>
+        </message>
+        <message>
+            <source>%1 days back</source>
+            <translation>%1 நாட்கள் பின்னால்</translation>
+        </message>
+        <message>
+            <source>%1 weeks back</source>
+            <translation>%1 வாரங்கள் பின்னால்</translation>
+        </message>
+        <message>
+            <source>%1 months back</source>
+            <translation>%1 மாதங்கள் பின்னால்</translation>
+        </message>
+        <message>
+            <source>%1 years back</source>
+            <translation>%1 ஆண்டுகள் பின்னால்</translation>
+        </message>
+        <message>
+            <source>Install Backup from the Store to keep copies on another drive</source>
+            <translation>வேறொரு டிரைவில் நகல்களை வைத்திருக்க Store இலிருந்து காப்புப் பிரதியை நிறுவவும்</translation>
+        </message>
+        <message>
+            <source>Not set up yet</source>
+            <translation>இன்னும் அமைக்கப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>Last backed up %1</source>
+            <translation>கடைசியாகக் காப்புப் பிரதி எடுத்தது %1</translation>
+        </message>
+        <message>
+            <source>No backup yet</source>
+            <translation>இன்னும் காப்புப் பிரதி இல்லை</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>எதுவும் மாற்றப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>பின்னோக்கு</translation>
+        </message>
+        <message>
+            <source>Keeps earlier versions of your files on this PC</source>
+            <translation>உங்கள் கோப்புகளின் முந்தைய பதிப்புகளை இந்தக் கணினியில் வைத்திருக்கும்</translation>
+        </message>
+        <message>
+            <source>This PC's disk can't keep versions, so Rewind uses your backups only</source>
+            <translation>இந்தக் கணினியின் வட்டால் பதிப்புகளை வைத்திருக்க முடியாது, எனவே பின்னோக்கு உங்கள் காப்புப் பிரதிகளை மட்டுமே பயன்படுத்தும்</translation>
+        </message>
+        <message>
+            <source>Save a version</source>
+            <translation>பதிப்பைச் சேமி</translation>
+        </message>
+        <message>
+            <source>Every hour</source>
+            <translation>ஒவ்வொரு மணிநேரமும்</translation>
+        </message>
+        <message>
+            <source>Every 15 minutes</source>
+            <translation>ஒவ்வொரு 15 நிமிடமும்</translation>
+        </message>
+        <message>
+            <source>Once a day</source>
+            <translation>நாளுக்கு ஒருமுறை</translation>
+        </message>
+        <message>
+            <source>Space for earlier versions</source>
+            <translation>முந்தைய பதிப்புகளுக்கான இடம்</translation>
+        </message>
+        <message>
+            <source>The oldest go first when it fills up</source>
+            <translation>நிரம்பும்போது பழையவை முதலில் நீக்கப்படும்</translation>
+        </message>
+        <message>
+            <source>Up to %1 GB</source>
+            <translation>%1 GB வரை</translation>
+        </message>
+        <message>
+            <source>Backup drive</source>
+            <translation>காப்புப் பிரதி டிரைவ்</translation>
+        </message>
+        <message>
+            <source>Open Backup</source>
+            <translation>காப்புப் பிரதியைத் திற</translation>
+        </message>
+        <message>
+            <source>How far back you can go</source>
+            <translation>எவ்வளவு பின்னால் செல்லலாம்</translation>
+        </message>
+        <message>
+            <source>On this PC</source>
+            <translation>இந்தக் கணினியில்</translation>
+        </message>
+        <message>
+            <source>%1 of %2 GB</source>
+            <translation>%2 GB இல் %1</translation>
+        </message>
+        <message>
+            <source>The first version is saved within the hour</source>
+            <translation>முதல் பதிப்பு ஒரு மணிநேரத்திற்குள் சேமிக்கப்படும்</translation>
+        </message>
+        <message>
+            <source>Rewind is off</source>
+            <translation>பின்னோக்கு முடக்கத்தில் உள்ளது</translation>
+        </message>
+        <message>
+            <source>On the drive</source>
+            <translation>டிரைவில்</translation>
+        </message>
+        <message>
+            <source>%1 isn't plugged in, so this is as it was last seen</source>
+            <translation>%1 செருகப்படவில்லை, எனவே இது கடைசியாகப் பார்த்த நிலை</translation>
+        </message>
+        <message>
+            <source>The drive</source>
+            <translation>டிரைவ்</translation>
+        </message>
+        <message>
+            <source>No backup drive</source>
+            <translation>காப்புப் பிரதி டிரைவ் இல்லை</translation>
+        </message>
+        <message>
+            <source>%1% of the drive used</source>
+            <translation>டிரைவில் %1% பயன்படுத்தப்பட்டது</translation>
+        </message>
+        <message>
+            <source>No backups yet</source>
+            <translation>இன்னும் காப்புப் பிரதிகள் இல்லை</translation>
+        </message>
+        <message>
+            <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
+            <translation>கோப்புகளில், ஒரு கோப்பை வலது கிளிக் செய்து பின்னோக்கு என்பதைத் தேர்வுசெய்யவும், அல்லது ஒரு கோப்புறை முன்பு இருந்த நிலையைப் பார்க்க கட்டளைப் பட்டியில் பின்னோக்கு என்பதைத் தேர்வுசெய்யவும்.</translation>
         </message>
     </context>
     <context>
@@ -4389,11 +4539,11 @@
         <name>EdgeWidgetsPage</name>
         <message>
             <source>Show widgets</source>
-            <translation type="unfinished" />
+            <translation>விட்ஜெட்களைக் காட்டு</translation>
         </message>
         <message>
             <source>Clock, weather, your calendar and live readings in stacks along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>கடிகாரம், வானிலை, உங்கள் நாட்காட்டி மற்றும் நேரலை அளவீடுகள், திரையின் ஓரங்களில் அடுக்குகளாக</translation>
         </message>
         <message>
             <source>On</source>
@@ -4405,55 +4555,55 @@
         </message>
         <message>
             <source>Choose widgets</source>
-            <translation type="unfinished" />
+            <translation>விட்ஜெட்களைத் தேர்வுசெய்</translation>
         </message>
         <message>
             <source>Drag widgets onto any edge, move them between edges or take them away. You can also right-click the desktop and choose Edit widgets.</source>
-            <translation type="unfinished" />
+            <translation>விட்ஜெட்களை எந்த ஓரத்திற்கும் இழுக்கவும், ஓரங்களுக்கிடையே நகர்த்தவும் அல்லது அகற்றவும். டெஸ்க்டாப்பை வலது கிளிக் செய்து விட்ஜெட்களைத் திருத்து என்பதையும் தேர்வுசெய்யலாம்.</translation>
         </message>
         <message>
             <source>Edit widgets</source>
-            <translation type="unfinished" />
+            <translation>விட்ஜெட்களைத் திருத்து</translation>
         </message>
         <message>
             <source>Look and place</source>
-            <translation type="unfinished" />
+            <translation>தோற்றமும் இடமும்</translation>
         </message>
         <message>
             <source>Style</source>
-            <translation type="unfinished" />
+            <translation>பாணி</translation>
         </message>
         <message>
             <source>Cards sit on a backing plate like the rest of Wild OS; bare widgets sit straight on the wallpaper</source>
-            <translation type="unfinished" />
+            <translation>அட்டைகள் Wild OS இன் மற்ற பகுதிகளைப் போல ஒரு பின்தளத்தில் அமரும்; வெற்று விட்ஜெட்கள் நேரடியாக வால்பேப்பரில் அமரும்</translation>
         </message>
         <message>
             <source>Cards</source>
-            <translation type="unfinished" />
+            <translation>அட்டைகள்</translation>
         </message>
         <message>
             <source>Bare</source>
-            <translation type="unfinished" />
+            <translation>வெற்று</translation>
         </message>
         <message>
             <source>Windows and widgets</source>
-            <translation type="unfinished" />
+            <translation>சாளரங்களும் விட்ஜெட்களும்</translation>
         </message>
         <message>
             <source>Windows can go over the widgets, or stop at them so the widgets always show</source>
-            <translation type="unfinished" />
+            <translation>சாளரங்கள் விட்ஜெட்களின் மேல் செல்லலாம், அல்லது விட்ஜெட்கள் எப்போதும் தெரியும்படி அவற்றிடம் நிற்கலாம்</translation>
         </message>
         <message>
             <source>Windows cover them</source>
-            <translation type="unfinished" />
+            <translation>சாளரங்கள் அவற்றை மறைக்கும்</translation>
         </message>
         <message>
             <source>Windows stop at them</source>
-            <translation type="unfinished" />
+            <translation>சாளரங்கள் அவற்றிடம் நிற்கும்</translation>
         </message>
         <message>
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
-            <translation type="unfinished" />
+            <translation>அளவீடுகள் இந்தக் கணினியிலிருந்தும் Wild OS இன் சொந்தப் பயன்பாடுகளிலிருந்தும் வருகின்றன. நீங்கள் தட்டச்சு செய்யும் இடத்திற்கான முன்னறிவிப்பைப் பெற வானிலை மட்டுமே ஆன்லைனுக்குச் செல்லும்.</translation>
         </message>
     </context>
     <context>
@@ -6072,11 +6222,11 @@
         <name>GameOverlaySection</name>
         <message>
             <source>Performance overlay</source>
-            <translation type="unfinished" />
+            <translation>செயல்திறன் மேலடுக்கு</translation>
         </message>
         <message>
             <source>Show a performance overlay in games</source>
-            <translation type="unfinished">விளையாட்டுகளில் செயல்திறன் மேலடுக்கைக் காட்டு</translation>
+            <translation>கேம்களில் செயல்திறன் மேலடுக்கைக் காட்டு</translation>
         </message>
         <message>
             <source>Turning it off…</source>
@@ -6084,15 +6234,15 @@
         </message>
         <message>
             <source>Downloading the overlay…</source>
-            <translation type="unfinished">மேலடுக்கைப் பதிவிறக்குகிறது…</translation>
+            <translation>மேலடுக்கைப் பதிவிறக்குகிறது…</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation type="unfinished" />
+            <translation>Vulkan மற்றும் Proton கேம்களில் பிரேம் வீதம், பிரேம் நேரம், செயலி மற்றும் வரைகலை அளவீடுகள். முதலில் Store இலிருந்து Steam ஐ நிறுவவும்.</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
-            <translation type="unfinished" />
+            <translation>Vulkan மற்றும் Proton கேம்களில் பிரேம் வீதம், பிரேம் நேரம், செயலி மற்றும் வரைகலை அளவீடுகள்.</translation>
         </message>
         <message>
             <source>On</source>
@@ -6104,19 +6254,19 @@
         </message>
         <message>
             <source>Detail</source>
-            <translation type="unfinished" />
+            <translation>விவரம்</translation>
         </message>
         <message>
             <source>How much the overlay shows when a game starts.</source>
-            <translation type="unfinished" />
+            <translation>கேம் தொடங்கும்போது மேலடுக்கு எவ்வளவு காட்டும்.</translation>
         </message>
         <message>
             <source>Frame rate</source>
-            <translation type="unfinished" />
+            <translation>பிரேம் வீதம்</translation>
         </message>
         <message>
             <source>Bar</source>
-            <translation type="unfinished" />
+            <translation>பட்டை</translation>
         </message>
         <message>
             <source>Standard</source>
@@ -6124,19 +6274,19 @@
         </message>
         <message>
             <source>Detailed</source>
-            <translation type="unfinished" />
+            <translation>விரிவானது</translation>
         </message>
         <message>
             <source>Corner</source>
-            <translation type="unfinished" />
+            <translation>மூலை</translation>
         </message>
         <message>
             <source>Where it sits on screen.</source>
-            <translation type="unfinished" />
+            <translation>திரையில் அது இருக்கும் இடம்.</translation>
         </message>
         <message>
             <source>Top left</source>
-            <translation type="unfinished" />
+            <translation>மேல் இடது</translation>
         </message>
         <message>
             <source>Top right</source>
@@ -6144,7 +6294,7 @@
         </message>
         <message>
             <source>Bottom left</source>
-            <translation type="unfinished" />
+            <translation>கீழ் இடது</translation>
         </message>
         <message>
             <source>Bottom right</source>
@@ -6152,11 +6302,11 @@
         </message>
         <message>
             <source>Transparency</source>
-            <translation type="unfinished" />
+            <translation>ஒளிஊடுருவல்</translation>
         </message>
         <message>
             <source>How much of the game shows through the panel.</source>
-            <translation type="unfinished" />
+            <translation>பலகத்தின் வழியே கேம் எவ்வளவு தெரியும்.</translation>
         </message>
         <message>
             <source>%1%</source>
@@ -6164,15 +6314,15 @@
         </message>
         <message>
             <source>Frame rate cap</source>
-            <translation type="unfinished" />
+            <translation>பிரேம் வீத வரம்பு</translation>
         </message>
         <message>
             <source>Holds games at this rate to keep the PC cooler and quieter.</source>
-            <translation type="unfinished" />
+            <translation>கணினியைக் குளிர்ச்சியாகவும் அமைதியாகவும் வைக்க கேம்களை இந்த வீதத்தில் நிறுத்தும்.</translation>
         </message>
         <message>
             <source>%1 FPS</source>
-            <translation type="unfinished" />
+            <translation>%1 FPS</translation>
         </message>
         <message>
             <source>Keys</source>
@@ -6180,51 +6330,51 @@
         </message>
         <message>
             <source>Change the overlay without leaving the game.</source>
-            <translation type="unfinished" />
+            <translation>கேமை விட்டு வெளியேறாமல் மேலடுக்கை மாற்றவும்.</translation>
         </message>
         <message>
             <source>Show keys</source>
-            <translation type="unfinished" />
+            <translation>விசைகளைக் காட்டு</translation>
         </message>
         <message>
             <source> plus </source>
-            <translation type="unfinished" />
+            <translation> உடன் </translation>
         </message>
         <message>
             <source>Show or hide the overlay</source>
-            <translation type="unfinished" />
+            <translation>மேலடுக்கைக் காட்டு அல்லது மறை</translation>
         </message>
         <message>
             <source>Right Shift</source>
-            <translation type="unfinished" />
+            <translation>வலது Shift</translation>
         </message>
         <message>
             <source>Move it to another corner</source>
-            <translation type="unfinished" />
+            <translation>அதை வேறொரு மூலைக்கு நகர்த்து</translation>
         </message>
         <message>
             <source>Switch between detail levels</source>
-            <translation type="unfinished" />
+            <translation>விவர நிலைகளுக்கு இடையே மாறு</translation>
         </message>
         <message>
             <source>Turn the frame rate cap on or off</source>
-            <translation type="unfinished" />
+            <translation>பிரேம் வீத வரம்பை இயக்கு அல்லது முடக்கு</translation>
         </message>
         <message>
             <source>Left Shift</source>
-            <translation type="unfinished" />
+            <translation>இடது Shift</translation>
         </message>
         <message>
             <source>Start or stop logging to a file</source>
-            <translation type="unfinished" />
+            <translation>கோப்பில் பதிவுசெய்வதைத் தொடங்கு அல்லது நிறுத்து</translation>
         </message>
         <message>
             <source>Reload the settings</source>
-            <translation type="unfinished" />
+            <translation>அமைப்புகளை மீண்டும் ஏற்று</translation>
         </message>
         <message>
             <source>While a game is running</source>
-            <translation type="unfinished" />
+            <translation>கேம் இயங்கும்போது</translation>
         </message>
     </context>
     <context>
@@ -6412,67 +6562,67 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%2 இல் %1</translation>
         </message>
         <message>
             <source>%1 of %2 files</source>
-            <translation type="unfinished" />
+            <translation>%2 கோப்புகளில் %1</translation>
         </message>
         <message>
             <source>Download the driver</source>
-            <translation type="unfinished" />
+            <translation>இயக்கியைப் பதிவிறக்கு</translation>
         </message>
         <message>
             <source>Check the download</source>
-            <translation type="unfinished" />
+            <translation>பதிவிறக்கத்தைச் சரிபார்</translation>
         </message>
         <message>
             <source>Build it for this PC</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினிக்காக அதை உருவாக்கு</translation>
         </message>
         <message>
             <source>Sign it for Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot க்காக அதில் கையொப்பமிடு</translation>
         </message>
         <message>
             <source>Set it to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>கணினியுடன் தொடங்கும்படி அமை</translation>
         </message>
         <message>
             <source>Remove NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA இன் இயக்கியை அகற்று</translation>
         </message>
         <message>
             <source>Set the open driver to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>திறந்த இயக்கி கணினியுடன் தொடங்கும்படி அமை</translation>
         </message>
         <message>
             <source>The long step. About 5 minutes on most PCs.</source>
-            <translation type="unfinished" />
+            <translation>நீண்ட படி. பெரும்பாலான கணினிகளில் சுமார் 5 நிமிடங்கள்.</translation>
         </message>
         <message>
             <source>Taking out the driver installed now first.</source>
-            <translation type="unfinished" />
+            <translation>முதலில் இப்போது நிறுவப்பட்டுள்ள இயக்கியை அகற்றுகிறது.</translation>
         </message>
         <message>
             <source>Updating the start-up files.</source>
-            <translation type="unfinished" />
+            <translation>தொடக்கக் கோப்புகளைப் புதுப்பிக்கிறது.</translation>
         </message>
         <message>
             <source>Updating Store apps for the new driver.</source>
-            <translation type="unfinished" />
+            <translation>புதிய இயக்கிக்காக Store பயன்பாடுகளைப் புதுப்பிக்கிறது.</translation>
         </message>
         <message>
             <source>Not needed, Secure Boot is off.</source>
-            <translation type="unfinished" />
+            <translation>தேவையில்லை, Secure Boot முடக்கத்தில் உள்ளது.</translation>
         </message>
         <message>
             <source>Not needed again, this PC already trusts its key.</source>
-            <translation type="unfinished" />
+            <translation>மீண்டும் தேவையில்லை, இந்தக் கணினி ஏற்கெனவே அதன் சாவியை நம்புகிறது.</translation>
         </message>
         <message>
             <source>Your PC asks for a code at the next restart.</source>
-            <translation type="unfinished" />
+            <translation>அடுத்த மறுதொடக்கத்தில் உங்கள் கணினி ஒரு குறியீட்டைக் கேட்கும்.</translation>
         </message>
     </context>
     <context>
@@ -6599,31 +6749,31 @@
         </message>
         <message>
             <source>Going back to the open driver</source>
-            <translation type="unfinished" />
+            <translation>திறந்த இயக்கிக்குத் திரும்புகிறது</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver, version %1</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA இன் இயக்கியை நிறுவுகிறது, பதிப்பு %1</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA இன் இயக்கியை நிறுவுகிறது</translation>
         </message>
         <message>
             <source>Step %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>படி %1 / %2</translation>
         </message>
         <message>
             <source>Save your work while this runs. Once it finishes, apps may not open until the PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>இது இயங்கும்போது உங்கள் வேலையைச் சேமிக்கவும். இது முடிந்ததும், கணினி மறுதொடக்கம் செய்யும் வரை பயன்பாடுகள் திறக்காமல் போகலாம்.</translation>
         </message>
         <message>
             <source>Hide details</source>
-            <translation type="unfinished">விவரங்களை மறை</translation>
+            <translation>விவரங்களை மறை</translation>
         </message>
         <message>
             <source>Show details</source>
-            <translation type="unfinished" />
+            <translation>விவரங்களைக் காட்டு</translation>
         </message>
     </context>
     <context>
@@ -8889,7 +9039,7 @@
         </message>
         <message>
             <source>On whenever on battery</source>
-            <translation type="unfinished" />
+            <translation>பேட்டரியில் இருக்கும்போதெல்லாம் இயக்கத்தில்</translation>
         </message>
     </context>
     <context>
@@ -9168,83 +9318,83 @@
         </message>
         <message>
             <source>Chinese (Simplified, Pinyin)</source>
-            <translation type="unfinished" />
+            <translation>சீனம் (எளிதாக்கப்பட்டது, Pinyin)</translation>
         </message>
         <message>
             <source>Chinese (Traditional, Zhuyin)</source>
-            <translation type="unfinished" />
+            <translation>சீனம் (பாரம்பரியம், Zhuyin)</translation>
         </message>
         <message>
             <source>Japanese</source>
-            <translation type="unfinished" />
+            <translation>ஜப்பானியம்</translation>
         </message>
         <message>
             <source>Korean</source>
-            <translation type="unfinished" />
+            <translation>கொரியன்</translation>
         </message>
         <message>
             <source>Bangla (Avro Phonetic)</source>
-            <translation type="unfinished" />
+            <translation>வங்காளம் (Avro ஒலிப்பு)</translation>
         </message>
         <message>
             <source>Hindi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>இந்தி (ஒலிப்பு)</translation>
         </message>
         <message>
             <source>Marathi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>மராத்தி (ஒலிப்பு)</translation>
         </message>
         <message>
             <source>Tamil (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>தமிழ் (ஒலிப்பு)</translation>
         </message>
         <message>
             <source>Telugu (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>தெலுங்கு (ஒலிப்பு)</translation>
         </message>
         <message>
             <source>Letters add the accents: aa for â, s after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>எழுத்துகள் உச்சரிப்புக் குறிகளைச் சேர்க்கும்: â க்கு aa, உயிரெழுத்துக்குப் பின் s என்றால் acute குறி</translation>
         </message>
         <message>
             <source>Numbers add the accents: a6 for â, 1 after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>எண்கள் உச்சரிப்புக் குறிகளைச் சேர்க்கும்: â க்கு a6, உயிரெழுத்துக்குப் பின் 1 என்றால் acute குறி</translation>
         </message>
         <message>
             <source>Type a word's Pinyin, then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>ஒரு சொல்லின் Pinyin ஐத் தட்டச்சு செய்து, அதன் எழுத்துகளைத் தேர்ந்தெடுக்கவும்</translation>
         </message>
         <message>
             <source>Type Zhuyin (Bopomofo), then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>Zhuyin (Bopomofo) ஐத் தட்டச்சு செய்து, அதன் எழுத்துகளைத் தேர்ந்தெடுக்கவும்</translation>
         </message>
         <message>
             <source>Type in romaji for hiragana, with kanji to pick from</source>
-            <translation type="unfinished" />
+            <translation>hiragana க்கு romaji இல் தட்டச்சு செய்யவும், தேர்ந்தெடுக்க kanji உடன்</translation>
         </message>
         <message>
             <source>Hangul on the standard two-set (Dubeolsik) layout</source>
-            <translation type="unfinished" />
+            <translation>நிலையான இரு-தொகுப்பு (Dubeolsik) தளவமைப்பில் Hangul</translation>
         </message>
         <message>
             <source>Type Bangla in English letters as it sounds: ami becomes আমি</source>
-            <translation type="unfinished" />
+            <translation>வங்காளத்தை ஒலிப்பது போலவே ஆங்கில எழுத்துகளில் தட்டச்சு செய்யவும்: ami என்பது আমি ஆகும்</translation>
         </message>
         <message>
             <source>Type Hindi in English letters as it sounds: namaste becomes नमस्ते</source>
-            <translation type="unfinished" />
+            <translation>இந்தியை ஒலிப்பது போலவே ஆங்கில எழுத்துகளில் தட்டச்சு செய்யவும்: namaste என்பது नमस्ते ஆகும்</translation>
         </message>
         <message>
             <source>Type Marathi in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>மராத்தியை ஒலிப்பது போலவே ஆங்கில எழுத்துகளில் தட்டச்சு செய்யவும்</translation>
         </message>
         <message>
             <source>Type Tamil in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>தமிழை ஒலிப்பது போலவே ஆங்கில எழுத்துகளில் தட்டச்சு செய்யவும்</translation>
         </message>
         <message>
             <source>Type Telugu in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>தெலுங்கை ஒலிப்பது போலவே ஆங்கில எழுத்துகளில் தட்டச்சு செய்யவும்</translation>
         </message>
     </context>
     <context>
@@ -9578,51 +9728,51 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>தட்டச்சு முறைகள்</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>சீனம், ஜப்பானியம், கொரியன், வங்காளம், இந்தி, வியட்நாமீஸ் மற்றும் பல</translation>
         </message>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>ஒரு தட்டச்சு முறைக்குப் பதிவிறக்கம் தேவை</translation>
         </message>
         <message>
             <source>Keyboard light</source>
-            <translation type="unfinished" />
+            <translation>விசைப்பலகை விளக்கு</translation>
         </message>
         <message>
             <source>Turn the keyboard light off</source>
-            <translation type="unfinished" />
+            <translation>விசைப்பலகை விளக்கை அணை</translation>
         </message>
         <message>
             <source>When you haven't typed or moved the pointer for a while. It comes back on at the next key press.</source>
-            <translation type="unfinished" />
+            <translation>சிறிது நேரம் நீங்கள் தட்டச்சு செய்யாமலோ சுட்டியை நகர்த்தாமலோ இருக்கும்போது. அடுத்த விசை அழுத்தத்தில் அது மீண்டும் எரியும்.</translation>
         </message>
         <message>
             <source>After 5 seconds</source>
-            <translation type="unfinished" />
+            <translation>5 வினாடிகளுக்குப் பிறகு</translation>
         </message>
         <message>
             <source>After 10 seconds</source>
-            <translation type="unfinished" />
+            <translation>10 வினாடிகளுக்குப் பிறகு</translation>
         </message>
         <message>
             <source>After 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>30 வினாடிகளுக்குப் பிறகு</translation>
         </message>
         <message>
             <source>After 1 minute</source>
-            <translation type="unfinished">1 நிமிடத்துக்குப் பிறகு</translation>
+            <translation>1 நிமிடத்திற்குப் பிறகு</translation>
         </message>
         <message>
             <source>After 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>5 நிமிடங்களுக்குப் பிறகு</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">ஒருபோதும் இல்லை</translation>
+            <translation>ஒருபோதும் இல்லை</translation>
         </message>
     </context>
     <context>
@@ -9847,6 +9997,274 @@
         <message>
             <source>Stay on this page</source>
             <translation>இந்தப் பக்கத்திலேயே இரு</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorConflictsDialog</name>
+        <message>
+            <source>Changed on both devices</source>
+            <translation>இரண்டு சாதனங்களிலும் மாற்றப்பட்டது</translation>
+        </message>
+        <message>
+            <source>These files were changed on two devices before they could catch up with each other, so both copies were kept. Open them to compare, then keep one or both.</source>
+            <translation>இந்தக் கோப்புகள் ஒன்றையொன்று எட்டிப்பிடிக்கும் முன் இரண்டு சாதனங்களில் மாற்றப்பட்டன, எனவே இரண்டு நகல்களும் வைக்கப்பட்டன. ஒப்பிட அவற்றைத் திறந்து, பிறகு ஒன்றையோ இரண்டையுமோ வைத்துக்கொள்ளவும்.</translation>
+        </message>
+        <message>
+            <source>The copy that kept the name</source>
+            <translation>பெயரை வைத்துக்கொண்ட நகல்</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>திற</translation>
+        </message>
+        <message>
+            <source>Keep this one</source>
+            <translation>இதை வைத்துக்கொள்</translation>
+        </message>
+        <message>
+            <source>The changes made on %1</source>
+            <translation>%1 இல் செய்த மாற்றங்கள்</translation>
+        </message>
+        <message>
+            <source>Keep both</source>
+            <translation>இரண்டையும் வைத்துக்கொள்</translation>
+        </message>
+        <message>
+            <source>Both files stay, each under its own name</source>
+            <translation>இரண்டு கோப்புகளும் இருக்கும், ஒவ்வொன்றும் அதன் சொந்தப் பெயரில்</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>மூடு</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorFolderDialog</name>
+        <message>
+            <source>Change how %1 is mirrored</source>
+            <translation>%1 எவ்வாறு பிரதிபலிக்கப்படுகிறது என்பதை மாற்று</translation>
+        </message>
+        <message>
+            <source>Mirror a folder</source>
+            <translation>ஒரு கோப்புறையைப் பிரதிபலி</translation>
+        </message>
+        <message>
+            <source>Mirroring keeps folders the same on each device. It is not a backup.</source>
+            <translation>பிரதிபலித்தல் ஒவ்வொரு சாதனத்திலும் கோப்புறைகளை ஒரே மாதிரி வைத்திருக்கும். இது காப்புப் பிரதி அல்ல.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>கோப்புறை</translation>
+        </message>
+        <message>
+            <source>No folder chosen yet</source>
+            <translation>இன்னும் கோப்புறை தேர்ந்தெடுக்கப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>மாற்று</translation>
+        </message>
+        <message>
+            <source>Choose</source>
+            <translation>தேர்வுசெய்</translation>
+        </message>
+        <message>
+            <source>On this network</source>
+            <translation>இந்த நெட்வொர்க்கில்</translation>
+        </message>
+        <message>
+            <source>Not on this network right now. It catches up when it is</source>
+            <translation>இப்போது இந்த நெட்வொர்க்கில் இல்லை. அது இருக்கும்போது எட்டிப்பிடிக்கும்</translation>
+        </message>
+        <message>
+            <source>Changes go</source>
+            <translation>மாற்றங்கள் செல்லும் திசை</translation>
+        </message>
+        <message>
+            <source>Both ways</source>
+            <translation>இரு திசைகளிலும்</translation>
+        </message>
+        <message>
+            <source>From this PC only</source>
+            <translation>இந்தக் கணினியிலிருந்து மட்டும்</translation>
+        </message>
+        <message>
+            <source>To this PC only</source>
+            <translation>இந்தக் கணினிக்கு மட்டும்</translation>
+        </message>
+        <message>
+            <source>Only on networks I trust</source>
+            <translation>நான் நம்பும் நெட்வொர்க்குகளில் மட்டும்</translation>
+        </message>
+        <message>
+            <source>Waits until this PC is on a network marked Home</source>
+            <translation>இந்தக் கணினி தனிப்பட்ட எனக் குறிக்கப்பட்ட நெட்வொர்க்கில் இருக்கும் வரை காத்திருக்கும்</translation>
+        </message>
+        <message>
+            <source>Choose a folder to mirror</source>
+            <translation>பிரதிபலிக்க ஒரு கோப்புறையைத் தேர்ந்தெடு</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>சேமி</translation>
+        </message>
+        <message>
+            <source>Mirror</source>
+            <translation>பிரதிபலி</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ரத்துசெய்</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFolders</name>
+        <message>
+            <source>Choose a folder in your home folder.</source>
+            <translation>உங்கள் முகப்புக் கோப்புறையில் உள்ள ஒரு கோப்புறையைத் தேர்ந்தெடுக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Hidden folders and system folders can't be mirrored.</source>
+            <translation>மறைக்கப்பட்ட கோப்புறைகளையும் கணினிக் கோப்புறைகளையும் பிரதிபலிக்க முடியாது.</translation>
+        </message>
+        <message>
+            <source>This folder, or one inside it, is already mirrored.</source>
+            <translation>இந்தக் கோப்புறை, அல்லது அதனுள் உள்ள ஒன்று, ஏற்கனவே பிரதிபலிக்கப்படுகிறது.</translation>
+        </message>
+        <message>
+            <source>Mirrored folders isn't installed on this PC.</source>
+            <translation>இந்தக் கணினியில் பிரதிபலித்த கோப்புறைகள் நிறுவப்படவில்லை.</translation>
+        </message>
+        <message>
+            <source>That device isn't linked any more.</source>
+            <translation>அந்தச் சாதனம் இனி இணைக்கப்படவில்லை.</translation>
+        </message>
+        <message>
+            <source>The linked devices service didn't answer. Try again.</source>
+            <translation>இணைக்கப்பட்ட சாதனங்கள் சேவை பதிலளிக்கவில்லை. மீண்டும் முயலவும்.</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFoldersPage</name>
+        <message>
+            <source>Not mirrored with any device</source>
+            <translation>எந்தச் சாதனத்துடனும் பிரதிபலிக்கப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>With %1</source>
+            <translation>%1 உடன்</translation>
+        </message>
+        <message>
+            <source>With %1 and %2</source>
+            <translation>%1 மற்றும் %2 உடன்</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>புதுப்பித்த நிலையில் உள்ளது</translation>
+        </message>
+        <message>
+            <source>Sending %1 of %2 files</source>
+            <translation>%2 இல் %1 கோப்புகளை அனுப்புகிறது</translation>
+        </message>
+        <message>
+            <source>Getting %1 of %2 files</source>
+            <translation>%2 இல் %1 கோப்புகளைப் பெறுகிறது</translation>
+        </message>
+        <message>
+            <source>Waiting for %1 and %2. They aren't on this network</source>
+            <translation>%1 மற்றும் %2 க்காகக் காத்திருக்கிறது. அவை இந்த நெட்வொர்க்கில் இல்லை</translation>
+        </message>
+        <message>
+            <source>Waiting for %1. It isn't on this network</source>
+            <translation>%1 க்காகக் காத்திருக்கிறது. அது இந்த நெட்வொர்க்கில் இல்லை</translation>
+        </message>
+        <message>
+            <source>Waiting for a network marked Home</source>
+            <translation>தனிப்பட்ட எனக் குறிக்கப்பட்ட நெட்வொர்க்குக்காகக் காத்திருக்கிறது</translation>
+        </message>
+        <message>
+            <source>1 file was changed on both devices. Both copies were kept</source>
+            <translation>1 கோப்பு இரு சாதனங்களிலும் மாற்றப்பட்டது. இரு நகல்களும் வைக்கப்பட்டன</translation>
+        </message>
+        <message>
+            <source>%1 files were changed on both devices. Both copies were kept</source>
+            <translation>%1 கோப்புகள் இரு சாதனங்களிலும் மாற்றப்பட்டன. இரு நகல்களும் வைக்கப்பட்டன</translation>
+        </message>
+        <message>
+            <source>Checking files</source>
+            <translation>கோப்புகளைச் சரிபார்க்கிறது</translation>
+        </message>
+        <message>
+            <source>This folder can't be mirrored right now</source>
+            <translation>இந்தக் கோப்புறையை இப்போது பிரதிபலிக்க முடியாது</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>தயாராகிறது</translation>
+        </message>
+        <message>
+            <source>Show in Files</source>
+            <translation>கோப்புகளில் காட்டு</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>மாற்று</translation>
+        </message>
+        <message>
+            <source>Stop mirroring</source>
+            <translation>பிரதிபலிப்பதை நிறுத்து</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>அது வேலை செய்யவில்லை</translation>
+        </message>
+        <message>
+            <source>A mirrored folder stays the same on each device you choose. Changes go straight between them over your own network, with nothing stored anywhere else.</source>
+            <translation>பிரதிபலித்த கோப்புறை நீங்கள் தேர்ந்தெடுக்கும் ஒவ்வொரு சாதனத்திலும் ஒரே மாதிரியாக இருக்கும். மாற்றங்கள் உங்கள் சொந்த நெட்வொர்க் வழியாக நேரடியாக அவற்றுக்கிடையே செல்லும், வேறு எங்கும் எதுவும் சேமிக்கப்படாது.</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with %1</source>
+            <translation>%1 உடன் பிரதிபலிக்கப்படும் கோப்புறைகள்</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with this device</source>
+            <translation>இந்தச் சாதனத்துடன் பிரதிபலிக்கப்படும் கோப்புறைகள்</translation>
+        </message>
+        <message>
+            <source>Show all</source>
+            <translation>அனைத்தையும் காட்டு</translation>
+        </message>
+        <message>
+            <source>Link another PC first</source>
+            <translation>முதலில் வேறொரு கணினியை இணைக்கவும்</translation>
+        </message>
+        <message>
+            <source>Mirrored folders works between PCs running Wild OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
+            <translation>இணைக்கப்பட்ட சாதனங்களில் இணைக்கப்பட்ட, Wild OS இயங்கும் கணினிகளுக்கிடையே பிரதிபலித்த கோப்புறைகள் செயல்படும். இணைக்கப்பட்ட கணினி அதே நெட்வொர்க்கில் இருக்கும்போது இங்கே தோன்றும்.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>மதிப்பாய்வு செய்</translation>
+        </message>
+        <message>
+            <source>Options for %1</source>
+            <translation>%1 க்கான விருப்பங்கள்</translation>
+        </message>
+        <message>
+            <source>Add a mirrored folder</source>
+            <translation>பிரதிபலித்த கோப்புறையைச் சேர்</translation>
+        </message>
+        <message>
+            <source>Stop mirroring %1?</source>
+            <translation>%1 ஐப் பிரதிபலிப்பதை நிறுத்தவா?</translation>
+        </message>
+        <message>
+            <source>The files stay where they are on every device. Changes stop going between them.</source>
+            <translation>கோப்புகள் ஒவ்வொரு சாதனத்திலும் இருக்கும் இடத்திலேயே இருக்கும். மாற்றங்கள் அவற்றுக்கிடையே செல்வது நின்றுவிடும்.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ரத்துசெய்</translation>
         </message>
     </context>
     <context>
@@ -10087,7 +10505,7 @@
         <name>NavPane</name>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>வழிசெலுத்தலைத் திற</translation>
         </message>
     </context>
     <context>
@@ -11040,19 +11458,19 @@
         </message>
         <message>
             <source>Turn on do not disturb automatically when playing a game</source>
-            <translation type="unfinished" />
+            <translation>கேம் விளையாடும்போது தொந்தரவு செய்ய வேண்டாம் என்பதைத் தானாக இயக்கு</translation>
         </message>
         <message>
             <source>Notifications wait in the list until the game closes</source>
-            <translation type="unfinished" />
+            <translation>கேம் மூடப்படும் வரை அறிவிப்புகள் பட்டியலில் காத்திருக்கும்</translation>
         </message>
         <message>
             <source>Turn on do not disturb automatically when using an app full screen</source>
-            <translation type="unfinished" />
+            <translation>பயன்பாட்டை முழுத்திரையில் பயன்படுத்தும்போது தொந்தரவு செய்ய வேண்டாம் என்பதைத் தானாக இயக்கு</translation>
         </message>
         <message>
             <source>Videos, slideshows and anything else filling the screen</source>
-            <translation type="unfinished" />
+            <translation>வீடியோக்கள், ஸ்லைடுஷோக்கள் மற்றும் திரையை நிரப்பும் வேறு எதுவும்</translation>
         </message>
     </context>
     <context>
@@ -11910,24 +12328,16 @@
             <translation>Steam மற்றும் கேம்கள்</translation>
         </message>
         <message>
-            <source>Phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone for notifications, texts, calls and files</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Widgets</source>
-            <translation type="unfinished" />
+            <translation>விட்ஜெட்டுகள்</translation>
         </message>
         <message>
             <source>Clock, weather and live readings along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>திரையின் விளிம்புகளில் கடிகாரம், வானிலை மற்றும் நேரடி அளவீடுகள்</translation>
         </message>
         <message>
             <source>Steam, Windows games, GameMode and the performance overlay</source>
-            <translation type="unfinished" />
+            <translation>Steam, Windows கேம்கள், GameMode மற்றும் செயல்திறன் மேலடுக்கு</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -11947,23 +12357,23 @@
         </message>
         <message>
             <source>What happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>டிரைவ், மெமரி கார்டு அல்லது ஃபோனைச் செருகும்போது என்ன நடக்கும்</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>திரைக் காப்பான்</translation>
         </message>
         <message>
             <source>Wallpapers, Aurora, Matrix and more after a while without use</source>
-            <translation type="unfinished" />
+            <translation>சிறிது நேரம் பயன்படுத்தாதபோது வால்பேப்பர்கள், Aurora, Matrix மற்றும் பல</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>தட்டச்சு முறைகள்</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>சீனம், ஜப்பானியம், கொரியம், வங்காளம், இந்தி, வியட்நாமியம் மற்றும் பல</translation>
         </message>
         <message>
             <source>Voice</source>
@@ -11973,40 +12383,48 @@
             <source>The voice that reads aloud, and how fast</source>
             <translation>உரக்கப் படிக்கும் குரல், அதன் வேகம்</translation>
         </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>காப்புப் பிரதி மற்றும் பின்னோக்கு</translation>
+        </message>
+        <message>
+            <source>Earlier versions of your files, on this PC and your backup drive</source>
+            <translation>இந்தக் கணினியிலும் உங்கள் காப்புப் பிரதி டிரைவிலும் உங்கள் கோப்புகளின் முந்தைய பதிப்புகள்</translation>
+        </message>
+        <message>
+            <source>Linked devices</source>
+            <translation>இணைக்கப்பட்ட சாதனங்கள்</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC for notifications, the clipboard and files</source>
+            <translation>அறிவிப்புகள், கிளிப்போர்டு மற்றும் கோப்புகளுக்காக உங்கள் ஃபோனையோ வேறொரு கணினியையோ இணைக்கவும்</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>பிரதிபலித்த கோப்புறைகள்</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on your linked devices</source>
+            <translation>உங்கள் இணைக்கப்பட்ட சாதனங்களில் ஒரே மாதிரியாக வைக்கப்படும் கோப்புறைகள்</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
         <message>
-            <source>Pair with %1?</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Not paired</source>
-            <translation>இணைக்கப்படவில்லை</translation>
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Waiting for your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Code %1</source>
-            <translation type="unfinished" />
+            <translation>குறியீடு %1</translation>
         </message>
         <message>
             <source>Check the same code is showing on your phone</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் ஃபோனிலும் அதே குறியீடு காட்டப்படுகிறதா எனச் சரிபார்க்கவும்</translation>
         </message>
         <message>
             <source>Now choose Pair on your phone too</source>
-            <translation type="unfinished" />
+            <translation>இப்போது உங்கள் ஃபோனிலும் Pair ஐத் தேர்ந்தெடுக்கவும்</translation>
         </message>
         <message>
             <source>Pairing stays between these two devices. Nothing goes through the internet, and you can unpair from either side.</source>
-            <translation type="unfinished" />
+            <translation>இணைப்பு இந்த இரண்டு சாதனங்களுக்கிடையே மட்டுமே இருக்கும். இணையம் வழியாக எதுவும் செல்லாது, எந்தப் பக்கத்திலிருந்தும் இணைப்பை நீக்கலாம்.</translation>
         </message>
         <message>
             <source>Close</source>
@@ -12022,7 +12440,7 @@
         </message>
         <message>
             <source>Codes match, pair</source>
-            <translation type="unfinished" />
+            <translation>குறியீடுகள் பொருந்துகின்றன, இணை</translation>
         </message>
         <message>
             <source>Connected</source>
@@ -12030,7 +12448,43 @@
         </message>
         <message>
             <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் ஃபோனில் Settings &gt; Computer ஐத் திறந்து Pair ஐத் தேர்ந்தெடுக்கவும். Bluetooth ஐ இயக்கத்தில் வைத்து, இரண்டையும் ஒரே Wi-Fi இல் வைக்கவும், அல்லது கேபிளால் இணைக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Link with %1?</source>
+            <translation>%1 உடன் இணைக்கவா?</translation>
+        </message>
+        <message>
+            <source>Not linked</source>
+            <translation>இணைக்கப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>சாதனத்தை இணை</translation>
+        </message>
+        <message>
+            <source>Waiting for your phone or another PC</source>
+            <translation>உங்கள் ஃபோன் அல்லது வேறொரு கணினிக்காகக் காத்திருக்கிறது</translation>
+        </message>
+        <message>
+            <source>Check the same code is showing on the other PC</source>
+            <translation>மற்ற கணினியிலும் அதே குறியீடு காட்டப்படுகிறதா எனச் சரிபார்க்கவும்</translation>
+        </message>
+        <message>
+            <source>Now choose Codes match on the other PC too</source>
+            <translation>இப்போது மற்ற கணினியிலும் குறியீடுகள் பொருந்துகின்றன என்பதைத் தேர்ந்தெடுக்கவும்</translation>
+        </message>
+        <message>
+            <source>PCs nearby</source>
+            <translation>அருகிலுள்ள கணினிகள்</translation>
+        </message>
+        <message>
+            <source>On another Wild OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
+            <translation>இந்த நெட்வொர்க்கில் உள்ள வேறொரு Wild OS கணினியில், அமைப்புகள் &gt; இணைக்கப்பட்ட சாதனங்கள் என்பதைத் திறந்து சாதனத்தை இணை என்பதைத் தேர்ந்தெடுக்கவும். அது இங்கே தோன்றும். இரண்டு கணினிகளிலும் நெட்வொர்க் முகப்பு எனக் குறிக்கப்பட்டிருக்க வேண்டும்.</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>இணை</translation>
         </message>
     </context>
     <context>
@@ -12272,70 +12726,70 @@
         <name>PhoneLink</name>
         <message>
             <source>Pairing was turned down on one of the screens.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not prove who it is, so it was not paired. Try again.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>No phone answered in two minutes. Try again when your phone is ready.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The connection to the phone dropped before pairing finished. Try again.</source>
-            <translation type="unfinished" />
+            <translation>திரைகளில் ஒன்றில் இணைப்பு மறுக்கப்பட்டது.</translation>
         </message>
         <message>
             <source>Pairing could not start: %1</source>
-            <translation type="unfinished" />
+            <translation>இணைப்பைத் தொடங்க முடியவில்லை: %1</translation>
         </message>
         <message>
             <source>The answer did not reach the phone link.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not be unpaired. Try again.</source>
-            <translation type="unfinished" />
+            <translation>பதில் ஃபோன் இணைப்பை அடையவில்லை.</translation>
         </message>
         <message>
             <source>That setting could not be changed. Try again.</source>
-            <translation type="unfinished" />
+            <translation>அந்த அமைப்பை மாற்ற முடியவில்லை. மீண்டும் முயலவும்.</translation>
         </message>
         <message>
             <source>Your phone is not connected, so it could not ring.</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் ஃபோன் இணைக்கப்படவில்லை, எனவே அதை ஒலிக்கச் செய்ய முடியவில்லை.</translation>
         </message>
         <message>
             <source>The files did not go. Check your phone is in reach with Files and photos on.</source>
-            <translation type="unfinished" />
+            <translation>கோப்புகள் செல்லவில்லை. உங்கள் ஃபோன் அருகில் இருக்கிறதா, கோப்புகள் மற்றும் படங்கள் இயக்கத்தில் உள்ளதா எனச் சரிபார்க்கவும்.</translation>
         </message>
         <message>
             <source>Some files did not go. Check your phone is in reach and send those again.</source>
-            <translation type="unfinished" />
+            <translation>சில கோப்புகள் செல்லவில்லை. உங்கள் ஃபோன் அருகில் இருக்கிறதா எனச் சரிபார்த்து, அவற்றை மீண்டும் அனுப்பவும்.</translation>
+        </message>
+        <message>
+            <source>The other device could not prove who it is, so it was not linked. Try again.</source>
+            <translation>மற்ற சாதனத்தால் தன் அடையாளத்தை நிரூபிக்க முடியவில்லை, எனவே அது இணைக்கப்படவில்லை. மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>Nothing answered in two minutes. Try again when the other device is ready.</source>
+            <translation>இரண்டு நிமிடங்களில் எதுவும் பதிலளிக்கவில்லை. மற்ற சாதனம் தயாரானதும் மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>The connection dropped before pairing finished. Try again.</source>
+            <translation>இணைப்பு முடிவதற்குள் தொடர்பு துண்டிக்கப்பட்டது. மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>That PC could not be reached. Check Link a device is still open on it.</source>
+            <translation>அந்தக் கணினியை அடைய முடியவில்லை. அதில் சாதனத்தை இணை இன்னும் திறந்திருக்கிறதா எனச் சரிபார்க்கவும்.</translation>
+        </message>
+        <message>
+            <source>The device could not be unlinked. Try again.</source>
+            <translation>சாதனத்தின் இணைப்பை நீக்க முடியவில்லை. மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the PC is connected with Send files on.</source>
+            <translation>கோப்புகள் செல்லவில்லை. கணினி இணைக்கப்பட்டு, கோப்புகளை அனுப்பு இயக்கத்தில் உள்ளதா எனச் சரிபார்க்கவும்.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Check the PC is connected and send those again.</source>
+            <translation>சில கோப்புகள் செல்லவில்லை. கணினி இணைக்கப்பட்டுள்ளதா எனச் சரிபார்த்து, அவற்றை மீண்டும் அனுப்பவும்.</translation>
         </message>
     </context>
     <context>
         <name>PhonePage</name>
         <message>
             <source>That did not work</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. It works with Wild OS Mobile, straight between the two, with no account.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
+            <translation>அது வேலை செய்யவில்லை</translation>
         </message>
         <message>
             <source>Connected nearby</source>
-            <translation type="unfinished" />
+            <translation>அருகில் இணைக்கப்பட்டது</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -12347,23 +12801,23 @@
         </message>
         <message>
             <source>Wild OS Mobile</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Mobile</translation>
         </message>
         <message>
             <source>Ring phone</source>
-            <translation type="unfinished" />
+            <translation>ஃபோனை ஒலிக்கச் செய்</translation>
         </message>
         <message>
             <source>Send files</source>
-            <translation type="unfinished" />
+            <translation>கோப்புகளை அனுப்பு</translation>
         </message>
         <message>
             <source>Unpair</source>
-            <translation type="unfinished" />
+            <translation>இணைப்பை நீக்கு</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>அன்றாடம்</translation>
         </message>
         <message>
             <source>Notifications</source>
@@ -12371,39 +12825,39 @@
         </message>
         <message>
             <source>Phone notifications show here, and you can reply from them</source>
-            <translation type="unfinished" />
+            <translation>ஃபோன் அறிவிப்புகள் இங்கே காட்டப்படும், அவற்றிலிருந்தே பதிலளிக்கலாம்</translation>
         </message>
         <message>
             <source>Calls and texts</source>
-            <translation type="unfinished" />
+            <translation>அழைப்புகள் மற்றும் குறுஞ்செய்திகள்</translation>
         </message>
         <message>
             <source>Answer calls with this computer's speakers and mic, and send texts</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினியின் ஸ்பீக்கர்கள் மற்றும் மைக் மூலம் அழைப்புகளுக்குப் பதிலளித்து, குறுஞ்செய்திகளை அனுப்பவும்</translation>
         </message>
         <message>
             <source>Shared clipboard</source>
-            <translation type="unfinished" />
+            <translation>பகிரப்பட்ட கிளிப்போர்டு</translation>
         </message>
         <message>
             <source>Copy on one, paste on the other. Passwords and codes stay put unless you tap</source>
-            <translation type="unfinished" />
+            <translation>ஒன்றில் நகலெடுத்து, மற்றொன்றில் ஒட்டவும். நீங்கள் தட்டினால் தவிர கடவுச்சொற்களும் குறியீடுகளும் அங்கேயே இருக்கும்</translation>
         </message>
         <message>
             <source>Files and photos</source>
-            <translation type="unfinished" />
+            <translation>கோப்புகள் மற்றும் படங்கள்</translation>
         </message>
         <message>
             <source>New photos and downloads from your phone appear in Files</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் ஃபோனிலிருந்து புதிய படங்களும் பதிவிறக்கங்களும் கோப்புகளில் தோன்றும்</translation>
         </message>
         <message>
             <source>Instant hotspot</source>
-            <translation type="unfinished" />
+            <translation>உடனடி ஹாட்ஸ்பாட்</translation>
         </message>
         <message>
             <source>Your phone shows in the network list. No password needed</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் ஃபோன் நெட்வொர்க் பட்டியலில் தோன்றும். கடவுச்சொல் தேவையில்லை</translation>
         </message>
         <message>
             <source>On</source>
@@ -12419,31 +12873,111 @@
         </message>
         <message>
             <source>Approve with your phone</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் ஃபோன் மூலம் அனுமதி</translation>
         </message>
         <message>
             <source>Admin prompts and sudo can ask for your fingerprint on the phone. Your password always works too.</source>
-            <translation type="unfinished" />
+            <translation>நிர்வாகி கேள்விகளும் sudo வும் ஃபோனில் உங்கள் கைரேகையைக் கேட்கலாம். உங்கள் கடவுச்சொல்லும் எப்போதும் வேலை செய்யும்.</translation>
         </message>
         <message>
             <source>Send to %1</source>
-            <translation type="unfinished" />
+            <translation>%1 க்கு அனுப்பு</translation>
         </message>
         <message>
             <source>Unpair %1?</source>
-            <translation type="unfinished" />
+            <translation>%1 இன் இணைப்பை நீக்கவா?</translation>
         </message>
         <message>
             <source>This computer and the phone forget each other, on both sides. You can pair them again at any time.</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினியும் ஃபோனும் இரு பக்கங்களிலும் ஒன்றையொன்று மறந்துவிடும். எப்போது வேண்டுமானாலும் அவற்றை மீண்டும் இணைக்கலாம்.</translation>
         </message>
         <message>
             <source>Cancel</source>
             <translation>ரத்துசெய்</translation>
         </message>
         <message>
-            <source>Phone link is experimental. For now it only works with phones running Wild OS Mobile.</source>
-            <translation type="unfinished" />
+            <source>today</source>
+            <translation>இன்று</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>நேற்று</translation>
+        </message>
+        <message>
+            <source>Connected nearby, battery %1%</source>
+            <translation>அருகில் இணைக்கப்பட்டது, பேட்டரி %1%</translation>
+        </message>
+        <message>
+            <source>Connected on this network</source>
+            <translation>இந்த நெட்வொர்க்கில் இணைக்கப்பட்டது</translation>
+        </message>
+        <message>
+            <source>Not connected, last seen %1</source>
+            <translation>இணைக்கப்படவில்லை, கடைசியாகக் காணப்பட்டது %1</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC</source>
+            <translation>உங்கள் ஃபோனையோ வேறொரு கணினியையோ இணைக்கவும்</translation>
+        </message>
+        <message>
+            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Wild OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
+            <translation>உங்கள் ஃபோனின் அறிவிப்புகள், குறுஞ்செய்திகள் மற்றும் அழைப்புகளை இங்கே பார்க்கவும், கிளிப்போர்டையும் கோப்புகளையும் பகிரவும், அதை ஹாட்ஸ்பாட்டாகப் பயன்படுத்தவும். ஒன்றில் நகலெடுத்து மற்றொன்றில் ஒட்டவும், அவற்றுக்கிடையே கோப்புகளை அனுப்பவும் வேறொரு Wild OS கணினியை இணைக்கவும். இது கணக்கு இல்லாமல், இரண்டுக்கும் இடையே நேரடியாகச் செயல்படும்.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
+            <translation>இணைக்கப்பட்ட சாதனங்கள் சோதனை நிலையில் உள்ளது. ஃபோன்களுக்கு Wild OS Mobile தேவை, கணினிகள் முகப்பு எனக் குறிக்கப்பட்ட நெட்வொர்க்கில் இருக்க வேண்டும்.</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>சாதனத்தை இணை</translation>
+        </message>
+        <message>
+            <source>Your devices</source>
+            <translation>உங்கள் சாதனங்கள்</translation>
+        </message>
+        <message>
+            <source>Shown below</source>
+            <translation>கீழே காட்டப்பட்டுள்ளது</translation>
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation>Wild OS</translation>
+        </message>
+        <message>
+            <source>Unlink</source>
+            <translation>இணைப்பை நீக்கு</translation>
+        </message>
+        <message>
+            <source>Between this PC and %1</source>
+            <translation>இந்தக் கணினிக்கும் %1 க்கும் இடையே</translation>
+        </message>
+        <message>
+            <source>Copy on one, paste on the other. Passwords and codes stay on the PC they were copied on</source>
+            <translation>ஒன்றில் நகலெடுத்து, மற்றொன்றில் ஒட்டவும். கடவுச்சொற்களும் குறியீடுகளும் நகலெடுக்கப்பட்ட கணினியிலேயே இருக்கும்</translation>
+        </message>
+        <message>
+            <source>No prompt between your own devices</source>
+            <translation>உங்கள் சொந்தச் சாதனங்களுக்கிடையே கேள்வி இல்லை</translation>
+        </message>
+        <message>
+            <source>Show this PC's notifications on %1</source>
+            <translation>இந்தக் கணினியின் அறிவிப்புகளை %1 இல் காட்டு</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>பிரதிபலித்த கோப்புறைகள்</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on both PCs</source>
+            <translation>இரண்டு கணினிகளிலும் ஒரே மாதிரியாக வைக்கப்படும் கோப்புறைகள்</translation>
+        </message>
+        <message>
+            <source>Unlink %1?</source>
+            <translation>%1 இன் இணைப்பை நீக்கவா?</translation>
+        </message>
+        <message>
+            <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
+            <translation>இரண்டு கணினிகளும் இரு பக்கங்களிலும் ஒன்றையொன்று மறந்துவிடும். எப்போது வேண்டுமானாலும் அவற்றை மீண்டும் இணைக்கலாம்.</translation>
         </message>
     </context>
     <context>
@@ -12803,39 +13337,39 @@
         </message>
         <message>
             <source>Compresses memory that hasn't been used for a while. Apps can take a moment longer to open after the PC has been idle.</source>
-            <translation type="unfinished" />
+            <translation>சிறிது நேரம் பயன்படுத்தப்படாத நினைவகத்தைச் சுருக்கும். கணினி செயலற்று இருந்த பிறகு பயன்பாடுகள் திறக்கச் சற்று அதிக நேரம் ஆகலாம்.</translation>
         </message>
         <message>
             <source>Memory is left as it is, so apps open as fast as they can.</source>
-            <translation type="unfinished" />
+            <translation>நினைவகம் அப்படியே விடப்படும், எனவே பயன்பாடுகள் முடிந்தவரை வேகமாகத் திறக்கும்.</translation>
         </message>
         <message>
             <source>Speed first</source>
-            <translation type="unfinished" />
+            <translation>வேகம் முதலில்</translation>
         </message>
         <message>
             <source>Save memory</source>
-            <translation type="unfinished" />
+            <translation>நினைவகத்தைச் சேமி</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">எப்போதும்</translation>
+            <translation>எப்போதும்</translation>
         </message>
         <message>
             <source>Turn battery saver on automatically at</source>
-            <translation type="unfinished" />
+            <translation>இந்த அளவில் பேட்டரி சேமிப்பானைத் தானாக இயக்கு</translation>
         </message>
         <message>
             <source>Best battery life whenever this PC runs on battery, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினி பேட்டரியில் இயங்கும்போதெல்லாம், நீங்கள் மின்சாரத்தில் செருகும் வரை சிறந்த பேட்டரி ஆயுள்.</translation>
         </message>
         <message>
             <source>Battery saver stays off unless you choose Best battery life</source>
-            <translation type="unfinished" />
+            <translation>நீங்கள் சிறந்த பேட்டரி ஆயுளைத் தேர்ந்தெடுக்காவிட்டால் பேட்டரி சேமிப்பான் முடக்கத்திலேயே இருக்கும்</translation>
         </message>
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>இந்தச் சார்ஜுக்குக் கீழே, நீங்கள் மின்சாரத்தில் செருகும் வரை ஆற்றல் பயன்முறை சிறந்த பேட்டரி ஆயுளுக்கு மாறும்.</translation>
         </message>
     </context>
     <context>
@@ -13913,19 +14447,19 @@
         <name>ProtectApplyingPage</name>
         <message>
             <source>Finishing up</source>
-            <translation type="unfinished" />
+            <translation>முடிக்கிறது</translation>
         </message>
         <message>
             <source>Putting it all in place</source>
-            <translation type="unfinished" />
+            <translation>அனைத்தையும் பொருத்துகிறது</translation>
         </message>
         <message>
             <source>You can keep working while this runs. Nothing is lost if the power goes off part way: each change only takes effect once it's been checked.</source>
-            <translation type="unfinished" />
+            <translation>இது இயங்கும்போது நீங்கள் தொடர்ந்து வேலை செய்யலாம். பாதியில் மின்சாரம் போனாலும் எதுவும் இழக்கப்படாது: ஒவ்வொரு மாற்றமும் சரிபார்க்கப்பட்ட பிறகே நடைமுறைக்கு வரும்.</translation>
         </message>
         <message>
             <source>Sleep cold and test</source>
-            <translation type="unfinished" />
+            <translation>குளிர் உறக்கமும் சோதனையும்</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -13933,47 +14467,47 @@
         </message>
         <message>
             <source>Secure Boot on</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot இயக்கத்தில்</translation>
         </message>
         <message>
             <source>YubiKey linked to the disk</source>
-            <translation type="unfinished" />
+            <translation>வட்டுடன் இணைக்கப்பட்ட YubiKey</translation>
         </message>
         <message>
             <source>Backup YubiKey linked</source>
-            <translation type="unfinished" />
+            <translation>மாற்று YubiKey இணைக்கப்பட்டது</translation>
         </message>
         <message>
             <source>TPM plus PIN sealed to Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot உடன் முத்திரையிடப்பட்ட TPM மற்றும் PIN</translation>
         </message>
         <message>
             <source>New recovery key made and checked</source>
-            <translation type="unfinished" />
+            <translation>புதிய மீட்புச் சாவி உருவாக்கப்பட்டுச் சரிபார்க்கப்பட்டது</translation>
         </message>
         <message>
             <source>Recovery key checked</source>
-            <translation type="unfinished" />
+            <translation>மீட்புச் சாவி சரிபார்க்கப்பட்டது</translation>
         </message>
         <message>
             <source>Lockdown and lockdown password</source>
-            <translation type="unfinished" />
+            <translation>முழுப் பூட்டும் முழுப் பூட்டுக் கடவுச்சொல்லும்</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>முழுப் பூட்டு</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>%1 க்குப் பிறகு உறக்கம் குளிர்நிலைக்கு மாறும்</translation>
         </message>
         <message>
             <source>Skipped</source>
-            <translation type="unfinished" />
+            <translation>தவிர்க்கப்பட்டது</translation>
         </message>
         <message>
             <source>Setting up</source>
-            <translation type="unfinished" />
+            <translation>அமைக்கிறது</translation>
         </message>
         <message>
             <source>Waiting</source>
@@ -13981,15 +14515,15 @@
         </message>
         <message>
             <source>Didn't work</source>
-            <translation type="unfinished" />
+            <translation>வேலை செய்யவில்லை</translation>
         </message>
         <message>
             <source>Testing cold sleep</source>
-            <translation type="unfinished" />
+            <translation>குளிர் உறக்கத்தைச் சோதிக்கிறது</translation>
         </message>
         <message>
             <source>Test next</source>
-            <translation type="unfinished" />
+            <translation>அடுத்து சோதி</translation>
         </message>
         <message>
             <source>Done</source>
@@ -13997,18 +14531,18 @@
         </message>
         <message>
             <source>The PC will go cold once to check everything works: it wipes the key from memory and sleeps. Wake it, and it asks for %1. That's exactly what waking after the cut-off looks like from now on.</source>
-            <translation type="unfinished" />
+            <translation>எல்லாம் வேலை செய்கிறதா எனச் சரிபார்க்க கணினி ஒருமுறை குளிர்நிலைக்குச் செல்லும்: அது நினைவகத்திலிருந்து சாவியை அழித்து உறங்கும். அதை எழுப்பினால், அது %1 ஐக் கேட்கும். இனிமேல் கால வரம்புக்குப் பிறகு எழுப்புவது சரியாக இப்படித்தான் இருக்கும்.</translation>
         </message>
     </context>
     <context>
         <name>ProtectCheckPage</name>
         <message>
             <source>Here is where this PC stands</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினியின் நிலை இதுதான்</translation>
         </message>
         <message>
             <source>We looked at the hardware and settings that decide how well your files are protected. Green is already done. Blue is something this set-up will take care of.</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் கோப்புகள் எவ்வளவு நன்றாகப் பாதுகாக்கப்படுகின்றன என்பதைத் தீர்மானிக்கும் வன்பொருளையும் அமைப்புகளையும் பார்த்தோம். பச்சை ஏற்கனவே முடிந்தது. நீலம் இந்த அமைப்பு கவனித்துக்கொள்ளும் ஒன்று.</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14020,11 +14554,11 @@
         </message>
         <message>
             <source>On. %1 with a slow, memory-hard password key</source>
-            <translation type="unfinished" />
+            <translation>இயக்கத்தில். மெதுவான, நினைவகம் அதிகம் தேவைப்படும் கடவுச்சொல் சாவியுடன் %1</translation>
         </message>
         <message>
             <source>On. %1</source>
-            <translation type="unfinished" />
+            <translation>இயக்கத்தில். %1</translation>
         </message>
         <message>
             <source>Off</source>
@@ -14032,19 +14566,19 @@
         </message>
         <message>
             <source>Off. Anyone who takes this PC can read what's on it</source>
-            <translation type="unfinished" />
+            <translation>முடக்கத்தில். இந்தக் கணினியை எடுப்பவர் யாரும் அதிலுள்ளதைப் படிக்க முடியும்</translation>
         </message>
         <message>
             <source>Security chip (TPM 2.0)</source>
-            <translation type="unfinished" />
+            <translation>பாதுகாப்புச் சிப் (TPM 2.0)</translation>
         </message>
         <message>
             <source>Found, made by %1, ready to use</source>
-            <translation type="unfinished" />
+            <translation>கண்டறியப்பட்டது, %1 தயாரித்தது, பயன்படுத்தத் தயார்</translation>
         </message>
         <message>
             <source>Found, ready to use</source>
-            <translation type="unfinished" />
+            <translation>கண்டறியப்பட்டது, பயன்படுத்தத் தயார்</translation>
         </message>
         <message>
             <source>Not ready</source>
@@ -14052,15 +14586,15 @@
         </message>
         <message>
             <source>Found, but it isn't ready to use. It may be switched off in the firmware</source>
-            <translation type="unfinished" />
+            <translation>கண்டறியப்பட்டது, ஆனால் பயன்படுத்தத் தயாராக இல்லை. அது நிலைபொருளில் முடக்கப்பட்டிருக்கலாம்</translation>
         </message>
         <message>
             <source>Not found</source>
-            <translation type="unfinished" />
+            <translation>கண்டறியப்படவில்லை</translation>
         </message>
         <message>
             <source>Not found, so TPM plus PIN isn't offered</source>
-            <translation type="unfinished" />
+            <translation>கண்டறியப்படவில்லை, எனவே TPM மற்றும் PIN வழங்கப்படவில்லை</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14072,11 +14606,11 @@
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>செய்ய வேண்டியது</translation>
         </message>
         <message>
             <source>Switched off in this PC's firmware</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினியின் நிலைபொருளில் முடக்கப்பட்டுள்ளது</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14084,7 +14618,7 @@
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினி பழைய முறையில் (legacy BIOS) தொடங்கியது, அதில் Secure Boot இல்லை</translation>
         </message>
         <message>
             <source>Security key</source>
@@ -14092,19 +14626,19 @@
         </message>
         <message>
             <source>%1 plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 செருகப்பட்டுள்ளது</translation>
         </message>
         <message>
             <source>%1 keys plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 சாவிகள் செருகப்பட்டுள்ளன</translation>
         </message>
         <message>
             <source>Plug in later</source>
-            <translation type="unfinished" />
+            <translation>பின்னர் செருகு</translation>
         </message>
         <message>
             <source>None plugged in. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>எதுவும் செருகப்படவில்லை. YubiKey 5 அல்லது எந்த FIDO2 சாவியும் வேலை செய்யும்</translation>
         </message>
         <message>
             <source>Sleep</source>
@@ -14112,11 +14646,11 @@
         </message>
         <message>
             <source>Goes cold by hibernating to the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>குறியாக்கப்பட்ட வட்டுக்கு உறக்கநிலைக்குச் சென்று குளிர்நிலையாகும்</translation>
         </message>
         <message>
             <source>Goes cold by wiping the key from memory</source>
-            <translation type="unfinished" />
+            <translation>நினைவகத்திலிருந்து சாவியை அழித்துக் குளிர்நிலையாகும்</translation>
         </message>
         <message>
             <source>Fingerprint reader</source>
@@ -14124,7 +14658,7 @@
         </message>
         <message>
             <source>Found. Never used to open the disk</source>
-            <translation type="unfinished" />
+            <translation>கண்டறியப்பட்டது. வட்டைத் திறக்க ஒருபோதும் பயன்படுத்தப்படவில்லை</translation>
         </message>
         <message>
             <source>Graphics</source>
@@ -14136,37 +14670,37 @@
         </message>
         <message>
             <source>NVIDIA's own driver needs Wild OS's key in the firmware before Secure Boot goes on</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot இயங்கும் முன் NVIDIA இன் சொந்த இயக்கிக்கு நிலைபொருளில் Wild OS இன் சாவி தேவை</translation>
         </message>
         <message>
             <source>NVIDIA, with its own driver running</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA, அதன் சொந்த இயக்கி இயங்குகிறது</translation>
         </message>
         <message>
             <source>NVIDIA, on the open driver</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA, திறந்த இயக்கியில்</translation>
         </message>
         <message>
             <source>Start-up check</source>
-            <translation type="unfinished" />
+            <translation>தொடக்கச் சோதனை</translation>
         </message>
         <message>
             <source>Heads up</source>
-            <translation type="unfinished" />
+            <translation>கவனிக்கவும்</translation>
         </message>
         <message>
             <source>Start-up has changed since the chip last checked it, so the next start may ask for your recovery key</source>
-            <translation type="unfinished" />
+            <translation>சிப் கடைசியாகச் சரிபார்த்ததிலிருந்து தொடக்கம் மாறியுள்ளது, எனவே அடுத்த தொடக்கம் உங்கள் மீட்புச் சாவியைக் கேட்கலாம்</translation>
         </message>
         <message>
             <source>Checked in 1 second. Nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>1 வினாடியில் சரிபார்க்கப்பட்டது. எதுவும் மாற்றப்படவில்லை.</translation>
         </message>
         <message numerus="yes">
             <source>Checked in %n seconds. Nothing was changed.</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n வினாடியில் சரிபார்க்கப்பட்டது. எதுவும் மாற்றப்படவில்லை.</numerusform>
+                <numerusform>%n வினாடிகளில் சரிபார்க்கப்பட்டது. எதுவும் மாற்றப்படவில்லை.</numerusform>
             </translation>
         </message>
     </context>
@@ -14178,11 +14712,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>பலவீனம்</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>சுமார்</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -14190,31 +14724,31 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>மிக வலுவானது</translation>
         </message>
         <message>
             <source>All done</source>
-            <translation type="unfinished" />
+            <translation>எல்லாம் முடிந்தது</translation>
         </message>
         <message>
             <source>This PC now has peak protection</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினிக்கு இப்போது உச்சப் பாதுகாப்பு உள்ளது</translation>
         </message>
         <message>
             <source>Your protection is set up</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் பாதுகாப்பு அமைக்கப்பட்டது</translation>
         </message>
         <message>
             <source>This PC is now ready to travel</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினி இப்போது பயணத்துக்குத் தயார்</translation>
         </message>
         <message>
             <source>This PC now has everyday protection</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினிக்கு இப்போது அன்றாடப் பாதுகாப்பு உள்ளது</translation>
         </message>
         <message>
             <source>Here's what that means in practice, including the one thing no setting can promise.</source>
-            <translation type="unfinished" />
+            <translation>நடைமுறையில் இதன் பொருள் இதுதான், எந்த அமைப்பாலும் உறுதியளிக்க முடியாத ஒரு விஷயம் உட்பட.</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14222,19 +14756,19 @@
         </message>
         <message>
             <source>Print a summary</source>
-            <translation type="unfinished" />
+            <translation>சுருக்கத்தை அச்சிடு</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey மற்றும் PIN</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM மற்றும் PIN</translation>
         </message>
         <message>
             <source>Takes it while switched off</source>
-            <translation type="unfinished" />
+            <translation>அணைத்திருக்கும்போது எடுத்தால்</translation>
         </message>
         <message>
             <source>Stopped</source>
@@ -14242,63 +14776,63 @@
         </message>
         <message>
             <source>Not stopped</source>
-            <translation type="unfinished" />
+            <translation>தடுக்கப்படவில்லை</translation>
         </message>
         <message>
             <source>The disk isn't encrypted</source>
-            <translation type="unfinished" />
+            <translation>வட்டு குறியாக்கப்படவில்லை</translation>
         </message>
         <message>
             <source>%1, or %2</source>
-            <translation type="unfinished" />
+            <translation>%1, அல்லது %2</translation>
         </message>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் வட்டுக் கடவுச்சொல்</translation>
         </message>
         <message>
             <source>Takes it while asleep</source>
-            <translation type="unfinished" />
+            <translation>உறங்கும்போது எடுத்தால்</translation>
         </message>
         <message>
             <source>Stopped after %1</source>
-            <translation type="unfinished" />
+            <translation>%1 க்குப் பிறகு தடுக்கப்படும்</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>உறக்கம் குளிர்நிலைக்கு மாறும்</translation>
         </message>
         <message>
             <source>The key stays in memory while it sleeps</source>
-            <translation type="unfinished" />
+            <translation>உறங்கும்போது சாவி நினைவகத்தில் இருக்கும்</translation>
         </message>
         <message>
             <source>Takes it while it's on and locked</source>
-            <translation type="unfinished" />
+            <translation>இயக்கத்திலும் பூட்டியும் இருக்கும்போது எடுத்தால்</translation>
         </message>
         <message>
             <source>Stopped by Lockdown</source>
-            <translation type="unfinished" />
+            <translation>முழுப் பூட்டால் தடுக்கப்படும்</translation>
         </message>
         <message>
             <source>Lock screen only</source>
-            <translation type="unfinished" />
+            <translation>பூட்டுத் திரை மட்டும்</translation>
         </message>
         <message>
             <source>Lockdown, with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End உடன் முழுப் பூட்டு</translation>
         </message>
         <message>
             <source>The key is in memory behind the lock screen</source>
-            <translation type="unfinished" />
+            <translation>சாவி பூட்டுத் திரைக்குப் பின்னால் நினைவகத்தில் உள்ளது</translation>
         </message>
         <message>
             <source>Changes start-up files while you're away</source>
-            <translation type="unfinished" />
+            <translation>நீங்கள் இல்லாதபோது தொடக்கக் கோப்புகளை மாற்றினால்</translation>
         </message>
         <message>
             <source>Secure Boot and the security chip</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot மற்றும் பாதுகாப்புச் சிப்</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14310,95 +14844,95 @@
         </message>
         <message>
             <source>Copies the disk to guess the password</source>
-            <translation type="unfinished" />
+            <translation>கடவுச்சொல்லை ஊகிக்க வட்டை நகலெடுத்தால்</translation>
         </message>
         <message>
             <source>Slowed down</source>
-            <translation type="unfinished" />
+            <translation>மெதுவாக்கப்படும்</translation>
         </message>
         <message>
             <source>Your disk password still opens it. Each guess is slow, so a long password holds</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் வட்டுக் கடவுச்சொல் இன்னும் அதைத் திறக்கும். ஒவ்வொரு ஊகமும் மெதுவானது, எனவே நீண்ட கடவுச்சொல் தாங்கும்</translation>
         </message>
         <message>
             <source>Forces you to use your fingerprint</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் கைரேகையைப் பயன்படுத்த வற்புறுத்தினால்</translation>
         </message>
         <message>
             <source>Stopped after Lockdown</source>
-            <translation type="unfinished" />
+            <translation>முழுப் பூட்டுக்குப் பிறகு தடுக்கப்படும்</translation>
         </message>
         <message>
             <source>Only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் நினைவாற்றல் மட்டுமே அதைத் திறக்கும்</translation>
         </message>
         <message>
             <source>Forces you to give up a password</source>
-            <translation type="unfinished" />
+            <translation>கடவுச்சொல்லைச் சொல்ல வற்புறுத்தினால்</translation>
         </message>
         <message>
             <source>No software can. In the UK a court can order it</source>
-            <translation type="unfinished" />
+            <translation>எந்த மென்பொருளாலும் முடியாது. UK இல் நீதிமன்றம் உத்தரவிடலாம்</translation>
         </message>
         <message>
             <source>Reads the memory chips of a sleeping PC in a lab</source>
-            <translation type="unfinished" />
+            <translation>உறங்கும் கணினியின் நினைவகச் சிப்களை ஆய்வகத்தில் படித்தால்</translation>
         </message>
         <message>
             <source>Very hard</source>
-            <translation type="unfinished" />
+            <translation>மிகக் கடினம்</translation>
         </message>
         <message>
             <source>What's open stays in memory while asleep. Switching off clears it</source>
-            <translation type="unfinished" />
+            <translation>திறந்திருப்பவை உறக்கத்தின்போது நினைவகத்தில் இருக்கும். அணைத்தால் அது அழியும்</translation>
         </message>
         <message>
             <source>Strength: %1</source>
-            <translation type="unfinished" />
+            <translation>வலிமை: %1</translation>
         </message>
         <message>
             <source>If someone %1: %2. %3.</source>
-            <translation type="unfinished" />
+            <translation>யாராவது %1: %2. %3.</translation>
         </message>
         <message>
             <source>You can change any part of this in Settings &gt; Privacy and security &gt; Advanced protection.</source>
-            <translation type="unfinished" />
+            <translation>இதன் எந்தப் பகுதியையும் அமைப்புகள் &gt; தனியுரிமை மற்றும் பாதுகாப்பு &gt; மேம்பட்ட பாதுகாப்பு என்பதில் மாற்றலாம்.</translation>
         </message>
         <message>
             <source>If someone</source>
-            <translation type="unfinished" />
+            <translation>யாராவது</translation>
         </message>
         <message>
             <source>Result</source>
-            <translation type="unfinished" />
+            <translation>முடிவு</translation>
         </message>
         <message>
             <source>Because of</source>
-            <translation type="unfinished" />
+            <translation>காரணம்</translation>
         </message>
         <message>
             <source>Keep the key off the laptop</source>
-            <translation type="unfinished" />
+            <translation>சாவியை மடிக்கணினியிலிருந்து தள்ளி வைக்கவும்</translation>
         </message>
         <message>
             <source>On your keys, not in the bag the laptop lives in</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் சாவிக்கொத்தில், மடிக்கணினி இருக்கும் பையில் அல்ல</translation>
         </message>
         <message>
             <source>Recovery key in two places</source>
-            <translation type="unfinished" />
+            <translation>இரண்டு இடங்களில் மீட்புச் சாவி</translation>
         </message>
         <message>
             <source>Paper, away from the PC</source>
-            <translation type="unfinished" />
+            <translation>காகிதத்தில், கணினியிலிருந்து தள்ளி</translation>
         </message>
         <message>
             <source>Practise Lockdown once</source>
-            <translation type="unfinished" />
+            <translation>முழுப் பூட்டை ஒருமுறை பயிற்சி செய்யவும்</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End, so it's second nature</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End, அது இயல்பாக வரும் வரை</translation>
         </message>
     </context>
     <context>
@@ -14409,31 +14943,31 @@
         </message>
         <message>
             <source>The foundation everything else builds on. Your disk was encrypted when Wild OS was installed.</source>
-            <translation type="unfinished" />
+            <translation>மற்ற அனைத்தும் கட்டமைக்கப்படும் அடித்தளம். Wild OS நிறுவப்பட்டபோது உங்கள் வட்டு குறியாக்கப்பட்டது.</translation>
         </message>
         <message>
             <source>The foundation everything else builds on. This PC's disk isn't encrypted.</source>
-            <translation type="unfinished" />
+            <translation>மற்ற அனைத்தும் கட்டமைக்கப்படும் அடித்தளம். இந்தக் கணினியின் வட்டு குறியாக்கப்படவில்லை.</translation>
         </message>
         <message>
             <source>Already on</source>
-            <translation type="unfinished" />
+            <translation>ஏற்கனவே இயக்கத்தில்</translation>
         </message>
         <message>
             <source>Not encrypted</source>
-            <translation type="unfinished" />
+            <translation>குறியாக்கப்படவில்லை</translation>
         </message>
         <message>
             <source>Nothing to do here</source>
-            <translation type="unfinished" />
+            <translation>இங்கே செய்ய எதுவும் இல்லை</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>இருக்கும் இடத்திலேயே வட்டைக் குறியாக்குவது இன்னும் கிடைக்கவில்லை</translation>
         </message>
         <message>
             <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Wild OS with encryption switched on protects it fully.</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினியை எடுப்பவர் யாரும் அதிலுள்ளதைப் படிக்க முடியும். அடுத்து வரும் படிகள் அது இயக்கத்தில் இருக்கும்போது இன்னும் உதவும், குறியாக்கத்தை இயக்கி Wild OS ஐ மீண்டும் நிறுவினால் அது முழுமையாகப் பாதுகாக்கப்படும்.</translation>
         </message>
         <message>
             <source>Status</source>
@@ -14441,74 +14975,74 @@
         </message>
         <message>
             <source>On, for Wild OS and everything you save</source>
-            <translation type="unfinished" />
+            <translation>இயக்கத்தில், Wild OS க்கும் நீங்கள் சேமிக்கும் அனைத்துக்கும்</translation>
         </message>
         <message>
             <source>Cipher</source>
-            <translation type="unfinished" />
+            <translation>மறைக்குறியீடு</translation>
         </message>
         <message>
             <source>Password to key</source>
-            <translation type="unfinished" />
+            <translation>சாவிக்கான கடவுச்சொல்</translation>
         </message>
         <message>
             <source>%1, slow and memory-hard</source>
-            <translation type="unfinished" />
+            <translation>%1, மெதுவானது, அதிக நினைவகம் தேவைப்படுவது</translation>
         </message>
         <message>
             <source>Swap and hibernate</source>
-            <translation type="unfinished" />
+            <translation>ஸ்வாப் மற்றும் உறக்கநிலை</translation>
         </message>
         <message>
             <source>Swap</source>
-            <translation type="unfinished" />
+            <translation>ஸ்வாப்</translation>
         </message>
         <message>
             <source>Inside the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>குறியாக்கப்பட்ட வட்டுக்குள்</translation>
         </message>
         <message>
             <source>In memory only, never written to disk</source>
-            <translation type="unfinished" />
+            <translation>நினைவகத்தில் மட்டும், வட்டில் ஒருபோதும் எழுதப்படாது</translation>
         </message>
         <message>
             <source>A thief who takes the PC while it's switched off and reads the disk in another computer</source>
-            <translation type="unfinished" />
+            <translation>கணினி அணைந்திருக்கும்போது அதை எடுத்துச் சென்று, வட்டை வேறொரு கணினியில் படிக்கும் திருடர்</translation>
         </message>
         <message>
             <source>Someone pulling the drive out to copy your files</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் கோப்புகளை நகலெடுக்க டிரைவை வெளியே எடுக்கும் ஒருவர்</translation>
         </message>
         <message>
             <source>Selling or recycling the PC without wiping it</source>
-            <translation type="unfinished" />
+            <translation>அழிக்காமல் கணினியை விற்பது அல்லது மறுசுழற்சி செய்வது</translation>
         </message>
         <message>
             <source>Every file is scrambled with a key that only your unlock method can open. Without it, the disk is random noise. There is no known shortcut for AES-256, including with quantum computers.</source>
-            <translation type="unfinished" />
+            <translation>ஒவ்வொரு கோப்பும் உங்கள் திறத்தல் முறையால் மட்டுமே திறக்கக்கூடிய சாவியால் குழப்பப்படுகிறது. அது இல்லாமல், வட்டு வெறும் சீரற்ற இரைச்சல். குவாண்டம் கணினிகளைக் கொண்டும் AES-256 க்குத் தெரிந்த குறுக்குவழி எதுவும் இல்லை.</translation>
         </message>
         <message>
             <source>Encryption protects a PC that is cold. Asleep or locked, the key is still in memory, which is what Lockdown and cold sleep fix later.</source>
-            <translation type="unfinished" />
+            <translation>குறியாக்கம் குளிர்நிலையில் உள்ள கணினியைப் பாதுகாக்கிறது. உறக்கத்தில் அல்லது பூட்டியிருக்கும்போது சாவி இன்னும் நினைவகத்தில் இருக்கும், அதைப் பின்னர் முழுப் பூட்டும் குளிர் உறக்கமும் சரிசெய்கின்றன.</translation>
         </message>
     </context>
     <context>
         <name>ProtectHomePage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>வீட்டுக் கணினி மட்டும்</translation>
         </message>
         <message>
             <source>Just a home PC: are you sure?</source>
-            <translation type="unfinished" />
+            <translation>வீட்டுக் கணினி மட்டும்: உறுதியாகவா?</translation>
         </message>
         <message>
             <source>That's a fair choice for a desktop that never leaves the house. Here's exactly what changes, so it's a decision and not a surprise.</source>
-            <translation type="unfinished" />
+            <translation>வீட்டை விட்டு வெளியேறாத டெஸ்க்டாப்புக்கு இது நியாயமான தேர்வு. இது ஆச்சரியமாக இல்லாமல் உங்கள் முடிவாக இருக்க, என்ன மாறும் என்பது சரியாக இதோ.</translation>
         </message>
         <message>
             <source>Keep encryption on</source>
-            <translation type="unfinished" />
+            <translation>குறியாக்கத்தை இயக்கத்தில் வை</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14516,121 +15050,121 @@
         </message>
         <message>
             <source>Turn encryption off</source>
-            <translation type="unfinished" />
+            <translation>குறியாக்கத்தை அணை</translation>
         </message>
         <message>
             <source>You keep</source>
-            <translation type="unfinished" />
+            <translation>உங்களுக்கு இருப்பவை</translation>
         </message>
         <message>
             <source>Lock screen, password and fingerprint sign-in</source>
-            <translation type="unfinished" />
+            <translation>பூட்டுத் திரை, கடவுச்சொல் மற்றும் கைரேகை உள்நுழைவு</translation>
         </message>
         <message>
             <source>Panic key, firewall and everything else in Wild OS</source>
-            <translation type="unfinished" />
+            <translation>பீதி விசை, ஃபயர்வால் மற்றும் Wild OS இல் உள்ள மற்ற அனைத்தும்</translation>
         </message>
         <message>
             <source>Starts straight to the desktop, no disk password</source>
-            <translation type="unfinished" />
+            <translation>வட்டுக் கடவுச்சொல் இல்லாமல் நேரடியாக டெஸ்க்டாப்புக்குத் தொடங்கும்</translation>
         </message>
         <message>
             <source>You give up</source>
-            <translation type="unfinished" />
+            <translation>நீங்கள் இழப்பவை</translation>
         </message>
         <message>
             <source>Anyone who takes the PC can read every file on it by plugging the drive into another computer</source>
-            <translation type="unfinished" />
+            <translation>கணினியை எடுக்கும் எவரும் டிரைவை வேறொரு கணினியில் இணைத்து அதிலுள்ள ஒவ்வொரு கோப்பையும் படிக்கலாம்</translation>
         </message>
         <message>
             <source>Saved passwords in your browser and app sign-ins can be lifted the same way</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் உலாவியில் சேமித்த கடவுச்சொற்களும் பயன்பாட்டு உள்நுழைவுகளும் அதே வழியில் எடுக்கப்படலாம்</translation>
         </message>
         <message>
             <source>Selling or recycling the PC means wiping it properly first</source>
-            <translation type="unfinished" />
+            <translation>கணினியை விற்க அல்லது மறுசுழற்சி செய்ய, முதலில் அதை முறையாக அழிக்க வேண்டும்</translation>
         </message>
         <message>
             <source>I understand anyone with this PC in their hands could read my files</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினி கையில் உள்ள எவரும் என் கோப்புகளைப் படிக்க முடியும் என்பதைப் புரிந்துகொள்கிறேன்</translation>
         </message>
         <message>
             <source>This PC's disk isn't encrypted,</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினியின் வட்டு குறியாக்கப்படவில்லை,</translation>
         </message>
         <message>
             <source>so there's nothing to turn off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>எனவே அணைக்க எதுவும் இல்லை. பூட்டுத் திரை, பீதி விசை மற்றும் ஃபயர்வால் அப்படியே இருக்கும்.</translation>
         </message>
         <message>
             <source>Turning encryption off isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>குறியாக்கத்தை அணைப்பது இன்னும் கிடைக்கவில்லை.</translation>
         </message>
         <message>
             <source>Until it is, the disk stays encrypted. Day to day that costs nothing but typing your password at start-up.</source>
-            <translation type="unfinished" />
+            <translation>அது கிடைக்கும் வரை, வட்டு குறியாக்கப்பட்டே இருக்கும். அன்றாடம் இதற்கு ஆகும் செலவு தொடக்கத்தில் உங்கள் கடவுச்சொல்லைத் தட்டச்சு செய்வது மட்டுமே.</translation>
         </message>
         <message>
             <source>Turning encryption off has started.</source>
-            <translation type="unfinished" />
+            <translation>குறியாக்கத்தை அணைப்பது தொடங்கிவிட்டது.</translation>
         </message>
         <message>
             <source>It runs in the background, and you can keep using the PC while it does.</source>
-            <translation type="unfinished" />
+            <translation>இது பின்னணியில் இயங்கும், அப்போதும் நீங்கள் கணினியைப் பயன்படுத்தலாம்.</translation>
         </message>
         <message>
             <source>Turning encryption off takes a while</source>
-            <translation type="unfinished" />
+            <translation>குறியாக்கத்தை அணைக்கச் சிறிது நேரம் ஆகும்</translation>
         </message>
         <message>
             <source>and runs in the background. Turning it back on later means encrypting the disk in place, which this set-up can't do yet.</source>
-            <translation type="unfinished" />
+            <translation>மேலும் பின்னணியில் இயங்கும். பின்னர் மீண்டும் இயக்க, வட்டை அதே இடத்தில் குறியாக்க வேண்டும், இதை இந்த அமைப்பால் இன்னும் செய்ய முடியாது.</translation>
         </message>
     </context>
     <context>
         <name>ProtectInfoPanel</name>
         <message>
             <source>What this protects you from</source>
-            <translation type="unfinished" />
+            <translation>இது உங்களை எதிலிருந்து பாதுகாக்கிறது</translation>
         </message>
         <message>
             <source>How it works</source>
-            <translation type="unfinished" />
+            <translation>இது எப்படி வேலை செய்கிறது</translation>
         </message>
     </context>
     <context>
         <name>ProtectLockdownPage</name>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>முழுப் பூட்டு</translation>
         </message>
         <message>
             <source>One move that makes the PC need your memory again, for the moments when there's no time to switch off.</source>
-            <translation type="unfinished" />
+            <translation>அணைக்க நேரமில்லாத தருணங்களுக்கு, கணினிக்கு மீண்டும் உங்கள் நினைவாற்றலைத் தேவைப்படுத்தும் ஒரே செயல்.</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>Works on the desktop and the lock screen</source>
-            <translation type="unfinished" />
+            <translation>டெஸ்க்டாப்பிலும் பூட்டுத் திரையிலும் வேலை செய்யும்</translation>
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End மூலம் முழுப் பூட்டு</translation>
         </message>
         <message>
             <source>How it goes cold</source>
-            <translation type="unfinished" />
+            <translation>அது எப்படிக் குளிர்நிலைக்குச் செல்கிறது</translation>
         </message>
         <message>
             <source>Keep my apps open</source>
-            <translation type="unfinished" />
+            <translation>என் பயன்பாடுகளைத் திறந்தே வை</translation>
         </message>
         <message>
             <source>Sleeps with the key wiped. Back where you were once you unlock</source>
-            <translation type="unfinished" />
+            <translation>சாவியை அழித்து உறங்கும். திறந்ததும் நீங்கள் விட்ட இடத்துக்கே திரும்பலாம்</translation>
         </message>
         <message>
             <source>Hibernate</source>
@@ -14638,19 +15172,19 @@
         </message>
         <message>
             <source>Saves everything to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>அனைத்தையும் குறியாக்கப்பட்ட வட்டில் சேமித்து அணைக்கும்</translation>
         </message>
         <message>
             <source>Lockdown password</source>
-            <translation type="unfinished" />
+            <translation>முழுப் பூட்டுக் கடவுச்சொல்</translation>
         </message>
         <message>
             <source>A long password that is the only way back after a lockdown. Your everyday PIN stays short.</source>
-            <translation type="unfinished" />
+            <translation>முழுப் பூட்டுக்குப் பிறகு திரும்ப உள்ளே வர ஒரே வழியான நீண்ட கடவுச்சொல். உங்கள் அன்றாட PIN சிறியதாகவே இருக்கும்.</translation>
         </message>
         <message>
             <source>Set</source>
-            <translation type="unfinished" />
+            <translation>அமைக்கப்பட்டது</translation>
         </message>
         <message>
             <source>Change</source>
@@ -14658,15 +15192,15 @@
         </message>
         <message>
             <source>Set password</source>
-            <translation type="unfinished" />
+            <translation>கடவுச்சொல்லை அமை</translation>
         </message>
         <message>
             <source>Lockdown password, at least 12 characters</source>
-            <translation type="unfinished" />
+            <translation>முழுப் பூட்டுக் கடவுச்சொல், குறைந்தது 12 எழுத்துகள்</translation>
         </message>
         <message>
             <source>Type it again</source>
-            <translation type="unfinished" />
+            <translation>மீண்டும் தட்டச்சு செய்யவும்</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -14674,78 +15208,78 @@
         </message>
         <message>
             <source>When you trigger it</source>
-            <translation type="unfinished" />
+            <translation>நீங்கள் அதைத் தூண்டும்போது</translation>
         </message>
         <message>
             <source>Locks the screen and clears the clipboard</source>
-            <translation type="unfinished" />
+            <translation>திரையைப் பூட்டி, கிளிப்போர்டை அழிக்கும்</translation>
         </message>
         <message>
             <source>Cuts Wi-Fi, network and Bluetooth</source>
-            <translation type="unfinished" />
+            <translation>Wi-Fi, நெட்வொர்க் மற்றும் Bluetooth ஐத் துண்டிக்கும்</translation>
         </message>
         <message>
             <source>Turns off fingerprint and security keys</source>
-            <translation type="unfinished" />
+            <translation>கைரேகையையும் பாதுகாப்புச் சாவிகளையும் அணைக்கும்</translation>
         </message>
         <message>
             <source>Saves your apps to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் பயன்பாடுகளைக் குறியாக்கப்பட்ட வட்டில் சேமித்து அணைக்கும்</translation>
         </message>
         <message>
             <source>Wipes the key from memory and sleeps</source>
-            <translation type="unfinished" />
+            <translation>நினைவகத்திலிருந்து சாவியை அழித்து உறங்கும்</translation>
         </message>
         <message>
             <source>Waking needs your lockdown password</source>
-            <translation type="unfinished" />
+            <translation>எழுப்ப உங்கள் முழுப் பூட்டுக் கடவுச்சொல் தேவை</translation>
         </message>
         <message>
             <source>Waking needs %1</source>
-            <translation type="unfinished" />
+            <translation>எழுப்ப %1 தேவை</translation>
         </message>
         <message>
             <source>Someone grabbing the laptop while it's open in front of you</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் முன் திறந்திருக்கும் மடிக்கணினியைப் பறிக்கும் ஒருவர்</translation>
         </message>
         <message>
             <source>Being made to unlock with your finger: after Lockdown, only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் விரலால் திறக்கும்படி கட்டாயப்படுத்தப்படுவது: முழுப் பூட்டுக்குப் பிறகு உங்கள் நினைவாற்றல் மட்டுமே அதைத் திறக்கும்</translation>
         </message>
         <message>
             <source>It takes the PC from warm, where the key is in memory, to cold in about two seconds.</source>
-            <translation type="unfinished" />
+            <translation>இது சுமார் இரண்டு வினாடிகளில் கணினியை, சாவி நினைவகத்தில் இருக்கும் சூடான நிலையிலிருந்து குளிர்நிலைக்குக் கொண்டுசெல்கிறது.</translation>
         </message>
     </context>
     <context>
         <name>ProtectNeedsPage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>வீட்டுக் கணினி மட்டும்</translation>
         </message>
         <message>
             <source>A desktop that stays in the house, with nothing on it you would worry about.</source>
-            <translation type="unfinished" />
+            <translation>வீட்டிலேயே இருக்கும், நீங்கள் கவலைப்படும் எதுவும் இல்லாத டெஸ்க்டாப்.</translation>
         </message>
         <message>
             <source>Nothing added at start-up</source>
-            <translation type="unfinished" />
+            <translation>தொடக்கத்தில் எதுவும் சேர்க்கப்படாது</translation>
         </message>
         <message>
             <source>Lock screen and panic key</source>
-            <translation type="unfinished" />
+            <translation>பூட்டுத் திரை மற்றும் பீதி விசை</translation>
         </message>
         <message>
             <source>Firewall and sign-in stay as they are</source>
-            <translation type="unfinished" />
+            <translation>ஃபயர்வாலும் உள்நுழைவும் அப்படியே இருக்கும்</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>அன்றாடம்</translation>
         </message>
         <message>
             <source>Most people. Your files, photos and accounts stay private if the PC is stolen.</source>
-            <translation type="unfinished" />
+            <translation>பெரும்பாலானோருக்கு. கணினி திருடப்பட்டாலும் உங்கள் கோப்புகள், புகைப்படங்கள் மற்றும் கணக்குகள் தனிப்பட்டதாக இருக்கும்.</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14753,109 +15287,109 @@
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End மூலம் முழுப் பூட்டு</translation>
         </message>
         <message>
             <source>Goes cold after 3 hours asleep</source>
-            <translation type="unfinished" />
+            <translation>3 மணிநேர உறக்கத்துக்குப் பிறகு குளிர்நிலைக்குச் செல்லும்</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>பயணத்தில்</translation>
         </message>
         <message>
             <source>Laptops that travel, work machines, anything with client or company data.</source>
-            <translation type="unfinished" />
+            <translation>பயணிக்கும் மடிக்கணினிகள், அலுவலகக் கணினிகள், வாடிக்கையாளர் அல்லது நிறுவனத் தரவு உள்ள எதுவும்.</translation>
         </message>
         <message>
             <source>Everything in Everyday</source>
-            <translation type="unfinished" />
+            <translation>“அன்றாடம்” இல் உள்ள அனைத்தும்</translation>
         </message>
         <message>
             <source>Secure Boot and TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot மற்றும் TPM உடன் PIN</translation>
         </message>
         <message>
             <source>Goes cold after 1 hour asleep</source>
-            <translation type="unfinished" />
+            <translation>1 மணிநேர உறக்கத்துக்குப் பிறகு குளிர்நிலைக்குச் செல்லும்</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>உச்சப் பாதுகாப்பு</translation>
         </message>
         <message>
             <source>Journalists, people at real risk, or anyone who just wants the strongest set-up there is.</source>
-            <translation type="unfinished" />
+            <translation>பத்திரிகையாளர்கள், உண்மையான ஆபத்தில் உள்ளவர்கள், அல்லது கிடைக்கும் வலுவான அமைப்பை விரும்பும் எவரும்.</translation>
         </message>
         <message>
             <source>Everything in On the move</source>
-            <translation type="unfinished" />
+            <translation>“பயணத்தில்” இல் உள்ள அனைத்தும்</translation>
         </message>
         <message>
             <source>YubiKey plus PIN to start</source>
-            <translation type="unfinished" />
+            <translation>தொடங்க YubiKey உடன் PIN</translation>
         </message>
         <message>
             <source>Goes cold after 15 minutes asleep</source>
-            <translation type="unfinished" />
+            <translation>15 நிமிட உறக்கத்துக்குப் பிறகு குளிர்நிலைக்குச் செல்லும்</translation>
         </message>
         <message>
             <source>What does this PC need protecting from?</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினிக்கு எதிலிருந்து பாதுகாப்பு தேவை?</translation>
         </message>
         <message>
             <source>Encryption only matters when someone else has your PC in their hands. How likely that is, and who they might be, decides how far to go. You can change this any time.</source>
-            <translation type="unfinished" />
+            <translation>வேறொருவர் உங்கள் கணினியைக் கையில் வைத்திருக்கும்போது மட்டுமே குறியாக்கம் முக்கியம். அது எவ்வளவு சாத்தியம், அவர்கள் யாராக இருக்கலாம் என்பதே எவ்வளவு தூரம் செல்வது என்பதைத் தீர்மானிக்கிறது. இதை எப்போது வேண்டுமானாலும் மாற்றலாம்.</translation>
         </message>
         <message>
             <source>Rather pick each setting yourself?</source>
-            <translation type="unfinished" />
+            <translation>ஒவ்வொரு அமைப்பையும் நீங்களே தேர்வுசெய்ய விரும்புகிறீர்களா?</translation>
         </message>
         <message>
             <source>Choose settings one by one</source>
-            <translation type="unfinished" />
+            <translation>அமைப்புகளை ஒவ்வொன்றாகத் தேர்வுசெய்</translation>
         </message>
         <message>
             <source>%1 changes nothing on this PC unless you ask it to turn disk encryption off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>வட்டுக் குறியாக்கத்தை அணைக்கச் சொன்னால் தவிர, %1 இந்தக் கணினியில் எதையும் மாற்றாது. பூட்டுத் திரை, பீதி விசை மற்றும் ஃபயர்வால் அப்படியே இருக்கும்.</translation>
         </message>
         <message>
             <source>Working out what %1 needs on this PC.</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினியில் %1 க்கு என்ன தேவை என்று கணக்கிடுகிறது.</translation>
         </message>
         <message>
             <source>Everything is already in place.</source>
-            <translation type="unfinished" />
+            <translation>அனைத்தும் ஏற்கெனவே தயாராக உள்ளன.</translation>
         </message>
         <message>
             <source>About %1 minutes, with no restart.</source>
-            <translation type="unfinished" />
+            <translation>சுமார் %1 நிமிடங்கள், மறுதொடக்கம் இல்லை.</translation>
         </message>
         <message>
             <source>About %1 minutes and one restart.</source>
-            <translation type="unfinished" />
+            <translation>சுமார் %1 நிமிடங்கள் மற்றும் ஒரு மறுதொடக்கம்.</translation>
         </message>
         <message>
             <source>%1 sets up %2 things. We check this PC first and only ask you for the parts a computer can't do for you, like plugging in a key or choosing a PIN.</source>
-            <translation type="unfinished" />
+            <translation>%1, %2 விஷயங்களை அமைக்கிறது. முதலில் இந்தக் கணினியைச் சரிபார்த்து, சாவியை இணைப்பது அல்லது PIN தேர்வுசெய்வது போன்ற கணினியால் உங்களுக்காகச் செய்ய முடியாத பகுதிகளை மட்டுமே உங்களிடம் கேட்போம்.</translation>
         </message>
     </context>
     <context>
         <name>ProtectPC</name>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>நிர்வாகி கடவுச்சொல் கொடுக்கப்படவில்லை, எனவே எதுவும் மாற்றப்படவில்லை.</translation>
         </message>
         <message>
             <source>Protect this PC didn't answer, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினியைப் பாதுகா பதிலளிக்கவில்லை, எனவே எதுவும் மாற்றப்படவில்லை.</translation>
         </message>
     </context>
     <context>
         <name>ProtectPage</name>
         <message>
             <source>Step %1 of 10</source>
-            <translation type="unfinished" />
+            <translation>படி %1 / 10</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -14863,7 +15397,7 @@
         </message>
         <message>
             <source>Skip this step</source>
-            <translation type="unfinished" />
+            <translation>இந்தப் படியைத் தவிர்</translation>
         </message>
         <message>
             <source>Back</source>
@@ -14874,18 +15408,18 @@
         <name>ProtectPinBoxes</name>
         <message>
             <source>Start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>தொடக்க PIN</translation>
         </message>
     </context>
     <context>
         <name>ProtectPlanPage</name>
         <message>
             <source>Your plan for %1</source>
-            <translation type="unfinished" />
+            <translation>%1 க்கான உங்கள் திட்டம்</translation>
         </message>
         <message>
             <source>Everything below is switched on for %1. Turn off anything you don't want, and we'll explain what that leaves open before you move on.</source>
-            <translation type="unfinished" />
+            <translation>கீழே உள்ள அனைத்தும் %1 க்காக இயக்கப்பட்டுள்ளன. வேண்டாதவற்றை அணைக்கவும், நீங்கள் தொடரும் முன் அது எதைத் திறந்து விடுகிறது என்பதை விளக்குவோம்.</translation>
         </message>
         <message>
             <source>Start</source>
@@ -14893,19 +15427,19 @@
         </message>
         <message>
             <source>Nothing left to set up.</source>
-            <translation type="unfinished" />
+            <translation>அமைக்க எதுவும் மீதமில்லை.</translation>
         </message>
         <message>
             <source>About %1 minutes, 1 restart. Save your work first.</source>
-            <translation type="unfinished" />
+            <translation>சுமார் %1 நிமிடங்கள், 1 மறுதொடக்கம். முதலில் உங்கள் வேலையைச் சேமிக்கவும்.</translation>
         </message>
         <message>
             <source>About %1 minutes, no restarts.</source>
-            <translation type="unfinished" />
+            <translation>சுமார் %1 நிமிடங்கள், மறுதொடக்கம் இல்லை.</translation>
         </message>
         <message>
             <source>Keep disk encryption on</source>
-            <translation type="unfinished" />
+            <translation>வட்டுக் குறியாக்கத்தை இயக்கத்தில் வை</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14917,67 +15451,67 @@
         </message>
         <message>
             <source>Open the disk with a YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey உடன் PIN மூலம் வட்டைத் திற</translation>
         </message>
         <message>
             <source>Also tie the disk to this PC's chip</source>
-            <translation type="unfinished" />
+            <translation>வட்டை இந்தக் கணினியின் சிப்புடனும் இணை</translation>
         </message>
         <message>
             <source>Open the disk with this PC's chip plus a PIN</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினியின் சிப் உடன் PIN மூலம் வட்டைத் திற</translation>
         </message>
         <message>
             <source>Check your recovery key</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் மீட்புச் சாவியைச் சரிபார்</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>முழுப் பூட்டு</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>%1 க்குப் பிறகு உறக்கம் குளிர்நிலைக்கு மாறும்</translation>
         </message>
         <message>
             <source>Already done. Stops anyone reading a PC they took switched off</source>
-            <translation type="unfinished" />
+            <translation>ஏற்கெனவே முடிந்தது. அணைந்த நிலையில் எடுத்த கணினியை யாரும் படிக்க முடியாது</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>வட்டை அதே இடத்தில் குறியாக்குவது இன்னும் கிடைக்கவில்லை</translation>
         </message>
         <message>
             <source>Stops start-up files being swapped while you're away</source>
-            <translation type="unfinished" />
+            <translation>நீங்கள் இல்லாதபோது தொடக்கக் கோப்புகள் மாற்றப்படுவதைத் தடுக்கும்</translation>
         </message>
         <message>
             <source>Needs the key and your memory together, not just one</source>
-            <translation type="unfinished" />
+            <translation>ஏதாவது ஒன்று மட்டுமல்ல, சாவியும் உங்கள் நினைவாற்றலும் சேர்ந்து தேவை</translation>
         </message>
         <message>
             <source>TPM plus PIN as your second way in, if the key is lost</source>
-            <translation type="unfinished" />
+            <translation>சாவி தொலைந்தால், உங்கள் இரண்டாவது வழியாக TPM உடன் PIN</translation>
         </message>
         <message>
             <source>A short PIN, checked by the chip, and only on this PC</source>
-            <translation type="unfinished" />
+            <translation>சிப் சரிபார்க்கும், இந்தக் கணினியில் மட்டும் செல்லும் சிறிய PIN</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. On paper, never sent anywhere</source>
-            <translation type="unfinished" />
+            <translation>மற்ற அனைத்தும் தொலைந்தால் உள்ளே வரும் வழி. காகிதத்தில், எங்கும் அனுப்பப்படாது</translation>
         </message>
         <message>
             <source>One gesture throws the key out of memory and blocks fingerprint</source>
-            <translation type="unfinished" />
+            <translation>ஒரே சைகை சாவியை நினைவகத்திலிருந்து அகற்றி, கைரேகையைத் தடுக்கும்</translation>
         </message>
         <message>
             <source>A sleeping laptop stops being an easy target</source>
-            <translation type="unfinished" />
+            <translation>உறங்கும் மடிக்கணினி எளிதான இலக்காக இருக்காது</translation>
         </message>
         <message>
             <source>Nothing to do</source>
-            <translation type="unfinished" />
+            <translation>செய்ய எதுவும் இல்லை</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14985,15 +15519,15 @@
         </message>
         <message>
             <source>No TPM chip</source>
-            <translation type="unfinished" />
+            <translation>TPM சிப் இல்லை</translation>
         </message>
         <message>
             <source>Already done</source>
-            <translation type="unfinished" />
+            <translation>ஏற்கெனவே முடிந்தது</translation>
         </message>
         <message>
             <source>1 restart, %1 min</source>
-            <translation type="unfinished" />
+            <translation>1 மறுதொடக்கம், %1 நிமி</translation>
         </message>
         <message>
             <source>%1 min</source>
@@ -15001,47 +15535,47 @@
         </message>
         <message>
             <source>To turn encryption off, choose Just a home PC in Your needs.</source>
-            <translation type="unfinished" />
+            <translation>குறியாக்கத்தை அணைக்க, உங்கள் தேவைகள் இல் வீட்டுக் கணினி மட்டும் என்பதைத் தேர்வுசெய்யவும்.</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>வட்டை அதே இடத்தில் குறியாக்குவது இன்னும் கிடைக்கவில்லை.</translation>
         </message>
         <message>
             <source>This PC has no TPM chip.</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினியில் TPM சிப் இல்லை.</translation>
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot.</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினி பழைய முறையில் (legacy BIOS) தொடங்கியது, அதில் Secure Boot இல்லை.</translation>
         </message>
         <message>
             <source>Working out the plan for this PC</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினிக்கான திட்டத்தைக் கணக்கிடுகிறது</translation>
         </message>
         <message>
             <source>Without Secure Boot, someone with this PC could change how it starts and catch your password the next time you type it. TPM plus PIN needs it too.</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot இல்லாமல், இந்தக் கணினியைக் கையில் வைத்திருக்கும் ஒருவர் அது தொடங்கும் விதத்தை மாற்றி, அடுத்த முறை நீங்கள் தட்டச்சு செய்யும்போது உங்கள் கடவுச்சொல்லைப் பிடிக்கலாம். TPM உடன் PIN க்கும் இது தேவை.</translation>
         </message>
         <message>
             <source>Without a YubiKey, a copied disk can be guessed at for as long as someone likes, so your password has to be long.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey இல்லாமல், நகலெடுத்த வட்டை ஒருவர் விரும்பும் வரை ஊகித்துப் பார்க்கலாம், எனவே உங்கள் கடவுச்சொல் நீளமாக இருக்க வேண்டும்.</translation>
         </message>
         <message>
             <source>Without TPM plus PIN, there's no short PIN that only works on this PC.</source>
-            <translation type="unfinished" />
+            <translation>TPM உடன் PIN இல்லாமல், இந்தக் கணினியில் மட்டும் செல்லும் சிறிய PIN இருக்காது.</translation>
         </message>
         <message>
             <source>Without checking your recovery key, you won't know it still works until the day you need it.</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் மீட்புச் சாவியைச் சரிபார்க்காவிட்டால், அது தேவைப்படும் நாள் வரை அது இன்னும் வேலை செய்கிறதா என்று உங்களுக்குத் தெரியாது.</translation>
         </message>
         <message>
             <source>Without Lockdown, a PC taken while it's on is only behind the lock screen.</source>
-            <translation type="unfinished" />
+            <translation>முழுப் பூட்டு இல்லாமல், இயங்கும்போது எடுக்கப்பட்ட கணினிக்குப் பூட்டுத் திரை மட்டுமே தடை.</translation>
         </message>
         <message>
             <source>Without cold sleep, a sleeping laptop keeps its key in memory for as long as it sleeps.</source>
-            <translation type="unfinished" />
+            <translation>குளிர் உறக்கம் இல்லாமல், உறங்கும் மடிக்கணினி உறங்கும் வரை தன் சாவியை நினைவகத்தில் வைத்திருக்கும்.</translation>
         </message>
     </context>
     <context>
@@ -15055,26 +15589,26 @@
         <name>ProtectRail</name>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினியைப் பாதுகா</translation>
         </message>
         <message>
             <source>You can stop at any point. Nothing changes until you confirm each step.</source>
-            <translation type="unfinished" />
+            <translation>எந்த நேரத்திலும் நிறுத்தலாம். ஒவ்வொரு படியையும் நீங்கள் உறுதிசெய்யும் வரை எதுவும் மாறாது.</translation>
         </message>
     </context>
     <context>
         <name>ProtectRecoveryPage</name>
         <message>
             <source>Check you still have your recovery key</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் மீட்புச் சாவி இன்னும் உங்களிடம் உள்ளதா எனச் சரிபார்க்கவும்</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. Wild OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
-            <translation type="unfinished" />
+            <translation>மற்ற அனைத்தும் தொலைந்தால் உள்ளே வரும் வழி. நிறுவப்பட்டபோது Wild OS அதை உருவாக்கி ஒருமுறை காட்டியது. இது இந்தக் கணினியில் எங்கும் வைக்கப்படவில்லை, எனவே உங்கள் நகல் மட்டுமே கணக்கில் வரும்.</translation>
         </message>
         <message>
             <source>I've saved it</source>
-            <translation type="unfinished" />
+            <translation>நான் அதைச் சேமித்துவிட்டேன்</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15082,19 +15616,19 @@
         </message>
         <message>
             <source>Type your recovery key</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் மீட்புச் சாவியைத் தட்டச்சு செய்யவும்</translation>
         </message>
         <message>
             <source>Six groups of five letters and numbers, from your copy. Capitals and dashes are added for you.</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் நகலிலிருந்து, ஐந்து எழுத்துகளும் எண்களும் கொண்ட ஆறு குழுக்கள். பெரிய எழுத்துகளும் இணைப்புக்குறிகளும் தானாகச் சேர்க்கப்படும்.</translation>
         </message>
         <message>
             <source>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</source>
-            <translation type="unfinished" />
+            <translation>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</translation>
         </message>
         <message>
             <source>Recovery key</source>
-            <translation type="unfinished" />
+            <translation>மீட்புச் சாவி</translation>
         </message>
         <message>
             <source>Check</source>
@@ -15102,35 +15636,35 @@
         </message>
         <message>
             <source>That key opens the disk. Keep your copy where it is.</source>
-            <translation type="unfinished" />
+            <translation>அந்தச் சாவி வட்டைத் திறக்கிறது. உங்கள் நகலை அது இருக்கும் இடத்திலேயே வைத்திருங்கள்.</translation>
         </message>
         <message>
             <source>That key doesn't open the disk. Check each group against your copy, or make a new key below.</source>
-            <translation type="unfinished" />
+            <translation>அந்தச் சாவி வட்டைத் திறக்கவில்லை. ஒவ்வொரு குழுவையும் உங்கள் நகலுடன் ஒப்பிட்டுப் பார்க்கவும், அல்லது கீழே புதிய சாவியை உருவாக்கவும்.</translation>
         </message>
         <message>
             <source>Lost it, or has someone else seen it?</source>
-            <translation type="unfinished" />
+            <translation>தொலைத்துவிட்டீர்களா, அல்லது வேறொருவர் அதைப் பார்த்தாரா?</translation>
         </message>
         <message>
             <source>Make a new one. The old key stops working once the new one has opened the disk.</source>
-            <translation type="unfinished" />
+            <translation>புதிய ஒன்றை உருவாக்கவும். புதியது வட்டைத் திறந்ததும் பழைய சாவி வேலை செய்யாது.</translation>
         </message>
         <message>
             <source>Make a new recovery key</source>
-            <translation type="unfinished" />
+            <translation>புதிய மீட்புச் சாவியை உருவாக்கு</translation>
         </message>
         <message>
             <source>Your disk password or current recovery key</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் வட்டுக் கடவுச்சொல் அல்லது தற்போதைய மீட்புச் சாவி</translation>
         </message>
         <message>
             <source>Needed to add the new key to the disk</source>
-            <translation type="unfinished" />
+            <translation>புதிய சாவியை வட்டில் சேர்க்கத் தேவை</translation>
         </message>
         <message>
             <source>Make key</source>
-            <translation type="unfinished" />
+            <translation>சாவியை உருவாக்கு</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15138,7 +15672,7 @@
         </message>
         <message>
             <source>Your new recovery key</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் புதிய மீட்புச் சாவி</translation>
         </message>
         <message>
             <source>Print</source>
@@ -15146,102 +15680,102 @@
         </message>
         <message>
             <source>Wild OS recovery key</source>
-            <translation type="unfinished" />
+            <translation>Wild OS மீட்புச் சாவி</translation>
         </message>
         <message>
             <source>Hide QR</source>
-            <translation type="unfinished" />
+            <translation>QR ஐ மறை</translation>
         </message>
         <message>
             <source>Show as QR</source>
-            <translation type="unfinished" />
+            <translation>QR ஆகக் காட்டு</translation>
         </message>
         <message>
             <source>Check you have it</source>
-            <translation type="unfinished" />
+            <translation>அது உங்களிடம் உள்ளதா எனச் சரிபார்க்கவும்</translation>
         </message>
         <message>
             <source>Type groups 3 and 6 from your copy, not from the screen.</source>
-            <translation type="unfinished" />
+            <translation>திரையிலிருந்து அல்ல, உங்கள் நகலிலிருந்து குழுக்கள் 3 மற்றும் 6 ஐத் தட்டச்சு செய்யவும்.</translation>
         </message>
         <message>
             <source>Group 3</source>
-            <translation type="unfinished" />
+            <translation>குழு 3</translation>
         </message>
         <message>
             <source>Group 6</source>
-            <translation type="unfinished" />
+            <translation>குழு 6</translation>
         </message>
         <message>
             <source>Losing your YubiKey and forgetting your PIN</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் YubiKey ஐத் தொலைத்து, PIN ஐ மறப்பது</translation>
         </message>
         <message>
             <source>A motherboard repair that wipes the security chip</source>
-            <translation type="unfinished" />
+            <translation>பாதுகாப்புச் சிப்பை அழிக்கும் மதர்போர்டு பழுதுநீக்கம்</translation>
         </message>
         <message>
             <source>Being locked out after too many wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>பல தவறான PIN களுக்குப் பிறகு பூட்டப்படுவது</translation>
         </message>
         <message>
             <source>Forgetting your PIN and your password</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் PIN ஐயும் கடவுச்சொல்லையும் மறப்பது</translation>
         </message>
         <message>
             <source>Forgetting your disk password</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் வட்டுக் கடவுச்சொல்லை மறப்பது</translation>
         </message>
         <message>
             <source>30 characters, 150 random bits, too many combinations to guess, quantum computers included. It opens the disk on its own. It's made on this PC, shown once, and never sent anywhere.</source>
-            <translation type="unfinished" />
+            <translation>30 எழுத்துகள், 150 சீரற்ற பிட்கள், குவாண்டம் கணினிகள் உட்பட ஊகிக்க முடியாத அளவு சேர்க்கைகள். இது தனியாகவே வட்டைத் திறக்கும். இது இந்தக் கணினியில் உருவாக்கப்பட்டு, ஒருமுறை காட்டப்பட்டு, எங்கும் அனுப்பப்படுவதில்லை.</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and your key, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>இதைக் கண்டெடுக்கும் எவரும் உங்கள் வட்டைத் திறக்கலாம். இதை எழுதி, கணினியிலிருந்து விலக்கி, முடிந்தால் இரண்டு இடங்களில் வைக்கவும். இதையும் உங்கள் சாவியையும் தொலைத்தால், எங்களாலும் உட்பட யாராலும் உங்கள் கோப்புகளை மீட்க முடியாது.</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and forget your password, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>இதைக் கண்டெடுக்கும் எவரும் உங்கள் வட்டைத் திறக்கலாம். இதை எழுதி, கணினியிலிருந்து விலக்கி, முடிந்தால் இரண்டு இடங்களில் வைக்கவும். இதைத் தொலைத்து, உங்கள் கடவுச்சொல்லையும் மறந்தால், எங்களாலும் உட்பட யாராலும் உங்கள் கோப்புகளை மீட்க முடியாது.</translation>
         </message>
         <message>
             <source>For: %1</source>
-            <translation type="unfinished" />
+            <translation>இதற்கு: %1</translation>
         </message>
         <message>
             <source>Made on %1.</source>
-            <translation type="unfinished" />
+            <translation>%1 அன்று உருவாக்கப்பட்டது.</translation>
         </message>
         <message>
             <source>This key opens the encrypted disk on its own. Keep it away from the PC, ideally in two places, and don't photograph it.</source>
-            <translation type="unfinished" />
+            <translation>இந்தச் சாவி தனியாகவே குறியாக்கப்பட்ட வட்டைத் திறக்கும். இதைக் கணினியிலிருந்து விலக்கி, முடிந்தால் இரண்டு இடங்களில் வைக்கவும், இதைப் புகைப்படம் எடுக்க வேண்டாம்.</translation>
         </message>
     </context>
     <context>
         <name>ProtectSecureBootPage</name>
         <message>
             <source>Boot Configuration &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot Configuration &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Advanced &gt; Secure Boot Configuration</source>
-            <translation type="unfinished" />
+            <translation>Advanced &gt; Secure Boot Configuration</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot (set a supervisor password first)</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot (முதலில் supervisor கடவுச்சொல்லை அமைக்கவும்)</translation>
         </message>
         <message>
             <source>Settings &gt; Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Settings &gt; Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Turn on Secure Boot</source>
@@ -15249,7 +15783,7 @@
         </message>
         <message>
             <source>Makes sure only Wild OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS இன் சொந்தத் தொடக்கக் கோப்புகள் மட்டுமே இயங்குவதை உறுதிசெய்கிறது, எனவே நீங்கள் இல்லாதபோது யாரும் அவற்றை அமைதியாக மாற்ற முடியாது.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15257,19 +15791,19 @@
         </message>
         <message>
             <source>I've switched it on</source>
-            <translation type="unfinished" />
+            <translation>நான் அதை இயக்கிவிட்டேன்</translation>
         </message>
         <message>
             <source>Secure Boot still reads as off. Restart into the firmware and switch it on, or skip this step.</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot இன்னும் அணைந்திருப்பதாகவே காட்டுகிறது. நிலைபொருளுக்குள் மறுதொடக்கம் செய்து அதை இயக்கவும், அல்லது இந்தப் படியைத் தவிர்க்கவும்.</translation>
         </message>
         <message>
             <source>Done for you</source>
-            <translation type="unfinished" />
+            <translation>உங்களுக்காகச் செய்யப்பட்டது</translation>
         </message>
         <message>
             <source>Wild OS start-up files are signed</source>
-            <translation type="unfinished" />
+            <translation>Wild OS தொடக்கக் கோப்புகள் கையொப்பமிடப்பட்டுள்ளன</translation>
         </message>
         <message>
             <source>Done</source>
@@ -15277,19 +15811,19 @@
         </message>
         <message>
             <source>Wild OS key added to this PC's firmware list</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினியின் நிலைபொருள் பட்டியலில் Wild OS சாவி சேர்க்கப்பட்டது</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>செய்ய வேண்டியவை</translation>
         </message>
         <message>
             <source>Switch Secure Boot on in the firmware</source>
-            <translation type="unfinished" />
+            <translation>நிலைபொருளில் Secure Boot ஐ இயக்கு</translation>
         </message>
         <message>
             <source>Your turn</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் முறை</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -15297,19 +15831,19 @@
         </message>
         <message>
             <source>One thing we can't do from here</source>
-            <translation type="unfinished" />
+            <translation>இங்கிருந்து எங்களால் செய்ய முடியாத ஒன்று</translation>
         </message>
         <message>
             <source>This PC can't use Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினியால் Secure Boot ஐப் பயன்படுத்த முடியாது</translation>
         </message>
         <message>
             <source>It started the old way (legacy BIOS), which has no Secure Boot. Skip this step; everything else still works.</source>
-            <translation type="unfinished" />
+            <translation>இது பழைய முறையில் (legacy BIOS) தொடங்கியது, அதில் Secure Boot இல்லை. இந்தப் படியைத் தவிர்க்கவும், மற்ற அனைத்தும் இன்னும் வேலை செய்யும்.</translation>
         </message>
         <message>
             <source>This PC restarts straight away. Save anything open first.</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினி உடனே மறுதொடக்கம் செய்யும். திறந்திருப்பவற்றை முதலில் சேமிக்கவும்.</translation>
         </message>
         <message>
             <source>Restart now</source>
@@ -15317,7 +15851,7 @@
         </message>
         <message>
             <source>Restart into firmware</source>
-            <translation type="unfinished" />
+            <translation>நிலைபொருளுக்குள் மறுதொடக்கம் செய்</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15325,62 +15859,62 @@
         </message>
         <message>
             <source>Where to find it</source>
-            <translation type="unfinished" />
+            <translation>அதை எங்கே காணலாம்</translation>
         </message>
         <message>
             <source>Someone changing the start-up files while the PC is out of your sight, so the next time you type your password, they get a copy of it</source>
-            <translation type="unfinished" />
+            <translation>கணினி உங்கள் பார்வையில் இல்லாதபோது ஒருவர் தொடக்கக் கோப்புகளை மாற்றி, அடுத்த முறை நீங்கள் கடவுச்சொல்லைத் தட்டச்சு செய்யும்போது அதன் நகலைப் பெறுவது</translation>
         </message>
         <message>
             <source>Malware that hides below Wild OS and loads before it</source>
-            <translation type="unfinished" />
+            <translation>Wild OS க்குக் கீழே ஒளிந்து அதற்கு முன் ஏற்றப்படும் தீம்பொருள்</translation>
         </message>
         <message>
             <source>When the PC starts, the firmware checks every start-up file carries a trusted signature before running it. A changed file has no valid signature, so it never runs. It also lets the security chip check start-up later in this set-up.</source>
-            <translation type="unfinished" />
+            <translation>கணினி தொடங்கும்போது, ஒவ்வொரு தொடக்கக் கோப்பையும் இயக்கும் முன் அதில் நம்பகமான கையொப்பம் உள்ளதா என நிலைபொருள் சரிபார்க்கிறது. மாற்றப்பட்ட கோப்பில் செல்லுபடியான கையொப்பம் இருக்காது, எனவே அது ஒருபோதும் இயங்காது. இந்த அமைப்பில் பின்னர் பாதுகாப்புச் சிப் தொடக்கத்தைச் சரிபார்க்கவும் இது உதவுகிறது.</translation>
         </message>
         <message>
             <source>Rare and targeted, but it's the one attack that beats a strong password. Without Secure Boot, the TPM step later is not offered.</source>
-            <translation type="unfinished" />
+            <translation>அரிதானது, குறிவைக்கப்பட்டது, ஆனால் வலுவான கடவுச்சொல்லையும் வெல்லும் ஒரே தாக்குதல் இது. Secure Boot இல்லாமல், பின்னர் வரும் TPM படி வழங்கப்படாது.</translation>
         </message>
         <message>
             <source>PC makers only let you switch Secure Boot on in the firmware screen. We'll restart straight into it.</source>
-            <translation type="unfinished" />
+            <translation>கணினித் தயாரிப்பாளர்கள் நிலைபொருள் திரையில் மட்டுமே Secure Boot ஐ இயக்க அனுமதிக்கின்றனர். நாங்கள் நேரடியாக அதற்குள் மறுதொடக்கம் செய்வோம்.</translation>
         </message>
         <message>
             <source>On this PC (%1) it's under %2.</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினியில் (%1) இது %2 இன் கீழ் உள்ளது.</translation>
         </message>
         <message>
             <source>On this PC it's under %1.</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினியில் இது %1 இன் கீழ் உள்ளது.</translation>
         </message>
         <message>
             <source>It's usually under Security or Boot, and called Secure Boot. Some PCs need a firmware password set before it can be changed.</source>
-            <translation type="unfinished" />
+            <translation>இது பொதுவாக Security அல்லது Boot இன் கீழ், Secure Boot என்ற பெயரில் இருக்கும். சில கணினிகளில் இதை மாற்றும் முன் நிலைபொருள் கடவுச்சொல் அமைக்க வேண்டும்.</translation>
         </message>
         <message>
             <source>Switch it on, choose Save and Exit, then open Protect this PC again to carry on.</source>
-            <translation type="unfinished" />
+            <translation>அதை இயக்கி, Save and Exit ஐத் தேர்வுசெய்து, தொடர இந்தக் கணினியைப் பாதுகா ஐ மீண்டும் திறக்கவும்.</translation>
         </message>
     </context>
     <context>
         <name>ProtectSleepPage</name>
         <message>
             <source>15 minutes</source>
-            <translation type="unfinished" />
+            <translation>15 நிமிடங்கள்</translation>
         </message>
         <message>
             <source>15 min</source>
-            <translation type="unfinished" />
+            <translation>15 நிமி</translation>
         </message>
         <message>
             <source>30 minutes</source>
-            <translation type="unfinished" />
+            <translation>30 நிமிடங்கள்</translation>
         </message>
         <message>
             <source>30 min</source>
-            <translation type="unfinished" />
+            <translation>30 நிமி</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15388,7 +15922,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 மணிநேரம்</translation>
         </message>
         <message>
             <source>Never</source>
@@ -15396,86 +15930,86 @@
         </message>
         <message>
             <source>Sleep that turns cold</source>
-            <translation type="unfinished" />
+            <translation>குளிர்நிலைக்குச் செல்லும் உறக்கம்</translation>
         </message>
         <message>
             <source>Most laptops are taken asleep, not switched off. This makes a sleeping laptop just as hard to get into as one that's off.</source>
-            <translation type="unfinished" />
+            <translation>பெரும்பாலான மடிக்கணினிகள் அணைந்த நிலையில் அல்ல, உறக்கத்தில் இருக்கும்போதே எடுக்கப்படுகின்றன. இது உறங்கும் மடிக்கணினியை அணைந்த ஒன்றைப் போலவே உள்ளே நுழையக் கடினமாக்குகிறது.</translation>
         </message>
         <message>
             <source>After sleeping for</source>
-            <translation type="unfinished" />
+            <translation>இவ்வளவு நேரம் உறங்கிய பிறகு</translation>
         </message>
         <message>
             <source>Lid closed</source>
-            <translation type="unfinished" />
+            <translation>மூடி மூடப்பட்டது</translation>
         </message>
         <message>
             <source>Key in memory</source>
-            <translation type="unfinished" />
+            <translation>நினைவகத்தில் சாவி</translation>
         </message>
         <message>
             <source>Key wiped, unlock needed</source>
-            <translation type="unfinished" />
+            <translation>சாவி அழிக்கப்பட்டது, திறக்க வேண்டும்</translation>
         </message>
         <message>
             <source>Set up for you</source>
-            <translation type="unfinished" />
+            <translation>உங்களுக்காக அமைக்கப்பட்டது</translation>
         </message>
         <message>
             <source>Wake alarm set for the time you choose</source>
-            <translation type="unfinished" />
+            <translation>நீங்கள் தேர்வுசெய்யும் நேரத்துக்கு எழுப்பும் அலாரம் அமைக்கப்பட்டது</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>செய்ய வேண்டியவை</translation>
         </message>
         <message>
             <source>Critical battery shuts down instead of sleeping on</source>
-            <translation type="unfinished" />
+            <translation>பேட்டரி மிகக் குறைவாகும்போது உறக்கத்தில் தொடராமல் அணையும்</translation>
         </message>
         <message>
             <source>The most common case: a laptop taken from a bag, a car or a hotel room while asleep</source>
-            <translation type="unfinished" />
+            <translation>மிகப் பொதுவான நிலை: பை, கார் அல்லது ஹோட்டல் அறையிலிருந்து உறக்கத்தில் இருக்கும்போது எடுக்கப்படும் மடிக்கணினி</translation>
         </message>
         <message>
             <source>Reading the key out of memory from a sleeping PC</source>
-            <translation type="unfinished" />
+            <translation>உறங்கும் கணினியின் நினைவகத்திலிருந்து சாவியைப் படிப்பது</translation>
         </message>
         <message>
             <source>Sleep as normal, so a quick break costs nothing. Once the laptop has been asleep for the time you choose, it wakes for a moment, wipes the key from memory and goes back to sleep.</source>
-            <translation type="unfinished" />
+            <translation>வழக்கம்போல் உறங்கும், எனவே சிறிய இடைவேளைக்கு எந்தச் செலவும் இல்லை. நீங்கள் தேர்வுசெய்த நேரம் மடிக்கணினி உறங்கியதும், அது ஒரு கணம் விழித்து, நினைவகத்திலிருந்து சாவியை அழித்து, மீண்டும் உறங்கும்.</translation>
         </message>
         <message>
             <source>Waking after the cut-off takes a few seconds longer and asks for %1. Your apps are still where you left them.</source>
-            <translation type="unfinished" />
+            <translation>அந்த வரம்புக்குப் பிறகு எழுப்ப சில வினாடிகள் கூடுதலாக ஆகும், %1 கேட்கப்படும். உங்கள் பயன்பாடுகள் நீங்கள் விட்ட இடத்திலேயே இருக்கும்.</translation>
         </message>
     </context>
     <context>
         <name>ProtectTpmPage</name>
         <message>
             <source>Step 6 of 10, part 2 of 2</source>
-            <translation type="unfinished" />
+            <translation>படி 6 / 10, பகுதி 2 / 2</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>படி 6 / 10</translation>
         </message>
         <message>
             <source>Your second way in: TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் இரண்டாவது வழி: TPM உடன் PIN</translation>
         </message>
         <message>
             <source>Open the disk with TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM உடன் PIN மூலம் வட்டைத் திற</translation>
         </message>
         <message>
             <source>If your YubiKey is lost or at home, this PC's own security chip and a PIN still let you in, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் YubiKey தொலைந்தாலோ வீட்டில் இருந்தாலோ, இந்தக் கணினியின் சொந்தப் பாதுகாப்புச் சிப்பும் ஒரு PIN உம் இந்தக் கணினியில் மட்டும் உங்களை உள்ளே அனுமதிக்கும்.</translation>
         </message>
         <message>
             <source>This PC's own security chip and a short PIN open the disk, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினியின் சொந்தப் பாதுகாப்புச் சிப்பும் ஒரு சிறிய PIN உம் இந்தக் கணினியில் மட்டும் வட்டைத் திறக்கும்.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15483,97 +16017,97 @@
         </message>
         <message>
             <source>Change PIN</source>
-            <translation type="unfinished" />
+            <translation>PIN ஐ மாற்று</translation>
         </message>
         <message>
             <source>Set PIN</source>
-            <translation type="unfinished" />
+            <translation>PIN ஐ அமை</translation>
         </message>
         <message>
             <source>TPM plus PIN needs Secure Boot on, so this PC can't use it yet. Turn on Secure Boot first, then come back to this step, or carry on without it.</source>
-            <translation type="unfinished" />
+            <translation>TPM உடன் PIN க்கு Secure Boot இயக்கத்தில் இருக்க வேண்டும், எனவே இந்தக் கணினியால் இதை இன்னும் பயன்படுத்த முடியாது. முதலில் Secure Boot ஐ இயக்கி, இந்தப் படிக்குத் திரும்பவும், அல்லது இது இல்லாமல் தொடரவும்.</translation>
         </message>
         <message>
             <source>Your start-up PIN is set and opened the disk when checked.</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் தொடக்க PIN அமைக்கப்பட்டது, சரிபார்த்தபோது வட்டைத் திறந்தது.</translation>
         </message>
         <message>
             <source>Choose a start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>தொடக்க PIN ஐத் தேர்வுசெய்யவும்</translation>
         </message>
         <message>
             <source>6 to 20 digits. It can be short because the chip, not the disk, checks it. Don't reuse your phone PIN.</source>
-            <translation type="unfinished" />
+            <translation>6 முதல் 20 இலக்கங்கள். வட்டு அல்ல, சிப் இதைச் சரிபார்ப்பதால் இது சிறியதாக இருக்கலாம். உங்கள் ஃபோன் PIN ஐ மீண்டும் பயன்படுத்த வேண்டாம்.</translation>
         </message>
         <message>
             <source>Letters allowed too, if you'd rather</source>
-            <translation type="unfinished" />
+            <translation>விரும்பினால் எழுத்துகளும் அனுமதிக்கப்படும்</translation>
         </message>
         <message>
             <source>Wrong tries</source>
-            <translation type="unfinished" />
+            <translation>தவறான முயற்சிகள்</translation>
         </message>
         <message>
             <source>The chip makes you wait longer after each one</source>
-            <translation type="unfinished" />
+            <translation>ஒவ்வொன்றுக்குப் பிறகும் சிப் உங்களை அதிக நேரம் காத்திருக்க வைக்கும்</translation>
         </message>
         <message>
             <source>Opens only if</source>
-            <translation type="unfinished" />
+            <translation>இந்த நிலையில் மட்டும் திறக்கும்</translation>
         </message>
         <message>
             <source>Secure Boot is on, with the same keys as today</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot இயக்கத்தில், இன்றைய அதே சாவிகளுடன்</translation>
         </message>
         <message>
             <source>After an update</source>
-            <translation type="unfinished" />
+            <translation>புதுப்பிப்புக்குப் பிறகு</translation>
         </message>
         <message>
             <source>Keeps working, nothing to redo</source>
-            <translation type="unfinished" />
+            <translation>தொடர்ந்து வேலை செய்யும், மீண்டும் செய்ய எதுவும் இல்லை</translation>
         </message>
         <message>
             <source>Taking the drive out and guessing the PIN on another computer: the disk won't open anywhere but here</source>
-            <translation type="unfinished" />
+            <translation>டிரைவை வெளியே எடுத்து வேறொரு கணினியில் PIN ஐ ஊகிப்பது: இங்கே தவிர வேறெங்கும் வட்டு திறக்காது</translation>
         </message>
         <message>
             <source>Endless guessing on this PC: the chip counts wrong tries and locks out</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினியில் முடிவில்லாமல் ஊகிப்பது: சிப் தவறான முயற்சிகளை எண்ணிப் பூட்டிவிடும்</translation>
         </message>
         <message>
             <source>Start-up files changed while you were away: the chip spots it and keeps the key</source>
-            <translation type="unfinished" />
+            <translation>நீங்கள் இல்லாதபோது மாற்றப்பட்ட தொடக்கக் கோப்புகள்: சிப் அதைக் கண்டறிந்து சாவியைத் தன்னிடமே வைத்திருக்கும்</translation>
         </message>
         <message>
             <source>The security chip on the motherboard holds a copy of the disk key. It hands it over only when the PIN is right and start-up matches what Secure Boot allows.</source>
-            <translation type="unfinished" />
+            <translation>மதர்போர்டில் உள்ள பாதுகாப்புச் சிப் வட்டுச் சாவியின் நகலை வைத்திருக்கிறது. PIN சரியாக இருந்து, தொடக்கம் Secure Boot அனுமதிப்பதுடன் பொருந்தும்போது மட்டுமே அதைக் கொடுக்கும்.</translation>
         </message>
         <message>
             <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>PIN இல்லாமல் ஒருபோதும் பயன்படுத்தப்படாது. PIN இல்லாத சிப், கணினியை இயக்கும் எவருக்கும் வட்டைத் திறந்துவிடும்.</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockField</name>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் வட்டுக் கடவுச்சொல்</translation>
         </message>
         <message>
             <source>The password you type when this PC starts</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினி தொடங்கும்போது நீங்கள் தட்டச்சு செய்யும் கடவுச்சொல்</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockPage</name>
         <message>
             <source>How should the disk open at start-up?</source>
-            <translation type="unfinished" />
+            <translation>தொடக்கத்தில் வட்டு எப்படித் திறக்க வேண்டும்?</translation>
         </message>
         <message>
             <source>This is what someone would need to get past if they took your PC while it was switched off. Fingerprint is never used here: it can be taken from you.</source>
-            <translation type="unfinished" />
+            <translation>கணினி அணைந்திருக்கும்போது ஒருவர் அதை எடுத்தால் அவர் கடக்க வேண்டியது இதுதான். இங்கே கைரேகை ஒருபோதும் பயன்படுத்தப்படாது: அதை உங்களிடமிருந்து பெற முடியும்.</translation>
         </message>
         <message>
             <source>Password</source>
@@ -15581,19 +16115,19 @@
         </message>
         <message>
             <source>Strong with 5 or 6 random words</source>
-            <translation type="unfinished" />
+            <translation>5 அல்லது 6 சீரற்ற சொற்களுடன் வலுவானது</translation>
         </message>
         <message>
             <source>Works on any PC</source>
-            <translation type="unfinished" />
+            <translation>எந்தக் கணினியிலும் வேலை செய்யும்</translation>
         </message>
         <message>
             <source>Only as strong as the password. A copied disk can be guessed at forever</source>
-            <translation type="unfinished" />
+            <translation>கடவுச்சொல்லின் வலிமை மட்டுமே. நகலெடுத்த வட்டை முடிவில்லாமல் ஊகித்துப் பார்க்கலாம்</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM மற்றும் PIN</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -15601,98 +16135,98 @@
         </message>
         <message>
             <source>A short PIN is safe: the chip locks out after a few wrong tries</source>
-            <translation type="unfinished" />
+            <translation>குறுகிய PIN பாதுகாப்பானது: சில தவறான முயற்சிகளுக்குப் பிறகு சிப் பூட்டிக்கொள்ளும்</translation>
         </message>
         <message>
             <source>Only opens on this PC, and only if start-up wasn't changed</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினியில் மட்டுமே திறக்கும், அதுவும் தொடக்கம் மாற்றப்படாவிட்டால் மட்டுமே</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey மற்றும் PIN</translation>
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>மிகவும் வலுவானது</translation>
         </message>
         <message>
             <source>Needs the key in your hand and the PIN in your head</source>
-            <translation type="unfinished" />
+            <translation>சாவி உங்கள் கையிலும் PIN உங்கள் நினைவிலும் இருக்க வேண்டும்</translation>
         </message>
         <message>
             <source>The key locks itself after 8 wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>8 தவறான PIN-களுக்குப் பிறகு சாவி தானே பூட்டிக்கொள்ளும்</translation>
         </message>
         <message>
             <source>Not on this PC: no TPM chip</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினியில் இல்லை: TPM சிப் இல்லை</translation>
         </message>
         <message>
             <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>வழங்கப்படவில்லை: PIN இல்லாத பாதுகாப்புச் சிப் (Windows இன் இயல்புநிலை). கணினியை இயக்கும் எவருக்கும் அது வட்டைத் திறந்துவிடும்.</translation>
         </message>
         <message>
             <source>%1 uses all three, in this order.</source>
-            <translation type="unfinished" />
+            <translation>%1 மூன்றையும் இந்த வரிசையில் பயன்படுத்துகிறது.</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. TPM plus PIN is your way in if the key is lost or left at home. Your password still works after both, as the long way in.</source>
-            <translation type="unfinished" />
+            <translation>தினமும் கணினியைத் தொடங்க YubiKey பயன்படும். சாவி தொலைந்தாலோ வீட்டில் விட்டுவந்தாலோ TPM மற்றும் PIN உங்கள் வழி. இரண்டுக்கும் பிறகு, நீண்ட வழியாக உங்கள் கடவுச்சொல் இன்னும் வேலை செய்யும்.</translation>
         </message>
         <message>
             <source>YubiKey first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>முதலில் YubiKey, பிறகு உங்கள் கடவுச்சொல்.</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. Your password still works if the key is lost or left at home.</source>
-            <translation type="unfinished" />
+            <translation>தினமும் கணினியைத் தொடங்க YubiKey பயன்படும். சாவி தொலைந்தாலோ வீட்டில் விட்டுவந்தாலோ உங்கள் கடவுச்சொல் இன்னும் வேலை செய்யும்.</translation>
         </message>
         <message>
             <source>PIN first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>முதலில் PIN, பிறகு உங்கள் கடவுச்சொல்.</translation>
         </message>
         <message>
             <source>Start-up asks for your PIN, checked by this PC's chip. Your password still works if the chip won't open the disk.</source>
-            <translation type="unfinished" />
+            <translation>தொடக்கத்தில் உங்கள் PIN கேட்கப்படும், அதை இந்தக் கணினியின் சிப் சரிபார்க்கும். சிப் வட்டைத் திறக்காவிட்டால் உங்கள் கடவுச்சொல் இன்னும் வேலை செய்யும்.</translation>
         </message>
         <message>
             <source>Password only.</source>
-            <translation type="unfinished" />
+            <translation>கடவுச்சொல் மட்டும்.</translation>
         </message>
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
-            <translation type="unfinished" />
+            <translation>இப்போது போலவே, தொடக்கத்தில் உங்கள் வட்டுக் கடவுச்சொல் தொடர்ந்து கேட்கப்படும்.</translation>
         </message>
     </context>
     <context>
         <name>ProtectWindow</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>வீட்டுக் கணினி மட்டும்</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>அன்றாடம்</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>பயணத்தில்</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>உச்ச பாதுகாப்பு</translation>
         </message>
         <message>
             <source>Your needs</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் தேவைகள்</translation>
         </message>
         <message>
             <source>Check this PC</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினியைச் சரிபார்</translation>
         </message>
         <message>
             <source>Your plan</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் திட்டம்</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -15704,7 +16238,7 @@
         </message>
         <message>
             <source>Start-up unlock</source>
-            <translation type="unfinished" />
+            <translation>தொடக்கத் திறப்பு</translation>
         </message>
         <message>
             <source>Recovery</source>
@@ -15712,31 +16246,31 @@
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>முழுப் பூட்டு</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>உறக்கம் குளிர்நிலைக்கு மாறும்</translation>
         </message>
         <message>
             <source>Finish</source>
-            <translation type="unfinished" />
+            <translation>முடி</translation>
         </message>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினியைப் பாதுகா</translation>
         </message>
         <message>
             <source>your YubiKey and PIN</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் YubiKey மற்றும் PIN</translation>
         </message>
         <message>
             <source>your start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் தொடக்க PIN</translation>
         </message>
         <message>
             <source>your disk password</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் வட்டுக் கடவுச்சொல்</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15744,7 +16278,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 மணிநேரம்</translation>
         </message>
         <message>
             <source>%1 minutes</source>
@@ -15756,30 +16290,30 @@
         </message>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>நிர்வாகி கடவுச்சொல் வழங்கப்படவில்லை, எனவே எதுவும் மாற்றப்படவில்லை.</translation>
         </message>
     </context>
     <context>
         <name>ProtectYubiKeyPage</name>
         <message>
             <source>Step 6 of 10, part 1 of 2</source>
-            <translation type="unfinished" />
+            <translation>படி 6/10, பகுதி 1/2</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>படி 6/10</translation>
         </message>
         <message>
             <source>Add a backup YubiKey</source>
-            <translation type="unfinished" />
+            <translation>காப்பு YubiKey ஐச் சேர்</translation>
         </message>
         <message>
             <source>Set up your YubiKey</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் YubiKey ஐ அமை</translation>
         </message>
         <message>
             <source>Two parts together: a key you carry and a PIN only you know. Either one alone opens nothing.</source>
-            <translation type="unfinished" />
+            <translation>இரண்டு பகுதிகள் சேர்ந்து: நீங்கள் வைத்திருக்கும் சாவி, உங்களுக்கு மட்டும் தெரிந்த PIN. தனியாக எதுவும் எதையும் திறக்காது.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15787,55 +16321,55 @@
         </message>
         <message>
             <source>Link the key</source>
-            <translation type="unfinished" />
+            <translation>சாவியை இணை</translation>
         </message>
         <message>
             <source>Plug in your backup key</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் காப்புச் சாவியைச் செருகவும்</translation>
         </message>
         <message>
             <source>Plug in your key</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் சாவியைச் செருகவும்</translation>
         </message>
         <message>
             <source>Type the key's PIN</source>
-            <translation type="unfinished" />
+            <translation>சாவியின் PIN ஐத் தட்டச்சு செய்யவும்</translation>
         </message>
         <message>
             <source>Touch the key</source>
-            <translation type="unfinished" />
+            <translation>சாவியைத் தொடவும்</translation>
         </message>
         <message>
             <source>Add a backup key (recommended)</source>
-            <translation type="unfinished" />
+            <translation>காப்புச் சாவியைச் சேர் (பரிந்துரைக்கப்படுகிறது)</translation>
         </message>
         <message>
             <source>%1 found</source>
-            <translation type="unfinished" />
+            <translation>%1 கண்டறியப்பட்டது</translation>
         </message>
         <message>
             <source>%1 keys found. Leave only the one to link plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 சாவிகள் கண்டறியப்பட்டன. இணைக்க வேண்டிய ஒன்றை மட்டும் செருகியபடி விடவும்</translation>
         </message>
         <message>
             <source>Unplug the first key, then plug in the backup one</source>
-            <translation type="unfinished" />
+            <translation>முதல் சாவியை அகற்றி, பிறகு காப்புச் சாவியைச் செருகவும்</translation>
         </message>
         <message>
             <source>Any USB port. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>எந்த USB போர்ட்டும். YubiKey 5 அல்லது எந்த FIDO2 சாவியும் வேலை செய்யும்</translation>
         </message>
         <message>
             <source>Kept on the key itself, so it works on any PC. A new key with no PIN takes this one</source>
-            <translation type="unfinished" />
+            <translation>சாவியிலேயே வைக்கப்படுவதால் எந்தக் கணினியிலும் வேலை செய்யும். PIN இல்லாத புதிய சாவி இதை ஏற்கும்</translation>
         </message>
         <message>
             <source>The key flashes. Touch it to link it to this disk, then once more to check</source>
-            <translation type="unfinished" />
+            <translation>சாவி ஒளிரும். இந்த வட்டுடன் இணைக்க அதைத் தொடவும், சரிபார்க்க மீண்டும் ஒருமுறை தொடவும்</translation>
         </message>
         <message>
             <source>A second key kept somewhere safe, in case this one is lost</source>
-            <translation type="unfinished" />
+            <translation>இது தொலைந்தால் பயன்பட, பாதுகாப்பான இடத்தில் வைக்கும் இரண்டாவது சாவி</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -15843,39 +16377,39 @@
         </message>
         <message>
             <source>Key PIN</source>
-            <translation type="unfinished" />
+            <translation>சாவி PIN</translation>
         </message>
         <message>
             <source>Add a backup key</source>
-            <translation type="unfinished" />
+            <translation>காப்புச் சாவியைச் சேர்</translation>
         </message>
         <message>
             <source>Touch your key now</source>
-            <translation type="unfinished" />
+            <translation>இப்போது உங்கள் சாவியைத் தொடவும்</translation>
         </message>
         <message>
             <source>Waiting for the key</source>
-            <translation type="unfinished" />
+            <translation>சாவிக்காகக் காத்திருக்கிறது</translation>
         </message>
         <message>
             <source>A thief who has the PC and has watched you type your PIN</source>
-            <translation type="unfinished" />
+            <translation>கணினியை வைத்திருக்கும், நீங்கள் PIN தட்டச்சு செய்வதைப் பார்த்த திருடர்</translation>
         </message>
         <message>
             <source>Someone who has stolen your key but doesn't know the PIN</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் சாவியைத் திருடியும் PIN தெரியாத ஒருவர்</translation>
         </message>
         <message>
             <source>Guessing on another computer: the key itself counts wrong PINs and locks after 8</source>
-            <translation type="unfinished" />
+            <translation>வேறொரு கணினியில் ஊகித்தல்: சாவியே தவறான PIN-களை எண்ணி, 8 க்குப் பிறகு பூட்டிக்கொள்ளும்</translation>
         </message>
         <message>
             <source>The disk key is sealed with a secret that never leaves the YubiKey. At start-up the PC asks the key to unseal it, and the key only answers after the right PIN and a touch from a real finger.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey ஐ விட்டு ஒருபோதும் வெளியேறாத ரகசியத்தால் வட்டுச் சாவி மூடப்பட்டுள்ளது. தொடக்கத்தில் கணினி அதைத் திறக்கச் சாவியிடம் கேட்கும், சரியான PIN மற்றும் உண்மையான விரலின் தொடுதலுக்குப் பிறகே சாவி பதிலளிக்கும்.</translation>
         </message>
         <message>
             <source>Keep the backup key and recovery key apart from the PC. If someone takes the laptop and its bag, the key in the bag goes with it.</source>
-            <translation type="unfinished" />
+            <translation>காப்புச் சாவியையும் மீட்புச் சாவியையும் கணினியிலிருந்து தனியாக வைக்கவும். மடிக்கணினியையும் அதன் பையையும் யாராவது எடுத்தால், பையில் உள்ள சாவியும் அதனுடன் போய்விடும்.</translation>
         </message>
     </context>
     <context>
@@ -16402,22 +16936,6 @@
             <translation>முந்தைய பதிப்புகள், பாதுகாப்பான பயன்முறை மற்றும் பழுதுபார்ப்புக் கருவிகள். இந்தக் கணினியில் Wild OS இன் நகல் வந்தவுடன் கிடைக்கும்.</translation>
         </message>
         <message>
-            <source>Back up your files</source>
-            <translation>உங்கள் கோப்புகளைக் காப்புப் பிரதி எடு</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files, last done %1 at %2.</source>
-            <translation>மீட்டெடுப்புப் புள்ளிகள் கணினியை மட்டுமே உள்ளடக்கும். காப்புப் பிரதி உங்கள் கோப்புகளை வைத்திருக்கும், கடைசியாக %1 அன்று %2 மணிக்கு செய்யப்பட்டது.</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files.</source>
-            <translation>மீட்டெடுப்புப் புள்ளிகள் கணினியை மட்டுமே உள்ளடக்கும். காப்புப் பிரதி உங்கள் கோப்புகளை வைத்திருக்கும்.</translation>
-        </message>
-        <message>
-            <source>Open Backup</source>
-            <translation>காப்புப் பிரதியைத் திற</translation>
-        </message>
-        <message>
             <source>Restore points stay on this PC, inside the encrypted disk.</source>
             <translation>மீட்டெடுப்புப் புள்ளிகள் இந்தக் கணினியில், குறியாக்கம் செய்யப்பட்ட வட்டுக்குள் இருக்கும்.</translation>
         </message>
@@ -16460,6 +16978,18 @@
         <message>
             <source>Save</source>
             <translation>சேமி</translation>
+        </message>
+        <message>
+            <source>Your own files</source>
+            <translation>உங்கள் சொந்தக் கோப்புகள்</translation>
+        </message>
+        <message>
+            <source>Restore points cover the system only. Rewind and Backup keep earlier versions of your files.</source>
+            <translation>மீட்டெடுப்புப் புள்ளிகள் கணினி அமைப்பை மட்டுமே உள்ளடக்கும். பின்னோக்கு மற்றும் காப்புப் பிரதி உங்கள் கோப்புகளின் முந்தைய பதிப்புகளை வைத்திருக்கும்.</translation>
+        </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>காப்புப் பிரதி மற்றும் பின்னோக்கு</translation>
         </message>
     </context>
     <context>
@@ -16683,223 +17213,223 @@
         <name>ScreenSaverPage</name>
         <message>
             <source>30 seconds</source>
-            <translation type="unfinished">30 வினாடிகள்</translation>
+            <translation>30 வினாடிகள்</translation>
         </message>
         <message>
             <source>1 minute</source>
-            <translation type="unfinished">1 நிமிடம்</translation>
+            <translation>1 நிமிடம்</translation>
         </message>
         <message>
             <source>2 minutes</source>
-            <translation type="unfinished" />
+            <translation>2 நிமிடங்கள்</translation>
         </message>
         <message>
             <source>5 minutes</source>
-            <translation type="unfinished" />
+            <translation>5 நிமிடங்கள்</translation>
         </message>
         <message>
             <source>Slow</source>
-            <translation type="unfinished" />
+            <translation>மெதுவாக</translation>
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished">இயல்பு</translation>
+            <translation>இயல்பு</translation>
         </message>
         <message>
             <source>Fast</source>
-            <translation type="unfinished" />
+            <translation>வேகமாக</translation>
         </message>
         <message>
             <source>Follow the theme</source>
-            <translation type="unfinished" />
+            <translation>தீமைப் பின்பற்று</translation>
         </message>
         <message>
             <source>Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Sunset</source>
-            <translation type="unfinished" />
+            <translation>சூரிய அஸ்தமனம்</translation>
         </message>
         <message>
             <source>Ocean</source>
-            <translation type="unfinished" />
+            <translation>கடல்</translation>
         </message>
         <message>
             <source>Forest</source>
-            <translation type="unfinished" />
+            <translation>காடு</translation>
         </message>
         <message>
             <source>Pictures</source>
-            <translation type="unfinished">படங்கள்</translation>
+            <translation>படங்கள்</translation>
         </message>
         <message>
             <source>All Wild OS wallpapers</source>
-            <translation type="unfinished" />
+            <translation>எல்லா Wild OS வால்பேப்பர்களும்</translation>
         </message>
         <message>
             <source>Only the one in use</source>
-            <translation type="unfinished" />
+            <translation>பயன்பாட்டில் உள்ளது மட்டும்</translation>
         </message>
         <message>
             <source>Change every</source>
-            <translation type="unfinished" />
+            <translation>மாற்றும் இடைவெளி</translation>
         </message>
         <message>
             <source>Clock</source>
-            <translation type="unfinished">கடிகாரம்</translation>
+            <translation>கடிகாரம்</translation>
         </message>
         <message>
             <source>Folder</source>
-            <translation type="unfinished" />
+            <translation>கோப்புறை</translation>
         </message>
         <message>
             <source>Lights up</source>
-            <translation type="unfinished" />
+            <translation>ஒளிரும் விளக்குகள்</translation>
         </message>
         <message>
             <source>Every 20 seconds</source>
-            <translation type="unfinished" />
+            <translation>ஒவ்வொரு 20 வினாடிக்கும்</translation>
         </message>
         <message>
             <source>Every 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>ஒவ்வொரு 30 வினாடிக்கும்</translation>
         </message>
         <message>
             <source>Every minute</source>
-            <translation type="unfinished" />
+            <translation>ஒவ்வொரு நிமிடமும்</translation>
         </message>
         <message>
             <source>Every 2 minutes</source>
-            <translation type="unfinished" />
+            <translation>ஒவ்வொரு 2 நிமிடத்துக்கும்</translation>
         </message>
         <message>
             <source>Every 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>ஒவ்வொரு 5 நிமிடத்துக்கும்</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">ஒருபோதும் இல்லை</translation>
+            <translation>ஒருபோதும் இல்லை</translation>
         </message>
         <message>
             <source>Grid</source>
-            <translation type="unfinished" />
+            <translation>கட்டம்</translation>
         </message>
         <message>
             <source>Colours</source>
-            <translation type="unfinished">நிறங்கள்</translation>
+            <translation>நிறங்கள்</translation>
         </message>
         <message>
             <source>Speed</source>
-            <translation type="unfinished">வேகம்</translation>
+            <translation>வேகம்</translation>
         </message>
         <message>
             <source>Colour</source>
-            <translation type="unfinished">வண்ணம்</translation>
+            <translation>நிறம்</translation>
         </message>
         <message>
             <source>Green</source>
-            <translation type="unfinished">பச்சை</translation>
+            <translation>பச்சை</translation>
         </message>
         <message>
             <source>Theme colour</source>
-            <translation type="unfinished" />
+            <translation>தீம் நிறம்</translation>
         </message>
         <message>
             <source>Amount</source>
-            <translation type="unfinished" />
+            <translation>அளவு</translation>
         </message>
         <message>
             <source>Sparse to dense</source>
-            <translation type="unfinished" />
+            <translation>குறைவான அடர்த்தியிலிருந்து அதிக அடர்த்தி வரை</translation>
         </message>
         <message>
             <source>Rainbow</source>
-            <translation type="unfinished" />
+            <translation>வானவில்</translation>
         </message>
         <message>
             <source>Temperatures</source>
-            <translation type="unfinished" />
+            <translation>வெப்பநிலைகள்</translation>
         </message>
         <message>
             <source>Processor, graphics card and liquid cooler</source>
-            <translation type="unfinished" />
+            <translation>செயலி, வரைகலை அட்டை மற்றும் திரவக் குளிர்விப்பான்</translation>
         </message>
         <message>
             <source>%1 minutes</source>
-            <translation type="unfinished">%1 நிமிடங்கள்</translation>
+            <translation>%1 நிமிடங்கள்</translation>
         </message>
         <message>
             <source>Preview</source>
-            <translation type="unfinished" />
+            <translation>முன்னோட்டம்</translation>
         </message>
         <message>
             <source>Shows the screen saver now, until you press a key or move the mouse</source>
-            <translation type="unfinished" />
+            <translation>ஒரு விசையை அழுத்தும் வரை அல்லது மவுஸை நகர்த்தும் வரை இப்போதே திரைச் சேமிப்பானைக் காட்டும்</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>திரைச் சேமிப்பான்</translation>
         </message>
         <message>
             <source>Shows after a while without using the keyboard or mouse, never over a video or a game</source>
-            <translation type="unfinished" />
+            <translation>விசைப்பலகை அல்லது மவுஸைச் சிறிது நேரம் பயன்படுத்தாதபோது காட்டப்படும், வீடியோ அல்லது கேமின் மேல் ஒருபோதும் இல்லை</translation>
         </message>
         <message>
             <source>On</source>
-            <translation type="unfinished">இயக்கத்தில்</translation>
+            <translation>இயக்கத்தில்</translation>
         </message>
         <message>
             <source>Off</source>
-            <translation type="unfinished">முடக்கத்தில்</translation>
+            <translation>முடக்கத்தில்</translation>
         </message>
         <message>
             <source>Start after</source>
-            <translation type="unfinished" />
+            <translation>இதற்குப் பிறகு தொடங்கு</translation>
         </message>
         <message>
             <source>Ask for my password when I come back</source>
-            <translation type="unfinished" />
+            <translation>நான் திரும்பும்போது என் கடவுச்சொல்லைக் கேள்</translation>
         </message>
         <message>
             <source>The lock screen shows instead of the desktop</source>
-            <translation type="unfinished" />
+            <translation>டெஸ்க்டாப்புக்குப் பதிலாகப் பூட்டுத் திரை காட்டப்படும்</translation>
         </message>
         <message>
             <source>Screen savers</source>
-            <translation type="unfinished" />
+            <translation>திரைச் சேமிப்பான்கள்</translation>
         </message>
         <message>
             <source>No folder chosen yet</source>
-            <translation type="unfinished" />
+            <translation>இன்னும் கோப்புறை தேர்ந்தெடுக்கப்படவில்லை</translation>
         </message>
         <message>
             <source>Change folder</source>
-            <translation type="unfinished" />
+            <translation>கோப்புறையை மாற்று</translation>
         </message>
         <message>
             <source>Choose a folder</source>
-            <translation type="unfinished" />
+            <translation>கோப்புறையைத் தேர்ந்தெடு</translation>
         </message>
         <message>
             <source>Screen and sleep</source>
-            <translation type="unfinished">திரை மற்றும் உறக்கம்</translation>
+            <translation>திரை மற்றும் உறக்கம்</translation>
         </message>
         <message>
             <source>When the screen turns off, which ends the screen saver</source>
-            <translation type="unfinished" />
+            <translation>திரை எப்போது அணையும், அது திரைச் சேமிப்பானை முடிக்கும்</translation>
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">திரைப் பூட்டு</translation>
+            <translation>திரைப் பூட்டு</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished">திரை எப்போது பூட்டப்பட்டுக் கடவுச்சொல்லைக் கேட்கும்</translation>
+            <translation>திரை எப்போது பூட்டப்பட்டு உங்கள் கடவுச்சொல்லைக் கேட்கும்</translation>
         </message>
         <message>
             <source>Choose a folder of pictures</source>
-            <translation type="unfinished" />
+            <translation>படங்களின் கோப்புறையைத் தேர்ந்தெடு</translation>
         </message>
     </context>
     <context>
@@ -17144,6 +17674,13 @@
         </message>
     </context>
     <context>
+        <name>SecurityKeys</name>
+        <message>
+            <source>Wild OS couldn't change your security keys.</source>
+            <translation>Wild OS ஆல் உங்கள் பாதுகாப்புச் சாவிகளை மாற்ற முடியவில்லை.</translation>
+        </message>
+    </context>
+    <context>
         <name>Shortcuts</name>
         <message>
             <source>Desktop</source>
@@ -17291,39 +17828,39 @@
         </message>
         <message>
             <source>Open the Start button's menu</source>
-            <translation type="unfinished" />
+            <translation>தொடக்கப் பொத்தானின் மெனுவைத் திற</translation>
         </message>
         <message>
             <source>Open quick settings</source>
-            <translation type="unfinished" />
+            <translation>விரைவு அமைப்புகளைத் திற</translation>
         </message>
         <message>
             <source>Open the calendar and notifications</source>
-            <translation type="unfinished" />
+            <translation>நாட்காட்டி மற்றும் அறிவிப்புகளைத் திற</translation>
         </message>
         <message>
             <source>Maximise the window, or snap it up</source>
-            <translation type="unfinished" />
+            <translation>சாளரத்தைப் பெரிதாக்கு, அல்லது மேலே பொருத்து</translation>
         </message>
         <message>
             <source>Restore or minimise the window, or snap it down</source>
-            <translation type="unfinished" />
+            <translation>சாளரத்தை மீட்டமை அல்லது சிறிதாக்கு, அல்லது கீழே பொருத்து</translation>
         </message>
         <message>
             <source>Minimise every window but the one in use</source>
-            <translation type="unfinished" />
+            <translation>பயன்பாட்டில் உள்ளதைத் தவிர எல்லாச் சாளரங்களையும் சிறிதாக்கு</translation>
         </message>
         <message>
             <source>Minimise every window</source>
-            <translation type="unfinished" />
+            <translation>எல்லாச் சாளரங்களையும் சிறிதாக்கு</translation>
         </message>
         <message>
             <source>Bring back the minimised windows</source>
-            <translation type="unfinished" />
+            <translation>சிறிதாக்கிய சாளரங்களைத் திரும்பக் கொண்டுவா</translation>
         </message>
         <message>
             <source>Save a screenshot of the whole screen</source>
-            <translation type="unfinished" />
+            <translation>முழுத் திரையின் திரைப்பிடிப்பைச் சேமி</translation>
         </message>
         <message>
             <source>Open notifications</source>
@@ -17645,24 +18182,12 @@
             <translation>பின்</translation>
         </message>
         <message>
-            <source>Signs you in and unlocks the lock screen. Your password still works.</source>
-            <translation>உங்களை உள்நுழைத்துப் பூட்டுத் திரையைத் திறக்கும். உங்கள் கடவுச்சொல்லும் செயல்படும்.</translation>
-        </message>
-        <message>
-            <source>A short number that signs you in and unlocks the lock screen instead of your password</source>
-            <translation>உங்கள் கடவுச்சொல்லுக்குப் பதிலாக உங்களை உள்நுழைத்துப் பூட்டுத் திரையைத் திறக்கும் ஒரு குறுகிய எண்</translation>
-        </message>
-        <message>
             <source>Remove</source>
             <translation>அகற்று</translation>
         </message>
         <message>
             <source>Security key</source>
             <translation>பாதுகாப்பு விசை</translation>
-        </message>
-        <message>
-            <source>Sign in with a USB or NFC key, like a YubiKey</source>
-            <translation>YubiKey போன்ற USB அல்லது NFC விசையுடன் உள்நுழையவும்</translation>
         </message>
         <message>
             <source>Add</source>
@@ -17775,18 +18300,6 @@
         <message>
             <source>Close</source>
             <translation>மூடு</translation>
-        </message>
-        <message>
-            <source>Security keys aren't ready yet</source>
-            <translation>பாதுகாப்பு விசைகள் இன்னும் தயாராக இல்லை</translation>
-        </message>
-        <message>
-            <source>Wild OS can't sign in with a USB or NFC security key yet. Your password, and your fingerprint if you set one up, keep working as they do now.</source>
-            <translation>Wild OS ஆல் USB அல்லது NFC பாதுகாப்பு விசையுடன் இன்னும் உள்நுழைய முடியாது. உங்கள் கடவுச்சொல்லும், அமைத்திருந்தால் உங்கள் கைரேகையும் இப்போது செயல்படுவது போலவே தொடர்ந்து செயல்படும்.</translation>
-        </message>
-        <message>
-            <source>OK</source>
-            <translation>சரி</translation>
         </message>
         <message>
             <source>Open your saved passwords</source>
@@ -17915,6 +18428,78 @@
         <message>
             <source>Unlocks the lock screen. The sign-in screen asks for your password while Advanced protection's "Fingerprint and PIN need your password sometimes" is on.</source>
             <translation>பூட்டுத் திரையைத் திறக்கும். மேம்பட்ட பாதுகாப்பில் "கைரேகைக்கும் PIN-க்கும் சில சமயம் கடவுச்சொல் தேவை" இயக்கத்தில் இருக்கும் வரை உள்நுழைவுத் திரை உங்கள் கடவுச்சொல்லைக் கேட்கும்.</translation>
+        </message>
+        <message>
+            <source>Signs you in, unlocks the lock screen and approves admin prompts. Your password still works.</source>
+            <translation>உங்களை உள்நுழைய வைக்கும், பூட்டுத் திரையைத் திறக்கும், நிர்வாகிக் கோரிக்கைகளை அங்கீகரிக்கும். உங்கள் கடவுச்சொல் இன்னும் வேலை செய்யும்.</translation>
+        </message>
+        <message>
+            <source>A short number that signs you in, unlocks the lock screen and approves admin prompts instead of your password</source>
+            <translation>உங்கள் கடவுச்சொல்லுக்குப் பதிலாக உங்களை உள்நுழைய வைக்கும், பூட்டுத் திரையைத் திறக்கும், நிர்வாகிக் கோரிக்கைகளை அங்கீகரிக்கும் குறுகிய எண்</translation>
+        </message>
+        <message>
+            <source>Sign in with a USB key, like a YubiKey</source>
+            <translation>YubiKey போன்ற USB சாவியுடன் உள்நுழை</translation>
+        </message>
+        <message>
+            <source>Plug in your key, leave the password empty and press Enter, then touch the key. Works at sign-in, the lock screen and admin prompts.</source>
+            <translation>உங்கள் சாவியைச் செருகி, கடவுச்சொல்லைக் காலியாக விட்டு Enter ஐ அழுத்தி, பிறகு சாவியைத் தொடவும். உள்நுழைவு, பூட்டுத் திரை மற்றும் நிர்வாகிக் கோரிக்கைகளில் வேலை செய்யும்.</translation>
+        </message>
+        <message>
+            <source>Security key added</source>
+            <translation>பாதுகாப்புச் சாவி சேர்க்கப்பட்டது</translation>
+        </message>
+        <message>
+            <source>To sign in with %1, plug it in, leave the password empty, press Enter and touch the key. It also gets past USB protection on any port.</source>
+            <translation>%1 உடன் உள்நுழைய, அதைச் செருகி, கடவுச்சொல்லைக் காலியாக விட்டு, Enter ஐ அழுத்தி சாவியைத் தொடவும். எந்தப் போர்ட்டிலும் USB பாதுகாப்பையும் அது கடந்துசெல்லும்.</translation>
+        </message>
+        <message>
+            <source>Security key removed</source>
+            <translation>பாதுகாப்புச் சாவி அகற்றப்பட்டது</translation>
+        </message>
+        <message>
+            <source>%1 no longer signs you in.</source>
+            <translation>%1 இனி உங்களை உள்நுழைய வைக்காது.</translation>
+        </message>
+        <message>
+            <source>The security key was not removed</source>
+            <translation>பாதுகாப்புச் சாவி அகற்றப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>Add a security key</source>
+            <translation>பாதுகாப்புச் சாவியைச் சேர்</translation>
+        </message>
+        <message>
+            <source>Touch your security key now. It blinks while it waits.</source>
+            <translation>இப்போது உங்கள் பாதுகாப்புச் சாவியைத் தொடவும். காத்திருக்கும்போது அது ஒளிரும்.</translation>
+        </message>
+        <message>
+            <source>Your key is plugged in. Select Add, approve with your password, then touch the key when it blinks.</source>
+            <translation>உங்கள் சாவி செருகப்பட்டுள்ளது. சேர் என்பதைத் தேர்ந்தெடுத்து, உங்கள் கடவுச்சொல்லால் அங்கீகரித்து, சாவி ஒளிரும்போது அதைத் தொடவும்.</translation>
+        </message>
+        <message>
+            <source>Plug your security key into any USB port. A YubiKey or any FIDO2 key works.</source>
+            <translation>உங்கள் பாதுகாப்புச் சாவியை எந்த USB போர்ட்டிலும் செருகவும். YubiKey அல்லது எந்த FIDO2 சாவியும் வேலை செய்யும்.</translation>
+        </message>
+        <message>
+            <source>Your password, PIN and fingerprint keep working. A key that is lost can be removed here.</source>
+            <translation>உங்கள் கடவுச்சொல், PIN மற்றும் கைரேகை தொடர்ந்து வேலை செய்யும். தொலைந்த சாவியை இங்கே அகற்றலாம்.</translation>
+        </message>
+        <message>
+            <source>Your security keys</source>
+            <translation>உங்கள் பாதுகாப்புச் சாவிகள்</translation>
+        </message>
+        <message>
+            <source>Each one signs you in on its own. Remove any you no longer have; your password always works.</source>
+            <translation>ஒவ்வொன்றும் தனியாகவே உங்களை உள்நுழைய வைக்கும். இனி உங்களிடம் இல்லாதவற்றை அகற்றவும்; உங்கள் கடவுச்சொல் எப்போதும் வேலை செய்யும்.</translation>
+        </message>
+        <message>
+            <source>Added %1</source>
+            <translation>%1 சேர்க்கப்பட்டது</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1 ஐ அகற்று</translation>
         </message>
     </context>
     <context>
@@ -18188,31 +18773,31 @@
         </message>
         <message>
             <source>Left channel</source>
-            <translation type="unfinished" />
+            <translation>இடது சேனல்</translation>
         </message>
         <message>
             <source>Balance for the left speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>இடது ஸ்பீக்கர் அல்லது இயர்பட்டுக்கான சமநிலை</translation>
         </message>
         <message>
             <source>Right channel</source>
-            <translation type="unfinished" />
+            <translation>வலது சேனல்</translation>
         </message>
         <message>
             <source>Balance for the right speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>வலது ஸ்பீக்கர் அல்லது இயர்பட்டுக்கான சமநிலை</translation>
         </message>
         <message>
             <source>Show media controls with the volume</source>
-            <translation type="unfinished" />
+            <translation>ஒலியளவுடன் மீடியா கட்டுப்பாடுகளைக் காட்டு</translation>
         </message>
         <message>
             <source>When you change the volume while something is playing, show what is playing above the volume bar</source>
-            <translation type="unfinished" />
+            <translation>ஏதாவது இயங்கும்போது ஒலியளவை மாற்றினால், ஒலியளவுப் பட்டையின் மேல் என்ன இயங்குகிறது என்பதைக் காட்டு</translation>
         </message>
         <message>
             <source>Input volume</source>
-            <translation type="unfinished" />
+            <translation>உள்ளீட்டு ஒலியளவு</translation>
         </message>
     </context>
     <context>
@@ -18498,35 +19083,35 @@
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">அகற்று</translation>
+            <translation>அகற்று</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished" />
+            <translation>%1 ஐ அகற்று</translation>
         </message>
         <message>
             <source>Apps that offer to start with Wild OS appear here, each with a switch. Add an app to start one yourself.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS உடன் தொடங்க முன்வரும் பயன்பாடுகள் இங்கே தோன்றும், ஒவ்வொன்றுக்கும் ஒரு சுவிட்ச் உண்டு. நீங்களே ஒன்றைத் தொடங்க வைக்க பயன்பாட்டைச் சேர்க்கவும்.</translation>
         </message>
         <message>
             <source>Add an app</source>
-            <translation type="unfinished">பயன்பாட்டைச் சேர்</translation>
+            <translation>பயன்பாட்டைச் சேர்</translation>
         </message>
         <message>
             <source>Add an app to start when you sign in</source>
-            <translation type="unfinished" />
+            <translation>நீங்கள் உள்நுழையும்போது தொடங்க ஒரு பயன்பாட்டைச் சேர்</translation>
         </message>
         <message>
             <source>Search apps</source>
-            <translation type="unfinished">பயன்பாடுகளைத் தேடு</translation>
+            <translation>பயன்பாடுகளைத் தேடு</translation>
         </message>
         <message>
             <source>No apps match</source>
-            <translation type="unfinished">பொருந்தும் பயன்பாடுகள் இல்லை</translation>
+            <translation>எந்தப் பயன்பாடும் பொருந்தவில்லை</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished">ரத்துசெய்</translation>
+            <translation>ரத்துசெய்</translation>
         </message>
     </context>
     <context>
@@ -18781,23 +19366,23 @@
         </message>
         <message>
             <source>%1, %2 free</source>
-            <translation type="unfinished" />
+            <translation>%1, %2 காலி</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>பேனா மற்றும் தொடுதல்</translation>
         </message>
         <message>
             <source>Touch</source>
-            <translation type="unfinished">தொடு</translation>
+            <translation>தொடுதல்</translation>
         </message>
         <message>
             <source>Pen</source>
-            <translation type="unfinished" />
+            <translation>பேனா</translation>
         </message>
         <message>
             <source>No pen or touch input</source>
-            <translation type="unfinished" />
+            <translation>பேனா அல்லது தொடு உள்ளீடு இல்லை</translation>
         </message>
     </context>
     <context>
@@ -19330,11 +19915,11 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>தட்டச்சு முறைகள்</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>சீனம், ஜப்பானியம், கொரியன், வங்காளம், இந்தி, வியட்நாமியம் மற்றும் பல</translation>
         </message>
     </context>
     <context>
@@ -19667,7 +20252,7 @@
         </message>
         <message>
             <source>Scrolling speed</source>
-            <translation type="unfinished" />
+            <translation>உருட்டும் வேகம்</translation>
         </message>
     </context>
     <context>
@@ -19721,51 +20306,51 @@
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>ஒரு தட்டச்சு முறைக்குப் பதிவிறக்கம் தேவை</translation>
         </message>
         <message>
             <source>This takes a minute.</source>
-            <translation type="unfinished">இதற்கு ஒரு நிமிடம் ஆகும்.</translation>
+            <translation>இதற்கு ஒரு நிமிடம் ஆகும்.</translation>
         </message>
         <message>
             <source>Wild OS downloads it once, then Windows key + Space switches to it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS இதை ஒருமுறை பதிவிறக்கும், பிறகு Windows விசை + Space அதற்கு மாற்றும்.</translation>
         </message>
         <message>
             <source>Download</source>
-            <translation type="unfinished">பதிவிறக்கு</translation>
+            <translation>பதிவிறக்கு</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>தட்டச்சு முறைகள்</translation>
         </message>
         <message>
             <source>For languages typed on the English keys. Add one and Windows key + Space switches to it, like any keyboard layout.</source>
-            <translation type="unfinished" />
+            <translation>ஆங்கில விசைகளில் தட்டச்சு செய்யப்படும் மொழிகளுக்கு. ஒன்றைச் சேர்த்தால், எந்த விசைப்பலகை அமைப்பையும் போல Windows விசை + Space அதற்கு மாற்றும்.</translation>
         </message>
         <message>
             <source>Added</source>
-            <translation type="unfinished" />
+            <translation>சேர்க்கப்பட்டது</translation>
         </message>
         <message>
             <source>Needs a download</source>
-            <translation type="unfinished" />
+            <translation>பதிவிறக்கம் தேவை</translation>
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">அகற்று</translation>
+            <translation>அகற்று</translation>
         </message>
         <message>
             <source>Add</source>
-            <translation type="unfinished">சேர்</translation>
+            <translation>சேர்</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished" />
+            <translation>%1 ஐ அகற்று</translation>
         </message>
         <message>
             <source>Add %1</source>
-            <translation type="unfinished" />
+            <translation>%1 ஐச் சேர்</translation>
         </message>
     </context>
     <context>
@@ -20307,94 +20892,94 @@
         </message>
         <message>
             <source>Updates are paused</source>
-            <translation type="unfinished" />
+            <translation>புதுப்பிப்புகள் இடைநிறுத்தப்பட்டுள்ளன</translation>
         </message>
         <message>
             <source>Updates will resume on %1.</source>
-            <translation type="unfinished" />
+            <translation>புதுப்பிப்புகள் %1 அன்று மீண்டும் தொடங்கும்.</translation>
         </message>
         <message>
             <source>Resume updates</source>
-            <translation type="unfinished" />
+            <translation>புதுப்பிப்புகளை மீண்டும் தொடங்கு</translation>
         </message>
         <message>
             <source>Pause updates</source>
-            <translation type="unfinished" />
+            <translation>புதுப்பிப்புகளை இடைநிறுத்து</translation>
         </message>
         <message>
             <source>Paused until %1</source>
-            <translation type="unfinished" />
+            <translation>%1 வரை இடைநிறுத்தப்பட்டது</translation>
         </message>
         <message>
             <source>Stop checking for and installing updates for a while</source>
-            <translation type="unfinished" />
+            <translation>சிறிது காலம் புதுப்பிப்புகளைச் சரிபார்ப்பதையும் நிறுவுவதையும் நிறுத்து</translation>
         </message>
         <message>
             <source>Pause for 1 week</source>
-            <translation type="unfinished" />
+            <translation>1 வாரத்துக்கு இடைநிறுத்து</translation>
         </message>
         <message numerus="yes">
             <source>Pause for %n weeks</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n வாரத்துக்கு இடைநிறுத்து</numerusform>
+                <numerusform>%n வாரங்களுக்கு இடைநிறுத்து</numerusform>
             </translation>
         </message>
         <message>
             <source>Install updates automatically</source>
-            <translation type="unfinished" />
+            <translation>புதுப்பிப்புகளைத் தானாக நிறுவு</translation>
         </message>
         <message>
             <source>Wild OS updates download and install in the background. You only choose when to restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS புதுப்பிப்புகள் பின்னணியில் பதிவிறங்கி நிறுவப்படும். எப்போது மறுதொடக்கம் செய்வது என்பதை மட்டும் நீங்கள் தேர்ந்தெடுக்கலாம்.</translation>
         </message>
         <message>
             <source>Wild OS finds updates and waits for you to install them.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS புதுப்பிப்புகளைக் கண்டறிந்து, நீங்கள் நிறுவும் வரை காத்திருக்கும்.</translation>
         </message>
         <message>
             <source>Active hours</source>
-            <translation type="unfinished" />
+            <translation>செயல்பாட்டு நேரம்</translation>
         </message>
         <message>
             <source>Wild OS won't restart for updates between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>%1 முதல் %2 வரை புதுப்பிப்புகளுக்காக Wild OS மறுதொடக்கம் செய்யாது.</translation>
         </message>
         <message>
             <source>Set from when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>நீங்கள் இந்தக் கணினியைப் பயன்படுத்தும் நேரத்திலிருந்து அமைக்கப்பட்டது.</translation>
         </message>
         <message>
             <source>These change once Wild OS learns when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>நீங்கள் இந்தக் கணினியை எப்போது பயன்படுத்துகிறீர்கள் என்று Wild OS அறிந்ததும் இவை மாறும்.</translation>
         </message>
         <message>
             <source>Adjust active hours</source>
-            <translation type="unfinished" />
+            <translation>செயல்பாட்டு நேரத்தைச் சரிசெய்</translation>
         </message>
         <message>
             <source>Automatically</source>
-            <translation type="unfinished">தானாக</translation>
+            <translation>தானாக</translation>
         </message>
         <message>
             <source>Manually</source>
-            <translation type="unfinished" />
+            <translation>கைமுறையாக</translation>
         </message>
         <message>
             <source>Start and end time</source>
-            <translation type="unfinished" />
+            <translation>தொடக்க மற்றும் முடிவு நேரம்</translation>
         </message>
         <message>
             <source>Start time</source>
-            <translation type="unfinished" />
+            <translation>தொடக்க நேரம்</translation>
         </message>
         <message>
             <source>to</source>
-            <translation type="unfinished" />
+            <translation>முதல்</translation>
         </message>
         <message>
             <source>End time</source>
-            <translation type="unfinished" />
+            <translation>முடிவு நேரம்</translation>
         </message>
     </context>
     <context>
@@ -20549,7 +21134,7 @@
         </message>
         <message>
             <source>Something already installed on this PC is in the way of the updates. The technical details below name it.</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினியில் ஏற்கெனவே நிறுவப்பட்ட ஏதோ ஒன்று புதுப்பிப்புகளுக்குத் தடையாக உள்ளது. கீழே உள்ள தொழில்நுட்ப விவரங்கள் அதன் பெயரைக் காட்டும்.</translation>
         </message>
     </context>
     <context>
@@ -20859,7 +21444,7 @@
         <name>WindowsGames</name>
         <message>
             <source>Windows drive</source>
-            <translation type="unfinished" />
+            <translation>Windows டிரைவ்</translation>
         </message>
         <message>
             <source>Drive</source>
@@ -20867,7 +21452,7 @@
         </message>
         <message>
             <source>%1 (%2 GB)</source>
-            <translation type="unfinished" />
+            <translation>%1 (%2 GB)</translation>
         </message>
         <message>
             <source>The setting could not be changed.</source>
@@ -20875,23 +21460,23 @@
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>முதலில் Store இலிருந்து Steam ஐ நிறுவி ஒருமுறை திறக்கவும்.</translation>
         </message>
         <message>
             <source>The download did not match what Wild OS expects, so it was not used. Try again later.</source>
-            <translation type="unfinished" />
+            <translation>பதிவிறக்கம் Wild OS எதிர்பார்ப்பதுடன் பொருந்தவில்லை, எனவே அது பயன்படுத்தப்படவில்லை. பிறகு மீண்டும் முயலவும்.</translation>
         </message>
         <message>
             <source>Wild OS Proton could not be downloaded. Check you're online and try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Proton ஐப் பதிவிறக்க முடியவில்லை. நீங்கள் ஆன்லைனில் உள்ளீர்களா எனச் சரிபார்த்து மீண்டும் முயலவும்.</translation>
         </message>
         <message>
             <source>Windows left this drive hibernated, because Fast Startup is on. In Windows, open Control Panel, Power Options, "Choose what the power buttons do", untick "Turn on fast startup" and shut down. Then try again.</source>
-            <translation type="unfinished" />
+            <translation>Fast Startup இயக்கத்தில் இருப்பதால் Windows இந்த டிரைவை உறக்கநிலையில் விட்டுள்ளது. Windows இல் Control Panel, Power Options, "Choose what the power buttons do" ஐத் திறந்து, "Turn on fast startup" இன் தேர்வை நீக்கி, கணினியை அணைக்கவும். பிறகு மீண்டும் முயலவும்.</translation>
         </message>
         <message>
             <source>Windows did not shut down cleanly last time. Start Windows, shut it down normally, then try again.</source>
-            <translation type="unfinished" />
+            <translation>கடந்த முறை Windows சரியாக அணைக்கப்படவில்லை. Windows ஐத் தொடங்கி, வழக்கம்போல் அணைத்து, பிறகு மீண்டும் முயலவும்.</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
@@ -20899,42 +21484,42 @@
         </message>
         <message>
             <source>The drive could not be set up.</source>
-            <translation type="unfinished" />
+            <translation>டிரைவை அமைக்க முடியவில்லை.</translation>
         </message>
         <message>
             <source>The drive could not be changed.</source>
-            <translation type="unfinished" />
+            <translation>டிரைவை மாற்ற முடியவில்லை.</translation>
         </message>
     </context>
     <context>
         <name>WindowsGamesSection</name>
         <message>
             <source>Windows games</source>
-            <translation type="unfinished" />
+            <translation>Windows கேம்கள்</translation>
         </message>
         <message>
             <source>Wild OS Proton</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Proton</translation>
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>முதலில் Store இலிருந்து Steam ஐ நிறுவி ஒருமுறை திறக்கவும்.</translation>
         </message>
         <message>
             <source>Setting it up…</source>
-            <translation type="unfinished" />
+            <translation>அமைக்கிறது…</translation>
         </message>
         <message>
             <source>Downloading… %1%</source>
-            <translation type="unfinished" />
+            <translation>பதிவிறக்குகிறது… %1%</translation>
         </message>
         <message>
             <source>Installed. Mods load, games start with a current Microsoft C++ runtime, and HDR works on an HDR screen, with nothing to type in Steam.</source>
-            <translation type="unfinished" />
+            <translation>நிறுவப்பட்டது. மாட்கள் ஏற்றப்படும், கேம்கள் தற்போதைய Microsoft C++ இயக்கநேரத்துடன் தொடங்கும், HDR திரையில் HDR வேலை செய்யும், Steam இல் எதையும் தட்டச்சு செய்ய வேண்டியதில்லை.</translation>
         </message>
         <message>
             <source>Runs Windows games the way they run on Windows: mods load, HDR works on an HDR screen, and known problems are fixed for you. A %1 MB download.</source>
-            <translation type="unfinished" />
+            <translation>Windows கேம்களை Windows இல் இயங்குவது போலவே இயக்கும்: மாட்கள் ஏற்றப்படும், HDR திரையில் HDR வேலை செய்யும், அறியப்பட்ட சிக்கல்கள் உங்களுக்காகச் சரிசெய்யப்படும். %1 MB பதிவிறக்கம்.</translation>
         </message>
         <message>
             <source>Installed</source>
@@ -20942,19 +21527,19 @@
         </message>
         <message>
             <source>Install</source>
-            <translation type="unfinished" />
+            <translation>நிறுவு</translation>
         </message>
         <message>
             <source>Use it for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>எல்லா Windows கேம்களுக்கும் இதைப் பயன்படுத்து</translation>
         </message>
         <message>
             <source>Steam picks this up once you close it.</source>
-            <translation type="unfinished" />
+            <translation>நீங்கள் Steam ஐ மூடியதும் அது இதை ஏற்கும்.</translation>
         </message>
         <message>
             <source>Steam runs every Windows game with Wild OS Proton unless you choose another in a game's Properties.</source>
-            <translation type="unfinished" />
+            <translation>ஒரு கேமின் Properties இல் வேறொன்றைத் தேர்ந்தெடுக்காவிட்டால், Steam ஒவ்வொரு Windows கேமையும் Wild OS Proton உடன் இயக்கும்.</translation>
         </message>
         <message>
             <source>On</source>
@@ -20966,46 +21551,46 @@
         </message>
         <message>
             <source>Use Wild OS Proton for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>எல்லா Windows கேம்களுக்கும் Wild OS Proton ஐப் பயன்படுத்து</translation>
         </message>
         <message>
             <source>HDR in games</source>
-            <translation type="unfinished" />
+            <translation>கேம்களில் HDR</translation>
         </message>
         <message>
             <source>While HDR is on in Display, games that support it can use it. Turn HDR on in the game's own settings too.</source>
-            <translation type="unfinished" />
+            <translation>காட்சியில் HDR இயக்கத்தில் இருக்கும்போது, அதை ஆதரிக்கும் கேம்கள் அதைப் பயன்படுத்தலாம். கேமின் சொந்த அமைப்புகளிலும் HDR ஐ இயக்கவும்.</translation>
         </message>
         <message>
             <source>Games installed in Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows இல் நிறுவப்பட்ட கேம்கள்</translation>
         </message>
         <message>
             <source>Steam plays the games on these drives without copying them, with their Windows settings and saves. Games you install or remove in Windows show up here the next time you sign in.</source>
-            <translation type="unfinished" />
+            <translation>இந்த டிரைவ்களில் உள்ள கேம்களை Steam நகலெடுக்காமல், அவற்றின் Windows அமைப்புகள் மற்றும் சேமிப்புகளுடன் இயக்கும். Windows இல் நீங்கள் நிறுவும் அல்லது அகற்றும் கேம்கள் அடுத்த முறை நீங்கள் உள்நுழையும்போது இங்கே தோன்றும்.</translation>
         </message>
         <message>
             <source>Not used for games.</source>
-            <translation type="unfinished" />
+            <translation>கேம்களுக்குப் பயன்படுத்தப்படவில்லை.</translation>
         </message>
         <message>
             <source>No Steam games installed on it.</source>
-            <translation type="unfinished" />
+            <translation>இதில் Steam கேம்கள் எதுவும் நிறுவப்படவில்லை.</translation>
         </message>
         <message numerus="yes">
             <source>%n game(s) in Steam</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Steam இல் %n கேம்</numerusform>
+                <numerusform>Steam இல் %n கேம்கள்</numerusform>
             </translation>
         </message>
         <message>
             <source>Stop using</source>
-            <translation type="unfinished" />
+            <translation>பயன்படுத்துவதை நிறுத்து</translation>
         </message>
         <message>
             <source>Use for games</source>
-            <translation type="unfinished" />
+            <translation>கேம்களுக்குப் பயன்படுத்து</translation>
         </message>
     </context>
     <context>
@@ -21707,51 +22292,51 @@
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>Intel உள்ளமைந்த வரைகலை</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>வரைகலை அட்டை</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows க்கான வரைகலை</translation>
         </message>
         <message>
             <source>Off. Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>முடக்கத்தில். Windows செயலியைக் கொண்டு வரைகிறது.</translation>
         </message>
         <message>
             <source>Windows gets it after this PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினி மறுதொடக்கம் செய்த பிறகு Windows இதைப் பெறும்.</translation>
         </message>
         <message>
             <source>Windows has a share of the built-in graphics.</source>
-            <translation type="unfinished" />
+            <translation>உள்ளமைந்த வரைகலையில் ஒரு பங்கு Windows இடம் உள்ளது.</translation>
         </message>
         <message>
             <source>Windows has the %1. Wild OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>%1 Windows இடம் உள்ளது. இதற்கிடையில் Wild OS அதைப் பயன்படுத்த முடியாது, மேலும் Windows வட்டில் சேமிப்பதற்குப் பதிலாக அணைந்துவிடும்.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>எந்த Windows பயன்பாடும் திறந்திருக்காதபோது, அடுத்த முறை தொடங்கும்போது Windows உள்ளமைந்த வரைகலையில் ஒரு பங்கைப் பெறும்.</translation>
         </message>
         <message>
             <source>Windows gets the %1 when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>எந்த Windows பயன்பாடும் திறந்திருக்காதபோது, அடுத்த முறை தொடங்கும்போது Windows %1 ஐப் பெறும்.</translation>
         </message>
         <message>
             <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினியில் எதுவும் தானாகப் பகிரப்படுவதில்லை. Windows க்குக் கொடுக்க, Wild OS பயன்படுத்தாத வரைகலைச் சாதனத்தைத் தேர்ந்தெடுக்கவும்.</translation>
         </message>
         <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினியில் Windows பகிரக்கூடிய வரைகலை இல்லை, எனவே Windows செயலியைக் கொண்டு வரைகிறது.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>Windows க்கு %1 ஐக் கொடு</translation>
         </message>
     </context>
     <context>

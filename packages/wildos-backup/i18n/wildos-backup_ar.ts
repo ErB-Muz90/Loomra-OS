@@ -912,6 +912,21 @@
         </message>
     </context>
     <context>
+        <name>RewindCli</name>
+        <message>
+            <source>There is already something called %1 there.</source>
+            <translation>يوجد بالفعل عنصر باسم %1 هناك.</translation>
+        </message>
+        <message>
+            <source>Couldn't write to %1.</source>
+            <translation>تعذرت الكتابة إلى %1.</translation>
+        </message>
+        <message>
+            <source>%1 isn't in that backup.</source>
+            <translation>%1 غير موجود في تلك النسخة الاحتياطية.</translation>
+        </message>
+    </context>
+    <context>
         <name>Runner</name>
         <message>
             <source>The backup drive isn't plugged in.</source>
@@ -1239,6 +1254,14 @@
         <message>
             <source>Settings</source>
             <translation>الإعدادات</translation>
+        </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>إغلاق التنقل</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>فتح التنقل</translation>
         </message>
     </context>
     <context>

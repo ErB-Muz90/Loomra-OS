@@ -91,6 +91,10 @@
             <source>Approve on your phone</source>
             <translation>Aprobați pe telefon</translation>
         </message>
+        <message>
+            <source>Touch your security key.</source>
+            <translation>Atingeți cheia de securitate.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -710,6 +714,22 @@
         <message>
             <source>No</source>
             <translation>Nu</translation>
+        </message>
+        <message>
+            <source>Your password or PIN (%1)</source>
+            <translation>Parola sau PIN-ul dvs. (%1)</translation>
+        </message>
+        <message>
+            <source>Password or PIN for %1</source>
+            <translation>Parola sau PIN-ul pentru %1</translation>
+        </message>
+        <message>
+            <source>Administrator password or PIN (%1)</source>
+            <translation>Parola sau PIN-ul de administrator (%1)</translation>
+        </message>
+        <message>
+            <source>Or plug in your security key, leave this empty and select Yes.</source>
+            <translation>Sau conectați cheia de securitate, lăsați acest câmp gol și selectați Da.</translation>
         </message>
     </context>
     <context>

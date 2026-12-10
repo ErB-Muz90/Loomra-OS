@@ -91,6 +91,10 @@
             <source>Approve on your phone</source>
             <translation>Telefonunuzda onaylayın</translation>
         </message>
+        <message>
+            <source>Touch your security key.</source>
+            <translation>Güvenlik anahtarınıza dokunun.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -708,6 +712,22 @@
         <message>
             <source>No</source>
             <translation>Hayır</translation>
+        </message>
+        <message>
+            <source>Your password or PIN (%1)</source>
+            <translation>Parolanız veya PIN'iniz (%1)</translation>
+        </message>
+        <message>
+            <source>Password or PIN for %1</source>
+            <translation>%1 için parola veya PIN</translation>
+        </message>
+        <message>
+            <source>Administrator password or PIN (%1)</source>
+            <translation>Yönetici parolası veya PIN (%1)</translation>
+        </message>
+        <message>
+            <source>Or plug in your security key, leave this empty and select Yes.</source>
+            <translation>Ya da güvenlik anahtarınızı takın, burayı boş bırakın ve Evet'i seçin.</translation>
         </message>
     </context>
     <context>

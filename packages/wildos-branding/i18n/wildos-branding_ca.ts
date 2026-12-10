@@ -242,13 +242,6 @@
         </message>
     </context>
     <context>
-        <name>AppTile</name>
-        <message>
-            <source>Folder %1</source>
-            <translation>Carpeta %1</translation>
-        </message>
-    </context>
-    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -747,9 +740,6 @@
         </message>
     </context>
     <context>
-        <name>EncryptedChip</name>
-    </context>
-    <context>
         <name>Flyout</name>
         <message>
             <source>Or drag a window to a screen edge.</source>
@@ -1097,12 +1087,61 @@
             <source>More keyboard settings</source>
             <translation>Més opcions del teclat</translation>
         </message>
-    </context>
-    <context>
-        <name>FolderView</name>
         <message>
-            <source>Folder name</source>
-            <translation>Nom de la carpeta</translation>
+            <source>just now</source>
+            <translation>ara mateix</translation>
+        </message>
+        <message>
+            <source>1 min ago</source>
+            <translation>fa 1 min</translation>
+        </message>
+        <message>
+            <source>%1 min ago</source>
+            <translation>fa %1 min</translation>
+        </message>
+        <message>
+            <source>1 hr ago</source>
+            <translation>fa 1 h</translation>
+        </message>
+        <message>
+            <source>%1 hr ago</source>
+            <translation>fa %1 h</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>ahir</translation>
+        </message>
+        <message>
+            <source>%1 days ago</source>
+            <translation>fa %1 dies</translation>
+        </message>
+        <message>
+            <source>%1%, charging</source>
+            <translation>%1%, s'està carregant</translation>
+        </message>
+        <message>
+            <source>Phone settings</source>
+            <translation>Configuració del telèfon</translation>
+        </message>
+        <message>
+            <source>Hotspot</source>
+            <translation>Punt d'accés</translation>
+        </message>
+        <message>
+            <source>Ring</source>
+            <translation>Fes sonar</translation>
+        </message>
+        <message>
+            <source>From your phone</source>
+            <translation>Del teu telèfon</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Obre a Fitxers</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Les actualitzacions estan en pausa</translation>
         </message>
     </context>
     <context>
@@ -1508,6 +1547,10 @@
             <source>Power</source>
             <translation>Energia</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>Toca la clau de seguretat</translation>
+        </message>
     </context>
     <context>
         <name>Logout</name>
@@ -1710,6 +1753,10 @@
             <source>Sign in with</source>
             <translation>Inicia la sessió amb</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>Toca la clau de seguretat</translation>
+        </message>
     </context>
     <context>
         <name>MainBlock</name>
@@ -1806,6 +1853,37 @@
         <message>
             <source>Pause</source>
             <translation>Posa en pausa</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Reprodueix</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>Pista següent</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaFlyout</name>
+        <message>
+            <source>Now playing</source>
+            <translation>S'està reproduint</translation>
+        </message>
+        <message>
+            <source>Untitled</source>
+            <translation>Sense títol</translation>
+        </message>
+        <message>
+            <source>Nothing playing</source>
+            <translation>No s'està reproduint res</translation>
+        </message>
+        <message>
+            <source>Previous track</source>
+            <translation>Pista anterior</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Pausa</translation>
         </message>
         <message>
             <source>Play</source>
@@ -1973,10 +2051,6 @@
     <context>
         <name>NotificationsCard</name>
         <message>
-            <source>Turn off notifications from %1</source>
-            <translation>Desactiva les notificacions de %1</translation>
-        </message>
-        <message>
             <source>Notification settings</source>
             <translation>Configuració de les notificacions</translation>
         </message>
@@ -2015,6 +2089,61 @@
         <message>
             <source>New notifications from your apps will appear here.</source>
             <translation>Aquí apareixeran les notificacions noves de les teves aplicacions.</translation>
+        </message>
+    </context>
+    <context>
+        <name>OpenMeteoReport</name>
+        <message>
+            <source>Clear</source>
+            <translation>Serè</translation>
+        </message>
+        <message>
+            <source>Mostly clear</source>
+            <translation>Majoritàriament serè</translation>
+        </message>
+        <message>
+            <source>Partly cloudy</source>
+            <translation>Parcialment ennuvolat</translation>
+        </message>
+        <message>
+            <source>Cloudy</source>
+            <translation>Ennuvolat</translation>
+        </message>
+        <message>
+            <source>Fog</source>
+            <translation>Boira</translation>
+        </message>
+        <message>
+            <source>Drizzle</source>
+            <translation>Plugim</translation>
+        </message>
+        <message>
+            <source>Freezing rain</source>
+            <translation>Pluja gelada</translation>
+        </message>
+        <message>
+            <source>Light rain</source>
+            <translation>Pluja feble</translation>
+        </message>
+        <message>
+            <source>Rain</source>
+            <translation>Pluja</translation>
+        </message>
+        <message>
+            <source>Light snow</source>
+            <translation>Neu feble</translation>
+        </message>
+        <message>
+            <source>Snow</source>
+            <translation>Neu</translation>
+        </message>
+        <message>
+            <source>Thunderstorms</source>
+            <translation>Tempestes</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Avui</translation>
         </message>
     </context>
     <context>
@@ -2090,6 +2219,14 @@
         <message>
             <source>Best performance</source>
             <translation>Màxim rendiment</translation>
+        </message>
+        <message>
+            <source>Camera on</source>
+            <translation>Càmera activada</translation>
+        </message>
+        <message>
+            <source>Camera off</source>
+            <translation>Càmera desactivada</translation>
         </message>
     </context>
     <context>
@@ -2212,6 +2349,17 @@
         <message>
             <source>Use the arrow keys to pick a zone, then press Enter.</source>
             <translation>Fes servir les tecles de fletxa per triar una zona i després prem Retorn.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PinnedArea</name>
+        <message>
+            <source>Folder</source>
+            <translation>Carpeta</translation>
+        </message>
+        <message>
+            <source>Folder name</source>
+            <translation>Nom de la carpeta</translation>
         </message>
     </context>
     <context>
@@ -2451,6 +2599,13 @@
         </message>
     </context>
     <context>
+        <name>Splash</name>
+        <message>
+            <source>Welcome</source>
+            <translation>Benvinguda</translation>
+        </message>
+    </context>
+    <context>
         <name>StartButton</name>
         <message>
             <source>Start</source>
@@ -2546,6 +2701,17 @@
         <message>
             <source>Shut down</source>
             <translation>Apaga</translation>
+        </message>
+    </context>
+    <context>
+        <name>StartingCard</name>
+        <message>
+            <source>Starting %1</source>
+            <translation>S'està iniciant %1</translation>
+        </message>
+        <message>
+            <source>Starting</source>
+            <translation>S'està iniciant</translation>
         </message>
     </context>
     <context>
@@ -2925,6 +3091,17 @@
         </message>
     </context>
     <context>
+        <name>VietnamPlaces</name>
+        <message>
+            <source>before July 2025</source>
+            <translation>abans de juliol de 2025</translation>
+        </message>
+        <message>
+            <source>Vietnam</source>
+            <translation>Vietnam</translation>
+        </message>
+    </context>
+    <context>
         <name>VpnPage</name>
         <message>
             <source>Connected</source>
@@ -3039,6 +3216,14 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>No s'ha trobat cap lloc. Comprova l'ortografia o prova amb una població més gran propera.</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>S'està cercant al mapa</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>Aquest lloc encara no és al mapa. Prova amb el seu districte o província.</translation>
         </message>
     </context>
     <context>
@@ -3182,6 +3367,14 @@
         <message>
             <source>Network settings</source>
             <translation>Configuració de la xarxa</translation>
+        </message>
+        <message>
+            <source>Asking your phone to share its connection</source>
+            <translation>S'està demanant al telèfon que comparteixi la connexió</translation>
+        </message>
+        <message>
+            <source>Instant hotspot, no password needed</source>
+            <translation>Punt d'accés instantani, sense contrasenya</translation>
         </message>
     </context>
     <context>
@@ -4519,6 +4712,94 @@
         <message>
             <source>To switch, press Windows key + Space</source>
             <translation>Per canviar, premeu la tecla Windows + Espai</translation>
+        </message>
+        <message>
+            <source>Turn off notifications from %1</source>
+            <translation>Desactiva les notificacions de %1</translation>
+        </message>
+        <message>
+            <source>Notification settings</source>
+            <translation>Configuració de les notificacions</translation>
+        </message>
+        <message>
+            <source>Downloading %1</source>
+            <translation>S'està baixant %1</translation>
+        </message>
+        <message>
+            <source>Setting up %1</source>
+            <translation>S'està configurant %1</translation>
+        </message>
+        <message>
+            <source>%1's installer is asking something</source>
+            <translation>L'instal·lador de %1 et pregunta una cosa</translation>
+        </message>
+        <message>
+            <source>%1 needs your password to carry on</source>
+            <translation>%1 necessita la contrasenya per continuar</translation>
+        </message>
+        <message>
+            <source>Installing %1</source>
+            <translation>S'està instal·lant %1</translation>
+        </message>
+        <message>
+            <source>Waiting for you. Click to show.</source>
+            <translation>S'està esperant la teva resposta. Fes clic per mostrar-ho.</translation>
+        </message>
+        <message>
+            <source>%1. Click to show.</source>
+            <translation>%1. Fes clic per mostrar-ho.</translation>
+        </message>
+        <message>
+            <source>Click to show.</source>
+            <translation>Fes clic per mostrar-ho.</translation>
+        </message>
+        <message>
+            <source>Installs</source>
+            <translation>Instal·lacions</translation>
+        </message>
+        <message>
+            <source>No phone linked</source>
+            <translation>Cap telèfon vinculat</translation>
+        </message>
+        <message>
+            <source>%1, not connected</source>
+            <translation>%1, no connectat</translation>
+        </message>
+        <message>
+            <source>%1, %2% battery</source>
+            <translation>%1, %2% de bateria</translation>
+        </message>
+        <message>
+            <source>%1, connected</source>
+            <translation>%1, connectat</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Telèfon</translation>
+        </message>
+        <message>
+            <source>Desktop %1</source>
+            <translation>Escriptori %1</translation>
+        </message>
+        <message>
+            <source>New desktop</source>
+            <translation>Escriptori nou</translation>
+        </message>
+        <message>
+            <source>Move to</source>
+            <translation>Mou a</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>Les actualitzacions es reprendran el %1.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Les actualitzacions estan en pausa</translation>
+        </message>
+        <message>
+            <source>Wild OS updates install by themselves. You can keep working.</source>
+            <translation>Les actualitzacions de Wild OS s'instal·len soles. Pots continuar treballant.</translation>
         </message>
     </context>
     <context>

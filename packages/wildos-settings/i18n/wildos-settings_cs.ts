@@ -137,87 +137,87 @@
         </message>
         <message>
             <source>Graphics card</source>
-            <translation type="unfinished" />
+            <translation>Grafická karta</translation>
         </message>
         <message>
             <source>Storage</source>
-            <translation type="unfinished">Úložiště</translation>
+            <translation>Úložiště</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>Pero a dotykové ovládání</translation>
         </message>
         <message>
             <source>Installed on</source>
-            <translation type="unfinished" />
+            <translation>Datum instalace</translation>
         </message>
         <message>
             <source>Version %1</source>
-            <translation type="unfinished" />
+            <translation>Verze %1</translation>
         </message>
         <message>
             <source>Wild OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS je svobodný a open source. Můžete ho volně používat, sdílet a upravovat podle podmínek jeho licencí.</translation>
         </message>
         <message>
             <source>Licence terms</source>
-            <translation type="unfinished" />
+            <translation>Licenční podmínky</translation>
         </message>
         <message>
             <source>Open source licences</source>
-            <translation type="unfinished" />
+            <translation>Open source licence</translation>
         </message>
         <message>
             <source>Related</source>
-            <translation type="unfinished" />
+            <translation>Související</translation>
         </message>
         <message>
             <source>Devices</source>
-            <translation type="unfinished">Zařízení</translation>
+            <translation>Zařízení</translation>
         </message>
         <message>
             <source>Everything inside and plugged into this PC, and its drivers</source>
-            <translation type="unfinished" />
+            <translation>Vše uvnitř tohoto počítače a vše k němu připojené, včetně ovladačů</translation>
         </message>
         <message>
             <source>Recovery</source>
-            <translation type="unfinished">Obnovení</translation>
+            <translation>Obnovení</translation>
         </message>
         <message>
             <source>Restore points, going back and resetting this PC</source>
-            <translation type="unfinished" />
+            <translation>Body obnovení, návrat zpět a resetování tohoto počítače</translation>
         </message>
         <message>
             <source>Support</source>
-            <translation type="unfinished" />
+            <translation>Podpora</translation>
         </message>
         <message>
             <source>Get help</source>
-            <translation type="unfinished" />
+            <translation>Získat pomoc</translation>
         </message>
         <message>
             <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation type="unfinished" />
+            <translation>Návody k používání a opravám Wild OS na help.wildos.io</translation>
         </message>
         <message>
             <source>Report a problem</source>
-            <translation type="unfinished">Nahlásit problém</translation>
+            <translation>Nahlásit problém</translation>
         </message>
         <message>
             <source>Tell us what went wrong so it can be fixed</source>
-            <translation type="unfinished" />
+            <translation>Řekněte nám, co se pokazilo, abychom to mohli opravit</translation>
         </message>
         <message>
             <source>Wild OS website</source>
-            <translation type="unfinished" />
+            <translation>Web Wild OS</translation>
         </message>
         <message>
             <source>Source code</source>
-            <translation type="unfinished" />
+            <translation>Zdrojový kód</translation>
         </message>
         <message>
             <source>Read it, build it or take part on GitHub</source>
-            <translation type="unfinished" />
+            <translation>Čtěte ho, sestavte ho nebo se zapojte na GitHubu</translation>
         </message>
     </context>
     <context>
@@ -585,11 +585,11 @@
         </message>
         <message>
             <source>Shake to find the pointer</source>
-            <translation type="unfinished" />
+            <translation>Najít ukazatel zatřesením</translation>
         </message>
         <message>
             <source>Shaking the mouse makes the pointer bigger for a moment</source>
-            <translation type="unfinished" />
+            <translation>Zatřesením myší se ukazatel na chvíli zvětší</translation>
         </message>
     </context>
     <context>
@@ -1068,11 +1068,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>Slabý</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>Průměrný</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -1080,59 +1080,59 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Velmi silný</translation>
         </message>
         <message>
             <source>Your disk isn't encrypted, so anyone who takes this PC can read everything on it.</source>
-            <translation type="unfinished" />
+            <translation>Disk není zašifrovaný, takže kdokoli, kdo tento počítač vezme, si na něm může přečíst všechno.</translation>
         </message>
         <message>
             <source>Your disk opens by itself when the PC is switched on. Adding a PIN means it doesn't.</source>
-            <translation type="unfinished" />
+            <translation>Disk se při zapnutí počítače odemkne sám. Přidáním PINu se to změní.</translation>
         </message>
         <message>
             <source>Your disk is encrypted and opens with a password. While the PC is asleep, though, the key stays in memory, so only the lock screen stands in the way. A few minutes of set-up closes that gap.</source>
-            <translation type="unfinished" />
+            <translation>Disk je zašifrovaný a odemyká se heslem. Když ale počítač spí, klíč zůstává v paměti, takže v cestě stojí jen zamykací obrazovka. Pár minut nastavování tuto mezeru uzavře.</translation>
         </message>
         <message>
             <source>Secure Boot is off, so someone with this PC could change how it starts and catch your password the next time you type it.</source>
-            <translation type="unfinished" />
+            <translation>Zabezpečené spuštění je vypnuté, takže někdo s tímto počítačem by mohl změnit, jak se spouští, a zachytit vaše heslo, až ho příště zadáte.</translation>
         </message>
         <message>
             <source>Your disk opens with a password alone. A YubiKey or the TPM chip with a PIN limits guessing, so a short PIN is enough and a copied disk is no use.</source>
-            <translation type="unfinished" />
+            <translation>Disk se odemyká jen heslem. YubiKey nebo čip TPM s PINem omezí hádání, takže stačí krátký PIN a zkopírovaný disk je k ničemu.</translation>
         </message>
         <message>
             <source>A PC left asleep keeps its key in memory. Letting it go cold after a while means a lost PC soon needs your PIN again.</source>
-            <translation type="unfinished" />
+            <translation>Počítač ponechaný v režimu spánku drží klíč v paměti. Když ho po chvíli necháte vychladnout, ztracený počítač bude brzy znovu potřebovat váš PIN.</translation>
         </message>
         <message>
             <source>Add a second YubiKey and keep it somewhere safe, in case you lose the first.</source>
-            <translation type="unfinished" />
+            <translation>Přidejte druhý YubiKey a uložte ho na bezpečné místo pro případ, že ztratíte první.</translation>
         </message>
         <message>
             <source>This PC has everything Protect this PC can set up.</source>
-            <translation type="unfinished" />
+            <translation>Tento počítač má vše, co dokáže Ochrana tohoto počítače nastavit.</translation>
         </message>
         <message>
             <source>How strong is this PC?</source>
-            <translation type="unfinished" />
+            <translation>Jak silný je tento počítač?</translation>
         </message>
         <message>
             <source>If someone else got hold of it while it was switched off</source>
-            <translation type="unfinished" />
+            <translation>Kdyby ho někdo jiný získal, když byl vypnutý</translation>
         </message>
         <message>
             <source>Start guided set-up</source>
-            <translation type="unfinished" />
+            <translation>Spustit průvodce nastavením</translation>
         </message>
         <message>
             <source>Test going cold</source>
-            <translation type="unfinished" />
+            <translation>Vyzkoušet vychladnutí</translation>
         </message>
         <message>
             <source>What each level means</source>
-            <translation type="unfinished" />
+            <translation>Co jednotlivé úrovně znamenají</translation>
         </message>
     </context>
     <context>
@@ -1179,31 +1179,31 @@
         </message>
         <message>
             <source>Updating the start-up settings</source>
-            <translation type="unfinished" />
+            <translation>Aktualizace nastavení spouštění</translation>
         </message>
         <message>
             <source>Installing Easy Anti-Cheat from Epic</source>
-            <translation type="unfinished" />
+            <translation>Instalace Easy Anti-Cheat od Epicu</translation>
         </message>
         <message>
             <source>Updating the start-up files. This takes a minute or two.</source>
-            <translation type="unfinished" />
+            <translation>Aktualizace spouštěcích souborů. Trvá to minutu nebo dvě.</translation>
         </message>
         <message>
             <source>The setting could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Nastavení se nepodařilo změnit. Viz /var/log/wildos/anticheat.log.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be downloaded from Epic. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat se nepodařilo stáhnout od Epicu. Zkontrolujte připojení k internetu a zkuste to znovu.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be installed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat se nepodařilo nainstalovat. Viz /var/log/wildos/anticheat.log.</translation>
         </message>
         <message>
             <source>The start-up settings could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Nastavení spouštění se nepodařilo změnit. Viz /var/log/wildos/anticheat.log.</translation>
         </message>
     </context>
     <context>
@@ -1970,111 +1970,111 @@
         </message>
         <message>
             <source>If you see %1 or %2, set it to %3 too. Wild OS needs it to start.</source>
-            <translation type="unfinished" />
+            <translation>Pokud uvidíte %1 nebo %2, nastavte je také na %3. Wild OS to ke spuštění potřebuje.</translation>
         </message>
         <message>
             <source>The start-up settings were not changed</source>
-            <translation type="unfinished" />
+            <translation>Nastavení spouštění nebylo změněno</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat was not installed</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat nebyl nainstalován</translation>
         </message>
         <message>
             <source>The setting was not changed</source>
-            <translation type="unfinished" />
+            <translation>Nastavení nebylo změněno</translation>
         </message>
         <message>
             <source>This PC's TPM is the older version 1.2. Some firmware can switch it to 2.0. If yours cannot, these games will not start on this PC.</source>
-            <translation type="unfinished" />
+            <translation>TPM tohoto počítače je starší verze 1.2. Některý firmware ho umí přepnout na 2.0. Pokud to ten váš neumí, tyto hry na tomto počítači nepoběží.</translation>
         </message>
         <message>
             <source>Version 1.2</source>
-            <translation type="unfinished" />
+            <translation>Verze 1.2</translation>
         </message>
         <message>
             <source>Game checks</source>
-            <translation type="unfinished" />
+            <translation>Kontroly her</translation>
         </message>
         <message>
             <source>Anti-cheat can look at the game it protects.</source>
-            <translation type="unfinished" />
+            <translation>Anti-cheat se může dívat na hru, kterou chrání.</translation>
         </message>
         <message>
             <source>Set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>Nastaveno. Dokončete restartováním počítače.</translation>
         </message>
         <message>
             <source>Wild OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS brání programům, aby se navzájem sledovaly, a anti-cheat hru sledovat musí. Toto programu dovolí sledovat ty, které sám spustil, stejně jako v Debianu a Ubuntu.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat service</source>
-            <translation type="unfinished" />
+            <translation>Služba Easy Anti-Cheat</translation>
         </message>
         <message>
             <source>Installed from Epic, for every game that uses it.</source>
-            <translation type="unfinished" />
+            <translation>Nainstalováno od Epicu pro všechny hry, které ji používají.</translation>
         </message>
         <message>
             <source>Installed, but your account is not allowed to use it yet. Wild OS can sort that.</source>
-            <translation type="unfinished" />
+            <translation>Nainstalováno, ale váš účet ji zatím nemůže používat. Wild OS to umí vyřešit.</translation>
         </message>
         <message>
             <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Wild OS can install it now.</source>
-            <translation type="unfinished" />
+            <translation>Hry ji instalují od Epicu při prvním spuštění. Bez ní skončí s neočekávanou chybou. Wild OS ji může nainstalovat hned.</translation>
         </message>
         <message>
             <source>Installed</source>
-            <translation type="unfinished">Nainstalováno</translation>
+            <translation>Nainstalováno</translation>
         </message>
         <message>
             <source>Not allowed yet</source>
-            <translation type="unfinished" />
+            <translation>Zatím nepovoleno</translation>
         </message>
         <message>
             <source>Not installed</source>
-            <translation type="unfinished">Nenainstalováno</translation>
+            <translation>Nenainstalováno</translation>
         </message>
         <message>
             <source>Start-up settings</source>
-            <translation type="unfinished" />
+            <translation>Nastavení spouštění</translation>
         </message>
         <message>
             <source>Wild OS sets these up once everything above is done.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS je nastaví, jakmile bude vše výše hotové.</translation>
         </message>
         <message>
             <source>The settings Easy Anti-Cheat checks when the PC starts, as Epic sets them up for Debian.</source>
-            <translation type="unfinished" />
+            <translation>Nastavení, která Easy Anti-Cheat kontroluje při spuštění počítače, jak je Epic nastavuje pro Debian.</translation>
         </message>
         <message>
             <source>Last step</source>
-            <translation type="unfinished" />
+            <translation>Poslední krok</translation>
         </message>
         <message>
             <source>Restart the PC to finish setting it up.</source>
-            <translation type="unfinished" />
+            <translation>Nastavení dokončete restartováním počítače.</translation>
         </message>
         <message>
             <source>Wild OS can change this setting for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS může toto nastavení změnit za vás. Vyžaduje to restart.</translation>
         </message>
         <message>
             <source>One is Easy Anti-Cheat's own service, which Wild OS can install for you. The others are below.</source>
-            <translation type="unfinished" />
+            <translation>Jednou z nich je vlastní služba Easy Anti-Cheat, kterou za vás může Wild OS nainstalovat. Ostatní jsou níže.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat's own service is missing. Wild OS can install it for you from Epic.</source>
-            <translation type="unfinished" />
+            <translation>Chybí vlastní služba Easy Anti-Cheat. Wild OS ji za vás může nainstalovat od Epicu.</translation>
         </message>
         <message>
             <source>The start-up settings are set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>Nastavení spouštění je hotové. Dokončete restartováním počítače.</translation>
         </message>
         <message>
             <source>Wild OS can change the start-up settings for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS může nastavení spouštění změnit za vás. Vyžaduje to restart.</translation>
         </message>
     </context>
     <context>
@@ -2787,51 +2787,51 @@
         </message>
         <message>
             <source>Ask me every time</source>
-            <translation type="unfinished" />
+            <translation>Pokaždé se zeptat</translation>
         </message>
         <message>
             <source>Open device to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>Otevřít zařízení a zobrazit soubory (Soubory)</translation>
         </message>
         <message>
             <source>Open folder to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>Otevřít složku a zobrazit soubory (Soubory)</translation>
         </message>
         <message>
             <source>Import photos and videos</source>
-            <translation type="unfinished" />
+            <translation>Importovat fotky a videa</translation>
         </message>
         <message>
             <source>Take no action</source>
-            <translation type="unfinished" />
+            <translation>Nic nedělat</translation>
         </message>
         <message>
             <source>Choose what happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>Vyberte, co se stane, když připojíte disk, paměťovou kartu nebo telefon</translation>
         </message>
         <message>
             <source>Choose AutoPlay defaults</source>
-            <translation type="unfinished" />
+            <translation>Výchozí nastavení Automatického přehrávání</translation>
         </message>
         <message>
             <source>Removable drive</source>
-            <translation type="unfinished" />
+            <translation>Vyměnitelný disk</translation>
         </message>
         <message>
             <source>Memory card</source>
-            <translation type="unfinished">Paměťová karta</translation>
+            <translation>Paměťová karta</translation>
         </message>
         <message>
             <source>Phone or camera</source>
-            <translation type="unfinished">Telefon nebo fotoaparát</translation>
+            <translation>Telefon nebo fotoaparát</translation>
         </message>
         <message>
             <source>Ready in Files</source>
-            <translation type="unfinished" />
+            <translation>Připraveno v aplikaci Soubory</translation>
         </message>
         <message>
             <source>It's ready in Files without a click</source>
-            <translation type="unfinished" />
+            <translation>Je připraveno v aplikaci Soubory bez kliknutí</translation>
         </message>
     </context>
     <context>
@@ -2855,6 +2855,156 @@
         <message>
             <source>Pictures (*.jpg *.jpeg *.png *.webp)</source>
             <translation>Obrázky (*.jpg *.jpeg *.png *.webp)</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewind</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Něco se pokazilo. Nic nebylo změněno.</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewindPage</name>
+        <message>
+            <source>Today only</source>
+            <translation>Jen dnes</translation>
+        </message>
+        <message>
+            <source>1 day back</source>
+            <translation>1 den zpět</translation>
+        </message>
+        <message>
+            <source>%1 days back</source>
+            <translation>%1 dní zpět</translation>
+        </message>
+        <message>
+            <source>%1 weeks back</source>
+            <translation>%1 týdnů zpět</translation>
+        </message>
+        <message>
+            <source>%1 months back</source>
+            <translation>%1 měsíců zpět</translation>
+        </message>
+        <message>
+            <source>%1 years back</source>
+            <translation>%1 let zpět</translation>
+        </message>
+        <message>
+            <source>Install Backup from the Store to keep copies on another drive</source>
+            <translation>Chcete-li uchovávat kopie na jiné jednotce, nainstalujte Zálohování ze Store</translation>
+        </message>
+        <message>
+            <source>Not set up yet</source>
+            <translation>Zatím nenastaveno</translation>
+        </message>
+        <message>
+            <source>Last backed up %1</source>
+            <translation>Poslední záloha %1</translation>
+        </message>
+        <message>
+            <source>No backup yet</source>
+            <translation>Zatím žádná záloha</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Nic nebylo změněno</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Návrat v čase</translation>
+        </message>
+        <message>
+            <source>Keeps earlier versions of your files on this PC</source>
+            <translation>Uchovává starší verze vašich souborů v tomto počítači</translation>
+        </message>
+        <message>
+            <source>This PC's disk can't keep versions, so Rewind uses your backups only</source>
+            <translation>Disk tohoto počítače neumí uchovávat verze, takže Návrat v čase používá jen vaše zálohy</translation>
+        </message>
+        <message>
+            <source>Save a version</source>
+            <translation>Ukládat verzi</translation>
+        </message>
+        <message>
+            <source>Every hour</source>
+            <translation>Každou hodinu</translation>
+        </message>
+        <message>
+            <source>Every 15 minutes</source>
+            <translation>Každých 15 minut</translation>
+        </message>
+        <message>
+            <source>Once a day</source>
+            <translation>Jednou denně</translation>
+        </message>
+        <message>
+            <source>Space for earlier versions</source>
+            <translation>Místo pro starší verze</translation>
+        </message>
+        <message>
+            <source>The oldest go first when it fills up</source>
+            <translation>Když se zaplní, nejstarší jdou pryč jako první</translation>
+        </message>
+        <message>
+            <source>Up to %1 GB</source>
+            <translation>Až %1 GB</translation>
+        </message>
+        <message>
+            <source>Backup drive</source>
+            <translation>Zálohovací jednotka</translation>
+        </message>
+        <message>
+            <source>Open Backup</source>
+            <translation>Otevřít Zálohování</translation>
+        </message>
+        <message>
+            <source>How far back you can go</source>
+            <translation>Jak daleko se můžete vrátit</translation>
+        </message>
+        <message>
+            <source>On this PC</source>
+            <translation>V tomto počítači</translation>
+        </message>
+        <message>
+            <source>%1 of %2 GB</source>
+            <translation>%1 z %2 GB</translation>
+        </message>
+        <message>
+            <source>The first version is saved within the hour</source>
+            <translation>První verze se uloží do hodiny</translation>
+        </message>
+        <message>
+            <source>Rewind is off</source>
+            <translation>Návrat v čase je vypnutý</translation>
+        </message>
+        <message>
+            <source>On the drive</source>
+            <translation>Na jednotce</translation>
+        </message>
+        <message>
+            <source>%1 isn't plugged in, so this is as it was last seen</source>
+            <translation>%1 není připojený, takže je zobrazen stav, kdy byl naposledy viděn</translation>
+        </message>
+        <message>
+            <source>The drive</source>
+            <translation>Jednotka</translation>
+        </message>
+        <message>
+            <source>No backup drive</source>
+            <translation>Žádná zálohovací jednotka</translation>
+        </message>
+        <message>
+            <source>%1% of the drive used</source>
+            <translation>Využito %1 % jednotky</translation>
+        </message>
+        <message>
+            <source>No backups yet</source>
+            <translation>Zatím žádné zálohy</translation>
+        </message>
+        <message>
+            <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
+            <translation>V aplikaci Soubory klikněte pravým tlačítkem na soubor a zvolte Návrat v čase, nebo zvolte Návrat v čase na panelu příkazů a uvidíte složku tak, jak vypadala.</translation>
         </message>
     </context>
     <context>
@@ -4392,11 +4542,11 @@
         <name>EdgeWidgetsPage</name>
         <message>
             <source>Show widgets</source>
-            <translation type="unfinished" />
+            <translation>Zobrazit widgety</translation>
         </message>
         <message>
             <source>Clock, weather, your calendar and live readings in stacks along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>Hodiny, počasí, váš kalendář a živé údaje ve sloupcích podél okrajů obrazovky</translation>
         </message>
         <message>
             <source>On</source>
@@ -4408,55 +4558,55 @@
         </message>
         <message>
             <source>Choose widgets</source>
-            <translation type="unfinished" />
+            <translation>Vybrat widgety</translation>
         </message>
         <message>
             <source>Drag widgets onto any edge, move them between edges or take them away. You can also right-click the desktop and choose Edit widgets.</source>
-            <translation type="unfinished" />
+            <translation>Přetáhněte widgety na libovolný okraj, přesouvejte je mezi okraji nebo je odeberte. Můžete také kliknout pravým tlačítkem na plochu a zvolit Upravit widgety.</translation>
         </message>
         <message>
             <source>Edit widgets</source>
-            <translation type="unfinished" />
+            <translation>Upravit widgety</translation>
         </message>
         <message>
             <source>Look and place</source>
-            <translation type="unfinished" />
+            <translation>Vzhled a umístění</translation>
         </message>
         <message>
             <source>Style</source>
-            <translation type="unfinished" />
+            <translation>Styl</translation>
         </message>
         <message>
             <source>Cards sit on a backing plate like the rest of Wild OS; bare widgets sit straight on the wallpaper</source>
-            <translation type="unfinished" />
+            <translation>Karty leží na podkladu jako zbytek Wild OS, holé widgety leží přímo na tapetě</translation>
         </message>
         <message>
             <source>Cards</source>
-            <translation type="unfinished" />
+            <translation>Karty</translation>
         </message>
         <message>
             <source>Bare</source>
-            <translation type="unfinished" />
+            <translation>Holé</translation>
         </message>
         <message>
             <source>Windows and widgets</source>
-            <translation type="unfinished" />
+            <translation>Okna a widgety</translation>
         </message>
         <message>
             <source>Windows can go over the widgets, or stop at them so the widgets always show</source>
-            <translation type="unfinished" />
+            <translation>Okna mohou widgety překrývat, nebo se u nich zastavit, aby byly widgety vždy vidět</translation>
         </message>
         <message>
             <source>Windows cover them</source>
-            <translation type="unfinished" />
+            <translation>Okna je překrývají</translation>
         </message>
         <message>
             <source>Windows stop at them</source>
-            <translation type="unfinished" />
+            <translation>Okna se u nich zastaví</translation>
         </message>
         <message>
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
-            <translation type="unfinished" />
+            <translation>Údaje pocházejí z tohoto počítače a z vlastních aplikací Wild OS. Online jde jen Počasí, aby stáhlo předpověď pro místo, které zadáte.</translation>
         </message>
     </context>
     <context>
@@ -6075,11 +6225,11 @@
         <name>GameOverlaySection</name>
         <message>
             <source>Performance overlay</source>
-            <translation type="unfinished" />
+            <translation>Překryvná vrstva výkonu</translation>
         </message>
         <message>
             <source>Show a performance overlay in games</source>
-            <translation type="unfinished">Zobrazovat ve hrách překryvnou vrstvu s výkonem</translation>
+            <translation>Zobrazovat ve hrách překryvnou vrstvu výkonu</translation>
         </message>
         <message>
             <source>Turning it off…</source>
@@ -6087,15 +6237,15 @@
         </message>
         <message>
             <source>Downloading the overlay…</source>
-            <translation type="unfinished">Stahování překryvné vrstvy…</translation>
+            <translation>Stahování překryvné vrstvy…</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation type="unfinished" />
+            <translation>Snímková frekvence, doba snímku a údaje procesoru a grafiky ve hrách pro Vulkan a Proton. Nejdřív nainstalujte Steam ze Store.</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
-            <translation type="unfinished" />
+            <translation>Snímková frekvence, doba snímku a údaje procesoru a grafiky ve hrách pro Vulkan a Proton.</translation>
         </message>
         <message>
             <source>On</source>
@@ -6107,19 +6257,19 @@
         </message>
         <message>
             <source>Detail</source>
-            <translation type="unfinished" />
+            <translation>Podrobnosti</translation>
         </message>
         <message>
             <source>How much the overlay shows when a game starts.</source>
-            <translation type="unfinished" />
+            <translation>Kolik toho překryvná vrstva ukáže po spuštění hry.</translation>
         </message>
         <message>
             <source>Frame rate</source>
-            <translation type="unfinished" />
+            <translation>Snímková frekvence</translation>
         </message>
         <message>
             <source>Bar</source>
-            <translation type="unfinished" />
+            <translation>Pruh</translation>
         </message>
         <message>
             <source>Standard</source>
@@ -6127,19 +6277,19 @@
         </message>
         <message>
             <source>Detailed</source>
-            <translation type="unfinished" />
+            <translation>Podrobné</translation>
         </message>
         <message>
             <source>Corner</source>
-            <translation type="unfinished" />
+            <translation>Roh</translation>
         </message>
         <message>
             <source>Where it sits on screen.</source>
-            <translation type="unfinished" />
+            <translation>Kde je na obrazovce umístěná.</translation>
         </message>
         <message>
             <source>Top left</source>
-            <translation type="unfinished" />
+            <translation>Vlevo nahoře</translation>
         </message>
         <message>
             <source>Top right</source>
@@ -6147,7 +6297,7 @@
         </message>
         <message>
             <source>Bottom left</source>
-            <translation type="unfinished" />
+            <translation>Vlevo dole</translation>
         </message>
         <message>
             <source>Bottom right</source>
@@ -6155,11 +6305,11 @@
         </message>
         <message>
             <source>Transparency</source>
-            <translation type="unfinished" />
+            <translation>Průhlednost</translation>
         </message>
         <message>
             <source>How much of the game shows through the panel.</source>
-            <translation type="unfinished" />
+            <translation>Kolik hry je přes panel vidět.</translation>
         </message>
         <message>
             <source>%1%</source>
@@ -6167,15 +6317,15 @@
         </message>
         <message>
             <source>Frame rate cap</source>
-            <translation type="unfinished" />
+            <translation>Omezení snímkové frekvence</translation>
         </message>
         <message>
             <source>Holds games at this rate to keep the PC cooler and quieter.</source>
-            <translation type="unfinished" />
+            <translation>Drží hry na této frekvenci, aby byl počítač chladnější a tišší.</translation>
         </message>
         <message>
             <source>%1 FPS</source>
-            <translation type="unfinished" />
+            <translation>%1 FPS</translation>
         </message>
         <message>
             <source>Keys</source>
@@ -6183,51 +6333,51 @@
         </message>
         <message>
             <source>Change the overlay without leaving the game.</source>
-            <translation type="unfinished" />
+            <translation>Měňte překryvnou vrstvu, aniž byste opustili hru.</translation>
         </message>
         <message>
             <source>Show keys</source>
-            <translation type="unfinished" />
+            <translation>Zobrazit klávesy</translation>
         </message>
         <message>
             <source> plus </source>
-            <translation type="unfinished" />
+            <translation> plus </translation>
         </message>
         <message>
             <source>Show or hide the overlay</source>
-            <translation type="unfinished" />
+            <translation>Zobrazit nebo skrýt překryvnou vrstvu</translation>
         </message>
         <message>
             <source>Right Shift</source>
-            <translation type="unfinished" />
+            <translation>Pravý Shift</translation>
         </message>
         <message>
             <source>Move it to another corner</source>
-            <translation type="unfinished" />
+            <translation>Přesunout ji do jiného rohu</translation>
         </message>
         <message>
             <source>Switch between detail levels</source>
-            <translation type="unfinished" />
+            <translation>Přepínat mezi úrovněmi podrobností</translation>
         </message>
         <message>
             <source>Turn the frame rate cap on or off</source>
-            <translation type="unfinished" />
+            <translation>Zapnout nebo vypnout omezení snímkové frekvence</translation>
         </message>
         <message>
             <source>Left Shift</source>
-            <translation type="unfinished" />
+            <translation>Levý Shift</translation>
         </message>
         <message>
             <source>Start or stop logging to a file</source>
-            <translation type="unfinished" />
+            <translation>Spustit nebo zastavit zápis do souboru</translation>
         </message>
         <message>
             <source>Reload the settings</source>
-            <translation type="unfinished" />
+            <translation>Znovu načíst nastavení</translation>
         </message>
         <message>
             <source>While a game is running</source>
-            <translation type="unfinished" />
+            <translation>Když běží hra</translation>
         </message>
     </context>
     <context>
@@ -6416,67 +6566,67 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%1 z %2</translation>
         </message>
         <message>
             <source>%1 of %2 files</source>
-            <translation type="unfinished" />
+            <translation>%1 z %2 souborů</translation>
         </message>
         <message>
             <source>Download the driver</source>
-            <translation type="unfinished" />
+            <translation>Stáhnout ovladač</translation>
         </message>
         <message>
             <source>Check the download</source>
-            <translation type="unfinished" />
+            <translation>Zkontrolovat stažený soubor</translation>
         </message>
         <message>
             <source>Build it for this PC</source>
-            <translation type="unfinished" />
+            <translation>Sestavit ho pro tento počítač</translation>
         </message>
         <message>
             <source>Sign it for Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Podepsat ho pro Zabezpečené spuštění</translation>
         </message>
         <message>
             <source>Set it to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>Nastavit ho ke spouštění s počítačem</translation>
         </message>
         <message>
             <source>Remove NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>Odebrat ovladač NVIDIA</translation>
         </message>
         <message>
             <source>Set the open driver to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>Nastavit open source ovladač ke spouštění s počítačem</translation>
         </message>
         <message>
             <source>The long step. About 5 minutes on most PCs.</source>
-            <translation type="unfinished" />
+            <translation>Dlouhý krok. Na většině počítačů asi 5 minut.</translation>
         </message>
         <message>
             <source>Taking out the driver installed now first.</source>
-            <translation type="unfinished" />
+            <translation>Nejdřív se odebírá nyní nainstalovaný ovladač.</translation>
         </message>
         <message>
             <source>Updating the start-up files.</source>
-            <translation type="unfinished" />
+            <translation>Aktualizace spouštěcích souborů.</translation>
         </message>
         <message>
             <source>Updating Store apps for the new driver.</source>
-            <translation type="unfinished" />
+            <translation>Aktualizace aplikací ze Store pro nový ovladač.</translation>
         </message>
         <message>
             <source>Not needed, Secure Boot is off.</source>
-            <translation type="unfinished" />
+            <translation>Není potřeba, Zabezpečené spuštění je vypnuté.</translation>
         </message>
         <message>
             <source>Not needed again, this PC already trusts its key.</source>
-            <translation type="unfinished" />
+            <translation>Znovu není potřeba, tento počítač už jeho klíči důvěřuje.</translation>
         </message>
         <message>
             <source>Your PC asks for a code at the next restart.</source>
-            <translation type="unfinished" />
+            <translation>Počítač si při příštím restartu vyžádá kód.</translation>
         </message>
     </context>
     <context>
@@ -6603,31 +6753,31 @@
         </message>
         <message>
             <source>Going back to the open driver</source>
-            <translation type="unfinished" />
+            <translation>Návrat k open source ovladači</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver, version %1</source>
-            <translation type="unfinished" />
+            <translation>Instalace ovladače NVIDIA verze %1</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>Instalace ovladače NVIDIA</translation>
         </message>
         <message>
             <source>Step %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>Krok %1 z %2</translation>
         </message>
         <message>
             <source>Save your work while this runs. Once it finishes, apps may not open until the PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>Během toho si uložte práci. Po dokončení se aplikace nemusí otevřít, dokud počítač nerestartujete.</translation>
         </message>
         <message>
             <source>Hide details</source>
-            <translation type="unfinished">Skrýt podrobnosti</translation>
+            <translation>Skrýt podrobnosti</translation>
         </message>
         <message>
             <source>Show details</source>
-            <translation type="unfinished" />
+            <translation>Zobrazit podrobnosti</translation>
         </message>
     </context>
     <context>
@@ -8897,7 +9047,7 @@
         </message>
         <message>
             <source>On whenever on battery</source>
-            <translation type="unfinished" />
+            <translation>Zapnuto vždy na baterii</translation>
         </message>
     </context>
     <context>
@@ -9176,83 +9326,83 @@
         </message>
         <message>
             <source>Chinese (Simplified, Pinyin)</source>
-            <translation type="unfinished" />
+            <translation>Čínština (zjednodušená, pinyin)</translation>
         </message>
         <message>
             <source>Chinese (Traditional, Zhuyin)</source>
-            <translation type="unfinished" />
+            <translation>Čínština (tradiční, zhuyin)</translation>
         </message>
         <message>
             <source>Japanese</source>
-            <translation type="unfinished" />
+            <translation>Japonština</translation>
         </message>
         <message>
             <source>Korean</source>
-            <translation type="unfinished" />
+            <translation>Korejština</translation>
         </message>
         <message>
             <source>Bangla (Avro Phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Bengálština (fonetická Avro)</translation>
         </message>
         <message>
             <source>Hindi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Hindština (fonetická)</translation>
         </message>
         <message>
             <source>Marathi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Maráthština (fonetická)</translation>
         </message>
         <message>
             <source>Tamil (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Tamilština (fonetická)</translation>
         </message>
         <message>
             <source>Telugu (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Telugština (fonetická)</translation>
         </message>
         <message>
             <source>Letters add the accents: aa for â, s after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>Diakritiku přidávají písmena: aa pro â, s za samohláskou pro čárku</translation>
         </message>
         <message>
             <source>Numbers add the accents: a6 for â, 1 after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>Diakritiku přidávají čísla: a6 pro â, 1 za samohláskou pro čárku</translation>
         </message>
         <message>
             <source>Type a word's Pinyin, then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>Napište slovo v pinyinu a pak vyberte jeho znaky</translation>
         </message>
         <message>
             <source>Type Zhuyin (Bopomofo), then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>Napište zhuyin (bopomofo) a pak vyberte jeho znaky</translation>
         </message>
         <message>
             <source>Type in romaji for hiragana, with kanji to pick from</source>
-            <translation type="unfinished" />
+            <translation>Pište v romaji pro hiraganu, s výběrem kanji</translation>
         </message>
         <message>
             <source>Hangul on the standard two-set (Dubeolsik) layout</source>
-            <translation type="unfinished" />
+            <translation>Hangul ve standardním dvousadovém rozložení (Dubeolsik)</translation>
         </message>
         <message>
             <source>Type Bangla in English letters as it sounds: ami becomes আমি</source>
-            <translation type="unfinished" />
+            <translation>Pište bengálsky latinkou podle výslovnosti: z ami vznikne আমি</translation>
         </message>
         <message>
             <source>Type Hindi in English letters as it sounds: namaste becomes नमस्ते</source>
-            <translation type="unfinished" />
+            <translation>Pište hindsky latinkou podle výslovnosti: z namaste vznikne नमस्ते</translation>
         </message>
         <message>
             <source>Type Marathi in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Pište maráthsky latinkou podle výslovnosti</translation>
         </message>
         <message>
             <source>Type Tamil in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Pište tamilsky latinkou podle výslovnosti</translation>
         </message>
         <message>
             <source>Type Telugu in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Pište telugsky latinkou podle výslovnosti</translation>
         </message>
     </context>
     <context>
@@ -9586,51 +9736,51 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Metody psaní</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Čínština, japonština, korejština, bengálština, hindština, vietnamština a další</translation>
         </message>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>Metodu psaní je potřeba stáhnout</translation>
         </message>
         <message>
             <source>Keyboard light</source>
-            <translation type="unfinished" />
+            <translation>Podsvícení klávesnice</translation>
         </message>
         <message>
             <source>Turn the keyboard light off</source>
-            <translation type="unfinished" />
+            <translation>Vypínat podsvícení klávesnice</translation>
         </message>
         <message>
             <source>When you haven't typed or moved the pointer for a while. It comes back on at the next key press.</source>
-            <translation type="unfinished" />
+            <translation>Když chvíli nepíšete ani nehýbete ukazatelem. Znovu se zapne při dalším stisku klávesy.</translation>
         </message>
         <message>
             <source>After 5 seconds</source>
-            <translation type="unfinished" />
+            <translation>Po 5 sekundách</translation>
         </message>
         <message>
             <source>After 10 seconds</source>
-            <translation type="unfinished" />
+            <translation>Po 10 sekundách</translation>
         </message>
         <message>
             <source>After 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>Po 30 sekundách</translation>
         </message>
         <message>
             <source>After 1 minute</source>
-            <translation type="unfinished">Po 1 minutě</translation>
+            <translation>Po 1 minutě</translation>
         </message>
         <message>
             <source>After 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>Po 5 minutách</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">Nikdy</translation>
+            <translation>Nikdy</translation>
         </message>
     </context>
     <context>
@@ -9855,6 +10005,274 @@
         <message>
             <source>Stay on this page</source>
             <translation>Zůstat na této stránce</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorConflictsDialog</name>
+        <message>
+            <source>Changed on both devices</source>
+            <translation>Změněno na obou zařízeních</translation>
+        </message>
+        <message>
+            <source>These files were changed on two devices before they could catch up with each other, so both copies were kept. Open them to compare, then keep one or both.</source>
+            <translation>Tyto soubory se změnily na dvou zařízeních dřív, než se stihla navzájem srovnat, takže se zachovaly obě kopie. Otevřete je, porovnejte a ponechte jednu nebo obě.</translation>
+        </message>
+        <message>
+            <source>The copy that kept the name</source>
+            <translation>Kopie, která si ponechala název</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Otevřít</translation>
+        </message>
+        <message>
+            <source>Keep this one</source>
+            <translation>Ponechat tuto</translation>
+        </message>
+        <message>
+            <source>The changes made on %1</source>
+            <translation>Změny provedené na %1</translation>
+        </message>
+        <message>
+            <source>Keep both</source>
+            <translation>Ponechat obě</translation>
+        </message>
+        <message>
+            <source>Both files stay, each under its own name</source>
+            <translation>Oba soubory zůstanou, každý pod vlastním názvem</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Zavřít</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorFolderDialog</name>
+        <message>
+            <source>Change how %1 is mirrored</source>
+            <translation>Změnit zrcadlení %1</translation>
+        </message>
+        <message>
+            <source>Mirror a folder</source>
+            <translation>Zrcadlit složku</translation>
+        </message>
+        <message>
+            <source>Mirroring keeps folders the same on each device. It is not a backup.</source>
+            <translation>Zrcadlení udržuje složky na všech zařízeních stejné. Není to záloha.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Složka</translation>
+        </message>
+        <message>
+            <source>No folder chosen yet</source>
+            <translation>Zatím není vybraná žádná složka</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Změnit</translation>
+        </message>
+        <message>
+            <source>Choose</source>
+            <translation>Vybrat</translation>
+        </message>
+        <message>
+            <source>On this network</source>
+            <translation>V této síti</translation>
+        </message>
+        <message>
+            <source>Not on this network right now. It catches up when it is</source>
+            <translation>Teď není v této síti. Srovná se, až bude</translation>
+        </message>
+        <message>
+            <source>Changes go</source>
+            <translation>Směr změn</translation>
+        </message>
+        <message>
+            <source>Both ways</source>
+            <translation>Oběma směry</translation>
+        </message>
+        <message>
+            <source>From this PC only</source>
+            <translation>Jen z tohoto počítače</translation>
+        </message>
+        <message>
+            <source>To this PC only</source>
+            <translation>Jen do tohoto počítače</translation>
+        </message>
+        <message>
+            <source>Only on networks I trust</source>
+            <translation>Jen v sítích, kterým důvěřuji</translation>
+        </message>
+        <message>
+            <source>Waits until this PC is on a network marked Home</source>
+            <translation>Čeká, dokud tento počítač nebude v síti označené jako Domácí</translation>
+        </message>
+        <message>
+            <source>Choose a folder to mirror</source>
+            <translation>Vyberte složku k zrcadlení</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Uložit</translation>
+        </message>
+        <message>
+            <source>Mirror</source>
+            <translation>Zrcadlit</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Zrušit</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFolders</name>
+        <message>
+            <source>Choose a folder in your home folder.</source>
+            <translation>Vyberte složku ve své domovské složce.</translation>
+        </message>
+        <message>
+            <source>Hidden folders and system folders can't be mirrored.</source>
+            <translation>Skryté a systémové složky nelze zrcadlit.</translation>
+        </message>
+        <message>
+            <source>This folder, or one inside it, is already mirrored.</source>
+            <translation>Tato složka nebo složka v ní je už zrcadlená.</translation>
+        </message>
+        <message>
+            <source>Mirrored folders isn't installed on this PC.</source>
+            <translation>Zrcadlené složky nejsou v tomto počítači nainstalované.</translation>
+        </message>
+        <message>
+            <source>That device isn't linked any more.</source>
+            <translation>Toto zařízení už není propojené.</translation>
+        </message>
+        <message>
+            <source>The linked devices service didn't answer. Try again.</source>
+            <translation>Služba propojených zařízení neodpověděla. Zkuste to znovu.</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFoldersPage</name>
+        <message>
+            <source>Not mirrored with any device</source>
+            <translation>Nezrcadlí se s žádným zařízením</translation>
+        </message>
+        <message>
+            <source>With %1</source>
+            <translation>S %1</translation>
+        </message>
+        <message>
+            <source>With %1 and %2</source>
+            <translation>S %1 a %2</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>Aktuální</translation>
+        </message>
+        <message>
+            <source>Sending %1 of %2 files</source>
+            <translation>Odesílání %1 z %2 souborů</translation>
+        </message>
+        <message>
+            <source>Getting %1 of %2 files</source>
+            <translation>Přijímání %1 z %2 souborů</translation>
+        </message>
+        <message>
+            <source>Waiting for %1 and %2. They aren't on this network</source>
+            <translation>Čeká se na %1 a %2. Nejsou v této síti</translation>
+        </message>
+        <message>
+            <source>Waiting for %1. It isn't on this network</source>
+            <translation>Čeká se na %1. Není v této síti</translation>
+        </message>
+        <message>
+            <source>Waiting for a network marked Home</source>
+            <translation>Čeká se na síť označenou jako Domácí</translation>
+        </message>
+        <message>
+            <source>1 file was changed on both devices. Both copies were kept</source>
+            <translation>1 soubor se změnil na obou zařízeních. Zachovaly se obě kopie</translation>
+        </message>
+        <message>
+            <source>%1 files were changed on both devices. Both copies were kept</source>
+            <translation>Souborů změněných na obou zařízeních: %1. Zachovaly se obě kopie</translation>
+        </message>
+        <message>
+            <source>Checking files</source>
+            <translation>Kontrola souborů</translation>
+        </message>
+        <message>
+            <source>This folder can't be mirrored right now</source>
+            <translation>Tuto složku teď nelze zrcadlit</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>Příprava</translation>
+        </message>
+        <message>
+            <source>Show in Files</source>
+            <translation>Zobrazit v aplikaci Soubory</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Změnit</translation>
+        </message>
+        <message>
+            <source>Stop mirroring</source>
+            <translation>Zastavit zrcadlení</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>To nefungovalo</translation>
+        </message>
+        <message>
+            <source>A mirrored folder stays the same on each device you choose. Changes go straight between them over your own network, with nothing stored anywhere else.</source>
+            <translation>Zrcadlená složka zůstává stejná na každém zařízení, které zvolíte. Změny putují přímo mezi nimi přes vaši vlastní síť a nikde jinde se nic neukládá.</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with %1</source>
+            <translation>Složky zrcadlené s %1</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with this device</source>
+            <translation>Složky zrcadlené s tímto zařízením</translation>
+        </message>
+        <message>
+            <source>Show all</source>
+            <translation>Zobrazit vše</translation>
+        </message>
+        <message>
+            <source>Link another PC first</source>
+            <translation>Nejdřív propojte další počítač</translation>
+        </message>
+        <message>
+            <source>Mirrored folders works between PCs running Wild OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
+            <translation>Zrcadlené složky fungují mezi počítači s Wild OS, které jsou propojené v části Propojená zařízení. Propojený počítač se tu zobrazí, když je ve stejné síti.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>Zkontrolovat</translation>
+        </message>
+        <message>
+            <source>Options for %1</source>
+            <translation>Možnosti pro %1</translation>
+        </message>
+        <message>
+            <source>Add a mirrored folder</source>
+            <translation>Přidat zrcadlenou složku</translation>
+        </message>
+        <message>
+            <source>Stop mirroring %1?</source>
+            <translation>Zastavit zrcadlení %1?</translation>
+        </message>
+        <message>
+            <source>The files stay where they are on every device. Changes stop going between them.</source>
+            <translation>Soubory zůstanou na každém zařízení tam, kde jsou. Změny mezi nimi přestanou putovat.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Zrušit</translation>
         </message>
     </context>
     <context>
@@ -10095,7 +10513,7 @@
         <name>NavPane</name>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>Otevřít navigaci</translation>
         </message>
     </context>
     <context>
@@ -11048,19 +11466,19 @@
         </message>
         <message>
             <source>Turn on do not disturb automatically when playing a game</source>
-            <translation type="unfinished" />
+            <translation>Automaticky zapínat Nerušit při hraní hry</translation>
         </message>
         <message>
             <source>Notifications wait in the list until the game closes</source>
-            <translation type="unfinished" />
+            <translation>Oznámení počkají v seznamu, dokud se hra nezavře</translation>
         </message>
         <message>
             <source>Turn on do not disturb automatically when using an app full screen</source>
-            <translation type="unfinished" />
+            <translation>Automaticky zapínat Nerušit při používání aplikace na celou obrazovku</translation>
         </message>
         <message>
             <source>Videos, slideshows and anything else filling the screen</source>
-            <translation type="unfinished" />
+            <translation>Videa, prezentace a cokoli dalšího, co vyplňuje obrazovku</translation>
         </message>
     </context>
     <context>
@@ -11918,24 +12336,16 @@
             <translation>Steam a hry</translation>
         </message>
         <message>
-            <source>Phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone for notifications, texts, calls and files</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Widgets</source>
-            <translation type="unfinished" />
+            <translation>Widgety</translation>
         </message>
         <message>
             <source>Clock, weather and live readings along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>Hodiny, počasí a živé údaje podél okrajů obrazovky</translation>
         </message>
         <message>
             <source>Steam, Windows games, GameMode and the performance overlay</source>
-            <translation type="unfinished" />
+            <translation>Steam, hry pro Windows, GameMode a překryvná vrstva výkonu</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -11955,23 +12365,23 @@
         </message>
         <message>
             <source>What happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>Co se stane, když připojíte disk, paměťovou kartu nebo telefon</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>Spořič obrazovky</translation>
         </message>
         <message>
             <source>Wallpapers, Aurora, Matrix and more after a while without use</source>
-            <translation type="unfinished" />
+            <translation>Tapety, Polární záře, Matrix a další po chvíli nečinnosti</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Metody psaní</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Čínština, japonština, korejština, bengálština, hindština, vietnamština a další</translation>
         </message>
         <message>
             <source>Voice</source>
@@ -11981,40 +12391,48 @@
             <source>The voice that reads aloud, and how fast</source>
             <translation>Hlas, který předčítá, a jak rychle</translation>
         </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>Zálohování a Návrat v čase</translation>
+        </message>
+        <message>
+            <source>Earlier versions of your files, on this PC and your backup drive</source>
+            <translation>Starší verze vašich souborů v tomto počítači a na zálohovací jednotce</translation>
+        </message>
+        <message>
+            <source>Linked devices</source>
+            <translation>Propojená zařízení</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC for notifications, the clipboard and files</source>
+            <translation>Propojte telefon nebo jiný počítač kvůli oznámením, schránce a souborům</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>Zrcadlené složky</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on your linked devices</source>
+            <translation>Složky udržované stejné na propojených zařízeních</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
         <message>
-            <source>Pair with %1?</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Not paired</source>
-            <translation>Nespárováno</translation>
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Waiting for your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Code %1</source>
-            <translation type="unfinished" />
+            <translation>Kód %1</translation>
         </message>
         <message>
             <source>Check the same code is showing on your phone</source>
-            <translation type="unfinished" />
+            <translation>Zkontrolujte, že se v telefonu zobrazuje stejný kód</translation>
         </message>
         <message>
             <source>Now choose Pair on your phone too</source>
-            <translation type="unfinished" />
+            <translation>Teď zvolte Spárovat i v telefonu</translation>
         </message>
         <message>
             <source>Pairing stays between these two devices. Nothing goes through the internet, and you can unpair from either side.</source>
-            <translation type="unfinished" />
+            <translation>Spárování zůstává jen mezi těmito dvěma zařízeními. Nic nejde přes internet a zrušit ho můžete na kterékoli straně.</translation>
         </message>
         <message>
             <source>Close</source>
@@ -12030,7 +12448,7 @@
         </message>
         <message>
             <source>Codes match, pair</source>
-            <translation type="unfinished" />
+            <translation>Kódy se shodují, spárovat</translation>
         </message>
         <message>
             <source>Connected</source>
@@ -12038,7 +12456,43 @@
         </message>
         <message>
             <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation type="unfinished" />
+            <translation>V telefonu otevřete Nastavení &gt; Počítač a zvolte Spárovat. Nechte zapnutý Bluetooth a obě zařízení ve stejné Wi-Fi, nebo je propojte kabelem.</translation>
+        </message>
+        <message>
+            <source>Link with %1?</source>
+            <translation>Propojit s %1?</translation>
+        </message>
+        <message>
+            <source>Not linked</source>
+            <translation>Nepropojeno</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>Propojit zařízení</translation>
+        </message>
+        <message>
+            <source>Waiting for your phone or another PC</source>
+            <translation>Čeká se na váš telefon nebo jiný počítač</translation>
+        </message>
+        <message>
+            <source>Check the same code is showing on the other PC</source>
+            <translation>Zkontrolujte, že se na druhém počítači zobrazuje stejný kód</translation>
+        </message>
+        <message>
+            <source>Now choose Codes match on the other PC too</source>
+            <translation>Teď zvolte Kódy se shodují i na druhém počítači</translation>
+        </message>
+        <message>
+            <source>PCs nearby</source>
+            <translation>Počítače v okolí</translation>
+        </message>
+        <message>
+            <source>On another Wild OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
+            <translation>Na jiném počítači s Wild OS v této síti otevřete Nastavení &gt; Propojená zařízení a zvolte Propojit zařízení. Zobrazí se tady. Oba počítače potřebují síť označenou jako Domácí.</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>Propojit</translation>
         </message>
     </context>
     <context>
@@ -12280,70 +12734,70 @@
         <name>PhoneLink</name>
         <message>
             <source>Pairing was turned down on one of the screens.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not prove who it is, so it was not paired. Try again.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>No phone answered in two minutes. Try again when your phone is ready.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The connection to the phone dropped before pairing finished. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Spárování bylo na jedné z obrazovek odmítnuto.</translation>
         </message>
         <message>
             <source>Pairing could not start: %1</source>
-            <translation type="unfinished" />
+            <translation>Spárování se nepodařilo spustit: %1</translation>
         </message>
         <message>
             <source>The answer did not reach the phone link.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not be unpaired. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Odpověď se nedostala k propojení s telefonem.</translation>
         </message>
         <message>
             <source>That setting could not be changed. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Toto nastavení se nepodařilo změnit. Zkuste to znovu.</translation>
         </message>
         <message>
             <source>Your phone is not connected, so it could not ring.</source>
-            <translation type="unfinished" />
+            <translation>Telefon není připojený, takže nemohl zazvonit.</translation>
         </message>
         <message>
             <source>The files did not go. Check your phone is in reach with Files and photos on.</source>
-            <translation type="unfinished" />
+            <translation>Soubory se neodeslaly. Zkontrolujte, že je telefon v dosahu a má zapnuté Soubory a fotky.</translation>
         </message>
         <message>
             <source>Some files did not go. Check your phone is in reach and send those again.</source>
-            <translation type="unfinished" />
+            <translation>Některé soubory se neodeslaly. Zkontrolujte, že je telefon v dosahu, a odešlete je znovu.</translation>
+        </message>
+        <message>
+            <source>The other device could not prove who it is, so it was not linked. Try again.</source>
+            <translation>Druhé zařízení nedokázalo prokázat svou totožnost, takže nebylo propojeno. Zkuste to znovu.</translation>
+        </message>
+        <message>
+            <source>Nothing answered in two minutes. Try again when the other device is ready.</source>
+            <translation>Za dvě minuty nic neodpovědělo. Zkuste to znovu, až bude druhé zařízení připravené.</translation>
+        </message>
+        <message>
+            <source>The connection dropped before pairing finished. Try again.</source>
+            <translation>Připojení spadlo dřív, než se spárování dokončilo. Zkuste to znovu.</translation>
+        </message>
+        <message>
+            <source>That PC could not be reached. Check Link a device is still open on it.</source>
+            <translation>Tento počítač se nepodařilo zastihnout. Zkontrolujte, že je na něm stále otevřené Propojit zařízení.</translation>
+        </message>
+        <message>
+            <source>The device could not be unlinked. Try again.</source>
+            <translation>Zařízení se nepodařilo odpojit. Zkuste to znovu.</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the PC is connected with Send files on.</source>
+            <translation>Soubory se neodeslaly. Zkontrolujte, že je počítač připojený a má zapnuté Odesílání souborů.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Check the PC is connected and send those again.</source>
+            <translation>Některé soubory se neodeslaly. Zkontrolujte, že je počítač připojený, a odešlete je znovu.</translation>
         </message>
     </context>
     <context>
         <name>PhonePage</name>
         <message>
             <source>That did not work</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. It works with Wild OS Mobile, straight between the two, with no account.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
+            <translation>To nefungovalo</translation>
         </message>
         <message>
             <source>Connected nearby</source>
-            <translation type="unfinished" />
+            <translation>Připojeno v blízkosti</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -12355,23 +12809,23 @@
         </message>
         <message>
             <source>Wild OS Mobile</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Mobile</translation>
         </message>
         <message>
             <source>Ring phone</source>
-            <translation type="unfinished" />
+            <translation>Prozvonit telefon</translation>
         </message>
         <message>
             <source>Send files</source>
-            <translation type="unfinished" />
+            <translation>Odeslat soubory</translation>
         </message>
         <message>
             <source>Unpair</source>
-            <translation type="unfinished" />
+            <translation>Zrušit spárování</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Každodenní</translation>
         </message>
         <message>
             <source>Notifications</source>
@@ -12379,39 +12833,39 @@
         </message>
         <message>
             <source>Phone notifications show here, and you can reply from them</source>
-            <translation type="unfinished" />
+            <translation>Oznámení z telefonu se zobrazují tady a můžete na ně odpovídat</translation>
         </message>
         <message>
             <source>Calls and texts</source>
-            <translation type="unfinished" />
+            <translation>Hovory a zprávy</translation>
         </message>
         <message>
             <source>Answer calls with this computer's speakers and mic, and send texts</source>
-            <translation type="unfinished" />
+            <translation>Přijímejte hovory přes reproduktory a mikrofon tohoto počítače a posílejte zprávy</translation>
         </message>
         <message>
             <source>Shared clipboard</source>
-            <translation type="unfinished" />
+            <translation>Sdílená schránka</translation>
         </message>
         <message>
             <source>Copy on one, paste on the other. Passwords and codes stay put unless you tap</source>
-            <translation type="unfinished" />
+            <translation>Kopírujte na jednom, vkládejte na druhém. Hesla a kódy zůstanou na místě, dokud neklepnete</translation>
         </message>
         <message>
             <source>Files and photos</source>
-            <translation type="unfinished" />
+            <translation>Soubory a fotky</translation>
         </message>
         <message>
             <source>New photos and downloads from your phone appear in Files</source>
-            <translation type="unfinished" />
+            <translation>Nové fotky a stažené soubory z telefonu se zobrazí v aplikaci Soubory</translation>
         </message>
         <message>
             <source>Instant hotspot</source>
-            <translation type="unfinished" />
+            <translation>Okamžitý hotspot</translation>
         </message>
         <message>
             <source>Your phone shows in the network list. No password needed</source>
-            <translation type="unfinished" />
+            <translation>Telefon se zobrazí v seznamu sítí. Heslo není potřeba</translation>
         </message>
         <message>
             <source>On</source>
@@ -12427,31 +12881,111 @@
         </message>
         <message>
             <source>Approve with your phone</source>
-            <translation type="unfinished" />
+            <translation>Schvalovat telefonem</translation>
         </message>
         <message>
             <source>Admin prompts and sudo can ask for your fingerprint on the phone. Your password always works too.</source>
-            <translation type="unfinished" />
+            <translation>Výzvy správce a sudo mohou žádat o otisk prstu v telefonu. Vaše heslo funguje vždy také.</translation>
         </message>
         <message>
             <source>Send to %1</source>
-            <translation type="unfinished" />
+            <translation>Odeslat do %1</translation>
         </message>
         <message>
             <source>Unpair %1?</source>
-            <translation type="unfinished" />
+            <translation>Zrušit spárování %1?</translation>
         </message>
         <message>
             <source>This computer and the phone forget each other, on both sides. You can pair them again at any time.</source>
-            <translation type="unfinished" />
+            <translation>Tento počítač a telefon na sebe navzájem zapomenou, na obou stranách. Znovu je můžete spárovat kdykoli.</translation>
         </message>
         <message>
             <source>Cancel</source>
             <translation>Zrušit</translation>
         </message>
         <message>
-            <source>Phone link is experimental. For now it only works with phones running Wild OS Mobile.</source>
-            <translation type="unfinished" />
+            <source>today</source>
+            <translation>dnes</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>včera</translation>
+        </message>
+        <message>
+            <source>Connected nearby, battery %1%</source>
+            <translation>Připojeno v blízkosti, baterie %1 %</translation>
+        </message>
+        <message>
+            <source>Connected on this network</source>
+            <translation>Připojeno v této síti</translation>
+        </message>
+        <message>
+            <source>Not connected, last seen %1</source>
+            <translation>Nepřipojeno, naposledy viděno %1</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC</source>
+            <translation>Propojte telefon nebo jiný počítač</translation>
+        </message>
+        <message>
+            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Wild OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
+            <translation>Zobrazujte tady oznámení, zprávy a hovory z telefonu, sdílejte schránku a soubory a používejte ho jako hotspot. Propojte jiný počítač s Wild OS, abyste mohli kopírovat na jednom a vkládat na druhém a posílat mezi nimi soubory. Funguje to přímo mezi nimi, bez účtu.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
+            <translation>Propojená zařízení jsou experimentální. Telefony potřebují Wild OS Mobile a počítače musí být v síti označené jako Domácí.</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>Propojit zařízení</translation>
+        </message>
+        <message>
+            <source>Your devices</source>
+            <translation>Vaše zařízení</translation>
+        </message>
+        <message>
+            <source>Shown below</source>
+            <translation>Zobrazeno níže</translation>
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation>Wild OS</translation>
+        </message>
+        <message>
+            <source>Unlink</source>
+            <translation>Odpojit</translation>
+        </message>
+        <message>
+            <source>Between this PC and %1</source>
+            <translation>Mezi tímto počítačem a %1</translation>
+        </message>
+        <message>
+            <source>Copy on one, paste on the other. Passwords and codes stay on the PC they were copied on</source>
+            <translation>Kopírujte na jednom, vkládejte na druhém. Hesla a kódy zůstanou na počítači, kde byly zkopírovány</translation>
+        </message>
+        <message>
+            <source>No prompt between your own devices</source>
+            <translation>Bez výzvy mezi vlastními zařízeními</translation>
+        </message>
+        <message>
+            <source>Show this PC's notifications on %1</source>
+            <translation>Zobrazovat oznámení tohoto počítače na %1</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>Zrcadlené složky</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on both PCs</source>
+            <translation>Složky udržované stejné na obou počítačích</translation>
+        </message>
+        <message>
+            <source>Unlink %1?</source>
+            <translation>Odpojit %1?</translation>
+        </message>
+        <message>
+            <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
+            <translation>Oba počítače na sebe navzájem zapomenou, na obou stranách. Znovu je můžete propojit kdykoli.</translation>
         </message>
     </context>
     <context>
@@ -12815,39 +13349,39 @@
         </message>
         <message>
             <source>Compresses memory that hasn't been used for a while. Apps can take a moment longer to open after the PC has been idle.</source>
-            <translation type="unfinished" />
+            <translation>Komprimuje paměť, která se chvíli nepoužívala. Po nečinnosti počítače se aplikace mohou otevírat o chvilku déle.</translation>
         </message>
         <message>
             <source>Memory is left as it is, so apps open as fast as they can.</source>
-            <translation type="unfinished" />
+            <translation>Paměť zůstane tak, jak je, takže se aplikace otevírají co nejrychleji.</translation>
         </message>
         <message>
             <source>Speed first</source>
-            <translation type="unfinished" />
+            <translation>Rychlost na prvním místě</translation>
         </message>
         <message>
             <source>Save memory</source>
-            <translation type="unfinished" />
+            <translation>Šetřit paměť</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">Vždy</translation>
+            <translation>Vždy</translation>
         </message>
         <message>
             <source>Turn battery saver on automatically at</source>
-            <translation type="unfinished" />
+            <translation>Automaticky zapnout spořič baterie při</translation>
         </message>
         <message>
             <source>Best battery life whenever this PC runs on battery, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>Nejdelší výdrž baterie vždy, když tento počítač běží na baterii, dokud nepřipojíte napájení.</translation>
         </message>
         <message>
             <source>Battery saver stays off unless you choose Best battery life</source>
-            <translation type="unfinished" />
+            <translation>Spořič baterie zůstane vypnutý, pokud nezvolíte Nejdelší výdrž baterie</translation>
         </message>
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>Pod tímto nabitím se režim napájení přepne na Nejdelší výdrž baterie, dokud nepřipojíte napájení.</translation>
         </message>
     </context>
     <context>
@@ -13925,19 +14459,19 @@
         <name>ProtectApplyingPage</name>
         <message>
             <source>Finishing up</source>
-            <translation type="unfinished" />
+            <translation>Dokončování</translation>
         </message>
         <message>
             <source>Putting it all in place</source>
-            <translation type="unfinished" />
+            <translation>Vše se uvádí na místo</translation>
         </message>
         <message>
             <source>You can keep working while this runs. Nothing is lost if the power goes off part way: each change only takes effect once it's been checked.</source>
-            <translation type="unfinished" />
+            <translation>Během toho můžete dál pracovat. Pokud se uprostřed vypne napájení, nic se neztratí: každá změna začne platit, až když je zkontrolovaná.</translation>
         </message>
         <message>
             <source>Sleep cold and test</source>
-            <translation type="unfinished" />
+            <translation>Studený spánek a test</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -13945,47 +14479,47 @@
         </message>
         <message>
             <source>Secure Boot on</source>
-            <translation type="unfinished" />
+            <translation>Zabezpečené spuštění zapnuto</translation>
         </message>
         <message>
             <source>YubiKey linked to the disk</source>
-            <translation type="unfinished" />
+            <translation>YubiKey propojen s diskem</translation>
         </message>
         <message>
             <source>Backup YubiKey linked</source>
-            <translation type="unfinished" />
+            <translation>Záložní YubiKey propojen</translation>
         </message>
         <message>
             <source>TPM plus PIN sealed to Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>TPM s PINem zapečetěn k Zabezpečenému spuštění</translation>
         </message>
         <message>
             <source>New recovery key made and checked</source>
-            <translation type="unfinished" />
+            <translation>Nový klíč pro obnovení vytvořen a zkontrolován</translation>
         </message>
         <message>
             <source>Recovery key checked</source>
-            <translation type="unfinished" />
+            <translation>Klíč pro obnovení zkontrolován</translation>
         </message>
         <message>
             <source>Lockdown and lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Uzamčení a heslo k uzamčení</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Uzamčení</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>Spánek vychladne po %1</translation>
         </message>
         <message>
             <source>Skipped</source>
-            <translation type="unfinished" />
+            <translation>Přeskočeno</translation>
         </message>
         <message>
             <source>Setting up</source>
-            <translation type="unfinished" />
+            <translation>Nastavování</translation>
         </message>
         <message>
             <source>Waiting</source>
@@ -13993,15 +14527,15 @@
         </message>
         <message>
             <source>Didn't work</source>
-            <translation type="unfinished" />
+            <translation>Nefungovalo to</translation>
         </message>
         <message>
             <source>Testing cold sleep</source>
-            <translation type="unfinished" />
+            <translation>Testování studeného spánku</translation>
         </message>
         <message>
             <source>Test next</source>
-            <translation type="unfinished" />
+            <translation>Otestovat jako další</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14009,18 +14543,18 @@
         </message>
         <message>
             <source>The PC will go cold once to check everything works: it wipes the key from memory and sleeps. Wake it, and it asks for %1. That's exactly what waking after the cut-off looks like from now on.</source>
-            <translation type="unfinished" />
+            <translation>Počítač jednou vychladne, aby se ověřilo, že vše funguje: vymaže klíč z paměti a uspí se. Probuďte ho a vyžádá si %1. Přesně tak bude od teď vypadat probuzení po uplynutí limitu.</translation>
         </message>
     </context>
     <context>
         <name>ProtectCheckPage</name>
         <message>
             <source>Here is where this PC stands</source>
-            <translation type="unfinished" />
+            <translation>Takto je na tom tento počítač</translation>
         </message>
         <message>
             <source>We looked at the hardware and settings that decide how well your files are protected. Green is already done. Blue is something this set-up will take care of.</source>
-            <translation type="unfinished" />
+            <translation>Prohlédli jsme hardware a nastavení, které rozhodují o tom, jak dobře jsou vaše soubory chráněné. Zelená znamená hotovo. Modrá je něco, o co se toto nastavení postará.</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14032,11 +14566,11 @@
         </message>
         <message>
             <source>On. %1 with a slow, memory-hard password key</source>
-            <translation type="unfinished" />
+            <translation>Zapnuto. %1 s pomalým klíčem z hesla náročným na paměť</translation>
         </message>
         <message>
             <source>On. %1</source>
-            <translation type="unfinished" />
+            <translation>Zapnuto. %1</translation>
         </message>
         <message>
             <source>Off</source>
@@ -14044,19 +14578,19 @@
         </message>
         <message>
             <source>Off. Anyone who takes this PC can read what's on it</source>
-            <translation type="unfinished" />
+            <translation>Vypnuto. Kdokoli, kdo tento počítač vezme, si může přečíst, co na něm je</translation>
         </message>
         <message>
             <source>Security chip (TPM 2.0)</source>
-            <translation type="unfinished" />
+            <translation>Bezpečnostní čip (TPM 2.0)</translation>
         </message>
         <message>
             <source>Found, made by %1, ready to use</source>
-            <translation type="unfinished" />
+            <translation>Nalezen, výrobce %1, připraven k použití</translation>
         </message>
         <message>
             <source>Found, ready to use</source>
-            <translation type="unfinished" />
+            <translation>Nalezen, připraven k použití</translation>
         </message>
         <message>
             <source>Not ready</source>
@@ -14064,15 +14598,15 @@
         </message>
         <message>
             <source>Found, but it isn't ready to use. It may be switched off in the firmware</source>
-            <translation type="unfinished" />
+            <translation>Nalezen, ale není připraven k použití. Může být vypnutý ve firmwaru</translation>
         </message>
         <message>
             <source>Not found</source>
-            <translation type="unfinished" />
+            <translation>Nenalezen</translation>
         </message>
         <message>
             <source>Not found, so TPM plus PIN isn't offered</source>
-            <translation type="unfinished" />
+            <translation>Nenalezen, takže TPM s PINem není k dispozici</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14084,11 +14618,11 @@
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Udělat</translation>
         </message>
         <message>
             <source>Switched off in this PC's firmware</source>
-            <translation type="unfinished" />
+            <translation>Vypnuto ve firmwaru tohoto počítače</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14096,7 +14630,7 @@
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Tento počítač se spustil starým způsobem (starší BIOS), který nemá Zabezpečené spuštění</translation>
         </message>
         <message>
             <source>Security key</source>
@@ -14104,19 +14638,19 @@
         </message>
         <message>
             <source>%1 plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 připojen</translation>
         </message>
         <message>
             <source>%1 keys plugged in</source>
-            <translation type="unfinished" />
+            <translation>Připojené klíče: %1</translation>
         </message>
         <message>
             <source>Plug in later</source>
-            <translation type="unfinished" />
+            <translation>Připojit později</translation>
         </message>
         <message>
             <source>None plugged in. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>Žádný připojený. Funguje YubiKey 5 nebo jakýkoli klíč FIDO2</translation>
         </message>
         <message>
             <source>Sleep</source>
@@ -14124,11 +14658,11 @@
         </message>
         <message>
             <source>Goes cold by hibernating to the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>Vychladne hibernací na zašifrovaný disk</translation>
         </message>
         <message>
             <source>Goes cold by wiping the key from memory</source>
-            <translation type="unfinished" />
+            <translation>Vychladne vymazáním klíče z paměti</translation>
         </message>
         <message>
             <source>Fingerprint reader</source>
@@ -14136,7 +14670,7 @@
         </message>
         <message>
             <source>Found. Never used to open the disk</source>
-            <translation type="unfinished" />
+            <translation>Nalezen. Nikdy nepoužit k odemčení disku</translation>
         </message>
         <message>
             <source>Graphics</source>
@@ -14148,38 +14682,38 @@
         </message>
         <message>
             <source>NVIDIA's own driver needs Wild OS's key in the firmware before Secure Boot goes on</source>
-            <translation type="unfinished" />
+            <translation>Vlastní ovladač NVIDIA potřebuje klíč Wild OS ve firmwaru, než se zapne Zabezpečené spuštění</translation>
         </message>
         <message>
             <source>NVIDIA, with its own driver running</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA s vlastním ovladačem</translation>
         </message>
         <message>
             <source>NVIDIA, on the open driver</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA s open source ovladačem</translation>
         </message>
         <message>
             <source>Start-up check</source>
-            <translation type="unfinished" />
+            <translation>Kontrola spouštění</translation>
         </message>
         <message>
             <source>Heads up</source>
-            <translation type="unfinished" />
+            <translation>Upozornění</translation>
         </message>
         <message>
             <source>Start-up has changed since the chip last checked it, so the next start may ask for your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Spouštění se od poslední kontroly čipem změnilo, takže příští spuštění si může vyžádat klíč pro obnovení</translation>
         </message>
         <message>
             <source>Checked in 1 second. Nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Zkontrolováno za 1 sekundu. Nic nebylo změněno.</translation>
         </message>
         <message numerus="yes">
             <source>Checked in %n seconds. Nothing was changed.</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Zkontrolováno za %n sekundu. Nic nebylo změněno.</numerusform>
+                <numerusform>Zkontrolováno za %n sekundy. Nic nebylo změněno.</numerusform>
+                <numerusform>Zkontrolováno za %n sekund. Nic nebylo změněno.</numerusform>
             </translation>
         </message>
     </context>
@@ -14191,11 +14725,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>Slabý</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>Průměrný</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -14203,31 +14737,31 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Velmi silný</translation>
         </message>
         <message>
             <source>All done</source>
-            <translation type="unfinished" />
+            <translation>Hotovo</translation>
         </message>
         <message>
             <source>This PC now has peak protection</source>
-            <translation type="unfinished" />
+            <translation>Tento počítač má teď špičkovou ochranu</translation>
         </message>
         <message>
             <source>Your protection is set up</source>
-            <translation type="unfinished" />
+            <translation>Vaše ochrana je nastavená</translation>
         </message>
         <message>
             <source>This PC is now ready to travel</source>
-            <translation type="unfinished" />
+            <translation>Tento počítač je teď připravený na cesty</translation>
         </message>
         <message>
             <source>This PC now has everyday protection</source>
-            <translation type="unfinished" />
+            <translation>Tento počítač má teď každodenní ochranu</translation>
         </message>
         <message>
             <source>Here's what that means in practice, including the one thing no setting can promise.</source>
-            <translation type="unfinished" />
+            <translation>Co to znamená v praxi, včetně jedné věci, kterou žádné nastavení nemůže slíbit.</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14235,19 +14769,19 @@
         </message>
         <message>
             <source>Print a summary</source>
-            <translation type="unfinished" />
+            <translation>Vytisknout souhrn</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey s PINem</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM s PINem</translation>
         </message>
         <message>
             <source>Takes it while switched off</source>
-            <translation type="unfinished" />
+            <translation>Vezme počítač, když je vypnutý</translation>
         </message>
         <message>
             <source>Stopped</source>
@@ -14255,63 +14789,63 @@
         </message>
         <message>
             <source>Not stopped</source>
-            <translation type="unfinished" />
+            <translation>Nezastaví</translation>
         </message>
         <message>
             <source>The disk isn't encrypted</source>
-            <translation type="unfinished" />
+            <translation>Disk není zašifrovaný</translation>
         </message>
         <message>
             <source>%1, or %2</source>
-            <translation type="unfinished" />
+            <translation>%1, nebo %2</translation>
         </message>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>Heslo k disku</translation>
         </message>
         <message>
             <source>Takes it while asleep</source>
-            <translation type="unfinished" />
+            <translation>Vezme počítač, když spí</translation>
         </message>
         <message>
             <source>Stopped after %1</source>
-            <translation type="unfinished" />
+            <translation>Zastaví po %1</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>Spánek vychladne</translation>
         </message>
         <message>
             <source>The key stays in memory while it sleeps</source>
-            <translation type="unfinished" />
+            <translation>Klíč zůstává během spánku v paměti</translation>
         </message>
         <message>
             <source>Takes it while it's on and locked</source>
-            <translation type="unfinished" />
+            <translation>Vezme počítač, když je zapnutý a zamčený</translation>
         </message>
         <message>
             <source>Stopped by Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Zastaví Uzamčení</translation>
         </message>
         <message>
             <source>Lock screen only</source>
-            <translation type="unfinished" />
+            <translation>Jen zamykací obrazovka</translation>
         </message>
         <message>
             <source>Lockdown, with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Uzamčení pomocí Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>The key is in memory behind the lock screen</source>
-            <translation type="unfinished" />
+            <translation>Klíč je v paměti za zamykací obrazovkou</translation>
         </message>
         <message>
             <source>Changes start-up files while you're away</source>
-            <translation type="unfinished" />
+            <translation>Změní spouštěcí soubory, když jste pryč</translation>
         </message>
         <message>
             <source>Secure Boot and the security chip</source>
-            <translation type="unfinished" />
+            <translation>Zabezpečené spuštění a bezpečnostní čip</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14323,95 +14857,95 @@
         </message>
         <message>
             <source>Copies the disk to guess the password</source>
-            <translation type="unfinished" />
+            <translation>Zkopíruje disk, aby uhodl heslo</translation>
         </message>
         <message>
             <source>Slowed down</source>
-            <translation type="unfinished" />
+            <translation>Zpomalí</translation>
         </message>
         <message>
             <source>Your disk password still opens it. Each guess is slow, so a long password holds</source>
-            <translation type="unfinished" />
+            <translation>Heslo k disku ho stále odemkne. Každý pokus je pomalý, takže dlouhé heslo vydrží</translation>
         </message>
         <message>
             <source>Forces you to use your fingerprint</source>
-            <translation type="unfinished" />
+            <translation>Donutí vás použít otisk prstu</translation>
         </message>
         <message>
             <source>Stopped after Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Zastaví po Uzamčení</translation>
         </message>
         <message>
             <source>Only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>Odemkne ho jen to, co si pamatujete</translation>
         </message>
         <message>
             <source>Forces you to give up a password</source>
-            <translation type="unfinished" />
+            <translation>Donutí vás vydat heslo</translation>
         </message>
         <message>
             <source>No software can. In the UK a court can order it</source>
-            <translation type="unfinished" />
+            <translation>Žádný software to nedokáže. Ve Spojeném království to může nařídit soud</translation>
         </message>
         <message>
             <source>Reads the memory chips of a sleeping PC in a lab</source>
-            <translation type="unfinished" />
+            <translation>Přečte paměťové čipy spícího počítače v laboratoři</translation>
         </message>
         <message>
             <source>Very hard</source>
-            <translation type="unfinished" />
+            <translation>Velmi obtížné</translation>
         </message>
         <message>
             <source>What's open stays in memory while asleep. Switching off clears it</source>
-            <translation type="unfinished" />
+            <translation>To, co je otevřené, zůstává během spánku v paměti. Vypnutím se vymaže</translation>
         </message>
         <message>
             <source>Strength: %1</source>
-            <translation type="unfinished" />
+            <translation>Síla: %1</translation>
         </message>
         <message>
             <source>If someone %1: %2. %3.</source>
-            <translation type="unfinished" />
+            <translation>Pokud někdo %1: %2. %3.</translation>
         </message>
         <message>
             <source>You can change any part of this in Settings &gt; Privacy and security &gt; Advanced protection.</source>
-            <translation type="unfinished" />
+            <translation>Kteroukoli část můžete změnit v Nastavení &gt; Soukromí a zabezpečení &gt; Rozšířená ochrana.</translation>
         </message>
         <message>
             <source>If someone</source>
-            <translation type="unfinished" />
+            <translation>Pokud někdo</translation>
         </message>
         <message>
             <source>Result</source>
-            <translation type="unfinished" />
+            <translation>Výsledek</translation>
         </message>
         <message>
             <source>Because of</source>
-            <translation type="unfinished" />
+            <translation>Díky čemu</translation>
         </message>
         <message>
             <source>Keep the key off the laptop</source>
-            <translation type="unfinished" />
+            <translation>Nenoste klíč u notebooku</translation>
         </message>
         <message>
             <source>On your keys, not in the bag the laptop lives in</source>
-            <translation type="unfinished" />
+            <translation>Na klíčích, ne v brašně, kde je notebook</translation>
         </message>
         <message>
             <source>Recovery key in two places</source>
-            <translation type="unfinished" />
+            <translation>Klíč pro obnovení na dvou místech</translation>
         </message>
         <message>
             <source>Paper, away from the PC</source>
-            <translation type="unfinished" />
+            <translation>Na papíře, mimo počítač</translation>
         </message>
         <message>
             <source>Practise Lockdown once</source>
-            <translation type="unfinished" />
+            <translation>Jednou si vyzkoušejte Uzamčení</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End, so it's second nature</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End, aby vám přešlo do krve</translation>
         </message>
     </context>
     <context>
@@ -14422,31 +14956,31 @@
         </message>
         <message>
             <source>The foundation everything else builds on. Your disk was encrypted when Wild OS was installed.</source>
-            <translation type="unfinished" />
+            <translation>Základ, na kterém stojí vše ostatní. Disk byl zašifrován při instalaci Wild OS.</translation>
         </message>
         <message>
             <source>The foundation everything else builds on. This PC's disk isn't encrypted.</source>
-            <translation type="unfinished" />
+            <translation>Základ, na kterém stojí vše ostatní. Disk tohoto počítače není zašifrovaný.</translation>
         </message>
         <message>
             <source>Already on</source>
-            <translation type="unfinished" />
+            <translation>Už zapnuto</translation>
         </message>
         <message>
             <source>Not encrypted</source>
-            <translation type="unfinished" />
+            <translation>Nezašifrováno</translation>
         </message>
         <message>
             <source>Nothing to do here</source>
-            <translation type="unfinished" />
+            <translation>Tady není co dělat</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>Šifrování disku na místě zatím není k dispozici</translation>
         </message>
         <message>
             <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Wild OS with encryption switched on protects it fully.</source>
-            <translation type="unfinished" />
+            <translation>Kdokoli, kdo tento počítač vezme, si může přečíst, co na něm je. Následující kroky pomáhají, když je zapnutý, a přeinstalace Wild OS se zapnutým šifrováním ho ochrání úplně.</translation>
         </message>
         <message>
             <source>Status</source>
@@ -14454,74 +14988,74 @@
         </message>
         <message>
             <source>On, for Wild OS and everything you save</source>
-            <translation type="unfinished" />
+            <translation>Zapnuto, pro Wild OS i vše, co uložíte</translation>
         </message>
         <message>
             <source>Cipher</source>
-            <translation type="unfinished" />
+            <translation>Šifra</translation>
         </message>
         <message>
             <source>Password to key</source>
-            <translation type="unfinished" />
+            <translation>Odvození klíče z hesla</translation>
         </message>
         <message>
             <source>%1, slow and memory-hard</source>
-            <translation type="unfinished" />
+            <translation>%1, pomalé a náročné na paměť</translation>
         </message>
         <message>
             <source>Swap and hibernate</source>
-            <translation type="unfinished" />
+            <translation>Odkládací prostor a hibernace</translation>
         </message>
         <message>
             <source>Swap</source>
-            <translation type="unfinished" />
+            <translation>Odkládací prostor</translation>
         </message>
         <message>
             <source>Inside the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>Uvnitř zašifrovaného disku</translation>
         </message>
         <message>
             <source>In memory only, never written to disk</source>
-            <translation type="unfinished" />
+            <translation>Jen v paměti, nikdy se nezapisuje na disk</translation>
         </message>
         <message>
             <source>A thief who takes the PC while it's switched off and reads the disk in another computer</source>
-            <translation type="unfinished" />
+            <translation>Zloděj, který počítač vezme vypnutý a přečte disk v jiném počítači</translation>
         </message>
         <message>
             <source>Someone pulling the drive out to copy your files</source>
-            <translation type="unfinished" />
+            <translation>Někdo, kdo vytáhne disk, aby zkopíroval vaše soubory</translation>
         </message>
         <message>
             <source>Selling or recycling the PC without wiping it</source>
-            <translation type="unfinished" />
+            <translation>Prodej nebo recyklace počítače bez vymazání</translation>
         </message>
         <message>
             <source>Every file is scrambled with a key that only your unlock method can open. Without it, the disk is random noise. There is no known shortcut for AES-256, including with quantum computers.</source>
-            <translation type="unfinished" />
+            <translation>Každý soubor je zašifrován klíčem, který odemkne jen váš způsob odemčení. Bez něj je disk náhodný šum. Pro AES-256 není znám žádný zkratkový útok, ani s kvantovými počítači.</translation>
         </message>
         <message>
             <source>Encryption protects a PC that is cold. Asleep or locked, the key is still in memory, which is what Lockdown and cold sleep fix later.</source>
-            <translation type="unfinished" />
+            <translation>Šifrování chrání počítač, který je studený. Ve spánku nebo zamčený má klíč stále v paměti, a to později řeší Uzamčení a studený spánek.</translation>
         </message>
     </context>
     <context>
         <name>ProtectHomePage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Jen domácí počítač</translation>
         </message>
         <message>
             <source>Just a home PC: are you sure?</source>
-            <translation type="unfinished" />
+            <translation>Jen domácí počítač: jste si jistí?</translation>
         </message>
         <message>
             <source>That's a fair choice for a desktop that never leaves the house. Here's exactly what changes, so it's a decision and not a surprise.</source>
-            <translation type="unfinished" />
+            <translation>Pro stolní počítač, který nikdy neopustí dům, je to rozumná volba. Tady je přesně, co se změní, aby to bylo rozhodnutí, a ne překvapení.</translation>
         </message>
         <message>
             <source>Keep encryption on</source>
-            <translation type="unfinished" />
+            <translation>Ponechat šifrování zapnuté</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14529,121 +15063,121 @@
         </message>
         <message>
             <source>Turn encryption off</source>
-            <translation type="unfinished" />
+            <translation>Vypnout šifrování</translation>
         </message>
         <message>
             <source>You keep</source>
-            <translation type="unfinished" />
+            <translation>Zachováte si</translation>
         </message>
         <message>
             <source>Lock screen, password and fingerprint sign-in</source>
-            <translation type="unfinished" />
+            <translation>Zamykací obrazovku, heslo a přihlašování otiskem prstu</translation>
         </message>
         <message>
             <source>Panic key, firewall and everything else in Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Nouzovou klávesu, bránu firewall a vše ostatní ve Wild OS</translation>
         </message>
         <message>
             <source>Starts straight to the desktop, no disk password</source>
-            <translation type="unfinished" />
+            <translation>Spouští se rovnou na plochu, bez hesla k disku</translation>
         </message>
         <message>
             <source>You give up</source>
-            <translation type="unfinished" />
+            <translation>Vzdáte se</translation>
         </message>
         <message>
             <source>Anyone who takes the PC can read every file on it by plugging the drive into another computer</source>
-            <translation type="unfinished" />
+            <translation>Kdokoli, kdo počítač vezme, si může přečíst každý soubor tím, že disk připojí k jinému počítači</translation>
         </message>
         <message>
             <source>Saved passwords in your browser and app sign-ins can be lifted the same way</source>
-            <translation type="unfinished" />
+            <translation>Uložená hesla v prohlížeči a přihlášení do aplikací lze získat stejným způsobem</translation>
         </message>
         <message>
             <source>Selling or recycling the PC means wiping it properly first</source>
-            <translation type="unfinished" />
+            <translation>Prodej nebo recyklace počítače znamená ho nejdřív řádně vymazat</translation>
         </message>
         <message>
             <source>I understand anyone with this PC in their hands could read my files</source>
-            <translation type="unfinished" />
+            <translation>Rozumím, že kdokoli, kdo bude mít tento počítač v rukou, si může přečíst mé soubory</translation>
         </message>
         <message>
             <source>This PC's disk isn't encrypted,</source>
-            <translation type="unfinished" />
+            <translation>Disk tohoto počítače není zašifrovaný,</translation>
         </message>
         <message>
             <source>so there's nothing to turn off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>takže není co vypínat. Zamykací obrazovka, nouzová klávesa a brána firewall zůstanou, jak jsou.</translation>
         </message>
         <message>
             <source>Turning encryption off isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>Vypnutí šifrování zatím není k dispozici.</translation>
         </message>
         <message>
             <source>Until it is, the disk stays encrypted. Day to day that costs nothing but typing your password at start-up.</source>
-            <translation type="unfinished" />
+            <translation>Dokud nebude, disk zůstane zašifrovaný. V běžném provozu vás to nestojí nic kromě zadání hesla při spuštění.</translation>
         </message>
         <message>
             <source>Turning encryption off has started.</source>
-            <translation type="unfinished" />
+            <translation>Vypínání šifrování začalo.</translation>
         </message>
         <message>
             <source>It runs in the background, and you can keep using the PC while it does.</source>
-            <translation type="unfinished" />
+            <translation>Běží na pozadí a počítač můžete mezitím dál používat.</translation>
         </message>
         <message>
             <source>Turning encryption off takes a while</source>
-            <translation type="unfinished" />
+            <translation>Vypnutí šifrování chvíli trvá</translation>
         </message>
         <message>
             <source>and runs in the background. Turning it back on later means encrypting the disk in place, which this set-up can't do yet.</source>
-            <translation type="unfinished" />
+            <translation>a běží na pozadí. Pozdější opětovné zapnutí znamená šifrovat disk na místě, což toto nastavení zatím neumí.</translation>
         </message>
     </context>
     <context>
         <name>ProtectInfoPanel</name>
         <message>
             <source>What this protects you from</source>
-            <translation type="unfinished" />
+            <translation>Před čím vás to chrání</translation>
         </message>
         <message>
             <source>How it works</source>
-            <translation type="unfinished" />
+            <translation>Jak to funguje</translation>
         </message>
     </context>
     <context>
         <name>ProtectLockdownPage</name>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Uzamčení</translation>
         </message>
         <message>
             <source>One move that makes the PC need your memory again, for the moments when there's no time to switch off.</source>
-            <translation type="unfinished" />
+            <translation>Jeden pohyb, po kterém počítač znovu potřebuje to, co si pamatujete, pro chvíle, kdy není čas ho vypnout.</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>Works on the desktop and the lock screen</source>
-            <translation type="unfinished" />
+            <translation>Funguje na ploše i na zamykací obrazovce</translation>
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Uzamčení pomocí Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>How it goes cold</source>
-            <translation type="unfinished" />
+            <translation>Jak vychladne</translation>
         </message>
         <message>
             <source>Keep my apps open</source>
-            <translation type="unfinished" />
+            <translation>Ponechat aplikace otevřené</translation>
         </message>
         <message>
             <source>Sleeps with the key wiped. Back where you were once you unlock</source>
-            <translation type="unfinished" />
+            <translation>Uspí se s vymazaným klíčem. Po odemčení budete tam, kde jste byli</translation>
         </message>
         <message>
             <source>Hibernate</source>
@@ -14651,19 +15185,19 @@
         </message>
         <message>
             <source>Saves everything to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>Uloží vše na zašifrovaný disk a vypne se</translation>
         </message>
         <message>
             <source>Lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Heslo k uzamčení</translation>
         </message>
         <message>
             <source>A long password that is the only way back after a lockdown. Your everyday PIN stays short.</source>
-            <translation type="unfinished" />
+            <translation>Dlouhé heslo, které je po uzamčení jedinou cestou zpět. Váš každodenní PIN zůstane krátký.</translation>
         </message>
         <message>
             <source>Set</source>
-            <translation type="unfinished" />
+            <translation>Nastaveno</translation>
         </message>
         <message>
             <source>Change</source>
@@ -14671,15 +15205,15 @@
         </message>
         <message>
             <source>Set password</source>
-            <translation type="unfinished" />
+            <translation>Nastavit heslo</translation>
         </message>
         <message>
             <source>Lockdown password, at least 12 characters</source>
-            <translation type="unfinished" />
+            <translation>Heslo k uzamčení, alespoň 12 znaků</translation>
         </message>
         <message>
             <source>Type it again</source>
-            <translation type="unfinished" />
+            <translation>Zadejte ho znovu</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -14687,78 +15221,78 @@
         </message>
         <message>
             <source>When you trigger it</source>
-            <translation type="unfinished" />
+            <translation>Když ho spustíte</translation>
         </message>
         <message>
             <source>Locks the screen and clears the clipboard</source>
-            <translation type="unfinished" />
+            <translation>Zamkne obrazovku a vymaže schránku</translation>
         </message>
         <message>
             <source>Cuts Wi-Fi, network and Bluetooth</source>
-            <translation type="unfinished" />
+            <translation>Odpojí Wi-Fi, síť a Bluetooth</translation>
         </message>
         <message>
             <source>Turns off fingerprint and security keys</source>
-            <translation type="unfinished" />
+            <translation>Vypne otisk prstu a bezpečnostní klíče</translation>
         </message>
         <message>
             <source>Saves your apps to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>Uloží aplikace na zašifrovaný disk a vypne se</translation>
         </message>
         <message>
             <source>Wipes the key from memory and sleeps</source>
-            <translation type="unfinished" />
+            <translation>Vymaže klíč z paměti a uspí se</translation>
         </message>
         <message>
             <source>Waking needs your lockdown password</source>
-            <translation type="unfinished" />
+            <translation>K probuzení je potřeba heslo k uzamčení</translation>
         </message>
         <message>
             <source>Waking needs %1</source>
-            <translation type="unfinished" />
+            <translation>K probuzení je potřeba %1</translation>
         </message>
         <message>
             <source>Someone grabbing the laptop while it's open in front of you</source>
-            <translation type="unfinished" />
+            <translation>Někdo vám vytrhne notebook, když je před vámi otevřený</translation>
         </message>
         <message>
             <source>Being made to unlock with your finger: after Lockdown, only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>Donucení k odemčení prstem: po Uzamčení ho odemkne jen to, co si pamatujete</translation>
         </message>
         <message>
             <source>It takes the PC from warm, where the key is in memory, to cold in about two seconds.</source>
-            <translation type="unfinished" />
+            <translation>Převede počítač z teplého stavu, kdy je klíč v paměti, do studeného zhruba za dvě sekundy.</translation>
         </message>
     </context>
     <context>
         <name>ProtectNeedsPage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Jen domácí počítač</translation>
         </message>
         <message>
             <source>A desktop that stays in the house, with nothing on it you would worry about.</source>
-            <translation type="unfinished" />
+            <translation>Stolní počítač, který zůstává doma a nemá na sobě nic, o co byste se báli.</translation>
         </message>
         <message>
             <source>Nothing added at start-up</source>
-            <translation type="unfinished" />
+            <translation>Při spuštění se nic nepřidá</translation>
         </message>
         <message>
             <source>Lock screen and panic key</source>
-            <translation type="unfinished" />
+            <translation>Zamykací obrazovka a nouzová klávesa</translation>
         </message>
         <message>
             <source>Firewall and sign-in stay as they are</source>
-            <translation type="unfinished" />
+            <translation>Brána firewall a přihlašování zůstanou, jak jsou</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Každodenní</translation>
         </message>
         <message>
             <source>Most people. Your files, photos and accounts stay private if the PC is stolen.</source>
-            <translation type="unfinished" />
+            <translation>Většina lidí. Vaše soubory, fotky a účty zůstanou soukromé, i když počítač někdo ukradne.</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14766,109 +15300,109 @@
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Uzamčení pomocí Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>Goes cold after 3 hours asleep</source>
-            <translation type="unfinished" />
+            <translation>Vychladne po 3 hodinách spánku</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>Na cestách</translation>
         </message>
         <message>
             <source>Laptops that travel, work machines, anything with client or company data.</source>
-            <translation type="unfinished" />
+            <translation>Notebooky, které cestují, pracovní počítače, cokoli s daty klientů nebo firmy.</translation>
         </message>
         <message>
             <source>Everything in Everyday</source>
-            <translation type="unfinished" />
+            <translation>Vše z úrovně Každodenní</translation>
         </message>
         <message>
             <source>Secure Boot and TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Zabezpečené spuštění a TPM s PINem</translation>
         </message>
         <message>
             <source>Goes cold after 1 hour asleep</source>
-            <translation type="unfinished" />
+            <translation>Vychladne po 1 hodině spánku</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>Špičková ochrana</translation>
         </message>
         <message>
             <source>Journalists, people at real risk, or anyone who just wants the strongest set-up there is.</source>
-            <translation type="unfinished" />
+            <translation>Novináři, lidé ve skutečném ohrožení nebo kdokoli, kdo prostě chce to nejsilnější nastavení, jaké existuje.</translation>
         </message>
         <message>
             <source>Everything in On the move</source>
-            <translation type="unfinished" />
+            <translation>Vše z úrovně Na cestách</translation>
         </message>
         <message>
             <source>YubiKey plus PIN to start</source>
-            <translation type="unfinished" />
+            <translation>YubiKey s PINem ke spuštění</translation>
         </message>
         <message>
             <source>Goes cold after 15 minutes asleep</source>
-            <translation type="unfinished" />
+            <translation>Vychladne po 15 minutách spánku</translation>
         </message>
         <message>
             <source>What does this PC need protecting from?</source>
-            <translation type="unfinished" />
+            <translation>Před čím potřebuje tento počítač chránit?</translation>
         </message>
         <message>
             <source>Encryption only matters when someone else has your PC in their hands. How likely that is, and who they might be, decides how far to go. You can change this any time.</source>
-            <translation type="unfinished" />
+            <translation>Šifrování má význam jen tehdy, když má váš počítač v rukou někdo jiný. Jak je to pravděpodobné a kdo by to mohl být, rozhoduje o tom, jak daleko zajít. Kdykoli to můžete změnit.</translation>
         </message>
         <message>
             <source>Rather pick each setting yourself?</source>
-            <translation type="unfinished" />
+            <translation>Chcete raději zvolit každé nastavení sami?</translation>
         </message>
         <message>
             <source>Choose settings one by one</source>
-            <translation type="unfinished" />
+            <translation>Vybrat nastavení jednotlivě</translation>
         </message>
         <message>
             <source>%1 changes nothing on this PC unless you ask it to turn disk encryption off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>%1 v tomto počítači nic nezmění, pokud ho nepožádáte o vypnutí šifrování disku. Zamykací obrazovka, nouzová klávesa a brána firewall zůstanou, jak jsou.</translation>
         </message>
         <message>
             <source>Working out what %1 needs on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Zjišťování, co %1 na tomto počítači potřebuje.</translation>
         </message>
         <message>
             <source>Everything is already in place.</source>
-            <translation type="unfinished" />
+            <translation>Vše už je na místě.</translation>
         </message>
         <message>
             <source>About %1 minutes, with no restart.</source>
-            <translation type="unfinished" />
+            <translation>Asi %1 minut, bez restartu.</translation>
         </message>
         <message>
             <source>About %1 minutes and one restart.</source>
-            <translation type="unfinished" />
+            <translation>Asi %1 minut a jeden restart.</translation>
         </message>
         <message>
             <source>%1 sets up %2 things. We check this PC first and only ask you for the parts a computer can't do for you, like plugging in a key or choosing a PIN.</source>
-            <translation type="unfinished" />
+            <translation>%1 nastaví %2 věcí. Nejdřív zkontrolujeme tento počítač a požádáme vás jen o to, co za vás počítač udělat nemůže, třeba připojit klíč nebo zvolit PIN.</translation>
         </message>
     </context>
     <context>
         <name>ProtectPC</name>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Heslo správce nebylo zadáno, takže se nic nezměnilo.</translation>
         </message>
         <message>
             <source>Protect this PC didn't answer, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Ochrana tohoto počítače neodpověděla, takže se nic nezměnilo.</translation>
         </message>
     </context>
     <context>
         <name>ProtectPage</name>
         <message>
             <source>Step %1 of 10</source>
-            <translation type="unfinished" />
+            <translation>Krok %1 z 10</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -14876,7 +15410,7 @@
         </message>
         <message>
             <source>Skip this step</source>
-            <translation type="unfinished" />
+            <translation>Přeskočit tento krok</translation>
         </message>
         <message>
             <source>Back</source>
@@ -14887,18 +15421,18 @@
         <name>ProtectPinBoxes</name>
         <message>
             <source>Start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>PIN pro spuštění</translation>
         </message>
     </context>
     <context>
         <name>ProtectPlanPage</name>
         <message>
             <source>Your plan for %1</source>
-            <translation type="unfinished" />
+            <translation>Váš plán pro %1</translation>
         </message>
         <message>
             <source>Everything below is switched on for %1. Turn off anything you don't want, and we'll explain what that leaves open before you move on.</source>
-            <translation type="unfinished" />
+            <translation>Vše níže je pro %1 zapnuté. Vypněte, co nechcete, a než budete pokračovat, vysvětlíme, co tím zůstane nechráněné.</translation>
         </message>
         <message>
             <source>Start</source>
@@ -14906,19 +15440,19 @@
         </message>
         <message>
             <source>Nothing left to set up.</source>
-            <translation type="unfinished" />
+            <translation>Už není co nastavovat.</translation>
         </message>
         <message>
             <source>About %1 minutes, 1 restart. Save your work first.</source>
-            <translation type="unfinished" />
+            <translation>Asi %1 minut, 1 restart. Nejdřív si uložte práci.</translation>
         </message>
         <message>
             <source>About %1 minutes, no restarts.</source>
-            <translation type="unfinished" />
+            <translation>Asi %1 minut, bez restartů.</translation>
         </message>
         <message>
             <source>Keep disk encryption on</source>
-            <translation type="unfinished" />
+            <translation>Ponechat šifrování disku zapnuté</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14930,67 +15464,67 @@
         </message>
         <message>
             <source>Open the disk with a YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Odemykat disk YubiKey s PINem</translation>
         </message>
         <message>
             <source>Also tie the disk to this PC's chip</source>
-            <translation type="unfinished" />
+            <translation>Také svázat disk s čipem tohoto počítače</translation>
         </message>
         <message>
             <source>Open the disk with this PC's chip plus a PIN</source>
-            <translation type="unfinished" />
+            <translation>Odemykat disk čipem tohoto počítače s PINem</translation>
         </message>
         <message>
             <source>Check your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Zkontrolovat klíč pro obnovení</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Uzamčení</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>Spánek vychladne po %1</translation>
         </message>
         <message>
             <source>Already done. Stops anyone reading a PC they took switched off</source>
-            <translation type="unfinished" />
+            <translation>Už hotovo. Brání komukoli přečíst počítač, který vzal vypnutý</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>Šifrování disku na místě zatím není k dispozici</translation>
         </message>
         <message>
             <source>Stops start-up files being swapped while you're away</source>
-            <translation type="unfinished" />
+            <translation>Brání výměně spouštěcích souborů, když jste pryč</translation>
         </message>
         <message>
             <source>Needs the key and your memory together, not just one</source>
-            <translation type="unfinished" />
+            <translation>Vyžaduje klíč i to, co si pamatujete, ne jen jedno z toho</translation>
         </message>
         <message>
             <source>TPM plus PIN as your second way in, if the key is lost</source>
-            <translation type="unfinished" />
+            <translation>TPM s PINem jako druhá cesta dovnitř, pokud ztratíte klíč</translation>
         </message>
         <message>
             <source>A short PIN, checked by the chip, and only on this PC</source>
-            <translation type="unfinished" />
+            <translation>Krátký PIN ověřovaný čipem, jen na tomto počítači</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. On paper, never sent anywhere</source>
-            <translation type="unfinished" />
+            <translation>Cesta zpět, pokud se vše ostatní ztratí. Na papíře, nikam se neodesílá</translation>
         </message>
         <message>
             <source>One gesture throws the key out of memory and blocks fingerprint</source>
-            <translation type="unfinished" />
+            <translation>Jedno gesto vyhodí klíč z paměti a zablokuje otisk prstu</translation>
         </message>
         <message>
             <source>A sleeping laptop stops being an easy target</source>
-            <translation type="unfinished" />
+            <translation>Spící notebook přestane být snadným cílem</translation>
         </message>
         <message>
             <source>Nothing to do</source>
-            <translation type="unfinished" />
+            <translation>Není co dělat</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14998,15 +15532,15 @@
         </message>
         <message>
             <source>No TPM chip</source>
-            <translation type="unfinished" />
+            <translation>Bez čipu TPM</translation>
         </message>
         <message>
             <source>Already done</source>
-            <translation type="unfinished" />
+            <translation>Už hotovo</translation>
         </message>
         <message>
             <source>1 restart, %1 min</source>
-            <translation type="unfinished" />
+            <translation>1 restart, %1 min</translation>
         </message>
         <message>
             <source>%1 min</source>
@@ -15014,47 +15548,47 @@
         </message>
         <message>
             <source>To turn encryption off, choose Just a home PC in Your needs.</source>
-            <translation type="unfinished" />
+            <translation>Chcete-li šifrování vypnout, zvolte v části Vaše potřeby možnost Jen domácí počítač.</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>Šifrování disku na místě zatím není k dispozici.</translation>
         </message>
         <message>
             <source>This PC has no TPM chip.</source>
-            <translation type="unfinished" />
+            <translation>Tento počítač nemá čip TPM.</translation>
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot.</source>
-            <translation type="unfinished" />
+            <translation>Tento počítač se spustil starým způsobem (starší BIOS), který nemá Zabezpečené spuštění.</translation>
         </message>
         <message>
             <source>Working out the plan for this PC</source>
-            <translation type="unfinished" />
+            <translation>Sestavování plánu pro tento počítač</translation>
         </message>
         <message>
             <source>Without Secure Boot, someone with this PC could change how it starts and catch your password the next time you type it. TPM plus PIN needs it too.</source>
-            <translation type="unfinished" />
+            <translation>Bez Zabezpečeného spuštění by někdo s tímto počítačem mohl změnit, jak se spouští, a zachytit vaše heslo, až ho příště zadáte. Potřebuje ho i TPM s PINem.</translation>
         </message>
         <message>
             <source>Without a YubiKey, a copied disk can be guessed at for as long as someone likes, so your password has to be long.</source>
-            <translation type="unfinished" />
+            <translation>Bez YubiKey lze heslo ke zkopírovanému disku hádat libovolně dlouho, takže musí být dlouhé.</translation>
         </message>
         <message>
             <source>Without TPM plus PIN, there's no short PIN that only works on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Bez TPM s PINem neexistuje krátký PIN, který funguje jen na tomto počítači.</translation>
         </message>
         <message>
             <source>Without checking your recovery key, you won't know it still works until the day you need it.</source>
-            <translation type="unfinished" />
+            <translation>Když klíč pro obnovení nezkontrolujete, nebudete vědět, jestli stále funguje, až do dne, kdy ho budete potřebovat.</translation>
         </message>
         <message>
             <source>Without Lockdown, a PC taken while it's on is only behind the lock screen.</source>
-            <translation type="unfinished" />
+            <translation>Bez Uzamčení chrání počítač, který někdo vezme zapnutý, jen zamykací obrazovka.</translation>
         </message>
         <message>
             <source>Without cold sleep, a sleeping laptop keeps its key in memory for as long as it sleeps.</source>
-            <translation type="unfinished" />
+            <translation>Bez studeného spánku drží spící notebook klíč v paměti po celou dobu spánku.</translation>
         </message>
     </context>
     <context>
@@ -15068,26 +15602,26 @@
         <name>ProtectRail</name>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>Ochrana tohoto počítače</translation>
         </message>
         <message>
             <source>You can stop at any point. Nothing changes until you confirm each step.</source>
-            <translation type="unfinished" />
+            <translation>Kdykoli můžete přestat. Nic se nezmění, dokud každý krok nepotvrdíte.</translation>
         </message>
     </context>
     <context>
         <name>ProtectRecoveryPage</name>
         <message>
             <source>Check you still have your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Zkontrolujte, že stále máte klíč pro obnovení</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. Wild OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
-            <translation type="unfinished" />
+            <translation>Cesta zpět, pokud se vše ostatní ztratí. Wild OS ho vytvořil při instalaci a jednou ho zobrazil. Nikde v tomto počítači se neuchovává, takže platí jen vaše kopie.</translation>
         </message>
         <message>
             <source>I've saved it</source>
-            <translation type="unfinished" />
+            <translation>Mám ho uložený</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15095,19 +15629,19 @@
         </message>
         <message>
             <source>Type your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Zadejte klíč pro obnovení</translation>
         </message>
         <message>
             <source>Six groups of five letters and numbers, from your copy. Capitals and dashes are added for you.</source>
-            <translation type="unfinished" />
+            <translation>Šest skupin po pěti písmenech a číslicích z vaší kopie. Velká písmena a pomlčky se doplní za vás.</translation>
         </message>
         <message>
             <source>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</source>
-            <translation type="unfinished" />
+            <translation>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</translation>
         </message>
         <message>
             <source>Recovery key</source>
-            <translation type="unfinished" />
+            <translation>Klíč pro obnovení</translation>
         </message>
         <message>
             <source>Check</source>
@@ -15115,35 +15649,35 @@
         </message>
         <message>
             <source>That key opens the disk. Keep your copy where it is.</source>
-            <translation type="unfinished" />
+            <translation>Tento klíč disk odemkne. Svou kopii nechte, kde je.</translation>
         </message>
         <message>
             <source>That key doesn't open the disk. Check each group against your copy, or make a new key below.</source>
-            <translation type="unfinished" />
+            <translation>Tento klíč disk neodemkne. Porovnejte každou skupinu se svou kopií, nebo níže vytvořte nový klíč.</translation>
         </message>
         <message>
             <source>Lost it, or has someone else seen it?</source>
-            <translation type="unfinished" />
+            <translation>Ztratili jste ho, nebo ho viděl někdo jiný?</translation>
         </message>
         <message>
             <source>Make a new one. The old key stops working once the new one has opened the disk.</source>
-            <translation type="unfinished" />
+            <translation>Vytvořte nový. Starý klíč přestane fungovat, jakmile nový odemkne disk.</translation>
         </message>
         <message>
             <source>Make a new recovery key</source>
-            <translation type="unfinished" />
+            <translation>Vytvořit nový klíč pro obnovení</translation>
         </message>
         <message>
             <source>Your disk password or current recovery key</source>
-            <translation type="unfinished" />
+            <translation>Heslo k disku nebo aktuální klíč pro obnovení</translation>
         </message>
         <message>
             <source>Needed to add the new key to the disk</source>
-            <translation type="unfinished" />
+            <translation>Potřebné k přidání nového klíče na disk</translation>
         </message>
         <message>
             <source>Make key</source>
-            <translation type="unfinished" />
+            <translation>Vytvořit klíč</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15151,7 +15685,7 @@
         </message>
         <message>
             <source>Your new recovery key</source>
-            <translation type="unfinished" />
+            <translation>Váš nový klíč pro obnovení</translation>
         </message>
         <message>
             <source>Print</source>
@@ -15159,102 +15693,102 @@
         </message>
         <message>
             <source>Wild OS recovery key</source>
-            <translation type="unfinished" />
+            <translation>Klíč pro obnovení Wild OS</translation>
         </message>
         <message>
             <source>Hide QR</source>
-            <translation type="unfinished" />
+            <translation>Skrýt QR</translation>
         </message>
         <message>
             <source>Show as QR</source>
-            <translation type="unfinished" />
+            <translation>Zobrazit jako QR</translation>
         </message>
         <message>
             <source>Check you have it</source>
-            <translation type="unfinished" />
+            <translation>Ověřte, že ho máte</translation>
         </message>
         <message>
             <source>Type groups 3 and 6 from your copy, not from the screen.</source>
-            <translation type="unfinished" />
+            <translation>Zadejte skupiny 3 a 6 ze své kopie, ne z obrazovky.</translation>
         </message>
         <message>
             <source>Group 3</source>
-            <translation type="unfinished" />
+            <translation>Skupina 3</translation>
         </message>
         <message>
             <source>Group 6</source>
-            <translation type="unfinished" />
+            <translation>Skupina 6</translation>
         </message>
         <message>
             <source>Losing your YubiKey and forgetting your PIN</source>
-            <translation type="unfinished" />
+            <translation>Ztráta YubiKey a zapomenutý PIN</translation>
         </message>
         <message>
             <source>A motherboard repair that wipes the security chip</source>
-            <translation type="unfinished" />
+            <translation>Oprava základní desky, která vymaže bezpečnostní čip</translation>
         </message>
         <message>
             <source>Being locked out after too many wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>Zablokování po příliš mnoha chybných PINech</translation>
         </message>
         <message>
             <source>Forgetting your PIN and your password</source>
-            <translation type="unfinished" />
+            <translation>Zapomenutý PIN i heslo</translation>
         </message>
         <message>
             <source>Forgetting your disk password</source>
-            <translation type="unfinished" />
+            <translation>Zapomenuté heslo k disku</translation>
         </message>
         <message>
             <source>30 characters, 150 random bits, too many combinations to guess, quantum computers included. It opens the disk on its own. It's made on this PC, shown once, and never sent anywhere.</source>
-            <translation type="unfinished" />
+            <translation>30 znaků, 150 náhodných bitů, příliš mnoho kombinací na uhádnutí, a to i pro kvantové počítače. Disk odemkne sám. Vytvoří se na tomto počítači, zobrazí se jednou a nikam se neodesílá.</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and your key, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>Kdokoli, kdo ho najde, může odemknout váš disk. Zapište si ho a uchovávejte mimo počítač, nejlépe na dvou místech. Pokud ztratíte jeho i svůj klíč, nikdo vaše soubory nezachrání, ani my.</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and forget your password, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>Kdokoli, kdo ho najde, může odemknout váš disk. Zapište si ho a uchovávejte mimo počítač, nejlépe na dvou místech. Pokud ho ztratíte a zapomenete heslo, nikdo vaše soubory nezachrání, ani my.</translation>
         </message>
         <message>
             <source>For: %1</source>
-            <translation type="unfinished" />
+            <translation>Pro: %1</translation>
         </message>
         <message>
             <source>Made on %1.</source>
-            <translation type="unfinished" />
+            <translation>Vytvořeno %1.</translation>
         </message>
         <message>
             <source>This key opens the encrypted disk on its own. Keep it away from the PC, ideally in two places, and don't photograph it.</source>
-            <translation type="unfinished" />
+            <translation>Tento klíč sám odemkne zašifrovaný disk. Uchovávejte ho mimo počítač, nejlépe na dvou místech, a nefoťte ho.</translation>
         </message>
     </context>
     <context>
         <name>ProtectSecureBootPage</name>
         <message>
             <source>Boot Configuration &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot Configuration &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Advanced &gt; Secure Boot Configuration</source>
-            <translation type="unfinished" />
+            <translation>Advanced &gt; Secure Boot Configuration</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot (set a supervisor password first)</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot (nejdřív nastavte heslo supervisor)</translation>
         </message>
         <message>
             <source>Settings &gt; Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Settings &gt; Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Turn on Secure Boot</source>
@@ -15262,7 +15796,7 @@
         </message>
         <message>
             <source>Makes sure only Wild OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
-            <translation type="unfinished" />
+            <translation>Zajišťuje, že se mohou spustit jen vlastní spouštěcí soubory Wild OS, takže je nikdo nemůže potichu vyměnit, když jste pryč.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15270,19 +15804,19 @@
         </message>
         <message>
             <source>I've switched it on</source>
-            <translation type="unfinished" />
+            <translation>Zapnul(a) jsem ho</translation>
         </message>
         <message>
             <source>Secure Boot still reads as off. Restart into the firmware and switch it on, or skip this step.</source>
-            <translation type="unfinished" />
+            <translation>Zabezpečené spuštění se stále hlásí jako vypnuté. Restartujte do firmwaru a zapněte ho, nebo tento krok přeskočte.</translation>
         </message>
         <message>
             <source>Done for you</source>
-            <translation type="unfinished" />
+            <translation>Hotovo za vás</translation>
         </message>
         <message>
             <source>Wild OS start-up files are signed</source>
-            <translation type="unfinished" />
+            <translation>Spouštěcí soubory Wild OS jsou podepsané</translation>
         </message>
         <message>
             <source>Done</source>
@@ -15290,19 +15824,19 @@
         </message>
         <message>
             <source>Wild OS key added to this PC's firmware list</source>
-            <translation type="unfinished" />
+            <translation>Klíč Wild OS přidán do seznamu ve firmwaru tohoto počítače</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Udělat</translation>
         </message>
         <message>
             <source>Switch Secure Boot on in the firmware</source>
-            <translation type="unfinished" />
+            <translation>Zapnout Zabezpečené spuštění ve firmwaru</translation>
         </message>
         <message>
             <source>Your turn</source>
-            <translation type="unfinished" />
+            <translation>Teď vy</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -15310,19 +15844,19 @@
         </message>
         <message>
             <source>One thing we can't do from here</source>
-            <translation type="unfinished" />
+            <translation>Jedna věc, kterou odsud udělat nemůžeme</translation>
         </message>
         <message>
             <source>This PC can't use Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Tento počítač nemůže používat Zabezpečené spuštění</translation>
         </message>
         <message>
             <source>It started the old way (legacy BIOS), which has no Secure Boot. Skip this step; everything else still works.</source>
-            <translation type="unfinished" />
+            <translation>Spustil se starým způsobem (starší BIOS), který nemá Zabezpečené spuštění. Tento krok přeskočte, vše ostatní funguje dál.</translation>
         </message>
         <message>
             <source>This PC restarts straight away. Save anything open first.</source>
-            <translation type="unfinished" />
+            <translation>Tento počítač se okamžitě restartuje. Nejdřív uložte vše otevřené.</translation>
         </message>
         <message>
             <source>Restart now</source>
@@ -15330,7 +15864,7 @@
         </message>
         <message>
             <source>Restart into firmware</source>
-            <translation type="unfinished" />
+            <translation>Restartovat do firmwaru</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15338,62 +15872,62 @@
         </message>
         <message>
             <source>Where to find it</source>
-            <translation type="unfinished" />
+            <translation>Kde ho najdete</translation>
         </message>
         <message>
             <source>Someone changing the start-up files while the PC is out of your sight, so the next time you type your password, they get a copy of it</source>
-            <translation type="unfinished" />
+            <translation>Někdo změní spouštěcí soubory, když počítač nemáte na očích, a až příště zadáte heslo, získá jeho kopii</translation>
         </message>
         <message>
             <source>Malware that hides below Wild OS and loads before it</source>
-            <translation type="unfinished" />
+            <translation>Malware, který se skrývá pod Wild OS a načítá se před ním</translation>
         </message>
         <message>
             <source>When the PC starts, the firmware checks every start-up file carries a trusted signature before running it. A changed file has no valid signature, so it never runs. It also lets the security chip check start-up later in this set-up.</source>
-            <translation type="unfinished" />
+            <translation>Při spuštění počítače firmware před spuštěním každého spouštěcího souboru zkontroluje, že nese důvěryhodný podpis. Změněný soubor nemá platný podpis, takže se nikdy nespustí. Díky tomu může později v tomto nastavení spouštění kontrolovat i bezpečnostní čip.</translation>
         </message>
         <message>
             <source>Rare and targeted, but it's the one attack that beats a strong password. Without Secure Boot, the TPM step later is not offered.</source>
-            <translation type="unfinished" />
+            <translation>Vzácný a cílený, ale je to jediný útok, který porazí silné heslo. Bez Zabezpečeného spuštění se pozdější krok s TPM nenabízí.</translation>
         </message>
         <message>
             <source>PC makers only let you switch Secure Boot on in the firmware screen. We'll restart straight into it.</source>
-            <translation type="unfinished" />
+            <translation>Výrobci počítačů umožňují zapnout Zabezpečené spuštění jen na obrazovce firmwaru. Restartujeme rovnou do ní.</translation>
         </message>
         <message>
             <source>On this PC (%1) it's under %2.</source>
-            <translation type="unfinished" />
+            <translation>Na tomto počítači (%1) je v části %2.</translation>
         </message>
         <message>
             <source>On this PC it's under %1.</source>
-            <translation type="unfinished" />
+            <translation>Na tomto počítači je v části %1.</translation>
         </message>
         <message>
             <source>It's usually under Security or Boot, and called Secure Boot. Some PCs need a firmware password set before it can be changed.</source>
-            <translation type="unfinished" />
+            <translation>Obvykle je v části Security nebo Boot a jmenuje se Secure Boot. Některé počítače vyžadují před změnou nastavení hesla firmwaru.</translation>
         </message>
         <message>
             <source>Switch it on, choose Save and Exit, then open Protect this PC again to carry on.</source>
-            <translation type="unfinished" />
+            <translation>Zapněte ho, zvolte Save and Exit a pak znovu otevřete Ochranu tohoto počítače a pokračujte.</translation>
         </message>
     </context>
     <context>
         <name>ProtectSleepPage</name>
         <message>
             <source>15 minutes</source>
-            <translation type="unfinished" />
+            <translation>15 minut</translation>
         </message>
         <message>
             <source>15 min</source>
-            <translation type="unfinished" />
+            <translation>15 min</translation>
         </message>
         <message>
             <source>30 minutes</source>
-            <translation type="unfinished" />
+            <translation>30 minut</translation>
         </message>
         <message>
             <source>30 min</source>
-            <translation type="unfinished" />
+            <translation>30 min</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15401,7 +15935,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 hodiny</translation>
         </message>
         <message>
             <source>Never</source>
@@ -15409,86 +15943,86 @@
         </message>
         <message>
             <source>Sleep that turns cold</source>
-            <translation type="unfinished" />
+            <translation>Spánek, který vychladne</translation>
         </message>
         <message>
             <source>Most laptops are taken asleep, not switched off. This makes a sleeping laptop just as hard to get into as one that's off.</source>
-            <translation type="unfinished" />
+            <translation>Většina notebooků se ukradne ve spánku, ne vypnutá. Díky tomu se do spícího notebooku dostane stejně těžko jako do vypnutého.</translation>
         </message>
         <message>
             <source>After sleeping for</source>
-            <translation type="unfinished" />
+            <translation>Po době spánku</translation>
         </message>
         <message>
             <source>Lid closed</source>
-            <translation type="unfinished" />
+            <translation>Víko zavřené</translation>
         </message>
         <message>
             <source>Key in memory</source>
-            <translation type="unfinished" />
+            <translation>Klíč v paměti</translation>
         </message>
         <message>
             <source>Key wiped, unlock needed</source>
-            <translation type="unfinished" />
+            <translation>Klíč vymazán, nutné odemčení</translation>
         </message>
         <message>
             <source>Set up for you</source>
-            <translation type="unfinished" />
+            <translation>Nastaveno za vás</translation>
         </message>
         <message>
             <source>Wake alarm set for the time you choose</source>
-            <translation type="unfinished" />
+            <translation>Budík probuzení nastavený na zvolený čas</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Udělat</translation>
         </message>
         <message>
             <source>Critical battery shuts down instead of sleeping on</source>
-            <translation type="unfinished" />
+            <translation>Kritická úroveň baterie místo spánku vypne počítač</translation>
         </message>
         <message>
             <source>The most common case: a laptop taken from a bag, a car or a hotel room while asleep</source>
-            <translation type="unfinished" />
+            <translation>Nejčastější případ: notebook vzatý ve spánku z tašky, auta nebo hotelového pokoje</translation>
         </message>
         <message>
             <source>Reading the key out of memory from a sleeping PC</source>
-            <translation type="unfinished" />
+            <translation>Přečtení klíče z paměti spícího počítače</translation>
         </message>
         <message>
             <source>Sleep as normal, so a quick break costs nothing. Once the laptop has been asleep for the time you choose, it wakes for a moment, wipes the key from memory and goes back to sleep.</source>
-            <translation type="unfinished" />
+            <translation>Spánek jako obvykle, takže krátká přestávka nic nestojí. Jakmile notebook spí po zvolenou dobu, na chvíli se probudí, vymaže klíč z paměti a znovu usne.</translation>
         </message>
         <message>
             <source>Waking after the cut-off takes a few seconds longer and asks for %1. Your apps are still where you left them.</source>
-            <translation type="unfinished" />
+            <translation>Probuzení po uplynutí limitu trvá o pár sekund déle a vyžádá si %1. Vaše aplikace zůstanou tam, kde jste je nechali.</translation>
         </message>
     </context>
     <context>
         <name>ProtectTpmPage</name>
         <message>
             <source>Step 6 of 10, part 2 of 2</source>
-            <translation type="unfinished" />
+            <translation>Krok 6 z 10, část 2 ze 2</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>Krok 6 z 10</translation>
         </message>
         <message>
             <source>Your second way in: TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Druhá cesta dovnitř: TPM s PINem</translation>
         </message>
         <message>
             <source>Open the disk with TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Odemykat disk pomocí TPM s PINem</translation>
         </message>
         <message>
             <source>If your YubiKey is lost or at home, this PC's own security chip and a PIN still let you in, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Pokud YubiKey ztratíte nebo ho necháte doma, vlastní bezpečnostní čip tohoto počítače a PIN vás stále pustí dovnitř, a to jen na tomto počítači.</translation>
         </message>
         <message>
             <source>This PC's own security chip and a short PIN open the disk, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Vlastní bezpečnostní čip tohoto počítače a krátký PIN odemknou disk, a to jen na tomto počítači.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15496,97 +16030,97 @@
         </message>
         <message>
             <source>Change PIN</source>
-            <translation type="unfinished" />
+            <translation>Změnit PIN</translation>
         </message>
         <message>
             <source>Set PIN</source>
-            <translation type="unfinished" />
+            <translation>Nastavit PIN</translation>
         </message>
         <message>
             <source>TPM plus PIN needs Secure Boot on, so this PC can't use it yet. Turn on Secure Boot first, then come back to this step, or carry on without it.</source>
-            <translation type="unfinished" />
+            <translation>TPM s PINem vyžaduje zapnuté Zabezpečené spuštění, takže ho tento počítač zatím nemůže použít. Nejdřív zapněte Zabezpečené spuštění a pak se k tomuto kroku vraťte, nebo pokračujte bez něj.</translation>
         </message>
         <message>
             <source>Your start-up PIN is set and opened the disk when checked.</source>
-            <translation type="unfinished" />
+            <translation>PIN pro spuštění je nastavený a při kontrole odemkl disk.</translation>
         </message>
         <message>
             <source>Choose a start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>Zvolte PIN pro spuštění</translation>
         </message>
         <message>
             <source>6 to 20 digits. It can be short because the chip, not the disk, checks it. Don't reuse your phone PIN.</source>
-            <translation type="unfinished" />
+            <translation>6 až 20 číslic. Může být krátký, protože ho kontroluje čip, ne disk. Nepoužívejte PIN z telefonu.</translation>
         </message>
         <message>
             <source>Letters allowed too, if you'd rather</source>
-            <translation type="unfinished" />
+            <translation>Pokud chcete, můžete použít i písmena</translation>
         </message>
         <message>
             <source>Wrong tries</source>
-            <translation type="unfinished" />
+            <translation>Chybné pokusy</translation>
         </message>
         <message>
             <source>The chip makes you wait longer after each one</source>
-            <translation type="unfinished" />
+            <translation>Čip vás po každém z nich nechá čekat déle</translation>
         </message>
         <message>
             <source>Opens only if</source>
-            <translation type="unfinished" />
+            <translation>Odemkne jen tehdy, když</translation>
         </message>
         <message>
             <source>Secure Boot is on, with the same keys as today</source>
-            <translation type="unfinished" />
+            <translation>Zabezpečené spuštění je zapnuté se stejnými klíči jako dnes</translation>
         </message>
         <message>
             <source>After an update</source>
-            <translation type="unfinished" />
+            <translation>Po aktualizaci</translation>
         </message>
         <message>
             <source>Keeps working, nothing to redo</source>
-            <translation type="unfinished" />
+            <translation>Funguje dál, nic není třeba opakovat</translation>
         </message>
         <message>
             <source>Taking the drive out and guessing the PIN on another computer: the disk won't open anywhere but here</source>
-            <translation type="unfinished" />
+            <translation>Vytažení disku a hádání PINu na jiném počítači: disk se neodemkne nikde jinde než tady</translation>
         </message>
         <message>
             <source>Endless guessing on this PC: the chip counts wrong tries and locks out</source>
-            <translation type="unfinished" />
+            <translation>Nekonečné hádání na tomto počítači: čip počítá chybné pokusy a zablokuje se</translation>
         </message>
         <message>
             <source>Start-up files changed while you were away: the chip spots it and keeps the key</source>
-            <translation type="unfinished" />
+            <translation>Spouštěcí soubory změněné, když jste byli pryč: čip to pozná a klíč si nechá</translation>
         </message>
         <message>
             <source>The security chip on the motherboard holds a copy of the disk key. It hands it over only when the PIN is right and start-up matches what Secure Boot allows.</source>
-            <translation type="unfinished" />
+            <translation>Bezpečnostní čip na základní desce uchovává kopii klíče disku. Vydá ji jen tehdy, když je PIN správný a spouštění odpovídá tomu, co Zabezpečené spuštění povoluje.</translation>
         </message>
         <message>
             <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>Nikdy se nepoužívá bez PINu. Čip bez PINu odemkne disk každému, kdo počítač zapne.</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockField</name>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>Heslo k disku</translation>
         </message>
         <message>
             <source>The password you type when this PC starts</source>
-            <translation type="unfinished" />
+            <translation>Heslo, které zadáváte při spuštění tohoto počítače</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockPage</name>
         <message>
             <source>How should the disk open at start-up?</source>
-            <translation type="unfinished" />
+            <translation>Jak se má disk při spuštění odemykat?</translation>
         </message>
         <message>
             <source>This is what someone would need to get past if they took your PC while it was switched off. Fingerprint is never used here: it can be taken from you.</source>
-            <translation type="unfinished" />
+            <translation>Přesně tohle by musel někdo překonat, kdyby vzal váš počítač vypnutý. Otisk prstu se tu nikdy nepoužívá: ten vám mohou vzít.</translation>
         </message>
         <message>
             <source>Password</source>
@@ -15594,19 +16128,19 @@
         </message>
         <message>
             <source>Strong with 5 or 6 random words</source>
-            <translation type="unfinished" />
+            <translation>Silné s 5 nebo 6 náhodnými slovy</translation>
         </message>
         <message>
             <source>Works on any PC</source>
-            <translation type="unfinished" />
+            <translation>Funguje na jakémkoli počítači</translation>
         </message>
         <message>
             <source>Only as strong as the password. A copied disk can be guessed at forever</source>
-            <translation type="unfinished" />
+            <translation>Jen tak silné jako heslo. Zkopírovaný disk lze hádat donekonečna</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM s PINem</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -15614,98 +16148,98 @@
         </message>
         <message>
             <source>A short PIN is safe: the chip locks out after a few wrong tries</source>
-            <translation type="unfinished" />
+            <translation>Krátký PIN je bezpečný: čip se po několika chybných pokusech zablokuje</translation>
         </message>
         <message>
             <source>Only opens on this PC, and only if start-up wasn't changed</source>
-            <translation type="unfinished" />
+            <translation>Odemkne se jen na tomto počítači a jen pokud se spouštění nezměnilo</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey s PINem</translation>
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Velmi silné</translation>
         </message>
         <message>
             <source>Needs the key in your hand and the PIN in your head</source>
-            <translation type="unfinished" />
+            <translation>Vyžaduje klíč v ruce a PIN v hlavě</translation>
         </message>
         <message>
             <source>The key locks itself after 8 wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>Klíč se po 8 chybných PINech sám zablokuje</translation>
         </message>
         <message>
             <source>Not on this PC: no TPM chip</source>
-            <translation type="unfinished" />
+            <translation>Na tomto počítači ne: chybí čip TPM</translation>
         </message>
         <message>
             <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>Nenabízí se: bezpečnostní čip bez PINu (výchozí ve Windows). Odemkne disk každému, kdo počítač zapne.</translation>
         </message>
         <message>
             <source>%1 uses all three, in this order.</source>
-            <translation type="unfinished" />
+            <translation>%1 používá všechny tři, v tomto pořadí.</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. TPM plus PIN is your way in if the key is lost or left at home. Your password still works after both, as the long way in.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey je způsob, jak počítač spouštíte každý den. TPM s PINem je cesta dovnitř, pokud klíč ztratíte nebo necháte doma. Po obou stále funguje heslo jako ta dlouhá cesta.</translation>
         </message>
         <message>
             <source>YubiKey first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>Nejdřív YubiKey, potom heslo.</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. Your password still works if the key is lost or left at home.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey je způsob, jak počítač spouštíte každý den. Pokud klíč ztratíte nebo necháte doma, heslo stále funguje.</translation>
         </message>
         <message>
             <source>PIN first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>Nejdřív PIN, potom heslo.</translation>
         </message>
         <message>
             <source>Start-up asks for your PIN, checked by this PC's chip. Your password still works if the chip won't open the disk.</source>
-            <translation type="unfinished" />
+            <translation>Při spuštění se zobrazí výzva k zadání PINu, který ověří čip tohoto počítače. Pokud čip disk neodemkne, heslo stále funguje.</translation>
         </message>
         <message>
             <source>Password only.</source>
-            <translation type="unfinished" />
+            <translation>Jen heslo.</translation>
         </message>
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
-            <translation type="unfinished" />
+            <translation>Při spuštění se bude dál vyžadovat heslo k disku, stejně jako teď.</translation>
         </message>
     </context>
     <context>
         <name>ProtectWindow</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Jen domácí počítač</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Každodenní</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>Na cestách</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>Špičková ochrana</translation>
         </message>
         <message>
             <source>Your needs</source>
-            <translation type="unfinished" />
+            <translation>Vaše potřeby</translation>
         </message>
         <message>
             <source>Check this PC</source>
-            <translation type="unfinished" />
+            <translation>Kontrola počítače</translation>
         </message>
         <message>
             <source>Your plan</source>
-            <translation type="unfinished" />
+            <translation>Váš plán</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -15717,7 +16251,7 @@
         </message>
         <message>
             <source>Start-up unlock</source>
-            <translation type="unfinished" />
+            <translation>Odemčení při spuštění</translation>
         </message>
         <message>
             <source>Recovery</source>
@@ -15725,31 +16259,31 @@
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Uzamčení</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>Spánek vychladne</translation>
         </message>
         <message>
             <source>Finish</source>
-            <translation type="unfinished" />
+            <translation>Dokončit</translation>
         </message>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>Ochrana tohoto počítače</translation>
         </message>
         <message>
             <source>your YubiKey and PIN</source>
-            <translation type="unfinished" />
+            <translation>váš YubiKey a PIN</translation>
         </message>
         <message>
             <source>your start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>váš PIN pro spuštění</translation>
         </message>
         <message>
             <source>your disk password</source>
-            <translation type="unfinished" />
+            <translation>vaše heslo k disku</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15757,7 +16291,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 hodiny</translation>
         </message>
         <message>
             <source>%1 minutes</source>
@@ -15769,30 +16303,30 @@
         </message>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Heslo správce nebylo zadáno, takže se nic nezměnilo.</translation>
         </message>
     </context>
     <context>
         <name>ProtectYubiKeyPage</name>
         <message>
             <source>Step 6 of 10, part 1 of 2</source>
-            <translation type="unfinished" />
+            <translation>Krok 6 z 10, část 1 ze 2</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>Krok 6 z 10</translation>
         </message>
         <message>
             <source>Add a backup YubiKey</source>
-            <translation type="unfinished" />
+            <translation>Přidat záložní YubiKey</translation>
         </message>
         <message>
             <source>Set up your YubiKey</source>
-            <translation type="unfinished" />
+            <translation>Nastavte YubiKey</translation>
         </message>
         <message>
             <source>Two parts together: a key you carry and a PIN only you know. Either one alone opens nothing.</source>
-            <translation type="unfinished" />
+            <translation>Dvě části dohromady: klíč, který nosíte, a PIN, který znáte jen vy. Samotná ani jedna nic neodemkne.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15800,55 +16334,55 @@
         </message>
         <message>
             <source>Link the key</source>
-            <translation type="unfinished" />
+            <translation>Propojit klíč</translation>
         </message>
         <message>
             <source>Plug in your backup key</source>
-            <translation type="unfinished" />
+            <translation>Připojte záložní klíč</translation>
         </message>
         <message>
             <source>Plug in your key</source>
-            <translation type="unfinished" />
+            <translation>Připojte klíč</translation>
         </message>
         <message>
             <source>Type the key's PIN</source>
-            <translation type="unfinished" />
+            <translation>Zadejte PIN klíče</translation>
         </message>
         <message>
             <source>Touch the key</source>
-            <translation type="unfinished" />
+            <translation>Dotkněte se klíče</translation>
         </message>
         <message>
             <source>Add a backup key (recommended)</source>
-            <translation type="unfinished" />
+            <translation>Přidat záložní klíč (doporučeno)</translation>
         </message>
         <message>
             <source>%1 found</source>
-            <translation type="unfinished" />
+            <translation>%1 nalezen</translation>
         </message>
         <message>
             <source>%1 keys found. Leave only the one to link plugged in</source>
-            <translation type="unfinished" />
+            <translation>Nalezené klíče: %1. Nechte připojený jen ten, který chcete propojit</translation>
         </message>
         <message>
             <source>Unplug the first key, then plug in the backup one</source>
-            <translation type="unfinished" />
+            <translation>Odpojte první klíč a pak připojte záložní</translation>
         </message>
         <message>
             <source>Any USB port. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>Libovolný port USB. Funguje YubiKey 5 nebo jakýkoli klíč FIDO2</translation>
         </message>
         <message>
             <source>Kept on the key itself, so it works on any PC. A new key with no PIN takes this one</source>
-            <translation type="unfinished" />
+            <translation>Uložen přímo v klíči, takže funguje na jakémkoli počítači. Nový klíč bez PINu převezme tento</translation>
         </message>
         <message>
             <source>The key flashes. Touch it to link it to this disk, then once more to check</source>
-            <translation type="unfinished" />
+            <translation>Klíč bliká. Dotkněte se ho, abyste ho propojili s tímto diskem, a pak ještě jednou pro kontrolu</translation>
         </message>
         <message>
             <source>A second key kept somewhere safe, in case this one is lost</source>
-            <translation type="unfinished" />
+            <translation>Druhý klíč uložený na bezpečném místě pro případ, že tento ztratíte</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -15856,39 +16390,39 @@
         </message>
         <message>
             <source>Key PIN</source>
-            <translation type="unfinished" />
+            <translation>PIN klíče</translation>
         </message>
         <message>
             <source>Add a backup key</source>
-            <translation type="unfinished" />
+            <translation>Přidat záložní klíč</translation>
         </message>
         <message>
             <source>Touch your key now</source>
-            <translation type="unfinished" />
+            <translation>Teď se dotkněte klíče</translation>
         </message>
         <message>
             <source>Waiting for the key</source>
-            <translation type="unfinished" />
+            <translation>Čeká se na klíč</translation>
         </message>
         <message>
             <source>A thief who has the PC and has watched you type your PIN</source>
-            <translation type="unfinished" />
+            <translation>Zloděj, který má počítač a viděl vás zadávat PIN</translation>
         </message>
         <message>
             <source>Someone who has stolen your key but doesn't know the PIN</source>
-            <translation type="unfinished" />
+            <translation>Někdo, kdo vám ukradl klíč, ale nezná PIN</translation>
         </message>
         <message>
             <source>Guessing on another computer: the key itself counts wrong PINs and locks after 8</source>
-            <translation type="unfinished" />
+            <translation>Hádání na jiném počítači: klíč sám počítá chybné PINy a po 8 se zablokuje</translation>
         </message>
         <message>
             <source>The disk key is sealed with a secret that never leaves the YubiKey. At start-up the PC asks the key to unseal it, and the key only answers after the right PIN and a touch from a real finger.</source>
-            <translation type="unfinished" />
+            <translation>Klíč disku je zapečetěný tajemstvím, které nikdy neopustí YubiKey. Při spuštění počítač požádá klíč o odpečetění a klíč odpoví jen po správném PINu a dotyku skutečného prstu.</translation>
         </message>
         <message>
             <source>Keep the backup key and recovery key apart from the PC. If someone takes the laptop and its bag, the key in the bag goes with it.</source>
-            <translation type="unfinished" />
+            <translation>Záložní klíč a klíč pro obnovení uchovávejte odděleně od počítače. Pokud někdo vezme notebook i s taškou, klíč v tašce zmizí s ním.</translation>
         </message>
     </context>
     <context>
@@ -16415,22 +16949,6 @@
             <translation>Dřívější verze, nouzový režim a nástroje pro opravu. K dispozici, jakmile je kopie Wild OS v tomto počítači.</translation>
         </message>
         <message>
-            <source>Back up your files</source>
-            <translation>Zálohovat soubory</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files, last done %1 at %2.</source>
-            <translation>Body obnovení pokrývají jen systém. Záloha uchovává vaše soubory, naposledy %1 v %2.</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files.</source>
-            <translation>Body obnovení pokrývají jen systém. Záloha uchovává vaše soubory.</translation>
-        </message>
-        <message>
-            <source>Open Backup</source>
-            <translation>Otevřít Zálohování</translation>
-        </message>
-        <message>
             <source>Restore points stay on this PC, inside the encrypted disk.</source>
             <translation>Body obnovení zůstávají v tomto počítači, uvnitř šifrovaného disku.</translation>
         </message>
@@ -16473,6 +16991,18 @@
         <message>
             <source>Save</source>
             <translation>Uložit</translation>
+        </message>
+        <message>
+            <source>Your own files</source>
+            <translation>Vaše vlastní soubory</translation>
+        </message>
+        <message>
+            <source>Restore points cover the system only. Rewind and Backup keep earlier versions of your files.</source>
+            <translation>Body obnovení pokrývají jen systém. Návrat v čase a Zálohování uchovávají starší verze vašich souborů.</translation>
+        </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>Zálohování a Návrat v čase</translation>
         </message>
     </context>
     <context>
@@ -16696,223 +17226,223 @@
         <name>ScreenSaverPage</name>
         <message>
             <source>30 seconds</source>
-            <translation type="unfinished">30 sekund</translation>
+            <translation>30 sekund</translation>
         </message>
         <message>
             <source>1 minute</source>
-            <translation type="unfinished">1 min</translation>
+            <translation>1 minuta</translation>
         </message>
         <message>
             <source>2 minutes</source>
-            <translation type="unfinished" />
+            <translation>2 minuty</translation>
         </message>
         <message>
             <source>5 minutes</source>
-            <translation type="unfinished" />
+            <translation>5 minut</translation>
         </message>
         <message>
             <source>Slow</source>
-            <translation type="unfinished" />
+            <translation>Pomalu</translation>
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished">Normální</translation>
+            <translation>Normálně</translation>
         </message>
         <message>
             <source>Fast</source>
-            <translation type="unfinished" />
+            <translation>Rychle</translation>
         </message>
         <message>
             <source>Follow the theme</source>
-            <translation type="unfinished" />
+            <translation>Podle motivu</translation>
         </message>
         <message>
             <source>Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Sunset</source>
-            <translation type="unfinished" />
+            <translation>Západ slunce</translation>
         </message>
         <message>
             <source>Ocean</source>
-            <translation type="unfinished" />
+            <translation>Oceán</translation>
         </message>
         <message>
             <source>Forest</source>
-            <translation type="unfinished" />
+            <translation>Les</translation>
         </message>
         <message>
             <source>Pictures</source>
-            <translation type="unfinished">Obrázky</translation>
+            <translation>Obrázky</translation>
         </message>
         <message>
             <source>All Wild OS wallpapers</source>
-            <translation type="unfinished" />
+            <translation>Všechny tapety Wild OS</translation>
         </message>
         <message>
             <source>Only the one in use</source>
-            <translation type="unfinished" />
+            <translation>Jen ta používaná</translation>
         </message>
         <message>
             <source>Change every</source>
-            <translation type="unfinished" />
+            <translation>Měnit každých</translation>
         </message>
         <message>
             <source>Clock</source>
-            <translation type="unfinished">Hodiny</translation>
+            <translation>Hodiny</translation>
         </message>
         <message>
             <source>Folder</source>
-            <translation type="unfinished" />
+            <translation>Složka</translation>
         </message>
         <message>
             <source>Lights up</source>
-            <translation type="unfinished" />
+            <translation>Rozsvícení</translation>
         </message>
         <message>
             <source>Every 20 seconds</source>
-            <translation type="unfinished" />
+            <translation>Každých 20 sekund</translation>
         </message>
         <message>
             <source>Every 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>Každých 30 sekund</translation>
         </message>
         <message>
             <source>Every minute</source>
-            <translation type="unfinished" />
+            <translation>Každou minutu</translation>
         </message>
         <message>
             <source>Every 2 minutes</source>
-            <translation type="unfinished" />
+            <translation>Každé 2 minuty</translation>
         </message>
         <message>
             <source>Every 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>Každých 5 minut</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">Nikdy</translation>
+            <translation>Nikdy</translation>
         </message>
         <message>
             <source>Grid</source>
-            <translation type="unfinished" />
+            <translation>Mřížka</translation>
         </message>
         <message>
             <source>Colours</source>
-            <translation type="unfinished">Barvy</translation>
+            <translation>Barvy</translation>
         </message>
         <message>
             <source>Speed</source>
-            <translation type="unfinished">Rychlost</translation>
+            <translation>Rychlost</translation>
         </message>
         <message>
             <source>Colour</source>
-            <translation type="unfinished">Barva</translation>
+            <translation>Barva</translation>
         </message>
         <message>
             <source>Green</source>
-            <translation type="unfinished">Zelená</translation>
+            <translation>Zelená</translation>
         </message>
         <message>
             <source>Theme colour</source>
-            <translation type="unfinished" />
+            <translation>Barva motivu</translation>
         </message>
         <message>
             <source>Amount</source>
-            <translation type="unfinished" />
+            <translation>Množství</translation>
         </message>
         <message>
             <source>Sparse to dense</source>
-            <translation type="unfinished" />
+            <translation>Od řídkého po husté</translation>
         </message>
         <message>
             <source>Rainbow</source>
-            <translation type="unfinished" />
+            <translation>Duha</translation>
         </message>
         <message>
             <source>Temperatures</source>
-            <translation type="unfinished" />
+            <translation>Teploty</translation>
         </message>
         <message>
             <source>Processor, graphics card and liquid cooler</source>
-            <translation type="unfinished" />
+            <translation>Procesor, grafická karta a kapalinový chladič</translation>
         </message>
         <message>
             <source>%1 minutes</source>
-            <translation type="unfinished">%1 min</translation>
+            <translation>%1 minut</translation>
         </message>
         <message>
             <source>Preview</source>
-            <translation type="unfinished" />
+            <translation>Náhled</translation>
         </message>
         <message>
             <source>Shows the screen saver now, until you press a key or move the mouse</source>
-            <translation type="unfinished" />
+            <translation>Zobrazí spořič obrazovky hned, dokud nestisknete klávesu nebo nepohnete myší</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>Spořič obrazovky</translation>
         </message>
         <message>
             <source>Shows after a while without using the keyboard or mouse, never over a video or a game</source>
-            <translation type="unfinished" />
+            <translation>Zobrazí se po chvíli bez použití klávesnice nebo myši, nikdy přes video nebo hru</translation>
         </message>
         <message>
             <source>On</source>
-            <translation type="unfinished">Zapnuto</translation>
+            <translation>Zapnuto</translation>
         </message>
         <message>
             <source>Off</source>
-            <translation type="unfinished">Vypnuto</translation>
+            <translation>Vypnuto</translation>
         </message>
         <message>
             <source>Start after</source>
-            <translation type="unfinished" />
+            <translation>Spustit po</translation>
         </message>
         <message>
             <source>Ask for my password when I come back</source>
-            <translation type="unfinished" />
+            <translation>Po návratu požadovat heslo</translation>
         </message>
         <message>
             <source>The lock screen shows instead of the desktop</source>
-            <translation type="unfinished" />
+            <translation>Místo plochy se zobrazí zamykací obrazovka</translation>
         </message>
         <message>
             <source>Screen savers</source>
-            <translation type="unfinished" />
+            <translation>Spořiče obrazovky</translation>
         </message>
         <message>
             <source>No folder chosen yet</source>
-            <translation type="unfinished" />
+            <translation>Zatím není vybraná žádná složka</translation>
         </message>
         <message>
             <source>Change folder</source>
-            <translation type="unfinished" />
+            <translation>Změnit složku</translation>
         </message>
         <message>
             <source>Choose a folder</source>
-            <translation type="unfinished" />
+            <translation>Vybrat složku</translation>
         </message>
         <message>
             <source>Screen and sleep</source>
-            <translation type="unfinished">Obrazovka a režim spánku</translation>
+            <translation>Obrazovka a režim spánku</translation>
         </message>
         <message>
             <source>When the screen turns off, which ends the screen saver</source>
-            <translation type="unfinished" />
+            <translation>Kdy se obrazovka vypne, čímž spořič obrazovky skončí</translation>
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">Zamykání obrazovky</translation>
+            <translation>Zamykání obrazovky</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished">Kdy se obrazovka zamkne a požádá o heslo</translation>
+            <translation>Kdy se obrazovka zamkne a požádá o heslo</translation>
         </message>
         <message>
             <source>Choose a folder of pictures</source>
-            <translation type="unfinished" />
+            <translation>Vyberte složku s obrázky</translation>
         </message>
     </context>
     <context>
@@ -17157,6 +17687,13 @@
         </message>
     </context>
     <context>
+        <name>SecurityKeys</name>
+        <message>
+            <source>Wild OS couldn't change your security keys.</source>
+            <translation>Wild OS nemohl změnit vaše bezpečnostní klíče.</translation>
+        </message>
+    </context>
+    <context>
         <name>Shortcuts</name>
         <message>
             <source>Desktop</source>
@@ -17304,39 +17841,39 @@
         </message>
         <message>
             <source>Open the Start button's menu</source>
-            <translation type="unfinished" />
+            <translation>Otevřít nabídku tlačítka Start</translation>
         </message>
         <message>
             <source>Open quick settings</source>
-            <translation type="unfinished" />
+            <translation>Otevřít rychlá nastavení</translation>
         </message>
         <message>
             <source>Open the calendar and notifications</source>
-            <translation type="unfinished" />
+            <translation>Otevřít kalendář a oznámení</translation>
         </message>
         <message>
             <source>Maximise the window, or snap it up</source>
-            <translation type="unfinished" />
+            <translation>Maximalizovat okno nebo ho přichytit nahoru</translation>
         </message>
         <message>
             <source>Restore or minimise the window, or snap it down</source>
-            <translation type="unfinished" />
+            <translation>Obnovit nebo minimalizovat okno, nebo ho přichytit dolů</translation>
         </message>
         <message>
             <source>Minimise every window but the one in use</source>
-            <translation type="unfinished" />
+            <translation>Minimalizovat všechna okna kromě aktivního</translation>
         </message>
         <message>
             <source>Minimise every window</source>
-            <translation type="unfinished" />
+            <translation>Minimalizovat všechna okna</translation>
         </message>
         <message>
             <source>Bring back the minimised windows</source>
-            <translation type="unfinished" />
+            <translation>Vrátit minimalizovaná okna</translation>
         </message>
         <message>
             <source>Save a screenshot of the whole screen</source>
-            <translation type="unfinished" />
+            <translation>Uložit snímek celé obrazovky</translation>
         </message>
         <message>
             <source>Open notifications</source>
@@ -17658,24 +18195,12 @@
             <translation>PIN</translation>
         </message>
         <message>
-            <source>Signs you in and unlocks the lock screen. Your password still works.</source>
-            <translation>Přihlásí vás a odemkne zamykací obrazovku. Heslo stále funguje.</translation>
-        </message>
-        <message>
-            <source>A short number that signs you in and unlocks the lock screen instead of your password</source>
-            <translation>Krátké číslo, které vás místo hesla přihlásí a odemkne zamykací obrazovku</translation>
-        </message>
-        <message>
             <source>Remove</source>
             <translation>Odebrat</translation>
         </message>
         <message>
             <source>Security key</source>
             <translation>Bezpečnostní klíč</translation>
-        </message>
-        <message>
-            <source>Sign in with a USB or NFC key, like a YubiKey</source>
-            <translation>Přihlášení pomocí klíče USB nebo NFC, například YubiKey</translation>
         </message>
         <message>
             <source>Add</source>
@@ -17788,18 +18313,6 @@
         <message>
             <source>Close</source>
             <translation>Zavřít</translation>
-        </message>
-        <message>
-            <source>Security keys aren't ready yet</source>
-            <translation>Bezpečnostní klíče zatím nejsou připravené</translation>
-        </message>
-        <message>
-            <source>Wild OS can't sign in with a USB or NFC security key yet. Your password, and your fingerprint if you set one up, keep working as they do now.</source>
-            <translation>Wild OS se zatím nemůže přihlásit pomocí bezpečnostního klíče USB nebo NFC. Heslo a otisk prstu, pokud jste ho nastavili, fungují dál jako dosud.</translation>
-        </message>
-        <message>
-            <source>OK</source>
-            <translation>OK</translation>
         </message>
         <message>
             <source>Open your saved passwords</source>
@@ -17928,6 +18441,78 @@
         <message>
             <source>Unlocks the lock screen. The sign-in screen asks for your password while Advanced protection's "Fingerprint and PIN need your password sometimes" is on.</source>
             <translation>Odemyká zamykací obrazovku. Přihlašovací obrazovka žádá heslo, dokud je v Rozšířené ochraně zapnuto „Otisk prstu a PIN občas vyžadují heslo“.</translation>
+        </message>
+        <message>
+            <source>Signs you in, unlocks the lock screen and approves admin prompts. Your password still works.</source>
+            <translation>Přihlásí vás, odemkne zamykací obrazovku a schvaluje výzvy správce. Heslo funguje dál.</translation>
+        </message>
+        <message>
+            <source>A short number that signs you in, unlocks the lock screen and approves admin prompts instead of your password</source>
+            <translation>Krátké číslo, které vás místo hesla přihlásí, odemkne zamykací obrazovku a schvaluje výzvy správce</translation>
+        </message>
+        <message>
+            <source>Sign in with a USB key, like a YubiKey</source>
+            <translation>Přihlašování klíčem USB, například YubiKey</translation>
+        </message>
+        <message>
+            <source>Plug in your key, leave the password empty and press Enter, then touch the key. Works at sign-in, the lock screen and admin prompts.</source>
+            <translation>Připojte klíč, nechte heslo prázdné, stiskněte Enter a dotkněte se klíče. Funguje při přihlášení, na zamykací obrazovce i ve výzvách správce.</translation>
+        </message>
+        <message>
+            <source>Security key added</source>
+            <translation>Bezpečnostní klíč přidán</translation>
+        </message>
+        <message>
+            <source>To sign in with %1, plug it in, leave the password empty, press Enter and touch the key. It also gets past USB protection on any port.</source>
+            <translation>Chcete-li se přihlásit pomocí %1, připojte ho, nechte heslo prázdné, stiskněte Enter a dotkněte se klíče. Projde také ochranou USB na libovolném portu.</translation>
+        </message>
+        <message>
+            <source>Security key removed</source>
+            <translation>Bezpečnostní klíč odebrán</translation>
+        </message>
+        <message>
+            <source>%1 no longer signs you in.</source>
+            <translation>%1 vás už nepřihlásí.</translation>
+        </message>
+        <message>
+            <source>The security key was not removed</source>
+            <translation>Bezpečnostní klíč nebyl odebrán</translation>
+        </message>
+        <message>
+            <source>Add a security key</source>
+            <translation>Přidat bezpečnostní klíč</translation>
+        </message>
+        <message>
+            <source>Touch your security key now. It blinks while it waits.</source>
+            <translation>Teď se dotkněte bezpečnostního klíče. Během čekání bliká.</translation>
+        </message>
+        <message>
+            <source>Your key is plugged in. Select Add, approve with your password, then touch the key when it blinks.</source>
+            <translation>Klíč je připojený. Vyberte Přidat, schvalte heslem a pak se dotkněte klíče, až zabliká.</translation>
+        </message>
+        <message>
+            <source>Plug your security key into any USB port. A YubiKey or any FIDO2 key works.</source>
+            <translation>Připojte bezpečnostní klíč do libovolného portu USB. Funguje YubiKey nebo jakýkoli klíč FIDO2.</translation>
+        </message>
+        <message>
+            <source>Your password, PIN and fingerprint keep working. A key that is lost can be removed here.</source>
+            <translation>Heslo, PIN i otisk prstu fungují dál. Ztracený klíč můžete odebrat tady.</translation>
+        </message>
+        <message>
+            <source>Your security keys</source>
+            <translation>Vaše bezpečnostní klíče</translation>
+        </message>
+        <message>
+            <source>Each one signs you in on its own. Remove any you no longer have; your password always works.</source>
+            <translation>Každý z nich vás přihlásí samostatně. Odeberte ty, které už nemáte, heslo funguje vždy.</translation>
+        </message>
+        <message>
+            <source>Added %1</source>
+            <translation>Přidáno %1</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Odebrat %1</translation>
         </message>
     </context>
     <context>
@@ -18201,31 +18786,31 @@
         </message>
         <message>
             <source>Left channel</source>
-            <translation type="unfinished" />
+            <translation>Levý kanál</translation>
         </message>
         <message>
             <source>Balance for the left speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>Vyvážení pro levý reproduktor nebo sluchátko</translation>
         </message>
         <message>
             <source>Right channel</source>
-            <translation type="unfinished" />
+            <translation>Pravý kanál</translation>
         </message>
         <message>
             <source>Balance for the right speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>Vyvážení pro pravý reproduktor nebo sluchátko</translation>
         </message>
         <message>
             <source>Show media controls with the volume</source>
-            <translation type="unfinished" />
+            <translation>Zobrazovat ovládání médií s hlasitostí</translation>
         </message>
         <message>
             <source>When you change the volume while something is playing, show what is playing above the volume bar</source>
-            <translation type="unfinished" />
+            <translation>Když měníte hlasitost během přehrávání, zobrazí se nad pruhem hlasitosti, co právě hraje</translation>
         </message>
         <message>
             <source>Input volume</source>
-            <translation type="unfinished" />
+            <translation>Hlasitost vstupu</translation>
         </message>
     </context>
     <context>
@@ -18511,35 +19096,35 @@
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">Odebrat</translation>
+            <translation>Odebrat</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished">Odebrat %1</translation>
+            <translation>Odebrat %1</translation>
         </message>
         <message>
             <source>Apps that offer to start with Wild OS appear here, each with a switch. Add an app to start one yourself.</source>
-            <translation type="unfinished" />
+            <translation>Aplikace, které nabízejí spuštění s Wild OS, se zobrazí tady, každá s přepínačem. Chcete-li nějakou spouštět sami, přidejte aplikaci.</translation>
         </message>
         <message>
             <source>Add an app</source>
-            <translation type="unfinished">Přidat aplikaci</translation>
+            <translation>Přidat aplikaci</translation>
         </message>
         <message>
             <source>Add an app to start when you sign in</source>
-            <translation type="unfinished" />
+            <translation>Přidejte aplikaci, která se spustí po přihlášení</translation>
         </message>
         <message>
             <source>Search apps</source>
-            <translation type="unfinished">Hledat aplikace</translation>
+            <translation>Hledat aplikace</translation>
         </message>
         <message>
             <source>No apps match</source>
-            <translation type="unfinished">Žádné odpovídající aplikace</translation>
+            <translation>Žádné odpovídající aplikace</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished">Zrušit</translation>
+            <translation>Zrušit</translation>
         </message>
     </context>
     <context>
@@ -18794,23 +19379,23 @@
         </message>
         <message>
             <source>%1, %2 free</source>
-            <translation type="unfinished" />
+            <translation>%1, volno %2</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>Pero a dotykové ovládání</translation>
         </message>
         <message>
             <source>Touch</source>
-            <translation type="unfinished">Dotyk</translation>
+            <translation>Dotykové ovládání</translation>
         </message>
         <message>
             <source>Pen</source>
-            <translation type="unfinished" />
+            <translation>Pero</translation>
         </message>
         <message>
             <source>No pen or touch input</source>
-            <translation type="unfinished" />
+            <translation>Žádný vstup perem ani dotykem</translation>
         </message>
     </context>
     <context>
@@ -19343,11 +19928,11 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Metody psaní</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Čínština, japonština, korejština, bengálština, hindština, vietnamština a další</translation>
         </message>
     </context>
     <context>
@@ -19680,7 +20265,7 @@
         </message>
         <message>
             <source>Scrolling speed</source>
-            <translation type="unfinished" />
+            <translation>Rychlost posouvání</translation>
         </message>
     </context>
     <context>
@@ -19734,51 +20319,51 @@
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>Metodu psaní je potřeba stáhnout</translation>
         </message>
         <message>
             <source>This takes a minute.</source>
-            <translation type="unfinished">Trvá to asi minutu.</translation>
+            <translation>Trvá to minutu.</translation>
         </message>
         <message>
             <source>Wild OS downloads it once, then Windows key + Space switches to it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS ji stáhne jen jednou, potom na ni přepnete klávesou Windows + Mezerník.</translation>
         </message>
         <message>
             <source>Download</source>
-            <translation type="unfinished">Stáhnout</translation>
+            <translation>Stáhnout</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Metody psaní</translation>
         </message>
         <message>
             <source>For languages typed on the English keys. Add one and Windows key + Space switches to it, like any keyboard layout.</source>
-            <translation type="unfinished" />
+            <translation>Pro jazyky, které se píšou na anglických klávesách. Přidejte metodu a klávesou Windows + Mezerník na ni přepnete jako na jakékoli rozložení klávesnice.</translation>
         </message>
         <message>
             <source>Added</source>
-            <translation type="unfinished" />
+            <translation>Přidáno</translation>
         </message>
         <message>
             <source>Needs a download</source>
-            <translation type="unfinished" />
+            <translation>Vyžaduje stažení</translation>
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">Odebrat</translation>
+            <translation>Odebrat</translation>
         </message>
         <message>
             <source>Add</source>
-            <translation type="unfinished">Přidat</translation>
+            <translation>Přidat</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished">Odebrat %1</translation>
+            <translation>Odebrat %1</translation>
         </message>
         <message>
             <source>Add %1</source>
-            <translation type="unfinished" />
+            <translation>Přidat %1</translation>
         </message>
     </context>
     <context>
@@ -20320,95 +20905,95 @@
         </message>
         <message>
             <source>Updates are paused</source>
-            <translation type="unfinished" />
+            <translation>Aktualizace jsou pozastavené</translation>
         </message>
         <message>
             <source>Updates will resume on %1.</source>
-            <translation type="unfinished" />
+            <translation>Aktualizace se obnoví %1.</translation>
         </message>
         <message>
             <source>Resume updates</source>
-            <translation type="unfinished" />
+            <translation>Obnovit aktualizace</translation>
         </message>
         <message>
             <source>Pause updates</source>
-            <translation type="unfinished" />
+            <translation>Pozastavit aktualizace</translation>
         </message>
         <message>
             <source>Paused until %1</source>
-            <translation type="unfinished" />
+            <translation>Pozastaveno do %1</translation>
         </message>
         <message>
             <source>Stop checking for and installing updates for a while</source>
-            <translation type="unfinished" />
+            <translation>Na chvíli přestat vyhledávat a instalovat aktualizace</translation>
         </message>
         <message>
             <source>Pause for 1 week</source>
-            <translation type="unfinished" />
+            <translation>Pozastavit na 1 týden</translation>
         </message>
         <message numerus="yes">
             <source>Pause for %n weeks</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Pozastavit na %n týden</numerusform>
+                <numerusform>Pozastavit na %n týdny</numerusform>
+                <numerusform>Pozastavit na %n týdnů</numerusform>
             </translation>
         </message>
         <message>
             <source>Install updates automatically</source>
-            <translation type="unfinished" />
+            <translation>Instalovat aktualizace automaticky</translation>
         </message>
         <message>
             <source>Wild OS updates download and install in the background. You only choose when to restart.</source>
-            <translation type="unfinished" />
+            <translation>Aktualizace Wild OS se stahují a instalují na pozadí. Vy jen zvolíte, kdy restartovat.</translation>
         </message>
         <message>
             <source>Wild OS finds updates and waits for you to install them.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS aktualizace najde a počká, až je nainstalujete.</translation>
         </message>
         <message>
             <source>Active hours</source>
-            <translation type="unfinished" />
+            <translation>Aktivní hodiny</translation>
         </message>
         <message>
             <source>Wild OS won't restart for updates between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS nebude kvůli aktualizacím restartovat mezi %1 a %2.</translation>
         </message>
         <message>
             <source>Set from when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>Nastaveno podle toho, kdy tento počítač používáte.</translation>
         </message>
         <message>
             <source>These change once Wild OS learns when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>Změní se, jakmile se Wild OS naučí, kdy tento počítač používáte.</translation>
         </message>
         <message>
             <source>Adjust active hours</source>
-            <translation type="unfinished" />
+            <translation>Upravit aktivní hodiny</translation>
         </message>
         <message>
             <source>Automatically</source>
-            <translation type="unfinished">Automaticky</translation>
+            <translation>Automaticky</translation>
         </message>
         <message>
             <source>Manually</source>
-            <translation type="unfinished" />
+            <translation>Ručně</translation>
         </message>
         <message>
             <source>Start and end time</source>
-            <translation type="unfinished" />
+            <translation>Čas začátku a konce</translation>
         </message>
         <message>
             <source>Start time</source>
-            <translation type="unfinished" />
+            <translation>Čas začátku</translation>
         </message>
         <message>
             <source>to</source>
-            <translation type="unfinished" />
+            <translation>do</translation>
         </message>
         <message>
             <source>End time</source>
-            <translation type="unfinished" />
+            <translation>Čas konce</translation>
         </message>
     </context>
     <context>
@@ -20563,7 +21148,7 @@
         </message>
         <message>
             <source>Something already installed on this PC is in the way of the updates. The technical details below name it.</source>
-            <translation type="unfinished" />
+            <translation>Aktualizacím překáží něco, co je už v tomto počítači nainstalované. Technické podrobnosti níže to uvádějí.</translation>
         </message>
     </context>
     <context>
@@ -20873,7 +21458,7 @@
         <name>WindowsGames</name>
         <message>
             <source>Windows drive</source>
-            <translation type="unfinished" />
+            <translation>Jednotka Windows</translation>
         </message>
         <message>
             <source>Drive</source>
@@ -20881,7 +21466,7 @@
         </message>
         <message>
             <source>%1 (%2 GB)</source>
-            <translation type="unfinished" />
+            <translation>%1 (%2 GB)</translation>
         </message>
         <message>
             <source>The setting could not be changed.</source>
@@ -20889,23 +21474,23 @@
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>Nejdřív nainstalujte Steam ze Store a jednou ho otevřete.</translation>
         </message>
         <message>
             <source>The download did not match what Wild OS expects, so it was not used. Try again later.</source>
-            <translation type="unfinished" />
+            <translation>Stažený soubor neodpovídal tomu, co Wild OS očekává, takže nebyl použit. Zkuste to později.</translation>
         </message>
         <message>
             <source>Wild OS Proton could not be downloaded. Check you're online and try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Proton se nepodařilo stáhnout. Zkontrolujte, zda jste online, a zkuste to znovu.</translation>
         </message>
         <message>
             <source>Windows left this drive hibernated, because Fast Startup is on. In Windows, open Control Panel, Power Options, "Choose what the power buttons do", untick "Turn on fast startup" and shut down. Then try again.</source>
-            <translation type="unfinished" />
+            <translation>Windows nechaly tuto jednotku v režimu hibernace, protože je zapnuté rychlé spouštění. Ve Windows otevřete Ovládací panely, Možnosti napájení, „Nastavení tlačítek napájení“, zrušte zaškrtnutí „Zapnout rychlé spouštění“ a vypněte počítač. Pak to zkuste znovu.</translation>
         </message>
         <message>
             <source>Windows did not shut down cleanly last time. Start Windows, shut it down normally, then try again.</source>
-            <translation type="unfinished" />
+            <translation>Windows se minule nevypnuly správně. Spusťte Windows, normálně je vypněte a zkuste to znovu.</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
@@ -20913,42 +21498,42 @@
         </message>
         <message>
             <source>The drive could not be set up.</source>
-            <translation type="unfinished" />
+            <translation>Jednotku se nepodařilo nastavit.</translation>
         </message>
         <message>
             <source>The drive could not be changed.</source>
-            <translation type="unfinished" />
+            <translation>Jednotku se nepodařilo změnit.</translation>
         </message>
     </context>
     <context>
         <name>WindowsGamesSection</name>
         <message>
             <source>Windows games</source>
-            <translation type="unfinished" />
+            <translation>Hry pro Windows</translation>
         </message>
         <message>
             <source>Wild OS Proton</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Proton</translation>
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>Nejdřív nainstalujte Steam ze Store a jednou ho otevřete.</translation>
         </message>
         <message>
             <source>Setting it up…</source>
-            <translation type="unfinished" />
+            <translation>Nastavování…</translation>
         </message>
         <message>
             <source>Downloading… %1%</source>
-            <translation type="unfinished" />
+            <translation>Stahování… %1 %</translation>
         </message>
         <message>
             <source>Installed. Mods load, games start with a current Microsoft C++ runtime, and HDR works on an HDR screen, with nothing to type in Steam.</source>
-            <translation type="unfinished" />
+            <translation>Nainstalováno. Módy se načítají, hry se spouštějí s aktuálním runtimem Microsoft C++ a HDR funguje na obrazovce s HDR, bez nutnosti cokoli zadávat ve Steamu.</translation>
         </message>
         <message>
             <source>Runs Windows games the way they run on Windows: mods load, HDR works on an HDR screen, and known problems are fixed for you. A %1 MB download.</source>
-            <translation type="unfinished" />
+            <translation>Spouští hry pro Windows tak, jak běží ve Windows: módy se načítají, HDR funguje na obrazovce s HDR a známé problémy jsou opravené za vás. Stažení má %1 MB.</translation>
         </message>
         <message>
             <source>Installed</source>
@@ -20956,19 +21541,19 @@
         </message>
         <message>
             <source>Install</source>
-            <translation type="unfinished" />
+            <translation>Nainstalovat</translation>
         </message>
         <message>
             <source>Use it for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>Použít pro všechny hry pro Windows</translation>
         </message>
         <message>
             <source>Steam picks this up once you close it.</source>
-            <translation type="unfinished" />
+            <translation>Steam to převezme, jakmile ho zavřete.</translation>
         </message>
         <message>
             <source>Steam runs every Windows game with Wild OS Proton unless you choose another in a game's Properties.</source>
-            <translation type="unfinished" />
+            <translation>Steam spouští každou hru pro Windows s Wild OS Proton, pokud ve Vlastnostech hry nezvolíte jiný.</translation>
         </message>
         <message>
             <source>On</source>
@@ -20980,47 +21565,47 @@
         </message>
         <message>
             <source>Use Wild OS Proton for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>Používat Wild OS Proton pro všechny hry pro Windows</translation>
         </message>
         <message>
             <source>HDR in games</source>
-            <translation type="unfinished" />
+            <translation>HDR ve hrách</translation>
         </message>
         <message>
             <source>While HDR is on in Display, games that support it can use it. Turn HDR on in the game's own settings too.</source>
-            <translation type="unfinished" />
+            <translation>Když je HDR zapnuté v části Obrazovka, hry, které ho podporují, ho mohou používat. Zapněte HDR i ve vlastním nastavení hry.</translation>
         </message>
         <message>
             <source>Games installed in Windows</source>
-            <translation type="unfinished" />
+            <translation>Hry nainstalované ve Windows</translation>
         </message>
         <message>
             <source>Steam plays the games on these drives without copying them, with their Windows settings and saves. Games you install or remove in Windows show up here the next time you sign in.</source>
-            <translation type="unfinished" />
+            <translation>Steam hraje hry na těchto jednotkách bez kopírování, s jejich nastavením a uloženými pozicemi z Windows. Hry, které nainstalujete nebo odeberete ve Windows, se tu zobrazí při příštím přihlášení.</translation>
         </message>
         <message>
             <source>Not used for games.</source>
-            <translation type="unfinished" />
+            <translation>Nepoužívá se pro hry.</translation>
         </message>
         <message>
             <source>No Steam games installed on it.</source>
-            <translation type="unfinished" />
+            <translation>Nejsou na ní nainstalované žádné hry ze Steamu.</translation>
         </message>
         <message numerus="yes">
             <source>%n game(s) in Steam</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n hra ve Steamu</numerusform>
+                <numerusform>%n hry ve Steamu</numerusform>
+                <numerusform>%n her ve Steamu</numerusform>
             </translation>
         </message>
         <message>
             <source>Stop using</source>
-            <translation type="unfinished" />
+            <translation>Přestat používat</translation>
         </message>
         <message>
             <source>Use for games</source>
-            <translation type="unfinished" />
+            <translation>Použít pro hry</translation>
         </message>
     </context>
     <context>
@@ -21722,51 +22307,51 @@
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>integrovanou grafiku Intel</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>grafickou kartu</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Grafika pro Windows</translation>
         </message>
         <message>
             <source>Off. Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>Vypnuto. Windows vykreslují pomocí procesoru.</translation>
         </message>
         <message>
             <source>Windows gets it after this PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>Windows ji dostanou po restartu tohoto počítače.</translation>
         </message>
         <message>
             <source>Windows has a share of the built-in graphics.</source>
-            <translation type="unfinished" />
+            <translation>Windows mají podíl na integrované grafice.</translation>
         </message>
         <message>
             <source>Windows has the %1. Wild OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>Windows mají %1. Wild OS ji mezitím nemůže používat a Windows se místo uložení na disk vypnou.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>Windows dostanou podíl na integrované grafice při příštím spuštění, jakmile nebude otevřená žádná aplikace pro Windows.</translation>
         </message>
         <message>
             <source>Windows gets the %1 when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>Windows dostanou %1 při příštím spuštění, jakmile nebude otevřená žádná aplikace pro Windows.</translation>
         </message>
         <message>
             <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>V tomto počítači se nic nesdílí automaticky. Chcete-li zařízení dát Windows, vyberte grafické zařízení, které Wild OS nepoužívá.</translation>
         </message>
         <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>Tento počítač nemá žádnou grafiku, kterou by Windows mohly sdílet, takže Windows vykreslují pomocí procesoru.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>Dát Windows %1</translation>
         </message>
     </context>
     <context>

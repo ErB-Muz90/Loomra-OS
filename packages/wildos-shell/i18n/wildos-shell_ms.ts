@@ -17,6 +17,29 @@
         </message>
     </context>
     <context>
+        <name>HiveSaver</name>
+        <message>
+            <source>CPU</source>
+            <translation>CPU</translation>
+        </message>
+        <message>
+            <source>GPU</source>
+            <translation>GPU</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>GPU %1°</source>
+            <translation>GPU %1°</translation>
+        </message>
+        <message>
+            <source>LIQ %1°</source>
+            <translation>CEC %1°</translation>
+        </message>
+    </context>
+    <context>
         <name>HotCorners</name>
         <message>
             <source>Keep awake on</source>
@@ -44,6 +67,42 @@
         <message>
             <source>Vietnamese (VNI)</source>
             <translation>Bahasa Vietnam (VNI)</translation>
+        </message>
+        <message>
+            <source>Chinese (Simplified, Pinyin)</source>
+            <translation>Cina (Ringkas, Pinyin)</translation>
+        </message>
+        <message>
+            <source>Chinese (Traditional, Zhuyin)</source>
+            <translation>Cina (Tradisional, Zhuyin)</translation>
+        </message>
+        <message>
+            <source>Japanese</source>
+            <translation>Jepun</translation>
+        </message>
+        <message>
+            <source>Korean</source>
+            <translation>Korea</translation>
+        </message>
+        <message>
+            <source>Bangla (Avro Phonetic)</source>
+            <translation>Bangla (Fonetik Avro)</translation>
+        </message>
+        <message>
+            <source>Hindi (phonetic)</source>
+            <translation>Hindi (fonetik)</translation>
+        </message>
+        <message>
+            <source>Marathi (phonetic)</source>
+            <translation>Marathi (fonetik)</translation>
+        </message>
+        <message>
+            <source>Tamil (phonetic)</source>
+            <translation>Tamil (fonetik)</translation>
+        </message>
+        <message>
+            <source>Telugu (phonetic)</source>
+            <translation>Telugu (fonetik)</translation>
         </message>
     </context>
     <context>
@@ -91,6 +150,81 @@
         <message>
             <source>Step out</source>
             <translation>Keluar dari kumpulan</translation>
+        </message>
+    </context>
+    <context>
+        <name>Savers</name>
+        <message>
+            <source>Wallpapers</source>
+            <translation>Kertas dinding</translation>
+        </message>
+        <message>
+            <source>A slow drift across the wallpapers that come with Wild OS, each one fading into the next.</source>
+            <translation>Hanyut perlahan merentasi kertas dinding yang disertakan dengan Wild OS, setiap satu pudar ke yang seterusnya.</translation>
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation>Wild OS</translation>
+        </message>
+        <message>
+            <source>The W in glass, standing on a grid that runs to the horizon. Points of light lap its outline, and every so often the whole mark lights up.</source>
+            <translation>Huruf W dalam kaca, berdiri di atas grid yang terbentang hingga ke ufuk. Titik cahaya menyusuri garis luarnya, dan sesekali seluruh tanda itu menyala.</translation>
+        </message>
+        <message>
+            <source>Aurora</source>
+            <translation>Aurora</translation>
+        </message>
+        <message>
+            <source>Soft colour that moves like light through fog.</source>
+            <translation>Warna lembut yang bergerak seperti cahaya menembusi kabus.</translation>
+        </message>
+        <message>
+            <source>Mist</source>
+            <translation>Kabus</translation>
+        </message>
+        <message>
+            <source>Pale colour drifting on a near-white screen, for rooms and themes where a black screen looks wrong.</source>
+            <translation>Warna pucat yang hanyut pada skrin hampir putih, untuk bilik dan tema yang tidak sesuai dengan skrin hitam.</translation>
+        </message>
+        <message>
+            <source>Matrix</source>
+            <translation>Matriks</translation>
+        </message>
+        <message>
+            <source>Falling green code.</source>
+            <translation>Kod hijau yang berjatuhan.</translation>
+        </message>
+        <message>
+            <source>Hive</source>
+            <translation>Sarang</translation>
+        </message>
+        <message>
+            <source>A honeycomb of moving colour with the PC's temperatures in the middle, as on Cooler's Hive face.</source>
+            <translation>Sarang lebah warna yang bergerak dengan suhu PC di tengahnya, seperti pada muka Sarang Cooler.</translation>
+        </message>
+        <message>
+            <source>Warp</source>
+            <translation>Warp</translation>
+        </message>
+        <message>
+            <source>Beams of light flying out from a dark centre, as on the Overclock theme's Warp wallpaper.</source>
+            <translation>Pancaran cahaya yang terbang keluar dari pusat yang gelap, seperti pada kertas dinding Warp tema Overclock.</translation>
+        </message>
+        <message>
+            <source>Your pictures</source>
+            <translation>Gambar anda</translation>
+        </message>
+        <message>
+            <source>The same slow drift as Wallpapers, through a folder of your own pictures.</source>
+            <translation>Hanyut perlahan yang sama seperti Kertas dinding, melalui folder gambar anda sendiri.</translation>
+        </message>
+        <message>
+            <source>Blank</source>
+            <translation>Kosong</translation>
+        </message>
+        <message>
+            <source>A black screen.</source>
+            <translation>Skrin hitam.</translation>
         </message>
     </context>
     <context>

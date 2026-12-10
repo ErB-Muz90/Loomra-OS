@@ -98,6 +98,10 @@
             <source>Details</source>
             <translation>Podrobnosti</translation>
         </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Návrat v čase</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -171,6 +175,13 @@
         <message>
             <source>Created</source>
             <translation>Vytvorené</translation>
+        </message>
+    </context>
+    <context>
+        <name>DetailsView</name>
+        <message>
+            <source>Select all</source>
+            <translation>Vybrať všetko</translation>
         </message>
     </context>
     <context>
@@ -278,6 +289,18 @@
             <source>Type the address as \\computer\folder, such as \\nas\Media</source>
             <translation>Zadajte adresu v tvare \\computer\folder, napríklad \\nas\Media</translation>
         </message>
+        <message>
+            <source>Disc image</source>
+            <translation>Obraz disku</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. Check that you can read it, then try again.</source>
+            <translation>Tento obraz disku sa nepodarilo otvoriť. Skontrolujte, či ho môžete čítať, a skúste to znova.</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
+            <translation>Tento obraz disku sa nepodarilo otvoriť. Môže byť poškodený alebo to nie je druh obrazu disku, ktorý Wild OS dokáže prečítať.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -307,11 +330,11 @@
         </message>
         <message>
             <source>Select Continue to open it as an administrator. You will be asked for your password.</source>
-            <translation type="unfinished" />
+            <translation>Vyberte Pokračovať a otvorí sa ako správca. Zobrazí sa výzva na zadanie hesla.</translation>
         </message>
         <message>
             <source>Continue</source>
-            <translation type="unfinished">Pokračovať</translation>
+            <translation>Pokračovať</translation>
         </message>
     </context>
     <context>
@@ -371,34 +394,6 @@
         <message>
             <source>Network sharing did not change. Your account may need to be allowed to share folders (the sambashare group).</source>
             <translation>Zdieľanie v sieti sa nezmenilo. Váš účet možno potrebuje povolenie zdieľať priečinky (skupina sambashare).</translation>
-        </message>
-        <message>
-            <source>%1, changed %2</source>
-            <translation>%1, zmenené %2</translation>
-        </message>
-        <message>
-            <source>Restore this version?</source>
-            <translation>Obnoviť túto verziu?</translation>
-        </message>
-        <message>
-            <source>%1 will be replaced with the earlier copy. You cannot undo this.</source>
-            <translation>%1 sa nahradí staršou kópiou. Toto sa nedá vrátiť späť.</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>Obnoviť</translation>
-        </message>
-        <message>
-            <source>restore this</source>
-            <translation>obnoviť toto</translation>
-        </message>
-        <message>
-            <source>Copy made: %1</source>
-            <translation>Vytvorená kópia: %1</translation>
-        </message>
-        <message>
-            <source>copy this</source>
-            <translation>skopírovať toto</translation>
         </message>
         <message>
             <source>A name cannot contain /. Try a different name.</source>
@@ -756,6 +751,42 @@
             <source>Open in safe box</source>
             <translation>Otvoriť v bezpečnom boxe</translation>
         </message>
+        <message>
+            <source>PC nearby…</source>
+            <translation>Počítač v blízkosti…</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the device is connected with Send files on.</source>
+            <translation>Súbory sa neodoslali. Skontrolujte, či je zariadenie pripojené a má zapnuté odosielanie súborov.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Only files on this PC can be sent.</source>
+            <translation>Niektoré súbory sa neodoslali. Odoslať sa dajú iba súbory v tomto počítači.</translation>
+        </message>
+        <message>
+            <source>Redo move</source>
+            <translation>Znova presunúť</translation>
+        </message>
+        <message>
+            <source>Redo copy</source>
+            <translation>Znova kopírovať</translation>
+        </message>
+        <message>
+            <source>Redo rename</source>
+            <translation>Znova premenovať</translation>
+        </message>
+        <message>
+            <source>Redo delete</source>
+            <translation>Znova odstrániť</translation>
+        </message>
+        <message>
+            <source>Redo new folder</source>
+            <translation>Znova vytvoriť priečinok</translation>
+        </message>
+        <message>
+            <source>Redo</source>
+            <translation>Znova</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1079,6 +1110,130 @@
             <source>Disconnect</source>
             <translation>Odpojiť</translation>
         </message>
+        <message>
+            <source>Saved versions of %1</source>
+            <translation>Uložené verzie %1</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Teraz</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>Vrátiť ako kópiu</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>Vrátiť</translation>
+        </message>
+        <message>
+            <source>Looking on the backup drive…</source>
+            <translation>Hľadá sa na záložnom disku…</translation>
+        </message>
+        <message>
+            <source>No earlier versions yet.</source>
+            <translation>Zatiaľ žiadne staršie verzie.</translation>
+        </message>
+        <message>
+            <source>Item check boxes</source>
+            <translation>Začiarkavacie políčka položiek</translation>
+        </message>
+        <message>
+            <source>Group by</source>
+            <translation>Zoskupiť podľa</translation>
+        </message>
+        <message>
+            <source>(None)</source>
+            <translation>(Žiadne)</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Názov</translation>
+        </message>
+        <message>
+            <source>Date modified</source>
+            <translation>Dátum zmeny</translation>
+        </message>
+        <message>
+            <source>Type</source>
+            <translation>Typ</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>Veľkosť</translation>
+        </message>
+        <message>
+            <source>Apply to all folders</source>
+            <translation>Použiť na všetky priečinky</translation>
+        </message>
+        <message>
+            <source>Reset all folders</source>
+            <translation>Obnoviť všetky priečinky</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>Ochrana súkromia</translation>
+        </message>
+        <message>
+            <source>Show recently used files</source>
+            <translation>Zobrazovať nedávno použité súbory</translation>
+        </message>
+        <message>
+            <source>Show frequently used folders</source>
+            <translation>Zobrazovať často používané priečinky</translation>
+        </message>
+        <message>
+            <source>Clear Files history</source>
+            <translation>Vymazať históriu aplikácie Súbory</translation>
+        </message>
+        <message>
+            <source>Mount</source>
+            <translation>Pripojiť</translation>
+        </message>
+        <message>
+            <source>Remove from Favourites</source>
+            <translation>Odstrániť z obľúbených</translation>
+        </message>
+        <message>
+            <source>Add to Favourites</source>
+            <translation>Pridať medzi obľúbené</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Návrat v čase</translation>
+        </message>
+        <message>
+            <source>Open file location</source>
+            <translation>Otvoriť umiestnenie súboru</translation>
+        </message>
+        <message>
+            <source>Remove from list</source>
+            <translation>Odstrániť zo zoznamu</translation>
+        </message>
+        <message>
+            <source>Unpin from Quick access</source>
+            <translation>Odopnúť z Rýchleho prístupu</translation>
+        </message>
+        <message>
+            <source>Pin to Quick access</source>
+            <translation>Pripnúť do Rýchleho prístupu</translation>
+        </message>
+        <message>
+            <source>Remove from Quick access</source>
+            <translation>Odstrániť z Rýchleho prístupu</translation>
+        </message>
+        <message>
+            <source>Clear Files history?</source>
+            <translation>Vymazať históriu aplikácie Súbory?</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
+            <translation>Domov zabudne súbory, ktoré ste nedávno otvorili, a priečinky, ktoré otvárate najčastejšie. Vymažú sa aj odporúčané súbory v ponuke Štart. Vaše súbory a obľúbené položky zostanú nezmenené.</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Vymazať</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>
@@ -1220,15 +1375,115 @@
         </message>
         <message>
             <source>Administrator</source>
-            <translation type="unfinished" />
+            <translation>Správca</translation>
         </message>
         <message>
             <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation type="unfinished" />
+            <translation>Tento priečinok ste otvorili ako správca. Čokoľvek tu zmeníte, zmení samotný Wild OS, preto buďte opatrní.</translation>
         </message>
         <message>
             <source>Network drive</source>
             <translation>Sieťová jednotka</translation>
+        </message>
+        <message>
+            <source>Date created</source>
+            <translation>Dátum vytvorenia</translation>
+        </message>
+        <message>
+            <source>Dimensions</source>
+            <translation>Rozmery</translation>
+        </message>
+        <message>
+            <source>Length</source>
+            <translation>Dĺžka</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>Autori</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Dnes</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Včera</translation>
+        </message>
+        <message>
+            <source>Earlier this week</source>
+            <translation>Začiatkom tohto týždňa</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>Minulý týždeň</translation>
+        </message>
+        <message>
+            <source>Earlier this month</source>
+            <translation>Začiatkom tohto mesiaca</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>Minulý mesiac</translation>
+        </message>
+        <message>
+            <source>Earlier this year</source>
+            <translation>Začiatkom tohto roka</translation>
+        </message>
+        <message>
+            <source>A long time ago</source>
+            <translation>Dávno</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>Prázdne</translation>
+        </message>
+        <message>
+            <source>Tiny (under 16 KB)</source>
+            <translation>Drobné (menej ako 16 kB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>Malé (16 kB až 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>Stredné (1 až 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>Veľké (128 MB až 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>Obrovské (1 až 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>Gigantické (viac ako 4 GB)</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Iné</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Dátum</translation>
+        </message>
+        <message>
+            <source>File location</source>
+            <translation>Umiestnenie súboru</translation>
+        </message>
+        <message>
+            <source>Folders</source>
+            <translation>Priečinky</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>Obľúbené</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Nedávne</translation>
         </message>
     </context>
     <context>
@@ -1471,10 +1726,28 @@
         </message>
     </context>
     <context>
+        <name>GroupHeader</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+    </context>
+    <context>
         <name>ImageProviders</name>
         <message>
             <source>No preview</source>
             <translation>Bez ukážky</translation>
+        </message>
+    </context>
+    <context>
+        <name>ItemCheck</name>
+        <message>
+            <source>Select %1</source>
+            <translation>Vybrať %1</translation>
         </message>
     </context>
     <context>
@@ -1541,6 +1814,21 @@
         </message>
     </context>
     <context>
+        <name>LinkedDevices</name>
+        <message>
+            <source>Phone</source>
+            <translation>Telefón</translation>
+        </message>
+        <message>
+            <source>PC</source>
+            <translation>Počítač</translation>
+        </message>
+        <message>
+            <source>%1 (not connected)</source>
+            <translation>%1 (nepripojené)</translation>
+        </message>
+    </context>
+    <context>
         <name>MapDriveDialog</name>
         <message>
             <source>Map network drive</source>
@@ -1596,6 +1884,29 @@
         <message>
             <source>Search</source>
             <translation>Hľadať</translation>
+        </message>
+    </context>
+    <context>
+        <name>NearbyDialog</name>
+        <message>
+            <source>Send to a PC nearby</source>
+            <translation>Odoslať do počítača v blízkosti</translation>
+        </message>
+        <message>
+            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>Počítače s Wild OS v tejto sieti, ktoré nie sú prepojené s týmto. Druhý počítač sa pred prijatím čohokoľvek opýta.</translation>
+        </message>
+        <message>
+            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
+            <translation>Hľadajú sa počítače v blízkosti. Potrebujú Wild OS a táto sieť musí byť na oboch označená ako Domov.</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Odoslať</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Zrušiť</translation>
         </message>
     </context>
     <context>
@@ -1661,7 +1972,7 @@
         </message>
         <message>
             <source>Phone</source>
-            <translation type="unfinished" />
+            <translation>Telefón</translation>
         </message>
     </context>
     <context>
@@ -1723,10 +2034,6 @@
         <message>
             <source>Details</source>
             <translation>Podrobnosti</translation>
-        </message>
-        <message>
-            <source>Previous versions</source>
-            <translation>Predchádzajúce verzie</translation>
         </message>
         <message>
             <source>Name</source>
@@ -1873,40 +2180,27 @@
             <translation>Tento súbor neobsahuje žiadne ďalšie podrobnosti, napríklad autora alebo fotoaparát.</translation>
         </message>
         <message>
-            <source>Earlier copies kept by the drive's snapshots, newest first.</source>
-            <translation>Staršie kópie uchovávané snímkami jednotky, od najnovších.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Otvoriť</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>Obnoviť</translation>
-        </message>
-        <message>
-            <source>No previous versions</source>
-            <translation>Žiadne predchádzajúce verzie</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this folder. Make a copy now to keep one by hand.</source>
-            <translation>Táto jednotka neuchováva snímky, takže neexistujú staršie kópie tohto priečinka. Vytvorte kópiu teraz, aby ste ju mali ručne uchovanú.</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this file. Make a copy now to keep one by hand.</source>
-            <translation>Táto jednotka neuchováva snímky, takže neexistujú staršie kópie tohto súboru. Vytvorte kópiu teraz, aby ste ju mali ručne uchovanú.</translation>
-        </message>
-        <message>
-            <source>Make a copy now</source>
-            <translation>Vytvoriť kópiu teraz</translation>
-        </message>
-        <message>
             <source>Cancel</source>
             <translation>Zrušiť</translation>
         </message>
         <message>
             <source>OK</source>
             <translation>OK</translation>
+        </message>
+    </context>
+    <context>
+        <name>QuickAccess</name>
+        <message>
+            <source>Quick access</source>
+            <translation>Rýchly prístup</translation>
+        </message>
+        <message>
+            <source>Files you open will show here, and files you add to Favourites from their menu.</source>
+            <translation>Tu sa zobrazia súbory, ktoré otvoríte, a súbory, ktoré pridáte medzi obľúbené z ich ponuky.</translation>
+        </message>
+        <message>
+            <source>Files you add to Favourites from their menu will show here.</source>
+            <translation>Tu sa zobrazia súbory, ktoré pridáte medzi obľúbené z ich ponuky.</translation>
         </message>
     </context>
     <context>
@@ -1996,6 +2290,209 @@
         <message>
             <source>New name</source>
             <translation>Nový názov</translation>
+        </message>
+    </context>
+    <context>
+        <name>Rewind</name>
+        <message>
+            <source>Plug in your backup drive to go back this far.</source>
+            <translation>Ak sa chcete vrátiť až sem, zapojte záložný disk.</translation>
+        </message>
+        <message>
+            <source>Open Backup and type its password to go back this far.</source>
+            <translation>Ak sa chcete vrátiť až sem, otvorte Zálohovanie a zadajte jeho heslo.</translation>
+        </message>
+        <message>
+            <source>The backup drive is busy. Try again in a few minutes.</source>
+            <translation>Záložný disk je zaneprázdnený. Skúste to znova o pár minút.</translation>
+        </message>
+        <message>
+            <source>The backup drive couldn't be read.</source>
+            <translation>Záložný disk sa nepodarilo prečítať.</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Teraz</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minute(s) ago</source>
+            <translation>
+                <numerusform>pred %n minútou</numerusform>
+                <numerusform>pred %n minútami</numerusform>
+                <numerusform>pred %n minútami</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n hour(s) ago</source>
+            <translation>
+                <numerusform>pred %n hodinou</numerusform>
+                <numerusform>pred %n hodinami</numerusform>
+                <numerusform>pred %n hodinami</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Včera</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n day(s) ago</source>
+            <translation>
+                <numerusform>pred %n dňom</numerusform>
+                <numerusform>pred %n dňami</numerusform>
+                <numerusform>pred %n dňami</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n week(s) ago</source>
+            <translation>
+                <numerusform>pred %n týždňom</numerusform>
+                <numerusform>pred %n týždňami</numerusform>
+                <numerusform>pred %n týždňami</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n month(s) ago</source>
+            <translation>
+                <numerusform>pred %n mesiacom</numerusform>
+                <numerusform>pred %n mesiacmi</numerusform>
+                <numerusform>pred %n mesiacmi</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n year(s) ago</source>
+            <translation>
+                <numerusform>pred %n rokom</numerusform>
+                <numerusform>pred %n rokmi</numerusform>
+                <numerusform>pred %n rokmi</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Your backup drive keeps one each day.</source>
+            <translation>Záložný disk uchováva jednu za každý deň.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one every 15 minutes that a file has changed.</source>
+            <translation>Návrat v čase uloží jednu každých 15 minút, keď sa súbor zmenil.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each day that a file has changed.</source>
+            <translation>Návrat v čase uloží jednu za každý deň, keď sa súbor zmenil.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each hour that a file has changed.</source>
+            <translation>Návrat v čase uloží jednu za každú hodinu, keď sa súbor zmenil.</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Backup isn't installed.</source>
+            <translation>Zálohovanie nie je nainštalované.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be opened.</source>
+            <translation>Túto verziu sa nepodarilo otvoriť.</translation>
+        </message>
+        <message>
+            <source>The copy couldn't be made.</source>
+            <translation>Kópiu sa nepodarilo vytvoriť.</translation>
+        </message>
+        <message>
+            <source>Copy made: %1</source>
+            <translation>Kópia vytvorená: %1</translation>
+        </message>
+        <message>
+            <source>Today's version couldn't be kept, so nothing was put back.</source>
+            <translation>Dnešnú verziu sa nepodarilo uchovať, takže sa nič nevrátilo.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be put back.</source>
+            <translation>Túto verziu sa nepodarilo vrátiť.</translation>
+        </message>
+        <message>
+            <source>%1 is back to how it was %2.</source>
+            <translation>%1 je späť v stave, v akom bol %2.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindBar</name>
+        <message>
+            <source>This is the folder as it is now. Nothing here can be changed while Rewind is open.</source>
+            <translation>Toto je priečinok v aktuálnom stave. Kým je otvorený Návrat v čase, nedá sa tu nič zmeniť.</translation>
+        </message>
+        <message>
+            <source>This is how the folder was. Nothing here can be changed.</source>
+            <translation>Takto priečinok vyzeral. Nedá sa tu nič zmeniť.</translation>
+        </message>
+        <message>
+            <source>Back to now</source>
+            <translation>Späť do súčasnosti</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindDock</name>
+        <message>
+            <source>Drag the timeline back to see earlier versions.</source>
+            <translation>Potiahnutím časovej osi späť zobrazíte staršie verzie.</translation>
+        </message>
+        <message>
+            <source>Pick a file to put it back.</source>
+            <translation>Vyberte súbor, ktorý chcete vrátiť.</translation>
+        </message>
+        <message>
+            <source>%1 comes back to this folder.</source>
+            <translation>%1 sa vráti do tohto priečinka.</translation>
+        </message>
+        <message>
+            <source>%1 is the same now as it was then.</source>
+            <translation>%1 je teraz rovnaký ako vtedy.</translation>
+        </message>
+        <message>
+            <source>%1 can come back as a copy from %2.</source>
+            <translation>%1 sa môže vrátiť ako kópia zo stavu %2.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version is kept in Rewind.</source>
+            <translation>%1 sa vráti do stavu, v akom bol %2. Dnešná verzia zostane v časti Návrat v čase.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version goes to the Recycle Bin.</source>
+            <translation>%1 sa vráti do stavu, v akom bol %2. Dnešná verzia pôjde do Koša.</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>Časová os</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>Vrátiť ako kópiu</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>Vrátiť</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindFolder</name>
+        <message>
+            <source>This folder wasn't in that backup.</source>
+            <translation>Tento priečinok v tej zálohe nebol.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindView</name>
+        <message>
+            <source>Deleted since</source>
+            <translation>Odstránené odvtedy</translation>
+        </message>
+        <message>
+            <source>Different from now</source>
+            <translation>Odlišné od súčasnosti</translation>
+        </message>
+        <message>
+            <source>This folder was empty then.</source>
+            <translation>Tento priečinok bol vtedy prázdny.</translation>
         </message>
     </context>
     <context>

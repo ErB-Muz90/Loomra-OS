@@ -912,6 +912,21 @@
         </message>
     </context>
     <context>
+        <name>RewindCli</name>
+        <message>
+            <source>There is already something called %1 there.</source>
+            <translation>Există deja ceva numit %1 acolo.</translation>
+        </message>
+        <message>
+            <source>Couldn't write to %1.</source>
+            <translation>Nu s-a putut scrie în %1.</translation>
+        </message>
+        <message>
+            <source>%1 isn't in that backup.</source>
+            <translation>%1 nu se află în acea copie de rezervă.</translation>
+        </message>
+    </context>
+    <context>
         <name>Runner</name>
         <message>
             <source>The backup drive isn't plugged in.</source>
@@ -1239,6 +1254,14 @@
         <message>
             <source>Settings</source>
             <translation>Setări</translation>
+        </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Închidere navigare</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Deschidere navigare</translation>
         </message>
     </context>
     <context>

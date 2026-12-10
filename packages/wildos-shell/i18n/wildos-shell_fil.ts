@@ -17,6 +17,29 @@
         </message>
     </context>
     <context>
+        <name>HiveSaver</name>
+        <message>
+            <source>CPU</source>
+            <translation>CPU</translation>
+        </message>
+        <message>
+            <source>GPU</source>
+            <translation>GPU</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>GPU %1°</source>
+            <translation>GPU %1°</translation>
+        </message>
+        <message>
+            <source>LIQ %1°</source>
+            <translation>LIQ %1°</translation>
+        </message>
+    </context>
+    <context>
         <name>HotCorners</name>
         <message>
             <source>Keep awake on</source>
@@ -44,6 +67,42 @@
         <message>
             <source>Vietnamese (VNI)</source>
             <translation>Vietnamese (VNI)</translation>
+        </message>
+        <message>
+            <source>Chinese (Simplified, Pinyin)</source>
+            <translation>Chinese (Simplified, Pinyin)</translation>
+        </message>
+        <message>
+            <source>Chinese (Traditional, Zhuyin)</source>
+            <translation>Chinese (Traditional, Zhuyin)</translation>
+        </message>
+        <message>
+            <source>Japanese</source>
+            <translation>Japanese</translation>
+        </message>
+        <message>
+            <source>Korean</source>
+            <translation>Korean</translation>
+        </message>
+        <message>
+            <source>Bangla (Avro Phonetic)</source>
+            <translation>Bangla (Avro Phonetic)</translation>
+        </message>
+        <message>
+            <source>Hindi (phonetic)</source>
+            <translation>Hindi (phonetic)</translation>
+        </message>
+        <message>
+            <source>Marathi (phonetic)</source>
+            <translation>Marathi (phonetic)</translation>
+        </message>
+        <message>
+            <source>Tamil (phonetic)</source>
+            <translation>Tamil (phonetic)</translation>
+        </message>
+        <message>
+            <source>Telugu (phonetic)</source>
+            <translation>Telugu (phonetic)</translation>
         </message>
     </context>
     <context>
@@ -91,6 +150,81 @@
         <message>
             <source>Step out</source>
             <translation>Lumabas</translation>
+        </message>
+    </context>
+    <context>
+        <name>Savers</name>
+        <message>
+            <source>Wallpapers</source>
+            <translation>Mga wallpaper</translation>
+        </message>
+        <message>
+            <source>A slow drift across the wallpapers that come with Wild OS, each one fading into the next.</source>
+            <translation>Dahan-dahang paglipat sa mga wallpaper na kasama ng Wild OS, unti-unting naglalaho ang bawat isa papunta sa susunod.</translation>
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation>Wild OS</translation>
+        </message>
+        <message>
+            <source>The W in glass, standing on a grid that runs to the horizon. Points of light lap its outline, and every so often the whole mark lights up.</source>
+            <translation>Ang W na gawa sa salamin, nakatayo sa grid na umaabot hanggang abot-tanaw. Dumadaloy ang mga tuldok ng liwanag sa gilid nito, at paminsan-minsan ay umiilaw ang buong marka.</translation>
+        </message>
+        <message>
+            <source>Aurora</source>
+            <translation>Aurora</translation>
+        </message>
+        <message>
+            <source>Soft colour that moves like light through fog.</source>
+            <translation>Malambot na kulay na gumagalaw na parang liwanag sa hamog.</translation>
+        </message>
+        <message>
+            <source>Mist</source>
+            <translation>Ulap</translation>
+        </message>
+        <message>
+            <source>Pale colour drifting on a near-white screen, for rooms and themes where a black screen looks wrong.</source>
+            <translation>Maputlang kulay na lumulutang sa halos puting screen, para sa mga kuwarto at tema kung saan mukhang mali ang itim na screen.</translation>
+        </message>
+        <message>
+            <source>Matrix</source>
+            <translation>Matrix</translation>
+        </message>
+        <message>
+            <source>Falling green code.</source>
+            <translation>Bumabagsak na berdeng code.</translation>
+        </message>
+        <message>
+            <source>Hive</source>
+            <translation>Hive</translation>
+        </message>
+        <message>
+            <source>A honeycomb of moving colour with the PC's temperatures in the middle, as on Cooler's Hive face.</source>
+            <translation>Isang pulot-pukyutan ng gumagalaw na kulay na may mga temperatura ng PC sa gitna, gaya ng sa Hive face ng Cooler.</translation>
+        </message>
+        <message>
+            <source>Warp</source>
+            <translation>Warp</translation>
+        </message>
+        <message>
+            <source>Beams of light flying out from a dark centre, as on the Overclock theme's Warp wallpaper.</source>
+            <translation>Mga sinag ng liwanag na lumilipad palabas mula sa madilim na gitna, gaya ng sa Warp wallpaper ng Overclock na tema.</translation>
+        </message>
+        <message>
+            <source>Your pictures</source>
+            <translation>Ang mga larawan mo</translation>
+        </message>
+        <message>
+            <source>The same slow drift as Wallpapers, through a folder of your own pictures.</source>
+            <translation>Ang parehong dahan-dahang paglipat gaya ng Mga wallpaper, sa isang folder ng sarili mong mga larawan.</translation>
+        </message>
+        <message>
+            <source>Blank</source>
+            <translation>Blangko</translation>
+        </message>
+        <message>
+            <source>A black screen.</source>
+            <translation>Isang itim na screen.</translation>
         </message>
     </context>
     <context>

@@ -242,13 +242,6 @@
         </message>
     </context>
     <context>
-        <name>AppTile</name>
-        <message>
-            <source>Folder %1</source>
-            <translation>Folder %1</translation>
-        </message>
-    </context>
-    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -747,9 +740,6 @@
         </message>
     </context>
     <context>
-        <name>EncryptedChip</name>
-    </context>
-    <context>
         <name>Flyout</name>
         <message>
             <source>Or drag a window to a screen edge.</source>
@@ -1097,12 +1087,61 @@
             <source>More keyboard settings</source>
             <translation>Lagi tetapan papan kekunci</translation>
         </message>
-    </context>
-    <context>
-        <name>FolderView</name>
         <message>
-            <source>Folder name</source>
-            <translation>Nama folder</translation>
+            <source>just now</source>
+            <translation>sebentar tadi</translation>
+        </message>
+        <message>
+            <source>1 min ago</source>
+            <translation>1 min lalu</translation>
+        </message>
+        <message>
+            <source>%1 min ago</source>
+            <translation>%1 min lalu</translation>
+        </message>
+        <message>
+            <source>1 hr ago</source>
+            <translation>1 jam lalu</translation>
+        </message>
+        <message>
+            <source>%1 hr ago</source>
+            <translation>%1 jam lalu</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>semalam</translation>
+        </message>
+        <message>
+            <source>%1 days ago</source>
+            <translation>%1 hari lalu</translation>
+        </message>
+        <message>
+            <source>%1%, charging</source>
+            <translation>%1%, sedang dicas</translation>
+        </message>
+        <message>
+            <source>Phone settings</source>
+            <translation>Tetapan telefon</translation>
+        </message>
+        <message>
+            <source>Hotspot</source>
+            <translation>Titik panas</translation>
+        </message>
+        <message>
+            <source>Ring</source>
+            <translation>Deringkan</translation>
+        </message>
+        <message>
+            <source>From your phone</source>
+            <translation>Daripada telefon anda</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Buka dalam Fail</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Kemas kini dijeda</translation>
         </message>
     </context>
     <context>
@@ -1507,6 +1546,10 @@
             <source>Power</source>
             <translation>Kuasa</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>Sentuh kunci keselamatan anda</translation>
+        </message>
     </context>
     <context>
         <name>Logout</name>
@@ -1709,6 +1752,10 @@
             <source>Sign in with</source>
             <translation>Daftar masuk dengan</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>Sentuh kunci keselamatan anda</translation>
+        </message>
     </context>
     <context>
         <name>MainBlock</name>
@@ -1790,6 +1837,37 @@
     </context>
     <context>
         <name>MediaControls</name>
+        <message>
+            <source>Untitled</source>
+            <translation>Tanpa tajuk</translation>
+        </message>
+        <message>
+            <source>Nothing playing</source>
+            <translation>Tiada apa-apa dimainkan</translation>
+        </message>
+        <message>
+            <source>Previous track</source>
+            <translation>Lagu sebelumnya</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Jeda</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Main</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>Lagu seterusnya</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaFlyout</name>
+        <message>
+            <source>Now playing</source>
+            <translation>Sedang dimainkan</translation>
+        </message>
         <message>
             <source>Untitled</source>
             <translation>Tanpa tajuk</translation>
@@ -1972,10 +2050,6 @@
     <context>
         <name>NotificationsCard</name>
         <message>
-            <source>Turn off notifications from %1</source>
-            <translation>Matikan pemberitahuan daripada %1</translation>
-        </message>
-        <message>
             <source>Notification settings</source>
             <translation>Tetapan pemberitahuan</translation>
         </message>
@@ -2014,6 +2088,61 @@
         <message>
             <source>New notifications from your apps will appear here.</source>
             <translation>Pemberitahuan baharu daripada apl anda akan muncul di sini.</translation>
+        </message>
+    </context>
+    <context>
+        <name>OpenMeteoReport</name>
+        <message>
+            <source>Clear</source>
+            <translation>Cerah</translation>
+        </message>
+        <message>
+            <source>Mostly clear</source>
+            <translation>Kebanyakannya cerah</translation>
+        </message>
+        <message>
+            <source>Partly cloudy</source>
+            <translation>Sebahagian berawan</translation>
+        </message>
+        <message>
+            <source>Cloudy</source>
+            <translation>Berawan</translation>
+        </message>
+        <message>
+            <source>Fog</source>
+            <translation>Kabus</translation>
+        </message>
+        <message>
+            <source>Drizzle</source>
+            <translation>Gerimis</translation>
+        </message>
+        <message>
+            <source>Freezing rain</source>
+            <translation>Hujan beku</translation>
+        </message>
+        <message>
+            <source>Light rain</source>
+            <translation>Hujan renyai</translation>
+        </message>
+        <message>
+            <source>Rain</source>
+            <translation>Hujan</translation>
+        </message>
+        <message>
+            <source>Light snow</source>
+            <translation>Salji ringan</translation>
+        </message>
+        <message>
+            <source>Snow</source>
+            <translation>Salji</translation>
+        </message>
+        <message>
+            <source>Thunderstorms</source>
+            <translation>Ribut petir</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Hari ini</translation>
         </message>
     </context>
     <context>
@@ -2089,6 +2218,14 @@
         <message>
             <source>Best performance</source>
             <translation>Prestasi terbaik</translation>
+        </message>
+        <message>
+            <source>Camera on</source>
+            <translation>Kamera hidup</translation>
+        </message>
+        <message>
+            <source>Camera off</source>
+            <translation>Kamera mati</translation>
         </message>
     </context>
     <context>
@@ -2211,6 +2348,17 @@
         <message>
             <source>Use the arrow keys to pick a zone, then press Enter.</source>
             <translation>Gunakan kekunci anak panah untuk memilih zon, kemudian tekan Enter.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PinnedArea</name>
+        <message>
+            <source>Folder</source>
+            <translation>Folder</translation>
+        </message>
+        <message>
+            <source>Folder name</source>
+            <translation>Nama folder</translation>
         </message>
     </context>
     <context>
@@ -2450,6 +2598,13 @@
         </message>
     </context>
     <context>
+        <name>Splash</name>
+        <message>
+            <source>Welcome</source>
+            <translation>Selamat datang</translation>
+        </message>
+    </context>
+    <context>
         <name>StartButton</name>
         <message>
             <source>Start</source>
@@ -2545,6 +2700,17 @@
         <message>
             <source>Shut down</source>
             <translation>Matikan</translation>
+        </message>
+    </context>
+    <context>
+        <name>StartingCard</name>
+        <message>
+            <source>Starting %1</source>
+            <translation>Memulakan %1</translation>
+        </message>
+        <message>
+            <source>Starting</source>
+            <translation>Memulakan</translation>
         </message>
     </context>
     <context>
@@ -2923,6 +3089,17 @@
         </message>
     </context>
     <context>
+        <name>VietnamPlaces</name>
+        <message>
+            <source>before July 2025</source>
+            <translation>sebelum Julai 2025</translation>
+        </message>
+        <message>
+            <source>Vietnam</source>
+            <translation>Vietnam</translation>
+        </message>
+    </context>
+    <context>
         <name>VpnPage</name>
         <message>
             <source>Connected</source>
@@ -3037,6 +3214,14 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>Tiada tempat ditemui. Semak ejaan, atau cuba bandar yang lebih besar berdekatan.</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>Mencarinya pada peta</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>Tempat itu belum ada pada peta. Cuba daerah atau wilayahnya.</translation>
         </message>
     </context>
     <context>
@@ -3180,6 +3365,14 @@
         <message>
             <source>Network settings</source>
             <translation>Tetapan rangkaian</translation>
+        </message>
+        <message>
+            <source>Asking your phone to share its connection</source>
+            <translation>Meminta telefon anda berkongsi sambungannya</translation>
+        </message>
+        <message>
+            <source>Instant hotspot, no password needed</source>
+            <translation>Titik panas segera, tiada kata laluan diperlukan</translation>
         </message>
     </context>
     <context>
@@ -4517,6 +4710,94 @@
         <message>
             <source>To switch, press Windows key + Space</source>
             <translation>Untuk bertukar, tekan kekunci Windows + Ruang</translation>
+        </message>
+        <message>
+            <source>Turn off notifications from %1</source>
+            <translation>Matikan pemberitahuan daripada %1</translation>
+        </message>
+        <message>
+            <source>Notification settings</source>
+            <translation>Tetapan pemberitahuan</translation>
+        </message>
+        <message>
+            <source>Downloading %1</source>
+            <translation>Memuat turun %1</translation>
+        </message>
+        <message>
+            <source>Setting up %1</source>
+            <translation>Menyediakan %1</translation>
+        </message>
+        <message>
+            <source>%1's installer is asking something</source>
+            <translation>Pemasang %1 sedang bertanya sesuatu</translation>
+        </message>
+        <message>
+            <source>%1 needs your password to carry on</source>
+            <translation>%1 memerlukan kata laluan anda untuk meneruskan</translation>
+        </message>
+        <message>
+            <source>Installing %1</source>
+            <translation>Memasang %1</translation>
+        </message>
+        <message>
+            <source>Waiting for you. Click to show.</source>
+            <translation>Menunggu anda. Klik untuk tunjukkan.</translation>
+        </message>
+        <message>
+            <source>%1. Click to show.</source>
+            <translation>%1. Klik untuk tunjukkan.</translation>
+        </message>
+        <message>
+            <source>Click to show.</source>
+            <translation>Klik untuk tunjukkan.</translation>
+        </message>
+        <message>
+            <source>Installs</source>
+            <translation>Pemasangan</translation>
+        </message>
+        <message>
+            <source>No phone linked</source>
+            <translation>Tiada telefon dipautkan</translation>
+        </message>
+        <message>
+            <source>%1, not connected</source>
+            <translation>%1, tidak disambungkan</translation>
+        </message>
+        <message>
+            <source>%1, %2% battery</source>
+            <translation>%1, bateri %2%</translation>
+        </message>
+        <message>
+            <source>%1, connected</source>
+            <translation>%1, disambungkan</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Telefon</translation>
+        </message>
+        <message>
+            <source>Desktop %1</source>
+            <translation>Desktop %1</translation>
+        </message>
+        <message>
+            <source>New desktop</source>
+            <translation>Desktop baharu</translation>
+        </message>
+        <message>
+            <source>Move to</source>
+            <translation>Alihkan ke</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>Kemas kini akan disambung semula pada %1.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Kemas kini dijeda</translation>
+        </message>
+        <message>
+            <source>Wild OS updates install by themselves. You can keep working.</source>
+            <translation>Kemas kini Wild OS dipasang dengan sendirinya. Anda boleh terus bekerja.</translation>
         </message>
     </context>
     <context>

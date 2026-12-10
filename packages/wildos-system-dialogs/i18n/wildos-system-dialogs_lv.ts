@@ -91,6 +91,10 @@
             <source>Approve on your phone</source>
             <translation>Apstipriniet tālrunī</translation>
         </message>
+        <message>
+            <source>Touch your security key.</source>
+            <translation>Pieskarieties savai drošības atslēgai.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -710,6 +714,22 @@
         <message>
             <source>No</source>
             <translation>Nē</translation>
+        </message>
+        <message>
+            <source>Your password or PIN (%1)</source>
+            <translation>Jūsu parole vai PIN (%1)</translation>
+        </message>
+        <message>
+            <source>Password or PIN for %1</source>
+            <translation>Parole vai PIN lietotājam %1</translation>
+        </message>
+        <message>
+            <source>Administrator password or PIN (%1)</source>
+            <translation>Administratora parole vai PIN (%1)</translation>
+        </message>
+        <message>
+            <source>Or plug in your security key, leave this empty and select Yes.</source>
+            <translation>Vai arī pievienojiet savu drošības atslēgu, atstājiet šo lauku tukšu un atlasiet Jā.</translation>
         </message>
     </context>
     <context>

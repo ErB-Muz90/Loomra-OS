@@ -242,13 +242,6 @@
         </message>
     </context>
     <context>
-        <name>AppTile</name>
-        <message>
-            <source>Folder %1</source>
-            <translation>โฟลเดอร์ %1</translation>
-        </message>
-    </context>
-    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -747,9 +740,6 @@
         </message>
     </context>
     <context>
-        <name>EncryptedChip</name>
-    </context>
-    <context>
         <name>Flyout</name>
         <message>
             <source>Or drag a window to a screen edge.</source>
@@ -1097,12 +1087,61 @@
             <source>More keyboard settings</source>
             <translation>การตั้งค่าแป้นพิมพ์เพิ่มเติม</translation>
         </message>
-    </context>
-    <context>
-        <name>FolderView</name>
         <message>
-            <source>Folder name</source>
-            <translation>ชื่อโฟลเดอร์</translation>
+            <source>just now</source>
+            <translation>เมื่อสักครู่</translation>
+        </message>
+        <message>
+            <source>1 min ago</source>
+            <translation>1 นาทีที่แล้ว</translation>
+        </message>
+        <message>
+            <source>%1 min ago</source>
+            <translation>%1 นาทีที่แล้ว</translation>
+        </message>
+        <message>
+            <source>1 hr ago</source>
+            <translation>1 ชม. ที่แล้ว</translation>
+        </message>
+        <message>
+            <source>%1 hr ago</source>
+            <translation>%1 ชม. ที่แล้ว</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>เมื่อวาน</translation>
+        </message>
+        <message>
+            <source>%1 days ago</source>
+            <translation>%1 วันที่แล้ว</translation>
+        </message>
+        <message>
+            <source>%1%, charging</source>
+            <translation>%1% กำลังชาร์จ</translation>
+        </message>
+        <message>
+            <source>Phone settings</source>
+            <translation>การตั้งค่าโทรศัพท์</translation>
+        </message>
+        <message>
+            <source>Hotspot</source>
+            <translation>ฮอตสปอต</translation>
+        </message>
+        <message>
+            <source>Ring</source>
+            <translation>ส่งเสียง</translation>
+        </message>
+        <message>
+            <source>From your phone</source>
+            <translation>จากโทรศัพท์ของคุณ</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>เปิดในไฟล์</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>หยุดการอัปเดตชั่วคราวอยู่</translation>
         </message>
     </context>
     <context>
@@ -1507,6 +1546,10 @@
             <source>Power</source>
             <translation>พลังงาน</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>แตะที่คีย์ความปลอดภัยของคุณ</translation>
+        </message>
     </context>
     <context>
         <name>Logout</name>
@@ -1709,6 +1752,10 @@
             <source>Sign in with</source>
             <translation>ลงชื่อเข้าใช้ด้วย</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>แตะที่คีย์ความปลอดภัยของคุณ</translation>
+        </message>
     </context>
     <context>
         <name>MainBlock</name>
@@ -1797,6 +1844,37 @@
         <message>
             <source>Nothing playing</source>
             <translation>ไม่มีสิ่งที่กำลังเล่น</translation>
+        </message>
+        <message>
+            <source>Previous track</source>
+            <translation>แทร็กก่อนหน้า</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>หยุดชั่วคราว</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>เล่น</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>แทร็กถัดไป</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaFlyout</name>
+        <message>
+            <source>Now playing</source>
+            <translation>กำลังเล่น</translation>
+        </message>
+        <message>
+            <source>Untitled</source>
+            <translation>ไม่มีชื่อ</translation>
+        </message>
+        <message>
+            <source>Nothing playing</source>
+            <translation>ไม่มีอะไรเล่นอยู่</translation>
         </message>
         <message>
             <source>Previous track</source>
@@ -1972,10 +2050,6 @@
     <context>
         <name>NotificationsCard</name>
         <message>
-            <source>Turn off notifications from %1</source>
-            <translation>ปิดการแจ้งเตือนจาก %1</translation>
-        </message>
-        <message>
             <source>Notification settings</source>
             <translation>การตั้งค่าการแจ้งเตือน</translation>
         </message>
@@ -2014,6 +2088,61 @@
         <message>
             <source>New notifications from your apps will appear here.</source>
             <translation>การแจ้งเตือนใหม่จากแอปของคุณจะปรากฏที่นี่</translation>
+        </message>
+    </context>
+    <context>
+        <name>OpenMeteoReport</name>
+        <message>
+            <source>Clear</source>
+            <translation>ท้องฟ้าแจ่มใส</translation>
+        </message>
+        <message>
+            <source>Mostly clear</source>
+            <translation>ส่วนใหญ่แจ่มใส</translation>
+        </message>
+        <message>
+            <source>Partly cloudy</source>
+            <translation>มีเมฆบางส่วน</translation>
+        </message>
+        <message>
+            <source>Cloudy</source>
+            <translation>มีเมฆมาก</translation>
+        </message>
+        <message>
+            <source>Fog</source>
+            <translation>หมอก</translation>
+        </message>
+        <message>
+            <source>Drizzle</source>
+            <translation>ฝนปรอย</translation>
+        </message>
+        <message>
+            <source>Freezing rain</source>
+            <translation>ฝนเยือกแข็ง</translation>
+        </message>
+        <message>
+            <source>Light rain</source>
+            <translation>ฝนเล็กน้อย</translation>
+        </message>
+        <message>
+            <source>Rain</source>
+            <translation>ฝน</translation>
+        </message>
+        <message>
+            <source>Light snow</source>
+            <translation>หิมะเล็กน้อย</translation>
+        </message>
+        <message>
+            <source>Snow</source>
+            <translation>หิมะ</translation>
+        </message>
+        <message>
+            <source>Thunderstorms</source>
+            <translation>พายุฝนฟ้าคะนอง</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>วันนี้</translation>
         </message>
     </context>
     <context>
@@ -2089,6 +2218,14 @@
         <message>
             <source>Best performance</source>
             <translation>ประสิทธิภาพดีที่สุด</translation>
+        </message>
+        <message>
+            <source>Camera on</source>
+            <translation>กล้องเปิด</translation>
+        </message>
+        <message>
+            <source>Camera off</source>
+            <translation>กล้องปิด</translation>
         </message>
     </context>
     <context>
@@ -2211,6 +2348,17 @@
         <message>
             <source>Use the arrow keys to pick a zone, then press Enter.</source>
             <translation>ใช้แป้นลูกศรเพื่อเลือกโซน แล้วกด Enter</translation>
+        </message>
+    </context>
+    <context>
+        <name>PinnedArea</name>
+        <message>
+            <source>Folder</source>
+            <translation>โฟลเดอร์</translation>
+        </message>
+        <message>
+            <source>Folder name</source>
+            <translation>ชื่อโฟลเดอร์</translation>
         </message>
     </context>
     <context>
@@ -2450,6 +2598,13 @@
         </message>
     </context>
     <context>
+        <name>Splash</name>
+        <message>
+            <source>Welcome</source>
+            <translation>ยินดีต้อนรับ</translation>
+        </message>
+    </context>
+    <context>
         <name>StartButton</name>
         <message>
             <source>Start</source>
@@ -2545,6 +2700,17 @@
         <message>
             <source>Shut down</source>
             <translation>ปิดเครื่อง</translation>
+        </message>
+    </context>
+    <context>
+        <name>StartingCard</name>
+        <message>
+            <source>Starting %1</source>
+            <translation>กำลังเริ่ม %1</translation>
+        </message>
+        <message>
+            <source>Starting</source>
+            <translation>กำลังเริ่ม</translation>
         </message>
     </context>
     <context>
@@ -2923,6 +3089,17 @@
         </message>
     </context>
     <context>
+        <name>VietnamPlaces</name>
+        <message>
+            <source>before July 2025</source>
+            <translation>ก่อนกรกฎาคม 2025</translation>
+        </message>
+        <message>
+            <source>Vietnam</source>
+            <translation>เวียดนาม</translation>
+        </message>
+    </context>
+    <context>
         <name>VpnPage</name>
         <message>
             <source>Connected</source>
@@ -3037,6 +3214,14 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>ไม่พบสถานที่ ตรวจสอบการสะกด หรือลองใช้เมืองใหญ่ที่อยู่ใกล้เคียง</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>กำลังค้นหาบนแผนที่</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>สถานที่นั้นยังไม่มีบนแผนที่ ลองใช้ชื่ออำเภอหรือจังหวัด</translation>
         </message>
     </context>
     <context>
@@ -3180,6 +3365,14 @@
         <message>
             <source>Network settings</source>
             <translation>การตั้งค่าเครือข่าย</translation>
+        </message>
+        <message>
+            <source>Asking your phone to share its connection</source>
+            <translation>กำลังขอให้โทรศัพท์ของคุณแชร์การเชื่อมต่อ</translation>
+        </message>
+        <message>
+            <source>Instant hotspot, no password needed</source>
+            <translation>ฮอตสปอตทันที ไม่ต้องใช้รหัสผ่าน</translation>
         </message>
     </context>
     <context>
@@ -4517,6 +4710,94 @@
         <message>
             <source>To switch, press Windows key + Space</source>
             <translation>หากต้องการสลับ ให้กดแป้น Windows + Space</translation>
+        </message>
+        <message>
+            <source>Turn off notifications from %1</source>
+            <translation>ปิดการแจ้งเตือนจาก %1</translation>
+        </message>
+        <message>
+            <source>Notification settings</source>
+            <translation>การตั้งค่าการแจ้งเตือน</translation>
+        </message>
+        <message>
+            <source>Downloading %1</source>
+            <translation>กำลังดาวน์โหลด %1</translation>
+        </message>
+        <message>
+            <source>Setting up %1</source>
+            <translation>กำลังตั้งค่า %1</translation>
+        </message>
+        <message>
+            <source>%1's installer is asking something</source>
+            <translation>ตัวติดตั้งของ %1 กำลังถามบางอย่าง</translation>
+        </message>
+        <message>
+            <source>%1 needs your password to carry on</source>
+            <translation>%1 ต้องใช้รหัสผ่านของคุณเพื่อดำเนินการต่อ</translation>
+        </message>
+        <message>
+            <source>Installing %1</source>
+            <translation>กำลังติดตั้ง %1</translation>
+        </message>
+        <message>
+            <source>Waiting for you. Click to show.</source>
+            <translation>กำลังรอคุณอยู่ คลิกเพื่อแสดง</translation>
+        </message>
+        <message>
+            <source>%1. Click to show.</source>
+            <translation>%1 คลิกเพื่อแสดง</translation>
+        </message>
+        <message>
+            <source>Click to show.</source>
+            <translation>คลิกเพื่อแสดง</translation>
+        </message>
+        <message>
+            <source>Installs</source>
+            <translation>การติดตั้ง</translation>
+        </message>
+        <message>
+            <source>No phone linked</source>
+            <translation>ไม่มีโทรศัพท์ที่เชื่อมโยง</translation>
+        </message>
+        <message>
+            <source>%1, not connected</source>
+            <translation>%1 ไม่ได้เชื่อมต่อ</translation>
+        </message>
+        <message>
+            <source>%1, %2% battery</source>
+            <translation>%1 แบตเตอรี่ %2%</translation>
+        </message>
+        <message>
+            <source>%1, connected</source>
+            <translation>%1 เชื่อมต่อแล้ว</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>โทรศัพท์</translation>
+        </message>
+        <message>
+            <source>Desktop %1</source>
+            <translation>เดสก์ท็อป %1</translation>
+        </message>
+        <message>
+            <source>New desktop</source>
+            <translation>เดสก์ท็อปใหม่</translation>
+        </message>
+        <message>
+            <source>Move to</source>
+            <translation>ย้ายไปที่</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>การอัปเดตจะกลับมาทำงานต่อในวันที่ %1</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>หยุดการอัปเดตชั่วคราวอยู่</translation>
+        </message>
+        <message>
+            <source>Wild OS updates install by themselves. You can keep working.</source>
+            <translation>การอัปเดต Wild OS จะติดตั้งเอง คุณทำงานต่อได้เลย</translation>
         </message>
     </context>
     <context>

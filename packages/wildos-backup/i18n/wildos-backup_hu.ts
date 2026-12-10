@@ -912,6 +912,21 @@
         </message>
     </context>
     <context>
+        <name>RewindCli</name>
+        <message>
+            <source>There is already something called %1 there.</source>
+            <translation>Ott már van valami %1 néven.</translation>
+        </message>
+        <message>
+            <source>Couldn't write to %1.</source>
+            <translation>Nem sikerült írni ide: %1.</translation>
+        </message>
+        <message>
+            <source>%1 isn't in that backup.</source>
+            <translation>A(z) %1 nincs benne abban a mentésben.</translation>
+        </message>
+    </context>
+    <context>
         <name>Runner</name>
         <message>
             <source>The backup drive isn't plugged in.</source>
@@ -1239,6 +1254,14 @@
         <message>
             <source>Settings</source>
             <translation>Beállítások</translation>
+        </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Navigáció bezárása</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Navigáció megnyitása</translation>
         </message>
     </context>
     <context>

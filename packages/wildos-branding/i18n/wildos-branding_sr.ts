@@ -242,13 +242,6 @@
         </message>
     </context>
     <context>
-        <name>AppTile</name>
-        <message>
-            <source>Folder %1</source>
-            <translation>Фасцикла %1</translation>
-        </message>
-    </context>
-    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -747,9 +740,6 @@
         </message>
     </context>
     <context>
-        <name>EncryptedChip</name>
-    </context>
-    <context>
         <name>Flyout</name>
         <message>
             <source>Or drag a window to a screen edge.</source>
@@ -1097,12 +1087,61 @@
             <source>More keyboard settings</source>
             <translation>Још подешавања тастатуре</translation>
         </message>
-    </context>
-    <context>
-        <name>FolderView</name>
         <message>
-            <source>Folder name</source>
-            <translation>Назив фасцикле</translation>
+            <source>just now</source>
+            <translation>управо сада</translation>
+        </message>
+        <message>
+            <source>1 min ago</source>
+            <translation>пре 1 мин</translation>
+        </message>
+        <message>
+            <source>%1 min ago</source>
+            <translation>пре %1 мин</translation>
+        </message>
+        <message>
+            <source>1 hr ago</source>
+            <translation>пре 1 сат</translation>
+        </message>
+        <message>
+            <source>%1 hr ago</source>
+            <translation>пре %1 ч</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>јуче</translation>
+        </message>
+        <message>
+            <source>%1 days ago</source>
+            <translation>пре %1 дана</translation>
+        </message>
+        <message>
+            <source>%1%, charging</source>
+            <translation>%1%, пуни се</translation>
+        </message>
+        <message>
+            <source>Phone settings</source>
+            <translation>Подешавања телефона</translation>
+        </message>
+        <message>
+            <source>Hotspot</source>
+            <translation>Хотспот</translation>
+        </message>
+        <message>
+            <source>Ring</source>
+            <translation>Позвони</translation>
+        </message>
+        <message>
+            <source>From your phone</source>
+            <translation>Са вашег телефона</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Отвори у Датотекама</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Ажурирања су паузирана</translation>
         </message>
     </context>
     <context>
@@ -1509,6 +1548,10 @@
             <source>Power</source>
             <translation>Напајање</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>Додирните безбедносни кључ</translation>
+        </message>
     </context>
     <context>
         <name>Logout</name>
@@ -1711,6 +1754,10 @@
             <source>Sign in with</source>
             <translation>Пријава помоћу</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>Додирните безбедносни кључ</translation>
+        </message>
     </context>
     <context>
         <name>MainBlock</name>
@@ -1815,6 +1862,37 @@
         <message>
             <source>Next track</source>
             <translation>Следећа песма</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaFlyout</name>
+        <message>
+            <source>Now playing</source>
+            <translation>Сада се пушта</translation>
+        </message>
+        <message>
+            <source>Untitled</source>
+            <translation>Без наслова</translation>
+        </message>
+        <message>
+            <source>Nothing playing</source>
+            <translation>Ништа се не пушта</translation>
+        </message>
+        <message>
+            <source>Previous track</source>
+            <translation>Претходна нумера</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Паузирај</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Пусти</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>Следећа нумера</translation>
         </message>
     </context>
     <context>
@@ -1974,10 +2052,6 @@
     <context>
         <name>NotificationsCard</name>
         <message>
-            <source>Turn off notifications from %1</source>
-            <translation>Искључи обавештења из апликације %1</translation>
-        </message>
-        <message>
             <source>Notification settings</source>
             <translation>Подешавања обавештења</translation>
         </message>
@@ -2016,6 +2090,61 @@
         <message>
             <source>New notifications from your apps will appear here.</source>
             <translation>Нова обавештења из ваших апликација појавиће се овде.</translation>
+        </message>
+    </context>
+    <context>
+        <name>OpenMeteoReport</name>
+        <message>
+            <source>Clear</source>
+            <translation>Ведро</translation>
+        </message>
+        <message>
+            <source>Mostly clear</source>
+            <translation>Претежно ведро</translation>
+        </message>
+        <message>
+            <source>Partly cloudy</source>
+            <translation>Делимично облачно</translation>
+        </message>
+        <message>
+            <source>Cloudy</source>
+            <translation>Облачно</translation>
+        </message>
+        <message>
+            <source>Fog</source>
+            <translation>Магла</translation>
+        </message>
+        <message>
+            <source>Drizzle</source>
+            <translation>Ромињање</translation>
+        </message>
+        <message>
+            <source>Freezing rain</source>
+            <translation>Ледена киша</translation>
+        </message>
+        <message>
+            <source>Light rain</source>
+            <translation>Слаба киша</translation>
+        </message>
+        <message>
+            <source>Rain</source>
+            <translation>Киша</translation>
+        </message>
+        <message>
+            <source>Light snow</source>
+            <translation>Слаб снег</translation>
+        </message>
+        <message>
+            <source>Snow</source>
+            <translation>Снег</translation>
+        </message>
+        <message>
+            <source>Thunderstorms</source>
+            <translation>Грмљавина</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Данас</translation>
         </message>
     </context>
     <context>
@@ -2091,6 +2220,14 @@
         <message>
             <source>Best performance</source>
             <translation>Најбоље перформансе</translation>
+        </message>
+        <message>
+            <source>Camera on</source>
+            <translation>Камера укључена</translation>
+        </message>
+        <message>
+            <source>Camera off</source>
+            <translation>Камера искључена</translation>
         </message>
     </context>
     <context>
@@ -2213,6 +2350,17 @@
         <message>
             <source>Use the arrow keys to pick a zone, then press Enter.</source>
             <translation>Користите тастере са стрелицама да изаберете зону, а затим притисните Enter.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PinnedArea</name>
+        <message>
+            <source>Folder</source>
+            <translation>Фасцикла</translation>
+        </message>
+        <message>
+            <source>Folder name</source>
+            <translation>Име фасцикле</translation>
         </message>
     </context>
     <context>
@@ -2452,6 +2600,13 @@
         </message>
     </context>
     <context>
+        <name>Splash</name>
+        <message>
+            <source>Welcome</source>
+            <translation>Добро дошли</translation>
+        </message>
+    </context>
+    <context>
         <name>StartButton</name>
         <message>
             <source>Start</source>
@@ -2547,6 +2702,17 @@
         <message>
             <source>Shut down</source>
             <translation>Искључи</translation>
+        </message>
+    </context>
+    <context>
+        <name>StartingCard</name>
+        <message>
+            <source>Starting %1</source>
+            <translation>Покреће се %1</translation>
+        </message>
+        <message>
+            <source>Starting</source>
+            <translation>Покреће се</translation>
         </message>
     </context>
     <context>
@@ -2927,6 +3093,17 @@
         </message>
     </context>
     <context>
+        <name>VietnamPlaces</name>
+        <message>
+            <source>before July 2025</source>
+            <translation>пре јула 2025.</translation>
+        </message>
+        <message>
+            <source>Vietnam</source>
+            <translation>Вијетнам</translation>
+        </message>
+    </context>
+    <context>
         <name>VpnPage</name>
         <message>
             <source>Connected</source>
@@ -3041,6 +3218,14 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>Није пронађено ниједно место. Проверите правопис или покушајте са већим градом у близини.</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>Тражење на мапи</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>То место још није на мапи. Пробајте његов округ или покрајину.</translation>
         </message>
     </context>
     <context>
@@ -3184,6 +3369,14 @@
         <message>
             <source>Network settings</source>
             <translation>Подешавања мреже</translation>
+        </message>
+        <message>
+            <source>Asking your phone to share its connection</source>
+            <translation>Тражење од телефона да подели везу</translation>
+        </message>
+        <message>
+            <source>Instant hotspot, no password needed</source>
+            <translation>Тренутни хотспот, без лозинке</translation>
         </message>
     </context>
     <context>
@@ -4521,6 +4714,94 @@
         <message>
             <source>To switch, press Windows key + Space</source>
             <translation>За промену притисните тастер Windows + размак</translation>
+        </message>
+        <message>
+            <source>Turn off notifications from %1</source>
+            <translation>Искључи обавештења из %1</translation>
+        </message>
+        <message>
+            <source>Notification settings</source>
+            <translation>Подешавања обавештења</translation>
+        </message>
+        <message>
+            <source>Downloading %1</source>
+            <translation>Преузимање: %1</translation>
+        </message>
+        <message>
+            <source>Setting up %1</source>
+            <translation>Подешавање: %1</translation>
+        </message>
+        <message>
+            <source>%1's installer is asking something</source>
+            <translation>Инсталер за %1 нешто пита</translation>
+        </message>
+        <message>
+            <source>%1 needs your password to carry on</source>
+            <translation>%1 треба вашу лозинку да би наставио</translation>
+        </message>
+        <message>
+            <source>Installing %1</source>
+            <translation>Инсталирање: %1</translation>
+        </message>
+        <message>
+            <source>Waiting for you. Click to show.</source>
+            <translation>Чека вас. Кликните да бисте приказали.</translation>
+        </message>
+        <message>
+            <source>%1. Click to show.</source>
+            <translation>%1. Кликните да бисте приказали.</translation>
+        </message>
+        <message>
+            <source>Click to show.</source>
+            <translation>Кликните да бисте приказали.</translation>
+        </message>
+        <message>
+            <source>Installs</source>
+            <translation>Инсталације</translation>
+        </message>
+        <message>
+            <source>No phone linked</source>
+            <translation>Нема повезаног телефона</translation>
+        </message>
+        <message>
+            <source>%1, not connected</source>
+            <translation>%1, није повезан</translation>
+        </message>
+        <message>
+            <source>%1, %2% battery</source>
+            <translation>%1, батерија %2%</translation>
+        </message>
+        <message>
+            <source>%1, connected</source>
+            <translation>%1, повезан</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Телефон</translation>
+        </message>
+        <message>
+            <source>Desktop %1</source>
+            <translation>Радна површина %1</translation>
+        </message>
+        <message>
+            <source>New desktop</source>
+            <translation>Нова радна површина</translation>
+        </message>
+        <message>
+            <source>Move to</source>
+            <translation>Премести на</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>Ажурирања ће се наставити %1.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Ажурирања су паузирана</translation>
+        </message>
+        <message>
+            <source>Wild OS updates install by themselves. You can keep working.</source>
+            <translation>Ажурирања за Wild OS се инсталирају сама. Можете да наставите са радом.</translation>
         </message>
     </context>
     <context>

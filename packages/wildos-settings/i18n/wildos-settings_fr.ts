@@ -137,87 +137,87 @@
         </message>
         <message>
             <source>Graphics card</source>
-            <translation type="unfinished" />
+            <translation>Carte graphique</translation>
         </message>
         <message>
             <source>Storage</source>
-            <translation type="unfinished">Stockage</translation>
+            <translation>Stockage</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>Stylet et tactile</translation>
         </message>
         <message>
             <source>Installed on</source>
-            <translation type="unfinished" />
+            <translation>Installé le</translation>
         </message>
         <message>
             <source>Version %1</source>
-            <translation type="unfinished" />
+            <translation>Version %1</translation>
         </message>
         <message>
             <source>Wild OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS est libre et open source. Vous êtes libre de l'utiliser, de le partager et de le modifier selon les termes de ses licences.</translation>
         </message>
         <message>
             <source>Licence terms</source>
-            <translation type="unfinished" />
+            <translation>Termes de la licence</translation>
         </message>
         <message>
             <source>Open source licences</source>
-            <translation type="unfinished" />
+            <translation>Licences open source</translation>
         </message>
         <message>
             <source>Related</source>
-            <translation type="unfinished" />
+            <translation>Paramètres associés</translation>
         </message>
         <message>
             <source>Devices</source>
-            <translation type="unfinished" />
+            <translation>Périphériques</translation>
         </message>
         <message>
             <source>Everything inside and plugged into this PC, and its drivers</source>
-            <translation type="unfinished" />
+            <translation>Tout ce qui se trouve dans ce PC ou y est branché, et ses pilotes</translation>
         </message>
         <message>
             <source>Recovery</source>
-            <translation type="unfinished">Récupération</translation>
+            <translation>Récupération</translation>
         </message>
         <message>
             <source>Restore points, going back and resetting this PC</source>
-            <translation type="unfinished" />
+            <translation>Points de restauration, retour en arrière et réinitialisation de ce PC</translation>
         </message>
         <message>
             <source>Support</source>
-            <translation type="unfinished" />
+            <translation>Assistance</translation>
         </message>
         <message>
             <source>Get help</source>
-            <translation type="unfinished" />
+            <translation>Obtenir de l'aide</translation>
         </message>
         <message>
             <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation type="unfinished" />
+            <translation>Guides pour utiliser et dépanner Wild OS sur help.wildos.io</translation>
         </message>
         <message>
             <source>Report a problem</source>
-            <translation type="unfinished">Signaler un problème</translation>
+            <translation>Signaler un problème</translation>
         </message>
         <message>
             <source>Tell us what went wrong so it can be fixed</source>
-            <translation type="unfinished" />
+            <translation>Dites-nous ce qui n'a pas fonctionné pour que ce soit corrigé</translation>
         </message>
         <message>
             <source>Wild OS website</source>
-            <translation type="unfinished" />
+            <translation>Site web de Wild OS</translation>
         </message>
         <message>
             <source>Source code</source>
-            <translation type="unfinished" />
+            <translation>Code source</translation>
         </message>
         <message>
             <source>Read it, build it or take part on GitHub</source>
-            <translation type="unfinished" />
+            <translation>Lisez-le, compilez-le ou participez sur GitHub</translation>
         </message>
     </context>
     <context>
@@ -585,11 +585,11 @@
         </message>
         <message>
             <source>Shake to find the pointer</source>
-            <translation type="unfinished" />
+            <translation>Secouer pour trouver le pointeur</translation>
         </message>
         <message>
             <source>Shaking the mouse makes the pointer bigger for a moment</source>
-            <translation type="unfinished" />
+            <translation>Secouer la souris agrandit le pointeur pendant un instant</translation>
         </message>
     </context>
     <context>
@@ -1068,11 +1068,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>Faible</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>Correcte</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -1080,59 +1080,59 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Très forte</translation>
         </message>
         <message>
             <source>Your disk isn't encrypted, so anyone who takes this PC can read everything on it.</source>
-            <translation type="unfinished" />
+            <translation>Votre disque n'est pas chiffré : n'importe qui emportant ce PC peut lire tout ce qu'il contient.</translation>
         </message>
         <message>
             <source>Your disk opens by itself when the PC is switched on. Adding a PIN means it doesn't.</source>
-            <translation type="unfinished" />
+            <translation>Votre disque s'ouvre tout seul quand le PC est allumé. Ajouter un code PIN l'en empêche.</translation>
         </message>
         <message>
             <source>Your disk is encrypted and opens with a password. While the PC is asleep, though, the key stays in memory, so only the lock screen stands in the way. A few minutes of set-up closes that gap.</source>
-            <translation type="unfinished" />
+            <translation>Votre disque est chiffré et s'ouvre avec un mot de passe. Mais pendant la veille, la clé reste en mémoire, et seul l'écran de verrouillage fait obstacle. Quelques minutes de configuration comblent cette faille.</translation>
         </message>
         <message>
             <source>Secure Boot is off, so someone with this PC could change how it starts and catch your password the next time you type it.</source>
-            <translation type="unfinished" />
+            <translation>Le Démarrage sécurisé est désactivé : quelqu'un ayant ce PC entre les mains pourrait modifier son démarrage et capturer votre mot de passe la prochaine fois que vous le tapez.</translation>
         </message>
         <message>
             <source>Your disk opens with a password alone. A YubiKey or the TPM chip with a PIN limits guessing, so a short PIN is enough and a copied disk is no use.</source>
-            <translation type="unfinished" />
+            <translation>Votre disque s'ouvre avec un simple mot de passe. Une YubiKey ou la puce TPM avec un code PIN limite les tentatives, donc un code PIN court suffit et une copie du disque ne sert à rien.</translation>
         </message>
         <message>
             <source>A PC left asleep keeps its key in memory. Letting it go cold after a while means a lost PC soon needs your PIN again.</source>
-            <translation type="unfinished" />
+            <translation>Un PC laissé en veille garde sa clé en mémoire. Le faire passer à froid au bout d'un moment signifie qu'un PC perdu redemande vite votre code PIN.</translation>
         </message>
         <message>
             <source>Add a second YubiKey and keep it somewhere safe, in case you lose the first.</source>
-            <translation type="unfinished" />
+            <translation>Ajoutez une deuxième YubiKey et rangez-la en lieu sûr, au cas où vous perdriez la première.</translation>
         </message>
         <message>
             <source>This PC has everything Protect this PC can set up.</source>
-            <translation type="unfinished" />
+            <translation>Ce PC a tout ce que Protéger ce PC peut configurer.</translation>
         </message>
         <message>
             <source>How strong is this PC?</source>
-            <translation type="unfinished" />
+            <translation>Quel est le niveau de protection de ce PC ?</translation>
         </message>
         <message>
             <source>If someone else got hold of it while it was switched off</source>
-            <translation type="unfinished" />
+            <translation>Si quelqu'un d'autre mettait la main dessus pendant qu'il est éteint</translation>
         </message>
         <message>
             <source>Start guided set-up</source>
-            <translation type="unfinished" />
+            <translation>Lancer la configuration guidée</translation>
         </message>
         <message>
             <source>Test going cold</source>
-            <translation type="unfinished" />
+            <translation>Tester le passage à froid</translation>
         </message>
         <message>
             <source>What each level means</source>
-            <translation type="unfinished" />
+            <translation>Signification de chaque niveau</translation>
         </message>
     </context>
     <context>
@@ -1179,31 +1179,31 @@
         </message>
         <message>
             <source>Updating the start-up settings</source>
-            <translation type="unfinished" />
+            <translation>Mise à jour des paramètres de démarrage</translation>
         </message>
         <message>
             <source>Installing Easy Anti-Cheat from Epic</source>
-            <translation type="unfinished" />
+            <translation>Installation d'Easy Anti-Cheat depuis Epic</translation>
         </message>
         <message>
             <source>Updating the start-up files. This takes a minute or two.</source>
-            <translation type="unfinished" />
+            <translation>Mise à jour des fichiers de démarrage. Cela prend une minute ou deux.</translation>
         </message>
         <message>
             <source>The setting could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Le paramètre n'a pas pu être modifié. Consultez /var/log/wildos/anticheat.log.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be downloaded from Epic. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>Impossible de télécharger Easy Anti-Cheat depuis Epic. Vérifiez la connexion Internet et réessayez.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be installed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Impossible d'installer Easy Anti-Cheat. Consultez /var/log/wildos/anticheat.log.</translation>
         </message>
         <message>
             <source>The start-up settings could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Les paramètres de démarrage n'ont pas pu être modifiés. Consultez /var/log/wildos/anticheat.log.</translation>
         </message>
     </context>
     <context>
@@ -1968,111 +1968,111 @@
         </message>
         <message>
             <source>If you see %1 or %2, set it to %3 too. Wild OS needs it to start.</source>
-            <translation type="unfinished" />
+            <translation>Si vous voyez %1 ou %2, réglez-le aussi sur %3. Wild OS en a besoin pour démarrer.</translation>
         </message>
         <message>
             <source>The start-up settings were not changed</source>
-            <translation type="unfinished" />
+            <translation>Les paramètres de démarrage n'ont pas été modifiés</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat was not installed</source>
-            <translation type="unfinished" />
+            <translation>Easy Anti-Cheat n'a pas été installé</translation>
         </message>
         <message>
             <source>The setting was not changed</source>
-            <translation type="unfinished" />
+            <translation>Le paramètre n'a pas été modifié</translation>
         </message>
         <message>
             <source>This PC's TPM is the older version 1.2. Some firmware can switch it to 2.0. If yours cannot, these games will not start on this PC.</source>
-            <translation type="unfinished" />
+            <translation>La puce TPM de ce PC est l'ancienne version 1.2. Certains microprogrammes peuvent la passer en 2.0. Si le vôtre ne le peut pas, ces jeux ne démarreront pas sur ce PC.</translation>
         </message>
         <message>
             <source>Version 1.2</source>
-            <translation type="unfinished" />
+            <translation>Version 1.2</translation>
         </message>
         <message>
             <source>Game checks</source>
-            <translation type="unfinished" />
+            <translation>Vérifications des jeux</translation>
         </message>
         <message>
             <source>Anti-cheat can look at the game it protects.</source>
-            <translation type="unfinished" />
+            <translation>L'anti-triche peut examiner le jeu qu'il protège.</translation>
         </message>
         <message>
             <source>Set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>Configuré. Redémarrez le PC pour terminer.</translation>
         </message>
         <message>
             <source>Wild OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS empêche les programmes de s'examiner entre eux, or l'anti-triche doit examiner le jeu. Ce réglage permet à un programme d'examiner ceux qu'il a lancés, comme le font Debian et Ubuntu.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat service</source>
-            <translation type="unfinished" />
+            <translation>Service Easy Anti-Cheat</translation>
         </message>
         <message>
             <source>Installed from Epic, for every game that uses it.</source>
-            <translation type="unfinished" />
+            <translation>Installé depuis Epic, pour tous les jeux qui l'utilisent.</translation>
         </message>
         <message>
             <source>Installed, but your account is not allowed to use it yet. Wild OS can sort that.</source>
-            <translation type="unfinished" />
+            <translation>Installé, mais votre compte n'a pas encore le droit de l'utiliser. Wild OS peut régler cela.</translation>
         </message>
         <message>
             <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Wild OS can install it now.</source>
-            <translation type="unfinished" />
+            <translation>Les jeux l'installent depuis Epic à leur premier lancement. Sans lui, ils s'arrêtent avec une erreur inattendue. Wild OS peut l'installer maintenant.</translation>
         </message>
         <message>
             <source>Installed</source>
-            <translation type="unfinished">Installation</translation>
+            <translation>Installé</translation>
         </message>
         <message>
             <source>Not allowed yet</source>
-            <translation type="unfinished" />
+            <translation>Pas encore autorisé</translation>
         </message>
         <message>
             <source>Not installed</source>
-            <translation type="unfinished">Non installé</translation>
+            <translation>Non installé</translation>
         </message>
         <message>
             <source>Start-up settings</source>
-            <translation type="unfinished" />
+            <translation>Paramètres de démarrage</translation>
         </message>
         <message>
             <source>Wild OS sets these up once everything above is done.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS les configure une fois que tout ce qui précède est fait.</translation>
         </message>
         <message>
             <source>The settings Easy Anti-Cheat checks when the PC starts, as Epic sets them up for Debian.</source>
-            <translation type="unfinished" />
+            <translation>Les paramètres qu'Easy Anti-Cheat vérifie au démarrage du PC, tels qu'Epic les configure pour Debian.</translation>
         </message>
         <message>
             <source>Last step</source>
-            <translation type="unfinished" />
+            <translation>Dernière étape</translation>
         </message>
         <message>
             <source>Restart the PC to finish setting it up.</source>
-            <translation type="unfinished" />
+            <translation>Redémarrez le PC pour terminer la configuration.</translation>
         </message>
         <message>
             <source>Wild OS can change this setting for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS peut modifier ce paramètre pour vous. Un redémarrage est nécessaire.</translation>
         </message>
         <message>
             <source>One is Easy Anti-Cheat's own service, which Wild OS can install for you. The others are below.</source>
-            <translation type="unfinished" />
+            <translation>L'un est le service propre à Easy Anti-Cheat, que Wild OS peut installer pour vous. Les autres sont ci-dessous.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat's own service is missing. Wild OS can install it for you from Epic.</source>
-            <translation type="unfinished" />
+            <translation>Le service propre à Easy Anti-Cheat est absent. Wild OS peut l'installer pour vous depuis Epic.</translation>
         </message>
         <message>
             <source>The start-up settings are set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>Les paramètres de démarrage sont configurés. Redémarrez le PC pour terminer.</translation>
         </message>
         <message>
             <source>Wild OS can change the start-up settings for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS peut modifier les paramètres de démarrage pour vous. Un redémarrage est nécessaire.</translation>
         </message>
     </context>
     <context>
@@ -2785,51 +2785,51 @@
         </message>
         <message>
             <source>Ask me every time</source>
-            <translation type="unfinished" />
+            <translation>Me demander à chaque fois</translation>
         </message>
         <message>
             <source>Open device to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>Ouvrir l'appareil pour afficher les fichiers (Fichiers)</translation>
         </message>
         <message>
             <source>Open folder to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>Ouvrir le dossier pour afficher les fichiers (Fichiers)</translation>
         </message>
         <message>
             <source>Import photos and videos</source>
-            <translation type="unfinished" />
+            <translation>Importer des photos et des vidéos</translation>
         </message>
         <message>
             <source>Take no action</source>
-            <translation type="unfinished" />
+            <translation>Ne rien faire</translation>
         </message>
         <message>
             <source>Choose what happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>Choisissez ce qui se passe quand vous branchez un disque, une carte mémoire ou un téléphone</translation>
         </message>
         <message>
             <source>Choose AutoPlay defaults</source>
-            <translation type="unfinished" />
+            <translation>Choisir les valeurs par défaut de l'exécution automatique</translation>
         </message>
         <message>
             <source>Removable drive</source>
-            <translation type="unfinished" />
+            <translation>Disque amovible</translation>
         </message>
         <message>
             <source>Memory card</source>
-            <translation type="unfinished">Carte mémoire</translation>
+            <translation>Carte mémoire</translation>
         </message>
         <message>
             <source>Phone or camera</source>
-            <translation type="unfinished">Téléphone ou appareil photo</translation>
+            <translation>Téléphone ou appareil photo</translation>
         </message>
         <message>
             <source>Ready in Files</source>
-            <translation type="unfinished" />
+            <translation>Prêt dans Fichiers</translation>
         </message>
         <message>
             <source>It's ready in Files without a click</source>
-            <translation type="unfinished" />
+            <translation>Il est prêt dans Fichiers sans aucun clic</translation>
         </message>
     </context>
     <context>
@@ -2853,6 +2853,156 @@
         <message>
             <source>Pictures (*.jpg *.jpeg *.png *.webp)</source>
             <translation>Images (*.jpg *.jpeg *.png *.webp)</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewind</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Un problème est survenu. Rien n'a été modifié.</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewindPage</name>
+        <message>
+            <source>Today only</source>
+            <translation>Aujourd'hui seulement</translation>
+        </message>
+        <message>
+            <source>1 day back</source>
+            <translation>1 jour en arrière</translation>
+        </message>
+        <message>
+            <source>%1 days back</source>
+            <translation>%1 jours en arrière</translation>
+        </message>
+        <message>
+            <source>%1 weeks back</source>
+            <translation>%1 semaines en arrière</translation>
+        </message>
+        <message>
+            <source>%1 months back</source>
+            <translation>%1 mois en arrière</translation>
+        </message>
+        <message>
+            <source>%1 years back</source>
+            <translation>%1 ans en arrière</translation>
+        </message>
+        <message>
+            <source>Install Backup from the Store to keep copies on another drive</source>
+            <translation>Installez Sauvegarde depuis le Store pour garder des copies sur un autre disque</translation>
+        </message>
+        <message>
+            <source>Not set up yet</source>
+            <translation>Pas encore configuré</translation>
+        </message>
+        <message>
+            <source>Last backed up %1</source>
+            <translation>Dernière sauvegarde %1</translation>
+        </message>
+        <message>
+            <source>No backup yet</source>
+            <translation>Aucune sauvegarde pour l'instant</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Rien n'a été modifié</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Retour arrière</translation>
+        </message>
+        <message>
+            <source>Keeps earlier versions of your files on this PC</source>
+            <translation>Conserve les versions antérieures de vos fichiers sur ce PC</translation>
+        </message>
+        <message>
+            <source>This PC's disk can't keep versions, so Rewind uses your backups only</source>
+            <translation>Le disque de ce PC ne peut pas conserver de versions, donc Retour arrière utilise uniquement vos sauvegardes</translation>
+        </message>
+        <message>
+            <source>Save a version</source>
+            <translation>Enregistrer une version</translation>
+        </message>
+        <message>
+            <source>Every hour</source>
+            <translation>Toutes les heures</translation>
+        </message>
+        <message>
+            <source>Every 15 minutes</source>
+            <translation>Toutes les 15 minutes</translation>
+        </message>
+        <message>
+            <source>Once a day</source>
+            <translation>Une fois par jour</translation>
+        </message>
+        <message>
+            <source>Space for earlier versions</source>
+            <translation>Espace pour les versions antérieures</translation>
+        </message>
+        <message>
+            <source>The oldest go first when it fills up</source>
+            <translation>Les plus anciennes partent en premier quand il est plein</translation>
+        </message>
+        <message>
+            <source>Up to %1 GB</source>
+            <translation>Jusqu'à %1 Go</translation>
+        </message>
+        <message>
+            <source>Backup drive</source>
+            <translation>Disque de sauvegarde</translation>
+        </message>
+        <message>
+            <source>Open Backup</source>
+            <translation>Ouvrir Sauvegarde</translation>
+        </message>
+        <message>
+            <source>How far back you can go</source>
+            <translation>Jusqu'où vous pouvez remonter</translation>
+        </message>
+        <message>
+            <source>On this PC</source>
+            <translation>Sur ce PC</translation>
+        </message>
+        <message>
+            <source>%1 of %2 GB</source>
+            <translation>%1 sur %2 Go</translation>
+        </message>
+        <message>
+            <source>The first version is saved within the hour</source>
+            <translation>La première version est enregistrée dans l'heure</translation>
+        </message>
+        <message>
+            <source>Rewind is off</source>
+            <translation>Retour arrière est désactivé</translation>
+        </message>
+        <message>
+            <source>On the drive</source>
+            <translation>Sur le disque</translation>
+        </message>
+        <message>
+            <source>%1 isn't plugged in, so this is as it was last seen</source>
+            <translation>%1 n'est pas branché, voici donc son état lors de la dernière connexion</translation>
+        </message>
+        <message>
+            <source>The drive</source>
+            <translation>Le disque</translation>
+        </message>
+        <message>
+            <source>No backup drive</source>
+            <translation>Aucun disque de sauvegarde</translation>
+        </message>
+        <message>
+            <source>%1% of the drive used</source>
+            <translation>%1 % du disque utilisé</translation>
+        </message>
+        <message>
+            <source>No backups yet</source>
+            <translation>Aucune sauvegarde pour l'instant</translation>
+        </message>
+        <message>
+            <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
+            <translation>Dans Fichiers, faites un clic droit sur un fichier et choisissez Retour arrière, ou choisissez Retour arrière dans la barre de commandes pour voir un dossier tel qu'il était.</translation>
         </message>
     </context>
     <context>
@@ -4389,11 +4539,11 @@
         <name>EdgeWidgetsPage</name>
         <message>
             <source>Show widgets</source>
-            <translation type="unfinished" />
+            <translation>Afficher les widgets</translation>
         </message>
         <message>
             <source>Clock, weather, your calendar and live readings in stacks along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>Horloge, météo, votre agenda et des relevés en direct, empilés le long des bords de l'écran</translation>
         </message>
         <message>
             <source>On</source>
@@ -4405,55 +4555,55 @@
         </message>
         <message>
             <source>Choose widgets</source>
-            <translation type="unfinished" />
+            <translation>Choisir les widgets</translation>
         </message>
         <message>
             <source>Drag widgets onto any edge, move them between edges or take them away. You can also right-click the desktop and choose Edit widgets.</source>
-            <translation type="unfinished" />
+            <translation>Faites glisser les widgets sur n'importe quel bord, déplacez-les d'un bord à l'autre ou retirez-les. Vous pouvez aussi faire un clic droit sur le Bureau et choisir Modifier les widgets.</translation>
         </message>
         <message>
             <source>Edit widgets</source>
-            <translation type="unfinished" />
+            <translation>Modifier les widgets</translation>
         </message>
         <message>
             <source>Look and place</source>
-            <translation type="unfinished" />
+            <translation>Apparence et position</translation>
         </message>
         <message>
             <source>Style</source>
-            <translation type="unfinished" />
+            <translation>Style</translation>
         </message>
         <message>
             <source>Cards sit on a backing plate like the rest of Wild OS; bare widgets sit straight on the wallpaper</source>
-            <translation type="unfinished" />
+            <translation>Les cartes reposent sur un fond comme le reste de Wild OS ; les widgets nus sont posés directement sur le fond d'écran</translation>
         </message>
         <message>
             <source>Cards</source>
-            <translation type="unfinished" />
+            <translation>Cartes</translation>
         </message>
         <message>
             <source>Bare</source>
-            <translation type="unfinished" />
+            <translation>Nus</translation>
         </message>
         <message>
             <source>Windows and widgets</source>
-            <translation type="unfinished" />
+            <translation>Fenêtres et widgets</translation>
         </message>
         <message>
             <source>Windows can go over the widgets, or stop at them so the widgets always show</source>
-            <translation type="unfinished" />
+            <translation>Les fenêtres peuvent passer par-dessus les widgets, ou s'arrêter à leur bord pour qu'ils restent toujours visibles</translation>
         </message>
         <message>
             <source>Windows cover them</source>
-            <translation type="unfinished" />
+            <translation>Les fenêtres les recouvrent</translation>
         </message>
         <message>
             <source>Windows stop at them</source>
-            <translation type="unfinished" />
+            <translation>Les fenêtres s'arrêtent à leur bord</translation>
         </message>
         <message>
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
-            <translation type="unfinished" />
+            <translation>Les relevés viennent de ce PC et des applications de Wild OS. Seule Météo se connecte à Internet, pour récupérer les prévisions du lieu que vous saisissez.</translation>
         </message>
     </context>
     <context>
@@ -6072,11 +6222,11 @@
         <name>GameOverlaySection</name>
         <message>
             <source>Performance overlay</source>
-            <translation type="unfinished" />
+            <translation>Superposition de performances</translation>
         </message>
         <message>
             <source>Show a performance overlay in games</source>
-            <translation type="unfinished">Afficher une superposition de performances dans les jeux</translation>
+            <translation>Afficher une superposition de performances dans les jeux</translation>
         </message>
         <message>
             <source>Turning it off…</source>
@@ -6084,15 +6234,15 @@
         </message>
         <message>
             <source>Downloading the overlay…</source>
-            <translation type="unfinished">Téléchargement de la superposition…</translation>
+            <translation>Téléchargement de la superposition…</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation type="unfinished" />
+            <translation>Fréquence d'images, temps d'image et relevés du processeur et de la carte graphique, dans les jeux Vulkan et Proton. Installez d'abord Steam depuis le Store.</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
-            <translation type="unfinished" />
+            <translation>Fréquence d'images, temps d'image et relevés du processeur et de la carte graphique, dans les jeux Vulkan et Proton.</translation>
         </message>
         <message>
             <source>On</source>
@@ -6104,19 +6254,19 @@
         </message>
         <message>
             <source>Detail</source>
-            <translation type="unfinished" />
+            <translation>Détail</translation>
         </message>
         <message>
             <source>How much the overlay shows when a game starts.</source>
-            <translation type="unfinished" />
+            <translation>Ce que la superposition affiche au lancement d'un jeu.</translation>
         </message>
         <message>
             <source>Frame rate</source>
-            <translation type="unfinished" />
+            <translation>Fréquence d'images</translation>
         </message>
         <message>
             <source>Bar</source>
-            <translation type="unfinished" />
+            <translation>Barre</translation>
         </message>
         <message>
             <source>Standard</source>
@@ -6124,19 +6274,19 @@
         </message>
         <message>
             <source>Detailed</source>
-            <translation type="unfinished" />
+            <translation>Détaillé</translation>
         </message>
         <message>
             <source>Corner</source>
-            <translation type="unfinished" />
+            <translation>Coin</translation>
         </message>
         <message>
             <source>Where it sits on screen.</source>
-            <translation type="unfinished" />
+            <translation>Son emplacement à l'écran.</translation>
         </message>
         <message>
             <source>Top left</source>
-            <translation type="unfinished" />
+            <translation>En haut à gauche</translation>
         </message>
         <message>
             <source>Top right</source>
@@ -6144,7 +6294,7 @@
         </message>
         <message>
             <source>Bottom left</source>
-            <translation type="unfinished" />
+            <translation>En bas à gauche</translation>
         </message>
         <message>
             <source>Bottom right</source>
@@ -6152,11 +6302,11 @@
         </message>
         <message>
             <source>Transparency</source>
-            <translation type="unfinished" />
+            <translation>Transparence</translation>
         </message>
         <message>
             <source>How much of the game shows through the panel.</source>
-            <translation type="unfinished" />
+            <translation>La part du jeu visible à travers le panneau.</translation>
         </message>
         <message>
             <source>%1%</source>
@@ -6164,15 +6314,15 @@
         </message>
         <message>
             <source>Frame rate cap</source>
-            <translation type="unfinished" />
+            <translation>Limite de fréquence d'images</translation>
         </message>
         <message>
             <source>Holds games at this rate to keep the PC cooler and quieter.</source>
-            <translation type="unfinished" />
+            <translation>Maintient les jeux à cette fréquence pour garder le PC plus frais et plus silencieux.</translation>
         </message>
         <message>
             <source>%1 FPS</source>
-            <translation type="unfinished" />
+            <translation>%1 FPS</translation>
         </message>
         <message>
             <source>Keys</source>
@@ -6180,51 +6330,51 @@
         </message>
         <message>
             <source>Change the overlay without leaving the game.</source>
-            <translation type="unfinished" />
+            <translation>Modifiez la superposition sans quitter le jeu.</translation>
         </message>
         <message>
             <source>Show keys</source>
-            <translation type="unfinished" />
+            <translation>Afficher les touches</translation>
         </message>
         <message>
             <source> plus </source>
-            <translation type="unfinished" />
+            <translation> plus </translation>
         </message>
         <message>
             <source>Show or hide the overlay</source>
-            <translation type="unfinished" />
+            <translation>Afficher ou masquer la superposition</translation>
         </message>
         <message>
             <source>Right Shift</source>
-            <translation type="unfinished" />
+            <translation>Maj droite</translation>
         </message>
         <message>
             <source>Move it to another corner</source>
-            <translation type="unfinished" />
+            <translation>La déplacer vers un autre coin</translation>
         </message>
         <message>
             <source>Switch between detail levels</source>
-            <translation type="unfinished" />
+            <translation>Passer d'un niveau de détail à l'autre</translation>
         </message>
         <message>
             <source>Turn the frame rate cap on or off</source>
-            <translation type="unfinished" />
+            <translation>Activer ou désactiver la limite de fréquence d'images</translation>
         </message>
         <message>
             <source>Left Shift</source>
-            <translation type="unfinished" />
+            <translation>Maj gauche</translation>
         </message>
         <message>
             <source>Start or stop logging to a file</source>
-            <translation type="unfinished" />
+            <translation>Démarrer ou arrêter l'enregistrement dans un fichier</translation>
         </message>
         <message>
             <source>Reload the settings</source>
-            <translation type="unfinished" />
+            <translation>Recharger les paramètres</translation>
         </message>
         <message>
             <source>While a game is running</source>
-            <translation type="unfinished" />
+            <translation>Pendant qu'un jeu tourne</translation>
         </message>
     </context>
     <context>
@@ -6412,67 +6562,67 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%1 sur %2</translation>
         </message>
         <message>
             <source>%1 of %2 files</source>
-            <translation type="unfinished" />
+            <translation>%1 fichiers sur %2</translation>
         </message>
         <message>
             <source>Download the driver</source>
-            <translation type="unfinished" />
+            <translation>Télécharger le pilote</translation>
         </message>
         <message>
             <source>Check the download</source>
-            <translation type="unfinished" />
+            <translation>Vérifier le téléchargement</translation>
         </message>
         <message>
             <source>Build it for this PC</source>
-            <translation type="unfinished" />
+            <translation>Le compiler pour ce PC</translation>
         </message>
         <message>
             <source>Sign it for Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Le signer pour le Démarrage sécurisé</translation>
         </message>
         <message>
             <source>Set it to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>Le lancer au démarrage du PC</translation>
         </message>
         <message>
             <source>Remove NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>Supprimer le pilote NVIDIA</translation>
         </message>
         <message>
             <source>Set the open driver to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>Lancer le pilote libre au démarrage du PC</translation>
         </message>
         <message>
             <source>The long step. About 5 minutes on most PCs.</source>
-            <translation type="unfinished" />
+            <translation>L'étape longue. Environ 5 minutes sur la plupart des PC.</translation>
         </message>
         <message>
             <source>Taking out the driver installed now first.</source>
-            <translation type="unfinished" />
+            <translation>Retrait préalable du pilote installé actuellement.</translation>
         </message>
         <message>
             <source>Updating the start-up files.</source>
-            <translation type="unfinished" />
+            <translation>Mise à jour des fichiers de démarrage.</translation>
         </message>
         <message>
             <source>Updating Store apps for the new driver.</source>
-            <translation type="unfinished" />
+            <translation>Mise à jour des applications du Store pour le nouveau pilote.</translation>
         </message>
         <message>
             <source>Not needed, Secure Boot is off.</source>
-            <translation type="unfinished" />
+            <translation>Inutile, le Démarrage sécurisé est désactivé.</translation>
         </message>
         <message>
             <source>Not needed again, this PC already trusts its key.</source>
-            <translation type="unfinished" />
+            <translation>Inutile cette fois, ce PC fait déjà confiance à sa clé.</translation>
         </message>
         <message>
             <source>Your PC asks for a code at the next restart.</source>
-            <translation type="unfinished" />
+            <translation>Votre PC demandera un code au prochain redémarrage.</translation>
         </message>
     </context>
     <context>
@@ -6599,31 +6749,31 @@
         </message>
         <message>
             <source>Going back to the open driver</source>
-            <translation type="unfinished" />
+            <translation>Retour au pilote libre</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver, version %1</source>
-            <translation type="unfinished" />
+            <translation>Installation du pilote NVIDIA, version %1</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>Installation du pilote NVIDIA</translation>
         </message>
         <message>
             <source>Step %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>Étape %1 sur %2</translation>
         </message>
         <message>
             <source>Save your work while this runs. Once it finishes, apps may not open until the PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>Enregistrez votre travail pendant l'opération. Une fois terminée, les applications risquent de ne plus s'ouvrir avant le redémarrage du PC.</translation>
         </message>
         <message>
             <source>Hide details</source>
-            <translation type="unfinished">Masquer les détails</translation>
+            <translation>Masquer les détails</translation>
         </message>
         <message>
             <source>Show details</source>
-            <translation type="unfinished" />
+            <translation>Afficher les détails</translation>
         </message>
     </context>
     <context>
@@ -8889,7 +9039,7 @@
         </message>
         <message>
             <source>On whenever on battery</source>
-            <translation type="unfinished" />
+            <translation>Activé dès que le PC est sur batterie</translation>
         </message>
     </context>
     <context>
@@ -9168,83 +9318,83 @@
         </message>
         <message>
             <source>Chinese (Simplified, Pinyin)</source>
-            <translation type="unfinished" />
+            <translation>Chinois (simplifié, Pinyin)</translation>
         </message>
         <message>
             <source>Chinese (Traditional, Zhuyin)</source>
-            <translation type="unfinished" />
+            <translation>Chinois (traditionnel, Zhuyin)</translation>
         </message>
         <message>
             <source>Japanese</source>
-            <translation type="unfinished" />
+            <translation>Japonais</translation>
         </message>
         <message>
             <source>Korean</source>
-            <translation type="unfinished" />
+            <translation>Coréen</translation>
         </message>
         <message>
             <source>Bangla (Avro Phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Bengali (Avro phonétique)</translation>
         </message>
         <message>
             <source>Hindi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Hindi (phonétique)</translation>
         </message>
         <message>
             <source>Marathi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Marathi (phonétique)</translation>
         </message>
         <message>
             <source>Tamil (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Tamoul (phonétique)</translation>
         </message>
         <message>
             <source>Telugu (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Télougou (phonétique)</translation>
         </message>
         <message>
             <source>Letters add the accents: aa for â, s after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>Les lettres ajoutent les accents : aa pour â, s après une voyelle pour un accent aigu</translation>
         </message>
         <message>
             <source>Numbers add the accents: a6 for â, 1 after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>Les chiffres ajoutent les accents : a6 pour â, 1 après une voyelle pour un accent aigu</translation>
         </message>
         <message>
             <source>Type a word's Pinyin, then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>Tapez le pinyin d'un mot, puis choisissez ses caractères</translation>
         </message>
         <message>
             <source>Type Zhuyin (Bopomofo), then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>Tapez en zhuyin (bopomofo), puis choisissez ses caractères</translation>
         </message>
         <message>
             <source>Type in romaji for hiragana, with kanji to pick from</source>
-            <translation type="unfinished" />
+            <translation>Tapez en romaji pour obtenir des hiragana, avec des kanji à choisir</translation>
         </message>
         <message>
             <source>Hangul on the standard two-set (Dubeolsik) layout</source>
-            <translation type="unfinished" />
+            <translation>Hangul sur la disposition standard à deux jeux (Dubeolsik)</translation>
         </message>
         <message>
             <source>Type Bangla in English letters as it sounds: ami becomes আমি</source>
-            <translation type="unfinished" />
+            <translation>Tapez le bengali en lettres latines, comme il se prononce : ami devient আমি</translation>
         </message>
         <message>
             <source>Type Hindi in English letters as it sounds: namaste becomes नमस्ते</source>
-            <translation type="unfinished" />
+            <translation>Tapez le hindi en lettres latines, comme il se prononce : namaste devient नमस्ते</translation>
         </message>
         <message>
             <source>Type Marathi in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Tapez le marathi en lettres latines, comme il se prononce</translation>
         </message>
         <message>
             <source>Type Tamil in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Tapez le tamoul en lettres latines, comme il se prononce</translation>
         </message>
         <message>
             <source>Type Telugu in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Tapez le télougou en lettres latines, comme il se prononce</translation>
         </message>
     </context>
     <context>
@@ -9578,51 +9728,51 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Méthodes de saisie</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Chinois, japonais, coréen, bengali, hindi, vietnamien et plus</translation>
         </message>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>Une méthode de saisie nécessite un téléchargement</translation>
         </message>
         <message>
             <source>Keyboard light</source>
-            <translation type="unfinished" />
+            <translation>Rétroéclairage du clavier</translation>
         </message>
         <message>
             <source>Turn the keyboard light off</source>
-            <translation type="unfinished" />
+            <translation>Éteindre le rétroéclairage du clavier</translation>
         </message>
         <message>
             <source>When you haven't typed or moved the pointer for a while. It comes back on at the next key press.</source>
-            <translation type="unfinished" />
+            <translation>Quand vous n'avez ni tapé ni déplacé le pointeur depuis un moment. Il se rallume à la prochaine pression de touche.</translation>
         </message>
         <message>
             <source>After 5 seconds</source>
-            <translation type="unfinished" />
+            <translation>Après 5 secondes</translation>
         </message>
         <message>
             <source>After 10 seconds</source>
-            <translation type="unfinished" />
+            <translation>Après 10 secondes</translation>
         </message>
         <message>
             <source>After 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>Après 30 secondes</translation>
         </message>
         <message>
             <source>After 1 minute</source>
-            <translation type="unfinished">Après 1 minute</translation>
+            <translation>Après 1 minute</translation>
         </message>
         <message>
             <source>After 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>Après 5 minutes</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">Jamais</translation>
+            <translation>Jamais</translation>
         </message>
     </context>
     <context>
@@ -9847,6 +9997,274 @@
         <message>
             <source>Stay on this page</source>
             <translation>Rester sur cette page</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorConflictsDialog</name>
+        <message>
+            <source>Changed on both devices</source>
+            <translation>Modifié sur les deux appareils</translation>
+        </message>
+        <message>
+            <source>These files were changed on two devices before they could catch up with each other, so both copies were kept. Open them to compare, then keep one or both.</source>
+            <translation>Ces fichiers ont été modifiés sur deux appareils avant qu'ils aient pu se synchroniser, les deux copies ont donc été conservées. Ouvrez-les pour comparer, puis gardez l'une ou les deux.</translation>
+        </message>
+        <message>
+            <source>The copy that kept the name</source>
+            <translation>La copie qui a gardé le nom</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Ouvrir</translation>
+        </message>
+        <message>
+            <source>Keep this one</source>
+            <translation>Garder celle-ci</translation>
+        </message>
+        <message>
+            <source>The changes made on %1</source>
+            <translation>Les modifications faites sur %1</translation>
+        </message>
+        <message>
+            <source>Keep both</source>
+            <translation>Garder les deux</translation>
+        </message>
+        <message>
+            <source>Both files stay, each under its own name</source>
+            <translation>Les deux fichiers restent, chacun sous son propre nom</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Fermer</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorFolderDialog</name>
+        <message>
+            <source>Change how %1 is mirrored</source>
+            <translation>Modifier la mise en miroir de %1</translation>
+        </message>
+        <message>
+            <source>Mirror a folder</source>
+            <translation>Mettre un dossier en miroir</translation>
+        </message>
+        <message>
+            <source>Mirroring keeps folders the same on each device. It is not a backup.</source>
+            <translation>La mise en miroir garde les dossiers identiques sur chaque appareil. Ce n'est pas une sauvegarde.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Dossier</translation>
+        </message>
+        <message>
+            <source>No folder chosen yet</source>
+            <translation>Aucun dossier choisi pour l'instant</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Modifier</translation>
+        </message>
+        <message>
+            <source>Choose</source>
+            <translation>Choisir</translation>
+        </message>
+        <message>
+            <source>On this network</source>
+            <translation>Sur ce réseau</translation>
+        </message>
+        <message>
+            <source>Not on this network right now. It catches up when it is</source>
+            <translation>Pas sur ce réseau pour le moment. Il se synchronisera dès qu'il y sera</translation>
+        </message>
+        <message>
+            <source>Changes go</source>
+            <translation>Sens des modifications</translation>
+        </message>
+        <message>
+            <source>Both ways</source>
+            <translation>Dans les deux sens</translation>
+        </message>
+        <message>
+            <source>From this PC only</source>
+            <translation>Depuis ce PC uniquement</translation>
+        </message>
+        <message>
+            <source>To this PC only</source>
+            <translation>Vers ce PC uniquement</translation>
+        </message>
+        <message>
+            <source>Only on networks I trust</source>
+            <translation>Uniquement sur les réseaux de confiance</translation>
+        </message>
+        <message>
+            <source>Waits until this PC is on a network marked Home</source>
+            <translation>Attend que ce PC soit sur un réseau marqué Domicile</translation>
+        </message>
+        <message>
+            <source>Choose a folder to mirror</source>
+            <translation>Choisir un dossier à mettre en miroir</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Enregistrer</translation>
+        </message>
+        <message>
+            <source>Mirror</source>
+            <translation>Mettre en miroir</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuler</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFolders</name>
+        <message>
+            <source>Choose a folder in your home folder.</source>
+            <translation>Choisissez un dossier dans votre dossier personnel.</translation>
+        </message>
+        <message>
+            <source>Hidden folders and system folders can't be mirrored.</source>
+            <translation>Les dossiers cachés et les dossiers système ne peuvent pas être mis en miroir.</translation>
+        </message>
+        <message>
+            <source>This folder, or one inside it, is already mirrored.</source>
+            <translation>Ce dossier, ou un dossier qu'il contient, est déjà en miroir.</translation>
+        </message>
+        <message>
+            <source>Mirrored folders isn't installed on this PC.</source>
+            <translation>Dossiers en miroir n'est pas installé sur ce PC.</translation>
+        </message>
+        <message>
+            <source>That device isn't linked any more.</source>
+            <translation>Cet appareil n'est plus lié.</translation>
+        </message>
+        <message>
+            <source>The linked devices service didn't answer. Try again.</source>
+            <translation>Le service Appareils liés n'a pas répondu. Réessayez.</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFoldersPage</name>
+        <message>
+            <source>Not mirrored with any device</source>
+            <translation>En miroir avec aucun appareil</translation>
+        </message>
+        <message>
+            <source>With %1</source>
+            <translation>Avec %1</translation>
+        </message>
+        <message>
+            <source>With %1 and %2</source>
+            <translation>Avec %1 et %2</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>À jour</translation>
+        </message>
+        <message>
+            <source>Sending %1 of %2 files</source>
+            <translation>Envoi de %1 fichiers sur %2</translation>
+        </message>
+        <message>
+            <source>Getting %1 of %2 files</source>
+            <translation>Réception de %1 fichiers sur %2</translation>
+        </message>
+        <message>
+            <source>Waiting for %1 and %2. They aren't on this network</source>
+            <translation>En attente de %1 et %2. Ils ne sont pas sur ce réseau</translation>
+        </message>
+        <message>
+            <source>Waiting for %1. It isn't on this network</source>
+            <translation>En attente de %1. Il n'est pas sur ce réseau</translation>
+        </message>
+        <message>
+            <source>Waiting for a network marked Home</source>
+            <translation>En attente d'un réseau marqué Domicile</translation>
+        </message>
+        <message>
+            <source>1 file was changed on both devices. Both copies were kept</source>
+            <translation>1 fichier a été modifié sur les deux appareils. Les deux copies ont été conservées</translation>
+        </message>
+        <message>
+            <source>%1 files were changed on both devices. Both copies were kept</source>
+            <translation>%1 fichiers ont été modifiés sur les deux appareils. Les deux copies ont été conservées</translation>
+        </message>
+        <message>
+            <source>Checking files</source>
+            <translation>Vérification des fichiers</translation>
+        </message>
+        <message>
+            <source>This folder can't be mirrored right now</source>
+            <translation>Ce dossier ne peut pas être mis en miroir pour le moment</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>Préparation</translation>
+        </message>
+        <message>
+            <source>Show in Files</source>
+            <translation>Afficher dans Fichiers</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Modifier</translation>
+        </message>
+        <message>
+            <source>Stop mirroring</source>
+            <translation>Arrêter la mise en miroir</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>Cela n'a pas fonctionné</translation>
+        </message>
+        <message>
+            <source>A mirrored folder stays the same on each device you choose. Changes go straight between them over your own network, with nothing stored anywhere else.</source>
+            <translation>Un dossier en miroir reste identique sur chaque appareil choisi. Les modifications passent directement de l'un à l'autre par votre propre réseau, sans rien stocker ailleurs.</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with %1</source>
+            <translation>Dossiers en miroir avec %1</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with this device</source>
+            <translation>Dossiers en miroir avec cet appareil</translation>
+        </message>
+        <message>
+            <source>Show all</source>
+            <translation>Tout afficher</translation>
+        </message>
+        <message>
+            <source>Link another PC first</source>
+            <translation>Liez d'abord un autre PC</translation>
+        </message>
+        <message>
+            <source>Mirrored folders works between PCs running Wild OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
+            <translation>Dossiers en miroir fonctionne entre des PC sous Wild OS liés dans Appareils liés. Un PC lié apparaît ici quand il est sur le même réseau.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>Examiner</translation>
+        </message>
+        <message>
+            <source>Options for %1</source>
+            <translation>Options pour %1</translation>
+        </message>
+        <message>
+            <source>Add a mirrored folder</source>
+            <translation>Ajouter un dossier en miroir</translation>
+        </message>
+        <message>
+            <source>Stop mirroring %1?</source>
+            <translation>Arrêter la mise en miroir de %1 ?</translation>
+        </message>
+        <message>
+            <source>The files stay where they are on every device. Changes stop going between them.</source>
+            <translation>Les fichiers restent où ils sont sur chaque appareil. Les modifications ne passent plus de l'un à l'autre.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuler</translation>
         </message>
     </context>
     <context>
@@ -10087,7 +10505,7 @@
         <name>NavPane</name>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>Ouvrir la navigation</translation>
         </message>
     </context>
     <context>
@@ -11040,19 +11458,19 @@
         </message>
         <message>
             <source>Turn on do not disturb automatically when playing a game</source>
-            <translation type="unfinished" />
+            <translation>Activer automatiquement Ne pas déranger pendant les jeux</translation>
         </message>
         <message>
             <source>Notifications wait in the list until the game closes</source>
-            <translation type="unfinished" />
+            <translation>Les notifications attendent dans la liste jusqu'à la fermeture du jeu</translation>
         </message>
         <message>
             <source>Turn on do not disturb automatically when using an app full screen</source>
-            <translation type="unfinished" />
+            <translation>Activer automatiquement Ne pas déranger quand une application est en plein écran</translation>
         </message>
         <message>
             <source>Videos, slideshows and anything else filling the screen</source>
-            <translation type="unfinished" />
+            <translation>Vidéos, diaporamas et tout ce qui occupe l'écran entier</translation>
         </message>
     </context>
     <context>
@@ -11910,24 +12328,16 @@
             <translation>Steam et jeux</translation>
         </message>
         <message>
-            <source>Phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone for notifications, texts, calls and files</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Widgets</source>
-            <translation type="unfinished" />
+            <translation>Widgets</translation>
         </message>
         <message>
             <source>Clock, weather and live readings along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>Horloge, météo et relevés en direct le long des bords de l'écran</translation>
         </message>
         <message>
             <source>Steam, Windows games, GameMode and the performance overlay</source>
-            <translation type="unfinished" />
+            <translation>Steam, jeux Windows, GameMode et la superposition de performances</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -11947,23 +12357,23 @@
         </message>
         <message>
             <source>What happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>Ce qui se passe quand vous branchez un disque, une carte mémoire ou un téléphone</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>Économiseur d'écran</translation>
         </message>
         <message>
             <source>Wallpapers, Aurora, Matrix and more after a while without use</source>
-            <translation type="unfinished" />
+            <translation>Fonds d'écran, Aurore, Matrix et plus après un moment d'inactivité</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Méthodes de saisie</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Chinois, japonais, coréen, bengali, hindi, vietnamien et plus</translation>
         </message>
         <message>
             <source>Voice</source>
@@ -11973,40 +12383,48 @@
             <source>The voice that reads aloud, and how fast</source>
             <translation>La voix qui lit à voix haute, et à quelle vitesse</translation>
         </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>Sauvegarde et Retour arrière</translation>
+        </message>
+        <message>
+            <source>Earlier versions of your files, on this PC and your backup drive</source>
+            <translation>Les versions antérieures de vos fichiers, sur ce PC et sur votre disque de sauvegarde</translation>
+        </message>
+        <message>
+            <source>Linked devices</source>
+            <translation>Appareils liés</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC for notifications, the clipboard and files</source>
+            <translation>Liez votre téléphone ou un autre PC pour les notifications, le presse-papiers et les fichiers</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>Dossiers en miroir</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on your linked devices</source>
+            <translation>Dossiers gardés identiques sur vos appareils liés</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
         <message>
-            <source>Pair with %1?</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Not paired</source>
-            <translation>Non appairé</translation>
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Waiting for your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Code %1</source>
-            <translation type="unfinished" />
+            <translation>Code %1</translation>
         </message>
         <message>
             <source>Check the same code is showing on your phone</source>
-            <translation type="unfinished" />
+            <translation>Vérifiez que le même code s'affiche sur votre téléphone</translation>
         </message>
         <message>
             <source>Now choose Pair on your phone too</source>
-            <translation type="unfinished" />
+            <translation>Choisissez maintenant Associer sur votre téléphone aussi</translation>
         </message>
         <message>
             <source>Pairing stays between these two devices. Nothing goes through the internet, and you can unpair from either side.</source>
-            <translation type="unfinished" />
+            <translation>L'association reste entre ces deux appareils. Rien ne passe par Internet, et vous pouvez les dissocier depuis l'un ou l'autre.</translation>
         </message>
         <message>
             <source>Close</source>
@@ -12022,7 +12440,7 @@
         </message>
         <message>
             <source>Codes match, pair</source>
-            <translation type="unfinished" />
+            <translation>Les codes correspondent, associer</translation>
         </message>
         <message>
             <source>Connected</source>
@@ -12030,7 +12448,43 @@
         </message>
         <message>
             <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation type="unfinished" />
+            <translation>Sur votre téléphone, ouvrez Paramètres &gt; Ordinateur et choisissez Associer. Laissez le Bluetooth activé et les deux appareils sur le même Wi-Fi, ou reliez-les avec un câble.</translation>
+        </message>
+        <message>
+            <source>Link with %1?</source>
+            <translation>Lier avec %1 ?</translation>
+        </message>
+        <message>
+            <source>Not linked</source>
+            <translation>Non lié</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>Lier un appareil</translation>
+        </message>
+        <message>
+            <source>Waiting for your phone or another PC</source>
+            <translation>En attente de votre téléphone ou d'un autre PC</translation>
+        </message>
+        <message>
+            <source>Check the same code is showing on the other PC</source>
+            <translation>Vérifiez que le même code s'affiche sur l'autre PC</translation>
+        </message>
+        <message>
+            <source>Now choose Codes match on the other PC too</source>
+            <translation>Choisissez maintenant Les codes correspondent sur l'autre PC aussi</translation>
+        </message>
+        <message>
+            <source>PCs nearby</source>
+            <translation>PC à proximité</translation>
+        </message>
+        <message>
+            <source>On another Wild OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
+            <translation>Sur un autre PC sous Wild OS de ce réseau, ouvrez Paramètres &gt; Appareils liés et choisissez Lier un appareil. Il apparaîtra ici. Les deux PC doivent avoir le réseau marqué Domicile.</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>Lier</translation>
         </message>
     </context>
     <context>
@@ -12272,70 +12726,70 @@
         <name>PhoneLink</name>
         <message>
             <source>Pairing was turned down on one of the screens.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not prove who it is, so it was not paired. Try again.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>No phone answered in two minutes. Try again when your phone is ready.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The connection to the phone dropped before pairing finished. Try again.</source>
-            <translation type="unfinished" />
+            <translation>L'association a été refusée sur l'un des écrans.</translation>
         </message>
         <message>
             <source>Pairing could not start: %1</source>
-            <translation type="unfinished" />
+            <translation>Impossible de lancer l'association : %1</translation>
         </message>
         <message>
             <source>The answer did not reach the phone link.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not be unpaired. Try again.</source>
-            <translation type="unfinished" />
+            <translation>La réponse n'a pas atteint la liaison avec le téléphone.</translation>
         </message>
         <message>
             <source>That setting could not be changed. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Ce paramètre n'a pas pu être modifié. Réessayez.</translation>
         </message>
         <message>
             <source>Your phone is not connected, so it could not ring.</source>
-            <translation type="unfinished" />
+            <translation>Votre téléphone n'est pas connecté, il n'a donc pas pu sonner.</translation>
         </message>
         <message>
             <source>The files did not go. Check your phone is in reach with Files and photos on.</source>
-            <translation type="unfinished" />
+            <translation>Les fichiers n'ont pas été envoyés. Vérifiez que votre téléphone est à portée avec Fichiers et photos activé.</translation>
         </message>
         <message>
             <source>Some files did not go. Check your phone is in reach and send those again.</source>
-            <translation type="unfinished" />
+            <translation>Certains fichiers n'ont pas été envoyés. Vérifiez que votre téléphone est à portée et renvoyez-les.</translation>
+        </message>
+        <message>
+            <source>The other device could not prove who it is, so it was not linked. Try again.</source>
+            <translation>L'autre appareil n'a pas pu prouver son identité, il n'a donc pas été lié. Réessayez.</translation>
+        </message>
+        <message>
+            <source>Nothing answered in two minutes. Try again when the other device is ready.</source>
+            <translation>Aucune réponse en deux minutes. Réessayez quand l'autre appareil sera prêt.</translation>
+        </message>
+        <message>
+            <source>The connection dropped before pairing finished. Try again.</source>
+            <translation>La connexion a été coupée avant la fin de l'association. Réessayez.</translation>
+        </message>
+        <message>
+            <source>That PC could not be reached. Check Link a device is still open on it.</source>
+            <translation>Impossible de joindre ce PC. Vérifiez que Lier un appareil y est toujours ouvert.</translation>
+        </message>
+        <message>
+            <source>The device could not be unlinked. Try again.</source>
+            <translation>Impossible de supprimer le lien avec l'appareil. Réessayez.</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the PC is connected with Send files on.</source>
+            <translation>Les fichiers n'ont pas été envoyés. Vérifiez que le PC est connecté avec Envoi de fichiers activé.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Check the PC is connected and send those again.</source>
+            <translation>Certains fichiers n'ont pas été envoyés. Vérifiez que le PC est connecté et renvoyez-les.</translation>
         </message>
     </context>
     <context>
         <name>PhonePage</name>
         <message>
             <source>That did not work</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. It works with Wild OS Mobile, straight between the two, with no account.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
+            <translation>Cela n'a pas fonctionné</translation>
         </message>
         <message>
             <source>Connected nearby</source>
-            <translation type="unfinished" />
+            <translation>Connecté à proximité</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -12347,23 +12801,23 @@
         </message>
         <message>
             <source>Wild OS Mobile</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Mobile</translation>
         </message>
         <message>
             <source>Ring phone</source>
-            <translation type="unfinished" />
+            <translation>Faire sonner le téléphone</translation>
         </message>
         <message>
             <source>Send files</source>
-            <translation type="unfinished" />
+            <translation>Envoi de fichiers</translation>
         </message>
         <message>
             <source>Unpair</source>
-            <translation type="unfinished" />
+            <translation>Dissocier</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Au quotidien</translation>
         </message>
         <message>
             <source>Notifications</source>
@@ -12371,39 +12825,39 @@
         </message>
         <message>
             <source>Phone notifications show here, and you can reply from them</source>
-            <translation type="unfinished" />
+            <translation>Les notifications du téléphone s'affichent ici, et vous pouvez y répondre</translation>
         </message>
         <message>
             <source>Calls and texts</source>
-            <translation type="unfinished" />
+            <translation>Appels et SMS</translation>
         </message>
         <message>
             <source>Answer calls with this computer's speakers and mic, and send texts</source>
-            <translation type="unfinished" />
+            <translation>Répondez aux appels avec les haut-parleurs et le micro de cet ordinateur, et envoyez des SMS</translation>
         </message>
         <message>
             <source>Shared clipboard</source>
-            <translation type="unfinished" />
+            <translation>Presse-papiers partagé</translation>
         </message>
         <message>
             <source>Copy on one, paste on the other. Passwords and codes stay put unless you tap</source>
-            <translation type="unfinished" />
+            <translation>Copiez sur l'un, collez sur l'autre. Les mots de passe et les codes restent sur place, sauf si vous appuyez</translation>
         </message>
         <message>
             <source>Files and photos</source>
-            <translation type="unfinished" />
+            <translation>Fichiers et photos</translation>
         </message>
         <message>
             <source>New photos and downloads from your phone appear in Files</source>
-            <translation type="unfinished" />
+            <translation>Les nouvelles photos et les téléchargements de votre téléphone apparaissent dans Fichiers</translation>
         </message>
         <message>
             <source>Instant hotspot</source>
-            <translation type="unfinished" />
+            <translation>Point d'accès instantané</translation>
         </message>
         <message>
             <source>Your phone shows in the network list. No password needed</source>
-            <translation type="unfinished" />
+            <translation>Votre téléphone apparaît dans la liste des réseaux. Aucun mot de passe nécessaire</translation>
         </message>
         <message>
             <source>On</source>
@@ -12419,31 +12873,111 @@
         </message>
         <message>
             <source>Approve with your phone</source>
-            <translation type="unfinished" />
+            <translation>Approuver avec votre téléphone</translation>
         </message>
         <message>
             <source>Admin prompts and sudo can ask for your fingerprint on the phone. Your password always works too.</source>
-            <translation type="unfinished" />
+            <translation>Les demandes d'administrateur et sudo peuvent demander votre empreinte sur le téléphone. Votre mot de passe fonctionne toujours aussi.</translation>
         </message>
         <message>
             <source>Send to %1</source>
-            <translation type="unfinished" />
+            <translation>Envoyer à %1</translation>
         </message>
         <message>
             <source>Unpair %1?</source>
-            <translation type="unfinished" />
+            <translation>Dissocier %1 ?</translation>
         </message>
         <message>
             <source>This computer and the phone forget each other, on both sides. You can pair them again at any time.</source>
-            <translation type="unfinished" />
+            <translation>Cet ordinateur et le téléphone s'oublient mutuellement, des deux côtés. Vous pouvez les associer de nouveau à tout moment.</translation>
         </message>
         <message>
             <source>Cancel</source>
             <translation>Annuler</translation>
         </message>
         <message>
-            <source>Phone link is experimental. For now it only works with phones running Wild OS Mobile.</source>
-            <translation type="unfinished" />
+            <source>today</source>
+            <translation>aujourd'hui</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>hier</translation>
+        </message>
+        <message>
+            <source>Connected nearby, battery %1%</source>
+            <translation>Connecté à proximité, batterie %1 %</translation>
+        </message>
+        <message>
+            <source>Connected on this network</source>
+            <translation>Connecté sur ce réseau</translation>
+        </message>
+        <message>
+            <source>Not connected, last seen %1</source>
+            <translation>Non connecté, vu pour la dernière fois %1</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC</source>
+            <translation>Liez votre téléphone ou un autre PC</translation>
+        </message>
+        <message>
+            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Wild OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
+            <translation>Voyez ici les notifications, SMS et appels de votre téléphone, partagez le presse-papiers et des fichiers, et utilisez-le comme point d'accès. Liez un autre PC sous Wild OS pour copier sur l'un et coller sur l'autre, et vous envoyer des fichiers. Tout passe directement entre les deux, sans compte.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
+            <translation>Appareils liés est expérimental. Les téléphones ont besoin de Wild OS Mobile, et les PC doivent être sur un réseau marqué Domicile.</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>Lier un appareil</translation>
+        </message>
+        <message>
+            <source>Your devices</source>
+            <translation>Vos appareils</translation>
+        </message>
+        <message>
+            <source>Shown below</source>
+            <translation>Affichés ci-dessous</translation>
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation>Wild OS</translation>
+        </message>
+        <message>
+            <source>Unlink</source>
+            <translation>Supprimer le lien</translation>
+        </message>
+        <message>
+            <source>Between this PC and %1</source>
+            <translation>Entre ce PC et %1</translation>
+        </message>
+        <message>
+            <source>Copy on one, paste on the other. Passwords and codes stay on the PC they were copied on</source>
+            <translation>Copiez sur l'un, collez sur l'autre. Les mots de passe et les codes restent sur le PC où ils ont été copiés</translation>
+        </message>
+        <message>
+            <source>No prompt between your own devices</source>
+            <translation>Aucune demande entre vos propres appareils</translation>
+        </message>
+        <message>
+            <source>Show this PC's notifications on %1</source>
+            <translation>Afficher les notifications de ce PC sur %1</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>Dossiers en miroir</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on both PCs</source>
+            <translation>Dossiers gardés identiques sur les deux PC</translation>
+        </message>
+        <message>
+            <source>Unlink %1?</source>
+            <translation>Supprimer le lien avec %1 ?</translation>
+        </message>
+        <message>
+            <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
+            <translation>Les deux PC s'oublient mutuellement, des deux côtés. Vous pouvez les lier de nouveau à tout moment.</translation>
         </message>
     </context>
     <context>
@@ -12803,39 +13337,39 @@
         </message>
         <message>
             <source>Compresses memory that hasn't been used for a while. Apps can take a moment longer to open after the PC has been idle.</source>
-            <translation type="unfinished" />
+            <translation>Compresse la mémoire inutilisée depuis un moment. Les applications peuvent mettre un peu plus de temps à s'ouvrir après une période d'inactivité du PC.</translation>
         </message>
         <message>
             <source>Memory is left as it is, so apps open as fast as they can.</source>
-            <translation type="unfinished" />
+            <translation>La mémoire est laissée telle quelle, pour que les applications s'ouvrent le plus vite possible.</translation>
         </message>
         <message>
             <source>Speed first</source>
-            <translation type="unfinished" />
+            <translation>Vitesse avant tout</translation>
         </message>
         <message>
             <source>Save memory</source>
-            <translation type="unfinished" />
+            <translation>Économiser la mémoire</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">Toujours</translation>
+            <translation>Toujours</translation>
         </message>
         <message>
             <source>Turn battery saver on automatically at</source>
-            <translation type="unfinished" />
+            <translation>Activer automatiquement l'économiseur de batterie à</translation>
         </message>
         <message>
             <source>Best battery life whenever this PC runs on battery, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>Autonomie maximale dès que ce PC est sur batterie, jusqu'à ce que vous le branchiez.</translation>
         </message>
         <message>
             <source>Battery saver stays off unless you choose Best battery life</source>
-            <translation type="unfinished" />
+            <translation>L'économiseur de batterie reste désactivé sauf si vous choisissez Autonomie maximale</translation>
         </message>
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>Sous ce niveau de charge, le mode d'alimentation passe à Autonomie maximale, jusqu'à ce que vous branchiez le PC.</translation>
         </message>
     </context>
     <context>
@@ -13913,19 +14447,19 @@
         <name>ProtectApplyingPage</name>
         <message>
             <source>Finishing up</source>
-            <translation type="unfinished" />
+            <translation>Finalisation</translation>
         </message>
         <message>
             <source>Putting it all in place</source>
-            <translation type="unfinished" />
+            <translation>Mise en place de l'ensemble</translation>
         </message>
         <message>
             <source>You can keep working while this runs. Nothing is lost if the power goes off part way: each change only takes effect once it's been checked.</source>
-            <translation type="unfinished" />
+            <translation>Vous pouvez continuer à travailler pendant l'opération. Rien n'est perdu si le courant est coupé en cours de route : chaque modification ne prend effet qu'une fois vérifiée.</translation>
         </message>
         <message>
             <source>Sleep cold and test</source>
-            <translation type="unfinished" />
+            <translation>Veille à froid et test</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -13933,47 +14467,47 @@
         </message>
         <message>
             <source>Secure Boot on</source>
-            <translation type="unfinished" />
+            <translation>Démarrage sécurisé activé</translation>
         </message>
         <message>
             <source>YubiKey linked to the disk</source>
-            <translation type="unfinished" />
+            <translation>YubiKey liée au disque</translation>
         </message>
         <message>
             <source>Backup YubiKey linked</source>
-            <translation type="unfinished" />
+            <translation>YubiKey de secours liée</translation>
         </message>
         <message>
             <source>TPM plus PIN sealed to Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>TPM et code PIN scellés au Démarrage sécurisé</translation>
         </message>
         <message>
             <source>New recovery key made and checked</source>
-            <translation type="unfinished" />
+            <translation>Nouvelle clé de récupération créée et vérifiée</translation>
         </message>
         <message>
             <source>Recovery key checked</source>
-            <translation type="unfinished" />
+            <translation>Clé de récupération vérifiée</translation>
         </message>
         <message>
             <source>Lockdown and lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Verrouillage d'urgence et son mot de passe</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Verrouillage d'urgence</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>La veille passe à froid après %1</translation>
         </message>
         <message>
             <source>Skipped</source>
-            <translation type="unfinished" />
+            <translation>Ignoré</translation>
         </message>
         <message>
             <source>Setting up</source>
-            <translation type="unfinished" />
+            <translation>Configuration</translation>
         </message>
         <message>
             <source>Waiting</source>
@@ -13981,15 +14515,15 @@
         </message>
         <message>
             <source>Didn't work</source>
-            <translation type="unfinished" />
+            <translation>Échec</translation>
         </message>
         <message>
             <source>Testing cold sleep</source>
-            <translation type="unfinished" />
+            <translation>Test de la veille à froid</translation>
         </message>
         <message>
             <source>Test next</source>
-            <translation type="unfinished" />
+            <translation>À tester ensuite</translation>
         </message>
         <message>
             <source>Done</source>
@@ -13997,18 +14531,18 @@
         </message>
         <message>
             <source>The PC will go cold once to check everything works: it wipes the key from memory and sleeps. Wake it, and it asks for %1. That's exactly what waking after the cut-off looks like from now on.</source>
-            <translation type="unfinished" />
+            <translation>Le PC va passer une fois à froid pour vérifier que tout fonctionne : il efface la clé de la mémoire et se met en veille. Réveillez-le, et il demandera %1. C'est exactement ce qui se passera désormais au réveil après le délai.</translation>
         </message>
     </context>
     <context>
         <name>ProtectCheckPage</name>
         <message>
             <source>Here is where this PC stands</source>
-            <translation type="unfinished" />
+            <translation>Voici où en est ce PC</translation>
         </message>
         <message>
             <source>We looked at the hardware and settings that decide how well your files are protected. Green is already done. Blue is something this set-up will take care of.</source>
-            <translation type="unfinished" />
+            <translation>Nous avons examiné le matériel et les paramètres qui déterminent la protection de vos fichiers. Le vert est déjà fait. Le bleu sera pris en charge par cette configuration.</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14020,11 +14554,11 @@
         </message>
         <message>
             <source>On. %1 with a slow, memory-hard password key</source>
-            <translation type="unfinished" />
+            <translation>Activé. %1 avec une clé de mot de passe lente et gourmande en mémoire</translation>
         </message>
         <message>
             <source>On. %1</source>
-            <translation type="unfinished" />
+            <translation>Activé. %1</translation>
         </message>
         <message>
             <source>Off</source>
@@ -14032,19 +14566,19 @@
         </message>
         <message>
             <source>Off. Anyone who takes this PC can read what's on it</source>
-            <translation type="unfinished" />
+            <translation>Désactivé. N'importe qui emportant ce PC peut lire son contenu</translation>
         </message>
         <message>
             <source>Security chip (TPM 2.0)</source>
-            <translation type="unfinished" />
+            <translation>Puce de sécurité (TPM 2.0)</translation>
         </message>
         <message>
             <source>Found, made by %1, ready to use</source>
-            <translation type="unfinished" />
+            <translation>Détectée, fabriquée par %1, prête à l'emploi</translation>
         </message>
         <message>
             <source>Found, ready to use</source>
-            <translation type="unfinished" />
+            <translation>Détectée, prête à l'emploi</translation>
         </message>
         <message>
             <source>Not ready</source>
@@ -14052,15 +14586,15 @@
         </message>
         <message>
             <source>Found, but it isn't ready to use. It may be switched off in the firmware</source>
-            <translation type="unfinished" />
+            <translation>Détectée, mais pas prête à l'emploi. Elle est peut-être désactivée dans le microprogramme</translation>
         </message>
         <message>
             <source>Not found</source>
-            <translation type="unfinished" />
+            <translation>Introuvable</translation>
         </message>
         <message>
             <source>Not found, so TPM plus PIN isn't offered</source>
-            <translation type="unfinished" />
+            <translation>Introuvable, donc TPM et code PIN n'est pas proposé</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14072,11 +14606,11 @@
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>À faire</translation>
         </message>
         <message>
             <source>Switched off in this PC's firmware</source>
-            <translation type="unfinished" />
+            <translation>Désactivé dans le microprogramme de ce PC</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14084,7 +14618,7 @@
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Ce PC a démarré à l'ancienne (BIOS hérité), sans Démarrage sécurisé</translation>
         </message>
         <message>
             <source>Security key</source>
@@ -14092,19 +14626,19 @@
         </message>
         <message>
             <source>%1 plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 branchée</translation>
         </message>
         <message>
             <source>%1 keys plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 clés branchées</translation>
         </message>
         <message>
             <source>Plug in later</source>
-            <translation type="unfinished" />
+            <translation>Brancher plus tard</translation>
         </message>
         <message>
             <source>None plugged in. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>Aucune branchée. Une YubiKey 5 ou toute clé FIDO2 fonctionne</translation>
         </message>
         <message>
             <source>Sleep</source>
@@ -14112,11 +14646,11 @@
         </message>
         <message>
             <source>Goes cold by hibernating to the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>Passe à froid en se mettant en veille prolongée sur le disque chiffré</translation>
         </message>
         <message>
             <source>Goes cold by wiping the key from memory</source>
-            <translation type="unfinished" />
+            <translation>Passe à froid en effaçant la clé de la mémoire</translation>
         </message>
         <message>
             <source>Fingerprint reader</source>
@@ -14124,7 +14658,7 @@
         </message>
         <message>
             <source>Found. Never used to open the disk</source>
-            <translation type="unfinished" />
+            <translation>Détectée. Jamais utilisée pour ouvrir le disque</translation>
         </message>
         <message>
             <source>Graphics</source>
@@ -14136,37 +14670,37 @@
         </message>
         <message>
             <source>NVIDIA's own driver needs Wild OS's key in the firmware before Secure Boot goes on</source>
-            <translation type="unfinished" />
+            <translation>Le pilote propre à NVIDIA a besoin de la clé de Wild OS dans le microprogramme avant l'activation du Démarrage sécurisé</translation>
         </message>
         <message>
             <source>NVIDIA, with its own driver running</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA, avec son propre pilote en cours d'exécution</translation>
         </message>
         <message>
             <source>NVIDIA, on the open driver</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA, avec le pilote libre</translation>
         </message>
         <message>
             <source>Start-up check</source>
-            <translation type="unfinished" />
+            <translation>Vérification au démarrage</translation>
         </message>
         <message>
             <source>Heads up</source>
-            <translation type="unfinished" />
+            <translation>Attention</translation>
         </message>
         <message>
             <source>Start-up has changed since the chip last checked it, so the next start may ask for your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Le démarrage a changé depuis la dernière vérification de la puce, le prochain démarrage pourrait donc demander votre clé de récupération</translation>
         </message>
         <message>
             <source>Checked in 1 second. Nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Vérifié en 1 seconde. Rien n'a été modifié.</translation>
         </message>
         <message numerus="yes">
             <source>Checked in %n seconds. Nothing was changed.</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Vérifié en %n seconde. Rien n'a été modifié.</numerusform>
+                <numerusform>Vérifié en %n secondes. Rien n'a été modifié.</numerusform>
             </translation>
         </message>
     </context>
@@ -14178,11 +14712,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>Faible</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>Correcte</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -14190,31 +14724,31 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Très forte</translation>
         </message>
         <message>
             <source>All done</source>
-            <translation type="unfinished" />
+            <translation>Terminé</translation>
         </message>
         <message>
             <source>This PC now has peak protection</source>
-            <translation type="unfinished" />
+            <translation>Ce PC a maintenant une protection maximale</translation>
         </message>
         <message>
             <source>Your protection is set up</source>
-            <translation type="unfinished" />
+            <translation>Votre protection est configurée</translation>
         </message>
         <message>
             <source>This PC is now ready to travel</source>
-            <translation type="unfinished" />
+            <translation>Ce PC est maintenant prêt à voyager</translation>
         </message>
         <message>
             <source>This PC now has everyday protection</source>
-            <translation type="unfinished" />
+            <translation>Ce PC a maintenant une protection au quotidien</translation>
         </message>
         <message>
             <source>Here's what that means in practice, including the one thing no setting can promise.</source>
-            <translation type="unfinished" />
+            <translation>Voici ce que cela signifie concrètement, y compris la seule chose qu'aucun paramètre ne peut promettre.</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14222,19 +14756,19 @@
         </message>
         <message>
             <source>Print a summary</source>
-            <translation type="unfinished" />
+            <translation>Imprimer un résumé</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey et code PIN</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM et code PIN</translation>
         </message>
         <message>
             <source>Takes it while switched off</source>
-            <translation type="unfinished" />
+            <translation>Le prend pendant qu'il est éteint</translation>
         </message>
         <message>
             <source>Stopped</source>
@@ -14242,63 +14776,63 @@
         </message>
         <message>
             <source>Not stopped</source>
-            <translation type="unfinished" />
+            <translation>Pas arrêté</translation>
         </message>
         <message>
             <source>The disk isn't encrypted</source>
-            <translation type="unfinished" />
+            <translation>Le disque n'est pas chiffré</translation>
         </message>
         <message>
             <source>%1, or %2</source>
-            <translation type="unfinished" />
+            <translation>%1, ou %2</translation>
         </message>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>Le mot de passe de votre disque</translation>
         </message>
         <message>
             <source>Takes it while asleep</source>
-            <translation type="unfinished" />
+            <translation>Le prend pendant qu'il est en veille</translation>
         </message>
         <message>
             <source>Stopped after %1</source>
-            <translation type="unfinished" />
+            <translation>Arrêté après %1</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>La veille passe à froid</translation>
         </message>
         <message>
             <source>The key stays in memory while it sleeps</source>
-            <translation type="unfinished" />
+            <translation>La clé reste en mémoire pendant la veille</translation>
         </message>
         <message>
             <source>Takes it while it's on and locked</source>
-            <translation type="unfinished" />
+            <translation>Le prend pendant qu'il est allumé et verrouillé</translation>
         </message>
         <message>
             <source>Stopped by Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Arrêté par le Verrouillage d'urgence</translation>
         </message>
         <message>
             <source>Lock screen only</source>
-            <translation type="unfinished" />
+            <translation>Écran de verrouillage uniquement</translation>
         </message>
         <message>
             <source>Lockdown, with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Verrouillage d'urgence, avec Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>The key is in memory behind the lock screen</source>
-            <translation type="unfinished" />
+            <translation>La clé est en mémoire derrière l'écran de verrouillage</translation>
         </message>
         <message>
             <source>Changes start-up files while you're away</source>
-            <translation type="unfinished" />
+            <translation>Modifie les fichiers de démarrage en votre absence</translation>
         </message>
         <message>
             <source>Secure Boot and the security chip</source>
-            <translation type="unfinished" />
+            <translation>Démarrage sécurisé et puce de sécurité</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14310,95 +14844,95 @@
         </message>
         <message>
             <source>Copies the disk to guess the password</source>
-            <translation type="unfinished" />
+            <translation>Copie le disque pour deviner le mot de passe</translation>
         </message>
         <message>
             <source>Slowed down</source>
-            <translation type="unfinished" />
+            <translation>Ralenti</translation>
         </message>
         <message>
             <source>Your disk password still opens it. Each guess is slow, so a long password holds</source>
-            <translation type="unfinished" />
+            <translation>Le mot de passe de votre disque l'ouvre toujours. Chaque essai est lent, donc un long mot de passe tient bon</translation>
         </message>
         <message>
             <source>Forces you to use your fingerprint</source>
-            <translation type="unfinished" />
+            <translation>Vous force à utiliser votre empreinte</translation>
         </message>
         <message>
             <source>Stopped after Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Arrêté après le Verrouillage d'urgence</translation>
         </message>
         <message>
             <source>Only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>Seule votre mémoire l'ouvre</translation>
         </message>
         <message>
             <source>Forces you to give up a password</source>
-            <translation type="unfinished" />
+            <translation>Vous force à livrer un mot de passe</translation>
         </message>
         <message>
             <source>No software can. In the UK a court can order it</source>
-            <translation type="unfinished" />
+            <translation>Aucun logiciel ne le peut. Au Royaume-Uni, un tribunal peut l'ordonner</translation>
         </message>
         <message>
             <source>Reads the memory chips of a sleeping PC in a lab</source>
-            <translation type="unfinished" />
+            <translation>Lit les puces mémoire d'un PC en veille dans un laboratoire</translation>
         </message>
         <message>
             <source>Very hard</source>
-            <translation type="unfinished" />
+            <translation>Très difficile</translation>
         </message>
         <message>
             <source>What's open stays in memory while asleep. Switching off clears it</source>
-            <translation type="unfinished" />
+            <translation>Ce qui est ouvert reste en mémoire pendant la veille. L'extinction l'efface</translation>
         </message>
         <message>
             <source>Strength: %1</source>
-            <translation type="unfinished" />
+            <translation>Niveau : %1</translation>
         </message>
         <message>
             <source>If someone %1: %2. %3.</source>
-            <translation type="unfinished" />
+            <translation>Si quelqu'un %1 : %2. %3.</translation>
         </message>
         <message>
             <source>You can change any part of this in Settings &gt; Privacy and security &gt; Advanced protection.</source>
-            <translation type="unfinished" />
+            <translation>Vous pouvez modifier chaque élément dans Paramètres &gt; Confidentialité et sécurité &gt; Protection avancée.</translation>
         </message>
         <message>
             <source>If someone</source>
-            <translation type="unfinished" />
+            <translation>Si quelqu'un</translation>
         </message>
         <message>
             <source>Result</source>
-            <translation type="unfinished" />
+            <translation>Résultat</translation>
         </message>
         <message>
             <source>Because of</source>
-            <translation type="unfinished" />
+            <translation>Grâce à</translation>
         </message>
         <message>
             <source>Keep the key off the laptop</source>
-            <translation type="unfinished" />
+            <translation>Gardez la clé loin de l'ordinateur portable</translation>
         </message>
         <message>
             <source>On your keys, not in the bag the laptop lives in</source>
-            <translation type="unfinished" />
+            <translation>Sur votre trousseau, pas dans le sac de l'ordinateur portable</translation>
         </message>
         <message>
             <source>Recovery key in two places</source>
-            <translation type="unfinished" />
+            <translation>Clé de récupération à deux endroits</translation>
         </message>
         <message>
             <source>Paper, away from the PC</source>
-            <translation type="unfinished" />
+            <translation>Sur papier, loin du PC</translation>
         </message>
         <message>
             <source>Practise Lockdown once</source>
-            <translation type="unfinished" />
+            <translation>Entraînez-vous une fois au Verrouillage d'urgence</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End, so it's second nature</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End, pour que cela devienne un réflexe</translation>
         </message>
     </context>
     <context>
@@ -14409,31 +14943,31 @@
         </message>
         <message>
             <source>The foundation everything else builds on. Your disk was encrypted when Wild OS was installed.</source>
-            <translation type="unfinished" />
+            <translation>La base de tout le reste. Votre disque a été chiffré lors de l'installation de Wild OS.</translation>
         </message>
         <message>
             <source>The foundation everything else builds on. This PC's disk isn't encrypted.</source>
-            <translation type="unfinished" />
+            <translation>La base de tout le reste. Le disque de ce PC n'est pas chiffré.</translation>
         </message>
         <message>
             <source>Already on</source>
-            <translation type="unfinished" />
+            <translation>Déjà activé</translation>
         </message>
         <message>
             <source>Not encrypted</source>
-            <translation type="unfinished" />
+            <translation>Non chiffré</translation>
         </message>
         <message>
             <source>Nothing to do here</source>
-            <translation type="unfinished" />
+            <translation>Rien à faire ici</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>Le chiffrement d'un disque sur place n'est pas encore disponible</translation>
         </message>
         <message>
             <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Wild OS with encryption switched on protects it fully.</source>
-            <translation type="unfinished" />
+            <translation>N'importe qui emportant ce PC peut lire son contenu. Les étapes suivantes aident quand même tant qu'il est allumé, et réinstaller Wild OS avec le chiffrement activé le protège entièrement.</translation>
         </message>
         <message>
             <source>Status</source>
@@ -14441,74 +14975,74 @@
         </message>
         <message>
             <source>On, for Wild OS and everything you save</source>
-            <translation type="unfinished" />
+            <translation>Activé, pour Wild OS et tout ce que vous enregistrez</translation>
         </message>
         <message>
             <source>Cipher</source>
-            <translation type="unfinished" />
+            <translation>Algorithme</translation>
         </message>
         <message>
             <source>Password to key</source>
-            <translation type="unfinished" />
+            <translation>Du mot de passe à la clé</translation>
         </message>
         <message>
             <source>%1, slow and memory-hard</source>
-            <translation type="unfinished" />
+            <translation>%1, lent et gourmand en mémoire</translation>
         </message>
         <message>
             <source>Swap and hibernate</source>
-            <translation type="unfinished" />
+            <translation>Swap et veille prolongée</translation>
         </message>
         <message>
             <source>Swap</source>
-            <translation type="unfinished" />
+            <translation>Swap</translation>
         </message>
         <message>
             <source>Inside the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>Dans le disque chiffré</translation>
         </message>
         <message>
             <source>In memory only, never written to disk</source>
-            <translation type="unfinished" />
+            <translation>En mémoire uniquement, jamais écrit sur le disque</translation>
         </message>
         <message>
             <source>A thief who takes the PC while it's switched off and reads the disk in another computer</source>
-            <translation type="unfinished" />
+            <translation>Un voleur qui prend le PC éteint et lit le disque sur un autre ordinateur</translation>
         </message>
         <message>
             <source>Someone pulling the drive out to copy your files</source>
-            <translation type="unfinished" />
+            <translation>Quelqu'un qui retire le disque pour copier vos fichiers</translation>
         </message>
         <message>
             <source>Selling or recycling the PC without wiping it</source>
-            <translation type="unfinished" />
+            <translation>Vendre ou recycler le PC sans l'effacer</translation>
         </message>
         <message>
             <source>Every file is scrambled with a key that only your unlock method can open. Without it, the disk is random noise. There is no known shortcut for AES-256, including with quantum computers.</source>
-            <translation type="unfinished" />
+            <translation>Chaque fichier est brouillé avec une clé que seule votre méthode de déverrouillage peut ouvrir. Sans elle, le disque n'est que du bruit aléatoire. Il n'existe aucun raccourci connu pour AES-256, y compris avec des ordinateurs quantiques.</translation>
         </message>
         <message>
             <source>Encryption protects a PC that is cold. Asleep or locked, the key is still in memory, which is what Lockdown and cold sleep fix later.</source>
-            <translation type="unfinished" />
+            <translation>Le chiffrement protège un PC à froid. En veille ou verrouillé, la clé est encore en mémoire, ce que corrigent ensuite le Verrouillage d'urgence et la veille à froid.</translation>
         </message>
     </context>
     <context>
         <name>ProtectHomePage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Juste un PC à la maison</translation>
         </message>
         <message>
             <source>Just a home PC: are you sure?</source>
-            <translation type="unfinished" />
+            <translation>Juste un PC à la maison : vous êtes sûr ?</translation>
         </message>
         <message>
             <source>That's a fair choice for a desktop that never leaves the house. Here's exactly what changes, so it's a decision and not a surprise.</source>
-            <translation type="unfinished" />
+            <translation>C'est un choix raisonnable pour un ordinateur de bureau qui ne quitte jamais la maison. Voici exactement ce qui change, pour que ce soit une décision et non une surprise.</translation>
         </message>
         <message>
             <source>Keep encryption on</source>
-            <translation type="unfinished" />
+            <translation>Garder le chiffrement</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14516,121 +15050,121 @@
         </message>
         <message>
             <source>Turn encryption off</source>
-            <translation type="unfinished" />
+            <translation>Désactiver le chiffrement</translation>
         </message>
         <message>
             <source>You keep</source>
-            <translation type="unfinished" />
+            <translation>Vous gardez</translation>
         </message>
         <message>
             <source>Lock screen, password and fingerprint sign-in</source>
-            <translation type="unfinished" />
+            <translation>Écran de verrouillage, mot de passe et connexion par empreinte</translation>
         </message>
         <message>
             <source>Panic key, firewall and everything else in Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Touche de panique, pare-feu et tout le reste de Wild OS</translation>
         </message>
         <message>
             <source>Starts straight to the desktop, no disk password</source>
-            <translation type="unfinished" />
+            <translation>Démarre directement sur le Bureau, sans mot de passe de disque</translation>
         </message>
         <message>
             <source>You give up</source>
-            <translation type="unfinished" />
+            <translation>Vous renoncez à</translation>
         </message>
         <message>
             <source>Anyone who takes the PC can read every file on it by plugging the drive into another computer</source>
-            <translation type="unfinished" />
+            <translation>N'importe qui emportant le PC peut lire chacun de ses fichiers en branchant le disque sur un autre ordinateur</translation>
         </message>
         <message>
             <source>Saved passwords in your browser and app sign-ins can be lifted the same way</source>
-            <translation type="unfinished" />
+            <translation>Les mots de passe enregistrés dans votre navigateur et les connexions des applications peuvent être récupérés de la même façon</translation>
         </message>
         <message>
             <source>Selling or recycling the PC means wiping it properly first</source>
-            <translation type="unfinished" />
+            <translation>Vendre ou recycler le PC implique de bien l'effacer d'abord</translation>
         </message>
         <message>
             <source>I understand anyone with this PC in their hands could read my files</source>
-            <translation type="unfinished" />
+            <translation>Je comprends que n'importe qui ayant ce PC entre les mains pourrait lire mes fichiers</translation>
         </message>
         <message>
             <source>This PC's disk isn't encrypted,</source>
-            <translation type="unfinished" />
+            <translation>Le disque de ce PC n'est pas chiffré,</translation>
         </message>
         <message>
             <source>so there's nothing to turn off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>il n'y a donc rien à désactiver. L'écran de verrouillage, la touche de panique et le pare-feu restent tels quels.</translation>
         </message>
         <message>
             <source>Turning encryption off isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>La désactivation du chiffrement n'est pas encore disponible.</translation>
         </message>
         <message>
             <source>Until it is, the disk stays encrypted. Day to day that costs nothing but typing your password at start-up.</source>
-            <translation type="unfinished" />
+            <translation>En attendant, le disque reste chiffré. Au quotidien, cela ne coûte que la saisie de votre mot de passe au démarrage.</translation>
         </message>
         <message>
             <source>Turning encryption off has started.</source>
-            <translation type="unfinished" />
+            <translation>La désactivation du chiffrement a commencé.</translation>
         </message>
         <message>
             <source>It runs in the background, and you can keep using the PC while it does.</source>
-            <translation type="unfinished" />
+            <translation>Elle se déroule en arrière-plan, et vous pouvez continuer à utiliser le PC pendant ce temps.</translation>
         </message>
         <message>
             <source>Turning encryption off takes a while</source>
-            <translation type="unfinished" />
+            <translation>La désactivation du chiffrement prend du temps</translation>
         </message>
         <message>
             <source>and runs in the background. Turning it back on later means encrypting the disk in place, which this set-up can't do yet.</source>
-            <translation type="unfinished" />
+            <translation>et se déroule en arrière-plan. Le réactiver plus tard implique de chiffrer le disque sur place, ce que cette configuration ne sait pas encore faire.</translation>
         </message>
     </context>
     <context>
         <name>ProtectInfoPanel</name>
         <message>
             <source>What this protects you from</source>
-            <translation type="unfinished" />
+            <translation>Ce contre quoi cela vous protège</translation>
         </message>
         <message>
             <source>How it works</source>
-            <translation type="unfinished" />
+            <translation>Comment cela fonctionne</translation>
         </message>
     </context>
     <context>
         <name>ProtectLockdownPage</name>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Verrouillage d'urgence</translation>
         </message>
         <message>
             <source>One move that makes the PC need your memory again, for the moments when there's no time to switch off.</source>
-            <translation type="unfinished" />
+            <translation>Un seul geste qui oblige le PC à redemander ce que vous seul savez, pour les moments où il n'y a pas le temps de l'éteindre.</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>Works on the desktop and the lock screen</source>
-            <translation type="unfinished" />
+            <translation>Fonctionne sur le Bureau et l'écran de verrouillage</translation>
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Verrouillage d'urgence avec Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>How it goes cold</source>
-            <translation type="unfinished" />
+            <translation>Comment il passe à froid</translation>
         </message>
         <message>
             <source>Keep my apps open</source>
-            <translation type="unfinished" />
+            <translation>Garder mes applications ouvertes</translation>
         </message>
         <message>
             <source>Sleeps with the key wiped. Back where you were once you unlock</source>
-            <translation type="unfinished" />
+            <translation>Se met en veille avec la clé effacée. Vous retrouvez tout une fois déverrouillé</translation>
         </message>
         <message>
             <source>Hibernate</source>
@@ -14638,19 +15172,19 @@
         </message>
         <message>
             <source>Saves everything to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>Enregistre tout sur le disque chiffré et s'éteint</translation>
         </message>
         <message>
             <source>Lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Mot de passe du Verrouillage d'urgence</translation>
         </message>
         <message>
             <source>A long password that is the only way back after a lockdown. Your everyday PIN stays short.</source>
-            <translation type="unfinished" />
+            <translation>Un long mot de passe, seul moyen de revenir après un Verrouillage d'urgence. Votre code PIN de tous les jours reste court.</translation>
         </message>
         <message>
             <source>Set</source>
-            <translation type="unfinished" />
+            <translation>Défini</translation>
         </message>
         <message>
             <source>Change</source>
@@ -14658,15 +15192,15 @@
         </message>
         <message>
             <source>Set password</source>
-            <translation type="unfinished" />
+            <translation>Définir le mot de passe</translation>
         </message>
         <message>
             <source>Lockdown password, at least 12 characters</source>
-            <translation type="unfinished" />
+            <translation>Mot de passe du Verrouillage d'urgence, au moins 12 caractères</translation>
         </message>
         <message>
             <source>Type it again</source>
-            <translation type="unfinished" />
+            <translation>Saisissez-le de nouveau</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -14674,78 +15208,78 @@
         </message>
         <message>
             <source>When you trigger it</source>
-            <translation type="unfinished" />
+            <translation>Quand vous le déclenchez</translation>
         </message>
         <message>
             <source>Locks the screen and clears the clipboard</source>
-            <translation type="unfinished" />
+            <translation>Verrouille l'écran et vide le presse-papiers</translation>
         </message>
         <message>
             <source>Cuts Wi-Fi, network and Bluetooth</source>
-            <translation type="unfinished" />
+            <translation>Coupe le Wi-Fi, le réseau et le Bluetooth</translation>
         </message>
         <message>
             <source>Turns off fingerprint and security keys</source>
-            <translation type="unfinished" />
+            <translation>Désactive l'empreinte et les clés de sécurité</translation>
         </message>
         <message>
             <source>Saves your apps to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>Enregistre vos applications sur le disque chiffré et s'éteint</translation>
         </message>
         <message>
             <source>Wipes the key from memory and sleeps</source>
-            <translation type="unfinished" />
+            <translation>Efface la clé de la mémoire et se met en veille</translation>
         </message>
         <message>
             <source>Waking needs your lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Le réveil demande votre mot de passe du Verrouillage d'urgence</translation>
         </message>
         <message>
             <source>Waking needs %1</source>
-            <translation type="unfinished" />
+            <translation>Le réveil demande %1</translation>
         </message>
         <message>
             <source>Someone grabbing the laptop while it's open in front of you</source>
-            <translation type="unfinished" />
+            <translation>Quelqu'un qui s'empare de l'ordinateur portable ouvert devant vous</translation>
         </message>
         <message>
             <source>Being made to unlock with your finger: after Lockdown, only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>Être forcé de déverrouiller avec votre doigt : après le Verrouillage d'urgence, seule votre mémoire l'ouvre</translation>
         </message>
         <message>
             <source>It takes the PC from warm, where the key is in memory, to cold in about two seconds.</source>
-            <translation type="unfinished" />
+            <translation>Il fait passer le PC de l'état à chaud, où la clé est en mémoire, à l'état à froid en deux secondes environ.</translation>
         </message>
     </context>
     <context>
         <name>ProtectNeedsPage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Juste un PC à la maison</translation>
         </message>
         <message>
             <source>A desktop that stays in the house, with nothing on it you would worry about.</source>
-            <translation type="unfinished" />
+            <translation>Un ordinateur de bureau qui reste à la maison, sans rien dessus qui vous inquiéterait.</translation>
         </message>
         <message>
             <source>Nothing added at start-up</source>
-            <translation type="unfinished" />
+            <translation>Rien d'ajouté au démarrage</translation>
         </message>
         <message>
             <source>Lock screen and panic key</source>
-            <translation type="unfinished" />
+            <translation>Écran de verrouillage et touche de panique</translation>
         </message>
         <message>
             <source>Firewall and sign-in stay as they are</source>
-            <translation type="unfinished" />
+            <translation>Le pare-feu et la connexion restent tels quels</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Au quotidien</translation>
         </message>
         <message>
             <source>Most people. Your files, photos and accounts stay private if the PC is stolen.</source>
-            <translation type="unfinished" />
+            <translation>La plupart des gens. Vos fichiers, photos et comptes restent privés si le PC est volé.</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14753,109 +15287,109 @@
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Verrouillage d'urgence avec Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>Goes cold after 3 hours asleep</source>
-            <translation type="unfinished" />
+            <translation>Passe à froid après 3 heures de veille</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>En déplacement</translation>
         </message>
         <message>
             <source>Laptops that travel, work machines, anything with client or company data.</source>
-            <translation type="unfinished" />
+            <translation>Ordinateurs portables qui voyagent, machines de travail, tout ce qui contient des données de clients ou d'entreprise.</translation>
         </message>
         <message>
             <source>Everything in Everyday</source>
-            <translation type="unfinished" />
+            <translation>Tout ce qu'inclut Au quotidien</translation>
         </message>
         <message>
             <source>Secure Boot and TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Démarrage sécurisé, TPM et code PIN</translation>
         </message>
         <message>
             <source>Goes cold after 1 hour asleep</source>
-            <translation type="unfinished" />
+            <translation>Passe à froid après 1 heure de veille</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>Protection maximale</translation>
         </message>
         <message>
             <source>Journalists, people at real risk, or anyone who just wants the strongest set-up there is.</source>
-            <translation type="unfinished" />
+            <translation>Journalistes, personnes réellement exposées, ou toute personne qui veut simplement la configuration la plus robuste qui soit.</translation>
         </message>
         <message>
             <source>Everything in On the move</source>
-            <translation type="unfinished" />
+            <translation>Tout ce qu'inclut En déplacement</translation>
         </message>
         <message>
             <source>YubiKey plus PIN to start</source>
-            <translation type="unfinished" />
+            <translation>YubiKey et code PIN pour démarrer</translation>
         </message>
         <message>
             <source>Goes cold after 15 minutes asleep</source>
-            <translation type="unfinished" />
+            <translation>Passe à froid après 15 minutes de veille</translation>
         </message>
         <message>
             <source>What does this PC need protecting from?</source>
-            <translation type="unfinished" />
+            <translation>Contre quoi ce PC doit-il être protégé ?</translation>
         </message>
         <message>
             <source>Encryption only matters when someone else has your PC in their hands. How likely that is, and who they might be, decides how far to go. You can change this any time.</source>
-            <translation type="unfinished" />
+            <translation>Le chiffrement ne compte que lorsque quelqu'un d'autre a votre PC entre les mains. La probabilité que cela arrive, et qui ce pourrait être, décident jusqu'où aller. Vous pouvez changer cela à tout moment.</translation>
         </message>
         <message>
             <source>Rather pick each setting yourself?</source>
-            <translation type="unfinished" />
+            <translation>Vous préférez choisir chaque paramètre vous-même ?</translation>
         </message>
         <message>
             <source>Choose settings one by one</source>
-            <translation type="unfinished" />
+            <translation>Choisir les paramètres un par un</translation>
         </message>
         <message>
             <source>%1 changes nothing on this PC unless you ask it to turn disk encryption off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>%1 ne change rien sur ce PC, sauf si vous lui demandez de désactiver le chiffrement du disque. L'écran de verrouillage, la touche de panique et le pare-feu restent tels quels.</translation>
         </message>
         <message>
             <source>Working out what %1 needs on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Analyse de ce dont %1 a besoin sur ce PC.</translation>
         </message>
         <message>
             <source>Everything is already in place.</source>
-            <translation type="unfinished" />
+            <translation>Tout est déjà en place.</translation>
         </message>
         <message>
             <source>About %1 minutes, with no restart.</source>
-            <translation type="unfinished" />
+            <translation>Environ %1 minutes, sans redémarrage.</translation>
         </message>
         <message>
             <source>About %1 minutes and one restart.</source>
-            <translation type="unfinished" />
+            <translation>Environ %1 minutes et un redémarrage.</translation>
         </message>
         <message>
             <source>%1 sets up %2 things. We check this PC first and only ask you for the parts a computer can't do for you, like plugging in a key or choosing a PIN.</source>
-            <translation type="unfinished" />
+            <translation>%1 configure %2 éléments. Nous vérifions d'abord ce PC et ne vous demandons que ce qu'un ordinateur ne peut pas faire à votre place, comme brancher une clé ou choisir un code PIN.</translation>
         </message>
     </context>
     <context>
         <name>ProtectPC</name>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Le mot de passe administrateur n'a pas été saisi, donc rien n'a été modifié.</translation>
         </message>
         <message>
             <source>Protect this PC didn't answer, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Protéger ce PC n'a pas répondu, donc rien n'a été modifié.</translation>
         </message>
     </context>
     <context>
         <name>ProtectPage</name>
         <message>
             <source>Step %1 of 10</source>
-            <translation type="unfinished" />
+            <translation>Étape %1 sur 10</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -14863,7 +15397,7 @@
         </message>
         <message>
             <source>Skip this step</source>
-            <translation type="unfinished" />
+            <translation>Ignorer cette étape</translation>
         </message>
         <message>
             <source>Back</source>
@@ -14874,18 +15408,18 @@
         <name>ProtectPinBoxes</name>
         <message>
             <source>Start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>Code PIN de démarrage</translation>
         </message>
     </context>
     <context>
         <name>ProtectPlanPage</name>
         <message>
             <source>Your plan for %1</source>
-            <translation type="unfinished" />
+            <translation>Votre plan pour %1</translation>
         </message>
         <message>
             <source>Everything below is switched on for %1. Turn off anything you don't want, and we'll explain what that leaves open before you move on.</source>
-            <translation type="unfinished" />
+            <translation>Tout ce qui suit est activé pour %1. Désactivez ce que vous ne voulez pas, et nous vous expliquerons ce que cela laisse ouvert avant de continuer.</translation>
         </message>
         <message>
             <source>Start</source>
@@ -14893,19 +15427,19 @@
         </message>
         <message>
             <source>Nothing left to set up.</source>
-            <translation type="unfinished" />
+            <translation>Plus rien à configurer.</translation>
         </message>
         <message>
             <source>About %1 minutes, 1 restart. Save your work first.</source>
-            <translation type="unfinished" />
+            <translation>Environ %1 minutes, 1 redémarrage. Enregistrez d'abord votre travail.</translation>
         </message>
         <message>
             <source>About %1 minutes, no restarts.</source>
-            <translation type="unfinished" />
+            <translation>Environ %1 minutes, sans redémarrage.</translation>
         </message>
         <message>
             <source>Keep disk encryption on</source>
-            <translation type="unfinished" />
+            <translation>Garder le chiffrement du disque</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14917,67 +15451,67 @@
         </message>
         <message>
             <source>Open the disk with a YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Ouvrir le disque avec une YubiKey et un code PIN</translation>
         </message>
         <message>
             <source>Also tie the disk to this PC's chip</source>
-            <translation type="unfinished" />
+            <translation>Lier aussi le disque à la puce de ce PC</translation>
         </message>
         <message>
             <source>Open the disk with this PC's chip plus a PIN</source>
-            <translation type="unfinished" />
+            <translation>Ouvrir le disque avec la puce de ce PC et un code PIN</translation>
         </message>
         <message>
             <source>Check your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Vérifier votre clé de récupération</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Verrouillage d'urgence</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>La veille passe à froid après %1</translation>
         </message>
         <message>
             <source>Already done. Stops anyone reading a PC they took switched off</source>
-            <translation type="unfinished" />
+            <translation>Déjà fait. Empêche quiconque de lire un PC emporté éteint</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>Le chiffrement d'un disque sur place n'est pas encore disponible</translation>
         </message>
         <message>
             <source>Stops start-up files being swapped while you're away</source>
-            <translation type="unfinished" />
+            <translation>Empêche le remplacement des fichiers de démarrage en votre absence</translation>
         </message>
         <message>
             <source>Needs the key and your memory together, not just one</source>
-            <translation type="unfinished" />
+            <translation>Exige la clé et votre mémoire ensemble, pas l'une ou l'autre</translation>
         </message>
         <message>
             <source>TPM plus PIN as your second way in, if the key is lost</source>
-            <translation type="unfinished" />
+            <translation>TPM et code PIN comme second moyen d'accès, si la clé est perdue</translation>
         </message>
         <message>
             <source>A short PIN, checked by the chip, and only on this PC</source>
-            <translation type="unfinished" />
+            <translation>Un code PIN court, vérifié par la puce, et uniquement sur ce PC</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. On paper, never sent anywhere</source>
-            <translation type="unfinished" />
+            <translation>Le moyen de revenir si tout le reste est perdu. Sur papier, jamais envoyée nulle part</translation>
         </message>
         <message>
             <source>One gesture throws the key out of memory and blocks fingerprint</source>
-            <translation type="unfinished" />
+            <translation>Un seul geste chasse la clé de la mémoire et bloque l'empreinte</translation>
         </message>
         <message>
             <source>A sleeping laptop stops being an easy target</source>
-            <translation type="unfinished" />
+            <translation>Un ordinateur portable en veille n'est plus une cible facile</translation>
         </message>
         <message>
             <source>Nothing to do</source>
-            <translation type="unfinished" />
+            <translation>Rien à faire</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14985,15 +15519,15 @@
         </message>
         <message>
             <source>No TPM chip</source>
-            <translation type="unfinished" />
+            <translation>Pas de puce TPM</translation>
         </message>
         <message>
             <source>Already done</source>
-            <translation type="unfinished" />
+            <translation>Déjà fait</translation>
         </message>
         <message>
             <source>1 restart, %1 min</source>
-            <translation type="unfinished" />
+            <translation>1 redémarrage, %1 min</translation>
         </message>
         <message>
             <source>%1 min</source>
@@ -15001,47 +15535,47 @@
         </message>
         <message>
             <source>To turn encryption off, choose Just a home PC in Your needs.</source>
-            <translation type="unfinished" />
+            <translation>Pour désactiver le chiffrement, choisissez Juste un PC à la maison dans Vos besoins.</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>Le chiffrement d'un disque sur place n'est pas encore disponible.</translation>
         </message>
         <message>
             <source>This PC has no TPM chip.</source>
-            <translation type="unfinished" />
+            <translation>Ce PC n'a pas de puce TPM.</translation>
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot.</source>
-            <translation type="unfinished" />
+            <translation>Ce PC a démarré à l'ancienne (BIOS hérité), sans Démarrage sécurisé.</translation>
         </message>
         <message>
             <source>Working out the plan for this PC</source>
-            <translation type="unfinished" />
+            <translation>Élaboration du plan pour ce PC</translation>
         </message>
         <message>
             <source>Without Secure Boot, someone with this PC could change how it starts and catch your password the next time you type it. TPM plus PIN needs it too.</source>
-            <translation type="unfinished" />
+            <translation>Sans Démarrage sécurisé, quelqu'un ayant ce PC entre les mains pourrait modifier son démarrage et capturer votre mot de passe la prochaine fois que vous le tapez. TPM et code PIN en a aussi besoin.</translation>
         </message>
         <message>
             <source>Without a YubiKey, a copied disk can be guessed at for as long as someone likes, so your password has to be long.</source>
-            <translation type="unfinished" />
+            <translation>Sans YubiKey, une copie du disque peut subir des tentatives aussi longtemps qu'on le souhaite, votre mot de passe doit donc être long.</translation>
         </message>
         <message>
             <source>Without TPM plus PIN, there's no short PIN that only works on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Sans TPM et code PIN, il n'y a pas de code PIN court qui ne fonctionne que sur ce PC.</translation>
         </message>
         <message>
             <source>Without checking your recovery key, you won't know it still works until the day you need it.</source>
-            <translation type="unfinished" />
+            <translation>Sans vérifier votre clé de récupération, vous ne saurez pas si elle fonctionne encore avant le jour où vous en aurez besoin.</translation>
         </message>
         <message>
             <source>Without Lockdown, a PC taken while it's on is only behind the lock screen.</source>
-            <translation type="unfinished" />
+            <translation>Sans Verrouillage d'urgence, un PC pris allumé n'est protégé que par l'écran de verrouillage.</translation>
         </message>
         <message>
             <source>Without cold sleep, a sleeping laptop keeps its key in memory for as long as it sleeps.</source>
-            <translation type="unfinished" />
+            <translation>Sans veille à froid, un ordinateur portable en veille garde sa clé en mémoire tant qu'il dort.</translation>
         </message>
     </context>
     <context>
@@ -15055,26 +15589,26 @@
         <name>ProtectRail</name>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>Protéger ce PC</translation>
         </message>
         <message>
             <source>You can stop at any point. Nothing changes until you confirm each step.</source>
-            <translation type="unfinished" />
+            <translation>Vous pouvez vous arrêter à tout moment. Rien ne change tant que vous n'avez pas confirmé chaque étape.</translation>
         </message>
     </context>
     <context>
         <name>ProtectRecoveryPage</name>
         <message>
             <source>Check you still have your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Vérifiez que vous avez toujours votre clé de récupération</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. Wild OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
-            <translation type="unfinished" />
+            <translation>Le moyen de revenir si tout le reste est perdu. Wild OS l'a créée lors de l'installation et l'a affichée une seule fois. Elle n'est conservée nulle part sur ce PC, seule votre copie compte.</translation>
         </message>
         <message>
             <source>I've saved it</source>
-            <translation type="unfinished" />
+            <translation>Je l'ai enregistrée</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15082,19 +15616,19 @@
         </message>
         <message>
             <source>Type your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Saisissez votre clé de récupération</translation>
         </message>
         <message>
             <source>Six groups of five letters and numbers, from your copy. Capitals and dashes are added for you.</source>
-            <translation type="unfinished" />
+            <translation>Six groupes de cinq lettres et chiffres, depuis votre copie. Les majuscules et les tirets sont ajoutés pour vous.</translation>
         </message>
         <message>
             <source>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</source>
-            <translation type="unfinished" />
+            <translation>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</translation>
         </message>
         <message>
             <source>Recovery key</source>
-            <translation type="unfinished" />
+            <translation>Clé de récupération</translation>
         </message>
         <message>
             <source>Check</source>
@@ -15102,35 +15636,35 @@
         </message>
         <message>
             <source>That key opens the disk. Keep your copy where it is.</source>
-            <translation type="unfinished" />
+            <translation>Cette clé ouvre le disque. Gardez votre copie là où elle est.</translation>
         </message>
         <message>
             <source>That key doesn't open the disk. Check each group against your copy, or make a new key below.</source>
-            <translation type="unfinished" />
+            <translation>Cette clé n'ouvre pas le disque. Comparez chaque groupe avec votre copie, ou créez une nouvelle clé ci-dessous.</translation>
         </message>
         <message>
             <source>Lost it, or has someone else seen it?</source>
-            <translation type="unfinished" />
+            <translation>Perdue, ou quelqu'un d'autre l'a vue ?</translation>
         </message>
         <message>
             <source>Make a new one. The old key stops working once the new one has opened the disk.</source>
-            <translation type="unfinished" />
+            <translation>Créez-en une nouvelle. L'ancienne clé cesse de fonctionner dès que la nouvelle a ouvert le disque.</translation>
         </message>
         <message>
             <source>Make a new recovery key</source>
-            <translation type="unfinished" />
+            <translation>Créer une nouvelle clé de récupération</translation>
         </message>
         <message>
             <source>Your disk password or current recovery key</source>
-            <translation type="unfinished" />
+            <translation>Le mot de passe de votre disque ou votre clé de récupération actuelle</translation>
         </message>
         <message>
             <source>Needed to add the new key to the disk</source>
-            <translation type="unfinished" />
+            <translation>Nécessaire pour ajouter la nouvelle clé au disque</translation>
         </message>
         <message>
             <source>Make key</source>
-            <translation type="unfinished" />
+            <translation>Créer la clé</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15138,7 +15672,7 @@
         </message>
         <message>
             <source>Your new recovery key</source>
-            <translation type="unfinished" />
+            <translation>Votre nouvelle clé de récupération</translation>
         </message>
         <message>
             <source>Print</source>
@@ -15146,102 +15680,102 @@
         </message>
         <message>
             <source>Wild OS recovery key</source>
-            <translation type="unfinished" />
+            <translation>Clé de récupération Wild OS</translation>
         </message>
         <message>
             <source>Hide QR</source>
-            <translation type="unfinished" />
+            <translation>Masquer le QR code</translation>
         </message>
         <message>
             <source>Show as QR</source>
-            <translation type="unfinished" />
+            <translation>Afficher en QR code</translation>
         </message>
         <message>
             <source>Check you have it</source>
-            <translation type="unfinished" />
+            <translation>Vérifiez que vous l'avez</translation>
         </message>
         <message>
             <source>Type groups 3 and 6 from your copy, not from the screen.</source>
-            <translation type="unfinished" />
+            <translation>Saisissez les groupes 3 et 6 depuis votre copie, pas depuis l'écran.</translation>
         </message>
         <message>
             <source>Group 3</source>
-            <translation type="unfinished" />
+            <translation>Groupe 3</translation>
         </message>
         <message>
             <source>Group 6</source>
-            <translation type="unfinished" />
+            <translation>Groupe 6</translation>
         </message>
         <message>
             <source>Losing your YubiKey and forgetting your PIN</source>
-            <translation type="unfinished" />
+            <translation>Perdre votre YubiKey et oublier votre code PIN</translation>
         </message>
         <message>
             <source>A motherboard repair that wipes the security chip</source>
-            <translation type="unfinished" />
+            <translation>Une réparation de la carte mère qui efface la puce de sécurité</translation>
         </message>
         <message>
             <source>Being locked out after too many wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>Être bloqué après trop de codes PIN erronés</translation>
         </message>
         <message>
             <source>Forgetting your PIN and your password</source>
-            <translation type="unfinished" />
+            <translation>Oublier votre code PIN et votre mot de passe</translation>
         </message>
         <message>
             <source>Forgetting your disk password</source>
-            <translation type="unfinished" />
+            <translation>Oublier le mot de passe de votre disque</translation>
         </message>
         <message>
             <source>30 characters, 150 random bits, too many combinations to guess, quantum computers included. It opens the disk on its own. It's made on this PC, shown once, and never sent anywhere.</source>
-            <translation type="unfinished" />
+            <translation>30 caractères, 150 bits aléatoires, bien trop de combinaisons pour être devinée, ordinateurs quantiques compris. Elle ouvre le disque à elle seule. Elle est créée sur ce PC, affichée une seule fois et jamais envoyée nulle part.</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and your key, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>Quiconque la trouve peut ouvrir votre disque. Notez-la et gardez-la loin du PC, idéalement à deux endroits. Si vous la perdez ainsi que votre clé, personne ne pourra récupérer vos fichiers, nous compris.</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and forget your password, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>Quiconque la trouve peut ouvrir votre disque. Notez-la et gardez-la loin du PC, idéalement à deux endroits. Si vous la perdez et oubliez votre mot de passe, personne ne pourra récupérer vos fichiers, nous compris.</translation>
         </message>
         <message>
             <source>For: %1</source>
-            <translation type="unfinished" />
+            <translation>Pour : %1</translation>
         </message>
         <message>
             <source>Made on %1.</source>
-            <translation type="unfinished" />
+            <translation>Créée le %1.</translation>
         </message>
         <message>
             <source>This key opens the encrypted disk on its own. Keep it away from the PC, ideally in two places, and don't photograph it.</source>
-            <translation type="unfinished" />
+            <translation>Cette clé ouvre à elle seule le disque chiffré. Gardez-la loin du PC, idéalement à deux endroits, et ne la photographiez pas.</translation>
         </message>
     </context>
     <context>
         <name>ProtectSecureBootPage</name>
         <message>
             <source>Boot Configuration &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot Configuration &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Advanced &gt; Secure Boot Configuration</source>
-            <translation type="unfinished" />
+            <translation>Advanced &gt; Secure Boot Configuration</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot (set a supervisor password first)</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot (définissez d'abord un mot de passe superviseur)</translation>
         </message>
         <message>
             <source>Settings &gt; Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Settings &gt; Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Turn on Secure Boot</source>
@@ -15249,7 +15783,7 @@
         </message>
         <message>
             <source>Makes sure only Wild OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
-            <translation type="unfinished" />
+            <translation>Garantit que seuls les fichiers de démarrage de Wild OS peuvent s'exécuter, pour que personne ne puisse les remplacer discrètement en votre absence.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15257,19 +15791,19 @@
         </message>
         <message>
             <source>I've switched it on</source>
-            <translation type="unfinished" />
+            <translation>Je l'ai activé</translation>
         </message>
         <message>
             <source>Secure Boot still reads as off. Restart into the firmware and switch it on, or skip this step.</source>
-            <translation type="unfinished" />
+            <translation>Le Démarrage sécurisé apparaît toujours comme désactivé. Redémarrez dans le microprogramme et activez-le, ou ignorez cette étape.</translation>
         </message>
         <message>
             <source>Done for you</source>
-            <translation type="unfinished" />
+            <translation>Fait pour vous</translation>
         </message>
         <message>
             <source>Wild OS start-up files are signed</source>
-            <translation type="unfinished" />
+            <translation>Les fichiers de démarrage de Wild OS sont signés</translation>
         </message>
         <message>
             <source>Done</source>
@@ -15277,19 +15811,19 @@
         </message>
         <message>
             <source>Wild OS key added to this PC's firmware list</source>
-            <translation type="unfinished" />
+            <translation>Clé de Wild OS ajoutée à la liste du microprogramme de ce PC</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>À faire</translation>
         </message>
         <message>
             <source>Switch Secure Boot on in the firmware</source>
-            <translation type="unfinished" />
+            <translation>Activer le Démarrage sécurisé dans le microprogramme</translation>
         </message>
         <message>
             <source>Your turn</source>
-            <translation type="unfinished" />
+            <translation>À vous de jouer</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -15297,19 +15831,19 @@
         </message>
         <message>
             <source>One thing we can't do from here</source>
-            <translation type="unfinished" />
+            <translation>Une chose que nous ne pouvons pas faire d'ici</translation>
         </message>
         <message>
             <source>This PC can't use Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Ce PC ne peut pas utiliser le Démarrage sécurisé</translation>
         </message>
         <message>
             <source>It started the old way (legacy BIOS), which has no Secure Boot. Skip this step; everything else still works.</source>
-            <translation type="unfinished" />
+            <translation>Il a démarré à l'ancienne (BIOS hérité), sans Démarrage sécurisé. Ignorez cette étape ; tout le reste fonctionne quand même.</translation>
         </message>
         <message>
             <source>This PC restarts straight away. Save anything open first.</source>
-            <translation type="unfinished" />
+            <translation>Ce PC redémarre immédiatement. Enregistrez d'abord ce qui est ouvert.</translation>
         </message>
         <message>
             <source>Restart now</source>
@@ -15317,7 +15851,7 @@
         </message>
         <message>
             <source>Restart into firmware</source>
-            <translation type="unfinished" />
+            <translation>Redémarrer dans le microprogramme</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15325,62 +15859,62 @@
         </message>
         <message>
             <source>Where to find it</source>
-            <translation type="unfinished" />
+            <translation>Où le trouver</translation>
         </message>
         <message>
             <source>Someone changing the start-up files while the PC is out of your sight, so the next time you type your password, they get a copy of it</source>
-            <translation type="unfinished" />
+            <translation>Quelqu'un qui modifie les fichiers de démarrage pendant que le PC est hors de votre vue, pour obtenir une copie de votre mot de passe la prochaine fois que vous le tapez</translation>
         </message>
         <message>
             <source>Malware that hides below Wild OS and loads before it</source>
-            <translation type="unfinished" />
+            <translation>Un logiciel malveillant qui se cache sous Wild OS et se charge avant lui</translation>
         </message>
         <message>
             <source>When the PC starts, the firmware checks every start-up file carries a trusted signature before running it. A changed file has no valid signature, so it never runs. It also lets the security chip check start-up later in this set-up.</source>
-            <translation type="unfinished" />
+            <translation>Au démarrage du PC, le microprogramme vérifie que chaque fichier de démarrage porte une signature de confiance avant de l'exécuter. Un fichier modifié n'a pas de signature valide, il ne s'exécute donc jamais. Cela permet aussi à la puce de sécurité de vérifier le démarrage plus loin dans cette configuration.</translation>
         </message>
         <message>
             <source>Rare and targeted, but it's the one attack that beats a strong password. Without Secure Boot, the TPM step later is not offered.</source>
-            <translation type="unfinished" />
+            <translation>Rare et ciblée, mais c'est la seule attaque qui vient à bout d'un mot de passe robuste. Sans Démarrage sécurisé, l'étape TPM plus loin n'est pas proposée.</translation>
         </message>
         <message>
             <source>PC makers only let you switch Secure Boot on in the firmware screen. We'll restart straight into it.</source>
-            <translation type="unfinished" />
+            <translation>Les fabricants de PC ne permettent d'activer le Démarrage sécurisé que dans l'écran du microprogramme. Nous allons redémarrer directement dessus.</translation>
         </message>
         <message>
             <source>On this PC (%1) it's under %2.</source>
-            <translation type="unfinished" />
+            <translation>Sur ce PC (%1), il se trouve sous %2.</translation>
         </message>
         <message>
             <source>On this PC it's under %1.</source>
-            <translation type="unfinished" />
+            <translation>Sur ce PC, il se trouve sous %1.</translation>
         </message>
         <message>
             <source>It's usually under Security or Boot, and called Secure Boot. Some PCs need a firmware password set before it can be changed.</source>
-            <translation type="unfinished" />
+            <translation>Il se trouve généralement sous Security ou Boot, et s'appelle Secure Boot. Certains PC exigent de définir un mot de passe du microprogramme avant de pouvoir le modifier.</translation>
         </message>
         <message>
             <source>Switch it on, choose Save and Exit, then open Protect this PC again to carry on.</source>
-            <translation type="unfinished" />
+            <translation>Activez-le, choisissez Save and Exit, puis rouvrez Protéger ce PC pour continuer.</translation>
         </message>
     </context>
     <context>
         <name>ProtectSleepPage</name>
         <message>
             <source>15 minutes</source>
-            <translation type="unfinished" />
+            <translation>15 minutes</translation>
         </message>
         <message>
             <source>15 min</source>
-            <translation type="unfinished" />
+            <translation>15 min</translation>
         </message>
         <message>
             <source>30 minutes</source>
-            <translation type="unfinished" />
+            <translation>30 minutes</translation>
         </message>
         <message>
             <source>30 min</source>
-            <translation type="unfinished" />
+            <translation>30 min</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15388,7 +15922,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 heures</translation>
         </message>
         <message>
             <source>Never</source>
@@ -15396,86 +15930,86 @@
         </message>
         <message>
             <source>Sleep that turns cold</source>
-            <translation type="unfinished" />
+            <translation>Veille qui passe à froid</translation>
         </message>
         <message>
             <source>Most laptops are taken asleep, not switched off. This makes a sleeping laptop just as hard to get into as one that's off.</source>
-            <translation type="unfinished" />
+            <translation>La plupart des ordinateurs portables sont volés en veille, pas éteints. Ceci rend un portable en veille aussi difficile d'accès qu'un portable éteint.</translation>
         </message>
         <message>
             <source>After sleeping for</source>
-            <translation type="unfinished" />
+            <translation>Après une veille de</translation>
         </message>
         <message>
             <source>Lid closed</source>
-            <translation type="unfinished" />
+            <translation>Capot fermé</translation>
         </message>
         <message>
             <source>Key in memory</source>
-            <translation type="unfinished" />
+            <translation>Clé en mémoire</translation>
         </message>
         <message>
             <source>Key wiped, unlock needed</source>
-            <translation type="unfinished" />
+            <translation>Clé effacée, déverrouillage nécessaire</translation>
         </message>
         <message>
             <source>Set up for you</source>
-            <translation type="unfinished" />
+            <translation>Configuré pour vous</translation>
         </message>
         <message>
             <source>Wake alarm set for the time you choose</source>
-            <translation type="unfinished" />
+            <translation>Alarme de réveil réglée sur la durée choisie</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>À faire</translation>
         </message>
         <message>
             <source>Critical battery shuts down instead of sleeping on</source>
-            <translation type="unfinished" />
+            <translation>Une batterie critique éteint le PC au lieu de rester en veille</translation>
         </message>
         <message>
             <source>The most common case: a laptop taken from a bag, a car or a hotel room while asleep</source>
-            <translation type="unfinished" />
+            <translation>Le cas le plus courant : un portable pris dans un sac, une voiture ou une chambre d'hôtel pendant qu'il est en veille</translation>
         </message>
         <message>
             <source>Reading the key out of memory from a sleeping PC</source>
-            <translation type="unfinished" />
+            <translation>Lire la clé dans la mémoire d'un PC en veille</translation>
         </message>
         <message>
             <source>Sleep as normal, so a quick break costs nothing. Once the laptop has been asleep for the time you choose, it wakes for a moment, wipes the key from memory and goes back to sleep.</source>
-            <translation type="unfinished" />
+            <translation>Veille normale, donc une courte pause ne coûte rien. Une fois que le portable est en veille depuis la durée choisie, il se réveille un instant, efface la clé de la mémoire et se rendort.</translation>
         </message>
         <message>
             <source>Waking after the cut-off takes a few seconds longer and asks for %1. Your apps are still where you left them.</source>
-            <translation type="unfinished" />
+            <translation>Le réveil après ce délai prend quelques secondes de plus et demande %1. Vos applications sont toujours là où vous les avez laissées.</translation>
         </message>
     </context>
     <context>
         <name>ProtectTpmPage</name>
         <message>
             <source>Step 6 of 10, part 2 of 2</source>
-            <translation type="unfinished" />
+            <translation>Étape 6 sur 10, partie 2 sur 2</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>Étape 6 sur 10</translation>
         </message>
         <message>
             <source>Your second way in: TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Votre second moyen d'accès : TPM et code PIN</translation>
         </message>
         <message>
             <source>Open the disk with TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Ouvrir le disque avec TPM et code PIN</translation>
         </message>
         <message>
             <source>If your YubiKey is lost or at home, this PC's own security chip and a PIN still let you in, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Si votre YubiKey est perdue ou restée à la maison, la puce de sécurité de ce PC et un code PIN vous permettent quand même d'entrer, et uniquement sur ce PC.</translation>
         </message>
         <message>
             <source>This PC's own security chip and a short PIN open the disk, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>La puce de sécurité de ce PC et un code PIN court ouvrent le disque, et uniquement sur ce PC.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15483,97 +16017,97 @@
         </message>
         <message>
             <source>Change PIN</source>
-            <translation type="unfinished" />
+            <translation>Modifier le code PIN</translation>
         </message>
         <message>
             <source>Set PIN</source>
-            <translation type="unfinished" />
+            <translation>Définir le code PIN</translation>
         </message>
         <message>
             <source>TPM plus PIN needs Secure Boot on, so this PC can't use it yet. Turn on Secure Boot first, then come back to this step, or carry on without it.</source>
-            <translation type="unfinished" />
+            <translation>TPM et code PIN nécessite le Démarrage sécurisé activé, ce PC ne peut donc pas encore l'utiliser. Activez d'abord le Démarrage sécurisé, puis revenez à cette étape, ou continuez sans.</translation>
         </message>
         <message>
             <source>Your start-up PIN is set and opened the disk when checked.</source>
-            <translation type="unfinished" />
+            <translation>Votre code PIN de démarrage est défini et a ouvert le disque lors de la vérification.</translation>
         </message>
         <message>
             <source>Choose a start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>Choisissez un code PIN de démarrage</translation>
         </message>
         <message>
             <source>6 to 20 digits. It can be short because the chip, not the disk, checks it. Don't reuse your phone PIN.</source>
-            <translation type="unfinished" />
+            <translation>6 à 20 chiffres. Il peut être court, car c'est la puce, et non le disque, qui le vérifie. Ne réutilisez pas le code PIN de votre téléphone.</translation>
         </message>
         <message>
             <source>Letters allowed too, if you'd rather</source>
-            <translation type="unfinished" />
+            <translation>Lettres également autorisées, si vous préférez</translation>
         </message>
         <message>
             <source>Wrong tries</source>
-            <translation type="unfinished" />
+            <translation>Essais erronés</translation>
         </message>
         <message>
             <source>The chip makes you wait longer after each one</source>
-            <translation type="unfinished" />
+            <translation>La puce vous fait attendre plus longtemps après chacun</translation>
         </message>
         <message>
             <source>Opens only if</source>
-            <translation type="unfinished" />
+            <translation>S'ouvre uniquement si</translation>
         </message>
         <message>
             <source>Secure Boot is on, with the same keys as today</source>
-            <translation type="unfinished" />
+            <translation>Le Démarrage sécurisé est activé, avec les mêmes clés qu'aujourd'hui</translation>
         </message>
         <message>
             <source>After an update</source>
-            <translation type="unfinished" />
+            <translation>Après une mise à jour</translation>
         </message>
         <message>
             <source>Keeps working, nothing to redo</source>
-            <translation type="unfinished" />
+            <translation>Continue de fonctionner, rien à refaire</translation>
         </message>
         <message>
             <source>Taking the drive out and guessing the PIN on another computer: the disk won't open anywhere but here</source>
-            <translation type="unfinished" />
+            <translation>Retirer le disque et deviner le code PIN sur un autre ordinateur : le disque ne s'ouvre nulle part ailleurs qu'ici</translation>
         </message>
         <message>
             <source>Endless guessing on this PC: the chip counts wrong tries and locks out</source>
-            <translation type="unfinished" />
+            <translation>Tentatives à l'infini sur ce PC : la puce compte les essais erronés et bloque l'accès</translation>
         </message>
         <message>
             <source>Start-up files changed while you were away: the chip spots it and keeps the key</source>
-            <translation type="unfinished" />
+            <translation>Fichiers de démarrage modifiés en votre absence : la puce le détecte et garde la clé</translation>
         </message>
         <message>
             <source>The security chip on the motherboard holds a copy of the disk key. It hands it over only when the PIN is right and start-up matches what Secure Boot allows.</source>
-            <translation type="unfinished" />
+            <translation>La puce de sécurité de la carte mère détient une copie de la clé du disque. Elle ne la remet que si le code PIN est correct et que le démarrage correspond à ce qu'autorise le Démarrage sécurisé.</translation>
         </message>
         <message>
             <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>Jamais utilisée sans code PIN. Une puce sans code PIN ouvre le disque à quiconque allume le PC.</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockField</name>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>Le mot de passe de votre disque</translation>
         </message>
         <message>
             <source>The password you type when this PC starts</source>
-            <translation type="unfinished" />
+            <translation>Le mot de passe que vous tapez au démarrage de ce PC</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockPage</name>
         <message>
             <source>How should the disk open at start-up?</source>
-            <translation type="unfinished" />
+            <translation>Comment le disque doit-il s'ouvrir au démarrage ?</translation>
         </message>
         <message>
             <source>This is what someone would need to get past if they took your PC while it was switched off. Fingerprint is never used here: it can be taken from you.</source>
-            <translation type="unfinished" />
+            <translation>C'est ce que quelqu'un devrait franchir s'il prenait votre PC éteint. L'empreinte n'est jamais utilisée ici : on peut vous la soutirer.</translation>
         </message>
         <message>
             <source>Password</source>
@@ -15581,19 +16115,19 @@
         </message>
         <message>
             <source>Strong with 5 or 6 random words</source>
-            <translation type="unfinished" />
+            <translation>Robuste avec 5 ou 6 mots aléatoires</translation>
         </message>
         <message>
             <source>Works on any PC</source>
-            <translation type="unfinished" />
+            <translation>Fonctionne sur n'importe quel PC</translation>
         </message>
         <message>
             <source>Only as strong as the password. A copied disk can be guessed at forever</source>
-            <translation type="unfinished" />
+            <translation>Aussi robuste que le mot de passe, pas plus. Une copie du disque peut subir des tentatives indéfiniment</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM et code PIN</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -15601,98 +16135,98 @@
         </message>
         <message>
             <source>A short PIN is safe: the chip locks out after a few wrong tries</source>
-            <translation type="unfinished" />
+            <translation>Un code PIN court est sûr : la puce bloque l'accès après quelques essais erronés</translation>
         </message>
         <message>
             <source>Only opens on this PC, and only if start-up wasn't changed</source>
-            <translation type="unfinished" />
+            <translation>S'ouvre uniquement sur ce PC, et seulement si le démarrage n'a pas été modifié</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey et code PIN</translation>
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Très forte</translation>
         </message>
         <message>
             <source>Needs the key in your hand and the PIN in your head</source>
-            <translation type="unfinished" />
+            <translation>Exige la clé dans votre main et le code PIN dans votre tête</translation>
         </message>
         <message>
             <source>The key locks itself after 8 wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>La clé se bloque après 8 codes PIN erronés</translation>
         </message>
         <message>
             <source>Not on this PC: no TPM chip</source>
-            <translation type="unfinished" />
+            <translation>Pas sur ce PC : pas de puce TPM</translation>
         </message>
         <message>
             <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>Non proposé : la puce de sécurité sans code PIN (le choix par défaut de Windows). Elle ouvre le disque à quiconque allume le PC.</translation>
         </message>
         <message>
             <source>%1 uses all three, in this order.</source>
-            <translation type="unfinished" />
+            <translation>%1 utilise les trois, dans cet ordre.</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. TPM plus PIN is your way in if the key is lost or left at home. Your password still works after both, as the long way in.</source>
-            <translation type="unfinished" />
+            <translation>La YubiKey est votre moyen de démarrer le PC au quotidien. TPM et code PIN est votre moyen d'accès si la clé est perdue ou restée à la maison. Votre mot de passe fonctionne toujours après les deux, comme accès de secours.</translation>
         </message>
         <message>
             <source>YubiKey first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>La YubiKey d'abord, puis votre mot de passe.</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. Your password still works if the key is lost or left at home.</source>
-            <translation type="unfinished" />
+            <translation>La YubiKey est votre moyen de démarrer le PC au quotidien. Votre mot de passe fonctionne toujours si la clé est perdue ou restée à la maison.</translation>
         </message>
         <message>
             <source>PIN first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>Le code PIN d'abord, puis votre mot de passe.</translation>
         </message>
         <message>
             <source>Start-up asks for your PIN, checked by this PC's chip. Your password still works if the chip won't open the disk.</source>
-            <translation type="unfinished" />
+            <translation>Le démarrage demande votre code PIN, vérifié par la puce de ce PC. Votre mot de passe fonctionne toujours si la puce n'ouvre pas le disque.</translation>
         </message>
         <message>
             <source>Password only.</source>
-            <translation type="unfinished" />
+            <translation>Mot de passe uniquement.</translation>
         </message>
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
-            <translation type="unfinished" />
+            <translation>Le démarrage continue de demander le mot de passe de votre disque, comme maintenant.</translation>
         </message>
     </context>
     <context>
         <name>ProtectWindow</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Juste un PC à la maison</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Au quotidien</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>En déplacement</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>Protection maximale</translation>
         </message>
         <message>
             <source>Your needs</source>
-            <translation type="unfinished" />
+            <translation>Vos besoins</translation>
         </message>
         <message>
             <source>Check this PC</source>
-            <translation type="unfinished" />
+            <translation>Vérifier ce PC</translation>
         </message>
         <message>
             <source>Your plan</source>
-            <translation type="unfinished" />
+            <translation>Votre plan</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -15704,7 +16238,7 @@
         </message>
         <message>
             <source>Start-up unlock</source>
-            <translation type="unfinished" />
+            <translation>Déverrouillage au démarrage</translation>
         </message>
         <message>
             <source>Recovery</source>
@@ -15712,31 +16246,31 @@
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Verrouillage d'urgence</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>La veille passe à froid</translation>
         </message>
         <message>
             <source>Finish</source>
-            <translation type="unfinished" />
+            <translation>Terminer</translation>
         </message>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>Protéger ce PC</translation>
         </message>
         <message>
             <source>your YubiKey and PIN</source>
-            <translation type="unfinished" />
+            <translation>votre YubiKey et votre code PIN</translation>
         </message>
         <message>
             <source>your start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>votre code PIN de démarrage</translation>
         </message>
         <message>
             <source>your disk password</source>
-            <translation type="unfinished" />
+            <translation>le mot de passe de votre disque</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15744,7 +16278,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 heures</translation>
         </message>
         <message>
             <source>%1 minutes</source>
@@ -15756,30 +16290,30 @@
         </message>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Le mot de passe administrateur n'a pas été saisi, donc rien n'a été modifié.</translation>
         </message>
     </context>
     <context>
         <name>ProtectYubiKeyPage</name>
         <message>
             <source>Step 6 of 10, part 1 of 2</source>
-            <translation type="unfinished" />
+            <translation>Étape 6 sur 10, partie 1 sur 2</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>Étape 6 sur 10</translation>
         </message>
         <message>
             <source>Add a backup YubiKey</source>
-            <translation type="unfinished" />
+            <translation>Ajouter une YubiKey de secours</translation>
         </message>
         <message>
             <source>Set up your YubiKey</source>
-            <translation type="unfinished" />
+            <translation>Configurer votre YubiKey</translation>
         </message>
         <message>
             <source>Two parts together: a key you carry and a PIN only you know. Either one alone opens nothing.</source>
-            <translation type="unfinished" />
+            <translation>Deux éléments ensemble : une clé que vous portez sur vous et un code PIN que vous seul connaissez. L'un sans l'autre n'ouvre rien.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15787,55 +16321,55 @@
         </message>
         <message>
             <source>Link the key</source>
-            <translation type="unfinished" />
+            <translation>Lier la clé</translation>
         </message>
         <message>
             <source>Plug in your backup key</source>
-            <translation type="unfinished" />
+            <translation>Branchez votre clé de secours</translation>
         </message>
         <message>
             <source>Plug in your key</source>
-            <translation type="unfinished" />
+            <translation>Branchez votre clé</translation>
         </message>
         <message>
             <source>Type the key's PIN</source>
-            <translation type="unfinished" />
+            <translation>Saisissez le code PIN de la clé</translation>
         </message>
         <message>
             <source>Touch the key</source>
-            <translation type="unfinished" />
+            <translation>Touchez la clé</translation>
         </message>
         <message>
             <source>Add a backup key (recommended)</source>
-            <translation type="unfinished" />
+            <translation>Ajouter une clé de secours (recommandé)</translation>
         </message>
         <message>
             <source>%1 found</source>
-            <translation type="unfinished" />
+            <translation>%1 détectée</translation>
         </message>
         <message>
             <source>%1 keys found. Leave only the one to link plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 clés détectées. Ne laissez branchée que celle à lier</translation>
         </message>
         <message>
             <source>Unplug the first key, then plug in the backup one</source>
-            <translation type="unfinished" />
+            <translation>Débranchez la première clé, puis branchez celle de secours</translation>
         </message>
         <message>
             <source>Any USB port. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>N'importe quel port USB. Une YubiKey 5 ou toute clé FIDO2 fonctionne</translation>
         </message>
         <message>
             <source>Kept on the key itself, so it works on any PC. A new key with no PIN takes this one</source>
-            <translation type="unfinished" />
+            <translation>Conservé sur la clé elle-même, il fonctionne donc sur n'importe quel PC. Une clé neuve sans code PIN prendra celui-ci</translation>
         </message>
         <message>
             <source>The key flashes. Touch it to link it to this disk, then once more to check</source>
-            <translation type="unfinished" />
+            <translation>La clé clignote. Touchez-la pour la lier à ce disque, puis encore une fois pour vérifier</translation>
         </message>
         <message>
             <source>A second key kept somewhere safe, in case this one is lost</source>
-            <translation type="unfinished" />
+            <translation>Une deuxième clé rangée en lieu sûr, au cas où celle-ci serait perdue</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -15843,39 +16377,39 @@
         </message>
         <message>
             <source>Key PIN</source>
-            <translation type="unfinished" />
+            <translation>Code PIN de la clé</translation>
         </message>
         <message>
             <source>Add a backup key</source>
-            <translation type="unfinished" />
+            <translation>Ajouter une clé de secours</translation>
         </message>
         <message>
             <source>Touch your key now</source>
-            <translation type="unfinished" />
+            <translation>Touchez votre clé maintenant</translation>
         </message>
         <message>
             <source>Waiting for the key</source>
-            <translation type="unfinished" />
+            <translation>En attente de la clé</translation>
         </message>
         <message>
             <source>A thief who has the PC and has watched you type your PIN</source>
-            <translation type="unfinished" />
+            <translation>Un voleur qui a le PC et vous a vu taper votre code PIN</translation>
         </message>
         <message>
             <source>Someone who has stolen your key but doesn't know the PIN</source>
-            <translation type="unfinished" />
+            <translation>Quelqu'un qui a volé votre clé mais ne connaît pas le code PIN</translation>
         </message>
         <message>
             <source>Guessing on another computer: the key itself counts wrong PINs and locks after 8</source>
-            <translation type="unfinished" />
+            <translation>Tentatives sur un autre ordinateur : la clé elle-même compte les codes PIN erronés et se bloque après 8</translation>
         </message>
         <message>
             <source>The disk key is sealed with a secret that never leaves the YubiKey. At start-up the PC asks the key to unseal it, and the key only answers after the right PIN and a touch from a real finger.</source>
-            <translation type="unfinished" />
+            <translation>La clé du disque est scellée avec un secret qui ne quitte jamais la YubiKey. Au démarrage, le PC demande à la clé de la desceller, et la clé ne répond qu'après le bon code PIN et le contact d'un vrai doigt.</translation>
         </message>
         <message>
             <source>Keep the backup key and recovery key apart from the PC. If someone takes the laptop and its bag, the key in the bag goes with it.</source>
-            <translation type="unfinished" />
+            <translation>Gardez la clé de secours et la clé de récupération à l'écart du PC. Si quelqu'un prend l'ordinateur portable et son sac, la clé rangée dans le sac part avec.</translation>
         </message>
     </context>
     <context>
@@ -16402,22 +16936,6 @@
             <translation>Versions précédentes, mode sans échec et outils de réparation. Disponible une fois la copie de Wild OS présente sur ce PC.</translation>
         </message>
         <message>
-            <source>Back up your files</source>
-            <translation>Sauvegarder vos fichiers</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files, last done %1 at %2.</source>
-            <translation>Les points de restauration ne couvrent que le système. Sauvegarde conserve vos fichiers, dernière sauvegarde %1 à %2.</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files.</source>
-            <translation>Les points de restauration ne couvrent que le système. Sauvegarde conserve vos fichiers.</translation>
-        </message>
-        <message>
-            <source>Open Backup</source>
-            <translation>Ouvrir Sauvegarde</translation>
-        </message>
-        <message>
             <source>Restore points stay on this PC, inside the encrypted disk.</source>
             <translation>Les points de restauration restent sur ce PC, dans le disque chiffré.</translation>
         </message>
@@ -16460,6 +16978,18 @@
         <message>
             <source>Save</source>
             <translation>Enregistrer</translation>
+        </message>
+        <message>
+            <source>Your own files</source>
+            <translation>Vos propres fichiers</translation>
+        </message>
+        <message>
+            <source>Restore points cover the system only. Rewind and Backup keep earlier versions of your files.</source>
+            <translation>Les points de restauration ne couvrent que le système. Retour arrière et Sauvegarde conservent les versions antérieures de vos fichiers.</translation>
+        </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>Sauvegarde et Retour arrière</translation>
         </message>
     </context>
     <context>
@@ -16683,223 +17213,223 @@
         <name>ScreenSaverPage</name>
         <message>
             <source>30 seconds</source>
-            <translation type="unfinished">30 secondes</translation>
+            <translation>30 secondes</translation>
         </message>
         <message>
             <source>1 minute</source>
-            <translation type="unfinished">1 minute</translation>
+            <translation>1 minute</translation>
         </message>
         <message>
             <source>2 minutes</source>
-            <translation type="unfinished" />
+            <translation>2 minutes</translation>
         </message>
         <message>
             <source>5 minutes</source>
-            <translation type="unfinished" />
+            <translation>5 minutes</translation>
         </message>
         <message>
             <source>Slow</source>
-            <translation type="unfinished" />
+            <translation>Lente</translation>
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished">Normale</translation>
+            <translation>Normale</translation>
         </message>
         <message>
             <source>Fast</source>
-            <translation type="unfinished" />
+            <translation>Rapide</translation>
         </message>
         <message>
             <source>Follow the theme</source>
-            <translation type="unfinished" />
+            <translation>Suivre le thème</translation>
         </message>
         <message>
             <source>Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Sunset</source>
-            <translation type="unfinished" />
+            <translation>Coucher de soleil</translation>
         </message>
         <message>
             <source>Ocean</source>
-            <translation type="unfinished" />
+            <translation>Océan</translation>
         </message>
         <message>
             <source>Forest</source>
-            <translation type="unfinished" />
+            <translation>Forêt</translation>
         </message>
         <message>
             <source>Pictures</source>
-            <translation type="unfinished">Images</translation>
+            <translation>Images</translation>
         </message>
         <message>
             <source>All Wild OS wallpapers</source>
-            <translation type="unfinished" />
+            <translation>Tous les fonds d'écran de Wild OS</translation>
         </message>
         <message>
             <source>Only the one in use</source>
-            <translation type="unfinished" />
+            <translation>Uniquement celui utilisé</translation>
         </message>
         <message>
             <source>Change every</source>
-            <translation type="unfinished" />
+            <translation>Changer toutes les</translation>
         </message>
         <message>
             <source>Clock</source>
-            <translation type="unfinished">Horloge</translation>
+            <translation>Horloge</translation>
         </message>
         <message>
             <source>Folder</source>
-            <translation type="unfinished" />
+            <translation>Dossier</translation>
         </message>
         <message>
             <source>Lights up</source>
-            <translation type="unfinished" />
+            <translation>S'illumine</translation>
         </message>
         <message>
             <source>Every 20 seconds</source>
-            <translation type="unfinished" />
+            <translation>Toutes les 20 secondes</translation>
         </message>
         <message>
             <source>Every 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>Toutes les 30 secondes</translation>
         </message>
         <message>
             <source>Every minute</source>
-            <translation type="unfinished" />
+            <translation>Toutes les minutes</translation>
         </message>
         <message>
             <source>Every 2 minutes</source>
-            <translation type="unfinished" />
+            <translation>Toutes les 2 minutes</translation>
         </message>
         <message>
             <source>Every 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>Toutes les 5 minutes</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">Jamais</translation>
+            <translation>Jamais</translation>
         </message>
         <message>
             <source>Grid</source>
-            <translation type="unfinished" />
+            <translation>Grille</translation>
         </message>
         <message>
             <source>Colours</source>
-            <translation type="unfinished">Couleurs</translation>
+            <translation>Couleurs</translation>
         </message>
         <message>
             <source>Speed</source>
-            <translation type="unfinished">Vitesse</translation>
+            <translation>Vitesse</translation>
         </message>
         <message>
             <source>Colour</source>
-            <translation type="unfinished">Couleur</translation>
+            <translation>Couleur</translation>
         </message>
         <message>
             <source>Green</source>
-            <translation type="unfinished">Vert</translation>
+            <translation>Vert</translation>
         </message>
         <message>
             <source>Theme colour</source>
-            <translation type="unfinished" />
+            <translation>Couleur du thème</translation>
         </message>
         <message>
             <source>Amount</source>
-            <translation type="unfinished" />
+            <translation>Quantité</translation>
         </message>
         <message>
             <source>Sparse to dense</source>
-            <translation type="unfinished" />
+            <translation>De clairsemé à dense</translation>
         </message>
         <message>
             <source>Rainbow</source>
-            <translation type="unfinished" />
+            <translation>Arc-en-ciel</translation>
         </message>
         <message>
             <source>Temperatures</source>
-            <translation type="unfinished" />
+            <translation>Températures</translation>
         </message>
         <message>
             <source>Processor, graphics card and liquid cooler</source>
-            <translation type="unfinished" />
+            <translation>Processeur, carte graphique et refroidissement liquide</translation>
         </message>
         <message>
             <source>%1 minutes</source>
-            <translation type="unfinished">%1 minutes</translation>
+            <translation>%1 minutes</translation>
         </message>
         <message>
             <source>Preview</source>
-            <translation type="unfinished" />
+            <translation>Aperçu</translation>
         </message>
         <message>
             <source>Shows the screen saver now, until you press a key or move the mouse</source>
-            <translation type="unfinished" />
+            <translation>Affiche l'économiseur d'écran maintenant, jusqu'à ce que vous appuyiez sur une touche ou bougiez la souris</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>Économiseur d'écran</translation>
         </message>
         <message>
             <source>Shows after a while without using the keyboard or mouse, never over a video or a game</source>
-            <translation type="unfinished" />
+            <translation>S'affiche après un moment sans utiliser le clavier ni la souris, jamais par-dessus une vidéo ou un jeu</translation>
         </message>
         <message>
             <source>On</source>
-            <translation type="unfinished">Activé</translation>
+            <translation>Activé</translation>
         </message>
         <message>
             <source>Off</source>
-            <translation type="unfinished">Désactivé</translation>
+            <translation>Désactivé</translation>
         </message>
         <message>
             <source>Start after</source>
-            <translation type="unfinished" />
+            <translation>Démarrer après</translation>
         </message>
         <message>
             <source>Ask for my password when I come back</source>
-            <translation type="unfinished" />
+            <translation>Demander mon mot de passe à mon retour</translation>
         </message>
         <message>
             <source>The lock screen shows instead of the desktop</source>
-            <translation type="unfinished" />
+            <translation>L'écran de verrouillage s'affiche au lieu du Bureau</translation>
         </message>
         <message>
             <source>Screen savers</source>
-            <translation type="unfinished" />
+            <translation>Économiseurs d'écran</translation>
         </message>
         <message>
             <source>No folder chosen yet</source>
-            <translation type="unfinished" />
+            <translation>Aucun dossier choisi pour l'instant</translation>
         </message>
         <message>
             <source>Change folder</source>
-            <translation type="unfinished" />
+            <translation>Changer de dossier</translation>
         </message>
         <message>
             <source>Choose a folder</source>
-            <translation type="unfinished" />
+            <translation>Choisir un dossier</translation>
         </message>
         <message>
             <source>Screen and sleep</source>
-            <translation type="unfinished">Écran et veille</translation>
+            <translation>Écran et veille</translation>
         </message>
         <message>
             <source>When the screen turns off, which ends the screen saver</source>
-            <translation type="unfinished" />
+            <translation>Quand l'écran s'éteint, ce qui met fin à l'économiseur d'écran</translation>
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">Verrouillage de l'écran</translation>
+            <translation>Verrouillage de l'écran</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished">Quand l'écran se verrouille et demande votre mot de passe</translation>
+            <translation>Quand l'écran se verrouille et demande votre mot de passe</translation>
         </message>
         <message>
             <source>Choose a folder of pictures</source>
-            <translation type="unfinished" />
+            <translation>Choisir un dossier d'images</translation>
         </message>
     </context>
     <context>
@@ -17144,6 +17674,13 @@
         </message>
     </context>
     <context>
+        <name>SecurityKeys</name>
+        <message>
+            <source>Wild OS couldn't change your security keys.</source>
+            <translation>Wild OS n'a pas pu modifier vos clés de sécurité.</translation>
+        </message>
+    </context>
+    <context>
         <name>Shortcuts</name>
         <message>
             <source>Desktop</source>
@@ -17291,39 +17828,39 @@
         </message>
         <message>
             <source>Open the Start button's menu</source>
-            <translation type="unfinished" />
+            <translation>Ouvrir le menu du bouton Démarrer</translation>
         </message>
         <message>
             <source>Open quick settings</source>
-            <translation type="unfinished" />
+            <translation>Ouvrir les paramètres rapides</translation>
         </message>
         <message>
             <source>Open the calendar and notifications</source>
-            <translation type="unfinished" />
+            <translation>Ouvrir le calendrier et les notifications</translation>
         </message>
         <message>
             <source>Maximise the window, or snap it up</source>
-            <translation type="unfinished" />
+            <translation>Agrandir la fenêtre, ou l'ancrer en haut</translation>
         </message>
         <message>
             <source>Restore or minimise the window, or snap it down</source>
-            <translation type="unfinished" />
+            <translation>Restaurer ou réduire la fenêtre, ou l'ancrer en bas</translation>
         </message>
         <message>
             <source>Minimise every window but the one in use</source>
-            <translation type="unfinished" />
+            <translation>Réduire toutes les fenêtres sauf celle utilisée</translation>
         </message>
         <message>
             <source>Minimise every window</source>
-            <translation type="unfinished" />
+            <translation>Réduire toutes les fenêtres</translation>
         </message>
         <message>
             <source>Bring back the minimised windows</source>
-            <translation type="unfinished" />
+            <translation>Rétablir les fenêtres réduites</translation>
         </message>
         <message>
             <source>Save a screenshot of the whole screen</source>
-            <translation type="unfinished" />
+            <translation>Enregistrer une capture de tout l'écran</translation>
         </message>
         <message>
             <source>Open notifications</source>
@@ -17625,10 +18162,6 @@
             <translation>Clé de sécurité</translation>
         </message>
         <message>
-            <source>Sign in with a USB or NFC key, like a YubiKey</source>
-            <translation>Connectez-vous avec une clé USB ou NFC, comme une YubiKey</translation>
-        </message>
-        <message>
             <source>Add</source>
             <translation>Ajouter</translation>
         </message>
@@ -17743,18 +18276,6 @@
         <message>
             <source>Close</source>
             <translation>Fermer</translation>
-        </message>
-        <message>
-            <source>Security keys aren't ready yet</source>
-            <translation>Les clés de sécurité ne sont pas encore prêtes</translation>
-        </message>
-        <message>
-            <source>Wild OS can't sign in with a USB or NFC security key yet. Your password, and your fingerprint if you set one up, keep working as they do now.</source>
-            <translation>Wild OS ne permet pas encore de se connecter avec une clé de sécurité USB ou NFC. Votre mot de passe, et votre empreinte digitale si vous en avez configuré une, continuent de fonctionner comme maintenant.</translation>
-        </message>
-        <message>
-            <source>OK</source>
-            <translation>OK</translation>
         </message>
         <message>
             <source>Open your saved passwords</source>
@@ -17901,20 +18422,84 @@
             <translation>La connexion et le déverrouillage demandent votre mot de passe.</translation>
         </message>
         <message>
-            <source>Signs you in and unlocks the lock screen. Your password still works.</source>
-            <translation>Vous connecte et déverrouille l’écran de verrouillage. Votre mot de passe fonctionne toujours.</translation>
-        </message>
-        <message>
-            <source>A short number that signs you in and unlocks the lock screen instead of your password</source>
-            <translation>Un nombre court qui vous connecte et déverrouille l’écran de verrouillage à la place de votre mot de passe</translation>
-        </message>
-        <message>
             <source>Type your password, then a PIN of 4 to 12 digits twice. The PIN signs you in and unlocks the lock screen. Administrator prompts and the encrypted disk still take your password.</source>
             <translation>Tapez votre mot de passe, puis deux fois un code PIN de 4 à 12 chiffres. Le code PIN vous connecte et déverrouille l’écran de verrouillage. Les demandes d’administrateur et le disque chiffré demandent toujours votre mot de passe.</translation>
         </message>
         <message>
             <source>Unlocks the lock screen. The sign-in screen asks for your password while Advanced protection's "Fingerprint and PIN need your password sometimes" is on.</source>
             <translation>Déverrouille l'écran de verrouillage. L'écran de connexion demande votre mot de passe tant que « L'empreinte et le code PIN demandent parfois votre mot de passe » est activé dans la Protection avancée.</translation>
+        </message>
+        <message>
+            <source>Signs you in, unlocks the lock screen and approves admin prompts. Your password still works.</source>
+            <translation>Vous connecte, déverrouille l'écran de verrouillage et approuve les demandes d'administrateur. Votre mot de passe fonctionne toujours.</translation>
+        </message>
+        <message>
+            <source>A short number that signs you in, unlocks the lock screen and approves admin prompts instead of your password</source>
+            <translation>Un nombre court qui vous connecte, déverrouille l'écran de verrouillage et approuve les demandes d'administrateur à la place de votre mot de passe</translation>
+        </message>
+        <message>
+            <source>Sign in with a USB key, like a YubiKey</source>
+            <translation>Se connecter avec une clé USB, comme une YubiKey</translation>
+        </message>
+        <message>
+            <source>Plug in your key, leave the password empty and press Enter, then touch the key. Works at sign-in, the lock screen and admin prompts.</source>
+            <translation>Branchez votre clé, laissez le mot de passe vide et appuyez sur Entrée, puis touchez la clé. Fonctionne à la connexion, sur l'écran de verrouillage et pour les demandes d'administrateur.</translation>
+        </message>
+        <message>
+            <source>Security key added</source>
+            <translation>Clé de sécurité ajoutée</translation>
+        </message>
+        <message>
+            <source>To sign in with %1, plug it in, leave the password empty, press Enter and touch the key. It also gets past USB protection on any port.</source>
+            <translation>Pour vous connecter avec %1, branchez-la, laissez le mot de passe vide, appuyez sur Entrée et touchez la clé. Elle passe aussi la protection USB sur n'importe quel port.</translation>
+        </message>
+        <message>
+            <source>Security key removed</source>
+            <translation>Clé de sécurité supprimée</translation>
+        </message>
+        <message>
+            <source>%1 no longer signs you in.</source>
+            <translation>%1 ne vous connecte plus.</translation>
+        </message>
+        <message>
+            <source>The security key was not removed</source>
+            <translation>La clé de sécurité n'a pas été supprimée</translation>
+        </message>
+        <message>
+            <source>Add a security key</source>
+            <translation>Ajouter une clé de sécurité</translation>
+        </message>
+        <message>
+            <source>Touch your security key now. It blinks while it waits.</source>
+            <translation>Touchez votre clé de sécurité maintenant. Elle clignote pendant qu'elle attend.</translation>
+        </message>
+        <message>
+            <source>Your key is plugged in. Select Add, approve with your password, then touch the key when it blinks.</source>
+            <translation>Votre clé est branchée. Sélectionnez Ajouter, approuvez avec votre mot de passe, puis touchez la clé quand elle clignote.</translation>
+        </message>
+        <message>
+            <source>Plug your security key into any USB port. A YubiKey or any FIDO2 key works.</source>
+            <translation>Branchez votre clé de sécurité sur n'importe quel port USB. Une YubiKey ou toute clé FIDO2 fonctionne.</translation>
+        </message>
+        <message>
+            <source>Your password, PIN and fingerprint keep working. A key that is lost can be removed here.</source>
+            <translation>Votre mot de passe, votre code PIN et votre empreinte continuent de fonctionner. Une clé perdue peut être supprimée ici.</translation>
+        </message>
+        <message>
+            <source>Your security keys</source>
+            <translation>Vos clés de sécurité</translation>
+        </message>
+        <message>
+            <source>Each one signs you in on its own. Remove any you no longer have; your password always works.</source>
+            <translation>Chacune vous connecte à elle seule. Supprimez celles que vous n'avez plus ; votre mot de passe fonctionne toujours.</translation>
+        </message>
+        <message>
+            <source>Added %1</source>
+            <translation>Ajoutée le %1</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Supprimer %1</translation>
         </message>
     </context>
     <context>
@@ -18188,31 +18773,31 @@
         </message>
         <message>
             <source>Left channel</source>
-            <translation type="unfinished" />
+            <translation>Canal gauche</translation>
         </message>
         <message>
             <source>Balance for the left speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>Balance du haut-parleur ou de l'écouteur gauche</translation>
         </message>
         <message>
             <source>Right channel</source>
-            <translation type="unfinished" />
+            <translation>Canal droit</translation>
         </message>
         <message>
             <source>Balance for the right speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>Balance du haut-parleur ou de l'écouteur droit</translation>
         </message>
         <message>
             <source>Show media controls with the volume</source>
-            <translation type="unfinished" />
+            <translation>Afficher les commandes multimédias avec le volume</translation>
         </message>
         <message>
             <source>When you change the volume while something is playing, show what is playing above the volume bar</source>
-            <translation type="unfinished" />
+            <translation>Quand vous changez le volume pendant une lecture, afficher ce qui est en cours au-dessus de la barre de volume</translation>
         </message>
         <message>
             <source>Input volume</source>
-            <translation type="unfinished" />
+            <translation>Volume d'entrée</translation>
         </message>
     </context>
     <context>
@@ -18498,35 +19083,35 @@
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">Supprimer</translation>
+            <translation>Supprimer</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished" />
+            <translation>Supprimer %1</translation>
         </message>
         <message>
             <source>Apps that offer to start with Wild OS appear here, each with a switch. Add an app to start one yourself.</source>
-            <translation type="unfinished" />
+            <translation>Les applications qui proposent de démarrer avec Wild OS apparaissent ici, chacune avec un interrupteur. Ajoutez une application pour en lancer une vous-même.</translation>
         </message>
         <message>
             <source>Add an app</source>
-            <translation type="unfinished">Ajouter une application</translation>
+            <translation>Ajouter une application</translation>
         </message>
         <message>
             <source>Add an app to start when you sign in</source>
-            <translation type="unfinished" />
+            <translation>Ajouter une application à lancer à la connexion</translation>
         </message>
         <message>
             <source>Search apps</source>
-            <translation type="unfinished">Rechercher des applications</translation>
+            <translation>Rechercher des applications</translation>
         </message>
         <message>
             <source>No apps match</source>
-            <translation type="unfinished">Aucune application ne correspond</translation>
+            <translation>Aucune application ne correspond</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished">Annuler</translation>
+            <translation>Annuler</translation>
         </message>
     </context>
     <context>
@@ -18781,23 +19366,23 @@
         </message>
         <message>
             <source>%1, %2 free</source>
-            <translation type="unfinished" />
+            <translation>%1, %2 libres</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>Stylet et tactile</translation>
         </message>
         <message>
             <source>Touch</source>
-            <translation type="unfinished">Tactile</translation>
+            <translation>Tactile</translation>
         </message>
         <message>
             <source>Pen</source>
-            <translation type="unfinished" />
+            <translation>Stylet</translation>
         </message>
         <message>
             <source>No pen or touch input</source>
-            <translation type="unfinished" />
+            <translation>Aucune saisie au stylet ni tactile</translation>
         </message>
     </context>
     <context>
@@ -19330,11 +19915,11 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Méthodes de saisie</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Chinois, japonais, coréen, bengali, hindi, vietnamien et plus</translation>
         </message>
     </context>
     <context>
@@ -19667,7 +20252,7 @@
         </message>
         <message>
             <source>Scrolling speed</source>
-            <translation type="unfinished" />
+            <translation>Vitesse de défilement</translation>
         </message>
     </context>
     <context>
@@ -19721,51 +20306,51 @@
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>Une méthode de saisie nécessite un téléchargement</translation>
         </message>
         <message>
             <source>This takes a minute.</source>
-            <translation type="unfinished">Cela prend une minute.</translation>
+            <translation>Cela prend une minute.</translation>
         </message>
         <message>
             <source>Wild OS downloads it once, then Windows key + Space switches to it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS la télécharge une fois, puis touche Windows + Espace permet d'y passer.</translation>
         </message>
         <message>
             <source>Download</source>
-            <translation type="unfinished">Télécharger</translation>
+            <translation>Télécharger</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Méthodes de saisie</translation>
         </message>
         <message>
             <source>For languages typed on the English keys. Add one and Windows key + Space switches to it, like any keyboard layout.</source>
-            <translation type="unfinished" />
+            <translation>Pour les langues tapées sur les touches anglaises. Ajoutez-en une et touche Windows + Espace permet d'y passer, comme pour toute disposition de clavier.</translation>
         </message>
         <message>
             <source>Added</source>
-            <translation type="unfinished" />
+            <translation>Ajoutée</translation>
         </message>
         <message>
             <source>Needs a download</source>
-            <translation type="unfinished" />
+            <translation>Téléchargement nécessaire</translation>
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">Supprimer</translation>
+            <translation>Supprimer</translation>
         </message>
         <message>
             <source>Add</source>
-            <translation type="unfinished">Ajouter</translation>
+            <translation>Ajouter</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished" />
+            <translation>Supprimer %1</translation>
         </message>
         <message>
             <source>Add %1</source>
-            <translation type="unfinished" />
+            <translation>Ajouter %1</translation>
         </message>
     </context>
     <context>
@@ -20307,94 +20892,94 @@
         </message>
         <message>
             <source>Updates are paused</source>
-            <translation type="unfinished" />
+            <translation>Les mises à jour sont suspendues</translation>
         </message>
         <message>
             <source>Updates will resume on %1.</source>
-            <translation type="unfinished" />
+            <translation>Les mises à jour reprendront le %1.</translation>
         </message>
         <message>
             <source>Resume updates</source>
-            <translation type="unfinished" />
+            <translation>Reprendre les mises à jour</translation>
         </message>
         <message>
             <source>Pause updates</source>
-            <translation type="unfinished" />
+            <translation>Suspendre les mises à jour</translation>
         </message>
         <message>
             <source>Paused until %1</source>
-            <translation type="unfinished" />
+            <translation>Suspendues jusqu'au %1</translation>
         </message>
         <message>
             <source>Stop checking for and installing updates for a while</source>
-            <translation type="unfinished" />
+            <translation>Arrêter de rechercher et d'installer des mises à jour pendant un certain temps</translation>
         </message>
         <message>
             <source>Pause for 1 week</source>
-            <translation type="unfinished" />
+            <translation>Suspendre pendant 1 semaine</translation>
         </message>
         <message numerus="yes">
             <source>Pause for %n weeks</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Suspendre pendant %n semaine</numerusform>
+                <numerusform>Suspendre pendant %n semaines</numerusform>
             </translation>
         </message>
         <message>
             <source>Install updates automatically</source>
-            <translation type="unfinished" />
+            <translation>Installer les mises à jour automatiquement</translation>
         </message>
         <message>
             <source>Wild OS updates download and install in the background. You only choose when to restart.</source>
-            <translation type="unfinished" />
+            <translation>Les mises à jour de Wild OS se téléchargent et s'installent en arrière-plan. Vous choisissez seulement quand redémarrer.</translation>
         </message>
         <message>
             <source>Wild OS finds updates and waits for you to install them.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS trouve les mises à jour et attend que vous les installiez.</translation>
         </message>
         <message>
             <source>Active hours</source>
-            <translation type="unfinished" />
+            <translation>Heures d'activité</translation>
         </message>
         <message>
             <source>Wild OS won't restart for updates between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS ne redémarrera pas pour les mises à jour entre %1 et %2.</translation>
         </message>
         <message>
             <source>Set from when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>Définies selon votre utilisation de ce PC.</translation>
         </message>
         <message>
             <source>These change once Wild OS learns when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>Elles changent une fois que Wild OS a appris quand vous utilisez ce PC.</translation>
         </message>
         <message>
             <source>Adjust active hours</source>
-            <translation type="unfinished" />
+            <translation>Ajuster les heures d'activité</translation>
         </message>
         <message>
             <source>Automatically</source>
-            <translation type="unfinished">Automatiquement</translation>
+            <translation>Automatiquement</translation>
         </message>
         <message>
             <source>Manually</source>
-            <translation type="unfinished" />
+            <translation>Manuellement</translation>
         </message>
         <message>
             <source>Start and end time</source>
-            <translation type="unfinished" />
+            <translation>Heures de début et de fin</translation>
         </message>
         <message>
             <source>Start time</source>
-            <translation type="unfinished" />
+            <translation>Heure de début</translation>
         </message>
         <message>
             <source>to</source>
-            <translation type="unfinished" />
+            <translation>à</translation>
         </message>
         <message>
             <source>End time</source>
-            <translation type="unfinished" />
+            <translation>Heure de fin</translation>
         </message>
     </context>
     <context>
@@ -20549,7 +21134,7 @@
         </message>
         <message>
             <source>Something already installed on this PC is in the way of the updates. The technical details below name it.</source>
-            <translation type="unfinished" />
+            <translation>Un élément déjà installé sur ce PC bloque les mises à jour. Les détails techniques ci-dessous le nomment.</translation>
         </message>
     </context>
     <context>
@@ -20859,7 +21444,7 @@
         <name>WindowsGames</name>
         <message>
             <source>Windows drive</source>
-            <translation type="unfinished" />
+            <translation>Disque Windows</translation>
         </message>
         <message>
             <source>Drive</source>
@@ -20867,7 +21452,7 @@
         </message>
         <message>
             <source>%1 (%2 GB)</source>
-            <translation type="unfinished" />
+            <translation>%1 (%2 Go)</translation>
         </message>
         <message>
             <source>The setting could not be changed.</source>
@@ -20875,23 +21460,23 @@
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>Installez Steam depuis le Store et ouvrez-le une première fois.</translation>
         </message>
         <message>
             <source>The download did not match what Wild OS expects, so it was not used. Try again later.</source>
-            <translation type="unfinished" />
+            <translation>Le téléchargement ne correspondait pas à ce qu'attend Wild OS, il n'a donc pas été utilisé. Réessayez plus tard.</translation>
         </message>
         <message>
             <source>Wild OS Proton could not be downloaded. Check you're online and try again.</source>
-            <translation type="unfinished" />
+            <translation>Impossible de télécharger Wild OS Proton. Vérifiez que vous êtes connecté et réessayez.</translation>
         </message>
         <message>
             <source>Windows left this drive hibernated, because Fast Startup is on. In Windows, open Control Panel, Power Options, "Choose what the power buttons do", untick "Turn on fast startup" and shut down. Then try again.</source>
-            <translation type="unfinished" />
+            <translation>Windows a laissé ce disque en veille prolongée, car le démarrage rapide est activé. Dans Windows, ouvrez Panneau de configuration, Options d'alimentation, « Choisir l'action des boutons d'alimentation », décochez « Activer le démarrage rapide » et arrêtez le PC. Puis réessayez.</translation>
         </message>
         <message>
             <source>Windows did not shut down cleanly last time. Start Windows, shut it down normally, then try again.</source>
-            <translation type="unfinished" />
+            <translation>Windows ne s'est pas arrêté correctement la dernière fois. Démarrez Windows, arrêtez-le normalement, puis réessayez.</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
@@ -20899,42 +21484,42 @@
         </message>
         <message>
             <source>The drive could not be set up.</source>
-            <translation type="unfinished" />
+            <translation>Le disque n'a pas pu être configuré.</translation>
         </message>
         <message>
             <source>The drive could not be changed.</source>
-            <translation type="unfinished" />
+            <translation>Le disque n'a pas pu être modifié.</translation>
         </message>
     </context>
     <context>
         <name>WindowsGamesSection</name>
         <message>
             <source>Windows games</source>
-            <translation type="unfinished" />
+            <translation>Jeux Windows</translation>
         </message>
         <message>
             <source>Wild OS Proton</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Proton</translation>
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>Installez Steam depuis le Store et ouvrez-le une première fois.</translation>
         </message>
         <message>
             <source>Setting it up…</source>
-            <translation type="unfinished" />
+            <translation>Configuration…</translation>
         </message>
         <message>
             <source>Downloading… %1%</source>
-            <translation type="unfinished" />
+            <translation>Téléchargement… %1 %</translation>
         </message>
         <message>
             <source>Installed. Mods load, games start with a current Microsoft C++ runtime, and HDR works on an HDR screen, with nothing to type in Steam.</source>
-            <translation type="unfinished" />
+            <translation>Installé. Les mods se chargent, les jeux démarrent avec un runtime Microsoft C++ à jour, et le HDR fonctionne sur un écran HDR, sans rien à taper dans Steam.</translation>
         </message>
         <message>
             <source>Runs Windows games the way they run on Windows: mods load, HDR works on an HDR screen, and known problems are fixed for you. A %1 MB download.</source>
-            <translation type="unfinished" />
+            <translation>Lance les jeux Windows comme ils tournent sous Windows : les mods se chargent, le HDR fonctionne sur un écran HDR, et les problèmes connus sont corrigés pour vous. Un téléchargement de %1 Mo.</translation>
         </message>
         <message>
             <source>Installed</source>
@@ -20942,19 +21527,19 @@
         </message>
         <message>
             <source>Install</source>
-            <translation type="unfinished" />
+            <translation>Installer</translation>
         </message>
         <message>
             <source>Use it for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>L'utiliser pour tous les jeux Windows</translation>
         </message>
         <message>
             <source>Steam picks this up once you close it.</source>
-            <translation type="unfinished" />
+            <translation>Steam le prend en compte une fois fermé.</translation>
         </message>
         <message>
             <source>Steam runs every Windows game with Wild OS Proton unless you choose another in a game's Properties.</source>
-            <translation type="unfinished" />
+            <translation>Steam lance tous les jeux Windows avec Wild OS Proton, sauf si vous en choisissez un autre dans les Properties d'un jeu.</translation>
         </message>
         <message>
             <source>On</source>
@@ -20966,46 +21551,46 @@
         </message>
         <message>
             <source>Use Wild OS Proton for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>Utiliser Wild OS Proton pour tous les jeux Windows</translation>
         </message>
         <message>
             <source>HDR in games</source>
-            <translation type="unfinished" />
+            <translation>HDR dans les jeux</translation>
         </message>
         <message>
             <source>While HDR is on in Display, games that support it can use it. Turn HDR on in the game's own settings too.</source>
-            <translation type="unfinished" />
+            <translation>Quand le HDR est activé dans Affichage, les jeux qui le prennent en charge peuvent l'utiliser. Activez aussi le HDR dans les paramètres du jeu.</translation>
         </message>
         <message>
             <source>Games installed in Windows</source>
-            <translation type="unfinished" />
+            <translation>Jeux installés dans Windows</translation>
         </message>
         <message>
             <source>Steam plays the games on these drives without copying them, with their Windows settings and saves. Games you install or remove in Windows show up here the next time you sign in.</source>
-            <translation type="unfinished" />
+            <translation>Steam lance les jeux de ces disques sans les copier, avec leurs paramètres et sauvegardes Windows. Les jeux que vous installez ou supprimez dans Windows apparaissent ici à votre prochaine connexion.</translation>
         </message>
         <message>
             <source>Not used for games.</source>
-            <translation type="unfinished" />
+            <translation>Non utilisé pour les jeux.</translation>
         </message>
         <message>
             <source>No Steam games installed on it.</source>
-            <translation type="unfinished" />
+            <translation>Aucun jeu Steam installé dessus.</translation>
         </message>
         <message numerus="yes">
             <source>%n game(s) in Steam</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n jeu dans Steam</numerusform>
+                <numerusform>%n jeux dans Steam</numerusform>
             </translation>
         </message>
         <message>
             <source>Stop using</source>
-            <translation type="unfinished" />
+            <translation>Ne plus utiliser</translation>
         </message>
         <message>
             <source>Use for games</source>
-            <translation type="unfinished" />
+            <translation>Utiliser pour les jeux</translation>
         </message>
     </context>
     <context>
@@ -21707,51 +22292,51 @@
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>Carte graphique intégrée Intel</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>la carte graphique</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Graphismes pour Windows</translation>
         </message>
         <message>
             <source>Off. Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>Désactivé. Windows dessine avec le processeur.</translation>
         </message>
         <message>
             <source>Windows gets it after this PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>Windows l'obtiendra après le redémarrage de ce PC.</translation>
         </message>
         <message>
             <source>Windows has a share of the built-in graphics.</source>
-            <translation type="unfinished" />
+            <translation>Windows dispose d'une part de la carte graphique intégrée.</translation>
         </message>
         <message>
             <source>Windows has the %1. Wild OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>Windows dispose de %1. Wild OS ne peut pas l'utiliser pendant ce temps, et Windows s'arrête au lieu de s'enregistrer sur le disque.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>Windows obtiendra une part de la carte graphique intégrée à son prochain démarrage, une fois qu'aucune application Windows n'est ouverte.</translation>
         </message>
         <message>
             <source>Windows gets the %1 when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>Windows obtiendra %1 à son prochain démarrage, une fois qu'aucune application Windows n'est ouverte.</translation>
         </message>
         <message>
             <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>Rien n'est partagé automatiquement sur ce PC. Choisissez un périphérique graphique que Wild OS n'utilise pas pour le donner à Windows.</translation>
         </message>
         <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>Ce PC n'a aucune carte graphique que Windows puisse partager, donc Windows dessine avec le processeur.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>Donner %1 à Windows</translation>
         </message>
     </context>
     <context>

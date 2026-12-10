@@ -98,6 +98,10 @@
             <source>Details</source>
             <translation>Informācija</translation>
         </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Atpakaļtīšana</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -171,6 +175,13 @@
         <message>
             <source>Created</source>
             <translation>Izveidots</translation>
+        </message>
+    </context>
+    <context>
+        <name>DetailsView</name>
+        <message>
+            <source>Select all</source>
+            <translation>Atlasīt visu</translation>
         </message>
     </context>
     <context>
@@ -278,6 +289,18 @@
             <source>Type the address as \\computer\folder, such as \\nas\Media</source>
             <translation>Ierakstiet adresi formā \\computer\folder, piemēram, \\nas\Media</translation>
         </message>
+        <message>
+            <source>Disc image</source>
+            <translation>Diska attēls</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. Check that you can read it, then try again.</source>
+            <translation>Šo diska attēlu neizdevās atvērt. Pārbaudiet, vai varat to nolasīt, un mēģiniet vēlreiz.</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
+            <translation>Šo diska attēlu neizdevās atvērt. Tas var būt bojāts vai arī Wild OS nevar nolasīt šāda veida diska attēlu.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -307,11 +330,11 @@
         </message>
         <message>
             <source>Select Continue to open it as an administrator. You will be asked for your password.</source>
-            <translation type="unfinished" />
+            <translation>Atlasiet Turpināt, lai to atvērtu kā administrators. Jums tiks prasīta parole.</translation>
         </message>
         <message>
             <source>Continue</source>
-            <translation type="unfinished">Turpināt</translation>
+            <translation>Turpināt</translation>
         </message>
     </context>
     <context>
@@ -371,34 +394,6 @@
         <message>
             <source>Network sharing did not change. Your account may need to be allowed to share folders (the sambashare group).</source>
             <translation>Tīkla koplietošana nemainījās. Iespējams, jūsu kontam jāatļauj koplietot mapes (grupa sambashare).</translation>
-        </message>
-        <message>
-            <source>%1, changed %2</source>
-            <translation>%1, mainīts %2</translation>
-        </message>
-        <message>
-            <source>Restore this version?</source>
-            <translation>Vai atjaunot šo versiju?</translation>
-        </message>
-        <message>
-            <source>%1 will be replaced with the earlier copy. You cannot undo this.</source>
-            <translation>%1 tiks aizstāts ar agrāko kopiju. Šo nevar atsaukt.</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>Atjaunot</translation>
-        </message>
-        <message>
-            <source>restore this</source>
-            <translation>atjaunot šo</translation>
-        </message>
-        <message>
-            <source>Copy made: %1</source>
-            <translation>Kopija izveidota: %1</translation>
-        </message>
-        <message>
-            <source>copy this</source>
-            <translation>kopēt šo</translation>
         </message>
         <message>
             <source>A name cannot contain /. Try a different name.</source>
@@ -756,6 +751,42 @@
             <source>Open in safe box</source>
             <translation>Atvērt drošajā kastē</translation>
         </message>
+        <message>
+            <source>PC nearby…</source>
+            <translation>Tuvumā esošs dators…</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the device is connected with Send files on.</source>
+            <translation>Faili netika nosūtīti. Pārbaudiet, vai ierīce ir savienota un tajā ir ieslēgta failu sūtīšana.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Only files on this PC can be sent.</source>
+            <translation>Daži faili netika nosūtīti. Var sūtīt tikai šajā datorā esošus failus.</translation>
+        </message>
+        <message>
+            <source>Redo move</source>
+            <translation>Atkārtot pārvietošanu</translation>
+        </message>
+        <message>
+            <source>Redo copy</source>
+            <translation>Atkārtot kopēšanu</translation>
+        </message>
+        <message>
+            <source>Redo rename</source>
+            <translation>Atkārtot pārdēvēšanu</translation>
+        </message>
+        <message>
+            <source>Redo delete</source>
+            <translation>Atkārtot dzēšanu</translation>
+        </message>
+        <message>
+            <source>Redo new folder</source>
+            <translation>Atkārtot jaunas mapes izveidi</translation>
+        </message>
+        <message>
+            <source>Redo</source>
+            <translation>Atkārtot</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1079,6 +1110,130 @@
             <source>Disconnect</source>
             <translation>Atvienot</translation>
         </message>
+        <message>
+            <source>Saved versions of %1</source>
+            <translation>Saglabātās versijas: %1</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Tagad</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>Atjaunot kā kopiju</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>Atjaunot</translation>
+        </message>
+        <message>
+            <source>Looking on the backup drive…</source>
+            <translation>Meklē dublēšanas diskā…</translation>
+        </message>
+        <message>
+            <source>No earlier versions yet.</source>
+            <translation>Agrāku versiju vēl nav.</translation>
+        </message>
+        <message>
+            <source>Item check boxes</source>
+            <translation>Vienumu izvēles rūtiņas</translation>
+        </message>
+        <message>
+            <source>Group by</source>
+            <translation>Grupēt pēc</translation>
+        </message>
+        <message>
+            <source>(None)</source>
+            <translation>(Nav)</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Nosaukums</translation>
+        </message>
+        <message>
+            <source>Date modified</source>
+            <translation>Modificēšanas datums</translation>
+        </message>
+        <message>
+            <source>Type</source>
+            <translation>Tips</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>Lielums</translation>
+        </message>
+        <message>
+            <source>Apply to all folders</source>
+            <translation>Lietot visām mapēm</translation>
+        </message>
+        <message>
+            <source>Reset all folders</source>
+            <translation>Atiestatīt visas mapes</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>Konfidencialitāte</translation>
+        </message>
+        <message>
+            <source>Show recently used files</source>
+            <translation>Rādīt nesen izmantotos failus</translation>
+        </message>
+        <message>
+            <source>Show frequently used folders</source>
+            <translation>Rādīt bieži izmantotās mapes</translation>
+        </message>
+        <message>
+            <source>Clear Files history</source>
+            <translation>Notīrīt Failu vēsturi</translation>
+        </message>
+        <message>
+            <source>Mount</source>
+            <translation>Montēt</translation>
+        </message>
+        <message>
+            <source>Remove from Favourites</source>
+            <translation>Noņemt no izlases</translation>
+        </message>
+        <message>
+            <source>Add to Favourites</source>
+            <translation>Pievienot izlasei</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Atpakaļtīšana</translation>
+        </message>
+        <message>
+            <source>Open file location</source>
+            <translation>Atvērt faila atrašanās vietu</translation>
+        </message>
+        <message>
+            <source>Remove from list</source>
+            <translation>Noņemt no saraksta</translation>
+        </message>
+        <message>
+            <source>Unpin from Quick access</source>
+            <translation>Atspraust no ātrās piekļuves</translation>
+        </message>
+        <message>
+            <source>Pin to Quick access</source>
+            <translation>Piespraust ātrajai piekļuvei</translation>
+        </message>
+        <message>
+            <source>Remove from Quick access</source>
+            <translation>Noņemt no ātrās piekļuves</translation>
+        </message>
+        <message>
+            <source>Clear Files history?</source>
+            <translation>Vai notīrīt Failu vēsturi?</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
+            <translation>Mājas mape aizmirsīs nesen atvērtos failus un visbiežāk atvērtās mapes. Tiks notīrīti arī Sākuma ieteiktie faili. Jūsu faili un izlase paliek nemainīti.</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Notīrīt</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>
@@ -1220,15 +1375,115 @@
         </message>
         <message>
             <source>Administrator</source>
-            <translation type="unfinished" />
+            <translation>Administrators</translation>
         </message>
         <message>
             <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation type="unfinished" />
+            <translation>Jūs atvērāt šo mapi kā administrators. Viss, ko šeit maināt, maina pašu Wild OS, tāpēc esiet uzmanīgi.</translation>
         </message>
         <message>
             <source>Network drive</source>
             <translation>Tīkla disks</translation>
+        </message>
+        <message>
+            <source>Date created</source>
+            <translation>Izveides datums</translation>
+        </message>
+        <message>
+            <source>Dimensions</source>
+            <translation>Izmēri</translation>
+        </message>
+        <message>
+            <source>Length</source>
+            <translation>Ilgums</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>Autori</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Šodien</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Vakar</translation>
+        </message>
+        <message>
+            <source>Earlier this week</source>
+            <translation>Agrāk šonedēļ</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>Pagājušajā nedēļā</translation>
+        </message>
+        <message>
+            <source>Earlier this month</source>
+            <translation>Agrāk šomēnes</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>Pagājušajā mēnesī</translation>
+        </message>
+        <message>
+            <source>Earlier this year</source>
+            <translation>Agrāk šogad</translation>
+        </message>
+        <message>
+            <source>A long time ago</source>
+            <translation>Sen</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>Tukšs</translation>
+        </message>
+        <message>
+            <source>Tiny (under 16 KB)</source>
+            <translation>Sīks (līdz 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>Mazs (16 KB līdz 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>Vidējs (1 līdz 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>Liels (128 MB līdz 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>Ļoti liels (1 līdz 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>Milzīgs (virs 4 GB)</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Cits</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Datums</translation>
+        </message>
+        <message>
+            <source>File location</source>
+            <translation>Faila atrašanās vieta</translation>
+        </message>
+        <message>
+            <source>Folders</source>
+            <translation>Mapes</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>Izlase</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Nesenie</translation>
         </message>
     </context>
     <context>
@@ -1471,10 +1726,28 @@
         </message>
     </context>
     <context>
+        <name>GroupHeader</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+    </context>
+    <context>
         <name>ImageProviders</name>
         <message>
             <source>No preview</source>
             <translation>Nav priekšskatījuma</translation>
+        </message>
+    </context>
+    <context>
+        <name>ItemCheck</name>
+        <message>
+            <source>Select %1</source>
+            <translation>Atlasīt %1</translation>
         </message>
     </context>
     <context>
@@ -1541,6 +1814,21 @@
         </message>
     </context>
     <context>
+        <name>LinkedDevices</name>
+        <message>
+            <source>Phone</source>
+            <translation>Tālrunis</translation>
+        </message>
+        <message>
+            <source>PC</source>
+            <translation>Dators</translation>
+        </message>
+        <message>
+            <source>%1 (not connected)</source>
+            <translation>%1 (nav savienots)</translation>
+        </message>
+    </context>
+    <context>
         <name>MapDriveDialog</name>
         <message>
             <source>Map network drive</source>
@@ -1596,6 +1884,29 @@
         <message>
             <source>Search</source>
             <translation>Meklēt</translation>
+        </message>
+    </context>
+    <context>
+        <name>NearbyDialog</name>
+        <message>
+            <source>Send to a PC nearby</source>
+            <translation>Sūtīt uz tuvumā esošu datoru</translation>
+        </message>
+        <message>
+            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>Wild OS datori šajā tīklā, kas nav saistīti ar šo datoru. Otrs dators pajautā, pirms kaut kas tiek saņemts.</translation>
+        </message>
+        <message>
+            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
+            <translation>Meklē tuvumā esošus datorus. Tiem vajag Wild OS, un abos šim tīklam jābūt atzīmētam kā Mājas.</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Sūtīt</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atcelt</translation>
         </message>
     </context>
     <context>
@@ -1661,7 +1972,7 @@
         </message>
         <message>
             <source>Phone</source>
-            <translation type="unfinished" />
+            <translation>Tālrunis</translation>
         </message>
     </context>
     <context>
@@ -1723,10 +2034,6 @@
         <message>
             <source>Details</source>
             <translation>Informācija</translation>
-        </message>
-        <message>
-            <source>Previous versions</source>
-            <translation>Iepriekšējās versijas</translation>
         </message>
         <message>
             <source>Name</source>
@@ -1873,40 +2180,27 @@
             <translation>Šajā failā nav citas informācijas, piemēram, autora vai kameras.</translation>
         </message>
         <message>
-            <source>Earlier copies kept by the drive's snapshots, newest first.</source>
-            <translation>Agrākās kopijas, ko glabā diska momentuzņēmumi, jaunākās pirmās.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Atvērt</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>Atjaunot</translation>
-        </message>
-        <message>
-            <source>No previous versions</source>
-            <translation>Nav iepriekšējo versiju</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this folder. Make a copy now to keep one by hand.</source>
-            <translation>Šis disks neglabā momentuzņēmumus, tāpēc šai mapei nav agrāku kopiju. Izveido kopiju tagad, lai to saglabātu pašrocīgi.</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this file. Make a copy now to keep one by hand.</source>
-            <translation>Šis disks neglabā momentuzņēmumus, tāpēc šim failam nav agrāku kopiju. Izveido kopiju tagad, lai to saglabātu pašrocīgi.</translation>
-        </message>
-        <message>
-            <source>Make a copy now</source>
-            <translation>Izveidot kopiju tagad</translation>
-        </message>
-        <message>
             <source>Cancel</source>
             <translation>Atcelt</translation>
         </message>
         <message>
             <source>OK</source>
             <translation>Labi</translation>
+        </message>
+    </context>
+    <context>
+        <name>QuickAccess</name>
+        <message>
+            <source>Quick access</source>
+            <translation>Ātrā piekļuve</translation>
+        </message>
+        <message>
+            <source>Files you open will show here, and files you add to Favourites from their menu.</source>
+            <translation>Šeit parādīsies faili, ko atverat, un faili, ko pievienojat izlasei no to izvēlnes.</translation>
+        </message>
+        <message>
+            <source>Files you add to Favourites from their menu will show here.</source>
+            <translation>Šeit parādīsies faili, ko pievienojat izlasei no to izvēlnes.</translation>
         </message>
     </context>
     <context>
@@ -1996,6 +2290,209 @@
         <message>
             <source>New name</source>
             <translation>Jaunais nosaukums</translation>
+        </message>
+    </context>
+    <context>
+        <name>Rewind</name>
+        <message>
+            <source>Plug in your backup drive to go back this far.</source>
+            <translation>Pievienojiet dublēšanas disku, lai atgrieztos tik tālu.</translation>
+        </message>
+        <message>
+            <source>Open Backup and type its password to go back this far.</source>
+            <translation>Atveriet Dublēšanu un ievadiet tās paroli, lai atgrieztos tik tālu.</translation>
+        </message>
+        <message>
+            <source>The backup drive is busy. Try again in a few minutes.</source>
+            <translation>Dublēšanas disks ir aizņemts. Mēģiniet vēlreiz pēc dažām minūtēm.</translation>
+        </message>
+        <message>
+            <source>The backup drive couldn't be read.</source>
+            <translation>Dublēšanas disku neizdevās nolasīt.</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Tagad</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minute(s) ago</source>
+            <translation>
+                <numerusform>pirms %n minūtēm</numerusform>
+                <numerusform>pirms %n minūtes</numerusform>
+                <numerusform>pirms %n minūtēm</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n hour(s) ago</source>
+            <translation>
+                <numerusform>pirms %n stundām</numerusform>
+                <numerusform>pirms %n stundas</numerusform>
+                <numerusform>pirms %n stundām</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Vakar</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n day(s) ago</source>
+            <translation>
+                <numerusform>pirms %n dienām</numerusform>
+                <numerusform>pirms %n dienas</numerusform>
+                <numerusform>pirms %n dienām</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n week(s) ago</source>
+            <translation>
+                <numerusform>pirms %n nedēļām</numerusform>
+                <numerusform>pirms %n nedēļas</numerusform>
+                <numerusform>pirms %n nedēļām</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n month(s) ago</source>
+            <translation>
+                <numerusform>pirms %n mēnešiem</numerusform>
+                <numerusform>pirms %n mēneša</numerusform>
+                <numerusform>pirms %n mēnešiem</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n year(s) ago</source>
+            <translation>
+                <numerusform>pirms %n gadiem</numerusform>
+                <numerusform>pirms %n gada</numerusform>
+                <numerusform>pirms %n gadiem</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Your backup drive keeps one each day.</source>
+            <translation>Jūsu dublēšanas disks glabā vienu katru dienu.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one every 15 minutes that a file has changed.</source>
+            <translation>Atpakaļtīšana saglabā vienu ik pēc 15 minūtēm, ja fails ir mainījies.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each day that a file has changed.</source>
+            <translation>Atpakaļtīšana saglabā vienu katru dienu, kad fails ir mainījies.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each hour that a file has changed.</source>
+            <translation>Atpakaļtīšana saglabā vienu katru stundu, kad fails ir mainījies.</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Backup isn't installed.</source>
+            <translation>Dublēšana nav instalēta.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be opened.</source>
+            <translation>Šo versiju neizdevās atvērt.</translation>
+        </message>
+        <message>
+            <source>The copy couldn't be made.</source>
+            <translation>Kopiju neizdevās izveidot.</translation>
+        </message>
+        <message>
+            <source>Copy made: %1</source>
+            <translation>Kopija izveidota: %1</translation>
+        </message>
+        <message>
+            <source>Today's version couldn't be kept, so nothing was put back.</source>
+            <translation>Šodienas versiju neizdevās saglabāt, tāpēc nekas netika atjaunots.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be put back.</source>
+            <translation>Šo versiju neizdevās atjaunot.</translation>
+        </message>
+        <message>
+            <source>%1 is back to how it was %2.</source>
+            <translation>%1 ir atjaunots tāds, kāds tas bija %2.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindBar</name>
+        <message>
+            <source>This is the folder as it is now. Nothing here can be changed while Rewind is open.</source>
+            <translation>Šī ir mape tāda, kāda tā ir tagad. Kamēr atvērta Atpakaļtīšana, šeit neko nevar mainīt.</translation>
+        </message>
+        <message>
+            <source>This is how the folder was. Nothing here can be changed.</source>
+            <translation>Šī ir mape tāda, kāda tā bija. Šeit neko nevar mainīt.</translation>
+        </message>
+        <message>
+            <source>Back to now</source>
+            <translation>Atpakaļ uz tagadni</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindDock</name>
+        <message>
+            <source>Drag the timeline back to see earlier versions.</source>
+            <translation>Velciet laika joslu atpakaļ, lai redzētu agrākas versijas.</translation>
+        </message>
+        <message>
+            <source>Pick a file to put it back.</source>
+            <translation>Izvēlieties failu, lai to atjaunotu.</translation>
+        </message>
+        <message>
+            <source>%1 comes back to this folder.</source>
+            <translation>%1 atgriežas šajā mapē.</translation>
+        </message>
+        <message>
+            <source>%1 is the same now as it was then.</source>
+            <translation>%1 tagad ir tāds pats, kāds tas bija toreiz.</translation>
+        </message>
+        <message>
+            <source>%1 can come back as a copy from %2.</source>
+            <translation>%1 var atgriezties kā kopija no %2.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version is kept in Rewind.</source>
+            <translation>%1 tiek atjaunots tāds, kāds tas bija %2. Šodienas versija tiek saglabāta Atpakaļtīšanā.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version goes to the Recycle Bin.</source>
+            <translation>%1 tiek atjaunots tāds, kāds tas bija %2. Šodienas versija tiek pārvietota uz atkritni.</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>Laika josla</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>Atjaunot kā kopiju</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>Atjaunot</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindFolder</name>
+        <message>
+            <source>This folder wasn't in that backup.</source>
+            <translation>Šīs mapes tajā dublējumā nebija.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindView</name>
+        <message>
+            <source>Deleted since</source>
+            <translation>Izdzēsts kopš tā laika</translation>
+        </message>
+        <message>
+            <source>Different from now</source>
+            <translation>Atšķiras no pašreizējā</translation>
+        </message>
+        <message>
+            <source>This folder was empty then.</source>
+            <translation>Šī mape toreiz bija tukša.</translation>
         </message>
     </context>
     <context>

@@ -17,6 +17,29 @@
         </message>
     </context>
     <context>
+        <name>HiveSaver</name>
+        <message>
+            <source>CPU</source>
+            <translation>CPU</translation>
+        </message>
+        <message>
+            <source>GPU</source>
+            <translation>GPU</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>GPU %1°</source>
+            <translation>GPU %1°</translation>
+        </message>
+        <message>
+            <source>LIQ %1°</source>
+            <translation>SKYST %1°</translation>
+        </message>
+    </context>
+    <context>
         <name>HotCorners</name>
         <message>
             <source>Keep awake on</source>
@@ -44,6 +67,42 @@
         <message>
             <source>Vietnamese (VNI)</source>
             <translation>Vietnamiečių (VNI)</translation>
+        </message>
+        <message>
+            <source>Chinese (Simplified, Pinyin)</source>
+            <translation>Kinų (supaprastinta, pinyin)</translation>
+        </message>
+        <message>
+            <source>Chinese (Traditional, Zhuyin)</source>
+            <translation>Kinų (tradicinė, zhuyin)</translation>
+        </message>
+        <message>
+            <source>Japanese</source>
+            <translation>Japonų</translation>
+        </message>
+        <message>
+            <source>Korean</source>
+            <translation>Korėjiečių</translation>
+        </message>
+        <message>
+            <source>Bangla (Avro Phonetic)</source>
+            <translation>Bengalų (Avro fonetinė)</translation>
+        </message>
+        <message>
+            <source>Hindi (phonetic)</source>
+            <translation>Hindi (fonetinė)</translation>
+        </message>
+        <message>
+            <source>Marathi (phonetic)</source>
+            <translation>Maratų (fonetinė)</translation>
+        </message>
+        <message>
+            <source>Tamil (phonetic)</source>
+            <translation>Tamilų (fonetinė)</translation>
+        </message>
+        <message>
+            <source>Telugu (phonetic)</source>
+            <translation>Telugų (fonetinė)</translation>
         </message>
     </context>
     <context>
@@ -91,6 +150,81 @@
         <message>
             <source>Step out</source>
             <translation>Išeiti</translation>
+        </message>
+    </context>
+    <context>
+        <name>Savers</name>
+        <message>
+            <source>Wallpapers</source>
+            <translation>Darbalaukio fonai</translation>
+        </message>
+        <message>
+            <source>A slow drift across the wallpapers that come with Wild OS, each one fading into the next.</source>
+            <translation>Lėtas slinkimas per su Wild OS pateikiamus darbalaukio fonus, kai kiekvienas pamažu pereina į kitą.</translation>
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation>Wild OS</translation>
+        </message>
+        <message>
+            <source>The W in glass, standing on a grid that runs to the horizon. Points of light lap its outline, and every so often the whole mark lights up.</source>
+            <translation>Stiklinė W raidė ant tinklelio, nusidriekiančio iki horizonto. Šviesos taškai bėga jos kontūru, o retkarčiais užsidega visas ženklas.</translation>
+        </message>
+        <message>
+            <source>Aurora</source>
+            <translation>Pašvaistė</translation>
+        </message>
+        <message>
+            <source>Soft colour that moves like light through fog.</source>
+            <translation>Švelni spalva, judanti tarsi šviesa per rūką.</translation>
+        </message>
+        <message>
+            <source>Mist</source>
+            <translation>Migla</translation>
+        </message>
+        <message>
+            <source>Pale colour drifting on a near-white screen, for rooms and themes where a black screen looks wrong.</source>
+            <translation>Blyški spalva, plaukianti beveik baltame ekrane, kambariams ir temoms, kuriose juodas ekranas atrodo netinkamai.</translation>
+        </message>
+        <message>
+            <source>Matrix</source>
+            <translation>Matrica</translation>
+        </message>
+        <message>
+            <source>Falling green code.</source>
+            <translation>Krintantis žalias kodas.</translation>
+        </message>
+        <message>
+            <source>Hive</source>
+            <translation>Avilys</translation>
+        </message>
+        <message>
+            <source>A honeycomb of moving colour with the PC's temperatures in the middle, as on Cooler's Hive face.</source>
+            <translation>Judančių spalvų korys su kompiuterio temperatūromis viduryje, kaip Cooler vaizde Avilys.</translation>
+        </message>
+        <message>
+            <source>Warp</source>
+            <translation>Šuolis</translation>
+        </message>
+        <message>
+            <source>Beams of light flying out from a dark centre, as on the Overclock theme's Warp wallpaper.</source>
+            <translation>Šviesos spinduliai, skriejantys iš tamsaus centro, kaip temos Overclock darbalaukio fone Šuolis.</translation>
+        </message>
+        <message>
+            <source>Your pictures</source>
+            <translation>Jūsų paveikslėliai</translation>
+        </message>
+        <message>
+            <source>The same slow drift as Wallpapers, through a folder of your own pictures.</source>
+            <translation>Toks pat lėtas slinkimas kaip Darbalaukio fonuose, tik per jūsų pačių paveikslėlių aplanką.</translation>
+        </message>
+        <message>
+            <source>Blank</source>
+            <translation>Tuščia</translation>
+        </message>
+        <message>
+            <source>A black screen.</source>
+            <translation>Juodas ekranas.</translation>
         </message>
     </context>
     <context>

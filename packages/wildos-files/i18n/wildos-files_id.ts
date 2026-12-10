@@ -98,6 +98,10 @@
             <source>Details</source>
             <translation>Detail</translation>
         </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Kilas Balik</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -171,6 +175,13 @@
         <message>
             <source>Created</source>
             <translation>Dibuat</translation>
+        </message>
+    </context>
+    <context>
+        <name>DetailsView</name>
+        <message>
+            <source>Select all</source>
+            <translation>Pilih semua</translation>
         </message>
     </context>
     <context>
@@ -278,6 +289,18 @@
             <source>Type the address as \\computer\folder, such as \\nas\Media</source>
             <translation>Ketik alamat sebagai \\computer\folder, misalnya \\nas\Media</translation>
         </message>
+        <message>
+            <source>Disc image</source>
+            <translation>Image disk</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. Check that you can read it, then try again.</source>
+            <translation>Image disk ini tidak dapat dibuka. Pastikan Anda dapat membacanya, lalu coba lagi.</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
+            <translation>Image disk ini tidak dapat dibuka. Mungkin rusak, atau bukan jenis image disk yang dapat dibaca Wild OS.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -307,11 +330,11 @@
         </message>
         <message>
             <source>Select Continue to open it as an administrator. You will be asked for your password.</source>
-            <translation type="unfinished" />
+            <translation>Pilih Lanjutkan untuk membukanya sebagai administrator. Anda akan dimintai kata sandi.</translation>
         </message>
         <message>
             <source>Continue</source>
-            <translation type="unfinished">Lanjutkan</translation>
+            <translation>Lanjutkan</translation>
         </message>
     </context>
     <context>
@@ -371,34 +394,6 @@
         <message>
             <source>Network sharing did not change. Your account may need to be allowed to share folders (the sambashare group).</source>
             <translation>Berbagi jaringan tidak berubah. Akun Anda mungkin perlu diizinkan untuk berbagi folder (grup sambashare).</translation>
-        </message>
-        <message>
-            <source>%1, changed %2</source>
-            <translation>%1, diubah %2</translation>
-        </message>
-        <message>
-            <source>Restore this version?</source>
-            <translation>Pulihkan versi ini?</translation>
-        </message>
-        <message>
-            <source>%1 will be replaced with the earlier copy. You cannot undo this.</source>
-            <translation>%1 akan diganti dengan salinan sebelumnya. Tindakan ini tidak dapat diurungkan.</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>Pulihkan</translation>
-        </message>
-        <message>
-            <source>restore this</source>
-            <translation>memulihkan ini</translation>
-        </message>
-        <message>
-            <source>Copy made: %1</source>
-            <translation>Salinan dibuat: %1</translation>
-        </message>
-        <message>
-            <source>copy this</source>
-            <translation>menyalin ini</translation>
         </message>
         <message>
             <source>A name cannot contain /. Try a different name.</source>
@@ -756,6 +751,42 @@
             <source>Open in safe box</source>
             <translation>Buka di kotak aman</translation>
         </message>
+        <message>
+            <source>PC nearby…</source>
+            <translation>PC di sekitar…</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the device is connected with Send files on.</source>
+            <translation>Berkas tidak terkirim. Pastikan perangkat tersambung dengan Kirim berkas aktif.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Only files on this PC can be sent.</source>
+            <translation>Sebagian berkas tidak terkirim. Hanya berkas di PC ini yang dapat dikirim.</translation>
+        </message>
+        <message>
+            <source>Redo move</source>
+            <translation>Ulangi pemindahan</translation>
+        </message>
+        <message>
+            <source>Redo copy</source>
+            <translation>Ulangi penyalinan</translation>
+        </message>
+        <message>
+            <source>Redo rename</source>
+            <translation>Ulangi penggantian nama</translation>
+        </message>
+        <message>
+            <source>Redo delete</source>
+            <translation>Ulangi penghapusan</translation>
+        </message>
+        <message>
+            <source>Redo new folder</source>
+            <translation>Ulangi folder baru</translation>
+        </message>
+        <message>
+            <source>Redo</source>
+            <translation>Ulangi</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1079,6 +1110,130 @@
             <source>Disconnect</source>
             <translation>Putuskan sambungan</translation>
         </message>
+        <message>
+            <source>Saved versions of %1</source>
+            <translation>Versi tersimpan dari %1</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Sekarang</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>Kembalikan sebagai salinan</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>Kembalikan</translation>
+        </message>
+        <message>
+            <source>Looking on the backup drive…</source>
+            <translation>Mencari di drive cadangan…</translation>
+        </message>
+        <message>
+            <source>No earlier versions yet.</source>
+            <translation>Belum ada versi sebelumnya.</translation>
+        </message>
+        <message>
+            <source>Item check boxes</source>
+            <translation>Kotak centang item</translation>
+        </message>
+        <message>
+            <source>Group by</source>
+            <translation>Kelompokkan menurut</translation>
+        </message>
+        <message>
+            <source>(None)</source>
+            <translation>(Tidak ada)</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Nama</translation>
+        </message>
+        <message>
+            <source>Date modified</source>
+            <translation>Tanggal diubah</translation>
+        </message>
+        <message>
+            <source>Type</source>
+            <translation>Jenis</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>Ukuran</translation>
+        </message>
+        <message>
+            <source>Apply to all folders</source>
+            <translation>Terapkan ke semua folder</translation>
+        </message>
+        <message>
+            <source>Reset all folders</source>
+            <translation>Atur ulang semua folder</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>Privasi</translation>
+        </message>
+        <message>
+            <source>Show recently used files</source>
+            <translation>Tampilkan berkas yang baru digunakan</translation>
+        </message>
+        <message>
+            <source>Show frequently used folders</source>
+            <translation>Tampilkan folder yang sering digunakan</translation>
+        </message>
+        <message>
+            <source>Clear Files history</source>
+            <translation>Hapus riwayat Berkas</translation>
+        </message>
+        <message>
+            <source>Mount</source>
+            <translation>Pasang</translation>
+        </message>
+        <message>
+            <source>Remove from Favourites</source>
+            <translation>Hapus dari Favorit</translation>
+        </message>
+        <message>
+            <source>Add to Favourites</source>
+            <translation>Tambahkan ke Favorit</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Kilas Balik</translation>
+        </message>
+        <message>
+            <source>Open file location</source>
+            <translation>Buka lokasi berkas</translation>
+        </message>
+        <message>
+            <source>Remove from list</source>
+            <translation>Hapus dari daftar</translation>
+        </message>
+        <message>
+            <source>Unpin from Quick access</source>
+            <translation>Lepas sematan dari Akses cepat</translation>
+        </message>
+        <message>
+            <source>Pin to Quick access</source>
+            <translation>Sematkan ke Akses cepat</translation>
+        </message>
+        <message>
+            <source>Remove from Quick access</source>
+            <translation>Hapus dari Akses cepat</translation>
+        </message>
+        <message>
+            <source>Clear Files history?</source>
+            <translation>Hapus riwayat Berkas?</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
+            <translation>Beranda akan melupakan berkas yang baru Anda buka dan folder yang paling sering Anda buka. Berkas yang direkomendasikan di Mulai juga dihapus. Berkas dan favorit Anda tetap seperti semula.</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Hapus</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>
@@ -1220,15 +1375,115 @@
         </message>
         <message>
             <source>Administrator</source>
-            <translation type="unfinished" />
+            <translation>Administrator</translation>
         </message>
         <message>
             <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation type="unfinished" />
+            <translation>Anda membuka folder ini sebagai administrator. Apa pun yang Anda ubah di sini akan mengubah Wild OS itu sendiri, jadi berhati-hatilah.</translation>
         </message>
         <message>
             <source>Network drive</source>
             <translation>Drive jaringan</translation>
+        </message>
+        <message>
+            <source>Date created</source>
+            <translation>Tanggal dibuat</translation>
+        </message>
+        <message>
+            <source>Dimensions</source>
+            <translation>Dimensi</translation>
+        </message>
+        <message>
+            <source>Length</source>
+            <translation>Durasi</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>Penulis</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Hari ini</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Kemarin</translation>
+        </message>
+        <message>
+            <source>Earlier this week</source>
+            <translation>Awal minggu ini</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>Minggu lalu</translation>
+        </message>
+        <message>
+            <source>Earlier this month</source>
+            <translation>Awal bulan ini</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>Bulan lalu</translation>
+        </message>
+        <message>
+            <source>Earlier this year</source>
+            <translation>Awal tahun ini</translation>
+        </message>
+        <message>
+            <source>A long time ago</source>
+            <translation>Sudah lama sekali</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>Kosong</translation>
+        </message>
+        <message>
+            <source>Tiny (under 16 KB)</source>
+            <translation>Sangat kecil (di bawah 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>Kecil (16 KB hingga 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>Sedang (1 hingga 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>Besar (128 MB hingga 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>Sangat besar (1 hingga 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>Raksasa (lebih dari 4 GB)</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Lainnya</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Tanggal</translation>
+        </message>
+        <message>
+            <source>File location</source>
+            <translation>Lokasi berkas</translation>
+        </message>
+        <message>
+            <source>Folders</source>
+            <translation>Folder</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>Favorit</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Terbaru</translation>
         </message>
     </context>
     <context>
@@ -1471,10 +1726,28 @@
         </message>
     </context>
     <context>
+        <name>GroupHeader</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+    </context>
+    <context>
         <name>ImageProviders</name>
         <message>
             <source>No preview</source>
             <translation>Tidak ada pratinjau</translation>
+        </message>
+    </context>
+    <context>
+        <name>ItemCheck</name>
+        <message>
+            <source>Select %1</source>
+            <translation>Pilih %1</translation>
         </message>
     </context>
     <context>
@@ -1535,6 +1808,21 @@
         </message>
     </context>
     <context>
+        <name>LinkedDevices</name>
+        <message>
+            <source>Phone</source>
+            <translation>Ponsel</translation>
+        </message>
+        <message>
+            <source>PC</source>
+            <translation>PC</translation>
+        </message>
+        <message>
+            <source>%1 (not connected)</source>
+            <translation>%1 (tidak tersambung)</translation>
+        </message>
+    </context>
+    <context>
         <name>MapDriveDialog</name>
         <message>
             <source>Map network drive</source>
@@ -1590,6 +1878,29 @@
         <message>
             <source>Search</source>
             <translation>Pencarian</translation>
+        </message>
+    </context>
+    <context>
+        <name>NearbyDialog</name>
+        <message>
+            <source>Send to a PC nearby</source>
+            <translation>Kirim ke PC di sekitar</translation>
+        </message>
+        <message>
+            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>PC Wild OS di jaringan ini yang tidak tertaut ke PC ini. PC lain akan bertanya sebelum ada yang masuk.</translation>
+        </message>
+        <message>
+            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
+            <translation>Mencari PC di sekitar. PC tersebut memerlukan Wild OS, dan jaringan ini ditandai Rumah di keduanya.</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Kirim</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Batal</translation>
         </message>
     </context>
     <context>
@@ -1655,7 +1966,7 @@
         </message>
         <message>
             <source>Phone</source>
-            <translation type="unfinished" />
+            <translation>Ponsel</translation>
         </message>
     </context>
     <context>
@@ -1717,10 +2028,6 @@
         <message>
             <source>Details</source>
             <translation>Detail</translation>
-        </message>
-        <message>
-            <source>Previous versions</source>
-            <translation>Versi sebelumnya</translation>
         </message>
         <message>
             <source>Name</source>
@@ -1867,40 +2174,27 @@
             <translation>Berkas ini tidak membawa detail lain, seperti pembuat atau kamera.</translation>
         </message>
         <message>
-            <source>Earlier copies kept by the drive's snapshots, newest first.</source>
-            <translation>Salinan sebelumnya yang disimpan oleh snapshot drive, yang terbaru lebih dulu.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Buka</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>Pulihkan</translation>
-        </message>
-        <message>
-            <source>No previous versions</source>
-            <translation>Tidak ada versi sebelumnya</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this folder. Make a copy now to keep one by hand.</source>
-            <translation>Drive ini tidak menyimpan snapshot, sehingga tidak ada salinan folder ini sebelumnya. Buat salinan sekarang untuk menyimpannya secara manual.</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this file. Make a copy now to keep one by hand.</source>
-            <translation>Drive ini tidak menyimpan snapshot, sehingga tidak ada salinan berkas ini sebelumnya. Buat salinan sekarang untuk menyimpannya secara manual.</translation>
-        </message>
-        <message>
-            <source>Make a copy now</source>
-            <translation>Buat salinan sekarang</translation>
-        </message>
-        <message>
             <source>Cancel</source>
             <translation>Batal</translation>
         </message>
         <message>
             <source>OK</source>
             <translation>OK</translation>
+        </message>
+    </context>
+    <context>
+        <name>QuickAccess</name>
+        <message>
+            <source>Quick access</source>
+            <translation>Akses cepat</translation>
+        </message>
+        <message>
+            <source>Files you open will show here, and files you add to Favourites from their menu.</source>
+            <translation>Berkas yang Anda buka akan muncul di sini, juga berkas yang Anda tambahkan ke Favorit dari menunya.</translation>
+        </message>
+        <message>
+            <source>Files you add to Favourites from their menu will show here.</source>
+            <translation>Berkas yang Anda tambahkan ke Favorit dari menunya akan muncul di sini.</translation>
         </message>
     </context>
     <context>
@@ -1990,6 +2284,197 @@
         <message>
             <source>New name</source>
             <translation>Nama baru</translation>
+        </message>
+    </context>
+    <context>
+        <name>Rewind</name>
+        <message>
+            <source>Plug in your backup drive to go back this far.</source>
+            <translation>Colokkan drive cadangan Anda untuk kembali sejauh ini.</translation>
+        </message>
+        <message>
+            <source>Open Backup and type its password to go back this far.</source>
+            <translation>Buka Pencadangan dan ketik kata sandinya untuk kembali sejauh ini.</translation>
+        </message>
+        <message>
+            <source>The backup drive is busy. Try again in a few minutes.</source>
+            <translation>Drive cadangan sedang sibuk. Coba lagi dalam beberapa menit.</translation>
+        </message>
+        <message>
+            <source>The backup drive couldn't be read.</source>
+            <translation>Drive cadangan tidak dapat dibaca.</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Sekarang</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minute(s) ago</source>
+            <translation>
+                <numerusform>%n menit lalu</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n hour(s) ago</source>
+            <translation>
+                <numerusform>%n jam lalu</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Kemarin</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n day(s) ago</source>
+            <translation>
+                <numerusform>%n hari lalu</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n week(s) ago</source>
+            <translation>
+                <numerusform>%n minggu lalu</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n month(s) ago</source>
+            <translation>
+                <numerusform>%n bulan lalu</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n year(s) ago</source>
+            <translation>
+                <numerusform>%n tahun lalu</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Your backup drive keeps one each day.</source>
+            <translation>Drive cadangan Anda menyimpan satu setiap hari.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one every 15 minutes that a file has changed.</source>
+            <translation>Kilas Balik menyimpan satu setiap 15 menit saat berkas berubah.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each day that a file has changed.</source>
+            <translation>Kilas Balik menyimpan satu setiap hari saat berkas berubah.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each hour that a file has changed.</source>
+            <translation>Kilas Balik menyimpan satu setiap jam saat berkas berubah.</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Backup isn't installed.</source>
+            <translation>Pencadangan belum terinstal.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be opened.</source>
+            <translation>Versi itu tidak dapat dibuka.</translation>
+        </message>
+        <message>
+            <source>The copy couldn't be made.</source>
+            <translation>Salinan tidak dapat dibuat.</translation>
+        </message>
+        <message>
+            <source>Copy made: %1</source>
+            <translation>Salinan dibuat: %1</translation>
+        </message>
+        <message>
+            <source>Today's version couldn't be kept, so nothing was put back.</source>
+            <translation>Versi hari ini tidak dapat disimpan, jadi tidak ada yang dikembalikan.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be put back.</source>
+            <translation>Versi itu tidak dapat dikembalikan.</translation>
+        </message>
+        <message>
+            <source>%1 is back to how it was %2.</source>
+            <translation>%1 kembali ke keadaannya %2.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindBar</name>
+        <message>
+            <source>This is the folder as it is now. Nothing here can be changed while Rewind is open.</source>
+            <translation>Ini folder seperti sekarang. Tidak ada yang dapat diubah di sini selama Kilas Balik terbuka.</translation>
+        </message>
+        <message>
+            <source>This is how the folder was. Nothing here can be changed.</source>
+            <translation>Beginilah folder ini dulu. Tidak ada yang dapat diubah di sini.</translation>
+        </message>
+        <message>
+            <source>Back to now</source>
+            <translation>Kembali ke sekarang</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindDock</name>
+        <message>
+            <source>Drag the timeline back to see earlier versions.</source>
+            <translation>Seret linimasa ke belakang untuk melihat versi sebelumnya.</translation>
+        </message>
+        <message>
+            <source>Pick a file to put it back.</source>
+            <translation>Pilih berkas untuk mengembalikannya.</translation>
+        </message>
+        <message>
+            <source>%1 comes back to this folder.</source>
+            <translation>%1 kembali ke folder ini.</translation>
+        </message>
+        <message>
+            <source>%1 is the same now as it was then.</source>
+            <translation>%1 sama sekarang seperti saat itu.</translation>
+        </message>
+        <message>
+            <source>%1 can come back as a copy from %2.</source>
+            <translation>%1 dapat kembali sebagai salinan dari %2.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version is kept in Rewind.</source>
+            <translation>%1 kembali ke keadaannya %2. Versi hari ini disimpan di Kilas Balik.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version goes to the Recycle Bin.</source>
+            <translation>%1 kembali ke keadaannya %2. Versi hari ini masuk ke Keranjang Sampah.</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>Linimasa</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>Kembalikan sebagai salinan</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>Kembalikan</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindFolder</name>
+        <message>
+            <source>This folder wasn't in that backup.</source>
+            <translation>Folder ini tidak ada di cadangan itu.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindView</name>
+        <message>
+            <source>Deleted since</source>
+            <translation>Dihapus sejak saat itu</translation>
+        </message>
+        <message>
+            <source>Different from now</source>
+            <translation>Berbeda dari sekarang</translation>
+        </message>
+        <message>
+            <source>This folder was empty then.</source>
+            <translation>Folder ini kosong saat itu.</translation>
         </message>
     </context>
     <context>

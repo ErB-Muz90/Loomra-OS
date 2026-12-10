@@ -98,6 +98,10 @@
             <source>Details</source>
             <translation>Λεπτομέρειες</translation>
         </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Αναδρομή</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -171,6 +175,13 @@
         <message>
             <source>Created</source>
             <translation>Δημιουργήθηκε</translation>
+        </message>
+    </context>
+    <context>
+        <name>DetailsView</name>
+        <message>
+            <source>Select all</source>
+            <translation>Επιλογή όλων</translation>
         </message>
     </context>
     <context>
@@ -278,6 +289,18 @@
             <source>Type the address as \\computer\folder, such as \\nas\Media</source>
             <translation>Πληκτρολογήστε τη διεύθυνση ως \\computer\folder, για παράδειγμα \\nas\Media</translation>
         </message>
+        <message>
+            <source>Disc image</source>
+            <translation>Εικόνα δίσκου</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. Check that you can read it, then try again.</source>
+            <translation>Δεν ήταν δυνατό το άνοιγμα αυτής της εικόνας δίσκου. Βεβαιωθείτε ότι έχετε δικαίωμα ανάγνωσής της και δοκιμάστε ξανά.</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
+            <translation>Δεν ήταν δυνατό το άνοιγμα αυτής της εικόνας δίσκου. Μπορεί να είναι κατεστραμμένη ή να μην είναι είδος εικόνας δίσκου που διαβάζει το Wild OS.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -307,11 +330,11 @@
         </message>
         <message>
             <source>Select Continue to open it as an administrator. You will be asked for your password.</source>
-            <translation type="unfinished" />
+            <translation>Επιλέξτε Συνέχεια για να το ανοίξετε ως διαχειριστής. Θα σας ζητηθεί ο κωδικός πρόσβασής σας.</translation>
         </message>
         <message>
             <source>Continue</source>
-            <translation type="unfinished">Συνέχεια</translation>
+            <translation>Συνέχεια</translation>
         </message>
     </context>
     <context>
@@ -371,34 +394,6 @@
         <message>
             <source>Network sharing did not change. Your account may need to be allowed to share folders (the sambashare group).</source>
             <translation>Η κοινή χρήση δικτύου δεν άλλαξε. Ο λογαριασμός σας ίσως χρειάζεται άδεια για κοινή χρήση φακέλων (η ομάδα sambashare).</translation>
-        </message>
-        <message>
-            <source>%1, changed %2</source>
-            <translation>%1, τροποποιήθηκε %2</translation>
-        </message>
-        <message>
-            <source>Restore this version?</source>
-            <translation>Να γίνει επαναφορά αυτής της έκδοσης;</translation>
-        </message>
-        <message>
-            <source>%1 will be replaced with the earlier copy. You cannot undo this.</source>
-            <translation>Το %1 θα αντικατασταθεί από το προηγούμενο αντίγραφο. Δεν μπορείτε να το αναιρέσετε.</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>Επαναφορά</translation>
-        </message>
-        <message>
-            <source>restore this</source>
-            <translation>επαναφορά αυτού</translation>
-        </message>
-        <message>
-            <source>Copy made: %1</source>
-            <translation>Δημιουργήθηκε αντίγραφο: %1</translation>
-        </message>
-        <message>
-            <source>copy this</source>
-            <translation>αντιγραφή αυτού</translation>
         </message>
         <message>
             <source>A name cannot contain /. Try a different name.</source>
@@ -756,6 +751,42 @@
             <source>Open in safe box</source>
             <translation>Άνοιγμα σε ασφαλές κουτί</translation>
         </message>
+        <message>
+            <source>PC nearby…</source>
+            <translation>Κοντινός υπολογιστής…</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the device is connected with Send files on.</source>
+            <translation>Τα αρχεία δεν στάλθηκαν. Βεβαιωθείτε ότι η συσκευή είναι συνδεδεμένη και έχει ενεργή την Αποστολή αρχείων.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Only files on this PC can be sent.</source>
+            <translation>Ορισμένα αρχεία δεν στάλθηκαν. Μπορούν να σταλούν μόνο αρχεία που βρίσκονται σε αυτόν τον υπολογιστή.</translation>
+        </message>
+        <message>
+            <source>Redo move</source>
+            <translation>Επανάληψη μετακίνησης</translation>
+        </message>
+        <message>
+            <source>Redo copy</source>
+            <translation>Επανάληψη αντιγραφής</translation>
+        </message>
+        <message>
+            <source>Redo rename</source>
+            <translation>Επανάληψη μετονομασίας</translation>
+        </message>
+        <message>
+            <source>Redo delete</source>
+            <translation>Επανάληψη διαγραφής</translation>
+        </message>
+        <message>
+            <source>Redo new folder</source>
+            <translation>Επανάληψη νέου φακέλου</translation>
+        </message>
+        <message>
+            <source>Redo</source>
+            <translation>Επανάληψη</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1079,6 +1110,130 @@
             <source>Disconnect</source>
             <translation>Αποσύνδεση</translation>
         </message>
+        <message>
+            <source>Saved versions of %1</source>
+            <translation>Αποθηκευμένες εκδόσεις του %1</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Τώρα</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>Επαναφορά ως αντίγραφο</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>Επαναφορά</translation>
+        </message>
+        <message>
+            <source>Looking on the backup drive…</source>
+            <translation>Αναζήτηση στη μονάδα αντιγράφων ασφαλείας…</translation>
+        </message>
+        <message>
+            <source>No earlier versions yet.</source>
+            <translation>Δεν υπάρχουν ακόμη παλαιότερες εκδόσεις.</translation>
+        </message>
+        <message>
+            <source>Item check boxes</source>
+            <translation>Πλαίσια ελέγχου στοιχείων</translation>
+        </message>
+        <message>
+            <source>Group by</source>
+            <translation>Ομαδοποίηση κατά</translation>
+        </message>
+        <message>
+            <source>(None)</source>
+            <translation>(Καμία)</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Όνομα</translation>
+        </message>
+        <message>
+            <source>Date modified</source>
+            <translation>Ημερομηνία τροποποίησης</translation>
+        </message>
+        <message>
+            <source>Type</source>
+            <translation>Τύπος</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>Μέγεθος</translation>
+        </message>
+        <message>
+            <source>Apply to all folders</source>
+            <translation>Εφαρμογή σε όλους τους φακέλους</translation>
+        </message>
+        <message>
+            <source>Reset all folders</source>
+            <translation>Επαναφορά όλων των φακέλων</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>Απόρρητο</translation>
+        </message>
+        <message>
+            <source>Show recently used files</source>
+            <translation>Εμφάνιση πρόσφατα χρησιμοποιημένων αρχείων</translation>
+        </message>
+        <message>
+            <source>Show frequently used folders</source>
+            <translation>Εμφάνιση συχνά χρησιμοποιούμενων φακέλων</translation>
+        </message>
+        <message>
+            <source>Clear Files history</source>
+            <translation>Απαλοιφή ιστορικού των Αρχείων</translation>
+        </message>
+        <message>
+            <source>Mount</source>
+            <translation>Προσάρτηση</translation>
+        </message>
+        <message>
+            <source>Remove from Favourites</source>
+            <translation>Κατάργηση από τα Αγαπημένα</translation>
+        </message>
+        <message>
+            <source>Add to Favourites</source>
+            <translation>Προσθήκη στα Αγαπημένα</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Αναδρομή</translation>
+        </message>
+        <message>
+            <source>Open file location</source>
+            <translation>Άνοιγμα θέσης αρχείου</translation>
+        </message>
+        <message>
+            <source>Remove from list</source>
+            <translation>Κατάργηση από τη λίστα</translation>
+        </message>
+        <message>
+            <source>Unpin from Quick access</source>
+            <translation>Ξεκαρφίτσωμα από τη Γρήγορη πρόσβαση</translation>
+        </message>
+        <message>
+            <source>Pin to Quick access</source>
+            <translation>Καρφίτσωμα στη Γρήγορη πρόσβαση</translation>
+        </message>
+        <message>
+            <source>Remove from Quick access</source>
+            <translation>Κατάργηση από τη Γρήγορη πρόσβαση</translation>
+        </message>
+        <message>
+            <source>Clear Files history?</source>
+            <translation>Απαλοιφή ιστορικού των Αρχείων;</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
+            <translation>Η Αρχική θα ξεχάσει τα αρχεία που ανοίξατε πρόσφατα και τους φακέλους που ανοίγετε πιο συχνά. Απαλείφονται επίσης τα προτεινόμενα αρχεία της Έναρξης. Τα αρχεία και τα αγαπημένα σας μένουν ως έχουν.</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Απαλοιφή</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>
@@ -1220,15 +1375,115 @@
         </message>
         <message>
             <source>Administrator</source>
-            <translation type="unfinished" />
+            <translation>Διαχειριστής</translation>
         </message>
         <message>
             <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation type="unfinished" />
+            <translation>Ανοίξατε αυτόν τον φάκελο ως διαχειριστής. Ό,τι αλλάζετε εδώ αλλάζει το ίδιο το Wild OS, γι' αυτό προσέξτε.</translation>
         </message>
         <message>
             <source>Network drive</source>
             <translation>Μονάδα δίσκου δικτύου</translation>
+        </message>
+        <message>
+            <source>Date created</source>
+            <translation>Ημερομηνία δημιουργίας</translation>
+        </message>
+        <message>
+            <source>Dimensions</source>
+            <translation>Διαστάσεις</translation>
+        </message>
+        <message>
+            <source>Length</source>
+            <translation>Διάρκεια</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>Συντάκτες</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Σήμερα</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Χθες</translation>
+        </message>
+        <message>
+            <source>Earlier this week</source>
+            <translation>Νωρίτερα αυτήν την εβδομάδα</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>Την περασμένη εβδομάδα</translation>
+        </message>
+        <message>
+            <source>Earlier this month</source>
+            <translation>Νωρίτερα αυτόν τον μήνα</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>Τον περασμένο μήνα</translation>
+        </message>
+        <message>
+            <source>Earlier this year</source>
+            <translation>Νωρίτερα φέτος</translation>
+        </message>
+        <message>
+            <source>A long time ago</source>
+            <translation>Πριν από πολύ καιρό</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>Κενό</translation>
+        </message>
+        <message>
+            <source>Tiny (under 16 KB)</source>
+            <translation>Μικροσκοπικό (κάτω από 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>Μικρό (16 KB έως 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>Μεσαίο (1 έως 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>Μεγάλο (128 MB έως 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>Πολύ μεγάλο (1 έως 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>Τεράστιο (πάνω από 4 GB)</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Άλλο</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Ημερομηνία</translation>
+        </message>
+        <message>
+            <source>File location</source>
+            <translation>Θέση αρχείου</translation>
+        </message>
+        <message>
+            <source>Folders</source>
+            <translation>Φάκελοι</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>Αγαπημένα</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Πρόσφατα</translation>
         </message>
     </context>
     <context>
@@ -1471,10 +1726,28 @@
         </message>
     </context>
     <context>
+        <name>GroupHeader</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+    </context>
+    <context>
         <name>ImageProviders</name>
         <message>
             <source>No preview</source>
             <translation>Χωρίς προεπισκόπηση</translation>
+        </message>
+    </context>
+    <context>
+        <name>ItemCheck</name>
+        <message>
+            <source>Select %1</source>
+            <translation>Επιλογή %1</translation>
         </message>
     </context>
     <context>
@@ -1538,6 +1811,21 @@
         </message>
     </context>
     <context>
+        <name>LinkedDevices</name>
+        <message>
+            <source>Phone</source>
+            <translation>Τηλέφωνο</translation>
+        </message>
+        <message>
+            <source>PC</source>
+            <translation>Υπολογιστής</translation>
+        </message>
+        <message>
+            <source>%1 (not connected)</source>
+            <translation>%1 (δεν είναι συνδεδεμένο)</translation>
+        </message>
+    </context>
+    <context>
         <name>MapDriveDialog</name>
         <message>
             <source>Map network drive</source>
@@ -1593,6 +1881,29 @@
         <message>
             <source>Search</source>
             <translation>Αναζήτηση</translation>
+        </message>
+    </context>
+    <context>
+        <name>NearbyDialog</name>
+        <message>
+            <source>Send to a PC nearby</source>
+            <translation>Αποστολή σε κοντινό υπολογιστή</translation>
+        </message>
+        <message>
+            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>Υπολογιστές με Wild OS σε αυτό το δίκτυο που δεν είναι συνδεδεμένοι με αυτόν. Ο άλλος υπολογιστής ρωτά πριν φτάσει οτιδήποτε.</translation>
+        </message>
+        <message>
+            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
+            <translation>Αναζήτηση κοντινών υπολογιστών. Χρειάζονται Wild OS και αυτό το δίκτυο να έχει οριστεί ως Οικιακό και στους δύο.</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Αποστολή</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Ακύρωση</translation>
         </message>
     </context>
     <context>
@@ -1658,7 +1969,7 @@
         </message>
         <message>
             <source>Phone</source>
-            <translation type="unfinished" />
+            <translation>Τηλέφωνο</translation>
         </message>
     </context>
     <context>
@@ -1720,10 +2031,6 @@
         <message>
             <source>Details</source>
             <translation>Λεπτομέρειες</translation>
-        </message>
-        <message>
-            <source>Previous versions</source>
-            <translation>Προηγούμενες εκδόσεις</translation>
         </message>
         <message>
             <source>Name</source>
@@ -1870,40 +2177,27 @@
             <translation>Αυτό το αρχείο δεν περιέχει άλλες λεπτομέρειες, όπως συντάκτη ή κάμερα.</translation>
         </message>
         <message>
-            <source>Earlier copies kept by the drive's snapshots, newest first.</source>
-            <translation>Προηγούμενα αντίγραφα που κρατούν τα στιγμιότυπα της μονάδας, τα νεότερα πρώτα.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Άνοιγμα</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>Επαναφορά</translation>
-        </message>
-        <message>
-            <source>No previous versions</source>
-            <translation>Δεν υπάρχουν προηγούμενες εκδόσεις</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this folder. Make a copy now to keep one by hand.</source>
-            <translation>Αυτή η μονάδα δεν κρατά στιγμιότυπα, επομένως δεν υπάρχουν προηγούμενα αντίγραφα αυτού του φακέλου. Δημιουργήστε τώρα ένα αντίγραφο για να κρατήσετε ένα με το χέρι.</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this file. Make a copy now to keep one by hand.</source>
-            <translation>Αυτή η μονάδα δεν κρατά στιγμιότυπα, επομένως δεν υπάρχουν προηγούμενα αντίγραφα αυτού του αρχείου. Δημιουργήστε τώρα ένα αντίγραφο για να κρατήσετε ένα με το χέρι.</translation>
-        </message>
-        <message>
-            <source>Make a copy now</source>
-            <translation>Δημιουργία αντιγράφου τώρα</translation>
-        </message>
-        <message>
             <source>Cancel</source>
             <translation>Άκυρο</translation>
         </message>
         <message>
             <source>OK</source>
             <translation>OK</translation>
+        </message>
+    </context>
+    <context>
+        <name>QuickAccess</name>
+        <message>
+            <source>Quick access</source>
+            <translation>Γρήγορη πρόσβαση</translation>
+        </message>
+        <message>
+            <source>Files you open will show here, and files you add to Favourites from their menu.</source>
+            <translation>Τα αρχεία που ανοίγετε θα εμφανίζονται εδώ, καθώς και τα αρχεία που προσθέτετε στα Αγαπημένα από το μενού τους.</translation>
+        </message>
+        <message>
+            <source>Files you add to Favourites from their menu will show here.</source>
+            <translation>Τα αρχεία που προσθέτετε στα Αγαπημένα από το μενού τους θα εμφανίζονται εδώ.</translation>
         </message>
     </context>
     <context>
@@ -1993,6 +2287,203 @@
         <message>
             <source>New name</source>
             <translation>Νέο όνομα</translation>
+        </message>
+    </context>
+    <context>
+        <name>Rewind</name>
+        <message>
+            <source>Plug in your backup drive to go back this far.</source>
+            <translation>Συνδέστε τη μονάδα αντιγράφων ασφαλείας για να πάτε τόσο πίσω.</translation>
+        </message>
+        <message>
+            <source>Open Backup and type its password to go back this far.</source>
+            <translation>Ανοίξτε τη Δημιουργία αντιγράφων ασφαλείας και πληκτρολογήστε τον κωδικό της για να πάτε τόσο πίσω.</translation>
+        </message>
+        <message>
+            <source>The backup drive is busy. Try again in a few minutes.</source>
+            <translation>Η μονάδα αντιγράφων ασφαλείας είναι απασχολημένη. Δοκιμάστε ξανά σε λίγα λεπτά.</translation>
+        </message>
+        <message>
+            <source>The backup drive couldn't be read.</source>
+            <translation>Δεν ήταν δυνατή η ανάγνωση της μονάδας αντιγράφων ασφαλείας.</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Τώρα</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minute(s) ago</source>
+            <translation>
+                <numerusform>πριν από %n λεπτό</numerusform>
+                <numerusform>πριν από %n λεπτά</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n hour(s) ago</source>
+            <translation>
+                <numerusform>πριν από %n ώρα</numerusform>
+                <numerusform>πριν από %n ώρες</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Χθες</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n day(s) ago</source>
+            <translation>
+                <numerusform>πριν από %n ημέρα</numerusform>
+                <numerusform>πριν από %n ημέρες</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n week(s) ago</source>
+            <translation>
+                <numerusform>πριν από %n εβδομάδα</numerusform>
+                <numerusform>πριν από %n εβδομάδες</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n month(s) ago</source>
+            <translation>
+                <numerusform>πριν από %n μήνα</numerusform>
+                <numerusform>πριν από %n μήνες</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n year(s) ago</source>
+            <translation>
+                <numerusform>πριν από %n χρόνο</numerusform>
+                <numerusform>πριν από %n χρόνια</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Your backup drive keeps one each day.</source>
+            <translation>Η μονάδα αντιγράφων ασφαλείας κρατά μία κάθε ημέρα.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one every 15 minutes that a file has changed.</source>
+            <translation>Η Αναδρομή αποθηκεύει μία κάθε 15 λεπτά στα οποία άλλαξε ένα αρχείο.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each day that a file has changed.</source>
+            <translation>Η Αναδρομή αποθηκεύει μία κάθε ημέρα που άλλαξε ένα αρχείο.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each hour that a file has changed.</source>
+            <translation>Η Αναδρομή αποθηκεύει μία κάθε ώρα που άλλαξε ένα αρχείο.</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Backup isn't installed.</source>
+            <translation>Η Δημιουργία αντιγράφων ασφαλείας δεν είναι εγκατεστημένη.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be opened.</source>
+            <translation>Δεν ήταν δυνατό το άνοιγμα αυτής της έκδοσης.</translation>
+        </message>
+        <message>
+            <source>The copy couldn't be made.</source>
+            <translation>Δεν ήταν δυνατή η δημιουργία του αντιγράφου.</translation>
+        </message>
+        <message>
+            <source>Copy made: %1</source>
+            <translation>Δημιουργήθηκε αντίγραφο: %1</translation>
+        </message>
+        <message>
+            <source>Today's version couldn't be kept, so nothing was put back.</source>
+            <translation>Δεν ήταν δυνατό να διατηρηθεί η σημερινή έκδοση, οπότε δεν επαναφέρθηκε τίποτα.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be put back.</source>
+            <translation>Δεν ήταν δυνατή η επαναφορά αυτής της έκδοσης.</translation>
+        </message>
+        <message>
+            <source>%1 is back to how it was %2.</source>
+            <translation>Το %1 επανήλθε όπως ήταν %2.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindBar</name>
+        <message>
+            <source>This is the folder as it is now. Nothing here can be changed while Rewind is open.</source>
+            <translation>Αυτός είναι ο φάκελος όπως είναι τώρα. Τίποτα εδώ δεν μπορεί να αλλάξει όσο η Αναδρομή είναι ανοιχτή.</translation>
+        </message>
+        <message>
+            <source>This is how the folder was. Nothing here can be changed.</source>
+            <translation>Έτσι ήταν ο φάκελος. Τίποτα εδώ δεν μπορεί να αλλάξει.</translation>
+        </message>
+        <message>
+            <source>Back to now</source>
+            <translation>Πίσω στο τώρα</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindDock</name>
+        <message>
+            <source>Drag the timeline back to see earlier versions.</source>
+            <translation>Σύρετε τη γραμμή χρόνου προς τα πίσω για να δείτε παλαιότερες εκδόσεις.</translation>
+        </message>
+        <message>
+            <source>Pick a file to put it back.</source>
+            <translation>Επιλέξτε ένα αρχείο για να το επαναφέρετε.</translation>
+        </message>
+        <message>
+            <source>%1 comes back to this folder.</source>
+            <translation>Το %1 επιστρέφει σε αυτόν τον φάκελο.</translation>
+        </message>
+        <message>
+            <source>%1 is the same now as it was then.</source>
+            <translation>Το %1 είναι ίδιο τώρα με τότε.</translation>
+        </message>
+        <message>
+            <source>%1 can come back as a copy from %2.</source>
+            <translation>Το %1 μπορεί να επιστρέψει ως αντίγραφο από %2.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version is kept in Rewind.</source>
+            <translation>Το %1 επιστρέφει όπως ήταν %2. Η σημερινή έκδοση διατηρείται στην Αναδρομή.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version goes to the Recycle Bin.</source>
+            <translation>Το %1 επιστρέφει όπως ήταν %2. Η σημερινή έκδοση πηγαίνει στον Κάδο ανακύκλωσης.</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>Γραμμή χρόνου</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>Επαναφορά ως αντίγραφο</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>Επαναφορά</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindFolder</name>
+        <message>
+            <source>This folder wasn't in that backup.</source>
+            <translation>Αυτός ο φάκελος δεν υπήρχε σε εκείνο το αντίγραφο ασφαλείας.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindView</name>
+        <message>
+            <source>Deleted since</source>
+            <translation>Διαγράφηκε από τότε</translation>
+        </message>
+        <message>
+            <source>Different from now</source>
+            <translation>Διαφορετικό από τώρα</translation>
+        </message>
+        <message>
+            <source>This folder was empty then.</source>
+            <translation>Αυτός ο φάκελος ήταν κενός τότε.</translation>
         </message>
     </context>
     <context>

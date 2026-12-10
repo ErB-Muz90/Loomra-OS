@@ -137,87 +137,87 @@
         </message>
         <message>
             <source>Graphics card</source>
-            <translation type="unfinished" />
+            <translation>Κάρτα γραφικών</translation>
         </message>
         <message>
             <source>Storage</source>
-            <translation type="unfinished">Αποθήκευση</translation>
+            <translation>Αποθηκευτικός χώρος</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>Γραφίδα και αφή</translation>
         </message>
         <message>
             <source>Installed on</source>
-            <translation type="unfinished" />
+            <translation>Εγκαταστάθηκε στις</translation>
         </message>
         <message>
             <source>Version %1</source>
-            <translation type="unfinished" />
+            <translation>Έκδοση %1</translation>
         </message>
         <message>
             <source>Wild OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
-            <translation type="unfinished" />
+            <translation>Το Wild OS είναι ελεύθερο λογισμικό ανοιχτού κώδικα. Μπορείτε ελεύθερα να το χρησιμοποιείτε, να το μοιράζεστε και να το αλλάζετε σύμφωνα με τους όρους των αδειών του.</translation>
         </message>
         <message>
             <source>Licence terms</source>
-            <translation type="unfinished" />
+            <translation>Όροι άδειας</translation>
         </message>
         <message>
             <source>Open source licences</source>
-            <translation type="unfinished" />
+            <translation>Άδειες ανοιχτού κώδικα</translation>
         </message>
         <message>
             <source>Related</source>
-            <translation type="unfinished" />
+            <translation>Σχετικά</translation>
         </message>
         <message>
             <source>Devices</source>
-            <translation type="unfinished">Συσκευές</translation>
+            <translation>Συσκευές</translation>
         </message>
         <message>
             <source>Everything inside and plugged into this PC, and its drivers</source>
-            <translation type="unfinished" />
+            <translation>Ό,τι υπάρχει μέσα και συνδέεται σε αυτόν τον υπολογιστή, και τα προγράμματα οδήγησής τους</translation>
         </message>
         <message>
             <source>Recovery</source>
-            <translation type="unfinished">Ανάκτηση</translation>
+            <translation>Ανάκτηση</translation>
         </message>
         <message>
             <source>Restore points, going back and resetting this PC</source>
-            <translation type="unfinished" />
+            <translation>Σημεία επαναφοράς, επιστροφή και επαναφορά αυτού του υπολογιστή</translation>
         </message>
         <message>
             <source>Support</source>
-            <translation type="unfinished" />
+            <translation>Υποστήριξη</translation>
         </message>
         <message>
             <source>Get help</source>
-            <translation type="unfinished" />
+            <translation>Βοήθεια</translation>
         </message>
         <message>
             <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation type="unfinished" />
+            <translation>Οδηγοί για τη χρήση και την επιδιόρθωση του Wild OS στο help.wildos.io</translation>
         </message>
         <message>
             <source>Report a problem</source>
-            <translation type="unfinished">Αναφορά προβλήματος</translation>
+            <translation>Αναφορά προβλήματος</translation>
         </message>
         <message>
             <source>Tell us what went wrong so it can be fixed</source>
-            <translation type="unfinished" />
+            <translation>Πείτε μας τι πήγε στραβά για να διορθωθεί</translation>
         </message>
         <message>
             <source>Wild OS website</source>
-            <translation type="unfinished" />
+            <translation>Ιστότοπος του Wild OS</translation>
         </message>
         <message>
             <source>Source code</source>
-            <translation type="unfinished" />
+            <translation>Πηγαίος κώδικας</translation>
         </message>
         <message>
             <source>Read it, build it or take part on GitHub</source>
-            <translation type="unfinished" />
+            <translation>Διαβάστε τον, μεταγλωττίστε τον ή συμμετέχετε στο GitHub</translation>
         </message>
     </context>
     <context>
@@ -585,11 +585,11 @@
         </message>
         <message>
             <source>Shake to find the pointer</source>
-            <translation type="unfinished" />
+            <translation>Κούνημα για εύρεση του δείκτη</translation>
         </message>
         <message>
             <source>Shaking the mouse makes the pointer bigger for a moment</source>
-            <translation type="unfinished" />
+            <translation>Όταν κουνάτε το ποντίκι, ο δείκτης μεγαλώνει για λίγο</translation>
         </message>
     </context>
     <context>
@@ -1068,11 +1068,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>Αδύναμη</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>Μέτρια</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -1080,59 +1080,59 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Πολύ ισχυρή</translation>
         </message>
         <message>
             <source>Your disk isn't encrypted, so anyone who takes this PC can read everything on it.</source>
-            <translation type="unfinished" />
+            <translation>Ο δίσκος σας δεν είναι κρυπτογραφημένος, οπότε όποιος πάρει αυτόν τον υπολογιστή μπορεί να διαβάσει τα πάντα σε αυτόν.</translation>
         </message>
         <message>
             <source>Your disk opens by itself when the PC is switched on. Adding a PIN means it doesn't.</source>
-            <translation type="unfinished" />
+            <translation>Ο δίσκος σας ανοίγει μόνος του όταν ενεργοποιείται ο υπολογιστής. Με την προσθήκη PIN αυτό δεν συμβαίνει.</translation>
         </message>
         <message>
             <source>Your disk is encrypted and opens with a password. While the PC is asleep, though, the key stays in memory, so only the lock screen stands in the way. A few minutes of set-up closes that gap.</source>
-            <translation type="unfinished" />
+            <translation>Ο δίσκος σας είναι κρυπτογραφημένος και ανοίγει με κωδικό πρόσβασης. Όμως, όσο ο υπολογιστής είναι σε αναστολή λειτουργίας, το κλειδί μένει στη μνήμη, οπότε μόνο η οθόνη κλειδώματος στέκεται εμπόδιο. Λίγα λεπτά ρύθμισης κλείνουν αυτό το κενό.</translation>
         </message>
         <message>
             <source>Secure Boot is off, so someone with this PC could change how it starts and catch your password the next time you type it.</source>
-            <translation type="unfinished" />
+            <translation>Η Ασφαλής εκκίνηση είναι απενεργοποιημένη, οπότε κάποιος με πρόσβαση σε αυτόν τον υπολογιστή θα μπορούσε να αλλάξει τον τρόπο εκκίνησής του και να υποκλέψει τον κωδικό σας την επόμενη φορά που θα τον πληκτρολογήσετε.</translation>
         </message>
         <message>
             <source>Your disk opens with a password alone. A YubiKey or the TPM chip with a PIN limits guessing, so a short PIN is enough and a copied disk is no use.</source>
-            <translation type="unfinished" />
+            <translation>Ο δίσκος σας ανοίγει μόνο με κωδικό πρόσβασης. Ένα YubiKey ή το τσιπ TPM με PIN περιορίζει τις μαντεψιές, οπότε αρκεί ένα σύντομο PIN και ένας αντιγραμμένος δίσκος είναι άχρηστος.</translation>
         </message>
         <message>
             <source>A PC left asleep keeps its key in memory. Letting it go cold after a while means a lost PC soon needs your PIN again.</source>
-            <translation type="unfinished" />
+            <translation>Ένας υπολογιστής σε αναστολή λειτουργίας κρατά το κλειδί του στη μνήμη. Αν τον αφήσετε να περάσει σε ψυχρή κατάσταση μετά από λίγο, ένας χαμένος υπολογιστής θα ζητήσει σύντομα ξανά το PIN σας.</translation>
         </message>
         <message>
             <source>Add a second YubiKey and keep it somewhere safe, in case you lose the first.</source>
-            <translation type="unfinished" />
+            <translation>Προσθέστε ένα δεύτερο YubiKey και φυλάξτε το κάπου ασφαλές, σε περίπτωση που χάσετε το πρώτο.</translation>
         </message>
         <message>
             <source>This PC has everything Protect this PC can set up.</source>
-            <translation type="unfinished" />
+            <translation>Αυτός ο υπολογιστής έχει όλα όσα μπορεί να ρυθμίσει η Προστασία του υπολογιστή.</translation>
         </message>
         <message>
             <source>How strong is this PC?</source>
-            <translation type="unfinished" />
+            <translation>Πόσο ισχυρός είναι αυτός ο υπολογιστής;</translation>
         </message>
         <message>
             <source>If someone else got hold of it while it was switched off</source>
-            <translation type="unfinished" />
+            <translation>Αν κάποιος άλλος τον έπαιρνε στα χέρια του όσο ήταν απενεργοποιημένος</translation>
         </message>
         <message>
             <source>Start guided set-up</source>
-            <translation type="unfinished" />
+            <translation>Έναρξη καθοδηγούμενης ρύθμισης</translation>
         </message>
         <message>
             <source>Test going cold</source>
-            <translation type="unfinished" />
+            <translation>Δοκιμή ψυχρής κατάστασης</translation>
         </message>
         <message>
             <source>What each level means</source>
-            <translation type="unfinished" />
+            <translation>Τι σημαίνει κάθε επίπεδο</translation>
         </message>
     </context>
     <context>
@@ -1179,31 +1179,31 @@
         </message>
         <message>
             <source>Updating the start-up settings</source>
-            <translation type="unfinished" />
+            <translation>Ενημέρωση των ρυθμίσεων εκκίνησης</translation>
         </message>
         <message>
             <source>Installing Easy Anti-Cheat from Epic</source>
-            <translation type="unfinished" />
+            <translation>Εγκατάσταση του Easy Anti-Cheat από την Epic</translation>
         </message>
         <message>
             <source>Updating the start-up files. This takes a minute or two.</source>
-            <translation type="unfinished" />
+            <translation>Ενημέρωση των αρχείων εκκίνησης. Διαρκεί ένα με δύο λεπτά.</translation>
         </message>
         <message>
             <source>The setting could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Δεν ήταν δυνατή η αλλαγή της ρύθμισης. Δείτε το /var/log/wildos/anticheat.log.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be downloaded from Epic. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>Δεν ήταν δυνατή η λήψη του Easy Anti-Cheat από την Epic. Ελέγξτε τη σύνδεση στο Διαδίκτυο και δοκιμάστε ξανά.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be installed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Δεν ήταν δυνατή η εγκατάσταση του Easy Anti-Cheat. Δείτε το /var/log/wildos/anticheat.log.</translation>
         </message>
         <message>
             <source>The start-up settings could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>Δεν ήταν δυνατή η αλλαγή των ρυθμίσεων εκκίνησης. Δείτε το /var/log/wildos/anticheat.log.</translation>
         </message>
     </context>
     <context>
@@ -1968,111 +1968,111 @@
         </message>
         <message>
             <source>If you see %1 or %2, set it to %3 too. Wild OS needs it to start.</source>
-            <translation type="unfinished" />
+            <translation>Αν δείτε το %1 ή το %2, ορίστε το κι αυτό σε %3. Το Wild OS το χρειάζεται για να ξεκινήσει.</translation>
         </message>
         <message>
             <source>The start-up settings were not changed</source>
-            <translation type="unfinished" />
+            <translation>Οι ρυθμίσεις εκκίνησης δεν άλλαξαν</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat was not installed</source>
-            <translation type="unfinished" />
+            <translation>Το Easy Anti-Cheat δεν εγκαταστάθηκε</translation>
         </message>
         <message>
             <source>The setting was not changed</source>
-            <translation type="unfinished" />
+            <translation>Η ρύθμιση δεν άλλαξε</translation>
         </message>
         <message>
             <source>This PC's TPM is the older version 1.2. Some firmware can switch it to 2.0. If yours cannot, these games will not start on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Το TPM αυτού του υπολογιστή είναι η παλαιότερη έκδοση 1.2. Ορισμένα υλικολογισμικά μπορούν να το αλλάξουν σε 2.0. Αν το δικό σας δεν μπορεί, αυτά τα παιχνίδια δεν θα ξεκινούν σε αυτόν τον υπολογιστή.</translation>
         </message>
         <message>
             <source>Version 1.2</source>
-            <translation type="unfinished" />
+            <translation>Έκδοση 1.2</translation>
         </message>
         <message>
             <source>Game checks</source>
-            <translation type="unfinished" />
+            <translation>Έλεγχοι παιχνιδιών</translation>
         </message>
         <message>
             <source>Anti-cheat can look at the game it protects.</source>
-            <translation type="unfinished" />
+            <translation>Το anti-cheat μπορεί να εξετάζει το παιχνίδι που προστατεύει.</translation>
         </message>
         <message>
             <source>Set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>Ρυθμίστηκε. Κάντε επανεκκίνηση του υπολογιστή για να ολοκληρωθεί.</translation>
         </message>
         <message>
             <source>Wild OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
-            <translation type="unfinished" />
+            <translation>Το Wild OS εμποδίζει τα προγράμματα να εξετάζουν το ένα το άλλο, αλλά το anti-cheat πρέπει να εξετάζει το παιχνίδι. Αυτό επιτρέπει σε ένα πρόγραμμα να εξετάζει όσα ξεκίνησε το ίδιο, όπως κάνουν το Debian και το Ubuntu.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat service</source>
-            <translation type="unfinished" />
+            <translation>Υπηρεσία Easy Anti-Cheat</translation>
         </message>
         <message>
             <source>Installed from Epic, for every game that uses it.</source>
-            <translation type="unfinished" />
+            <translation>Εγκαταστάθηκε από την Epic, για κάθε παιχνίδι που τη χρησιμοποιεί.</translation>
         </message>
         <message>
             <source>Installed, but your account is not allowed to use it yet. Wild OS can sort that.</source>
-            <translation type="unfinished" />
+            <translation>Εγκαταστάθηκε, αλλά ο λογαριασμός σας δεν επιτρέπεται ακόμη να τη χρησιμοποιεί. Το Wild OS μπορεί να το διορθώσει.</translation>
         </message>
         <message>
             <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Wild OS can install it now.</source>
-            <translation type="unfinished" />
+            <translation>Τα παιχνίδια την εγκαθιστούν από την Epic την πρώτη φορά που ξεκινούν. Χωρίς αυτήν σταματούν με απρόσμενο σφάλμα. Το Wild OS μπορεί να την εγκαταστήσει τώρα.</translation>
         </message>
         <message>
             <source>Installed</source>
-            <translation type="unfinished">Εγκαταστάθηκε</translation>
+            <translation>Εγκατεστημένη</translation>
         </message>
         <message>
             <source>Not allowed yet</source>
-            <translation type="unfinished" />
+            <translation>Δεν επιτρέπεται ακόμη</translation>
         </message>
         <message>
             <source>Not installed</source>
-            <translation type="unfinished">Δεν είναι εγκατεστημένο</translation>
+            <translation>Δεν είναι εγκατεστημένη</translation>
         </message>
         <message>
             <source>Start-up settings</source>
-            <translation type="unfinished" />
+            <translation>Ρυθμίσεις εκκίνησης</translation>
         </message>
         <message>
             <source>Wild OS sets these up once everything above is done.</source>
-            <translation type="unfinished" />
+            <translation>Το Wild OS τις ρυθμίζει μόλις ολοκληρωθούν όλα τα παραπάνω.</translation>
         </message>
         <message>
             <source>The settings Easy Anti-Cheat checks when the PC starts, as Epic sets them up for Debian.</source>
-            <translation type="unfinished" />
+            <translation>Οι ρυθμίσεις που ελέγχει το Easy Anti-Cheat κατά την εκκίνηση του υπολογιστή, όπως τις ορίζει η Epic για το Debian.</translation>
         </message>
         <message>
             <source>Last step</source>
-            <translation type="unfinished" />
+            <translation>Τελευταίο βήμα</translation>
         </message>
         <message>
             <source>Restart the PC to finish setting it up.</source>
-            <translation type="unfinished" />
+            <translation>Κάντε επανεκκίνηση του υπολογιστή για να ολοκληρωθεί η ρύθμιση.</translation>
         </message>
         <message>
             <source>Wild OS can change this setting for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Το Wild OS μπορεί να αλλάξει αυτήν τη ρύθμιση για εσάς. Απαιτείται επανεκκίνηση.</translation>
         </message>
         <message>
             <source>One is Easy Anti-Cheat's own service, which Wild OS can install for you. The others are below.</source>
-            <translation type="unfinished" />
+            <translation>Η μία είναι η υπηρεσία του ίδιου του Easy Anti-Cheat, την οποία το Wild OS μπορεί να εγκαταστήσει για εσάς. Οι υπόλοιπες είναι παρακάτω.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat's own service is missing. Wild OS can install it for you from Epic.</source>
-            <translation type="unfinished" />
+            <translation>Λείπει η υπηρεσία του ίδιου του Easy Anti-Cheat. Το Wild OS μπορεί να την εγκαταστήσει για εσάς από την Epic.</translation>
         </message>
         <message>
             <source>The start-up settings are set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>Οι ρυθμίσεις εκκίνησης ορίστηκαν. Κάντε επανεκκίνηση του υπολογιστή για να ολοκληρωθεί.</translation>
         </message>
         <message>
             <source>Wild OS can change the start-up settings for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>Το Wild OS μπορεί να αλλάξει τις ρυθμίσεις εκκίνησης για εσάς. Απαιτείται επανεκκίνηση.</translation>
         </message>
     </context>
     <context>
@@ -2785,51 +2785,51 @@
         </message>
         <message>
             <source>Ask me every time</source>
-            <translation type="unfinished" />
+            <translation>Να ερωτώμαι κάθε φορά</translation>
         </message>
         <message>
             <source>Open device to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>Άνοιγμα συσκευής για προβολή αρχείων (Αρχεία)</translation>
         </message>
         <message>
             <source>Open folder to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>Άνοιγμα φακέλου για προβολή αρχείων (Αρχεία)</translation>
         </message>
         <message>
             <source>Import photos and videos</source>
-            <translation type="unfinished" />
+            <translation>Εισαγωγή φωτογραφιών και βίντεο</translation>
         </message>
         <message>
             <source>Take no action</source>
-            <translation type="unfinished" />
+            <translation>Καμία ενέργεια</translation>
         </message>
         <message>
             <source>Choose what happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>Επιλέξτε τι συμβαίνει όταν συνδέετε μια μονάδα δίσκου, μια κάρτα μνήμης ή ένα τηλέφωνο</translation>
         </message>
         <message>
             <source>Choose AutoPlay defaults</source>
-            <translation type="unfinished" />
+            <translation>Επιλογή προεπιλογών Αυτόματης αναπαραγωγής</translation>
         </message>
         <message>
             <source>Removable drive</source>
-            <translation type="unfinished" />
+            <translation>Αφαιρούμενη μονάδα δίσκου</translation>
         </message>
         <message>
             <source>Memory card</source>
-            <translation type="unfinished">Κάρτα μνήμης</translation>
+            <translation>Κάρτα μνήμης</translation>
         </message>
         <message>
             <source>Phone or camera</source>
-            <translation type="unfinished">Τηλέφωνο ή κάμερα</translation>
+            <translation>Τηλέφωνο ή κάμερα</translation>
         </message>
         <message>
             <source>Ready in Files</source>
-            <translation type="unfinished" />
+            <translation>Έτοιμο στα Αρχεία</translation>
         </message>
         <message>
             <source>It's ready in Files without a click</source>
-            <translation type="unfinished" />
+            <translation>Είναι έτοιμο στα Αρχεία χωρίς κλικ</translation>
         </message>
     </context>
     <context>
@@ -2853,6 +2853,156 @@
         <message>
             <source>Pictures (*.jpg *.jpeg *.png *.webp)</source>
             <translation>Εικόνες (*.jpg *.jpeg *.png *.webp)</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewind</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>Κάτι πήγε στραβά. Δεν άλλαξε τίποτα.</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewindPage</name>
+        <message>
+            <source>Today only</source>
+            <translation>Μόνο σήμερα</translation>
+        </message>
+        <message>
+            <source>1 day back</source>
+            <translation>1 ημέρα πίσω</translation>
+        </message>
+        <message>
+            <source>%1 days back</source>
+            <translation>%1 ημέρες πίσω</translation>
+        </message>
+        <message>
+            <source>%1 weeks back</source>
+            <translation>%1 εβδομάδες πίσω</translation>
+        </message>
+        <message>
+            <source>%1 months back</source>
+            <translation>%1 μήνες πίσω</translation>
+        </message>
+        <message>
+            <source>%1 years back</source>
+            <translation>%1 χρόνια πίσω</translation>
+        </message>
+        <message>
+            <source>Install Backup from the Store to keep copies on another drive</source>
+            <translation>Εγκαταστήστε τη Δημιουργία αντιγράφων ασφαλείας από το Store για να κρατάτε αντίγραφα σε άλλη μονάδα δίσκου</translation>
+        </message>
+        <message>
+            <source>Not set up yet</source>
+            <translation>Δεν έχει ρυθμιστεί ακόμη</translation>
+        </message>
+        <message>
+            <source>Last backed up %1</source>
+            <translation>Τελευταίο αντίγραφο ασφαλείας %1</translation>
+        </message>
+        <message>
+            <source>No backup yet</source>
+            <translation>Δεν υπάρχει ακόμη αντίγραφο ασφαλείας</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Δεν άλλαξε τίποτα</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Αναδρομή</translation>
+        </message>
+        <message>
+            <source>Keeps earlier versions of your files on this PC</source>
+            <translation>Κρατά παλαιότερες εκδόσεις των αρχείων σας σε αυτόν τον υπολογιστή</translation>
+        </message>
+        <message>
+            <source>This PC's disk can't keep versions, so Rewind uses your backups only</source>
+            <translation>Ο δίσκος αυτού του υπολογιστή δεν μπορεί να κρατά εκδόσεις, οπότε η Αναδρομή χρησιμοποιεί μόνο τα αντίγραφα ασφαλείας σας</translation>
+        </message>
+        <message>
+            <source>Save a version</source>
+            <translation>Αποθήκευση έκδοσης</translation>
+        </message>
+        <message>
+            <source>Every hour</source>
+            <translation>Κάθε ώρα</translation>
+        </message>
+        <message>
+            <source>Every 15 minutes</source>
+            <translation>Κάθε 15 λεπτά</translation>
+        </message>
+        <message>
+            <source>Once a day</source>
+            <translation>Μία φορά την ημέρα</translation>
+        </message>
+        <message>
+            <source>Space for earlier versions</source>
+            <translation>Χώρος για παλαιότερες εκδόσεις</translation>
+        </message>
+        <message>
+            <source>The oldest go first when it fills up</source>
+            <translation>Οι παλαιότερες φεύγουν πρώτες όταν γεμίσει</translation>
+        </message>
+        <message>
+            <source>Up to %1 GB</source>
+            <translation>Έως %1 GB</translation>
+        </message>
+        <message>
+            <source>Backup drive</source>
+            <translation>Μονάδα αντιγράφων ασφαλείας</translation>
+        </message>
+        <message>
+            <source>Open Backup</source>
+            <translation>Άνοιγμα της Δημιουργίας αντιγράφων ασφαλείας</translation>
+        </message>
+        <message>
+            <source>How far back you can go</source>
+            <translation>Πόσο πίσω μπορείτε να πάτε</translation>
+        </message>
+        <message>
+            <source>On this PC</source>
+            <translation>Σε αυτόν τον υπολογιστή</translation>
+        </message>
+        <message>
+            <source>%1 of %2 GB</source>
+            <translation>%1 από %2 GB</translation>
+        </message>
+        <message>
+            <source>The first version is saved within the hour</source>
+            <translation>Η πρώτη έκδοση αποθηκεύεται μέσα στην ώρα</translation>
+        </message>
+        <message>
+            <source>Rewind is off</source>
+            <translation>Η Αναδρομή είναι απενεργοποιημένη</translation>
+        </message>
+        <message>
+            <source>On the drive</source>
+            <translation>Στη μονάδα δίσκου</translation>
+        </message>
+        <message>
+            <source>%1 isn't plugged in, so this is as it was last seen</source>
+            <translation>Το %1 δεν είναι συνδεδεμένο, οπότε αυτή είναι η κατάσταση που είχε την τελευταία φορά</translation>
+        </message>
+        <message>
+            <source>The drive</source>
+            <translation>Η μονάδα δίσκου</translation>
+        </message>
+        <message>
+            <source>No backup drive</source>
+            <translation>Δεν υπάρχει μονάδα αντιγράφων ασφαλείας</translation>
+        </message>
+        <message>
+            <source>%1% of the drive used</source>
+            <translation>Χρησιμοποιείται το %1% της μονάδας</translation>
+        </message>
+        <message>
+            <source>No backups yet</source>
+            <translation>Δεν υπάρχουν ακόμη αντίγραφα ασφαλείας</translation>
+        </message>
+        <message>
+            <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
+            <translation>Στα Αρχεία, κάντε δεξί κλικ σε ένα αρχείο και επιλέξτε Αναδρομή ή επιλέξτε Αναδρομή στη γραμμή εντολών για να δείτε έναν φάκελο όπως ήταν.</translation>
         </message>
     </context>
     <context>
@@ -4389,11 +4539,11 @@
         <name>EdgeWidgetsPage</name>
         <message>
             <source>Show widgets</source>
-            <translation type="unfinished" />
+            <translation>Εμφάνιση γραφικών στοιχείων</translation>
         </message>
         <message>
             <source>Clock, weather, your calendar and live readings in stacks along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>Ρολόι, καιρός, το ημερολόγιό σας και ζωντανές ενδείξεις σε στοίβες κατά μήκος των άκρων της οθόνης</translation>
         </message>
         <message>
             <source>On</source>
@@ -4405,55 +4555,55 @@
         </message>
         <message>
             <source>Choose widgets</source>
-            <translation type="unfinished" />
+            <translation>Επιλογή γραφικών στοιχείων</translation>
         </message>
         <message>
             <source>Drag widgets onto any edge, move them between edges or take them away. You can also right-click the desktop and choose Edit widgets.</source>
-            <translation type="unfinished" />
+            <translation>Σύρετε γραφικά στοιχεία σε οποιοδήποτε άκρο, μετακινήστε τα μεταξύ άκρων ή αφαιρέστε τα. Μπορείτε επίσης να κάνετε δεξί κλικ στην επιφάνεια εργασίας και να επιλέξετε Επεξεργασία γραφικών στοιχείων.</translation>
         </message>
         <message>
             <source>Edit widgets</source>
-            <translation type="unfinished" />
+            <translation>Επεξεργασία γραφικών στοιχείων</translation>
         </message>
         <message>
             <source>Look and place</source>
-            <translation type="unfinished" />
+            <translation>Εμφάνιση και θέση</translation>
         </message>
         <message>
             <source>Style</source>
-            <translation type="unfinished" />
+            <translation>Στιλ</translation>
         </message>
         <message>
             <source>Cards sit on a backing plate like the rest of Wild OS; bare widgets sit straight on the wallpaper</source>
-            <translation type="unfinished" />
+            <translation>Οι κάρτες κάθονται σε ένα φόντο όπως το υπόλοιπο Wild OS· τα γυμνά γραφικά στοιχεία κάθονται απευθείας πάνω στην ταπετσαρία</translation>
         </message>
         <message>
             <source>Cards</source>
-            <translation type="unfinished" />
+            <translation>Κάρτες</translation>
         </message>
         <message>
             <source>Bare</source>
-            <translation type="unfinished" />
+            <translation>Γυμνά</translation>
         </message>
         <message>
             <source>Windows and widgets</source>
-            <translation type="unfinished" />
+            <translation>Παράθυρα και γραφικά στοιχεία</translation>
         </message>
         <message>
             <source>Windows can go over the widgets, or stop at them so the widgets always show</source>
-            <translation type="unfinished" />
+            <translation>Τα παράθυρα μπορούν να περνούν πάνω από τα γραφικά στοιχεία ή να σταματούν σε αυτά ώστε τα γραφικά στοιχεία να φαίνονται πάντα</translation>
         </message>
         <message>
             <source>Windows cover them</source>
-            <translation type="unfinished" />
+            <translation>Τα παράθυρα τα καλύπτουν</translation>
         </message>
         <message>
             <source>Windows stop at them</source>
-            <translation type="unfinished" />
+            <translation>Τα παράθυρα σταματούν σε αυτά</translation>
         </message>
         <message>
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
-            <translation type="unfinished" />
+            <translation>Οι ενδείξεις προέρχονται από αυτόν τον υπολογιστή και τις εφαρμογές του ίδιου του Wild OS. Μόνο ο Καιρός συνδέεται στο Διαδίκτυο, για να φέρει την πρόγνωση για το μέρος που πληκτρολογείτε.</translation>
         </message>
     </context>
     <context>
@@ -6072,11 +6222,11 @@
         <name>GameOverlaySection</name>
         <message>
             <source>Performance overlay</source>
-            <translation type="unfinished" />
+            <translation>Επικάλυψη επιδόσεων</translation>
         </message>
         <message>
             <source>Show a performance overlay in games</source>
-            <translation type="unfinished">Εμφάνιση επικάλυψης απόδοσης στα παιχνίδια</translation>
+            <translation>Εμφάνιση επικάλυψης επιδόσεων στα παιχνίδια</translation>
         </message>
         <message>
             <source>Turning it off…</source>
@@ -6084,15 +6234,15 @@
         </message>
         <message>
             <source>Downloading the overlay…</source>
-            <translation type="unfinished">Λήψη της επικάλυψης…</translation>
+            <translation>Λήψη της επικάλυψης…</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation type="unfinished" />
+            <translation>Ρυθμός καρέ, χρόνος καρέ και ενδείξεις επεξεργαστή και γραφικών, σε παιχνίδια Vulkan και Proton. Εγκαταστήστε πρώτα το Steam από το Store.</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
-            <translation type="unfinished" />
+            <translation>Ρυθμός καρέ, χρόνος καρέ και ενδείξεις επεξεργαστή και γραφικών, σε παιχνίδια Vulkan και Proton.</translation>
         </message>
         <message>
             <source>On</source>
@@ -6104,19 +6254,19 @@
         </message>
         <message>
             <source>Detail</source>
-            <translation type="unfinished" />
+            <translation>Λεπτομέρεια</translation>
         </message>
         <message>
             <source>How much the overlay shows when a game starts.</source>
-            <translation type="unfinished" />
+            <translation>Πόσα δείχνει η επικάλυψη όταν ξεκινά ένα παιχνίδι.</translation>
         </message>
         <message>
             <source>Frame rate</source>
-            <translation type="unfinished" />
+            <translation>Ρυθμός καρέ</translation>
         </message>
         <message>
             <source>Bar</source>
-            <translation type="unfinished" />
+            <translation>Γραμμή</translation>
         </message>
         <message>
             <source>Standard</source>
@@ -6124,19 +6274,19 @@
         </message>
         <message>
             <source>Detailed</source>
-            <translation type="unfinished" />
+            <translation>Αναλυτική</translation>
         </message>
         <message>
             <source>Corner</source>
-            <translation type="unfinished" />
+            <translation>Γωνία</translation>
         </message>
         <message>
             <source>Where it sits on screen.</source>
-            <translation type="unfinished" />
+            <translation>Πού βρίσκεται στην οθόνη.</translation>
         </message>
         <message>
             <source>Top left</source>
-            <translation type="unfinished" />
+            <translation>Πάνω αριστερά</translation>
         </message>
         <message>
             <source>Top right</source>
@@ -6144,7 +6294,7 @@
         </message>
         <message>
             <source>Bottom left</source>
-            <translation type="unfinished" />
+            <translation>Κάτω αριστερά</translation>
         </message>
         <message>
             <source>Bottom right</source>
@@ -6152,11 +6302,11 @@
         </message>
         <message>
             <source>Transparency</source>
-            <translation type="unfinished" />
+            <translation>Διαφάνεια</translation>
         </message>
         <message>
             <source>How much of the game shows through the panel.</source>
-            <translation type="unfinished" />
+            <translation>Πόσο από το παιχνίδι φαίνεται μέσα από το πλαίσιο.</translation>
         </message>
         <message>
             <source>%1%</source>
@@ -6164,15 +6314,15 @@
         </message>
         <message>
             <source>Frame rate cap</source>
-            <translation type="unfinished" />
+            <translation>Όριο ρυθμού καρέ</translation>
         </message>
         <message>
             <source>Holds games at this rate to keep the PC cooler and quieter.</source>
-            <translation type="unfinished" />
+            <translation>Κρατά τα παιχνίδια σε αυτόν τον ρυθμό ώστε ο υπολογιστής να μένει πιο δροσερός και πιο αθόρυβος.</translation>
         </message>
         <message>
             <source>%1 FPS</source>
-            <translation type="unfinished" />
+            <translation>%1 FPS</translation>
         </message>
         <message>
             <source>Keys</source>
@@ -6180,51 +6330,51 @@
         </message>
         <message>
             <source>Change the overlay without leaving the game.</source>
-            <translation type="unfinished" />
+            <translation>Αλλάξτε την επικάλυψη χωρίς να βγείτε από το παιχνίδι.</translation>
         </message>
         <message>
             <source>Show keys</source>
-            <translation type="unfinished" />
+            <translation>Εμφάνιση πλήκτρων</translation>
         </message>
         <message>
             <source> plus </source>
-            <translation type="unfinished" />
+            <translation> συν </translation>
         </message>
         <message>
             <source>Show or hide the overlay</source>
-            <translation type="unfinished" />
+            <translation>Εμφάνιση ή απόκρυψη της επικάλυψης</translation>
         </message>
         <message>
             <source>Right Shift</source>
-            <translation type="unfinished" />
+            <translation>Δεξί Shift</translation>
         </message>
         <message>
             <source>Move it to another corner</source>
-            <translation type="unfinished" />
+            <translation>Μετακίνηση σε άλλη γωνία</translation>
         </message>
         <message>
             <source>Switch between detail levels</source>
-            <translation type="unfinished" />
+            <translation>Εναλλαγή επιπέδων λεπτομέρειας</translation>
         </message>
         <message>
             <source>Turn the frame rate cap on or off</source>
-            <translation type="unfinished" />
+            <translation>Ενεργοποίηση ή απενεργοποίηση του ορίου ρυθμού καρέ</translation>
         </message>
         <message>
             <source>Left Shift</source>
-            <translation type="unfinished" />
+            <translation>Αριστερό Shift</translation>
         </message>
         <message>
             <source>Start or stop logging to a file</source>
-            <translation type="unfinished" />
+            <translation>Έναρξη ή διακοπή καταγραφής σε αρχείο</translation>
         </message>
         <message>
             <source>Reload the settings</source>
-            <translation type="unfinished" />
+            <translation>Επαναφόρτωση των ρυθμίσεων</translation>
         </message>
         <message>
             <source>While a game is running</source>
-            <translation type="unfinished" />
+            <translation>Όσο εκτελείται ένα παιχνίδι</translation>
         </message>
     </context>
     <context>
@@ -6412,67 +6562,67 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%1 από %2</translation>
         </message>
         <message>
             <source>%1 of %2 files</source>
-            <translation type="unfinished" />
+            <translation>%1 από %2 αρχεία</translation>
         </message>
         <message>
             <source>Download the driver</source>
-            <translation type="unfinished" />
+            <translation>Λήψη του προγράμματος οδήγησης</translation>
         </message>
         <message>
             <source>Check the download</source>
-            <translation type="unfinished" />
+            <translation>Έλεγχος της λήψης</translation>
         </message>
         <message>
             <source>Build it for this PC</source>
-            <translation type="unfinished" />
+            <translation>Μεταγλώττιση για αυτόν τον υπολογιστή</translation>
         </message>
         <message>
             <source>Sign it for Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Υπογραφή για την Ασφαλή εκκίνηση</translation>
         </message>
         <message>
             <source>Set it to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>Ρύθμιση ώστε να ξεκινά μαζί με τον υπολογιστή</translation>
         </message>
         <message>
             <source>Remove NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>Αφαίρεση του προγράμματος οδήγησης της NVIDIA</translation>
         </message>
         <message>
             <source>Set the open driver to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>Ρύθμιση του ανοιχτού προγράμματος οδήγησης ώστε να ξεκινά μαζί με τον υπολογιστή</translation>
         </message>
         <message>
             <source>The long step. About 5 minutes on most PCs.</source>
-            <translation type="unfinished" />
+            <translation>Το μεγάλο βήμα. Περίπου 5 λεπτά στους περισσότερους υπολογιστές.</translation>
         </message>
         <message>
             <source>Taking out the driver installed now first.</source>
-            <translation type="unfinished" />
+            <translation>Αφαιρείται πρώτα το πρόγραμμα οδήγησης που είναι εγκατεστημένο τώρα.</translation>
         </message>
         <message>
             <source>Updating the start-up files.</source>
-            <translation type="unfinished" />
+            <translation>Ενημέρωση των αρχείων εκκίνησης.</translation>
         </message>
         <message>
             <source>Updating Store apps for the new driver.</source>
-            <translation type="unfinished" />
+            <translation>Ενημέρωση των εφαρμογών του Store για το νέο πρόγραμμα οδήγησης.</translation>
         </message>
         <message>
             <source>Not needed, Secure Boot is off.</source>
-            <translation type="unfinished" />
+            <translation>Δεν χρειάζεται, η Ασφαλής εκκίνηση είναι απενεργοποιημένη.</translation>
         </message>
         <message>
             <source>Not needed again, this PC already trusts its key.</source>
-            <translation type="unfinished" />
+            <translation>Δεν χρειάζεται ξανά, αυτός ο υπολογιστής εμπιστεύεται ήδη το κλειδί του.</translation>
         </message>
         <message>
             <source>Your PC asks for a code at the next restart.</source>
-            <translation type="unfinished" />
+            <translation>Ο υπολογιστής σας θα ζητήσει έναν κωδικό στην επόμενη επανεκκίνηση.</translation>
         </message>
     </context>
     <context>
@@ -6599,31 +6749,31 @@
         </message>
         <message>
             <source>Going back to the open driver</source>
-            <translation type="unfinished" />
+            <translation>Επιστροφή στο ανοιχτό πρόγραμμα οδήγησης</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver, version %1</source>
-            <translation type="unfinished" />
+            <translation>Εγκατάσταση του προγράμματος οδήγησης της NVIDIA, έκδοση %1</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>Εγκατάσταση του προγράμματος οδήγησης της NVIDIA</translation>
         </message>
         <message>
             <source>Step %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>Βήμα %1 από %2</translation>
         </message>
         <message>
             <source>Save your work while this runs. Once it finishes, apps may not open until the PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>Αποθηκεύστε την εργασία σας όσο εκτελείται αυτό. Μόλις τελειώσει, οι εφαρμογές ίσως να μην ανοίγουν μέχρι να γίνει επανεκκίνηση του υπολογιστή.</translation>
         </message>
         <message>
             <source>Hide details</source>
-            <translation type="unfinished">Απόκρυψη λεπτομερειών</translation>
+            <translation>Απόκρυψη λεπτομερειών</translation>
         </message>
         <message>
             <source>Show details</source>
-            <translation type="unfinished" />
+            <translation>Εμφάνιση λεπτομερειών</translation>
         </message>
     </context>
     <context>
@@ -8889,7 +9039,7 @@
         </message>
         <message>
             <source>On whenever on battery</source>
-            <translation type="unfinished" />
+            <translation>Ενεργή πάντα όταν λειτουργεί με μπαταρία</translation>
         </message>
     </context>
     <context>
@@ -9168,83 +9318,83 @@
         </message>
         <message>
             <source>Chinese (Simplified, Pinyin)</source>
-            <translation type="unfinished" />
+            <translation>Κινεζικά (Απλοποιημένα, Pinyin)</translation>
         </message>
         <message>
             <source>Chinese (Traditional, Zhuyin)</source>
-            <translation type="unfinished" />
+            <translation>Κινεζικά (Παραδοσιακά, Zhuyin)</translation>
         </message>
         <message>
             <source>Japanese</source>
-            <translation type="unfinished" />
+            <translation>Ιαπωνικά</translation>
         </message>
         <message>
             <source>Korean</source>
-            <translation type="unfinished" />
+            <translation>Κορεατικά</translation>
         </message>
         <message>
             <source>Bangla (Avro Phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Μπενγκάλι (Avro Phonetic)</translation>
         </message>
         <message>
             <source>Hindi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Χίντι (φωνητικό)</translation>
         </message>
         <message>
             <source>Marathi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Μαράθι (φωνητικό)</translation>
         </message>
         <message>
             <source>Tamil (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Ταμίλ (φωνητικό)</translation>
         </message>
         <message>
             <source>Telugu (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>Τελούγκου (φωνητικό)</translation>
         </message>
         <message>
             <source>Letters add the accents: aa for â, s after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>Τα γράμματα προσθέτουν τους τόνους: aa για â, s μετά από φωνήεν για οξεία</translation>
         </message>
         <message>
             <source>Numbers add the accents: a6 for â, 1 after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>Οι αριθμοί προσθέτουν τους τόνους: a6 για â, 1 μετά από φωνήεν για οξεία</translation>
         </message>
         <message>
             <source>Type a word's Pinyin, then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>Πληκτρολογήστε το Pinyin μιας λέξης και μετά επιλέξτε τους χαρακτήρες της</translation>
         </message>
         <message>
             <source>Type Zhuyin (Bopomofo), then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>Πληκτρολογήστε Zhuyin (Bopomofo) και μετά επιλέξτε τους χαρακτήρες</translation>
         </message>
         <message>
             <source>Type in romaji for hiragana, with kanji to pick from</source>
-            <translation type="unfinished" />
+            <translation>Πληκτρολογήστε σε romaji για hiragana, με kanji για να επιλέξετε</translation>
         </message>
         <message>
             <source>Hangul on the standard two-set (Dubeolsik) layout</source>
-            <translation type="unfinished" />
+            <translation>Hangul στην τυπική διάταξη δύο σειρών (Dubeolsik)</translation>
         </message>
         <message>
             <source>Type Bangla in English letters as it sounds: ami becomes আমি</source>
-            <translation type="unfinished" />
+            <translation>Πληκτρολογήστε Μπενγκάλι με λατινικά γράμματα όπως ακούγεται: το ami γίνεται আমি</translation>
         </message>
         <message>
             <source>Type Hindi in English letters as it sounds: namaste becomes नमस्ते</source>
-            <translation type="unfinished" />
+            <translation>Πληκτρολογήστε Χίντι με λατινικά γράμματα όπως ακούγεται: το namaste γίνεται नमस्ते</translation>
         </message>
         <message>
             <source>Type Marathi in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Πληκτρολογήστε Μαράθι με λατινικά γράμματα όπως ακούγεται</translation>
         </message>
         <message>
             <source>Type Tamil in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Πληκτρολογήστε Ταμίλ με λατινικά γράμματα όπως ακούγεται</translation>
         </message>
         <message>
             <source>Type Telugu in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>Πληκτρολογήστε Τελούγκου με λατινικά γράμματα όπως ακούγεται</translation>
         </message>
     </context>
     <context>
@@ -9578,51 +9728,51 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Μέθοδοι πληκτρολόγησης</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Κινεζικά, Ιαπωνικά, Κορεατικά, Μπενγκάλι, Χίντι, Βιετναμικά και άλλα</translation>
         </message>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>Μια μέθοδος πληκτρολόγησης χρειάζεται λήψη</translation>
         </message>
         <message>
             <source>Keyboard light</source>
-            <translation type="unfinished" />
+            <translation>Φωτισμός πληκτρολογίου</translation>
         </message>
         <message>
             <source>Turn the keyboard light off</source>
-            <translation type="unfinished" />
+            <translation>Απενεργοποίηση του φωτισμού πληκτρολογίου</translation>
         </message>
         <message>
             <source>When you haven't typed or moved the pointer for a while. It comes back on at the next key press.</source>
-            <translation type="unfinished" />
+            <translation>Όταν δεν έχετε πληκτρολογήσει ή μετακινήσει τον δείκτη για λίγη ώρα. Ανάβει ξανά με το επόμενο πάτημα πλήκτρου.</translation>
         </message>
         <message>
             <source>After 5 seconds</source>
-            <translation type="unfinished" />
+            <translation>Μετά από 5 δευτερόλεπτα</translation>
         </message>
         <message>
             <source>After 10 seconds</source>
-            <translation type="unfinished" />
+            <translation>Μετά από 10 δευτερόλεπτα</translation>
         </message>
         <message>
             <source>After 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>Μετά από 30 δευτερόλεπτα</translation>
         </message>
         <message>
             <source>After 1 minute</source>
-            <translation type="unfinished">Μετά από 1 λεπτό</translation>
+            <translation>Μετά από 1 λεπτό</translation>
         </message>
         <message>
             <source>After 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>Μετά από 5 λεπτά</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">Ποτέ</translation>
+            <translation>Ποτέ</translation>
         </message>
     </context>
     <context>
@@ -9847,6 +9997,274 @@
         <message>
             <source>Stay on this page</source>
             <translation>Παραμονή σε αυτήν τη σελίδα</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorConflictsDialog</name>
+        <message>
+            <source>Changed on both devices</source>
+            <translation>Άλλαξε και στις δύο συσκευές</translation>
+        </message>
+        <message>
+            <source>These files were changed on two devices before they could catch up with each other, so both copies were kept. Open them to compare, then keep one or both.</source>
+            <translation>Αυτά τα αρχεία άλλαξαν σε δύο συσκευές πριν προλάβουν να συγχρονιστούν μεταξύ τους, οπότε κρατήθηκαν και τα δύο αντίγραφα. Ανοίξτε τα για να τα συγκρίνετε και κρατήστε το ένα ή και τα δύο.</translation>
+        </message>
+        <message>
+            <source>The copy that kept the name</source>
+            <translation>Το αντίγραφο που κράτησε το όνομα</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>Άνοιγμα</translation>
+        </message>
+        <message>
+            <source>Keep this one</source>
+            <translation>Διατήρηση αυτού</translation>
+        </message>
+        <message>
+            <source>The changes made on %1</source>
+            <translation>Οι αλλαγές που έγιναν στο %1</translation>
+        </message>
+        <message>
+            <source>Keep both</source>
+            <translation>Διατήρηση και των δύο</translation>
+        </message>
+        <message>
+            <source>Both files stay, each under its own name</source>
+            <translation>Μένουν και τα δύο αρχεία, το καθένα με το δικό του όνομα</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Κλείσιμο</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorFolderDialog</name>
+        <message>
+            <source>Change how %1 is mirrored</source>
+            <translation>Αλλαγή του τρόπου κατοπτρισμού του %1</translation>
+        </message>
+        <message>
+            <source>Mirror a folder</source>
+            <translation>Κατοπτρισμός φακέλου</translation>
+        </message>
+        <message>
+            <source>Mirroring keeps folders the same on each device. It is not a backup.</source>
+            <translation>Ο κατοπτρισμός κρατά τους φακέλους ίδιους σε κάθε συσκευή. Δεν είναι αντίγραφο ασφαλείας.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Φάκελος</translation>
+        </message>
+        <message>
+            <source>No folder chosen yet</source>
+            <translation>Δεν έχει επιλεγεί ακόμη φάκελος</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Αλλαγή</translation>
+        </message>
+        <message>
+            <source>Choose</source>
+            <translation>Επιλογή</translation>
+        </message>
+        <message>
+            <source>On this network</source>
+            <translation>Σε αυτό το δίκτυο</translation>
+        </message>
+        <message>
+            <source>Not on this network right now. It catches up when it is</source>
+            <translation>Δεν βρίσκεται σε αυτό το δίκτυο αυτήν τη στιγμή. Θα συγχρονιστεί όταν βρεθεί</translation>
+        </message>
+        <message>
+            <source>Changes go</source>
+            <translation>Οι αλλαγές πηγαίνουν</translation>
+        </message>
+        <message>
+            <source>Both ways</source>
+            <translation>Και προς τις δύο κατευθύνσεις</translation>
+        </message>
+        <message>
+            <source>From this PC only</source>
+            <translation>Μόνο από αυτόν τον υπολογιστή</translation>
+        </message>
+        <message>
+            <source>To this PC only</source>
+            <translation>Μόνο προς αυτόν τον υπολογιστή</translation>
+        </message>
+        <message>
+            <source>Only on networks I trust</source>
+            <translation>Μόνο σε δίκτυα που εμπιστεύομαι</translation>
+        </message>
+        <message>
+            <source>Waits until this PC is on a network marked Home</source>
+            <translation>Περιμένει μέχρι αυτός ο υπολογιστής να βρεθεί σε δίκτυο που έχει οριστεί ως Οικιακό</translation>
+        </message>
+        <message>
+            <source>Choose a folder to mirror</source>
+            <translation>Επιλέξτε έναν φάκελο για κατοπτρισμό</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>Αποθήκευση</translation>
+        </message>
+        <message>
+            <source>Mirror</source>
+            <translation>Κατοπτρισμός</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Ακύρωση</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFolders</name>
+        <message>
+            <source>Choose a folder in your home folder.</source>
+            <translation>Επιλέξτε έναν φάκελο μέσα στον Αρχικό φάκελό σας.</translation>
+        </message>
+        <message>
+            <source>Hidden folders and system folders can't be mirrored.</source>
+            <translation>Οι κρυφοί φάκελοι και οι φάκελοι συστήματος δεν μπορούν να κατοπτριστούν.</translation>
+        </message>
+        <message>
+            <source>This folder, or one inside it, is already mirrored.</source>
+            <translation>Αυτός ο φάκελος, ή κάποιος μέσα σε αυτόν, κατοπτρίζεται ήδη.</translation>
+        </message>
+        <message>
+            <source>Mirrored folders isn't installed on this PC.</source>
+            <translation>Οι Κατοπτρισμένοι φάκελοι δεν είναι εγκατεστημένοι σε αυτόν τον υπολογιστή.</translation>
+        </message>
+        <message>
+            <source>That device isn't linked any more.</source>
+            <translation>Αυτή η συσκευή δεν είναι πλέον συνδεδεμένη.</translation>
+        </message>
+        <message>
+            <source>The linked devices service didn't answer. Try again.</source>
+            <translation>Η υπηρεσία Συνδεδεμένων συσκευών δεν απάντησε. Δοκιμάστε ξανά.</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFoldersPage</name>
+        <message>
+            <source>Not mirrored with any device</source>
+            <translation>Δεν κατοπτρίζεται με καμία συσκευή</translation>
+        </message>
+        <message>
+            <source>With %1</source>
+            <translation>Με %1</translation>
+        </message>
+        <message>
+            <source>With %1 and %2</source>
+            <translation>Με %1 και %2</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>Ενημερωμένο</translation>
+        </message>
+        <message>
+            <source>Sending %1 of %2 files</source>
+            <translation>Αποστολή %1 από %2 αρχεία</translation>
+        </message>
+        <message>
+            <source>Getting %1 of %2 files</source>
+            <translation>Λήψη %1 από %2 αρχεία</translation>
+        </message>
+        <message>
+            <source>Waiting for %1 and %2. They aren't on this network</source>
+            <translation>Αναμονή για %1 και %2. Δεν βρίσκονται σε αυτό το δίκτυο</translation>
+        </message>
+        <message>
+            <source>Waiting for %1. It isn't on this network</source>
+            <translation>Αναμονή για %1. Δεν βρίσκεται σε αυτό το δίκτυο</translation>
+        </message>
+        <message>
+            <source>Waiting for a network marked Home</source>
+            <translation>Αναμονή για δίκτυο που έχει οριστεί ως Οικιακό</translation>
+        </message>
+        <message>
+            <source>1 file was changed on both devices. Both copies were kept</source>
+            <translation>1 αρχείο άλλαξε και στις δύο συσκευές. Κρατήθηκαν και τα δύο αντίγραφα</translation>
+        </message>
+        <message>
+            <source>%1 files were changed on both devices. Both copies were kept</source>
+            <translation>%1 αρχεία άλλαξαν και στις δύο συσκευές. Κρατήθηκαν και τα δύο αντίγραφα</translation>
+        </message>
+        <message>
+            <source>Checking files</source>
+            <translation>Έλεγχος αρχείων</translation>
+        </message>
+        <message>
+            <source>This folder can't be mirrored right now</source>
+            <translation>Αυτός ο φάκελος δεν μπορεί να κατοπτριστεί αυτήν τη στιγμή</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>Προετοιμασία</translation>
+        </message>
+        <message>
+            <source>Show in Files</source>
+            <translation>Εμφάνιση στα Αρχεία</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Αλλαγή</translation>
+        </message>
+        <message>
+            <source>Stop mirroring</source>
+            <translation>Διακοπή κατοπτρισμού</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>Αυτό δεν λειτούργησε</translation>
+        </message>
+        <message>
+            <source>A mirrored folder stays the same on each device you choose. Changes go straight between them over your own network, with nothing stored anywhere else.</source>
+            <translation>Ένας κατοπτρισμένος φάκελος μένει ίδιος σε κάθε συσκευή που επιλέγετε. Οι αλλαγές πηγαίνουν απευθείας μεταξύ τους μέσω του δικού σας δικτύου, χωρίς να αποθηκεύεται τίποτα πουθενά αλλού.</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with %1</source>
+            <translation>Φάκελοι που κατοπτρίζονται με %1</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with this device</source>
+            <translation>Φάκελοι που κατοπτρίζονται με αυτήν τη συσκευή</translation>
+        </message>
+        <message>
+            <source>Show all</source>
+            <translation>Εμφάνιση όλων</translation>
+        </message>
+        <message>
+            <source>Link another PC first</source>
+            <translation>Συνδέστε πρώτα άλλον υπολογιστή</translation>
+        </message>
+        <message>
+            <source>Mirrored folders works between PCs running Wild OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
+            <translation>Οι Κατοπτρισμένοι φάκελοι λειτουργούν μεταξύ υπολογιστών με Wild OS που είναι συνδεδεμένοι στις Συνδεδεμένες συσκευές. Ένας συνδεδεμένος υπολογιστής εμφανίζεται εδώ όταν βρίσκεται στο ίδιο δίκτυο.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>Έλεγχος</translation>
+        </message>
+        <message>
+            <source>Options for %1</source>
+            <translation>Επιλογές για %1</translation>
+        </message>
+        <message>
+            <source>Add a mirrored folder</source>
+            <translation>Προσθήκη κατοπτρισμένου φακέλου</translation>
+        </message>
+        <message>
+            <source>Stop mirroring %1?</source>
+            <translation>Διακοπή κατοπτρισμού του %1;</translation>
+        </message>
+        <message>
+            <source>The files stay where they are on every device. Changes stop going between them.</source>
+            <translation>Τα αρχεία μένουν εκεί που είναι σε κάθε συσκευή. Οι αλλαγές σταματούν να μεταφέρονται μεταξύ τους.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Ακύρωση</translation>
         </message>
     </context>
     <context>
@@ -10087,7 +10505,7 @@
         <name>NavPane</name>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>Άνοιγμα πλοήγησης</translation>
         </message>
     </context>
     <context>
@@ -11040,19 +11458,19 @@
         </message>
         <message>
             <source>Turn on do not disturb automatically when playing a game</source>
-            <translation type="unfinished" />
+            <translation>Αυτόματη ενεργοποίηση της λειτουργίας Μην ενοχλείτε όταν παίζετε ένα παιχνίδι</translation>
         </message>
         <message>
             <source>Notifications wait in the list until the game closes</source>
-            <translation type="unfinished" />
+            <translation>Οι ειδοποιήσεις περιμένουν στη λίστα μέχρι να κλείσει το παιχνίδι</translation>
         </message>
         <message>
             <source>Turn on do not disturb automatically when using an app full screen</source>
-            <translation type="unfinished" />
+            <translation>Αυτόματη ενεργοποίηση της λειτουργίας Μην ενοχλείτε όταν χρησιμοποιείτε μια εφαρμογή σε πλήρη οθόνη</translation>
         </message>
         <message>
             <source>Videos, slideshows and anything else filling the screen</source>
-            <translation type="unfinished" />
+            <translation>Βίντεο, παρουσιάσεις και οτιδήποτε άλλο γεμίζει την οθόνη</translation>
         </message>
     </context>
     <context>
@@ -11910,24 +12328,16 @@
             <translation>Steam και παιχνίδια</translation>
         </message>
         <message>
-            <source>Phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone for notifications, texts, calls and files</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Widgets</source>
-            <translation type="unfinished" />
+            <translation>Γραφικά στοιχεία</translation>
         </message>
         <message>
             <source>Clock, weather and live readings along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>Ρολόι, καιρός και ζωντανές ενδείξεις κατά μήκος των άκρων της οθόνης</translation>
         </message>
         <message>
             <source>Steam, Windows games, GameMode and the performance overlay</source>
-            <translation type="unfinished" />
+            <translation>Steam, παιχνίδια Windows, GameMode και επικάλυψη επιδόσεων</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -11947,23 +12357,23 @@
         </message>
         <message>
             <source>What happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>Τι συμβαίνει όταν συνδέετε μια μονάδα δίσκου, μια κάρτα μνήμης ή ένα τηλέφωνο</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>Προφύλαξη οθόνης</translation>
         </message>
         <message>
             <source>Wallpapers, Aurora, Matrix and more after a while without use</source>
-            <translation type="unfinished" />
+            <translation>Ταπετσαρίες, Σέλας, Matrix και άλλα μετά από λίγη ώρα αδράνειας</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Μέθοδοι πληκτρολόγησης</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Κινεζικά, Ιαπωνικά, Κορεατικά, Μπενγκάλι, Χίντι, Βιετναμικά και άλλα</translation>
         </message>
         <message>
             <source>Voice</source>
@@ -11973,40 +12383,48 @@
             <source>The voice that reads aloud, and how fast</source>
             <translation>Η φωνή που διαβάζει δυνατά, και πόσο γρήγορα</translation>
         </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>Αντίγραφα ασφαλείας και Αναδρομή</translation>
+        </message>
+        <message>
+            <source>Earlier versions of your files, on this PC and your backup drive</source>
+            <translation>Παλαιότερες εκδόσεις των αρχείων σας, σε αυτόν τον υπολογιστή και στη μονάδα αντιγράφων ασφαλείας</translation>
+        </message>
+        <message>
+            <source>Linked devices</source>
+            <translation>Συνδεδεμένες συσκευές</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC for notifications, the clipboard and files</source>
+            <translation>Συνδέστε το τηλέφωνό σας ή άλλον υπολογιστή για ειδοποιήσεις, πρόχειρο και αρχεία</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>Κατοπτρισμένοι φάκελοι</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on your linked devices</source>
+            <translation>Φάκελοι που μένουν ίδιοι στις συνδεδεμένες συσκευές σας</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
         <message>
-            <source>Pair with %1?</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Not paired</source>
-            <translation>Χωρίς ζεύξη</translation>
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Waiting for your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Code %1</source>
-            <translation type="unfinished" />
+            <translation>Κωδικός %1</translation>
         </message>
         <message>
             <source>Check the same code is showing on your phone</source>
-            <translation type="unfinished" />
+            <translation>Βεβαιωθείτε ότι εμφανίζεται ο ίδιος κωδικός στο τηλέφωνό σας</translation>
         </message>
         <message>
             <source>Now choose Pair on your phone too</source>
-            <translation type="unfinished" />
+            <translation>Τώρα επιλέξτε Ζεύξη και στο τηλέφωνό σας</translation>
         </message>
         <message>
             <source>Pairing stays between these two devices. Nothing goes through the internet, and you can unpair from either side.</source>
-            <translation type="unfinished" />
+            <translation>Η ζεύξη παραμένει μεταξύ αυτών των δύο συσκευών. Τίποτα δεν περνά από το Διαδίκτυο και μπορείτε να καταργήσετε τη ζεύξη από οποιαδήποτε πλευρά.</translation>
         </message>
         <message>
             <source>Close</source>
@@ -12022,7 +12440,7 @@
         </message>
         <message>
             <source>Codes match, pair</source>
-            <translation type="unfinished" />
+            <translation>Οι κωδικοί ταιριάζουν, ζεύξη</translation>
         </message>
         <message>
             <source>Connected</source>
@@ -12030,7 +12448,43 @@
         </message>
         <message>
             <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation type="unfinished" />
+            <translation>Στο τηλέφωνό σας, ανοίξτε Ρυθμίσεις &gt; Υπολογιστής και επιλέξτε Ζεύξη. Αφήστε το Bluetooth ενεργό και τις δύο συσκευές στο ίδιο Wi-Fi ή συνδέστε τις με καλώδιο.</translation>
+        </message>
+        <message>
+            <source>Link with %1?</source>
+            <translation>Σύνδεση με %1;</translation>
+        </message>
+        <message>
+            <source>Not linked</source>
+            <translation>Δεν είναι συνδεδεμένο</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>Σύνδεση συσκευής</translation>
+        </message>
+        <message>
+            <source>Waiting for your phone or another PC</source>
+            <translation>Αναμονή για το τηλέφωνό σας ή άλλον υπολογιστή</translation>
+        </message>
+        <message>
+            <source>Check the same code is showing on the other PC</source>
+            <translation>Βεβαιωθείτε ότι εμφανίζεται ο ίδιος κωδικός στον άλλο υπολογιστή</translation>
+        </message>
+        <message>
+            <source>Now choose Codes match on the other PC too</source>
+            <translation>Τώρα επιλέξτε Οι κωδικοί ταιριάζουν και στον άλλο υπολογιστή</translation>
+        </message>
+        <message>
+            <source>PCs nearby</source>
+            <translation>Κοντινοί υπολογιστές</translation>
+        </message>
+        <message>
+            <source>On another Wild OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
+            <translation>Σε έναν άλλο υπολογιστή με Wild OS σε αυτό το δίκτυο, ανοίξτε Ρυθμίσεις &gt; Συνδεδεμένες συσκευές και επιλέξτε Σύνδεση συσκευής. Θα εμφανιστεί εδώ. Και οι δύο υπολογιστές χρειάζονται το δίκτυο να έχει οριστεί ως Οικιακό.</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>Σύνδεση</translation>
         </message>
     </context>
     <context>
@@ -12272,70 +12726,70 @@
         <name>PhoneLink</name>
         <message>
             <source>Pairing was turned down on one of the screens.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not prove who it is, so it was not paired. Try again.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>No phone answered in two minutes. Try again when your phone is ready.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The connection to the phone dropped before pairing finished. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Η ζεύξη απορρίφθηκε σε μία από τις οθόνες.</translation>
         </message>
         <message>
             <source>Pairing could not start: %1</source>
-            <translation type="unfinished" />
+            <translation>Δεν ήταν δυνατή η έναρξη της ζεύξης: %1</translation>
         </message>
         <message>
             <source>The answer did not reach the phone link.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not be unpaired. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Η απάντηση δεν έφτασε στη σύνδεση τηλεφώνου.</translation>
         </message>
         <message>
             <source>That setting could not be changed. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Δεν ήταν δυνατή η αλλαγή αυτής της ρύθμισης. Δοκιμάστε ξανά.</translation>
         </message>
         <message>
             <source>Your phone is not connected, so it could not ring.</source>
-            <translation type="unfinished" />
+            <translation>Το τηλέφωνό σας δεν είναι συνδεδεμένο, οπότε δεν μπόρεσε να κουδουνίσει.</translation>
         </message>
         <message>
             <source>The files did not go. Check your phone is in reach with Files and photos on.</source>
-            <translation type="unfinished" />
+            <translation>Τα αρχεία δεν στάλθηκαν. Βεβαιωθείτε ότι το τηλέφωνό σας είναι κοντά και ότι η επιλογή Αρχεία και φωτογραφίες είναι ενεργή.</translation>
         </message>
         <message>
             <source>Some files did not go. Check your phone is in reach and send those again.</source>
-            <translation type="unfinished" />
+            <translation>Ορισμένα αρχεία δεν στάλθηκαν. Βεβαιωθείτε ότι το τηλέφωνό σας είναι κοντά και στείλτε τα ξανά.</translation>
+        </message>
+        <message>
+            <source>The other device could not prove who it is, so it was not linked. Try again.</source>
+            <translation>Η άλλη συσκευή δεν μπόρεσε να αποδείξει ποια είναι, οπότε δεν συνδέθηκε. Δοκιμάστε ξανά.</translation>
+        </message>
+        <message>
+            <source>Nothing answered in two minutes. Try again when the other device is ready.</source>
+            <translation>Δεν απάντησε τίποτα μέσα σε δύο λεπτά. Δοκιμάστε ξανά όταν η άλλη συσκευή είναι έτοιμη.</translation>
+        </message>
+        <message>
+            <source>The connection dropped before pairing finished. Try again.</source>
+            <translation>Η σύνδεση διακόπηκε πριν ολοκληρωθεί η ζεύξη. Δοκιμάστε ξανά.</translation>
+        </message>
+        <message>
+            <source>That PC could not be reached. Check Link a device is still open on it.</source>
+            <translation>Δεν ήταν δυνατή η επικοινωνία με αυτόν τον υπολογιστή. Βεβαιωθείτε ότι η Σύνδεση συσκευής είναι ακόμη ανοιχτή σε αυτόν.</translation>
+        </message>
+        <message>
+            <source>The device could not be unlinked. Try again.</source>
+            <translation>Δεν ήταν δυνατή η αποσύνδεση της συσκευής. Δοκιμάστε ξανά.</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the PC is connected with Send files on.</source>
+            <translation>Τα αρχεία δεν στάλθηκαν. Βεβαιωθείτε ότι ο υπολογιστής είναι συνδεδεμένος και έχει ενεργή την Αποστολή αρχείων.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Check the PC is connected and send those again.</source>
+            <translation>Ορισμένα αρχεία δεν στάλθηκαν. Βεβαιωθείτε ότι ο υπολογιστής είναι συνδεδεμένος και στείλτε τα ξανά.</translation>
         </message>
     </context>
     <context>
         <name>PhonePage</name>
         <message>
             <source>That did not work</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. It works with Wild OS Mobile, straight between the two, with no account.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
+            <translation>Αυτό δεν λειτούργησε</translation>
         </message>
         <message>
             <source>Connected nearby</source>
-            <translation type="unfinished" />
+            <translation>Συνδεδεμένο κοντά</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -12347,23 +12801,23 @@
         </message>
         <message>
             <source>Wild OS Mobile</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Mobile</translation>
         </message>
         <message>
             <source>Ring phone</source>
-            <translation type="unfinished" />
+            <translation>Κουδούνισμα τηλεφώνου</translation>
         </message>
         <message>
             <source>Send files</source>
-            <translation type="unfinished" />
+            <translation>Αποστολή αρχείων</translation>
         </message>
         <message>
             <source>Unpair</source>
-            <translation type="unfinished" />
+            <translation>Κατάργηση ζεύξης</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Καθημερινά</translation>
         </message>
         <message>
             <source>Notifications</source>
@@ -12371,39 +12825,39 @@
         </message>
         <message>
             <source>Phone notifications show here, and you can reply from them</source>
-            <translation type="unfinished" />
+            <translation>Οι ειδοποιήσεις του τηλεφώνου εμφανίζονται εδώ και μπορείτε να απαντάτε από αυτές</translation>
         </message>
         <message>
             <source>Calls and texts</source>
-            <translation type="unfinished" />
+            <translation>Κλήσεις και μηνύματα</translation>
         </message>
         <message>
             <source>Answer calls with this computer's speakers and mic, and send texts</source>
-            <translation type="unfinished" />
+            <translation>Απαντήστε σε κλήσεις με τα ηχεία και το μικρόφωνο αυτού του υπολογιστή και στείλτε μηνύματα</translation>
         </message>
         <message>
             <source>Shared clipboard</source>
-            <translation type="unfinished" />
+            <translation>Κοινόχρηστο πρόχειρο</translation>
         </message>
         <message>
             <source>Copy on one, paste on the other. Passwords and codes stay put unless you tap</source>
-            <translation type="unfinished" />
+            <translation>Αντιγραφή στο ένα, επικόλληση στο άλλο. Οι κωδικοί πρόσβασης και οι κωδικοί επαλήθευσης μένουν εκεί που είναι, εκτός αν πατήσετε</translation>
         </message>
         <message>
             <source>Files and photos</source>
-            <translation type="unfinished" />
+            <translation>Αρχεία και φωτογραφίες</translation>
         </message>
         <message>
             <source>New photos and downloads from your phone appear in Files</source>
-            <translation type="unfinished" />
+            <translation>Οι νέες φωτογραφίες και λήψεις από το τηλέφωνό σας εμφανίζονται στα Αρχεία</translation>
         </message>
         <message>
             <source>Instant hotspot</source>
-            <translation type="unfinished" />
+            <translation>Άμεσο σημείο πρόσβασης</translation>
         </message>
         <message>
             <source>Your phone shows in the network list. No password needed</source>
-            <translation type="unfinished" />
+            <translation>Το τηλέφωνό σας εμφανίζεται στη λίστα δικτύων. Δεν χρειάζεται κωδικός πρόσβασης</translation>
         </message>
         <message>
             <source>On</source>
@@ -12419,31 +12873,111 @@
         </message>
         <message>
             <source>Approve with your phone</source>
-            <translation type="unfinished" />
+            <translation>Έγκριση με το τηλέφωνό σας</translation>
         </message>
         <message>
             <source>Admin prompts and sudo can ask for your fingerprint on the phone. Your password always works too.</source>
-            <translation type="unfinished" />
+            <translation>Οι προτροπές διαχειριστή και το sudo μπορούν να ζητούν το δακτυλικό σας αποτύπωμα στο τηλέφωνο. Ο κωδικός πρόσβασής σας λειτουργεί πάντα επίσης.</translation>
         </message>
         <message>
             <source>Send to %1</source>
-            <translation type="unfinished" />
+            <translation>Αποστολή σε %1</translation>
         </message>
         <message>
             <source>Unpair %1?</source>
-            <translation type="unfinished" />
+            <translation>Κατάργηση ζεύξης με %1;</translation>
         </message>
         <message>
             <source>This computer and the phone forget each other, on both sides. You can pair them again at any time.</source>
-            <translation type="unfinished" />
+            <translation>Αυτός ο υπολογιστής και το τηλέφωνο ξεχνούν ο ένας τον άλλον, και από τις δύο πλευρές. Μπορείτε να τα συζεύξετε ξανά οποιαδήποτε στιγμή.</translation>
         </message>
         <message>
             <source>Cancel</source>
             <translation>Άκυρο</translation>
         </message>
         <message>
-            <source>Phone link is experimental. For now it only works with phones running Wild OS Mobile.</source>
-            <translation type="unfinished" />
+            <source>today</source>
+            <translation>σήμερα</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>χθες</translation>
+        </message>
+        <message>
+            <source>Connected nearby, battery %1%</source>
+            <translation>Συνδεδεμένο κοντά, μπαταρία %1%</translation>
+        </message>
+        <message>
+            <source>Connected on this network</source>
+            <translation>Συνδεδεμένο σε αυτό το δίκτυο</translation>
+        </message>
+        <message>
+            <source>Not connected, last seen %1</source>
+            <translation>Δεν είναι συνδεδεμένο, τελευταία εμφάνιση %1</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC</source>
+            <translation>Συνδέστε το τηλέφωνό σας ή άλλον υπολογιστή</translation>
+        </message>
+        <message>
+            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Wild OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
+            <translation>Δείτε εδώ τις ειδοποιήσεις, τα μηνύματα και τις κλήσεις του τηλεφώνου σας, μοιραστείτε το πρόχειρο και αρχεία και χρησιμοποιήστε το ως σημείο πρόσβασης. Συνδέστε άλλον υπολογιστή με Wild OS για να αντιγράφετε στον έναν και να επικολλάτε στον άλλον και να στέλνετε αρχεία μεταξύ τους. Λειτουργεί απευθείας μεταξύ των δύο, χωρίς λογαριασμό.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
+            <translation>Οι Συνδεδεμένες συσκευές είναι πειραματικές. Τα τηλέφωνα χρειάζονται το Wild OS Mobile και οι υπολογιστές πρέπει να βρίσκονται σε δίκτυο που έχει οριστεί ως Οικιακό.</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>Σύνδεση συσκευής</translation>
+        </message>
+        <message>
+            <source>Your devices</source>
+            <translation>Οι συσκευές σας</translation>
+        </message>
+        <message>
+            <source>Shown below</source>
+            <translation>Εμφανίζονται παρακάτω</translation>
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation>Wild OS</translation>
+        </message>
+        <message>
+            <source>Unlink</source>
+            <translation>Αποσύνδεση</translation>
+        </message>
+        <message>
+            <source>Between this PC and %1</source>
+            <translation>Μεταξύ αυτού του υπολογιστή και του %1</translation>
+        </message>
+        <message>
+            <source>Copy on one, paste on the other. Passwords and codes stay on the PC they were copied on</source>
+            <translation>Αντιγραφή στον έναν, επικόλληση στον άλλον. Οι κωδικοί πρόσβασης και οι κωδικοί επαλήθευσης μένουν στον υπολογιστή όπου αντιγράφηκαν</translation>
+        </message>
+        <message>
+            <source>No prompt between your own devices</source>
+            <translation>Χωρίς προτροπή μεταξύ των δικών σας συσκευών</translation>
+        </message>
+        <message>
+            <source>Show this PC's notifications on %1</source>
+            <translation>Εμφάνιση των ειδοποιήσεων αυτού του υπολογιστή στο %1</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>Κατοπτρισμένοι φάκελοι</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on both PCs</source>
+            <translation>Φάκελοι που μένουν ίδιοι και στους δύο υπολογιστές</translation>
+        </message>
+        <message>
+            <source>Unlink %1?</source>
+            <translation>Αποσύνδεση του %1;</translation>
+        </message>
+        <message>
+            <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
+            <translation>Οι δύο υπολογιστές ξεχνούν ο ένας τον άλλον, και από τις δύο πλευρές. Μπορείτε να τους συνδέσετε ξανά οποιαδήποτε στιγμή.</translation>
         </message>
     </context>
     <context>
@@ -12803,39 +13337,39 @@
         </message>
         <message>
             <source>Compresses memory that hasn't been used for a while. Apps can take a moment longer to open after the PC has been idle.</source>
-            <translation type="unfinished" />
+            <translation>Συμπιέζει τη μνήμη που δεν έχει χρησιμοποιηθεί για λίγη ώρα. Οι εφαρμογές μπορεί να αργούν λίγο περισσότερο να ανοίξουν όταν ο υπολογιστής ήταν αδρανής.</translation>
         </message>
         <message>
             <source>Memory is left as it is, so apps open as fast as they can.</source>
-            <translation type="unfinished" />
+            <translation>Η μνήμη μένει ως έχει, ώστε οι εφαρμογές να ανοίγουν όσο πιο γρήγορα γίνεται.</translation>
         </message>
         <message>
             <source>Speed first</source>
-            <translation type="unfinished" />
+            <translation>Πρώτα η ταχύτητα</translation>
         </message>
         <message>
             <source>Save memory</source>
-            <translation type="unfinished" />
+            <translation>Εξοικονόμηση μνήμης</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">Πάντα</translation>
+            <translation>Πάντα</translation>
         </message>
         <message>
             <source>Turn battery saver on automatically at</source>
-            <translation type="unfinished" />
+            <translation>Αυτόματη ενεργοποίηση της εξοικονόμησης μπαταρίας στο</translation>
         </message>
         <message>
             <source>Best battery life whenever this PC runs on battery, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>Μέγιστη διάρκεια μπαταρίας όποτε αυτός ο υπολογιστής λειτουργεί με μπαταρία, μέχρι να τον συνδέσετε στο ρεύμα.</translation>
         </message>
         <message>
             <source>Battery saver stays off unless you choose Best battery life</source>
-            <translation type="unfinished" />
+            <translation>Η εξοικονόμηση μπαταρίας μένει απενεργοποιημένη εκτός αν επιλέξετε Μέγιστη διάρκεια μπαταρίας</translation>
         </message>
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>Κάτω από αυτό το επίπεδο φόρτισης η λειτουργία ενέργειας αλλάζει σε Μέγιστη διάρκεια μπαταρίας, μέχρι να συνδέσετε τον υπολογιστή στο ρεύμα.</translation>
         </message>
     </context>
     <context>
@@ -13913,19 +14447,19 @@
         <name>ProtectApplyingPage</name>
         <message>
             <source>Finishing up</source>
-            <translation type="unfinished" />
+            <translation>Ολοκλήρωση</translation>
         </message>
         <message>
             <source>Putting it all in place</source>
-            <translation type="unfinished" />
+            <translation>Εφαρμογή όλων των ρυθμίσεων</translation>
         </message>
         <message>
             <source>You can keep working while this runs. Nothing is lost if the power goes off part way: each change only takes effect once it's been checked.</source>
-            <translation type="unfinished" />
+            <translation>Μπορείτε να συνεχίσετε να εργάζεστε όσο εκτελείται αυτό. Δεν χάνεται τίποτα αν κοπεί το ρεύμα στη μέση: κάθε αλλαγή ισχύει μόνο αφού ελεγχθεί.</translation>
         </message>
         <message>
             <source>Sleep cold and test</source>
-            <translation type="unfinished" />
+            <translation>Ψυχρή αναστολή λειτουργίας και δοκιμή</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -13933,47 +14467,47 @@
         </message>
         <message>
             <source>Secure Boot on</source>
-            <translation type="unfinished" />
+            <translation>Ασφαλής εκκίνηση ενεργή</translation>
         </message>
         <message>
             <source>YubiKey linked to the disk</source>
-            <translation type="unfinished" />
+            <translation>YubiKey συνδεδεμένο με τον δίσκο</translation>
         </message>
         <message>
             <source>Backup YubiKey linked</source>
-            <translation type="unfinished" />
+            <translation>Εφεδρικό YubiKey συνδεδεμένο</translation>
         </message>
         <message>
             <source>TPM plus PIN sealed to Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>TPM με PIN, δεσμευμένο στην Ασφαλή εκκίνηση</translation>
         </message>
         <message>
             <source>New recovery key made and checked</source>
-            <translation type="unfinished" />
+            <translation>Νέο κλειδί ανάκτησης δημιουργήθηκε και ελέγχθηκε</translation>
         </message>
         <message>
             <source>Recovery key checked</source>
-            <translation type="unfinished" />
+            <translation>Το κλειδί ανάκτησης ελέγχθηκε</translation>
         </message>
         <message>
             <source>Lockdown and lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Πλήρες κλείδωμα και κωδικός πλήρους κλειδώματος</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Πλήρες κλείδωμα</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>Η αναστολή λειτουργίας γίνεται ψυχρή μετά από %1</translation>
         </message>
         <message>
             <source>Skipped</source>
-            <translation type="unfinished" />
+            <translation>Παραλείφθηκε</translation>
         </message>
         <message>
             <source>Setting up</source>
-            <translation type="unfinished" />
+            <translation>Ρύθμιση</translation>
         </message>
         <message>
             <source>Waiting</source>
@@ -13981,15 +14515,15 @@
         </message>
         <message>
             <source>Didn't work</source>
-            <translation type="unfinished" />
+            <translation>Δεν λειτούργησε</translation>
         </message>
         <message>
             <source>Testing cold sleep</source>
-            <translation type="unfinished" />
+            <translation>Δοκιμή ψυχρής αναστολής λειτουργίας</translation>
         </message>
         <message>
             <source>Test next</source>
-            <translation type="unfinished" />
+            <translation>Δοκιμή στη συνέχεια</translation>
         </message>
         <message>
             <source>Done</source>
@@ -13997,18 +14531,18 @@
         </message>
         <message>
             <source>The PC will go cold once to check everything works: it wipes the key from memory and sleeps. Wake it, and it asks for %1. That's exactly what waking after the cut-off looks like from now on.</source>
-            <translation type="unfinished" />
+            <translation>Ο υπολογιστής θα περάσει μία φορά σε ψυχρή κατάσταση για να ελεγχθεί ότι όλα λειτουργούν: σβήνει το κλειδί από τη μνήμη και μπαίνει σε αναστολή λειτουργίας. Αφυπνίστε τον και θα ζητήσει %1. Έτσι ακριβώς θα μοιάζει από εδώ και πέρα η αφύπνιση μετά το όριο.</translation>
         </message>
     </context>
     <context>
         <name>ProtectCheckPage</name>
         <message>
             <source>Here is where this PC stands</source>
-            <translation type="unfinished" />
+            <translation>Αυτή είναι η κατάσταση αυτού του υπολογιστή</translation>
         </message>
         <message>
             <source>We looked at the hardware and settings that decide how well your files are protected. Green is already done. Blue is something this set-up will take care of.</source>
-            <translation type="unfinished" />
+            <translation>Εξετάσαμε το υλικό και τις ρυθμίσεις που καθορίζουν πόσο καλά προστατεύονται τα αρχεία σας. Το πράσινο έχει ήδη γίνει. Το μπλε είναι κάτι που θα φροντίσει αυτή η ρύθμιση.</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14020,11 +14554,11 @@
         </message>
         <message>
             <source>On. %1 with a slow, memory-hard password key</source>
-            <translation type="unfinished" />
+            <translation>Ενεργή. %1 με αργό κλειδί κωδικού πρόσβασης που απαιτεί πολλή μνήμη</translation>
         </message>
         <message>
             <source>On. %1</source>
-            <translation type="unfinished" />
+            <translation>Ενεργή. %1</translation>
         </message>
         <message>
             <source>Off</source>
@@ -14032,19 +14566,19 @@
         </message>
         <message>
             <source>Off. Anyone who takes this PC can read what's on it</source>
-            <translation type="unfinished" />
+            <translation>Ανενεργή. Όποιος πάρει αυτόν τον υπολογιστή μπορεί να διαβάσει τι υπάρχει σε αυτόν</translation>
         </message>
         <message>
             <source>Security chip (TPM 2.0)</source>
-            <translation type="unfinished" />
+            <translation>Τσιπ ασφαλείας (TPM 2.0)</translation>
         </message>
         <message>
             <source>Found, made by %1, ready to use</source>
-            <translation type="unfinished" />
+            <translation>Βρέθηκε, κατασκευή %1, έτοιμο για χρήση</translation>
         </message>
         <message>
             <source>Found, ready to use</source>
-            <translation type="unfinished" />
+            <translation>Βρέθηκε, έτοιμο για χρήση</translation>
         </message>
         <message>
             <source>Not ready</source>
@@ -14052,15 +14586,15 @@
         </message>
         <message>
             <source>Found, but it isn't ready to use. It may be switched off in the firmware</source>
-            <translation type="unfinished" />
+            <translation>Βρέθηκε, αλλά δεν είναι έτοιμο για χρήση. Ίσως είναι απενεργοποιημένο στο υλικολογισμικό</translation>
         </message>
         <message>
             <source>Not found</source>
-            <translation type="unfinished" />
+            <translation>Δεν βρέθηκε</translation>
         </message>
         <message>
             <source>Not found, so TPM plus PIN isn't offered</source>
-            <translation type="unfinished" />
+            <translation>Δεν βρέθηκε, οπότε το TPM με PIN δεν προσφέρεται</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14072,11 +14606,11 @@
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Προς υλοποίηση</translation>
         </message>
         <message>
             <source>Switched off in this PC's firmware</source>
-            <translation type="unfinished" />
+            <translation>Απενεργοποιημένο στο υλικολογισμικό αυτού του υπολογιστή</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14084,7 +14618,7 @@
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Αυτός ο υπολογιστής ξεκίνησε με τον παλιό τρόπο (legacy BIOS), που δεν έχει Ασφαλή εκκίνηση</translation>
         </message>
         <message>
             <source>Security key</source>
@@ -14092,19 +14626,19 @@
         </message>
         <message>
             <source>%1 plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 συνδεδεμένο</translation>
         </message>
         <message>
             <source>%1 keys plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 κλειδιά συνδεδεμένα</translation>
         </message>
         <message>
             <source>Plug in later</source>
-            <translation type="unfinished" />
+            <translation>Σύνδεση αργότερα</translation>
         </message>
         <message>
             <source>None plugged in. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>Κανένα συνδεδεμένο. Λειτουργεί ένα YubiKey 5 ή οποιοδήποτε κλειδί FIDO2</translation>
         </message>
         <message>
             <source>Sleep</source>
@@ -14112,11 +14646,11 @@
         </message>
         <message>
             <source>Goes cold by hibernating to the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>Περνά σε ψυχρή κατάσταση με αδρανοποίηση στον κρυπτογραφημένο δίσκο</translation>
         </message>
         <message>
             <source>Goes cold by wiping the key from memory</source>
-            <translation type="unfinished" />
+            <translation>Περνά σε ψυχρή κατάσταση σβήνοντας το κλειδί από τη μνήμη</translation>
         </message>
         <message>
             <source>Fingerprint reader</source>
@@ -14124,7 +14658,7 @@
         </message>
         <message>
             <source>Found. Never used to open the disk</source>
-            <translation type="unfinished" />
+            <translation>Βρέθηκε. Δεν χρησιμοποιείται ποτέ για το άνοιγμα του δίσκου</translation>
         </message>
         <message>
             <source>Graphics</source>
@@ -14136,37 +14670,37 @@
         </message>
         <message>
             <source>NVIDIA's own driver needs Wild OS's key in the firmware before Secure Boot goes on</source>
-            <translation type="unfinished" />
+            <translation>Το πρόγραμμα οδήγησης της NVIDIA χρειάζεται το κλειδί του Wild OS στο υλικολογισμικό πριν ενεργοποιηθεί η Ασφαλής εκκίνηση</translation>
         </message>
         <message>
             <source>NVIDIA, with its own driver running</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA, με το δικό της πρόγραμμα οδήγησης σε λειτουργία</translation>
         </message>
         <message>
             <source>NVIDIA, on the open driver</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA, με το ανοιχτό πρόγραμμα οδήγησης</translation>
         </message>
         <message>
             <source>Start-up check</source>
-            <translation type="unfinished" />
+            <translation>Έλεγχος εκκίνησης</translation>
         </message>
         <message>
             <source>Heads up</source>
-            <translation type="unfinished" />
+            <translation>Προσοχή</translation>
         </message>
         <message>
             <source>Start-up has changed since the chip last checked it, so the next start may ask for your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Η εκκίνηση έχει αλλάξει από τον τελευταίο έλεγχο του τσιπ, οπότε η επόμενη εκκίνηση ίσως ζητήσει το κλειδί ανάκτησης</translation>
         </message>
         <message>
             <source>Checked in 1 second. Nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Ελέγχθηκε σε 1 δευτερόλεπτο. Δεν άλλαξε τίποτα.</translation>
         </message>
         <message numerus="yes">
             <source>Checked in %n seconds. Nothing was changed.</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Ελέγχθηκε σε %n δευτερόλεπτο. Δεν άλλαξε τίποτα.</numerusform>
+                <numerusform>Ελέγχθηκε σε %n δευτερόλεπτα. Δεν άλλαξε τίποτα.</numerusform>
             </translation>
         </message>
     </context>
@@ -14178,11 +14712,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>Αδύναμη</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>Μέτρια</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -14190,31 +14724,31 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Πολύ ισχυρή</translation>
         </message>
         <message>
             <source>All done</source>
-            <translation type="unfinished" />
+            <translation>Ολοκληρώθηκε</translation>
         </message>
         <message>
             <source>This PC now has peak protection</source>
-            <translation type="unfinished" />
+            <translation>Αυτός ο υπολογιστής έχει πλέον μέγιστη προστασία</translation>
         </message>
         <message>
             <source>Your protection is set up</source>
-            <translation type="unfinished" />
+            <translation>Η προστασία σας ρυθμίστηκε</translation>
         </message>
         <message>
             <source>This PC is now ready to travel</source>
-            <translation type="unfinished" />
+            <translation>Αυτός ο υπολογιστής είναι πλέον έτοιμος για ταξίδια</translation>
         </message>
         <message>
             <source>This PC now has everyday protection</source>
-            <translation type="unfinished" />
+            <translation>Αυτός ο υπολογιστής έχει πλέον καθημερινή προστασία</translation>
         </message>
         <message>
             <source>Here's what that means in practice, including the one thing no setting can promise.</source>
-            <translation type="unfinished" />
+            <translation>Δείτε τι σημαίνει αυτό στην πράξη, μαζί με το ένα πράγμα που καμία ρύθμιση δεν μπορεί να υποσχεθεί.</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14222,19 +14756,19 @@
         </message>
         <message>
             <source>Print a summary</source>
-            <translation type="unfinished" />
+            <translation>Εκτύπωση σύνοψης</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey με PIN</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM με PIN</translation>
         </message>
         <message>
             <source>Takes it while switched off</source>
-            <translation type="unfinished" />
+            <translation>Τον παίρνει όσο είναι απενεργοποιημένος</translation>
         </message>
         <message>
             <source>Stopped</source>
@@ -14242,63 +14776,63 @@
         </message>
         <message>
             <source>Not stopped</source>
-            <translation type="unfinished" />
+            <translation>Δεν αποτρέπεται</translation>
         </message>
         <message>
             <source>The disk isn't encrypted</source>
-            <translation type="unfinished" />
+            <translation>Ο δίσκος δεν είναι κρυπτογραφημένος</translation>
         </message>
         <message>
             <source>%1, or %2</source>
-            <translation type="unfinished" />
+            <translation>%1 ή %2</translation>
         </message>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>Ο κωδικός πρόσβασης του δίσκου σας</translation>
         </message>
         <message>
             <source>Takes it while asleep</source>
-            <translation type="unfinished" />
+            <translation>Τον παίρνει όσο είναι σε αναστολή λειτουργίας</translation>
         </message>
         <message>
             <source>Stopped after %1</source>
-            <translation type="unfinished" />
+            <translation>Αποτρέπεται μετά από %1</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>Η αναστολή λειτουργίας γίνεται ψυχρή</translation>
         </message>
         <message>
             <source>The key stays in memory while it sleeps</source>
-            <translation type="unfinished" />
+            <translation>Το κλειδί μένει στη μνήμη όσο είναι σε αναστολή λειτουργίας</translation>
         </message>
         <message>
             <source>Takes it while it's on and locked</source>
-            <translation type="unfinished" />
+            <translation>Τον παίρνει όσο είναι ενεργός και κλειδωμένος</translation>
         </message>
         <message>
             <source>Stopped by Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Αποτρέπεται από το Πλήρες κλείδωμα</translation>
         </message>
         <message>
             <source>Lock screen only</source>
-            <translation type="unfinished" />
+            <translation>Μόνο η οθόνη κλειδώματος</translation>
         </message>
         <message>
             <source>Lockdown, with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Πλήρες κλείδωμα, με Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>The key is in memory behind the lock screen</source>
-            <translation type="unfinished" />
+            <translation>Το κλειδί βρίσκεται στη μνήμη πίσω από την οθόνη κλειδώματος</translation>
         </message>
         <message>
             <source>Changes start-up files while you're away</source>
-            <translation type="unfinished" />
+            <translation>Αλλάζει αρχεία εκκίνησης όσο λείπετε</translation>
         </message>
         <message>
             <source>Secure Boot and the security chip</source>
-            <translation type="unfinished" />
+            <translation>Ασφαλής εκκίνηση και τσιπ ασφαλείας</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14310,95 +14844,95 @@
         </message>
         <message>
             <source>Copies the disk to guess the password</source>
-            <translation type="unfinished" />
+            <translation>Αντιγράφει τον δίσκο για να μαντέψει τον κωδικό</translation>
         </message>
         <message>
             <source>Slowed down</source>
-            <translation type="unfinished" />
+            <translation>Επιβραδύνεται</translation>
         </message>
         <message>
             <source>Your disk password still opens it. Each guess is slow, so a long password holds</source>
-            <translation type="unfinished" />
+            <translation>Ο κωδικός πρόσβασης του δίσκου σας εξακολουθεί να τον ανοίγει. Κάθε μαντεψιά είναι αργή, οπότε ένας μακρύς κωδικός αντέχει</translation>
         </message>
         <message>
             <source>Forces you to use your fingerprint</source>
-            <translation type="unfinished" />
+            <translation>Σας αναγκάζει να χρησιμοποιήσετε το δακτυλικό σας αποτύπωμα</translation>
         </message>
         <message>
             <source>Stopped after Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Αποτρέπεται μετά το Πλήρες κλείδωμα</translation>
         </message>
         <message>
             <source>Only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>Τον ανοίγει μόνο ό,τι θυμάστε</translation>
         </message>
         <message>
             <source>Forces you to give up a password</source>
-            <translation type="unfinished" />
+            <translation>Σας αναγκάζει να αποκαλύψετε έναν κωδικό</translation>
         </message>
         <message>
             <source>No software can. In the UK a court can order it</source>
-            <translation type="unfinished" />
+            <translation>Κανένα λογισμικό δεν μπορεί. Στο Ηνωμένο Βασίλειο ένα δικαστήριο μπορεί να το διατάξει</translation>
         </message>
         <message>
             <source>Reads the memory chips of a sleeping PC in a lab</source>
-            <translation type="unfinished" />
+            <translation>Διαβάζει τα τσιπ μνήμης ενός υπολογιστή σε αναστολή λειτουργίας σε εργαστήριο</translation>
         </message>
         <message>
             <source>Very hard</source>
-            <translation type="unfinished" />
+            <translation>Πολύ δύσκολο</translation>
         </message>
         <message>
             <source>What's open stays in memory while asleep. Switching off clears it</source>
-            <translation type="unfinished" />
+            <translation>Ό,τι είναι ανοιχτό μένει στη μνήμη κατά την αναστολή λειτουργίας. Ο τερματισμός το καθαρίζει</translation>
         </message>
         <message>
             <source>Strength: %1</source>
-            <translation type="unfinished" />
+            <translation>Ισχύς: %1</translation>
         </message>
         <message>
             <source>If someone %1: %2. %3.</source>
-            <translation type="unfinished" />
+            <translation>Αν κάποιος %1: %2. %3.</translation>
         </message>
         <message>
             <source>You can change any part of this in Settings &gt; Privacy and security &gt; Advanced protection.</source>
-            <translation type="unfinished" />
+            <translation>Μπορείτε να αλλάξετε οποιοδήποτε μέρος αυτών στις Ρυθμίσεις &gt; Απόρρητο και ασφάλεια &gt; Σύνθετη προστασία.</translation>
         </message>
         <message>
             <source>If someone</source>
-            <translation type="unfinished" />
+            <translation>Αν κάποιος</translation>
         </message>
         <message>
             <source>Result</source>
-            <translation type="unfinished" />
+            <translation>Αποτέλεσμα</translation>
         </message>
         <message>
             <source>Because of</source>
-            <translation type="unfinished" />
+            <translation>Χάρη σε</translation>
         </message>
         <message>
             <source>Keep the key off the laptop</source>
-            <translation type="unfinished" />
+            <translation>Κρατήστε το κλειδί μακριά από τον φορητό</translation>
         </message>
         <message>
             <source>On your keys, not in the bag the laptop lives in</source>
-            <translation type="unfinished" />
+            <translation>Στα κλειδιά σας, όχι στην τσάντα του φορητού</translation>
         </message>
         <message>
             <source>Recovery key in two places</source>
-            <translation type="unfinished" />
+            <translation>Κλειδί ανάκτησης σε δύο μέρη</translation>
         </message>
         <message>
             <source>Paper, away from the PC</source>
-            <translation type="unfinished" />
+            <translation>Σε χαρτί, μακριά από τον υπολογιστή</translation>
         </message>
         <message>
             <source>Practise Lockdown once</source>
-            <translation type="unfinished" />
+            <translation>Δοκιμάστε μία φορά το Πλήρες κλείδωμα</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End, so it's second nature</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End, ώστε να γίνει δεύτερη φύση</translation>
         </message>
     </context>
     <context>
@@ -14409,31 +14943,31 @@
         </message>
         <message>
             <source>The foundation everything else builds on. Your disk was encrypted when Wild OS was installed.</source>
-            <translation type="unfinished" />
+            <translation>Η βάση πάνω στην οποία χτίζονται όλα τα άλλα. Ο δίσκος σας κρυπτογραφήθηκε κατά την εγκατάσταση του Wild OS.</translation>
         </message>
         <message>
             <source>The foundation everything else builds on. This PC's disk isn't encrypted.</source>
-            <translation type="unfinished" />
+            <translation>Η βάση πάνω στην οποία χτίζονται όλα τα άλλα. Ο δίσκος αυτού του υπολογιστή δεν είναι κρυπτογραφημένος.</translation>
         </message>
         <message>
             <source>Already on</source>
-            <translation type="unfinished" />
+            <translation>Ήδη ενεργή</translation>
         </message>
         <message>
             <source>Not encrypted</source>
-            <translation type="unfinished" />
+            <translation>Δεν είναι κρυπτογραφημένος</translation>
         </message>
         <message>
             <source>Nothing to do here</source>
-            <translation type="unfinished" />
+            <translation>Δεν χρειάζεται να γίνει τίποτα εδώ</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>Η κρυπτογράφηση ενός δίσκου επιτόπου δεν είναι ακόμη διαθέσιμη</translation>
         </message>
         <message>
             <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Wild OS with encryption switched on protects it fully.</source>
-            <translation type="unfinished" />
+            <translation>Όποιος πάρει αυτόν τον υπολογιστή μπορεί να διαβάσει τι υπάρχει σε αυτόν. Τα επόμενα βήματα βοηθούν όσο είναι ενεργός, και η επανεγκατάσταση του Wild OS με ενεργή κρυπτογράφηση τον προστατεύει πλήρως.</translation>
         </message>
         <message>
             <source>Status</source>
@@ -14441,74 +14975,74 @@
         </message>
         <message>
             <source>On, for Wild OS and everything you save</source>
-            <translation type="unfinished" />
+            <translation>Ενεργή, για το Wild OS και ό,τι αποθηκεύετε</translation>
         </message>
         <message>
             <source>Cipher</source>
-            <translation type="unfinished" />
+            <translation>Κρυπτογράφημα</translation>
         </message>
         <message>
             <source>Password to key</source>
-            <translation type="unfinished" />
+            <translation>Από κωδικό σε κλειδί</translation>
         </message>
         <message>
             <source>%1, slow and memory-hard</source>
-            <translation type="unfinished" />
+            <translation>%1, αργό και απαιτεί πολλή μνήμη</translation>
         </message>
         <message>
             <source>Swap and hibernate</source>
-            <translation type="unfinished" />
+            <translation>Swap και αδρανοποίηση</translation>
         </message>
         <message>
             <source>Swap</source>
-            <translation type="unfinished" />
+            <translation>Swap</translation>
         </message>
         <message>
             <source>Inside the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>Μέσα στον κρυπτογραφημένο δίσκο</translation>
         </message>
         <message>
             <source>In memory only, never written to disk</source>
-            <translation type="unfinished" />
+            <translation>Μόνο στη μνήμη, ποτέ στον δίσκο</translation>
         </message>
         <message>
             <source>A thief who takes the PC while it's switched off and reads the disk in another computer</source>
-            <translation type="unfinished" />
+            <translation>Ένας κλέφτης που παίρνει τον υπολογιστή όσο είναι απενεργοποιημένος και διαβάζει τον δίσκο σε άλλον υπολογιστή</translation>
         </message>
         <message>
             <source>Someone pulling the drive out to copy your files</source>
-            <translation type="unfinished" />
+            <translation>Κάποιος που βγάζει τη μονάδα δίσκου για να αντιγράψει τα αρχεία σας</translation>
         </message>
         <message>
             <source>Selling or recycling the PC without wiping it</source>
-            <translation type="unfinished" />
+            <translation>Πώληση ή ανακύκλωση του υπολογιστή χωρίς διαγραφή</translation>
         </message>
         <message>
             <source>Every file is scrambled with a key that only your unlock method can open. Without it, the disk is random noise. There is no known shortcut for AES-256, including with quantum computers.</source>
-            <translation type="unfinished" />
+            <translation>Κάθε αρχείο ανακατεύεται με ένα κλειδί που μπορεί να ανοίξει μόνο η μέθοδος ξεκλειδώματός σας. Χωρίς αυτό, ο δίσκος είναι τυχαίος θόρυβος. Δεν υπάρχει γνωστή συντόμευση για το AES-256, ούτε με κβαντικούς υπολογιστές.</translation>
         </message>
         <message>
             <source>Encryption protects a PC that is cold. Asleep or locked, the key is still in memory, which is what Lockdown and cold sleep fix later.</source>
-            <translation type="unfinished" />
+            <translation>Η κρυπτογράφηση προστατεύει έναν υπολογιστή σε ψυχρή κατάσταση. Σε αναστολή λειτουργίας ή κλειδωμένο, το κλειδί βρίσκεται ακόμη στη μνήμη, κάτι που διορθώνουν αργότερα το Πλήρες κλείδωμα και η ψυχρή αναστολή λειτουργίας.</translation>
         </message>
     </context>
     <context>
         <name>ProtectHomePage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Απλώς οικιακός υπολογιστής</translation>
         </message>
         <message>
             <source>Just a home PC: are you sure?</source>
-            <translation type="unfinished" />
+            <translation>Απλώς οικιακός υπολογιστής: είστε σίγουροι;</translation>
         </message>
         <message>
             <source>That's a fair choice for a desktop that never leaves the house. Here's exactly what changes, so it's a decision and not a surprise.</source>
-            <translation type="unfinished" />
+            <translation>Είναι λογική επιλογή για έναν επιτραπέζιο που δεν βγαίνει ποτέ από το σπίτι. Δείτε ακριβώς τι αλλάζει, ώστε να είναι απόφαση και όχι έκπληξη.</translation>
         </message>
         <message>
             <source>Keep encryption on</source>
-            <translation type="unfinished" />
+            <translation>Διατήρηση της κρυπτογράφησης</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14516,121 +15050,121 @@
         </message>
         <message>
             <source>Turn encryption off</source>
-            <translation type="unfinished" />
+            <translation>Απενεργοποίηση της κρυπτογράφησης</translation>
         </message>
         <message>
             <source>You keep</source>
-            <translation type="unfinished" />
+            <translation>Διατηρείτε</translation>
         </message>
         <message>
             <source>Lock screen, password and fingerprint sign-in</source>
-            <translation type="unfinished" />
+            <translation>Οθόνη κλειδώματος, κωδικό πρόσβασης και είσοδο με δακτυλικό αποτύπωμα</translation>
         </message>
         <message>
             <source>Panic key, firewall and everything else in Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Πλήκτρο πανικού, τείχος προστασίας και όλα τα υπόλοιπα του Wild OS</translation>
         </message>
         <message>
             <source>Starts straight to the desktop, no disk password</source>
-            <translation type="unfinished" />
+            <translation>Εκκίνηση κατευθείαν στην επιφάνεια εργασίας, χωρίς κωδικό δίσκου</translation>
         </message>
         <message>
             <source>You give up</source>
-            <translation type="unfinished" />
+            <translation>Χάνετε</translation>
         </message>
         <message>
             <source>Anyone who takes the PC can read every file on it by plugging the drive into another computer</source>
-            <translation type="unfinished" />
+            <translation>Όποιος πάρει τον υπολογιστή μπορεί να διαβάσει κάθε αρχείο του συνδέοντας τη μονάδα δίσκου σε άλλον υπολογιστή</translation>
         </message>
         <message>
             <source>Saved passwords in your browser and app sign-ins can be lifted the same way</source>
-            <translation type="unfinished" />
+            <translation>Οι αποθηκευμένοι κωδικοί στο πρόγραμμα περιήγησης και οι συνδέσεις εφαρμογών μπορούν να αποσπαστούν με τον ίδιο τρόπο</translation>
         </message>
         <message>
             <source>Selling or recycling the PC means wiping it properly first</source>
-            <translation type="unfinished" />
+            <translation>Η πώληση ή η ανακύκλωση του υπολογιστή σημαίνει ότι πρέπει πρώτα να διαγραφεί σωστά</translation>
         </message>
         <message>
             <source>I understand anyone with this PC in their hands could read my files</source>
-            <translation type="unfinished" />
+            <translation>Κατανοώ ότι οποιοσδήποτε έχει αυτόν τον υπολογιστή στα χέρια του θα μπορούσε να διαβάσει τα αρχεία μου</translation>
         </message>
         <message>
             <source>This PC's disk isn't encrypted,</source>
-            <translation type="unfinished" />
+            <translation>Ο δίσκος αυτού του υπολογιστή δεν είναι κρυπτογραφημένος,</translation>
         </message>
         <message>
             <source>so there's nothing to turn off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>οπότε δεν υπάρχει τίποτα να απενεργοποιηθεί. Η οθόνη κλειδώματος, το πλήκτρο πανικού και το τείχος προστασίας μένουν ως έχουν.</translation>
         </message>
         <message>
             <source>Turning encryption off isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>Η απενεργοποίηση της κρυπτογράφησης δεν είναι ακόμη διαθέσιμη.</translation>
         </message>
         <message>
             <source>Until it is, the disk stays encrypted. Day to day that costs nothing but typing your password at start-up.</source>
-            <translation type="unfinished" />
+            <translation>Μέχρι τότε, ο δίσκος μένει κρυπτογραφημένος. Στην καθημερινότητα αυτό δεν κοστίζει τίποτα πέρα από την πληκτρολόγηση του κωδικού σας κατά την εκκίνηση.</translation>
         </message>
         <message>
             <source>Turning encryption off has started.</source>
-            <translation type="unfinished" />
+            <translation>Η απενεργοποίηση της κρυπτογράφησης ξεκίνησε.</translation>
         </message>
         <message>
             <source>It runs in the background, and you can keep using the PC while it does.</source>
-            <translation type="unfinished" />
+            <translation>Εκτελείται στο παρασκήνιο και μπορείτε να συνεχίσετε να χρησιμοποιείτε τον υπολογιστή στο μεταξύ.</translation>
         </message>
         <message>
             <source>Turning encryption off takes a while</source>
-            <translation type="unfinished" />
+            <translation>Η απενεργοποίηση της κρυπτογράφησης διαρκεί αρκετά</translation>
         </message>
         <message>
             <source>and runs in the background. Turning it back on later means encrypting the disk in place, which this set-up can't do yet.</source>
-            <translation type="unfinished" />
+            <translation>και εκτελείται στο παρασκήνιο. Η επανενεργοποίησή της αργότερα σημαίνει κρυπτογράφηση του δίσκου επιτόπου, κάτι που αυτή η ρύθμιση δεν μπορεί να κάνει ακόμη.</translation>
         </message>
     </context>
     <context>
         <name>ProtectInfoPanel</name>
         <message>
             <source>What this protects you from</source>
-            <translation type="unfinished" />
+            <translation>Από τι σας προστατεύει</translation>
         </message>
         <message>
             <source>How it works</source>
-            <translation type="unfinished" />
+            <translation>Πώς λειτουργεί</translation>
         </message>
     </context>
     <context>
         <name>ProtectLockdownPage</name>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Πλήρες κλείδωμα</translation>
         </message>
         <message>
             <source>One move that makes the PC need your memory again, for the moments when there's no time to switch off.</source>
-            <translation type="unfinished" />
+            <translation>Μία κίνηση που κάνει τον υπολογιστή να χρειάζεται ξανά ό,τι θυμάστε, για τις στιγμές που δεν υπάρχει χρόνος για τερματισμό.</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>Works on the desktop and the lock screen</source>
-            <translation type="unfinished" />
+            <translation>Λειτουργεί στην επιφάνεια εργασίας και στην οθόνη κλειδώματος</translation>
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Πλήρες κλείδωμα με Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>How it goes cold</source>
-            <translation type="unfinished" />
+            <translation>Πώς περνά σε ψυχρή κατάσταση</translation>
         </message>
         <message>
             <source>Keep my apps open</source>
-            <translation type="unfinished" />
+            <translation>Να μένουν ανοιχτές οι εφαρμογές μου</translation>
         </message>
         <message>
             <source>Sleeps with the key wiped. Back where you were once you unlock</source>
-            <translation type="unfinished" />
+            <translation>Αναστολή λειτουργίας με σβησμένο κλειδί. Επιστρέφετε εκεί που ήσασταν μόλις ξεκλειδώσετε</translation>
         </message>
         <message>
             <source>Hibernate</source>
@@ -14638,19 +15172,19 @@
         </message>
         <message>
             <source>Saves everything to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>Αποθηκεύει τα πάντα στον κρυπτογραφημένο δίσκο και τερματίζει</translation>
         </message>
         <message>
             <source>Lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Κωδικός πλήρους κλειδώματος</translation>
         </message>
         <message>
             <source>A long password that is the only way back after a lockdown. Your everyday PIN stays short.</source>
-            <translation type="unfinished" />
+            <translation>Ένας μακρύς κωδικός πρόσβασης που είναι ο μόνος τρόπος επιστροφής μετά από πλήρες κλείδωμα. Το καθημερινό σας PIN μένει σύντομο.</translation>
         </message>
         <message>
             <source>Set</source>
-            <translation type="unfinished" />
+            <translation>Ορίστηκε</translation>
         </message>
         <message>
             <source>Change</source>
@@ -14658,15 +15192,15 @@
         </message>
         <message>
             <source>Set password</source>
-            <translation type="unfinished" />
+            <translation>Ορισμός κωδικού πρόσβασης</translation>
         </message>
         <message>
             <source>Lockdown password, at least 12 characters</source>
-            <translation type="unfinished" />
+            <translation>Κωδικός πλήρους κλειδώματος, τουλάχιστον 12 χαρακτήρες</translation>
         </message>
         <message>
             <source>Type it again</source>
-            <translation type="unfinished" />
+            <translation>Πληκτρολογήστε τον ξανά</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -14674,78 +15208,78 @@
         </message>
         <message>
             <source>When you trigger it</source>
-            <translation type="unfinished" />
+            <translation>Όταν το ενεργοποιείτε</translation>
         </message>
         <message>
             <source>Locks the screen and clears the clipboard</source>
-            <translation type="unfinished" />
+            <translation>Κλειδώνει την οθόνη και καθαρίζει το πρόχειρο</translation>
         </message>
         <message>
             <source>Cuts Wi-Fi, network and Bluetooth</source>
-            <translation type="unfinished" />
+            <translation>Διακόπτει Wi-Fi, δίκτυο και Bluetooth</translation>
         </message>
         <message>
             <source>Turns off fingerprint and security keys</source>
-            <translation type="unfinished" />
+            <translation>Απενεργοποιεί το δακτυλικό αποτύπωμα και τα κλειδιά ασφαλείας</translation>
         </message>
         <message>
             <source>Saves your apps to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>Αποθηκεύει τις εφαρμογές σας στον κρυπτογραφημένο δίσκο και τερματίζει</translation>
         </message>
         <message>
             <source>Wipes the key from memory and sleeps</source>
-            <translation type="unfinished" />
+            <translation>Σβήνει το κλειδί από τη μνήμη και μπαίνει σε αναστολή λειτουργίας</translation>
         </message>
         <message>
             <source>Waking needs your lockdown password</source>
-            <translation type="unfinished" />
+            <translation>Η αφύπνιση απαιτεί τον κωδικό πλήρους κλειδώματος</translation>
         </message>
         <message>
             <source>Waking needs %1</source>
-            <translation type="unfinished" />
+            <translation>Η αφύπνιση απαιτεί %1</translation>
         </message>
         <message>
             <source>Someone grabbing the laptop while it's open in front of you</source>
-            <translation type="unfinished" />
+            <translation>Κάποιος που αρπάζει τον φορητό όσο είναι ανοιχτός μπροστά σας</translation>
         </message>
         <message>
             <source>Being made to unlock with your finger: after Lockdown, only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>Εξαναγκασμός σε ξεκλείδωμα με το δάχτυλό σας: μετά το Πλήρες κλείδωμα, τον ανοίγει μόνο ό,τι θυμάστε</translation>
         </message>
         <message>
             <source>It takes the PC from warm, where the key is in memory, to cold in about two seconds.</source>
-            <translation type="unfinished" />
+            <translation>Φέρνει τον υπολογιστή από θερμή κατάσταση, όπου το κλειδί είναι στη μνήμη, σε ψυχρή σε περίπου δύο δευτερόλεπτα.</translation>
         </message>
     </context>
     <context>
         <name>ProtectNeedsPage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Απλώς οικιακός υπολογιστής</translation>
         </message>
         <message>
             <source>A desktop that stays in the house, with nothing on it you would worry about.</source>
-            <translation type="unfinished" />
+            <translation>Ένας επιτραπέζιος που μένει στο σπίτι, χωρίς τίποτα πάνω του που θα σας ανησυχούσε.</translation>
         </message>
         <message>
             <source>Nothing added at start-up</source>
-            <translation type="unfinished" />
+            <translation>Δεν προστίθεται τίποτα κατά την εκκίνηση</translation>
         </message>
         <message>
             <source>Lock screen and panic key</source>
-            <translation type="unfinished" />
+            <translation>Οθόνη κλειδώματος και πλήκτρο πανικού</translation>
         </message>
         <message>
             <source>Firewall and sign-in stay as they are</source>
-            <translation type="unfinished" />
+            <translation>Το τείχος προστασίας και η είσοδος μένουν ως έχουν</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Καθημερινή</translation>
         </message>
         <message>
             <source>Most people. Your files, photos and accounts stay private if the PC is stolen.</source>
-            <translation type="unfinished" />
+            <translation>Οι περισσότεροι άνθρωποι. Τα αρχεία, οι φωτογραφίες και οι λογαριασμοί σας μένουν ιδιωτικά αν κλαπεί ο υπολογιστής.</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14753,109 +15287,109 @@
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Πλήρες κλείδωμα με Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>Goes cold after 3 hours asleep</source>
-            <translation type="unfinished" />
+            <translation>Ψυχρή κατάσταση μετά από 3 ώρες αναστολής λειτουργίας</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>Εν κινήσει</translation>
         </message>
         <message>
             <source>Laptops that travel, work machines, anything with client or company data.</source>
-            <translation type="unfinished" />
+            <translation>Φορητοί που ταξιδεύουν, υπολογιστές εργασίας, οτιδήποτε με δεδομένα πελατών ή εταιρείας.</translation>
         </message>
         <message>
             <source>Everything in Everyday</source>
-            <translation type="unfinished" />
+            <translation>Όλα όσα έχει η Καθημερινή</translation>
         </message>
         <message>
             <source>Secure Boot and TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Ασφαλής εκκίνηση και TPM με PIN</translation>
         </message>
         <message>
             <source>Goes cold after 1 hour asleep</source>
-            <translation type="unfinished" />
+            <translation>Ψυχρή κατάσταση μετά από 1 ώρα αναστολής λειτουργίας</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>Μέγιστη προστασία</translation>
         </message>
         <message>
             <source>Journalists, people at real risk, or anyone who just wants the strongest set-up there is.</source>
-            <translation type="unfinished" />
+            <translation>Δημοσιογράφοι, άνθρωποι σε πραγματικό κίνδυνο ή όποιος θέλει απλώς την ισχυρότερη ρύθμιση που υπάρχει.</translation>
         </message>
         <message>
             <source>Everything in On the move</source>
-            <translation type="unfinished" />
+            <translation>Όλα όσα έχει η Εν κινήσει</translation>
         </message>
         <message>
             <source>YubiKey plus PIN to start</source>
-            <translation type="unfinished" />
+            <translation>YubiKey με PIN για την εκκίνηση</translation>
         </message>
         <message>
             <source>Goes cold after 15 minutes asleep</source>
-            <translation type="unfinished" />
+            <translation>Ψυχρή κατάσταση μετά από 15 λεπτά αναστολής λειτουργίας</translation>
         </message>
         <message>
             <source>What does this PC need protecting from?</source>
-            <translation type="unfinished" />
+            <translation>Από τι χρειάζεται προστασία αυτός ο υπολογιστής;</translation>
         </message>
         <message>
             <source>Encryption only matters when someone else has your PC in their hands. How likely that is, and who they might be, decides how far to go. You can change this any time.</source>
-            <translation type="unfinished" />
+            <translation>Η κρυπτογράφηση έχει σημασία μόνο όταν κάποιος άλλος έχει τον υπολογιστή σας στα χέρια του. Το πόσο πιθανό είναι αυτό, και ποιος μπορεί να είναι, καθορίζει πόσο μακριά θα πάτε. Μπορείτε να το αλλάξετε οποιαδήποτε στιγμή.</translation>
         </message>
         <message>
             <source>Rather pick each setting yourself?</source>
-            <translation type="unfinished" />
+            <translation>Προτιμάτε να επιλέξετε μόνοι σας κάθε ρύθμιση;</translation>
         </message>
         <message>
             <source>Choose settings one by one</source>
-            <translation type="unfinished" />
+            <translation>Επιλογή ρυθμίσεων μία προς μία</translation>
         </message>
         <message>
             <source>%1 changes nothing on this PC unless you ask it to turn disk encryption off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>Η επιλογή %1 δεν αλλάζει τίποτα σε αυτόν τον υπολογιστή, εκτός αν της ζητήσετε να απενεργοποιήσει την κρυπτογράφηση δίσκου. Η οθόνη κλειδώματος, το πλήκτρο πανικού και το τείχος προστασίας μένουν ως έχουν.</translation>
         </message>
         <message>
             <source>Working out what %1 needs on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Υπολογίζεται τι χρειάζεται η επιλογή %1 σε αυτόν τον υπολογιστή.</translation>
         </message>
         <message>
             <source>Everything is already in place.</source>
-            <translation type="unfinished" />
+            <translation>Όλα είναι ήδη στη θέση τους.</translation>
         </message>
         <message>
             <source>About %1 minutes, with no restart.</source>
-            <translation type="unfinished" />
+            <translation>Περίπου %1 λεπτά, χωρίς επανεκκίνηση.</translation>
         </message>
         <message>
             <source>About %1 minutes and one restart.</source>
-            <translation type="unfinished" />
+            <translation>Περίπου %1 λεπτά και μία επανεκκίνηση.</translation>
         </message>
         <message>
             <source>%1 sets up %2 things. We check this PC first and only ask you for the parts a computer can't do for you, like plugging in a key or choosing a PIN.</source>
-            <translation type="unfinished" />
+            <translation>Η επιλογή %1 ρυθμίζει %2 πράγματα. Ελέγχουμε πρώτα αυτόν τον υπολογιστή και σας ζητάμε μόνο ό,τι δεν μπορεί να κάνει ένας υπολογιστής για εσάς, όπως να συνδέσετε ένα κλειδί ή να επιλέξετε PIN.</translation>
         </message>
     </context>
     <context>
         <name>ProtectPC</name>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Δεν δόθηκε ο κωδικός πρόσβασης διαχειριστή, οπότε δεν άλλαξε τίποτα.</translation>
         </message>
         <message>
             <source>Protect this PC didn't answer, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Η Προστασία του υπολογιστή δεν απάντησε, οπότε δεν άλλαξε τίποτα.</translation>
         </message>
     </context>
     <context>
         <name>ProtectPage</name>
         <message>
             <source>Step %1 of 10</source>
-            <translation type="unfinished" />
+            <translation>Βήμα %1 από 10</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -14863,7 +15397,7 @@
         </message>
         <message>
             <source>Skip this step</source>
-            <translation type="unfinished" />
+            <translation>Παράλειψη αυτού του βήματος</translation>
         </message>
         <message>
             <source>Back</source>
@@ -14874,18 +15408,18 @@
         <name>ProtectPinBoxes</name>
         <message>
             <source>Start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>PIN εκκίνησης</translation>
         </message>
     </context>
     <context>
         <name>ProtectPlanPage</name>
         <message>
             <source>Your plan for %1</source>
-            <translation type="unfinished" />
+            <translation>Το σχέδιό σας για την επιλογή %1</translation>
         </message>
         <message>
             <source>Everything below is switched on for %1. Turn off anything you don't want, and we'll explain what that leaves open before you move on.</source>
-            <translation type="unfinished" />
+            <translation>Όλα τα παρακάτω είναι ενεργοποιημένα για την επιλογή %1. Απενεργοποιήστε ό,τι δεν θέλετε και θα σας εξηγήσουμε τι αφήνει ανοιχτό πριν προχωρήσετε.</translation>
         </message>
         <message>
             <source>Start</source>
@@ -14893,19 +15427,19 @@
         </message>
         <message>
             <source>Nothing left to set up.</source>
-            <translation type="unfinished" />
+            <translation>Δεν απομένει τίποτα για ρύθμιση.</translation>
         </message>
         <message>
             <source>About %1 minutes, 1 restart. Save your work first.</source>
-            <translation type="unfinished" />
+            <translation>Περίπου %1 λεπτά, 1 επανεκκίνηση. Αποθηκεύστε πρώτα την εργασία σας.</translation>
         </message>
         <message>
             <source>About %1 minutes, no restarts.</source>
-            <translation type="unfinished" />
+            <translation>Περίπου %1 λεπτά, χωρίς επανεκκινήσεις.</translation>
         </message>
         <message>
             <source>Keep disk encryption on</source>
-            <translation type="unfinished" />
+            <translation>Διατήρηση της κρυπτογράφησης δίσκου</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14917,67 +15451,67 @@
         </message>
         <message>
             <source>Open the disk with a YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Άνοιγμα του δίσκου με YubiKey και PIN</translation>
         </message>
         <message>
             <source>Also tie the disk to this PC's chip</source>
-            <translation type="unfinished" />
+            <translation>Δέσμευση του δίσκου και στο τσιπ αυτού του υπολογιστή</translation>
         </message>
         <message>
             <source>Open the disk with this PC's chip plus a PIN</source>
-            <translation type="unfinished" />
+            <translation>Άνοιγμα του δίσκου με το τσιπ αυτού του υπολογιστή και PIN</translation>
         </message>
         <message>
             <source>Check your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Έλεγχος του κλειδιού ανάκτησης</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Πλήρες κλείδωμα</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>Η αναστολή λειτουργίας γίνεται ψυχρή μετά από %1</translation>
         </message>
         <message>
             <source>Already done. Stops anyone reading a PC they took switched off</source>
-            <translation type="unfinished" />
+            <translation>Έχει ήδη γίνει. Εμποδίζει οποιονδήποτε να διαβάσει έναν υπολογιστή που πήρε απενεργοποιημένο</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>Η κρυπτογράφηση ενός δίσκου επιτόπου δεν είναι ακόμη διαθέσιμη</translation>
         </message>
         <message>
             <source>Stops start-up files being swapped while you're away</source>
-            <translation type="unfinished" />
+            <translation>Εμποδίζει την αντικατάσταση των αρχείων εκκίνησης όσο λείπετε</translation>
         </message>
         <message>
             <source>Needs the key and your memory together, not just one</source>
-            <translation type="unfinished" />
+            <translation>Χρειάζεται το κλειδί και ό,τι θυμάστε μαζί, όχι μόνο το ένα</translation>
         </message>
         <message>
             <source>TPM plus PIN as your second way in, if the key is lost</source>
-            <translation type="unfinished" />
+            <translation>TPM με PIN ως δεύτερος τρόπος εισόδου, αν χαθεί το κλειδί</translation>
         </message>
         <message>
             <source>A short PIN, checked by the chip, and only on this PC</source>
-            <translation type="unfinished" />
+            <translation>Ένα σύντομο PIN, που ελέγχεται από το τσιπ, και μόνο σε αυτόν τον υπολογιστή</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. On paper, never sent anywhere</source>
-            <translation type="unfinished" />
+            <translation>Ο τρόπος επιστροφής αν χαθούν όλα τα άλλα. Σε χαρτί, δεν αποστέλλεται ποτέ πουθενά</translation>
         </message>
         <message>
             <source>One gesture throws the key out of memory and blocks fingerprint</source>
-            <translation type="unfinished" />
+            <translation>Μία κίνηση πετά το κλειδί από τη μνήμη και μπλοκάρει το δακτυλικό αποτύπωμα</translation>
         </message>
         <message>
             <source>A sleeping laptop stops being an easy target</source>
-            <translation type="unfinished" />
+            <translation>Ένας φορητός σε αναστολή λειτουργίας παύει να είναι εύκολος στόχος</translation>
         </message>
         <message>
             <source>Nothing to do</source>
-            <translation type="unfinished" />
+            <translation>Δεν χρειάζεται τίποτα</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14985,15 +15519,15 @@
         </message>
         <message>
             <source>No TPM chip</source>
-            <translation type="unfinished" />
+            <translation>Δεν υπάρχει τσιπ TPM</translation>
         </message>
         <message>
             <source>Already done</source>
-            <translation type="unfinished" />
+            <translation>Έχει ήδη γίνει</translation>
         </message>
         <message>
             <source>1 restart, %1 min</source>
-            <translation type="unfinished" />
+            <translation>1 επανεκκίνηση, %1 λεπτά</translation>
         </message>
         <message>
             <source>%1 min</source>
@@ -15001,47 +15535,47 @@
         </message>
         <message>
             <source>To turn encryption off, choose Just a home PC in Your needs.</source>
-            <translation type="unfinished" />
+            <translation>Για να απενεργοποιήσετε την κρυπτογράφηση, επιλέξτε Απλώς οικιακός υπολογιστής στις Ανάγκες σας.</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>Η κρυπτογράφηση ενός δίσκου επιτόπου δεν είναι ακόμη διαθέσιμη.</translation>
         </message>
         <message>
             <source>This PC has no TPM chip.</source>
-            <translation type="unfinished" />
+            <translation>Αυτός ο υπολογιστής δεν έχει τσιπ TPM.</translation>
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot.</source>
-            <translation type="unfinished" />
+            <translation>Αυτός ο υπολογιστής ξεκίνησε με τον παλιό τρόπο (legacy BIOS), που δεν έχει Ασφαλή εκκίνηση.</translation>
         </message>
         <message>
             <source>Working out the plan for this PC</source>
-            <translation type="unfinished" />
+            <translation>Καταρτίζεται το σχέδιο για αυτόν τον υπολογιστή</translation>
         </message>
         <message>
             <source>Without Secure Boot, someone with this PC could change how it starts and catch your password the next time you type it. TPM plus PIN needs it too.</source>
-            <translation type="unfinished" />
+            <translation>Χωρίς Ασφαλή εκκίνηση, κάποιος με πρόσβαση σε αυτόν τον υπολογιστή θα μπορούσε να αλλάξει τον τρόπο εκκίνησής του και να υποκλέψει τον κωδικό σας την επόμενη φορά που θα τον πληκτρολογήσετε. Το TPM με PIN τη χρειάζεται επίσης.</translation>
         </message>
         <message>
             <source>Without a YubiKey, a copied disk can be guessed at for as long as someone likes, so your password has to be long.</source>
-            <translation type="unfinished" />
+            <translation>Χωρίς YubiKey, ένας αντιγραμμένος δίσκος μπορεί να δέχεται μαντεψιές για όσο θέλει κάποιος, οπότε ο κωδικός σας πρέπει να είναι μακρύς.</translation>
         </message>
         <message>
             <source>Without TPM plus PIN, there's no short PIN that only works on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Χωρίς TPM με PIN, δεν υπάρχει σύντομο PIN που να λειτουργεί μόνο σε αυτόν τον υπολογιστή.</translation>
         </message>
         <message>
             <source>Without checking your recovery key, you won't know it still works until the day you need it.</source>
-            <translation type="unfinished" />
+            <translation>Χωρίς έλεγχο του κλειδιού ανάκτησης, δεν θα ξέρετε αν λειτουργεί ακόμη μέχρι τη μέρα που θα το χρειαστείτε.</translation>
         </message>
         <message>
             <source>Without Lockdown, a PC taken while it's on is only behind the lock screen.</source>
-            <translation type="unfinished" />
+            <translation>Χωρίς Πλήρες κλείδωμα, ένας υπολογιστής που κλάπηκε ενώ ήταν ενεργός προστατεύεται μόνο από την οθόνη κλειδώματος.</translation>
         </message>
         <message>
             <source>Without cold sleep, a sleeping laptop keeps its key in memory for as long as it sleeps.</source>
-            <translation type="unfinished" />
+            <translation>Χωρίς ψυχρή αναστολή λειτουργίας, ένας φορητός σε αναστολή λειτουργίας κρατά το κλειδί του στη μνήμη για όσο διαρκεί η αναστολή.</translation>
         </message>
     </context>
     <context>
@@ -15055,26 +15589,26 @@
         <name>ProtectRail</name>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>Προστασία του υπολογιστή</translation>
         </message>
         <message>
             <source>You can stop at any point. Nothing changes until you confirm each step.</source>
-            <translation type="unfinished" />
+            <translation>Μπορείτε να σταματήσετε σε οποιοδήποτε σημείο. Τίποτα δεν αλλάζει μέχρι να επιβεβαιώσετε κάθε βήμα.</translation>
         </message>
     </context>
     <context>
         <name>ProtectRecoveryPage</name>
         <message>
             <source>Check you still have your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Βεβαιωθείτε ότι έχετε ακόμη το κλειδί ανάκτησης</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. Wild OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
-            <translation type="unfinished" />
+            <translation>Ο τρόπος επιστροφής αν χαθούν όλα τα άλλα. Το Wild OS το δημιούργησε κατά την εγκατάσταση και το εμφάνισε μία φορά. Δεν φυλάσσεται πουθενά σε αυτόν τον υπολογιστή, οπότε μετράει μόνο το δικό σας αντίγραφο.</translation>
         </message>
         <message>
             <source>I've saved it</source>
-            <translation type="unfinished" />
+            <translation>Το έχω αποθηκεύσει</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15082,19 +15616,19 @@
         </message>
         <message>
             <source>Type your recovery key</source>
-            <translation type="unfinished" />
+            <translation>Πληκτρολογήστε το κλειδί ανάκτησης</translation>
         </message>
         <message>
             <source>Six groups of five letters and numbers, from your copy. Capitals and dashes are added for you.</source>
-            <translation type="unfinished" />
+            <translation>Έξι ομάδες των πέντε γραμμάτων και αριθμών, από το αντίγραφό σας. Τα κεφαλαία και οι παύλες προστίθενται αυτόματα.</translation>
         </message>
         <message>
             <source>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</source>
-            <translation type="unfinished" />
+            <translation>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</translation>
         </message>
         <message>
             <source>Recovery key</source>
-            <translation type="unfinished" />
+            <translation>Κλειδί ανάκτησης</translation>
         </message>
         <message>
             <source>Check</source>
@@ -15102,35 +15636,35 @@
         </message>
         <message>
             <source>That key opens the disk. Keep your copy where it is.</source>
-            <translation type="unfinished" />
+            <translation>Αυτό το κλειδί ανοίγει τον δίσκο. Κρατήστε το αντίγραφό σας εκεί που είναι.</translation>
         </message>
         <message>
             <source>That key doesn't open the disk. Check each group against your copy, or make a new key below.</source>
-            <translation type="unfinished" />
+            <translation>Αυτό το κλειδί δεν ανοίγει τον δίσκο. Ελέγξτε κάθε ομάδα με το αντίγραφό σας ή δημιουργήστε νέο κλειδί παρακάτω.</translation>
         </message>
         <message>
             <source>Lost it, or has someone else seen it?</source>
-            <translation type="unfinished" />
+            <translation>Το χάσατε ή το είδε κάποιος άλλος;</translation>
         </message>
         <message>
             <source>Make a new one. The old key stops working once the new one has opened the disk.</source>
-            <translation type="unfinished" />
+            <translation>Δημιουργήστε νέο. Το παλιό κλειδί σταματά να λειτουργεί μόλις το νέο ανοίξει τον δίσκο.</translation>
         </message>
         <message>
             <source>Make a new recovery key</source>
-            <translation type="unfinished" />
+            <translation>Δημιουργία νέου κλειδιού ανάκτησης</translation>
         </message>
         <message>
             <source>Your disk password or current recovery key</source>
-            <translation type="unfinished" />
+            <translation>Ο κωδικός πρόσβασης του δίσκου ή το τρέχον κλειδί ανάκτησης</translation>
         </message>
         <message>
             <source>Needed to add the new key to the disk</source>
-            <translation type="unfinished" />
+            <translation>Απαιτείται για την προσθήκη του νέου κλειδιού στον δίσκο</translation>
         </message>
         <message>
             <source>Make key</source>
-            <translation type="unfinished" />
+            <translation>Δημιουργία κλειδιού</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15138,7 +15672,7 @@
         </message>
         <message>
             <source>Your new recovery key</source>
-            <translation type="unfinished" />
+            <translation>Το νέο σας κλειδί ανάκτησης</translation>
         </message>
         <message>
             <source>Print</source>
@@ -15146,102 +15680,102 @@
         </message>
         <message>
             <source>Wild OS recovery key</source>
-            <translation type="unfinished" />
+            <translation>Κλειδί ανάκτησης Wild OS</translation>
         </message>
         <message>
             <source>Hide QR</source>
-            <translation type="unfinished" />
+            <translation>Απόκρυψη QR</translation>
         </message>
         <message>
             <source>Show as QR</source>
-            <translation type="unfinished" />
+            <translation>Εμφάνιση ως QR</translation>
         </message>
         <message>
             <source>Check you have it</source>
-            <translation type="unfinished" />
+            <translation>Βεβαιωθείτε ότι το έχετε</translation>
         </message>
         <message>
             <source>Type groups 3 and 6 from your copy, not from the screen.</source>
-            <translation type="unfinished" />
+            <translation>Πληκτρολογήστε τις ομάδες 3 και 6 από το αντίγραφό σας, όχι από την οθόνη.</translation>
         </message>
         <message>
             <source>Group 3</source>
-            <translation type="unfinished" />
+            <translation>Ομάδα 3</translation>
         </message>
         <message>
             <source>Group 6</source>
-            <translation type="unfinished" />
+            <translation>Ομάδα 6</translation>
         </message>
         <message>
             <source>Losing your YubiKey and forgetting your PIN</source>
-            <translation type="unfinished" />
+            <translation>Απώλεια του YubiKey και λησμονιά του PIN</translation>
         </message>
         <message>
             <source>A motherboard repair that wipes the security chip</source>
-            <translation type="unfinished" />
+            <translation>Επισκευή μητρικής κάρτας που σβήνει το τσιπ ασφαλείας</translation>
         </message>
         <message>
             <source>Being locked out after too many wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>Κλείδωμα μετά από πάρα πολλά λάθος PIN</translation>
         </message>
         <message>
             <source>Forgetting your PIN and your password</source>
-            <translation type="unfinished" />
+            <translation>Λησμονιά του PIN και του κωδικού πρόσβασης</translation>
         </message>
         <message>
             <source>Forgetting your disk password</source>
-            <translation type="unfinished" />
+            <translation>Λησμονιά του κωδικού πρόσβασης του δίσκου</translation>
         </message>
         <message>
             <source>30 characters, 150 random bits, too many combinations to guess, quantum computers included. It opens the disk on its own. It's made on this PC, shown once, and never sent anywhere.</source>
-            <translation type="unfinished" />
+            <translation>30 χαρακτήρες, 150 τυχαία bit, υπερβολικά πολλοί συνδυασμοί για να μαντευτούν, ακόμη και από κβαντικούς υπολογιστές. Ανοίγει τον δίσκο από μόνο του. Δημιουργείται σε αυτόν τον υπολογιστή, εμφανίζεται μία φορά και δεν αποστέλλεται ποτέ πουθενά.</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and your key, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>Όποιος το βρει μπορεί να ανοίξει τον δίσκο σας. Γράψτε το και κρατήστε το μακριά από τον υπολογιστή, ιδανικά σε δύο μέρη. Αν χάσετε και αυτό και το κλειδί σας, κανείς δεν μπορεί να ανακτήσει τα αρχεία σας, ούτε εμείς.</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and forget your password, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>Όποιος το βρει μπορεί να ανοίξει τον δίσκο σας. Γράψτε το και κρατήστε το μακριά από τον υπολογιστή, ιδανικά σε δύο μέρη. Αν το χάσετε και ξεχάσετε τον κωδικό σας, κανείς δεν μπορεί να ανακτήσει τα αρχεία σας, ούτε εμείς.</translation>
         </message>
         <message>
             <source>For: %1</source>
-            <translation type="unfinished" />
+            <translation>Για: %1</translation>
         </message>
         <message>
             <source>Made on %1.</source>
-            <translation type="unfinished" />
+            <translation>Δημιουργήθηκε στις %1.</translation>
         </message>
         <message>
             <source>This key opens the encrypted disk on its own. Keep it away from the PC, ideally in two places, and don't photograph it.</source>
-            <translation type="unfinished" />
+            <translation>Αυτό το κλειδί ανοίγει από μόνο του τον κρυπτογραφημένο δίσκο. Κρατήστε το μακριά από τον υπολογιστή, ιδανικά σε δύο μέρη, και μην το φωτογραφίσετε.</translation>
         </message>
     </context>
     <context>
         <name>ProtectSecureBootPage</name>
         <message>
             <source>Boot Configuration &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot Configuration &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Advanced &gt; Secure Boot Configuration</source>
-            <translation type="unfinished" />
+            <translation>Advanced &gt; Secure Boot Configuration</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot (set a supervisor password first)</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot (ορίστε πρώτα κωδικό supervisor)</translation>
         </message>
         <message>
             <source>Settings &gt; Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Settings &gt; Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Turn on Secure Boot</source>
@@ -15249,7 +15783,7 @@
         </message>
         <message>
             <source>Makes sure only Wild OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
-            <translation type="unfinished" />
+            <translation>Εξασφαλίζει ότι μπορούν να εκτελεστούν μόνο τα αρχεία εκκίνησης του ίδιου του Wild OS, ώστε κανείς να μην μπορεί να τα αντικαταστήσει κρυφά όσο λείπετε.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15257,19 +15791,19 @@
         </message>
         <message>
             <source>I've switched it on</source>
-            <translation type="unfinished" />
+            <translation>Την ενεργοποίησα</translation>
         </message>
         <message>
             <source>Secure Boot still reads as off. Restart into the firmware and switch it on, or skip this step.</source>
-            <translation type="unfinished" />
+            <translation>Η Ασφαλής εκκίνηση εμφανίζεται ακόμη απενεργοποιημένη. Κάντε επανεκκίνηση στο υλικολογισμικό και ενεργοποιήστε την ή παραλείψτε αυτό το βήμα.</translation>
         </message>
         <message>
             <source>Done for you</source>
-            <translation type="unfinished" />
+            <translation>Έγινε για εσάς</translation>
         </message>
         <message>
             <source>Wild OS start-up files are signed</source>
-            <translation type="unfinished" />
+            <translation>Τα αρχεία εκκίνησης του Wild OS είναι υπογεγραμμένα</translation>
         </message>
         <message>
             <source>Done</source>
@@ -15277,19 +15811,19 @@
         </message>
         <message>
             <source>Wild OS key added to this PC's firmware list</source>
-            <translation type="unfinished" />
+            <translation>Το κλειδί του Wild OS προστέθηκε στη λίστα του υλικολογισμικού αυτού του υπολογιστή</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Προς υλοποίηση</translation>
         </message>
         <message>
             <source>Switch Secure Boot on in the firmware</source>
-            <translation type="unfinished" />
+            <translation>Ενεργοποίηση της Ασφαλούς εκκίνησης στο υλικολογισμικό</translation>
         </message>
         <message>
             <source>Your turn</source>
-            <translation type="unfinished" />
+            <translation>Σειρά σας</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -15297,19 +15831,19 @@
         </message>
         <message>
             <source>One thing we can't do from here</source>
-            <translation type="unfinished" />
+            <translation>Ένα πράγμα που δεν μπορούμε να κάνουμε από εδώ</translation>
         </message>
         <message>
             <source>This PC can't use Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Αυτός ο υπολογιστής δεν μπορεί να χρησιμοποιήσει Ασφαλή εκκίνηση</translation>
         </message>
         <message>
             <source>It started the old way (legacy BIOS), which has no Secure Boot. Skip this step; everything else still works.</source>
-            <translation type="unfinished" />
+            <translation>Ξεκίνησε με τον παλιό τρόπο (legacy BIOS), που δεν έχει Ασφαλή εκκίνηση. Παραλείψτε αυτό το βήμα· όλα τα άλλα λειτουργούν κανονικά.</translation>
         </message>
         <message>
             <source>This PC restarts straight away. Save anything open first.</source>
-            <translation type="unfinished" />
+            <translation>Αυτός ο υπολογιστής θα κάνει αμέσως επανεκκίνηση. Αποθηκεύστε πρώτα ό,τι είναι ανοιχτό.</translation>
         </message>
         <message>
             <source>Restart now</source>
@@ -15317,7 +15851,7 @@
         </message>
         <message>
             <source>Restart into firmware</source>
-            <translation type="unfinished" />
+            <translation>Επανεκκίνηση στο υλικολογισμικό</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15325,62 +15859,62 @@
         </message>
         <message>
             <source>Where to find it</source>
-            <translation type="unfinished" />
+            <translation>Πού θα τη βρείτε</translation>
         </message>
         <message>
             <source>Someone changing the start-up files while the PC is out of your sight, so the next time you type your password, they get a copy of it</source>
-            <translation type="unfinished" />
+            <translation>Κάποιος αλλάζει τα αρχεία εκκίνησης όσο ο υπολογιστής δεν είναι στο οπτικό σας πεδίο, ώστε την επόμενη φορά που θα πληκτρολογήσετε τον κωδικό σας να πάρει αντίγραφό του</translation>
         </message>
         <message>
             <source>Malware that hides below Wild OS and loads before it</source>
-            <translation type="unfinished" />
+            <translation>Κακόβουλο λογισμικό που κρύβεται κάτω από το Wild OS και φορτώνεται πριν από αυτό</translation>
         </message>
         <message>
             <source>When the PC starts, the firmware checks every start-up file carries a trusted signature before running it. A changed file has no valid signature, so it never runs. It also lets the security chip check start-up later in this set-up.</source>
-            <translation type="unfinished" />
+            <translation>Όταν ξεκινά ο υπολογιστής, το υλικολογισμικό ελέγχει ότι κάθε αρχείο εκκίνησης φέρει αξιόπιστη υπογραφή πριν το εκτελέσει. Ένα τροποποιημένο αρχείο δεν έχει έγκυρη υπογραφή, οπότε δεν εκτελείται ποτέ. Επιτρέπει επίσης στο τσιπ ασφαλείας να ελέγχει την εκκίνηση αργότερα σε αυτήν τη ρύθμιση.</translation>
         </message>
         <message>
             <source>Rare and targeted, but it's the one attack that beats a strong password. Without Secure Boot, the TPM step later is not offered.</source>
-            <translation type="unfinished" />
+            <translation>Σπάνια και στοχευμένη, αλλά είναι η μόνη επίθεση που νικά έναν ισχυρό κωδικό. Χωρίς Ασφαλή εκκίνηση, το βήμα του TPM αργότερα δεν προσφέρεται.</translation>
         </message>
         <message>
             <source>PC makers only let you switch Secure Boot on in the firmware screen. We'll restart straight into it.</source>
-            <translation type="unfinished" />
+            <translation>Οι κατασκευαστές υπολογιστών επιτρέπουν την ενεργοποίηση της Ασφαλούς εκκίνησης μόνο στην οθόνη του υλικολογισμικού. Θα κάνουμε επανεκκίνηση κατευθείαν σε αυτήν.</translation>
         </message>
         <message>
             <source>On this PC (%1) it's under %2.</source>
-            <translation type="unfinished" />
+            <translation>Σε αυτόν τον υπολογιστή (%1) βρίσκεται στο %2.</translation>
         </message>
         <message>
             <source>On this PC it's under %1.</source>
-            <translation type="unfinished" />
+            <translation>Σε αυτόν τον υπολογιστή βρίσκεται στο %1.</translation>
         </message>
         <message>
             <source>It's usually under Security or Boot, and called Secure Boot. Some PCs need a firmware password set before it can be changed.</source>
-            <translation type="unfinished" />
+            <translation>Συνήθως βρίσκεται στο Security ή στο Boot και ονομάζεται Secure Boot. Ορισμένοι υπολογιστές χρειάζονται να οριστεί κωδικός υλικολογισμικού πριν μπορέσει να αλλάξει.</translation>
         </message>
         <message>
             <source>Switch it on, choose Save and Exit, then open Protect this PC again to carry on.</source>
-            <translation type="unfinished" />
+            <translation>Ενεργοποιήστε την, επιλέξτε Save and Exit και ανοίξτε ξανά την Προστασία του υπολογιστή για να συνεχίσετε.</translation>
         </message>
     </context>
     <context>
         <name>ProtectSleepPage</name>
         <message>
             <source>15 minutes</source>
-            <translation type="unfinished" />
+            <translation>15 λεπτά</translation>
         </message>
         <message>
             <source>15 min</source>
-            <translation type="unfinished" />
+            <translation>15 λεπ.</translation>
         </message>
         <message>
             <source>30 minutes</source>
-            <translation type="unfinished" />
+            <translation>30 λεπτά</translation>
         </message>
         <message>
             <source>30 min</source>
-            <translation type="unfinished" />
+            <translation>30 λεπ.</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15388,7 +15922,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 ώρες</translation>
         </message>
         <message>
             <source>Never</source>
@@ -15396,86 +15930,86 @@
         </message>
         <message>
             <source>Sleep that turns cold</source>
-            <translation type="unfinished" />
+            <translation>Αναστολή λειτουργίας που γίνεται ψυχρή</translation>
         </message>
         <message>
             <source>Most laptops are taken asleep, not switched off. This makes a sleeping laptop just as hard to get into as one that's off.</source>
-            <translation type="unfinished" />
+            <translation>Οι περισσότεροι φορητοί κλέβονται σε αναστολή λειτουργίας, όχι απενεργοποιημένοι. Αυτό κάνει έναν φορητό σε αναστολή εξίσου δύσκολο να παραβιαστεί με έναν απενεργοποιημένο.</translation>
         </message>
         <message>
             <source>After sleeping for</source>
-            <translation type="unfinished" />
+            <translation>Μετά από αναστολή λειτουργίας για</translation>
         </message>
         <message>
             <source>Lid closed</source>
-            <translation type="unfinished" />
+            <translation>Καπάκι κλειστό</translation>
         </message>
         <message>
             <source>Key in memory</source>
-            <translation type="unfinished" />
+            <translation>Κλειδί στη μνήμη</translation>
         </message>
         <message>
             <source>Key wiped, unlock needed</source>
-            <translation type="unfinished" />
+            <translation>Κλειδί σβησμένο, απαιτείται ξεκλείδωμα</translation>
         </message>
         <message>
             <source>Set up for you</source>
-            <translation type="unfinished" />
+            <translation>Ρυθμισμένο για εσάς</translation>
         </message>
         <message>
             <source>Wake alarm set for the time you choose</source>
-            <translation type="unfinished" />
+            <translation>Ξυπνητήρι αφύπνισης ορισμένο για την ώρα που επιλέγετε</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Προς υλοποίηση</translation>
         </message>
         <message>
             <source>Critical battery shuts down instead of sleeping on</source>
-            <translation type="unfinished" />
+            <translation>Η κρίσιμη στάθμη μπαταρίας προκαλεί τερματισμό αντί για συνέχιση της αναστολής λειτουργίας</translation>
         </message>
         <message>
             <source>The most common case: a laptop taken from a bag, a car or a hotel room while asleep</source>
-            <translation type="unfinished" />
+            <translation>Η πιο συνηθισμένη περίπτωση: ένας φορητός που κλέβεται από τσάντα, αυτοκίνητο ή δωμάτιο ξενοδοχείου ενώ είναι σε αναστολή λειτουργίας</translation>
         </message>
         <message>
             <source>Reading the key out of memory from a sleeping PC</source>
-            <translation type="unfinished" />
+            <translation>Ανάγνωση του κλειδιού από τη μνήμη ενός υπολογιστή σε αναστολή λειτουργίας</translation>
         </message>
         <message>
             <source>Sleep as normal, so a quick break costs nothing. Once the laptop has been asleep for the time you choose, it wakes for a moment, wipes the key from memory and goes back to sleep.</source>
-            <translation type="unfinished" />
+            <translation>Η αναστολή λειτουργίας γίνεται κανονικά, οπότε ένα σύντομο διάλειμμα δεν κοστίζει τίποτα. Μόλις ο φορητός μείνει σε αναστολή για τον χρόνο που επιλέγετε, ξυπνά για μια στιγμή, σβήνει το κλειδί από τη μνήμη και επιστρέφει σε αναστολή.</translation>
         </message>
         <message>
             <source>Waking after the cut-off takes a few seconds longer and asks for %1. Your apps are still where you left them.</source>
-            <translation type="unfinished" />
+            <translation>Η αφύπνιση μετά το όριο διαρκεί λίγα δευτερόλεπτα περισσότερο και ζητά %1. Οι εφαρμογές σας είναι ακόμη εκεί που τις αφήσατε.</translation>
         </message>
     </context>
     <context>
         <name>ProtectTpmPage</name>
         <message>
             <source>Step 6 of 10, part 2 of 2</source>
-            <translation type="unfinished" />
+            <translation>Βήμα 6 από 10, μέρος 2 από 2</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>Βήμα 6 από 10</translation>
         </message>
         <message>
             <source>Your second way in: TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Ο δεύτερος τρόπος εισόδου σας: TPM με PIN</translation>
         </message>
         <message>
             <source>Open the disk with TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>Άνοιγμα του δίσκου με TPM και PIN</translation>
         </message>
         <message>
             <source>If your YubiKey is lost or at home, this PC's own security chip and a PIN still let you in, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Αν το YubiKey σας χαθεί ή μείνει στο σπίτι, το τσιπ ασφαλείας αυτού του υπολογιστή και ένα PIN σας επιτρέπουν να μπείτε, και μόνο σε αυτόν τον υπολογιστή.</translation>
         </message>
         <message>
             <source>This PC's own security chip and a short PIN open the disk, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Το τσιπ ασφαλείας αυτού του υπολογιστή και ένα σύντομο PIN ανοίγουν τον δίσκο, και μόνο σε αυτόν τον υπολογιστή.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15483,97 +16017,97 @@
         </message>
         <message>
             <source>Change PIN</source>
-            <translation type="unfinished" />
+            <translation>Αλλαγή PIN</translation>
         </message>
         <message>
             <source>Set PIN</source>
-            <translation type="unfinished" />
+            <translation>Ορισμός PIN</translation>
         </message>
         <message>
             <source>TPM plus PIN needs Secure Boot on, so this PC can't use it yet. Turn on Secure Boot first, then come back to this step, or carry on without it.</source>
-            <translation type="unfinished" />
+            <translation>Το TPM με PIN χρειάζεται ενεργή Ασφαλή εκκίνηση, οπότε αυτός ο υπολογιστής δεν μπορεί να το χρησιμοποιήσει ακόμη. Ενεργοποιήστε πρώτα την Ασφαλή εκκίνηση και επιστρέψτε σε αυτό το βήμα ή συνεχίστε χωρίς αυτό.</translation>
         </message>
         <message>
             <source>Your start-up PIN is set and opened the disk when checked.</source>
-            <translation type="unfinished" />
+            <translation>Το PIN εκκίνησης ορίστηκε και άνοιξε τον δίσκο κατά τον έλεγχο.</translation>
         </message>
         <message>
             <source>Choose a start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>Επιλέξτε PIN εκκίνησης</translation>
         </message>
         <message>
             <source>6 to 20 digits. It can be short because the chip, not the disk, checks it. Don't reuse your phone PIN.</source>
-            <translation type="unfinished" />
+            <translation>6 έως 20 ψηφία. Μπορεί να είναι σύντομο επειδή το ελέγχει το τσιπ, όχι ο δίσκος. Μη χρησιμοποιήσετε ξανά το PIN του τηλεφώνου σας.</translation>
         </message>
         <message>
             <source>Letters allowed too, if you'd rather</source>
-            <translation type="unfinished" />
+            <translation>Επιτρέπονται και γράμματα, αν προτιμάτε</translation>
         </message>
         <message>
             <source>Wrong tries</source>
-            <translation type="unfinished" />
+            <translation>Λάθος προσπάθειες</translation>
         </message>
         <message>
             <source>The chip makes you wait longer after each one</source>
-            <translation type="unfinished" />
+            <translation>Το τσιπ σας βάζει να περιμένετε περισσότερο μετά από καθεμία</translation>
         </message>
         <message>
             <source>Opens only if</source>
-            <translation type="unfinished" />
+            <translation>Ανοίγει μόνο αν</translation>
         </message>
         <message>
             <source>Secure Boot is on, with the same keys as today</source>
-            <translation type="unfinished" />
+            <translation>Η Ασφαλής εκκίνηση είναι ενεργή, με τα ίδια κλειδιά με σήμερα</translation>
         </message>
         <message>
             <source>After an update</source>
-            <translation type="unfinished" />
+            <translation>Μετά από ενημέρωση</translation>
         </message>
         <message>
             <source>Keeps working, nothing to redo</source>
-            <translation type="unfinished" />
+            <translation>Συνεχίζει να λειτουργεί, δεν χρειάζεται να ξαναγίνει τίποτα</translation>
         </message>
         <message>
             <source>Taking the drive out and guessing the PIN on another computer: the disk won't open anywhere but here</source>
-            <translation type="unfinished" />
+            <translation>Αφαίρεση της μονάδας δίσκου και μαντεψιές του PIN σε άλλον υπολογιστή: ο δίσκος δεν ανοίγει πουθενά αλλού εκτός από εδώ</translation>
         </message>
         <message>
             <source>Endless guessing on this PC: the chip counts wrong tries and locks out</source>
-            <translation type="unfinished" />
+            <translation>Ατελείωτες μαντεψιές σε αυτόν τον υπολογιστή: το τσιπ μετρά τις λάθος προσπάθειες και κλειδώνει</translation>
         </message>
         <message>
             <source>Start-up files changed while you were away: the chip spots it and keeps the key</source>
-            <translation type="unfinished" />
+            <translation>Αρχεία εκκίνησης που άλλαξαν όσο λείπατε: το τσιπ το εντοπίζει και κρατά το κλειδί</translation>
         </message>
         <message>
             <source>The security chip on the motherboard holds a copy of the disk key. It hands it over only when the PIN is right and start-up matches what Secure Boot allows.</source>
-            <translation type="unfinished" />
+            <translation>Το τσιπ ασφαλείας στη μητρική κάρτα κρατά ένα αντίγραφο του κλειδιού του δίσκου. Το παραδίδει μόνο όταν το PIN είναι σωστό και η εκκίνηση συμφωνεί με ό,τι επιτρέπει η Ασφαλής εκκίνηση.</translation>
         </message>
         <message>
             <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>Δεν χρησιμοποιείται ποτέ χωρίς PIN. Ένα τσιπ χωρίς PIN ανοίγει τον δίσκο για όποιον ενεργοποιήσει τον υπολογιστή.</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockField</name>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>Ο κωδικός πρόσβασης του δίσκου σας</translation>
         </message>
         <message>
             <source>The password you type when this PC starts</source>
-            <translation type="unfinished" />
+            <translation>Ο κωδικός πρόσβασης που πληκτρολογείτε όταν ξεκινά αυτός ο υπολογιστής</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockPage</name>
         <message>
             <source>How should the disk open at start-up?</source>
-            <translation type="unfinished" />
+            <translation>Πώς να ανοίγει ο δίσκος κατά την εκκίνηση;</translation>
         </message>
         <message>
             <source>This is what someone would need to get past if they took your PC while it was switched off. Fingerprint is never used here: it can be taken from you.</source>
-            <translation type="unfinished" />
+            <translation>Αυτό θα έπρεπε να ξεπεράσει κάποιος αν έπαιρνε τον υπολογιστή σας ενώ ήταν απενεργοποιημένος. Το δακτυλικό αποτύπωμα δεν χρησιμοποιείται ποτέ εδώ: μπορεί να σας το πάρουν.</translation>
         </message>
         <message>
             <source>Password</source>
@@ -15581,19 +16115,19 @@
         </message>
         <message>
             <source>Strong with 5 or 6 random words</source>
-            <translation type="unfinished" />
+            <translation>Ισχυρός με 5 ή 6 τυχαίες λέξεις</translation>
         </message>
         <message>
             <source>Works on any PC</source>
-            <translation type="unfinished" />
+            <translation>Λειτουργεί σε οποιονδήποτε υπολογιστή</translation>
         </message>
         <message>
             <source>Only as strong as the password. A copied disk can be guessed at forever</source>
-            <translation type="unfinished" />
+            <translation>Μόνο τόσο ισχυρός όσο ο κωδικός. Ένας αντιγραμμένος δίσκος μπορεί να δέχεται μαντεψιές για πάντα</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM με PIN</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -15601,98 +16135,98 @@
         </message>
         <message>
             <source>A short PIN is safe: the chip locks out after a few wrong tries</source>
-            <translation type="unfinished" />
+            <translation>Ένα σύντομο PIN είναι ασφαλές: το τσιπ κλειδώνει μετά από λίγες λάθος προσπάθειες</translation>
         </message>
         <message>
             <source>Only opens on this PC, and only if start-up wasn't changed</source>
-            <translation type="unfinished" />
+            <translation>Ανοίγει μόνο σε αυτόν τον υπολογιστή και μόνο αν δεν άλλαξε η εκκίνηση</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey με PIN</translation>
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>Πολύ ισχυρό</translation>
         </message>
         <message>
             <source>Needs the key in your hand and the PIN in your head</source>
-            <translation type="unfinished" />
+            <translation>Χρειάζεται το κλειδί στο χέρι σας και το PIN στο μυαλό σας</translation>
         </message>
         <message>
             <source>The key locks itself after 8 wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>Το κλειδί κλειδώνεται μόνο του μετά από 8 λάθος PIN</translation>
         </message>
         <message>
             <source>Not on this PC: no TPM chip</source>
-            <translation type="unfinished" />
+            <translation>Όχι σε αυτόν τον υπολογιστή: δεν υπάρχει τσιπ TPM</translation>
         </message>
         <message>
             <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>Δεν προσφέρεται: το τσιπ ασφαλείας χωρίς PIN (η προεπιλογή των Windows). Ανοίγει τον δίσκο για όποιον ενεργοποιήσει τον υπολογιστή.</translation>
         </message>
         <message>
             <source>%1 uses all three, in this order.</source>
-            <translation type="unfinished" />
+            <translation>Η επιλογή %1 χρησιμοποιεί και τα τρία, με αυτήν τη σειρά.</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. TPM plus PIN is your way in if the key is lost or left at home. Your password still works after both, as the long way in.</source>
-            <translation type="unfinished" />
+            <translation>Το YubiKey είναι ο τρόπος με τον οποίο ξεκινάτε τον υπολογιστή καθημερινά. Το TPM με PIN είναι ο τρόπος εισόδου σας αν το κλειδί χαθεί ή μείνει στο σπίτι. Ο κωδικός σας λειτουργεί ακόμη μετά από αυτά, ως ο μακρύς δρόμος.</translation>
         </message>
         <message>
             <source>YubiKey first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>Πρώτα το YubiKey, μετά ο κωδικός σας.</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. Your password still works if the key is lost or left at home.</source>
-            <translation type="unfinished" />
+            <translation>Το YubiKey είναι ο τρόπος με τον οποίο ξεκινάτε τον υπολογιστή καθημερινά. Ο κωδικός σας λειτουργεί ακόμη αν το κλειδί χαθεί ή μείνει στο σπίτι.</translation>
         </message>
         <message>
             <source>PIN first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>Πρώτα το PIN, μετά ο κωδικός σας.</translation>
         </message>
         <message>
             <source>Start-up asks for your PIN, checked by this PC's chip. Your password still works if the chip won't open the disk.</source>
-            <translation type="unfinished" />
+            <translation>Η εκκίνηση ζητά το PIN σας, που ελέγχεται από το τσιπ αυτού του υπολογιστή. Ο κωδικός σας λειτουργεί ακόμη αν το τσιπ δεν ανοίξει τον δίσκο.</translation>
         </message>
         <message>
             <source>Password only.</source>
-            <translation type="unfinished" />
+            <translation>Μόνο κωδικός πρόσβασης.</translation>
         </message>
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
-            <translation type="unfinished" />
+            <translation>Η εκκίνηση συνεχίζει να ζητά τον κωδικό πρόσβασης του δίσκου, όπως τώρα.</translation>
         </message>
     </context>
     <context>
         <name>ProtectWindow</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>Απλώς οικιακός υπολογιστής</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>Καθημερινή</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>Εν κινήσει</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>Μέγιστη προστασία</translation>
         </message>
         <message>
             <source>Your needs</source>
-            <translation type="unfinished" />
+            <translation>Οι ανάγκες σας</translation>
         </message>
         <message>
             <source>Check this PC</source>
-            <translation type="unfinished" />
+            <translation>Έλεγχος του υπολογιστή</translation>
         </message>
         <message>
             <source>Your plan</source>
-            <translation type="unfinished" />
+            <translation>Το σχέδιό σας</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -15704,7 +16238,7 @@
         </message>
         <message>
             <source>Start-up unlock</source>
-            <translation type="unfinished" />
+            <translation>Ξεκλείδωμα κατά την εκκίνηση</translation>
         </message>
         <message>
             <source>Recovery</source>
@@ -15712,31 +16246,31 @@
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>Πλήρες κλείδωμα</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>Ψυχρή αναστολή λειτουργίας</translation>
         </message>
         <message>
             <source>Finish</source>
-            <translation type="unfinished" />
+            <translation>Ολοκλήρωση</translation>
         </message>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>Προστασία του υπολογιστή</translation>
         </message>
         <message>
             <source>your YubiKey and PIN</source>
-            <translation type="unfinished" />
+            <translation>το YubiKey και το PIN σας</translation>
         </message>
         <message>
             <source>your start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>το PIN εκκίνησης</translation>
         </message>
         <message>
             <source>your disk password</source>
-            <translation type="unfinished" />
+            <translation>τον κωδικό πρόσβασης του δίσκου σας</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15744,7 +16278,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 ώρες</translation>
         </message>
         <message>
             <source>%1 minutes</source>
@@ -15756,30 +16290,30 @@
         </message>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>Δεν δόθηκε ο κωδικός πρόσβασης διαχειριστή, οπότε δεν άλλαξε τίποτα.</translation>
         </message>
     </context>
     <context>
         <name>ProtectYubiKeyPage</name>
         <message>
             <source>Step 6 of 10, part 1 of 2</source>
-            <translation type="unfinished" />
+            <translation>Βήμα 6 από 10, μέρος 1 από 2</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>Βήμα 6 από 10</translation>
         </message>
         <message>
             <source>Add a backup YubiKey</source>
-            <translation type="unfinished" />
+            <translation>Προσθήκη εφεδρικού YubiKey</translation>
         </message>
         <message>
             <source>Set up your YubiKey</source>
-            <translation type="unfinished" />
+            <translation>Ρύθμιση του YubiKey σας</translation>
         </message>
         <message>
             <source>Two parts together: a key you carry and a PIN only you know. Either one alone opens nothing.</source>
-            <translation type="unfinished" />
+            <translation>Δύο μέρη μαζί: ένα κλειδί που κρατάτε και ένα PIN που ξέρετε μόνο εσείς. Το καθένα μόνο του δεν ανοίγει τίποτα.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15787,55 +16321,55 @@
         </message>
         <message>
             <source>Link the key</source>
-            <translation type="unfinished" />
+            <translation>Σύνδεση του κλειδιού</translation>
         </message>
         <message>
             <source>Plug in your backup key</source>
-            <translation type="unfinished" />
+            <translation>Συνδέστε το εφεδρικό κλειδί σας</translation>
         </message>
         <message>
             <source>Plug in your key</source>
-            <translation type="unfinished" />
+            <translation>Συνδέστε το κλειδί σας</translation>
         </message>
         <message>
             <source>Type the key's PIN</source>
-            <translation type="unfinished" />
+            <translation>Πληκτρολογήστε το PIN του κλειδιού</translation>
         </message>
         <message>
             <source>Touch the key</source>
-            <translation type="unfinished" />
+            <translation>Αγγίξτε το κλειδί</translation>
         </message>
         <message>
             <source>Add a backup key (recommended)</source>
-            <translation type="unfinished" />
+            <translation>Προσθήκη εφεδρικού κλειδιού (συνιστάται)</translation>
         </message>
         <message>
             <source>%1 found</source>
-            <translation type="unfinished" />
+            <translation>Βρέθηκε %1</translation>
         </message>
         <message>
             <source>%1 keys found. Leave only the one to link plugged in</source>
-            <translation type="unfinished" />
+            <translation>Βρέθηκαν %1 κλειδιά. Αφήστε συνδεδεμένο μόνο αυτό που θα συνδεθεί με τον δίσκο</translation>
         </message>
         <message>
             <source>Unplug the first key, then plug in the backup one</source>
-            <translation type="unfinished" />
+            <translation>Αποσυνδέστε το πρώτο κλειδί και συνδέστε το εφεδρικό</translation>
         </message>
         <message>
             <source>Any USB port. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>Οποιαδήποτε θύρα USB. Λειτουργεί ένα YubiKey 5 ή οποιοδήποτε κλειδί FIDO2</translation>
         </message>
         <message>
             <source>Kept on the key itself, so it works on any PC. A new key with no PIN takes this one</source>
-            <translation type="unfinished" />
+            <translation>Φυλάσσεται στο ίδιο το κλειδί, οπότε λειτουργεί σε οποιονδήποτε υπολογιστή. Ένα νέο κλειδί χωρίς PIN παίρνει αυτό</translation>
         </message>
         <message>
             <source>The key flashes. Touch it to link it to this disk, then once more to check</source>
-            <translation type="unfinished" />
+            <translation>Το κλειδί αναβοσβήνει. Αγγίξτε το για να το συνδέσετε με αυτόν τον δίσκο και μετά ξανά για έλεγχο</translation>
         </message>
         <message>
             <source>A second key kept somewhere safe, in case this one is lost</source>
-            <translation type="unfinished" />
+            <translation>Ένα δεύτερο κλειδί φυλαγμένο κάπου ασφαλές, σε περίπτωση που χαθεί αυτό</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -15843,39 +16377,39 @@
         </message>
         <message>
             <source>Key PIN</source>
-            <translation type="unfinished" />
+            <translation>PIN κλειδιού</translation>
         </message>
         <message>
             <source>Add a backup key</source>
-            <translation type="unfinished" />
+            <translation>Προσθήκη εφεδρικού κλειδιού</translation>
         </message>
         <message>
             <source>Touch your key now</source>
-            <translation type="unfinished" />
+            <translation>Αγγίξτε τώρα το κλειδί σας</translation>
         </message>
         <message>
             <source>Waiting for the key</source>
-            <translation type="unfinished" />
+            <translation>Αναμονή για το κλειδί</translation>
         </message>
         <message>
             <source>A thief who has the PC and has watched you type your PIN</source>
-            <translation type="unfinished" />
+            <translation>Ένας κλέφτης που έχει τον υπολογιστή και σας έχει δει να πληκτρολογείτε το PIN σας</translation>
         </message>
         <message>
             <source>Someone who has stolen your key but doesn't know the PIN</source>
-            <translation type="unfinished" />
+            <translation>Κάποιος που έχει κλέψει το κλειδί σας αλλά δεν ξέρει το PIN</translation>
         </message>
         <message>
             <source>Guessing on another computer: the key itself counts wrong PINs and locks after 8</source>
-            <translation type="unfinished" />
+            <translation>Μαντεψιές σε άλλον υπολογιστή: το ίδιο το κλειδί μετρά τα λάθος PIN και κλειδώνει μετά από 8</translation>
         </message>
         <message>
             <source>The disk key is sealed with a secret that never leaves the YubiKey. At start-up the PC asks the key to unseal it, and the key only answers after the right PIN and a touch from a real finger.</source>
-            <translation type="unfinished" />
+            <translation>Το κλειδί του δίσκου σφραγίζεται με ένα μυστικό που δεν φεύγει ποτέ από το YubiKey. Κατά την εκκίνηση ο υπολογιστής ζητά από το κλειδί να το αποσφραγίσει, και το κλειδί απαντά μόνο μετά το σωστό PIN και ένα άγγιγμα από πραγματικό δάχτυλο.</translation>
         </message>
         <message>
             <source>Keep the backup key and recovery key apart from the PC. If someone takes the laptop and its bag, the key in the bag goes with it.</source>
-            <translation type="unfinished" />
+            <translation>Κρατήστε το εφεδρικό κλειδί και το κλειδί ανάκτησης χωριστά από τον υπολογιστή. Αν κάποιος πάρει τον φορητό και την τσάντα του, το κλειδί στην τσάντα φεύγει μαζί.</translation>
         </message>
     </context>
     <context>
@@ -16402,22 +16936,6 @@
             <translation>Προηγούμενες εκδόσεις, ασφαλής λειτουργία και εργαλεία επιδιόρθωσης. Διαθέσιμα μόλις το αντίγραφο του Wild OS βρεθεί σε αυτόν τον υπολογιστή.</translation>
         </message>
         <message>
-            <source>Back up your files</source>
-            <translation>Δημιουργία αντιγράφου ασφαλείας των αρχείων σας</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files, last done %1 at %2.</source>
-            <translation>Τα σημεία επαναφοράς καλύπτουν μόνο το σύστημα. Η Δημιουργία αντιγράφων ασφαλείας διατηρεί τα αρχεία σας, τελευταίο στις %1 και ώρα %2.</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files.</source>
-            <translation>Τα σημεία επαναφοράς καλύπτουν μόνο το σύστημα. Η Δημιουργία αντιγράφων ασφαλείας διατηρεί τα αρχεία σας.</translation>
-        </message>
-        <message>
-            <source>Open Backup</source>
-            <translation>Άνοιγμα της Δημιουργίας αντιγράφων ασφαλείας</translation>
-        </message>
-        <message>
             <source>Restore points stay on this PC, inside the encrypted disk.</source>
             <translation>Τα σημεία επαναφοράς παραμένουν σε αυτόν τον υπολογιστή, μέσα στον κρυπτογραφημένο δίσκο.</translation>
         </message>
@@ -16460,6 +16978,18 @@
         <message>
             <source>Save</source>
             <translation>Αποθήκευση</translation>
+        </message>
+        <message>
+            <source>Your own files</source>
+            <translation>Τα δικά σας αρχεία</translation>
+        </message>
+        <message>
+            <source>Restore points cover the system only. Rewind and Backup keep earlier versions of your files.</source>
+            <translation>Τα σημεία επαναφοράς καλύπτουν μόνο το σύστημα. Η Αναδρομή και η Δημιουργία αντιγράφων ασφαλείας κρατούν παλαιότερες εκδόσεις των αρχείων σας.</translation>
+        </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>Αντίγραφα ασφαλείας και Αναδρομή</translation>
         </message>
     </context>
     <context>
@@ -16683,223 +17213,223 @@
         <name>ScreenSaverPage</name>
         <message>
             <source>30 seconds</source>
-            <translation type="unfinished">30 δευτερόλεπτα</translation>
+            <translation>30 δευτερόλεπτα</translation>
         </message>
         <message>
             <source>1 minute</source>
-            <translation type="unfinished">1 λεπτό</translation>
+            <translation>1 λεπτό</translation>
         </message>
         <message>
             <source>2 minutes</source>
-            <translation type="unfinished" />
+            <translation>2 λεπτά</translation>
         </message>
         <message>
             <source>5 minutes</source>
-            <translation type="unfinished" />
+            <translation>5 λεπτά</translation>
         </message>
         <message>
             <source>Slow</source>
-            <translation type="unfinished" />
+            <translation>Αργή</translation>
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished">Κανονική</translation>
+            <translation>Κανονική</translation>
         </message>
         <message>
             <source>Fast</source>
-            <translation type="unfinished" />
+            <translation>Γρήγορη</translation>
         </message>
         <message>
             <source>Follow the theme</source>
-            <translation type="unfinished" />
+            <translation>Σύμφωνα με το θέμα</translation>
         </message>
         <message>
             <source>Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Sunset</source>
-            <translation type="unfinished" />
+            <translation>Ηλιοβασίλεμα</translation>
         </message>
         <message>
             <source>Ocean</source>
-            <translation type="unfinished" />
+            <translation>Ωκεανός</translation>
         </message>
         <message>
             <source>Forest</source>
-            <translation type="unfinished" />
+            <translation>Δάσος</translation>
         </message>
         <message>
             <source>Pictures</source>
-            <translation type="unfinished">Εικόνες</translation>
+            <translation>Εικόνες</translation>
         </message>
         <message>
             <source>All Wild OS wallpapers</source>
-            <translation type="unfinished" />
+            <translation>Όλες οι ταπετσαρίες του Wild OS</translation>
         </message>
         <message>
             <source>Only the one in use</source>
-            <translation type="unfinished" />
+            <translation>Μόνο αυτή που χρησιμοποιείται</translation>
         </message>
         <message>
             <source>Change every</source>
-            <translation type="unfinished" />
+            <translation>Αλλαγή κάθε</translation>
         </message>
         <message>
             <source>Clock</source>
-            <translation type="unfinished">Ρολόι</translation>
+            <translation>Ρολόι</translation>
         </message>
         <message>
             <source>Folder</source>
-            <translation type="unfinished" />
+            <translation>Φάκελος</translation>
         </message>
         <message>
             <source>Lights up</source>
-            <translation type="unfinished" />
+            <translation>Φωτίζεται</translation>
         </message>
         <message>
             <source>Every 20 seconds</source>
-            <translation type="unfinished" />
+            <translation>Κάθε 20 δευτερόλεπτα</translation>
         </message>
         <message>
             <source>Every 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>Κάθε 30 δευτερόλεπτα</translation>
         </message>
         <message>
             <source>Every minute</source>
-            <translation type="unfinished" />
+            <translation>Κάθε λεπτό</translation>
         </message>
         <message>
             <source>Every 2 minutes</source>
-            <translation type="unfinished" />
+            <translation>Κάθε 2 λεπτά</translation>
         </message>
         <message>
             <source>Every 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>Κάθε 5 λεπτά</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">Ποτέ</translation>
+            <translation>Ποτέ</translation>
         </message>
         <message>
             <source>Grid</source>
-            <translation type="unfinished" />
+            <translation>Πλέγμα</translation>
         </message>
         <message>
             <source>Colours</source>
-            <translation type="unfinished">Χρώματα</translation>
+            <translation>Χρώματα</translation>
         </message>
         <message>
             <source>Speed</source>
-            <translation type="unfinished">Ταχύτητα</translation>
+            <translation>Ταχύτητα</translation>
         </message>
         <message>
             <source>Colour</source>
-            <translation type="unfinished">Έγχρωμο</translation>
+            <translation>Χρώμα</translation>
         </message>
         <message>
             <source>Green</source>
-            <translation type="unfinished">Πράσινο</translation>
+            <translation>Πράσινο</translation>
         </message>
         <message>
             <source>Theme colour</source>
-            <translation type="unfinished" />
+            <translation>Χρώμα θέματος</translation>
         </message>
         <message>
             <source>Amount</source>
-            <translation type="unfinished" />
+            <translation>Ποσότητα</translation>
         </message>
         <message>
             <source>Sparse to dense</source>
-            <translation type="unfinished" />
+            <translation>Από αραιό σε πυκνό</translation>
         </message>
         <message>
             <source>Rainbow</source>
-            <translation type="unfinished" />
+            <translation>Ουράνιο τόξο</translation>
         </message>
         <message>
             <source>Temperatures</source>
-            <translation type="unfinished" />
+            <translation>Θερμοκρασίες</translation>
         </message>
         <message>
             <source>Processor, graphics card and liquid cooler</source>
-            <translation type="unfinished" />
+            <translation>Επεξεργαστής, κάρτα γραφικών και υδρόψυξη</translation>
         </message>
         <message>
             <source>%1 minutes</source>
-            <translation type="unfinished">%1 λεπτά</translation>
+            <translation>%1 λεπτά</translation>
         </message>
         <message>
             <source>Preview</source>
-            <translation type="unfinished" />
+            <translation>Προεπισκόπηση</translation>
         </message>
         <message>
             <source>Shows the screen saver now, until you press a key or move the mouse</source>
-            <translation type="unfinished" />
+            <translation>Εμφανίζει την προφύλαξη οθόνης τώρα, μέχρι να πατήσετε ένα πλήκτρο ή να μετακινήσετε το ποντίκι</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>Προφύλαξη οθόνης</translation>
         </message>
         <message>
             <source>Shows after a while without using the keyboard or mouse, never over a video or a game</source>
-            <translation type="unfinished" />
+            <translation>Εμφανίζεται μετά από λίγη ώρα χωρίς χρήση του πληκτρολογίου ή του ποντικιού, ποτέ πάνω από βίντεο ή παιχνίδι</translation>
         </message>
         <message>
             <source>On</source>
-            <translation type="unfinished">Ενεργό</translation>
+            <translation>Ενεργή</translation>
         </message>
         <message>
             <source>Off</source>
-            <translation type="unfinished">Ανενεργό</translation>
+            <translation>Ανενεργή</translation>
         </message>
         <message>
             <source>Start after</source>
-            <translation type="unfinished" />
+            <translation>Έναρξη μετά από</translation>
         </message>
         <message>
             <source>Ask for my password when I come back</source>
-            <translation type="unfinished" />
+            <translation>Να ζητείται ο κωδικός μου όταν επιστρέφω</translation>
         </message>
         <message>
             <source>The lock screen shows instead of the desktop</source>
-            <translation type="unfinished" />
+            <translation>Εμφανίζεται η οθόνη κλειδώματος αντί για την επιφάνεια εργασίας</translation>
         </message>
         <message>
             <source>Screen savers</source>
-            <translation type="unfinished" />
+            <translation>Προφυλάξεις οθόνης</translation>
         </message>
         <message>
             <source>No folder chosen yet</source>
-            <translation type="unfinished" />
+            <translation>Δεν έχει επιλεγεί ακόμη φάκελος</translation>
         </message>
         <message>
             <source>Change folder</source>
-            <translation type="unfinished" />
+            <translation>Αλλαγή φακέλου</translation>
         </message>
         <message>
             <source>Choose a folder</source>
-            <translation type="unfinished" />
+            <translation>Επιλογή φακέλου</translation>
         </message>
         <message>
             <source>Screen and sleep</source>
-            <translation type="unfinished">Οθόνη και αναστολή λειτουργίας</translation>
+            <translation>Οθόνη και αναστολή λειτουργίας</translation>
         </message>
         <message>
             <source>When the screen turns off, which ends the screen saver</source>
-            <translation type="unfinished" />
+            <translation>Πότε σβήνει η οθόνη, κάτι που τερματίζει την προφύλαξη οθόνης</translation>
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">Κλείδωμα οθόνης</translation>
+            <translation>Κλείδωμα οθόνης</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished">Πότε κλειδώνει η οθόνη και ζητά τον κωδικό πρόσβασής σας</translation>
+            <translation>Πότε κλειδώνει η οθόνη και ζητά τον κωδικό σας</translation>
         </message>
         <message>
             <source>Choose a folder of pictures</source>
-            <translation type="unfinished" />
+            <translation>Επιλέξτε έναν φάκελο με εικόνες</translation>
         </message>
     </context>
     <context>
@@ -17144,6 +17674,13 @@
         </message>
     </context>
     <context>
+        <name>SecurityKeys</name>
+        <message>
+            <source>Wild OS couldn't change your security keys.</source>
+            <translation>Το Wild OS δεν μπόρεσε να αλλάξει τα κλειδιά ασφαλείας σας.</translation>
+        </message>
+    </context>
+    <context>
         <name>Shortcuts</name>
         <message>
             <source>Desktop</source>
@@ -17291,39 +17828,39 @@
         </message>
         <message>
             <source>Open the Start button's menu</source>
-            <translation type="unfinished" />
+            <translation>Άνοιγμα του μενού του κουμπιού Έναρξη</translation>
         </message>
         <message>
             <source>Open quick settings</source>
-            <translation type="unfinished" />
+            <translation>Άνοιγμα γρήγορων ρυθμίσεων</translation>
         </message>
         <message>
             <source>Open the calendar and notifications</source>
-            <translation type="unfinished" />
+            <translation>Άνοιγμα ημερολογίου και ειδοποιήσεων</translation>
         </message>
         <message>
             <source>Maximise the window, or snap it up</source>
-            <translation type="unfinished" />
+            <translation>Μεγιστοποίηση του παραθύρου ή προσκόλλησή του επάνω</translation>
         </message>
         <message>
             <source>Restore or minimise the window, or snap it down</source>
-            <translation type="unfinished" />
+            <translation>Επαναφορά ή ελαχιστοποίηση του παραθύρου ή προσκόλλησή του κάτω</translation>
         </message>
         <message>
             <source>Minimise every window but the one in use</source>
-            <translation type="unfinished" />
+            <translation>Ελαχιστοποίηση όλων των παραθύρων εκτός από αυτό που χρησιμοποιείται</translation>
         </message>
         <message>
             <source>Minimise every window</source>
-            <translation type="unfinished" />
+            <translation>Ελαχιστοποίηση όλων των παραθύρων</translation>
         </message>
         <message>
             <source>Bring back the minimised windows</source>
-            <translation type="unfinished" />
+            <translation>Επαναφορά των ελαχιστοποιημένων παραθύρων</translation>
         </message>
         <message>
             <source>Save a screenshot of the whole screen</source>
-            <translation type="unfinished" />
+            <translation>Αποθήκευση στιγμιότυπου ολόκληρης της οθόνης</translation>
         </message>
         <message>
             <source>Open notifications</source>
@@ -17645,24 +18182,12 @@
             <translation>PIN</translation>
         </message>
         <message>
-            <source>Signs you in and unlocks the lock screen. Your password still works.</source>
-            <translation>Σας συνδέει και ξεκλειδώνει την οθόνη κλειδώματος. Ο κωδικός πρόσβασής σας εξακολουθεί να λειτουργεί.</translation>
-        </message>
-        <message>
-            <source>A short number that signs you in and unlocks the lock screen instead of your password</source>
-            <translation>Ένας σύντομος αριθμός που σας συνδέει και ξεκλειδώνει την οθόνη κλειδώματος αντί για τον κωδικό πρόσβασής σας</translation>
-        </message>
-        <message>
             <source>Remove</source>
             <translation>Κατάργηση</translation>
         </message>
         <message>
             <source>Security key</source>
             <translation>Κλειδί ασφαλείας</translation>
-        </message>
-        <message>
-            <source>Sign in with a USB or NFC key, like a YubiKey</source>
-            <translation>Είσοδος με κλειδί USB ή NFC, όπως το YubiKey</translation>
         </message>
         <message>
             <source>Add</source>
@@ -17775,18 +18300,6 @@
         <message>
             <source>Close</source>
             <translation>Κλείσιμο</translation>
-        </message>
-        <message>
-            <source>Security keys aren't ready yet</source>
-            <translation>Τα κλειδιά ασφαλείας δεν είναι ακόμη έτοιμα</translation>
-        </message>
-        <message>
-            <source>Wild OS can't sign in with a USB or NFC security key yet. Your password, and your fingerprint if you set one up, keep working as they do now.</source>
-            <translation>Το Wild OS δεν μπορεί ακόμη να σας συνδέσει με κλειδί ασφαλείας USB ή NFC. Ο κωδικός πρόσβασής σας και το δακτυλικό σας αποτύπωμα, αν το έχετε ρυθμίσει, συνεχίζουν να λειτουργούν όπως τώρα.</translation>
-        </message>
-        <message>
-            <source>OK</source>
-            <translation>OK</translation>
         </message>
         <message>
             <source>Open your saved passwords</source>
@@ -17915,6 +18428,78 @@
         <message>
             <source>Unlocks the lock screen. The sign-in screen asks for your password while Advanced protection's "Fingerprint and PIN need your password sometimes" is on.</source>
             <translation>Ξεκλειδώνει την οθόνη κλειδώματος. Η οθόνη σύνδεσης ζητά τον κωδικό σας όσο είναι ενεργό το «Το δακτυλικό αποτύπωμα και το PIN χρειάζονται μερικές φορές τον κωδικό σας» στην Προηγμένη προστασία.</translation>
+        </message>
+        <message>
+            <source>Signs you in, unlocks the lock screen and approves admin prompts. Your password still works.</source>
+            <translation>Σας συνδέει, ξεκλειδώνει την οθόνη κλειδώματος και εγκρίνει προτροπές διαχειριστή. Ο κωδικός πρόσβασής σας εξακολουθεί να λειτουργεί.</translation>
+        </message>
+        <message>
+            <source>A short number that signs you in, unlocks the lock screen and approves admin prompts instead of your password</source>
+            <translation>Ένας σύντομος αριθμός που σας συνδέει, ξεκλειδώνει την οθόνη κλειδώματος και εγκρίνει προτροπές διαχειριστή αντί για τον κωδικό πρόσβασής σας</translation>
+        </message>
+        <message>
+            <source>Sign in with a USB key, like a YubiKey</source>
+            <translation>Είσοδος με κλειδί USB, όπως ένα YubiKey</translation>
+        </message>
+        <message>
+            <source>Plug in your key, leave the password empty and press Enter, then touch the key. Works at sign-in, the lock screen and admin prompts.</source>
+            <translation>Συνδέστε το κλειδί σας, αφήστε τον κωδικό κενό, πατήστε Enter και αγγίξτε το κλειδί. Λειτουργεί στην είσοδο, στην οθόνη κλειδώματος και στις προτροπές διαχειριστή.</translation>
+        </message>
+        <message>
+            <source>Security key added</source>
+            <translation>Το κλειδί ασφαλείας προστέθηκε</translation>
+        </message>
+        <message>
+            <source>To sign in with %1, plug it in, leave the password empty, press Enter and touch the key. It also gets past USB protection on any port.</source>
+            <translation>Για να συνδεθείτε με το %1, συνδέστε το, αφήστε τον κωδικό κενό, πατήστε Enter και αγγίξτε το κλειδί. Παρακάμπτει επίσης την προστασία USB σε οποιαδήποτε θύρα.</translation>
+        </message>
+        <message>
+            <source>Security key removed</source>
+            <translation>Το κλειδί ασφαλείας καταργήθηκε</translation>
+        </message>
+        <message>
+            <source>%1 no longer signs you in.</source>
+            <translation>Το %1 δεν σας συνδέει πλέον.</translation>
+        </message>
+        <message>
+            <source>The security key was not removed</source>
+            <translation>Το κλειδί ασφαλείας δεν καταργήθηκε</translation>
+        </message>
+        <message>
+            <source>Add a security key</source>
+            <translation>Προσθήκη κλειδιού ασφαλείας</translation>
+        </message>
+        <message>
+            <source>Touch your security key now. It blinks while it waits.</source>
+            <translation>Αγγίξτε τώρα το κλειδί ασφαλείας σας. Αναβοσβήνει όσο περιμένει.</translation>
+        </message>
+        <message>
+            <source>Your key is plugged in. Select Add, approve with your password, then touch the key when it blinks.</source>
+            <translation>Το κλειδί σας είναι συνδεδεμένο. Επιλέξτε Προσθήκη, εγκρίνετε με τον κωδικό σας και αγγίξτε το κλειδί όταν αναβοσβήνει.</translation>
+        </message>
+        <message>
+            <source>Plug your security key into any USB port. A YubiKey or any FIDO2 key works.</source>
+            <translation>Συνδέστε το κλειδί ασφαλείας σας σε οποιαδήποτε θύρα USB. Λειτουργεί ένα YubiKey ή οποιοδήποτε κλειδί FIDO2.</translation>
+        </message>
+        <message>
+            <source>Your password, PIN and fingerprint keep working. A key that is lost can be removed here.</source>
+            <translation>Ο κωδικός πρόσβασης, το PIN και το δακτυλικό σας αποτύπωμα συνεχίζουν να λειτουργούν. Ένα κλειδί που χάθηκε μπορεί να καταργηθεί εδώ.</translation>
+        </message>
+        <message>
+            <source>Your security keys</source>
+            <translation>Τα κλειδιά ασφαλείας σας</translation>
+        </message>
+        <message>
+            <source>Each one signs you in on its own. Remove any you no longer have; your password always works.</source>
+            <translation>Το καθένα σας συνδέει από μόνο του. Καταργήστε όσα δεν έχετε πλέον· ο κωδικός σας λειτουργεί πάντα.</translation>
+        </message>
+        <message>
+            <source>Added %1</source>
+            <translation>Προστέθηκε %1</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Κατάργηση %1</translation>
         </message>
     </context>
     <context>
@@ -18188,31 +18773,31 @@
         </message>
         <message>
             <source>Left channel</source>
-            <translation type="unfinished" />
+            <translation>Αριστερό κανάλι</translation>
         </message>
         <message>
             <source>Balance for the left speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>Ισορροπία για το αριστερό ηχείο ή ακουστικό</translation>
         </message>
         <message>
             <source>Right channel</source>
-            <translation type="unfinished" />
+            <translation>Δεξί κανάλι</translation>
         </message>
         <message>
             <source>Balance for the right speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>Ισορροπία για το δεξί ηχείο ή ακουστικό</translation>
         </message>
         <message>
             <source>Show media controls with the volume</source>
-            <translation type="unfinished" />
+            <translation>Εμφάνιση στοιχείων ελέγχου πολυμέσων με την ένταση</translation>
         </message>
         <message>
             <source>When you change the volume while something is playing, show what is playing above the volume bar</source>
-            <translation type="unfinished" />
+            <translation>Όταν αλλάζετε την ένταση ενώ παίζει κάτι, εμφανίζεται τι παίζει πάνω από τη γραμμή έντασης</translation>
         </message>
         <message>
             <source>Input volume</source>
-            <translation type="unfinished" />
+            <translation>Ένταση εισόδου</translation>
         </message>
     </context>
     <context>
@@ -18498,35 +19083,35 @@
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">Κατάργηση</translation>
+            <translation>Κατάργηση</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished" />
+            <translation>Κατάργηση %1</translation>
         </message>
         <message>
             <source>Apps that offer to start with Wild OS appear here, each with a switch. Add an app to start one yourself.</source>
-            <translation type="unfinished" />
+            <translation>Οι εφαρμογές που προσφέρονται να ξεκινούν με το Wild OS εμφανίζονται εδώ, η καθεμία με έναν διακόπτη. Προσθέστε μια εφαρμογή για να ξεκινά όποια θέλετε.</translation>
         </message>
         <message>
             <source>Add an app</source>
-            <translation type="unfinished">Προσθήκη εφαρμογής</translation>
+            <translation>Προσθήκη εφαρμογής</translation>
         </message>
         <message>
             <source>Add an app to start when you sign in</source>
-            <translation type="unfinished" />
+            <translation>Προσθήκη εφαρμογής που θα ξεκινά όταν συνδέεστε</translation>
         </message>
         <message>
             <source>Search apps</source>
-            <translation type="unfinished">Αναζήτηση εφαρμογών</translation>
+            <translation>Αναζήτηση εφαρμογών</translation>
         </message>
         <message>
             <source>No apps match</source>
-            <translation type="unfinished">Καμία εφαρμογή δεν ταιριάζει</translation>
+            <translation>Καμία εφαρμογή δεν ταιριάζει</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished">Άκυρο</translation>
+            <translation>Ακύρωση</translation>
         </message>
     </context>
     <context>
@@ -18781,23 +19366,23 @@
         </message>
         <message>
             <source>%1, %2 free</source>
-            <translation type="unfinished" />
+            <translation>%1, %2 ελεύθερα</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>Γραφίδα και αφή</translation>
         </message>
         <message>
             <source>Touch</source>
-            <translation type="unfinished">Αφή</translation>
+            <translation>Αφή</translation>
         </message>
         <message>
             <source>Pen</source>
-            <translation type="unfinished" />
+            <translation>Γραφίδα</translation>
         </message>
         <message>
             <source>No pen or touch input</source>
-            <translation type="unfinished" />
+            <translation>Δεν υπάρχει είσοδος γραφίδας ή αφής</translation>
         </message>
     </context>
     <context>
@@ -19330,11 +19915,11 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Μέθοδοι πληκτρολόγησης</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>Κινεζικά, Ιαπωνικά, Κορεατικά, Μπενγκάλι, Χίντι, Βιετναμικά και άλλα</translation>
         </message>
     </context>
     <context>
@@ -19667,7 +20252,7 @@
         </message>
         <message>
             <source>Scrolling speed</source>
-            <translation type="unfinished" />
+            <translation>Ταχύτητα κύλισης</translation>
         </message>
     </context>
     <context>
@@ -19721,51 +20306,51 @@
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>Μια μέθοδος πληκτρολόγησης χρειάζεται λήψη</translation>
         </message>
         <message>
             <source>This takes a minute.</source>
-            <translation type="unfinished">Αυτό διαρκεί περίπου ένα λεπτό.</translation>
+            <translation>Διαρκεί ένα λεπτό.</translation>
         </message>
         <message>
             <source>Wild OS downloads it once, then Windows key + Space switches to it.</source>
-            <translation type="unfinished" />
+            <translation>Το Wild OS τη λαμβάνει μία φορά και μετά το πλήκτρο Windows + Space αλλάζει σε αυτήν.</translation>
         </message>
         <message>
             <source>Download</source>
-            <translation type="unfinished">Λήψη</translation>
+            <translation>Λήψη</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>Μέθοδοι πληκτρολόγησης</translation>
         </message>
         <message>
             <source>For languages typed on the English keys. Add one and Windows key + Space switches to it, like any keyboard layout.</source>
-            <translation type="unfinished" />
+            <translation>Για γλώσσες που πληκτρολογούνται με τα αγγλικά πλήκτρα. Προσθέστε μία και το πλήκτρο Windows + Space αλλάζει σε αυτήν, όπως σε κάθε διάταξη πληκτρολογίου.</translation>
         </message>
         <message>
             <source>Added</source>
-            <translation type="unfinished" />
+            <translation>Προστέθηκε</translation>
         </message>
         <message>
             <source>Needs a download</source>
-            <translation type="unfinished" />
+            <translation>Χρειάζεται λήψη</translation>
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">Κατάργηση</translation>
+            <translation>Κατάργηση</translation>
         </message>
         <message>
             <source>Add</source>
-            <translation type="unfinished">Προσθήκη</translation>
+            <translation>Προσθήκη</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished" />
+            <translation>Κατάργηση %1</translation>
         </message>
         <message>
             <source>Add %1</source>
-            <translation type="unfinished" />
+            <translation>Προσθήκη %1</translation>
         </message>
     </context>
     <context>
@@ -20307,94 +20892,94 @@
         </message>
         <message>
             <source>Updates are paused</source>
-            <translation type="unfinished" />
+            <translation>Οι ενημερώσεις έχουν παυθεί</translation>
         </message>
         <message>
             <source>Updates will resume on %1.</source>
-            <translation type="unfinished" />
+            <translation>Οι ενημερώσεις θα συνεχιστούν στις %1.</translation>
         </message>
         <message>
             <source>Resume updates</source>
-            <translation type="unfinished" />
+            <translation>Συνέχιση ενημερώσεων</translation>
         </message>
         <message>
             <source>Pause updates</source>
-            <translation type="unfinished" />
+            <translation>Παύση ενημερώσεων</translation>
         </message>
         <message>
             <source>Paused until %1</source>
-            <translation type="unfinished" />
+            <translation>Σε παύση έως %1</translation>
         </message>
         <message>
             <source>Stop checking for and installing updates for a while</source>
-            <translation type="unfinished" />
+            <translation>Διακοπή του ελέγχου και της εγκατάστασης ενημερώσεων για λίγο</translation>
         </message>
         <message>
             <source>Pause for 1 week</source>
-            <translation type="unfinished" />
+            <translation>Παύση για 1 εβδομάδα</translation>
         </message>
         <message numerus="yes">
             <source>Pause for %n weeks</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>Παύση για %n εβδομάδα</numerusform>
+                <numerusform>Παύση για %n εβδομάδες</numerusform>
             </translation>
         </message>
         <message>
             <source>Install updates automatically</source>
-            <translation type="unfinished" />
+            <translation>Αυτόματη εγκατάσταση ενημερώσεων</translation>
         </message>
         <message>
             <source>Wild OS updates download and install in the background. You only choose when to restart.</source>
-            <translation type="unfinished" />
+            <translation>Οι ενημερώσεις του Wild OS λαμβάνονται και εγκαθίστανται στο παρασκήνιο. Εσείς επιλέγετε μόνο πότε θα γίνει επανεκκίνηση.</translation>
         </message>
         <message>
             <source>Wild OS finds updates and waits for you to install them.</source>
-            <translation type="unfinished" />
+            <translation>Το Wild OS βρίσκει ενημερώσεις και περιμένει να τις εγκαταστήσετε εσείς.</translation>
         </message>
         <message>
             <source>Active hours</source>
-            <translation type="unfinished" />
+            <translation>Ώρες λειτουργίας</translation>
         </message>
         <message>
             <source>Wild OS won't restart for updates between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>Το Wild OS δεν θα κάνει επανεκκίνηση για ενημερώσεις μεταξύ %1 και %2.</translation>
         </message>
         <message>
             <source>Set from when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>Ορίζονται με βάση το πότε χρησιμοποιείτε αυτόν τον υπολογιστή.</translation>
         </message>
         <message>
             <source>These change once Wild OS learns when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>Αυτές αλλάζουν μόλις το Wild OS μάθει πότε χρησιμοποιείτε αυτόν τον υπολογιστή.</translation>
         </message>
         <message>
             <source>Adjust active hours</source>
-            <translation type="unfinished" />
+            <translation>Προσαρμογή ωρών λειτουργίας</translation>
         </message>
         <message>
             <source>Automatically</source>
-            <translation type="unfinished">Αυτόματα</translation>
+            <translation>Αυτόματα</translation>
         </message>
         <message>
             <source>Manually</source>
-            <translation type="unfinished" />
+            <translation>Μη αυτόματα</translation>
         </message>
         <message>
             <source>Start and end time</source>
-            <translation type="unfinished" />
+            <translation>Ώρα έναρξης και λήξης</translation>
         </message>
         <message>
             <source>Start time</source>
-            <translation type="unfinished" />
+            <translation>Ώρα έναρξης</translation>
         </message>
         <message>
             <source>to</source>
-            <translation type="unfinished" />
+            <translation>έως</translation>
         </message>
         <message>
             <source>End time</source>
-            <translation type="unfinished" />
+            <translation>Ώρα λήξης</translation>
         </message>
     </context>
     <context>
@@ -20549,7 +21134,7 @@
         </message>
         <message>
             <source>Something already installed on this PC is in the way of the updates. The technical details below name it.</source>
-            <translation type="unfinished" />
+            <translation>Κάτι που είναι ήδη εγκατεστημένο σε αυτόν τον υπολογιστή εμποδίζει τις ενημερώσεις. Οι τεχνικές λεπτομέρειες παρακάτω το κατονομάζουν.</translation>
         </message>
     </context>
     <context>
@@ -20859,7 +21444,7 @@
         <name>WindowsGames</name>
         <message>
             <source>Windows drive</source>
-            <translation type="unfinished" />
+            <translation>Μονάδα δίσκου Windows</translation>
         </message>
         <message>
             <source>Drive</source>
@@ -20867,7 +21452,7 @@
         </message>
         <message>
             <source>%1 (%2 GB)</source>
-            <translation type="unfinished" />
+            <translation>%1 (%2 GB)</translation>
         </message>
         <message>
             <source>The setting could not be changed.</source>
@@ -20875,23 +21460,23 @@
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>Εγκαταστήστε το Steam από το Store και ανοίξτε το πρώτα μία φορά.</translation>
         </message>
         <message>
             <source>The download did not match what Wild OS expects, so it was not used. Try again later.</source>
-            <translation type="unfinished" />
+            <translation>Η λήψη δεν ταίριαζε με αυτό που περιμένει το Wild OS, οπότε δεν χρησιμοποιήθηκε. Δοκιμάστε ξανά αργότερα.</translation>
         </message>
         <message>
             <source>Wild OS Proton could not be downloaded. Check you're online and try again.</source>
-            <translation type="unfinished" />
+            <translation>Δεν ήταν δυνατή η λήψη του Wild OS Proton. Βεβαιωθείτε ότι είστε συνδεδεμένοι στο Διαδίκτυο και δοκιμάστε ξανά.</translation>
         </message>
         <message>
             <source>Windows left this drive hibernated, because Fast Startup is on. In Windows, open Control Panel, Power Options, "Choose what the power buttons do", untick "Turn on fast startup" and shut down. Then try again.</source>
-            <translation type="unfinished" />
+            <translation>Τα Windows άφησαν αυτήν τη μονάδα σε αδρανοποίηση, επειδή η Γρήγορη εκκίνηση είναι ενεργή. Στα Windows, ανοίξτε Πίνακας Ελέγχου, Επιλογές ενέργειας, "Επιλέξτε τι κάνουν τα κουμπιά λειτουργίας", καταργήστε την επιλογή "Ενεργοποίηση γρήγορης εκκίνησης" και τερματίστε. Μετά δοκιμάστε ξανά.</translation>
         </message>
         <message>
             <source>Windows did not shut down cleanly last time. Start Windows, shut it down normally, then try again.</source>
-            <translation type="unfinished" />
+            <translation>Τα Windows δεν τερματίστηκαν σωστά την τελευταία φορά. Ξεκινήστε τα Windows, τερματίστε τα κανονικά και δοκιμάστε ξανά.</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
@@ -20899,42 +21484,42 @@
         </message>
         <message>
             <source>The drive could not be set up.</source>
-            <translation type="unfinished" />
+            <translation>Δεν ήταν δυνατή η ρύθμιση της μονάδας δίσκου.</translation>
         </message>
         <message>
             <source>The drive could not be changed.</source>
-            <translation type="unfinished" />
+            <translation>Δεν ήταν δυνατή η αλλαγή της μονάδας δίσκου.</translation>
         </message>
     </context>
     <context>
         <name>WindowsGamesSection</name>
         <message>
             <source>Windows games</source>
-            <translation type="unfinished" />
+            <translation>Παιχνίδια Windows</translation>
         </message>
         <message>
             <source>Wild OS Proton</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Proton</translation>
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>Εγκαταστήστε το Steam από το Store και ανοίξτε το πρώτα μία φορά.</translation>
         </message>
         <message>
             <source>Setting it up…</source>
-            <translation type="unfinished" />
+            <translation>Γίνεται ρύθμιση…</translation>
         </message>
         <message>
             <source>Downloading… %1%</source>
-            <translation type="unfinished" />
+            <translation>Λήψη… %1%</translation>
         </message>
         <message>
             <source>Installed. Mods load, games start with a current Microsoft C++ runtime, and HDR works on an HDR screen, with nothing to type in Steam.</source>
-            <translation type="unfinished" />
+            <translation>Εγκαταστάθηκε. Τα mods φορτώνονται, τα παιχνίδια ξεκινούν με ενημερωμένο Microsoft C++ runtime και το HDR λειτουργεί σε οθόνη HDR, χωρίς να χρειάζεται να πληκτρολογήσετε τίποτα στο Steam.</translation>
         </message>
         <message>
             <source>Runs Windows games the way they run on Windows: mods load, HDR works on an HDR screen, and known problems are fixed for you. A %1 MB download.</source>
-            <translation type="unfinished" />
+            <translation>Εκτελεί τα παιχνίδια Windows όπως εκτελούνται στα Windows: τα mods φορτώνονται, το HDR λειτουργεί σε οθόνη HDR και τα γνωστά προβλήματα διορθώνονται για εσάς. Λήψη %1 MB.</translation>
         </message>
         <message>
             <source>Installed</source>
@@ -20942,19 +21527,19 @@
         </message>
         <message>
             <source>Install</source>
-            <translation type="unfinished" />
+            <translation>Εγκατάσταση</translation>
         </message>
         <message>
             <source>Use it for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>Χρήση για κάθε παιχνίδι Windows</translation>
         </message>
         <message>
             <source>Steam picks this up once you close it.</source>
-            <translation type="unfinished" />
+            <translation>Το Steam θα το αναγνωρίσει μόλις το κλείσετε.</translation>
         </message>
         <message>
             <source>Steam runs every Windows game with Wild OS Proton unless you choose another in a game's Properties.</source>
-            <translation type="unfinished" />
+            <translation>Το Steam εκτελεί κάθε παιχνίδι Windows με το Wild OS Proton, εκτός αν επιλέξετε άλλο στις Ιδιότητες ενός παιχνιδιού.</translation>
         </message>
         <message>
             <source>On</source>
@@ -20966,46 +21551,46 @@
         </message>
         <message>
             <source>Use Wild OS Proton for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>Χρήση του Wild OS Proton για κάθε παιχνίδι Windows</translation>
         </message>
         <message>
             <source>HDR in games</source>
-            <translation type="unfinished" />
+            <translation>HDR στα παιχνίδια</translation>
         </message>
         <message>
             <source>While HDR is on in Display, games that support it can use it. Turn HDR on in the game's own settings too.</source>
-            <translation type="unfinished" />
+            <translation>Όσο το HDR είναι ενεργό στην Οθόνη, τα παιχνίδια που το υποστηρίζουν μπορούν να το χρησιμοποιούν. Ενεργοποιήστε το HDR και στις ρυθμίσεις του ίδιου του παιχνιδιού.</translation>
         </message>
         <message>
             <source>Games installed in Windows</source>
-            <translation type="unfinished" />
+            <translation>Παιχνίδια εγκατεστημένα στα Windows</translation>
         </message>
         <message>
             <source>Steam plays the games on these drives without copying them, with their Windows settings and saves. Games you install or remove in Windows show up here the next time you sign in.</source>
-            <translation type="unfinished" />
+            <translation>Το Steam παίζει τα παιχνίδια σε αυτές τις μονάδες χωρίς να τα αντιγράφει, με τις ρυθμίσεις και τις αποθηκεύσεις τους από τα Windows. Τα παιχνίδια που εγκαθιστάτε ή καταργείτε στα Windows εμφανίζονται εδώ την επόμενη φορά που θα συνδεθείτε.</translation>
         </message>
         <message>
             <source>Not used for games.</source>
-            <translation type="unfinished" />
+            <translation>Δεν χρησιμοποιείται για παιχνίδια.</translation>
         </message>
         <message>
             <source>No Steam games installed on it.</source>
-            <translation type="unfinished" />
+            <translation>Δεν υπάρχουν εγκατεστημένα παιχνίδια Steam σε αυτήν.</translation>
         </message>
         <message numerus="yes">
             <source>%n game(s) in Steam</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n παιχνίδι στο Steam</numerusform>
+                <numerusform>%n παιχνίδια στο Steam</numerusform>
             </translation>
         </message>
         <message>
             <source>Stop using</source>
-            <translation type="unfinished" />
+            <translation>Διακοπή χρήσης</translation>
         </message>
         <message>
             <source>Use for games</source>
-            <translation type="unfinished" />
+            <translation>Χρήση για παιχνίδια</translation>
         </message>
     </context>
     <context>
@@ -21707,51 +22292,51 @@
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>Ενσωματωμένα γραφικά Intel</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>κάρτα γραφικών</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Γραφικά για τα Windows</translation>
         </message>
         <message>
             <source>Off. Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>Ανενεργό. Τα Windows σχεδιάζουν με τον επεξεργαστή.</translation>
         </message>
         <message>
             <source>Windows gets it after this PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>Τα Windows θα τα λάβουν μετά την επανεκκίνηση αυτού του υπολογιστή.</translation>
         </message>
         <message>
             <source>Windows has a share of the built-in graphics.</source>
-            <translation type="unfinished" />
+            <translation>Τα Windows έχουν ένα μερίδιο των ενσωματωμένων γραφικών.</translation>
         </message>
         <message>
             <source>Windows has the %1. Wild OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>Τα Windows έχουν την %1. Το Wild OS δεν μπορεί να τη χρησιμοποιήσει στο μεταξύ και τα Windows τερματίζουν αντί να αποθηκεύουν στον δίσκο.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>Τα Windows θα λάβουν ένα μερίδιο των ενσωματωμένων γραφικών στην επόμενη εκκίνησή τους, μόλις δεν υπάρχει ανοιχτή καμία εφαρμογή Windows.</translation>
         </message>
         <message>
             <source>Windows gets the %1 when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>Τα Windows θα λάβουν την %1 στην επόμενη εκκίνησή τους, μόλις δεν υπάρχει ανοιχτή καμία εφαρμογή Windows.</translation>
         </message>
         <message>
             <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>Τίποτα δεν μοιράζεται αυτόματα σε αυτόν τον υπολογιστή. Επιλέξτε μια συσκευή γραφικών που δεν χρησιμοποιεί το Wild OS για να τη δώσετε στα Windows.</translation>
         </message>
         <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>Αυτός ο υπολογιστής δεν έχει γραφικά που μπορούν να μοιραστούν με τα Windows, οπότε τα Windows σχεδιάζουν με τον επεξεργαστή.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>Δώστε στα Windows την %1</translation>
         </message>
     </context>
     <context>

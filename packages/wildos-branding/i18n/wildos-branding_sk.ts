@@ -242,13 +242,6 @@
         </message>
     </context>
     <context>
-        <name>AppTile</name>
-        <message>
-            <source>Folder %1</source>
-            <translation>Priečinok %1</translation>
-        </message>
-    </context>
-    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -747,9 +740,6 @@
         </message>
     </context>
     <context>
-        <name>EncryptedChip</name>
-    </context>
-    <context>
         <name>Flyout</name>
         <message>
             <source>Or drag a window to a screen edge.</source>
@@ -1097,12 +1087,61 @@
             <source>More keyboard settings</source>
             <translation>Ďalšie nastavenia klávesnice</translation>
         </message>
-    </context>
-    <context>
-        <name>FolderView</name>
         <message>
-            <source>Folder name</source>
-            <translation>Názov priečinka</translation>
+            <source>just now</source>
+            <translation>práve teraz</translation>
+        </message>
+        <message>
+            <source>1 min ago</source>
+            <translation>pred 1 min</translation>
+        </message>
+        <message>
+            <source>%1 min ago</source>
+            <translation>pred %1 min</translation>
+        </message>
+        <message>
+            <source>1 hr ago</source>
+            <translation>pred 1 h</translation>
+        </message>
+        <message>
+            <source>%1 hr ago</source>
+            <translation>pred %1 h</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>včera</translation>
+        </message>
+        <message>
+            <source>%1 days ago</source>
+            <translation>pred %1 dňami</translation>
+        </message>
+        <message>
+            <source>%1%, charging</source>
+            <translation>%1 %, nabíja sa</translation>
+        </message>
+        <message>
+            <source>Phone settings</source>
+            <translation>Nastavenia telefónu</translation>
+        </message>
+        <message>
+            <source>Hotspot</source>
+            <translation>Hotspot</translation>
+        </message>
+        <message>
+            <source>Ring</source>
+            <translation>Zazvoniť</translation>
+        </message>
+        <message>
+            <source>From your phone</source>
+            <translation>Z vášho telefónu</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Otvoriť v aplikácii Súbory</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Aktualizácie sú pozastavené</translation>
         </message>
     </context>
     <context>
@@ -1509,6 +1548,10 @@
             <source>Power</source>
             <translation>Napájanie</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>Dotknite sa bezpečnostného kľúča</translation>
+        </message>
     </context>
     <context>
         <name>Logout</name>
@@ -1711,6 +1754,10 @@
             <source>Sign in with</source>
             <translation>Prihlásiť sa pomocou</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>Dotknite sa bezpečnostného kľúča</translation>
+        </message>
     </context>
     <context>
         <name>MainBlock</name>
@@ -1815,6 +1862,37 @@
         <message>
             <source>Next track</source>
             <translation>Nasledujúca skladba</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaFlyout</name>
+        <message>
+            <source>Now playing</source>
+            <translation>Práve hrá</translation>
+        </message>
+        <message>
+            <source>Untitled</source>
+            <translation>Bez názvu</translation>
+        </message>
+        <message>
+            <source>Nothing playing</source>
+            <translation>Nič sa neprehráva</translation>
+        </message>
+        <message>
+            <source>Previous track</source>
+            <translation>Predchádzajúca skladba</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Pozastaviť</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Prehrať</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>Ďalšia skladba</translation>
         </message>
     </context>
     <context>
@@ -1974,10 +2052,6 @@
     <context>
         <name>NotificationsCard</name>
         <message>
-            <source>Turn off notifications from %1</source>
-            <translation>Vypnúť oznámenia z aplikácie %1</translation>
-        </message>
-        <message>
             <source>Notification settings</source>
             <translation>Nastavenia oznámení</translation>
         </message>
@@ -2016,6 +2090,61 @@
         <message>
             <source>New notifications from your apps will appear here.</source>
             <translation>Nové oznámenia z vašich aplikácií sa zobrazia tu.</translation>
+        </message>
+    </context>
+    <context>
+        <name>OpenMeteoReport</name>
+        <message>
+            <source>Clear</source>
+            <translation>Jasno</translation>
+        </message>
+        <message>
+            <source>Mostly clear</source>
+            <translation>Prevažne jasno</translation>
+        </message>
+        <message>
+            <source>Partly cloudy</source>
+            <translation>Polojasno</translation>
+        </message>
+        <message>
+            <source>Cloudy</source>
+            <translation>Oblačno</translation>
+        </message>
+        <message>
+            <source>Fog</source>
+            <translation>Hmla</translation>
+        </message>
+        <message>
+            <source>Drizzle</source>
+            <translation>Mrholenie</translation>
+        </message>
+        <message>
+            <source>Freezing rain</source>
+            <translation>Mrznúci dážď</translation>
+        </message>
+        <message>
+            <source>Light rain</source>
+            <translation>Slabý dážď</translation>
+        </message>
+        <message>
+            <source>Rain</source>
+            <translation>Dážď</translation>
+        </message>
+        <message>
+            <source>Light snow</source>
+            <translation>Slabé sneženie</translation>
+        </message>
+        <message>
+            <source>Snow</source>
+            <translation>Sneženie</translation>
+        </message>
+        <message>
+            <source>Thunderstorms</source>
+            <translation>Búrky</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Dnes</translation>
         </message>
     </context>
     <context>
@@ -2091,6 +2220,14 @@
         <message>
             <source>Best performance</source>
             <translation>Najlepší výkon</translation>
+        </message>
+        <message>
+            <source>Camera on</source>
+            <translation>Kamera zapnutá</translation>
+        </message>
+        <message>
+            <source>Camera off</source>
+            <translation>Kamera vypnutá</translation>
         </message>
     </context>
     <context>
@@ -2213,6 +2350,17 @@
         <message>
             <source>Use the arrow keys to pick a zone, then press Enter.</source>
             <translation>Pomocou klávesov so šípkami vyberte zónu a potom stlačte Enter.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PinnedArea</name>
+        <message>
+            <source>Folder</source>
+            <translation>Priečinok</translation>
+        </message>
+        <message>
+            <source>Folder name</source>
+            <translation>Názov priečinka</translation>
         </message>
     </context>
     <context>
@@ -2452,6 +2600,13 @@
         </message>
     </context>
     <context>
+        <name>Splash</name>
+        <message>
+            <source>Welcome</source>
+            <translation>Vitajte</translation>
+        </message>
+    </context>
+    <context>
         <name>StartButton</name>
         <message>
             <source>Start</source>
@@ -2547,6 +2702,17 @@
         <message>
             <source>Shut down</source>
             <translation>Vypnúť</translation>
+        </message>
+    </context>
+    <context>
+        <name>StartingCard</name>
+        <message>
+            <source>Starting %1</source>
+            <translation>Spúšťa sa %1</translation>
+        </message>
+        <message>
+            <source>Starting</source>
+            <translation>Spúšťa sa</translation>
         </message>
     </context>
     <context>
@@ -2927,6 +3093,17 @@
         </message>
     </context>
     <context>
+        <name>VietnamPlaces</name>
+        <message>
+            <source>before July 2025</source>
+            <translation>pred júlom 2025</translation>
+        </message>
+        <message>
+            <source>Vietnam</source>
+            <translation>Vietnam</translation>
+        </message>
+    </context>
+    <context>
         <name>VpnPage</name>
         <message>
             <source>Connected</source>
@@ -3041,6 +3218,14 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>Nenašli sa žiadne miesta. Skontrolujte pravopis alebo skúste väčšie mesto v okolí.</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>Hľadá sa na mape</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>Toto miesto na mape zatiaľ nie je. Skúste jeho okres alebo provinciu.</translation>
         </message>
     </context>
     <context>
@@ -3184,6 +3369,14 @@
         <message>
             <source>Network settings</source>
             <translation>Nastavenia siete</translation>
+        </message>
+        <message>
+            <source>Asking your phone to share its connection</source>
+            <translation>Telefón sa žiada o zdieľanie pripojenia</translation>
+        </message>
+        <message>
+            <source>Instant hotspot, no password needed</source>
+            <translation>Okamžitý hotspot, bez hesla</translation>
         </message>
     </context>
     <context>
@@ -4521,6 +4714,94 @@
         <message>
             <source>To switch, press Windows key + Space</source>
             <translation>Prepnete stlačením klávesu Windows + medzerník</translation>
+        </message>
+        <message>
+            <source>Turn off notifications from %1</source>
+            <translation>Vypnúť oznámenia z %1</translation>
+        </message>
+        <message>
+            <source>Notification settings</source>
+            <translation>Nastavenia oznámení</translation>
+        </message>
+        <message>
+            <source>Downloading %1</source>
+            <translation>Sťahuje sa %1</translation>
+        </message>
+        <message>
+            <source>Setting up %1</source>
+            <translation>Nastavuje sa %1</translation>
+        </message>
+        <message>
+            <source>%1's installer is asking something</source>
+            <translation>Inštalátor %1 sa na niečo pýta</translation>
+        </message>
+        <message>
+            <source>%1 needs your password to carry on</source>
+            <translation>%1 potrebuje vaše heslo, aby mohol pokračovať</translation>
+        </message>
+        <message>
+            <source>Installing %1</source>
+            <translation>Inštaluje sa %1</translation>
+        </message>
+        <message>
+            <source>Waiting for you. Click to show.</source>
+            <translation>Čaká sa na vás. Kliknutím zobrazíte.</translation>
+        </message>
+        <message>
+            <source>%1. Click to show.</source>
+            <translation>%1. Kliknutím zobrazíte.</translation>
+        </message>
+        <message>
+            <source>Click to show.</source>
+            <translation>Kliknutím zobrazíte.</translation>
+        </message>
+        <message>
+            <source>Installs</source>
+            <translation>Inštalácie</translation>
+        </message>
+        <message>
+            <source>No phone linked</source>
+            <translation>Nie je prepojený žiadny telefón</translation>
+        </message>
+        <message>
+            <source>%1, not connected</source>
+            <translation>%1, nepripojený</translation>
+        </message>
+        <message>
+            <source>%1, %2% battery</source>
+            <translation>%1, batéria %2 %</translation>
+        </message>
+        <message>
+            <source>%1, connected</source>
+            <translation>%1, pripojený</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Telefón</translation>
+        </message>
+        <message>
+            <source>Desktop %1</source>
+            <translation>Plocha %1</translation>
+        </message>
+        <message>
+            <source>New desktop</source>
+            <translation>Nová plocha</translation>
+        </message>
+        <message>
+            <source>Move to</source>
+            <translation>Presunúť na</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>Aktualizácie sa obnovia %1.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Aktualizácie sú pozastavené</translation>
+        </message>
+        <message>
+            <source>Wild OS updates install by themselves. You can keep working.</source>
+            <translation>Aktualizácie Wild OS sa inštalujú samy. Môžete ďalej pracovať.</translation>
         </message>
     </context>
     <context>

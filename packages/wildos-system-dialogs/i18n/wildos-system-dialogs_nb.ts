@@ -91,6 +91,10 @@
             <source>Approve on your phone</source>
             <translation>Godkjenn på telefonen</translation>
         </message>
+        <message>
+            <source>Touch your security key.</source>
+            <translation>Trykk på sikkerhetsnøkkelen.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -709,6 +713,22 @@
         <message>
             <source>No</source>
             <translation>Nei</translation>
+        </message>
+        <message>
+            <source>Your password or PIN (%1)</source>
+            <translation>Passordet eller PIN-koden din (%1)</translation>
+        </message>
+        <message>
+            <source>Password or PIN for %1</source>
+            <translation>Passord eller PIN-kode for %1</translation>
+        </message>
+        <message>
+            <source>Administrator password or PIN (%1)</source>
+            <translation>Administratorpassord eller PIN-kode (%1)</translation>
+        </message>
+        <message>
+            <source>Or plug in your security key, leave this empty and select Yes.</source>
+            <translation>Eller koble til sikkerhetsnøkkelen, la dette stå tomt og velg Ja.</translation>
         </message>
     </context>
     <context>

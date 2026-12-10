@@ -17,6 +17,29 @@
         </message>
     </context>
     <context>
+        <name>HiveSaver</name>
+        <message>
+            <source>CPU</source>
+            <translation>CPU</translation>
+        </message>
+        <message>
+            <source>GPU</source>
+            <translation>GPU</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>GPU %1°</source>
+            <translation>GPU %1°</translation>
+        </message>
+        <message>
+            <source>LIQ %1°</source>
+            <translation>ΥΓΡ %1°</translation>
+        </message>
+    </context>
+    <context>
         <name>HotCorners</name>
         <message>
             <source>Keep awake on</source>
@@ -44,6 +67,42 @@
         <message>
             <source>Vietnamese (VNI)</source>
             <translation>Βιετναμικά (VNI)</translation>
+        </message>
+        <message>
+            <source>Chinese (Simplified, Pinyin)</source>
+            <translation>Κινεζικά (Απλοποιημένα, Pinyin)</translation>
+        </message>
+        <message>
+            <source>Chinese (Traditional, Zhuyin)</source>
+            <translation>Κινεζικά (Παραδοσιακά, Zhuyin)</translation>
+        </message>
+        <message>
+            <source>Japanese</source>
+            <translation>Ιαπωνικά</translation>
+        </message>
+        <message>
+            <source>Korean</source>
+            <translation>Κορεατικά</translation>
+        </message>
+        <message>
+            <source>Bangla (Avro Phonetic)</source>
+            <translation>Μπενγκάλι (Avro Phonetic)</translation>
+        </message>
+        <message>
+            <source>Hindi (phonetic)</source>
+            <translation>Χίντι (φωνητικό)</translation>
+        </message>
+        <message>
+            <source>Marathi (phonetic)</source>
+            <translation>Μαράθι (φωνητικό)</translation>
+        </message>
+        <message>
+            <source>Tamil (phonetic)</source>
+            <translation>Ταμίλ (φωνητικό)</translation>
+        </message>
+        <message>
+            <source>Telugu (phonetic)</source>
+            <translation>Τελούγκου (φωνητικό)</translation>
         </message>
     </context>
     <context>
@@ -91,6 +150,81 @@
         <message>
             <source>Step out</source>
             <translation>Έξοδος από την ομάδα</translation>
+        </message>
+    </context>
+    <context>
+        <name>Savers</name>
+        <message>
+            <source>Wallpapers</source>
+            <translation>Ταπετσαρίες</translation>
+        </message>
+        <message>
+            <source>A slow drift across the wallpapers that come with Wild OS, each one fading into the next.</source>
+            <translation>Μια αργή περιπλάνηση στις ταπετσαρίες που συνοδεύουν το Wild OS, με την καθεμία να σβήνει απαλά στην επόμενη.</translation>
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation>Wild OS</translation>
+        </message>
+        <message>
+            <source>The W in glass, standing on a grid that runs to the horizon. Points of light lap its outline, and every so often the whole mark lights up.</source>
+            <translation>Το W από γυαλί, πάνω σε ένα πλέγμα που φτάνει ως τον ορίζοντα. Σημεία φωτός διατρέχουν το περίγραμμά του και κάθε τόσο ολόκληρο το σήμα φωτίζεται.</translation>
+        </message>
+        <message>
+            <source>Aurora</source>
+            <translation>Σέλας</translation>
+        </message>
+        <message>
+            <source>Soft colour that moves like light through fog.</source>
+            <translation>Απαλό χρώμα που κινείται σαν φως μέσα στην ομίχλη.</translation>
+        </message>
+        <message>
+            <source>Mist</source>
+            <translation>Αχλή</translation>
+        </message>
+        <message>
+            <source>Pale colour drifting on a near-white screen, for rooms and themes where a black screen looks wrong.</source>
+            <translation>Ανοιχτόχρωμο χρώμα που αιωρείται σε σχεδόν λευκή οθόνη, για χώρους και θέματα όπου μια μαύρη οθόνη δεν ταιριάζει.</translation>
+        </message>
+        <message>
+            <source>Matrix</source>
+            <translation>Matrix</translation>
+        </message>
+        <message>
+            <source>Falling green code.</source>
+            <translation>Πράσινος κώδικας που πέφτει.</translation>
+        </message>
+        <message>
+            <source>Hive</source>
+            <translation>Κυψέλη</translation>
+        </message>
+        <message>
+            <source>A honeycomb of moving colour with the PC's temperatures in the middle, as on Cooler's Hive face.</source>
+            <translation>Μια κηρήθρα από κινούμενο χρώμα με τις θερμοκρασίες του υπολογιστή στη μέση, όπως στην όψη Κυψέλη του Cooler.</translation>
+        </message>
+        <message>
+            <source>Warp</source>
+            <translation>Στρέβλωση</translation>
+        </message>
+        <message>
+            <source>Beams of light flying out from a dark centre, as on the Overclock theme's Warp wallpaper.</source>
+            <translation>Δέσμες φωτός που εκτοξεύονται από ένα σκοτεινό κέντρο, όπως στην ταπετσαρία Warp του θέματος Overclock.</translation>
+        </message>
+        <message>
+            <source>Your pictures</source>
+            <translation>Οι εικόνες σας</translation>
+        </message>
+        <message>
+            <source>The same slow drift as Wallpapers, through a folder of your own pictures.</source>
+            <translation>Η ίδια αργή περιπλάνηση με τις Ταπετσαρίες, μέσα από έναν δικό σας φάκελο με εικόνες.</translation>
+        </message>
+        <message>
+            <source>Blank</source>
+            <translation>Κενό</translation>
+        </message>
+        <message>
+            <source>A black screen.</source>
+            <translation>Μια μαύρη οθόνη.</translation>
         </message>
     </context>
     <context>

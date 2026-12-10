@@ -242,13 +242,6 @@
         </message>
     </context>
     <context>
-        <name>AppTile</name>
-        <message>
-            <source>Folder %1</source>
-            <translation>Folder na %1</translation>
-        </message>
-    </context>
-    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -747,9 +740,6 @@
         </message>
     </context>
     <context>
-        <name>EncryptedChip</name>
-    </context>
-    <context>
         <name>Flyout</name>
         <message>
             <source>Or drag a window to a screen edge.</source>
@@ -1097,12 +1087,61 @@
             <source>More keyboard settings</source>
             <translation>Higit pang setting ng keyboard</translation>
         </message>
-    </context>
-    <context>
-        <name>FolderView</name>
         <message>
-            <source>Folder name</source>
-            <translation>Pangalan ng folder</translation>
+            <source>just now</source>
+            <translation>ngayon lang</translation>
+        </message>
+        <message>
+            <source>1 min ago</source>
+            <translation>1 min ang nakalipas</translation>
+        </message>
+        <message>
+            <source>%1 min ago</source>
+            <translation>%1 min ang nakalipas</translation>
+        </message>
+        <message>
+            <source>1 hr ago</source>
+            <translation>1 oras ang nakalipas</translation>
+        </message>
+        <message>
+            <source>%1 hr ago</source>
+            <translation>%1 oras ang nakalipas</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>kahapon</translation>
+        </message>
+        <message>
+            <source>%1 days ago</source>
+            <translation>%1 araw ang nakalipas</translation>
+        </message>
+        <message>
+            <source>%1%, charging</source>
+            <translation>%1%, nagcha-charge</translation>
+        </message>
+        <message>
+            <source>Phone settings</source>
+            <translation>Mga setting ng telepono</translation>
+        </message>
+        <message>
+            <source>Hotspot</source>
+            <translation>Hotspot</translation>
+        </message>
+        <message>
+            <source>Ring</source>
+            <translation>Patunugin</translation>
+        </message>
+        <message>
+            <source>From your phone</source>
+            <translation>Mula sa telepono mo</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Buksan sa Files</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Naka-pause ang mga update</translation>
         </message>
     </context>
     <context>
@@ -1508,6 +1547,10 @@
             <source>Power</source>
             <translation>Power</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>Tapikin ang iyong security key</translation>
+        </message>
     </context>
     <context>
         <name>Logout</name>
@@ -1710,6 +1753,10 @@
             <source>Sign in with</source>
             <translation>Mag-sign in gamit ang</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>Tapikin ang iyong security key</translation>
+        </message>
     </context>
     <context>
         <name>MainBlock</name>
@@ -1791,6 +1838,37 @@
     </context>
     <context>
         <name>MediaControls</name>
+        <message>
+            <source>Untitled</source>
+            <translation>Walang pamagat</translation>
+        </message>
+        <message>
+            <source>Nothing playing</source>
+            <translation>Walang tumutugtog</translation>
+        </message>
+        <message>
+            <source>Previous track</source>
+            <translation>Nakaraang track</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>I-pause</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>I-play</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>Susunod na track</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaFlyout</name>
+        <message>
+            <source>Now playing</source>
+            <translation>Tumutugtog ngayon</translation>
+        </message>
         <message>
             <source>Untitled</source>
             <translation>Walang pamagat</translation>
@@ -1973,10 +2051,6 @@
     <context>
         <name>NotificationsCard</name>
         <message>
-            <source>Turn off notifications from %1</source>
-            <translation>I-off ang mga notification mula sa %1</translation>
-        </message>
-        <message>
             <source>Notification settings</source>
             <translation>Mga setting ng notification</translation>
         </message>
@@ -2015,6 +2089,61 @@
         <message>
             <source>New notifications from your apps will appear here.</source>
             <translation>Lalabas dito ang mga bagong notification mula sa mga app mo.</translation>
+        </message>
+    </context>
+    <context>
+        <name>OpenMeteoReport</name>
+        <message>
+            <source>Clear</source>
+            <translation>Maaliwalas</translation>
+        </message>
+        <message>
+            <source>Mostly clear</source>
+            <translation>Halos maaliwalas</translation>
+        </message>
+        <message>
+            <source>Partly cloudy</source>
+            <translation>Bahagyang maulap</translation>
+        </message>
+        <message>
+            <source>Cloudy</source>
+            <translation>Maulap</translation>
+        </message>
+        <message>
+            <source>Fog</source>
+            <translation>Hamog</translation>
+        </message>
+        <message>
+            <source>Drizzle</source>
+            <translation>Ambon</translation>
+        </message>
+        <message>
+            <source>Freezing rain</source>
+            <translation>Nagyeyelong ulan</translation>
+        </message>
+        <message>
+            <source>Light rain</source>
+            <translation>Mahinang ulan</translation>
+        </message>
+        <message>
+            <source>Rain</source>
+            <translation>Ulan</translation>
+        </message>
+        <message>
+            <source>Light snow</source>
+            <translation>Mahinang niyebe</translation>
+        </message>
+        <message>
+            <source>Snow</source>
+            <translation>Niyebe</translation>
+        </message>
+        <message>
+            <source>Thunderstorms</source>
+            <translation>May kulog at kidlat</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Ngayong araw</translation>
         </message>
     </context>
     <context>
@@ -2090,6 +2219,14 @@
         <message>
             <source>Best performance</source>
             <translation>Pinakamahusay na performance</translation>
+        </message>
+        <message>
+            <source>Camera on</source>
+            <translation>Naka-on ang camera</translation>
+        </message>
+        <message>
+            <source>Camera off</source>
+            <translation>Naka-off ang camera</translation>
         </message>
     </context>
     <context>
@@ -2212,6 +2349,17 @@
         <message>
             <source>Use the arrow keys to pick a zone, then press Enter.</source>
             <translation>Gamitin ang mga arrow key para pumili ng zone, pagkatapos ay pindutin ang Enter.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PinnedArea</name>
+        <message>
+            <source>Folder</source>
+            <translation>Folder</translation>
+        </message>
+        <message>
+            <source>Folder name</source>
+            <translation>Pangalan ng folder</translation>
         </message>
     </context>
     <context>
@@ -2451,6 +2599,13 @@
         </message>
     </context>
     <context>
+        <name>Splash</name>
+        <message>
+            <source>Welcome</source>
+            <translation>Maligayang pagdating</translation>
+        </message>
+    </context>
+    <context>
         <name>StartButton</name>
         <message>
             <source>Start</source>
@@ -2546,6 +2701,17 @@
         <message>
             <source>Shut down</source>
             <translation>I-shut down</translation>
+        </message>
+    </context>
+    <context>
+        <name>StartingCard</name>
+        <message>
+            <source>Starting %1</source>
+            <translation>Sinisimulan ang %1</translation>
+        </message>
+        <message>
+            <source>Starting</source>
+            <translation>Sinisimulan</translation>
         </message>
     </context>
     <context>
@@ -2925,6 +3091,17 @@
         </message>
     </context>
     <context>
+        <name>VietnamPlaces</name>
+        <message>
+            <source>before July 2025</source>
+            <translation>bago ang Hulyo 2025</translation>
+        </message>
+        <message>
+            <source>Vietnam</source>
+            <translation>Vietnam</translation>
+        </message>
+    </context>
+    <context>
         <name>VpnPage</name>
         <message>
             <source>Connected</source>
@@ -3039,6 +3216,14 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>Walang nakitang lugar. Tingnan ang spelling, o subukan ang mas malaking bayan na malapit.</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>Hinahanap ito sa mapa</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>Wala pa sa mapa ang lugar na iyon. Subukan ang distrito o probinsya nito.</translation>
         </message>
     </context>
     <context>
@@ -3182,6 +3367,14 @@
         <message>
             <source>Network settings</source>
             <translation>Mga setting ng network</translation>
+        </message>
+        <message>
+            <source>Asking your phone to share its connection</source>
+            <translation>Hinihiling sa telepono mo na ibahagi ang koneksyon nito</translation>
+        </message>
+        <message>
+            <source>Instant hotspot, no password needed</source>
+            <translation>Instant hotspot, hindi kailangan ng password</translation>
         </message>
     </context>
     <context>
@@ -4519,6 +4712,94 @@
         <message>
             <source>To switch, press Windows key + Space</source>
             <translation>Para magpalit, pindutin ang Windows key + Space</translation>
+        </message>
+        <message>
+            <source>Turn off notifications from %1</source>
+            <translation>I-off ang mga notification mula sa %1</translation>
+        </message>
+        <message>
+            <source>Notification settings</source>
+            <translation>Mga setting ng notification</translation>
+        </message>
+        <message>
+            <source>Downloading %1</source>
+            <translation>Dina-download ang %1</translation>
+        </message>
+        <message>
+            <source>Setting up %1</source>
+            <translation>Sine-set up ang %1</translation>
+        </message>
+        <message>
+            <source>%1's installer is asking something</source>
+            <translation>May itinatanong ang installer ng %1</translation>
+        </message>
+        <message>
+            <source>%1 needs your password to carry on</source>
+            <translation>Kailangan ng %1 ang password mo para magpatuloy</translation>
+        </message>
+        <message>
+            <source>Installing %1</source>
+            <translation>Ini-install ang %1</translation>
+        </message>
+        <message>
+            <source>Waiting for you. Click to show.</source>
+            <translation>Naghihintay sa iyo. I-click para ipakita.</translation>
+        </message>
+        <message>
+            <source>%1. Click to show.</source>
+            <translation>%1. I-click para ipakita.</translation>
+        </message>
+        <message>
+            <source>Click to show.</source>
+            <translation>I-click para ipakita.</translation>
+        </message>
+        <message>
+            <source>Installs</source>
+            <translation>Mga install</translation>
+        </message>
+        <message>
+            <source>No phone linked</source>
+            <translation>Walang naka-link na telepono</translation>
+        </message>
+        <message>
+            <source>%1, not connected</source>
+            <translation>%1, hindi nakakonekta</translation>
+        </message>
+        <message>
+            <source>%1, %2% battery</source>
+            <translation>%1, %2% baterya</translation>
+        </message>
+        <message>
+            <source>%1, connected</source>
+            <translation>%1, nakakonekta</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Telepono</translation>
+        </message>
+        <message>
+            <source>Desktop %1</source>
+            <translation>Desktop %1</translation>
+        </message>
+        <message>
+            <source>New desktop</source>
+            <translation>Bagong desktop</translation>
+        </message>
+        <message>
+            <source>Move to</source>
+            <translation>Ilipat sa</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>Magpapatuloy ang mga update sa %1.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Naka-pause ang mga update</translation>
+        </message>
+        <message>
+            <source>Wild OS updates install by themselves. You can keep working.</source>
+            <translation>Kusang nag-i-install ang mga update ng Wild OS. Puwede kang magpatuloy sa pagtatrabaho.</translation>
         </message>
     </context>
     <context>

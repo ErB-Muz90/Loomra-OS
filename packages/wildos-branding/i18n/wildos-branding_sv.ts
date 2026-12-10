@@ -242,13 +242,6 @@
         </message>
     </context>
     <context>
-        <name>AppTile</name>
-        <message>
-            <source>Folder %1</source>
-            <translation>Mappen %1</translation>
-        </message>
-    </context>
-    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -747,9 +740,6 @@
         </message>
     </context>
     <context>
-        <name>EncryptedChip</name>
-    </context>
-    <context>
         <name>Flyout</name>
         <message>
             <source>Or drag a window to a screen edge.</source>
@@ -1097,12 +1087,61 @@
             <source>More keyboard settings</source>
             <translation>Fler tangentbordsinställningar</translation>
         </message>
-    </context>
-    <context>
-        <name>FolderView</name>
         <message>
-            <source>Folder name</source>
-            <translation>Mappnamn</translation>
+            <source>just now</source>
+            <translation>just nu</translation>
+        </message>
+        <message>
+            <source>1 min ago</source>
+            <translation>för 1 min sedan</translation>
+        </message>
+        <message>
+            <source>%1 min ago</source>
+            <translation>för %1 min sedan</translation>
+        </message>
+        <message>
+            <source>1 hr ago</source>
+            <translation>för 1 tim sedan</translation>
+        </message>
+        <message>
+            <source>%1 hr ago</source>
+            <translation>för %1 tim sedan</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>i går</translation>
+        </message>
+        <message>
+            <source>%1 days ago</source>
+            <translation>för %1 dagar sedan</translation>
+        </message>
+        <message>
+            <source>%1%, charging</source>
+            <translation>%1%, laddar</translation>
+        </message>
+        <message>
+            <source>Phone settings</source>
+            <translation>Telefoninställningar</translation>
+        </message>
+        <message>
+            <source>Hotspot</source>
+            <translation>Surfzon</translation>
+        </message>
+        <message>
+            <source>Ring</source>
+            <translation>Låt ringa</translation>
+        </message>
+        <message>
+            <source>From your phone</source>
+            <translation>Från din telefon</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Öppna i Filer</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Uppdateringar är pausade</translation>
         </message>
     </context>
     <context>
@@ -1508,6 +1547,10 @@
             <source>Power</source>
             <translation>Ström</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>Rör vid din säkerhetsnyckel</translation>
+        </message>
     </context>
     <context>
         <name>Logout</name>
@@ -1710,6 +1753,10 @@
             <source>Sign in with</source>
             <translation>Logga in med</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>Rör vid din säkerhetsnyckel</translation>
+        </message>
     </context>
     <context>
         <name>MainBlock</name>
@@ -1810,6 +1857,37 @@
         <message>
             <source>Play</source>
             <translation>Spela upp</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>Nästa spår</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaFlyout</name>
+        <message>
+            <source>Now playing</source>
+            <translation>Spelas nu</translation>
+        </message>
+        <message>
+            <source>Untitled</source>
+            <translation>Namnlös</translation>
+        </message>
+        <message>
+            <source>Nothing playing</source>
+            <translation>Ingenting spelas</translation>
+        </message>
+        <message>
+            <source>Previous track</source>
+            <translation>Föregående spår</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Pausa</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Spela</translation>
         </message>
         <message>
             <source>Next track</source>
@@ -1973,10 +2051,6 @@
     <context>
         <name>NotificationsCard</name>
         <message>
-            <source>Turn off notifications from %1</source>
-            <translation>Inaktivera aviseringar från %1</translation>
-        </message>
-        <message>
             <source>Notification settings</source>
             <translation>Aviseringsinställningar</translation>
         </message>
@@ -2015,6 +2089,61 @@
         <message>
             <source>New notifications from your apps will appear here.</source>
             <translation>Nya aviseringar från dina appar visas här.</translation>
+        </message>
+    </context>
+    <context>
+        <name>OpenMeteoReport</name>
+        <message>
+            <source>Clear</source>
+            <translation>Klart</translation>
+        </message>
+        <message>
+            <source>Mostly clear</source>
+            <translation>Mestadels klart</translation>
+        </message>
+        <message>
+            <source>Partly cloudy</source>
+            <translation>Delvis molnigt</translation>
+        </message>
+        <message>
+            <source>Cloudy</source>
+            <translation>Molnigt</translation>
+        </message>
+        <message>
+            <source>Fog</source>
+            <translation>Dimma</translation>
+        </message>
+        <message>
+            <source>Drizzle</source>
+            <translation>Duggregn</translation>
+        </message>
+        <message>
+            <source>Freezing rain</source>
+            <translation>Underkylt regn</translation>
+        </message>
+        <message>
+            <source>Light rain</source>
+            <translation>Lätt regn</translation>
+        </message>
+        <message>
+            <source>Rain</source>
+            <translation>Regn</translation>
+        </message>
+        <message>
+            <source>Light snow</source>
+            <translation>Lätt snöfall</translation>
+        </message>
+        <message>
+            <source>Snow</source>
+            <translation>Snö</translation>
+        </message>
+        <message>
+            <source>Thunderstorms</source>
+            <translation>Åska</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>I dag</translation>
         </message>
     </context>
     <context>
@@ -2090,6 +2219,14 @@
         <message>
             <source>Best performance</source>
             <translation>Bästa prestanda</translation>
+        </message>
+        <message>
+            <source>Camera on</source>
+            <translation>Kamera på</translation>
+        </message>
+        <message>
+            <source>Camera off</source>
+            <translation>Kamera av</translation>
         </message>
     </context>
     <context>
@@ -2212,6 +2349,17 @@
         <message>
             <source>Use the arrow keys to pick a zone, then press Enter.</source>
             <translation>Använd piltangenterna för att välja en zon och tryck sedan på Retur.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PinnedArea</name>
+        <message>
+            <source>Folder</source>
+            <translation>Mapp</translation>
+        </message>
+        <message>
+            <source>Folder name</source>
+            <translation>Mappnamn</translation>
         </message>
     </context>
     <context>
@@ -2451,6 +2599,13 @@
         </message>
     </context>
     <context>
+        <name>Splash</name>
+        <message>
+            <source>Welcome</source>
+            <translation>Välkommen</translation>
+        </message>
+    </context>
+    <context>
         <name>StartButton</name>
         <message>
             <source>Start</source>
@@ -2546,6 +2701,17 @@
         <message>
             <source>Shut down</source>
             <translation>Stäng av</translation>
+        </message>
+    </context>
+    <context>
+        <name>StartingCard</name>
+        <message>
+            <source>Starting %1</source>
+            <translation>Startar %1</translation>
+        </message>
+        <message>
+            <source>Starting</source>
+            <translation>Startar</translation>
         </message>
     </context>
     <context>
@@ -2925,6 +3091,17 @@
         </message>
     </context>
     <context>
+        <name>VietnamPlaces</name>
+        <message>
+            <source>before July 2025</source>
+            <translation>före juli 2025</translation>
+        </message>
+        <message>
+            <source>Vietnam</source>
+            <translation>Vietnam</translation>
+        </message>
+    </context>
+    <context>
         <name>VpnPage</name>
         <message>
             <source>Connected</source>
@@ -3039,6 +3216,14 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>Inga platser hittades. Kontrollera stavningen eller prova en större ort i närheten.</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>Letar efter det på kartan</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>Den platsen finns inte på kartan än. Prova dess distrikt eller provins.</translation>
         </message>
     </context>
     <context>
@@ -3182,6 +3367,14 @@
         <message>
             <source>Network settings</source>
             <translation>Nätverksinställningar</translation>
+        </message>
+        <message>
+            <source>Asking your phone to share its connection</source>
+            <translation>Ber din telefon att dela sin anslutning</translation>
+        </message>
+        <message>
+            <source>Instant hotspot, no password needed</source>
+            <translation>Direkt surfzon, inget lösenord behövs</translation>
         </message>
     </context>
     <context>
@@ -4519,6 +4712,94 @@
         <message>
             <source>To switch, press Windows key + Space</source>
             <translation>Tryck på Windows-tangenten + blanksteg för att byta</translation>
+        </message>
+        <message>
+            <source>Turn off notifications from %1</source>
+            <translation>Stäng av aviseringar från %1</translation>
+        </message>
+        <message>
+            <source>Notification settings</source>
+            <translation>Aviseringsinställningar</translation>
+        </message>
+        <message>
+            <source>Downloading %1</source>
+            <translation>Hämtar %1</translation>
+        </message>
+        <message>
+            <source>Setting up %1</source>
+            <translation>Konfigurerar %1</translation>
+        </message>
+        <message>
+            <source>%1's installer is asking something</source>
+            <translation>Installationsprogrammet för %1 frågar något</translation>
+        </message>
+        <message>
+            <source>%1 needs your password to carry on</source>
+            <translation>%1 behöver ditt lösenord för att fortsätta</translation>
+        </message>
+        <message>
+            <source>Installing %1</source>
+            <translation>Installerar %1</translation>
+        </message>
+        <message>
+            <source>Waiting for you. Click to show.</source>
+            <translation>Väntar på dig. Klicka för att visa.</translation>
+        </message>
+        <message>
+            <source>%1. Click to show.</source>
+            <translation>%1. Klicka för att visa.</translation>
+        </message>
+        <message>
+            <source>Click to show.</source>
+            <translation>Klicka för att visa.</translation>
+        </message>
+        <message>
+            <source>Installs</source>
+            <translation>Installationer</translation>
+        </message>
+        <message>
+            <source>No phone linked</source>
+            <translation>Ingen telefon länkad</translation>
+        </message>
+        <message>
+            <source>%1, not connected</source>
+            <translation>%1, inte ansluten</translation>
+        </message>
+        <message>
+            <source>%1, %2% battery</source>
+            <translation>%1, %2% batteri</translation>
+        </message>
+        <message>
+            <source>%1, connected</source>
+            <translation>%1, ansluten</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Telefon</translation>
+        </message>
+        <message>
+            <source>Desktop %1</source>
+            <translation>Skrivbord %1</translation>
+        </message>
+        <message>
+            <source>New desktop</source>
+            <translation>Nytt skrivbord</translation>
+        </message>
+        <message>
+            <source>Move to</source>
+            <translation>Flytta till</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>Uppdateringarna återupptas %1.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Uppdateringar är pausade</translation>
+        </message>
+        <message>
+            <source>Wild OS updates install by themselves. You can keep working.</source>
+            <translation>Wild OS-uppdateringar installeras av sig själva. Du kan fortsätta arbeta.</translation>
         </message>
     </context>
     <context>

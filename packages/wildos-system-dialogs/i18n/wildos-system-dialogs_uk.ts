@@ -91,6 +91,10 @@
             <source>Approve on your phone</source>
             <translation>Підтвердьте на телефоні</translation>
         </message>
+        <message>
+            <source>Touch your security key.</source>
+            <translation>Торкніться ключа безпеки.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -710,6 +714,22 @@
         <message>
             <source>No</source>
             <translation>Ні</translation>
+        </message>
+        <message>
+            <source>Your password or PIN (%1)</source>
+            <translation>Ваш пароль або PIN-код (%1)</translation>
+        </message>
+        <message>
+            <source>Password or PIN for %1</source>
+            <translation>Пароль або PIN-код для %1</translation>
+        </message>
+        <message>
+            <source>Administrator password or PIN (%1)</source>
+            <translation>Пароль або PIN-код адміністратора (%1)</translation>
+        </message>
+        <message>
+            <source>Or plug in your security key, leave this empty and select Yes.</source>
+            <translation>Або підключіть ключ безпеки, залиште це поле порожнім і виберіть «Так».</translation>
         </message>
     </context>
     <context>

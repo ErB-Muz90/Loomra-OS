@@ -91,6 +91,10 @@
             <source>Approve on your phone</source>
             <translation>Setujui di ponsel Anda</translation>
         </message>
+        <message>
+            <source>Touch your security key.</source>
+            <translation>Sentuh kunci keamanan Anda.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -708,6 +712,22 @@
         <message>
             <source>No</source>
             <translation>Tidak</translation>
+        </message>
+        <message>
+            <source>Your password or PIN (%1)</source>
+            <translation>Kata sandi atau PIN Anda (%1)</translation>
+        </message>
+        <message>
+            <source>Password or PIN for %1</source>
+            <translation>Kata sandi atau PIN untuk %1</translation>
+        </message>
+        <message>
+            <source>Administrator password or PIN (%1)</source>
+            <translation>Kata sandi atau PIN administrator (%1)</translation>
+        </message>
+        <message>
+            <source>Or plug in your security key, leave this empty and select Yes.</source>
+            <translation>Atau colokkan kunci keamanan Anda, biarkan ini kosong, lalu pilih Ya.</translation>
         </message>
     </context>
     <context>

@@ -91,6 +91,10 @@
             <source>Approve on your phone</source>
             <translation>Aprova-ho al telèfon</translation>
         </message>
+        <message>
+            <source>Touch your security key.</source>
+            <translation>Toca la clau de seguretat.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -709,6 +713,22 @@
         <message>
             <source>No</source>
             <translation>No</translation>
+        </message>
+        <message>
+            <source>Your password or PIN (%1)</source>
+            <translation>La teva contrasenya o PIN (%1)</translation>
+        </message>
+        <message>
+            <source>Password or PIN for %1</source>
+            <translation>Contrasenya o PIN de %1</translation>
+        </message>
+        <message>
+            <source>Administrator password or PIN (%1)</source>
+            <translation>Contrasenya o PIN d'administrador (%1)</translation>
+        </message>
+        <message>
+            <source>Or plug in your security key, leave this empty and select Yes.</source>
+            <translation>O connecta la clau de seguretat, deixa això buit i selecciona Sí.</translation>
         </message>
     </context>
     <context>

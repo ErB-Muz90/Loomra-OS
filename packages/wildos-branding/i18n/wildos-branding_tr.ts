@@ -242,13 +242,6 @@
         </message>
     </context>
     <context>
-        <name>AppTile</name>
-        <message>
-            <source>Folder %1</source>
-            <translation>Klasör %1</translation>
-        </message>
-    </context>
-    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -747,9 +740,6 @@
         </message>
     </context>
     <context>
-        <name>EncryptedChip</name>
-    </context>
-    <context>
         <name>Flyout</name>
         <message>
             <source>Or drag a window to a screen edge.</source>
@@ -1097,12 +1087,61 @@
             <source>More keyboard settings</source>
             <translation>Diğer klavye ayarları</translation>
         </message>
-    </context>
-    <context>
-        <name>FolderView</name>
         <message>
-            <source>Folder name</source>
-            <translation>Klasör adı</translation>
+            <source>just now</source>
+            <translation>az önce</translation>
+        </message>
+        <message>
+            <source>1 min ago</source>
+            <translation>1 dk önce</translation>
+        </message>
+        <message>
+            <source>%1 min ago</source>
+            <translation>%1 dk önce</translation>
+        </message>
+        <message>
+            <source>1 hr ago</source>
+            <translation>1 sa önce</translation>
+        </message>
+        <message>
+            <source>%1 hr ago</source>
+            <translation>%1 sa önce</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>dün</translation>
+        </message>
+        <message>
+            <source>%1 days ago</source>
+            <translation>%1 gün önce</translation>
+        </message>
+        <message>
+            <source>%1%, charging</source>
+            <translation>%%1, şarj oluyor</translation>
+        </message>
+        <message>
+            <source>Phone settings</source>
+            <translation>Telefon ayarları</translation>
+        </message>
+        <message>
+            <source>Hotspot</source>
+            <translation>Erişim noktası</translation>
+        </message>
+        <message>
+            <source>Ring</source>
+            <translation>Çaldır</translation>
+        </message>
+        <message>
+            <source>From your phone</source>
+            <translation>Telefonunuzdan</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Dosyalar'da aç</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Güncelleştirmeler duraklatıldı</translation>
         </message>
     </context>
     <context>
@@ -1507,6 +1546,10 @@
             <source>Power</source>
             <translation>Güç</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>Güvenlik anahtarınıza dokunun</translation>
+        </message>
     </context>
     <context>
         <name>Logout</name>
@@ -1709,6 +1752,10 @@
             <source>Sign in with</source>
             <translation>Şununla oturum aç</translation>
         </message>
+        <message>
+            <source>Touch your security key</source>
+            <translation>Güvenlik anahtarınıza dokunun</translation>
+        </message>
     </context>
     <context>
         <name>MainBlock</name>
@@ -1790,6 +1837,37 @@
     </context>
     <context>
         <name>MediaControls</name>
+        <message>
+            <source>Untitled</source>
+            <translation>Adsız</translation>
+        </message>
+        <message>
+            <source>Nothing playing</source>
+            <translation>Hiçbir şey çalmıyor</translation>
+        </message>
+        <message>
+            <source>Previous track</source>
+            <translation>Önceki parça</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Duraklat</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Oynat</translation>
+        </message>
+        <message>
+            <source>Next track</source>
+            <translation>Sonraki parça</translation>
+        </message>
+    </context>
+    <context>
+        <name>MediaFlyout</name>
+        <message>
+            <source>Now playing</source>
+            <translation>Şimdi çalıyor</translation>
+        </message>
         <message>
             <source>Untitled</source>
             <translation>Adsız</translation>
@@ -1972,10 +2050,6 @@
     <context>
         <name>NotificationsCard</name>
         <message>
-            <source>Turn off notifications from %1</source>
-            <translation>%1 bildirimlerini kapat</translation>
-        </message>
-        <message>
             <source>Notification settings</source>
             <translation>Bildirim ayarları</translation>
         </message>
@@ -2014,6 +2088,61 @@
         <message>
             <source>New notifications from your apps will appear here.</source>
             <translation>Uygulamalarınızdan gelen yeni bildirimler burada görünür.</translation>
+        </message>
+    </context>
+    <context>
+        <name>OpenMeteoReport</name>
+        <message>
+            <source>Clear</source>
+            <translation>Açık</translation>
+        </message>
+        <message>
+            <source>Mostly clear</source>
+            <translation>Çoğunlukla açık</translation>
+        </message>
+        <message>
+            <source>Partly cloudy</source>
+            <translation>Parçalı bulutlu</translation>
+        </message>
+        <message>
+            <source>Cloudy</source>
+            <translation>Bulutlu</translation>
+        </message>
+        <message>
+            <source>Fog</source>
+            <translation>Sis</translation>
+        </message>
+        <message>
+            <source>Drizzle</source>
+            <translation>Çisenti</translation>
+        </message>
+        <message>
+            <source>Freezing rain</source>
+            <translation>Dondurucu yağmur</translation>
+        </message>
+        <message>
+            <source>Light rain</source>
+            <translation>Hafif yağmur</translation>
+        </message>
+        <message>
+            <source>Rain</source>
+            <translation>Yağmur</translation>
+        </message>
+        <message>
+            <source>Light snow</source>
+            <translation>Hafif kar</translation>
+        </message>
+        <message>
+            <source>Snow</source>
+            <translation>Kar</translation>
+        </message>
+        <message>
+            <source>Thunderstorms</source>
+            <translation>Gök gürültülü fırtına</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Bugün</translation>
         </message>
     </context>
     <context>
@@ -2089,6 +2218,14 @@
         <message>
             <source>Best performance</source>
             <translation>En iyi performans</translation>
+        </message>
+        <message>
+            <source>Camera on</source>
+            <translation>Kamera açık</translation>
+        </message>
+        <message>
+            <source>Camera off</source>
+            <translation>Kamera kapalı</translation>
         </message>
     </context>
     <context>
@@ -2211,6 +2348,17 @@
         <message>
             <source>Use the arrow keys to pick a zone, then press Enter.</source>
             <translation>Bir bölge seçmek için ok tuşlarını kullanın, sonra Enter'a basın.</translation>
+        </message>
+    </context>
+    <context>
+        <name>PinnedArea</name>
+        <message>
+            <source>Folder</source>
+            <translation>Klasör</translation>
+        </message>
+        <message>
+            <source>Folder name</source>
+            <translation>Klasör adı</translation>
         </message>
     </context>
     <context>
@@ -2450,6 +2598,13 @@
         </message>
     </context>
     <context>
+        <name>Splash</name>
+        <message>
+            <source>Welcome</source>
+            <translation>Hoş geldiniz</translation>
+        </message>
+    </context>
+    <context>
         <name>StartButton</name>
         <message>
             <source>Start</source>
@@ -2545,6 +2700,17 @@
         <message>
             <source>Shut down</source>
             <translation>Kapat</translation>
+        </message>
+    </context>
+    <context>
+        <name>StartingCard</name>
+        <message>
+            <source>Starting %1</source>
+            <translation>%1 başlatılıyor</translation>
+        </message>
+        <message>
+            <source>Starting</source>
+            <translation>Başlatılıyor</translation>
         </message>
     </context>
     <context>
@@ -2923,6 +3089,17 @@
         </message>
     </context>
     <context>
+        <name>VietnamPlaces</name>
+        <message>
+            <source>before July 2025</source>
+            <translation>Temmuz 2025 öncesi</translation>
+        </message>
+        <message>
+            <source>Vietnam</source>
+            <translation>Vietnam</translation>
+        </message>
+    </context>
+    <context>
         <name>VpnPage</name>
         <message>
             <source>Connected</source>
@@ -3037,6 +3214,14 @@
         <message>
             <source>No places found. Check the spelling, or try a larger town nearby.</source>
             <translation>Yer bulunamadı. Yazımı denetleyin veya yakındaki daha büyük bir kasabayı deneyin.</translation>
+        </message>
+        <message>
+            <source>Finding it on the map</source>
+            <translation>Haritada aranıyor</translation>
+        </message>
+        <message>
+            <source>That place isn't on the map yet. Try its district or province.</source>
+            <translation>O yer henüz haritada yok. İlçesini veya ilini deneyin.</translation>
         </message>
     </context>
     <context>
@@ -3180,6 +3365,14 @@
         <message>
             <source>Network settings</source>
             <translation>Ağ ayarları</translation>
+        </message>
+        <message>
+            <source>Asking your phone to share its connection</source>
+            <translation>Telefonunuzdan bağlantısını paylaşması isteniyor</translation>
+        </message>
+        <message>
+            <source>Instant hotspot, no password needed</source>
+            <translation>Anında erişim noktası, parola gerekmez</translation>
         </message>
     </context>
     <context>
@@ -4517,6 +4710,94 @@
         <message>
             <source>To switch, press Windows key + Space</source>
             <translation>Değiştirmek için Windows tuşu + Boşluk tuşuna basın</translation>
+        </message>
+        <message>
+            <source>Turn off notifications from %1</source>
+            <translation>%1 bildirimlerini kapat</translation>
+        </message>
+        <message>
+            <source>Notification settings</source>
+            <translation>Bildirim ayarları</translation>
+        </message>
+        <message>
+            <source>Downloading %1</source>
+            <translation>%1 indiriliyor</translation>
+        </message>
+        <message>
+            <source>Setting up %1</source>
+            <translation>%1 kuruluyor</translation>
+        </message>
+        <message>
+            <source>%1's installer is asking something</source>
+            <translation>%1 yükleyicisi bir şey soruyor</translation>
+        </message>
+        <message>
+            <source>%1 needs your password to carry on</source>
+            <translation>%1 devam etmek için parolanızı istiyor</translation>
+        </message>
+        <message>
+            <source>Installing %1</source>
+            <translation>%1 yükleniyor</translation>
+        </message>
+        <message>
+            <source>Waiting for you. Click to show.</source>
+            <translation>Sizi bekliyor. Göstermek için tıklayın.</translation>
+        </message>
+        <message>
+            <source>%1. Click to show.</source>
+            <translation>%1. Göstermek için tıklayın.</translation>
+        </message>
+        <message>
+            <source>Click to show.</source>
+            <translation>Göstermek için tıklayın.</translation>
+        </message>
+        <message>
+            <source>Installs</source>
+            <translation>Yüklemeler</translation>
+        </message>
+        <message>
+            <source>No phone linked</source>
+            <translation>Bağlantılı telefon yok</translation>
+        </message>
+        <message>
+            <source>%1, not connected</source>
+            <translation>%1, bağlı değil</translation>
+        </message>
+        <message>
+            <source>%1, %2% battery</source>
+            <translation>%1, pil %%2</translation>
+        </message>
+        <message>
+            <source>%1, connected</source>
+            <translation>%1, bağlı</translation>
+        </message>
+        <message>
+            <source>Phone</source>
+            <translation>Telefon</translation>
+        </message>
+        <message>
+            <source>Desktop %1</source>
+            <translation>Masaüstü %1</translation>
+        </message>
+        <message>
+            <source>New desktop</source>
+            <translation>Yeni masaüstü</translation>
+        </message>
+        <message>
+            <source>Move to</source>
+            <translation>Taşı</translation>
+        </message>
+        <message>
+            <source>Updates will resume on %1.</source>
+            <translation>Güncelleştirmeler %1 tarihinde devam edecek.</translation>
+        </message>
+        <message>
+            <source>Updates are paused</source>
+            <translation>Güncelleştirmeler duraklatıldı</translation>
+        </message>
+        <message>
+            <source>Wild OS updates install by themselves. You can keep working.</source>
+            <translation>Wild OS güncelleştirmeleri kendiliğinden yüklenir. Çalışmaya devam edebilirsiniz.</translation>
         </message>
     </context>
     <context>

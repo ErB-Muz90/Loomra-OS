@@ -98,6 +98,10 @@
             <source>Details</source>
             <translation>Detalii</translation>
         </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Derulare înapoi</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -171,6 +175,13 @@
         <message>
             <source>Created</source>
             <translation>Creat</translation>
+        </message>
+    </context>
+    <context>
+        <name>DetailsView</name>
+        <message>
+            <source>Select all</source>
+            <translation>Selectare totală</translation>
         </message>
     </context>
     <context>
@@ -278,6 +289,18 @@
             <source>Type the address as \\computer\folder, such as \\nas\Media</source>
             <translation>Scrieți adresa ca \\computer\folder, de exemplu \\nas\Media</translation>
         </message>
+        <message>
+            <source>Disc image</source>
+            <translation>Imagine de disc</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. Check that you can read it, then try again.</source>
+            <translation>Această imagine de disc nu a putut fi deschisă. Verificați dacă o puteți citi, apoi încercați din nou.</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
+            <translation>Această imagine de disc nu a putut fi deschisă. Poate fi deteriorată sau nu este un tip de imagine de disc pe care Wild OS îl poate citi.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -307,11 +330,11 @@
         </message>
         <message>
             <source>Select Continue to open it as an administrator. You will be asked for your password.</source>
-            <translation type="unfinished" />
+            <translation>Selectați Continuare pentru a-l deschide ca administrator. Vi se va cere parola.</translation>
         </message>
         <message>
             <source>Continue</source>
-            <translation type="unfinished">Continuare</translation>
+            <translation>Continuare</translation>
         </message>
     </context>
     <context>
@@ -371,34 +394,6 @@
         <message>
             <source>Network sharing did not change. Your account may need to be allowed to share folders (the sambashare group).</source>
             <translation>Partajarea în rețea nu s-a schimbat. Contul dvs. poate avea nevoie de permisiunea de a partaja foldere (grupul sambashare).</translation>
-        </message>
-        <message>
-            <source>%1, changed %2</source>
-            <translation>%1, modificat %2</translation>
-        </message>
-        <message>
-            <source>Restore this version?</source>
-            <translation>Restaurați această versiune?</translation>
-        </message>
-        <message>
-            <source>%1 will be replaced with the earlier copy. You cannot undo this.</source>
-            <translation>%1 va fi înlocuit cu copia anterioară. Nu puteți anula această acțiune.</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>Restaurare</translation>
-        </message>
-        <message>
-            <source>restore this</source>
-            <translation>restaura acest element</translation>
-        </message>
-        <message>
-            <source>Copy made: %1</source>
-            <translation>Copie creată: %1</translation>
-        </message>
-        <message>
-            <source>copy this</source>
-            <translation>copia acest element</translation>
         </message>
         <message>
             <source>A name cannot contain /. Try a different name.</source>
@@ -756,6 +751,42 @@
             <source>Open in safe box</source>
             <translation>Deschidere în spațiu izolat</translation>
         </message>
+        <message>
+            <source>PC nearby…</source>
+            <translation>PC din apropiere…</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the device is connected with Send files on.</source>
+            <translation>Fișierele nu au plecat. Verificați dacă dispozitivul este conectat și are Trimitere fișiere activat.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Only files on this PC can be sent.</source>
+            <translation>Unele fișiere nu au plecat. Pot fi trimise doar fișiere de pe acest PC.</translation>
+        </message>
+        <message>
+            <source>Redo move</source>
+            <translation>Refacere mutare</translation>
+        </message>
+        <message>
+            <source>Redo copy</source>
+            <translation>Refacere copiere</translation>
+        </message>
+        <message>
+            <source>Redo rename</source>
+            <translation>Refacere redenumire</translation>
+        </message>
+        <message>
+            <source>Redo delete</source>
+            <translation>Refacere ștergere</translation>
+        </message>
+        <message>
+            <source>Redo new folder</source>
+            <translation>Refacere folder nou</translation>
+        </message>
+        <message>
+            <source>Redo</source>
+            <translation>Refacere</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1079,6 +1110,130 @@
             <source>Disconnect</source>
             <translation>Deconectare</translation>
         </message>
+        <message>
+            <source>Saved versions of %1</source>
+            <translation>Versiuni salvate ale %1</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Acum</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>Readucere ca o copie</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>Readucere</translation>
+        </message>
+        <message>
+            <source>Looking on the backup drive…</source>
+            <translation>Se caută pe unitatea de copii de rezervă…</translation>
+        </message>
+        <message>
+            <source>No earlier versions yet.</source>
+            <translation>Nu există încă versiuni anterioare.</translation>
+        </message>
+        <message>
+            <source>Item check boxes</source>
+            <translation>Casete de selectare pentru elemente</translation>
+        </message>
+        <message>
+            <source>Group by</source>
+            <translation>Grupare după</translation>
+        </message>
+        <message>
+            <source>(None)</source>
+            <translation>(Niciuna)</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Nume</translation>
+        </message>
+        <message>
+            <source>Date modified</source>
+            <translation>Data modificării</translation>
+        </message>
+        <message>
+            <source>Type</source>
+            <translation>Tip</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>Dimensiune</translation>
+        </message>
+        <message>
+            <source>Apply to all folders</source>
+            <translation>Aplicare la toate folderele</translation>
+        </message>
+        <message>
+            <source>Reset all folders</source>
+            <translation>Resetare toate folderele</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>Confidențialitate</translation>
+        </message>
+        <message>
+            <source>Show recently used files</source>
+            <translation>Afișare fișiere folosite recent</translation>
+        </message>
+        <message>
+            <source>Show frequently used folders</source>
+            <translation>Afișare foldere folosite frecvent</translation>
+        </message>
+        <message>
+            <source>Clear Files history</source>
+            <translation>Ștergere istoric Fișiere</translation>
+        </message>
+        <message>
+            <source>Mount</source>
+            <translation>Montare</translation>
+        </message>
+        <message>
+            <source>Remove from Favourites</source>
+            <translation>Eliminare din Favorite</translation>
+        </message>
+        <message>
+            <source>Add to Favourites</source>
+            <translation>Adăugare la Favorite</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Derulare înapoi</translation>
+        </message>
+        <message>
+            <source>Open file location</source>
+            <translation>Deschidere locație fișier</translation>
+        </message>
+        <message>
+            <source>Remove from list</source>
+            <translation>Eliminare din listă</translation>
+        </message>
+        <message>
+            <source>Unpin from Quick access</source>
+            <translation>Anulare fixare din Acces rapid</translation>
+        </message>
+        <message>
+            <source>Pin to Quick access</source>
+            <translation>Fixare în Acces rapid</translation>
+        </message>
+        <message>
+            <source>Remove from Quick access</source>
+            <translation>Eliminare din Acces rapid</translation>
+        </message>
+        <message>
+            <source>Clear Files history?</source>
+            <translation>Ștergeți istoricul Fișiere?</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
+            <translation>Pagina de pornire uită fișierele deschise recent și folderele deschise cel mai des. Se șterg și fișierele recomandate din Start. Fișierele și favoritele dvs. rămân neschimbate.</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Ștergere</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>
@@ -1220,15 +1375,115 @@
         </message>
         <message>
             <source>Administrator</source>
-            <translation type="unfinished" />
+            <translation>Administrator</translation>
         </message>
         <message>
             <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation type="unfinished" />
+            <translation>Ați deschis acest folder ca administrator. Orice modificați aici modifică Wild OS însuși, deci aveți grijă.</translation>
         </message>
         <message>
             <source>Network drive</source>
             <translation>Unitate de rețea</translation>
+        </message>
+        <message>
+            <source>Date created</source>
+            <translation>Data creării</translation>
+        </message>
+        <message>
+            <source>Dimensions</source>
+            <translation>Dimensiuni</translation>
+        </message>
+        <message>
+            <source>Length</source>
+            <translation>Durată</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>Autori</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Astăzi</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Ieri</translation>
+        </message>
+        <message>
+            <source>Earlier this week</source>
+            <translation>Mai devreme în această săptămână</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>Săptămâna trecută</translation>
+        </message>
+        <message>
+            <source>Earlier this month</source>
+            <translation>Mai devreme în această lună</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>Luna trecută</translation>
+        </message>
+        <message>
+            <source>Earlier this year</source>
+            <translation>Mai devreme în acest an</translation>
+        </message>
+        <message>
+            <source>A long time ago</source>
+            <translation>Cu mult timp în urmă</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>Gol</translation>
+        </message>
+        <message>
+            <source>Tiny (under 16 KB)</source>
+            <translation>Minuscul (sub 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>Mic (16 KB până la 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>Mediu (1 până la 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>Mare (128 MB până la 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>Foarte mare (1 până la 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>Gigantic (peste 4 GB)</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Altele</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Dată</translation>
+        </message>
+        <message>
+            <source>File location</source>
+            <translation>Locație fișier</translation>
+        </message>
+        <message>
+            <source>Folders</source>
+            <translation>Foldere</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>Favorite</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Recente</translation>
         </message>
     </context>
     <context>
@@ -1471,10 +1726,28 @@
         </message>
     </context>
     <context>
+        <name>GroupHeader</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+    </context>
+    <context>
         <name>ImageProviders</name>
         <message>
             <source>No preview</source>
             <translation>Fără previzualizare</translation>
+        </message>
+    </context>
+    <context>
+        <name>ItemCheck</name>
+        <message>
+            <source>Select %1</source>
+            <translation>Selectare %1</translation>
         </message>
     </context>
     <context>
@@ -1541,6 +1814,21 @@
         </message>
     </context>
     <context>
+        <name>LinkedDevices</name>
+        <message>
+            <source>Phone</source>
+            <translation>Telefon</translation>
+        </message>
+        <message>
+            <source>PC</source>
+            <translation>PC</translation>
+        </message>
+        <message>
+            <source>%1 (not connected)</source>
+            <translation>%1 (neconectat)</translation>
+        </message>
+    </context>
+    <context>
         <name>MapDriveDialog</name>
         <message>
             <source>Map network drive</source>
@@ -1596,6 +1884,29 @@
         <message>
             <source>Search</source>
             <translation>Căutare</translation>
+        </message>
+    </context>
+    <context>
+        <name>NearbyDialog</name>
+        <message>
+            <source>Send to a PC nearby</source>
+            <translation>Trimitere la un PC din apropiere</translation>
+        </message>
+        <message>
+            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>PC-uri cu Wild OS din această rețea care nu sunt legate de acesta. Celălalt PC întreabă înainte să primească ceva.</translation>
+        </message>
+        <message>
+            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
+            <translation>Se caută PC-uri în apropiere. Au nevoie de Wild OS, iar această rețea trebuie marcată ca Privată pe ambele.</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Trimitere</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Anulare</translation>
         </message>
     </context>
     <context>
@@ -1661,7 +1972,7 @@
         </message>
         <message>
             <source>Phone</source>
-            <translation type="unfinished" />
+            <translation>Telefon</translation>
         </message>
     </context>
     <context>
@@ -1723,10 +2034,6 @@
         <message>
             <source>Details</source>
             <translation>Detalii</translation>
-        </message>
-        <message>
-            <source>Previous versions</source>
-            <translation>Versiuni anterioare</translation>
         </message>
         <message>
             <source>Name</source>
@@ -1873,40 +2180,27 @@
             <translation>Acest fișier nu conține alte detalii, precum un autor sau o cameră.</translation>
         </message>
         <message>
-            <source>Earlier copies kept by the drive's snapshots, newest first.</source>
-            <translation>Copii anterioare păstrate de instantaneele unității, cele mai noi primele.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Deschidere</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>Restaurare</translation>
-        </message>
-        <message>
-            <source>No previous versions</source>
-            <translation>Nicio versiune anterioară</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this folder. Make a copy now to keep one by hand.</source>
-            <translation>Această unitate nu păstrează instantanee, deci nu există copii anterioare ale acestui folder. Faceți acum o copie pentru a păstra una manual.</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this file. Make a copy now to keep one by hand.</source>
-            <translation>Această unitate nu păstrează instantanee, deci nu există copii anterioare ale acestui fișier. Faceți acum o copie pentru a păstra una manual.</translation>
-        </message>
-        <message>
-            <source>Make a copy now</source>
-            <translation>Creare copie acum</translation>
-        </message>
-        <message>
             <source>Cancel</source>
             <translation>Anulare</translation>
         </message>
         <message>
             <source>OK</source>
             <translation>OK</translation>
+        </message>
+    </context>
+    <context>
+        <name>QuickAccess</name>
+        <message>
+            <source>Quick access</source>
+            <translation>Acces rapid</translation>
+        </message>
+        <message>
+            <source>Files you open will show here, and files you add to Favourites from their menu.</source>
+            <translation>Fișierele pe care le deschideți vor apărea aici, precum și cele adăugate la Favorite din meniul lor.</translation>
+        </message>
+        <message>
+            <source>Files you add to Favourites from their menu will show here.</source>
+            <translation>Fișierele adăugate la Favorite din meniul lor vor apărea aici.</translation>
         </message>
     </context>
     <context>
@@ -1996,6 +2290,209 @@
         <message>
             <source>New name</source>
             <translation>Nume nou</translation>
+        </message>
+    </context>
+    <context>
+        <name>Rewind</name>
+        <message>
+            <source>Plug in your backup drive to go back this far.</source>
+            <translation>Conectați unitatea de copii de rezervă pentru a merge atât de departe în urmă.</translation>
+        </message>
+        <message>
+            <source>Open Backup and type its password to go back this far.</source>
+            <translation>Deschideți Copie de rezervă și tastați parola acesteia pentru a merge atât de departe în urmă.</translation>
+        </message>
+        <message>
+            <source>The backup drive is busy. Try again in a few minutes.</source>
+            <translation>Unitatea de copii de rezervă este ocupată. Încercați din nou peste câteva minute.</translation>
+        </message>
+        <message>
+            <source>The backup drive couldn't be read.</source>
+            <translation>Unitatea de copii de rezervă nu a putut fi citită.</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Acum</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minute(s) ago</source>
+            <translation>
+                <numerusform>acum %n minut</numerusform>
+                <numerusform>acum %n minute</numerusform>
+                <numerusform>acum %n de minute</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n hour(s) ago</source>
+            <translation>
+                <numerusform>acum %n oră</numerusform>
+                <numerusform>acum %n ore</numerusform>
+                <numerusform>acum %n de ore</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Ieri</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n day(s) ago</source>
+            <translation>
+                <numerusform>acum %n zi</numerusform>
+                <numerusform>acum %n zile</numerusform>
+                <numerusform>acum %n de zile</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n week(s) ago</source>
+            <translation>
+                <numerusform>acum %n săptămână</numerusform>
+                <numerusform>acum %n săptămâni</numerusform>
+                <numerusform>acum %n de săptămâni</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n month(s) ago</source>
+            <translation>
+                <numerusform>acum %n lună</numerusform>
+                <numerusform>acum %n luni</numerusform>
+                <numerusform>acum %n de luni</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n year(s) ago</source>
+            <translation>
+                <numerusform>acum %n an</numerusform>
+                <numerusform>acum %n ani</numerusform>
+                <numerusform>acum %n de ani</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Your backup drive keeps one each day.</source>
+            <translation>Unitatea de copii de rezervă păstrează câte una în fiecare zi.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one every 15 minutes that a file has changed.</source>
+            <translation>Derulare înapoi salvează câte una la fiecare 15 minute în care un fișier s-a modificat.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each day that a file has changed.</source>
+            <translation>Derulare înapoi salvează câte una în fiecare zi în care un fișier s-a modificat.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each hour that a file has changed.</source>
+            <translation>Derulare înapoi salvează câte una în fiecare oră în care un fișier s-a modificat.</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Backup isn't installed.</source>
+            <translation>Copie de rezervă nu este instalată.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be opened.</source>
+            <translation>Acea versiune nu a putut fi deschisă.</translation>
+        </message>
+        <message>
+            <source>The copy couldn't be made.</source>
+            <translation>Copia nu a putut fi creată.</translation>
+        </message>
+        <message>
+            <source>Copy made: %1</source>
+            <translation>Copie creată: %1</translation>
+        </message>
+        <message>
+            <source>Today's version couldn't be kept, so nothing was put back.</source>
+            <translation>Versiunea de azi nu a putut fi păstrată, deci nu s-a readus nimic.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be put back.</source>
+            <translation>Acea versiune nu a putut fi readusă.</translation>
+        </message>
+        <message>
+            <source>%1 is back to how it was %2.</source>
+            <translation>%1 a revenit la cum era %2.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindBar</name>
+        <message>
+            <source>This is the folder as it is now. Nothing here can be changed while Rewind is open.</source>
+            <translation>Acesta este folderul așa cum este acum. Nimic de aici nu poate fi modificat cât timp Derulare înapoi este deschisă.</translation>
+        </message>
+        <message>
+            <source>This is how the folder was. Nothing here can be changed.</source>
+            <translation>Așa arăta folderul. Nimic de aici nu poate fi modificat.</translation>
+        </message>
+        <message>
+            <source>Back to now</source>
+            <translation>Înapoi la prezent</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindDock</name>
+        <message>
+            <source>Drag the timeline back to see earlier versions.</source>
+            <translation>Trageți cronologia înapoi pentru a vedea versiuni anterioare.</translation>
+        </message>
+        <message>
+            <source>Pick a file to put it back.</source>
+            <translation>Alegeți un fișier pentru a-l readuce.</translation>
+        </message>
+        <message>
+            <source>%1 comes back to this folder.</source>
+            <translation>%1 revine în acest folder.</translation>
+        </message>
+        <message>
+            <source>%1 is the same now as it was then.</source>
+            <translation>%1 este acum la fel ca atunci.</translation>
+        </message>
+        <message>
+            <source>%1 can come back as a copy from %2.</source>
+            <translation>%1 poate reveni ca o copie din %2.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version is kept in Rewind.</source>
+            <translation>%1 revine la cum era %2. Versiunea de azi este păstrată în Derulare înapoi.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version goes to the Recycle Bin.</source>
+            <translation>%1 revine la cum era %2. Versiunea de azi merge în Coșul de reciclare.</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>Cronologie</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>Readucere ca o copie</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>Readucere</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindFolder</name>
+        <message>
+            <source>This folder wasn't in that backup.</source>
+            <translation>Acest folder nu era în acea copie de rezervă.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindView</name>
+        <message>
+            <source>Deleted since</source>
+            <translation>Șterse între timp</translation>
+        </message>
+        <message>
+            <source>Different from now</source>
+            <translation>Diferite față de acum</translation>
+        </message>
+        <message>
+            <source>This folder was empty then.</source>
+            <translation>Acest folder era gol atunci.</translation>
         </message>
     </context>
     <context>

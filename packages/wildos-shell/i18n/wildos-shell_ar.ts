@@ -17,6 +17,29 @@
         </message>
     </context>
     <context>
+        <name>HiveSaver</name>
+        <message>
+            <source>CPU</source>
+            <translation>CPU</translation>
+        </message>
+        <message>
+            <source>GPU</source>
+            <translation>GPU</translation>
+        </message>
+        <message>
+            <source>%1°</source>
+            <translation>%1°</translation>
+        </message>
+        <message>
+            <source>GPU %1°</source>
+            <translation>GPU %1°</translation>
+        </message>
+        <message>
+            <source>LIQ %1°</source>
+            <translation>LIQ %1°</translation>
+        </message>
+    </context>
+    <context>
         <name>HotCorners</name>
         <message>
             <source>Keep awake on</source>
@@ -44,6 +67,42 @@
         <message>
             <source>Vietnamese (VNI)</source>
             <translation>الفيتنامية (VNI)</translation>
+        </message>
+        <message>
+            <source>Chinese (Simplified, Pinyin)</source>
+            <translation>الصينية (المبسطة، Pinyin)</translation>
+        </message>
+        <message>
+            <source>Chinese (Traditional, Zhuyin)</source>
+            <translation>الصينية (التقليدية، Zhuyin)</translation>
+        </message>
+        <message>
+            <source>Japanese</source>
+            <translation>اليابانية</translation>
+        </message>
+        <message>
+            <source>Korean</source>
+            <translation>الكورية</translation>
+        </message>
+        <message>
+            <source>Bangla (Avro Phonetic)</source>
+            <translation>البنغالية (Avro صوتية)</translation>
+        </message>
+        <message>
+            <source>Hindi (phonetic)</source>
+            <translation>الهندية (صوتية)</translation>
+        </message>
+        <message>
+            <source>Marathi (phonetic)</source>
+            <translation>الماراثية (صوتية)</translation>
+        </message>
+        <message>
+            <source>Tamil (phonetic)</source>
+            <translation>التاميلية (صوتية)</translation>
+        </message>
+        <message>
+            <source>Telugu (phonetic)</source>
+            <translation>التيلوغوية (صوتية)</translation>
         </message>
     </context>
     <context>
@@ -91,6 +150,81 @@
         <message>
             <source>Step out</source>
             <translation>الخروج من المجموعة</translation>
+        </message>
+    </context>
+    <context>
+        <name>Savers</name>
+        <message>
+            <source>Wallpapers</source>
+            <translation>الخلفيات</translation>
+        </message>
+        <message>
+            <source>A slow drift across the wallpapers that come with Wild OS, each one fading into the next.</source>
+            <translation>انجراف بطيء عبر الخلفيات المرفقة مع Wild OS، تتلاشى كل واحدة منها في التالية.</translation>
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation>Wild OS</translation>
+        </message>
+        <message>
+            <source>The W in glass, standing on a grid that runs to the horizon. Points of light lap its outline, and every so often the whole mark lights up.</source>
+            <translation>حرف W من الزجاج، قائم على شبكة تمتد إلى الأفق. نقاط ضوء تسري على حوافه، ومن حين لآخر تضيء العلامة بأكملها.</translation>
+        </message>
+        <message>
+            <source>Aurora</source>
+            <translation>الشفق</translation>
+        </message>
+        <message>
+            <source>Soft colour that moves like light through fog.</source>
+            <translation>ألوان ناعمة تتحرك كالضوء عبر الضباب.</translation>
+        </message>
+        <message>
+            <source>Mist</source>
+            <translation>الضباب</translation>
+        </message>
+        <message>
+            <source>Pale colour drifting on a near-white screen, for rooms and themes where a black screen looks wrong.</source>
+            <translation>ألوان باهتة تنجرف على شاشة شبه بيضاء، للغرف والسمات التي تبدو فيها الشاشة السوداء غير مناسبة.</translation>
+        </message>
+        <message>
+            <source>Matrix</source>
+            <translation>Matrix</translation>
+        </message>
+        <message>
+            <source>Falling green code.</source>
+            <translation>شيفرة خضراء متساقطة.</translation>
+        </message>
+        <message>
+            <source>Hive</source>
+            <translation>خلية النحل</translation>
+        </message>
+        <message>
+            <source>A honeycomb of moving colour with the PC's temperatures in the middle, as on Cooler's Hive face.</source>
+            <translation>قرص عسل من الألوان المتحركة تتوسطه درجات حرارة الكمبيوتر، كما في واجهة خلية النحل في المبرّد.</translation>
+        </message>
+        <message>
+            <source>Warp</source>
+            <translation>الانطلاق</translation>
+        </message>
+        <message>
+            <source>Beams of light flying out from a dark centre, as on the Overclock theme's Warp wallpaper.</source>
+            <translation>أشعة ضوء تنطلق من مركز مظلم، كما في خلفية الانطلاق في سمة Overclock.</translation>
+        </message>
+        <message>
+            <source>Your pictures</source>
+            <translation>صورك</translation>
+        </message>
+        <message>
+            <source>The same slow drift as Wallpapers, through a folder of your own pictures.</source>
+            <translation>الانجراف البطيء نفسه كما في الخلفيات، عبر مجلد من صورك الخاصة.</translation>
+        </message>
+        <message>
+            <source>Blank</source>
+            <translation>فارغة</translation>
+        </message>
+        <message>
+            <source>A black screen.</source>
+            <translation>شاشة سوداء.</translation>
         </message>
     </context>
     <context>

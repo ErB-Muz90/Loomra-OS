@@ -137,87 +137,87 @@
         </message>
         <message>
             <source>Graphics card</source>
-            <translation type="unfinished" />
+            <translation>بطاقة الرسومات</translation>
         </message>
         <message>
             <source>Storage</source>
-            <translation type="unfinished">التخزين</translation>
+            <translation>التخزين</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>القلم واللمس</translation>
         </message>
         <message>
             <source>Installed on</source>
-            <translation type="unfinished" />
+            <translation>تاريخ التثبيت</translation>
         </message>
         <message>
             <source>Version %1</source>
-            <translation type="unfinished" />
+            <translation>الإصدار %1</translation>
         </message>
         <message>
             <source>Wild OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS مجاني ومفتوح المصدر. لك حرية استخدامه ومشاركته وتغييره وفق شروط تراخيصه.</translation>
         </message>
         <message>
             <source>Licence terms</source>
-            <translation type="unfinished" />
+            <translation>شروط الترخيص</translation>
         </message>
         <message>
             <source>Open source licences</source>
-            <translation type="unfinished" />
+            <translation>تراخيص المصادر المفتوحة</translation>
         </message>
         <message>
             <source>Related</source>
-            <translation type="unfinished" />
+            <translation>ذو صلة</translation>
         </message>
         <message>
             <source>Devices</source>
-            <translation type="unfinished">الأجهزة</translation>
+            <translation>الأجهزة</translation>
         </message>
         <message>
             <source>Everything inside and plugged into this PC, and its drivers</source>
-            <translation type="unfinished" />
+            <translation>كل ما بداخل هذا الكمبيوتر وما هو موصول به، وبرامج تشغيله</translation>
         </message>
         <message>
             <source>Recovery</source>
-            <translation type="unfinished">الاسترداد</translation>
+            <translation>الاسترداد</translation>
         </message>
         <message>
             <source>Restore points, going back and resetting this PC</source>
-            <translation type="unfinished" />
+            <translation>نقاط الاستعادة والرجوع وإعادة تعيين هذا الكمبيوتر</translation>
         </message>
         <message>
             <source>Support</source>
-            <translation type="unfinished" />
+            <translation>الدعم</translation>
         </message>
         <message>
             <source>Get help</source>
-            <translation type="unfinished" />
+            <translation>الحصول على مساعدة</translation>
         </message>
         <message>
             <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation type="unfinished" />
+            <translation>أدلة لاستخدام Wild OS وإصلاحه على help.wildos.io</translation>
         </message>
         <message>
             <source>Report a problem</source>
-            <translation type="unfinished">الإبلاغ عن مشكلة</translation>
+            <translation>الإبلاغ عن مشكلة</translation>
         </message>
         <message>
             <source>Tell us what went wrong so it can be fixed</source>
-            <translation type="unfinished" />
+            <translation>أخبرنا بما حدث من خطأ حتى يمكن إصلاحه</translation>
         </message>
         <message>
             <source>Wild OS website</source>
-            <translation type="unfinished" />
+            <translation>موقع Wild OS</translation>
         </message>
         <message>
             <source>Source code</source>
-            <translation type="unfinished" />
+            <translation>الشيفرة المصدرية</translation>
         </message>
         <message>
             <source>Read it, build it or take part on GitHub</source>
-            <translation type="unfinished" />
+            <translation>اقرأها أو ابنها أو شارك على GitHub</translation>
         </message>
     </context>
     <context>
@@ -585,11 +585,11 @@
         </message>
         <message>
             <source>Shake to find the pointer</source>
-            <translation type="unfinished" />
+            <translation>هزّ للعثور على المؤشر</translation>
         </message>
         <message>
             <source>Shaking the mouse makes the pointer bigger for a moment</source>
-            <translation type="unfinished" />
+            <translation>هزّ الماوس يكبّر المؤشر للحظة</translation>
         </message>
     </context>
     <context>
@@ -1068,11 +1068,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>ضعيف</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>مقبول</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -1080,59 +1080,59 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>قوي جدًا</translation>
         </message>
         <message>
             <source>Your disk isn't encrypted, so anyone who takes this PC can read everything on it.</source>
-            <translation type="unfinished" />
+            <translation>القرص غير مشفّر، لذا يمكن لأي شخص يأخذ هذا الكمبيوتر قراءة كل ما عليه.</translation>
         </message>
         <message>
             <source>Your disk opens by itself when the PC is switched on. Adding a PIN means it doesn't.</source>
-            <translation type="unfinished" />
+            <translation>يُفتح القرص تلقائيًا عند تشغيل الكمبيوتر. إضافة رمز PIN تمنع ذلك.</translation>
         </message>
         <message>
             <source>Your disk is encrypted and opens with a password. While the PC is asleep, though, the key stays in memory, so only the lock screen stands in the way. A few minutes of set-up closes that gap.</source>
-            <translation type="unfinished" />
+            <translation>القرص مشفّر ويُفتح بكلمة مرور. لكن أثناء سكون الكمبيوتر يبقى المفتاح في الذاكرة، فلا يقف في الطريق سوى شاشة القفل. بضع دقائق من الإعداد تسد هذه الثغرة.</translation>
         </message>
         <message>
             <source>Secure Boot is off, so someone with this PC could change how it starts and catch your password the next time you type it.</source>
-            <translation type="unfinished" />
+            <translation>التمهيد الآمن متوقف، لذا يمكن لمن يحوز هذا الكمبيوتر تغيير طريقة بدء تشغيله والتقاط كلمة المرور في المرة التالية التي تكتبها فيها.</translation>
         </message>
         <message>
             <source>Your disk opens with a password alone. A YubiKey or the TPM chip with a PIN limits guessing, so a short PIN is enough and a copied disk is no use.</source>
-            <translation type="unfinished" />
+            <translation>يُفتح القرص بكلمة مرور فقط. مفتاح YubiKey أو شريحة TPM مع رمز PIN يحدّان من التخمين، فيكفي رمز PIN قصير ولا فائدة من نسخة من القرص.</translation>
         </message>
         <message>
             <source>A PC left asleep keeps its key in memory. Letting it go cold after a while means a lost PC soon needs your PIN again.</source>
-            <translation type="unfinished" />
+            <translation>الكمبيوتر المتروك في وضع السكون يحتفظ بمفتاحه في الذاكرة. جعل السكون باردًا بعد فترة يعني أن الكمبيوتر المفقود سيحتاج إلى رمز PIN مجددًا قريبًا.</translation>
         </message>
         <message>
             <source>Add a second YubiKey and keep it somewhere safe, in case you lose the first.</source>
-            <translation type="unfinished" />
+            <translation>أضف مفتاح YubiKey ثانيًا واحتفظ به في مكان آمن، تحسبًا لفقدان الأول.</translation>
         </message>
         <message>
             <source>This PC has everything Protect this PC can set up.</source>
-            <translation type="unfinished" />
+            <translation>يتوفر في هذا الكمبيوتر كل ما يمكن لحماية هذا الكمبيوتر إعداده.</translation>
         </message>
         <message>
             <source>How strong is this PC?</source>
-            <translation type="unfinished" />
+            <translation>ما مدى قوة هذا الكمبيوتر؟</translation>
         </message>
         <message>
             <source>If someone else got hold of it while it was switched off</source>
-            <translation type="unfinished" />
+            <translation>لو وقع في يد شخص آخر وهو مطفأ</translation>
         </message>
         <message>
             <source>Start guided set-up</source>
-            <translation type="unfinished" />
+            <translation>بدء الإعداد الموجّه</translation>
         </message>
         <message>
             <source>Test going cold</source>
-            <translation type="unfinished" />
+            <translation>اختبار السكون البارد</translation>
         </message>
         <message>
             <source>What each level means</source>
-            <translation type="unfinished" />
+            <translation>معنى كل مستوى</translation>
         </message>
     </context>
     <context>
@@ -1179,31 +1179,31 @@
         </message>
         <message>
             <source>Updating the start-up settings</source>
-            <translation type="unfinished" />
+            <translation>جارٍ تحديث إعدادات بدء التشغيل</translation>
         </message>
         <message>
             <source>Installing Easy Anti-Cheat from Epic</source>
-            <translation type="unfinished" />
+            <translation>جارٍ تثبيت Easy Anti-Cheat من Epic</translation>
         </message>
         <message>
             <source>Updating the start-up files. This takes a minute or two.</source>
-            <translation type="unfinished" />
+            <translation>جارٍ تحديث ملفات بدء التشغيل. يستغرق هذا دقيقة أو دقيقتين.</translation>
         </message>
         <message>
             <source>The setting could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>تعذر تغيير الإعداد. راجع /var/log/wildos/anticheat.log.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be downloaded from Epic. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>تعذر تنزيل Easy Anti-Cheat من Epic. تحقق من الاتصال بالإنترنت وحاول مرة أخرى.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat could not be installed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>تعذر تثبيت Easy Anti-Cheat. راجع /var/log/wildos/anticheat.log.</translation>
         </message>
         <message>
             <source>The start-up settings could not be changed. See /var/log/wildos/anticheat.log.</source>
-            <translation type="unfinished" />
+            <translation>تعذر تغيير إعدادات بدء التشغيل. راجع /var/log/wildos/anticheat.log.</translation>
         </message>
     </context>
     <context>
@@ -1976,111 +1976,111 @@
         </message>
         <message>
             <source>If you see %1 or %2, set it to %3 too. Wild OS needs it to start.</source>
-            <translation type="unfinished" />
+            <translation>إذا رأيت %1 أو %2، فاضبطه على %3 أيضًا. يحتاج إليه Wild OS للبدء.</translation>
         </message>
         <message>
             <source>The start-up settings were not changed</source>
-            <translation type="unfinished" />
+            <translation>لم تتغير إعدادات بدء التشغيل</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat was not installed</source>
-            <translation type="unfinished" />
+            <translation>لم يُثبَّت Easy Anti-Cheat</translation>
         </message>
         <message>
             <source>The setting was not changed</source>
-            <translation type="unfinished" />
+            <translation>لم يتغير الإعداد</translation>
         </message>
         <message>
             <source>This PC's TPM is the older version 1.2. Some firmware can switch it to 2.0. If yours cannot, these games will not start on this PC.</source>
-            <translation type="unfinished" />
+            <translation>شريحة TPM في هذا الكمبيوتر من الإصدار الأقدم 1.2. بعض البرامج الثابتة يمكنها تحويلها إلى 2.0. إذا لم يكن ذلك ممكنًا في جهازك، فلن تعمل هذه الألعاب على هذا الكمبيوتر.</translation>
         </message>
         <message>
             <source>Version 1.2</source>
-            <translation type="unfinished" />
+            <translation>الإصدار 1.2</translation>
         </message>
         <message>
             <source>Game checks</source>
-            <translation type="unfinished" />
+            <translation>فحوص الألعاب</translation>
         </message>
         <message>
             <source>Anti-cheat can look at the game it protects.</source>
-            <translation type="unfinished" />
+            <translation>يمكن لمكافحة الغش فحص اللعبة التي تحميها.</translation>
         </message>
         <message>
             <source>Set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>تم الإعداد. أعد تشغيل الكمبيوتر للإنهاء.</translation>
         </message>
         <message>
             <source>Wild OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
-            <translation type="unfinished" />
+            <translation>يمنع Wild OS البرامج من فحص بعضها بعضًا، بينما تحتاج مكافحة الغش إلى فحص اللعبة. هذا يسمح للبرنامج بفحص البرامج التي بدأها، كما يفعل Debian وUbuntu.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat service</source>
-            <translation type="unfinished" />
+            <translation>خدمة Easy Anti-Cheat</translation>
         </message>
         <message>
             <source>Installed from Epic, for every game that uses it.</source>
-            <translation type="unfinished" />
+            <translation>مثبّتة من Epic، لكل لعبة تستخدمها.</translation>
         </message>
         <message>
             <source>Installed, but your account is not allowed to use it yet. Wild OS can sort that.</source>
-            <translation type="unfinished" />
+            <translation>مثبّتة، لكن حسابك غير مسموح له باستخدامها بعد. يمكن لـ Wild OS حل ذلك.</translation>
         </message>
         <message>
             <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Wild OS can install it now.</source>
-            <translation type="unfinished" />
+            <translation>تثبّت الألعاب هذه الخدمة من Epic في أول تشغيل لها. بدونها تتوقف بخطأ غير متوقع. يمكن لـ Wild OS تثبيتها الآن.</translation>
         </message>
         <message>
             <source>Installed</source>
-            <translation type="unfinished">تم التثبيت</translation>
+            <translation>مثبّتة</translation>
         </message>
         <message>
             <source>Not allowed yet</source>
-            <translation type="unfinished" />
+            <translation>غير مسموح بعد</translation>
         </message>
         <message>
             <source>Not installed</source>
-            <translation type="unfinished">غير مثبّت</translation>
+            <translation>غير مثبّتة</translation>
         </message>
         <message>
             <source>Start-up settings</source>
-            <translation type="unfinished" />
+            <translation>إعدادات بدء التشغيل</translation>
         </message>
         <message>
             <source>Wild OS sets these up once everything above is done.</source>
-            <translation type="unfinished" />
+            <translation>يعدّ Wild OS هذه الإعدادات بعد اكتمال كل ما سبق.</translation>
         </message>
         <message>
             <source>The settings Easy Anti-Cheat checks when the PC starts, as Epic sets them up for Debian.</source>
-            <translation type="unfinished" />
+            <translation>الإعدادات التي يفحصها Easy Anti-Cheat عند بدء تشغيل الكمبيوتر، كما تعدّها Epic لنظام Debian.</translation>
         </message>
         <message>
             <source>Last step</source>
-            <translation type="unfinished" />
+            <translation>الخطوة الأخيرة</translation>
         </message>
         <message>
             <source>Restart the PC to finish setting it up.</source>
-            <translation type="unfinished" />
+            <translation>أعد تشغيل الكمبيوتر لإنهاء الإعداد.</translation>
         </message>
         <message>
             <source>Wild OS can change this setting for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>يمكن لـ Wild OS تغيير هذا الإعداد نيابة عنك. يتطلب ذلك إعادة تشغيل.</translation>
         </message>
         <message>
             <source>One is Easy Anti-Cheat's own service, which Wild OS can install for you. The others are below.</source>
-            <translation type="unfinished" />
+            <translation>أحدها خدمة Easy Anti-Cheat نفسها، ويمكن لـ Wild OS تثبيتها لك. والباقي أدناه.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat's own service is missing. Wild OS can install it for you from Epic.</source>
-            <translation type="unfinished" />
+            <translation>خدمة Easy Anti-Cheat نفسها مفقودة. يمكن لـ Wild OS تثبيتها لك من Epic.</translation>
         </message>
         <message>
             <source>The start-up settings are set up. Restart the PC to finish.</source>
-            <translation type="unfinished" />
+            <translation>تم إعداد إعدادات بدء التشغيل. أعد تشغيل الكمبيوتر للإنهاء.</translation>
         </message>
         <message>
             <source>Wild OS can change the start-up settings for you. It takes a restart.</source>
-            <translation type="unfinished" />
+            <translation>يمكن لـ Wild OS تغيير إعدادات بدء التشغيل نيابة عنك. يتطلب ذلك إعادة تشغيل.</translation>
         </message>
     </context>
     <context>
@@ -2793,51 +2793,51 @@
         </message>
         <message>
             <source>Ask me every time</source>
-            <translation type="unfinished" />
+            <translation>اسألني في كل مرة</translation>
         </message>
         <message>
             <source>Open device to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>فتح الجهاز لعرض الملفات (الملفات)</translation>
         </message>
         <message>
             <source>Open folder to view files (Files)</source>
-            <translation type="unfinished" />
+            <translation>فتح المجلد لعرض الملفات (الملفات)</translation>
         </message>
         <message>
             <source>Import photos and videos</source>
-            <translation type="unfinished" />
+            <translation>استيراد الصور ومقاطع الفيديو</translation>
         </message>
         <message>
             <source>Take no action</source>
-            <translation type="unfinished" />
+            <translation>عدم اتخاذ أي إجراء</translation>
         </message>
         <message>
             <source>Choose what happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>اختر ما يحدث عند توصيل محرك أقراص أو بطاقة ذاكرة أو هاتف</translation>
         </message>
         <message>
             <source>Choose AutoPlay defaults</source>
-            <translation type="unfinished" />
+            <translation>اختيار الإعدادات الافتراضية للتشغيل التلقائي</translation>
         </message>
         <message>
             <source>Removable drive</source>
-            <translation type="unfinished" />
+            <translation>محرك أقراص قابل للإزالة</translation>
         </message>
         <message>
             <source>Memory card</source>
-            <translation type="unfinished">بطاقة الذاكرة</translation>
+            <translation>بطاقة ذاكرة</translation>
         </message>
         <message>
             <source>Phone or camera</source>
-            <translation type="unfinished">هاتف أو كاميرا</translation>
+            <translation>هاتف أو كاميرا</translation>
         </message>
         <message>
             <source>Ready in Files</source>
-            <translation type="unfinished" />
+            <translation>جاهز في الملفات</translation>
         </message>
         <message>
             <source>It's ready in Files without a click</source>
-            <translation type="unfinished" />
+            <translation>يكون جاهزًا في الملفات دون أي نقرة</translation>
         </message>
     </context>
     <context>
@@ -2861,6 +2861,156 @@
         <message>
             <source>Pictures (*.jpg *.jpeg *.png *.webp)</source>
             <translation>الصور (*.jpg *.jpeg *.png *.webp)</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewind</name>
+        <message>
+            <source>Something went wrong. Nothing was changed.</source>
+            <translation>حدث خطأ. لم يتغير شيء.</translation>
+        </message>
+    </context>
+    <context>
+        <name>BackupRewindPage</name>
+        <message>
+            <source>Today only</source>
+            <translation>اليوم فقط</translation>
+        </message>
+        <message>
+            <source>1 day back</source>
+            <translation>يوم واحد للوراء</translation>
+        </message>
+        <message>
+            <source>%1 days back</source>
+            <translation>%1 يوم للوراء</translation>
+        </message>
+        <message>
+            <source>%1 weeks back</source>
+            <translation>%1 أسبوع للوراء</translation>
+        </message>
+        <message>
+            <source>%1 months back</source>
+            <translation>%1 شهر للوراء</translation>
+        </message>
+        <message>
+            <source>%1 years back</source>
+            <translation>%1 سنة للوراء</translation>
+        </message>
+        <message>
+            <source>Install Backup from the Store to keep copies on another drive</source>
+            <translation>ثبّت النسخ الاحتياطي من Store للاحتفاظ بنسخ على محرك أقراص آخر</translation>
+        </message>
+        <message>
+            <source>Not set up yet</source>
+            <translation>لم يُعَد بعد</translation>
+        </message>
+        <message>
+            <source>Last backed up %1</source>
+            <translation>آخر نسخ احتياطي %1</translation>
+        </message>
+        <message>
+            <source>No backup yet</source>
+            <translation>لا يوجد نسخ احتياطي بعد</translation>
+        </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>لم يتغير شيء</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>الرجوع بالزمن</translation>
+        </message>
+        <message>
+            <source>Keeps earlier versions of your files on this PC</source>
+            <translation>يحتفظ بالإصدارات السابقة من ملفاتك على هذا الكمبيوتر</translation>
+        </message>
+        <message>
+            <source>This PC's disk can't keep versions, so Rewind uses your backups only</source>
+            <translation>لا يستطيع قرص هذا الكمبيوتر الاحتفاظ بالإصدارات، لذا يستخدم الرجوع بالزمن نسخك الاحتياطية فقط</translation>
+        </message>
+        <message>
+            <source>Save a version</source>
+            <translation>حفظ إصدار</translation>
+        </message>
+        <message>
+            <source>Every hour</source>
+            <translation>كل ساعة</translation>
+        </message>
+        <message>
+            <source>Every 15 minutes</source>
+            <translation>كل 15 دقيقة</translation>
+        </message>
+        <message>
+            <source>Once a day</source>
+            <translation>مرة في اليوم</translation>
+        </message>
+        <message>
+            <source>Space for earlier versions</source>
+            <translation>مساحة الإصدارات السابقة</translation>
+        </message>
+        <message>
+            <source>The oldest go first when it fills up</source>
+            <translation>تُحذف الأقدم أولًا عندما تمتلئ</translation>
+        </message>
+        <message>
+            <source>Up to %1 GB</source>
+            <translation>حتى %1 GB</translation>
+        </message>
+        <message>
+            <source>Backup drive</source>
+            <translation>محرك النسخ الاحتياطي</translation>
+        </message>
+        <message>
+            <source>Open Backup</source>
+            <translation>فتح النسخ الاحتياطي</translation>
+        </message>
+        <message>
+            <source>How far back you can go</source>
+            <translation>إلى أي مدى يمكنك الرجوع</translation>
+        </message>
+        <message>
+            <source>On this PC</source>
+            <translation>على هذا الكمبيوتر</translation>
+        </message>
+        <message>
+            <source>%1 of %2 GB</source>
+            <translation>%1 من %2 GB</translation>
+        </message>
+        <message>
+            <source>The first version is saved within the hour</source>
+            <translation>يُحفظ الإصدار الأول خلال ساعة</translation>
+        </message>
+        <message>
+            <source>Rewind is off</source>
+            <translation>الرجوع بالزمن متوقف</translation>
+        </message>
+        <message>
+            <source>On the drive</source>
+            <translation>على محرك الأقراص</translation>
+        </message>
+        <message>
+            <source>%1 isn't plugged in, so this is as it was last seen</source>
+            <translation>%1 غير موصول، لذا هذه حالته عند آخر ظهور</translation>
+        </message>
+        <message>
+            <source>The drive</source>
+            <translation>محرك الأقراص</translation>
+        </message>
+        <message>
+            <source>No backup drive</source>
+            <translation>لا يوجد محرك نسخ احتياطي</translation>
+        </message>
+        <message>
+            <source>%1% of the drive used</source>
+            <translation>تم استخدام %1% من محرك الأقراص</translation>
+        </message>
+        <message>
+            <source>No backups yet</source>
+            <translation>لا توجد نسخ احتياطية بعد</translation>
+        </message>
+        <message>
+            <source>In Files, right-click a file and choose Rewind, or choose Rewind on the command bar to see a folder as it was.</source>
+            <translation>في الملفات، انقر بزر الماوس الأيمن على ملف واختر الرجوع بالزمن، أو اختر الرجوع بالزمن في شريط الأوامر لرؤية مجلد كما كان.</translation>
         </message>
     </context>
     <context>
@@ -4401,11 +4551,11 @@
         <name>EdgeWidgetsPage</name>
         <message>
             <source>Show widgets</source>
-            <translation type="unfinished" />
+            <translation>إظهار الأدوات المصغرة</translation>
         </message>
         <message>
             <source>Clock, weather, your calendar and live readings in stacks along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>الساعة والطقس والتقويم وقراءات مباشرة في مجموعات على حواف الشاشة</translation>
         </message>
         <message>
             <source>On</source>
@@ -4417,55 +4567,55 @@
         </message>
         <message>
             <source>Choose widgets</source>
-            <translation type="unfinished" />
+            <translation>اختيار الأدوات المصغرة</translation>
         </message>
         <message>
             <source>Drag widgets onto any edge, move them between edges or take them away. You can also right-click the desktop and choose Edit widgets.</source>
-            <translation type="unfinished" />
+            <translation>اسحب الأدوات المصغرة إلى أي حافة، أو انقلها بين الحواف أو أزلها. يمكنك أيضًا النقر بزر الماوس الأيمن على سطح المكتب واختيار تحرير الأدوات المصغرة.</translation>
         </message>
         <message>
             <source>Edit widgets</source>
-            <translation type="unfinished" />
+            <translation>تحرير الأدوات المصغرة</translation>
         </message>
         <message>
             <source>Look and place</source>
-            <translation type="unfinished" />
+            <translation>المظهر والموضع</translation>
         </message>
         <message>
             <source>Style</source>
-            <translation type="unfinished" />
+            <translation>النمط</translation>
         </message>
         <message>
             <source>Cards sit on a backing plate like the rest of Wild OS; bare widgets sit straight on the wallpaper</source>
-            <translation type="unfinished" />
+            <translation>تجلس البطاقات على لوح خلفي مثل بقية Wild OS، والأدوات المجردة تجلس مباشرة على الخلفية</translation>
         </message>
         <message>
             <source>Cards</source>
-            <translation type="unfinished" />
+            <translation>بطاقات</translation>
         </message>
         <message>
             <source>Bare</source>
-            <translation type="unfinished" />
+            <translation>مجردة</translation>
         </message>
         <message>
             <source>Windows and widgets</source>
-            <translation type="unfinished" />
+            <translation>النوافذ والأدوات المصغرة</translation>
         </message>
         <message>
             <source>Windows can go over the widgets, or stop at them so the widgets always show</source>
-            <translation type="unfinished" />
+            <translation>يمكن للنوافذ أن تغطي الأدوات المصغرة، أو تتوقف عندها لتبقى الأدوات ظاهرة دائمًا</translation>
         </message>
         <message>
             <source>Windows cover them</source>
-            <translation type="unfinished" />
+            <translation>النوافذ تغطيها</translation>
         </message>
         <message>
             <source>Windows stop at them</source>
-            <translation type="unfinished" />
+            <translation>النوافذ تتوقف عندها</translation>
         </message>
         <message>
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
-            <translation type="unfinished" />
+            <translation>تأتي القراءات من هذا الكمبيوتر ومن تطبيقات Wild OS نفسها. الطقس وحده يتصل بالإنترنت، لجلب توقعات المكان الذي تكتبه.</translation>
         </message>
     </context>
     <context>
@@ -6084,11 +6234,11 @@
         <name>GameOverlaySection</name>
         <message>
             <source>Performance overlay</source>
-            <translation type="unfinished" />
+            <translation>طبقة الأداء</translation>
         </message>
         <message>
             <source>Show a performance overlay in games</source>
-            <translation type="unfinished">عرض تراكب الأداء في الألعاب</translation>
+            <translation>إظهار طبقة الأداء في الألعاب</translation>
         </message>
         <message>
             <source>Turning it off…</source>
@@ -6096,15 +6246,15 @@
         </message>
         <message>
             <source>Downloading the overlay…</source>
-            <translation type="unfinished">جارٍ تنزيل التراكب…</translation>
+            <translation>جارٍ تنزيل الطبقة…</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation type="unfinished" />
+            <translation>معدل الإطارات وزمن الإطار وقراءات المعالج والرسومات، في ألعاب Vulkan وProton. ثبّت Steam من Store أولًا.</translation>
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
-            <translation type="unfinished" />
+            <translation>معدل الإطارات وزمن الإطار وقراءات المعالج والرسومات، في ألعاب Vulkan وProton.</translation>
         </message>
         <message>
             <source>On</source>
@@ -6116,19 +6266,19 @@
         </message>
         <message>
             <source>Detail</source>
-            <translation type="unfinished" />
+            <translation>التفاصيل</translation>
         </message>
         <message>
             <source>How much the overlay shows when a game starts.</source>
-            <translation type="unfinished" />
+            <translation>مقدار ما تعرضه الطبقة عند بدء اللعبة.</translation>
         </message>
         <message>
             <source>Frame rate</source>
-            <translation type="unfinished" />
+            <translation>معدل الإطارات</translation>
         </message>
         <message>
             <source>Bar</source>
-            <translation type="unfinished" />
+            <translation>شريط</translation>
         </message>
         <message>
             <source>Standard</source>
@@ -6136,19 +6286,19 @@
         </message>
         <message>
             <source>Detailed</source>
-            <translation type="unfinished" />
+            <translation>مفصّل</translation>
         </message>
         <message>
             <source>Corner</source>
-            <translation type="unfinished" />
+            <translation>الزاوية</translation>
         </message>
         <message>
             <source>Where it sits on screen.</source>
-            <translation type="unfinished" />
+            <translation>موضعها على الشاشة.</translation>
         </message>
         <message>
             <source>Top left</source>
-            <translation type="unfinished" />
+            <translation>أعلى اليسار</translation>
         </message>
         <message>
             <source>Top right</source>
@@ -6156,7 +6306,7 @@
         </message>
         <message>
             <source>Bottom left</source>
-            <translation type="unfinished" />
+            <translation>أسفل اليسار</translation>
         </message>
         <message>
             <source>Bottom right</source>
@@ -6164,11 +6314,11 @@
         </message>
         <message>
             <source>Transparency</source>
-            <translation type="unfinished" />
+            <translation>الشفافية</translation>
         </message>
         <message>
             <source>How much of the game shows through the panel.</source>
-            <translation type="unfinished" />
+            <translation>مقدار ما يظهر من اللعبة عبر اللوحة.</translation>
         </message>
         <message>
             <source>%1%</source>
@@ -6176,15 +6326,15 @@
         </message>
         <message>
             <source>Frame rate cap</source>
-            <translation type="unfinished" />
+            <translation>حد معدل الإطارات</translation>
         </message>
         <message>
             <source>Holds games at this rate to keep the PC cooler and quieter.</source>
-            <translation type="unfinished" />
+            <translation>يُبقي الألعاب عند هذا المعدل ليبقى الكمبيوتر أبرد وأهدأ.</translation>
         </message>
         <message>
             <source>%1 FPS</source>
-            <translation type="unfinished" />
+            <translation>%1 FPS</translation>
         </message>
         <message>
             <source>Keys</source>
@@ -6192,51 +6342,51 @@
         </message>
         <message>
             <source>Change the overlay without leaving the game.</source>
-            <translation type="unfinished" />
+            <translation>غيّر الطبقة دون مغادرة اللعبة.</translation>
         </message>
         <message>
             <source>Show keys</source>
-            <translation type="unfinished" />
+            <translation>المفاتيح</translation>
         </message>
         <message>
             <source> plus </source>
-            <translation type="unfinished" />
+            <translation> مع </translation>
         </message>
         <message>
             <source>Show or hide the overlay</source>
-            <translation type="unfinished" />
+            <translation>إظهار الطبقة أو إخفاؤها</translation>
         </message>
         <message>
             <source>Right Shift</source>
-            <translation type="unfinished" />
+            <translation>Shift الأيمن</translation>
         </message>
         <message>
             <source>Move it to another corner</source>
-            <translation type="unfinished" />
+            <translation>نقلها إلى زاوية أخرى</translation>
         </message>
         <message>
             <source>Switch between detail levels</source>
-            <translation type="unfinished" />
+            <translation>التبديل بين مستويات التفاصيل</translation>
         </message>
         <message>
             <source>Turn the frame rate cap on or off</source>
-            <translation type="unfinished" />
+            <translation>تشغيل حد معدل الإطارات أو إيقافه</translation>
         </message>
         <message>
             <source>Left Shift</source>
-            <translation type="unfinished" />
+            <translation>Shift الأيسر</translation>
         </message>
         <message>
             <source>Start or stop logging to a file</source>
-            <translation type="unfinished" />
+            <translation>بدء التسجيل في ملف أو إيقافه</translation>
         </message>
         <message>
             <source>Reload the settings</source>
-            <translation type="unfinished" />
+            <translation>إعادة تحميل الإعدادات</translation>
         </message>
         <message>
             <source>While a game is running</source>
-            <translation type="unfinished" />
+            <translation>أثناء تشغيل لعبة</translation>
         </message>
     </context>
     <context>
@@ -6428,67 +6578,67 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%1 من %2</translation>
         </message>
         <message>
             <source>%1 of %2 files</source>
-            <translation type="unfinished" />
+            <translation>%1 من %2 ملف</translation>
         </message>
         <message>
             <source>Download the driver</source>
-            <translation type="unfinished" />
+            <translation>تنزيل برنامج التشغيل</translation>
         </message>
         <message>
             <source>Check the download</source>
-            <translation type="unfinished" />
+            <translation>التحقق من التنزيل</translation>
         </message>
         <message>
             <source>Build it for this PC</source>
-            <translation type="unfinished" />
+            <translation>بناؤه لهذا الكمبيوتر</translation>
         </message>
         <message>
             <source>Sign it for Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>توقيعه للتمهيد الآمن</translation>
         </message>
         <message>
             <source>Set it to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>ضبطه ليبدأ مع الكمبيوتر</translation>
         </message>
         <message>
             <source>Remove NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>إزالة برنامج تشغيل NVIDIA</translation>
         </message>
         <message>
             <source>Set the open driver to start with the PC</source>
-            <translation type="unfinished" />
+            <translation>ضبط برنامج التشغيل المفتوح ليبدأ مع الكمبيوتر</translation>
         </message>
         <message>
             <source>The long step. About 5 minutes on most PCs.</source>
-            <translation type="unfinished" />
+            <translation>الخطوة الطويلة. نحو 5 دقائق على معظم أجهزة الكمبيوتر.</translation>
         </message>
         <message>
             <source>Taking out the driver installed now first.</source>
-            <translation type="unfinished" />
+            <translation>إزالة برنامج التشغيل المثبّت حاليًا أولًا.</translation>
         </message>
         <message>
             <source>Updating the start-up files.</source>
-            <translation type="unfinished" />
+            <translation>جارٍ تحديث ملفات بدء التشغيل.</translation>
         </message>
         <message>
             <source>Updating Store apps for the new driver.</source>
-            <translation type="unfinished" />
+            <translation>جارٍ تحديث تطبيقات Store لبرنامج التشغيل الجديد.</translation>
         </message>
         <message>
             <source>Not needed, Secure Boot is off.</source>
-            <translation type="unfinished" />
+            <translation>غير مطلوب، التمهيد الآمن متوقف.</translation>
         </message>
         <message>
             <source>Not needed again, this PC already trusts its key.</source>
-            <translation type="unfinished" />
+            <translation>غير مطلوب مرة أخرى، هذا الكمبيوتر يثق بمفتاحه بالفعل.</translation>
         </message>
         <message>
             <source>Your PC asks for a code at the next restart.</source>
-            <translation type="unfinished" />
+            <translation>سيطلب الكمبيوتر رمزًا عند إعادة التشغيل التالية.</translation>
         </message>
     </context>
     <context>
@@ -6615,31 +6765,31 @@
         </message>
         <message>
             <source>Going back to the open driver</source>
-            <translation type="unfinished" />
+            <translation>جارٍ الرجوع إلى برنامج التشغيل المفتوح</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver, version %1</source>
-            <translation type="unfinished" />
+            <translation>جارٍ تثبيت برنامج تشغيل NVIDIA، الإصدار %1</translation>
         </message>
         <message>
             <source>Installing NVIDIA's driver</source>
-            <translation type="unfinished" />
+            <translation>جارٍ تثبيت برنامج تشغيل NVIDIA</translation>
         </message>
         <message>
             <source>Step %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>الخطوة %1 من %2</translation>
         </message>
         <message>
             <source>Save your work while this runs. Once it finishes, apps may not open until the PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>احفظ عملك أثناء ذلك. بعد انتهائه، قد لا تُفتح التطبيقات حتى يُعاد تشغيل الكمبيوتر.</translation>
         </message>
         <message>
             <source>Hide details</source>
-            <translation type="unfinished">إخفاء التفاصيل</translation>
+            <translation>إخفاء التفاصيل</translation>
         </message>
         <message>
             <source>Show details</source>
-            <translation type="unfinished" />
+            <translation>إظهار التفاصيل</translation>
         </message>
     </context>
     <context>
@@ -8921,7 +9071,7 @@
         </message>
         <message>
             <source>On whenever on battery</source>
-            <translation type="unfinished" />
+            <translation>قيد التشغيل دائمًا عند العمل على البطارية</translation>
         </message>
     </context>
     <context>
@@ -9200,83 +9350,83 @@
         </message>
         <message>
             <source>Chinese (Simplified, Pinyin)</source>
-            <translation type="unfinished" />
+            <translation>الصينية (المبسطة، Pinyin)</translation>
         </message>
         <message>
             <source>Chinese (Traditional, Zhuyin)</source>
-            <translation type="unfinished" />
+            <translation>الصينية (التقليدية، Zhuyin)</translation>
         </message>
         <message>
             <source>Japanese</source>
-            <translation type="unfinished" />
+            <translation>اليابانية</translation>
         </message>
         <message>
             <source>Korean</source>
-            <translation type="unfinished" />
+            <translation>الكورية</translation>
         </message>
         <message>
             <source>Bangla (Avro Phonetic)</source>
-            <translation type="unfinished" />
+            <translation>البنغالية (Avro صوتية)</translation>
         </message>
         <message>
             <source>Hindi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>الهندية (صوتية)</translation>
         </message>
         <message>
             <source>Marathi (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>الماراثية (صوتية)</translation>
         </message>
         <message>
             <source>Tamil (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>التاميلية (صوتية)</translation>
         </message>
         <message>
             <source>Telugu (phonetic)</source>
-            <translation type="unfinished" />
+            <translation>التيلوغوية (صوتية)</translation>
         </message>
         <message>
             <source>Letters add the accents: aa for â, s after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>الحروف تضيف العلامات: aa لـ â، وs بعد حرف علة للنبرة الحادة</translation>
         </message>
         <message>
             <source>Numbers add the accents: a6 for â, 1 after a vowel for an acute accent</source>
-            <translation type="unfinished" />
+            <translation>الأرقام تضيف العلامات: a6 لـ â، و1 بعد حرف علة للنبرة الحادة</translation>
         </message>
         <message>
             <source>Type a word's Pinyin, then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>اكتب الكلمة بـ Pinyin، ثم اختر رموزها</translation>
         </message>
         <message>
             <source>Type Zhuyin (Bopomofo), then pick its characters</source>
-            <translation type="unfinished" />
+            <translation>اكتب بـ Zhuyin (Bopomofo)، ثم اختر الرموز</translation>
         </message>
         <message>
             <source>Type in romaji for hiragana, with kanji to pick from</source>
-            <translation type="unfinished" />
+            <translation>اكتب بالروماجي للحصول على الهيراغانا، مع رموز كانجي للاختيار منها</translation>
         </message>
         <message>
             <source>Hangul on the standard two-set (Dubeolsik) layout</source>
-            <translation type="unfinished" />
+            <translation>الهانغول على التخطيط القياسي ثنائي المجموعة (Dubeolsik)</translation>
         </message>
         <message>
             <source>Type Bangla in English letters as it sounds: ami becomes আমি</source>
-            <translation type="unfinished" />
+            <translation>اكتب البنغالية بحروف إنجليزية كما تُنطق: ami تصبح আমি</translation>
         </message>
         <message>
             <source>Type Hindi in English letters as it sounds: namaste becomes नमस्ते</source>
-            <translation type="unfinished" />
+            <translation>اكتب الهندية بحروف إنجليزية كما تُنطق: namaste تصبح नमस्ते</translation>
         </message>
         <message>
             <source>Type Marathi in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>اكتب الماراثية بحروف إنجليزية كما تُنطق</translation>
         </message>
         <message>
             <source>Type Tamil in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>اكتب التاميلية بحروف إنجليزية كما تُنطق</translation>
         </message>
         <message>
             <source>Type Telugu in English letters as it sounds</source>
-            <translation type="unfinished" />
+            <translation>اكتب التيلوغوية بحروف إنجليزية كما تُنطق</translation>
         </message>
     </context>
     <context>
@@ -9610,51 +9760,51 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>طرق الكتابة</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>الصينية واليابانية والكورية والبنغالية والهندية والفيتنامية وغيرها</translation>
         </message>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>طريقة الكتابة تحتاج إلى تنزيل</translation>
         </message>
         <message>
             <source>Keyboard light</source>
-            <translation type="unfinished" />
+            <translation>إضاءة لوحة المفاتيح</translation>
         </message>
         <message>
             <source>Turn the keyboard light off</source>
-            <translation type="unfinished" />
+            <translation>إيقاف إضاءة لوحة المفاتيح</translation>
         </message>
         <message>
             <source>When you haven't typed or moved the pointer for a while. It comes back on at the next key press.</source>
-            <translation type="unfinished" />
+            <translation>عندما لا تكتب أو تحرك المؤشر لفترة. تعود للعمل عند الضغط التالي على مفتاح.</translation>
         </message>
         <message>
             <source>After 5 seconds</source>
-            <translation type="unfinished" />
+            <translation>بعد 5 ثوانٍ</translation>
         </message>
         <message>
             <source>After 10 seconds</source>
-            <translation type="unfinished" />
+            <translation>بعد 10 ثوانٍ</translation>
         </message>
         <message>
             <source>After 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>بعد 30 ثانية</translation>
         </message>
         <message>
             <source>After 1 minute</source>
-            <translation type="unfinished">بعد دقيقة واحدة</translation>
+            <translation>بعد دقيقة واحدة</translation>
         </message>
         <message>
             <source>After 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>بعد 5 دقائق</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">أبدًا</translation>
+            <translation>أبدًا</translation>
         </message>
     </context>
     <context>
@@ -9879,6 +10029,274 @@
         <message>
             <source>Stay on this page</source>
             <translation>البقاء في هذه الصفحة</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorConflictsDialog</name>
+        <message>
+            <source>Changed on both devices</source>
+            <translation>تغيّر على كلا الجهازين</translation>
+        </message>
+        <message>
+            <source>These files were changed on two devices before they could catch up with each other, so both copies were kept. Open them to compare, then keep one or both.</source>
+            <translation>تغيّرت هذه الملفات على جهازين قبل أن يتمكنا من التزامن، لذا احتُفظ بالنسختين. افتحهما للمقارنة، ثم احتفظ بإحداهما أو بكلتيهما.</translation>
+        </message>
+        <message>
+            <source>The copy that kept the name</source>
+            <translation>النسخة التي احتفظت بالاسم</translation>
+        </message>
+        <message>
+            <source>Open</source>
+            <translation>فتح</translation>
+        </message>
+        <message>
+            <source>Keep this one</source>
+            <translation>الاحتفاظ بهذه</translation>
+        </message>
+        <message>
+            <source>The changes made on %1</source>
+            <translation>التغييرات التي أُجريت على %1</translation>
+        </message>
+        <message>
+            <source>Keep both</source>
+            <translation>الاحتفاظ بالاثنتين</translation>
+        </message>
+        <message>
+            <source>Both files stay, each under its own name</source>
+            <translation>يبقى الملفان، كل منهما باسمه</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>إغلاق</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirrorFolderDialog</name>
+        <message>
+            <source>Change how %1 is mirrored</source>
+            <translation>تغيير طريقة مطابقة %1</translation>
+        </message>
+        <message>
+            <source>Mirror a folder</source>
+            <translation>مطابقة مجلد</translation>
+        </message>
+        <message>
+            <source>Mirroring keeps folders the same on each device. It is not a backup.</source>
+            <translation>المطابقة تُبقي المجلدات متماثلة على كل جهاز. وهي ليست نسخًا احتياطيًا.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>المجلد</translation>
+        </message>
+        <message>
+            <source>No folder chosen yet</source>
+            <translation>لم يتم اختيار مجلد بعد</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>تغيير</translation>
+        </message>
+        <message>
+            <source>Choose</source>
+            <translation>اختيار</translation>
+        </message>
+        <message>
+            <source>On this network</source>
+            <translation>على هذه الشبكة</translation>
+        </message>
+        <message>
+            <source>Not on this network right now. It catches up when it is</source>
+            <translation>ليس على هذه الشبكة حاليًا. سيلحق بالتغييرات عندما يكون عليها</translation>
+        </message>
+        <message>
+            <source>Changes go</source>
+            <translation>اتجاه التغييرات</translation>
+        </message>
+        <message>
+            <source>Both ways</source>
+            <translation>في الاتجاهين</translation>
+        </message>
+        <message>
+            <source>From this PC only</source>
+            <translation>من هذا الكمبيوتر فقط</translation>
+        </message>
+        <message>
+            <source>To this PC only</source>
+            <translation>إلى هذا الكمبيوتر فقط</translation>
+        </message>
+        <message>
+            <source>Only on networks I trust</source>
+            <translation>على الشبكات التي أثق بها فقط</translation>
+        </message>
+        <message>
+            <source>Waits until this PC is on a network marked Home</source>
+            <translation>ينتظر حتى يكون هذا الكمبيوتر على شبكة معيّنة كشبكة منزلية</translation>
+        </message>
+        <message>
+            <source>Choose a folder to mirror</source>
+            <translation>اختر مجلدًا لمطابقته</translation>
+        </message>
+        <message>
+            <source>Save</source>
+            <translation>حفظ</translation>
+        </message>
+        <message>
+            <source>Mirror</source>
+            <translation>مطابقة</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>إلغاء</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFolders</name>
+        <message>
+            <source>Choose a folder in your home folder.</source>
+            <translation>اختر مجلدًا داخل مجلدك الشخصي.</translation>
+        </message>
+        <message>
+            <source>Hidden folders and system folders can't be mirrored.</source>
+            <translation>لا يمكن مطابقة المجلدات المخفية ومجلدات النظام.</translation>
+        </message>
+        <message>
+            <source>This folder, or one inside it, is already mirrored.</source>
+            <translation>هذا المجلد، أو مجلد بداخله، مطابَق بالفعل.</translation>
+        </message>
+        <message>
+            <source>Mirrored folders isn't installed on this PC.</source>
+            <translation>المجلدات المتطابقة غير مثبّتة على هذا الكمبيوتر.</translation>
+        </message>
+        <message>
+            <source>That device isn't linked any more.</source>
+            <translation>لم يعد ذلك الجهاز مرتبطًا.</translation>
+        </message>
+        <message>
+            <source>The linked devices service didn't answer. Try again.</source>
+            <translation>لم تستجب خدمة الأجهزة المرتبطة. حاول مرة أخرى.</translation>
+        </message>
+    </context>
+    <context>
+        <name>MirroredFoldersPage</name>
+        <message>
+            <source>Not mirrored with any device</source>
+            <translation>غير مطابَق مع أي جهاز</translation>
+        </message>
+        <message>
+            <source>With %1</source>
+            <translation>مع %1</translation>
+        </message>
+        <message>
+            <source>With %1 and %2</source>
+            <translation>مع %1 و%2</translation>
+        </message>
+        <message>
+            <source>Up to date</source>
+            <translation>محدّث</translation>
+        </message>
+        <message>
+            <source>Sending %1 of %2 files</source>
+            <translation>جارٍ إرسال %1 من %2 ملف</translation>
+        </message>
+        <message>
+            <source>Getting %1 of %2 files</source>
+            <translation>جارٍ استلام %1 من %2 ملف</translation>
+        </message>
+        <message>
+            <source>Waiting for %1 and %2. They aren't on this network</source>
+            <translation>في انتظار %1 و%2. ليسا على هذه الشبكة</translation>
+        </message>
+        <message>
+            <source>Waiting for %1. It isn't on this network</source>
+            <translation>في انتظار %1. ليس على هذه الشبكة</translation>
+        </message>
+        <message>
+            <source>Waiting for a network marked Home</source>
+            <translation>في انتظار شبكة معيّنة كشبكة منزلية</translation>
+        </message>
+        <message>
+            <source>1 file was changed on both devices. Both copies were kept</source>
+            <translation>تغيّر ملف واحد على كلا الجهازين. احتُفظ بالنسختين</translation>
+        </message>
+        <message>
+            <source>%1 files were changed on both devices. Both copies were kept</source>
+            <translation>تغيّر %1 ملف على كلا الجهازين. احتُفظ بالنسختين</translation>
+        </message>
+        <message>
+            <source>Checking files</source>
+            <translation>جارٍ فحص الملفات</translation>
+        </message>
+        <message>
+            <source>This folder can't be mirrored right now</source>
+            <translation>لا يمكن مطابقة هذا المجلد الآن</translation>
+        </message>
+        <message>
+            <source>Getting ready</source>
+            <translation>جارٍ التجهيز</translation>
+        </message>
+        <message>
+            <source>Show in Files</source>
+            <translation>إظهار في الملفات</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>تغيير</translation>
+        </message>
+        <message>
+            <source>Stop mirroring</source>
+            <translation>إيقاف المطابقة</translation>
+        </message>
+        <message>
+            <source>That didn't work</source>
+            <translation>لم ينجح ذلك</translation>
+        </message>
+        <message>
+            <source>A mirrored folder stays the same on each device you choose. Changes go straight between them over your own network, with nothing stored anywhere else.</source>
+            <translation>يبقى المجلد المتطابق كما هو على كل جهاز تختاره. تنتقل التغييرات مباشرة بينها عبر شبكتك الخاصة، دون تخزين أي شيء في مكان آخر.</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with %1</source>
+            <translation>المجلدات المتطابقة مع %1</translation>
+        </message>
+        <message>
+            <source>Folders mirrored with this device</source>
+            <translation>المجلدات المتطابقة مع هذا الجهاز</translation>
+        </message>
+        <message>
+            <source>Show all</source>
+            <translation>إظهار الكل</translation>
+        </message>
+        <message>
+            <source>Link another PC first</source>
+            <translation>اربط كمبيوترًا آخر أولًا</translation>
+        </message>
+        <message>
+            <source>Mirrored folders works between PCs running Wild OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
+            <translation>تعمل المجلدات المتطابقة بين أجهزة الكمبيوتر التي تعمل بنظام Wild OS والمرتبطة في الأجهزة المرتبطة. يظهر الكمبيوتر المرتبط هنا عندما يكون على الشبكة نفسها.</translation>
+        </message>
+        <message>
+            <source>Review</source>
+            <translation>مراجعة</translation>
+        </message>
+        <message>
+            <source>Options for %1</source>
+            <translation>خيارات %1</translation>
+        </message>
+        <message>
+            <source>Add a mirrored folder</source>
+            <translation>إضافة مجلد متطابق</translation>
+        </message>
+        <message>
+            <source>Stop mirroring %1?</source>
+            <translation>هل تريد إيقاف مطابقة %1؟</translation>
+        </message>
+        <message>
+            <source>The files stay where they are on every device. Changes stop going between them.</source>
+            <translation>تبقى الملفات في أماكنها على كل جهاز. وتتوقف التغييرات عن الانتقال بينها.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>إلغاء</translation>
         </message>
     </context>
     <context>
@@ -10119,7 +10537,7 @@
         <name>NavPane</name>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>فتح التنقل</translation>
         </message>
     </context>
     <context>
@@ -11072,19 +11490,19 @@
         </message>
         <message>
             <source>Turn on do not disturb automatically when playing a game</source>
-            <translation type="unfinished" />
+            <translation>تشغيل عدم الإزعاج تلقائيًا عند تشغيل لعبة</translation>
         </message>
         <message>
             <source>Notifications wait in the list until the game closes</source>
-            <translation type="unfinished" />
+            <translation>تنتظر الإشعارات في القائمة حتى تُغلق اللعبة</translation>
         </message>
         <message>
             <source>Turn on do not disturb automatically when using an app full screen</source>
-            <translation type="unfinished" />
+            <translation>تشغيل عدم الإزعاج تلقائيًا عند استخدام تطبيق بملء الشاشة</translation>
         </message>
         <message>
             <source>Videos, slideshows and anything else filling the screen</source>
-            <translation type="unfinished" />
+            <translation>مقاطع الفيديو وعروض الشرائح وأي شيء آخر يملأ الشاشة</translation>
         </message>
     </context>
     <context>
@@ -11942,24 +12360,16 @@
             <translation>Steam والألعاب</translation>
         </message>
         <message>
-            <source>Phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone for notifications, texts, calls and files</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Widgets</source>
-            <translation type="unfinished" />
+            <translation>الأدوات المصغرة</translation>
         </message>
         <message>
             <source>Clock, weather and live readings along the edges of the screen</source>
-            <translation type="unfinished" />
+            <translation>الساعة والطقس وقراءات مباشرة على حواف الشاشة</translation>
         </message>
         <message>
             <source>Steam, Windows games, GameMode and the performance overlay</source>
-            <translation type="unfinished" />
+            <translation>Steam وألعاب Windows وGameMode وطبقة الأداء</translation>
         </message>
         <message>
             <source>Anti-cheat</source>
@@ -11979,23 +12389,23 @@
         </message>
         <message>
             <source>What happens when you plug in a drive, memory card or phone</source>
-            <translation type="unfinished" />
+            <translation>ما يحدث عند توصيل محرك أقراص أو بطاقة ذاكرة أو هاتف</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>شاشة التوقف</translation>
         </message>
         <message>
             <source>Wallpapers, Aurora, Matrix and more after a while without use</source>
-            <translation type="unfinished" />
+            <translation>الخلفيات والشفق وMatrix وغيرها بعد فترة دون استخدام</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>طرق الكتابة</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>الصينية واليابانية والكورية والبنغالية والهندية والفيتنامية وغيرها</translation>
         </message>
         <message>
             <source>Voice</source>
@@ -12005,40 +12415,48 @@
             <source>The voice that reads aloud, and how fast</source>
             <translation>الصوت الذي يقرأ بصوت عالٍ، وسرعته</translation>
         </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>النسخ الاحتياطي والرجوع بالزمن</translation>
+        </message>
+        <message>
+            <source>Earlier versions of your files, on this PC and your backup drive</source>
+            <translation>الإصدارات السابقة من ملفاتك، على هذا الكمبيوتر وعلى محرك النسخ الاحتياطي</translation>
+        </message>
+        <message>
+            <source>Linked devices</source>
+            <translation>الأجهزة المرتبطة</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC for notifications, the clipboard and files</source>
+            <translation>اربط هاتفك أو كمبيوترًا آخر للإشعارات والحافظة والملفات</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>المجلدات المتطابقة</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on your linked devices</source>
+            <translation>مجلدات تبقى متماثلة على أجهزتك المرتبطة</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
         <message>
-            <source>Pair with %1?</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Not paired</source>
-            <translation>غير مقترن</translation>
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Waiting for your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>Code %1</source>
-            <translation type="unfinished" />
+            <translation>الرمز %1</translation>
         </message>
         <message>
             <source>Check the same code is showing on your phone</source>
-            <translation type="unfinished" />
+            <translation>تحقق من ظهور الرمز نفسه على هاتفك</translation>
         </message>
         <message>
             <source>Now choose Pair on your phone too</source>
-            <translation type="unfinished" />
+            <translation>والآن اختر الاقتران على هاتفك أيضًا</translation>
         </message>
         <message>
             <source>Pairing stays between these two devices. Nothing goes through the internet, and you can unpair from either side.</source>
-            <translation type="unfinished" />
+            <translation>يبقى الاقتران بين هذين الجهازين. لا يمر أي شيء عبر الإنترنت، ويمكنك إلغاء الاقتران من أي طرف.</translation>
         </message>
         <message>
             <source>Close</source>
@@ -12054,7 +12472,7 @@
         </message>
         <message>
             <source>Codes match, pair</source>
-            <translation type="unfinished" />
+            <translation>الرموز متطابقة، اقتران</translation>
         </message>
         <message>
             <source>Connected</source>
@@ -12062,7 +12480,43 @@
         </message>
         <message>
             <source>On your phone, open Settings &gt; Computer and choose Pair. Keep Bluetooth on and both on the same Wi-Fi, or connect them with a cable.</source>
-            <translation type="unfinished" />
+            <translation>على هاتفك، افتح الإعدادات &gt; الكمبيوتر واختر الاقتران. أبقِ Bluetooth قيد التشغيل والجهازين على شبكة Wi-Fi نفسها، أو صِلهما بكابل.</translation>
+        </message>
+        <message>
+            <source>Link with %1?</source>
+            <translation>هل تريد الارتباط بـ %1؟</translation>
+        </message>
+        <message>
+            <source>Not linked</source>
+            <translation>غير مرتبط</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>ربط جهاز</translation>
+        </message>
+        <message>
+            <source>Waiting for your phone or another PC</source>
+            <translation>في انتظار هاتفك أو كمبيوتر آخر</translation>
+        </message>
+        <message>
+            <source>Check the same code is showing on the other PC</source>
+            <translation>تحقق من ظهور الرمز نفسه على الكمبيوتر الآخر</translation>
+        </message>
+        <message>
+            <source>Now choose Codes match on the other PC too</source>
+            <translation>والآن اختر الرموز متطابقة على الكمبيوتر الآخر أيضًا</translation>
+        </message>
+        <message>
+            <source>PCs nearby</source>
+            <translation>أجهزة كمبيوتر قريبة</translation>
+        </message>
+        <message>
+            <source>On another Wild OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
+            <translation>على كمبيوتر آخر يعمل بنظام Wild OS على هذه الشبكة، افتح الإعدادات &gt; الأجهزة المرتبطة واختر ربط جهاز. سيظهر هنا. يجب أن تكون الشبكة معيّنة كشبكة منزلية على الجهازين.</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>ربط</translation>
         </message>
     </context>
     <context>
@@ -12304,70 +12758,70 @@
         <name>PhoneLink</name>
         <message>
             <source>Pairing was turned down on one of the screens.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not prove who it is, so it was not paired. Try again.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>No phone answered in two minutes. Try again when your phone is ready.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The connection to the phone dropped before pairing finished. Try again.</source>
-            <translation type="unfinished" />
+            <translation>رُفض الاقتران على إحدى الشاشتين.</translation>
         </message>
         <message>
             <source>Pairing could not start: %1</source>
-            <translation type="unfinished" />
+            <translation>تعذر بدء الاقتران: %1</translation>
         </message>
         <message>
             <source>The answer did not reach the phone link.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>The phone could not be unpaired. Try again.</source>
-            <translation type="unfinished" />
+            <translation>لم يصل الرد إلى رابط الهاتف.</translation>
         </message>
         <message>
             <source>That setting could not be changed. Try again.</source>
-            <translation type="unfinished" />
+            <translation>تعذر تغيير ذلك الإعداد. حاول مرة أخرى.</translation>
         </message>
         <message>
             <source>Your phone is not connected, so it could not ring.</source>
-            <translation type="unfinished" />
+            <translation>هاتفك غير متصل، لذا تعذر رنينه.</translation>
         </message>
         <message>
             <source>The files did not go. Check your phone is in reach with Files and photos on.</source>
-            <translation type="unfinished" />
+            <translation>لم تُرسل الملفات. تحقق من أن هاتفك في النطاق وأن الملفات والصور قيد التشغيل.</translation>
         </message>
         <message>
             <source>Some files did not go. Check your phone is in reach and send those again.</source>
-            <translation type="unfinished" />
+            <translation>لم تُرسل بعض الملفات. تحقق من أن هاتفك في النطاق وأرسلها مرة أخرى.</translation>
+        </message>
+        <message>
+            <source>The other device could not prove who it is, so it was not linked. Try again.</source>
+            <translation>تعذر على الجهاز الآخر إثبات هويته، لذا لم يُربط. حاول مرة أخرى.</translation>
+        </message>
+        <message>
+            <source>Nothing answered in two minutes. Try again when the other device is ready.</source>
+            <translation>لم يستجب أي شيء خلال دقيقتين. حاول مرة أخرى عندما يكون الجهاز الآخر جاهزًا.</translation>
+        </message>
+        <message>
+            <source>The connection dropped before pairing finished. Try again.</source>
+            <translation>انقطع الاتصال قبل اكتمال الاقتران. حاول مرة أخرى.</translation>
+        </message>
+        <message>
+            <source>That PC could not be reached. Check Link a device is still open on it.</source>
+            <translation>تعذر الوصول إلى ذلك الكمبيوتر. تحقق من أن ربط جهاز لا يزال مفتوحًا عليه.</translation>
+        </message>
+        <message>
+            <source>The device could not be unlinked. Try again.</source>
+            <translation>تعذر إلغاء ربط الجهاز. حاول مرة أخرى.</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the PC is connected with Send files on.</source>
+            <translation>لم تُرسل الملفات. تحقق من أن الكمبيوتر متصل وأن إرسال الملفات قيد التشغيل.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Check the PC is connected and send those again.</source>
+            <translation>لم تُرسل بعض الملفات. تحقق من أن الكمبيوتر متصل وأرسلها مرة أخرى.</translation>
         </message>
     </context>
     <context>
         <name>PhonePage</name>
         <message>
             <source>That did not work</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Link your phone</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. It works with Wild OS Mobile, straight between the two, with no account.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Pair a phone</source>
-            <translation type="unfinished" />
+            <translation>لم ينجح ذلك</translation>
         </message>
         <message>
             <source>Connected nearby</source>
-            <translation type="unfinished" />
+            <translation>متصل عن قرب</translation>
         </message>
         <message>
             <source>Not connected</source>
@@ -12379,23 +12833,23 @@
         </message>
         <message>
             <source>Wild OS Mobile</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Mobile</translation>
         </message>
         <message>
             <source>Ring phone</source>
-            <translation type="unfinished" />
+            <translation>رنين الهاتف</translation>
         </message>
         <message>
             <source>Send files</source>
-            <translation type="unfinished" />
+            <translation>إرسال الملفات</translation>
         </message>
         <message>
             <source>Unpair</source>
-            <translation type="unfinished" />
+            <translation>إلغاء الاقتران</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>الاستخدام اليومي</translation>
         </message>
         <message>
             <source>Notifications</source>
@@ -12403,39 +12857,39 @@
         </message>
         <message>
             <source>Phone notifications show here, and you can reply from them</source>
-            <translation type="unfinished" />
+            <translation>تظهر إشعارات الهاتف هنا، ويمكنك الرد منها</translation>
         </message>
         <message>
             <source>Calls and texts</source>
-            <translation type="unfinished" />
+            <translation>المكالمات والرسائل</translation>
         </message>
         <message>
             <source>Answer calls with this computer's speakers and mic, and send texts</source>
-            <translation type="unfinished" />
+            <translation>أجب عن المكالمات بمكبرات صوت هذا الكمبيوتر والميكروفون، وأرسل الرسائل</translation>
         </message>
         <message>
             <source>Shared clipboard</source>
-            <translation type="unfinished" />
+            <translation>حافظة مشتركة</translation>
         </message>
         <message>
             <source>Copy on one, paste on the other. Passwords and codes stay put unless you tap</source>
-            <translation type="unfinished" />
+            <translation>انسخ على أحدهما والصق على الآخر. تبقى كلمات المرور والرموز مكانها ما لم تنقر</translation>
         </message>
         <message>
             <source>Files and photos</source>
-            <translation type="unfinished" />
+            <translation>الملفات والصور</translation>
         </message>
         <message>
             <source>New photos and downloads from your phone appear in Files</source>
-            <translation type="unfinished" />
+            <translation>تظهر الصور والتنزيلات الجديدة من هاتفك في الملفات</translation>
         </message>
         <message>
             <source>Instant hotspot</source>
-            <translation type="unfinished" />
+            <translation>نقطة اتصال فورية</translation>
         </message>
         <message>
             <source>Your phone shows in the network list. No password needed</source>
-            <translation type="unfinished" />
+            <translation>يظهر هاتفك في قائمة الشبكات. بدون كلمة مرور</translation>
         </message>
         <message>
             <source>On</source>
@@ -12451,31 +12905,111 @@
         </message>
         <message>
             <source>Approve with your phone</source>
-            <translation type="unfinished" />
+            <translation>الموافقة من هاتفك</translation>
         </message>
         <message>
             <source>Admin prompts and sudo can ask for your fingerprint on the phone. Your password always works too.</source>
-            <translation type="unfinished" />
+            <translation>يمكن لمطالبات المسؤول وsudo أن تطلب بصمتك على الهاتف. وكلمة المرور تعمل دائمًا أيضًا.</translation>
         </message>
         <message>
             <source>Send to %1</source>
-            <translation type="unfinished" />
+            <translation>إرسال إلى %1</translation>
         </message>
         <message>
             <source>Unpair %1?</source>
-            <translation type="unfinished" />
+            <translation>هل تريد إلغاء الاقتران بـ %1؟</translation>
         </message>
         <message>
             <source>This computer and the phone forget each other, on both sides. You can pair them again at any time.</source>
-            <translation type="unfinished" />
+            <translation>ينسى هذا الكمبيوتر والهاتف أحدهما الآخر، على الطرفين. يمكنك إقرانهما مجددًا في أي وقت.</translation>
         </message>
         <message>
             <source>Cancel</source>
             <translation>إلغاء الأمر</translation>
         </message>
         <message>
-            <source>Phone link is experimental. For now it only works with phones running Wild OS Mobile.</source>
-            <translation type="unfinished" />
+            <source>today</source>
+            <translation>اليوم</translation>
+        </message>
+        <message>
+            <source>yesterday</source>
+            <translation>أمس</translation>
+        </message>
+        <message>
+            <source>Connected nearby, battery %1%</source>
+            <translation>متصل عن قرب، البطارية %1%</translation>
+        </message>
+        <message>
+            <source>Connected on this network</source>
+            <translation>متصل على هذه الشبكة</translation>
+        </message>
+        <message>
+            <source>Not connected, last seen %1</source>
+            <translation>غير متصل، آخر ظهور %1</translation>
+        </message>
+        <message>
+            <source>Link your phone or another PC</source>
+            <translation>اربط هاتفك أو كمبيوترًا آخر</translation>
+        </message>
+        <message>
+            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Wild OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
+            <translation>اطّلع على إشعارات هاتفك ورسائله ومكالماته هنا، وشارك الحافظة والملفات، واستخدمه كنقطة اتصال. اربط كمبيوترًا آخر يعمل بنظام Wild OS لتنسخ على أحدهما وتلصق على الآخر، وترسل الملفات بينهما. يعمل الاتصال مباشرة بين الجهازين، بلا حساب.</translation>
+        </message>
+        <message>
+            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
+            <translation>الأجهزة المرتبطة ميزة تجريبية. تحتاج الهواتف إلى Wild OS Mobile، وتحتاج أجهزة الكمبيوتر إلى شبكة معيّنة كشبكة منزلية.</translation>
+        </message>
+        <message>
+            <source>Link a device</source>
+            <translation>ربط جهاز</translation>
+        </message>
+        <message>
+            <source>Your devices</source>
+            <translation>أجهزتك</translation>
+        </message>
+        <message>
+            <source>Shown below</source>
+            <translation>معروضة أدناه</translation>
+        </message>
+        <message>
+            <source>Wild OS</source>
+            <translation>Wild OS</translation>
+        </message>
+        <message>
+            <source>Unlink</source>
+            <translation>إلغاء الربط</translation>
+        </message>
+        <message>
+            <source>Between this PC and %1</source>
+            <translation>بين هذا الكمبيوتر و%1</translation>
+        </message>
+        <message>
+            <source>Copy on one, paste on the other. Passwords and codes stay on the PC they were copied on</source>
+            <translation>انسخ على أحدهما والصق على الآخر. تبقى كلمات المرور والرموز على الكمبيوتر الذي نُسخت عليه</translation>
+        </message>
+        <message>
+            <source>No prompt between your own devices</source>
+            <translation>بلا طلب تأكيد بين أجهزتك</translation>
+        </message>
+        <message>
+            <source>Show this PC's notifications on %1</source>
+            <translation>إظهار إشعارات هذا الكمبيوتر على %1</translation>
+        </message>
+        <message>
+            <source>Mirrored folders</source>
+            <translation>المجلدات المتطابقة</translation>
+        </message>
+        <message>
+            <source>Folders kept the same on both PCs</source>
+            <translation>مجلدات تبقى متماثلة على الكمبيوترين</translation>
+        </message>
+        <message>
+            <source>Unlink %1?</source>
+            <translation>هل تريد إلغاء ربط %1؟</translation>
+        </message>
+        <message>
+            <source>The two PCs forget each other, on both sides. You can link them again at any time.</source>
+            <translation>ينسى الكمبيوتران أحدهما الآخر، على الطرفين. يمكنك ربطهما مجددًا في أي وقت.</translation>
         </message>
     </context>
     <context>
@@ -12851,39 +13385,39 @@
         </message>
         <message>
             <source>Compresses memory that hasn't been used for a while. Apps can take a moment longer to open after the PC has been idle.</source>
-            <translation type="unfinished" />
+            <translation>يضغط الذاكرة التي لم تُستخدم لفترة. قد تستغرق التطبيقات لحظة أطول لتفتح بعد خمول الكمبيوتر.</translation>
         </message>
         <message>
             <source>Memory is left as it is, so apps open as fast as they can.</source>
-            <translation type="unfinished" />
+            <translation>تُترك الذاكرة كما هي، فتُفتح التطبيقات بأقصى سرعة ممكنة.</translation>
         </message>
         <message>
             <source>Speed first</source>
-            <translation type="unfinished" />
+            <translation>السرعة أولًا</translation>
         </message>
         <message>
             <source>Save memory</source>
-            <translation type="unfinished" />
+            <translation>توفير الذاكرة</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">دائمًا</translation>
+            <translation>دائمًا</translation>
         </message>
         <message>
             <source>Turn battery saver on automatically at</source>
-            <translation type="unfinished" />
+            <translation>تشغيل توفير البطارية تلقائيًا عند</translation>
         </message>
         <message>
             <source>Best battery life whenever this PC runs on battery, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>أفضل عمر للبطارية كلما عمل هذا الكمبيوتر على البطارية، حتى توصله بالطاقة.</translation>
         </message>
         <message>
             <source>Battery saver stays off unless you choose Best battery life</source>
-            <translation type="unfinished" />
+            <translation>يبقى توفير البطارية متوقفًا ما لم تختر أفضل عمر للبطارية</translation>
         </message>
         <message>
             <source>Below this charge the power mode switches to Best battery life, until you plug in.</source>
-            <translation type="unfinished" />
+            <translation>تحت هذا المستوى من الشحن يتحول وضع الطاقة إلى أفضل عمر للبطارية، حتى توصله بالطاقة.</translation>
         </message>
     </context>
     <context>
@@ -13961,19 +14495,19 @@
         <name>ProtectApplyingPage</name>
         <message>
             <source>Finishing up</source>
-            <translation type="unfinished" />
+            <translation>جارٍ الإنهاء</translation>
         </message>
         <message>
             <source>Putting it all in place</source>
-            <translation type="unfinished" />
+            <translation>جارٍ وضع كل شيء في مكانه</translation>
         </message>
         <message>
             <source>You can keep working while this runs. Nothing is lost if the power goes off part way: each change only takes effect once it's been checked.</source>
-            <translation type="unfinished" />
+            <translation>يمكنك مواصلة العمل أثناء ذلك. لن يضيع شيء إذا انقطعت الطاقة في المنتصف: لا يسري أي تغيير إلا بعد التحقق منه.</translation>
         </message>
         <message>
             <source>Sleep cold and test</source>
-            <translation type="unfinished" />
+            <translation>السكون البارد والاختبار</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -13981,47 +14515,47 @@
         </message>
         <message>
             <source>Secure Boot on</source>
-            <translation type="unfinished" />
+            <translation>التمهيد الآمن قيد التشغيل</translation>
         </message>
         <message>
             <source>YubiKey linked to the disk</source>
-            <translation type="unfinished" />
+            <translation>YubiKey مرتبط بالقرص</translation>
         </message>
         <message>
             <source>Backup YubiKey linked</source>
-            <translation type="unfinished" />
+            <translation>YubiKey احتياطي مرتبط</translation>
         </message>
         <message>
             <source>TPM plus PIN sealed to Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>TPM مع رمز PIN مختوم بالتمهيد الآمن</translation>
         </message>
         <message>
             <source>New recovery key made and checked</source>
-            <translation type="unfinished" />
+            <translation>تم إنشاء مفتاح استرداد جديد والتحقق منه</translation>
         </message>
         <message>
             <source>Recovery key checked</source>
-            <translation type="unfinished" />
+            <translation>تم التحقق من مفتاح الاسترداد</translation>
         </message>
         <message>
             <source>Lockdown and lockdown password</source>
-            <translation type="unfinished" />
+            <translation>الإغلاق التام وكلمة مروره</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>الإغلاق التام</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>يصبح السكون باردًا بعد %1</translation>
         </message>
         <message>
             <source>Skipped</source>
-            <translation type="unfinished" />
+            <translation>تم التخطي</translation>
         </message>
         <message>
             <source>Setting up</source>
-            <translation type="unfinished" />
+            <translation>جارٍ الإعداد</translation>
         </message>
         <message>
             <source>Waiting</source>
@@ -14029,15 +14563,15 @@
         </message>
         <message>
             <source>Didn't work</source>
-            <translation type="unfinished" />
+            <translation>لم ينجح</translation>
         </message>
         <message>
             <source>Testing cold sleep</source>
-            <translation type="unfinished" />
+            <translation>جارٍ اختبار السكون البارد</translation>
         </message>
         <message>
             <source>Test next</source>
-            <translation type="unfinished" />
+            <translation>الاختبار تاليًا</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14045,18 +14579,18 @@
         </message>
         <message>
             <source>The PC will go cold once to check everything works: it wipes the key from memory and sleeps. Wake it, and it asks for %1. That's exactly what waking after the cut-off looks like from now on.</source>
-            <translation type="unfinished" />
+            <translation>سيدخل الكمبيوتر السكون البارد مرة واحدة للتحقق من أن كل شيء يعمل: يمسح المفتاح من الذاكرة ثم ينام. أيقظه وسيطلب %1. هكذا سيبدو الاستيقاظ بعد المهلة من الآن فصاعدًا.</translation>
         </message>
     </context>
     <context>
         <name>ProtectCheckPage</name>
         <message>
             <source>Here is where this PC stands</source>
-            <translation type="unfinished" />
+            <translation>هذا هو وضع هذا الكمبيوتر</translation>
         </message>
         <message>
             <source>We looked at the hardware and settings that decide how well your files are protected. Green is already done. Blue is something this set-up will take care of.</source>
-            <translation type="unfinished" />
+            <translation>فحصنا العتاد والإعدادات التي تحدد مدى حماية ملفاتك. الأخضر تم بالفعل. والأزرق شيء سيتولاه هذا الإعداد.</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14068,11 +14602,11 @@
         </message>
         <message>
             <source>On. %1 with a slow, memory-hard password key</source>
-            <translation type="unfinished" />
+            <translation>قيد التشغيل. %1 مع مفتاح كلمة مرور بطيء ويستهلك الذاكرة</translation>
         </message>
         <message>
             <source>On. %1</source>
-            <translation type="unfinished" />
+            <translation>قيد التشغيل. %1</translation>
         </message>
         <message>
             <source>Off</source>
@@ -14080,19 +14614,19 @@
         </message>
         <message>
             <source>Off. Anyone who takes this PC can read what's on it</source>
-            <translation type="unfinished" />
+            <translation>متوقف. يمكن لأي شخص يأخذ هذا الكمبيوتر قراءة ما عليه</translation>
         </message>
         <message>
             <source>Security chip (TPM 2.0)</source>
-            <translation type="unfinished" />
+            <translation>شريحة الأمان (TPM 2.0)</translation>
         </message>
         <message>
             <source>Found, made by %1, ready to use</source>
-            <translation type="unfinished" />
+            <translation>موجودة، من صنع %1، جاهزة للاستخدام</translation>
         </message>
         <message>
             <source>Found, ready to use</source>
-            <translation type="unfinished" />
+            <translation>موجودة، جاهزة للاستخدام</translation>
         </message>
         <message>
             <source>Not ready</source>
@@ -14100,15 +14634,15 @@
         </message>
         <message>
             <source>Found, but it isn't ready to use. It may be switched off in the firmware</source>
-            <translation type="unfinished" />
+            <translation>موجودة، لكنها غير جاهزة للاستخدام. قد تكون متوقفة في البرامج الثابتة</translation>
         </message>
         <message>
             <source>Not found</source>
-            <translation type="unfinished" />
+            <translation>غير موجودة</translation>
         </message>
         <message>
             <source>Not found, so TPM plus PIN isn't offered</source>
-            <translation type="unfinished" />
+            <translation>غير موجودة، لذا لا يُعرض خيار TPM مع رمز PIN</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14120,11 +14654,11 @@
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>للتنفيذ</translation>
         </message>
         <message>
             <source>Switched off in this PC's firmware</source>
-            <translation type="unfinished" />
+            <translation>متوقف في البرامج الثابتة لهذا الكمبيوتر</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -14132,7 +14666,7 @@
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>بدأ هذا الكمبيوتر بالطريقة القديمة (legacy BIOS)، التي لا يتوفر فيها التمهيد الآمن</translation>
         </message>
         <message>
             <source>Security key</source>
@@ -14140,19 +14674,19 @@
         </message>
         <message>
             <source>%1 plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 موصول</translation>
         </message>
         <message>
             <source>%1 keys plugged in</source>
-            <translation type="unfinished" />
+            <translation>%1 مفاتيح موصولة</translation>
         </message>
         <message>
             <source>Plug in later</source>
-            <translation type="unfinished" />
+            <translation>التوصيل لاحقًا</translation>
         </message>
         <message>
             <source>None plugged in. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>لا يوجد مفتاح موصول. يعمل YubiKey 5 أو أي مفتاح FIDO2</translation>
         </message>
         <message>
             <source>Sleep</source>
@@ -14160,11 +14694,11 @@
         </message>
         <message>
             <source>Goes cold by hibernating to the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>يبرد بالإسبات إلى القرص المشفّر</translation>
         </message>
         <message>
             <source>Goes cold by wiping the key from memory</source>
-            <translation type="unfinished" />
+            <translation>يبرد بمسح المفتاح من الذاكرة</translation>
         </message>
         <message>
             <source>Fingerprint reader</source>
@@ -14172,7 +14706,7 @@
         </message>
         <message>
             <source>Found. Never used to open the disk</source>
-            <translation type="unfinished" />
+            <translation>موجود. لم يُستخدم قط لفتح القرص</translation>
         </message>
         <message>
             <source>Graphics</source>
@@ -14184,41 +14718,41 @@
         </message>
         <message>
             <source>NVIDIA's own driver needs Wild OS's key in the firmware before Secure Boot goes on</source>
-            <translation type="unfinished" />
+            <translation>يحتاج برنامج تشغيل NVIDIA الخاص إلى مفتاح Wild OS في البرامج الثابتة قبل تشغيل التمهيد الآمن</translation>
         </message>
         <message>
             <source>NVIDIA, with its own driver running</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA، مع تشغيل برنامج التشغيل الخاص بها</translation>
         </message>
         <message>
             <source>NVIDIA, on the open driver</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA، على برنامج التشغيل المفتوح</translation>
         </message>
         <message>
             <source>Start-up check</source>
-            <translation type="unfinished" />
+            <translation>فحص بدء التشغيل</translation>
         </message>
         <message>
             <source>Heads up</source>
-            <translation type="unfinished" />
+            <translation>تنبيه</translation>
         </message>
         <message>
             <source>Start-up has changed since the chip last checked it, so the next start may ask for your recovery key</source>
-            <translation type="unfinished" />
+            <translation>تغيّر بدء التشغيل منذ آخر فحص من الشريحة، لذا قد يطلب البدء التالي مفتاح الاسترداد</translation>
         </message>
         <message>
             <source>Checked in 1 second. Nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>تم الفحص في ثانية واحدة. لم يتغير شيء.</translation>
         </message>
         <message numerus="yes">
             <source>Checked in %n seconds. Nothing was changed.</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>تم الفحص في %n ثانية. لم يتغير شيء.</numerusform>
+                <numerusform>تم الفحص في %n ثانية. لم يتغير شيء.</numerusform>
+                <numerusform>تم الفحص في %n ثانيتين. لم يتغير شيء.</numerusform>
+                <numerusform>تم الفحص في %n ثوانٍ. لم يتغير شيء.</numerusform>
+                <numerusform>تم الفحص في %n ثانية. لم يتغير شيء.</numerusform>
+                <numerusform>تم الفحص في %n ثانية. لم يتغير شيء.</numerusform>
             </translation>
         </message>
     </context>
@@ -14230,11 +14764,11 @@
         </message>
         <message>
             <source>Weak</source>
-            <translation type="unfinished" />
+            <translation>ضعيف</translation>
         </message>
         <message>
             <source>Fair</source>
-            <translation type="unfinished" />
+            <translation>مقبول</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -14242,31 +14776,31 @@
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>قوي جدًا</translation>
         </message>
         <message>
             <source>All done</source>
-            <translation type="unfinished" />
+            <translation>اكتمل كل شيء</translation>
         </message>
         <message>
             <source>This PC now has peak protection</source>
-            <translation type="unfinished" />
+            <translation>يتمتع هذا الكمبيوتر الآن بأعلى حماية</translation>
         </message>
         <message>
             <source>Your protection is set up</source>
-            <translation type="unfinished" />
+            <translation>تم إعداد الحماية</translation>
         </message>
         <message>
             <source>This PC is now ready to travel</source>
-            <translation type="unfinished" />
+            <translation>هذا الكمبيوتر جاهز الآن للسفر</translation>
         </message>
         <message>
             <source>This PC now has everyday protection</source>
-            <translation type="unfinished" />
+            <translation>يتمتع هذا الكمبيوتر الآن بحماية يومية</translation>
         </message>
         <message>
             <source>Here's what that means in practice, including the one thing no setting can promise.</source>
-            <translation type="unfinished" />
+            <translation>إليك ما يعنيه ذلك عمليًا، بما في ذلك الشيء الوحيد الذي لا يمكن لأي إعداد أن يضمنه.</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14274,19 +14808,19 @@
         </message>
         <message>
             <source>Print a summary</source>
-            <translation type="unfinished" />
+            <translation>طباعة ملخص</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey مع رمز PIN</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM مع رمز PIN</translation>
         </message>
         <message>
             <source>Takes it while switched off</source>
-            <translation type="unfinished" />
+            <translation>أخذه وهو مطفأ</translation>
         </message>
         <message>
             <source>Stopped</source>
@@ -14294,63 +14828,63 @@
         </message>
         <message>
             <source>Not stopped</source>
-            <translation type="unfinished" />
+            <translation>لا يُمنع</translation>
         </message>
         <message>
             <source>The disk isn't encrypted</source>
-            <translation type="unfinished" />
+            <translation>القرص غير مشفّر</translation>
         </message>
         <message>
             <source>%1, or %2</source>
-            <translation type="unfinished" />
+            <translation>%1، أو %2</translation>
         </message>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>كلمة مرور القرص</translation>
         </message>
         <message>
             <source>Takes it while asleep</source>
-            <translation type="unfinished" />
+            <translation>أخذه وهو في وضع السكون</translation>
         </message>
         <message>
             <source>Stopped after %1</source>
-            <translation type="unfinished" />
+            <translation>يُمنع بعد %1</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>يصبح السكون باردًا</translation>
         </message>
         <message>
             <source>The key stays in memory while it sleeps</source>
-            <translation type="unfinished" />
+            <translation>يبقى المفتاح في الذاكرة أثناء السكون</translation>
         </message>
         <message>
             <source>Takes it while it's on and locked</source>
-            <translation type="unfinished" />
+            <translation>أخذه وهو يعمل ومقفل</translation>
         </message>
         <message>
             <source>Stopped by Lockdown</source>
-            <translation type="unfinished" />
+            <translation>يمنعه الإغلاق التام</translation>
         </message>
         <message>
             <source>Lock screen only</source>
-            <translation type="unfinished" />
+            <translation>شاشة القفل فقط</translation>
         </message>
         <message>
             <source>Lockdown, with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>الإغلاق التام، بالضغط على Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>The key is in memory behind the lock screen</source>
-            <translation type="unfinished" />
+            <translation>المفتاح في الذاكرة خلف شاشة القفل</translation>
         </message>
         <message>
             <source>Changes start-up files while you're away</source>
-            <translation type="unfinished" />
+            <translation>غيّر ملفات بدء التشغيل في غيابك</translation>
         </message>
         <message>
             <source>Secure Boot and the security chip</source>
-            <translation type="unfinished" />
+            <translation>التمهيد الآمن وشريحة الأمان</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -14362,95 +14896,95 @@
         </message>
         <message>
             <source>Copies the disk to guess the password</source>
-            <translation type="unfinished" />
+            <translation>نسخ القرص ليخمّن كلمة المرور</translation>
         </message>
         <message>
             <source>Slowed down</source>
-            <translation type="unfinished" />
+            <translation>يُبطَّأ</translation>
         </message>
         <message>
             <source>Your disk password still opens it. Each guess is slow, so a long password holds</source>
-            <translation type="unfinished" />
+            <translation>كلمة مرور القرص لا تزال تفتحه. كل تخمين بطيء، لذا تصمد كلمة المرور الطويلة</translation>
         </message>
         <message>
             <source>Forces you to use your fingerprint</source>
-            <translation type="unfinished" />
+            <translation>أجبرك على استخدام بصمتك</translation>
         </message>
         <message>
             <source>Stopped after Lockdown</source>
-            <translation type="unfinished" />
+            <translation>يُمنع بعد الإغلاق التام</translation>
         </message>
         <message>
             <source>Only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>لا يفتحه إلا ما في ذاكرتك</translation>
         </message>
         <message>
             <source>Forces you to give up a password</source>
-            <translation type="unfinished" />
+            <translation>أجبرك على الإفصاح عن كلمة مرور</translation>
         </message>
         <message>
             <source>No software can. In the UK a court can order it</source>
-            <translation type="unfinished" />
+            <translation>لا يستطيع أي برنامج منع ذلك. في المملكة المتحدة يمكن للمحكمة أن تأمر به</translation>
         </message>
         <message>
             <source>Reads the memory chips of a sleeping PC in a lab</source>
-            <translation type="unfinished" />
+            <translation>قرأ شرائح ذاكرة كمبيوتر في وضع السكون في مختبر</translation>
         </message>
         <message>
             <source>Very hard</source>
-            <translation type="unfinished" />
+            <translation>صعب جدًا</translation>
         </message>
         <message>
             <source>What's open stays in memory while asleep. Switching off clears it</source>
-            <translation type="unfinished" />
+            <translation>ما هو مفتوح يبقى في الذاكرة أثناء السكون. إيقاف التشغيل يمسحه</translation>
         </message>
         <message>
             <source>Strength: %1</source>
-            <translation type="unfinished" />
+            <translation>القوة: %1</translation>
         </message>
         <message>
             <source>If someone %1: %2. %3.</source>
-            <translation type="unfinished" />
+            <translation>لو أن شخصًا %1: %2. %3.</translation>
         </message>
         <message>
             <source>You can change any part of this in Settings &gt; Privacy and security &gt; Advanced protection.</source>
-            <translation type="unfinished" />
+            <translation>يمكنك تغيير أي جزء من هذا في الإعدادات &gt; الخصوصية والأمان &gt; الحماية المتقدمة.</translation>
         </message>
         <message>
             <source>If someone</source>
-            <translation type="unfinished" />
+            <translation>لو أن شخصًا</translation>
         </message>
         <message>
             <source>Result</source>
-            <translation type="unfinished" />
+            <translation>النتيجة</translation>
         </message>
         <message>
             <source>Because of</source>
-            <translation type="unfinished" />
+            <translation>بفضل</translation>
         </message>
         <message>
             <source>Keep the key off the laptop</source>
-            <translation type="unfinished" />
+            <translation>أبقِ المفتاح بعيدًا عن الكمبيوتر المحمول</translation>
         </message>
         <message>
             <source>On your keys, not in the bag the laptop lives in</source>
-            <translation type="unfinished" />
+            <translation>مع مفاتيحك، لا في الحقيبة التي يُحمل فيها الكمبيوتر المحمول</translation>
         </message>
         <message>
             <source>Recovery key in two places</source>
-            <translation type="unfinished" />
+            <translation>مفتاح الاسترداد في مكانين</translation>
         </message>
         <message>
             <source>Paper, away from the PC</source>
-            <translation type="unfinished" />
+            <translation>على ورق، بعيدًا عن الكمبيوتر</translation>
         </message>
         <message>
             <source>Practise Lockdown once</source>
-            <translation type="unfinished" />
+            <translation>تدرّب على الإغلاق التام مرة واحدة</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End, so it's second nature</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End، حتى يصبح عادة</translation>
         </message>
     </context>
     <context>
@@ -14461,31 +14995,31 @@
         </message>
         <message>
             <source>The foundation everything else builds on. Your disk was encrypted when Wild OS was installed.</source>
-            <translation type="unfinished" />
+            <translation>الأساس الذي يُبنى عليه كل ما عداه. شُفّر القرص عند تثبيت Wild OS.</translation>
         </message>
         <message>
             <source>The foundation everything else builds on. This PC's disk isn't encrypted.</source>
-            <translation type="unfinished" />
+            <translation>الأساس الذي يُبنى عليه كل ما عداه. قرص هذا الكمبيوتر غير مشفّر.</translation>
         </message>
         <message>
             <source>Already on</source>
-            <translation type="unfinished" />
+            <translation>قيد التشغيل بالفعل</translation>
         </message>
         <message>
             <source>Not encrypted</source>
-            <translation type="unfinished" />
+            <translation>غير مشفّر</translation>
         </message>
         <message>
             <source>Nothing to do here</source>
-            <translation type="unfinished" />
+            <translation>لا شيء للقيام به هنا</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>تشفير القرص في مكانه غير متاح بعد</translation>
         </message>
         <message>
             <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Wild OS with encryption switched on protects it fully.</source>
-            <translation type="unfinished" />
+            <translation>يمكن لأي شخص يأخذ هذا الكمبيوتر قراءة ما عليه. الخطوات التالية تظل مفيدة أثناء تشغيله، وإعادة تثبيت Wild OS مع تشغيل التشفير تحميه بالكامل.</translation>
         </message>
         <message>
             <source>Status</source>
@@ -14493,74 +15027,74 @@
         </message>
         <message>
             <source>On, for Wild OS and everything you save</source>
-            <translation type="unfinished" />
+            <translation>قيد التشغيل، لـ Wild OS وكل ما تحفظه</translation>
         </message>
         <message>
             <source>Cipher</source>
-            <translation type="unfinished" />
+            <translation>خوارزمية التشفير</translation>
         </message>
         <message>
             <source>Password to key</source>
-            <translation type="unfinished" />
+            <translation>من كلمة المرور إلى المفتاح</translation>
         </message>
         <message>
             <source>%1, slow and memory-hard</source>
-            <translation type="unfinished" />
+            <translation>%1، بطيء ويستهلك الذاكرة</translation>
         </message>
         <message>
             <source>Swap and hibernate</source>
-            <translation type="unfinished" />
+            <translation>ذاكرة التبديل والإسبات</translation>
         </message>
         <message>
             <source>Swap</source>
-            <translation type="unfinished" />
+            <translation>ذاكرة التبديل</translation>
         </message>
         <message>
             <source>Inside the encrypted disk</source>
-            <translation type="unfinished" />
+            <translation>داخل القرص المشفّر</translation>
         </message>
         <message>
             <source>In memory only, never written to disk</source>
-            <translation type="unfinished" />
+            <translation>في الذاكرة فقط، لا يُكتب على القرص أبدًا</translation>
         </message>
         <message>
             <source>A thief who takes the PC while it's switched off and reads the disk in another computer</source>
-            <translation type="unfinished" />
+            <translation>لص يأخذ الكمبيوتر وهو مطفأ ويقرأ القرص على كمبيوتر آخر</translation>
         </message>
         <message>
             <source>Someone pulling the drive out to copy your files</source>
-            <translation type="unfinished" />
+            <translation>شخص ينزع محرك الأقراص لنسخ ملفاتك</translation>
         </message>
         <message>
             <source>Selling or recycling the PC without wiping it</source>
-            <translation type="unfinished" />
+            <translation>بيع الكمبيوتر أو إعادة تدويره دون مسحه</translation>
         </message>
         <message>
             <source>Every file is scrambled with a key that only your unlock method can open. Without it, the disk is random noise. There is no known shortcut for AES-256, including with quantum computers.</source>
-            <translation type="unfinished" />
+            <translation>كل ملف مشوّش بمفتاح لا تفتحه إلا طريقة إلغاء القفل الخاصة بك. بدونه يكون القرص ضجيجًا عشوائيًا. لا يُعرف أي اختصار لكسر AES-256، حتى باستخدام الحواسيب الكمومية.</translation>
         </message>
         <message>
             <source>Encryption protects a PC that is cold. Asleep or locked, the key is still in memory, which is what Lockdown and cold sleep fix later.</source>
-            <translation type="unfinished" />
+            <translation>يحمي التشفير الكمبيوتر وهو بارد. أثناء السكون أو القفل يظل المفتاح في الذاكرة، وهذا ما يعالجه الإغلاق التام والسكون البارد لاحقًا.</translation>
         </message>
     </context>
     <context>
         <name>ProtectHomePage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>مجرد كمبيوتر منزلي</translation>
         </message>
         <message>
             <source>Just a home PC: are you sure?</source>
-            <translation type="unfinished" />
+            <translation>مجرد كمبيوتر منزلي: هل أنت متأكد؟</translation>
         </message>
         <message>
             <source>That's a fair choice for a desktop that never leaves the house. Here's exactly what changes, so it's a decision and not a surprise.</source>
-            <translation type="unfinished" />
+            <translation>هذا خيار معقول لكمبيوتر مكتبي لا يغادر المنزل أبدًا. إليك بالضبط ما يتغير، حتى يكون قرارًا لا مفاجأة.</translation>
         </message>
         <message>
             <source>Keep encryption on</source>
-            <translation type="unfinished" />
+            <translation>إبقاء التشفير قيد التشغيل</translation>
         </message>
         <message>
             <source>Done</source>
@@ -14568,121 +15102,121 @@
         </message>
         <message>
             <source>Turn encryption off</source>
-            <translation type="unfinished" />
+            <translation>إيقاف التشفير</translation>
         </message>
         <message>
             <source>You keep</source>
-            <translation type="unfinished" />
+            <translation>ما تحتفظ به</translation>
         </message>
         <message>
             <source>Lock screen, password and fingerprint sign-in</source>
-            <translation type="unfinished" />
+            <translation>شاشة القفل وكلمة المرور وتسجيل الدخول بالبصمة</translation>
         </message>
         <message>
             <source>Panic key, firewall and everything else in Wild OS</source>
-            <translation type="unfinished" />
+            <translation>مفتاح الطوارئ وجدار الحماية وكل شيء آخر في Wild OS</translation>
         </message>
         <message>
             <source>Starts straight to the desktop, no disk password</source>
-            <translation type="unfinished" />
+            <translation>يبدأ مباشرة إلى سطح المكتب، بلا كلمة مرور للقرص</translation>
         </message>
         <message>
             <source>You give up</source>
-            <translation type="unfinished" />
+            <translation>ما تتخلى عنه</translation>
         </message>
         <message>
             <source>Anyone who takes the PC can read every file on it by plugging the drive into another computer</source>
-            <translation type="unfinished" />
+            <translation>يمكن لأي شخص يأخذ الكمبيوتر قراءة كل ملف عليه بتوصيل محرك الأقراص بكمبيوتر آخر</translation>
         </message>
         <message>
             <source>Saved passwords in your browser and app sign-ins can be lifted the same way</source>
-            <translation type="unfinished" />
+            <translation>يمكن سحب كلمات المرور المحفوظة في متصفحك وتسجيلات الدخول إلى التطبيقات بالطريقة نفسها</translation>
         </message>
         <message>
             <source>Selling or recycling the PC means wiping it properly first</source>
-            <translation type="unfinished" />
+            <translation>بيع الكمبيوتر أو إعادة تدويره يعني مسحه بشكل صحيح أولًا</translation>
         </message>
         <message>
             <source>I understand anyone with this PC in their hands could read my files</source>
-            <translation type="unfinished" />
+            <translation>أفهم أن أي شخص يحمل هذا الكمبيوتر بين يديه يمكنه قراءة ملفاتي</translation>
         </message>
         <message>
             <source>This PC's disk isn't encrypted,</source>
-            <translation type="unfinished" />
+            <translation>قرص هذا الكمبيوتر غير مشفّر،</translation>
         </message>
         <message>
             <source>so there's nothing to turn off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>لذا لا يوجد ما يمكن إيقافه. تبقى شاشة القفل ومفتاح الطوارئ وجدار الحماية كما هي.</translation>
         </message>
         <message>
             <source>Turning encryption off isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>إيقاف التشفير غير متاح بعد.</translation>
         </message>
         <message>
             <source>Until it is, the disk stays encrypted. Day to day that costs nothing but typing your password at start-up.</source>
-            <translation type="unfinished" />
+            <translation>حتى يتوفر، يبقى القرص مشفّرًا. ولا يكلفك ذلك يوميًا سوى كتابة كلمة المرور عند بدء التشغيل.</translation>
         </message>
         <message>
             <source>Turning encryption off has started.</source>
-            <translation type="unfinished" />
+            <translation>بدأ إيقاف التشفير.</translation>
         </message>
         <message>
             <source>It runs in the background, and you can keep using the PC while it does.</source>
-            <translation type="unfinished" />
+            <translation>يعمل في الخلفية، ويمكنك مواصلة استخدام الكمبيوتر أثناء ذلك.</translation>
         </message>
         <message>
             <source>Turning encryption off takes a while</source>
-            <translation type="unfinished" />
+            <translation>إيقاف التشفير يستغرق بعض الوقت</translation>
         </message>
         <message>
             <source>and runs in the background. Turning it back on later means encrypting the disk in place, which this set-up can't do yet.</source>
-            <translation type="unfinished" />
+            <translation>ويعمل في الخلفية. إعادة تشغيله لاحقًا تعني تشفير القرص في مكانه، وهو ما لا يستطيعه هذا الإعداد بعد.</translation>
         </message>
     </context>
     <context>
         <name>ProtectInfoPanel</name>
         <message>
             <source>What this protects you from</source>
-            <translation type="unfinished" />
+            <translation>ما يحميك منه</translation>
         </message>
         <message>
             <source>How it works</source>
-            <translation type="unfinished" />
+            <translation>طريقة العمل</translation>
         </message>
     </context>
     <context>
         <name>ProtectLockdownPage</name>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>الإغلاق التام</translation>
         </message>
         <message>
             <source>One move that makes the PC need your memory again, for the moments when there's no time to switch off.</source>
-            <translation type="unfinished" />
+            <translation>حركة واحدة تجعل الكمبيوتر يحتاج إلى ما في ذاكرتك مجددًا، للحظات التي لا وقت فيها لإيقاف التشغيل.</translation>
         </message>
         <message>
             <source>Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>Works on the desktop and the lock screen</source>
-            <translation type="unfinished" />
+            <translation>يعمل على سطح المكتب وشاشة القفل</translation>
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>الإغلاق التام بالضغط على Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>How it goes cold</source>
-            <translation type="unfinished" />
+            <translation>كيف يبرد</translation>
         </message>
         <message>
             <source>Keep my apps open</source>
-            <translation type="unfinished" />
+            <translation>إبقاء تطبيقاتي مفتوحة</translation>
         </message>
         <message>
             <source>Sleeps with the key wiped. Back where you were once you unlock</source>
-            <translation type="unfinished" />
+            <translation>ينام بعد مسح المفتاح. تعود إلى حيث كنت بعد إلغاء القفل</translation>
         </message>
         <message>
             <source>Hibernate</source>
@@ -14690,19 +15224,19 @@
         </message>
         <message>
             <source>Saves everything to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>يحفظ كل شيء على القرص المشفّر ثم يطفئ الجهاز</translation>
         </message>
         <message>
             <source>Lockdown password</source>
-            <translation type="unfinished" />
+            <translation>كلمة مرور الإغلاق التام</translation>
         </message>
         <message>
             <source>A long password that is the only way back after a lockdown. Your everyday PIN stays short.</source>
-            <translation type="unfinished" />
+            <translation>كلمة مرور طويلة هي الطريق الوحيد للعودة بعد الإغلاق التام. يبقى رمز PIN اليومي قصيرًا.</translation>
         </message>
         <message>
             <source>Set</source>
-            <translation type="unfinished" />
+            <translation>معيّنة</translation>
         </message>
         <message>
             <source>Change</source>
@@ -14710,15 +15244,15 @@
         </message>
         <message>
             <source>Set password</source>
-            <translation type="unfinished" />
+            <translation>تعيين كلمة المرور</translation>
         </message>
         <message>
             <source>Lockdown password, at least 12 characters</source>
-            <translation type="unfinished" />
+            <translation>كلمة مرور الإغلاق التام، 12 حرفًا على الأقل</translation>
         </message>
         <message>
             <source>Type it again</source>
-            <translation type="unfinished" />
+            <translation>اكتبها مرة أخرى</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -14726,78 +15260,78 @@
         </message>
         <message>
             <source>When you trigger it</source>
-            <translation type="unfinished" />
+            <translation>عند تفعيله</translation>
         </message>
         <message>
             <source>Locks the screen and clears the clipboard</source>
-            <translation type="unfinished" />
+            <translation>يقفل الشاشة ويمسح الحافظة</translation>
         </message>
         <message>
             <source>Cuts Wi-Fi, network and Bluetooth</source>
-            <translation type="unfinished" />
+            <translation>يقطع Wi-Fi والشبكة وBluetooth</translation>
         </message>
         <message>
             <source>Turns off fingerprint and security keys</source>
-            <translation type="unfinished" />
+            <translation>يوقف البصمة ومفاتيح الأمان</translation>
         </message>
         <message>
             <source>Saves your apps to the encrypted disk and powers off</source>
-            <translation type="unfinished" />
+            <translation>يحفظ تطبيقاتك على القرص المشفّر ثم يطفئ الجهاز</translation>
         </message>
         <message>
             <source>Wipes the key from memory and sleeps</source>
-            <translation type="unfinished" />
+            <translation>يمسح المفتاح من الذاكرة ثم ينام</translation>
         </message>
         <message>
             <source>Waking needs your lockdown password</source>
-            <translation type="unfinished" />
+            <translation>الاستيقاظ يتطلب كلمة مرور الإغلاق التام</translation>
         </message>
         <message>
             <source>Waking needs %1</source>
-            <translation type="unfinished" />
+            <translation>الاستيقاظ يتطلب %1</translation>
         </message>
         <message>
             <source>Someone grabbing the laptop while it's open in front of you</source>
-            <translation type="unfinished" />
+            <translation>شخص يخطف الكمبيوتر المحمول وهو مفتوح أمامك</translation>
         </message>
         <message>
             <source>Being made to unlock with your finger: after Lockdown, only your memory opens it</source>
-            <translation type="unfinished" />
+            <translation>إجبارك على إلغاء القفل بإصبعك: بعد الإغلاق التام، لا يفتحه إلا ما في ذاكرتك</translation>
         </message>
         <message>
             <source>It takes the PC from warm, where the key is in memory, to cold in about two seconds.</source>
-            <translation type="unfinished" />
+            <translation>ينقل الكمبيوتر من الدافئ، حيث المفتاح في الذاكرة، إلى البارد في نحو ثانيتين.</translation>
         </message>
     </context>
     <context>
         <name>ProtectNeedsPage</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>مجرد كمبيوتر منزلي</translation>
         </message>
         <message>
             <source>A desktop that stays in the house, with nothing on it you would worry about.</source>
-            <translation type="unfinished" />
+            <translation>كمبيوتر مكتبي يبقى في المنزل، ولا شيء عليه يقلقك.</translation>
         </message>
         <message>
             <source>Nothing added at start-up</source>
-            <translation type="unfinished" />
+            <translation>لا يُضاف شيء عند بدء التشغيل</translation>
         </message>
         <message>
             <source>Lock screen and panic key</source>
-            <translation type="unfinished" />
+            <translation>شاشة القفل ومفتاح الطوارئ</translation>
         </message>
         <message>
             <source>Firewall and sign-in stay as they are</source>
-            <translation type="unfinished" />
+            <translation>يبقى جدار الحماية وتسجيل الدخول كما هما</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>يومي</translation>
         </message>
         <message>
             <source>Most people. Your files, photos and accounts stay private if the PC is stolen.</source>
-            <translation type="unfinished" />
+            <translation>معظم الناس. تبقى ملفاتك وصورك وحساباتك خاصة إذا سُرق الكمبيوتر.</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14805,109 +15339,109 @@
         </message>
         <message>
             <source>Lockdown with Ctrl+Alt+End</source>
-            <translation type="unfinished" />
+            <translation>الإغلاق التام بالضغط على Ctrl+Alt+End</translation>
         </message>
         <message>
             <source>Goes cold after 3 hours asleep</source>
-            <translation type="unfinished" />
+            <translation>يبرد بعد 3 ساعات من السكون</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>أثناء التنقل</translation>
         </message>
         <message>
             <source>Laptops that travel, work machines, anything with client or company data.</source>
-            <translation type="unfinished" />
+            <translation>أجهزة الكمبيوتر المحمولة التي تسافر، وأجهزة العمل، وأي جهاز عليه بيانات عملاء أو شركة.</translation>
         </message>
         <message>
             <source>Everything in Everyday</source>
-            <translation type="unfinished" />
+            <translation>كل ما في يومي</translation>
         </message>
         <message>
             <source>Secure Boot and TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>التمهيد الآمن وTPM مع رمز PIN</translation>
         </message>
         <message>
             <source>Goes cold after 1 hour asleep</source>
-            <translation type="unfinished" />
+            <translation>يبرد بعد ساعة من السكون</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>أعلى حماية</translation>
         </message>
         <message>
             <source>Journalists, people at real risk, or anyone who just wants the strongest set-up there is.</source>
-            <translation type="unfinished" />
+            <translation>الصحفيون، والأشخاص المعرضون لخطر حقيقي، أو أي شخص يريد ببساطة أقوى إعداد ممكن.</translation>
         </message>
         <message>
             <source>Everything in On the move</source>
-            <translation type="unfinished" />
+            <translation>كل ما في أثناء التنقل</translation>
         </message>
         <message>
             <source>YubiKey plus PIN to start</source>
-            <translation type="unfinished" />
+            <translation>YubiKey مع رمز PIN للبدء</translation>
         </message>
         <message>
             <source>Goes cold after 15 minutes asleep</source>
-            <translation type="unfinished" />
+            <translation>يبرد بعد 15 دقيقة من السكون</translation>
         </message>
         <message>
             <source>What does this PC need protecting from?</source>
-            <translation type="unfinished" />
+            <translation>مما يحتاج هذا الكمبيوتر إلى الحماية؟</translation>
         </message>
         <message>
             <source>Encryption only matters when someone else has your PC in their hands. How likely that is, and who they might be, decides how far to go. You can change this any time.</source>
-            <translation type="unfinished" />
+            <translation>لا يهم التشفير إلا عندما يكون الكمبيوتر بين يدي شخص آخر. مدى احتمال ذلك، ومن قد يكون، يحدد إلى أي حد تذهب. يمكنك تغيير هذا في أي وقت.</translation>
         </message>
         <message>
             <source>Rather pick each setting yourself?</source>
-            <translation type="unfinished" />
+            <translation>هل تفضّل اختيار كل إعداد بنفسك؟</translation>
         </message>
         <message>
             <source>Choose settings one by one</source>
-            <translation type="unfinished" />
+            <translation>اختيار الإعدادات واحدًا تلو الآخر</translation>
         </message>
         <message>
             <source>%1 changes nothing on this PC unless you ask it to turn disk encryption off. The lock screen, panic key and firewall stay as they are.</source>
-            <translation type="unfinished" />
+            <translation>لا يغيّر %1 شيئًا على هذا الكمبيوتر ما لم تطلب منه إيقاف تشفير القرص. تبقى شاشة القفل ومفتاح الطوارئ وجدار الحماية كما هي.</translation>
         </message>
         <message>
             <source>Working out what %1 needs on this PC.</source>
-            <translation type="unfinished" />
+            <translation>جارٍ تحديد ما يحتاج إليه %1 على هذا الكمبيوتر.</translation>
         </message>
         <message>
             <source>Everything is already in place.</source>
-            <translation type="unfinished" />
+            <translation>كل شيء في مكانه بالفعل.</translation>
         </message>
         <message>
             <source>About %1 minutes, with no restart.</source>
-            <translation type="unfinished" />
+            <translation>نحو %1 دقيقة، بلا إعادة تشغيل.</translation>
         </message>
         <message>
             <source>About %1 minutes and one restart.</source>
-            <translation type="unfinished" />
+            <translation>نحو %1 دقيقة وإعادة تشغيل واحدة.</translation>
         </message>
         <message>
             <source>%1 sets up %2 things. We check this PC first and only ask you for the parts a computer can't do for you, like plugging in a key or choosing a PIN.</source>
-            <translation type="unfinished" />
+            <translation>يعدّ %1 عدد %2 من العناصر. نفحص هذا الكمبيوتر أولًا ولا نطلب منك إلا ما لا يستطيع الكمبيوتر فعله نيابة عنك، مثل توصيل مفتاح أو اختيار رمز PIN.</translation>
         </message>
     </context>
     <context>
         <name>ProtectPC</name>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>لم تُدخل كلمة مرور المسؤول، لذا لم يتغير شيء.</translation>
         </message>
         <message>
             <source>Protect this PC didn't answer, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>لم تستجب حماية هذا الكمبيوتر، لذا لم يتغير شيء.</translation>
         </message>
     </context>
     <context>
         <name>ProtectPage</name>
         <message>
             <source>Step %1 of 10</source>
-            <translation type="unfinished" />
+            <translation>الخطوة %1 من 10</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -14915,7 +15449,7 @@
         </message>
         <message>
             <source>Skip this step</source>
-            <translation type="unfinished" />
+            <translation>تخطي هذه الخطوة</translation>
         </message>
         <message>
             <source>Back</source>
@@ -14926,18 +15460,18 @@
         <name>ProtectPinBoxes</name>
         <message>
             <source>Start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>رمز PIN لبدء التشغيل</translation>
         </message>
     </context>
     <context>
         <name>ProtectPlanPage</name>
         <message>
             <source>Your plan for %1</source>
-            <translation type="unfinished" />
+            <translation>خطتك لـ %1</translation>
         </message>
         <message>
             <source>Everything below is switched on for %1. Turn off anything you don't want, and we'll explain what that leaves open before you move on.</source>
-            <translation type="unfinished" />
+            <translation>كل ما يلي قيد التشغيل لـ %1. أوقف أي شيء لا تريده، وسنشرح ما يتركه ذلك مكشوفًا قبل أن تتابع.</translation>
         </message>
         <message>
             <source>Start</source>
@@ -14945,19 +15479,19 @@
         </message>
         <message>
             <source>Nothing left to set up.</source>
-            <translation type="unfinished" />
+            <translation>لم يتبقَّ شيء لإعداده.</translation>
         </message>
         <message>
             <source>About %1 minutes, 1 restart. Save your work first.</source>
-            <translation type="unfinished" />
+            <translation>نحو %1 دقيقة، وإعادة تشغيل واحدة. احفظ عملك أولًا.</translation>
         </message>
         <message>
             <source>About %1 minutes, no restarts.</source>
-            <translation type="unfinished" />
+            <translation>نحو %1 دقيقة، بلا إعادة تشغيل.</translation>
         </message>
         <message>
             <source>Keep disk encryption on</source>
-            <translation type="unfinished" />
+            <translation>إبقاء تشفير القرص قيد التشغيل</translation>
         </message>
         <message>
             <source>Disk encryption</source>
@@ -14969,67 +15503,67 @@
         </message>
         <message>
             <source>Open the disk with a YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>فتح القرص باستخدام YubiKey مع رمز PIN</translation>
         </message>
         <message>
             <source>Also tie the disk to this PC's chip</source>
-            <translation type="unfinished" />
+            <translation>ربط القرص أيضًا بشريحة هذا الكمبيوتر</translation>
         </message>
         <message>
             <source>Open the disk with this PC's chip plus a PIN</source>
-            <translation type="unfinished" />
+            <translation>فتح القرص بشريحة هذا الكمبيوتر مع رمز PIN</translation>
         </message>
         <message>
             <source>Check your recovery key</source>
-            <translation type="unfinished" />
+            <translation>التحقق من مفتاح الاسترداد</translation>
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>الإغلاق التام</translation>
         </message>
         <message>
             <source>Sleep turns cold after %1</source>
-            <translation type="unfinished" />
+            <translation>يصبح السكون باردًا بعد %1</translation>
         </message>
         <message>
             <source>Already done. Stops anyone reading a PC they took switched off</source>
-            <translation type="unfinished" />
+            <translation>تم بالفعل. يمنع أي شخص من قراءة كمبيوتر أخذه وهو مطفأ</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet</source>
-            <translation type="unfinished" />
+            <translation>تشفير القرص في مكانه غير متاح بعد</translation>
         </message>
         <message>
             <source>Stops start-up files being swapped while you're away</source>
-            <translation type="unfinished" />
+            <translation>يمنع استبدال ملفات بدء التشغيل في غيابك</translation>
         </message>
         <message>
             <source>Needs the key and your memory together, not just one</source>
-            <translation type="unfinished" />
+            <translation>يتطلب المفتاح وما في ذاكرتك معًا، لا أحدهما فقط</translation>
         </message>
         <message>
             <source>TPM plus PIN as your second way in, if the key is lost</source>
-            <translation type="unfinished" />
+            <translation>TPM مع رمز PIN كطريقة ثانية للدخول، إذا فُقد المفتاح</translation>
         </message>
         <message>
             <source>A short PIN, checked by the chip, and only on this PC</source>
-            <translation type="unfinished" />
+            <translation>رمز PIN قصير، تتحقق منه الشريحة، ولا يعمل إلا على هذا الكمبيوتر</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. On paper, never sent anywhere</source>
-            <translation type="unfinished" />
+            <translation>طريق العودة إذا فُقد كل شيء آخر. على ورق، ولا يُرسل إلى أي مكان</translation>
         </message>
         <message>
             <source>One gesture throws the key out of memory and blocks fingerprint</source>
-            <translation type="unfinished" />
+            <translation>حركة واحدة تطرد المفتاح من الذاكرة وتحظر البصمة</translation>
         </message>
         <message>
             <source>A sleeping laptop stops being an easy target</source>
-            <translation type="unfinished" />
+            <translation>لا يعود الكمبيوتر المحمول النائم هدفًا سهلًا</translation>
         </message>
         <message>
             <source>Nothing to do</source>
-            <translation type="unfinished" />
+            <translation>لا شيء للقيام به</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -15037,15 +15571,15 @@
         </message>
         <message>
             <source>No TPM chip</source>
-            <translation type="unfinished" />
+            <translation>لا توجد شريحة TPM</translation>
         </message>
         <message>
             <source>Already done</source>
-            <translation type="unfinished" />
+            <translation>تم بالفعل</translation>
         </message>
         <message>
             <source>1 restart, %1 min</source>
-            <translation type="unfinished" />
+            <translation>إعادة تشغيل واحدة، %1 د</translation>
         </message>
         <message>
             <source>%1 min</source>
@@ -15053,47 +15587,47 @@
         </message>
         <message>
             <source>To turn encryption off, choose Just a home PC in Your needs.</source>
-            <translation type="unfinished" />
+            <translation>لإيقاف التشفير، اختر مجرد كمبيوتر منزلي في احتياجاتك.</translation>
         </message>
         <message>
             <source>Encrypting a disk in place isn't available yet.</source>
-            <translation type="unfinished" />
+            <translation>تشفير القرص في مكانه غير متاح بعد.</translation>
         </message>
         <message>
             <source>This PC has no TPM chip.</source>
-            <translation type="unfinished" />
+            <translation>لا توجد شريحة TPM في هذا الكمبيوتر.</translation>
         </message>
         <message>
             <source>This PC started the old way (legacy BIOS), which has no Secure Boot.</source>
-            <translation type="unfinished" />
+            <translation>بدأ هذا الكمبيوتر بالطريقة القديمة (legacy BIOS)، التي لا يتوفر فيها التمهيد الآمن.</translation>
         </message>
         <message>
             <source>Working out the plan for this PC</source>
-            <translation type="unfinished" />
+            <translation>جارٍ وضع خطة لهذا الكمبيوتر</translation>
         </message>
         <message>
             <source>Without Secure Boot, someone with this PC could change how it starts and catch your password the next time you type it. TPM plus PIN needs it too.</source>
-            <translation type="unfinished" />
+            <translation>بدون التمهيد الآمن، يمكن لمن يحوز هذا الكمبيوتر تغيير طريقة بدء تشغيله والتقاط كلمة المرور في المرة التالية التي تكتبها فيها. ويحتاج إليه TPM مع رمز PIN أيضًا.</translation>
         </message>
         <message>
             <source>Without a YubiKey, a copied disk can be guessed at for as long as someone likes, so your password has to be long.</source>
-            <translation type="unfinished" />
+            <translation>بدون YubiKey، يمكن محاولة تخمين نسخة القرص لأي مدة، لذا يجب أن تكون كلمة المرور طويلة.</translation>
         </message>
         <message>
             <source>Without TPM plus PIN, there's no short PIN that only works on this PC.</source>
-            <translation type="unfinished" />
+            <translation>بدون TPM مع رمز PIN، لا يوجد رمز PIN قصير يعمل على هذا الكمبيوتر فقط.</translation>
         </message>
         <message>
             <source>Without checking your recovery key, you won't know it still works until the day you need it.</source>
-            <translation type="unfinished" />
+            <translation>بدون التحقق من مفتاح الاسترداد، لن تعرف أنه لا يزال يعمل حتى اليوم الذي تحتاج إليه.</translation>
         </message>
         <message>
             <source>Without Lockdown, a PC taken while it's on is only behind the lock screen.</source>
-            <translation type="unfinished" />
+            <translation>بدون الإغلاق التام، لا يحمي الكمبيوتر المأخوذ وهو يعمل سوى شاشة القفل.</translation>
         </message>
         <message>
             <source>Without cold sleep, a sleeping laptop keeps its key in memory for as long as it sleeps.</source>
-            <translation type="unfinished" />
+            <translation>بدون السكون البارد، يحتفظ الكمبيوتر المحمول النائم بمفتاحه في الذاكرة طوال سكونه.</translation>
         </message>
     </context>
     <context>
@@ -15107,26 +15641,26 @@
         <name>ProtectRail</name>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>حماية هذا الكمبيوتر</translation>
         </message>
         <message>
             <source>You can stop at any point. Nothing changes until you confirm each step.</source>
-            <translation type="unfinished" />
+            <translation>يمكنك التوقف في أي لحظة. لا يتغير شيء حتى تؤكد كل خطوة.</translation>
         </message>
     </context>
     <context>
         <name>ProtectRecoveryPage</name>
         <message>
             <source>Check you still have your recovery key</source>
-            <translation type="unfinished" />
+            <translation>تحقق من أن مفتاح الاسترداد لا يزال معك</translation>
         </message>
         <message>
             <source>The way back in if everything else is lost. Wild OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
-            <translation type="unfinished" />
+            <translation>طريق العودة إذا فُقد كل شيء آخر. أنشأه Wild OS عند تثبيته وعرضه مرة واحدة. لا يُحفظ في أي مكان على هذا الكمبيوتر، لذا لا يُعتد إلا بنسختك.</translation>
         </message>
         <message>
             <source>I've saved it</source>
-            <translation type="unfinished" />
+            <translation>لقد حفظته</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15134,19 +15668,19 @@
         </message>
         <message>
             <source>Type your recovery key</source>
-            <translation type="unfinished" />
+            <translation>اكتب مفتاح الاسترداد</translation>
         </message>
         <message>
             <source>Six groups of five letters and numbers, from your copy. Capitals and dashes are added for you.</source>
-            <translation type="unfinished" />
+            <translation>ست مجموعات من خمسة أحرف وأرقام، من نسختك. تُضاف الأحرف الكبيرة والشرطات تلقائيًا.</translation>
         </message>
         <message>
             <source>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</source>
-            <translation type="unfinished" />
+            <translation>XXXXX-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</translation>
         </message>
         <message>
             <source>Recovery key</source>
-            <translation type="unfinished" />
+            <translation>مفتاح الاسترداد</translation>
         </message>
         <message>
             <source>Check</source>
@@ -15154,35 +15688,35 @@
         </message>
         <message>
             <source>That key opens the disk. Keep your copy where it is.</source>
-            <translation type="unfinished" />
+            <translation>هذا المفتاح يفتح القرص. أبقِ نسختك حيث هي.</translation>
         </message>
         <message>
             <source>That key doesn't open the disk. Check each group against your copy, or make a new key below.</source>
-            <translation type="unfinished" />
+            <translation>هذا المفتاح لا يفتح القرص. قارن كل مجموعة بنسختك، أو أنشئ مفتاحًا جديدًا أدناه.</translation>
         </message>
         <message>
             <source>Lost it, or has someone else seen it?</source>
-            <translation type="unfinished" />
+            <translation>هل فقدته، أو رآه شخص آخر؟</translation>
         </message>
         <message>
             <source>Make a new one. The old key stops working once the new one has opened the disk.</source>
-            <translation type="unfinished" />
+            <translation>أنشئ مفتاحًا جديدًا. يتوقف المفتاح القديم عن العمل بعد أن يفتح الجديد القرص.</translation>
         </message>
         <message>
             <source>Make a new recovery key</source>
-            <translation type="unfinished" />
+            <translation>إنشاء مفتاح استرداد جديد</translation>
         </message>
         <message>
             <source>Your disk password or current recovery key</source>
-            <translation type="unfinished" />
+            <translation>كلمة مرور القرص أو مفتاح الاسترداد الحالي</translation>
         </message>
         <message>
             <source>Needed to add the new key to the disk</source>
-            <translation type="unfinished" />
+            <translation>مطلوبة لإضافة المفتاح الجديد إلى القرص</translation>
         </message>
         <message>
             <source>Make key</source>
-            <translation type="unfinished" />
+            <translation>إنشاء المفتاح</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15190,7 +15724,7 @@
         </message>
         <message>
             <source>Your new recovery key</source>
-            <translation type="unfinished" />
+            <translation>مفتاح الاسترداد الجديد</translation>
         </message>
         <message>
             <source>Print</source>
@@ -15198,102 +15732,102 @@
         </message>
         <message>
             <source>Wild OS recovery key</source>
-            <translation type="unfinished" />
+            <translation>مفتاح استرداد Wild OS</translation>
         </message>
         <message>
             <source>Hide QR</source>
-            <translation type="unfinished" />
+            <translation>إخفاء رمز QR</translation>
         </message>
         <message>
             <source>Show as QR</source>
-            <translation type="unfinished" />
+            <translation>عرض كرمز QR</translation>
         </message>
         <message>
             <source>Check you have it</source>
-            <translation type="unfinished" />
+            <translation>تحقق من أنه معك</translation>
         </message>
         <message>
             <source>Type groups 3 and 6 from your copy, not from the screen.</source>
-            <translation type="unfinished" />
+            <translation>اكتب المجموعتين 3 و6 من نسختك، لا من الشاشة.</translation>
         </message>
         <message>
             <source>Group 3</source>
-            <translation type="unfinished" />
+            <translation>المجموعة 3</translation>
         </message>
         <message>
             <source>Group 6</source>
-            <translation type="unfinished" />
+            <translation>المجموعة 6</translation>
         </message>
         <message>
             <source>Losing your YubiKey and forgetting your PIN</source>
-            <translation type="unfinished" />
+            <translation>فقدان YubiKey ونسيان رمز PIN</translation>
         </message>
         <message>
             <source>A motherboard repair that wipes the security chip</source>
-            <translation type="unfinished" />
+            <translation>إصلاح للوحة الأم يمسح شريحة الأمان</translation>
         </message>
         <message>
             <source>Being locked out after too many wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>القفل بعد عدد كبير من محاولات رمز PIN الخاطئة</translation>
         </message>
         <message>
             <source>Forgetting your PIN and your password</source>
-            <translation type="unfinished" />
+            <translation>نسيان رمز PIN وكلمة المرور</translation>
         </message>
         <message>
             <source>Forgetting your disk password</source>
-            <translation type="unfinished" />
+            <translation>نسيان كلمة مرور القرص</translation>
         </message>
         <message>
             <source>30 characters, 150 random bits, too many combinations to guess, quantum computers included. It opens the disk on its own. It's made on this PC, shown once, and never sent anywhere.</source>
-            <translation type="unfinished" />
+            <translation>30 حرفًا، 150 بت عشوائيًا، تركيبات أكثر من أن تُخمَّن، حتى بالحواسيب الكمومية. يفتح القرص وحده. يُنشأ على هذا الكمبيوتر، ويُعرض مرة واحدة، ولا يُرسل إلى أي مكان.</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and your key, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>يمكن لأي شخص يجده فتح قرصك. دوّنه واحفظه بعيدًا عن الكمبيوتر، ويُفضّل في مكانين. إذا فقدته وفقدت مفتاحك، فلن يستطيع أحد استعادة ملفاتك، ولا نحن.</translation>
         </message>
         <message>
             <source>Anyone who finds it can open your disk. Write it down and keep it away from the PC, ideally in two places. If you lose it and forget your password, nobody can get your files back, us included.</source>
-            <translation type="unfinished" />
+            <translation>يمكن لأي شخص يجده فتح قرصك. دوّنه واحفظه بعيدًا عن الكمبيوتر، ويُفضّل في مكانين. إذا فقدته ونسيت كلمة المرور، فلن يستطيع أحد استعادة ملفاتك، ولا نحن.</translation>
         </message>
         <message>
             <source>For: %1</source>
-            <translation type="unfinished" />
+            <translation>لـ: %1</translation>
         </message>
         <message>
             <source>Made on %1.</source>
-            <translation type="unfinished" />
+            <translation>أُنشئ في %1.</translation>
         </message>
         <message>
             <source>This key opens the encrypted disk on its own. Keep it away from the PC, ideally in two places, and don't photograph it.</source>
-            <translation type="unfinished" />
+            <translation>هذا المفتاح يفتح القرص المشفّر وحده. احفظه بعيدًا عن الكمبيوتر، ويُفضّل في مكانين، ولا تصوّره.</translation>
         </message>
     </context>
     <context>
         <name>ProtectSecureBootPage</name>
         <message>
             <source>Boot Configuration &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot Configuration &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Advanced &gt; Secure Boot Configuration</source>
-            <translation type="unfinished" />
+            <translation>Advanced &gt; Secure Boot Configuration</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Boot &gt; Secure Boot (set a supervisor password first)</source>
-            <translation type="unfinished" />
+            <translation>Boot &gt; Secure Boot (عيّن كلمة مرور المشرف أولًا)</translation>
         </message>
         <message>
             <source>Settings &gt; Security &gt; Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>Settings &gt; Security &gt; Secure Boot</translation>
         </message>
         <message>
             <source>Turn on Secure Boot</source>
@@ -15301,7 +15835,7 @@
         </message>
         <message>
             <source>Makes sure only Wild OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
-            <translation type="unfinished" />
+            <translation>يضمن ألا تعمل إلا ملفات بدء التشغيل الخاصة بـ Wild OS، فلا يستطيع أحد استبدالها خفية في غيابك.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15309,19 +15843,19 @@
         </message>
         <message>
             <source>I've switched it on</source>
-            <translation type="unfinished" />
+            <translation>لقد شغّلته</translation>
         </message>
         <message>
             <source>Secure Boot still reads as off. Restart into the firmware and switch it on, or skip this step.</source>
-            <translation type="unfinished" />
+            <translation>لا يزال التمهيد الآمن يظهر متوقفًا. أعد التشغيل إلى البرامج الثابتة وشغّله، أو تخطَّ هذه الخطوة.</translation>
         </message>
         <message>
             <source>Done for you</source>
-            <translation type="unfinished" />
+            <translation>تم نيابة عنك</translation>
         </message>
         <message>
             <source>Wild OS start-up files are signed</source>
-            <translation type="unfinished" />
+            <translation>ملفات بدء تشغيل Wild OS موقّعة</translation>
         </message>
         <message>
             <source>Done</source>
@@ -15329,19 +15863,19 @@
         </message>
         <message>
             <source>Wild OS key added to this PC's firmware list</source>
-            <translation type="unfinished" />
+            <translation>أُضيف مفتاح Wild OS إلى قائمة البرامج الثابتة لهذا الكمبيوتر</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>للتنفيذ</translation>
         </message>
         <message>
             <source>Switch Secure Boot on in the firmware</source>
-            <translation type="unfinished" />
+            <translation>تشغيل التمهيد الآمن في البرامج الثابتة</translation>
         </message>
         <message>
             <source>Your turn</source>
-            <translation type="unfinished" />
+            <translation>دورك</translation>
         </message>
         <message>
             <source>Not available</source>
@@ -15349,19 +15883,19 @@
         </message>
         <message>
             <source>One thing we can't do from here</source>
-            <translation type="unfinished" />
+            <translation>شيء واحد لا يمكننا فعله من هنا</translation>
         </message>
         <message>
             <source>This PC can't use Secure Boot</source>
-            <translation type="unfinished" />
+            <translation>لا يمكن لهذا الكمبيوتر استخدام التمهيد الآمن</translation>
         </message>
         <message>
             <source>It started the old way (legacy BIOS), which has no Secure Boot. Skip this step; everything else still works.</source>
-            <translation type="unfinished" />
+            <translation>بدأ بالطريقة القديمة (legacy BIOS)، التي لا يتوفر فيها التمهيد الآمن. تخطَّ هذه الخطوة، فكل شيء آخر لا يزال يعمل.</translation>
         </message>
         <message>
             <source>This PC restarts straight away. Save anything open first.</source>
-            <translation type="unfinished" />
+            <translation>سيُعاد تشغيل هذا الكمبيوتر فورًا. احفظ أي شيء مفتوح أولًا.</translation>
         </message>
         <message>
             <source>Restart now</source>
@@ -15369,7 +15903,7 @@
         </message>
         <message>
             <source>Restart into firmware</source>
-            <translation type="unfinished" />
+            <translation>إعادة التشغيل إلى البرامج الثابتة</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -15377,62 +15911,62 @@
         </message>
         <message>
             <source>Where to find it</source>
-            <translation type="unfinished" />
+            <translation>أين تجده</translation>
         </message>
         <message>
             <source>Someone changing the start-up files while the PC is out of your sight, so the next time you type your password, they get a copy of it</source>
-            <translation type="unfinished" />
+            <translation>شخص يغيّر ملفات بدء التشغيل والكمبيوتر بعيد عن نظرك، فيحصل على نسخة من كلمة المرور في المرة التالية التي تكتبها فيها</translation>
         </message>
         <message>
             <source>Malware that hides below Wild OS and loads before it</source>
-            <translation type="unfinished" />
+            <translation>برامج ضارة تختبئ تحت Wild OS وتُحمَّل قبله</translation>
         </message>
         <message>
             <source>When the PC starts, the firmware checks every start-up file carries a trusted signature before running it. A changed file has no valid signature, so it never runs. It also lets the security chip check start-up later in this set-up.</source>
-            <translation type="unfinished" />
+            <translation>عند بدء تشغيل الكمبيوتر، تتحقق البرامج الثابتة من أن كل ملف بدء تشغيل يحمل توقيعًا موثوقًا قبل تشغيله. الملف المعدَّل ليس له توقيع صالح، فلا يعمل أبدًا. كما يتيح لشريحة الأمان فحص بدء التشغيل لاحقًا في هذا الإعداد.</translation>
         </message>
         <message>
             <source>Rare and targeted, but it's the one attack that beats a strong password. Without Secure Boot, the TPM step later is not offered.</source>
-            <translation type="unfinished" />
+            <translation>نادر وموجّه، لكنه الهجوم الوحيد الذي يتغلب على كلمة مرور قوية. بدون التمهيد الآمن، لا تُعرض خطوة TPM لاحقًا.</translation>
         </message>
         <message>
             <source>PC makers only let you switch Secure Boot on in the firmware screen. We'll restart straight into it.</source>
-            <translation type="unfinished" />
+            <translation>لا يسمح صانعو أجهزة الكمبيوتر بتشغيل التمهيد الآمن إلا من شاشة البرامج الثابتة. سنعيد التشغيل إليها مباشرة.</translation>
         </message>
         <message>
             <source>On this PC (%1) it's under %2.</source>
-            <translation type="unfinished" />
+            <translation>على هذا الكمبيوتر (%1) تجده ضمن %2.</translation>
         </message>
         <message>
             <source>On this PC it's under %1.</source>
-            <translation type="unfinished" />
+            <translation>على هذا الكمبيوتر تجده ضمن %1.</translation>
         </message>
         <message>
             <source>It's usually under Security or Boot, and called Secure Boot. Some PCs need a firmware password set before it can be changed.</source>
-            <translation type="unfinished" />
+            <translation>يكون عادة ضمن Security أو Boot، باسم Secure Boot. تحتاج بعض أجهزة الكمبيوتر إلى تعيين كلمة مرور للبرامج الثابتة قبل تغييره.</translation>
         </message>
         <message>
             <source>Switch it on, choose Save and Exit, then open Protect this PC again to carry on.</source>
-            <translation type="unfinished" />
+            <translation>شغّله، واختر Save and Exit، ثم افتح حماية هذا الكمبيوتر مرة أخرى للمتابعة.</translation>
         </message>
     </context>
     <context>
         <name>ProtectSleepPage</name>
         <message>
             <source>15 minutes</source>
-            <translation type="unfinished" />
+            <translation>15 دقيقة</translation>
         </message>
         <message>
             <source>15 min</source>
-            <translation type="unfinished" />
+            <translation>15 د</translation>
         </message>
         <message>
             <source>30 minutes</source>
-            <translation type="unfinished" />
+            <translation>30 دقيقة</translation>
         </message>
         <message>
             <source>30 min</source>
-            <translation type="unfinished" />
+            <translation>30 د</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15440,7 +15974,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 ساعات</translation>
         </message>
         <message>
             <source>Never</source>
@@ -15448,86 +15982,86 @@
         </message>
         <message>
             <source>Sleep that turns cold</source>
-            <translation type="unfinished" />
+            <translation>سكون يصبح باردًا</translation>
         </message>
         <message>
             <source>Most laptops are taken asleep, not switched off. This makes a sleeping laptop just as hard to get into as one that's off.</source>
-            <translation type="unfinished" />
+            <translation>تُؤخذ معظم أجهزة الكمبيوتر المحمولة وهي نائمة، لا مطفأة. هذا يجعل الكمبيوتر المحمول النائم صعب الاختراق تمامًا مثل المطفأ.</translation>
         </message>
         <message>
             <source>After sleeping for</source>
-            <translation type="unfinished" />
+            <translation>بعد السكون لمدة</translation>
         </message>
         <message>
             <source>Lid closed</source>
-            <translation type="unfinished" />
+            <translation>الغطاء مغلق</translation>
         </message>
         <message>
             <source>Key in memory</source>
-            <translation type="unfinished" />
+            <translation>المفتاح في الذاكرة</translation>
         </message>
         <message>
             <source>Key wiped, unlock needed</source>
-            <translation type="unfinished" />
+            <translation>المفتاح ممسوح، يلزم إلغاء القفل</translation>
         </message>
         <message>
             <source>Set up for you</source>
-            <translation type="unfinished" />
+            <translation>معدّ نيابة عنك</translation>
         </message>
         <message>
             <source>Wake alarm set for the time you choose</source>
-            <translation type="unfinished" />
+            <translation>منبّه استيقاظ مضبوط على الوقت الذي تختاره</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>للتنفيذ</translation>
         </message>
         <message>
             <source>Critical battery shuts down instead of sleeping on</source>
-            <translation type="unfinished" />
+            <translation>البطارية الحرجة توقف التشغيل بدلًا من مواصلة السكون</translation>
         </message>
         <message>
             <source>The most common case: a laptop taken from a bag, a car or a hotel room while asleep</source>
-            <translation type="unfinished" />
+            <translation>الحالة الأكثر شيوعًا: كمبيوتر محمول يُؤخذ من حقيبة أو سيارة أو غرفة فندق وهو نائم</translation>
         </message>
         <message>
             <source>Reading the key out of memory from a sleeping PC</source>
-            <translation type="unfinished" />
+            <translation>قراءة المفتاح من ذاكرة كمبيوتر نائم</translation>
         </message>
         <message>
             <source>Sleep as normal, so a quick break costs nothing. Once the laptop has been asleep for the time you choose, it wakes for a moment, wipes the key from memory and goes back to sleep.</source>
-            <translation type="unfinished" />
+            <translation>ينام كالمعتاد، فلا تكلفك الاستراحة القصيرة شيئًا. بعد أن يبقى الكمبيوتر المحمول نائمًا للمدة التي تختارها، يستيقظ للحظة ويمسح المفتاح من الذاكرة ثم يعود إلى السكون.</translation>
         </message>
         <message>
             <source>Waking after the cut-off takes a few seconds longer and asks for %1. Your apps are still where you left them.</source>
-            <translation type="unfinished" />
+            <translation>الاستيقاظ بعد المهلة يستغرق بضع ثوانٍ أطول ويطلب %1. تبقى تطبيقاتك حيث تركتها.</translation>
         </message>
     </context>
     <context>
         <name>ProtectTpmPage</name>
         <message>
             <source>Step 6 of 10, part 2 of 2</source>
-            <translation type="unfinished" />
+            <translation>الخطوة 6 من 10، الجزء 2 من 2</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>الخطوة 6 من 10</translation>
         </message>
         <message>
             <source>Your second way in: TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>طريقتك الثانية للدخول: TPM مع رمز PIN</translation>
         </message>
         <message>
             <source>Open the disk with TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>فتح القرص باستخدام TPM مع رمز PIN</translation>
         </message>
         <message>
             <source>If your YubiKey is lost or at home, this PC's own security chip and a PIN still let you in, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>إذا فُقد YubiKey أو بقي في المنزل، تتيح لك شريحة الأمان في هذا الكمبيوتر ورمز PIN الدخول، وعلى هذا الكمبيوتر فقط.</translation>
         </message>
         <message>
             <source>This PC's own security chip and a short PIN open the disk, and only on this PC.</source>
-            <translation type="unfinished" />
+            <translation>شريحة الأمان في هذا الكمبيوتر ورمز PIN قصير يفتحان القرص، وعلى هذا الكمبيوتر فقط.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15535,97 +16069,97 @@
         </message>
         <message>
             <source>Change PIN</source>
-            <translation type="unfinished" />
+            <translation>تغيير رمز PIN</translation>
         </message>
         <message>
             <source>Set PIN</source>
-            <translation type="unfinished" />
+            <translation>تعيين رمز PIN</translation>
         </message>
         <message>
             <source>TPM plus PIN needs Secure Boot on, so this PC can't use it yet. Turn on Secure Boot first, then come back to this step, or carry on without it.</source>
-            <translation type="unfinished" />
+            <translation>يحتاج TPM مع رمز PIN إلى تشغيل التمهيد الآمن، لذا لا يمكن لهذا الكمبيوتر استخدامه بعد. شغّل التمهيد الآمن أولًا، ثم عد إلى هذه الخطوة، أو تابع بدونه.</translation>
         </message>
         <message>
             <source>Your start-up PIN is set and opened the disk when checked.</source>
-            <translation type="unfinished" />
+            <translation>تم تعيين رمز PIN لبدء التشغيل وفتح القرص عند التحقق منه.</translation>
         </message>
         <message>
             <source>Choose a start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>اختر رمز PIN لبدء التشغيل</translation>
         </message>
         <message>
             <source>6 to 20 digits. It can be short because the chip, not the disk, checks it. Don't reuse your phone PIN.</source>
-            <translation type="unfinished" />
+            <translation>من 6 إلى 20 رقمًا. يمكن أن يكون قصيرًا لأن الشريحة هي التي تتحقق منه، لا القرص. لا تعِد استخدام رمز PIN الخاص بهاتفك.</translation>
         </message>
         <message>
             <source>Letters allowed too, if you'd rather</source>
-            <translation type="unfinished" />
+            <translation>يُسمح بالأحرف أيضًا، إن كنت تفضل ذلك</translation>
         </message>
         <message>
             <source>Wrong tries</source>
-            <translation type="unfinished" />
+            <translation>المحاولات الخاطئة</translation>
         </message>
         <message>
             <source>The chip makes you wait longer after each one</source>
-            <translation type="unfinished" />
+            <translation>تجعلك الشريحة تنتظر أطول بعد كل محاولة</translation>
         </message>
         <message>
             <source>Opens only if</source>
-            <translation type="unfinished" />
+            <translation>لا يُفتح إلا إذا</translation>
         </message>
         <message>
             <source>Secure Boot is on, with the same keys as today</source>
-            <translation type="unfinished" />
+            <translation>كان التمهيد الآمن قيد التشغيل، بالمفاتيح نفسها كما اليوم</translation>
         </message>
         <message>
             <source>After an update</source>
-            <translation type="unfinished" />
+            <translation>بعد التحديث</translation>
         </message>
         <message>
             <source>Keeps working, nothing to redo</source>
-            <translation type="unfinished" />
+            <translation>يواصل العمل، لا شيء يُعاد</translation>
         </message>
         <message>
             <source>Taking the drive out and guessing the PIN on another computer: the disk won't open anywhere but here</source>
-            <translation type="unfinished" />
+            <translation>إخراج محرك الأقراص وتخمين رمز PIN على كمبيوتر آخر: لن يُفتح القرص إلا هنا</translation>
         </message>
         <message>
             <source>Endless guessing on this PC: the chip counts wrong tries and locks out</source>
-            <translation type="unfinished" />
+            <translation>التخمين بلا نهاية على هذا الكمبيوتر: تعدّ الشريحة المحاولات الخاطئة وتقفل</translation>
         </message>
         <message>
             <source>Start-up files changed while you were away: the chip spots it and keeps the key</source>
-            <translation type="unfinished" />
+            <translation>تغيير ملفات بدء التشغيل في غيابك: تكتشف الشريحة ذلك وتحتفظ بالمفتاح</translation>
         </message>
         <message>
             <source>The security chip on the motherboard holds a copy of the disk key. It hands it over only when the PIN is right and start-up matches what Secure Boot allows.</source>
-            <translation type="unfinished" />
+            <translation>تحتفظ شريحة الأمان على اللوحة الأم بنسخة من مفتاح القرص. ولا تسلّمها إلا عندما يكون رمز PIN صحيحًا ويطابق بدء التشغيل ما يسمح به التمهيد الآمن.</translation>
         </message>
         <message>
             <source>Never used without a PIN. A chip with no PIN opens the disk for whoever switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>لا يُستخدم أبدًا بلا رمز PIN. الشريحة بلا رمز PIN تفتح القرص لأي شخص يشغّل الكمبيوتر.</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockField</name>
         <message>
             <source>Your disk password</source>
-            <translation type="unfinished" />
+            <translation>كلمة مرور القرص</translation>
         </message>
         <message>
             <source>The password you type when this PC starts</source>
-            <translation type="unfinished" />
+            <translation>كلمة المرور التي تكتبها عند بدء تشغيل هذا الكمبيوتر</translation>
         </message>
     </context>
     <context>
         <name>ProtectUnlockPage</name>
         <message>
             <source>How should the disk open at start-up?</source>
-            <translation type="unfinished" />
+            <translation>كيف يجب أن يُفتح القرص عند بدء التشغيل؟</translation>
         </message>
         <message>
             <source>This is what someone would need to get past if they took your PC while it was switched off. Fingerprint is never used here: it can be taken from you.</source>
-            <translation type="unfinished" />
+            <translation>هذا ما يجب على أي شخص تجاوزه لو أخذ الكمبيوتر وهو مطفأ. لا تُستخدم البصمة هنا أبدًا: يمكن أخذها منك.</translation>
         </message>
         <message>
             <source>Password</source>
@@ -15633,19 +16167,19 @@
         </message>
         <message>
             <source>Strong with 5 or 6 random words</source>
-            <translation type="unfinished" />
+            <translation>قوية مع 5 أو 6 كلمات عشوائية</translation>
         </message>
         <message>
             <source>Works on any PC</source>
-            <translation type="unfinished" />
+            <translation>تعمل على أي كمبيوتر</translation>
         </message>
         <message>
             <source>Only as strong as the password. A copied disk can be guessed at forever</source>
-            <translation type="unfinished" />
+            <translation>قوتها بقدر قوة كلمة المرور فقط. يمكن تخمين نسخة القرص إلى الأبد</translation>
         </message>
         <message>
             <source>TPM plus PIN</source>
-            <translation type="unfinished" />
+            <translation>TPM مع رمز PIN</translation>
         </message>
         <message>
             <source>Strong</source>
@@ -15653,98 +16187,98 @@
         </message>
         <message>
             <source>A short PIN is safe: the chip locks out after a few wrong tries</source>
-            <translation type="unfinished" />
+            <translation>رمز PIN القصير آمن: تقفل الشريحة بعد بضع محاولات خاطئة</translation>
         </message>
         <message>
             <source>Only opens on this PC, and only if start-up wasn't changed</source>
-            <translation type="unfinished" />
+            <translation>لا يُفتح إلا على هذا الكمبيوتر، وفقط إذا لم يتغير بدء التشغيل</translation>
         </message>
         <message>
             <source>YubiKey plus PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey مع رمز PIN</translation>
         </message>
         <message>
             <source>Very strong</source>
-            <translation type="unfinished" />
+            <translation>قوي جدًا</translation>
         </message>
         <message>
             <source>Needs the key in your hand and the PIN in your head</source>
-            <translation type="unfinished" />
+            <translation>يحتاج إلى المفتاح في يدك ورمز PIN في ذهنك</translation>
         </message>
         <message>
             <source>The key locks itself after 8 wrong PINs</source>
-            <translation type="unfinished" />
+            <translation>يقفل المفتاح نفسه بعد 8 رموز PIN خاطئة</translation>
         </message>
         <message>
             <source>Not on this PC: no TPM chip</source>
-            <translation type="unfinished" />
+            <translation>غير متاح على هذا الكمبيوتر: لا توجد شريحة TPM</translation>
         </message>
         <message>
             <source>Not offered: the security chip with no PIN (Windows' default). It opens the disk for anyone who switches the PC on.</source>
-            <translation type="unfinished" />
+            <translation>غير معروض: شريحة الأمان بلا رمز PIN (الإعداد الافتراضي في Windows). فهي تفتح القرص لأي شخص يشغّل الكمبيوتر.</translation>
         </message>
         <message>
             <source>%1 uses all three, in this order.</source>
-            <translation type="unfinished" />
+            <translation>يستخدم %1 الثلاثة كلها، بهذا الترتيب.</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. TPM plus PIN is your way in if the key is lost or left at home. Your password still works after both, as the long way in.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey هو ما تبدأ به الكمبيوتر يوميًا. وTPM مع رمز PIN هو طريقك للدخول إذا فُقد المفتاح أو نُسي في المنزل. وتظل كلمة المرور تعمل بعدهما، كطريق أطول للدخول.</translation>
         </message>
         <message>
             <source>YubiKey first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey أولًا، ثم كلمة المرور.</translation>
         </message>
         <message>
             <source>The YubiKey is how you start the PC day to day. Your password still works if the key is lost or left at home.</source>
-            <translation type="unfinished" />
+            <translation>YubiKey هو ما تبدأ به الكمبيوتر يوميًا. وتظل كلمة المرور تعمل إذا فُقد المفتاح أو نُسي في المنزل.</translation>
         </message>
         <message>
             <source>PIN first, then your password.</source>
-            <translation type="unfinished" />
+            <translation>رمز PIN أولًا، ثم كلمة المرور.</translation>
         </message>
         <message>
             <source>Start-up asks for your PIN, checked by this PC's chip. Your password still works if the chip won't open the disk.</source>
-            <translation type="unfinished" />
+            <translation>يطلب بدء التشغيل رمز PIN، وتتحقق منه شريحة هذا الكمبيوتر. وتظل كلمة المرور تعمل إذا لم تفتح الشريحة القرص.</translation>
         </message>
         <message>
             <source>Password only.</source>
-            <translation type="unfinished" />
+            <translation>كلمة المرور فقط.</translation>
         </message>
         <message>
             <source>Start-up keeps asking for your disk password, as it does now.</source>
-            <translation type="unfinished" />
+            <translation>يستمر بدء التشغيل في طلب كلمة مرور القرص، كما يفعل الآن.</translation>
         </message>
     </context>
     <context>
         <name>ProtectWindow</name>
         <message>
             <source>Just a home PC</source>
-            <translation type="unfinished" />
+            <translation>مجرد كمبيوتر منزلي</translation>
         </message>
         <message>
             <source>Everyday</source>
-            <translation type="unfinished" />
+            <translation>يومي</translation>
         </message>
         <message>
             <source>On the move</source>
-            <translation type="unfinished" />
+            <translation>أثناء التنقل</translation>
         </message>
         <message>
             <source>Peak protection</source>
-            <translation type="unfinished" />
+            <translation>أعلى حماية</translation>
         </message>
         <message>
             <source>Your needs</source>
-            <translation type="unfinished" />
+            <translation>احتياجاتك</translation>
         </message>
         <message>
             <source>Check this PC</source>
-            <translation type="unfinished" />
+            <translation>فحص هذا الكمبيوتر</translation>
         </message>
         <message>
             <source>Your plan</source>
-            <translation type="unfinished" />
+            <translation>خطتك</translation>
         </message>
         <message>
             <source>Secure Boot</source>
@@ -15756,7 +16290,7 @@
         </message>
         <message>
             <source>Start-up unlock</source>
-            <translation type="unfinished" />
+            <translation>إلغاء القفل عند بدء التشغيل</translation>
         </message>
         <message>
             <source>Recovery</source>
@@ -15764,31 +16298,31 @@
         </message>
         <message>
             <source>Lockdown</source>
-            <translation type="unfinished" />
+            <translation>الإغلاق التام</translation>
         </message>
         <message>
             <source>Sleep turns cold</source>
-            <translation type="unfinished" />
+            <translation>يصبح السكون باردًا</translation>
         </message>
         <message>
             <source>Finish</source>
-            <translation type="unfinished" />
+            <translation>إنهاء</translation>
         </message>
         <message>
             <source>Protect this PC</source>
-            <translation type="unfinished" />
+            <translation>حماية هذا الكمبيوتر</translation>
         </message>
         <message>
             <source>your YubiKey and PIN</source>
-            <translation type="unfinished" />
+            <translation>YubiKey ورمز PIN</translation>
         </message>
         <message>
             <source>your start-up PIN</source>
-            <translation type="unfinished" />
+            <translation>رمز PIN لبدء التشغيل</translation>
         </message>
         <message>
             <source>your disk password</source>
-            <translation type="unfinished" />
+            <translation>كلمة مرور القرص</translation>
         </message>
         <message>
             <source>1 hour</source>
@@ -15796,7 +16330,7 @@
         </message>
         <message>
             <source>3 hours</source>
-            <translation type="unfinished" />
+            <translation>3 ساعات</translation>
         </message>
         <message>
             <source>%1 minutes</source>
@@ -15808,30 +16342,30 @@
         </message>
         <message>
             <source>The administrator password wasn't given, so nothing was changed.</source>
-            <translation type="unfinished" />
+            <translation>لم تُدخل كلمة مرور المسؤول، لذا لم يتغير شيء.</translation>
         </message>
     </context>
     <context>
         <name>ProtectYubiKeyPage</name>
         <message>
             <source>Step 6 of 10, part 1 of 2</source>
-            <translation type="unfinished" />
+            <translation>الخطوة 6 من 10، الجزء 1 من 2</translation>
         </message>
         <message>
             <source>Step 6 of 10</source>
-            <translation type="unfinished" />
+            <translation>الخطوة 6 من 10</translation>
         </message>
         <message>
             <source>Add a backup YubiKey</source>
-            <translation type="unfinished" />
+            <translation>إضافة YubiKey احتياطي</translation>
         </message>
         <message>
             <source>Set up your YubiKey</source>
-            <translation type="unfinished" />
+            <translation>إعداد YubiKey</translation>
         </message>
         <message>
             <source>Two parts together: a key you carry and a PIN only you know. Either one alone opens nothing.</source>
-            <translation type="unfinished" />
+            <translation>جزءان معًا: مفتاح تحمله ورمز PIN لا يعرفه سواك. أي منهما وحده لا يفتح شيئًا.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -15839,55 +16373,55 @@
         </message>
         <message>
             <source>Link the key</source>
-            <translation type="unfinished" />
+            <translation>ربط المفتاح</translation>
         </message>
         <message>
             <source>Plug in your backup key</source>
-            <translation type="unfinished" />
+            <translation>صِل المفتاح الاحتياطي</translation>
         </message>
         <message>
             <source>Plug in your key</source>
-            <translation type="unfinished" />
+            <translation>صِل المفتاح</translation>
         </message>
         <message>
             <source>Type the key's PIN</source>
-            <translation type="unfinished" />
+            <translation>اكتب رمز PIN الخاص بالمفتاح</translation>
         </message>
         <message>
             <source>Touch the key</source>
-            <translation type="unfinished" />
+            <translation>المس المفتاح</translation>
         </message>
         <message>
             <source>Add a backup key (recommended)</source>
-            <translation type="unfinished" />
+            <translation>إضافة مفتاح احتياطي (موصى به)</translation>
         </message>
         <message>
             <source>%1 found</source>
-            <translation type="unfinished" />
+            <translation>تم العثور على %1</translation>
         </message>
         <message>
             <source>%1 keys found. Leave only the one to link plugged in</source>
-            <translation type="unfinished" />
+            <translation>تم العثور على %1 مفاتيح. اترك موصولًا المفتاح المراد ربطه فقط</translation>
         </message>
         <message>
             <source>Unplug the first key, then plug in the backup one</source>
-            <translation type="unfinished" />
+            <translation>افصل المفتاح الأول، ثم صِل المفتاح الاحتياطي</translation>
         </message>
         <message>
             <source>Any USB port. A YubiKey 5 or any FIDO2 key works</source>
-            <translation type="unfinished" />
+            <translation>أي منفذ USB. يعمل YubiKey 5 أو أي مفتاح FIDO2</translation>
         </message>
         <message>
             <source>Kept on the key itself, so it works on any PC. A new key with no PIN takes this one</source>
-            <translation type="unfinished" />
+            <translation>يُحفظ على المفتاح نفسه، لذا يعمل على أي كمبيوتر. المفتاح الجديد بلا رمز PIN يأخذ هذا الرمز</translation>
         </message>
         <message>
             <source>The key flashes. Touch it to link it to this disk, then once more to check</source>
-            <translation type="unfinished" />
+            <translation>يومض المفتاح. المسه لربطه بهذا القرص، ثم مرة أخرى للتحقق</translation>
         </message>
         <message>
             <source>A second key kept somewhere safe, in case this one is lost</source>
-            <translation type="unfinished" />
+            <translation>مفتاح ثانٍ تحفظه في مكان آمن، تحسبًا لفقدان هذا المفتاح</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -15895,39 +16429,39 @@
         </message>
         <message>
             <source>Key PIN</source>
-            <translation type="unfinished" />
+            <translation>رمز PIN للمفتاح</translation>
         </message>
         <message>
             <source>Add a backup key</source>
-            <translation type="unfinished" />
+            <translation>إضافة مفتاح احتياطي</translation>
         </message>
         <message>
             <source>Touch your key now</source>
-            <translation type="unfinished" />
+            <translation>المس المفتاح الآن</translation>
         </message>
         <message>
             <source>Waiting for the key</source>
-            <translation type="unfinished" />
+            <translation>في انتظار المفتاح</translation>
         </message>
         <message>
             <source>A thief who has the PC and has watched you type your PIN</source>
-            <translation type="unfinished" />
+            <translation>لص لديه الكمبيوتر وقد رآك تكتب رمز PIN</translation>
         </message>
         <message>
             <source>Someone who has stolen your key but doesn't know the PIN</source>
-            <translation type="unfinished" />
+            <translation>شخص سرق مفتاحك لكنه لا يعرف رمز PIN</translation>
         </message>
         <message>
             <source>Guessing on another computer: the key itself counts wrong PINs and locks after 8</source>
-            <translation type="unfinished" />
+            <translation>التخمين على كمبيوتر آخر: يعدّ المفتاح نفسه رموز PIN الخاطئة ويقفل بعد 8</translation>
         </message>
         <message>
             <source>The disk key is sealed with a secret that never leaves the YubiKey. At start-up the PC asks the key to unseal it, and the key only answers after the right PIN and a touch from a real finger.</source>
-            <translation type="unfinished" />
+            <translation>مفتاح القرص مختوم بسر لا يغادر YubiKey أبدًا. عند بدء التشغيل يطلب الكمبيوتر من المفتاح فك الختم، ولا يستجيب المفتاح إلا بعد رمز PIN الصحيح ولمسة من إصبع حقيقي.</translation>
         </message>
         <message>
             <source>Keep the backup key and recovery key apart from the PC. If someone takes the laptop and its bag, the key in the bag goes with it.</source>
-            <translation type="unfinished" />
+            <translation>احفظ المفتاح الاحتياطي ومفتاح الاسترداد بعيدًا عن الكمبيوتر. إذا أخذ شخص الكمبيوتر المحمول وحقيبته، فسيذهب المفتاح الذي في الحقيبة معه.</translation>
         </message>
     </context>
     <context>
@@ -16454,22 +16988,6 @@
             <translation>إصدارات سابقة والوضع الآمن وأدوات الإصلاح. متاحة بعد وجود نسخة Wild OS على هذا الكمبيوتر.</translation>
         </message>
         <message>
-            <source>Back up your files</source>
-            <translation>نسخ ملفاتك احتياطيًا</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files, last done %1 at %2.</source>
-            <translation>تغطي نقاط الاستعادة النظام فقط. يحتفظ النسخ الاحتياطي بملفاتك، وآخر نسخة في %1 الساعة %2.</translation>
-        </message>
-        <message>
-            <source>Restore points cover the system only. Backup keeps your files.</source>
-            <translation>تغطي نقاط الاستعادة النظام فقط. يحتفظ النسخ الاحتياطي بملفاتك.</translation>
-        </message>
-        <message>
-            <source>Open Backup</source>
-            <translation>فتح النسخ الاحتياطي</translation>
-        </message>
-        <message>
             <source>Restore points stay on this PC, inside the encrypted disk.</source>
             <translation>تبقى نقاط الاستعادة على هذا الكمبيوتر داخل القرص المشفّر.</translation>
         </message>
@@ -16512,6 +17030,18 @@
         <message>
             <source>Save</source>
             <translation>حفظ</translation>
+        </message>
+        <message>
+            <source>Your own files</source>
+            <translation>ملفاتك الخاصة</translation>
+        </message>
+        <message>
+            <source>Restore points cover the system only. Rewind and Backup keep earlier versions of your files.</source>
+            <translation>تغطي نقاط الاستعادة النظام فقط. يحتفظ الرجوع بالزمن والنسخ الاحتياطي بالإصدارات السابقة من ملفاتك.</translation>
+        </message>
+        <message>
+            <source>Backup and Rewind</source>
+            <translation>النسخ الاحتياطي والرجوع بالزمن</translation>
         </message>
     </context>
     <context>
@@ -16735,223 +17265,223 @@
         <name>ScreenSaverPage</name>
         <message>
             <source>30 seconds</source>
-            <translation type="unfinished">30 ثانية</translation>
+            <translation>30 ثانية</translation>
         </message>
         <message>
             <source>1 minute</source>
-            <translation type="unfinished">دقيقة واحدة</translation>
+            <translation>دقيقة واحدة</translation>
         </message>
         <message>
             <source>2 minutes</source>
-            <translation type="unfinished" />
+            <translation>دقيقتان</translation>
         </message>
         <message>
             <source>5 minutes</source>
-            <translation type="unfinished" />
+            <translation>5 دقائق</translation>
         </message>
         <message>
             <source>Slow</source>
-            <translation type="unfinished" />
+            <translation>بطيء</translation>
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished">عادية</translation>
+            <translation>عادي</translation>
         </message>
         <message>
             <source>Fast</source>
-            <translation type="unfinished" />
+            <translation>سريع</translation>
         </message>
         <message>
             <source>Follow the theme</source>
-            <translation type="unfinished" />
+            <translation>اتباع السمة</translation>
         </message>
         <message>
             <source>Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Wild OS</translation>
         </message>
         <message>
             <source>Sunset</source>
-            <translation type="unfinished" />
+            <translation>الغروب</translation>
         </message>
         <message>
             <source>Ocean</source>
-            <translation type="unfinished" />
+            <translation>المحيط</translation>
         </message>
         <message>
             <source>Forest</source>
-            <translation type="unfinished" />
+            <translation>الغابة</translation>
         </message>
         <message>
             <source>Pictures</source>
-            <translation type="unfinished">الصور</translation>
+            <translation>الصور</translation>
         </message>
         <message>
             <source>All Wild OS wallpapers</source>
-            <translation type="unfinished" />
+            <translation>كل خلفيات Wild OS</translation>
         </message>
         <message>
             <source>Only the one in use</source>
-            <translation type="unfinished" />
+            <translation>المستخدمة حاليًا فقط</translation>
         </message>
         <message>
             <source>Change every</source>
-            <translation type="unfinished" />
+            <translation>التغيير كل</translation>
         </message>
         <message>
             <source>Clock</source>
-            <translation type="unfinished">الساعة</translation>
+            <translation>الساعة</translation>
         </message>
         <message>
             <source>Folder</source>
-            <translation type="unfinished" />
+            <translation>المجلد</translation>
         </message>
         <message>
             <source>Lights up</source>
-            <translation type="unfinished" />
+            <translation>الإضاءة</translation>
         </message>
         <message>
             <source>Every 20 seconds</source>
-            <translation type="unfinished" />
+            <translation>كل 20 ثانية</translation>
         </message>
         <message>
             <source>Every 30 seconds</source>
-            <translation type="unfinished" />
+            <translation>كل 30 ثانية</translation>
         </message>
         <message>
             <source>Every minute</source>
-            <translation type="unfinished" />
+            <translation>كل دقيقة</translation>
         </message>
         <message>
             <source>Every 2 minutes</source>
-            <translation type="unfinished" />
+            <translation>كل دقيقتين</translation>
         </message>
         <message>
             <source>Every 5 minutes</source>
-            <translation type="unfinished" />
+            <translation>كل 5 دقائق</translation>
         </message>
         <message>
             <source>Never</source>
-            <translation type="unfinished">أبدًا</translation>
+            <translation>أبدًا</translation>
         </message>
         <message>
             <source>Grid</source>
-            <translation type="unfinished" />
+            <translation>الشبكة</translation>
         </message>
         <message>
             <source>Colours</source>
-            <translation type="unfinished">الألوان</translation>
+            <translation>الألوان</translation>
         </message>
         <message>
             <source>Speed</source>
-            <translation type="unfinished">السرعة</translation>
+            <translation>السرعة</translation>
         </message>
         <message>
             <source>Colour</source>
-            <translation type="unfinished">ملوّن</translation>
+            <translation>اللون</translation>
         </message>
         <message>
             <source>Green</source>
-            <translation type="unfinished">أخضر</translation>
+            <translation>أخضر</translation>
         </message>
         <message>
             <source>Theme colour</source>
-            <translation type="unfinished" />
+            <translation>لون السمة</translation>
         </message>
         <message>
             <source>Amount</source>
-            <translation type="unfinished" />
+            <translation>الكمية</translation>
         </message>
         <message>
             <source>Sparse to dense</source>
-            <translation type="unfinished" />
+            <translation>من متناثر إلى كثيف</translation>
         </message>
         <message>
             <source>Rainbow</source>
-            <translation type="unfinished" />
+            <translation>قوس قزح</translation>
         </message>
         <message>
             <source>Temperatures</source>
-            <translation type="unfinished" />
+            <translation>درجات الحرارة</translation>
         </message>
         <message>
             <source>Processor, graphics card and liquid cooler</source>
-            <translation type="unfinished" />
+            <translation>المعالج وبطاقة الرسومات والمبرّد السائل</translation>
         </message>
         <message>
             <source>%1 minutes</source>
-            <translation type="unfinished">%1 دقيقة</translation>
+            <translation>%1 دقيقة</translation>
         </message>
         <message>
             <source>Preview</source>
-            <translation type="unfinished" />
+            <translation>معاينة</translation>
         </message>
         <message>
             <source>Shows the screen saver now, until you press a key or move the mouse</source>
-            <translation type="unfinished" />
+            <translation>يعرض شاشة التوقف الآن، حتى تضغط على مفتاح أو تحرك الماوس</translation>
         </message>
         <message>
             <source>Screen saver</source>
-            <translation type="unfinished" />
+            <translation>شاشة التوقف</translation>
         </message>
         <message>
             <source>Shows after a while without using the keyboard or mouse, never over a video or a game</source>
-            <translation type="unfinished" />
+            <translation>تظهر بعد فترة دون استخدام لوحة المفاتيح أو الماوس، ولا تظهر أبدًا فوق فيديو أو لعبة</translation>
         </message>
         <message>
             <source>On</source>
-            <translation type="unfinished" />
+            <translation>قيد التشغيل</translation>
         </message>
         <message>
             <source>Off</source>
-            <translation type="unfinished" />
+            <translation>متوقفة</translation>
         </message>
         <message>
             <source>Start after</source>
-            <translation type="unfinished" />
+            <translation>البدء بعد</translation>
         </message>
         <message>
             <source>Ask for my password when I come back</source>
-            <translation type="unfinished" />
+            <translation>طلب كلمة المرور عند عودتي</translation>
         </message>
         <message>
             <source>The lock screen shows instead of the desktop</source>
-            <translation type="unfinished" />
+            <translation>تظهر شاشة القفل بدلًا من سطح المكتب</translation>
         </message>
         <message>
             <source>Screen savers</source>
-            <translation type="unfinished" />
+            <translation>شاشات التوقف</translation>
         </message>
         <message>
             <source>No folder chosen yet</source>
-            <translation type="unfinished" />
+            <translation>لم يتم اختيار مجلد بعد</translation>
         </message>
         <message>
             <source>Change folder</source>
-            <translation type="unfinished" />
+            <translation>تغيير المجلد</translation>
         </message>
         <message>
             <source>Choose a folder</source>
-            <translation type="unfinished" />
+            <translation>اختيار مجلد</translation>
         </message>
         <message>
             <source>Screen and sleep</source>
-            <translation type="unfinished">الشاشة والسكون</translation>
+            <translation>الشاشة والسكون</translation>
         </message>
         <message>
             <source>When the screen turns off, which ends the screen saver</source>
-            <translation type="unfinished" />
+            <translation>عند إيقاف الشاشة، وهو ما ينهي شاشة التوقف</translation>
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">قفل الشاشة</translation>
+            <translation>قفل الشاشة</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished">عندما تُقفل الشاشة وتطلب كلمة المرور</translation>
+            <translation>عند قفل الشاشة وطلب كلمة المرور</translation>
         </message>
         <message>
             <source>Choose a folder of pictures</source>
-            <translation type="unfinished" />
+            <translation>اختر مجلد صور</translation>
         </message>
     </context>
     <context>
@@ -17196,6 +17726,13 @@
         </message>
     </context>
     <context>
+        <name>SecurityKeys</name>
+        <message>
+            <source>Wild OS couldn't change your security keys.</source>
+            <translation>تعذر على Wild OS تغيير مفاتيح الأمان.</translation>
+        </message>
+    </context>
+    <context>
         <name>Shortcuts</name>
         <message>
             <source>Desktop</source>
@@ -17343,39 +17880,39 @@
         </message>
         <message>
             <source>Open the Start button's menu</source>
-            <translation type="unfinished" />
+            <translation>فتح قائمة زر البدء</translation>
         </message>
         <message>
             <source>Open quick settings</source>
-            <translation type="unfinished" />
+            <translation>فتح الإعدادات السريعة</translation>
         </message>
         <message>
             <source>Open the calendar and notifications</source>
-            <translation type="unfinished" />
+            <translation>فتح التقويم والإشعارات</translation>
         </message>
         <message>
             <source>Maximise the window, or snap it up</source>
-            <translation type="unfinished" />
+            <translation>تكبير النافذة، أو تثبيتها في الأعلى</translation>
         </message>
         <message>
             <source>Restore or minimise the window, or snap it down</source>
-            <translation type="unfinished" />
+            <translation>استعادة النافذة أو تصغيرها، أو تثبيتها في الأسفل</translation>
         </message>
         <message>
             <source>Minimise every window but the one in use</source>
-            <translation type="unfinished" />
+            <translation>تصغير كل النوافذ عدا المستخدمة</translation>
         </message>
         <message>
             <source>Minimise every window</source>
-            <translation type="unfinished" />
+            <translation>تصغير كل النوافذ</translation>
         </message>
         <message>
             <source>Bring back the minimised windows</source>
-            <translation type="unfinished" />
+            <translation>إعادة النوافذ المصغرة</translation>
         </message>
         <message>
             <source>Save a screenshot of the whole screen</source>
-            <translation type="unfinished" />
+            <translation>حفظ لقطة للشاشة بأكملها</translation>
         </message>
         <message>
             <source>Open notifications</source>
@@ -17697,24 +18234,12 @@
             <translation>PIN</translation>
         </message>
         <message>
-            <source>Signs you in and unlocks the lock screen. Your password still works.</source>
-            <translation>يسجّل دخولك ويلغي قفل شاشة القفل. تظل كلمة مرورك تعمل.</translation>
-        </message>
-        <message>
-            <source>A short number that signs you in and unlocks the lock screen instead of your password</source>
-            <translation>رقم قصير يسجّل دخولك ويلغي قفل شاشة القفل بدلًا من كلمة مرورك</translation>
-        </message>
-        <message>
             <source>Remove</source>
             <translation>إزالة</translation>
         </message>
         <message>
             <source>Security key</source>
             <translation>مفتاح الأمان</translation>
-        </message>
-        <message>
-            <source>Sign in with a USB or NFC key, like a YubiKey</source>
-            <translation>سجّل الدخول بمفتاح USB أو NFC، مثل YubiKey</translation>
         </message>
         <message>
             <source>Add</source>
@@ -17827,18 +18352,6 @@
         <message>
             <source>Close</source>
             <translation>إغلاق</translation>
-        </message>
-        <message>
-            <source>Security keys aren't ready yet</source>
-            <translation>مفاتيح الأمان غير جاهزة بعد</translation>
-        </message>
-        <message>
-            <source>Wild OS can't sign in with a USB or NFC security key yet. Your password, and your fingerprint if you set one up, keep working as they do now.</source>
-            <translation>لا يستطيع Wild OS تسجيل الدخول بمفتاح أمان USB أو NFC بعد. تظل كلمة مرورك، وبصمة إصبعك إن أعددتها، تعملان كما هي الآن.</translation>
-        </message>
-        <message>
-            <source>OK</source>
-            <translation>موافق</translation>
         </message>
         <message>
             <source>Open your saved passwords</source>
@@ -17967,6 +18480,78 @@
         <message>
             <source>Unlocks the lock screen. The sign-in screen asks for your password while Advanced protection's "Fingerprint and PIN need your password sometimes" is on.</source>
             <translation>يفتح شاشة القفل. تطلب شاشة تسجيل الدخول كلمة المرور ما دام الخيار "البصمة ورمز PIN يحتاجان كلمة المرور أحيانًا" في الحماية المتقدمة مفعّلًا.</translation>
+        </message>
+        <message>
+            <source>Signs you in, unlocks the lock screen and approves admin prompts. Your password still works.</source>
+            <translation>يسجّل دخولك، ويلغي قفل شاشة القفل، ويوافق على مطالبات المسؤول. وتظل كلمة المرور تعمل.</translation>
+        </message>
+        <message>
+            <source>A short number that signs you in, unlocks the lock screen and approves admin prompts instead of your password</source>
+            <translation>رقم قصير يسجّل دخولك، ويلغي قفل شاشة القفل، ويوافق على مطالبات المسؤول بدلًا من كلمة المرور</translation>
+        </message>
+        <message>
+            <source>Sign in with a USB key, like a YubiKey</source>
+            <translation>تسجيل الدخول بمفتاح USB، مثل YubiKey</translation>
+        </message>
+        <message>
+            <source>Plug in your key, leave the password empty and press Enter, then touch the key. Works at sign-in, the lock screen and admin prompts.</source>
+            <translation>صِل المفتاح، واترك كلمة المرور فارغة واضغط Enter، ثم المس المفتاح. يعمل عند تسجيل الدخول وفي شاشة القفل ومطالبات المسؤول.</translation>
+        </message>
+        <message>
+            <source>Security key added</source>
+            <translation>تمت إضافة مفتاح الأمان</translation>
+        </message>
+        <message>
+            <source>To sign in with %1, plug it in, leave the password empty, press Enter and touch the key. It also gets past USB protection on any port.</source>
+            <translation>لتسجيل الدخول باستخدام %1، صِله، واترك كلمة المرور فارغة، واضغط Enter والمس المفتاح. كما يتجاوز حماية USB على أي منفذ.</translation>
+        </message>
+        <message>
+            <source>Security key removed</source>
+            <translation>تمت إزالة مفتاح الأمان</translation>
+        </message>
+        <message>
+            <source>%1 no longer signs you in.</source>
+            <translation>لم يعد %1 يسجّل دخولك.</translation>
+        </message>
+        <message>
+            <source>The security key was not removed</source>
+            <translation>لم تتم إزالة مفتاح الأمان</translation>
+        </message>
+        <message>
+            <source>Add a security key</source>
+            <translation>إضافة مفتاح أمان</translation>
+        </message>
+        <message>
+            <source>Touch your security key now. It blinks while it waits.</source>
+            <translation>المس مفتاح الأمان الآن. يومض أثناء الانتظار.</translation>
+        </message>
+        <message>
+            <source>Your key is plugged in. Select Add, approve with your password, then touch the key when it blinks.</source>
+            <translation>المفتاح موصول. اختر إضافة، ووافق بكلمة المرور، ثم المس المفتاح عندما يومض.</translation>
+        </message>
+        <message>
+            <source>Plug your security key into any USB port. A YubiKey or any FIDO2 key works.</source>
+            <translation>صِل مفتاح الأمان بأي منفذ USB. يعمل YubiKey أو أي مفتاح FIDO2.</translation>
+        </message>
+        <message>
+            <source>Your password, PIN and fingerprint keep working. A key that is lost can be removed here.</source>
+            <translation>تظل كلمة المرور ورمز PIN والبصمة تعمل. يمكن إزالة المفتاح المفقود من هنا.</translation>
+        </message>
+        <message>
+            <source>Your security keys</source>
+            <translation>مفاتيح الأمان</translation>
+        </message>
+        <message>
+            <source>Each one signs you in on its own. Remove any you no longer have; your password always works.</source>
+            <translation>كل مفتاح يسجّل دخولك وحده. أزل أي مفتاح لم يعد لديك، فكلمة المرور تعمل دائمًا.</translation>
+        </message>
+        <message>
+            <source>Added %1</source>
+            <translation>أُضيف في %1</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>إزالة %1</translation>
         </message>
     </context>
     <context>
@@ -18240,31 +18825,31 @@
         </message>
         <message>
             <source>Left channel</source>
-            <translation type="unfinished" />
+            <translation>القناة اليسرى</translation>
         </message>
         <message>
             <source>Balance for the left speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>التوازن لمكبر الصوت أو سماعة الأذن اليسرى</translation>
         </message>
         <message>
             <source>Right channel</source>
-            <translation type="unfinished" />
+            <translation>القناة اليمنى</translation>
         </message>
         <message>
             <source>Balance for the right speaker or earbud</source>
-            <translation type="unfinished" />
+            <translation>التوازن لمكبر الصوت أو سماعة الأذن اليمنى</translation>
         </message>
         <message>
             <source>Show media controls with the volume</source>
-            <translation type="unfinished" />
+            <translation>إظهار عناصر التحكم بالوسائط مع مستوى الصوت</translation>
         </message>
         <message>
             <source>When you change the volume while something is playing, show what is playing above the volume bar</source>
-            <translation type="unfinished" />
+            <translation>عند تغيير مستوى الصوت أثناء تشغيل شيء ما، اعرض ما يُشغَّل فوق شريط مستوى الصوت</translation>
         </message>
         <message>
             <source>Input volume</source>
-            <translation type="unfinished" />
+            <translation>مستوى صوت الإدخال</translation>
         </message>
     </context>
     <context>
@@ -18550,35 +19135,35 @@
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">إزالة</translation>
+            <translation>إزالة</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished">إزالة %1</translation>
+            <translation>إزالة %1</translation>
         </message>
         <message>
             <source>Apps that offer to start with Wild OS appear here, each with a switch. Add an app to start one yourself.</source>
-            <translation type="unfinished" />
+            <translation>تظهر هنا التطبيقات التي تعرض البدء مع Wild OS، ولكل منها مفتاح تبديل. أضف تطبيقًا لتبدأه بنفسك.</translation>
         </message>
         <message>
             <source>Add an app</source>
-            <translation type="unfinished">إضافة تطبيق</translation>
+            <translation>إضافة تطبيق</translation>
         </message>
         <message>
             <source>Add an app to start when you sign in</source>
-            <translation type="unfinished" />
+            <translation>إضافة تطبيق ليبدأ عند تسجيل الدخول</translation>
         </message>
         <message>
             <source>Search apps</source>
-            <translation type="unfinished">البحث في التطبيقات</translation>
+            <translation>البحث في التطبيقات</translation>
         </message>
         <message>
             <source>No apps match</source>
-            <translation type="unfinished">لا توجد تطبيقات مطابقة</translation>
+            <translation>لا توجد تطبيقات مطابقة</translation>
         </message>
         <message>
             <source>Cancel</source>
-            <translation type="unfinished">إلغاء الأمر</translation>
+            <translation>إلغاء</translation>
         </message>
     </context>
     <context>
@@ -18833,23 +19418,23 @@
         </message>
         <message>
             <source>%1, %2 free</source>
-            <translation type="unfinished" />
+            <translation>%1، %2 متاحة</translation>
         </message>
         <message>
             <source>Pen and touch</source>
-            <translation type="unfinished" />
+            <translation>القلم واللمس</translation>
         </message>
         <message>
             <source>Touch</source>
-            <translation type="unfinished">اللمس</translation>
+            <translation>اللمس</translation>
         </message>
         <message>
             <source>Pen</source>
-            <translation type="unfinished" />
+            <translation>القلم</translation>
         </message>
         <message>
             <source>No pen or touch input</source>
-            <translation type="unfinished" />
+            <translation>لا يوجد إدخال بالقلم أو اللمس</translation>
         </message>
     </context>
     <context>
@@ -19382,11 +19967,11 @@
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>طرق الكتابة</translation>
         </message>
         <message>
             <source>Chinese, Japanese, Korean, Bangla, Hindi, Vietnamese and more</source>
-            <translation type="unfinished" />
+            <translation>الصينية واليابانية والكورية والبنغالية والهندية والفيتنامية وغيرها</translation>
         </message>
     </context>
     <context>
@@ -19719,7 +20304,7 @@
         </message>
         <message>
             <source>Scrolling speed</source>
-            <translation type="unfinished" />
+            <translation>سرعة التمرير</translation>
         </message>
     </context>
     <context>
@@ -19773,51 +20358,51 @@
         <name>TypingMethodsPage</name>
         <message>
             <source>A typing method needs a download</source>
-            <translation type="unfinished" />
+            <translation>طريقة الكتابة تحتاج إلى تنزيل</translation>
         </message>
         <message>
             <source>This takes a minute.</source>
-            <translation type="unfinished">يستغرق هذا دقيقة.</translation>
+            <translation>يستغرق هذا دقيقة.</translation>
         </message>
         <message>
             <source>Wild OS downloads it once, then Windows key + Space switches to it.</source>
-            <translation type="unfinished" />
+            <translation>ينزّلها Wild OS مرة واحدة، ثم ينتقل إليها مفتاح Windows + Space.</translation>
         </message>
         <message>
             <source>Download</source>
-            <translation type="unfinished">تنزيل</translation>
+            <translation>تنزيل</translation>
         </message>
         <message>
             <source>Typing methods</source>
-            <translation type="unfinished" />
+            <translation>طرق الكتابة</translation>
         </message>
         <message>
             <source>For languages typed on the English keys. Add one and Windows key + Space switches to it, like any keyboard layout.</source>
-            <translation type="unfinished" />
+            <translation>للغات التي تُكتب على مفاتيح الإنجليزية. أضف واحدة وسينتقل إليها مفتاح Windows + Space، مثل أي تخطيط للوحة المفاتيح.</translation>
         </message>
         <message>
             <source>Added</source>
-            <translation type="unfinished" />
+            <translation>مضافة</translation>
         </message>
         <message>
             <source>Needs a download</source>
-            <translation type="unfinished" />
+            <translation>تحتاج إلى تنزيل</translation>
         </message>
         <message>
             <source>Remove</source>
-            <translation type="unfinished">إزالة</translation>
+            <translation>إزالة</translation>
         </message>
         <message>
             <source>Add</source>
-            <translation type="unfinished">إضافة</translation>
+            <translation>إضافة</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished">إزالة %1</translation>
+            <translation>إزالة %1</translation>
         </message>
         <message>
             <source>Add %1</source>
-            <translation type="unfinished" />
+            <translation>إضافة %1</translation>
         </message>
     </context>
     <context>
@@ -20359,98 +20944,98 @@
         </message>
         <message>
             <source>Updates are paused</source>
-            <translation type="unfinished" />
+            <translation>التحديثات متوقفة مؤقتًا</translation>
         </message>
         <message>
             <source>Updates will resume on %1.</source>
-            <translation type="unfinished" />
+            <translation>ستُستأنف التحديثات في %1.</translation>
         </message>
         <message>
             <source>Resume updates</source>
-            <translation type="unfinished" />
+            <translation>استئناف التحديثات</translation>
         </message>
         <message>
             <source>Pause updates</source>
-            <translation type="unfinished" />
+            <translation>إيقاف التحديثات مؤقتًا</translation>
         </message>
         <message>
             <source>Paused until %1</source>
-            <translation type="unfinished" />
+            <translation>متوقفة مؤقتًا حتى %1</translation>
         </message>
         <message>
             <source>Stop checking for and installing updates for a while</source>
-            <translation type="unfinished" />
+            <translation>التوقف عن البحث عن التحديثات وتثبيتها لفترة</translation>
         </message>
         <message>
             <source>Pause for 1 week</source>
-            <translation type="unfinished" />
+            <translation>إيقاف مؤقت لمدة أسبوع</translation>
         </message>
         <message numerus="yes">
             <source>Pause for %n weeks</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>إيقاف مؤقت لمدة %n أسبوع</numerusform>
+                <numerusform>إيقاف مؤقت لمدة %n أسبوع</numerusform>
+                <numerusform>إيقاف مؤقت لمدة %n أسبوعين</numerusform>
+                <numerusform>إيقاف مؤقت لمدة %n أسابيع</numerusform>
+                <numerusform>إيقاف مؤقت لمدة %n أسبوعًا</numerusform>
+                <numerusform>إيقاف مؤقت لمدة %n أسبوع</numerusform>
             </translation>
         </message>
         <message>
             <source>Install updates automatically</source>
-            <translation type="unfinished" />
+            <translation>تثبيت التحديثات تلقائيًا</translation>
         </message>
         <message>
             <source>Wild OS updates download and install in the background. You only choose when to restart.</source>
-            <translation type="unfinished" />
+            <translation>تُنزَّل تحديثات Wild OS وتُثبَّت في الخلفية. أنت تختار فقط وقت إعادة التشغيل.</translation>
         </message>
         <message>
             <source>Wild OS finds updates and waits for you to install them.</source>
-            <translation type="unfinished" />
+            <translation>يعثر Wild OS على التحديثات وينتظرك لتثبيتها.</translation>
         </message>
         <message>
             <source>Active hours</source>
-            <translation type="unfinished" />
+            <translation>ساعات النشاط</translation>
         </message>
         <message>
             <source>Wild OS won't restart for updates between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>لن يعيد Wild OS التشغيل للتحديثات بين %1 و%2.</translation>
         </message>
         <message>
             <source>Set from when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>مضبوطة حسب أوقات استخدامك لهذا الكمبيوتر.</translation>
         </message>
         <message>
             <source>These change once Wild OS learns when you use this PC.</source>
-            <translation type="unfinished" />
+            <translation>تتغير هذه بعد أن يتعلم Wild OS متى تستخدم هذا الكمبيوتر.</translation>
         </message>
         <message>
             <source>Adjust active hours</source>
-            <translation type="unfinished" />
+            <translation>ضبط ساعات النشاط</translation>
         </message>
         <message>
             <source>Automatically</source>
-            <translation type="unfinished">تلقائيًا</translation>
+            <translation>تلقائيًا</translation>
         </message>
         <message>
             <source>Manually</source>
-            <translation type="unfinished" />
+            <translation>يدويًا</translation>
         </message>
         <message>
             <source>Start and end time</source>
-            <translation type="unfinished" />
+            <translation>وقت البدء والانتهاء</translation>
         </message>
         <message>
             <source>Start time</source>
-            <translation type="unfinished" />
+            <translation>وقت البدء</translation>
         </message>
         <message>
             <source>to</source>
-            <translation type="unfinished" />
+            <translation>إلى</translation>
         </message>
         <message>
             <source>End time</source>
-            <translation type="unfinished" />
+            <translation>وقت الانتهاء</translation>
         </message>
     </context>
     <context>
@@ -20605,7 +21190,7 @@
         </message>
         <message>
             <source>Something already installed on this PC is in the way of the updates. The technical details below name it.</source>
-            <translation type="unfinished" />
+            <translation>شيء مثبّت بالفعل على هذا الكمبيوتر يعترض التحديثات. التفاصيل التقنية أدناه تذكر اسمه.</translation>
         </message>
     </context>
     <context>
@@ -20915,7 +21500,7 @@
         <name>WindowsGames</name>
         <message>
             <source>Windows drive</source>
-            <translation type="unfinished" />
+            <translation>محرك Windows</translation>
         </message>
         <message>
             <source>Drive</source>
@@ -20923,7 +21508,7 @@
         </message>
         <message>
             <source>%1 (%2 GB)</source>
-            <translation type="unfinished" />
+            <translation>%1 (%2 GB)</translation>
         </message>
         <message>
             <source>The setting could not be changed.</source>
@@ -20931,23 +21516,23 @@
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>ثبّت Steam من Store وافتحه مرة واحدة أولًا.</translation>
         </message>
         <message>
             <source>The download did not match what Wild OS expects, so it was not used. Try again later.</source>
-            <translation type="unfinished" />
+            <translation>التنزيل لم يطابق ما يتوقعه Wild OS، لذا لم يُستخدم. حاول مرة أخرى لاحقًا.</translation>
         </message>
         <message>
             <source>Wild OS Proton could not be downloaded. Check you're online and try again.</source>
-            <translation type="unfinished" />
+            <translation>تعذر تنزيل Wild OS Proton. تحقق من اتصالك بالإنترنت وحاول مرة أخرى.</translation>
         </message>
         <message>
             <source>Windows left this drive hibernated, because Fast Startup is on. In Windows, open Control Panel, Power Options, "Choose what the power buttons do", untick "Turn on fast startup" and shut down. Then try again.</source>
-            <translation type="unfinished" />
+            <translation>ترك Windows هذا المحرك في وضع الإسبات، لأن بدء التشغيل السريع قيد التشغيل. في Windows، افتح لوحة التحكم، ثم خيارات الطاقة، ثم «اختيار ما تفعله أزرار الطاقة»، وألغِ تحديد «تشغيل بدء التشغيل السريع» وأوقف التشغيل. ثم حاول مرة أخرى.</translation>
         </message>
         <message>
             <source>Windows did not shut down cleanly last time. Start Windows, shut it down normally, then try again.</source>
-            <translation type="unfinished" />
+            <translation>لم يُوقف Windows تشغيله بشكل سليم في المرة الأخيرة. شغّل Windows، وأوقف تشغيله بشكل طبيعي، ثم حاول مرة أخرى.</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
@@ -20955,42 +21540,42 @@
         </message>
         <message>
             <source>The drive could not be set up.</source>
-            <translation type="unfinished" />
+            <translation>تعذر إعداد المحرك.</translation>
         </message>
         <message>
             <source>The drive could not be changed.</source>
-            <translation type="unfinished" />
+            <translation>تعذر تغيير المحرك.</translation>
         </message>
     </context>
     <context>
         <name>WindowsGamesSection</name>
         <message>
             <source>Windows games</source>
-            <translation type="unfinished" />
+            <translation>ألعاب Windows</translation>
         </message>
         <message>
             <source>Wild OS Proton</source>
-            <translation type="unfinished" />
+            <translation>Wild OS Proton</translation>
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
-            <translation type="unfinished" />
+            <translation>ثبّت Steam من Store وافتحه مرة واحدة أولًا.</translation>
         </message>
         <message>
             <source>Setting it up…</source>
-            <translation type="unfinished" />
+            <translation>جارٍ الإعداد…</translation>
         </message>
         <message>
             <source>Downloading… %1%</source>
-            <translation type="unfinished" />
+            <translation>جارٍ التنزيل… %1%</translation>
         </message>
         <message>
             <source>Installed. Mods load, games start with a current Microsoft C++ runtime, and HDR works on an HDR screen, with nothing to type in Steam.</source>
-            <translation type="unfinished" />
+            <translation>مثبّت. تُحمَّل التعديلات، وتبدأ الألعاب مع بيئة تشغيل Microsoft C++ حديثة، ويعمل HDR على شاشة HDR، دون كتابة أي شيء في Steam.</translation>
         </message>
         <message>
             <source>Runs Windows games the way they run on Windows: mods load, HDR works on an HDR screen, and known problems are fixed for you. A %1 MB download.</source>
-            <translation type="unfinished" />
+            <translation>يشغّل ألعاب Windows كما تعمل على Windows: تُحمَّل التعديلات، ويعمل HDR على شاشة HDR، وتُصلح المشكلات المعروفة نيابة عنك. تنزيل بحجم %1 MB.</translation>
         </message>
         <message>
             <source>Installed</source>
@@ -20998,19 +21583,19 @@
         </message>
         <message>
             <source>Install</source>
-            <translation type="unfinished" />
+            <translation>تثبيت</translation>
         </message>
         <message>
             <source>Use it for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>استخدامه لكل ألعاب Windows</translation>
         </message>
         <message>
             <source>Steam picks this up once you close it.</source>
-            <translation type="unfinished" />
+            <translation>سيعتمده Steam بعد أن تغلقه.</translation>
         </message>
         <message>
             <source>Steam runs every Windows game with Wild OS Proton unless you choose another in a game's Properties.</source>
-            <translation type="unfinished" />
+            <translation>يشغّل Steam كل ألعاب Windows باستخدام Wild OS Proton ما لم تختر غيره في خصائص اللعبة.</translation>
         </message>
         <message>
             <source>On</source>
@@ -21022,50 +21607,50 @@
         </message>
         <message>
             <source>Use Wild OS Proton for every Windows game</source>
-            <translation type="unfinished" />
+            <translation>استخدام Wild OS Proton لكل ألعاب Windows</translation>
         </message>
         <message>
             <source>HDR in games</source>
-            <translation type="unfinished" />
+            <translation>HDR في الألعاب</translation>
         </message>
         <message>
             <source>While HDR is on in Display, games that support it can use it. Turn HDR on in the game's own settings too.</source>
-            <translation type="unfinished" />
+            <translation>أثناء تشغيل HDR في العرض، يمكن للألعاب التي تدعمه استخدامه. شغّل HDR في إعدادات اللعبة نفسها أيضًا.</translation>
         </message>
         <message>
             <source>Games installed in Windows</source>
-            <translation type="unfinished" />
+            <translation>الألعاب المثبّتة في Windows</translation>
         </message>
         <message>
             <source>Steam plays the games on these drives without copying them, with their Windows settings and saves. Games you install or remove in Windows show up here the next time you sign in.</source>
-            <translation type="unfinished" />
+            <translation>يشغّل Steam الألعاب على هذه المحركات دون نسخها، مع إعداداتها وحفظها في Windows. تظهر هنا الألعاب التي تثبّتها أو تزيلها في Windows عند تسجيل الدخول التالي.</translation>
         </message>
         <message>
             <source>Not used for games.</source>
-            <translation type="unfinished" />
+            <translation>غير مستخدم للألعاب.</translation>
         </message>
         <message>
             <source>No Steam games installed on it.</source>
-            <translation type="unfinished" />
+            <translation>لا توجد ألعاب Steam مثبّتة عليه.</translation>
         </message>
         <message numerus="yes">
             <source>%n game(s) in Steam</source>
-            <translation type="unfinished">
-                <numerusform />
-                <numerusform />
-                <numerusform />
-                <numerusform />
-                <numerusform />
-                <numerusform />
+            <translation>
+                <numerusform>%n لعبة في Steam</numerusform>
+                <numerusform>%n لعبة في Steam</numerusform>
+                <numerusform>%n لعبتان في Steam</numerusform>
+                <numerusform>%n ألعاب في Steam</numerusform>
+                <numerusform>%n لعبة في Steam</numerusform>
+                <numerusform>%n لعبة في Steam</numerusform>
             </translation>
         </message>
         <message>
             <source>Stop using</source>
-            <translation type="unfinished" />
+            <translation>إيقاف الاستخدام</translation>
         </message>
         <message>
             <source>Use for games</source>
-            <translation type="unfinished" />
+            <translation>الاستخدام للألعاب</translation>
         </message>
     </context>
     <context>
@@ -21767,51 +22352,51 @@
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>رسومات Intel المدمجة</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>بطاقة الرسومات</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>الرسومات لـ Windows</translation>
         </message>
         <message>
             <source>Off. Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>متوقفة. يرسم Windows باستخدام المعالج.</translation>
         </message>
         <message>
             <source>Windows gets it after this PC restarts.</source>
-            <translation type="unfinished" />
+            <translation>يحصل عليها Windows بعد إعادة تشغيل هذا الكمبيوتر.</translation>
         </message>
         <message>
             <source>Windows has a share of the built-in graphics.</source>
-            <translation type="unfinished" />
+            <translation>لدى Windows حصة من الرسومات المدمجة.</translation>
         </message>
         <message>
             <source>Windows has the %1. Wild OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>لدى Windows %1. لا يمكن لـ Wild OS استخدامها في الأثناء، ويوقف Windows تشغيله بدلًا من الحفظ على القرص.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>يحصل Windows على حصة من الرسومات المدمجة عند بدء تشغيله التالي، بعد ألا يبقى أي تطبيق Windows مفتوحًا.</translation>
         </message>
         <message>
             <source>Windows gets the %1 when it next starts, once no Windows app is open.</source>
-            <translation type="unfinished" />
+            <translation>يحصل Windows على %1 عند بدء تشغيله التالي، بعد ألا يبقى أي تطبيق Windows مفتوحًا.</translation>
         </message>
         <message>
             <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>لا يُشارك أي شيء تلقائيًا على هذا الكمبيوتر. اختر جهاز رسومات لا يستخدمه Wild OS لمنحه لـ Windows.</translation>
         </message>
         <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
-            <translation type="unfinished" />
+            <translation>لا توجد في هذا الكمبيوتر رسومات يمكن لـ Windows مشاركتها، لذا يرسم Windows باستخدام المعالج.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>منح Windows %1</translation>
         </message>
     </context>
     <context>

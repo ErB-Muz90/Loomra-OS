@@ -912,6 +912,21 @@
         </message>
     </context>
     <context>
+        <name>RewindCli</name>
+        <message>
+            <source>There is already something called %1 there.</source>
+            <translation>那里已有名为 %1 的项目。</translation>
+        </message>
+        <message>
+            <source>Couldn't write to %1.</source>
+            <translation>无法写入 %1。</translation>
+        </message>
+        <message>
+            <source>%1 isn't in that backup.</source>
+            <translation>该备份中没有 %1。</translation>
+        </message>
+    </context>
+    <context>
         <name>Runner</name>
         <message>
             <source>The backup drive isn't plugged in.</source>
@@ -1239,6 +1254,14 @@
         <message>
             <source>Settings</source>
             <translation>设置</translation>
+        </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>关闭导航</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>打开导航</translation>
         </message>
     </context>
     <context>

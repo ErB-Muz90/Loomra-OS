@@ -98,6 +98,10 @@
             <source>Details</source>
             <translation>詳細資料</translation>
         </message>
+        <message>
+            <source>Rewind</source>
+            <translation>回溯</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -171,6 +175,13 @@
         <message>
             <source>Created</source>
             <translation>建立日期</translation>
+        </message>
+    </context>
+    <context>
+        <name>DetailsView</name>
+        <message>
+            <source>Select all</source>
+            <translation>全選</translation>
         </message>
     </context>
     <context>
@@ -278,6 +289,18 @@
             <source>Type the address as \\computer\folder, such as \\nas\Media</source>
             <translation>請以 \\computer\folder 格式輸入位址，例如 \\nas\Media</translation>
         </message>
+        <message>
+            <source>Disc image</source>
+            <translation>光碟映像</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. Check that you can read it, then try again.</source>
+            <translation>無法開啟此光碟映像。請確認您有權讀取它，然後再試一次。</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
+            <translation>無法開啟此光碟映像。它可能已損毀，或不是 Wild OS 能讀取的光碟映像類型。</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -307,11 +330,11 @@
         </message>
         <message>
             <source>Select Continue to open it as an administrator. You will be asked for your password.</source>
-            <translation type="unfinished" />
+            <translation>選取「繼續」即可以系統管理員身分開啟。系統會要求您輸入密碼。</translation>
         </message>
         <message>
             <source>Continue</source>
-            <translation type="unfinished">繼續</translation>
+            <translation>繼續</translation>
         </message>
     </context>
     <context>
@@ -371,34 +394,6 @@
         <message>
             <source>Network sharing did not change. Your account may need to be allowed to share folders (the sambashare group).</source>
             <translation>網路共用沒有變更。您的帳戶可能需要獲得共用資料夾的許可（sambashare 群組）。</translation>
-        </message>
-        <message>
-            <source>%1, changed %2</source>
-            <translation>%1，變更於 %2</translation>
-        </message>
-        <message>
-            <source>Restore this version?</source>
-            <translation>要還原此版本嗎？</translation>
-        </message>
-        <message>
-            <source>%1 will be replaced with the earlier copy. You cannot undo this.</source>
-            <translation>%1 將被較早的副本取代。此動作無法復原。</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>還原</translation>
-        </message>
-        <message>
-            <source>restore this</source>
-            <translation>還原此項目</translation>
-        </message>
-        <message>
-            <source>Copy made: %1</source>
-            <translation>已建立副本：%1</translation>
-        </message>
-        <message>
-            <source>copy this</source>
-            <translation>複製此項目</translation>
         </message>
         <message>
             <source>A name cannot contain /. Try a different name.</source>
@@ -756,6 +751,42 @@
             <source>Open in safe box</source>
             <translation>在安全沙箱中開啟</translation>
         </message>
+        <message>
+            <source>PC nearby…</source>
+            <translation>附近的電腦…</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the device is connected with Send files on.</source>
+            <translation>檔案未傳送。請確認裝置已連線，且已開啟「傳送檔案」。</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Only files on this PC can be sent.</source>
+            <translation>部分檔案未傳送。只能傳送這部電腦上的檔案。</translation>
+        </message>
+        <message>
+            <source>Redo move</source>
+            <translation>重做移動</translation>
+        </message>
+        <message>
+            <source>Redo copy</source>
+            <translation>重做複製</translation>
+        </message>
+        <message>
+            <source>Redo rename</source>
+            <translation>重做重新命名</translation>
+        </message>
+        <message>
+            <source>Redo delete</source>
+            <translation>重做刪除</translation>
+        </message>
+        <message>
+            <source>Redo new folder</source>
+            <translation>重做新增資料夾</translation>
+        </message>
+        <message>
+            <source>Redo</source>
+            <translation>重做</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1079,6 +1110,130 @@
             <source>Disconnect</source>
             <translation>中斷連線</translation>
         </message>
+        <message>
+            <source>Saved versions of %1</source>
+            <translation>%1 的已儲存版本</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>現在</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>以複本放回</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>放回</translation>
+        </message>
+        <message>
+            <source>Looking on the backup drive…</source>
+            <translation>正在備份磁碟機上尋找…</translation>
+        </message>
+        <message>
+            <source>No earlier versions yet.</source>
+            <translation>尚無較早的版本。</translation>
+        </message>
+        <message>
+            <source>Item check boxes</source>
+            <translation>項目核取方塊</translation>
+        </message>
+        <message>
+            <source>Group by</source>
+            <translation>分組依據</translation>
+        </message>
+        <message>
+            <source>(None)</source>
+            <translation>(無)</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>名稱</translation>
+        </message>
+        <message>
+            <source>Date modified</source>
+            <translation>修改日期</translation>
+        </message>
+        <message>
+            <source>Type</source>
+            <translation>類型</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>大小</translation>
+        </message>
+        <message>
+            <source>Apply to all folders</source>
+            <translation>套用到所有資料夾</translation>
+        </message>
+        <message>
+            <source>Reset all folders</source>
+            <translation>重設所有資料夾</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>隱私權</translation>
+        </message>
+        <message>
+            <source>Show recently used files</source>
+            <translation>顯示最近使用的檔案</translation>
+        </message>
+        <message>
+            <source>Show frequently used folders</source>
+            <translation>顯示常用資料夾</translation>
+        </message>
+        <message>
+            <source>Clear Files history</source>
+            <translation>清除檔案歷程記錄</translation>
+        </message>
+        <message>
+            <source>Mount</source>
+            <translation>掛接</translation>
+        </message>
+        <message>
+            <source>Remove from Favourites</source>
+            <translation>從我的最愛中移除</translation>
+        </message>
+        <message>
+            <source>Add to Favourites</source>
+            <translation>新增到我的最愛</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>回溯</translation>
+        </message>
+        <message>
+            <source>Open file location</source>
+            <translation>開啟檔案位置</translation>
+        </message>
+        <message>
+            <source>Remove from list</source>
+            <translation>從清單中移除</translation>
+        </message>
+        <message>
+            <source>Unpin from Quick access</source>
+            <translation>從快速存取取消釘選</translation>
+        </message>
+        <message>
+            <source>Pin to Quick access</source>
+            <translation>釘選到快速存取</translation>
+        </message>
+        <message>
+            <source>Remove from Quick access</source>
+            <translation>從快速存取中移除</translation>
+        </message>
+        <message>
+            <source>Clear Files history?</source>
+            <translation>要清除檔案歷程記錄嗎？</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
+            <translation>首頁會忘記您最近開啟的檔案和最常開啟的資料夾。「開始」的建議檔案也會一併清除。您的檔案和我的最愛會維持原樣。</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>清除</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>
@@ -1220,15 +1375,115 @@
         </message>
         <message>
             <source>Administrator</source>
-            <translation type="unfinished" />
+            <translation>系統管理員</translation>
         </message>
         <message>
             <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation type="unfinished" />
+            <translation>您以系統管理員身分開啟了此資料夾。您在這裡所做的任何變更都會改變 Wild OS 本身，請小心。</translation>
         </message>
         <message>
             <source>Network drive</source>
             <translation>網路磁碟機</translation>
+        </message>
+        <message>
+            <source>Date created</source>
+            <translation>建立日期</translation>
+        </message>
+        <message>
+            <source>Dimensions</source>
+            <translation>尺寸</translation>
+        </message>
+        <message>
+            <source>Length</source>
+            <translation>長度</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>作者</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>今天</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>昨天</translation>
+        </message>
+        <message>
+            <source>Earlier this week</source>
+            <translation>本週稍早</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>上週</translation>
+        </message>
+        <message>
+            <source>Earlier this month</source>
+            <translation>本月稍早</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>上個月</translation>
+        </message>
+        <message>
+            <source>Earlier this year</source>
+            <translation>今年稍早</translation>
+        </message>
+        <message>
+            <source>A long time ago</source>
+            <translation>很久以前</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>空的</translation>
+        </message>
+        <message>
+            <source>Tiny (under 16 KB)</source>
+            <translation>極小 (小於 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>小 (16 KB 到 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>中 (1 到 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>大 (128 MB 到 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>非常大 (1 到 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>超大 (超過 4 GB)</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>其他</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>日期</translation>
+        </message>
+        <message>
+            <source>File location</source>
+            <translation>檔案位置</translation>
+        </message>
+        <message>
+            <source>Folders</source>
+            <translation>資料夾</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>我的最愛</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>最近</translation>
         </message>
     </context>
     <context>
@@ -1471,10 +1726,28 @@
         </message>
     </context>
     <context>
+        <name>GroupHeader</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1，%2</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+    </context>
+    <context>
         <name>ImageProviders</name>
         <message>
             <source>No preview</source>
             <translation>沒有預覽</translation>
+        </message>
+    </context>
+    <context>
+        <name>ItemCheck</name>
+        <message>
+            <source>Select %1</source>
+            <translation>選取 %1</translation>
         </message>
     </context>
     <context>
@@ -1535,6 +1808,21 @@
         </message>
     </context>
     <context>
+        <name>LinkedDevices</name>
+        <message>
+            <source>Phone</source>
+            <translation>手機</translation>
+        </message>
+        <message>
+            <source>PC</source>
+            <translation>電腦</translation>
+        </message>
+        <message>
+            <source>%1 (not connected)</source>
+            <translation>%1 (未連線)</translation>
+        </message>
+    </context>
+    <context>
         <name>MapDriveDialog</name>
         <message>
             <source>Map network drive</source>
@@ -1590,6 +1878,29 @@
         <message>
             <source>Search</source>
             <translation>搜尋</translation>
+        </message>
+    </context>
+    <context>
+        <name>NearbyDialog</name>
+        <message>
+            <source>Send to a PC nearby</source>
+            <translation>傳送到附近的電腦</translation>
+        </message>
+        <message>
+            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>此網路上未與這部電腦連結的 Wild OS 電腦。對方電腦會在任何內容傳入前先詢問。</translation>
+        </message>
+        <message>
+            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
+            <translation>正在尋找附近的電腦。對方需要安裝 Wild OS，且雙方都將此網路標示為「家用」。</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>傳送</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>取消</translation>
         </message>
     </context>
     <context>
@@ -1655,7 +1966,7 @@
         </message>
         <message>
             <source>Phone</source>
-            <translation type="unfinished" />
+            <translation>手機</translation>
         </message>
     </context>
     <context>
@@ -1717,10 +2028,6 @@
         <message>
             <source>Details</source>
             <translation>詳細資料</translation>
-        </message>
-        <message>
-            <source>Previous versions</source>
-            <translation>舊版本</translation>
         </message>
         <message>
             <source>Name</source>
@@ -1867,40 +2174,27 @@
             <translation>此檔案不含其他詳細資料，例如作者或相機。</translation>
         </message>
         <message>
-            <source>Earlier copies kept by the drive's snapshots, newest first.</source>
-            <translation>磁碟機快照所保留的較早副本，最新的在最前面。</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>開啟</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>還原</translation>
-        </message>
-        <message>
-            <source>No previous versions</source>
-            <translation>沒有舊版本</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this folder. Make a copy now to keep one by hand.</source>
-            <translation>此磁碟機不保留快照，因此這個資料夾沒有較早的副本。立即建立副本即可手動保留一份。</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this file. Make a copy now to keep one by hand.</source>
-            <translation>此磁碟機不保留快照，因此這個檔案沒有較早的副本。立即建立副本即可手動保留一份。</translation>
-        </message>
-        <message>
-            <source>Make a copy now</source>
-            <translation>立即建立副本</translation>
-        </message>
-        <message>
             <source>Cancel</source>
             <translation>取消</translation>
         </message>
         <message>
             <source>OK</source>
             <translation>確定</translation>
+        </message>
+    </context>
+    <context>
+        <name>QuickAccess</name>
+        <message>
+            <source>Quick access</source>
+            <translation>快速存取</translation>
+        </message>
+        <message>
+            <source>Files you open will show here, and files you add to Favourites from their menu.</source>
+            <translation>您開啟的檔案，以及從檔案選單新增到我的最愛的檔案，都會顯示在這裡。</translation>
+        </message>
+        <message>
+            <source>Files you add to Favourites from their menu will show here.</source>
+            <translation>從檔案選單新增到我的最愛的檔案會顯示在這裡。</translation>
         </message>
     </context>
     <context>
@@ -1990,6 +2284,197 @@
         <message>
             <source>New name</source>
             <translation>新名稱</translation>
+        </message>
+    </context>
+    <context>
+        <name>Rewind</name>
+        <message>
+            <source>Plug in your backup drive to go back this far.</source>
+            <translation>請插入您的備份磁碟機，才能回到這麼久以前。</translation>
+        </message>
+        <message>
+            <source>Open Backup and type its password to go back this far.</source>
+            <translation>請開啟「備份」並輸入其密碼，才能回到這麼久以前。</translation>
+        </message>
+        <message>
+            <source>The backup drive is busy. Try again in a few minutes.</source>
+            <translation>備份磁碟機忙碌中。請在幾分鐘後再試一次。</translation>
+        </message>
+        <message>
+            <source>The backup drive couldn't be read.</source>
+            <translation>無法讀取備份磁碟機。</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>現在</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minute(s) ago</source>
+            <translation>
+                <numerusform>%n 分鐘前</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n hour(s) ago</source>
+            <translation>
+                <numerusform>%n 小時前</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>昨天</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n day(s) ago</source>
+            <translation>
+                <numerusform>%n 天前</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n week(s) ago</source>
+            <translation>
+                <numerusform>%n 週前</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n month(s) ago</source>
+            <translation>
+                <numerusform>%n 個月前</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n year(s) ago</source>
+            <translation>
+                <numerusform>%n 年前</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Your backup drive keeps one each day.</source>
+            <translation>您的備份磁碟機每天保留一個版本。</translation>
+        </message>
+        <message>
+            <source>Rewind saves one every 15 minutes that a file has changed.</source>
+            <translation>檔案有變更時，回溯每 15 分鐘儲存一個版本。</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each day that a file has changed.</source>
+            <translation>檔案有變更時，回溯每天儲存一個版本。</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each hour that a file has changed.</source>
+            <translation>檔案有變更時，回溯每小時儲存一個版本。</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Backup isn't installed.</source>
+            <translation>尚未安裝備份。</translation>
+        </message>
+        <message>
+            <source>That version couldn't be opened.</source>
+            <translation>無法開啟該版本。</translation>
+        </message>
+        <message>
+            <source>The copy couldn't be made.</source>
+            <translation>無法建立複本。</translation>
+        </message>
+        <message>
+            <source>Copy made: %1</source>
+            <translation>已建立複本：%1</translation>
+        </message>
+        <message>
+            <source>Today's version couldn't be kept, so nothing was put back.</source>
+            <translation>無法保留今天的版本，因此沒有放回任何內容。</translation>
+        </message>
+        <message>
+            <source>That version couldn't be put back.</source>
+            <translation>無法放回該版本。</translation>
+        </message>
+        <message>
+            <source>%1 is back to how it was %2.</source>
+            <translation>%1 已恢復成 %2 的樣子。</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindBar</name>
+        <message>
+            <source>This is the folder as it is now. Nothing here can be changed while Rewind is open.</source>
+            <translation>這是資料夾目前的樣子。回溯開啟時，這裡的任何內容都無法變更。</translation>
+        </message>
+        <message>
+            <source>This is how the folder was. Nothing here can be changed.</source>
+            <translation>這是資料夾當時的樣子。這裡的任何內容都無法變更。</translation>
+        </message>
+        <message>
+            <source>Back to now</source>
+            <translation>回到現在</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindDock</name>
+        <message>
+            <source>Drag the timeline back to see earlier versions.</source>
+            <translation>將時間軸往回拖曳，即可查看較早的版本。</translation>
+        </message>
+        <message>
+            <source>Pick a file to put it back.</source>
+            <translation>挑選要放回的檔案。</translation>
+        </message>
+        <message>
+            <source>%1 comes back to this folder.</source>
+            <translation>%1 會回到此資料夾。</translation>
+        </message>
+        <message>
+            <source>%1 is the same now as it was then.</source>
+            <translation>%1 現在和當時相同。</translation>
+        </message>
+        <message>
+            <source>%1 can come back as a copy from %2.</source>
+            <translation>%1 可以從 %2 以複本形式放回。</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version is kept in Rewind.</source>
+            <translation>%1 會恢復成 %2 的樣子。今天的版本會保留在回溯中。</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version goes to the Recycle Bin.</source>
+            <translation>%1 會恢復成 %2 的樣子。今天的版本會移到資源回收筒。</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>時間軸</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>以複本放回</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>放回</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindFolder</name>
+        <message>
+            <source>This folder wasn't in that backup.</source>
+            <translation>此資料夾不在該備份中。</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindView</name>
+        <message>
+            <source>Deleted since</source>
+            <translation>此後已刪除</translation>
+        </message>
+        <message>
+            <source>Different from now</source>
+            <translation>與現在不同</translation>
+        </message>
+        <message>
+            <source>This folder was empty then.</source>
+            <translation>此資料夾當時是空的。</translation>
         </message>
     </context>
     <context>

@@ -98,6 +98,10 @@
             <source>Details</source>
             <translation>Tiedot</translation>
         </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Takaisinkelaus</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -171,6 +175,13 @@
         <message>
             <source>Created</source>
             <translation>Luotu</translation>
+        </message>
+    </context>
+    <context>
+        <name>DetailsView</name>
+        <message>
+            <source>Select all</source>
+            <translation>Valitse kaikki</translation>
         </message>
     </context>
     <context>
@@ -278,6 +289,18 @@
             <source>Type the address as \\computer\folder, such as \\nas\Media</source>
             <translation>Kirjoita osoite muodossa \\computer\folder, esimerkiksi \\nas\Media</translation>
         </message>
+        <message>
+            <source>Disc image</source>
+            <translation>Levykuva</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. Check that you can read it, then try again.</source>
+            <translation>Levykuvaa ei voitu avata. Tarkista, että sinulla on lukuoikeus siihen, ja yritä uudelleen.</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
+            <translation>Levykuvaa ei voitu avata. Se voi olla vioittunut tai levykuvatyyppiä, jota Wild OS ei osaa lukea.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -307,11 +330,11 @@
         </message>
         <message>
             <source>Select Continue to open it as an administrator. You will be asked for your password.</source>
-            <translation type="unfinished" />
+            <translation>Avaa se järjestelmänvalvojana valitsemalla Jatka. Sinulta kysytään salasanaasi.</translation>
         </message>
         <message>
             <source>Continue</source>
-            <translation type="unfinished">Jatka</translation>
+            <translation>Jatka</translation>
         </message>
     </context>
     <context>
@@ -371,34 +394,6 @@
         <message>
             <source>Network sharing did not change. Your account may need to be allowed to share folders (the sambashare group).</source>
             <translation>Verkkojako ei muuttunut. Tilisi pitää ehkä sallia kansioiden jakamiseen (sambashare-ryhmä).</translation>
-        </message>
-        <message>
-            <source>%1, changed %2</source>
-            <translation>%1, muokattu %2</translation>
-        </message>
-        <message>
-            <source>Restore this version?</source>
-            <translation>Palautetaanko tämä versio?</translation>
-        </message>
-        <message>
-            <source>%1 will be replaced with the earlier copy. You cannot undo this.</source>
-            <translation>%1 korvataan aiemmalla kopiolla. Tätä ei voi kumota.</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>Palauta</translation>
-        </message>
-        <message>
-            <source>restore this</source>
-            <translation>palauttaa tämän</translation>
-        </message>
-        <message>
-            <source>Copy made: %1</source>
-            <translation>Kopio luotu: %1</translation>
-        </message>
-        <message>
-            <source>copy this</source>
-            <translation>kopioida tämän</translation>
         </message>
         <message>
             <source>A name cannot contain /. Try a different name.</source>
@@ -756,6 +751,42 @@
             <source>Open in safe box</source>
             <translation>Avaa turvalaatikossa</translation>
         </message>
+        <message>
+            <source>PC nearby…</source>
+            <translation>Lähellä oleva tietokone…</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the device is connected with Send files on.</source>
+            <translation>Tiedostoja ei lähetetty. Tarkista, että laite on yhdistetty ja Lähetä tiedostoja on käytössä.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Only files on this PC can be sent.</source>
+            <translation>Osaa tiedostoista ei lähetetty. Vain tämän tietokoneen tiedostoja voi lähettää.</translation>
+        </message>
+        <message>
+            <source>Redo move</source>
+            <translation>Tee siirto uudelleen</translation>
+        </message>
+        <message>
+            <source>Redo copy</source>
+            <translation>Tee kopiointi uudelleen</translation>
+        </message>
+        <message>
+            <source>Redo rename</source>
+            <translation>Tee uudelleennimeäminen uudelleen</translation>
+        </message>
+        <message>
+            <source>Redo delete</source>
+            <translation>Tee poisto uudelleen</translation>
+        </message>
+        <message>
+            <source>Redo new folder</source>
+            <translation>Tee uusi kansio uudelleen</translation>
+        </message>
+        <message>
+            <source>Redo</source>
+            <translation>Tee uudelleen</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1079,6 +1110,130 @@
             <source>Disconnect</source>
             <translation>Katkaise yhteys</translation>
         </message>
+        <message>
+            <source>Saved versions of %1</source>
+            <translation>Kohteen %1 tallennetut versiot</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Nyt</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>Palauta kopiona</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>Palauta</translation>
+        </message>
+        <message>
+            <source>Looking on the backup drive…</source>
+            <translation>Etsitään varmuuskopioasemalta…</translation>
+        </message>
+        <message>
+            <source>No earlier versions yet.</source>
+            <translation>Aiempia versioita ei vielä ole.</translation>
+        </message>
+        <message>
+            <source>Item check boxes</source>
+            <translation>Kohteiden valintaruudut</translation>
+        </message>
+        <message>
+            <source>Group by</source>
+            <translation>Ryhmittelyperuste</translation>
+        </message>
+        <message>
+            <source>(None)</source>
+            <translation>(Ei mitään)</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Nimi</translation>
+        </message>
+        <message>
+            <source>Date modified</source>
+            <translation>Muokkauspäivä</translation>
+        </message>
+        <message>
+            <source>Type</source>
+            <translation>Tyyppi</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>Koko</translation>
+        </message>
+        <message>
+            <source>Apply to all folders</source>
+            <translation>Käytä kaikkiin kansioihin</translation>
+        </message>
+        <message>
+            <source>Reset all folders</source>
+            <translation>Palauta kaikki kansiot</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>Tietosuoja</translation>
+        </message>
+        <message>
+            <source>Show recently used files</source>
+            <translation>Näytä äskettäin käytetyt tiedostot</translation>
+        </message>
+        <message>
+            <source>Show frequently used folders</source>
+            <translation>Näytä usein käytetyt kansiot</translation>
+        </message>
+        <message>
+            <source>Clear Files history</source>
+            <translation>Tyhjennä Tiedostojen historia</translation>
+        </message>
+        <message>
+            <source>Mount</source>
+            <translation>Liitä</translation>
+        </message>
+        <message>
+            <source>Remove from Favourites</source>
+            <translation>Poista suosikeista</translation>
+        </message>
+        <message>
+            <source>Add to Favourites</source>
+            <translation>Lisää suosikkeihin</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Takaisinkelaus</translation>
+        </message>
+        <message>
+            <source>Open file location</source>
+            <translation>Avaa tiedoston sijainti</translation>
+        </message>
+        <message>
+            <source>Remove from list</source>
+            <translation>Poista luettelosta</translation>
+        </message>
+        <message>
+            <source>Unpin from Quick access</source>
+            <translation>Irrota pikakäytöstä</translation>
+        </message>
+        <message>
+            <source>Pin to Quick access</source>
+            <translation>Kiinnitä pikakäyttöön</translation>
+        </message>
+        <message>
+            <source>Remove from Quick access</source>
+            <translation>Poista pikakäytöstä</translation>
+        </message>
+        <message>
+            <source>Clear Files history?</source>
+            <translation>Tyhjennetäänkö Tiedostojen historia?</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
+            <translation>Koti unohtaa äskettäin avaamasi tiedostot ja useimmin avaamasi kansiot. Myös Käynnistä-valikon suositellut tiedostot tyhjennetään. Tiedostosi ja suosikkisi pysyvät ennallaan.</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Tyhjennä</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>
@@ -1220,15 +1375,115 @@
         </message>
         <message>
             <source>Administrator</source>
-            <translation type="unfinished" />
+            <translation>Järjestelmänvalvoja</translation>
         </message>
         <message>
             <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation type="unfinished" />
+            <translation>Avasit tämän kansion järjestelmänvalvojana. Kaikki täällä tekemäsi muutokset muuttavat itse Wild OS:ää, joten ole varovainen.</translation>
         </message>
         <message>
             <source>Network drive</source>
             <translation>Verkkoasema</translation>
+        </message>
+        <message>
+            <source>Date created</source>
+            <translation>Luontipäivä</translation>
+        </message>
+        <message>
+            <source>Dimensions</source>
+            <translation>Mitat</translation>
+        </message>
+        <message>
+            <source>Length</source>
+            <translation>Kesto</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>Tekijät</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Tänään</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Eilen</translation>
+        </message>
+        <message>
+            <source>Earlier this week</source>
+            <translation>Aiemmin tällä viikolla</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>Viime viikolla</translation>
+        </message>
+        <message>
+            <source>Earlier this month</source>
+            <translation>Aiemmin tässä kuussa</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>Viime kuussa</translation>
+        </message>
+        <message>
+            <source>Earlier this year</source>
+            <translation>Aiemmin tänä vuonna</translation>
+        </message>
+        <message>
+            <source>A long time ago</source>
+            <translation>Kauan sitten</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>Tyhjä</translation>
+        </message>
+        <message>
+            <source>Tiny (under 16 KB)</source>
+            <translation>Pienen pieni (alle 16 kt)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>Pieni (16 kt:n ja 1 Mt:n välillä)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>Keskikokoinen (1-128 Mt)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>Suuri (128 Mt:n ja 1 Gt:n välillä)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>Valtava (1-4 Gt)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>Jättimäinen (yli 4 Gt)</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Muu</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Päivämäärä</translation>
+        </message>
+        <message>
+            <source>File location</source>
+            <translation>Tiedoston sijainti</translation>
+        </message>
+        <message>
+            <source>Folders</source>
+            <translation>Kansiot</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>Suosikit</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Viimeisimmät</translation>
         </message>
     </context>
     <context>
@@ -1471,10 +1726,28 @@
         </message>
     </context>
     <context>
+        <name>GroupHeader</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+    </context>
+    <context>
         <name>ImageProviders</name>
         <message>
             <source>No preview</source>
             <translation>Ei esikatselua</translation>
+        </message>
+    </context>
+    <context>
+        <name>ItemCheck</name>
+        <message>
+            <source>Select %1</source>
+            <translation>Valitse %1</translation>
         </message>
     </context>
     <context>
@@ -1538,6 +1811,21 @@
         </message>
     </context>
     <context>
+        <name>LinkedDevices</name>
+        <message>
+            <source>Phone</source>
+            <translation>Puhelin</translation>
+        </message>
+        <message>
+            <source>PC</source>
+            <translation>Tietokone</translation>
+        </message>
+        <message>
+            <source>%1 (not connected)</source>
+            <translation>%1 (ei yhdistetty)</translation>
+        </message>
+    </context>
+    <context>
         <name>MapDriveDialog</name>
         <message>
             <source>Map network drive</source>
@@ -1593,6 +1881,29 @@
         <message>
             <source>Search</source>
             <translation>Haku</translation>
+        </message>
+    </context>
+    <context>
+        <name>NearbyDialog</name>
+        <message>
+            <source>Send to a PC nearby</source>
+            <translation>Lähetä lähellä olevaan tietokoneeseen</translation>
+        </message>
+        <message>
+            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>Tämän verkon Wild OS -tietokoneet, joita ei ole linkitetty tähän. Toinen tietokone kysyy ennen kuin mitään saapuu.</translation>
+        </message>
+        <message>
+            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
+            <translation>Etsitään lähellä olevia tietokoneita. Niissä on oltava Wild OS, ja tämän verkon on oltava merkitty Yksityiseksi molemmissa.</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Lähetä</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Peruuta</translation>
         </message>
     </context>
     <context>
@@ -1658,7 +1969,7 @@
         </message>
         <message>
             <source>Phone</source>
-            <translation type="unfinished" />
+            <translation>Puhelin</translation>
         </message>
     </context>
     <context>
@@ -1720,10 +2031,6 @@
         <message>
             <source>Details</source>
             <translation>Tiedot</translation>
-        </message>
-        <message>
-            <source>Previous versions</source>
-            <translation>Aiemmat versiot</translation>
         </message>
         <message>
             <source>Name</source>
@@ -1870,40 +2177,27 @@
             <translation>Tämä tiedosto ei sisällä muita tietoja, kuten tekijää tai kameraa.</translation>
         </message>
         <message>
-            <source>Earlier copies kept by the drive's snapshots, newest first.</source>
-            <translation>Aseman tilannekuvien säilyttämät aiemmat kopiot, uusin ensin.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Avaa</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>Palauta</translation>
-        </message>
-        <message>
-            <source>No previous versions</source>
-            <translation>Ei aiempia versioita</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this folder. Make a copy now to keep one by hand.</source>
-            <translation>Tämä asema ei säilytä tilannekuvia, joten tästä kansiosta ei ole aiempia kopioita. Tee kopio nyt säilyttääksesi sellaisen käsin.</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this file. Make a copy now to keep one by hand.</source>
-            <translation>Tämä asema ei säilytä tilannekuvia, joten tästä tiedostosta ei ole aiempia kopioita. Tee kopio nyt säilyttääksesi sellaisen käsin.</translation>
-        </message>
-        <message>
-            <source>Make a copy now</source>
-            <translation>Tee kopio nyt</translation>
-        </message>
-        <message>
             <source>Cancel</source>
             <translation>Peruuta</translation>
         </message>
         <message>
             <source>OK</source>
             <translation>OK</translation>
+        </message>
+    </context>
+    <context>
+        <name>QuickAccess</name>
+        <message>
+            <source>Quick access</source>
+            <translation>Pikakäyttö</translation>
+        </message>
+        <message>
+            <source>Files you open will show here, and files you add to Favourites from their menu.</source>
+            <translation>Avaamasi tiedostot näkyvät täällä, samoin tiedostot, jotka lisäät suosikkeihin niiden valikosta.</translation>
+        </message>
+        <message>
+            <source>Files you add to Favourites from their menu will show here.</source>
+            <translation>Tiedostot, jotka lisäät suosikkeihin niiden valikosta, näkyvät täällä.</translation>
         </message>
     </context>
     <context>
@@ -1993,6 +2287,203 @@
         <message>
             <source>New name</source>
             <translation>Uusi nimi</translation>
+        </message>
+    </context>
+    <context>
+        <name>Rewind</name>
+        <message>
+            <source>Plug in your backup drive to go back this far.</source>
+            <translation>Liitä varmuuskopioasemasi palataksesi näin kauas.</translation>
+        </message>
+        <message>
+            <source>Open Backup and type its password to go back this far.</source>
+            <translation>Avaa Varmuuskopiointi ja anna sen salasana palataksesi näin kauas.</translation>
+        </message>
+        <message>
+            <source>The backup drive is busy. Try again in a few minutes.</source>
+            <translation>Varmuuskopioasema on varattu. Yritä uudelleen muutaman minuutin kuluttua.</translation>
+        </message>
+        <message>
+            <source>The backup drive couldn't be read.</source>
+            <translation>Varmuuskopioasemaa ei voitu lukea.</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Nyt</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minute(s) ago</source>
+            <translation>
+                <numerusform>%n minuutti sitten</numerusform>
+                <numerusform>%n minuuttia sitten</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n hour(s) ago</source>
+            <translation>
+                <numerusform>%n tunti sitten</numerusform>
+                <numerusform>%n tuntia sitten</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Eilen</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n day(s) ago</source>
+            <translation>
+                <numerusform>%n päivä sitten</numerusform>
+                <numerusform>%n päivää sitten</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n week(s) ago</source>
+            <translation>
+                <numerusform>%n viikko sitten</numerusform>
+                <numerusform>%n viikkoa sitten</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n month(s) ago</source>
+            <translation>
+                <numerusform>%n kuukausi sitten</numerusform>
+                <numerusform>%n kuukautta sitten</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n year(s) ago</source>
+            <translation>
+                <numerusform>%n vuosi sitten</numerusform>
+                <numerusform>%n vuotta sitten</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Your backup drive keeps one each day.</source>
+            <translation>Varmuuskopioasemasi säilyttää yhden joka päivä.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one every 15 minutes that a file has changed.</source>
+            <translation>Takaisinkelaus tallentaa yhden jokaista 15 minuuttia kohden, jona tiedosto on muuttunut.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each day that a file has changed.</source>
+            <translation>Takaisinkelaus tallentaa yhden jokaista päivää kohden, jona tiedosto on muuttunut.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each hour that a file has changed.</source>
+            <translation>Takaisinkelaus tallentaa yhden jokaista tuntia kohden, jona tiedosto on muuttunut.</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Backup isn't installed.</source>
+            <translation>Varmuuskopiointia ei ole asennettu.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be opened.</source>
+            <translation>Versiota ei voitu avata.</translation>
+        </message>
+        <message>
+            <source>The copy couldn't be made.</source>
+            <translation>Kopiota ei voitu tehdä.</translation>
+        </message>
+        <message>
+            <source>Copy made: %1</source>
+            <translation>Kopio tehty: %1</translation>
+        </message>
+        <message>
+            <source>Today's version couldn't be kept, so nothing was put back.</source>
+            <translation>Tämänpäiväistä versiota ei voitu säilyttää, joten mitään ei palautettu.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be put back.</source>
+            <translation>Versiota ei voitu palauttaa.</translation>
+        </message>
+        <message>
+            <source>%1 is back to how it was %2.</source>
+            <translation>%1 on palautettu tilaan, jossa se oli %2.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindBar</name>
+        <message>
+            <source>This is the folder as it is now. Nothing here can be changed while Rewind is open.</source>
+            <translation>Tämä on kansio sellaisena kuin se on nyt. Mitään ei voi muuttaa, kun Takaisinkelaus on auki.</translation>
+        </message>
+        <message>
+            <source>This is how the folder was. Nothing here can be changed.</source>
+            <translation>Tältä kansio näytti. Mitään ei voi muuttaa.</translation>
+        </message>
+        <message>
+            <source>Back to now</source>
+            <translation>Takaisin nykyhetkeen</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindDock</name>
+        <message>
+            <source>Drag the timeline back to see earlier versions.</source>
+            <translation>Vedä aikajanaa taaksepäin nähdäksesi aiemmat versiot.</translation>
+        </message>
+        <message>
+            <source>Pick a file to put it back.</source>
+            <translation>Valitse tiedosto palauttaaksesi sen.</translation>
+        </message>
+        <message>
+            <source>%1 comes back to this folder.</source>
+            <translation>%1 palaa tähän kansioon.</translation>
+        </message>
+        <message>
+            <source>%1 is the same now as it was then.</source>
+            <translation>%1 on nyt samanlainen kuin silloin.</translation>
+        </message>
+        <message>
+            <source>%1 can come back as a copy from %2.</source>
+            <translation>%1 voidaan palauttaa kopiona ajankohdasta %2.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version is kept in Rewind.</source>
+            <translation>%1 palautetaan tilaan, jossa se oli %2. Tämänpäiväinen versio säilytetään Takaisinkelauksessa.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version goes to the Recycle Bin.</source>
+            <translation>%1 palautetaan tilaan, jossa se oli %2. Tämänpäiväinen versio siirretään roskakoriin.</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>Aikajana</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>Palauta kopiona</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>Palauta</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindFolder</name>
+        <message>
+            <source>This folder wasn't in that backup.</source>
+            <translation>Tätä kansiota ei ollut kyseisessä varmuuskopiossa.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindView</name>
+        <message>
+            <source>Deleted since</source>
+            <translation>Poistettu sen jälkeen</translation>
+        </message>
+        <message>
+            <source>Different from now</source>
+            <translation>Eri kuin nyt</translation>
+        </message>
+        <message>
+            <source>This folder was empty then.</source>
+            <translation>Kansio oli silloin tyhjä.</translation>
         </message>
     </context>
     <context>

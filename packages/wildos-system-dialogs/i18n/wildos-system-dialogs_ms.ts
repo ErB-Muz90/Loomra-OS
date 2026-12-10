@@ -91,6 +91,10 @@
             <source>Approve on your phone</source>
             <translation>Luluskan pada telefon anda</translation>
         </message>
+        <message>
+            <source>Touch your security key.</source>
+            <translation>Sentuh kunci keselamatan anda.</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>
@@ -708,6 +712,22 @@
         <message>
             <source>No</source>
             <translation>Tidak</translation>
+        </message>
+        <message>
+            <source>Your password or PIN (%1)</source>
+            <translation>Kata laluan atau PIN anda (%1)</translation>
+        </message>
+        <message>
+            <source>Password or PIN for %1</source>
+            <translation>Kata laluan atau PIN untuk %1</translation>
+        </message>
+        <message>
+            <source>Administrator password or PIN (%1)</source>
+            <translation>Kata laluan atau PIN pentadbir (%1)</translation>
+        </message>
+        <message>
+            <source>Or plug in your security key, leave this empty and select Yes.</source>
+            <translation>Atau palamkan kunci keselamatan anda, biarkan ini kosong dan pilih Ya.</translation>
         </message>
     </context>
     <context>

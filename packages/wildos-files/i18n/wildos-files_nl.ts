@@ -98,6 +98,10 @@
             <source>Details</source>
             <translation>Details</translation>
         </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Terugspoelen</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -171,6 +175,13 @@
         <message>
             <source>Created</source>
             <translation>Gemaakt</translation>
+        </message>
+    </context>
+    <context>
+        <name>DetailsView</name>
+        <message>
+            <source>Select all</source>
+            <translation>Alles selecteren</translation>
         </message>
     </context>
     <context>
@@ -278,6 +289,18 @@
             <source>Type the address as \\computer\folder, such as \\nas\Media</source>
             <translation>Typ het adres als \\computer\folder, bijvoorbeeld \\nas\Media</translation>
         </message>
+        <message>
+            <source>Disc image</source>
+            <translation>Schijfimage</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. Check that you can read it, then try again.</source>
+            <translation>Deze schijfimage kan niet worden geopend. Controleer of je hem kunt lezen en probeer het opnieuw.</translation>
+        </message>
+        <message>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
+            <translation>Deze schijfimage kan niet worden geopend. Hij is misschien beschadigd, of geen soort schijfimage die Wild OS kan lezen.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -307,11 +330,11 @@
         </message>
         <message>
             <source>Select Continue to open it as an administrator. You will be asked for your password.</source>
-            <translation type="unfinished" />
+            <translation>Selecteer Doorgaan om hem als beheerder te openen. Je wordt om je wachtwoord gevraagd.</translation>
         </message>
         <message>
             <source>Continue</source>
-            <translation type="unfinished">Doorgaan</translation>
+            <translation>Doorgaan</translation>
         </message>
     </context>
     <context>
@@ -371,34 +394,6 @@
         <message>
             <source>Network sharing did not change. Your account may need to be allowed to share folders (the sambashare group).</source>
             <translation>Netwerkdeling is niet gewijzigd. Je account moet mogelijk mappen mogen delen (de groep sambashare).</translation>
-        </message>
-        <message>
-            <source>%1, changed %2</source>
-            <translation>%1, gewijzigd %2</translation>
-        </message>
-        <message>
-            <source>Restore this version?</source>
-            <translation>Deze versie herstellen?</translation>
-        </message>
-        <message>
-            <source>%1 will be replaced with the earlier copy. You cannot undo this.</source>
-            <translation>%1 wordt vervangen door de eerdere kopie. Dit kan niet ongedaan worden gemaakt.</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>Herstellen</translation>
-        </message>
-        <message>
-            <source>restore this</source>
-            <translation>dit te herstellen</translation>
-        </message>
-        <message>
-            <source>Copy made: %1</source>
-            <translation>Kopie gemaakt: %1</translation>
-        </message>
-        <message>
-            <source>copy this</source>
-            <translation>dit te kopiëren</translation>
         </message>
         <message>
             <source>A name cannot contain /. Try a different name.</source>
@@ -756,6 +751,42 @@
             <source>Open in safe box</source>
             <translation>Openen in veilige box</translation>
         </message>
+        <message>
+            <source>PC nearby…</source>
+            <translation>Pc in de buurt…</translation>
+        </message>
+        <message>
+            <source>The files did not go. Check the device is connected with Send files on.</source>
+            <translation>De bestanden zijn niet verstuurd. Controleer of het apparaat verbonden is en Bestanden versturen aan staat.</translation>
+        </message>
+        <message>
+            <source>Some files did not go. Only files on this PC can be sent.</source>
+            <translation>Sommige bestanden zijn niet verstuurd. Alleen bestanden op deze pc kunnen worden verstuurd.</translation>
+        </message>
+        <message>
+            <source>Redo move</source>
+            <translation>Verplaatsen opnieuw uitvoeren</translation>
+        </message>
+        <message>
+            <source>Redo copy</source>
+            <translation>Kopiëren opnieuw uitvoeren</translation>
+        </message>
+        <message>
+            <source>Redo rename</source>
+            <translation>Hernoemen opnieuw uitvoeren</translation>
+        </message>
+        <message>
+            <source>Redo delete</source>
+            <translation>Verwijderen opnieuw uitvoeren</translation>
+        </message>
+        <message>
+            <source>Redo new folder</source>
+            <translation>Nieuwe map opnieuw uitvoeren</translation>
+        </message>
+        <message>
+            <source>Redo</source>
+            <translation>Opnieuw uitvoeren</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1079,6 +1110,130 @@
             <source>Disconnect</source>
             <translation>Verbinding verbreken</translation>
         </message>
+        <message>
+            <source>Saved versions of %1</source>
+            <translation>Opgeslagen versies van %1</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Nu</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>Terugzetten als kopie</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>Terugzetten</translation>
+        </message>
+        <message>
+            <source>Looking on the backup drive…</source>
+            <translation>Zoeken op de back-upschijf…</translation>
+        </message>
+        <message>
+            <source>No earlier versions yet.</source>
+            <translation>Nog geen eerdere versies.</translation>
+        </message>
+        <message>
+            <source>Item check boxes</source>
+            <translation>Selectievakjes bij items</translation>
+        </message>
+        <message>
+            <source>Group by</source>
+            <translation>Groeperen op</translation>
+        </message>
+        <message>
+            <source>(None)</source>
+            <translation>(Geen)</translation>
+        </message>
+        <message>
+            <source>Name</source>
+            <translation>Naam</translation>
+        </message>
+        <message>
+            <source>Date modified</source>
+            <translation>Wijzigingsdatum</translation>
+        </message>
+        <message>
+            <source>Type</source>
+            <translation>Type</translation>
+        </message>
+        <message>
+            <source>Size</source>
+            <translation>Grootte</translation>
+        </message>
+        <message>
+            <source>Apply to all folders</source>
+            <translation>Toepassen op alle mappen</translation>
+        </message>
+        <message>
+            <source>Reset all folders</source>
+            <translation>Alle mappen herstellen</translation>
+        </message>
+        <message>
+            <source>Privacy</source>
+            <translation>Privacy</translation>
+        </message>
+        <message>
+            <source>Show recently used files</source>
+            <translation>Recent gebruikte bestanden tonen</translation>
+        </message>
+        <message>
+            <source>Show frequently used folders</source>
+            <translation>Vaak gebruikte mappen tonen</translation>
+        </message>
+        <message>
+            <source>Clear Files history</source>
+            <translation>Geschiedenis van Bestanden wissen</translation>
+        </message>
+        <message>
+            <source>Mount</source>
+            <translation>Koppelen</translation>
+        </message>
+        <message>
+            <source>Remove from Favourites</source>
+            <translation>Verwijderen uit Favorieten</translation>
+        </message>
+        <message>
+            <source>Add to Favourites</source>
+            <translation>Toevoegen aan Favorieten</translation>
+        </message>
+        <message>
+            <source>Rewind</source>
+            <translation>Terugspoelen</translation>
+        </message>
+        <message>
+            <source>Open file location</source>
+            <translation>Bestandslocatie openen</translation>
+        </message>
+        <message>
+            <source>Remove from list</source>
+            <translation>Verwijderen uit lijst</translation>
+        </message>
+        <message>
+            <source>Unpin from Quick access</source>
+            <translation>Losmaken van Snelle toegang</translation>
+        </message>
+        <message>
+            <source>Pin to Quick access</source>
+            <translation>Vastmaken aan Snelle toegang</translation>
+        </message>
+        <message>
+            <source>Remove from Quick access</source>
+            <translation>Verwijderen uit Snelle toegang</translation>
+        </message>
+        <message>
+            <source>Clear Files history?</source>
+            <translation>Geschiedenis van Bestanden wissen?</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
+            <translation>Persoonlijke map vergeet de bestanden die je onlangs hebt geopend en de mappen die je het vaakst opent. De aanbevolen bestanden in Start worden ook gewist. Je bestanden en favorieten blijven zoals ze zijn.</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Wissen</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>
@@ -1220,15 +1375,115 @@
         </message>
         <message>
             <source>Administrator</source>
-            <translation type="unfinished" />
+            <translation>Beheerder</translation>
         </message>
         <message>
             <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation type="unfinished" />
+            <translation>Je hebt deze map als beheerder geopend. Alles wat je hier wijzigt, wijzigt Wild OS zelf, dus wees voorzichtig.</translation>
         </message>
         <message>
             <source>Network drive</source>
             <translation>Netwerkstation</translation>
+        </message>
+        <message>
+            <source>Date created</source>
+            <translation>Aanmaakdatum</translation>
+        </message>
+        <message>
+            <source>Dimensions</source>
+            <translation>Afmetingen</translation>
+        </message>
+        <message>
+            <source>Length</source>
+            <translation>Lengte</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>Auteurs</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Vandaag</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Gisteren</translation>
+        </message>
+        <message>
+            <source>Earlier this week</source>
+            <translation>Eerder deze week</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>Vorige week</translation>
+        </message>
+        <message>
+            <source>Earlier this month</source>
+            <translation>Eerder deze maand</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>Vorige maand</translation>
+        </message>
+        <message>
+            <source>Earlier this year</source>
+            <translation>Eerder dit jaar</translation>
+        </message>
+        <message>
+            <source>A long time ago</source>
+            <translation>Lang geleden</translation>
+        </message>
+        <message>
+            <source>Empty</source>
+            <translation>Leeg</translation>
+        </message>
+        <message>
+            <source>Tiny (under 16 KB)</source>
+            <translation>Heel klein (minder dan 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>Klein (16 KB tot 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>Gemiddeld (1 tot 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>Groot (128 MB tot 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>Heel groot (1 tot 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>Enorm (meer dan 4 GB)</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Overig</translation>
+        </message>
+        <message>
+            <source>Date</source>
+            <translation>Datum</translation>
+        </message>
+        <message>
+            <source>File location</source>
+            <translation>Bestandslocatie</translation>
+        </message>
+        <message>
+            <source>Folders</source>
+            <translation>Mappen</translation>
+        </message>
+        <message>
+            <source>Favourites</source>
+            <translation>Favorieten</translation>
+        </message>
+        <message>
+            <source>Recent</source>
+            <translation>Recent</translation>
         </message>
     </context>
     <context>
@@ -1471,10 +1726,28 @@
         </message>
     </context>
     <context>
+        <name>GroupHeader</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+    </context>
+    <context>
         <name>ImageProviders</name>
         <message>
             <source>No preview</source>
             <translation>Geen voorbeeld</translation>
+        </message>
+    </context>
+    <context>
+        <name>ItemCheck</name>
+        <message>
+            <source>Select %1</source>
+            <translation>%1 selecteren</translation>
         </message>
     </context>
     <context>
@@ -1538,6 +1811,21 @@
         </message>
     </context>
     <context>
+        <name>LinkedDevices</name>
+        <message>
+            <source>Phone</source>
+            <translation>Telefoon</translation>
+        </message>
+        <message>
+            <source>PC</source>
+            <translation>Pc</translation>
+        </message>
+        <message>
+            <source>%1 (not connected)</source>
+            <translation>%1 (niet verbonden)</translation>
+        </message>
+    </context>
+    <context>
         <name>MapDriveDialog</name>
         <message>
             <source>Map network drive</source>
@@ -1593,6 +1881,29 @@
         <message>
             <source>Search</source>
             <translation>Zoeken</translation>
+        </message>
+    </context>
+    <context>
+        <name>NearbyDialog</name>
+        <message>
+            <source>Send to a PC nearby</source>
+            <translation>Versturen naar een pc in de buurt</translation>
+        </message>
+        <message>
+            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>Wild OS-pc's op dit netwerk die niet aan deze pc gekoppeld zijn. De andere pc vraagt het eerst voordat er iets binnenkomt.</translation>
+        </message>
+        <message>
+            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
+            <translation>Zoeken naar pc's in de buurt. Ze hebben Wild OS nodig, en dit netwerk moet op beide als Thuis gemarkeerd zijn.</translation>
+        </message>
+        <message>
+            <source>Send</source>
+            <translation>Versturen</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuleren</translation>
         </message>
     </context>
     <context>
@@ -1658,7 +1969,7 @@
         </message>
         <message>
             <source>Phone</source>
-            <translation type="unfinished" />
+            <translation>Telefoon</translation>
         </message>
     </context>
     <context>
@@ -1720,10 +2031,6 @@
         <message>
             <source>Details</source>
             <translation>Details</translation>
-        </message>
-        <message>
-            <source>Previous versions</source>
-            <translation>Vorige versies</translation>
         </message>
         <message>
             <source>Name</source>
@@ -1870,40 +2177,27 @@
             <translation>Dit bestand bevat geen andere gegevens, zoals een auteur of een camera.</translation>
         </message>
         <message>
-            <source>Earlier copies kept by the drive's snapshots, newest first.</source>
-            <translation>Eerdere kopieën die door de momentopnamen van de schijf zijn bewaard, nieuwste eerst.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Openen</translation>
-        </message>
-        <message>
-            <source>Restore</source>
-            <translation>Herstellen</translation>
-        </message>
-        <message>
-            <source>No previous versions</source>
-            <translation>Geen vorige versies</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this folder. Make a copy now to keep one by hand.</source>
-            <translation>Deze schijf bewaart geen momentopnamen, dus er zijn geen eerdere kopieën van deze map. Maak nu een kopie om er met de hand een te bewaren.</translation>
-        </message>
-        <message>
-            <source>This drive does not keep snapshots, so there are no earlier copies of this file. Make a copy now to keep one by hand.</source>
-            <translation>Deze schijf bewaart geen momentopnamen, dus er zijn geen eerdere kopieën van dit bestand. Maak nu een kopie om er met de hand een te bewaren.</translation>
-        </message>
-        <message>
-            <source>Make a copy now</source>
-            <translation>Nu een kopie maken</translation>
-        </message>
-        <message>
             <source>Cancel</source>
             <translation>Annuleren</translation>
         </message>
         <message>
             <source>OK</source>
             <translation>OK</translation>
+        </message>
+    </context>
+    <context>
+        <name>QuickAccess</name>
+        <message>
+            <source>Quick access</source>
+            <translation>Snelle toegang</translation>
+        </message>
+        <message>
+            <source>Files you open will show here, and files you add to Favourites from their menu.</source>
+            <translation>Bestanden die je opent verschijnen hier, net als bestanden die je via hun menu aan Favorieten toevoegt.</translation>
+        </message>
+        <message>
+            <source>Files you add to Favourites from their menu will show here.</source>
+            <translation>Bestanden die je via hun menu aan Favorieten toevoegt, verschijnen hier.</translation>
         </message>
     </context>
     <context>
@@ -1993,6 +2287,203 @@
         <message>
             <source>New name</source>
             <translation>Nieuwe naam</translation>
+        </message>
+    </context>
+    <context>
+        <name>Rewind</name>
+        <message>
+            <source>Plug in your backup drive to go back this far.</source>
+            <translation>Sluit je back-upschijf aan om zo ver terug te gaan.</translation>
+        </message>
+        <message>
+            <source>Open Backup and type its password to go back this far.</source>
+            <translation>Open Back-up en typ het wachtwoord om zo ver terug te gaan.</translation>
+        </message>
+        <message>
+            <source>The backup drive is busy. Try again in a few minutes.</source>
+            <translation>De back-upschijf is bezig. Probeer het over een paar minuten opnieuw.</translation>
+        </message>
+        <message>
+            <source>The backup drive couldn't be read.</source>
+            <translation>De back-upschijf kan niet worden gelezen.</translation>
+        </message>
+        <message>
+            <source>Now</source>
+            <translation>Nu</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n minute(s) ago</source>
+            <translation>
+                <numerusform>%n minuut geleden</numerusform>
+                <numerusform>%n minuten geleden</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n hour(s) ago</source>
+            <translation>
+                <numerusform>%n uur geleden</numerusform>
+                <numerusform>%n uur geleden</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Gisteren</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n day(s) ago</source>
+            <translation>
+                <numerusform>%n dag geleden</numerusform>
+                <numerusform>%n dagen geleden</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n week(s) ago</source>
+            <translation>
+                <numerusform>%n week geleden</numerusform>
+                <numerusform>%n weken geleden</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n month(s) ago</source>
+            <translation>
+                <numerusform>%n maand geleden</numerusform>
+                <numerusform>%n maanden geleden</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n year(s) ago</source>
+            <translation>
+                <numerusform>%n jaar geleden</numerusform>
+                <numerusform>%n jaar geleden</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Your backup drive keeps one each day.</source>
+            <translation>Je back-upschijf bewaart er één per dag.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one every 15 minutes that a file has changed.</source>
+            <translation>Terugspoelen bewaart er één per 15 minuten waarin een bestand is gewijzigd.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each day that a file has changed.</source>
+            <translation>Terugspoelen bewaart er één per dag waarop een bestand is gewijzigd.</translation>
+        </message>
+        <message>
+            <source>Rewind saves one each hour that a file has changed.</source>
+            <translation>Terugspoelen bewaart er één per uur waarin een bestand is gewijzigd.</translation>
+        </message>
+        <message>
+            <source>%1 (%2)</source>
+            <translation>%1 (%2)</translation>
+        </message>
+        <message>
+            <source>Backup isn't installed.</source>
+            <translation>Back-up is niet geïnstalleerd.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be opened.</source>
+            <translation>Die versie kan niet worden geopend.</translation>
+        </message>
+        <message>
+            <source>The copy couldn't be made.</source>
+            <translation>De kopie kan niet worden gemaakt.</translation>
+        </message>
+        <message>
+            <source>Copy made: %1</source>
+            <translation>Kopie gemaakt: %1</translation>
+        </message>
+        <message>
+            <source>Today's version couldn't be kept, so nothing was put back.</source>
+            <translation>De versie van vandaag kan niet worden bewaard, dus er is niets teruggezet.</translation>
+        </message>
+        <message>
+            <source>That version couldn't be put back.</source>
+            <translation>Die versie kan niet worden teruggezet.</translation>
+        </message>
+        <message>
+            <source>%1 is back to how it was %2.</source>
+            <translation>%1 is weer zoals het was %2.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindBar</name>
+        <message>
+            <source>This is the folder as it is now. Nothing here can be changed while Rewind is open.</source>
+            <translation>Dit is de map zoals hij nu is. Hier kan niets worden gewijzigd zolang Terugspoelen open is.</translation>
+        </message>
+        <message>
+            <source>This is how the folder was. Nothing here can be changed.</source>
+            <translation>Zo zag de map eruit. Hier kan niets worden gewijzigd.</translation>
+        </message>
+        <message>
+            <source>Back to now</source>
+            <translation>Terug naar nu</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindDock</name>
+        <message>
+            <source>Drag the timeline back to see earlier versions.</source>
+            <translation>Sleep de tijdlijn terug om eerdere versies te zien.</translation>
+        </message>
+        <message>
+            <source>Pick a file to put it back.</source>
+            <translation>Kies een bestand om het terug te zetten.</translation>
+        </message>
+        <message>
+            <source>%1 comes back to this folder.</source>
+            <translation>%1 komt terug in deze map.</translation>
+        </message>
+        <message>
+            <source>%1 is the same now as it was then.</source>
+            <translation>%1 is nu hetzelfde als toen.</translation>
+        </message>
+        <message>
+            <source>%1 can come back as a copy from %2.</source>
+            <translation>%1 kan terugkomen als kopie van %2.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version is kept in Rewind.</source>
+            <translation>%1 gaat terug naar hoe het was %2. De versie van vandaag blijft bewaard in Terugspoelen.</translation>
+        </message>
+        <message>
+            <source>%1 goes back to how it was %2. Today's version goes to the Recycle Bin.</source>
+            <translation>%1 gaat terug naar hoe het was %2. De versie van vandaag gaat naar de Prullenbak.</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>Tijdlijn</translation>
+        </message>
+        <message>
+            <source>Put back as a copy</source>
+            <translation>Terugzetten als kopie</translation>
+        </message>
+        <message>
+            <source>Put back</source>
+            <translation>Terugzetten</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindFolder</name>
+        <message>
+            <source>This folder wasn't in that backup.</source>
+            <translation>Deze map stond niet in die back-up.</translation>
+        </message>
+    </context>
+    <context>
+        <name>RewindView</name>
+        <message>
+            <source>Deleted since</source>
+            <translation>Verwijderd sinds</translation>
+        </message>
+        <message>
+            <source>Different from now</source>
+            <translation>Anders dan nu</translation>
+        </message>
+        <message>
+            <source>This folder was empty then.</source>
+            <translation>Deze map was toen leeg.</translation>
         </message>
     </context>
     <context>

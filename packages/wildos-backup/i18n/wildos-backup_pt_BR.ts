@@ -912,6 +912,21 @@
         </message>
     </context>
     <context>
+        <name>RewindCli</name>
+        <message>
+            <source>There is already something called %1 there.</source>
+            <translation>Já existe algo chamado %1 nesse local.</translation>
+        </message>
+        <message>
+            <source>Couldn't write to %1.</source>
+            <translation>Não foi possível gravar em %1.</translation>
+        </message>
+        <message>
+            <source>%1 isn't in that backup.</source>
+            <translation>%1 não está nesse backup.</translation>
+        </message>
+    </context>
+    <context>
         <name>Runner</name>
         <message>
             <source>The backup drive isn't plugged in.</source>
@@ -1239,6 +1254,14 @@
         <message>
             <source>Settings</source>
             <translation>Configurações</translation>
+        </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Fechar navegação</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Abrir navegação</translation>
         </message>
     </context>
     <context>
