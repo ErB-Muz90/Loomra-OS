@@ -60,8 +60,8 @@ Depends:
 Recommends:
 # Rewind: versions kept on this PC and put back through its helper
 # (wildos-recovery), and versions on the backup drive (wildos-backup).
- wildos-recovery,
- wildos-backup,
+ wildos-recovery (>= 0.1.18),
+ wildos-backup (>= 0.1.15),
  kio-extras,
  xdg-utils,
  wildos-branding,

@@ -5,7 +5,8 @@ import WildOS.UI as UI
 
 // System > Recovery (RecoveryPage.dc): restore points, taken before every
 // update and driver install and on demand, each with Go back; then what to
-// do if something goes wrong: Reset Wild OS, start-up options and Backup.
+// do if something goes wrong: Reset Wild OS, start-up options, and a way
+// to Backup and Rewind for people's own files.
 // Everything here is the restore-points tool of wildos-recovery, through
 // Recovery and its one root helper.
 PageScroll {
@@ -284,17 +285,13 @@ PageScroll {
                         strokeWidth: 1.8
                         color: UI.Style.ink
                     }
-                    title: qsTr("Back up your files")
-                    description: Format.isValid(Recovery.lastBackup)
-                        ? qsTr("Restore points cover the system only. Backup keeps your files, last done %1 at %2.").arg(Format.dayText(Recovery.lastBackup)).arg(Format.time(Recovery.lastBackup))
-                        : qsTr("Restore points cover the system only. Backup keeps your files.")
-                    enabled: Recovery.backupInstalled
+                    title: qsTr("Your own files")
+                    description: qsTr("Restore points cover the system only. Rewind and Backup keep earlier versions of your files.")
 
                     UI.LinkButton {
                         anchors.verticalCenter: parent.verticalCenter
-                        text: qsTr("Open Backup")
-                        enabled: Recovery.backupInstalled
-                        onClicked: Recovery.openBackup()
+                        text: qsTr("Backup and Rewind")
+                        onClicked: Navigator.open("backuprewind")
                     }
                 }
             }

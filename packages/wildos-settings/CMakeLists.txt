@@ -98,6 +98,7 @@ qt_add_qml_module(wildos-settings
         src/accessibility.cpp src/accessibility.h
         src/osklangs.cpp src/osklangs.h
         src/recovery.cpp src/recovery.h
+        src/backuprewind.cpp src/backuprewind.h
         src/startupdisk.cpp src/startupdisk.h
         src/phonelink.cpp src/phonelink.h
         src/freespace.cpp src/freespace.h

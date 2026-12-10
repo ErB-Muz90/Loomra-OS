@@ -25,7 +25,7 @@ QtObject {
             keywords: "start overview recommended welcome control panel all settings" },
 
         "system": { title: QT_TR_NOOP("System"), icon: "system", component: "CategoryPage",
-            children: ["display", "sound", "notifications", "power", "storage", "hardware", "multitasking", "startupdisk", "recovery", "history", "about"],
+            children: ["display", "sound", "notifications", "power", "storage", "hardware", "multitasking", "startupdisk", "backuprewind", "recovery", "history", "about"],
             keywords: "system computer pc" },
         "display": { title: QT_TR_NOOP("Display"), parent: "system", icon: "display", component: "DisplayPage", fallback: "kcm_kscreen",
             description: QT_TR_NOOP("Monitors, brightness, resolution and scale"),
@@ -51,6 +51,9 @@ QtObject {
         "freespace": { title: QT_TR_NOOP("Free up space"), parent: "storage", icon: "storage", component: "FreeSpacePage",
             description: QT_TR_NOOP("Clear what Wild OS and your apps no longer need"),
             keywords: "free up space clean up cleanup disk cleanup storage sense disk full low disk space cache caches app caches temporary files temp files thumbnails recycle bin trash old restore points update files downloaded updates apt cache old kernels flatpak unused runtimes leftovers removed apps windows mode disk compact shrink large files downloads tidy up automatically" },
+        "backuprewind": { title: QT_TR_NOOP("Backup and Rewind"), parent: "system", icon: "undo", component: "BackupRewindPage",
+            description: QT_TR_NOOP("Earlier versions of your files, on this PC and your backup drive"),
+            keywords: "backup back up backups rewind time machine file history previous versions previous version earlier versions earlier version versions version history snapshots snapshot undo restore restore files recover recover files deleted files lost files put back go back external drive backup drive usb drive how far back space" },
         "recovery": { title: QT_TR_NOOP("Recovery"), parent: "system", icon: "restore", component: "RecoveryPage",
             description: QT_TR_NOOP("Restore points, reset and start-up options"),
             keywords: "recovery restore restore point restore points system restore go back roll back rollback undo update earlier version previous version snapshot snapshots reset reset this pc factory reset reinstall fresh start start-up options startup options advanced startup safe mode repair boot shift restart backup" },
