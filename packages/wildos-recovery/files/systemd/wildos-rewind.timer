@@ -1,0 +1,13 @@
+[Unit]
+Description=Rewind: look for changed files every quarter hour
+
+# Every quarter hour whatever the setting: the tool saves a version only
+# when one is due (each 15 minutes, hour or day) and something changed.
+[Timer]
+OnBootSec=5min
+OnCalendar=*:0/15
+RandomizedDelaySec=60
+Unit=wildos-rewind.service
+
+[Install]
+WantedBy=timers.target

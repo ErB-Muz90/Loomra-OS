@@ -1,0 +1,13 @@
+[Unit]
+Description=Save a version of people's files for Rewind, and tidy old ones
+After=local-fs.target
+ConditionPathIsMountPoint=/.snapshots
+ConditionPathIsMountPoint=/home
+ConditionKernelCommandLine=!wildos.snapshot
+ConditionPathExists=!/run/initramfs/live
+
+[Service]
+Type=oneshot
+Nice=19
+IOSchedulingClass=idle
+ExecStart=/usr/libexec/wildos/rewind tick

@@ -1,0 +1,7 @@
+#!/bin/sh
+# Files' Put back: saves the present as a version first, so a put back can
+# itself be undone. Runs as root through pkexec (org.wildos.rewind.save),
+# which an active local user may do without a password; it takes no
+# arguments, and the tool keeps it to a few versions an hour.
+set -eu
+exec /usr/libexec/wildos/rewind save --kind putback

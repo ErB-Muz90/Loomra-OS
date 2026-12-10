@@ -8,4 +8,14 @@ if [ "$1" = "remove" ] || [ "$1" = "purge" ]; then
     fi
 fi
 
+# Rewind's versions of people's files go with the package's settings.
+if [ "$1" = "purge" ]; then
+    if [ -d /.snapshots/rewind ] && command -v btrfs >/dev/null; then
+        for v in /.snapshots/rewind/[0-9]*; do
+            [ -d "$v" ] && btrfs subvolume delete "$v" >/dev/null 2>&1 || true
+        done
+    fi
+    rm -rf /.snapshots/rewind /etc/wildos/rewind.conf
+fi
+
 #DEBHELPER#

@@ -1,0 +1,11 @@
+#!/bin/sh
+# Settings > System > Backup and Rewind's root helper. Runs as root through
+# pkexec (org.wildos.settings.rewind) and passes on only this request:
+#
+#   set on|off 15min|hour|day 20|50|100
+set -eu
+if [ "${1:-}" = set ] && [ $# -eq 4 ]; then
+    exec /usr/libexec/wildos/rewind set "$2" "$3" "$4"
+fi
+echo "usage: settings-rewind set on|off 15min|hour|day 20|50|100" >&2
+exit 2

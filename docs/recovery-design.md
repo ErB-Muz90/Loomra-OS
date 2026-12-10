@@ -378,6 +378,56 @@ closes it, and lays the copy out at `/run/initramfs/live` as the installer
 expects from a USB stick. The installer's resetcopy step then gives the
 new install a complete, verified reset copy and start-up recovery.
 
+## Rewind: earlier versions of people's files
+
+Files' Rewind (right-click > Rewind, and the Rewind button's timeline) and
+Settings > System > Backup and Rewind show one timeline from two sources:
+versions kept on this PC, and the Backup app's restic backups on its drive,
+which reach further back.
+
+On this PC, `/usr/libexec/wildos/rewind` takes a read-only snapshot of
+`@home` (mounted at `/home`) into `/.snapshots/rewind/<unix time>`, beside
+the restore points, whose tools only look at numbered folders and so never
+see it. The timer `wildos-rewind.timer` runs `rewind tick` every quarter
+hour; a version is saved when one is due by the setting in
+`/etc/wildos/rewind.conf` (every 15 minutes, hour or day) and something
+outside `~/.cache` changed. The subvolume's generation is checked first,
+which costs nothing when the PC sat idle; otherwise the snapshot is taken
+and compared with the last one, and dropped if only caches changed.
+
+Thinning: every version from the last hour, the newest in each hour for a
+day, in each day for 30 days, in each week after that. Then the space limit
+(20, 50 or 100 GB) and a floor of 5 GB or 5% free on the disk, whichever is
+more: the oldest versions go first.
+
+Space is measured without quota groups. Full qgroups are ruled out above.
+Simple quotas (`btrfs quota enable --simple`) charge every extent to the
+subvolume that wrote it, so a read-only snapshot owns nothing and the
+question "how much would deleting this version free" has no answer there;
+they also miss data written before they were turned on. Instead, when a
+version is followed by the next, `btrfs send --no-data -p` between the two
+(Btrfs's own record of what differs, quick however big the files) gives the
+files deleted, replaced and written over since, and their size in the older
+version is what it holds on its own. Thinning measures the neighbours again.
+It is an estimate: reflinks and hard links are not followed.
+
+Each snapshot keeps the files' owners and modes, so `/home/<name>` stays
+0700 inside it and nobody reads another person's versions. `/.snapshots`
+and `/.snapshots/rewind` are 0711; `index.json` there lists only ids and
+times. `state.json` (each version's kind and size) is root's.
+
+Put back saves the present first through `/usr/libexec/wildos/rewind-save`
+(`org.wildos.rewind.save`, allowed for the active local session without a
+password, at most 30 versions an hour); Settings changes go through
+`/usr/libexec/wildos/settings-rewind` (`org.wildos.settings.rewind`,
+`auth_admin_keep`). Going back to a restore point keeps
+`/etc/wildos/rewind.conf` (CARRY). Purging the package deletes the versions.
+
+ext4 installs, and Btrfs installs where `/home` is not its own subvolume,
+cannot keep versions: Rewind there works from backups only. The backup side
+is `wildos-backup --versions`, `--list-folder`, `--restore-version` and
+`--rewind-status` (see packages/wildos-backup/src/rewindcli.cpp).
+
 ## Root helpers and polkit
 
 One helper, `/usr/libexec/wildos/settings-recovery`, behind
