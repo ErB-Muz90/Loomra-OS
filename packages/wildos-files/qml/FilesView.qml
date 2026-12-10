@@ -768,7 +768,8 @@ Item {
                 text: t.text,
                 icon: t.icon ?? "",
                 themeIcon: t.themeIcon,
-                run: () => FileOps.sendTo(urls, t.kind, t.target ?? "")
+                enabled: t.enabled ?? true,
+                run: () => t.kind === "nearby" ? nearbyDialog.show(urls) : FileOps.sendTo(urls, t.kind, t.target ?? "")
             }));
             if (targets.length > 0) {
                 entries.push({ text: qsTr("Send to"), icon: "send", submenu: targets });
@@ -1772,6 +1773,11 @@ Item {
 
     ShortcutDialog {
         id: shortcutDialog
+        onClosed: root.focusContent()
+    }
+
+    NearbyDialog {
+        id: nearbyDialog
         onClosed: root.focusContent()
     }
 

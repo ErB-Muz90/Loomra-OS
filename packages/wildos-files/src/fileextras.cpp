@@ -6,6 +6,7 @@
 
 #include "drives.h"
 #include "format.h"
+#include "linkeddevices.h"
 #include "settings.h"
 #include "zipjob.h"
 
@@ -220,6 +221,14 @@ QVariantList FileOps::sendTargets(const QList<QUrl> &urls) const
         list.append(QVariantMap{{QStringLiteral("kind"), QStringLiteral("bluetooth")}, {QStringLiteral("text"), QCoreApplication::translate("FileOps", "Bluetooth device")},
                                 {QStringLiteral("icon"), QStringLiteral("bluetooth")}});
     }
+    // Linked phones and PCs by name, then a PC nearby that is not linked,
+    // which is asked first (wildos-link).
+    if (onlyFiles && LinkedDevices::installed()) {
+        list.append(LinkedDevices::sendTargets());
+        list.append(QVariantMap{{QStringLiteral("kind"), QStringLiteral("nearby")},
+                                {QStringLiteral("text"), QCoreApplication::translate("FileOps", "PC nearby…")},
+                                {QStringLiteral("icon"), QStringLiteral("send")}});
+    }
     const auto drives = Drives::instance()->list();
     for (const Drive &drive : drives) {
         if (drive.removable && drive.mounted && !drive.mountPath.isEmpty()) {
@@ -260,6 +269,13 @@ void FileOps::sendTo(const QList<QUrl> &urls, const QString &kind, const QUrl &t
         }
         if (!QProcess::startDetached(QStringLiteral("bluedevil-sendfile"), args)) {
             Q_EMIT failed(QCoreApplication::translate("FileOps", "Bluetooth could not be started."));
+        }
+    } else if (kind == QLatin1String("linked") && target.scheme() == QLatin1String("wildos-link")) {
+        const int sent = LinkedDevices::send(target.path(), urls);
+        if (sent == 0) {
+            Q_EMIT failed(QCoreApplication::translate("FileOps", "The files did not go. Check the device is connected with Send files on."));
+        } else if (sent < urls.size()) {
+            Q_EMIT failed(QCoreApplication::translate("FileOps", "Some files did not go. Only files on this PC can be sent."));
         }
     } else if (kind == QLatin1String("drive") && target.isValid()) {
         drop(urls, target, Qt::CopyAction);

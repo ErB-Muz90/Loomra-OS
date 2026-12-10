@@ -1,5 +1,6 @@
 #pragma once
 
+#include <QDBusMessage>
 #include <QObject>
 #include <QQmlEngine>
 #include <QVariantList>
@@ -7,7 +8,7 @@
 #include <QUrl>
 
 class QDBusInterface;
-class QDBusMessage;
+#include <QDBusMessage>
 
 // Settings > Linked devices: the linked phones and PCs, their switches and
 // pairing, all through wildos-link's org.wildos.Link on the session bus.
