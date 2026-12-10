@@ -9,11 +9,18 @@
 // that holds the hash, so a password is never handed to it and never
 // counts as a wrong PIN unless it is all digits itself.
 //
+// Administrator prompts (polkit-1, through common-auth) take the PIN too,
+// as Windows' permission prompt does, so installing updates doesn't need
+// the password. polkit's helper is set-user-ID root, so it names the
+// account as the sign-in screen does, but asks with "admin": the service
+// checks the PIN without noting a sign-in, which would let the saved
+// passwords' key out.
+//
 // PAM_SUCCESS only for the right PIN. Everything else is PAM_IGNORE or an
 // error the PAM file ignores, and the stack carries on to the password as
-// if this module were not there: any service but those two (sudo,
-// administrator prompts and the console never take a PIN), no PIN set, the
-// service not answering, or too many wrong PINs.
+// if this module were not there: any other service (sudo and the console
+// never take a PIN), no PIN set, the service not answering, or too many
+// wrong PINs.
 //
 // On the sign-in screen two more things send the PIN to the password
 // instead: a locked password, which locks the account, and Advanced
@@ -85,9 +92,9 @@ static long password_hours(void)
 }
 
 // The service's answer, at most 31 characters. The lock screen asks as the
-// person ("check"); the sign-in screen asks as root and names the account
-// ("signin").
-static int ask(const char *account, const char *pin, char *reply, size_t size)
+// person ("check"); the sign-in screen and administrator prompts ask as
+// root and name the account ("signin" or "admin").
+static int ask(const char *request, const char *account, const char *pin, char *reply, size_t size)
 {
     struct sockaddr_un addr = {.sun_family = AF_UNIX};
     // yescrypt takes well under a second and a wrong PIN waits one more.
@@ -106,7 +113,8 @@ static int ask(const char *account, const char *pin, char *reply, size_t size)
         return -1;
     }
     if (account)
-        sent = write_all(fd, "signin\n", 7) == 0 && write_all(fd, account, strlen(account)) == 0 && write_all(fd, "\n", 1) == 0;
+        sent = write_all(fd, request, strlen(request)) == 0 && write_all(fd, "\n", 1) == 0
+            && write_all(fd, account, strlen(account)) == 0 && write_all(fd, "\n", 1) == 0;
     else
         sent = write_all(fd, "check\n", 6) == 0;
     if (!sent || write_all(fd, pin, strlen(pin)) < 0) {
@@ -137,7 +145,7 @@ int pam_sm_authenticate(pam_handle_t *pamh, int flags, int argc, const char **ar
     char reply[32];
     struct stat st;
     size_t len;
-    int signin;
+    int signin, admin;
 
     (void)flags;
     (void)argc;
@@ -146,7 +154,8 @@ int pam_sm_authenticate(pam_handle_t *pamh, int flags, int argc, const char **ar
     if (pam_get_item(pamh, PAM_SERVICE, (const void **)&service) != PAM_SUCCESS || !service)
         return PAM_IGNORE;
     signin = !strcmp(service, "sddm");
-    if (!signin && strcmp(service, "kde"))
+    admin = !strcmp(service, "polkit-1");
+    if (!signin && !admin && strcmp(service, "kde"))
         return PAM_IGNORE;
     if (pam_get_user(pamh, &user, NULL) != PAM_SUCCESS || !name_ok(user))
         return PAM_IGNORE;
@@ -156,6 +165,21 @@ int pam_sm_authenticate(pam_handle_t *pamh, int flags, int argc, const char **ar
         // The sign-in screen's helper checks as root, for the account
         // picked there.
         if (getuid() != 0 || password_hours() > 0)
+            return PAM_IGNORE;
+        pw = getpwnam(user);
+        if (!pw || pw->pw_uid < 1000)
+            return PAM_IGNORE;
+        sp = getspnam(user);
+        if (!sp || !sp->sp_pwdp || sp->sp_pwdp[0] == '!' || sp->sp_pwdp[0] == '*')
+            return PAM_IGNORE;
+    } else if (admin) {
+        const struct spwd *sp;
+
+        // polkit-agent-helper-1 runs set-user-ID root for whoever asked;
+        // the account is the administrator polkit picked. Lockdown and
+        // "Fingerprint and PIN need your password sometimes" keep the
+        // password, as they do at sign-in.
+        if (geteuid() != 0 || password_hours() > 0 || access("/run/wildos/lockdown", F_OK) == 0)
             return PAM_IGNORE;
         pw = getpwnam(user);
         if (!pw || pw->pw_uid < 1000)
@@ -180,7 +204,7 @@ int pam_sm_authenticate(pam_handle_t *pamh, int flags, int argc, const char **ar
     if (len < MIN_DIGITS || len > MAX_DIGITS || strspn(typed, "0123456789") != len)
         return PAM_IGNORE;
 
-    if (ask(signin ? user : NULL, typed, reply, sizeof reply) < 0)
+    if (ask(signin ? "signin" : "admin", signin || admin ? user : NULL, typed, reply, sizeof reply) < 0)
         return PAM_IGNORE;
     if (!strcmp(reply, "ok")) {
         if (signin)

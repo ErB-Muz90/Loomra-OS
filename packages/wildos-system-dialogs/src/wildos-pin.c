@@ -2,8 +2,8 @@
 // signs in on the sign-in screen.
 //
 // A PIN is 4 to 12 digits, set in Settings > Accounts > Sign-in options.
-// sudo, administrator prompts and the encrypted disk keep asking for the
-// password.
+// Administrator prompts take it too; sudo and the encrypted disk keep
+// asking for the password.
 //
 // The lock screen runs as the person, who must not be able to read the
 // PIN's hash (four digits fall to guessing in no time once the hash is
@@ -21,6 +21,8 @@
 //                           digits), or "error"
 //   remove                  "ok"
 //   signin, USER, PIN       root only; answers as check does
+//   admin, USER, PIN        root only, for administrator prompts; as
+//                           signin, but notes no sign-in
 //
 // The right PIN at sign-in is noted in /run/wildos-pin/UID. The session
 // that follows typed no password, so its saved passwords open with the key
@@ -322,7 +324,7 @@ static int serve(void)
             *p++ = '\0';
     }
     if (by_root) {
-        pw = count == 3 && !strcmp(lines[0], "signin") && name_ok(lines[1]) ? getpwnam(lines[1]) : NULL;
+        pw = count == 3 && (!strcmp(lines[0], "signin") || !strcmp(lines[0], "admin")) && name_ok(lines[1]) ? getpwnam(lines[1]) : NULL;
         if (pw && pw->pw_uid < 1000)
             pw = NULL;
     } else {
@@ -347,7 +349,8 @@ static int serve(void)
 
     if (by_root) {
         if (check_pin(hash_path, tries_path, lines[2])) {
-            note_sign_in(pw->pw_uid);
+            if (!strcmp(lines[0], "signin"))
+                note_sign_in(pw->pw_uid);
             if (access(length_path, F_OK) != 0)
                 note_length(length_path, lines[2]);
             answer("ok");
