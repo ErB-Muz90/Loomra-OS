@@ -37,6 +37,8 @@ public one. Its sessions take only paired devices' keys (a PC that is not
 linked can only offer a file, which the person is asked about), its
 pairing port answers only while pairing is open in Settings, and its
 discovery port is how linked PCs find each other on the network.
+Mirrored folders, which the same service runs, are let in from Home
+networks only.
 
 Files in /etc/wildos/firewall.d/*.rules add rule lines of their own to the
 input chain on every network (dev access lets one PC's SSH in that way).
@@ -101,6 +103,11 @@ PHONE_LINK = "/usr/libexec/wildos/wildos-link"
 # that discovery to Home networks: elsewhere neither the queries nor the
 # answers get in.
 PHONE_LINK_PORTS = (("tcp", 1716), ("tcp", 1717), ("udp", 1718))
+# Mirrored folders: the Syncthing engine wildos-link runs while a folder is
+# mirrored. It takes only the linked devices' keys, and only on Home
+# networks: never on a public one, and not over a phone's USB link.
+MIRROR_ENGINE = "/usr/bin/syncthing"
+MIRROR_PORTS = (("tcp", 1719),)
 
 
 def usb_link(dev):
@@ -384,6 +391,9 @@ def ruleset(cfg, level, nets, session, extras):
             body.append('iifname "%s" udp dport { %s } accept' % (dev, ", ".join(str(p) for p in DISCOVERY)))
         if trust != "home":
             continue
+        if os.path.exists(PHONE_LINK) and os.path.exists(MIRROR_ENGINE):
+            for proto, port in MIRROR_PORTS:
+                body += accept_lines(dev, net, proto, port, "network")
         for name, svc in SERVICES.items():
             if cfg["services"][name] and os.path.exists(svc["binary"]):
                 for proto, port in svc["ports"]:
