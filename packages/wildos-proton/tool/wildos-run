@@ -284,6 +284,38 @@ def write_log(appid):
         pass
 
 
+def windows_out_of_the_way():
+    """Before the game starts, Wild OS's game mode helper shuts Windows mode
+    down if it is running or paused, so the game gets the memory it holds.
+    The helper runs outside Steam's container; the two meet through a file
+    in the home folder both can see. It takes the file within moments, as
+    game-starting.wait while Windows shuts down, and lets it go when done.
+    With no helper, or nothing to shut down, the game starts at once."""
+    ask = os.path.join(CACHE, "game-starting")
+    wait = ask + ".wait"
+    try:
+        os.makedirs(CACHE, exist_ok=True)
+        with open(ask, "w") as f:
+            f.write("%d\n" % os.getpid())
+    except OSError:
+        return
+    taken = time.monotonic() + 2
+    while os.path.exists(ask) and time.monotonic() < taken:
+        time.sleep(0.05)
+    if os.path.exists(ask):
+        log("windows mode: game mode helper did not answer")
+        try:
+            os.unlink(ask)
+        except OSError:
+            pass
+        return
+    if os.path.exists(wait):
+        log("windows mode: shutting down before the game starts")
+        done = time.monotonic() + 180
+        while os.path.exists(wait) and time.monotonic() < done:
+            time.sleep(0.25)
+
+
 def main():
     if len(sys.argv) < 2 or not os.path.exists(PROTON):
         sys.stderr.write("wildos-run: Wild OS Proton is not fully installed\n")
@@ -308,6 +340,7 @@ def main():
                 vc_runtime(env, prefix)
             if profile:
                 link_profile(prefix, profile)
+        windows_out_of_the_way()
         write_log(env.get("SteamAppId") or env.get("SteamGameId") or "game")
     os.execv(PROTON, [PROTON, verb] + args)
 

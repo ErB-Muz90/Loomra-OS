@@ -1,3 +1,12 @@
+wildos-proton (0.1.6) trixie; urgency=medium
+
+  * Starting a Steam game shuts Windows mode down first if it is running or
+    paused, so the game gets the memory Windows holds. The game waits while
+    Windows shuts down, which asks about unsaved work in Windows apps first.
+    A native Linux game can't wait, so Windows shuts down as it starts.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 23:30:00 +0000
+
 wildos-proton (0.1.5) trixie; urgency=medium
 
   * Game mode's helper, which watches for a Steam game all session, uses a

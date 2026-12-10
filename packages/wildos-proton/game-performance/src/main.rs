@@ -22,6 +22,16 @@
 //! checks before the Sticky Keys prompt (wildos-shell) and the Caps Lock and
 //! Num Lock card (wildos-overlays) show anything.
 //!
+//! When a game starts it also shuts Windows mode down if it is running or
+//! paused, so the game gets the memory Windows holds, unless wildosrc
+//! [Gaming] ShutDownWindowsMode is false. Wild OS Proton's launcher asks
+//! first, before the game itself starts, by leaving game-starting in
+//! ~/.cache/wildos-proton, the one folder both sides of Steam's container
+//! see: this renames it game-starting.wait while Windows shuts down and
+//! removes it when done, and the launcher waits for that. A native game
+//! has no such step, so Windows is shut down as it starts. Windows mode's
+//! own shutdown asks about unsaved work in Windows apps first.
+//!
 //! It runs all session on every PC, so it is a small native program that
 //! sleeps between checks rather than an interpreter with a main loop.
 
@@ -43,6 +53,11 @@ const TIMEOUT: Duration = Duration::from_millis(5000);
 const HOLD_TIMEOUT: Duration = Duration::from_secs(60);
 const PPD: (&str, &str) = ("org.freedesktop.UPower.PowerProfiles", "/org/freedesktop/UPower/PowerProfiles");
 const NOTIFY: (&str, &str) = ("org.freedesktop.Notifications", "/org/freedesktop/Notifications");
+const WINMODE: (&str, &str) = ("org.wildos.WindowsMode1", "/org/wildos/WindowsMode1");
+// Windows mode's shutdown waits for Windows itself, up to its own limit.
+const WINDOWS_TIMEOUT: Duration = Duration::from_secs(900);
+// How long a game is held back for Windows at most.
+const GAME_WAIT: Duration = Duration::from_secs(170);
 
 fn uid() -> u32 {
     unsafe { libc::getuid() }
@@ -73,6 +88,52 @@ fn config() -> PathBuf {
         _ => home().join(".config"),
     }
     .join("wildosrc")
+}
+
+fn cache_dir() -> PathBuf {
+    match std::env::var_os("XDG_CACHE_HOME") {
+        Some(dir) if !dir.is_empty() => PathBuf::from(dir),
+        _ => home().join(".cache"),
+    }
+    .join("wildos-proton")
+}
+
+fn starting() -> PathBuf {
+    cache_dir().join("game-starting")
+}
+
+fn starting_wait() -> PathBuf {
+    cache_dir().join("game-starting.wait")
+}
+
+/// wildosrc [Gaming] ShutDownWindowsMode, on unless set to false.
+fn shut_windows_for_games() -> bool {
+    let Ok(data) = fs::read(config()) else { return true };
+    let text = String::from_utf8_lossy(&data);
+    let mut in_group = false;
+    for line in text.split(['\n', '\r']) {
+        let line = line.trim();
+        if line.starts_with('[') {
+            in_group = line == "[Gaming]";
+        } else if in_group {
+            let (key, value) = line.split_once('=').unwrap_or((line, ""));
+            if key.trim() == "ShutDownWindowsMode" {
+                return value.trim().to_lowercase() != "false";
+            }
+        }
+    }
+    true
+}
+
+/// A top-level value from Windows mode's Status, which is flat JSON: the
+/// text after `"key":`, without quotes for a string.
+fn json_value<'a>(text: &'a str, key: &str) -> Option<&'a str> {
+    let at = text.find(&format!("\"{key}\""))? + key.len() + 2;
+    let rest = text[at..].trim_start().strip_prefix(':')?.trim_start();
+    if let Some(quoted) = rest.strip_prefix('"') {
+        return quoted.split('"').next();
+    }
+    rest.split([',', '}']).next().map(str::trim)
 }
 
 fn running_game() -> Option<String> {
@@ -139,6 +200,13 @@ struct GameMode {
     profile: Option<u32>,
     hold: Option<Pending>,
     quiet: Option<u32>,
+    // Windows mode's Power("shutdown") still out.
+    windows: Option<Pending>,
+    // When the launcher's request was taken, while it waits.
+    held_back: Option<Instant>,
+    // inotify on the launcher's folder, so its request is answered at once
+    // rather than at the next check; -1 without.
+    launches: RawFd,
 }
 
 fn call(bus: &Channel, target: (&str, &str), method: &str, args: impl FnOnce(Message) -> Message) -> Result<Message, dbus::Error> {
@@ -152,6 +220,7 @@ impl GameMode {
             return;
         }
         self.app = Some(app.to_owned());
+        self.shut_windows();
         // power-profiles-daemon can take many seconds to answer while it
         // switches profile, so the reply is waited for alongside the checks
         // instead of given up on: a hold it grants after a caller stops
@@ -199,6 +268,64 @@ impl GameMode {
         let _ = fs::remove_file(marker());
     }
 
+    /// Asks Windows mode to shut down if it is running or paused; true while
+    /// that is under way.
+    fn shut_windows(&mut self) -> bool {
+        if self.windows.is_some() {
+            return true;
+        }
+        if !shut_windows_for_games() {
+            return false;
+        }
+        let owned = call(&self.session, ("org.freedesktop.DBus", "/org/freedesktop/DBus"), "NameHasOwner", |m| m.append1(WINMODE.0))
+            .ok()
+            .and_then(|r| r.read1::<bool>().ok())
+            .unwrap_or(false);
+        if !owned {
+            return false;
+        }
+        let Some(status) = call(&self.session, WINMODE, "Status", |m| m).ok().and_then(|r| r.read1::<String>().ok()) else {
+            return false;
+        };
+        let lifecycle = json_value(&status, "lifecycle").unwrap_or("");
+        // Shut down or saved to disk, Windows holds no memory; while it is
+        // being set up or removed it must not be stopped.
+        if json_value(&status, "state") != Some("ready")
+            || json_value(&status, "removing") == Some("true")
+            || (lifecycle != "Running" && lifecycle != "Paused")
+        {
+            return false;
+        }
+        let mut msg = Message::new_method_call(WINMODE.0, WINMODE.1, WINMODE.0, "Power").expect("valid D-Bus names").append1("shutdown");
+        msg.set_auto_start(false);
+        match self.session.send(msg) {
+            Ok(serial) => {
+                eprintln!("wildos-game-performance: shutting Windows mode down for a game");
+                self.windows = Some(Pending { serial, until: Instant::now() + WINDOWS_TIMEOUT });
+                true
+            }
+            Err(_) => false,
+        }
+    }
+
+    /// Wild OS Proton's launcher asking before a game starts: taken as
+    /// game-starting.wait while Windows shuts down, let go when it is done.
+    fn launcher(&mut self) {
+        if starting().exists() {
+            if self.shut_windows() && fs::rename(starting(), starting_wait()).is_ok() {
+                self.held_back = Some(Instant::now());
+            } else {
+                let _ = fs::remove_file(starting());
+            }
+        }
+        if let Some(since) = self.held_back {
+            if self.windows.is_none() || since.elapsed() >= GAME_WAIT {
+                self.held_back = None;
+                let _ = fs::remove_file(starting_wait());
+            }
+        }
+    }
+
     fn hush(&mut self) {
         let Some(app) = &self.app else { return };
         if self.quiet.is_some() {
@@ -217,6 +344,7 @@ impl GameMode {
     }
 
     fn check(&mut self) {
+        self.launcher();
         match running_game() {
             Some(app) if !app.is_empty() => {
                 self.take(&app);
@@ -250,7 +378,14 @@ impl GameMode {
     fn connected(&mut self) -> bool {
         let system = self.read_system();
         let session = self.session.read_write(Some(Duration::ZERO)).is_ok() && self.session.is_connected();
-        while self.session.pop_message().is_some() {}
+        while let Some(msg) = self.session.pop_message() {
+            if self.windows.as_ref().is_some_and(|p| msg.get_reply_serial() == Some(p.serial)) {
+                self.windows = None;
+            }
+        }
+        if self.windows.as_ref().is_some_and(|p| Instant::now() >= p.until) {
+            self.windows = None;
+        }
         system && session
     }
 
@@ -275,9 +410,16 @@ impl GameMode {
             }
             let end = self.hold.as_ref().map_or(end, |p| end.min(p.until));
             let left = (end.saturating_duration_since(now).as_nanos().div_ceil(1_000_000)).clamp(1, i32::MAX as u128) as i32;
+            let watching = signals.is_some();
             let mut fds = [
                 libc::pollfd { fd: bus, events: libc::POLLIN, revents: 0 },
                 libc::pollfd { fd: signals.unwrap_or(-1), events: libc::POLLIN, revents: 0 },
+                libc::pollfd { fd: if watching { self.launches } else { -1 }, events: libc::POLLIN, revents: 0 },
+                libc::pollfd {
+                    fd: if watching && self.windows.is_some() { self.session.watch().fd } else { -1 },
+                    events: libc::POLLIN,
+                    revents: 0,
+                },
             ];
             unsafe { libc::poll(fds.as_mut_ptr(), fds.len() as libc::nfds_t, left) };
             if fds[1].revents & libc::POLLIN != 0 {
@@ -285,7 +427,29 @@ impl GameMode {
                 unsafe { libc::read(fds[1].fd, info.as_mut_ptr().cast(), info.len()) };
                 return Wake::Stop;
             }
+            if fds[2].revents & libc::POLLIN != 0 {
+                let mut events = [0u8; 4096];
+                while unsafe { libc::read(self.launches, events.as_mut_ptr().cast(), events.len()) } > 0 {}
+                return Wake::Check;
+            }
+            if fds[3].revents & libc::POLLIN != 0 {
+                return Wake::Check;
+            }
         }
+    }
+}
+
+fn watch_launches() -> RawFd {
+    let dir = cache_dir();
+    let _ = fs::create_dir_all(&dir);
+    let Ok(path) = std::ffi::CString::new(dir.as_os_str().as_bytes()) else { return -1 };
+    unsafe {
+        let fd = libc::inotify_init1(libc::IN_NONBLOCK | libc::IN_CLOEXEC);
+        if fd >= 0 && libc::inotify_add_watch(fd, path.as_ptr(), libc::IN_CLOSE_WRITE | libc::IN_MOVED_TO) < 0 {
+            libc::close(fd);
+            return -1;
+        }
+        fd
     }
 }
 
@@ -321,7 +485,11 @@ fn main() {
         profile: None,
         hold: None,
         quiet: None,
+        windows: None,
+        held_back: None,
+        launches: watch_launches(),
     };
+    let _ = fs::remove_file(starting_wait());
     // A marker left by a crash would keep the shell quiet with no game open.
     let _ = fs::remove_file(marker());
 
