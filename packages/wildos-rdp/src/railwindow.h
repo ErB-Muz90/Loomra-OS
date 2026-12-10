@@ -138,7 +138,9 @@ private:
     void sendButton(QMouseEvent *event, bool down);
     void releaseKeys();
     void sendIcon();
-    void finishMoveSize(const QPointF &local);
+    // release: Windows is still in its move loop and gets the button.
+    void finishMoveSize(bool release = true);
+    void sizeSettled();
     // The compositor maximised the window: Windows maximises the app.
     void sendMaximise();
     void maximiseTimeout();
@@ -211,6 +213,10 @@ private:
     quint16 m_moveSizeType = 0;
     QPoint m_pressRemote;
     QRect m_moveSizeStart;
+    // The compositor is sizing the window (an edge drag, a snap): restarted
+    // by each new size, and Windows' own frames wait until it runs out so
+    // they don't pull the window back to a size it has already left.
+    QTimer m_sizeSettle;
     // Maximised by the compositor at the end of a move Windows started:
     // Windows is asked to maximise once its move loop is over.
     bool m_maximiseAfterMove = false;

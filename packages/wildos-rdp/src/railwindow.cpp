@@ -34,6 +34,9 @@ constexpr int handoffResizeMs = 400;
 // An app window that has drawn nothing by then is shown anyway: Windows
 // says it is open, so the loading window has nothing left to wait for.
 constexpr int handoffBlankMs = 4000;
+// An edge drag paused this long is taken as done: the compositor never says
+// when it lets go, and the pointer often ends off the window.
+constexpr int sizeSettleMs = 200;
 // How long the loading window takes to fade into the app (board 9.11's
 // closing sequence, wlcomplete to wlapp).
 constexpr int finishMs = 1760;
@@ -113,6 +116,9 @@ RailWindow::RailWindow(Rail *rail, Client *client, const QString &appId)
     connect(this, &QWindow::screenChanged, this, [this] { m_screenSettle.start(); });
     m_maximiseTimer.setSingleShot(true);
     connect(&m_maximiseTimer, &QTimer::timeout, this, &RailWindow::maximiseTimeout);
+    m_sizeSettle.setSingleShot(true);
+    m_sizeSettle.setInterval(sizeSettleMs);
+    connect(&m_sizeSettle, &QTimer::timeout, this, &RailWindow::sizeSettled);
 }
 
 RailWindow::~RailWindow()
@@ -511,6 +517,10 @@ void RailWindow::setFrame(const QRect &frame)
         // has rescaled for it.
         return;
     }
+    if (m_moveSize || m_sizeSettle.isActive()) {
+        // An answer to a size already left behind; sizeSettled() catches up.
+        return;
+    }
     if (resized && !m_loading && !m_fullScreen && !(windowStates() & (Qt::WindowMaximized | Qt::WindowFullScreen))) {
         resize(logicalSize(frame.size()));
     }
@@ -555,8 +565,15 @@ void RailWindow::sendIcon()
         return;
     }
     QImage image = m_remoteIcon;
-    if (image.isNull() && !icon().isNull()) {
-        image = icon().pixmap(QSize(64, 64)).toImage();
+    if (image.isNull()) {
+        // Windows sent none (a WPF window often has none of its own): the
+        // app's Start entry icon, before this program's own, which is all
+        // QWindow::icon() falls back to.
+        const QIcon entry = QIcon::fromTheme(m_appId);
+        const QIcon fallback = entry.isNull() ? icon() : entry;
+        if (!fallback.isNull()) {
+            image = fallback.pixmap(QSize(64, 64)).toImage();
+        }
     }
     if (!image.isNull()) {
         m_iconSent = WaylandExtras::instance().setIcon(this, image);
@@ -569,7 +586,14 @@ void RailWindow::setAppId(const QString &appId)
         return;
     }
     m_appId = appId;
-    if (!isVisible() || m_popup || WaylandExtras::instance().setAppId(this, appId)) {
+    if (!isVisible() || m_popup) {
+        return;
+    }
+    if (WaylandExtras::instance().setAppId(this, appId)) {
+        // The icon may have been the stand-in for an app with no entry.
+        if (m_remoteIcon.isNull()) {
+            sendIcon();
+        }
         return;
     }
     // Without the window's own protocol object the app id is only read
@@ -677,7 +701,7 @@ bool RailWindow::event(QEvent *event)
             m_rail->pointerOver(scale());
         }
         if (m_moveSize) {
-            finishMoveSize(static_cast<QEnterEvent *>(event)->position());
+            finishMoveSize();
         }
         break;
     case QEvent::WindowStateChange:
@@ -691,7 +715,7 @@ bool RailWindow::event(QEvent *event)
                     // be lost or undone as it ends, which leaves the app at
                     // its old size in a maximised window here (issue 92).
                     // The loop is ended first; Windows says when it is over.
-                    finishMoveSize(QPointF());
+                    finishMoveSize();
                     m_maximiseAfterMove = true;
                     m_maximiseTimer.start(1000);
                 } else if (!m_maximiseAfterMove) {
@@ -745,6 +769,9 @@ void RailWindow::resizeEvent(QResizeEvent *event)
     if (m_hasSurface) {
         m_damage = QRect(QPoint(0, 0), m_surfaceSize);
     }
+    if (m_moveSize && m_moveSizeType != RAIL_WMSZ_MOVE) {
+        m_sizeSettle.start();
+    }
     if (!m_loading && m_id && !m_popup && !m_moveSize && !m_fullScreen) {
         // The compositor sized the window itself (snapped to half the
         // screen, maximised): Windows follows, unless the window is on its
@@ -754,6 +781,7 @@ void RailWindow::resizeEvent(QResizeEvent *event)
         if (maximized) {
             sendWorkArea(event->size());
         } else if (logicalSize(m_frame.size()) != event->size() && m_frame.isValid() && m_follow.monitor < 0) {
+            m_sizeSettle.start();
             m_client->moveWindow(m_id, QRect(m_frame.topLeft(), remote));
         }
     }
@@ -972,7 +1000,7 @@ void RailWindow::mouseMoveEvent(QMouseEvent *event)
         if (event->buttons() != Qt::NoButton) {
             return;
         }
-        finishMoveSize(event->position());
+        finishMoveSize();
     }
     m_rail->pointerOver(scale());
     rdpinput::move(m_client, toRemote(event->position()));
@@ -1071,7 +1099,9 @@ void RailWindow::beginLocalMoveSize(quint16 type)
 
 void RailWindow::endLocalMoveSize()
 {
-    m_moveSize = false;
+    // Windows ended its loop before the drag here was seen to end: it still
+    // needs the size the window was given.
+    finishMoveSize(false);
     if (m_maximiseAfterMove) {
         m_maximiseAfterMove = false;
         m_maximiseTimer.stop();
@@ -1131,7 +1161,7 @@ void RailWindow::sendWorkArea(const QSize &logical)
     m_client->setWorkArea(QRect(corner, QSize(int(std::lround(logical.width() * s)), int(std::lround(logical.height() * s)))));
 }
 
-void RailWindow::finishMoveSize(const QPointF &)
+void RailWindow::finishMoveSize(bool release)
 {
     if (!m_moveSize) {
         return;
@@ -1140,10 +1170,14 @@ void RailWindow::finishMoveSize(const QPointF &)
     // The compositor kept the button's release, so Windows is still in its
     // move loop: it gets the release where the press was, which leaves its
     // window where it is, and then the size the window was given here.
-    m_client->sendMouse(PTR_FLAGS_BUTTON1, m_pressRemote.x(), m_pressRemote.y());
+    if (release) {
+        m_client->sendMouse(PTR_FLAGS_BUTTON1, m_pressRemote.x(), m_pressRemote.y());
+    }
     if (m_moveSizeType == RAIL_WMSZ_MOVE) {
         return;
     }
+    // Windows' answers to the size below wait for the window to settle.
+    m_sizeSettle.start();
     const QSize remote(int(std::lround(width() * scale())), int(std::lround(height() * scale())));
     const Qt::Edges edges = edgesFor(m_moveSizeType);
     QRect next(m_moveSizeStart.topLeft(), remote);
@@ -1155,6 +1189,24 @@ void RailWindow::finishMoveSize(const QPointF &)
     }
     if (next != m_frame) {
         m_client->moveWindow(m_id, next);
+    }
+}
+
+void RailWindow::sizeSettled()
+{
+    if (m_moveSize) {
+        // The drag may still be going on: the next size the compositor
+        // gives is sent to Windows as it comes, as for a snap.
+        finishMoveSize();
+        return;
+    }
+    // Windows' last frame came while the window was still being sized:
+    // if Windows kept the app at another size (one it has a limit for),
+    // the window takes that size.
+    if (!m_loading && m_id && !m_popup && !m_fullScreen && m_frame.isValid() && m_follow.monitor < 0
+        && !(windowStates() & (Qt::WindowMaximized | Qt::WindowFullScreen | Qt::WindowMinimized))
+        && logicalSize(m_frame.size()) != size()) {
+        resize(logicalSize(m_frame.size()));
     }
 }
 

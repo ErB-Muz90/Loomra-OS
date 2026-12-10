@@ -1,3 +1,20 @@
+wildos-rdp (0.1.27) trixie; urgency=medium
+
+  * Resizing a Windows app from its edges gives the app its new size as
+    soon as the drag stops, even when the pointer ends off the window.
+    Before, the app stayed at its old size inside the new window until the
+    pointer came back over it, and Windows' replies could pull the window
+    back to a size it had already left.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 22:20:00 +0000
+
+wildos-rdp (0.1.26) trixie; urgency=medium
+
+  * A Windows app whose windows come without an icon of their own shows
+    its Start entry icon on the taskbar, not the Wild OS logo.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 08 Dec 2026 12:27:57 +0000
+
 wildos-rdp (0.1.25) trixie; urgency=medium
 
   * Windows apps that lay out windows of their own, such as a trading
