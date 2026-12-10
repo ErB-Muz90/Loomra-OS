@@ -1,3 +1,9 @@
+wildos-shell (0.1.85) trixie; urgency=medium
+
+  * The link starts at sign-in when only PCs are linked.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 17:35:20 +0000
+
 wildos-shell (0.1.84) trixie; urgency=medium
 
   * The wallpaper still shows if it is changed after an update and before

@@ -63,6 +63,7 @@ private:
     QString m_directory;
     QFileSystemWatcher *m_watcher;
     bool m_connected = false;
+    bool m_started = false;
     QString m_id;
     QString m_name;
     bool m_reachable = false;

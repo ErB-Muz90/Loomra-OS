@@ -51,15 +51,25 @@ void LinkedPhone::readPaired()
     QFile file(m_directory + QStringLiteral("/devices.json"));
     QString id;
     QString name;
+    bool linked = false;
     if (file.open(QIODevice::ReadOnly)) {
         for (const QJsonValue &value : QJsonDocument::fromJson(file.readAll()).array()) {
             const QJsonObject device = value.toObject();
+            linked = true;
             if (device.value(QStringLiteral("type")).toString() == QLatin1String("phone")) {
                 id = device.value(QStringLiteral("id")).toString();
                 name = device.value(QStringLiteral("name")).toString();
                 break;
             }
         }
+    }
+    // Only another PC linked: the taskbar shows no phone, but the link
+    // still starts with the session so that PC can reach this one.
+    if (linked && id.isEmpty() && !m_started) {
+        m_started = true;
+        QDBusConnection::sessionBus().asyncCall(QDBusMessage::createMethodCall(
+            QStringLiteral("org.freedesktop.DBus"), QStringLiteral("/org/freedesktop/DBus"), QStringLiteral("org.freedesktop.DBus"),
+            QStringLiteral("StartServiceByName")) << Service << 0u);
     }
     if (id == m_id) {
         return;

@@ -1,3 +1,12 @@
+wildos-link (0.1.5) trixie; urgency=medium
+
+  * Links two Wild OS PCs the way a phone links: find each other on a Home
+    network, confirm the same six-digit code. Shared clipboard with a
+    "Copied on" notice, files between linked devices, and files from
+    unlinked PCs nearby after you accept.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 17:35:20 +0000
+
 wildos-link (0.1.4) trixie; urgency=medium
 
   * Plugging in a Wild OS phone no longer brings up "Wired connection 2"
