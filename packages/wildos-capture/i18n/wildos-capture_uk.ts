@@ -75,6 +75,10 @@
             <source>Screenshot not saved</source>
             <translation>Знімок екрана не збережено</translation>
         </message>
+        <message>
+            <source>The window could not be read. Sign out and back in, then try again.</source>
+            <translation>Не вдалося прочитати вікно. Вийдіть із системи, увійдіть знову й повторіть спробу.</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>

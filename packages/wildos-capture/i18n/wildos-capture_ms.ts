@@ -75,6 +75,10 @@
             <source>Screenshot not saved</source>
             <translation>Tangkapan skrin tidak disimpan</translation>
         </message>
+        <message>
+            <source>The window could not be read. Sign out and back in, then try again.</source>
+            <translation>Tetingkap tidak dapat dibaca. Log keluar dan log masuk semula, kemudian cuba lagi.</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>

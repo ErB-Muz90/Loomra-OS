@@ -75,6 +75,10 @@
             <source>Screenshot not saved</source>
             <translation>Schermafbeelding niet opgeslagen</translation>
         </message>
+        <message>
+            <source>The window could not be read. Sign out and back in, then try again.</source>
+            <translation>Het venster kon niet worden gelezen. Meld je af en weer aan en probeer het opnieuw.</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>

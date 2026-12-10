@@ -75,6 +75,10 @@
             <source>Screenshot not saved</source>
             <translation>Hindi na-save ang screenshot</translation>
         </message>
+        <message>
+            <source>The window could not be read. Sign out and back in, then try again.</source>
+            <translation>Hindi mabasa ang window. Mag-sign out at mag-sign in muli, pagkatapos ay subukang muli.</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>

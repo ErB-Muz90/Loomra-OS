@@ -16716,7 +16716,7 @@
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished" />
+            <translation type="unfinished">Įprastas</translation>
         </message>
         <message>
             <source>Fast</source>
@@ -17337,6 +17337,50 @@
         <message>
             <source>Save a screenshot of the whole screen</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open notifications</source>
+            <translation>Atidaryti pranešimus</translation>
+        </message>
+        <message>
+            <source>Stretch the window to the full height</source>
+            <translation>Ištempti langą per visą aukštį</translation>
+        </message>
+        <message>
+            <source>Undo stretching, or minimise the window</source>
+            <translation>Atšaukti ištempimą arba sumažinti langą</translation>
+        </message>
+        <message>
+            <source>Add a desktop</source>
+            <translation>Pridėti darbalaukį</translation>
+        </message>
+        <message>
+            <source>Close the desktop in use</source>
+            <translation>Uždaryti naudojamą darbalaukį</translation>
+        </message>
+        <message>
+            <source>Copy the window in use</source>
+            <translation>Kopijuoti naudojamą langą</translation>
+        </message>
+        <message>
+            <source>Accessibility settings</source>
+            <translation>Pritaikymo neįgaliesiems nuostatos</translation>
+        </message>
+        <message>
+            <source>About this PC</source>
+            <translation>Apie šį kompiuterį</translation>
+        </message>
+        <message>
+            <source>Mute the microphone</source>
+            <translation>Išjungti mikrofoną</translation>
+        </message>
+        <message>
+            <source>Turn the screen reader on or off</source>
+            <translation>Įjungti arba išjungti ekrano skaitytuvą</translation>
+        </message>
+        <message>
+            <source>Stop zooming the screen</source>
+            <translation>Baigti ekrano didinimą</translation>
         </message>
     </context>
     <context>
@@ -19570,6 +19614,10 @@
         <message>
             <source>Reset to defaults</source>
             <translation>Atstatyti numatytuosius</translation>
+        </message>
+        <message>
+            <source>Switch apps</source>
+            <translation>Perjungti programas</translation>
         </message>
     </context>
     <context>

@@ -16690,7 +16690,7 @@
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished" />
+            <translation type="unfinished">ปกติ</translation>
         </message>
         <message>
             <source>Fast</source>
@@ -17311,6 +17311,50 @@
         <message>
             <source>Save a screenshot of the whole screen</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open notifications</source>
+            <translation>เปิดการแจ้งเตือน</translation>
+        </message>
+        <message>
+            <source>Stretch the window to the full height</source>
+            <translation>ยืดหน้าต่างให้สูงเต็มจอ</translation>
+        </message>
+        <message>
+            <source>Undo stretching, or minimise the window</source>
+            <translation>เลิกยืด หรือย่อหน้าต่างลง</translation>
+        </message>
+        <message>
+            <source>Add a desktop</source>
+            <translation>เพิ่มเดสก์ท็อป</translation>
+        </message>
+        <message>
+            <source>Close the desktop in use</source>
+            <translation>ปิดเดสก์ท็อปที่ใช้อยู่</translation>
+        </message>
+        <message>
+            <source>Copy the window in use</source>
+            <translation>คัดลอกหน้าต่างที่ใช้อยู่</translation>
+        </message>
+        <message>
+            <source>Accessibility settings</source>
+            <translation>การตั้งค่าการช่วยการเข้าถึง</translation>
+        </message>
+        <message>
+            <source>About this PC</source>
+            <translation>เกี่ยวกับพีซีเครื่องนี้</translation>
+        </message>
+        <message>
+            <source>Mute the microphone</source>
+            <translation>ปิดเสียงไมโครโฟน</translation>
+        </message>
+        <message>
+            <source>Turn the screen reader on or off</source>
+            <translation>เปิดหรือปิดโปรแกรมอ่านหน้าจอ</translation>
+        </message>
+        <message>
+            <source>Stop zooming the screen</source>
+            <translation>หยุดซูมหน้าจอ</translation>
         </message>
     </context>
     <context>
@@ -19544,6 +19588,10 @@
         <message>
             <source>Reset to defaults</source>
             <translation>รีเซ็ตเป็นค่าเริ่มต้น</translation>
+        </message>
+        <message>
+            <source>Switch apps</source>
+            <translation>สลับแอป</translation>
         </message>
     </context>
     <context>

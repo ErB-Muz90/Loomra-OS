@@ -15,7 +15,7 @@
     <p>
       Every note is a Markdown file in the Notes folder in your home
       folder, one folder per notebook, so any text editor can read them.
-      Notes saves as you type. Super+N opens a quick note from anywhere,
+      Notes saves as you type. Super+Alt+N opens a quick note from anywhere,
       even when Notes is closed.
     </p>
   </description>

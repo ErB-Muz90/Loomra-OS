@@ -16703,7 +16703,7 @@
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished" />
+            <translation type="unfinished">सामान्य</translation>
         </message>
         <message>
             <source>Fast</source>
@@ -17324,6 +17324,50 @@
         <message>
             <source>Save a screenshot of the whole screen</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open notifications</source>
+            <translation>सूचना उघडा</translation>
+        </message>
+        <message>
+            <source>Stretch the window to the full height</source>
+            <translation>विंडो पूर्ण उंचीपर्यंत ताणा</translation>
+        </message>
+        <message>
+            <source>Undo stretching, or minimise the window</source>
+            <translation>ताणणे रद्द करा, किंवा विंडो लहान करा</translation>
+        </message>
+        <message>
+            <source>Add a desktop</source>
+            <translation>डेस्कटॉप जोडा</translation>
+        </message>
+        <message>
+            <source>Close the desktop in use</source>
+            <translation>वापरात असलेला डेस्कटॉप बंद करा</translation>
+        </message>
+        <message>
+            <source>Copy the window in use</source>
+            <translation>वापरात असलेली विंडो कॉपी करा</translation>
+        </message>
+        <message>
+            <source>Accessibility settings</source>
+            <translation>सुलभता सेटिंग्ज</translation>
+        </message>
+        <message>
+            <source>About this PC</source>
+            <translation>या पीसीबद्दल</translation>
+        </message>
+        <message>
+            <source>Mute the microphone</source>
+            <translation>मायक्रोफोन म्यूट करा</translation>
+        </message>
+        <message>
+            <source>Turn the screen reader on or off</source>
+            <translation>स्क्रीन रीडर चालू किंवा बंद करा</translation>
+        </message>
+        <message>
+            <source>Stop zooming the screen</source>
+            <translation>स्क्रीन झूम करणे थांबवा</translation>
         </message>
     </context>
     <context>
@@ -19557,6 +19601,10 @@
         <message>
             <source>Reset to defaults</source>
             <translation>डीफॉल्टवर रीसेट करा</translation>
+        </message>
+        <message>
+            <source>Switch apps</source>
+            <translation>ॲप्स बदला</translation>
         </message>
     </context>
     <context>

@@ -531,8 +531,8 @@
             <translation>Бърза бележка отвсякъде</translation>
         </message>
         <message>
-            <source>Super+N, even when Notes is closed</source>
-            <translation>Super+N, дори когато Бележки е затворено</translation>
+            <source>Super+Alt+N, even when Notes is closed</source>
+            <translation>Super+Alt+N, дори когато Бележки е затворено</translation>
         </message>
     </context>
     <context>
@@ -546,8 +546,8 @@
             <translation>Бележки, пазени като файлове на този компютър</translation>
         </message>
         <message>
-            <source>Super+N for a quick note</source>
-            <translation>Super+N за бърза бележка</translation>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N за бърза бележка</translation>
         </message>
     </context>
 </TS>

@@ -16690,7 +16690,7 @@
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished" />
+            <translation type="unfinished">보통</translation>
         </message>
         <message>
             <source>Fast</source>
@@ -17311,6 +17311,50 @@
         <message>
             <source>Save a screenshot of the whole screen</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open notifications</source>
+            <translation>알림 열기</translation>
+        </message>
+        <message>
+            <source>Stretch the window to the full height</source>
+            <translation>창을 화면 높이에 맞게 늘이기</translation>
+        </message>
+        <message>
+            <source>Undo stretching, or minimise the window</source>
+            <translation>늘이기 취소 또는 창 최소화</translation>
+        </message>
+        <message>
+            <source>Add a desktop</source>
+            <translation>데스크톱 추가</translation>
+        </message>
+        <message>
+            <source>Close the desktop in use</source>
+            <translation>사용 중인 데스크톱 닫기</translation>
+        </message>
+        <message>
+            <source>Copy the window in use</source>
+            <translation>사용 중인 창 복사</translation>
+        </message>
+        <message>
+            <source>Accessibility settings</source>
+            <translation>접근성 설정</translation>
+        </message>
+        <message>
+            <source>About this PC</source>
+            <translation>이 PC 정보</translation>
+        </message>
+        <message>
+            <source>Mute the microphone</source>
+            <translation>마이크 음소거</translation>
+        </message>
+        <message>
+            <source>Turn the screen reader on or off</source>
+            <translation>화면 읽기 프로그램 켜기 또는 끄기</translation>
+        </message>
+        <message>
+            <source>Stop zooming the screen</source>
+            <translation>화면 확대 중지</translation>
         </message>
     </context>
     <context>
@@ -19544,6 +19588,10 @@
         <message>
             <source>Reset to defaults</source>
             <translation>기본값으로 재설정</translation>
+        </message>
+        <message>
+            <source>Switch apps</source>
+            <translation>앱 전환</translation>
         </message>
     </context>
     <context>

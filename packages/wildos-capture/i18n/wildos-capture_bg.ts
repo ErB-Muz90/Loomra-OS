@@ -75,6 +75,10 @@
             <source>Screenshot not saved</source>
             <translation>Екранната снимка не е запазена</translation>
         </message>
+        <message>
+            <source>The window could not be read. Sign out and back in, then try again.</source>
+            <translation>Прозорецът не можа да бъде прочетен. Излезте и влезте отново, след което опитайте пак.</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>

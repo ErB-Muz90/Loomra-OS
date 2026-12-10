@@ -531,8 +531,8 @@
             <translation>যেকোনো জায়গায় দ্রুত নোট</translation>
         </message>
         <message>
-            <source>Super+N, even when Notes is closed</source>
-            <translation>নোটস বন্ধ থাকলেও Super+N</translation>
+            <source>Super+Alt+N, even when Notes is closed</source>
+            <translation>নোটস বন্ধ থাকলেও Super+Alt+N</translation>
         </message>
     </context>
     <context>
@@ -546,8 +546,8 @@
             <translation>এই পিসিতে ফাইল হিসেবে রাখা নোট</translation>
         </message>
         <message>
-            <source>Super+N for a quick note</source>
-            <translation>দ্রুত নোটের জন্য Super+N</translation>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>দ্রুত নোটের জন্য Super+Alt+N</translation>
         </message>
     </context>
 </TS>

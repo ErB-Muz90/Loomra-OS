@@ -16690,7 +16690,7 @@
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished" />
+            <translation type="unfinished">標準</translation>
         </message>
         <message>
             <source>Fast</source>
@@ -17311,6 +17311,50 @@
         <message>
             <source>Save a screenshot of the whole screen</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open notifications</source>
+            <translation>通知を開く</translation>
+        </message>
+        <message>
+            <source>Stretch the window to the full height</source>
+            <translation>ウィンドウを画面の高さいっぱいに伸ばす</translation>
+        </message>
+        <message>
+            <source>Undo stretching, or minimise the window</source>
+            <translation>伸ばしたのを戻す、またはウィンドウを最小化する</translation>
+        </message>
+        <message>
+            <source>Add a desktop</source>
+            <translation>デスクトップを追加</translation>
+        </message>
+        <message>
+            <source>Close the desktop in use</source>
+            <translation>使用中のデスクトップを閉じる</translation>
+        </message>
+        <message>
+            <source>Copy the window in use</source>
+            <translation>使用中のウィンドウをコピー</translation>
+        </message>
+        <message>
+            <source>Accessibility settings</source>
+            <translation>アクセシビリティの設定</translation>
+        </message>
+        <message>
+            <source>About this PC</source>
+            <translation>この PC について</translation>
+        </message>
+        <message>
+            <source>Mute the microphone</source>
+            <translation>マイクをミュート</translation>
+        </message>
+        <message>
+            <source>Turn the screen reader on or off</source>
+            <translation>スクリーン リーダーのオンとオフを切り替える</translation>
+        </message>
+        <message>
+            <source>Stop zooming the screen</source>
+            <translation>画面の拡大を終了</translation>
         </message>
     </context>
     <context>
@@ -19544,6 +19588,10 @@
         <message>
             <source>Reset to defaults</source>
             <translation>既定値にリセット</translation>
+        </message>
+        <message>
+            <source>Switch apps</source>
+            <translation>アプリの切り替え</translation>
         </message>
     </context>
     <context>

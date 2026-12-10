@@ -16703,7 +16703,7 @@
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished" />
+            <translation type="unfinished">இயல்பு</translation>
         </message>
         <message>
             <source>Fast</source>
@@ -17324,6 +17324,50 @@
         <message>
             <source>Save a screenshot of the whole screen</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open notifications</source>
+            <translation>அறிவிப்புகளைத் திற</translation>
+        </message>
+        <message>
+            <source>Stretch the window to the full height</source>
+            <translation>சாளரத்தை முழு உயரத்திற்கு நீட்டு</translation>
+        </message>
+        <message>
+            <source>Undo stretching, or minimise the window</source>
+            <translation>நீட்டியதைத் திரும்பப்பெறு, அல்லது சாளரத்தைச் சிறிதாக்கு</translation>
+        </message>
+        <message>
+            <source>Add a desktop</source>
+            <translation>டெஸ்க்டாப்பைச் சேர்</translation>
+        </message>
+        <message>
+            <source>Close the desktop in use</source>
+            <translation>பயன்பாட்டில் உள்ள டெஸ்க்டாப்பை மூடு</translation>
+        </message>
+        <message>
+            <source>Copy the window in use</source>
+            <translation>பயன்பாட்டில் உள்ள சாளரத்தை நகலெடு</translation>
+        </message>
+        <message>
+            <source>Accessibility settings</source>
+            <translation>அணுகல்தன்மை அமைப்புகள்</translation>
+        </message>
+        <message>
+            <source>About this PC</source>
+            <translation>இந்த கணினியைப் பற்றி</translation>
+        </message>
+        <message>
+            <source>Mute the microphone</source>
+            <translation>மைக்ரோஃபோனை முடக்கு</translation>
+        </message>
+        <message>
+            <source>Turn the screen reader on or off</source>
+            <translation>திரை வாசிப்பானை இயக்கு அல்லது அணை</translation>
+        </message>
+        <message>
+            <source>Stop zooming the screen</source>
+            <translation>திரையைப் பெரிதாக்குவதை நிறுத்து</translation>
         </message>
     </context>
     <context>
@@ -19557,6 +19601,10 @@
         <message>
             <source>Reset to defaults</source>
             <translation>இயல்புநிலைகளுக்கு மீட்டமை</translation>
+        </message>
+        <message>
+            <source>Switch apps</source>
+            <translation>ஆப்ஸை மாற்று</translation>
         </message>
     </context>
     <context>

@@ -1,3 +1,17 @@
+wildos-branding (0.1.185) trixie; urgency=medium
+
+  * Win+N opens notifications and the calendar, as on Windows 11. The quick
+    note moves to Win+Alt+N.
+  * Win+Alt+Up and Win+Alt+Down snap the window to the top or bottom half,
+    Win+Alt+K mutes the microphone, Win+Ctrl+Enter turns the screen reader
+    on and off and Win+Esc ends magnifying, as on Windows 11.
+  * Ctrl+F1 to F4, F7, F9, F10 and F12 reach apps again (Ctrl+F4 closes a
+    tab or document, as on Windows), and Win+G, Win+T and Win+B no longer
+    open KDE's grid, tile editor and power modes. Existing accounts get all
+    of this once, at the next sign-in.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 11:00:00 +0000
+
 wildos-branding (0.1.183) trixie; urgency=medium
 
   * Win+Ctrl+U reads the text selected in any app aloud, in the voice

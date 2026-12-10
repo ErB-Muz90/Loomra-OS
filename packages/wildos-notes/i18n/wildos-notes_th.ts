@@ -531,8 +531,8 @@
             <translation>บันทึกด่วนได้ทุกที่</translation>
         </message>
         <message>
-            <source>Super+N, even when Notes is closed</source>
-            <translation>Super+N แม้ปิดโน้ตอยู่</translation>
+            <source>Super+Alt+N, even when Notes is closed</source>
+            <translation>Super+Alt+N แม้ปิดโน้ตอยู่</translation>
         </message>
     </context>
     <context>
@@ -546,8 +546,8 @@
             <translation>โน้ตที่เก็บเป็นไฟล์ในพีซีเครื่องนี้</translation>
         </message>
         <message>
-            <source>Super+N for a quick note</source>
-            <translation>Super+N สำหรับบันทึกด่วน</translation>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N สำหรับบันทึกด่วน</translation>
         </message>
     </context>
 </TS>

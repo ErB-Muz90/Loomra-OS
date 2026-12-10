@@ -75,6 +75,10 @@
             <source>Screenshot not saved</source>
             <translation>Nie zapisano zrzutu ekranu</translation>
         </message>
+        <message>
+            <source>The window could not be read. Sign out and back in, then try again.</source>
+            <translation>Nie udało się odczytać okna. Wyloguj się i zaloguj ponownie, a potem spróbuj jeszcze raz.</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>

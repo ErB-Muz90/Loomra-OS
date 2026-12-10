@@ -16703,7 +16703,7 @@
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished" />
+            <translation type="unfinished">Normale</translation>
         </message>
         <message>
             <source>Fast</source>
@@ -17324,6 +17324,50 @@
         <message>
             <source>Save a screenshot of the whole screen</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open notifications</source>
+            <translation>Ouvrir les notifications</translation>
+        </message>
+        <message>
+            <source>Stretch the window to the full height</source>
+            <translation>Étirer la fenêtre sur toute la hauteur</translation>
+        </message>
+        <message>
+            <source>Undo stretching, or minimise the window</source>
+            <translation>Annuler l'étirement ou réduire la fenêtre</translation>
+        </message>
+        <message>
+            <source>Add a desktop</source>
+            <translation>Ajouter un bureau</translation>
+        </message>
+        <message>
+            <source>Close the desktop in use</source>
+            <translation>Fermer le bureau actuel</translation>
+        </message>
+        <message>
+            <source>Copy the window in use</source>
+            <translation>Copier la fenêtre active</translation>
+        </message>
+        <message>
+            <source>Accessibility settings</source>
+            <translation>Paramètres d'accessibilité</translation>
+        </message>
+        <message>
+            <source>About this PC</source>
+            <translation>À propos de ce PC</translation>
+        </message>
+        <message>
+            <source>Mute the microphone</source>
+            <translation>Couper le micro</translation>
+        </message>
+        <message>
+            <source>Turn the screen reader on or off</source>
+            <translation>Activer ou désactiver le lecteur d'écran</translation>
+        </message>
+        <message>
+            <source>Stop zooming the screen</source>
+            <translation>Arrêter le zoom de l'écran</translation>
         </message>
     </context>
     <context>
@@ -19557,6 +19601,10 @@
         <message>
             <source>Reset to defaults</source>
             <translation>Rétablir les valeurs par défaut</translation>
+        </message>
+        <message>
+            <source>Switch apps</source>
+            <translation>Changer d'application</translation>
         </message>
     </context>
     <context>

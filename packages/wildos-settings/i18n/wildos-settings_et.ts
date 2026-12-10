@@ -16703,7 +16703,7 @@
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished" />
+            <translation type="unfinished">Tavaline</translation>
         </message>
         <message>
             <source>Fast</source>
@@ -17324,6 +17324,50 @@
         <message>
             <source>Save a screenshot of the whole screen</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open notifications</source>
+            <translation>Ava teatised</translation>
+        </message>
+        <message>
+            <source>Stretch the window to the full height</source>
+            <translation>Venita aken täiskõrguseks</translation>
+        </message>
+        <message>
+            <source>Undo stretching, or minimise the window</source>
+            <translation>Võta venitamine tagasi või minimeeri aken</translation>
+        </message>
+        <message>
+            <source>Add a desktop</source>
+            <translation>Lisa töölaud</translation>
+        </message>
+        <message>
+            <source>Close the desktop in use</source>
+            <translation>Sulge praegune töölaud</translation>
+        </message>
+        <message>
+            <source>Copy the window in use</source>
+            <translation>Kopeeri aktiivne aken</translation>
+        </message>
+        <message>
+            <source>Accessibility settings</source>
+            <translation>Hõlbustusfunktsioonide sätted</translation>
+        </message>
+        <message>
+            <source>About this PC</source>
+            <translation>Teave selle arvuti kohta</translation>
+        </message>
+        <message>
+            <source>Mute the microphone</source>
+            <translation>Vaigista mikrofon</translation>
+        </message>
+        <message>
+            <source>Turn the screen reader on or off</source>
+            <translation>Lülita ekraanilugeja sisse või välja</translation>
+        </message>
+        <message>
+            <source>Stop zooming the screen</source>
+            <translation>Lõpeta ekraani suurendamine</translation>
         </message>
     </context>
     <context>
@@ -19557,6 +19601,10 @@
         <message>
             <source>Reset to defaults</source>
             <translation>Lähtesta vaikeväärtustele</translation>
+        </message>
+        <message>
+            <source>Switch apps</source>
+            <translation>Rakenduste vahetamine</translation>
         </message>
     </context>
     <context>

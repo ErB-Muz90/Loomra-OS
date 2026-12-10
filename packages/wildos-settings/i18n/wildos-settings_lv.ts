@@ -16716,7 +16716,7 @@
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished" />
+            <translation type="unfinished">Parasts</translation>
         </message>
         <message>
             <source>Fast</source>
@@ -17337,6 +17337,50 @@
         <message>
             <source>Save a screenshot of the whole screen</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open notifications</source>
+            <translation>Atvērt paziņojumus</translation>
+        </message>
+        <message>
+            <source>Stretch the window to the full height</source>
+            <translation>Izstiept logu visā augstumā</translation>
+        </message>
+        <message>
+            <source>Undo stretching, or minimise the window</source>
+            <translation>Atsaukt izstiepšanu vai minimizēt logu</translation>
+        </message>
+        <message>
+            <source>Add a desktop</source>
+            <translation>Pievienot darbvirsmu</translation>
+        </message>
+        <message>
+            <source>Close the desktop in use</source>
+            <translation>Aizvērt pašreizējo darbvirsmu</translation>
+        </message>
+        <message>
+            <source>Copy the window in use</source>
+            <translation>Kopēt pašreizējo logu</translation>
+        </message>
+        <message>
+            <source>Accessibility settings</source>
+            <translation>Pieejamības iestatījumi</translation>
+        </message>
+        <message>
+            <source>About this PC</source>
+            <translation>Par šo datoru</translation>
+        </message>
+        <message>
+            <source>Mute the microphone</source>
+            <translation>Izslēgt mikrofonu</translation>
+        </message>
+        <message>
+            <source>Turn the screen reader on or off</source>
+            <translation>Ieslēgt vai izslēgt ekrāna lasītāju</translation>
+        </message>
+        <message>
+            <source>Stop zooming the screen</source>
+            <translation>Beigt ekrāna tālummaiņu</translation>
         </message>
     </context>
     <context>
@@ -19570,6 +19614,10 @@
         <message>
             <source>Reset to defaults</source>
             <translation>Atiestatīt uz noklusējumu</translation>
+        </message>
+        <message>
+            <source>Switch apps</source>
+            <translation>Pārslēgt lietotnes</translation>
         </message>
     </context>
     <context>

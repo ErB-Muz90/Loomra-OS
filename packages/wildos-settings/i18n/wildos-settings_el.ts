@@ -16703,7 +16703,7 @@
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished" />
+            <translation type="unfinished">Κανονική</translation>
         </message>
         <message>
             <source>Fast</source>
@@ -17324,6 +17324,50 @@
         <message>
             <source>Save a screenshot of the whole screen</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open notifications</source>
+            <translation>Άνοιγμα ειδοποιήσεων</translation>
+        </message>
+        <message>
+            <source>Stretch the window to the full height</source>
+            <translation>Τέντωμα του παραθύρου σε όλο το ύψος</translation>
+        </message>
+        <message>
+            <source>Undo stretching, or minimise the window</source>
+            <translation>Αναίρεση τεντώματος ή ελαχιστοποίηση του παραθύρου</translation>
+        </message>
+        <message>
+            <source>Add a desktop</source>
+            <translation>Προσθήκη επιφάνειας εργασίας</translation>
+        </message>
+        <message>
+            <source>Close the desktop in use</source>
+            <translation>Κλείσιμο της τρέχουσας επιφάνειας εργασίας</translation>
+        </message>
+        <message>
+            <source>Copy the window in use</source>
+            <translation>Αντιγραφή του ενεργού παραθύρου</translation>
+        </message>
+        <message>
+            <source>Accessibility settings</source>
+            <translation>Ρυθμίσεις προσβασιμότητας</translation>
+        </message>
+        <message>
+            <source>About this PC</source>
+            <translation>Πληροφορίες για αυτόν τον υπολογιστή</translation>
+        </message>
+        <message>
+            <source>Mute the microphone</source>
+            <translation>Σίγαση μικροφώνου</translation>
+        </message>
+        <message>
+            <source>Turn the screen reader on or off</source>
+            <translation>Ενεργοποίηση ή απενεργοποίηση του αναγνώστη οθόνης</translation>
+        </message>
+        <message>
+            <source>Stop zooming the screen</source>
+            <translation>Διακοπή μεγέθυνσης οθόνης</translation>
         </message>
     </context>
     <context>
@@ -19557,6 +19601,10 @@
         <message>
             <source>Reset to defaults</source>
             <translation>Επαναφορά στις προεπιλογές</translation>
+        </message>
+        <message>
+            <source>Switch apps</source>
+            <translation>Εναλλαγή εφαρμογών</translation>
         </message>
     </context>
     <context>

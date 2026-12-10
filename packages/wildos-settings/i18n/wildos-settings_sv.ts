@@ -16703,7 +16703,7 @@
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished" />
+            <translation type="unfinished">Normal</translation>
         </message>
         <message>
             <source>Fast</source>
@@ -17324,6 +17324,50 @@
         <message>
             <source>Save a screenshot of the whole screen</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open notifications</source>
+            <translation>Öppna aviseringar</translation>
+        </message>
+        <message>
+            <source>Stretch the window to the full height</source>
+            <translation>Sträck ut fönstret till full höjd</translation>
+        </message>
+        <message>
+            <source>Undo stretching, or minimise the window</source>
+            <translation>Ångra utsträckningen eller minimera fönstret</translation>
+        </message>
+        <message>
+            <source>Add a desktop</source>
+            <translation>Lägg till ett skrivbord</translation>
+        </message>
+        <message>
+            <source>Close the desktop in use</source>
+            <translation>Stäng skrivbordet som används</translation>
+        </message>
+        <message>
+            <source>Copy the window in use</source>
+            <translation>Kopiera fönstret som används</translation>
+        </message>
+        <message>
+            <source>Accessibility settings</source>
+            <translation>Inställningar för hjälpmedel</translation>
+        </message>
+        <message>
+            <source>About this PC</source>
+            <translation>Om den här datorn</translation>
+        </message>
+        <message>
+            <source>Mute the microphone</source>
+            <translation>Stäng av mikrofonen</translation>
+        </message>
+        <message>
+            <source>Turn the screen reader on or off</source>
+            <translation>Slå på eller av skärmläsaren</translation>
+        </message>
+        <message>
+            <source>Stop zooming the screen</source>
+            <translation>Sluta zooma skärmen</translation>
         </message>
     </context>
     <context>
@@ -19557,6 +19601,10 @@
         <message>
             <source>Reset to defaults</source>
             <translation>Återställ till standard</translation>
+        </message>
+        <message>
+            <source>Switch apps</source>
+            <translation>Växla appar</translation>
         </message>
     </context>
     <context>

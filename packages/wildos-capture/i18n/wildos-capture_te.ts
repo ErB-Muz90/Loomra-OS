@@ -75,6 +75,10 @@
             <source>Screenshot not saved</source>
             <translation>స్క్రీన్‌షాట్ సేవ్ కాలేదు</translation>
         </message>
+        <message>
+            <source>The window could not be read. Sign out and back in, then try again.</source>
+            <translation>విండోను చదవలేకపోయాము. సైన్ అవుట్ చేసి మళ్లీ సైన్ ఇన్ చేసి, ఆపై మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>

@@ -75,6 +75,10 @@
             <source>Screenshot not saved</source>
             <translation>Capture d'écran non enregistrée</translation>
         </message>
+        <message>
+            <source>The window could not be read. Sign out and back in, then try again.</source>
+            <translation>Impossible de lire la fenêtre. Déconnectez-vous puis reconnectez-vous, et réessayez.</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>

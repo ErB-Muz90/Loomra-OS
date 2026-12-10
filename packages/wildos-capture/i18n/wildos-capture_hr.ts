@@ -75,6 +75,10 @@
             <source>Screenshot not saved</source>
             <translation>Snimka zaslona nije spremljena</translation>
         </message>
+        <message>
+            <source>The window could not be read. Sign out and back in, then try again.</source>
+            <translation>Prozor nije moguće pročitati. Odjavite se i ponovno prijavite, zatim pokušajte ponovno.</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>

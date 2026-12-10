@@ -75,6 +75,10 @@
             <source>Screenshot not saved</source>
             <translation>Captura de ecran nu a fost salvată</translation>
         </message>
+        <message>
+            <source>The window could not be read. Sign out and back in, then try again.</source>
+            <translation>Fereastra nu a putut fi citită. Deconectați-vă și conectați-vă din nou, apoi încercați iar.</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>

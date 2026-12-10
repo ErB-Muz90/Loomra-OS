@@ -11,6 +11,9 @@ next activity=none,none,Walk through activities
 previous activity=none,none,Walk through activities (Reverse)
 stop current activity=none,Meta+S,Stop Current Activity
 manage activities=none,Meta+Q,Show Activity Switcher
+# Ctrl+F12 saves and opens documents in Windows apps, so the desktop does
+# not take it.
+show dashboard=none,Ctrl+F12,Show Desktop
 
 # Win+Tab is Task view. Alt+Space opens the window menu, as on Windows
 # (wildos-shell draws it); KRunner, which Wild OS does not use, gives the
@@ -37,13 +40,51 @@ Wild OS close window=Alt+F4,Alt+F4,Close the window, or shut down from the deskt
 #
 # Win+Up maximises and Win+Down restores or minimises, stepping through the
 # snapped halves and quarters as Windows does (the org.wildos.windowkeys
-# KWin script, with Win+Home, Win+M, Win+X, Win+A and Win+Alt+D). KWin's
-# quick tile top and bottom give up the keys. Accounts made before this get
-# the change once from /usr/libexec/wildos/window-keys.
-Window Quick Tile Top=none,Meta+Up,Quick Tile Window to the Top
-Window Quick Tile Bottom=none,Meta+Down,Quick Tile Window to the Bottom
+# KWin script, with Win+Shift+Up and Down, Win+Home, Win+M, Win+Ctrl+D,
+# Win+Ctrl+F4, Win+X, Win+A, Win+N and Win+Alt+D). KWin's quick tile top and
+# bottom move to Win+Alt+Up and Down, which snap to the top and bottom half
+# on Windows 11. Accounts made before this get the change once from
+# /usr/libexec/wildos/window-keys.
+Window Quick Tile Top=Meta+Alt+Up,Meta+Up,Quick Tile Window to the Top
+Window Quick Tile Bottom=Meta+Alt+Down,Meta+Down,Quick Tile Window to the Bottom
+Switch Window Up=none,Meta+Alt+Up,Switch to Window Above
+Switch Window Down=none,Meta+Alt+Down,Switch to Window Below
 Wild OS maximise=Meta+Up,Meta+Up,Maximise the window, or snap it up
 Wild OS restore or minimise=Meta+Down,Meta+Down,Restore or minimise the window, or snap it down
+#
+# KDE keys that Windows apps or Windows itself use for something else:
+# Ctrl+F1 to F4, F7, F9 and F10 work inside apps (Ctrl+F4 closes a tab or
+# document), Win+G is the game overlay's and Win+T the taskbar's. Task view
+# (Win+Tab) and Win+Ctrl+Left and Right cover what they did.
+Switch to Desktop 1=none,Ctrl+F1,Switch to Desktop 1
+Switch to Desktop 2=none,Ctrl+F2,Switch to Desktop 2
+Switch to Desktop 3=none,Ctrl+F3,Switch to Desktop 3
+Switch to Desktop 4=none,Ctrl+F4,Switch to Desktop 4
+Expose=none,Ctrl+F9,Toggle Present Windows (Current desktop)
+ExposeAll=none,Ctrl+F10\tLaunch (C),Toggle Present Windows (All desktops)
+ExposeClass=none,Ctrl+F7,Toggle Present Windows (Window class)
+Grid View=none,Meta+G,Toggle Grid View
+Edit Tiles=none,Meta+T,Toggle Tiles Editor
+#
+# Win+Esc ends magnifying, as on Windows; Win+Plus and Win+Minus zoom.
+view_actual_size=Meta+0\tMeta+Esc,Meta+0,Zoom to Actual Size
+
+# Win+Alt+K mutes the microphone, as on Windows 11. Win+Space switches the
+# keyboard language, so the layout switcher gives the keys up.
+[kmix]
+mic_mute=Microphone Mute\tMeta+Volume Mute\tMeta+Alt+K,Microphone Mute\tMeta+Volume Mute,Mute Microphone
+
+[KDE Keyboard Layout Switcher]
+Switch to Next Keyboard Layout=none,Meta+Alt+K,Switch to Next Keyboard Layout
+
+# Win+Ctrl+Enter turns the screen reader on and off, as Narrator does.
+[kaccess]
+Toggle Screen Reader On and Off=Meta+Alt+S\tMeta+Ctrl+Return,Meta+Alt+S,Toggle Screen Reader On and Off
+
+# Win+B is the notification area's on Windows; power modes stay on the
+# Battery key.
+[org_kde_powerdevil]
+powerProfile=Battery,Battery\tMeta+B,Switch Power Profile
 
 [services][org.kde.krunner.desktop]
 _launch=none
@@ -55,10 +96,10 @@ _launch=none
 _launch=Meta+Shift+S\tPrint
 Record=Meta+Shift+R
 
-# Win+N opens a quick note, saved into Notes as you type, even when Notes
-# is closed.
+# Win+Alt+N opens a quick note, saved into Notes as you type, even when
+# Notes is closed. Win+N is notifications, as on Windows 11.
 [services][org.wildos.notes.desktop]
-QuickNote=Meta+N
+QuickNote=Meta+Alt+N
 
 [services][org.kde.spectacle.desktop]
 _launch=none

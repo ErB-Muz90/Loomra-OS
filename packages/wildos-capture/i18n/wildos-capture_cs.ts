@@ -75,6 +75,10 @@
             <source>Screenshot not saved</source>
             <translation>Snímek obrazovky nebyl uložen</translation>
         </message>
+        <message>
+            <source>The window could not be read. Sign out and back in, then try again.</source>
+            <translation>Okno se nepodařilo načíst. Odhlaste se, znovu se přihlaste a zkuste to znovu.</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>

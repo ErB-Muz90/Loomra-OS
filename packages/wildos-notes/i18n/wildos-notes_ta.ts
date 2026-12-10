@@ -531,8 +531,8 @@
             <translation>எங்கிருந்தும் விரைவுக் குறிப்பு</translation>
         </message>
         <message>
-            <source>Super+N, even when Notes is closed</source>
-            <translation>Super+N, குறிப்புகள் மூடியிருந்தாலும்</translation>
+            <source>Super+Alt+N, even when Notes is closed</source>
+            <translation>Super+Alt+N, குறிப்புகள் மூடியிருந்தாலும்</translation>
         </message>
     </context>
     <context>
@@ -546,8 +546,8 @@
             <translation>இந்தக் கணினியில் கோப்புகளாக வைக்கப்படும் குறிப்புகள்</translation>
         </message>
         <message>
-            <source>Super+N for a quick note</source>
-            <translation>விரைவுக் குறிப்புக்கு Super+N</translation>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>விரைவுக் குறிப்புக்கு Super+Alt+N</translation>
         </message>
     </context>
 </TS>

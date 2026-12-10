@@ -531,8 +531,8 @@
             <translation>Her yerde hızlı not</translation>
         </message>
         <message>
-            <source>Super+N, even when Notes is closed</source>
-            <translation>Super+N, Notlar kapalıyken bile</translation>
+            <source>Super+Alt+N, even when Notes is closed</source>
+            <translation>Super+Alt+N, Notlar kapalıyken bile</translation>
         </message>
     </context>
     <context>
@@ -546,8 +546,8 @@
             <translation>Bu bilgisayarda dosya olarak tutulan notlar</translation>
         </message>
         <message>
-            <source>Super+N for a quick note</source>
-            <translation>Hızlı not için Super+N</translation>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Hızlı not için Super+Alt+N</translation>
         </message>
     </context>
 </TS>

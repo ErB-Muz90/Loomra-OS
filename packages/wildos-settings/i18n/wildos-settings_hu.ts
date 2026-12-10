@@ -16690,7 +16690,7 @@
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished" />
+            <translation type="unfinished">Normál</translation>
         </message>
         <message>
             <source>Fast</source>
@@ -17311,6 +17311,50 @@
         <message>
             <source>Save a screenshot of the whole screen</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open notifications</source>
+            <translation>Értesítések megnyitása</translation>
+        </message>
+        <message>
+            <source>Stretch the window to the full height</source>
+            <translation>Ablak nyújtása teljes magasságra</translation>
+        </message>
+        <message>
+            <source>Undo stretching, or minimise the window</source>
+            <translation>Nyújtás visszavonása vagy az ablak kis méretre állítása</translation>
+        </message>
+        <message>
+            <source>Add a desktop</source>
+            <translation>Asztal hozzáadása</translation>
+        </message>
+        <message>
+            <source>Close the desktop in use</source>
+            <translation>Az aktuális asztal bezárása</translation>
+        </message>
+        <message>
+            <source>Copy the window in use</source>
+            <translation>Az aktív ablak másolása</translation>
+        </message>
+        <message>
+            <source>Accessibility settings</source>
+            <translation>Akadálymentességi beállítások</translation>
+        </message>
+        <message>
+            <source>About this PC</source>
+            <translation>A számítógép adatai</translation>
+        </message>
+        <message>
+            <source>Mute the microphone</source>
+            <translation>Mikrofon némítása</translation>
+        </message>
+        <message>
+            <source>Turn the screen reader on or off</source>
+            <translation>Képernyőolvasó be- vagy kikapcsolása</translation>
+        </message>
+        <message>
+            <source>Stop zooming the screen</source>
+            <translation>Képernyőnagyítás befejezése</translation>
         </message>
     </context>
     <context>
@@ -19544,6 +19588,10 @@
         <message>
             <source>Reset to defaults</source>
             <translation>Alapértékek visszaállítása</translation>
+        </message>
+        <message>
+            <source>Switch apps</source>
+            <translation>Alkalmazásváltás</translation>
         </message>
     </context>
     <context>

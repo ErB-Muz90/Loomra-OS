@@ -531,8 +531,8 @@
             <translation>Ātrā piezīme jebkur</translation>
         </message>
         <message>
-            <source>Super+N, even when Notes is closed</source>
-            <translation>Super+N, arī tad, kad Piezīmes ir aizvērtas</translation>
+            <source>Super+Alt+N, even when Notes is closed</source>
+            <translation>Super+Alt+N, arī tad, kad Piezīmes ir aizvērtas</translation>
         </message>
     </context>
     <context>
@@ -546,8 +546,8 @@
             <translation>Piezīmes, kas glabājas kā faili šajā datorā</translation>
         </message>
         <message>
-            <source>Super+N for a quick note</source>
-            <translation>Super+N ātrajai piezīmei</translation>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N ātrajai piezīmei</translation>
         </message>
     </context>
 </TS>

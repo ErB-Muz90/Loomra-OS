@@ -531,8 +531,8 @@
             <translation>Брза белешка било где</translation>
         </message>
         <message>
-            <source>Super+N, even when Notes is closed</source>
-            <translation>Super+N, чак и када су Белешке затворене</translation>
+            <source>Super+Alt+N, even when Notes is closed</source>
+            <translation>Super+Alt+N, чак и када су Белешке затворене</translation>
         </message>
     </context>
     <context>
@@ -546,8 +546,8 @@
             <translation>Белешке чуване као датотеке на овом рачунару</translation>
         </message>
         <message>
-            <source>Super+N for a quick note</source>
-            <translation>Super+N за брзу белешку</translation>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N за брзу белешку</translation>
         </message>
     </context>
 </TS>

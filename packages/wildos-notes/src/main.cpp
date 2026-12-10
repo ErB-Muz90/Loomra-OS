@@ -3,7 +3,7 @@
 // Nothing goes online.
 //
 //   wildos-notes            the Notes window
-//   wildos-notes --quick    a quick note, the window Super+N opens
+//   wildos-notes --quick    a quick note, the window Super+Alt+N opens
 //
 // One instance: a second start hands its arguments to the running one.
 
@@ -60,7 +60,7 @@ QObject *makeSplash(QQmlEngine *engine)
         {QStringLiteral("accentDeep"), QColor(QStringLiteral("#e08c00"))},
         {QStringLiteral("status"), QCoreApplication::translate("main", "Getting ready")},
         {QStringLiteral("noteStart"), QCoreApplication::translate("main", "Notes kept as files on this PC")},
-        {QStringLiteral("noteEnd"), QCoreApplication::translate("main", "Super+N for a quick note")},
+        {QStringLiteral("noteEnd"), QCoreApplication::translate("main", "Super+Alt+N for a quick note")},
         {QStringLiteral("showDelay"), 0},
         {QStringLiteral("minimumTime"), 900},
     };

@@ -9,9 +9,13 @@
 //   Win+Home       minimise every window but the one in use, and again to
 //                  bring them back
 //   Win+M          minimise every window; Win+Shift+M brings them back
+//   Win+Shift+Up   stretch the window to the screen's full height
+//   Win+Shift+Down undo that, or minimise
+//   Win+Ctrl+D     add a desktop and go to it
+//   Win+Ctrl+F4    close the desktop in use; its windows move to the next
 //   Win+X          the Start button's menu
 //   Win+A          quick settings
-//   Win+Alt+D      the clock's calendar and notifications
+//   Win+N          notifications and the calendar (Win+Alt+D too)
 //
 // KWin's quick tile top and bottom give up Win+Up and Win+Down (branding's
 // kglobalshortcutsrc, and window-keys for accounts made before this).
@@ -85,6 +89,55 @@ function down() {
     }
 }
 
+// maximizeMode: 1 is the full height only, 2 the full width only, 3 both.
+function stretch() {
+    const w = inUse();
+    if (!w || w.fullScreen || !w.maximizable || (w.maximizeMode & 1)) {
+        return;
+    }
+    w.setMaximize(true, (w.maximizeMode & 2) !== 0);
+}
+
+function unstretch() {
+    const w = inUse();
+    if (!w || w.fullScreen) {
+        return;
+    }
+    if (w.maximizeMode & 1) {
+        w.setMaximize(false, (w.maximizeMode & 2) !== 0);
+    } else if (w.minimizable) {
+        w.minimized = true;
+    }
+}
+
+function addDesktop() {
+    const count = workspace.desktops.length;
+    workspace.createDesktop(count, "");
+    const desktops = workspace.desktops;
+    if (desktops.length > count) {
+        workspace.currentDesktop = desktops[desktops.length - 1];
+    }
+}
+
+// As on Windows, the one to its left is shown next, and its windows go there.
+function closeDesktop() {
+    const desktops = workspace.desktops;
+    if (desktops.length < 2) {
+        return;
+    }
+    const closing = workspace.currentDesktop;
+    const index = desktops.indexOf(closing);
+    const next = desktops[index > 0 ? index - 1 : 1];
+    workspace.windowList().forEach(w => {
+        if (!w.onAllDesktops && w.desktops.indexOf(closing) !== -1) {
+            const kept = w.desktops.filter(d => d !== closing);
+            w.desktops = kept.indexOf(next) === -1 ? kept.concat([next]) : kept;
+        }
+    });
+    workspace.currentDesktop = next;
+    workspace.removeDesktop(closing);
+}
+
 // The windows a "minimise everything" touches: those on the taskbar on
 // the desktop being shown, on every screen, as on Windows.
 function onTaskbar(w) {
@@ -152,6 +205,11 @@ registerShortcut("Wild OS restore or minimise", "Restore or minimise the window,
 registerShortcut("Wild OS minimise others", "Minimise every window but the one in use", "Meta+Home", minimiseOthers);
 registerShortcut("Wild OS minimise all", "Minimise every window", "Meta+M", minimiseAll);
 registerShortcut("Wild OS restore minimised", "Bring back the minimised windows", "Meta+Shift+M", restoreMinimised);
+registerShortcut("Wild OS stretch", "Stretch the window to the full height of the screen", "Meta+Shift+Up", stretch);
+registerShortcut("Wild OS unstretch", "Undo stretching the window, or minimise it", "Meta+Shift+Down", unstretch);
+registerShortcut("Wild OS new desktop", "Add a desktop and go to it", "Meta+Ctrl+D", addDesktop);
+registerShortcut("Wild OS close desktop", "Close the desktop in use", "Meta+Ctrl+F4", closeDesktop);
 registerShortcut("Wild OS start menu", "Open the Start button's menu", "Meta+X", () => askShell("startmenu"));
 registerShortcut("Wild OS quick settings", "Open quick settings", "Meta+A", () => askShell("quicksettings"));
 registerShortcut("Wild OS calendar", "Open the calendar and notifications", "Meta+Alt+D", () => askShell("calendar"));
+registerShortcut("Wild OS notifications", "Open notifications and the calendar", "Meta+N", () => askShell("calendar"));

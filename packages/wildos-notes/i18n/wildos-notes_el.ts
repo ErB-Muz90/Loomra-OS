@@ -531,8 +531,8 @@
             <translation>Γρήγορη σημείωση από παντού</translation>
         </message>
         <message>
-            <source>Super+N, even when Notes is closed</source>
-            <translation>Super+N, ακόμη και όταν οι Σημειώσεις είναι κλειστές</translation>
+            <source>Super+Alt+N, even when Notes is closed</source>
+            <translation>Super+Alt+N, ακόμη και όταν οι Σημειώσεις είναι κλειστές</translation>
         </message>
     </context>
     <context>
@@ -546,8 +546,8 @@
             <translation>Σημειώσεις αποθηκευμένες ως αρχεία σε αυτόν τον υπολογιστή</translation>
         </message>
         <message>
-            <source>Super+N for a quick note</source>
-            <translation>Super+N για γρήγορη σημείωση</translation>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N για γρήγορη σημείωση</translation>
         </message>
     </context>
 </TS>

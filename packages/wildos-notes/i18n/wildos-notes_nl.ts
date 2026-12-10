@@ -531,8 +531,8 @@
             <translation>Snelle notitie overal</translation>
         </message>
         <message>
-            <source>Super+N, even when Notes is closed</source>
-            <translation>Super+N, ook als Notities gesloten is</translation>
+            <source>Super+Alt+N, even when Notes is closed</source>
+            <translation>Super+Alt+N, ook als Notities gesloten is</translation>
         </message>
     </context>
     <context>
@@ -546,8 +546,8 @@
             <translation>Notities als bestanden op deze pc</translation>
         </message>
         <message>
-            <source>Super+N for a quick note</source>
-            <translation>Super+N voor een snelle notitie</translation>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N voor een snelle notitie</translation>
         </message>
     </context>
 </TS>

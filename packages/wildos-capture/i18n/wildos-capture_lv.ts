@@ -75,6 +75,10 @@
             <source>Screenshot not saved</source>
             <translation>Ekrānuzņēmums netika saglabāts</translation>
         </message>
+        <message>
+            <source>The window could not be read. Sign out and back in, then try again.</source>
+            <translation>Logu neizdevās nolasīt. Izrakstieties un pierakstieties vēlreiz, pēc tam mēģiniet vēlreiz.</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>

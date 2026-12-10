@@ -16703,7 +16703,7 @@
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished" />
+            <translation type="unfinished">Normal</translation>
         </message>
         <message>
             <source>Fast</source>
@@ -17324,6 +17324,50 @@
         <message>
             <source>Save a screenshot of the whole screen</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open notifications</source>
+            <translation>Buksan ang mga notification</translation>
+        </message>
+        <message>
+            <source>Stretch the window to the full height</source>
+            <translation>I-stretch ang window sa buong taas</translation>
+        </message>
+        <message>
+            <source>Undo stretching, or minimise the window</source>
+            <translation>I-undo ang pag-stretch, o i-minimize ang window</translation>
+        </message>
+        <message>
+            <source>Add a desktop</source>
+            <translation>Magdagdag ng desktop</translation>
+        </message>
+        <message>
+            <source>Close the desktop in use</source>
+            <translation>Isara ang ginagamit na desktop</translation>
+        </message>
+        <message>
+            <source>Copy the window in use</source>
+            <translation>Kopyahin ang ginagamit na window</translation>
+        </message>
+        <message>
+            <source>Accessibility settings</source>
+            <translation>Mga setting ng accessibility</translation>
+        </message>
+        <message>
+            <source>About this PC</source>
+            <translation>Tungkol sa PC na ito</translation>
+        </message>
+        <message>
+            <source>Mute the microphone</source>
+            <translation>I-mute ang mikropono</translation>
+        </message>
+        <message>
+            <source>Turn the screen reader on or off</source>
+            <translation>I-on o i-off ang screen reader</translation>
+        </message>
+        <message>
+            <source>Stop zooming the screen</source>
+            <translation>Ihinto ang pag-zoom ng screen</translation>
         </message>
     </context>
     <context>
@@ -19557,6 +19601,10 @@
         <message>
             <source>Reset to defaults</source>
             <translation>I-reset sa mga default</translation>
+        </message>
+        <message>
+            <source>Switch apps</source>
+            <translation>Magpalit ng app</translation>
         </message>
     </context>
     <context>

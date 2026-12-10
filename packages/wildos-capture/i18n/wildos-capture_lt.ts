@@ -75,6 +75,10 @@
             <source>Screenshot not saved</source>
             <translation>Ekrano kopija neišsaugota</translation>
         </message>
+        <message>
+            <source>The window could not be read. Sign out and back in, then try again.</source>
+            <translation>Lango nepavyko nuskaityti. Atsijunkite ir vėl prisijunkite, tada bandykite dar kartą.</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>

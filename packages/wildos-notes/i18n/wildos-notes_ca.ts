@@ -531,8 +531,8 @@
             <translation>Nota ràpida des de qualsevol lloc</translation>
         </message>
         <message>
-            <source>Super+N, even when Notes is closed</source>
-            <translation>Super+N, fins i tot amb Notes tancat</translation>
+            <source>Super+Alt+N, even when Notes is closed</source>
+            <translation>Super+Alt+N, fins i tot amb Notes tancat</translation>
         </message>
     </context>
     <context>
@@ -546,8 +546,8 @@
             <translation>Notes desades com a fitxers en aquest PC</translation>
         </message>
         <message>
-            <source>Super+N for a quick note</source>
-            <translation>Super+N per a una nota ràpida</translation>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N per a una nota ràpida</translation>
         </message>
     </context>
 </TS>

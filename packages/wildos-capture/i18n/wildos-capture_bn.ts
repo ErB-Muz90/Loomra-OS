@@ -75,6 +75,10 @@
             <source>Screenshot not saved</source>
             <translation>স্ক্রিনশট সেভ হয়নি</translation>
         </message>
+        <message>
+            <source>The window could not be read. Sign out and back in, then try again.</source>
+            <translation>উইন্ডোটি পড়া যায়নি। সাইন আউট করে আবার সাইন ইন করুন, তারপর আবার চেষ্টা করুন।</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>

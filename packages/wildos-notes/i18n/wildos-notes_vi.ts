@@ -531,8 +531,8 @@
             <translation>Ghi chú nhanh ở mọi nơi</translation>
         </message>
         <message>
-            <source>Super+N, even when Notes is closed</source>
-            <translation>Super+N, kể cả khi Ghi chú đã đóng</translation>
+            <source>Super+Alt+N, even when Notes is closed</source>
+            <translation>Super+Alt+N, kể cả khi Ghi chú đã đóng</translation>
         </message>
     </context>
     <context>
@@ -546,8 +546,8 @@
             <translation>Ghi chú được lưu dưới dạng tệp trên PC này</translation>
         </message>
         <message>
-            <source>Super+N for a quick note</source>
-            <translation>Super+N để ghi chú nhanh</translation>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N để ghi chú nhanh</translation>
         </message>
     </context>
 </TS>

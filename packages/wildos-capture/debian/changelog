@@ -1,3 +1,10 @@
+wildos-capture (0.1.19) trixie; urgency=medium
+
+  * Alt+Print Screen copies the window in use to the clipboard, as on
+    Windows.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 11:00:00 +0000
+
 wildos-capture (0.1.18) trixie; urgency=medium
 
   * In Record mode the toolbar has a speaker and a microphone button, so

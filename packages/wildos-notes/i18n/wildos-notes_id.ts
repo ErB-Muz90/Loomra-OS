@@ -531,8 +531,8 @@
             <translation>Catatan cepat di mana saja</translation>
         </message>
         <message>
-            <source>Super+N, even when Notes is closed</source>
-            <translation>Super+N, bahkan saat Catatan tertutup</translation>
+            <source>Super+Alt+N, even when Notes is closed</source>
+            <translation>Super+Alt+N, bahkan saat Catatan tertutup</translation>
         </message>
     </context>
     <context>
@@ -546,8 +546,8 @@
             <translation>Catatan yang disimpan sebagai berkas di PC ini</translation>
         </message>
         <message>
-            <source>Super+N for a quick note</source>
-            <translation>Super+N untuk catatan cepat</translation>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N untuk catatan cepat</translation>
         </message>
     </context>
 </TS>

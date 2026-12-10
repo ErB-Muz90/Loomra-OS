@@ -531,8 +531,8 @@
             <translation>कुठेही झटपट नोंद</translation>
         </message>
         <message>
-            <source>Super+N, even when Notes is closed</source>
-            <translation>Super+N, टिपा ॲप बंद असतानाही</translation>
+            <source>Super+Alt+N, even when Notes is closed</source>
+            <translation>Super+Alt+N, टिपा ॲप बंद असतानाही</translation>
         </message>
     </context>
     <context>
@@ -546,8 +546,8 @@
             <translation>या PC वर फाइल्स म्हणून ठेवलेल्या नोंदी</translation>
         </message>
         <message>
-            <source>Super+N for a quick note</source>
-            <translation>झटपट नोंदीसाठी Super+N</translation>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>झटपट नोंदीसाठी Super+Alt+N</translation>
         </message>
     </context>
 </TS>

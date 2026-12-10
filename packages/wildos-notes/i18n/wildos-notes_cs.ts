@@ -531,8 +531,8 @@
             <translation>Rychlá poznámka odkudkoli</translation>
         </message>
         <message>
-            <source>Super+N, even when Notes is closed</source>
-            <translation>Super+N, i když jsou Poznámky zavřené</translation>
+            <source>Super+Alt+N, even when Notes is closed</source>
+            <translation>Super+Alt+N, i když jsou Poznámky zavřené</translation>
         </message>
     </context>
     <context>
@@ -546,8 +546,8 @@
             <translation>Poznámky uložené jako soubory v tomto počítači</translation>
         </message>
         <message>
-            <source>Super+N for a quick note</source>
-            <translation>Super+N pro rychlou poznámku</translation>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N pro rychlou poznámku</translation>
         </message>
     </context>
 </TS>

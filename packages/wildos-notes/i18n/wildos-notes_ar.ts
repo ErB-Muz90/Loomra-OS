@@ -531,8 +531,8 @@
             <translation>ملاحظة سريعة في أي مكان</translation>
         </message>
         <message>
-            <source>Super+N, even when Notes is closed</source>
-            <translation>Super+N، حتى عندما تكون الملاحظات مغلقة</translation>
+            <source>Super+Alt+N, even when Notes is closed</source>
+            <translation>Super+Alt+N، حتى عندما تكون الملاحظات مغلقة</translation>
         </message>
     </context>
     <context>
@@ -546,8 +546,8 @@
             <translation>ملاحظات محفوظة كملفات على هذا الكمبيوتر</translation>
         </message>
         <message>
-            <source>Super+N for a quick note</source>
-            <translation>Super+N لملاحظة سريعة</translation>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N لملاحظة سريعة</translation>
         </message>
     </context>
 </TS>

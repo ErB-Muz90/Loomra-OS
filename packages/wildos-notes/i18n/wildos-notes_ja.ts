@@ -531,8 +531,8 @@
             <translation>どこでもクイック メモ</translation>
         </message>
         <message>
-            <source>Super+N, even when Notes is closed</source>
-            <translation>Super+N、メモを閉じていても使えます</translation>
+            <source>Super+Alt+N, even when Notes is closed</source>
+            <translation>Super+Alt+N、メモを閉じていても使えます</translation>
         </message>
     </context>
     <context>
@@ -546,8 +546,8 @@
             <translation>この PC にファイルとして保存されるメモ</translation>
         </message>
         <message>
-            <source>Super+N for a quick note</source>
-            <translation>Super+N でクイック メモ</translation>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N でクイック メモ</translation>
         </message>
     </context>
 </TS>

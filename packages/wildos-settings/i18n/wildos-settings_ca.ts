@@ -16703,7 +16703,7 @@
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished" />
+            <translation type="unfinished">Normal</translation>
         </message>
         <message>
             <source>Fast</source>
@@ -17324,6 +17324,50 @@
         <message>
             <source>Save a screenshot of the whole screen</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open notifications</source>
+            <translation>Obre les notificacions</translation>
+        </message>
+        <message>
+            <source>Stretch the window to the full height</source>
+            <translation>Estira la finestra a tota l'alçada</translation>
+        </message>
+        <message>
+            <source>Undo stretching, or minimise the window</source>
+            <translation>Desfés l'estirament o minimitza la finestra</translation>
+        </message>
+        <message>
+            <source>Add a desktop</source>
+            <translation>Afegeix un escriptori</translation>
+        </message>
+        <message>
+            <source>Close the desktop in use</source>
+            <translation>Tanca l'escriptori actual</translation>
+        </message>
+        <message>
+            <source>Copy the window in use</source>
+            <translation>Copia la finestra actual</translation>
+        </message>
+        <message>
+            <source>Accessibility settings</source>
+            <translation>Configuració d'accessibilitat</translation>
+        </message>
+        <message>
+            <source>About this PC</source>
+            <translation>Quant a aquest PC</translation>
+        </message>
+        <message>
+            <source>Mute the microphone</source>
+            <translation>Silencia el micròfon</translation>
+        </message>
+        <message>
+            <source>Turn the screen reader on or off</source>
+            <translation>Activa o desactiva el lector de pantalla</translation>
+        </message>
+        <message>
+            <source>Stop zooming the screen</source>
+            <translation>Deixa d'ampliar la pantalla</translation>
         </message>
     </context>
     <context>
@@ -19557,6 +19601,10 @@
         <message>
             <source>Reset to defaults</source>
             <translation>Restableix els valors per defecte</translation>
+        </message>
+        <message>
+            <source>Switch apps</source>
+            <translation>Canvia d'aplicació</translation>
         </message>
     </context>
     <context>

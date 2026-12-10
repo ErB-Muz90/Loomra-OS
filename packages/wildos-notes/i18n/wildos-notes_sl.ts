@@ -531,8 +531,8 @@
             <translation>Hiter zapisek kjer koli</translation>
         </message>
         <message>
-            <source>Super+N, even when Notes is closed</source>
-            <translation>Super+N, tudi ko so Opombe zaprte</translation>
+            <source>Super+Alt+N, even when Notes is closed</source>
+            <translation>Super+Alt+N, tudi ko so Opombe zaprte</translation>
         </message>
     </context>
     <context>
@@ -546,8 +546,8 @@
             <translation>Zapiski, shranjeni kot datoteke v tem računalniku</translation>
         </message>
         <message>
-            <source>Super+N for a quick note</source>
-            <translation>Super+N za hiter zapisek</translation>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N za hiter zapisek</translation>
         </message>
     </context>
 </TS>

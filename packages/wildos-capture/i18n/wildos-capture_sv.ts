@@ -75,6 +75,10 @@
             <source>Screenshot not saved</source>
             <translation>Skärmbilden sparades inte</translation>
         </message>
+        <message>
+            <source>The window could not be read. Sign out and back in, then try again.</source>
+            <translation>Fönstret kunde inte läsas. Logga ut och in igen och försök sedan på nytt.</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>

@@ -75,6 +75,10 @@
             <source>Screenshot not saved</source>
             <translation>No s'ha desat la captura de pantalla</translation>
         </message>
+        <message>
+            <source>The window could not be read. Sign out and back in, then try again.</source>
+            <translation>No s'ha pogut llegir la finestra. Tanca la sessió i torna-la a obrir, i després torna-ho a provar.</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>

@@ -531,8 +531,8 @@
             <translation>Nota rápida em qualquer lugar</translation>
         </message>
         <message>
-            <source>Super+N, even when Notes is closed</source>
-            <translation>Super+N, mesmo com as Notas fechadas</translation>
+            <source>Super+Alt+N, even when Notes is closed</source>
+            <translation>Super+Alt+N, mesmo com as Notas fechadas</translation>
         </message>
     </context>
     <context>
@@ -546,8 +546,8 @@
             <translation>Notas guardadas como ficheiros neste PC</translation>
         </message>
         <message>
-            <source>Super+N for a quick note</source>
-            <translation>Super+N para uma nota rápida</translation>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N para uma nota rápida</translation>
         </message>
     </context>
 </TS>

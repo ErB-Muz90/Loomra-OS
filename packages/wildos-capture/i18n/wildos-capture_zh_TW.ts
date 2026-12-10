@@ -75,6 +75,10 @@
             <source>Screenshot not saved</source>
             <translation>螢幕擷取畫面未儲存</translation>
         </message>
+        <message>
+            <source>The window could not be read. Sign out and back in, then try again.</source>
+            <translation>無法讀取視窗。請登出後重新登入，然後再試一次。</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>

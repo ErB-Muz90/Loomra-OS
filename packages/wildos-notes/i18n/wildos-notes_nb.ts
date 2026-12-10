@@ -531,8 +531,8 @@
             <translation>Hurtignotat hvor som helst</translation>
         </message>
         <message>
-            <source>Super+N, even when Notes is closed</source>
-            <translation>Super+N, selv når Notater er lukket</translation>
+            <source>Super+Alt+N, even when Notes is closed</source>
+            <translation>Super+Alt+N, selv når Notater er lukket</translation>
         </message>
     </context>
     <context>
@@ -546,8 +546,8 @@
             <translation>Notater lagret som filer på denne PC-en</translation>
         </message>
         <message>
-            <source>Super+N for a quick note</source>
-            <translation>Super+N for et hurtignotat</translation>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N for et hurtignotat</translation>
         </message>
     </context>
 </TS>

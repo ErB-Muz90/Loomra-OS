@@ -16703,7 +16703,7 @@
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished" />
+            <translation type="unfinished">Normale</translation>
         </message>
         <message>
             <source>Fast</source>
@@ -17324,6 +17324,50 @@
         <message>
             <source>Save a screenshot of the whole screen</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open notifications</source>
+            <translation>Apri le notifiche</translation>
+        </message>
+        <message>
+            <source>Stretch the window to the full height</source>
+            <translation>Estendi la finestra a tutta altezza</translation>
+        </message>
+        <message>
+            <source>Undo stretching, or minimise the window</source>
+            <translation>Annulla l'estensione o riduci a icona la finestra</translation>
+        </message>
+        <message>
+            <source>Add a desktop</source>
+            <translation>Aggiungi un desktop</translation>
+        </message>
+        <message>
+            <source>Close the desktop in use</source>
+            <translation>Chiudi il desktop in uso</translation>
+        </message>
+        <message>
+            <source>Copy the window in use</source>
+            <translation>Copia la finestra in uso</translation>
+        </message>
+        <message>
+            <source>Accessibility settings</source>
+            <translation>Impostazioni di accessibilità</translation>
+        </message>
+        <message>
+            <source>About this PC</source>
+            <translation>Informazioni su questo PC</translation>
+        </message>
+        <message>
+            <source>Mute the microphone</source>
+            <translation>Disattiva il microfono</translation>
+        </message>
+        <message>
+            <source>Turn the screen reader on or off</source>
+            <translation>Attiva o disattiva l'assistente vocale</translation>
+        </message>
+        <message>
+            <source>Stop zooming the screen</source>
+            <translation>Interrompi lo zoom dello schermo</translation>
         </message>
     </context>
     <context>
@@ -19557,6 +19601,10 @@
         <message>
             <source>Reset to defaults</source>
             <translation>Ripristina impostazioni predefinite</translation>
+        </message>
+        <message>
+            <source>Switch apps</source>
+            <translation>Cambia app</translation>
         </message>
     </context>
     <context>

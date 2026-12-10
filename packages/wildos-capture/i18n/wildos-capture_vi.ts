@@ -75,6 +75,10 @@
             <source>Screenshot not saved</source>
             <translation>Chưa lưu ảnh chụp màn hình</translation>
         </message>
+        <message>
+            <source>The window could not be read. Sign out and back in, then try again.</source>
+            <translation>Không đọc được cửa sổ. Hãy đăng xuất rồi đăng nhập lại, sau đó thử lại.</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>

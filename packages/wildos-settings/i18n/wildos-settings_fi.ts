@@ -16703,7 +16703,7 @@
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished" />
+            <translation type="unfinished">Normaali</translation>
         </message>
         <message>
             <source>Fast</source>
@@ -17324,6 +17324,50 @@
         <message>
             <source>Save a screenshot of the whole screen</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open notifications</source>
+            <translation>Avaa ilmoitukset</translation>
+        </message>
+        <message>
+            <source>Stretch the window to the full height</source>
+            <translation>Venytä ikkuna koko korkeuteen</translation>
+        </message>
+        <message>
+            <source>Undo stretching, or minimise the window</source>
+            <translation>Kumoa venytys tai pienennä ikkuna</translation>
+        </message>
+        <message>
+            <source>Add a desktop</source>
+            <translation>Lisää työpöytä</translation>
+        </message>
+        <message>
+            <source>Close the desktop in use</source>
+            <translation>Sulje käytössä oleva työpöytä</translation>
+        </message>
+        <message>
+            <source>Copy the window in use</source>
+            <translation>Kopioi käytössä oleva ikkuna</translation>
+        </message>
+        <message>
+            <source>Accessibility settings</source>
+            <translation>Helppokäyttöisyysasetukset</translation>
+        </message>
+        <message>
+            <source>About this PC</source>
+            <translation>Tietoja tästä tietokoneesta</translation>
+        </message>
+        <message>
+            <source>Mute the microphone</source>
+            <translation>Mykistä mikrofoni</translation>
+        </message>
+        <message>
+            <source>Turn the screen reader on or off</source>
+            <translation>Ota näytönlukija käyttöön tai pois</translation>
+        </message>
+        <message>
+            <source>Stop zooming the screen</source>
+            <translation>Lopeta näytön suurennus</translation>
         </message>
     </context>
     <context>
@@ -19557,6 +19601,10 @@
         <message>
             <source>Reset to defaults</source>
             <translation>Palauta oletukset</translation>
+        </message>
+        <message>
+            <source>Switch apps</source>
+            <translation>Vaihda sovellusta</translation>
         </message>
     </context>
     <context>

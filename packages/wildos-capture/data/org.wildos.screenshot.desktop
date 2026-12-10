@@ -138,9 +138,10 @@ Terminal=false
 Categories=Qt;Utility;Graphics;
 Keywords=screenshot;snip;snipping tool;print screen;capture;record;screen recording;mark up;annotate;scan;scanner;scanning;document;
 StartupNotify=false
-Actions=Record;Scan;FullScreen;
-# Win+Shift+S and Print Screen, as in Windows 11; Win+Shift+R records and
-# Win+Print Screen saves the whole screen at once.
+Actions=Record;Scan;FullScreen;ActiveWindow;
+# Win+Shift+S and Print Screen, as in Windows 11; Win+Shift+R records,
+# Win+Print Screen saves the whole screen at once and Alt+Print Screen
+# copies the window in use.
 X-KDE-Shortcuts=Meta+Shift+S,Print
 X-KDE-DBUS-Restricted-Interfaces=org.kde.KWin.ScreenShot2
 X-KDE-Wayland-Interfaces=zkde_screencast_unstable_v1
@@ -160,3 +161,8 @@ Exec=/usr/bin/wildos-screenshot --scan
 Name=Save a screenshot of the whole screen
 Exec=/usr/bin/wildos-screenshot --full-screen
 X-KDE-Shortcuts=Meta+Print
+
+[Desktop Action ActiveWindow]
+Name=Copy the window in use
+Exec=/usr/bin/wildos-screenshot --active-window
+X-KDE-Shortcuts=Alt+Print

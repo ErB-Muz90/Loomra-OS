@@ -6,7 +6,7 @@
 #include <QQuickWindow>
 
 // The windows of the one Notes process: the main window and quick notes.
-// Super+N starts Notes with --quick, or asks the running one for a quick
+// Super+Alt+N starts Notes with --quick, or asks the running one for a quick
 // note, so a second process never runs.
 class NotesApp : public QObject
 {

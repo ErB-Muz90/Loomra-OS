@@ -16703,7 +16703,7 @@
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished" />
+            <translation type="unfinished">Нормална</translation>
         </message>
         <message>
             <source>Fast</source>
@@ -17324,6 +17324,50 @@
         <message>
             <source>Save a screenshot of the whole screen</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open notifications</source>
+            <translation>Отваряне на известията</translation>
+        </message>
+        <message>
+            <source>Stretch the window to the full height</source>
+            <translation>Разпъване на прозореца на цялата височина</translation>
+        </message>
+        <message>
+            <source>Undo stretching, or minimise the window</source>
+            <translation>Отмяна на разпъването или минимизиране на прозореца</translation>
+        </message>
+        <message>
+            <source>Add a desktop</source>
+            <translation>Добавяне на работен плот</translation>
+        </message>
+        <message>
+            <source>Close the desktop in use</source>
+            <translation>Затваряне на текущия работен плот</translation>
+        </message>
+        <message>
+            <source>Copy the window in use</source>
+            <translation>Копиране на текущия прозорец</translation>
+        </message>
+        <message>
+            <source>Accessibility settings</source>
+            <translation>Настройки за достъпност</translation>
+        </message>
+        <message>
+            <source>About this PC</source>
+            <translation>За този компютър</translation>
+        </message>
+        <message>
+            <source>Mute the microphone</source>
+            <translation>Заглушаване на микрофона</translation>
+        </message>
+        <message>
+            <source>Turn the screen reader on or off</source>
+            <translation>Включване или изключване на екранния четец</translation>
+        </message>
+        <message>
+            <source>Stop zooming the screen</source>
+            <translation>Спиране на увеличението на екрана</translation>
         </message>
     </context>
     <context>
@@ -19557,6 +19601,10 @@
         <message>
             <source>Reset to defaults</source>
             <translation>Връщане към стандартните</translation>
+        </message>
+        <message>
+            <source>Switch apps</source>
+            <translation>Превключване между приложения</translation>
         </message>
     </context>
     <context>

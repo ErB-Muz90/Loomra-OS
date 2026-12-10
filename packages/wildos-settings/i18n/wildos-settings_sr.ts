@@ -16716,7 +16716,7 @@
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished" />
+            <translation type="unfinished">Нормално</translation>
         </message>
         <message>
             <source>Fast</source>
@@ -17337,6 +17337,50 @@
         <message>
             <source>Save a screenshot of the whole screen</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open notifications</source>
+            <translation>Отвори обавештења</translation>
+        </message>
+        <message>
+            <source>Stretch the window to the full height</source>
+            <translation>Развуци прозор на пуну висину</translation>
+        </message>
+        <message>
+            <source>Undo stretching, or minimise the window</source>
+            <translation>Поништи развлачење или умањи прозор</translation>
+        </message>
+        <message>
+            <source>Add a desktop</source>
+            <translation>Додај радну површину</translation>
+        </message>
+        <message>
+            <source>Close the desktop in use</source>
+            <translation>Затвори тренутну радну површину</translation>
+        </message>
+        <message>
+            <source>Copy the window in use</source>
+            <translation>Копирај активни прозор</translation>
+        </message>
+        <message>
+            <source>Accessibility settings</source>
+            <translation>Подешавања приступачности</translation>
+        </message>
+        <message>
+            <source>About this PC</source>
+            <translation>О овом рачунару</translation>
+        </message>
+        <message>
+            <source>Mute the microphone</source>
+            <translation>Искључи микрофон</translation>
+        </message>
+        <message>
+            <source>Turn the screen reader on or off</source>
+            <translation>Укључи или искључи читач екрана</translation>
+        </message>
+        <message>
+            <source>Stop zooming the screen</source>
+            <translation>Заустави зумирање екрана</translation>
         </message>
     </context>
     <context>
@@ -19570,6 +19614,10 @@
         <message>
             <source>Reset to defaults</source>
             <translation>Врати на подразумевано</translation>
+        </message>
+        <message>
+            <source>Switch apps</source>
+            <translation>Пребацивање између апликација</translation>
         </message>
     </context>
     <context>

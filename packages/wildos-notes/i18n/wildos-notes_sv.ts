@@ -531,8 +531,8 @@
             <translation>Snabbanteckning var som helst</translation>
         </message>
         <message>
-            <source>Super+N, even when Notes is closed</source>
-            <translation>Super+N, även när Anteckningar är stängt</translation>
+            <source>Super+Alt+N, even when Notes is closed</source>
+            <translation>Super+Alt+N, även när Anteckningar är stängt</translation>
         </message>
     </context>
     <context>
@@ -546,8 +546,8 @@
             <translation>Anteckningar sparade som filer på den här datorn</translation>
         </message>
         <message>
-            <source>Super+N for a quick note</source>
-            <translation>Super+N för en snabbanteckning</translation>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N för en snabbanteckning</translation>
         </message>
     </context>
 </TS>

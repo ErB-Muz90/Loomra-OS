@@ -16690,7 +16690,7 @@
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished" />
+            <translation type="unfinished">Biasa</translation>
         </message>
         <message>
             <source>Fast</source>
@@ -17311,6 +17311,50 @@
         <message>
             <source>Save a screenshot of the whole screen</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open notifications</source>
+            <translation>Buka pemberitahuan</translation>
+        </message>
+        <message>
+            <source>Stretch the window to the full height</source>
+            <translation>Regangkan tetingkap ke ketinggian penuh</translation>
+        </message>
+        <message>
+            <source>Undo stretching, or minimise the window</source>
+            <translation>Buat asal regangan, atau minimumkan tetingkap</translation>
+        </message>
+        <message>
+            <source>Add a desktop</source>
+            <translation>Tambah desktop</translation>
+        </message>
+        <message>
+            <source>Close the desktop in use</source>
+            <translation>Tutup desktop yang digunakan</translation>
+        </message>
+        <message>
+            <source>Copy the window in use</source>
+            <translation>Salin tetingkap yang digunakan</translation>
+        </message>
+        <message>
+            <source>Accessibility settings</source>
+            <translation>Tetapan kebolehcapaian</translation>
+        </message>
+        <message>
+            <source>About this PC</source>
+            <translation>Perihal PC ini</translation>
+        </message>
+        <message>
+            <source>Mute the microphone</source>
+            <translation>Senyapkan mikrofon</translation>
+        </message>
+        <message>
+            <source>Turn the screen reader on or off</source>
+            <translation>Hidupkan atau matikan pembaca skrin</translation>
+        </message>
+        <message>
+            <source>Stop zooming the screen</source>
+            <translation>Berhenti mengezum skrin</translation>
         </message>
     </context>
     <context>
@@ -19544,6 +19588,10 @@
         <message>
             <source>Reset to defaults</source>
             <translation>Tetapkan semula ke lalai</translation>
+        </message>
+        <message>
+            <source>Switch apps</source>
+            <translation>Tukar apl</translation>
         </message>
     </context>
     <context>

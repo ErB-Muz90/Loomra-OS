@@ -152,6 +152,7 @@ Q_SIGNALS:
 private:
     void freeze();
     void saveWholeScreen();
+    void copyActiveWindow();
     void clearPick();
     void after(std::function<void()> action);
     void finish(const QImage &image);

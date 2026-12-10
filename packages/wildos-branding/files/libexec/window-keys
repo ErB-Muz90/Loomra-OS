@@ -4,8 +4,14 @@
 # bottom to maximise and restore or minimise (org.wildos.windowkeys), Win+A
 # from Plasma's walk through activities to quick settings, and
 # Win+Print Screen from Spectacle's active window shot to Capture's whole
-# screen shot. New accounts get this from their shortcut file; this runs
-# once, from the session's autostart. The shortcut service holds its
+# screen shot. The second round (window-keys-3) brings in the rest of
+# Windows 11's keys: Win+N for notifications (the quick note moves to
+# Win+Alt+N), Win+Alt+Up and Down snap to the top and bottom half,
+# Win+Alt+K mutes the microphone, Win+Ctrl+Enter the screen reader and
+# Win+Esc ends magnifying, and KDE gives up the keys Windows apps use
+# (Ctrl+F1 to F4, F7, F9, F10 and F12) and Win+G, Win+T and Win+B.
+# New accounts get all this from their shortcut file; this runs once per
+# round, from the session's autostart. The shortcut service holds its
 # settings in memory and writes them back, so the change goes through it
 # rather than into the file.
 
@@ -14,13 +20,34 @@ set -u
 state=${XDG_STATE_HOME:-$HOME/.local/state}/wildos
 # A second name so accounts that ran the first version also get Win+A.
 marker=$state/window-keys-2
-[ -e "$marker" ] && exit 0
+marker3=$state/window-keys-3
+[ -e "$marker" ] && [ -e "$marker3" ] && exit 0
 
 # As Qt writes them: Qt::META | Qt::Key_Up, Key_Down, Key_Print, Key_A.
 meta_up=285212691
 meta_down=285212693
 meta_print=285212681
 meta_a=268435521
+# Round two. Meta 0x10000000, Shift 0x02000000, Ctrl 0x04000000,
+# Alt 0x08000000, then the key.
+meta_n=268435534
+meta_alt_n=402653262
+meta_alt_up=419430419
+meta_alt_down=419430421
+meta_alt_k=402653259
+meta_ctrl_return=352321540
+meta_esc=285212672
+meta_g=268435527
+meta_t=268435540
+meta_b=268435522
+ctrl_f1=83886128
+ctrl_f2=83886129
+ctrl_f3=83886130
+ctrl_f4=83886131
+ctrl_f7=83886134
+ctrl_f9=83886136
+ctrl_f10=83886137
+ctrl_f12=83886139
 
 accel() {
     busctl --user call org.kde.kglobalaccel /kglobalaccel org.kde.KGlobalAccel "$@"
@@ -40,6 +67,33 @@ move() {
         accel setForeignShortcutKeys 'asa(ai)' 4 "$to_component" "$to_action" "$to_component" "$to_action" 1 4 "$key" 0 0 0 || return 1
     fi
 }
+# An action's key combinations, one per line, each as its four numbers.
+combos() {
+    keys "$1" "$2" 2>/dev/null | awk '{ n = $2; i = 3; for (j = 0; j < n; j++) { c = $i; s = ""; for (k = 1; k <= c; k++) s = s " " $(i + k); print substr(s, 2); i += c + 1 } }'
+}
+# Sets an action's key combinations to the lines on standard input.
+set_combos() {
+    n=0 args=
+    while read -r combo; do
+        [ -n "$combo" ] || continue
+        n=$((n + 1))
+        args="$args 4 $combo"
+    done
+    # shellcheck disable=SC2086
+    accel setForeignShortcutKeys 'asa(ai)' 4 "$1" "$2" "$1" "$2" "$n" $args >/dev/null
+}
+# Takes one key away from an action, leaving its others.
+drop() {
+    key=$1 component=$2 action=$3
+    combos "$component" "$action" | grep -q "^$key " || return 0
+    combos "$component" "$action" | grep -v "^$key " | set_combos "$component" "$action"
+}
+# Gives an action one more key, keeping the ones it has.
+add() {
+    key=$1 component=$2 action=$3
+    combos "$component" "$action" | grep -q "^$key " && return 0
+    { combos "$component" "$action"; echo "$key 0 0 0"; } | set_combos "$component" "$action"
+}
 names() {
     busctl --user call org.kde.kglobalaccel "/component/$1" org.kde.kglobalaccel.Component shortcutNames 2>/dev/null
 }
@@ -53,16 +107,54 @@ until names kwin | grep -q '"Wild OS maximise"'; do
     sleep 1
 done
 
-move "$meta_up" kwin "Window Quick Tile Top" kwin "Wild OS maximise" || exit 0
-move "$meta_down" kwin "Window Quick Tile Bottom" kwin "Wild OS restore or minimise" || exit 0
-move "$meta_a" plasmashell "next activity" kwin "Wild OS quick settings" || exit 0
+if [ ! -e "$marker" ]; then
+    move "$meta_up" kwin "Window Quick Tile Top" kwin "Wild OS maximise" || exit 0
+    move "$meta_down" kwin "Window Quick Tile Bottom" kwin "Wild OS restore or minimise" || exit 0
+    move "$meta_a" plasmashell "next activity" kwin "Wild OS quick settings" || exit 0
 
-if names org_wildos_screenshot_desktop | grep -q '"FullScreen"'; then
-    move "$meta_print" org.kde.spectacle.desktop ActiveWindowScreenShot org.wildos.screenshot.desktop FullScreen || exit 0
-elif grep -qs '^\[Desktop Action FullScreen\]' /usr/share/applications/org.wildos.screenshot.desktop; then
-    # Capture's new action is known to the shortcut service from the next
-    # sign-in; try again then.
-    exit 0
+    if names org_wildos_screenshot_desktop | grep -q '"FullScreen"'; then
+        move "$meta_print" org.kde.spectacle.desktop ActiveWindowScreenShot org.wildos.screenshot.desktop FullScreen || exit 0
+    elif grep -qs '^\[Desktop Action FullScreen\]' /usr/share/applications/org.wildos.screenshot.desktop; then
+        # Capture's new action is known to the shortcut service from the next
+        # sign-in; try again then.
+        exit 0
+    fi
+
+    mkdir -p "$state" && : > "$marker"
 fi
 
-mkdir -p "$state" && : > "$marker"
+# Round two needs the script's new shortcuts.
+i=0
+until names kwin | grep -q '"Wild OS notifications"'; do
+    i=$((i + 1))
+    [ "$i" -ge 60 ] && exit 0
+    sleep 1
+done
+
+drop "$meta_n" org.wildos.notes.desktop QuickNote
+add "$meta_alt_n" org.wildos.notes.desktop QuickNote
+add "$meta_n" kwin "Wild OS notifications"
+
+drop "$meta_alt_up" kwin "Switch Window Up"
+drop "$meta_alt_down" kwin "Switch Window Down"
+add "$meta_alt_up" kwin "Window Quick Tile Top"
+add "$meta_alt_down" kwin "Window Quick Tile Bottom"
+
+drop "$meta_alt_k" "KDE Keyboard Layout Switcher" "Switch to Next Keyboard Layout"
+names kmix | grep -q '"mic_mute"' && add "$meta_alt_k" kmix mic_mute
+names kaccess | grep -q '"Toggle Screen Reader On and Off"' && add "$meta_ctrl_return" kaccess "Toggle Screen Reader On and Off"
+add "$meta_esc" kwin view_actual_size
+
+drop "$ctrl_f1" kwin "Switch to Desktop 1"
+drop "$ctrl_f2" kwin "Switch to Desktop 2"
+drop "$ctrl_f3" kwin "Switch to Desktop 3"
+drop "$ctrl_f4" kwin "Switch to Desktop 4"
+drop "$ctrl_f7" kwin ExposeClass
+drop "$ctrl_f9" kwin Expose
+drop "$ctrl_f10" kwin ExposeAll
+drop "$ctrl_f12" plasmashell "show dashboard"
+drop "$meta_g" kwin "Grid View"
+drop "$meta_t" kwin "Edit Tiles"
+drop "$meta_b" org_kde_powerdevil powerProfile
+
+mkdir -p "$state" && : > "$marker3"

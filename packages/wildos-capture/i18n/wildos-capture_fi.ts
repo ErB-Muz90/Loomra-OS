@@ -75,6 +75,10 @@
             <source>Screenshot not saved</source>
             <translation>Kuvakaappausta ei tallennettu</translation>
         </message>
+        <message>
+            <source>The window could not be read. Sign out and back in, then try again.</source>
+            <translation>Ikkunaa ei voitu lukea. Kirjaudu ulos ja takaisin sisään ja yritä sitten uudelleen.</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>

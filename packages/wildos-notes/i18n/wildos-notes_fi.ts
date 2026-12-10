@@ -531,8 +531,8 @@
             <translation>Pikamuistiinpano mistä tahansa</translation>
         </message>
         <message>
-            <source>Super+N, even when Notes is closed</source>
-            <translation>Super+N, vaikka Muistiinpanot olisi suljettu</translation>
+            <source>Super+Alt+N, even when Notes is closed</source>
+            <translation>Super+Alt+N, vaikka Muistiinpanot olisi suljettu</translation>
         </message>
     </context>
     <context>
@@ -546,8 +546,8 @@
             <translation>Muistiinpanot tiedostoina tässä tietokoneessa</translation>
         </message>
         <message>
-            <source>Super+N for a quick note</source>
-            <translation>Super+N avaa pikamuistiinpanon</translation>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N avaa pikamuistiinpanon</translation>
         </message>
     </context>
 </TS>

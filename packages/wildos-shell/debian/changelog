@@ -1,3 +1,14 @@
+wildos-shell (0.1.81) trixie; urgency=medium
+
+  * Three fingers swiped left or right on the touchpad switch apps, as on
+    Windows 11: the app switcher follows the fingers and lifting them picks
+    the app. Four fingers still switch desktops.
+  * Win+Shift+Up stretches a window to the screen's full height and
+    Win+Shift+Down undoes it, Win+Ctrl+D adds a desktop and Win+Ctrl+F4
+    closes the one in use, as on Windows.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 11:00:00 +0000
+
 wildos-shell (0.1.80) trixie; urgency=medium
 
   * The keyboard and typing method list behind the taskbar's input

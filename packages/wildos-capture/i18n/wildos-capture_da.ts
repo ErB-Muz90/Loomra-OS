@@ -75,6 +75,10 @@
             <source>Screenshot not saved</source>
             <translation>Skærmbilledet blev ikke gemt</translation>
         </message>
+        <message>
+            <source>The window could not be read. Sign out and back in, then try again.</source>
+            <translation>Vinduet kunne ikke læses. Log ud og ind igen, og prøv så igen.</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>

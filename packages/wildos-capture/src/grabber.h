@@ -25,6 +25,8 @@ public:
     QHash<QString, QImage> grabScreens(bool includePointer);
     // One window on its own, without what covers it, by KWin's id for it.
     QImage grabWindow(const QString &id, bool includePointer);
+    // The window in use, as Alt+Print Screen takes it on Windows.
+    QImage grabActiveWindow();
 
     // The windows on the current desktop, bottom to top, as KWin knows
     // them: {id, x, y, width, height, caption}. Asked of KWin through a

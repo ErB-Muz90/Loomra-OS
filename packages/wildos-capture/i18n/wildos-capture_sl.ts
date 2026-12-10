@@ -75,6 +75,10 @@
             <source>Screenshot not saved</source>
             <translation>Posnetek zaslona ni bil shranjen</translation>
         </message>
+        <message>
+            <source>The window could not be read. Sign out and back in, then try again.</source>
+            <translation>Okna ni bilo mogoče prebrati. Odjavite se in znova prijavite, nato poskusite znova.</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>

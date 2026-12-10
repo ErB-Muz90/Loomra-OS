@@ -531,8 +531,8 @@
             <translation>Nota pantas di mana-mana</translation>
         </message>
         <message>
-            <source>Super+N, even when Notes is closed</source>
-            <translation>Super+N, walaupun Nota ditutup</translation>
+            <source>Super+Alt+N, even when Notes is closed</source>
+            <translation>Super+Alt+N, walaupun Nota ditutup</translation>
         </message>
     </context>
     <context>
@@ -546,8 +546,8 @@
             <translation>Nota disimpan sebagai fail pada PC ini</translation>
         </message>
         <message>
-            <source>Super+N for a quick note</source>
-            <translation>Super+N untuk nota pantas</translation>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N untuk nota pantas</translation>
         </message>
     </context>
 </TS>

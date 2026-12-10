@@ -75,6 +75,10 @@
             <source>Screenshot not saved</source>
             <translation>Kuvatõmmist ei salvestatud</translation>
         </message>
+        <message>
+            <source>The window could not be read. Sign out and back in, then try again.</source>
+            <translation>Akent ei õnnestunud lugeda. Logi välja ja uuesti sisse ning proovi siis uuesti.</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>

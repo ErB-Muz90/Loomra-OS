@@ -75,6 +75,10 @@
             <source>Screenshot not saved</source>
             <translation>スクリーンショットは保存されませんでした</translation>
         </message>
+        <message>
+            <source>The window could not be read. Sign out and back in, then try again.</source>
+            <translation>ウィンドウを読み取れませんでした。いったんサインアウトして再度サインインしてから、もう一度お試しください。</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>

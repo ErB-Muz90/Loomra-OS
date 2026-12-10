@@ -316,6 +316,12 @@ void CaptureApp::handle(const QStringList &arguments)
         }
         return;
     }
+    if (arguments.contains(QStringLiteral("--active-window"))) {
+        if (!m_selecting && m_countdown == 0) {
+            copyActiveWindow();
+        }
+        return;
+    }
     if (m_recorder->recording()) {
         // The shortcut again while recording ends the recording, as Stop
         // does.
@@ -371,6 +377,21 @@ void CaptureApp::saveWholeScreen()
     if (!image.save(path, "PNG")) {
         notifyFailure(tr("Screenshot not saved"), tr("It could not be saved to Pictures › Screenshots, so paste it somewhere soon."));
     }
+    quitWhenIdle();
+}
+
+// Alt+Print Screen, as on Windows: the window in use goes on the clipboard
+// and nowhere else.
+void CaptureApp::copyActiveWindow()
+{
+    const QImage image = m_grabber->grabActiveWindow();
+    if (image.isNull()) {
+        notifyFailure(tr("Nothing captured"), tr("The window could not be read. Sign out and back in, then try again."));
+        quitWhenIdle();
+        return;
+    }
+    Q_EMIT flashRequested();
+    putOnClipboard(image);
     quitWhenIdle();
 }
 

@@ -16690,7 +16690,7 @@
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished" />
+            <translation type="unfinished">Normal</translation>
         </message>
         <message>
             <source>Fast</source>
@@ -17311,6 +17311,50 @@
         <message>
             <source>Save a screenshot of the whole screen</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open notifications</source>
+            <translation>Bildirimleri aç</translation>
+        </message>
+        <message>
+            <source>Stretch the window to the full height</source>
+            <translation>Pencereyi tam yüksekliğe uzat</translation>
+        </message>
+        <message>
+            <source>Undo stretching, or minimise the window</source>
+            <translation>Uzatmayı geri al veya pencereyi simge durumuna küçült</translation>
+        </message>
+        <message>
+            <source>Add a desktop</source>
+            <translation>Masaüstü ekle</translation>
+        </message>
+        <message>
+            <source>Close the desktop in use</source>
+            <translation>Kullanılan masaüstünü kapat</translation>
+        </message>
+        <message>
+            <source>Copy the window in use</source>
+            <translation>Kullanılan pencereyi kopyala</translation>
+        </message>
+        <message>
+            <source>Accessibility settings</source>
+            <translation>Erişilebilirlik ayarları</translation>
+        </message>
+        <message>
+            <source>About this PC</source>
+            <translation>Bu bilgisayar hakkında</translation>
+        </message>
+        <message>
+            <source>Mute the microphone</source>
+            <translation>Mikrofonu sessize al</translation>
+        </message>
+        <message>
+            <source>Turn the screen reader on or off</source>
+            <translation>Ekran okuyucuyu aç veya kapat</translation>
+        </message>
+        <message>
+            <source>Stop zooming the screen</source>
+            <translation>Ekran yakınlaştırmayı durdur</translation>
         </message>
     </context>
     <context>
@@ -19544,6 +19588,10 @@
         <message>
             <source>Reset to defaults</source>
             <translation>Varsayılanlara sıfırla</translation>
+        </message>
+        <message>
+            <source>Switch apps</source>
+            <translation>Uygulamalar arasında geçiş</translation>
         </message>
     </context>
     <context>

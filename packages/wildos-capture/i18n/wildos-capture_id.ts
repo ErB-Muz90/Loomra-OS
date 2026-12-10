@@ -75,6 +75,10 @@
             <source>Screenshot not saved</source>
             <translation>Tangkapan layar tidak disimpan</translation>
         </message>
+        <message>
+            <source>The window could not be read. Sign out and back in, then try again.</source>
+            <translation>Jendela tidak dapat dibaca. Keluar lalu masuk kembali, kemudian coba lagi.</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>

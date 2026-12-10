@@ -531,8 +531,8 @@
             <translation>Greitas užrašas bet kur</translation>
         </message>
         <message>
-            <source>Super+N, even when Notes is closed</source>
-            <translation>Super+N, net kai Pastabos uždaryti</translation>
+            <source>Super+Alt+N, even when Notes is closed</source>
+            <translation>Super+Alt+N, net kai Pastabos uždaryti</translation>
         </message>
     </context>
     <context>
@@ -546,8 +546,8 @@
             <translation>Užrašai, laikomi kaip failai šiame kompiuteryje</translation>
         </message>
         <message>
-            <source>Super+N for a quick note</source>
-            <translation>Super+N greitam užrašui</translation>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N greitam užrašui</translation>
         </message>
     </context>
 </TS>

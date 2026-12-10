@@ -143,9 +143,9 @@ Actions=QuickNote;
 X-DBUS-StartupType=Unique
 X-DBUS-ServiceName=org.wildos.notes
 
-# Win+N, from anywhere, even while Notes is closed: the shortcut service
+# Win+Alt+N, from anywhere, even while Notes is closed: the shortcut service
 # starts this action.
 [Desktop Action QuickNote]
 Name=Quick note
 Exec=wildos-notes --quick
-X-KDE-Shortcuts=Meta+N
+X-KDE-Shortcuts=Meta+Alt+N

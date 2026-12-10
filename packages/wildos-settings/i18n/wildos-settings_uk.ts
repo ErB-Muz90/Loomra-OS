@@ -16716,7 +16716,7 @@
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished" />
+            <translation type="unfinished">Звичайна</translation>
         </message>
         <message>
             <source>Fast</source>
@@ -17337,6 +17337,50 @@
         <message>
             <source>Save a screenshot of the whole screen</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open notifications</source>
+            <translation>Відкрити сповіщення</translation>
+        </message>
+        <message>
+            <source>Stretch the window to the full height</source>
+            <translation>Розтягнути вікно на всю висоту</translation>
+        </message>
+        <message>
+            <source>Undo stretching, or minimise the window</source>
+            <translation>Скасувати розтягування або згорнути вікно</translation>
+        </message>
+        <message>
+            <source>Add a desktop</source>
+            <translation>Додати робочий стіл</translation>
+        </message>
+        <message>
+            <source>Close the desktop in use</source>
+            <translation>Закрити поточний робочий стіл</translation>
+        </message>
+        <message>
+            <source>Copy the window in use</source>
+            <translation>Копіювати активне вікно</translation>
+        </message>
+        <message>
+            <source>Accessibility settings</source>
+            <translation>Параметри спеціальних можливостей</translation>
+        </message>
+        <message>
+            <source>About this PC</source>
+            <translation>Про цей комп'ютер</translation>
+        </message>
+        <message>
+            <source>Mute the microphone</source>
+            <translation>Вимкнути мікрофон</translation>
+        </message>
+        <message>
+            <source>Turn the screen reader on or off</source>
+            <translation>Увімкнути або вимкнути екранний диктор</translation>
+        </message>
+        <message>
+            <source>Stop zooming the screen</source>
+            <translation>Припинити збільшення екрана</translation>
         </message>
     </context>
     <context>
@@ -19570,6 +19614,10 @@
         <message>
             <source>Reset to defaults</source>
             <translation>Скинути до стандартних</translation>
+        </message>
+        <message>
+            <source>Switch apps</source>
+            <translation>Перемикання програм</translation>
         </message>
     </context>
     <context>

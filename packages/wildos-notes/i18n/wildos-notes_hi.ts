@@ -531,8 +531,8 @@
             <translation>कहीं भी त्वरित नोट</translation>
         </message>
         <message>
-            <source>Super+N, even when Notes is closed</source>
-            <translation>Super+N, नोट्स बंद होने पर भी</translation>
+            <source>Super+Alt+N, even when Notes is closed</source>
+            <translation>Super+Alt+N, नोट्स बंद होने पर भी</translation>
         </message>
     </context>
     <context>
@@ -546,8 +546,8 @@
             <translation>इस PC पर फ़ाइलों के रूप में रखे नोट्स</translation>
         </message>
         <message>
-            <source>Super+N for a quick note</source>
-            <translation>त्वरित नोट के लिए Super+N</translation>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>त्वरित नोट के लिए Super+Alt+N</translation>
         </message>
     </context>
 </TS>

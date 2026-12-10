@@ -16690,7 +16690,7 @@
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished" />
+            <translation type="unfinished">正常</translation>
         </message>
         <message>
             <source>Fast</source>
@@ -17311,6 +17311,50 @@
         <message>
             <source>Save a screenshot of the whole screen</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open notifications</source>
+            <translation>開啟通知</translation>
+        </message>
+        <message>
+            <source>Stretch the window to the full height</source>
+            <translation>將視窗延展到全螢幕高度</translation>
+        </message>
+        <message>
+            <source>Undo stretching, or minimise the window</source>
+            <translation>取消延展或將視窗最小化</translation>
+        </message>
+        <message>
+            <source>Add a desktop</source>
+            <translation>新增桌面</translation>
+        </message>
+        <message>
+            <source>Close the desktop in use</source>
+            <translation>關閉目前的桌面</translation>
+        </message>
+        <message>
+            <source>Copy the window in use</source>
+            <translation>複製目前的視窗</translation>
+        </message>
+        <message>
+            <source>Accessibility settings</source>
+            <translation>協助工具設定</translation>
+        </message>
+        <message>
+            <source>About this PC</source>
+            <translation>關於這部電腦</translation>
+        </message>
+        <message>
+            <source>Mute the microphone</source>
+            <translation>將麥克風靜音</translation>
+        </message>
+        <message>
+            <source>Turn the screen reader on or off</source>
+            <translation>開啟或關閉螢幕助讀程式</translation>
+        </message>
+        <message>
+            <source>Stop zooming the screen</source>
+            <translation>停止放大螢幕</translation>
         </message>
     </context>
     <context>
@@ -19544,6 +19588,10 @@
         <message>
             <source>Reset to defaults</source>
             <translation>重設為預設值</translation>
+        </message>
+        <message>
+            <source>Switch apps</source>
+            <translation>切換應用程式</translation>
         </message>
     </context>
     <context>

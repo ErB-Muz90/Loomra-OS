@@ -153,7 +153,7 @@ Rectangle {
                 UI.Label {
                     id: cardText
                     Layout.fillWidth: true
-                    text: qsTr("Super+N, even when Notes is closed")
+                    text: qsTr("Super+Alt+N, even when Notes is closed")
                     size: 11
                     color: UI.Style.inkMuted
                     wrapMode: Text.Wrap

@@ -16703,7 +16703,7 @@
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished" />
+            <translation type="unfinished">సాధారణం</translation>
         </message>
         <message>
             <source>Fast</source>
@@ -17324,6 +17324,50 @@
         <message>
             <source>Save a screenshot of the whole screen</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open notifications</source>
+            <translation>నోటిఫికేషన్‌లను తెరవండి</translation>
+        </message>
+        <message>
+            <source>Stretch the window to the full height</source>
+            <translation>విండోను పూర్తి ఎత్తుకు సాగదీయండి</translation>
+        </message>
+        <message>
+            <source>Undo stretching, or minimise the window</source>
+            <translation>సాగదీయడాన్ని రద్దు చేయండి, లేదా విండోను కనిష్ఠీకరించండి</translation>
+        </message>
+        <message>
+            <source>Add a desktop</source>
+            <translation>డెస్క్‌టాప్‌ను జోడించండి</translation>
+        </message>
+        <message>
+            <source>Close the desktop in use</source>
+            <translation>ఉపయోగంలో ఉన్న డెస్క్‌టాప్‌ను మూసివేయండి</translation>
+        </message>
+        <message>
+            <source>Copy the window in use</source>
+            <translation>ఉపయోగంలో ఉన్న విండోను కాపీ చేయండి</translation>
+        </message>
+        <message>
+            <source>Accessibility settings</source>
+            <translation>యాక్సెసిబిలిటీ సెట్టింగ్‌లు</translation>
+        </message>
+        <message>
+            <source>About this PC</source>
+            <translation>ఈ PC గురించి</translation>
+        </message>
+        <message>
+            <source>Mute the microphone</source>
+            <translation>మైక్రోఫోన్‌ను మ్యూట్ చేయండి</translation>
+        </message>
+        <message>
+            <source>Turn the screen reader on or off</source>
+            <translation>స్క్రీన్ రీడర్‌ను ఆన్ లేదా ఆఫ్ చేయండి</translation>
+        </message>
+        <message>
+            <source>Stop zooming the screen</source>
+            <translation>స్క్రీన్ జూమ్ చేయడం ఆపండి</translation>
         </message>
     </context>
     <context>
@@ -19557,6 +19601,10 @@
         <message>
             <source>Reset to defaults</source>
             <translation>డిఫాల్ట్‌లకు రీసెట్ చేయి</translation>
+        </message>
+        <message>
+            <source>Switch apps</source>
+            <translation>యాప్‌లను మార్చండి</translation>
         </message>
     </context>
     <context>

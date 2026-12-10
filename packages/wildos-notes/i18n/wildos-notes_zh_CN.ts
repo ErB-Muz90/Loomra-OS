@@ -531,8 +531,8 @@
             <translation>随处快速记笔记</translation>
         </message>
         <message>
-            <source>Super+N, even when Notes is closed</source>
-            <translation>Win+N，即使“笔记”已关闭</translation>
+            <source>Super+Alt+N, even when Notes is closed</source>
+            <translation>Win+Alt+N，即使“笔记”已关闭</translation>
         </message>
     </context>
     <context>
@@ -546,8 +546,8 @@
             <translation>以文件形式保存在这台电脑上的笔记</translation>
         </message>
         <message>
-            <source>Super+N for a quick note</source>
-            <translation>Win+N 打开快速笔记</translation>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Win+Alt+N 打开快速笔记</translation>
         </message>
     </context>
 </TS>

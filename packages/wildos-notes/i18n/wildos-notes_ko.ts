@@ -531,8 +531,8 @@
             <translation>어디서나 빠른 메모</translation>
         </message>
         <message>
-            <source>Super+N, even when Notes is closed</source>
-            <translation>Super+N, 메모가 닫혀 있어도 가능</translation>
+            <source>Super+Alt+N, even when Notes is closed</source>
+            <translation>Super+Alt+N, 메모가 닫혀 있어도 가능</translation>
         </message>
     </context>
     <context>
@@ -546,8 +546,8 @@
             <translation>이 PC에 파일로 보관되는 메모</translation>
         </message>
         <message>
-            <source>Super+N for a quick note</source>
-            <translation>Super+N으로 빠른 메모</translation>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N으로 빠른 메모</translation>
         </message>
     </context>
 </TS>

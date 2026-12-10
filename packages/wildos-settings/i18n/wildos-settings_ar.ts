@@ -16755,7 +16755,7 @@
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished" />
+            <translation type="unfinished">عادية</translation>
         </message>
         <message>
             <source>Fast</source>
@@ -17376,6 +17376,50 @@
         <message>
             <source>Save a screenshot of the whole screen</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open notifications</source>
+            <translation>فتح الإشعارات</translation>
+        </message>
+        <message>
+            <source>Stretch the window to the full height</source>
+            <translation>مدّ النافذة إلى كامل الارتفاع</translation>
+        </message>
+        <message>
+            <source>Undo stretching, or minimise the window</source>
+            <translation>التراجع عن المدّ أو تصغير النافذة</translation>
+        </message>
+        <message>
+            <source>Add a desktop</source>
+            <translation>إضافة سطح مكتب</translation>
+        </message>
+        <message>
+            <source>Close the desktop in use</source>
+            <translation>إغلاق سطح المكتب الحالي</translation>
+        </message>
+        <message>
+            <source>Copy the window in use</source>
+            <translation>نسخ النافذة الحالية</translation>
+        </message>
+        <message>
+            <source>Accessibility settings</source>
+            <translation>إعدادات إمكانية الوصول</translation>
+        </message>
+        <message>
+            <source>About this PC</source>
+            <translation>حول هذا الكمبيوتر</translation>
+        </message>
+        <message>
+            <source>Mute the microphone</source>
+            <translation>كتم الميكروفون</translation>
+        </message>
+        <message>
+            <source>Turn the screen reader on or off</source>
+            <translation>تشغيل قارئ الشاشة أو إيقافه</translation>
+        </message>
+        <message>
+            <source>Stop zooming the screen</source>
+            <translation>إيقاف تكبير الشاشة</translation>
         </message>
     </context>
     <context>
@@ -19609,6 +19653,10 @@
         <message>
             <source>Reset to defaults</source>
             <translation>إعادة التعيين إلى الإعدادات الافتراضية</translation>
+        </message>
+        <message>
+            <source>Switch apps</source>
+            <translation>التبديل بين التطبيقات</translation>
         </message>
     </context>
     <context>

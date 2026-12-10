@@ -75,6 +75,10 @@
             <source>Screenshot not saved</source>
             <translation>A képernyőkép nincs mentve</translation>
         </message>
+        <message>
+            <source>The window could not be read. Sign out and back in, then try again.</source>
+            <translation>Az ablakot nem sikerült beolvasni. Jelentkezzen ki, majd vissza, és próbálja újra.</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>

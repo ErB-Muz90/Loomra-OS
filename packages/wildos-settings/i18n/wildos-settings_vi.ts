@@ -16690,7 +16690,7 @@
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished" />
+            <translation type="unfinished">Bình thường</translation>
         </message>
         <message>
             <source>Fast</source>
@@ -17311,6 +17311,50 @@
         <message>
             <source>Save a screenshot of the whole screen</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open notifications</source>
+            <translation>Mở thông báo</translation>
+        </message>
+        <message>
+            <source>Stretch the window to the full height</source>
+            <translation>Kéo giãn cửa sổ hết chiều cao</translation>
+        </message>
+        <message>
+            <source>Undo stretching, or minimise the window</source>
+            <translation>Hoàn tác kéo giãn hoặc thu nhỏ cửa sổ</translation>
+        </message>
+        <message>
+            <source>Add a desktop</source>
+            <translation>Thêm màn hình nền</translation>
+        </message>
+        <message>
+            <source>Close the desktop in use</source>
+            <translation>Đóng màn hình nền đang dùng</translation>
+        </message>
+        <message>
+            <source>Copy the window in use</source>
+            <translation>Sao chép cửa sổ đang dùng</translation>
+        </message>
+        <message>
+            <source>Accessibility settings</source>
+            <translation>Cài đặt trợ năng</translation>
+        </message>
+        <message>
+            <source>About this PC</source>
+            <translation>Giới thiệu về PC này</translation>
+        </message>
+        <message>
+            <source>Mute the microphone</source>
+            <translation>Tắt tiếng micrô</translation>
+        </message>
+        <message>
+            <source>Turn the screen reader on or off</source>
+            <translation>Bật hoặc tắt trình đọc màn hình</translation>
+        </message>
+        <message>
+            <source>Stop zooming the screen</source>
+            <translation>Dừng phóng to màn hình</translation>
         </message>
     </context>
     <context>
@@ -19544,6 +19588,10 @@
         <message>
             <source>Reset to defaults</source>
             <translation>Đặt lại về mặc định</translation>
+        </message>
+        <message>
+            <source>Switch apps</source>
+            <translation>Chuyển ứng dụng</translation>
         </message>
     </context>
     <context>

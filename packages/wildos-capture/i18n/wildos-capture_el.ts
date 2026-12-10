@@ -75,6 +75,10 @@
             <source>Screenshot not saved</source>
             <translation>Το στιγμιότυπο οθόνης δεν αποθηκεύτηκε</translation>
         </message>
+        <message>
+            <source>The window could not be read. Sign out and back in, then try again.</source>
+            <translation>Δεν ήταν δυνατή η ανάγνωση του παραθύρου. Αποσυνδεθείτε, συνδεθείτε ξανά και δοκιμάστε πάλι.</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>

@@ -4,7 +4,7 @@ import QtQuick.Layouts
 import WildOS.Notes
 import WildOS.UI as UI
 
-// The quick note Super+N opens anywhere: a small window that becomes a
+// The quick note Super+Alt+N opens anywhere: a small window that becomes a
 // note in the default notebook with the first word typed, and saves as you
 // type. The first line is its title.
 UI.AppWindow {

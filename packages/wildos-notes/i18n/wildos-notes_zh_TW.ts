@@ -531,8 +531,8 @@
             <translation>隨處快速記筆記</translation>
         </message>
         <message>
-            <source>Super+N, even when Notes is closed</source>
-            <translation>Super+N，即使「筆記」已關閉也可使用</translation>
+            <source>Super+Alt+N, even when Notes is closed</source>
+            <translation>Super+Alt+N，即使「筆記」已關閉也可使用</translation>
         </message>
     </context>
     <context>
@@ -546,8 +546,8 @@
             <translation>以檔案形式保存在這部電腦上的筆記</translation>
         </message>
         <message>
-            <source>Super+N for a quick note</source>
-            <translation>Super+N 開啟快速筆記</translation>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N 開啟快速筆記</translation>
         </message>
     </context>
 </TS>

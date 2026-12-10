@@ -16716,7 +16716,7 @@
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished" />
+            <translation type="unfinished">Normálna</translation>
         </message>
         <message>
             <source>Fast</source>
@@ -17337,6 +17337,50 @@
         <message>
             <source>Save a screenshot of the whole screen</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open notifications</source>
+            <translation>Otvoriť oznámenia</translation>
+        </message>
+        <message>
+            <source>Stretch the window to the full height</source>
+            <translation>Roztiahnuť okno na celú výšku</translation>
+        </message>
+        <message>
+            <source>Undo stretching, or minimise the window</source>
+            <translation>Zrušiť roztiahnutie alebo minimalizovať okno</translation>
+        </message>
+        <message>
+            <source>Add a desktop</source>
+            <translation>Pridať pracovnú plochu</translation>
+        </message>
+        <message>
+            <source>Close the desktop in use</source>
+            <translation>Zavrieť aktuálnu pracovnú plochu</translation>
+        </message>
+        <message>
+            <source>Copy the window in use</source>
+            <translation>Kopírovať aktívne okno</translation>
+        </message>
+        <message>
+            <source>Accessibility settings</source>
+            <translation>Nastavenia zjednodušenia ovládania</translation>
+        </message>
+        <message>
+            <source>About this PC</source>
+            <translation>O tomto počítači</translation>
+        </message>
+        <message>
+            <source>Mute the microphone</source>
+            <translation>Stlmiť mikrofón</translation>
+        </message>
+        <message>
+            <source>Turn the screen reader on or off</source>
+            <translation>Zapnúť alebo vypnúť čítačku obrazovky</translation>
+        </message>
+        <message>
+            <source>Stop zooming the screen</source>
+            <translation>Ukončiť zväčšenie obrazovky</translation>
         </message>
     </context>
     <context>
@@ -19570,6 +19614,10 @@
         <message>
             <source>Reset to defaults</source>
             <translation>Obnoviť predvolené nastavenia</translation>
+        </message>
+        <message>
+            <source>Switch apps</source>
+            <translation>Prepínať aplikácie</translation>
         </message>
     </context>
     <context>

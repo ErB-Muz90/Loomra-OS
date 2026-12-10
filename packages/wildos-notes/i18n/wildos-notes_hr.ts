@@ -531,8 +531,8 @@
             <translation>Brza bilješka bilo gdje</translation>
         </message>
         <message>
-            <source>Super+N, even when Notes is closed</source>
-            <translation>Super+N, čak i kad su Bilješke zatvorene</translation>
+            <source>Super+Alt+N, even when Notes is closed</source>
+            <translation>Super+Alt+N, čak i kad su Bilješke zatvorene</translation>
         </message>
     </context>
     <context>
@@ -546,8 +546,8 @@
             <translation>Bilješke spremljene kao datoteke na ovom računalu</translation>
         </message>
         <message>
-            <source>Super+N for a quick note</source>
-            <translation>Super+N za brzu bilješku</translation>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N za brzu bilješku</translation>
         </message>
     </context>
 </TS>

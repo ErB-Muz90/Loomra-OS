@@ -16716,7 +16716,7 @@
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished" />
+            <translation type="unfinished">Normală</translation>
         </message>
         <message>
             <source>Fast</source>
@@ -17337,6 +17337,50 @@
         <message>
             <source>Save a screenshot of the whole screen</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open notifications</source>
+            <translation>Deschide notificările</translation>
+        </message>
+        <message>
+            <source>Stretch the window to the full height</source>
+            <translation>Întinde fereastra pe toată înălțimea</translation>
+        </message>
+        <message>
+            <source>Undo stretching, or minimise the window</source>
+            <translation>Anulează întinderea sau minimizează fereastra</translation>
+        </message>
+        <message>
+            <source>Add a desktop</source>
+            <translation>Adaugă un desktop</translation>
+        </message>
+        <message>
+            <source>Close the desktop in use</source>
+            <translation>Închide desktopul curent</translation>
+        </message>
+        <message>
+            <source>Copy the window in use</source>
+            <translation>Copiază fereastra activă</translation>
+        </message>
+        <message>
+            <source>Accessibility settings</source>
+            <translation>Setări de accesibilitate</translation>
+        </message>
+        <message>
+            <source>About this PC</source>
+            <translation>Despre acest PC</translation>
+        </message>
+        <message>
+            <source>Mute the microphone</source>
+            <translation>Dezactivează microfonul</translation>
+        </message>
+        <message>
+            <source>Turn the screen reader on or off</source>
+            <translation>Pornește sau oprește cititorul de ecran</translation>
+        </message>
+        <message>
+            <source>Stop zooming the screen</source>
+            <translation>Oprește mărirea ecranului</translation>
         </message>
     </context>
     <context>
@@ -19570,6 +19614,10 @@
         <message>
             <source>Reset to defaults</source>
             <translation>Revenire la valorile implicite</translation>
+        </message>
+        <message>
+            <source>Switch apps</source>
+            <translation>Comutare între aplicații</translation>
         </message>
     </context>
     <context>

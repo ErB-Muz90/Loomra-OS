@@ -531,8 +531,8 @@
             <translation>Gyorsjegyzet bárhol</translation>
         </message>
         <message>
-            <source>Super+N, even when Notes is closed</source>
-            <translation>Super+N, akkor is, ha a Jegyzetek be van zárva</translation>
+            <source>Super+Alt+N, even when Notes is closed</source>
+            <translation>Super+Alt+N, akkor is, ha a Jegyzetek be van zárva</translation>
         </message>
     </context>
     <context>
@@ -546,8 +546,8 @@
             <translation>Jegyzetek fájlként ezen a számítógépen</translation>
         </message>
         <message>
-            <source>Super+N for a quick note</source>
-            <translation>Super+N egy gyorsjegyzethez</translation>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N egy gyorsjegyzethez</translation>
         </message>
     </context>
 </TS>

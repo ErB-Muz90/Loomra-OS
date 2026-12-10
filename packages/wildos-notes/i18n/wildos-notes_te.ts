@@ -531,8 +531,8 @@
             <translation>ఎక్కడైనా త్వరిత నోట్</translation>
         </message>
         <message>
-            <source>Super+N, even when Notes is closed</source>
-            <translation>గమనికలు మూసి ఉన్నప్పుడు కూడా Super+N</translation>
+            <source>Super+Alt+N, even when Notes is closed</source>
+            <translation>గమనికలు మూసి ఉన్నప్పుడు కూడా Super+Alt+N</translation>
         </message>
     </context>
     <context>
@@ -546,8 +546,8 @@
             <translation>ఈ PCలో ఫైళ్లుగా ఉంచబడే గమనికలు</translation>
         </message>
         <message>
-            <source>Super+N for a quick note</source>
-            <translation>త్వరిత నోట్ కోసం Super+N</translation>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>త్వరిత నోట్ కోసం Super+Alt+N</translation>
         </message>
     </context>
 </TS>

@@ -531,8 +531,8 @@
             <translation>Mabilisang tala kahit saan</translation>
         </message>
         <message>
-            <source>Super+N, even when Notes is closed</source>
-            <translation>Super+N, kahit nakasara ang Mga Tala</translation>
+            <source>Super+Alt+N, even when Notes is closed</source>
+            <translation>Super+Alt+N, kahit nakasara ang Mga Tala</translation>
         </message>
     </context>
     <context>
@@ -546,8 +546,8 @@
             <translation>Mga tala na nakatago bilang mga file sa PC na ito</translation>
         </message>
         <message>
-            <source>Super+N for a quick note</source>
-            <translation>Super+N para sa mabilisang tala</translation>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N para sa mabilisang tala</translation>
         </message>
     </context>
 </TS>

@@ -16703,7 +16703,7 @@
         </message>
         <message>
             <source>Normal</source>
-            <translation type="unfinished" />
+            <translation type="unfinished">Normaal</translation>
         </message>
         <message>
             <source>Fast</source>
@@ -17324,6 +17324,50 @@
         <message>
             <source>Save a screenshot of the whole screen</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open notifications</source>
+            <translation>Meldingen openen</translation>
+        </message>
+        <message>
+            <source>Stretch the window to the full height</source>
+            <translation>Venster uitrekken tot de volle hoogte</translation>
+        </message>
+        <message>
+            <source>Undo stretching, or minimise the window</source>
+            <translation>Uitrekken ongedaan maken of venster minimaliseren</translation>
+        </message>
+        <message>
+            <source>Add a desktop</source>
+            <translation>Een bureaublad toevoegen</translation>
+        </message>
+        <message>
+            <source>Close the desktop in use</source>
+            <translation>Het huidige bureaublad sluiten</translation>
+        </message>
+        <message>
+            <source>Copy the window in use</source>
+            <translation>Het actieve venster kopiëren</translation>
+        </message>
+        <message>
+            <source>Accessibility settings</source>
+            <translation>Toegankelijkheidsinstellingen</translation>
+        </message>
+        <message>
+            <source>About this PC</source>
+            <translation>Over deze pc</translation>
+        </message>
+        <message>
+            <source>Mute the microphone</source>
+            <translation>Microfoon dempen</translation>
+        </message>
+        <message>
+            <source>Turn the screen reader on or off</source>
+            <translation>Schermlezer aan- of uitzetten</translation>
+        </message>
+        <message>
+            <source>Stop zooming the screen</source>
+            <translation>Stoppen met inzoomen op het scherm</translation>
         </message>
     </context>
     <context>
@@ -19557,6 +19601,10 @@
         <message>
             <source>Reset to defaults</source>
             <translation>Standaardwaarden herstellen</translation>
+        </message>
+        <message>
+            <source>Switch apps</source>
+            <translation>Wisselen tussen apps</translation>
         </message>
     </context>
     <context>

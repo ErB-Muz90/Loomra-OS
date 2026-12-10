@@ -134,6 +134,17 @@ QImage Grabber::grabWindow(const QString &id, bool includePointer)
     return callKWin(QStringLiteral("CaptureWindow"), {id, options});
 }
 
+QImage Grabber::grabActiveWindow()
+{
+    const QVariantMap options{
+        {QStringLiteral("include-cursor"), false},
+        {QStringLiteral("include-decoration"), true},
+        {QStringLiteral("include-shadow"), false},
+        {QStringLiteral("native-resolution"), true},
+    };
+    return callKWin(QStringLiteral("CaptureActiveWindow"), {options});
+}
+
 void Grabber::requestWindows()
 {
     auto *script = new QTemporaryFile(QStringLiteral("%1/wildos-capture-XXXXXX.js").arg(QDir::tempPath()), this);

@@ -531,8 +531,8 @@
             <translation>Kiirmärge kõikjal</translation>
         </message>
         <message>
-            <source>Super+N, even when Notes is closed</source>
-            <translation>Super+N, ka siis, kui Märkmed on suletud</translation>
+            <source>Super+Alt+N, even when Notes is closed</source>
+            <translation>Super+Alt+N, ka siis, kui Märkmed on suletud</translation>
         </message>
     </context>
     <context>
@@ -546,8 +546,8 @@
             <translation>Märkmed failidena selles arvutis</translation>
         </message>
         <message>
-            <source>Super+N for a quick note</source>
-            <translation>Super+N kiirmärkme jaoks</translation>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N kiirmärkme jaoks</translation>
         </message>
     </context>
 </TS>

@@ -75,6 +75,10 @@
             <source>Screenshot not saved</source>
             <translation>ไม่ได้บันทึกภาพหน้าจอ</translation>
         </message>
+        <message>
+            <source>The window could not be read. Sign out and back in, then try again.</source>
+            <translation>อ่านหน้าต่างไม่ได้ ออกจากระบบแล้วลงชื่อเข้าใช้ใหม่ จากนั้นลองอีกครั้ง</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>

@@ -75,6 +75,10 @@
             <source>Screenshot not saved</source>
             <translation>ஸ்கிரீன்ஷாட் சேமிக்கப்படவில்லை</translation>
         </message>
+        <message>
+            <source>The window could not be read. Sign out and back in, then try again.</source>
+            <translation>சாளரத்தைப் படிக்க முடியவில்லை. வெளியேறி மீண்டும் உள்நுழைந்து, பிறகு மீண்டும் முயலவும்.</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>

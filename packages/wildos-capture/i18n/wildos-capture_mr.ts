@@ -75,6 +75,10 @@
             <source>Screenshot not saved</source>
             <translation>स्क्रीनशॉट सेव्ह झाला नाही</translation>
         </message>
+        <message>
+            <source>The window could not be read. Sign out and back in, then try again.</source>
+            <translation>विंडो वाचता आली नाही. साइन आउट करून पुन्हा साइन इन करा, नंतर पुन्हा प्रयत्न करा.</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>

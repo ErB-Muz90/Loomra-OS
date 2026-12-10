@@ -75,6 +75,10 @@
             <source>Screenshot not saved</source>
             <translation>스크린샷이 저장되지 않았습니다</translation>
         </message>
+        <message>
+            <source>The window could not be read. Sign out and back in, then try again.</source>
+            <translation>창을 읽을 수 없습니다. 로그아웃했다가 다시 로그인한 후 다시 시도하세요.</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>

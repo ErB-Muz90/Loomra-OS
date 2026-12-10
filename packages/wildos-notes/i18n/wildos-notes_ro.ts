@@ -531,8 +531,8 @@
             <translation>Notiță rapidă de oriunde</translation>
         </message>
         <message>
-            <source>Super+N, even when Notes is closed</source>
-            <translation>Super+N, chiar și când Note este închis</translation>
+            <source>Super+Alt+N, even when Notes is closed</source>
+            <translation>Super+Alt+N, chiar și când Note este închis</translation>
         </message>
     </context>
     <context>
@@ -546,8 +546,8 @@
             <translation>Notițe păstrate ca fișiere pe acest PC</translation>
         </message>
         <message>
-            <source>Super+N for a quick note</source>
-            <translation>Super+N pentru o notiță rapidă</translation>
+            <source>Super+Alt+N for a quick note</source>
+            <translation>Super+Alt+N pentru o notiță rapidă</translation>
         </message>
     </context>
 </TS>
