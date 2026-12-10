@@ -1,3 +1,10 @@
+wildos-welcome (0.1.13) trixie; urgency=medium
+
+  * The welcome sheet draws its shadow directly instead of keeping
+    blurred copies in graphics memory. It looks the same.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 18:00:00 +0000
+
 wildos-welcome (0.1.12) trixie; urgency=medium
 
   * Setup finds the taskbar by its widgets, not as the first panel.

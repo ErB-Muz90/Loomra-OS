@@ -25,7 +25,7 @@ Architecture: any
 Depends:
  ${shlibs:Depends},
  ${misc:Depends},
- wildos-ui (>= 0.1.41),
+ wildos-ui (>= 0.1.46),
  fonts-cascadia-code,
  polkitd,
  kwin-common,

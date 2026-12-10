@@ -1,3 +1,10 @@
+wildos-store (0.1.34) trixie; urgency=medium
+
+  * The install consent dialog draws its shadow directly instead of
+    keeping blurred copies in graphics memory. It looks the same.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 18:00:00 +0000
+
 wildos-store (0.1.33) trixie; urgency=medium
 
   * Opening a .flatpak file and pressing Install installs the app. It

@@ -347,18 +347,24 @@ T.Menu {
 
         Rectangle {
             anchors.fill: parent
+            visible: !control.shadow
             radius: control.panelRadius
             color: control.panelColor
             border.width: 1
             border.color: control.panelBorder
-            layer.enabled: control.shadow
-            layer.effect: MultiEffect {
-                shadowEnabled: true
-                shadowColor: Style.shadowContextMenu
-                shadowVerticalOffset: 20
-                shadowBlur: 1.0
-                blurMax: 50
-            }
+        }
+
+        BoxShadow {
+            anchors.fill: parent
+            visible: control.shadow
+            radius: control.panelRadius
+            surfaceColor: control.panelColor
+            borderWidth: 1
+            borderColor: control.panelBorder
+            color: Style.shadowContextMenu
+            verticalOffset: 20
+            blur: 1.0
+            blurMax: 50
         }
     }
 

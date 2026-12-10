@@ -1,5 +1,4 @@
 import QtQuick
-import QtQuick.Effects
 import QtQuick.Layouts
 import WildOS.UI as UI
 import WildOS.WinMode.Setup
@@ -35,20 +34,16 @@ Item {
         return qsTr("%1 GB").arg((bytes / 1e9).toLocaleString(Qt.locale(), "f", 1));
     }
 
-    Rectangle {
+    UI.BoxShadow {
         anchors.fill: parent
         radius: 16
-        color: card.solid ? UI.Style.windowOpaque : UI.Style.glassDialog
-        border.width: 1
-        border.color: UI.Style.borderGlass
-        layer.enabled: true
-        layer.effect: MultiEffect {
-            shadowEnabled: true
-            shadowColor: UI.Style.shadowFlyout
-            shadowVerticalOffset: 30
-            shadowBlur: 1.0
-            blurMax: 64
-        }
+        surfaceColor: card.solid ? UI.Style.windowOpaque : UI.Style.glassDialog
+        borderWidth: 1
+        borderColor: UI.Style.borderGlass
+        color: UI.Style.shadowFlyout
+        verticalOffset: 30
+        blur: 1.0
+        blurMax: 64
     }
 
     ColumnLayout {

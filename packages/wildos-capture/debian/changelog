@@ -1,3 +1,11 @@
+wildos-capture (0.1.20) trixie; urgency=medium
+
+  * The toolbar, the page in the editor and the scanned pages draw their
+    shadow directly instead of keeping blurred copies in graphics memory.
+    They look the same.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 18:00:00 +0000
+
 wildos-capture (0.1.19) trixie; urgency=medium
 
   * Alt+Print Screen copies the window in use to the clipboard, as on

@@ -2,7 +2,6 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import QtQuick.Dialogs
-import QtQuick.Effects
 import QtQuick.Templates as T
 import QtCore
 import WildOS.UI as UI
@@ -133,15 +132,16 @@ Item {
     }
 
     // 0 24px 60px rgba(0,0,0,0.5)
-    MultiEffect {
-        source: card
+    UI.BoxShadow {
         anchors.fill: card
-        shadowEnabled: true
-        shadowColor: Qt.rgba(0, 0, 0, 0.5)
-        shadowBlur: 1
+        radius: card.radius
+        surfaceColor: card.color
+        borderWidth: card.border.width
+        borderColor: card.border.color
+        color: Qt.rgba(0, 0, 0, 0.5)
+        blur: 1
         blurMax: 60
-        shadowVerticalOffset: 24
-        shadowHorizontalOffset: 0
+        verticalOffset: 24
     }
 
     Rectangle {

@@ -155,28 +155,17 @@ Window {
         }
     }
 
-    Rectangle {
-        id: shadowSource
+    UI.BoxShadow {
         x: sheet.x
         y: sheet.y
         width: sheet.width
         height: sheet.height
         radius: Metrics.radiusSheet
-        color: UI.Style.ground
-        visible: false
-        layer.enabled: true
-    }
-
-    MultiEffect {
-        anchors.fill: shadowSource
-        source: shadowSource
-        shadowEnabled: true
-        shadowColor: UI.Style.shadowFlyout
-        shadowBlur: 1.0
+        surfaceColor: UI.Style.ground
+        color: UI.Style.shadowFlyout
+        blur: 1.0
         blurMax: 64
-        shadowScale: 1.0
-        shadowVerticalOffset: 40
-        autoPaddingEnabled: true
+        verticalOffset: 40
     }
 
     MultiEffect {

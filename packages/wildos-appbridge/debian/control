@@ -20,7 +20,7 @@ Architecture: any
 Depends:
  ${shlibs:Depends},
  ${misc:Depends},
- wildos-ui,
+ wildos-ui (>= 0.1.46),
  qml6-module-qtquick,
  qml6-module-qtquick-layouts,
  qml6-module-qtquick-shapes,

@@ -1,5 +1,4 @@
 import QtQuick
-import QtQuick.Effects
 import QtQuick.Layouts
 import WildOS.UI as UI
 
@@ -28,21 +27,17 @@ Item {
     implicitWidth: 440
     implicitHeight: column.implicitHeight
 
-    Rectangle {
+    UI.BoxShadow {
         id: glass
         anchors.fill: parent
         radius: UI.Style.radiusLg
-        color: UI.Style.glassDialog
-        border.width: 1
-        border.color: UI.Style.borderGlass
-        layer.enabled: true
-        layer.effect: MultiEffect {
-            shadowEnabled: true
-            shadowColor: UI.Style.shadowFlyout
-            shadowVerticalOffset: 30
-            shadowBlur: 1.0
-            blurMax: 64
-        }
+        surfaceColor: UI.Style.glassDialog
+        borderWidth: 1
+        borderColor: UI.Style.borderGlass
+        color: UI.Style.shadowFlyout
+        verticalOffset: 30
+        blur: 1.0
+        blurMax: 64
     }
 
     ColumnLayout {

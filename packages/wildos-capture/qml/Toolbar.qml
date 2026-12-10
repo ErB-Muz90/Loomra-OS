@@ -1,5 +1,4 @@
 import QtQuick
-import QtQuick.Effects
 import WildOS.UI as UI
 
 // The Capture toolbar at the top of the main screen (AppCapture.dc): 6px
@@ -47,24 +46,16 @@ Item {
         onClicked: CaptureApp.mode = mode
     }
 
-    Rectangle {
+    UI.BoxShadow {
         id: glass
         anchors.fill: parent
         radius: UI.Style.radiusMd
-        color: UI.Style.glassPanel
-        border.width: 1
-        border.color: UI.Style.borderContextMenu
-        visible: false
-    }
-
-    MultiEffect {
-        anchors.fill: glass
-        source: glass
-        shadowEnabled: true
-        shadowColor: UI.Style.shadowMenu
-        shadowBlur: 1
-        shadowVerticalOffset: 16
-        autoPaddingEnabled: true
+        surfaceColor: UI.Style.glassPanel
+        borderWidth: 1
+        borderColor: UI.Style.borderContextMenu
+        color: UI.Style.shadowMenu
+        blur: 1
+        verticalOffset: 16
     }
 
     // Clicks on the bar between its buttons stay on the bar instead of

@@ -1,5 +1,4 @@
 import QtQuick
-import QtQuick.Effects
 import QtQuick.Templates as T
 
 // The design's drop-down (Personalisation.dc "Centred", Settings.dc "Ask
@@ -221,22 +220,18 @@ T.ComboBox {
         }
 
         background: Item {
-            Rectangle {
+            BoxShadow {
                 y: list.shownTop
                 width: parent.width
                 height: list.shownBottom - list.shownTop
                 radius: Style.radiusLg
-                color: Style.glassMenu
-                border.width: 1
-                border.color: Style.borderMenu
-                layer.enabled: true
-                layer.effect: MultiEffect {
-                    shadowEnabled: true
-                    shadowColor: Style.shadowMenu
-                    shadowVerticalOffset: 12
-                    shadowBlur: 1.0
-                    blurMax: 32
-                }
+                surfaceColor: Style.glassMenu
+                borderWidth: 1
+                borderColor: Style.borderMenu
+                color: Style.shadowMenu
+                verticalOffset: 12
+                blur: 1.0
+                blurMax: 32
             }
         }
 

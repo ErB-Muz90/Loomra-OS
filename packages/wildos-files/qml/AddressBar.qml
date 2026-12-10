@@ -1,7 +1,6 @@
 pragma ComponentBehavior: Bound
 
 import QtQuick
-import QtQuick.Effects
 import WildOS.Files
 import QtQuick.Templates as T
 import WildOS.UI as UI
@@ -301,19 +300,15 @@ FocusScope {
         visible: address.editing && address.suggestions.length > 0 && input.activeFocus
         closePolicy: T.Popup.NoAutoClose
 
-        background: Rectangle {
+        background: UI.BoxShadow {
             radius: UI.Style.radiusMd
-            color: UI.Style.glassMenu
-            border.width: 1
-            border.color: UI.Style.borderMenu
-            layer.enabled: true
-            layer.effect: MultiEffect {
-                shadowEnabled: true
-                shadowColor: UI.Style.shadowMenu
-                shadowVerticalOffset: 12
-                shadowBlur: 1.0
-                blurMax: 32
-            }
+            surfaceColor: UI.Style.glassMenu
+            borderWidth: 1
+            borderColor: UI.Style.borderMenu
+            color: UI.Style.shadowMenu
+            verticalOffset: 12
+            blur: 1.0
+            blurMax: 32
         }
 
         contentItem: Column {

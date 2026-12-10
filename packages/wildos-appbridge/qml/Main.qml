@@ -80,7 +80,8 @@ Window {
         id: dialogMask
         anchors.fill: parent
         visible: false
-        layer.enabled: true
+        // Only the preview's frosted backdrop reads it.
+        layer.enabled: root.preview
 
         Rectangle {
             x: dialog.x
@@ -104,43 +105,21 @@ Window {
         maskSource: dialogMask
     }
 
-    Rectangle {
-        id: shadowSource
+    // Only the shadow is wanted, not the shape it is cast from, so the
+    // dialog's own outline is left clear and the translucent glass is not
+    // darkened from below.
+    UI.BoxShadow {
         x: dialog.x
         y: dialog.y
         width: dialog.width
         height: dialog.height
         radius: UI.Style.radiusDialog
+        surfaceColor: UI.Style.shadowMenu
+        cutOut: true
         color: UI.Style.shadowMenu
-        visible: false
-        layer.enabled: true
-    }
-
-    // Only the shadow is wanted, not the shape it is cast from, so the
-    // dialog's own outline is cut back out of it and the translucent glass
-    // is not darkened from below.
-    Item {
-        anchors.fill: parent
-        layer.enabled: true
-        layer.effect: MultiEffect {
-            maskEnabled: true
-            maskInverted: true
-            maskSource: dialogMask
-        }
-
-        MultiEffect {
-            x: shadowSource.x
-            y: shadowSource.y
-            width: shadowSource.width
-            height: shadowSource.height
-            source: shadowSource
-            shadowEnabled: true
-            shadowColor: UI.Style.shadowMenu
-            shadowBlur: 1.0
-            blurMax: 64
-            shadowVerticalOffset: 40
-            autoPaddingEnabled: true
-        }
+        blur: 1.0
+        blurMax: 64
+        verticalOffset: 40
     }
 
     UI.Glass {

@@ -1,5 +1,4 @@
 import QtQuick
-import QtQuick.Effects
 
 // A glass surface for things that are not windows: flyouts, popovers,
 // the taskbar pills. `level` picks the token (bar, panel, menu, dialog,
@@ -14,22 +13,32 @@ Rectangle {
     property bool shadow: true
     property bool topHighlight: !Style.dark && (level === "bar" || level === "panel")
 
-    radius: level === "bar" || level === "panel" ? Style.radiusXl : level === "dialog" ? Style.radiusDialog : Style.radiusLg
-    color: level === "bar" ? Style.glassBar
+    readonly property color surfaceColor: level === "bar" ? Style.glassBar
          : level === "menu" ? Style.glassMenu
          : level === "dialog" ? Style.glassDialog
          : level === "window" ? Style.glassWindow
          : level === "deep" ? Style.glassWindowDeep
          : Style.glassPanel
-    border.width: 1
-    border.color: level === "menu" ? Style.borderMenu : Style.borderGlass
+    readonly property color edgeColor: level === "menu" ? Style.borderMenu : Style.borderGlass
 
-    layer.enabled: shadow
-    layer.effect: MultiEffect {
-        shadowEnabled: true
-        shadowColor: glass.level === "bar" ? Qt.rgba(Style.shadowWindow.r, Style.shadowWindow.g, Style.shadowWindow.b, Style.dark ? 0.35 : 0.14) : Style.shadowFlyout
-        shadowVerticalOffset: glass.level === "bar" ? 16 : 30
-        shadowBlur: 1.0
+    radius: level === "bar" || level === "panel" ? Style.radiusXl : level === "dialog" ? Style.radiusDialog : Style.radiusLg
+    // With the shadow, BoxShadow draws the glass and its edge under the
+    // content, blended with the shadow as the effect it replaces did.
+    color: shadow ? "transparent" : surfaceColor
+    border.width: shadow ? 0 : 1
+    border.color: edgeColor
+
+    BoxShadow {
+        z: -1
+        anchors.fill: parent
+        visible: glass.shadow
+        radius: glass.radius
+        surfaceColor: glass.surfaceColor
+        borderWidth: 1
+        borderColor: glass.edgeColor
+        color: glass.level === "bar" ? Qt.rgba(Style.shadowWindow.r, Style.shadowWindow.g, Style.shadowWindow.b, Style.dark ? 0.35 : 0.14) : Style.shadowFlyout
+        verticalOffset: glass.level === "bar" ? 16 : 30
+        blur: 1.0
         blurMax: glass.level === "bar" ? 40 : 64
     }
 

@@ -1,7 +1,6 @@
 pragma ComponentBehavior: Bound
 
 import QtQuick
-import QtQuick.Effects
 import QtQuick.Layouts
 import WildOS.Files
 import WildOS.UI as UI
@@ -1445,15 +1444,15 @@ Item {
             onPressed: scopeCard.shown = false
         }
 
-        Rectangle {
+        UI.BoxShadow {
             x: Math.max(8, scopeCard.anchorX - width)
             y: scopeCard.anchorY
             width: 300
             height: scopeColumn.implicitHeight + 32
             radius: UI.Style.radiusMd
-            color: UI.Style.glassMenu
-            border.width: 1
-            border.color: UI.Style.borderMenu
+            surfaceColor: UI.Style.glassMenu
+            borderWidth: 1
+            borderColor: UI.Style.borderMenu
             opacity: scopeCard.shown ? 1 : 0
             Behavior on opacity {
                 NumberAnimation {
@@ -1462,14 +1461,10 @@ Item {
                     easing: UI.Style.easeOut
                 }
             }
-            layer.enabled: true
-            layer.effect: MultiEffect {
-                shadowEnabled: true
-                shadowColor: UI.Style.shadowMenu
-                shadowVerticalOffset: 12
-                shadowBlur: 1.0
-                blurMax: 32
-            }
+            color: UI.Style.shadowMenu
+            verticalOffset: 12
+            blur: 1.0
+            blurMax: 32
 
             Column {
                 id: scopeColumn

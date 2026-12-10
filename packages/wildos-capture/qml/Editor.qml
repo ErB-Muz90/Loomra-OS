@@ -1,7 +1,6 @@
 pragma ComponentBehavior: Bound
 
 import QtQuick
-import QtQuick.Effects
 import QtQuick.Layouts
 import QtQuick.Shapes
 import QtQuick.Templates as T
@@ -584,25 +583,17 @@ UI.AppWindow {
             clip: true
             focus: true
 
-            Rectangle {
+            UI.BoxShadow {
                 id: card
                 x: view.x
                 y: view.y
                 width: view.width
                 height: view.height
                 radius: UI.Style.radiusXs
-                color: UI.Style.windowOpaque
-                visible: false
-            }
-
-            MultiEffect {
-                anchors.fill: card
-                source: card
-                shadowEnabled: true
-                shadowColor: UI.Style.shadowWindow
-                shadowBlur: 0.8
-                shadowVerticalOffset: 8
-                autoPaddingEnabled: true
+                surfaceColor: UI.Style.windowOpaque
+                color: UI.Style.shadowWindow
+                blur: 0.8
+                verticalOffset: 8
             }
 
             // Ctrl and the wheel zooms about the pointer, as in PDF. Once

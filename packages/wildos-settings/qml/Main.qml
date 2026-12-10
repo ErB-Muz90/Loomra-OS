@@ -1,5 +1,4 @@
 import QtQuick
-import QtQuick.Effects
 import QtQuick.Layouts
 import QtQuick.Templates as T
 import WildOS.Settings
@@ -522,19 +521,15 @@ UI.AppWindow {
             NumberAnimation { property: "opacity"; from: 1; to: 0; duration: UI.Style.motionFast; easing.type: UI.Style.easeExit }
         }
 
-        background: Rectangle {
+        background: UI.BoxShadow {
             radius: UI.Style.radiusLg
-            color: UI.Style.glassMenu
-            border.width: 1
-            border.color: UI.Style.borderMenu
-            layer.enabled: true
-            layer.effect: MultiEffect {
-                shadowEnabled: true
-                shadowColor: UI.Style.shadowMenu
-                shadowVerticalOffset: 12
-                shadowBlur: 1.0
-                blurMax: 32
-            }
+            surfaceColor: UI.Style.glassMenu
+            borderWidth: 1
+            borderColor: UI.Style.borderMenu
+            color: UI.Style.shadowMenu
+            verticalOffset: 12
+            blur: 1.0
+            blurMax: 32
         }
 
         contentItem: Column {

@@ -1,3 +1,11 @@
+wildos-system-dialogs (0.1.41) trixie; urgency=medium
+
+  * Permission, password and Windows prompts draw their shadow directly
+    instead of keeping blurred copies in graphics memory. They look the
+    same.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 18:00:00 +0000
+
 wildos-system-dialogs (0.1.39) trixie; urgency=medium
 
   * Phone approval, AutoPlay, device and install cards and the battery

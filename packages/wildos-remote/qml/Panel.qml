@@ -1,5 +1,4 @@
 import QtQuick
-import QtQuick.Effects
 import QtQuick.Templates as T
 import QtQuick.Window
 import WildOS.UI as UI
@@ -26,21 +25,17 @@ T.Popup {
         color: UI.Style.scrim
     }
 
-    background: Rectangle {
+    background: UI.BoxShadow {
         radius: UI.Style.radiusDialog
         // Nearly solid: a dialog inside the window gets no blur from the
         // compositor, and the hosts behind would show through the glass.
-        color: Qt.rgba(UI.Style.glassDialog.r, UI.Style.glassDialog.g, UI.Style.glassDialog.b, 0.98)
-        border.width: 1
-        border.color: UI.Style.borderDialog
-        layer.enabled: true
-        layer.effect: MultiEffect {
-            shadowEnabled: true
-            shadowColor: UI.Style.shadowMenu
-            shadowVerticalOffset: 24
-            shadowBlur: 1.0
-            blurMax: 48
-        }
+        surfaceColor: Qt.rgba(UI.Style.glassDialog.r, UI.Style.glassDialog.g, UI.Style.glassDialog.b, 0.98)
+        borderWidth: 1
+        borderColor: UI.Style.borderDialog
+        color: UI.Style.shadowMenu
+        verticalOffset: 24
+        blur: 1.0
+        blurMax: 48
     }
 
     enter: Transition {

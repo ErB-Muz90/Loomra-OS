@@ -1,5 +1,4 @@
 import QtQuick
-import QtQuick.Effects
 import QtQuick.Shapes
 import WildOS.UI as UI
 
@@ -24,12 +23,13 @@ Item {
 
     Item {
         anchors.fill: parent
-        layer.enabled: true
-        layer.effect: MultiEffect {
-            shadowEnabled: true
-            shadowColor: Qt.rgba(0, 0, 0, 0.55)
-            shadowVerticalOffset: 5
-            shadowBlur: 1.0
+
+        UI.BoxShadow {
+            anchors.fill: parent
+            radius: 9
+            color: Qt.rgba(0, 0, 0, 0.55)
+            verticalOffset: 5
+            blur: 1.0
             blurMax: 12
         }
 

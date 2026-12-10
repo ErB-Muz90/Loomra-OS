@@ -1,7 +1,6 @@
 pragma ComponentBehavior: Bound
 
 import QtQuick
-import QtQuick.Effects
 import QtQuick.Layouts
 import QtQuick.Shapes
 import QtQuick.Templates as T
@@ -450,25 +449,18 @@ UI.AppWindow {
                         + (win.page.note.length > 0 ? " · " + win.page.note : "") : ""
                 }
 
-                Rectangle {
+                UI.BoxShadow {
                     id: card
                     x: view.x
                     y: view.y
                     width: view.width
                     height: view.height
-                    radius: 3
-                    color: "#fbfbfd"
-                    visible: false
-                }
-                MultiEffect {
-                    anchors.fill: card
                     visible: stage.showPage
-                    source: card
-                    shadowEnabled: true
-                    shadowColor: UI.Style.shadowWindow
-                    shadowBlur: 0.8
-                    shadowVerticalOffset: 8
-                    autoPaddingEnabled: true
+                    radius: 3
+                    surfaceColor: "#fbfbfd"
+                    color: UI.Style.shadowWindow
+                    blur: 0.8
+                    verticalOffset: 8
                 }
 
                 Item {
@@ -713,23 +705,16 @@ UI.AppWindow {
                             color: UI.Style.accent
                         }
 
-                        Rectangle {
+                        UI.BoxShadow {
                             id: sheet
                             anchors.horizontalCenter: parent.horizontalCenter
                             width: 90
                             height: parent.height
                             radius: 2
-                            color: "#fbfbfd"
-                            visible: false
-                        }
-                        MultiEffect {
-                            anchors.fill: sheet
-                            source: sheet
-                            shadowEnabled: true
-                            shadowColor: UI.Style.shadowWindow
-                            shadowBlur: 0.3
-                            shadowVerticalOffset: 2
-                            autoPaddingEnabled: true
+                            surfaceColor: "#fbfbfd"
+                            color: UI.Style.shadowWindow
+                            blur: 0.3
+                            verticalOffset: 2
                         }
                         Image {
                             anchors.fill: sheet

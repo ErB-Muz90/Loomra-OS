@@ -27,7 +27,7 @@ Depends:
  ${shlibs:Depends},
  ${misc:Depends},
  wildos-session (>= 0.1.0),
- wildos-ui (>= 0.1.41),
+ wildos-ui (>= 0.1.46),
  kwin-wayland,
  layer-shell-qt,
  qml6-module-qtquick,

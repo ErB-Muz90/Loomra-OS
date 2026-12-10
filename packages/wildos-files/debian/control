@@ -56,7 +56,7 @@ Depends:
  qt6-svg-plugins,
  qpdf,
  udisks2,
- wildos-ui (>= 0.1.44),
+ wildos-ui (>= 0.1.46),
 Recommends:
  kio-extras,
  xdg-utils,

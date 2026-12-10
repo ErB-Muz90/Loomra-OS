@@ -67,24 +67,20 @@ Item {
     implicitWidth: strip ? stripWidth : stackWidth - 16
     implicitHeight: strip ? stripHeight - 16 : topPadding + bottomPadding + (body.children.length > 0 ? body.children[0].implicitHeight : 0)
 
-    Rectangle {
+    BoxShadow {
         id: plate
         anchors.fill: parent
         visible: !widget.bare
         radius: 12
-        color: Style.glassFloat
-        border.width: 1
-        border.color: widget.overclock ? Qt.alpha(Style.accent, 0.28) : Style.borderGlass
+        surfaceColor: Style.glassFloat
+        borderWidth: 1
+        borderColor: widget.overclock ? Qt.alpha(Style.accent, 0.28) : Style.borderGlass
 
-        layer.enabled: visible
-        layer.effect: MultiEffect {
-            shadowEnabled: true
-            // Overclock trades the drop shadow for its red glow.
-            shadowColor: widget.overclock ? Qt.alpha(Style.accent, 0.14) : Qt.rgba(0, 0, 0, 0.18)
-            shadowVerticalOffset: widget.overclock ? 0 : 8
-            shadowBlur: 1.0
-            blurMax: widget.overclock ? 22 : 24
-        }
+        // Overclock trades the drop shadow for its red glow.
+        color: widget.overclock ? Qt.alpha(Style.accent, 0.14) : Qt.rgba(0, 0, 0, 0.18)
+        verticalOffset: widget.overclock ? 0 : 8
+        blur: 1.0
+        blurMax: widget.overclock ? 22 : 24
     }
 
     Item {

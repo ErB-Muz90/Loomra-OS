@@ -7,7 +7,7 @@ include(GNUInstallDirs)
 
 option(WILDOS_UI_GALLERY "Build the gallery that shows every control in every state" ON)
 
-find_package(Qt6 6.8 REQUIRED COMPONENTS Core Gui Qml Quick QuickControls2 DBus)
+find_package(Qt6 6.8 REQUIRED COMPONENTS Core Gui Qml Quick QuickControls2 DBus ShaderTools)
 find_package(KF6Config REQUIRED)
 find_package(KF6WindowSystem REQUIRED)
 
@@ -47,6 +47,18 @@ qt_add_qml_module(wildosui
         src/timeformat.cpp src/timeformat.h src/clockformat.h
         src/translations.cpp
         src/smoothwheel.cpp
+)
+
+# BoxShadow's shader, built into the plugin beside the QML that loads it.
+# 120 and 150 cover the compatibility and core profiles KWin and the apps
+# get, 100es and 300es the GLES drivers.
+qt_add_shaders(wildosui "wildosui-shaders"
+    PREFIX /qt/qml/WildOS/UI
+    GLSL "100es,120,150,300es"
+    NOHLSL
+    NOMSL
+    FILES
+        shaders/boxshadow.frag
 )
 
 target_include_directories(wildosui PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)

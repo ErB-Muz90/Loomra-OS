@@ -1,5 +1,4 @@
 import QtQuick
-import QtQuick.Effects
 import QtQuick.Layouts
 import QtQuick.Templates as T
 import QtQuick.Window
@@ -163,19 +162,15 @@ T.Dialog {
         }
     }
 
-    background: Rectangle {
+    background: BoxShadow {
         radius: Style.radiusDialog
-        color: Style.glassDialog
-        border.width: 1
-        border.color: Style.borderDialog
-        layer.enabled: true
-        layer.effect: MultiEffect {
-            shadowEnabled: true
-            shadowColor: Style.shadowMenu
-            shadowVerticalOffset: 24
-            shadowBlur: 1.0
-            blurMax: 48
-        }
+        surfaceColor: Style.glassDialog
+        borderWidth: 1
+        borderColor: Style.borderDialog
+        color: Style.shadowMenu
+        verticalOffset: 24
+        blur: 1.0
+        blurMax: 48
     }
 
     contentItem: ColumnLayout {

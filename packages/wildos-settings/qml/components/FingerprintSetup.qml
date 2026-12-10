@@ -1,5 +1,4 @@
 import QtQuick
-import QtQuick.Effects
 import QtQuick.Layouts
 import QtQuick.Shapes
 import QtQuick.Templates as T
@@ -125,19 +124,15 @@ T.Popup {
         }
     }
 
-    background: Rectangle {
+    background: UI.BoxShadow {
         radius: UI.Style.radiusMd
-        color: dialog.surface
-        border.width: 1
-        border.color: UI.Style.borderDialog
-        layer.enabled: true
-        layer.effect: MultiEffect {
-            shadowEnabled: true
-            shadowColor: Qt.rgba(0, 0, 0, UI.Style.dark ? 0.5 : 0.2)
-            shadowVerticalOffset: 30
-            shadowBlur: 1.0
-            blurMax: 64
-        }
+        surfaceColor: dialog.surface
+        borderWidth: 1
+        borderColor: UI.Style.borderDialog
+        color: Qt.rgba(0, 0, 0, UI.Style.dark ? 0.5 : 0.2)
+        verticalOffset: 30
+        blur: 1.0
+        blurMax: 64
     }
 
     contentItem: ColumnLayout {

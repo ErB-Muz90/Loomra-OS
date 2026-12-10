@@ -1,5 +1,4 @@
 import QtQuick
-import QtQuick.Effects
 import QtQuick.Templates as T
 import WildOS.UI as UI
 
@@ -17,18 +16,14 @@ T.Popup {
     margins: 6
     closePolicy: T.Popup.CloseOnEscape | T.Popup.CloseOnPressOutsideParent
 
-    background: Rectangle {
+    background: UI.BoxShadow {
         radius: UI.Style.radiusMd
-        color: UI.Style.glassContextMenu
-        border.width: 1
-        border.color: UI.Style.borderContextMenu
-        layer.enabled: true
-        layer.effect: MultiEffect {
-            shadowEnabled: true
-            shadowColor: UI.Style.shadowContextMenu
-            shadowVerticalOffset: 20
-            shadowBlur: 1.0
-            blurMax: 50
-        }
+        surfaceColor: UI.Style.glassContextMenu
+        borderWidth: 1
+        borderColor: UI.Style.borderContextMenu
+        color: UI.Style.shadowContextMenu
+        verticalOffset: 20
+        blur: 1.0
+        blurMax: 50
     }
 }

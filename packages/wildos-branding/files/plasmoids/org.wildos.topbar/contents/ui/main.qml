@@ -1,5 +1,4 @@
 import QtQuick
-import QtQuick.Effects
 import QtQuick.Layouts
 import QtQuick.Templates as T
 import org.kde.plasma.plasmoid
@@ -440,14 +439,16 @@ PlasmoidItem {
                 onClicked: root.closePopup()
             }
 
-            MultiEffect {
-                source: popupCard
+            UI.BoxShadow {
                 anchors.fill: popupCard
-                shadowEnabled: true
-                shadowColor: Qt.rgba(0, 0, 0, 0.5)
-                shadowBlur: 1
+                radius: popupCard.radius
+                surfaceColor: popupCard.color
+                borderWidth: popupCard.border.width
+                borderColor: popupCard.border.color
+                color: Qt.rgba(0, 0, 0, 0.5)
+                blur: 1
                 blurMax: 48
-                shadowVerticalOffset: 16
+                verticalOffset: 16
             }
 
             Rectangle {
@@ -566,14 +567,16 @@ PlasmoidItem {
             }
 
             // right 16px, 12px below the 42px bar: 50px tall, radius 12.
-            MultiEffect {
-                source: toolbar
+            UI.BoxShadow {
                 anchors.fill: toolbar
-                shadowEnabled: true
-                shadowColor: Qt.rgba(0, 0, 0, 0.5)
-                shadowBlur: 1
+                radius: toolbar.radius
+                surfaceColor: toolbar.color
+                borderWidth: toolbar.border.width
+                borderColor: toolbar.border.color
+                color: Qt.rgba(0, 0, 0, 0.5)
+                blur: 1
                 blurMax: 50
-                shadowVerticalOffset: 20
+                verticalOffset: 20
             }
 
             Rectangle {

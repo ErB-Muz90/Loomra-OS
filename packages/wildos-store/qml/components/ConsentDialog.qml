@@ -1,5 +1,4 @@
 import QtQuick
-import QtQuick.Effects
 import QtQuick.Layouts
 import QtQuick.Templates as T
 import QtQuick.Window
@@ -57,19 +56,15 @@ T.Popup {
         }
     }
 
-    background: Rectangle {
+    background: UI.BoxShadow {
         radius: UI.Style.radiusDialog
-        color: Metrics.dialog
-        border.width: 1
-        border.color: UI.Style.borderDialog
-        layer.enabled: true
-        layer.effect: MultiEffect {
-            shadowEnabled: true
-            shadowColor: Qt.rgba(0, 0, 0, UI.Style.dark ? 0.6 : 0.2)
-            shadowVerticalOffset: 40
-            shadowBlur: 1.0
-            blurMax: 64
-        }
+        surfaceColor: Metrics.dialog
+        borderWidth: 1
+        borderColor: UI.Style.borderDialog
+        color: Qt.rgba(0, 0, 0, UI.Style.dark ? 0.6 : 0.2)
+        verticalOffset: 40
+        blur: 1.0
+        blurMax: 64
     }
 
     contentItem: Flickable {

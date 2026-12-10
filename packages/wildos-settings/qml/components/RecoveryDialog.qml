@@ -1,6 +1,5 @@
 import QtQuick
 import QtQuick.Layouts
-import QtQuick.Effects
 import QtQuick.Templates as T
 import QtQuick.Window
 import WildOS.UI as UI
@@ -30,19 +29,15 @@ T.Dialog {
         color: UI.Style.scrim
     }
 
-    background: Rectangle {
+    background: UI.BoxShadow {
         radius: UI.Style.radiusMd
-        color: UI.Style.glassDialog
-        border.width: 1
-        border.color: UI.Style.borderDialog
-        layer.enabled: true
-        layer.effect: MultiEffect {
-            shadowEnabled: true
-            shadowColor: Qt.rgba(0, 0, 0, 0.5)
-            shadowVerticalOffset: 30
-            shadowBlur: 1.0
-            blurMax: 64
-        }
+        surfaceColor: UI.Style.glassDialog
+        borderWidth: 1
+        borderColor: UI.Style.borderDialog
+        color: Qt.rgba(0, 0, 0, 0.5)
+        verticalOffset: 30
+        blur: 1.0
+        blurMax: 64
     }
 
     contentItem: ColumnLayout {

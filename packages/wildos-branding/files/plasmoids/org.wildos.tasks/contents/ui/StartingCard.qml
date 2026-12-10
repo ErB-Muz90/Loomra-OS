@@ -21,7 +21,6 @@
 pragma ComponentBehavior: Bound
 
 import QtQuick
-import QtQuick.Effects
 import QtQuick.Window
 import WildOS.UI as UI
 import org.wildos.overlays
@@ -170,20 +169,16 @@ Item {
             Accessible.role: Accessible.StatusBar
             Accessible.name: root.label
 
-            Rectangle {
+            UI.BoxShadow {
                 anchors.fill: parent
                 radius: UI.Style.radiusMd
-                color: UI.Style.glassDialog
-                border.width: 1
-                border.color: UI.Style.borderGlass
-                layer.enabled: true
-                layer.effect: MultiEffect {
-                    shadowEnabled: true
-                    shadowColor: UI.Style.shadowFlyout
-                    shadowVerticalOffset: root.shadowDrop
-                    shadowBlur: 1.0
-                    blurMax: root.shadowBlur
-                }
+                surfaceColor: UI.Style.glassDialog
+                borderWidth: 1
+                borderColor: UI.Style.borderGlass
+                color: UI.Style.shadowFlyout
+                verticalOffset: root.shadowDrop
+                blur: 1.0
+                blurMax: root.shadowBlur
             }
 
             Row {
