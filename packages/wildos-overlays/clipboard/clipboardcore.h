@@ -21,6 +21,7 @@ public:
 
     bool load(QQmlEngine *engine);
     PanelApp *panel() const;
+    SecretWiper *secretWiper() const { return m_wiper; }
 
 private:
     PanelApp *m_panel;

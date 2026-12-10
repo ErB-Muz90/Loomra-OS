@@ -110,7 +110,7 @@ def call(connection, sender, path, iface, method, params, invocation):
 def acquired(connection, name):
     global conn
     conn = connection
-    for path, iface in (("/klipper", 0), ("/org/freedesktop/Notifications", 1), ("/org/wildos/clipboard", 2), ("/org/wildos/Test", 3)):
+    for path, iface in (("/klipper", 0), ("/org/freedesktop/Notifications", 1), ("/org/wildos/clipboard/Secrets", 2), ("/org/wildos/Test", 3)):
         connection.register_object(path, node.interfaces[iface], call, None, None)
 
 

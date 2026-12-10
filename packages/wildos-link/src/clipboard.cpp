@@ -27,7 +27,7 @@ constexpr int SensitiveMs = 30 * 1000;
 // lets it catch up before it is asked.
 constexpr int SettleMs = 300;
 const QString Panel = QStringLiteral("org.wildos.clipboard");
-const QString PanelPath = QStringLiteral("/org/wildos/clipboard");
+const QString PanelPath = QStringLiteral("/org/wildos/clipboard/Secrets");
 const QString PanelSecrets = QStringLiteral("org.wildos.ClipboardSecrets");
 const QString Server = QStringLiteral("org.freedesktop.Notifications");
 const QString ServerPath = QStringLiteral("/org/freedesktop/Notifications");
