@@ -48,6 +48,9 @@ class TaskbarStyle : public QObject
     Q_PROPERTY(bool shrinkWhenFull READ shrinkWhenFull NOTIFY sizeChanged)
     Q_PROPERTY(QString edge READ edge NOTIFY edgeChanged)
     Q_PROPERTY(bool vertical READ vertical NOTIFY edgeChanged)
+    // Settings > Power > Memory is on Save memory. Read once, as the
+    // taskbar loads: what it changes is how the taskbar starts.
+    Q_PROPERTY(bool saveMemory READ saveMemory CONSTANT)
 
 public:
     explicit TaskbarStyle(QObject *parent = nullptr);
@@ -59,6 +62,7 @@ public:
     static constexpr int DragMin = 34;
     static constexpr int DragMax = 74;
 
+    bool saveMemory() const;
     bool floating() const { return m_floating; }
     bool showDesktop() const { return m_showDesktop; }
     bool peek() const { return m_peek; }

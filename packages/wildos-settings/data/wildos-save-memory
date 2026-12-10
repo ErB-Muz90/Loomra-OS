@@ -24,6 +24,15 @@ room=$(awk '$1 ~ /^\/dev\/zram/ {free += ($3 - $4) * 1024} END {printf "%d", fre
 state="${XDG_RUNTIME_DIR:-/run/user/$(id -u)}/wildos-save-memory"
 mkdir -p "$state"
 
+# Debian's kernel runs the multi-generational LRU, which counts every
+# anonymous page as active, so inactive_anon is always 0 there and a pass
+# found nothing to take. With it, memory.reclaim itself takes the oldest
+# generations first, so a pass asks for a share of all anonymous memory
+# instead, a smaller one, and the refault check below backs off when that
+# was too much.
+mglru=no
+[ "$(cat /sys/kernel/mm/lru_gen/enabled 2>/dev/null || echo 0x0000)" != 0x0000 ] && mglru=yes
+
 stat_of() {
     awk -v k="$2" '$1 == k {print $2}' "$cg/$1/memory.stat"
 }
@@ -36,10 +45,16 @@ idle() {
     busctl --user call org.freedesktop.ScreenSaver /ScreenSaver org.freedesktop.ScreenSaver GetActive 2>/dev/null | grep -q true
 }
 
-# share: the part of a slice's inactive anonymous memory to compress.
+# share: the part of a slice's inactive anonymous memory to compress;
+# mgshare: the part of all of it, under the multi-generational LRU.
 pass() {
-    slice=$1 share=$2
-    inactive=$(stat_of "$slice" inactive_anon)
+    slice=$1 share=$2 mgshare=$3
+    if [ "$mglru" = yes ]; then
+        inactive=$(stat_of "$slice" anon)
+        share=$mgshare
+    else
+        inactive=$(stat_of "$slice" inactive_anon)
+    fi
     refault=$(stat_of "$slice" workingset_refault_anon)
     [ -n "$inactive" ] && [ -n "$refault" ] || return 0
     last="$state/$slice.refault"
@@ -65,9 +80,9 @@ pass() {
     echo "$amount" > "$taken"
 }
 
-pass app.slice 100
-pass background.slice 100
+pass app.slice 100 30
+pass background.slice 100 50
 if idle; then
-    pass session.slice 50
+    pass session.slice 50 20
 fi
 exit 0

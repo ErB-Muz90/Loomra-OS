@@ -398,8 +398,9 @@ PlasmoidItem {
     // Start is built when the taskbar loads instead of on the first click,
     // which made that first open stutter while it compiled the menu and read
     // every icon. It resets itself each time it opens (StartMenu's
-    // onExpandedChanged), so building it early changes nothing else.
-    preloadFullRepresentation: true
+    // onExpandedChanged), so building it early changes nothing else. Save
+    // memory trades that first open for the memory a built menu holds.
+    preloadFullRepresentation: !WildOS.TaskbarStyle.saveMemory
     compactRepresentation: StartButton {
         launcher: start
     }

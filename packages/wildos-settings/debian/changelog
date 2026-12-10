@@ -1,3 +1,11 @@
+wildos-settings (0.1.196) trixie; urgency=medium
+
+  * Save memory works again: it had been compressing nothing, because the
+    kernel counts all memory as recently used. It now compresses the
+    coldest memory first and backs off when that memory is needed again.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 19:00:00 +0000
+
 wildos-settings (0.1.195) trixie; urgency=medium
 
   * Search results, the pairing, recovery and fingerprint dialogs and the

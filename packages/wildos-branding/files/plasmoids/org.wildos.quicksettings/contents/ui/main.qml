@@ -354,10 +354,11 @@ PlasmoidItem {
     // flyout and read its icons (Start does the same at load). The delay
     // keeps it out of the busy moments of signing in; each flyout has its
     // own so they are built one at a time. Once built it is kept, as Plasma
-    // keeps any flyout after its first open.
+    // keeps any flyout after its first open. Not under Save memory, which
+    // builds it on the first click instead.
     Timer {
         interval: 4000
-        running: true
+        running: !WildOS.TaskbarStyle.saveMemory
         onTriggered: quick.preloadFullRepresentation = true
     }
 

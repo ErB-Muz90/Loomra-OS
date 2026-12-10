@@ -1,3 +1,10 @@
+wildos-shell (0.1.82) trixie; urgency=medium
+
+  * The taskbar knows whether Save memory is on, so Start and quick
+    settings can wait for their first click under it.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 19:00:00 +0000
+
 wildos-shell (0.1.81) trixie; urgency=medium
 
   * Three fingers swiped left or right on the touchpad switch apps, as on

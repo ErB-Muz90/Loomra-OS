@@ -1,5 +1,7 @@
 #include "taskbarstyle.h"
 
+#include <QStandardPaths>
+#include <QFile>
 #include <KConfigGroup>
 #include <KSharedConfig>
 
@@ -51,6 +53,14 @@ TaskbarStyle::TaskbarStyle(QObject *parent)
         }
     });
     read();
+}
+
+// The option is the user timer that does the compressing, so it is on
+// exactly when that timer is enabled.
+bool TaskbarStyle::saveMemory() const
+{
+    return QFile::exists(QStandardPaths::writableLocation(QStandardPaths::ConfigLocation)
+                         + QStringLiteral("/systemd/user/timers.target.wants/wildos-save-memory.timer"));
 }
 
 void TaskbarStyle::read()
