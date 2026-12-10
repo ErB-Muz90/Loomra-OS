@@ -10,10 +10,20 @@ import QtQuick
 import org.kde.plasma.core as PlasmaCore
 import org.kde.plasma.wallpapers.image as Wallpaper
 import org.kde.plasma.plasmoid
-import org.wildos.shell as WildOSShell
 
 WallpaperItem {
     id: root
+
+    // Wild OS: the window's real scale, made here rather than declared so
+    // the wallpaper still loads, at Plasma's size, if the running shell
+    // has an older org.wildos.shell in memory after an update.
+    readonly property QtObject pixels: {
+        try {
+            return Qt.createQmlObject("import org.wildos.shell\nPixelRatio {}", root, "pixelratio");
+        } catch (error) {
+            return null;
+        }
+    }
 
     // used by WallpaperInterface for drag and drop
     onOpenUrlRequested: (url) => {
@@ -55,6 +65,9 @@ WallpaperItem {
     }
 
     Component.onCompleted: {
+        if (root.pixels) {
+            root.pixels.item = root;
+        }
         // In case plasmashell crashes when the config dialog is opened
         root.configuration.PreviewImage = "null";
         root.loading = true; // delays ksplash until the wallpaper has been loaded
@@ -81,7 +94,7 @@ WallpaperItem {
         // picture 1.8 times the screen's pixels, held in memory and on the
         // graphics card.
         sourceSize: {
-            const ratio = pixels.ratio > 0 ? pixels.ratio : Screen.devicePixelRatio;
+            const ratio = root.pixels && root.pixels.ratio > 0 ? root.pixels.ratio : Screen.devicePixelRatio;
             return Qt.size(Math.ceil(root.width * ratio), Math.ceil(root.height * ratio));
         }
         // The real scale can arrive after the first picture loaded, and the
@@ -92,10 +105,6 @@ WallpaperItem {
             }
         }
 
-        WildOSShell.PixelRatio {
-            id: pixels
-            item: root
-        }
         wallpaperInterface: root
 
         Wallpaper.ImageBackend {
