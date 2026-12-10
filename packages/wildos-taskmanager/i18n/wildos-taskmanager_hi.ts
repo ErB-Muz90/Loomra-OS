@@ -58,6 +58,14 @@
             <source>Settings</source>
             <translation>सेटिंग</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>नेविगेशन बंद करें</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>नेविगेशन खोलें</translation>
+        </message>
     </context>
     <context>
         <name>MemorySplit</name>
@@ -1477,6 +1485,10 @@
         <message>
             <source>Not used at all</source>
             <translation>बिल्कुल इस्तेमाल नहीं हो रही</translation>
+        </message>
+        <message>
+            <source>This card's driver doesn't say how busy it is</source>
+            <translation>इस कार्ड का ड्राइवर नहीं बताता कि यह कितना व्यस्त है</translation>
         </message>
     </context>
     <context>

@@ -58,6 +58,14 @@
             <source>Settings</source>
             <translation>Настройки</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Затваряне на навигацията</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Отваряне на навигацията</translation>
+        </message>
     </context>
     <context>
         <name>MemorySplit</name>
@@ -1477,6 +1485,10 @@
         <message>
             <source>Not used at all</source>
             <translation>Изобщо не се използва</translation>
+        </message>
+        <message>
+            <source>This card's driver doesn't say how busy it is</source>
+            <translation>Драйверът на тази карта не съобщава колко е натоварена</translation>
         </message>
     </context>
     <context>

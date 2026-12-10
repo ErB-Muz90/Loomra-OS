@@ -58,6 +58,14 @@
             <source>Settings</source>
             <translation>Параметри</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Закрити навігацію</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Відкрити навігацію</translation>
+        </message>
     </context>
     <context>
         <name>MemorySplit</name>
@@ -1477,6 +1485,10 @@
         <message>
             <source>Not used at all</source>
             <translation>Зовсім не використовується</translation>
+        </message>
+        <message>
+            <source>This card's driver doesn't say how busy it is</source>
+            <translation>Драйвер цієї карти не повідомляє, наскільки вона завантажена</translation>
         </message>
     </context>
     <context>

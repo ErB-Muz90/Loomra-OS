@@ -58,6 +58,14 @@
             <source>Settings</source>
             <translation>Nastavitve</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Zapri navigacijo</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Odpri navigacijo</translation>
+        </message>
     </context>
     <context>
         <name>MemorySplit</name>
@@ -1477,6 +1485,10 @@
         <message>
             <source>Not used at all</source>
             <translation>Sploh ni v uporabi</translation>
+        </message>
+        <message>
+            <source>This card's driver doesn't say how busy it is</source>
+            <translation>Gonilnik te kartice ne sporoča, kako zelo je obremenjena</translation>
         </message>
     </context>
     <context>

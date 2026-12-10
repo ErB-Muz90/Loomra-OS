@@ -58,6 +58,14 @@
             <source>Settings</source>
             <translation>Mga Setting</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Isara ang navigation</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Buksan ang navigation</translation>
+        </message>
     </context>
     <context>
         <name>MemorySplit</name>
@@ -1477,6 +1485,10 @@
         <message>
             <source>Not used at all</source>
             <translation>Hindi ginagamit</translation>
+        </message>
+        <message>
+            <source>This card's driver doesn't say how busy it is</source>
+            <translation>Hindi sinasabi ng driver ng card na ito kung gaano ito ka-busy</translation>
         </message>
     </context>
     <context>

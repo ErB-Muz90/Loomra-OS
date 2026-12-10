@@ -58,6 +58,14 @@
             <source>Settings</source>
             <translation>సెట్టింగ్‌లు</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>నావిగేషన్ మూసివేయండి</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>నావిగేషన్ తెరవండి</translation>
+        </message>
     </context>
     <context>
         <name>MemorySplit</name>
@@ -1477,6 +1485,10 @@
         <message>
             <source>Not used at all</source>
             <translation>అస్సలు వాడలేదు</translation>
+        </message>
+        <message>
+            <source>This card's driver doesn't say how busy it is</source>
+            <translation>ఈ కార్డ్ డ్రైవర్ ఇది ఎంత బిజీగా ఉందో చెప్పదు</translation>
         </message>
     </context>
     <context>

@@ -58,6 +58,14 @@
             <source>Settings</source>
             <translation>அமைப்புகள்</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>வழிசெலுத்தலை மூடு</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>வழிசெலுத்தலைத் திற</translation>
+        </message>
     </context>
     <context>
         <name>MemorySplit</name>
@@ -1477,6 +1485,10 @@
         <message>
             <source>Not used at all</source>
             <translation>பயன்படுத்தப்படவே இல்லை</translation>
+        </message>
+        <message>
+            <source>This card's driver doesn't say how busy it is</source>
+            <translation>இந்த அட்டையின் இயக்கி அது எவ்வளவு பரபரப்பாக உள்ளது என்பதைக் கூறவில்லை</translation>
         </message>
     </context>
     <context>

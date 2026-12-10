@@ -1,3 +1,14 @@
+wildos-settings (0.1.194) trixie; urgency=medium
+
+  * An AMD graphics card that fails to start on an older PC, because the
+    board's IOMMU doesn't cope with Wild OS forcing every device through
+    it, now gets direct memory access after one restart, as on Debian. A
+    notification asks for the restart. If the card still doesn't start,
+    one notification says so instead of leaving everything slow without
+    a word.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 10:36:00 +0000
+
 wildos-settings (0.1.193) trixie; urgency=medium
 
   * Settings > Touchpad > Gestures offers Switch apps for sideways swipes,

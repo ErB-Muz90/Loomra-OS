@@ -58,6 +58,14 @@
             <source>Settings</source>
             <translation>Ρυθμίσεις</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Κλείσιμο πλοήγησης</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Άνοιγμα πλοήγησης</translation>
+        </message>
     </context>
     <context>
         <name>MemorySplit</name>
@@ -1477,6 +1485,10 @@
         <message>
             <source>Not used at all</source>
             <translation>Δεν χρησιμοποιείται καθόλου</translation>
+        </message>
+        <message>
+            <source>This card's driver doesn't say how busy it is</source>
+            <translation>Το πρόγραμμα οδήγησης αυτής της κάρτας δεν αναφέρει πόσο απασχολημένη είναι</translation>
         </message>
     </context>
     <context>

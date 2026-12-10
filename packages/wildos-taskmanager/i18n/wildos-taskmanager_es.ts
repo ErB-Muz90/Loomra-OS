@@ -58,6 +58,14 @@
             <source>Settings</source>
             <translation>Configuración</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Cerrar navegación</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Abrir navegación</translation>
+        </message>
     </context>
     <context>
         <name>MemorySplit</name>
@@ -1477,6 +1485,10 @@
         <message>
             <source>Not used at all</source>
             <translation>Sin usar</translation>
+        </message>
+        <message>
+            <source>This card's driver doesn't say how busy it is</source>
+            <translation>El controlador de esta tarjeta no indica lo ocupada que está</translation>
         </message>
     </context>
     <context>

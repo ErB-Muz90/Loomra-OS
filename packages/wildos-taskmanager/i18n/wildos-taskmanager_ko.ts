@@ -58,6 +58,14 @@
             <source>Settings</source>
             <translation>설정</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>탐색 닫기</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>탐색 열기</translation>
+        </message>
     </context>
     <context>
         <name>MemorySplit</name>
@@ -1477,6 +1485,10 @@
         <message>
             <source>Not used at all</source>
             <translation>전혀 사용되지 않음</translation>
+        </message>
+        <message>
+            <source>This card's driver doesn't say how busy it is</source>
+            <translation>이 카드의 드라이버는 사용률을 알려주지 않습니다</translation>
         </message>
     </context>
     <context>

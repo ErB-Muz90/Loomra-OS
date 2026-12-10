@@ -58,6 +58,14 @@
             <source>Settings</source>
             <translation>Iestatījumi</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Aizvērt navigāciju</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Atvērt navigāciju</translation>
+        </message>
     </context>
     <context>
         <name>MemorySplit</name>
@@ -1477,6 +1485,10 @@
         <message>
             <source>Not used at all</source>
             <translation>Netiek izmantota nemaz</translation>
+        </message>
+        <message>
+            <source>This card's driver doesn't say how busy it is</source>
+            <translation>Šīs kartes draiveris neziņo, cik tā ir noslogota</translation>
         </message>
     </context>
     <context>

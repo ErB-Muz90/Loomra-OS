@@ -58,6 +58,14 @@
             <source>Settings</source>
             <translation>Nustatymai</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Uždaryti naršymą</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Atidaryti naršymą</translation>
+        </message>
     </context>
     <context>
         <name>MemorySplit</name>
@@ -1477,6 +1485,10 @@
         <message>
             <source>Not used at all</source>
             <translation>Visai nenaudojama</translation>
+        </message>
+        <message>
+            <source>This card's driver doesn't say how busy it is</source>
+            <translation>Šios plokštės tvarkyklė nepraneša, kiek ji apkrauta</translation>
         </message>
     </context>
     <context>

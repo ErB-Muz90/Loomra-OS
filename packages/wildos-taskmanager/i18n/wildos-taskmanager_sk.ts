@@ -58,6 +58,14 @@
             <source>Settings</source>
             <translation>Nastavenia</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Zavrieť navigáciu</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Otvoriť navigáciu</translation>
+        </message>
     </context>
     <context>
         <name>MemorySplit</name>
@@ -1477,6 +1485,10 @@
         <message>
             <source>Not used at all</source>
             <translation>Vôbec sa nepoužíva</translation>
+        </message>
+        <message>
+            <source>This card's driver doesn't say how busy it is</source>
+            <translation>Ovládač tejto karty neuvádza, ako je vyťažená</translation>
         </message>
     </context>
     <context>

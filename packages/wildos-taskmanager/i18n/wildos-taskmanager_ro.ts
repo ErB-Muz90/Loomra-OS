@@ -58,6 +58,14 @@
             <source>Settings</source>
             <translation>Setări</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Închide navigarea</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Deschide navigarea</translation>
+        </message>
     </context>
     <context>
         <name>MemorySplit</name>
@@ -1477,6 +1485,10 @@
         <message>
             <source>Not used at all</source>
             <translation>Nefolosită deloc</translation>
+        </message>
+        <message>
+            <source>This card's driver doesn't say how busy it is</source>
+            <translation>Driverul acestei plăci nu raportează cât de ocupată este</translation>
         </message>
     </context>
     <context>

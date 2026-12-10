@@ -726,6 +726,7 @@ void SystemStats::sampleGpu(double seconds)
             Processes::instance()->setGpuUsage(m_nvml->processes());
         }
         m_gpu = sensorValue(QStringLiteral("gpu/gpu0/usage")).toDouble();
+        m_gpuUsageKnown = true;
     } else if ((m_gpuTick++ % 2) == 0) {
         QHash<QString, QHash<QString, quint64>> clients;
         QHash<qint64, double> perPid;
@@ -759,6 +760,9 @@ void SystemStats::sampleGpu(double seconds)
                     continue;
                 }
                 clients.insert(client, engines);
+                if (!engines.isEmpty()) {
+                    m_gpuUsageKnown = true;
+                }
                 const auto previous = m_gpuClients.value(client);
                 for (auto it = engines.cbegin(); it != engines.cend(); ++it) {
                     if (!previous.contains(it.key()) || it.value() < previous.value(it.key())) {
@@ -779,6 +783,9 @@ void SystemStats::sampleGpu(double seconds)
         m_gpuClients = clients;
         Processes::instance()->setGpuUsage(perPid);
         const QVariant usage = sensorValue(QStringLiteral("gpu/gpu0/usage"));
+        if (usage.isValid()) {
+            m_gpuUsageKnown = true;
+        }
         m_gpu = usage.isValid() ? usage.toDouble() : qMin(100.0, busiest);
     }
     push(m_gpuHistory, m_gpu);
@@ -888,7 +895,7 @@ QVariantList SystemStats::resources() const
         out << QVariantMap{
             {QStringLiteral("id"), QStringLiteral("gpu")},
             {QStringLiteral("title"), QCoreApplication::translate("SystemStats", "Graphics")},
-            {QStringLiteral("subtitle"), (m_gpuName.isEmpty() ? QString() : m_gpuName + QStringLiteral("  ")) + percent(m_gpu)},
+            {QStringLiteral("subtitle"), m_gpuUsageKnown ? (m_gpuName.isEmpty() ? QString() : m_gpuName + QStringLiteral("  ")) + percent(m_gpu) : m_gpuName},
             {QStringLiteral("colour"), QStringLiteral("gpu")},
             {QStringLiteral("history"), toList(m_gpuHistory)},
             {QStringLiteral("max"), 100},
@@ -1080,14 +1087,15 @@ QVariantMap SystemStats::details(const QString &id) const
         const double power = sensorValue(QStringLiteral("gpu/gpu0/power")).toDouble();
         out[QStringLiteral("title")] = QCoreApplication::translate("SystemStats", "Graphics");
         out[QStringLiteral("subtitle")] = m_gpuName;
-        out[QStringLiteral("caption")] = QCoreApplication::translate("SystemStats", "% utilisation over 60 seconds");
+        out[QStringLiteral("caption")] = m_gpuUsageKnown ? QCoreApplication::translate("SystemStats", "% utilisation over 60 seconds")
+                                                         : QCoreApplication::translate("SystemStats", "This card's driver doesn't say how busy it is");
         out[QStringLiteral("scale")] = QStringLiteral("100%");
         out[QStringLiteral("history")] = toList(m_gpuHistory);
         out[QStringLiteral("max")] = 100;
         out[QStringLiteral("colour")] = QStringLiteral("gpu");
         const QString na = QCoreApplication::translate("SystemStats", "Unknown");
         out[QStringLiteral("stats")] = QVariantList{
-            pair(QCoreApplication::translate("SystemStats", "Utilisation"), percent(m_gpu)),
+            pair(QCoreApplication::translate("SystemStats", "Utilisation"), m_gpuUsageKnown ? percent(m_gpu) : na),
             pair(QCoreApplication::translate("SystemStats", "Graphics memory"), totalVram > 0 ? QCoreApplication::translate("SystemStats", "%1 of %2").arg(bytes(usedVram), bytes(totalVram)) : QCoreApplication::translate("SystemStats", "Shared")),
             pair(QCoreApplication::translate("SystemStats", "Temperature"), temperature > 0 ? QCoreApplication::translate("SystemStats", "%1°C").arg(number(temperature, 0)) : na),
             pair(QCoreApplication::translate("SystemStats", "Clock speed"), clock > 0 ? QCoreApplication::translate("SystemStats", "%1 MHz").arg(number(clock, 0)) : na),

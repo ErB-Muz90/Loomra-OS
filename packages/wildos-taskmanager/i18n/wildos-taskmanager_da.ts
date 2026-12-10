@@ -58,6 +58,14 @@
             <source>Settings</source>
             <translation>Indstillinger</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Luk navigation</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Åbn navigation</translation>
+        </message>
     </context>
     <context>
         <name>MemorySplit</name>
@@ -1477,6 +1485,10 @@
         <message>
             <source>Not used at all</source>
             <translation>Slet ikke i brug</translation>
+        </message>
+        <message>
+            <source>This card's driver doesn't say how busy it is</source>
+            <translation>Kortets driver oplyser ikke, hvor travlt det har</translation>
         </message>
     </context>
     <context>

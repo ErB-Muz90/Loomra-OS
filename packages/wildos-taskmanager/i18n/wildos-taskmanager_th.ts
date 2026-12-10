@@ -58,6 +58,14 @@
             <source>Settings</source>
             <translation>การตั้งค่า</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>ปิดการนำทาง</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>เปิดการนำทาง</translation>
+        </message>
     </context>
     <context>
         <name>MemorySplit</name>
@@ -1477,6 +1485,10 @@
         <message>
             <source>Not used at all</source>
             <translation>ไม่ได้ใช้เลย</translation>
+        </message>
+        <message>
+            <source>This card's driver doesn't say how busy it is</source>
+            <translation>ไดรเวอร์ของการ์ดนี้ไม่ได้บอกว่าการ์ดทำงานหนักแค่ไหน</translation>
         </message>
     </context>
     <context>

@@ -58,6 +58,14 @@
             <source>Settings</source>
             <translation>Cài đặt</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Đóng thanh điều hướng</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Mở thanh điều hướng</translation>
+        </message>
     </context>
     <context>
         <name>MemorySplit</name>
@@ -1477,6 +1485,10 @@
         <message>
             <source>Not used at all</source>
             <translation>Hoàn toàn không dùng</translation>
+        </message>
+        <message>
+            <source>This card's driver doesn't say how busy it is</source>
+            <translation>Trình điều khiển của card này không cho biết card bận đến mức nào</translation>
         </message>
     </context>
     <context>

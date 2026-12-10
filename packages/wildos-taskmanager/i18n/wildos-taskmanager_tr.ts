@@ -58,6 +58,14 @@
             <source>Settings</source>
             <translation>Ayarlar</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Gezinmeyi kapat</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Gezinmeyi aç</translation>
+        </message>
     </context>
     <context>
         <name>MemorySplit</name>
@@ -1477,6 +1485,10 @@
         <message>
             <source>Not used at all</source>
             <translation>Hiç kullanılmıyor</translation>
+        </message>
+        <message>
+            <source>This card's driver doesn't say how busy it is</source>
+            <translation>Bu kartın sürücüsü ne kadar meşgul olduğunu bildirmiyor</translation>
         </message>
     </context>
     <context>

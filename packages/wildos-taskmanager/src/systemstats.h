@@ -184,6 +184,9 @@ private:
     Nvml::Reading m_nvmlReading;
     QString m_gpuCard;
     double m_gpu = 0;
+    // Whether the driver says how busy the card is at all. radeon (AMD cards
+    // before 2012) gives neither a busy figure nor per-app times.
+    bool m_gpuUsageKnown = false;
     QList<double> m_gpuHistory;
     QHash<QString, QHash<QString, quint64>> m_gpuClients;
     int m_gpuTick = 0;

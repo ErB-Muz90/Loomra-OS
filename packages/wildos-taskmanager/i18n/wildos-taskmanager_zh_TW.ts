@@ -58,6 +58,14 @@
             <source>Settings</source>
             <translation>設定</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>關閉導覽</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>開啟導覽</translation>
+        </message>
     </context>
     <context>
         <name>MemorySplit</name>
@@ -1477,6 +1485,10 @@
         <message>
             <source>Not used at all</source>
             <translation>完全未使用</translation>
+        </message>
+        <message>
+            <source>This card's driver doesn't say how busy it is</source>
+            <translation>此顯示卡的驅動程式不會回報其忙碌程度</translation>
         </message>
     </context>
     <context>

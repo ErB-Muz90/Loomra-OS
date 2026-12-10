@@ -58,6 +58,14 @@
             <source>Settings</source>
             <translation>Pengaturan</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Tutup navigasi</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Buka navigasi</translation>
+        </message>
     </context>
     <context>
         <name>MemorySplit</name>
@@ -1477,6 +1485,10 @@
         <message>
             <source>Not used at all</source>
             <translation>Tidak dipakai sama sekali</translation>
+        </message>
+        <message>
+            <source>This card's driver doesn't say how busy it is</source>
+            <translation>Driver kartu ini tidak memberi tahu seberapa sibuk kartunya</translation>
         </message>
     </context>
     <context>

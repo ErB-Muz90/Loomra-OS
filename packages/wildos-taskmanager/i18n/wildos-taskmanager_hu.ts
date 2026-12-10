@@ -58,6 +58,14 @@
             <source>Settings</source>
             <translation>Beállítások</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Navigáció bezárása</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Navigáció megnyitása</translation>
+        </message>
     </context>
     <context>
         <name>MemorySplit</name>
@@ -1477,6 +1485,10 @@
         <message>
             <source>Not used at all</source>
             <translation>Egyáltalán nincs használatban</translation>
+        </message>
+        <message>
+            <source>This card's driver doesn't say how busy it is</source>
+            <translation>A kártya illesztőprogramja nem jelzi, mennyire terhelt</translation>
         </message>
     </context>
     <context>

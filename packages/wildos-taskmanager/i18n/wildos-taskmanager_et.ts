@@ -58,6 +58,14 @@
             <source>Settings</source>
             <translation>Sätted</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Sulge navigeerimine</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Ava navigeerimine</translation>
+        </message>
     </context>
     <context>
         <name>MemorySplit</name>
@@ -1477,6 +1485,10 @@
         <message>
             <source>Not used at all</source>
             <translation>Üldse kasutamata</translation>
+        </message>
+        <message>
+            <source>This card's driver doesn't say how busy it is</source>
+            <translation>Selle kaardi draiver ei teata, kui hõivatud see on</translation>
         </message>
     </context>
     <context>

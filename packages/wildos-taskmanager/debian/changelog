@@ -1,3 +1,11 @@
+wildos-taskmanager (0.1.17) trixie; urgency=medium
+
+  * Graphics cards whose driver doesn't report how busy they are (AMD
+    cards from before 2012) show their name without a 0% that was never
+    measured, and the Graphics page says the driver doesn't report it.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 10:36:00 +0000
+
 wildos-taskmanager (0.1.16) trixie; urgency=medium
 
   * Task Manager fits half a small screen: the page list folds to its icons, and the tables leave out their less used columns before the names get too short.

@@ -58,6 +58,14 @@
             <source>Settings</source>
             <translation>الإعدادات</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>إغلاق التنقل</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>فتح التنقل</translation>
+        </message>
     </context>
     <context>
         <name>MemorySplit</name>
@@ -1477,6 +1485,10 @@
         <message>
             <source>Not used at all</source>
             <translation>غير مستخدمة إطلاقًا</translation>
+        </message>
+        <message>
+            <source>This card's driver doesn't say how busy it is</source>
+            <translation>لا يذكر برنامج تشغيل هذه البطاقة مدى انشغالها</translation>
         </message>
     </context>
     <context>

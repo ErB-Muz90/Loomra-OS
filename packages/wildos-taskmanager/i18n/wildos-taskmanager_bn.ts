@@ -58,6 +58,14 @@
             <source>Settings</source>
             <translation>সেটিংস</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>নেভিগেশন বন্ধ করুন</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>নেভিগেশন খুলুন</translation>
+        </message>
     </context>
     <context>
         <name>MemorySplit</name>
@@ -1477,6 +1485,10 @@
         <message>
             <source>Not used at all</source>
             <translation>একদম ব্যবহার হচ্ছে না</translation>
+        </message>
+        <message>
+            <source>This card's driver doesn't say how busy it is</source>
+            <translation>এই কার্ডের ড্রাইভার জানায় না এটি কতটা ব্যস্ত</translation>
         </message>
     </context>
     <context>

@@ -58,6 +58,14 @@
             <source>Settings</source>
             <translation>設定</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>ナビゲーションを閉じる</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>ナビゲーションを開く</translation>
+        </message>
     </context>
     <context>
         <name>MemorySplit</name>
@@ -1477,6 +1485,10 @@
         <message>
             <source>Not used at all</source>
             <translation>まったく使われていないメモリ</translation>
+        </message>
+        <message>
+            <source>This card's driver doesn't say how busy it is</source>
+            <translation>このカードのドライバーは使用率を報告しません</translation>
         </message>
     </context>
     <context>

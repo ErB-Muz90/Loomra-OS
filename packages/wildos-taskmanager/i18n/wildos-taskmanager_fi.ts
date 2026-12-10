@@ -58,6 +58,14 @@
             <source>Settings</source>
             <translation>Asetukset</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Sulje navigointi</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Avaa navigointi</translation>
+        </message>
     </context>
     <context>
         <name>MemorySplit</name>
@@ -1477,6 +1485,10 @@
         <message>
             <source>Not used at all</source>
             <translation>Ei käytössä lainkaan</translation>
+        </message>
+        <message>
+            <source>This card's driver doesn't say how busy it is</source>
+            <translation>Tämän kortin ajuri ei kerro, kuinka kuormitettu se on</translation>
         </message>
     </context>
     <context>

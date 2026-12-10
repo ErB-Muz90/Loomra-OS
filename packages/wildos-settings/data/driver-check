@@ -11,6 +11,8 @@
 #                   and whoever is signed in is told to restart;
 #                 - a sound chip whose DSP fails to start is switched to
 #                   the older driver, which works after a restart;
+#                 - an AMD graphics card that fails to start with the IOMMU
+#                   forced on gets direct memory access after a restart;
 #                 - an NVIDIA card Debian's driver supports, still on the
 #                   open driver, and a Broadcom Wi-Fi chip with no driver
 #                   get one notification each, whose button opens the page
@@ -159,6 +161,104 @@ EOF
     done
 }
 
+# Kicksecure forces every device's memory access through the IOMMU
+# (iommu=force, amd_iommu=force_isolation, iommu.passthrough=0). Boards from
+# around 2008 to 2013 often describe their IOMMU wrongly, or only have AMD's
+# old GART, and AMD cards on them then fail their start-up tests: the driver
+# switches the card's drawing off and everything falls back to the
+# processor, so videos stutter and web pages glitch (a Radeon HD 5450 in a
+# reviewer's PC). Stock Debian doesn't force it, which is why the same card
+# works there. iommu=pt keeps the IOMMU on for what can be plugged in but
+# lets devices reach memory directly, as Debian does. Applied once per PC:
+# delete the file and run update-grub to go back.
+GPU_FALLBACK=/etc/default/grub.d/95_wildos_gpu_iommu.cfg
+
+# The first AMD graphics card whose driver didn't bind, failed its start-up
+# tests, or was stopped by the IOMMU in this start-up: prints its PCI slot.
+broken_amd_gpu() {
+    kernel=$(journalctl -k -b -o cat --no-pager 2>/dev/null)
+    for dev in /sys/bus/pci/devices/*; do
+        [ "$(cat "$dev/vendor" 2>/dev/null)" = 0x1002 ] || continue
+        case $(cat "$dev/class" 2>/dev/null) in 0x03*) ;; *) continue ;; esac
+        slot=$(basename "$dev")
+        short=${slot#0000:}
+        driver=$(basename "$(readlink "$dev/driver" 2>/dev/null)" 2>/dev/null)
+        case $driver in
+        '')
+            echo "$slot"
+            return 0
+            ;;
+        radeon | amdgpu) ;;
+        # vfio-pci for Windows mode's passthrough, or anything else chosen.
+        *) continue ;;
+        esac
+        # radeon's DRM_ERROR lines carry no slot, only the driver's name.
+        if printf '%s\n' "$kernel" | grep -E "(^| |\[)(radeon|amdgpu)( |\]|:)" | grep -qiE \
+            -e 'disabling GPU acceleration' \
+            -e 'ring [^ ]+ test failed' \
+            -e 'failed testing IB' \
+            -e 'IB test failed' \
+            -e 'Fatal error during GPU init' \
+            -e 'probe .* failed with error'; then
+            echo "$slot"
+            return 0
+        fi
+        if printf '%s\n' "$kernel" | grep -E 'IO_PAGE_FAULT|DMAR: \[DMA' | grep -qF "$short"; then
+            echo "$slot"
+            return 0
+        fi
+    done
+    return 1
+}
+
+iommu_forced() {
+    grep -qE '(^| )(iommu=force|amd_iommu=force_isolation|iommu\.passthrough=0)( |$)' /proc/cmdline
+}
+
+graphics() {
+    slot=$(broken_amd_gpu) || return 0
+    if [ ! -e "$GPU_FALLBACK" ] && iommu_forced; then
+        log "graphics: $slot failed to start with the IOMMU forced on, letting it reach memory directly from the next start-up"
+        cat > "$GPU_FALLBACK" <<'EOF'
+# Written by Wild OS's driver check: this PC's AMD graphics card failed to
+# start with every device's memory access forced through the IOMMU, so
+# devices reach memory directly (iommu=pt), as on stock Debian. The IOMMU
+# stays on for devices that are plugged in. Delete this file and run
+# update-grub to go back.
+GRUB_CMDLINE_LINUX="$(printf '%s\n' "$GRUB_CMDLINE_LINUX" | sed \
+    -e 's/ iommu=force//g' \
+    -e 's/ amd_iommu=force_isolation//g' \
+    -e 's/ iommu\.passthrough=0//g') iommu=pt"
+EOF
+        if ! update-grub >> "$LOG" 2>&1; then
+            log "graphics: update-grub failed, trying again at the next start-up"
+            rm -f "$GPU_FALLBACK"
+            return 0
+        fi
+        people | while read -r uid user; do
+            as_person "$uid" "$user" notify-send --app-name="Wild OS" --icon=system-reboot \
+                "Restart to fix your graphics" \
+                "Your graphics card didn't start properly, so the screen is being drawn by the processor and videos and websites will be slow. Wild OS changed a setting that this PC doesn't get on with. Restart to use the card." || true
+        done
+        return 0
+    fi
+    # Fixed, waiting for the restart.
+    [ -e "$GPU_FALLBACK" ] && iommu_forced && return 0
+    # Still broken with the IOMMU out of the way, or it was never the cause.
+    [ -e "$STATE/told-gpu-$slot" ] && return 0
+    log "graphics: $slot still not working"
+    shown=
+    while read -r uid user; do
+        as_person "$uid" "$user" notify-send --app-name="Wild OS" --icon=video-display \
+            "Your graphics card isn't working" \
+            "Wild OS couldn't start this PC's graphics card, so the screen is drawn by the processor. Videos, games and some websites will be slower than they should be." && shown=1
+    done <<EOF
+$(people)
+EOF
+    [ -n "$shown" ] && : > "$STATE/told-gpu-$slot"
+    return 0
+}
+
 offers() {
     if id=$(nvidia_card); then
         offer "nvidia-$id" nvidia
@@ -178,6 +278,7 @@ scan)
     flock 9
     firmware
     sound
+    graphics
     offers
     ;;
 offer)
