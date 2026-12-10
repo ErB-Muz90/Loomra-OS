@@ -25,6 +25,7 @@ import subprocess
 import sys
 import tempfile
 import time
+import urllib.error
 import urllib.request
 
 RESET = "/var/lib/wildos/reset"
@@ -159,7 +160,9 @@ def write_state(base, **kw):
 
 def size(base=RESET):
     total = 0
-    for dirpath, _, names in os.walk(base):
+    for dirpath, dirs, names in os.walk(base):
+        if dirpath == base:
+            dirs[:] = [d for d in dirs if d not in (".update", ".old")]
         for n in names:
             try:
                 total += os.lstat(os.path.join(dirpath, n)).st_size
@@ -220,10 +223,46 @@ def metered():
         return False
 
 
-def fetch(url, path):
-    req = urllib.request.Request(url, headers={"User-Agent": "WildOS-reset-copy"})
-    with urllib.request.urlopen(req, timeout=60) as r, open(path, "wb") as f:
-        shutil.copyfileobj(r, f, 1 << 20)
+def fetch(url, path, resume=False, tries=1):
+    """Download url to path. With resume, a partial file is carried on from
+    where it stopped, here and on the next run, rather than starting the
+    2 GB release again after a dropped connection."""
+    for attempt in range(tries):
+        have = os.path.getsize(path) if resume and os.path.exists(path) else 0
+        headers = {"User-Agent": "WildOS-reset-copy"}
+        if have:
+            headers["Range"] = f"bytes={have}-"
+        req = urllib.request.Request(url, headers=headers)
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                mode = "ab" if have and r.status == 206 else "wb"
+                with open(path, mode) as f:
+                    shutil.copyfileobj(r, f, 1 << 20)
+            return
+        except urllib.error.HTTPError as e:
+            if e.code == 416 and have:
+                return
+            if attempt == tries - 1:
+                raise
+        except (OSError, TimeoutError):
+            if attempt == tries - 1:
+                raise
+        time.sleep(30)
+
+
+def swap_in(new, base=RESET):
+    """Move the verified copy in `new` into `base`. The reset copy is its own
+    Btrfs subvolume, mounted at `base`, so the folder itself cannot be
+    renamed; its entries are swapped one by one instead."""
+    old = os.path.join(base, ".old")
+    shutil.rmtree(old, ignore_errors=True)
+    os.makedirs(old)
+    for name in os.listdir(new):
+        target = os.path.join(base, name)
+        if os.path.lexists(target):
+            os.rename(target, os.path.join(old, name))
+        os.rename(os.path.join(new, name), target)
+    shutil.rmtree(old, ignore_errors=True)
 
 
 def update():
@@ -231,7 +270,15 @@ def update():
     if metered():
         log("on a metered connection; not downloading")
         return 0
-    work = tempfile.mkdtemp(prefix="reset-", dir=os.path.dirname(RESET))
+    # The download and the new copy are made inside the reset copy's own
+    # subvolume: they stay out of restore points, the swap is a rename on
+    # the same filesystem, and a download cut short carries on next time.
+    os.makedirs(RESET, mode=0o711, exist_ok=True)
+    work = os.path.join(RESET, ".update")
+    os.makedirs(work, mode=0o700, exist_ok=True)
+    # Only a finished run clears the download; a dropped connection or a
+    # failed check of the release's sums leaves it to carry on next time.
+    keep_download = True
     try:
         fetch(RELEASE + "SHA256SUMS", os.path.join(work, "SHA256SUMS"))
         fetch(RELEASE + "SHA256SUMS.sig", os.path.join(work, "SHA256SUMS.sig"))
@@ -244,25 +291,45 @@ def update():
             if len(parts) == 2 and parts[1].lstrip("*") == "wildos-amd64.iso":
                 want = parts[0]
         if not want:
+            keep_download = False
             return 1
         if state().get("iso_sha256") == want and verify(quick=True)[0]:
+            keep_download = False
             return 0
         try:
             if open(REJECTED).read().strip() == want:
+                keep_download = False
                 return 0
         except OSError:
             pass
         iso = os.path.join(work, "wildos-amd64.iso")
+        target = os.path.join(work, "target")
+        try:
+            same = open(target).read().strip() == want
+        except OSError:
+            same = False
+        if not same:
+            for name in ("wildos-amd64.iso", "new", "iso"):
+                path = os.path.join(work, name)
+                if os.path.isdir(path):
+                    subprocess.run(["umount", path], check=False, capture_output=True)
+                    shutil.rmtree(path, ignore_errors=True)
+                elif os.path.exists(path):
+                    os.unlink(path)
+            with open(target, "w") as t:
+                t.write(want + "\n")
         log("downloading the newest release for the reset copy")
-        fetch(RELEASE + "wildos-amd64.iso", iso)
+        fetch(RELEASE + "wildos-amd64.iso", iso, resume=True, tries=5)
+        keep_download = False
         if sha256(iso) != want:
             log("downloaded release does not match its signed sum; not used")
             return 1
         mnt = os.path.join(work, "iso")
-        os.makedirs(mnt)
+        os.makedirs(mnt, exist_ok=True)
         subprocess.run(["mount", "-o", "loop,ro", iso, mnt], check=True)
         try:
             new = os.path.join(work, "new")
+            shutil.rmtree(new, ignore_errors=True)
             copy_tree(mnt, new)
         finally:
             subprocess.run(["umount", mnt], check=False)
@@ -275,11 +342,7 @@ def update():
             return 1
         write_state(new, verified=True, why="", release=release_name(new), iso_sha256=want,
                     copied=int(time.time()))
-        old = RESET + ".old"
-        if os.path.exists(RESET):
-            os.rename(RESET, old)
-        os.rename(new, RESET)
-        shutil.rmtree(old, ignore_errors=True)
+        swap_in(new)
         os.chmod(RESET, 0o711)
         log(f"reset copy is now {release_name()}")
         if boot_files():
@@ -289,7 +352,14 @@ def update():
         log(f"update failed: {e!r}")
         return 1
     finally:
-        shutil.rmtree(work, ignore_errors=True)
+        mnt = os.path.join(work, "iso")
+        if os.path.ismount(mnt):
+            subprocess.run(["umount", mnt], check=False)
+        if keep_download:
+            for name in ("new", "iso"):
+                shutil.rmtree(os.path.join(work, name), ignore_errors=True)
+        else:
+            shutil.rmtree(work, ignore_errors=True)
 
 
 def main(argv):
