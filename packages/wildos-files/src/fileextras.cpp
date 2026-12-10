@@ -1,6 +1,6 @@
 // The parts of FileOps behind the file menu and Properties that
 // DialogFileMenu.dc.html added: Compress to ZIP file, Send to, Pin to Start,
-// network sharing, previous versions and the Properties dialog's OK.
+// network sharing and the Properties dialog's OK.
 
 #include "fileops.h"
 
@@ -17,14 +17,12 @@
 #include <QDBusConnection>
 #include <QDBusConnectionInterface>
 #include <QDBusMessage>
-#include <QDateTime>
 #include <QDir>
 #include <QDirIterator>
 #include <QFileInfo>
 #include <QMimeDatabase>
 #include <QProcess>
 #include <QStandardPaths>
-#include <QStorageInfo>
 
 namespace
 {
@@ -347,89 +345,6 @@ void FileOps::setNetworkShare(const QUrl &folder, bool shared)
     if (!error.isEmpty()) {
         Q_EMIT failed(QCoreApplication::translate("FileOps", "Network sharing did not change. Your account may need to be allowed to share folders (the sambashare group)."));
     }
-}
-
-QVariantList FileOps::previousVersions(const QUrl &url) const
-{
-    // Earlier copies exist only where the drive keeps snapshots: Btrfs with
-    // Snapper (/.snapshots/N/snapshot) or ZFS (/.zfs/snapshot/NAME). Each
-    // snapshot holding this path is a previous version.
-    QVariantList list;
-    if (!url.isLocalFile()) {
-        return list;
-    }
-    const QString path = QDir::cleanPath(url.toLocalFile());
-    const QString root = QDir::cleanPath(QStorageInfo(path).rootPath());
-    const QString relative = QDir(root).relativeFilePath(path);
-    const QFileInfo current(path);
-
-    struct Found {
-        QDateTime when;
-        QString path;
-    };
-    QList<Found> found;
-    auto scan = [&](const QString &dir, const QString &inner) {
-        const QStringList names = QDir(dir).entryList(QDir::Dirs | QDir::NoDotAndDotDot);
-        for (const QString &name : names) {
-            const QString base = dir + QLatin1Char('/') + name + inner;
-            const QFileInfo copy(base + QLatin1Char('/') + relative);
-            if (copy.exists()) {
-                found.append({QFileInfo(base).lastModified(), copy.absoluteFilePath()});
-            }
-        }
-    };
-    scan(root + QStringLiteral("/.snapshots"), QStringLiteral("/snapshot"));
-    scan(root + QStringLiteral("/.zfs/snapshot"), QString());
-
-    std::sort(found.begin(), found.end(), [](const Found &a, const Found &b) {
-        return a.when > b.when;
-    });
-    for (const Found &f : std::as_const(found)) {
-        const QFileInfo copy(f.path);
-        // A snapshot with the file unchanged since is not an earlier version.
-        if (!current.isDir() && copy.lastModified() == current.lastModified() && copy.size() == current.size()) {
-            continue;
-        }
-        list.append(QVariantMap{{QStringLiteral("label"), Format::longDate(f.when)},
-                                {QStringLiteral("detail"), current.isDir() ? QString() : QCoreApplication::translate("FileOps", "%1, changed %2").arg(Format::size(copy.size()), Format::longDate(copy.lastModified()))},
-                                {QStringLiteral("url"), QUrl::fromLocalFile(f.path)}});
-    }
-    return list;
-}
-
-void FileOps::restoreVersion(const QUrl &version, const QUrl &current)
-{
-    QVariantMap prompt;
-    prompt[QStringLiteral("kind")] = QStringLiteral("confirm");
-    prompt[QStringLiteral("title")] = QCoreApplication::translate("FileOps", "Restore this version?");
-    prompt[QStringLiteral("text")] = QCoreApplication::translate("FileOps", "%1 will be replaced with the earlier copy. You cannot undo this.").arg(current.fileName());
-    prompt[QStringLiteral("primary")] = QCoreApplication::translate("FileOps", "Restore");
-    ask(prompt, [this, version, current](const QString &choice, bool) {
-        if (choice != QLatin1String("primary")) {
-            return;
-        }
-        auto job = KIO::copyAs(version, current, KIO::Overwrite);
-        job->setUiDelegate(delegate());
-        watchJob(job, QCoreApplication::translate("FileOps", "restore this"));
-    });
-}
-
-void FileOps::duplicate(const QUrl &url)
-{
-    const QFileInfo info(url.toLocalFile());
-    const QUrl folder = QUrl::fromLocalFile(info.absolutePath());
-    const QString suffix = info.isDir() || info.suffix().isEmpty() ? QString() : QLatin1Char('.') + info.suffix();
-    const QString base = info.isDir() || suffix.isEmpty() ? info.fileName() : info.completeBaseName();
-    QUrl target = folder;
-    target.setPath(folderPath(folder, uniqueName(folder, base + QStringLiteral(" (copy)"), suffix)));
-    auto job = KIO::copyAs(url, target);
-    job->setUiDelegate(delegate());
-    connect(job, &KJob::result, this, [this, job, folder, target] {
-        if (!job->error()) {
-            Q_EMIT notice(QCoreApplication::translate("FileOps", "Copy made: %1").arg(target.fileName()));
-        }
-    });
-    watchJob(job, QCoreApplication::translate("FileOps", "copy this"));
 }
 
 void FileOps::applyProperties(const QUrl &url, const QString &fileName, bool isDir, const QString &typed, bool hidden)

@@ -44,6 +44,7 @@ qt_add_qml_module(wildos-files
         src/iteminfo.cpp src/iteminfo.h
         src/sharemodel.cpp src/sharemodel.h
         src/fileextras.cpp
+        src/rewind.cpp src/rewind.h
         src/zipjob.cpp src/zipjob.h
         src/filemeta.cpp src/filemeta.h
         src/imageproviders.cpp src/imageproviders.h

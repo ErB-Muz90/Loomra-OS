@@ -152,13 +152,9 @@ public:
     Q_INVOKABLE void sendTo(const QList<QUrl> &urls, const QString &kind, const QUrl &target);
     Q_INVOKABLE bool canPinToStart() const;
     Q_INVOKABLE void pinToStart(const QList<QUrl> &urls);
-    // Properties: network sharing through Samba user shares, snapshots of
-    // earlier versions, and a copy made by hand.
+    // Properties: network sharing through Samba user shares.
     Q_INVOKABLE QVariantMap networkShare(const QUrl &folder) const;
     Q_INVOKABLE void setNetworkShare(const QUrl &folder, bool shared);
-    Q_INVOKABLE QVariantList previousVersions(const QUrl &url) const;
-    Q_INVOKABLE void restoreVersion(const QUrl &version, const QUrl &current);
-    Q_INVOKABLE void duplicate(const QUrl &url);
     Q_INVOKABLE void applyProperties(const QUrl &url, const QString &fileName, bool isDir, const QString &typed, bool hidden);
 
     // Advanced protection, see protectionops.cpp: a copy without personal

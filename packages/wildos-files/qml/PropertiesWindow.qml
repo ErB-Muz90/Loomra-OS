@@ -9,9 +9,9 @@ import WildOS.Files
 import WildOS.UI as UI
 
 // Properties (Alt+Enter), DialogFileMenu.dc.html: a window of its own, as on
-// Windows, with General, Sharing, Details and Previous versions. Changes on
-// General and Sharing wait for OK; Cancel or closing leaves the item as it
-// was.
+// Windows, with General, Sharing and Details (earlier versions are on the
+// file menu, under Rewind). Changes on General and Sharing wait for OK;
+// Cancel or closing leaves the item as it was.
 UI.AppWindow {
     id: props
 
@@ -22,7 +22,6 @@ UI.AppWindow {
     readonly property bool single: info.single
     readonly property bool local: urls.length > 0 && urls[0].toString().startsWith("file:")
     readonly property var share: single && info.isDir && local ? FileOps.networkShare(urls[0]) : ({ available: false, shared: false })
-    readonly property var versions: single && local && page === 3 ? FileOps.previousVersions(urls[0]) : []
 
     // What OK applies.
     property string typedName: ""
@@ -147,47 +146,6 @@ UI.AppWindow {
         }
     }
 
-    // An empty tab says why in one line and offers one thing to do.
-    component Empty: ColumnLayout {
-        property string iconName
-        property string heading
-        property string text
-        default property alias action: actionSlot.data
-        Layout.fillWidth: true
-        Layout.topMargin: 40
-        spacing: 10
-
-        UI.Icon {
-            Layout.alignment: Qt.AlignHCenter
-            name: parent.iconName
-            size: 32
-            color: UI.Style.iconMuted
-        }
-        UI.Label {
-            Layout.alignment: Qt.AlignHCenter
-            text: parent.heading
-            size: 15
-            font.weight: UI.Style.weightSemiBold
-        }
-        UI.Label {
-            Layout.fillWidth: true
-            Layout.leftMargin: 16
-            Layout.rightMargin: 16
-            horizontalAlignment: Text.AlignHCenter
-            text: parent.text
-            color: UI.Style.inkMuted
-            wrapMode: Text.Wrap
-            elide: Text.ElideNone
-        }
-        Item {
-            id: actionSlot
-            Layout.alignment: Qt.AlignHCenter
-            Layout.topMargin: 6
-            implicitWidth: childrenRect.width
-            implicitHeight: childrenRect.height
-        }
-    }
-
     ColumnLayout {
         anchors.fill: parent
         anchors.margins: props.maximised ? 0 : 1
@@ -234,7 +192,6 @@ UI.AppWindow {
             PageTab { index: 0; text: qsTr("General") }
             PageTab { index: 1; text: qsTr("Sharing"); visible: props.single && props.local }
             PageTab { index: 2; text: qsTr("Details"); visible: props.single }
-            PageTab { index: 3; text: qsTr("Previous versions"); visible: props.single && props.local }
         }
 
         Flickable {
@@ -483,81 +440,6 @@ UI.AppWindow {
                         size: 12
                         color: UI.Style.inkMuted
                         wrapMode: Text.Wrap
-                    }
-                }
-
-                // Previous versions
-                ColumnLayout {
-                    spacing: 8
-
-                    UI.Label {
-                        visible: props.versions.length > 0
-                        Layout.fillWidth: true
-                        Layout.bottomMargin: 6
-                        text: qsTr("Earlier copies kept by the drive's snapshots, newest first.")
-                        color: UI.Style.inkMuted
-                        wrapMode: Text.Wrap
-                    }
-
-                    UI.Card {
-                        visible: props.versions.length > 0
-                        Layout.fillWidth: true
-
-                        ColumnLayout {
-                            width: parent.width
-                            spacing: 0
-
-                            Repeater {
-                                model: props.versions
-
-                                delegate: RowLayout {
-                                    id: version
-                                    required property var modelData
-                                    required property int index
-                                    Layout.fillWidth: true
-                                    Layout.preferredHeight: 62
-                                    spacing: 8
-
-                                    ColumnLayout {
-                                        Layout.fillWidth: true
-                                        Layout.leftMargin: 16
-                                        spacing: 2
-                                        UI.Label { text: version.modelData.label }
-                                        UI.Label {
-                                            visible: text.length > 0
-                                            text: version.modelData.detail
-                                            size: 12
-                                            color: UI.Style.inkMuted
-                                        }
-                                    }
-                                    UI.Button {
-                                        size: "small"
-                                        text: qsTr("Open")
-                                        onClicked: FileOps.open([version.modelData.url])
-                                    }
-                                    UI.Button {
-                                        visible: !info.isDir && info.canRename
-                                        Layout.rightMargin: 12
-                                        size: "small"
-                                        text: qsTr("Restore")
-                                        onClicked: FileOps.restoreVersion(version.modelData.url, props.urls[0])
-                                    }
-                                }
-                            }
-                        }
-                    }
-
-                    Empty {
-                        visible: props.versions.length === 0
-                        iconName: "restore"
-                        heading: qsTr("No previous versions")
-                        text: info.isDir ? qsTr("This drive does not keep snapshots, so there are no earlier copies of this folder. Make a copy now to keep one by hand.") : qsTr("This drive does not keep snapshots, so there are no earlier copies of this file. Make a copy now to keep one by hand.")
-
-                        UI.Button {
-                            enabled: info.canRename
-                            text: qsTr("Make a copy now")
-                            onClicked: FileOps.duplicate(props.urls[0])
-                        }
                     }
                 }
             }

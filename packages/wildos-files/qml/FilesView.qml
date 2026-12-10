@@ -24,10 +24,91 @@ Item {
     // Whether the keyboard is in the files, not the address bar or a menu.
     readonly property bool contentFocused: content.item !== null && content.item.activeFocus
     property alias menu: menu
+    // Rewind's timeline is open: the folder as it was, read-only.
+    property bool rewinding: false
+    // The Rewind submenu of the open file menu, filled in again when the
+    // backup drive answers.
+    property int rewindMenuAt: -1
+    property url rewindMenuUrl
     // New windows and tabs open on Home, as File Explorer's do.
     readonly property url home: "wildos:home"
 
     signal closeWindow()
+
+    RewindFolder {
+        id: timeline
+        folder: root.rewinding && root.folder ? root.folder.url : ""
+    }
+
+    function startRewind(url) {
+        if (url && url.toString().length > 0 && root.folder && url.toString() !== root.folder.url.toString()) {
+            root.folder.openUrl(url);
+        }
+        rewinding = true;
+        focusContent();
+    }
+
+    function stopRewind() {
+        rewinding = false;
+        focusContent();
+    }
+
+    function canRewind(f) {
+        return f && f.kind === "folder" && Rewind.available && Rewind.covers(f.url);
+    }
+
+    // Leaving for somewhere Rewind can't show closes the timeline.
+    Connections {
+        target: root.folder
+        function onUrlChanged() {
+            if (root.rewinding && !root.canRewind(root.folder)) {
+                root.rewinding = false;
+            }
+        }
+    }
+    onCurrentIndexChanged: if (rewinding && !canRewind(folder)) rewinding = false
+
+    // A file's earlier versions, as the Rewind submenu lists them: Now
+    // first, then each saved version with what can be done with it.
+    function rewindEntries(url, name) {
+        const versions = Rewind.versions(url);
+        const sub = [{ header: qsTr("Saved versions of %1").arg(name) }];
+        sub.push({ text: qsTr("Now"), icon: "clock", bold: true, run: () => {} });
+        for (const v of versions) {
+            const version = v;
+            sub.push({
+                text: version.label,
+                shortcut: version.sizeText,
+                submenuWidth: 220,
+                submenu: [
+                    { text: qsTr("Open"), icon: "open", run: () => Rewind.open(version, url) },
+                    { text: qsTr("Put back as a copy"), icon: "duplicate", run: () => Rewind.putBackCopy(version, url) },
+                    { text: qsTr("Put back"), icon: "restore", run: () => Rewind.putBack(version, url) }
+                ]
+            });
+        }
+        if (Rewind.fetching(url)) {
+            sub.push({ text: qsTr("Looking on the backup drive…"), enabled: false });
+        } else if (versions.length === 0) {
+            sub.push({ text: qsTr("No earlier versions yet."), enabled: false });
+            sub.push({ text: Rewind.emptyText(), enabled: false });
+        }
+        return sub;
+    }
+
+    Connections {
+        target: Rewind
+        function onVersionsChanged(url) {
+            if (!menu.visible || root.rewindMenuAt < 0 || url.toString() !== root.rewindMenuUrl.toString()) {
+                return;
+            }
+            const sub = menu.menuAt(root.rewindMenuAt);
+            if (sub) {
+                const row = root.folder.rowForUrl(url);
+                sub.entries = root.rewindEntries(url, row >= 0 ? root.folder.nameAt(row) : url.toString().split("/").pop());
+            }
+        }
+    }
 
     Component {
         id: folderComponent
@@ -715,6 +796,18 @@ Item {
         if (isDir && local) {
             entries.push({ text: qsTr("Open in Terminal"), icon: "terminal", run: () => FileOps.openTerminal(urls[0]) });
         }
+        root.rewindMenuAt = -1;
+        if (one && local && Rewind.available && Rewind.covers(urls[0])) {
+            const target = urls[0];
+            if (isDir) {
+                entries.push({ text: qsTr("Rewind"), icon: "restore", run: () => root.startRewind(target) });
+            } else {
+                Rewind.fetch(target);
+                root.rewindMenuAt = entries.length;
+                root.rewindMenuUrl = target;
+                entries.push({ text: qsTr("Rewind"), icon: "restore", submenuWidth: 300, submenu: rewindEntries(target, f.nameAt(row)) });
+            }
+        }
         entries.push({ separator: true });
         entries.push({ text: qsTr("Properties"), icon: "properties", shortcut: qsTr("Alt+Enter"), run: () => root.properties(urls) });
         openMenu(entries, item, false, x, y, 270, quick);
@@ -1176,9 +1269,18 @@ Item {
             view: root
         }
 
+        RewindBar {
+            id: rewindBar
+            width: parent.width
+            visible: root.rewinding
+            timeline: timeline
+            onBackToNow: root.stopRewind()
+        }
+
         Item {
             width: parent.width
             height: parent.height - titleBar.height - nav.height - Metrics.commandHeight - status.height
+                    - (root.rewinding ? rewindBar.height + rewindDock.height : 0)
 
             Sidebar {
                 id: sidebar
@@ -1196,7 +1298,7 @@ Item {
                 anchors.right: pane.visible ? pane.left : parent.right
                 height: parent.height
                 focus: true
-                sourceComponent: !root.folder ? null : root.folder.kind === "computer" ? computerComponent : root.folder.viewMode === "details" ? detailsComponent : root.folder.viewMode === "content" ? contentComponent : iconsComponent
+                sourceComponent: !root.folder ? null : root.rewinding ? rewindComponent : root.folder.kind === "computer" ? computerComponent : root.folder.viewMode === "details" ? detailsComponent : root.folder.viewMode === "content" ? contentComponent : iconsComponent
                 onLoaded: if (root.Window.window && root.Window.window.active) item.forceActiveFocus()
                 // A folder opened rises a few pixels as it fades in, as
                 // Settings pages do. It is quick and only moves what is
@@ -1218,11 +1320,58 @@ Item {
             }
         }
 
+        RewindDock {
+            id: rewindDock
+            width: parent.width
+            visible: root.rewinding
+            timeline: timeline
+            current: root.rewinding && content.item && content.item.current !== undefined ? content.item.current : -1
+            onPutBack: Rewind.putBack(timeline.version(current), timeline.liveUrl(current))
+            onPutBackCopy: Rewind.putBackCopy(timeline.version(current), timeline.liveUrl(current))
+        }
+
         StatusBar {
             id: status
             width: parent.width
             folder: root.folder
         }
+    }
+
+    // The window's edge takes the accent while the timeline is open, so the
+    // past is never mistaken for the folder as it is.
+    Rectangle {
+        anchors.fill: parent
+        visible: root.rewinding
+        color: "transparent"
+        border.width: 2
+        border.color: UI.Style.accent
+        z: 10
+    }
+
+    Component {
+        id: rewindComponent
+        RewindView {
+            timeline: timeline
+            onOpenRow: row => {
+                const entry = timeline.entries[row];
+                const live = timeline.liveUrl(row);
+                if (entry.dir) {
+                    if (entry.status !== "deleted") {
+                        root.folder.openUrl(live);
+                    }
+                } else if (timeline.position >= timeline.moments.length - 1) {
+                    FileOps.open([live]);
+                } else {
+                    Rewind.open(timeline.version(row), live);
+                }
+            }
+        }
+    }
+
+    Shortcut {
+        sequences: ["Escape"]
+        enabled: root.rewinding && root.contentFocused
+        onActivated: root.stopRewind()
     }
 
     Component {
@@ -1366,7 +1515,7 @@ Item {
     }
     Shortcut {
         sequences: ["Ctrl+Shift+N"]
-        onActivated: if (root.folder.writable) FileOps.newFolder(root.folder.url)
+        onActivated: if (root.folder.writable && !root.rewinding) FileOps.newFolder(root.folder.url)
     }
     Shortcut {
         sequences: ["Ctrl+L", "Alt+D", "F4"]

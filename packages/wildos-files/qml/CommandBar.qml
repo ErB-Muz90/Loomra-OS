@@ -4,7 +4,9 @@ import QtQuick.Templates as T
 import WildOS.UI as UI
 
 // The 48px command bar: New, the clipboard and file commands, Sort, View,
-// More, the trust chip and the details pane switch.
+// More, the trust chip, Rewind's timeline and the details pane switch.
+// While the timeline is open the folder is the past, so nothing but Rewind
+// and Details acts on it.
 Item {
     id: bar
 
@@ -14,6 +16,7 @@ Item {
     readonly property bool inComputer: folder && folder.kind === "computer"
     readonly property bool inHome: folder && folder.kind === "home"
     readonly property int selected: folder ? folder.selectedCount : 0
+    readonly property bool rewinding: view && view.rewinding
 
     // In a narrow window the buttons with words give them up rather than
     // run under one another: first Sort, View and Details (1), then New
@@ -22,7 +25,7 @@ Item {
     // once the bar is that wide again.
     property int compact: 0
     property var neededAt: [0, 0]
-    readonly property real needed: left.x + left.width + 16 + detailsButton.width + 12
+    readonly property real needed: left.x + left.width + 16 + detailsButton.width + (rewindButton.visible ? rewindButton.width + 6 : 0) + 12
 
     function fit() {
         if (width <= 0) {
@@ -93,6 +96,7 @@ Item {
         x: 12
         anchors.verticalCenter: parent.verticalCenter
         spacing: 2
+        enabled: !bar.rewinding
 
         CommandButton {
             id: newButton
@@ -196,6 +200,7 @@ Item {
     }
 
     Row {
+        id: rightRow
         anchors.right: parent.right
         anchors.rightMargin: 12
         anchors.verticalCenter: parent.verticalCenter
@@ -205,7 +210,7 @@ Item {
         // when the window is too narrow for it and the commands.
         T.AbstractButton {
             id: chip
-            visible: bar.folder && bar.folder.scope.length > 0 && left.width + chipRow.implicitWidth + 160 < bar.width
+            visible: bar.folder && bar.folder.scope.length > 0 && left.width + chipRow.implicitWidth + 160 + (rewindButton.visible ? rewindButton.width : 0) < bar.width
             anchors.verticalCenter: parent.verticalCenter
             width: chipRow.implicitWidth + 22
             height: 30
@@ -258,6 +263,16 @@ Item {
                     }
                 }
             }
+        }
+
+        CommandButton {
+            id: rewindButton
+            visible: bar.rewinding || (bar.view && bar.view.canRewind(bar.folder))
+            iconName: "restore"
+            label: qsTr("Rewind")
+            dropAt: 1
+            checked: bar.rewinding
+            onClicked: bar.rewinding ? bar.view.stopRewind() : bar.view.startRewind()
         }
 
         CommandButton {
