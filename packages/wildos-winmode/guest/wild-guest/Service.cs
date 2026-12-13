@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.IO.Pipes;
+using Microsoft.Win32;
 using System.Runtime.InteropServices;
 using System.Security.AccessControl;
 using System.Security.Principal;
@@ -63,9 +64,34 @@ namespace WildOS.Guest
             catch (Exception)
             {
             }
+            LinkConnections();
             new Thread(PortLoop) { IsBackground = true, Name = "port" }.Start();
             new Thread(PipeLoop) { IsBackground = true, Name = "pipe" }.Start();
             new Thread(SessionWatch) { IsBackground = true, Name = "sessions" }.Start();
+        }
+
+        // Anything run as administrator gets a second sign-in token of its
+        // own, and Windows keeps drive letters per token, so an installer
+        // started from Z:\Downloads couldn't see Z: once it went up a level
+        // and said the drive was unavailable. EnableLinkedConnections has
+        // Windows give both tokens the same drives. It is read at sign-in,
+        // so on a PC that had it off it counts from the next one.
+        static void LinkConnections()
+        {
+            try
+            {
+                using (RegistryKey key = Registry.LocalMachine.CreateSubKey(@"SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System"))
+                {
+                    object value = key.GetValue("EnableLinkedConnections");
+                    if (value is int && (int)value == 1) return;
+                    key.SetValue("EnableLinkedConnections", 1, RegistryValueKind.DWord);
+                    Log.Write("drive: programs run as administrator see the shared drive from the next sign-in");
+                }
+            }
+            catch (Exception e)
+            {
+                Log.Write("drive: couldn't share drives with programs run as administrator: " + e.Message);
+            }
         }
 
         // Control code 128, sent by Wild OS through the guest agent right
