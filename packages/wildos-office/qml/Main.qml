@@ -307,7 +307,8 @@ UI.AppWindow {
                     id: strip
                     Layout.fillWidth: true
                     Layout.leftMargin: -8
-                    implicitHeight: 220
+                    // The card's page plus its name and padding; Slides cards are widescreen.
+                    implicitHeight: (Office.slides ? 99 : 176) + 44
                     orientation: ListView.Horizontal
                     spacing: 6
                     clip: true
@@ -318,6 +319,7 @@ UI.AppWindow {
                         name: modelData.name
                         thumbnail: modelData.thumbnail
                         blank: modelData.blank === true
+                        landscape: Office.slides
                         onClicked: window.openTemplate(modelData)
                     }
                     QQC.ScrollBar.horizontal: UI.ScrollBar {}
@@ -424,7 +426,7 @@ UI.AppWindow {
                         width: parent.width
                         text: Office.tables
                             ? qsTr("Each one opens as a new workbook with example figures in it. Type over them; the sums keep up.")
-                            : Office.slides ? qsTr("Start from a blank presentation, or from one you saved as a template.")
+                            : Office.slides ? qsTr("Each one opens as a new presentation with example slides in it. Type over them; new slides you add follow the same design.")
                             : qsTr("Each one opens as a new document with example text in it. Type over it and save it as your own.")
                         color: UI.Style.inkMuted
                         wrapMode: Text.WordWrap
@@ -437,7 +439,8 @@ UI.AppWindow {
                             model: [window.blankEntry].concat(Office.templates)
                             delegate: TemplateCard {
                                 required property var modelData
-                                width: 160
+                                width: Office.slides ? 192 : 160
+                                landscape: Office.slides
                                 name: modelData.name
                                 thumbnail: modelData.thumbnail
                                 description: modelData.description
@@ -463,7 +466,8 @@ UI.AppWindow {
                             model: Office.userTemplates
                             delegate: TemplateCard {
                                 required property var modelData
-                                width: 160
+                                width: Office.slides ? 192 : 160
+                                landscape: Office.slides
                                 name: modelData.name
                                 description: modelData.description
                                 onClicked: window.openTemplate(modelData)

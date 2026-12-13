@@ -3,8 +3,9 @@ import QtQuick.Templates as T
 import WildOS.UI as UI
 
 // A template on the start screen (WriteStart.dc): the first page of the
-// template, 134 by 176 on white, with its name under it. The blank card
-// is an empty page with the accent plus; a template the person saved
+// template, 134 by 176 on white, with its name under it. Slides cards are
+// the first slide, 176 by 99, as presentations are widescreen. The blank
+// card is an empty page with the accent plus; a template the person saved
 // themselves, with no picture, shows a page of plain lines.
 T.AbstractButton {
     id: card
@@ -13,9 +14,12 @@ T.AbstractButton {
     property string thumbnail
     property string description
     property bool blank: false
+    property bool landscape: false
     readonly property bool lit: hovered || visualFocus
+    readonly property int pageWidth: landscape ? 176 : 134
+    readonly property int pageHeight: landscape ? 99 : 176
 
-    implicitWidth: 150
+    implicitWidth: pageWidth + 16
     implicitHeight: column.implicitHeight + 16
     hoverEnabled: true
     focusPolicy: Qt.StrongFocus
@@ -51,8 +55,8 @@ T.AbstractButton {
         spacing: 9
 
         Item {
-            width: 134
-            height: 176
+            width: card.pageWidth
+            height: card.pageHeight
 
             // The page's shadow: a soft edge a step below the paper.
             Rectangle {
@@ -85,8 +89,8 @@ T.AbstractButton {
                     anchors.fill: parent
                     anchors.margins: 1
                     source: card.thumbnail
-                    sourceSize.width: 268
-                    sourceSize.height: 352
+                    sourceSize.width: card.pageWidth * 2
+                    sourceSize.height: card.pageHeight * 2
                     fillMode: Image.PreserveAspectCrop
                     verticalAlignment: Image.AlignTop
                     smooth: true
@@ -106,8 +110,8 @@ T.AbstractButton {
                 Column {
                     visible: !card.blank && card.thumbnail.length === 0
                     x: 16
-                    y: 18
-                    spacing: 5
+                    y: card.landscape ? 14 : 18
+                    spacing: card.landscape ? 4 : 5
                     Rectangle {
                         width: 60
                         height: 6
@@ -119,10 +123,10 @@ T.AbstractButton {
                         height: 4
                     }
                     Repeater {
-                        model: [0.95, 0.88, 0.92, 0.8, 0.9, 0.6]
+                        model: card.landscape ? [0.9, 0.82, 0.88, 0.6] : [0.95, 0.88, 0.92, 0.8, 0.9, 0.6]
                         Rectangle {
                             required property real modelData
-                            width: 102 * modelData
+                            width: (card.pageWidth - 32) * modelData
                             height: 3
                             radius: 2
                             color: "#d7dbe3"

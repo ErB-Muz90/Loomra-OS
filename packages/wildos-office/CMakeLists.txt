@@ -41,9 +41,9 @@ install(FILES data/org.wildos.write.svg data/org.wildos.tables.svg data/org.wild
 
 # Templates with their card pictures, and the blank document each app
 # starts from (templates/make-templates.py makes them all).
-install(DIRECTORY templates/write templates/tables templates/default
+install(DIRECTORY templates/write templates/tables templates/slides templates/default
     DESTINATION ${OFFICE_DATA}/templates
-    FILES_MATCHING PATTERN "*.ott" PATTERN "*.ots" PATTERN "*.png")
+    FILES_MATCHING PATTERN "*.ott" PATTERN "*.ots" PATTERN "*.otp" PATTERN "*.png")
 
 set(LO ${CMAKE_INSTALL_PREFIX}/lib/libreoffice)
 

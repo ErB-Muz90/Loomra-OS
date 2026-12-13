@@ -1,3 +1,11 @@
+wildos-office (0.1.16) trixie; urgency=medium
+
+  * Slides has five templates to start from: Pitch, Project update,
+    Lesson, Event and Quarterly review. Each has a title and section
+    design and a content design, so slides you add match the rest.
+
+ -- Wild OS Developers <dev@wildos.io>  Sun, 13 Dec 2026 18:15:00 +0000
+
 wildos-office (0.1.15) trixie; urgency=medium
 
   * Read aloud in Write, Tables and Slides reads text in its own

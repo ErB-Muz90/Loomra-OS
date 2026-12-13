@@ -261,9 +261,15 @@ void Office::loadTemplates()
         QString name;
         QString description;
     };
-    // Slides has no templates of its own yet: its start screen offers the
-    // blank presentation and whatever the person saved as a template.
-    const QList<Builtin> builtins = s_app == Slides ? QList<Builtin>{} : s_app == Tables
+    const QList<Builtin> builtins = s_app == Slides
+        ? QList<Builtin>{
+              {"pitch", tr("Pitch"), tr("The problem, your idea, the numbers behind it and what you are asking for.")},
+              {"project-update", tr("Project update"), tr("Where things stand, the milestones, what is next and what needs a decision.")},
+              {"lesson", tr("Lesson"), tr("Learning aims, key words, a diagram to talk through and a task for the class.")},
+              {"event", tr("Event"), tr("What is on, when and where, the programme and how people can help.")},
+              {"quarterly-review", tr("Quarterly review"), tr("The quarter's figures in a table and chart, what went well and the plan for next.")},
+          }
+        : s_app == Tables
         ? QList<Builtin>{
               {"budget", tr("Budget"), tr("A month's income and spending, planned against actual.")},
               {"invoice", tr("Invoice"), tr("Bill a customer, with VAT and the total worked out for you.")},

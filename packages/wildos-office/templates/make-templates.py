@@ -1,15 +1,17 @@
 #!/usr/bin/env python3
-"""Builds the Write and Tables templates, their card thumbnails and the two
-blank-document defaults.
+"""Builds the Write, Tables and Slides templates, their card thumbnails and
+the two blank-document defaults.
 
-Each template is written here as flat ODF (.fodt or .fods), so every style
-and every line of example text can be read and changed in one place, then
-LibreOffice turns it into the .ott or .ots that ships and renders its first
-page for the start screen's card. Run it where LibreOffice, Carlito and
-ImageMagick are installed (any Debian trixie with libreoffice-writer,
-libreoffice-calc, fonts-crosextra-carlito and imagemagick):
+Each template is written here as flat ODF (.fodt, .fods or .fodp), so every
+style and every line of example text can be read and changed in one place,
+then LibreOffice turns it into the .ott, .ots or .otp that ships and renders
+its first page for the start screen's card. Run it where LibreOffice, Carlito,
+Poppler and ImageMagick are installed (any Debian trixie with
+libreoffice-writer, libreoffice-calc, libreoffice-impress,
+fonts-crosextra-carlito, poppler-utils and imagemagick):
 
-    python3 make-templates.py
+    python3 make-templates.py           everything
+    python3 make-templates.py slides    only the Slides templates
 
 The results are committed, so package builds never need LibreOffice.
 """
@@ -1039,6 +1041,782 @@ def add_validation(xml, first, last):
     return "<table:table-row ".join(rows)
 
 
+# Impress
+
+# A 16:9 slide the size LibreOffice gives a new widescreen presentation,
+# so slides added from the Slides ribbon match the ones already there.
+SLIDE_W = 28.0
+SLIDE_H = 15.75
+NEUTRAL = "#f4f5f8"
+WHITE = "#ffffff"
+
+NS_PRES = NS + (
+    ' xmlns:presentation="urn:oasis:names:tc:opendocument:xmlns:presentation:1.0"'
+    ' xmlns:chart="urn:oasis:names:tc:opendocument:xmlns:chart:1.0"'
+    ' xmlns:smil="urn:oasis:names:tc:opendocument:xmlns:smil-compatible:1.0"'
+    ' xmlns:anim="urn:oasis:names:tc:opendocument:xmlns:animation:1.0"'
+    ' xmlns:ooo="http://openoffice.org/2004/office"'
+)
+
+
+def cm(v):
+    return f"{round(v, 3)}cm"
+
+
+def box(x, y, w, h):
+    return f'svg:x="{cm(x)}" svg:y="{cm(y)}" svg:width="{cm(w)}" svg:height="{cm(h)}"'
+
+
+class Deck:
+    """Hands out automatic styles by what they look like, so a slide asks
+    for "18pt bold blue text" and identical requests share one style."""
+
+    def __init__(self):
+        self.styles = {}
+        self.counts = {}
+        self.lists = {}
+
+    def style(self, prefix, family, inner, parent=None):
+        key = (family, parent, inner)
+        if key not in self.styles:
+            self.counts[prefix] = self.counts.get(prefix, 0) + 1
+            name = f"{prefix}{self.counts[prefix]}"
+            par = f' style:parent-style-name="{parent}"' if parent else ""
+            self.styles[key] = (name, f'<style:style style:name="{name}" style:family="{family}"{par}>{inner}</style:style>')
+        return self.styles[key][0]
+
+    def automatic(self):
+        return "".join(xml for _, xml in self.styles.values()) + "".join(self.lists.values())
+
+    def bullets(self, m):
+        """The list style a slide's bullets name. A list with no style
+        would get LibreOffice's grey default bullets, not the master's."""
+        name = f"L{m.name}"
+        self.lists.setdefault(name, list_style(name, m.bullet_color))
+        return name
+
+    def para(self, size=18, color=INK, bold=False, align="start", after=0.0, line=None, spacing=None):
+        line_attr = f' fo:line-height="{line}%"' if line else ""
+        pp = f'<style:paragraph-properties fo:text-align="{align}" fo:margin-top="0cm" fo:margin-bottom="{cm(after)}"{line_attr}/>'
+        spacing_attr = f' fo:letter-spacing="{cm(spacing)}"' if spacing else ""
+        weight = "bold" if bold else "normal"
+        tp = (f'<style:text-properties style:font-name="Carlito" fo:font-size="{size}pt" style:font-size-asian="{size}pt" '
+              f'style:font-size-complex="{size}pt" fo:color="{color}" fo:font-weight="{weight}" '
+              f'style:font-weight-asian="{weight}" style:font-weight-complex="{weight}"{spacing_attr}/>')
+        return self.style("P", "paragraph", pp + tp)
+
+    def graphic(self, fill=None, stroke=None, stroke_w=0.05, valign="top", pad=0.0, gradient=None,
+                opacity=None, stroke_opacity=None, marker_end=None):
+        if gradient:
+            f = f'draw:fill="gradient" draw:fill-gradient-name="{gradient}"'
+        elif fill:
+            f = f'draw:fill="solid" draw:fill-color="{fill}"'
+        else:
+            f = 'draw:fill="none"'
+        s = f'draw:stroke="solid" svg:stroke-color="{stroke}" svg:stroke-width="{cm(stroke_w)}"' if stroke else 'draw:stroke="none"'
+        if stroke_opacity:
+            s += f' svg:stroke-opacity="{stroke_opacity}%"'
+        if opacity:
+            f += f' draw:opacity="{opacity}%"'
+        if marker_end:
+            s += f' draw:marker-end="{marker_end}" draw:marker-end-width="0.45cm" draw:marker-end-center="false"'
+        p = cm(pad)
+        inner = (f'<style:graphic-properties {f} {s} draw:textarea-vertical-align="{valign}" '
+                 f'draw:textarea-horizontal-align="justify" draw:auto-grow-height="false" draw:auto-grow-width="false" '
+                 f'fo:padding-top="{p}" fo:padding-bottom="{p}" fo:padding-left="{p}" fo:padding-right="{p}" '
+                 f'draw:shadow="hidden" fo:wrap-option="wrap" fo:min-height="0cm"/>')
+        return self.style("gr", "graphic", inner, "standard")
+
+
+def tp(text, style):
+    """A paragraph of slide text; a line break stays inside the paragraph."""
+    parts = [escape(line) for line in text.split("\n")]
+    return f'<text:p text:style-name="{style}">' + "<text:line-break/>".join(parts) + "</text:p>"
+
+
+def paras(items):
+    return "".join(tp(t, s) for t, s in items)
+
+
+def text(d, x, y, w, h, items, valign="top", layer="layout"):
+    gs = d.graphic(valign=valign)
+    return (f'<draw:frame draw:style-name="{gs}" draw:layer="{layer}" {box(x, y, w, h)}>'
+            f'<draw:text-box>{paras(items)}</draw:text-box></draw:frame>')
+
+
+def shape(d, kind, x, y, w, h, fill=None, items=(), valign="top", pad=0.5, layer="layout", **kw):
+    """A preset shape (rectangle, round-rectangle, ellipse...), which
+    LibreOffice saves to PowerPoint as the same preset, with text in it."""
+    gs = d.graphic(fill=fill, valign=valign, pad=pad, **kw)
+    mod = ' draw:modifiers="1800"' if kind == "round-rectangle" else ""
+    return (f'<draw:custom-shape draw:style-name="{gs}" draw:layer="{layer}" {box(x, y, w, h)}>'
+            f'{paras(items)}<draw:enhanced-geometry svg:viewBox="0 0 21600 21600" draw:type="{kind}"{mod}/>'
+            f'</draw:custom-shape>')
+
+
+def line(d, x1, y1, x2, y2, color, width=0.05, arrow=False, layer="layout"):
+    gs = d.graphic(stroke=color, stroke_w=width, marker_end="Arrow" if arrow else None)
+    return (f'<draw:line draw:style-name="{gs}" draw:layer="{layer}" svg:x1="{cm(x1)}" svg:y1="{cm(y1)}" '
+            f'svg:x2="{cm(x2)}" svg:y2="{cm(y2)}"><text:p/></draw:line>')
+
+
+class Master:
+    """A master slide: its background, the shapes on every slide that uses
+    it, and where and how its title and text placeholders sit. Each master
+    gets its own title, subtitle and outline presentation styles, which the
+    Slides ribbon's layouts and Impress's styles sidebar both work from."""
+
+    def __init__(self, name, background, title_box, body_box, title_size, title_color, body_color,
+                 bullet_color, sub_size=20, body_size=22, title_valign="bottom", objects=None,
+                 footer=True, footer_color=MUTED):
+        self.name = name
+        self.background = background
+        self.title_box = title_box
+        self.body_box = body_box
+        self.title_size = title_size
+        self.title_color = title_color
+        self.body_color = body_color
+        self.bullet_color = bullet_color
+        self.sub_size = sub_size
+        self.body_size = body_size
+        self.title_valign = title_valign
+        self.objects = objects or (lambda d: "")
+        self.footer = footer
+        self.footer_color = footer_color
+
+
+def text_props(size, color, bold=False):
+    weight = "bold" if bold else "normal"
+    return (f'<style:text-properties style:font-name="Carlito" fo:font-size="{size}pt" style:font-size-asian="{size}pt" '
+            f'style:font-size-complex="{size}pt" fo:color="{color}" fo:font-weight="{weight}" '
+            f'style:font-weight-asian="{weight}" style:font-weight-complex="{weight}" fo:font-style="normal" '
+            f'style:text-underline-style="none" fo:text-shadow="none" {LANG}/>')
+
+
+def list_style(name, color, bullets=True):
+    levels = []
+    for level in range(1, 11):
+        if bullets:
+            char = "•" if level % 2 else "◦"
+            indent = 0.9 * (level - 1)
+            levels.append(
+                f'<text:list-level-style-bullet text:level="{level}" text:bullet-char="{char}">'
+                f'<style:list-level-properties text:space-before="{cm(indent)}" text:min-label-width="0.8cm"/>'
+                f'<style:text-properties fo:font-family="Carlito" fo:color="{color}" fo:font-size="100%"/>'
+                f'</text:list-level-style-bullet>')
+        else:
+            levels.append(f'<text:list-level-style-number text:level="{level}" style:num-format="">'
+                          f'<style:list-level-properties/></text:list-level-style-number>')
+    return f'<text:list-style style:name="{name}">{"".join(levels)}</text:list-style>'
+
+
+def background_fill(background):
+    if background.startswith("gradient:"):
+        return f'draw:fill="gradient" draw:fill-gradient-name="{background[9:]}"'
+    return f'draw:fill="solid" draw:fill-color="{background}"'
+
+
+def presentation_styles(m):
+    n = m.name
+    plain = 'draw:stroke="none" draw:fill="none" fo:padding-top="0cm" fo:padding-bottom="0cm" fo:padding-left="0cm" fo:padding-right="0cm"'
+    title = (f'<style:style style:name="{n}-title" style:family="presentation">'
+             f'<style:graphic-properties {plain} draw:textarea-vertical-align="{m.title_valign}" draw:auto-grow-height="false" '
+             f'draw:fit-to-size="false" style:shrink-to-fit="true">{list_style(n + "-title", m.title_color, False)}</style:graphic-properties>'
+             f'<style:paragraph-properties fo:text-align="start" fo:margin-left="0cm" fo:text-indent="0cm" fo:line-height="95%"/>'
+             f'{text_props(m.title_size, m.title_color, True)}</style:style>')
+    subtitle = (f'<style:style style:name="{n}-subtitle" style:family="presentation">'
+                f'<style:graphic-properties {plain} draw:textarea-vertical-align="top" draw:auto-grow-height="false" '
+                f'draw:fit-to-size="false" style:shrink-to-fit="true">{list_style(n + "-subtitle", m.body_color, False)}</style:graphic-properties>'
+                f'<style:paragraph-properties fo:text-align="start" fo:margin-left="0cm" fo:text-indent="0cm" fo:margin-bottom="0.2cm" fo:line-height="110%"/>'
+                f'{text_props(m.sub_size, m.body_color)}</style:style>')
+    outline = (f'<style:style style:name="{n}-outline1" style:family="presentation">'
+               f'<style:graphic-properties {plain} draw:textarea-vertical-align="top" draw:auto-grow-height="false" '
+               f'draw:fit-to-size="false" style:shrink-to-fit="true">{list_style(n + "-outline1", m.bullet_color)}</style:graphic-properties>'
+               f'<style:paragraph-properties fo:margin-left="0cm" fo:text-indent="0cm" fo:margin-top="0cm" fo:margin-bottom="0.42cm" fo:line-height="110%"/>'
+               f'{text_props(m.body_size, m.body_color)}</style:style>')
+    size = m.body_size
+    for level in range(2, 10):
+        size = max(14, size - 2)
+        outline += (f'<style:style style:name="{n}-outline{level}" style:family="presentation" style:parent-style-name="{n}-outline{level - 1}">'
+                    f'<style:paragraph-properties fo:margin-bottom="0.3cm"/>'
+                    f'<style:text-properties fo:font-size="{size}pt" style:font-size-asian="{size}pt" style:font-size-complex="{size}pt"/></style:style>')
+    rest = (f'<style:style style:name="{n}-background" style:family="presentation"><style:graphic-properties draw:stroke="none" {background_fill(m.background)}/></style:style>'
+            f'<style:style style:name="{n}-backgroundobjects" style:family="presentation"><style:graphic-properties draw:stroke="none" draw:fill="none" draw:shadow="hidden"/>'
+            f'{text_props(14, m.footer_color)}</style:style>'
+            f'<style:style style:name="{n}-notes" style:family="presentation"><style:graphic-properties draw:stroke="none" draw:fill="none"/>'
+            f'<style:paragraph-properties fo:margin-left="0cm" fo:text-indent="0cm" fo:margin-bottom="0.25cm"/>{text_props(16, INK)}</style:style>')
+    return title + subtitle + outline + rest
+
+
+NOTES_PAGE = ('<draw:page-thumbnail draw:layer="backgroundobjects" svg:width="17cm" svg:height="9.562cm" svg:x="2cm" svg:y="2.5cm" presentation:class="page"/>')
+
+
+def master_page(d, m):
+    dp = d.style("Mdp", "drawing-page", f'<style:drawing-page-properties draw:background-size="border" {background_fill(m.background)}/>')
+    tx, ty, tw, th = m.title_box
+    bx, by, bw, bh = m.body_box
+    small = d.para(11, m.footer_color)
+    small_end = d.para(11, m.footer_color, align="end")
+    fixed = d.style("pr", "presentation", '<style:graphic-properties draw:fill="none" draw:stroke="none" draw:textarea-vertical-align="middle" '
+                    'fo:padding-top="0cm" fo:padding-bottom="0cm" fo:padding-left="0cm" fo:padding-right="0cm"/>', f"{m.name}-backgroundobjects")
+    footer = ""
+    if m.footer:
+        footer = (f'<draw:frame presentation:style-name="{fixed}" draw:layer="backgroundobjects" {box(1.8, 14.5, 18, 0.7)} presentation:class="footer">'
+                  f'<draw:text-box><text:p text:style-name="{small}"><presentation:footer/></text:p></draw:text-box></draw:frame>'
+                  f'<draw:frame presentation:style-name="{fixed}" draw:layer="backgroundobjects" {box(22.2, 14.5, 4, 0.7)} presentation:class="page-number">'
+                  f'<draw:text-box><text:p text:style-name="{small_end}"><text:page-number>&lt;number&gt;</text:page-number></text:p></draw:text-box></draw:frame>')
+    return (f'<style:master-page style:name="{m.name}" style:page-layout-name="PM1" draw:style-name="{dp}">'
+            f'{m.objects(d)}{footer}'
+            f'<draw:frame presentation:style-name="{m.name}-title" draw:layer="backgroundobjects" {box(tx, ty, tw, th)} presentation:class="title" presentation:placeholder="true"><draw:text-box/></draw:frame>'
+            f'<draw:frame presentation:style-name="{m.name}-outline1" draw:layer="backgroundobjects" {box(bx, by, bw, bh)} presentation:class="outline" presentation:placeholder="true"><draw:text-box/></draw:frame>'
+            f'<presentation:notes style:page-layout-name="PM0">{NOTES_PAGE}'
+            f'<draw:frame presentation:style-name="{m.name}-notes" draw:layer="backgroundobjects" svg:width="17cm" svg:height="14cm" svg:x="2cm" svg:y="13cm" presentation:class="notes" presentation:placeholder="true"><draw:text-box/></draw:frame>'
+            f'</presentation:notes></style:master-page>')
+
+
+# Impress picks a slide's layout by the placeholders these describe.
+LAYOUTS = """<style:presentation-page-layout style:name="AL1T0">
+  <presentation:placeholder presentation:object="title" svg:x="1.8cm" svg:y="4.6cm" svg:width="21cm" svg:height="4.2cm"/>
+  <presentation:placeholder presentation:object="subtitle" svg:x="1.8cm" svg:y="9.1cm" svg:width="21cm" svg:height="3cm"/>
+</style:presentation-page-layout>
+<style:presentation-page-layout style:name="AL2T1">
+  <presentation:placeholder presentation:object="title" svg:x="1.8cm" svg:y="0.9cm" svg:width="24.4cm" svg:height="2.2cm"/>
+  <presentation:placeholder presentation:object="outline" svg:x="1.8cm" svg:y="3.6cm" svg:width="24.4cm" svg:height="10.2cm"/>
+</style:presentation-page-layout>
+<style:presentation-page-layout style:name="AL3T3">
+  <presentation:placeholder presentation:object="title" svg:x="1.8cm" svg:y="0.9cm" svg:width="24.4cm" svg:height="2.2cm"/>
+  <presentation:placeholder presentation:object="outline" svg:x="1.8cm" svg:y="3.6cm" svg:width="11.8cm" svg:height="10.2cm"/>
+  <presentation:placeholder presentation:object="outline" svg:x="14.4cm" svg:y="3.6cm" svg:width="11.8cm" svg:height="10.2cm"/>
+</style:presentation-page-layout>
+<style:presentation-page-layout style:name="AL4T19">
+  <presentation:placeholder presentation:object="title" svg:x="1.8cm" svg:y="0.9cm" svg:width="24.4cm" svg:height="2.2cm"/>
+</style:presentation-page-layout>"""
+LAYOUT = {"title": "AL1T0", "content": "AL2T1", "two": "AL3T3", "title-only": "AL4T19"}
+
+
+class Slide:
+    def __init__(self, master, layout, title, subtitle=None, bullets=None, columns=None, shapes="", notes="",
+                 footer=True, body=None):
+        self.body = body
+        self.master = master
+        self.layout = layout
+        self.title = title
+        self.subtitle = subtitle
+        self.bullets = bullets
+        self.columns = columns
+        self.shapes = shapes
+        self.notes = notes
+        self.footer = footer
+
+
+def outline_items(items):
+    """Bullets for an outline placeholder; a nested list is the level below."""
+    out = ""
+    for item in items:
+        if isinstance(item, list):
+            out += f"<text:list-item>{outline_items_list(item)}</text:list-item>"
+        else:
+            out += f"<text:list-item><text:p>{escape(item)}</text:p></text:list-item>"
+    return out
+
+
+def outline_items_list(items, style=None):
+    named = f' text:style-name="{style}"' if style else ""
+    return f"<text:list{named}>{outline_items(items)}</text:list>"
+
+
+def placeholder(cls, style, rect, content):
+    return (f'<draw:frame presentation:style-name="{style}" draw:layer="layout" {box(*rect)} presentation:class="{cls}">'
+            f'<draw:text-box>{content}</draw:text-box></draw:frame>')
+
+
+def slide_xml(d, s, number, masters, footer_name):
+    m = masters[s.master]
+    shown = "true" if (s.footer and m.footer) else "false"
+    dp = d.style("dp", "drawing-page", f'<style:drawing-page-properties presentation:background-visible="true" '
+                 f'presentation:background-objects-visible="true" presentation:display-footer="{shown}" '
+                 f'presentation:display-page-number="{shown}" presentation:display-date-time="false"/>')
+    body = placeholder("title", f"{m.name}-title", m.title_box, f"<text:p>{escape(s.title)}</text:p>")
+    if s.subtitle is not None:
+        lines = s.subtitle if isinstance(s.subtitle, list) else [s.subtitle]
+        body += placeholder("subtitle", f"{m.name}-subtitle", m.body_box, "".join(f"<text:p>{escape(t)}</text:p>" for t in lines))
+    rect = s.body or m.body_box
+    if s.bullets is not None:
+        body += placeholder("outline", f"{m.name}-outline1", rect, outline_items_list(s.bullets, d.bullets(m)))
+    if s.columns is not None:
+        bx, by, bw, bh = rect
+        half = (bw - 0.8) / 2
+        for i, items in enumerate(s.columns):
+            body += placeholder("outline", f"{m.name}-outline1", (bx + i * (half + 0.8), by, half, bh), outline_items_list(items, d.bullets(m)))
+    body += s.shapes
+    note_text = "".join(f"<text:p>{escape(t)}</text:p>" for t in s.notes.split("\n")) if s.notes else ""
+    empty = "" if note_text else ' presentation:placeholder="true"'
+    notes = (f'<presentation:notes>'
+             f'<draw:page-thumbnail draw:layer="layout" svg:width="17cm" svg:height="9.562cm" svg:x="2cm" svg:y="2.5cm" draw:page-number="{number}" presentation:class="page"/>'
+             f'<draw:frame presentation:style-name="{m.name}-notes" draw:layer="layout" svg:width="17cm" svg:height="14cm" svg:x="2cm" svg:y="13cm" presentation:class="notes"{empty}>'
+             f'<draw:text-box>{note_text}</draw:text-box></draw:frame></presentation:notes>')
+    use_footer = f' presentation:use-footer-name="{footer_name}"' if footer_name else ""
+    return (f'<draw:page draw:name="page{number}" draw:style-name="{dp}" draw:master-page-name="{m.name}" '
+            f'presentation:presentation-page-layout-name="{LAYOUT[s.layout]}"{use_footer}>{body}{notes}</draw:page>')
+
+
+GRADIENTS = (
+    f'<draw:gradient draw:name="Band" draw:style="linear" draw:start-color="#7f9cff" draw:end-color="#f0a3ae" '
+    f'draw:start-intensity="100%" draw:end-intensity="100%" draw:angle="135deg" draw:border="0%"/>'
+)
+
+
+def fodp(title, masters, slides, d, footer=""):
+    masters_by_name = {m.name: m for m in masters}
+    pages = "".join(slide_xml(d, s, i + 1, masters_by_name, "ftr1" if footer else None) for i, s in enumerate(slides))
+    masters_xml = "".join(master_page(d, m) for m in masters)
+    footer_decl = f'<presentation:footer-decl presentation:name="ftr1">{escape(footer)}</presentation:footer-decl>' if footer else ""
+    return f"""<?xml version="1.0" encoding="UTF-8"?>
+<office:document {NS_PRES} office:version="1.3" office:mimetype="application/vnd.oasis.opendocument.presentation">
+{meta(title)}
+{FONTS}
+<office:styles>
+{GRADIENTS}
+<draw:marker draw:name="Arrow" svg:viewBox="0 0 20 30" svg:d="M10 0l-10 30h20z"/>
+<style:default-style style:family="graphic">
+  <style:graphic-properties svg:stroke-color="{BLUE}" draw:fill-color="{BLUE}" fo:wrap-option="no-wrap"/>
+  <style:paragraph-properties style:writing-mode="lr-tb"/>
+  {text_props(18, INK)}
+</style:default-style>
+<style:style style:name="standard" style:family="graphic">
+  <style:graphic-properties draw:stroke="none" draw:fill="solid" draw:fill-color="{BLUE}" draw:textarea-horizontal-align="justify" draw:textarea-vertical-align="middle" fo:padding-top="0.2cm" fo:padding-bottom="0.2cm" fo:padding-left="0.3cm" fo:padding-right="0.3cm" draw:shadow="hidden"/>
+  <style:paragraph-properties fo:margin-top="0cm" fo:margin-bottom="0cm" fo:line-height="100%"/>
+  {text_props(18, INK)}
+</style:style>
+<style:style style:name="objectwithoutfill" style:family="graphic" style:parent-style-name="standard">
+  <style:graphic-properties draw:fill="none"/>
+</style:style>
+<style:style style:name="Text" style:family="graphic" style:parent-style-name="standard">
+  <style:graphic-properties draw:stroke="none" draw:fill="none"/>
+</style:style>
+{"".join(presentation_styles(m) for m in masters)}
+{LAYOUTS}
+</office:styles>
+<office:automatic-styles>
+<style:page-layout style:name="PM0"><style:page-layout-properties fo:margin-top="0cm" fo:margin-bottom="0cm" fo:margin-left="0cm" fo:margin-right="0cm" fo:page-width="21cm" fo:page-height="29.7cm" style:print-orientation="portrait"/></style:page-layout>
+<style:page-layout style:name="PM1"><style:page-layout-properties fo:margin-top="0cm" fo:margin-bottom="0cm" fo:margin-left="0cm" fo:margin-right="0cm" fo:page-width="{cm(SLIDE_W)}" fo:page-height="{cm(SLIDE_H)}" style:print-orientation="landscape"/></style:page-layout>
+{d.automatic()}
+</office:automatic-styles>
+<office:master-styles>
+<draw:layer-set><draw:layer draw:name="layout"/><draw:layer draw:name="background"/><draw:layer draw:name="backgroundobjects"/><draw:layer draw:name="controls"/><draw:layer draw:name="measurelines"/></draw:layer-set>
+{masters_xml}
+</office:master-styles>
+<office:body><office:presentation>{footer_decl}{pages}</office:presentation></office:body>
+</office:document>
+"""
+
+
+def kicker(d, text_, color, x=1.8, y=1.5, w=20):
+    return text(d, x, y, w, 0.8, [(text_.upper(), d.para(12, color, bold=True, spacing=0.06))])
+
+
+def card(d, x, y, w, h, fill, heading, body="", label=None, accent=BLUE, hsize=20, hcolor=INK, bsize=15, bcolor=MUTED):
+    items = []
+    if label:
+        items.append((label.upper(), d.para(11, accent, bold=True, spacing=0.05, after=0.25)))
+    items.append((heading, d.para(hsize, hcolor, bold=True, after=0.2, line=100)))
+    if body:
+        items.append((body, d.para(bsize, bcolor, line=115)))
+    return shape(d, "round-rectangle", x, y, w, h, fill=fill, items=items, pad=0.6)
+
+
+def stat(d, x, y, w, h, fill, label, value, note, value_color=INK, note_color=MUTED, size=36, note_size=16):
+    items = [(label.upper(), d.para(12, MUTED, bold=True, spacing=0.05, after=0.3)),
+             (value, d.para(size, value_color, bold=True, after=0.25, line=100)),
+             (note, d.para(note_size, note_color, line=120))]
+    return shape(d, "round-rectangle", x, y, w, h, fill=fill, items=items, pad=0.55)
+
+
+def row(n, gap=0.6, x=1.8, total=24.4):
+    """Where n equal boxes sit across the content area."""
+    w = (total - gap * (n - 1)) / n
+    return [(x + i * (w + gap), w) for i in range(n)]
+
+
+def table(d, x, y, widths, rows, accent=BLUE, row_h=0.95, header_fill=None, first_bold=False, align=None):
+    """An Impress table: a header row in the accent colour and thin rules
+    between rows, which Slides and PowerPoint both edit as a table."""
+    cols = ""
+    for w in widths:
+        co = d.style("co", "table-column", f'<style:table-column-properties style:column-width="{cm(w)}"/>')
+        cols += f'<table:table-column table:style-name="{co}"/>'
+
+    align = align or ["start"] * len(widths)
+    out = ""
+    for r, cells in enumerate(rows):
+        head = r == 0
+        ro = d.style("ro", "table-row", f'<style:table-row-properties style:row-height="{cm(row_h)}"/>')
+        out += f'<table:table-row table:style-name="{ro}">'
+        for c, value in enumerate(cells):
+            fill = (f'draw:fill="solid" draw:fill-color="{header_fill}"' if head and header_fill else 'draw:fill="none"')
+            rule = accent if head else RULE
+            ce = d.style("ce", "table-cell",
+                         f'<style:graphic-properties {fill} draw:textarea-vertical-align="middle" fo:padding-top="0.12cm" '
+                         f'fo:padding-bottom="0.12cm" fo:padding-left="0.2cm" fo:padding-right="0.2cm"/>'
+                         f'<style:paragraph-properties fo:border-bottom="{"1.5pt" if head else "0.75pt"} solid {rule}" '
+                         f'fo:border-top="none" fo:border-left="none" fo:border-right="none"/>')
+            if head:
+                ps = d.para(14, accent, bold=True, align=align[c])
+            else:
+                ps = d.para(18, INK, bold=first_bold and c == 0, align=align[c])
+            out += f'<table:table-cell table:style-name="{ce}">{tp(value, ps)}</table:table-cell>'
+        out += "</table:table-row>"
+    gs = d.graphic()
+    return (f'<draw:frame draw:style-name="{gs}" draw:layer="layout" {box(x, y, sum(widths), row_h * len(rows))}>'
+            f'<table:table>{cols}{out}</table:table></draw:frame>')
+
+
+def column_chart(d, x, y, w, h, categories, series):
+    """A real chart object, so the figures can be changed in Slides (double
+    click, then Edit data) and PowerPoint, not a drawing of one."""
+    def cs(name, inner):
+        return f'<style:style style:name="{name}" style:family="chart">{inner}</style:style>'
+    label = text_props(12, MUTED)
+    styles = (cs("ch1", '<style:graphic-properties draw:stroke="none" draw:fill="none"/>')
+              + cs("ch2", '<style:chart-properties chart:vertical="false" chart:gap-width="70" chart:overlap="0" chart:include-hidden-cells="false"/>'
+                   '<style:graphic-properties draw:stroke="none" draw:fill="none"/>')
+              + cs("chx", f'<style:chart-properties chart:display-label="true" chart:tick-marks-major-inner="false" chart:tick-marks-major-outer="false"/>'
+                   f'<style:graphic-properties svg:stroke-color="{RULE}"/>{label}')
+              + cs("chy", f'<style:chart-properties chart:display-label="true" chart:minimum="0" chart:tick-marks-major-inner="false" chart:tick-marks-major-outer="false" chart:link-data-style-to-source="true"/>'
+                   f'<style:graphic-properties draw:stroke="none"/>{label}')
+              + cs("chg", f'<style:graphic-properties svg:stroke-color="{RULE}" svg:stroke-width="0.02cm"/>')
+              + cs("chw", '<style:graphic-properties draw:stroke="none" draw:fill="none"/>')
+              + cs("chl", f'<style:graphic-properties draw:stroke="none" draw:fill="none"/>{text_props(13, INK)}'))
+    for i, (_, colour, _) in enumerate(series):
+        styles += cs(f"chs{i}", f'<style:chart-properties chart:data-label-number="none"/><style:graphic-properties draw:stroke="none" draw:fill="solid" draw:fill-color="{colour}"/>')
+    last = chr(ord("A") + len(series))
+    n = len(categories) + 1
+    plot = (f'<chart:plot-area chart:style-name="ch2" table:cell-range-address="local-table.$A$1:.${last}${n}" chart:data-source-has-labels="both">'
+            f'<chart:axis chart:dimension="x" chart:name="primary-x" chart:style-name="chx"><chart:categories table:cell-range-address="local-table.$A$2:.$A${n}"/></chart:axis>'
+            f'<chart:axis chart:dimension="y" chart:name="primary-y" chart:style-name="chy"><chart:grid chart:class="major" chart:style-name="chg"/></chart:axis>')
+    for i in range(len(series)):
+        col = chr(ord("B") + i)
+        plot += (f'<chart:series chart:style-name="chs{i}" chart:values-cell-range-address="local-table.${col}$2:.${col}${n}" '
+                 f'chart:label-cell-address="local-table.${col}$1" chart:class="chart:bar"/>')
+    plot += '<chart:wall chart:style-name="chw"/><chart:floor chart:style-name="chw"/></chart:plot-area>'
+    head = '<table:table-row><table:table-cell/>' + "".join(
+        f'<table:table-cell office:value-type="string"><text:p>{escape(name)}</text:p></table:table-cell>' for name, _, _ in series) + "</table:table-row>"
+    body = ""
+    for r, cat in enumerate(categories):
+        body += f'<table:table-row><table:table-cell office:value-type="string"><text:p>{escape(cat)}</text:p></table:table-cell>'
+        for _, _, values in series:
+            body += f'<table:table-cell office:value-type="float" office:value="{values[r]}"><text:p>{values[r]}</text:p></table:table-cell>'
+        body += "</table:table-row>"
+    data = (f'<table:table table:name="local-table"><table:table-header-columns><table:table-column/></table:table-header-columns>'
+            f'<table:table-columns><table:table-column table:number-columns-repeated="{len(series)}"/></table:table-columns>'
+            f'<table:table-header-rows>{head}</table:table-header-rows><table:table-rows>{body}</table:table-rows></table:table>')
+    chart = (f'<office:document office:version="1.3" office:mimetype="application/vnd.oasis.opendocument.chart">'
+             f'<office:automatic-styles>{styles}</office:automatic-styles><office:body><office:chart>'
+             f'<chart:chart svg:width="{cm(w)}" svg:height="{cm(h)}" chart:class="chart:bar" chart:style-name="ch1">'
+             f'<chart:legend chart:legend-position="top" style:legend-expansion="wide" chart:style-name="chl"/>'
+             f'{plot}{data}</chart:chart></office:chart></office:body></office:document>')
+    gs = d.graphic()
+    return f'<draw:frame draw:style-name="{gs}" draw:layer="layout" {box(x, y, w, h)}><draw:object>{chart}</draw:object></draw:frame>'
+
+
+TITLE_BOX = (1.8, 0.9, 24.4, 2.1)
+BODY_BOX = (1.8, 3.8, 24.4, 10.0)
+
+
+def cover_boxes(width=21.0):
+    return (1.8, 4.6, width, 4.2), (1.8, 9.1, width, 3.0)
+
+
+def pitch():
+    d = Deck()
+    title_box, body_box = cover_boxes(16.5)
+    cover = Master("Cover", INK, title_box, body_box, 54, WHITE, "#c3cadb", BLUE, footer=False, objects=lambda d: (
+        shape(d, "ellipse", 18.5, -3.5, 15.0, 15.0, fill="#283045", layer="backgroundobjects")
+        + shape(d, "ellipse", 17.2, 10.2, 3.0, 3.0, fill=BLUE, layer="backgroundobjects")
+        + shape(d, "rectangle", 0, 0, 0.45, SLIDE_H, fill=BLUE, layer="backgroundobjects")))
+    content = Master("Content", WHITE, TITLE_BOX, BODY_BOX, 30, INK, INK, BLUE, objects=lambda d: (
+        shape(d, "rectangle", 1.8, 3.15, 1.4, 0.12, fill=BLUE, layer="backgroundobjects")))
+    steps = [("1", "Order by Thursday", "Pick from 180 dry goods, oils and cleaning products on our website or by phone."),
+             ("2", "We deliver on Saturday", "Everything comes in our own returnable jars and bottles, by electric cargo bike."),
+             ("3", "Leave the empties out", "We collect them on the next round, wash them at our unit and fill them again.")]
+    how = ""
+    for (x, w), (n, head, body) in zip(row(3), steps):
+        how += shape(d, "round-rectangle", x, 3.9, w, 8.6, fill=NEUTRAL, pad=0.7, items=[
+            (n, d.para(34, BLUE, bold=True, after=0.3, line=100)),
+            (head, d.para(20, INK, bold=True, after=0.25)),
+            (body, d.para(15, MUTED, line=120))])
+    figures = [("Regular customers", "140", "ordering at least twice a month"),
+               ("Orders a month", "£4,200", "up from £900 in our first month"),
+               ("Jars back in use", "1,900", "every month, instead of new packaging")]
+    numbers = "".join(stat(d, x, 3.9, w, 6.8, NEUTRAL, *f, value_color=BLUE, size=54, note_size=18) for (x, w), f in zip(row(3), figures))
+    numbers += text(d, 1.8, 11.4, 24.4, 1.0, [("Figures from our pilot in Bedminster and Southville, July to December 2026.", d.para(15, MUTED))])
+    slides = [
+        Slide("Cover", "title", "Refill Rounds", "Plastic-free groceries delivered by cargo bike across Bristol",
+              shapes=kicker(d, "Pitch to the Harbourside Enterprise Fund · January 2027", "#9fb0f2"),
+              notes="Say who you are and what you want in one sentence: we deliver plastic-free groceries by bike, and we are asking for a loan to grow."),
+        Slide("Content", "content", "The problem", body=(1.8, 3.8, 14.2, 10.0), bullets=[
+            "Refill shops ask you to bring your own jars, and carry them there and back",
+            "Most are open while people are at work",
+            "So refilling stays a weekend job for a keen few",
+        ], shapes=stat(d, 17.2, 3.9, 9.0, 7.6, TINT_BLUE, "Our survey of 212 households", "7 in 10",
+                       "would refill more often if they did not have to go to a shop to do it.", value_color=BLUE, size=54,
+                       note_size=18),
+            notes="Keep this to one minute. The point to land: people want to refill, but the shop is the hard part."),
+        Slide("Content", "title-only", "How it works", shapes=how),
+        Slide("Content", "title-only", "Six months in", shapes=numbers,
+              notes="These are real figures from the pilot. Have the monthly breakdown ready in case someone asks."),
+        Slide("Content", "content", "What we are asking for", body=(12.4, 4.0, 13.8, 9.8), bullets=[
+            "£14,000 for two more electric cargo bikes",
+            "£6,000 for a second wash and fill unit",
+            "£5,000 to start rounds in Clifton and Easton",
+            "Repaid monthly from delivery fees, starting in month four",
+        ], shapes=shape(d, "round-rectangle", 1.8, 4.0, 9.4, 7.4, fill=BLUE, pad=0.8, valign="middle", items=[
+            ("£25,000", d.para(54, WHITE, bold=True, after=0.2, line=100)),
+            ("loan over three years", d.para(20, "#dfe5fb"))])),
+        Slide("Cover", "title", "Thank you", ["Alex Morgan, founder", "alex@refillrounds.example · 07700 900321"]),
+    ]
+    return fodp("Pitch", [cover, content], slides, d, footer="Refill Rounds · January 2027")
+
+
+def project_update():
+    d = Deck()
+    title_box, body_box = cover_boxes(17.0)
+    cover = Master("Cover", BLUE, title_box, body_box, 54, WHITE, "#dbe2fb", WHITE, footer=False, objects=lambda d: (
+        shape(d, "rectangle", 20.6, 0, 7.4, SLIDE_H, fill="#2f48b8", layer="backgroundobjects")
+        + shape(d, "rectangle", 24.3, 0, 3.7, SLIDE_H, fill="#2a41a6", layer="backgroundobjects")))
+    content = Master("Content", WHITE, TITLE_BOX, BODY_BOX, 30, INK, INK, BLUE, objects=lambda d: (
+        shape(d, "rectangle", 0, 0, SLIDE_W, 0.22, fill=BLUE, layer="backgroundobjects")))
+    glance = [("Overall", "On track", "Go live holds, and training began on time.", GREEN),
+              ("Budget", "£38,400", "spent of £52,000, with £4,000 kept back for surprises.", INK),
+              ("Go live", "14 April", "Members can book online from 9am that day.", INK),
+              ("Risks", "2 open", "One needs a decision today, on slide 5.", INK)]
+    at_a_glance = "".join(stat(d, x, 3.9, w, 6.2, NEUTRAL, label, value, note, value_color=colour, size=28)
+                          for (x, w), (label, value, note, colour) in zip(row(4), glance))
+    at_a_glance += text(d, 1.8, 10.8, 24.4, 2.6, [(
+        "In short: bookings and member records have moved over and check out, training is half done, "
+        "and the main worry is having enough staff on the desk during the switch.", d.para(18, INK, line=125))])
+    milestones = [("November", "Supplier chosen", "Done", "done"),
+                  ("January", "Bookings and members moved", "Done", "done"),
+                  ("March", "Staff training", "22 of 40 trained", "now"),
+                  ("14 April", "Go live", "Next", "next"),
+                  ("May", "Old system switched off", "After two weeks side by side", "next")]
+    mid = 8.0
+    timeline = shape(d, "rectangle", 3.0, mid, 22.0, 0.08, fill=RULE)
+    for i, (when, what, status, state) in enumerate(milestones):
+        cx = 3.0 + i * 5.5
+        if state == "done":
+            timeline += shape(d, "ellipse", cx - 0.4, mid - 0.36, 0.8, 0.8, fill=GREEN)
+        elif state == "now":
+            timeline += shape(d, "ellipse", cx - 0.6, mid - 0.56, 1.2, 1.2, fill=TINT_BLUE)
+            timeline += shape(d, "ellipse", cx - 0.4, mid - 0.36, 0.8, 0.8, fill=BLUE)
+        else:
+            timeline += shape(d, "ellipse", cx - 0.4, mid - 0.36, 0.8, 0.8, fill=WHITE, stroke=RULE, stroke_w=0.08)
+        colour = GREEN if state == "done" else BLUE if state == "now" else MUTED
+        timeline += text(d, cx - 2.5, mid - 1.9, 5.0, 1.0, [(when, d.para(18, colour, bold=True, align="center"))], valign="bottom")
+        timeline += text(d, cx - 2.6, mid + 1.0, 5.2, 3.4, [(what, d.para(18, INK, bold=True, align="center", after=0.2)),
+                                                        (status, d.para(15, MUTED, align="center", line=115))])
+    risks = table(d, 1.8, 3.9, [9.4, 3.4, 11.6], [
+        ["Risk", "How likely", "What we are doing"],
+        ["Not enough staff trained by go live", "Low", "Two extra sessions on Sunday mornings"],
+        ["Members miss the email with their login", "Medium", "Posters at reception and a text reminder on 12 April"],
+    ], row_h=1.4)
+    risks += shape(d, "round-rectangle", 1.8, 9.0, 24.4, 4.4, fill=TINT_BLUE, pad=0.7, items=[
+        ("Decision needed today", d.para(20, BLUE, bold=True, after=0.25)),
+        ("Run the old and new systems side by side for two weeks after go live. It costs £1,200 in licences "
+         "and means no booking is lost if something goes wrong on the day.", d.para(17, INK, line=125))])
+    heads = (text(d, 1.8, 3.6, 11.8, 0.9, [("Done since 4 February", d.para(18, GREEN, bold=True))])
+             + text(d, 14.6, 3.6, 11.8, 0.9, [("Coming next", d.para(18, BLUE, bold=True))]))
+    slides = [
+        Slide("Cover", "title", "New booking system", "Update for the leadership team · 4 March 2027",
+              shapes=kicker(d, "Project update", "#c5d0f7")),
+        Slide("Content", "title-only", "At a glance", shapes=at_a_glance,
+              notes="Start with the overall status and the one decision you need, then go into detail only where people ask."),
+        Slide("Content", "title-only", "Milestones", shapes=timeline),
+        Slide("Content", "two", "Since last time, and next", body=(1.8, 4.6, 24.4, 9.2), columns=[[
+            "All 3,100 member records moved and checked",
+            "Class timetable set up for the spring term",
+            "Card payments tested with the bank",
+            "22 of 40 staff trained",
+        ], [
+            "Train the other 18 staff by 4 April",
+            "Email every member their new login on 7 April",
+            "Run both systems side by side from 14 April",
+            "Switch the old system off in May",
+        ]], shapes=heads),
+        Slide("Content", "title-only", "Risks and decisions", shapes=risks,
+              notes="Ask for the decision before moving on, and note who agreed."),
+        Slide("Cover", "title", "Questions", ["Next update on 1 April 2027", "Priya Shah, project lead"]),
+    ]
+    return fodp("Project update", [cover, content], slides, d, footer="New booking system · Project update")
+
+
+def lesson():
+    d = Deck()
+    title_box, body_box = cover_boxes(16.5)
+    cover = Master("Cover", TINT_GREEN, title_box, body_box, 54, INK, MUTED, GREEN, footer=False, objects=lambda d: (
+        shape(d, "ellipse", 19.5, 6.2, 12.0, 12.0, fill=GREEN, layer="backgroundobjects")
+        + shape(d, "ellipse", 18.4, 1.8, 3.4, 3.4, fill="#c4e6d3", layer="backgroundobjects")))
+    content = Master("Content", WHITE, TITLE_BOX, BODY_BOX, 30, INK, INK, GREEN, objects=lambda d: (
+        shape(d, "rectangle", 0, 0, 0.35, SLIDE_H, fill=GREEN, layer="backgroundobjects")))
+    words = [("Evaporation", "The sun heats water in seas, lakes and puddles, and it rises as vapour."),
+             ("Condensation", "High up the vapour cools and turns into tiny droplets that make clouds."),
+             ("Precipitation", "Droplets join until they are too heavy, then fall as rain, sleet, hail or snow."),
+             ("Collection", "Water gathers in rivers, lakes and the sea, or soaks into the ground.")]
+    key_words = ""
+    for i, (word, meaning) in enumerate(words):
+        x = 1.8 + (i % 2) * 12.6
+        y = 3.8 + (i // 2) * 5.1
+        key_words += card(d, x, y, 11.8, 4.6, TINT_GREEN, word, meaning, hcolor=GREEN, hsize=22, bsize=17, bcolor=INK)
+    stages = {"Condensation": (11.2, 3.6), "Precipitation": (19.8, 7.7), "Collection": (11.2, 11.8), "Evaporation": (2.6, 7.7)}
+    cycle = ""
+    for name, (x, y) in stages.items():
+        cycle += shape(d, "round-rectangle", x, y, 5.6, 1.9, fill=GREEN, valign="middle", pad=0.2,
+                       items=[(name, d.para(19, WHITE, bold=True, align="center"))])
+    for x1, y1, x2, y2 in ((6.6, 7.5, 10.9, 4.9), (17.1, 4.9, 21.4, 7.5), (21.4, 9.8, 17.1, 12.4), (10.9, 12.4, 6.6, 9.8)):
+        cycle += line(d, x1, y1, x2, y2, GREEN, width=0.09, arrow=True)
+    cycle += text(d, 9.4, 7.9, 9.2, 1.6, [("The sun's heat keeps", d.para(17, MUTED, align="center")),
+                                          ("the whole cycle moving", d.para(17, MUTED, align="center"))], valign="middle")
+    task_box = shape(d, "round-rectangle", 1.8, 9.2, 24.4, 4.2, fill=NEUTRAL, pad=0.7, items=[
+        ("Stretch", d.para(18, GREEN, bold=True, after=0.2)),
+        ("Where might the water in your glass have been a week ago? Write three sentences that follow it back.", d.para(17, INK, line=125))])
+    starter = shape(d, "round-rectangle", 1.8, 9.2, 24.4, 4.2, fill=TINT_GREEN, pad=0.7, items=[
+        ("Starter", d.para(18, GREEN, bold=True, after=0.2)),
+        ("Where did the water in your bottle come from before it reached the tap? Talk to the person next to you for one minute.", d.para(17, INK, line=125))])
+    slides = [
+        Slide("Cover", "title", "The water cycle", "How the same water keeps moving between the sea, the sky and the land",
+              shapes=kicker(d, "Year 7 Geography · Lesson 3", GREEN)),
+        Slide("Content", "content", "By the end of this lesson you can", body=(1.8, 3.8, 24.4, 5.0), bullets=[
+            "Name the four stages of the water cycle",
+            "Explain how the sun's heat drives evaporation",
+            "Describe what happens to rain once it reaches the ground",
+        ], shapes=starter, notes="Read the aims aloud, then give a minute for the starter before taking two or three answers."),
+        Slide("Content", "title-only", "Key words", shapes=key_words),
+        Slide("Cover", "title", "Following a raindrop", "From the sea to a cloud, and back again",
+              shapes=kicker(d, "Part 2", GREEN)),
+        Slide("Content", "title-only", "How the cycle works", shapes=cycle,
+              notes="Start at evaporation and go round clockwise. Ask the class where people fit into the cycle."),
+        Slide("Content", "content", "Your task", body=(1.8, 3.8, 24.4, 5.0), bullets=[
+            "Draw the water cycle from memory (5 minutes)",
+            "Label each stage with one of the key words",
+            "Swap with a partner and check against the diagram",
+        ], shapes=task_box),
+    ]
+    return fodp("Lesson", [cover, content], slides, d, footer="The water cycle · Year 7 Geography")
+
+
+def event():
+    d = Deck()
+    title_box, body_box = cover_boxes(16.0)
+    cover = Master("Cover", "gradient:Band", title_box, body_box, 54, INK, "#2b3348", INK, footer=False, objects=lambda d: (
+        shape(d, "ellipse", 18.6, 2.0, 11.0, 11.0, stroke=WHITE, stroke_w=0.3, stroke_opacity=60, layer="backgroundobjects")
+        + shape(d, "ellipse", 17.3, 10.6, 2.2, 2.2, fill=WHITE, opacity=45, layer="backgroundobjects")))
+    content = Master("Content", WHITE, TITLE_BOX, BODY_BOX, 30, INK, INK, BLUE, objects=lambda d: (
+        shape(d, "rectangle", 0, 0, SLIDE_W, 0.3, gradient="Band", layer="backgroundobjects")))
+    info = [("Date", "Saturday 19 June", "If it rains, everything moves into the main hall."),
+            ("Time", "11am to 4pm", "Stallholders can set up from 9am."),
+            ("Place", "Harbour Road Community Centre", "12 Harbour Road, Falmouth TR11 2AA")]
+    where = "".join(card(d, x, 3.9, w, 7.0, NEUTRAL, head, body, label=label, hsize=24, bsize=17)
+                    for (x, w), (label, head, body) in zip(row(3), info))
+    where += text(d, 1.8, 11.5, 24.4, 1.4, [("Step-free access throughout, with accessible toilets and a quiet room next to the hall.", d.para(18, INK))])
+    programme = table(d, 1.8, 3.8, [4.0, 13.4, 7.0], [
+        ["Time", "What", "Where"],
+        ["11:00", "Opening and dog show", "The green"],
+        ["12:00", "Brass band", "Bandstand"],
+        ["13:30", "Bake-off judging", "Main hall"],
+        ["14:30", "Children's races", "The green"],
+        ["15:30", "Raffle draw", "Main hall"],
+    ], row_h=1.5, first_bold=True)
+    asks = [("Run a stall", "Tables are free for local groups and clubs. Book one by 1 June."),
+            ("Bake something", "Bring cakes to the hall on Friday evening for the cake stall."),
+            ("Give an hour", "We need people on the gate, in the car park and selling raffle tickets.")]
+    help_ = "".join(card(d, x, 3.9, w, 6.0, TINT_BLUE, head, body, hsize=24, bsize=18, bcolor=INK)
+                    for (x, w), (head, body) in zip(row(3), asks))
+    help_ += text(d, 1.8, 10.8, 24.4, 1.4, [("Sign up at the front desk, or email summerfair@harbourroad.example", d.para(18, INK))])
+    slides = [
+        Slide("Cover", "title", "Summer fair", ["Saturday 19 June 2027, 11am to 4pm", "Free entry, everyone welcome"],
+              shapes=kicker(d, "Harbour Road Community Centre", INK)),
+        Slide("Content", "title-only", "When and where", shapes=where),
+        Slide("Content", "title-only", "What's on", shapes=programme,
+              notes="Times can still move; check with the stall leads the week before."),
+        Slide("Content", "title-only", "How you can help", shapes=help_),
+        Slide("Content", "content", "Getting there", bullets=[
+            "Buses 2 and 35 stop outside on Harbour Road",
+            "Free parking at the leisure centre, a five minute walk away",
+            "Bike racks by the main entrance",
+            "Blue Badge spaces in the centre's own car park",
+        ]),
+        Slide("Cover", "title", "See you there", ["Questions? Email summerfair@harbourroad.example", "or call the centre on 01632 960123"]),
+    ]
+    return fodp("Event", [cover, content], slides, d, footer="Summer fair · Saturday 19 June")
+
+
+def quarterly_review():
+    d = Deck()
+    title_box, body_box = cover_boxes(16.0)
+
+    def cover_objects(d):
+        bars = shape(d, "rectangle", 18.8, 12.6, 7.4, 0.06, fill=RULE, layer="backgroundobjects")
+        for i, (height, colour) in enumerate(((2.6, TINT_BLUE), (3.8, TINT_BLUE), (3.3, "#b9c6f3"), (5.6, BLUE))):
+            bars += shape(d, "rectangle", 19.2 + i * 1.8, 12.6 - height, 1.2, height, fill=colour, layer="backgroundobjects")
+        return bars
+
+    cover = Master("Cover", WHITE, title_box, body_box, 54, INK, MUTED, BLUE, footer=False, objects=cover_objects)
+    content = Master("Content", WHITE, TITLE_BOX, BODY_BOX, 30, INK, INK, BLUE, objects=lambda d: (
+        shape(d, "rectangle", 1.8, 3.2, 24.4, 0.03, fill=RULE, layer="backgroundobjects")
+        + shape(d, "rectangle", 1.8, 3.165, 2.0, 0.1, fill=BLUE, layer="backgroundobjects")))
+    kpis = [("Sales", "£86,400", "Up 12% on last quarter", GREEN),
+            ("Repairs", "1,240", "Up 8% on last quarter", GREEN),
+            ("New customers", "312", "Up 21% on last quarter", GREEN),
+            ("Average review", "4.7 of 5", "From 268 reviews", MUTED)]
+    numbers = "".join(stat(d, x, 3.9, w, 6.0, NEUTRAL, label, value, note, note_color=colour, size=32)
+                      for (x, w), (label, value, note, colour) in zip(row(4), kpis))
+    numbers += text(d, 1.8, 10.6, 24.4, 2.4, [(
+        "Our busiest quarter so far, helped by the cycle to work scheme and the new same-day repair slot.",
+        d.para(18, INK, line=125))])
+    chart = column_chart(d, 1.8, 3.7, 15.4, 10.0, ["July", "August", "September"],
+                         [("2025, £000s", "#b9c6f3", [22.1, 24.8, 20.3]), ("2026, £000s", BLUE, [26.9, 31.2, 28.3])])
+    plan = ""
+    for i, (head, body) in enumerate((
+            ("Get ready for Christmas", "40 bikes built and ready to wrap by 1 December. Sam leads."),
+            ("Fix Saturday mornings", "Open at 8:30 with two people on the counter. Jo leads."),
+            ("Ask for a review after every repair", "A text the day after collection, aiming for 400 reviews. Alex leads."))):
+        y = 3.9 + i * 3.3
+        plan += shape(d, "ellipse", 1.8, y + 0.2, 1.6, 1.6, fill=BLUE, valign="middle", pad=0,
+                      items=[(str(i + 1), d.para(22, WHITE, bold=True, align="center"))])
+        plan += text(d, 4.2, y, 22.0, 2.6, [(head, d.para(21, INK, bold=True, after=0.15)), (body, d.para(17, MUTED))])
+    heads = (text(d, 1.8, 3.6, 11.8, 0.9, [("What went well", d.para(18, GREEN, bold=True))])
+             + text(d, 14.6, 3.6, 11.8, 0.9, [("What we would change", d.para(18, BLUE, bold=True))]))
+    slides = [
+        Slide("Cover", "title", "Quarterly review", ["July to September 2026", "Northside Bike Workshop"],
+              shapes=kicker(d, "Q3 2026", BLUE)),
+        Slide("Content", "title-only", "The quarter in numbers", shapes=numbers),
+        Slide("Content", "content", "Sales by month", body=(18.2, 4.0, 8.0, 9.8), bullets=[
+            "August was our best month so far, at £31,200",
+            "Bike sales up 18% on last summer",
+            "September dipped as the school holidays ended",
+        ], shapes=chart, notes="Double-click the chart and choose Edit data to put your own figures in."),
+        Slide("Content", "two", "What went well, and what we would change", body=(1.8, 4.6, 24.4, 9.2), columns=[[
+            "Same-day repair slot booked out most weekdays",
+            "Cycle to work scheme brought 46 bike sales",
+            "Wait for a service down from nine days to five",
+        ], [
+            "Parts ran short in August, so order earlier for spring",
+            "Queues too long at Saturday opening",
+            "Too few customers asked for a review",
+        ]], shapes=heads),
+        Slide("Content", "title-only", "Figures in detail", shapes=table(d, 1.8, 3.9, [9.4, 5.0, 5.0, 5.0], [
+            ["Measure", "Q2 2026", "Q3 2026", "Change"],
+            ["Sales", "£77,100", "£86,400", "12% up"],
+            ["Bikes sold", "118", "139", "18% up"],
+            ["Repairs", "1,148", "1,240", "8% up"],
+            ["New customers", "258", "312", "21% up"],
+            ["Average review", "4.6", "4.7", "0.1 up"],
+        ], row_h=1.35, first_bold=True, align=["start", "end", "end", "end"])),
+        Slide("Content", "title-only", "Plan for next quarter", shapes=plan),
+    ]
+    return fodp("Quarterly review", [cover, content], slides, d, footer="Quarterly review · Q3 2026")
+
+
 # Output
 
 WRITE = [
@@ -1054,6 +1832,13 @@ TABLES = [
     ("planner", planner),
     ("timesheet", timesheet),
     ("expenses", expenses),
+]
+SLIDES = [
+    ("pitch", pitch),
+    ("project-update", project_update),
+    ("lesson", lesson),
+    ("event", event),
+    ("quarterly-review", quarterly_review),
 ]
 
 
@@ -1087,7 +1872,17 @@ RECALC = (
 )
 
 
+def slide_thumbnail(pdf, png):
+    """The whole first slide at the Slides card's 2x size, 352 by 198."""
+    base = png[:-4]
+    run(["pdftoppm", "-png", "-r", "150", "-f", "1", "-l", "1", "-singlefile", pdf, base])
+    run(["convert", png, "-resize", "352x198!", "-strip", "-define", "png:compression-level=9", png])
+
+
 def main():
+    # "slides" builds only the Slides set, so adding to it leaves the
+    # committed Write and Tables files exactly as they are.
+    only_slides = "slides" in sys.argv[1:]
     work = tempfile.mkdtemp()
     profile = os.path.join(work, "profile")
     run(["soffice", f"-env:UserInstallation=file://{profile}", "--headless", "--norestore", "--terminate_after_init"])
@@ -1096,7 +1891,10 @@ def main():
         registry = f.read()
     with open(xcu, "w", encoding="utf-8") as f:
         f.write(registry.replace("</oor:items>", RECALC + "</oor:items>"))
-    for folder, items, ext, filt in (("write", WRITE, "fodt", "ott"), ("tables", TABLES, "fods", "ots")):
+    sets = [("slides", SLIDES, "fodp", "otp")]
+    if not only_slides:
+        sets = [("write", WRITE, "fodt", "ott"), ("tables", TABLES, "fods", "ots")] + sets
+    for folder, items, ext, filt in sets:
         dest = os.path.join(HERE, folder)
         os.makedirs(dest, exist_ok=True)
         for name, make in items:
@@ -1115,8 +1913,12 @@ def main():
                 convert(os.path.join(dest, f"{name}.{filt}"), filt, again, profile)
                 shutil.move(os.path.join(again, f"{name}.{filt}"), os.path.join(dest, f"{name}.{filt}"))
             convert(os.path.join(dest, f"{name}.{filt}"), "pdf", work, profile)
-            thumbnail(os.path.join(work, f"{name}.pdf"), os.path.join(dest, f"{name}.png"))
+            make_thumbnail = slide_thumbnail if filt == "otp" else thumbnail
+            make_thumbnail(os.path.join(work, f"{name}.pdf"), os.path.join(dest, f"{name}.png"))
             print(f"{folder}/{name}.{filt}")
+    if only_slides:
+        finish(work)
+        return
     dest = os.path.join(HERE, "default")
     os.makedirs(dest, exist_ok=True)
     for name, make, ext, filt in (("Default", writer_default, "fodt", "ott"), ("Default", calc_default, "fods", "ots")):
@@ -1125,6 +1927,10 @@ def main():
             f.write(make())
         convert(src, filt, dest, profile)
         print(f"default/{name}.{filt}")
+    finish(work)
+
+
+def finish(work):
     if "--keep" not in sys.argv:
         shutil.rmtree(work)
     else:
