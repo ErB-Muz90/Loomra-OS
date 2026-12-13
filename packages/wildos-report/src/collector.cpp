@@ -215,6 +215,22 @@ QString crashRecords(const QString &text, const Part &part, QString *program, QD
     return records.join(QStringLiteral("\n\n"));
 }
 
+// Windows mode's setup log (wildos-winmode's setup.py): what setup did and
+// apt's own words when the parts it runs on didn't install. It outlasts
+// the time window and restarts, so a setup that failed yesterday still
+// shows. The last 400 lines, from the rotated half too when needed.
+QString winmodeSetupLog()
+{
+    QStringList kept;
+    for (const QString &path : {QStringLiteral("/var/lib/wildos/winmode/setup.log.1"), QStringLiteral("/var/lib/wildos/winmode/setup.log")}) {
+        QFile file(path);
+        if (file.open(QIODevice::ReadOnly)) {
+            kept += QString::fromUtf8(file.readAll()).split(QLatin1Char('\n'), Qt::SkipEmptyParts);
+        }
+    }
+    return kept.mid(qMax(0, int(kept.size()) - 400)).join(QLatin1Char('\n'));
+}
+
 bool isSystem(int uid, bool kernel)
 {
     return kernel || uid < 1000 || (uid >= 61184 && uid <= 65519);
@@ -368,6 +384,9 @@ void Collector::finish(const QByteArray &helperOutput, const QByteArray &ownLogs
             report.crash = crashNotes(since, until, part, &report.crashProgram, &report.crashTime);
         }
         report.updates = updates(&report.updateDays);
+        if (part.id == QLatin1String("windows")) {
+            report.setupLog = winmodeSetupLog();
+        }
         return report;
     }));
 }

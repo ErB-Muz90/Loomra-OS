@@ -111,6 +111,17 @@ QString fileLines(const QString &lines)
     return out;
 }
 
+// The log lines, then Windows mode's setup log when the report is about
+// Windows mode and it has one.
+QString logsText(const RawReport &raw)
+{
+    QString text = raw.logs.join(QLatin1Char('\n'));
+    if (!raw.setupLog.isEmpty()) {
+        text += QStringLiteral("\n\nWindows mode setup log (/var/lib/wildos/winmode/setup.log):\n") + raw.setupLog;
+    }
+    return text;
+}
+
 struct Redacted {
     QStringList texts;
     QList<QList<int>> counts;
@@ -586,7 +597,7 @@ void Report::collected(const RawReport &raw)
     }
     section(QStringLiteral("about"))->raw = raw.about;
     section(QStringLiteral("crash"))->raw = raw.crash;
-    section(QStringLiteral("logs"))->raw = raw.logs.join(QLatin1Char('\n'));
+    section(QStringLiteral("logs"))->raw = logsText(raw);
     section(QStringLiteral("updates"))->raw = raw.updates;
     section(QStringLiteral("fulllog"))->raw = raw.boot.join(QLatin1Char('\n'));
     Q_EMIT busyChanged();
@@ -1366,7 +1377,7 @@ QString Report::saveHeadless(const QString &dir, const QString &part, const QDat
     section(QStringLiteral("description"))->raw = describe().replace(QStringLiteral("When: Just now"), QStringLiteral("When: Saved from start-up recovery"));
     section(QStringLiteral("about"))->raw = raw.about;
     section(QStringLiteral("crash"))->raw = raw.crash;
-    section(QStringLiteral("logs"))->raw = raw.logs.join(QLatin1Char('\n'));
+    section(QStringLiteral("logs"))->raw = logsText(raw);
     section(QStringLiteral("updates"))->raw = raw.updates;
     section(QStringLiteral("fulllog"))->raw = raw.boot.join(QLatin1Char('\n'));
     QStringList texts;

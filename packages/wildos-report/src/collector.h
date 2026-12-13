@@ -24,6 +24,8 @@ struct RawReport {
     QStringList boot;
     QString updates;
     int updateDays = 0;
+    // Windows mode's own setup log, for a report about Windows mode.
+    QString setupLog;
     // Serial numbers only root can read, for the redactor.
     QStringList serials;
     // False when the system's own log could not be read (no administrator):
