@@ -199,19 +199,29 @@ namespace WildOS.Guest
                 Thread.Sleep(1000);
             }
             Log.Write("couldn't map " + drive + " to " + Share + ": error " + result);
+            gaveUpOn = ConnectTime();
             return false;
         }
 
-        // A program on the shared drive, or given a file or folder there,
-        // waits for the drive: started first, it found "Z:\Downloads" missing
-        // and Windows said the path doesn't exist.
+        // The connection a mapping attempt last gave up on, so launches
+        // after it don't each wait out the same failure.
+        static long gaveUpOn = -1;
+
+        // Every program waits for the drive, not only one on it or given a
+        // file there: setup moves Desktop, Documents and Downloads to Z:, so
+        // an installer, a Save dialog or Office opening Documents reads Z:
+        // as it starts, and started before the mapping it said Z:\ wasn't
+        // available. One that names the drive tries again even after a
+        // failure, since it can't run at all without it.
         static void WaitForDrive(Dictionary<string, object> m)
         {
-            string drive = SharedDrive() + "\\";
+            string drive = SharedDrive();
+            if (Mapped(drive)) return;
             bool onDrive = false;
+            string prefix = drive + "\\";
             foreach (string s in new[] { Json.Str(m, "path"), Json.Str(m, "cwd"), Json.Str(m, "arguments") })
             {
-                if (s != null && s.IndexOf(drive, StringComparison.OrdinalIgnoreCase) >= 0) onDrive = true;
+                if (s != null && s.IndexOf(prefix, StringComparison.OrdinalIgnoreCase) >= 0) onDrive = true;
             }
             var list = Json.List(m, "args");
             if (list != null)
@@ -219,12 +229,13 @@ namespace WildOS.Guest
                 foreach (object a in list)
                 {
                     var s = a as string;
-                    if (s != null && s.IndexOf(drive, StringComparison.OrdinalIgnoreCase) >= 0) onDrive = true;
+                    if (s != null && s.IndexOf(prefix, StringComparison.OrdinalIgnoreCase) >= 0) onDrive = true;
                 }
             }
-            if (!onDrive) return;
             lock (connecting)
             {
+                long now = ConnectTime();
+                if (!onDrive && now == gaveUpOn) return;
                 MapDrive(30);
             }
         }
@@ -292,7 +303,12 @@ namespace WildOS.Guest
                         reply = Running(m);
                         break;
                     case "launch":
-                        reply = LaunchWarm(m) ?? Launch(m);
+                        if (!Mapped(SharedDrive()))
+                        {
+                            LaunchAfterDrive(id, m);
+                            return;
+                        }
+                        reply = LaunchWarm(m) ?? Launch(m, true);
                         break;
                     case "warm":
                         pool.SetWanted(Json.List(m, "apps"), (int)Json.Num(m, "limit", 0));
@@ -327,6 +343,32 @@ namespace WildOS.Guest
             }
             reply["id"] = id;
             Send(reply);
+        }
+
+        // The drive can take up to a minute to appear after a connection,
+        // and the window list Wild OS asks for meanwhile mustn't queue
+        // behind it. Store apps start through COM, so the thread is STA like
+        // the one it stands in for.
+        static void LaunchAfterDrive(object id, Dictionary<string, object> m)
+        {
+            var t = new Thread(delegate ()
+            {
+                Dictionary<string, object> reply;
+                try
+                {
+                    WaitForDrive(m);
+                    reply = LaunchWarm(m) ?? Launch(m, true);
+                }
+                catch (Exception e)
+                {
+                    reply = Message("error", "error", e.Message);
+                }
+                reply["id"] = id;
+                Send(reply);
+            });
+            t.SetApartmentState(ApartmentState.STA);
+            t.IsBackground = true;
+            t.Start();
         }
 
         // Asked by the service, which can't see the account's packages. It
@@ -565,11 +607,11 @@ namespace WildOS.Guest
             return Message("running", "running", count > 0, "count", count, "started", StartedSince(Json.Str(m, "path"), since));
         }
 
-        static Dictionary<string, object> Launch(Dictionary<string, object> m)
+        static Dictionary<string, object> Launch(Dictionary<string, object> m, bool waited = false)
         {
             string path = Json.Str(m, "path");
             if (string.IsNullOrEmpty(path)) return Message("error", "error", "no program given");
-            WaitForDrive(m);
+            if (!waited) WaitForDrive(m);
             var args = new StringBuilder();
             var list = Json.List(m, "args");
             if (list != null)
