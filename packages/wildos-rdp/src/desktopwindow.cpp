@@ -5,7 +5,9 @@
 #include "input.h"
 
 #include <QCursor>
+#include <QFontMetricsF>
 #include <QGuiApplication>
+#include <QPainterPath>
 #include <QKeyEvent>
 #include <QMouseEvent>
 #include <QPainter>
@@ -31,6 +33,12 @@ DesktopWindow::DesktopWindow(const QString &title)
         if (m_connected) {
             m_session->resize(physicalSize(), devicePixelRatio());
         }
+    });
+
+    m_barHide.setSingleShot(true);
+    connect(&m_barHide, &QTimer::timeout, this, [this] {
+        m_bar = false;
+        requestUpdate();
     });
 
     connect(m_session, &DesktopSession::certificateNeeded, this, [this](const QVariantMap &, bool changed) {
@@ -148,6 +156,9 @@ void DesktopWindow::render()
             p.setRenderHint(QPainter::SmoothPixmapTransform);
             p.drawImage(pictureRect(), m_image);
         }
+        if (m_bar && fullScreen()) {
+            drawBar(p);
+        }
     }
     m_store->endPaint();
     m_store->flush(all);
@@ -158,6 +169,9 @@ bool DesktopWindow::event(QEvent *event)
     if (event->type() == QEvent::UpdateRequest) {
         render();
         return true;
+    }
+    if (event->type() == QEvent::Leave && m_bar && !m_barHide.isActive()) {
+        m_barHide.start(600);
     }
     return QWindow::event(event);
 }
@@ -176,17 +190,111 @@ void DesktopWindow::resizeEvent(QResizeEvent *event)
 
 void DesktopWindow::mousePressEvent(QMouseEvent *event)
 {
+    if (m_bar && fullScreen() && barRect().contains(event->position())) {
+        m_barPressed = true;
+        return;
+    }
     rdpinput::button(m_session->client(), event->button(), true, toRemote(event->position()));
 }
 
 void DesktopWindow::mouseReleaseEvent(QMouseEvent *event)
 {
+    if (m_barPressed) {
+        m_barPressed = false;
+        if (barRect().contains(event->position())) {
+            toggleFullScreen();
+        }
+        return;
+    }
     rdpinput::button(m_session->client(), event->button(), false, toRemote(event->position()));
 }
 
 void DesktopWindow::mouseMoveEvent(QMouseEvent *event)
 {
+    if (fullScreen()) {
+        // The very top row brings the bar down, as Remote Desktop's
+        // connection bar does; it goes again once the pointer has left it.
+        const bool overBar = m_bar && barRect().adjusted(-24, 0, 24, 24).contains(event->position());
+        if (event->position().y() < 2 || overBar) {
+            if (!m_bar) {
+                m_bar = true;
+                requestUpdate();
+            }
+            m_barHide.stop();
+        } else if (m_bar && !m_barHide.isActive()) {
+            m_barHide.start(600);
+        }
+        if (m_barPressed || (m_bar && barRect().contains(event->position()))) {
+            return;
+        }
+    }
     rdpinput::move(m_session->client(), toRemote(event->position()));
+}
+
+bool DesktopWindow::fullScreen() const
+{
+    return windowStates() & Qt::WindowFullScreen;
+}
+
+void DesktopWindow::toggleFullScreen()
+{
+    // Ctrl and Alt already went to Windows; let them go there now so
+    // neither stays held after the switch.
+    rdpinput::releaseAll(m_session->client(), m_keysDown);
+    m_barPressed = false;
+    if (fullScreen()) {
+        m_bar = false;
+        m_barHide.stop();
+        showNormal();
+    } else {
+        showFullScreen();
+        // Shown for a moment on the way in, so the way out is known.
+        showBar(3000);
+    }
+}
+
+void DesktopWindow::showBar(int ms)
+{
+    m_bar = true;
+    m_barHide.start(ms);
+    requestUpdate();
+}
+
+static QFont barFont()
+{
+    QFont f(QStringLiteral("Albert Sans"));
+    f.setPixelSize(14);
+    return f;
+}
+
+static const QString barTitle = QStringLiteral("Leave full screen");
+static const QString barKeys = QStringLiteral("Ctrl+Alt+Break");
+
+QRectF DesktopWindow::barRect() const
+{
+    const QFontMetricsF m(barFont());
+    const double w = 20 + m.horizontalAdvance(barTitle) + 16 + m.horizontalAdvance(barKeys) + 20;
+    return QRectF((width() - w) / 2, 0, w, 40);
+}
+
+void DesktopWindow::drawBar(QPainter &p) const
+{
+    const QRectF r = barRect();
+    p.setRenderHint(QPainter::Antialiasing);
+    // Square along the screen edge, rounded below, hanging from the top.
+    QPainterPath path;
+    path.addRoundedRect(r.adjusted(0, -12, 0, 0), 12, 12);
+    p.fillPath(path, QColor(32, 32, 32, 235));
+    p.setPen(QColor(255, 255, 255, 30));
+    p.drawPath(path);
+    const QFont f = barFont();
+    const QFontMetricsF m(f);
+    p.setFont(f);
+    QRectF text = r.adjusted(20, 0, -20, 0);
+    p.setPen(QColor(255, 255, 255));
+    p.drawText(text, Qt::AlignLeft | Qt::AlignVCenter, barTitle);
+    p.setPen(QColor(255, 255, 255, 150));
+    p.drawText(text, Qt::AlignRight | Qt::AlignVCenter, barKeys);
 }
 
 void DesktopWindow::wheelEvent(QWheelEvent *event)
@@ -196,6 +304,15 @@ void DesktopWindow::wheelEvent(QWheelEvent *event)
 
 void DesktopWindow::keyPressEvent(QKeyEvent *event)
 {
+    // Pause/Break, Enter and the keypad's Enter, by evdev code.
+    const quint32 native = event->nativeScanCode();
+    const quint32 evdev = native > 8 ? native - 8 : 0;
+    const auto mods = event->modifiers() & (Qt::ControlModifier | Qt::AltModifier | Qt::ShiftModifier | Qt::MetaModifier);
+    if (mods == (Qt::ControlModifier | Qt::AltModifier) && !event->isAutoRepeat()
+        && (evdev == 119 || evdev == 28 || evdev == 96 || event->key() == Qt::Key_Pause)) {
+        toggleFullScreen();
+        return;
+    }
     rdpinput::key(m_session->client(), event, true, m_keysDown);
 }
 

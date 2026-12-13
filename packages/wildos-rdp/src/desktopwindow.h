@@ -18,6 +18,10 @@ class DesktopSession;
 // Windows mode's own VM is trusted the way its app windows trust it: a
 // certificate seen for the first time is kept, and a changed one is refused
 // (Windows mode forgets the old one itself when Windows is set up again).
+//
+// Ctrl+Alt+Break, as in Windows' own Remote Desktop, or Ctrl+Alt+Enter on
+// keyboards without Break, switches it to full screen and back. In full
+// screen a bar drops down from the top edge to leave it.
 class DesktopWindow : public QWindow
 {
     Q_OBJECT
@@ -52,6 +56,11 @@ private:
     QRectF pictureRect() const;
     QPoint toRemote(const QPointF &local) const;
     QSize physicalSize() const;
+    bool fullScreen() const;
+    void toggleFullScreen();
+    void showBar(int ms);
+    QRectF barRect() const;
+    void drawBar(QPainter &p) const;
 
     DesktopSession *m_session;
     std::unique_ptr<QBackingStore> m_store;
@@ -61,4 +70,7 @@ private:
     int m_wheelX = 0;
     int m_wheelY = 0;
     bool m_connected = false;
+    QTimer m_barHide;
+    bool m_bar = false;
+    bool m_barPressed = false;
 };
