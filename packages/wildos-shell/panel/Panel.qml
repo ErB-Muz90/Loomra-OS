@@ -291,14 +291,9 @@ Item {
         const layout = containment?.layoutManager?.layout;
         if (!usePills || !layout) {
             pillRects = [];
+            startCorner.start = null;
             return;
         }
-        if (docked) {
-            pillRects = [verticalPanel ? Qt.rect(pillLeft, 0, pillHeight, height) : Qt.rect(0, pillTop, width, pillHeight)];
-            return;
-        }
-        const runs = [];
-        let run = null;
         // Widgets are often still zero wide when first seen at login, so every
         // child is watched, not only the ones already laid out.
         for (const child of Array.from(layout.children)) {
@@ -311,6 +306,13 @@ Item {
                 child.visibleChanged.connect(pillTimer.restart);
             }
         }
+        updateStartCorner(layout);
+        if (docked) {
+            pillRects = [verticalPanel ? Qt.rect(pillLeft, 0, pillHeight, height) : Qt.rect(0, pillTop, width, pillHeight)];
+            return;
+        }
+        const runs = [];
+        let run = null;
         // Along the bar: x when it lies along the bottom or top, y upright.
         const v = verticalPanel;
         const children = Array.from(layout.children).filter(c => c.visible && (v ? c.height : c.width) > 0).sort((a, b) => v ? a.y - b.y : a.x - b.x);
@@ -341,6 +343,24 @@ Item {
             const right = Math.round(r.right + (last ? 8 : winmode ? 6 : 9));
             return v ? Qt.rect(pillLeft, left, pillHeight, right - left) : Qt.rect(left, pillTop, right - left, pillHeight);
         });
+    }
+
+    // Start leads the bar when nothing but spacers comes before it: aligned
+    // left, or at the top of a rail. Then the strip from the screen edge to
+    // the button is Start's too, as on Windows, so a flick into the corner
+    // opens it.
+    function updateStartCorner(layout): void {
+        const v = verticalPanel;
+        const children = Array.from(layout.children).filter(c => c.visible && c.applet && (v ? c.height : c.width) > 0
+            && c.applet.plasmoid?.pluginName !== "org.kde.plasma.panelspacer").sort((a, b) => v ? a.y - b.y : a.x - b.x);
+        const first = children.length > 0 ? children[0] : null;
+        if (!first || first.applet.plasmoid?.pluginName !== "org.wildos.start") {
+            startCorner.start = null;
+            return;
+        }
+        const p = first.mapToItem(root, 0, 0);
+        startCorner.reach = Math.max(0, Math.round(v ? p.y : p.x));
+        startCorner.start = first.applet;
     }
 
     Timer {
@@ -1085,6 +1105,41 @@ Item {
         acceptedButtons: Qt.RightButton
         onPressed: mouse => mouse.accepted = root.emptyAt(mouse.x, mouse.y)
         onClicked: mouse => root.openTaskbarMenu(mouse.x, mouse.y)
+    }
+
+    // Clicks between the screen edge and a leading Start go to Start: the
+    // left button opens or closes it, the right one gives its Win+X menu.
+    MouseArea {
+        id: startCorner
+        property Item start: null
+        property int reach: 0
+        readonly property Item button: start?.compactRepresentationItem ?? null
+        enabled: root.usePills && start !== null && reach > 0
+        visible: enabled
+        x: 0
+        y: 0
+        width: root.verticalPanel ? root.width : reach
+        height: root.verticalPanel ? reach : root.height
+        acceptedButtons: Qt.LeftButton | Qt.RightButton
+        Accessible.ignored: true
+
+        // As on the button itself: a click that closes Start takes its focus
+        // first, so the state at press time decides.
+        property bool wasExpanded: false
+        onPressed: mouse => {
+            if (mouse.button === Qt.LeftButton) {
+                wasExpanded = start.expanded;
+            }
+        }
+        onClicked: mouse => {
+            if (mouse.button === Qt.RightButton) {
+                if (button && typeof button.openShortcutMenu === "function") {
+                    button.openShortcutMenu(false);
+                }
+            } else {
+                start.expanded = !wasExpanded;
+            }
+        }
     }
 
     // Show desktop, as on Windows: the last 8 px of the bar (its bottom end
