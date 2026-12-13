@@ -40,8 +40,10 @@ PageScroll {
         { value: 8, text: qsTr("Portrait (flipped)") }
     ]
 
+    // 75% goes below what Windows offers, for people who want more on a
+    // 1080p screen than 100% fits.
     function scaleOptions(current, recommended) {
-        const list = [1, 1.25, 1.5, 1.75, 2, 2.25, 2.5, 2.75, 3];
+        const list = [0.75, 1, 1.25, 1.5, 1.75, 2, 2.25, 2.5, 2.75, 3];
         for (const extra of [recommended, current]) {
             if (!list.some(s => Math.abs(s - extra) < 0.001)) {
                 list.push(extra);
