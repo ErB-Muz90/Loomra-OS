@@ -29,6 +29,7 @@ import subprocess
 import sys
 import threading
 import time
+import traceback
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -44,6 +45,14 @@ DISK = os.path.join(config.STATE_DIR, "windows.qcow2")
 # Present while a setup is under way, for the unit that resumes it at boot.
 MARKER = os.path.join(config.STATE_DIR, "setting-up")
 TEMPLATES = os.path.join(config.DATA, "templates")
+# What setup did and why it stopped, in one file a person can attach to a
+# report (Report a problem adds it to a Windows mode report). The journal
+# has the same lines among everything else, and apt's own output, which
+# usually says why the parts Windows mode runs on didn't install, only
+# lives in /run until the PC restarts. Nothing secret is ever logged.
+LOG = os.path.join(config.STATE_DIR, "setup.log")
+LOG_LIMIT = 1000 ** 2
+_log_lock = threading.Lock()
 
 STAGES = ["media", "install", "activate", "tune", "office"]
 # How much of setup each stage is, for the one progress bar, and about how
@@ -58,6 +67,12 @@ INSTALL_LIMIT = 2 * 3600
 # disk still under it after BOOT_WAIT seconds means it never started.
 BOOT_WRITTEN = 200 * 1000 ** 2
 BOOT_WAIT = 300
+# A spinning hard disk shared with the desktop, at setup's small share of
+# it, can take longer than that just to load the installer.
+SLOW_BOOT_WAIT = 900
+# Reads from the installer disc past this mean "Press any key" was
+# caught and Windows Setup is loading: a missed key reads only a few MB.
+BOOT_READ = 100 * 1000 ** 2
 BOOT_TRIES = 3
 # How long setup.ps1 has inside Windows, from the start of the tune stage.
 TUNE_LIMIT = 2 * 3600
@@ -107,6 +122,26 @@ WORD = r"C:\Program Files\Microsoft Office\root\Office16\WINWORD.EXE"
 
 def log(*parts):
     print("setup:", *parts, flush=True)
+    log_file(" ".join(str(p) for p in parts))
+
+
+def log_file(text):
+    """Adds to setup.log, each line with the time; the old half is kept as
+    setup.log.1 once it passes LOG_LIMIT. Never fails setup."""
+    stamp = time.strftime("%Y-%m-%d %H:%M:%S")
+    lines = "".join(f"{stamp} {line}\n" for line in str(text).splitlines() or [""])
+    with _log_lock:
+        try:
+            if os.path.getsize(LOG) > LOG_LIMIT:
+                os.replace(LOG, LOG + ".1")
+        except OSError:
+            pass
+        try:
+            fd = os.open(LOG, os.O_WRONLY | os.O_APPEND | os.O_CREAT, 0o644)
+            with os.fdopen(fd, "a") as f:
+                f.write(lines)
+        except OSError:
+            pass
 
 
 def is_iso(path):
@@ -252,17 +287,70 @@ def latest_apt_progress(text):
     return None
 
 
+# How apt says why it stopped, sorted by what setup can do about it.
+APT_UNRESOLVABLE = ("unmet dependencies", "Unable to locate package", "has no installation candidate",
+                    "Unable to correct problems", "held broken packages", "is not installable")
+APT_FETCH = ("Failed to fetch", "Unable to fetch some archives", "Hash Sum mismatch", "Temporary failure resolving",
+             "Could not resolve", "Could not connect", "Connection failed", "Connection timed out",
+             "is not signed", "not valid yet", "is no longer valid", "Release file", "Some index files failed")
+
+
+def apt_reason(text):
+    """Why an apt-get run failed, from its output: ("unresolvable" | "fetch"
+    | "other", the line that says so, shortened). Unresolvable is a package
+    this PC's software sources can't provide, which no retry fixes."""
+    lines = [line.strip() for line in (text or "").splitlines() if line.strip()]
+
+    def first(pick):
+        return next((line for line in lines if pick(line)), "")
+
+    kind = "other"
+    if any(k in line for line in lines for k in APT_UNRESOLVABLE):
+        kind = "unresolvable"
+        # apt names the package that can't be had on its own line, as
+        # " libfreerdp-client3-3 : Depends: libsso-mib0 but it is not installable".
+        line = first(lambda line: " : Depends: " in line or " : PreDepends: " in line or " : Breaks: " in line
+                     or " : Conflicts: " in line) or first(lambda line: line.startswith("E:"))
+    elif any(k in line for line in lines for k in APT_FETCH):
+        kind = "fetch"
+        line = first(lambda line: line.startswith(("E:", "Err:", "W:")) and any(k in line for k in APT_FETCH))
+    else:
+        errors = [line for line in lines if line.startswith("E:")]
+        line = errors[-1] if errors else (lines[-1] if lines else "")
+    return kind, line[:300]
+
+
+def log_apt(what, p):
+    """A failed apt-get run into the journal (its last lines) and setup.log
+    (the rest of what it said, which is usually where the reason is)."""
+    out = ((p.stdout or "") + "\n" + (p.stderr or "")).strip()
+    print("setup:", f"{what} failed ({p.returncode}):", out[-500:], flush=True)
+    log_file(f"{what} failed ({p.returncode}):")
+    log_file("\n".join("    " + line for line in out.splitlines()[-80:]))
+
+
 class Problem(Exception):
     """A step failed in a way the person can act on. kind is what board 9.7
     shows: download, space, virtualisation or failed. retry is False when
     only the person can put it right (a licence that can't be read, their
     own file gone), so running the step again by itself would not help."""
 
-    def __init__(self, kind, text, retry=True):
+    def __init__(self, kind, text, retry=True, detail=""):
         super().__init__(text)
         self.kind = kind
         self.text = text
         self.retry = retry
+        # What went wrong in the words of the program that failed (apt's
+        # error line, say), shown small under the card's own words.
+        self.detail = detail
+
+
+def problem_record(p):
+    """A Problem as the state file and the setup window keep it."""
+    record = {"kind": p.kind, "text": p.text}
+    if p.detail:
+        record["detail"] = p.detail
+    return record
 
 
 class Redo(Exception):
@@ -948,7 +1036,8 @@ class Setup:
             return "That file isn't a Windows 11 ISO from Microsoft, so it wasn't used."
         os.replace(target + ".part", target)
         with open(os.path.join(CACHE, "windows-iso.json"), "w") as f:
-            json.dump({"url": "", "file": os.path.basename(path), "sha256": digest, "language": match, "fetched": 0}, f)
+            json.dump({"url": "", "file": os.path.basename(path), "sha256": digest, "language": match, "fetched": 0,
+                       "verified": file_stamp(target)}, f)
         self.resume()
         return ""
 
@@ -964,6 +1053,7 @@ class Setup:
         except OSError:
             inhibitor = None
         spare_capacity()
+        log(about_pc())
         try:
             self.work()
         finally:
@@ -1000,7 +1090,7 @@ class Setup:
                 self.fail_with(r)
                 return
             except Problem as p:
-                log("problem:", p.kind, p.text)
+                log("problem:", p.kind, p.text, f"({p.detail})" if p.detail else "")
                 if p.kind == "download":
                     if not online():
                         # Every step that downloads carries on from where it
@@ -1008,7 +1098,7 @@ class Setup:
                         # the same as resuming.
                         self.wait_online()
                         continue
-                    self.save(problem={"kind": "download", "text": p.text}, paused=True)
+                    self.save(problem=problem_record(p), paused=True)
                     return
                 if p.kind == "space":
                     # Board 9.7: free some space and carry on; nothing failed.
@@ -1020,6 +1110,7 @@ class Setup:
                 return
             except Exception as e:  # noqa: BLE001 (any failure is shown, never swallowed)
                 log("failed:", repr(e))
+                log_file(traceback.format_exc())
                 if self.recover(self.rec.get("stage") or "media", e):
                     continue
                 self.fail_with(e)
@@ -1045,7 +1136,7 @@ class Setup:
         stage = self.rec.get("stage") or "media"
         self.set_stage(stage, "failed")
         if isinstance(e, Problem):
-            self.save(problem={"kind": e.kind, "text": e.text}, failed=e.text, notice=None)
+            self.save(problem=problem_record(e), failed=e.text, notice=None)
             return
         text = "Windows mode couldn't finish setting up. Try again, and if it happens twice, restart the PC first."
         # The unexpected error itself goes on the card too, small, so a
@@ -1143,8 +1234,8 @@ class Setup:
         folders, the person's own Windows 11 file, or the key they typed."""
         domain = self.cfg["domain"]
         if stage == "media":
-            # Partial downloads go. A finished Windows download is checked
-            # against Microsoft's signature again rather than fetched again,
+            # Partial downloads go. A finished Windows download is kept: one
+            # changed since it passed Microsoft's signature is checked again,
             # and deleted if it fails that.
             for name in ("windows.iso.part", "virtio-win.iso.part"):
                 _remove(os.path.join(CACHE, name))
@@ -1270,6 +1361,51 @@ class Setup:
         subprocess.run(["systemctl", "stop", APT_REFRESH_UNIT], capture_output=True)
         while subprocess.run(["systemctl", "is-active", "--quiet", APT_UNIT]).returncode == 0:
             self.wait(5)
+        refreshed = self.refresh_lists(apt, env)
+        self.check()
+        install = apt + ["install", "-y", "-qq", "--no-install-recommends", "wildos-winmode-runtime"]
+        p = self.apt(install, env, 3600, progress=True)
+        if p.returncode != 0 and dpkg_interrupted(p):
+            # An install cut off part way, by anything: finishing it is what
+            # apt itself asks for, and nothing installs until it's done.
+            log("dpkg was interrupted; finishing what it was doing")
+            self.apt(["dpkg", "--configure", "-a", "--force-confold"], env, 1800)
+            p = self.apt(install, env, 3600, progress=True)
+        if p.returncode != 0 and not apt_locked(p) and apt_reason(p.stdout)[0] == "fetch":
+            # A part the package lists named has since been replaced on the
+            # server (lists older than an update there), or one server
+            # hiccuped. Fresh lists and one more go usually get past both.
+            log_apt("apt-get install", p)
+            log("a download failed; refreshing the package lists and trying once more")
+            refreshed = self.refresh_lists(apt, env)
+            self.check()
+            p = self.apt(install, env, 3600, progress=True)
+        if p.returncode != 0:
+            log_apt("apt-get install", p)
+            if apt_locked(p):
+                raise Problem("download", "Wild OS is installing updates. Try again when they've finished.")
+            if dpkg_interrupted(p):
+                raise Problem("failed", "An earlier software install on this PC was left half done, and Windows mode "
+                                        "couldn't finish it. Send it with Report a problem so we can put it right.",
+                              retry=False)
+            kind, line = apt_reason(p.stdout)
+            if kind == "unresolvable" and refreshed is None:
+                # The package lists are fresh, so this PC's software sources
+                # really can't provide a part: no retry or wait changes that.
+                raise Problem("failed", "Some of the parts Windows mode runs on can't be installed on this PC. "
+                                        "Send it with Report a problem so we can put it right.",
+                              retry=False, detail=line)
+            if kind == "unresolvable":
+                # Possibly only because the lists are old: Try again
+                # refreshes them, and both reasons go on the card.
+                line = f"{line} ({refreshed})"[:300]
+            raise Problem("download", "Windows mode couldn't download the parts it runs on.", detail=line)
+        self.svc.runtime_installed()
+
+    def refresh_lists(self, apt, env):
+        """apt-get update, waiting its turn behind Settings' own checks.
+        Returns None when the lists are fresh, or apt's line saying why
+        they aren't (setup carries on with the lists there are)."""
         # The lock timeout covers installing, not refreshing the package
         # lists: while Settings checks for updates the refresh fails at once,
         # and installing from a fresh install's old lists asks for versions
@@ -1282,27 +1418,10 @@ class Setup:
             if p.returncode == 0 or not apt_locked(p) or time.monotonic() > deadline:
                 break
             self.wait(10)
-        if p.returncode != 0:
-            log("apt-get update:", (p.stderr or p.stdout).strip()[-500:])
-        self.check()
-        install = apt + ["install", "-y", "-qq", "--no-install-recommends", "wildos-winmode-runtime"]
-        p = self.apt(install, env, 3600, progress=True)
-        if p.returncode != 0 and dpkg_interrupted(p):
-            # An install cut off part way, by anything: finishing it is what
-            # apt itself asks for, and nothing installs until it's done.
-            log("dpkg was interrupted; finishing what it was doing")
-            self.apt(["dpkg", "--configure", "-a", "--force-confold"], env, 1800)
-            p = self.apt(install, env, 3600, progress=True)
-        if p.returncode != 0:
-            log("apt-get:", (p.stderr or p.stdout).strip()[-500:])
-            if apt_locked(p):
-                raise Problem("download", "Wild OS is installing updates. Try again when they've finished.")
-            if dpkg_interrupted(p):
-                raise Problem("failed", "An earlier software install on this PC was left half done, and Windows mode "
-                                        "couldn't finish it. Send it with Report a problem so we can put it right.",
-                              retry=False)
-            raise Problem("download", "Windows mode couldn't download the parts it runs on.")
-        self.svc.runtime_installed()
+        if p.returncode == 0:
+            return None
+        log_apt("apt-get update", p)
+        return apt_reason(p.stdout)[1] or "apt-get update failed"
 
     def apt(self, args, env, timeout, refresh=False, progress=False):
         """apt-get or dpkg through apt_command, with its output read back
@@ -1460,9 +1579,19 @@ class Setup:
                             json.dump(meta, f)
                         continue
                     raise Problem("download", f"The download stopped. ({e.code})") from e
-            self.set_stage("media", "active", 89, "Checking it against Microsoft's signature")
-            digest = _sha256(iso, self.check)
-            if digest == (meta or {}).get("sha256"):
+            expected = (meta or {}).get("sha256")
+            if expected and meta.get("verified") == file_stamp(iso):
+                # Checked already and not changed since: going back a step
+                # after the install failed hashed all 6 GB again, minutes on
+                # a hard disk with nothing moving on screen.
+                log("Windows 11 was checked against Microsoft's signature already")
+                self.mark("windows-iso")
+                return
+            digest = self.check_signature(iso)
+            if digest == expected:
+                meta["verified"] = file_stamp(iso)
+                with open(meta_path, "w") as f:
+                    json.dump(meta, f)
                 self.mark("windows-iso")
                 return
             log("SHA-256 doesn't match Microsoft's; deleting it")
@@ -1472,6 +1601,21 @@ class Setup:
                 with open(meta_path, "w") as f:
                     json.dump(meta, f)
         raise Problem("download", "The Windows download didn't match Microsoft's signature twice, so it was deleted.")
+
+    def check_signature(self, iso):
+        """The download's SHA-256, with how far through it is on screen:
+        reading 6 GB takes a few minutes on a hard disk."""
+        label = "Checking it against Microsoft's signature"
+        self.set_stage("media", "active", 89, label)
+        log("checking Windows 11 against Microsoft's signature")
+        started = time.monotonic()
+
+        def progress(done, total):
+            pct = int(100 * done / total) if total else 0
+            self.set_stage("media", "active", 89 + 3 * done // max(1, total), f"{label}, {pct}%")
+        digest = _sha256(iso, self.check, progress)
+        log(f"checked in {int(time.monotonic() - started)} s")
+        return digest
 
     def copy_own_iso(self, iso, meta_path):
         """Copies the person's own Windows 11 file into the cache, where the
@@ -1647,6 +1791,11 @@ class Setup:
         if not started:
             started = int(time.time())
             self.save(install_started=started, boot_tries=1, booted_at=started)
+        slow = slow_disk(DISK)
+        boot_wait = SLOW_BOOT_WAIT if slow else BOOT_WAIT
+        log(f"installing Windows; {'hard disk' if slow else 'solid state disk'}, "
+            f"waiting up to {boot_wait} s for Windows Setup to start")
+        loading_logged = False
         while True:
             self.check()
             if time.time() - started > INSTALL_LIMIT:
@@ -1666,12 +1815,26 @@ class Setup:
             # starting. A disk still empty after five means the virtual PC
             # never started it: the key for "Press any key to boot from CD
             # or DVD" was missed (the PC slept or was slow to get there).
-            # Start the virtual PC again and press it again.
+            # Start the virtual PC again and press it again. On a hard disk,
+            # or while the installer is still loading from its disc, that
+            # first minute or two can be ten or more, so it gets longer.
             tries = self.rec.get("boot_tries", 1)
-            if used < BOOT_WRITTEN and time.time() - self.rec.get("booted_at", started) > BOOT_WAIT:
+            waited = time.time() - self.rec.get("booted_at", started)
+            if used < BOOT_WRITTEN and waited > boot_wait:
+                read = virsh.read_bytes(domain, "sda") or 0
+                if read >= BOOT_READ and waited <= 3 * boot_wait:
+                    if not loading_logged:
+                        loading_logged = True
+                        log(f"Windows Setup is loading ({size_text(read)} read from the installer, "
+                            f"{size_text(used)} written); giving it longer")
+                    time.sleep(15)
+                    continue
+                log(f"after {int(waited)} s Windows Setup had written {size_text(used)} and read "
+                    f"{size_text(read)} from the installer")
                 if tries >= BOOT_TRIES:
                     raise Problem("failed", "Windows Setup didn't start. Try again, and if it happens twice, restart the PC first.")
                 log("Windows Setup hasn't started; starting the virtual PC again")
+                loading_logged = False
                 virsh.run("reset", domain)
                 self.press_to_boot(domain)
                 self.save(boot_tries=tries + 1, booted_at=int(time.time()))
@@ -2396,6 +2559,68 @@ $p = Start-Process "$d\setup.exe" -ArgumentList '/configure', "$d\office.xml" -W
 """
 
 
+def about_pc():
+    """One line for the top of each run in setup.log: what a report about a
+    failed setup is first asked for."""
+    try:
+        version = subprocess.run(["dpkg-query", "-W", "-f=${Version}", "wildos-winmode"],
+                                 capture_output=True, text=True).stdout.strip()
+    except OSError:
+        version = ""
+    channel = re.search(r"^Suites:\s*(\S+)", _read("/etc/apt/sources.list.d/wildos.sources"), re.M)
+    try:
+        with open("/proc/meminfo") as f:
+            memory = int(f.readline().split()[1]) * 1024
+    except (OSError, ValueError, IndexError):
+        memory = 0
+    disk = "hard disk" if slow_disk(config.STATE_DIR) else "solid state disk"
+    try:
+        free = size_text(shutil.disk_usage(config.STATE_DIR).free)
+    except OSError:
+        free = "unknown"
+    return (f"setup running: wildos-winmode {version or 'unknown'}, "
+            f"{channel.group(1) if channel else 'unknown'} channel, {size_text(memory)} memory, {disk}, {free} free")
+
+
+def slow_disk(path):
+    """True when path is on a spinning hard disk, through any partition,
+    encryption or LVM in between (they report what is underneath)."""
+    dev = _block_device(path if os.path.exists(path) else os.path.dirname(path))
+    if not dev:
+        return False
+    where = os.path.realpath(f"/sys/dev/block/{os.major(dev)}:{os.minor(dev)}")
+    # A partition has no queue of its own; its disk, one folder up, has.
+    for folder in (where, os.path.dirname(where)):
+        flag = _read(os.path.join(folder, "queue", "rotational"))
+        if flag:
+            return flag == "1"
+    return False
+
+
+def _block_device(path, mountinfo="/proc/self/mountinfo"):
+    """The device number of the block device path's filesystem is on. From
+    the mount table, as btrfs gives its files a device number of its own
+    that no block device has."""
+    try:
+        path = os.path.realpath(path)
+        best, source = "", ""
+        with open(mountinfo) as f:
+            for line in f:
+                fields = line.split()
+                if "-" not in fields:
+                    continue
+                point = fields[4].replace("\\040", " ")
+                src = fields[fields.index("-") + 2]
+                inside = path == point or path.startswith(point.rstrip("/") + "/")
+                if inside and len(point) >= len(best):
+                    best, source = point, src
+        if source.startswith("/dev/"):
+            return os.stat(source).st_rdev
+        return os.stat(path).st_dev
+    except (OSError, ValueError):
+        return None
+
+
 def boot_id():
     return _read("/proc/sys/kernel/random/boot_id")
 
@@ -2488,14 +2713,31 @@ def _redirect(url):
     return None
 
 
-def _sha256(path, check=None):
+def _sha256(path, check=None, progress=None):
+    """progress(bytes read, size) is called every two seconds or so."""
     h = hashlib.sha256()
+    total = os.path.getsize(path)
+    done, shown = 0, time.monotonic()
     with open(path, "rb") as f:
         for i, block in enumerate(iter(lambda: f.read(8 * 1024 * 1024), b"")):
             h.update(block)
+            done += len(block)
             if check and i % 32 == 0:
                 check()
+            if progress and time.monotonic() - shown >= 2:
+                shown = time.monotonic()
+                progress(done, total)
     return h.hexdigest()
+
+
+def file_stamp(path):
+    """Size, modification time and inode: a file whose stamp is unchanged
+    since it was hashed hasn't been written to since."""
+    try:
+        st = os.stat(path)
+    except OSError:
+        return None
+    return [st.st_size, st.st_mtime_ns, st.st_ino]
 
 
 def _read(path):

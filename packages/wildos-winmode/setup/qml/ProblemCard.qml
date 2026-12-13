@@ -129,7 +129,9 @@ Item {
 
             UI.Label {
                 Layout.fillWidth: true
-                visible: card.kind === "failed" && card.detail.length > 0
+                // apt's or the failing program's own words: what someone
+                // helping needs, without asking for the log first.
+                visible: (card.kind === "failed" || (card.kind === "download" && !card.offline)) && card.detail.length > 0
                 text: qsTr("Details: %1").arg(card.detail)
                 size: 12
                 color: UI.Style.inkAlpha(0.66, 0.6)

@@ -145,3 +145,17 @@ def set_memory(domain, kib):
     """Inflates or deflates the balloon, live: memory Windows gives up goes
     back to Wild OS."""
     run("setmem", domain, str(int(kib)), "--live", timeout=30)
+
+
+def read_bytes(domain, dev):
+    """Bytes the running virtual PC has read from one of its drives (its
+    target name, sda say) since QEMU started, or None when it can't say."""
+    try:
+        out = run("domblkstat", domain, dev, timeout=10)
+    except VirshError:
+        return None
+    for line in out.splitlines():
+        parts = line.split()
+        if len(parts) == 3 and parts[1] == "rd_bytes" and parts[2].isdigit():
+            return int(parts[2])
+    return None

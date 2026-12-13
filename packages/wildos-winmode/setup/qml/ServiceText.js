@@ -46,6 +46,7 @@ const known = [
     QT_TRANSLATE_NOOP("WinmodeService", "Your Windows 11 file couldn't be read. Check the drive it's on is connected, then try again."),
     QT_TRANSLATE_NOOP("WinmodeService", "The Windows download didn't match Microsoft's signature twice, so it was deleted."),
     QT_TRANSLATE_NOOP("WinmodeService", "Windows mode couldn't download the parts it runs on."),
+    QT_TRANSLATE_NOOP("WinmodeService", "Some of the parts Windows mode runs on can't be installed on this PC. Send it with Report a problem so we can put it right."),
     QT_TRANSLATE_NOOP("WinmodeService", "The driver download moved somewhere unexpected."),
     QT_TRANSLATE_NOOP("WinmodeService", "The drivers download came back as something other than the drivers. Try again in a while."),
     QT_TRANSLATE_NOOP("WinmodeService", "Wild OS is installing updates. Try again when they've finished."),
@@ -131,6 +132,10 @@ function tr(text) {
     if (m) {
         return (m[1] === "Downloading" ? qsTranslate("WinmodeService", "Downloading the parts Windows mode runs on, %1%")
                                        : qsTranslate("WinmodeService", "Installing the parts Windows mode runs on, %1%")).arg(m[2]);
+    }
+    m = /^Checking it against Microsoft's signature, (\d+)%$/.exec(text);
+    if (m) {
+        return qsTranslate("WinmodeService", "Checking it against Microsoft's signature, %1%").arg(m[1]);
     }
     // A download under way: "Windows 11: 2.4 GB of 6.1 GB".
     m = /^(.+): (\d+(?:\.\d+)? [GM]B) of (\d+(?:\.\d+)? [GM]B)$/.exec(text);

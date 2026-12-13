@@ -1,3 +1,19 @@
+wildos-winmode (0.3.44) trixie; urgency=medium
+
+  * When the parts Windows mode runs on don't install, the card says why in
+    apt's own words, and a part this PC's software sources can't provide
+    stops with Report a problem instead of a Try again that can't help. A
+    failed download refreshes the package lists and tries once more.
+  * Checking the Windows download against Microsoft's signature shows how
+    far it has got, and a download that passed is not checked again when
+    setup goes back a step after the install failed.
+  * Windows Setup gets longer to start on a hard disk, and isn't restarted
+    while it is still loading from its disc.
+  * Setup keeps a log in /var/lib/wildos/winmode/setup.log, with apt's
+    output when an install fails, for Report a problem to include.
+
+ -- Wild OS Developers <dev@wildos.io>  Sun, 13 Dec 2026 16:47:43 +0000
+
 wildos-winmode (0.3.43) trixie; urgency=medium
 
   * Windows mode's problem cards draw their shadow directly instead of
