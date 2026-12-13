@@ -73,6 +73,15 @@ if [ "$1" = "configure" ]; then
         --divert /usr/lib/os-release.debian /usr/lib/os-release
     ln -sfn wildos/os-release /usr/lib/os-release
 
+    # Wild OS's update-grub runs one at a time and never leaves grub.cfg
+    # half written (see /usr/libexec/wildos/update-grub). grub2-common's
+    # copy is kept under another name, as os-release's is above, and GRUB
+    # updates write theirs there. It goes in before the menu is written
+    # below, so this update already uses it.
+    dpkg-divert --package wildos-base --add --rename \
+        --divert /usr/sbin/update-grub.debian /usr/sbin/update-grub
+    ln -sfn ../libexec/wildos/update-grub /usr/sbin/update-grub
+
     hand_over_unconfigured_scripts
     disarm_hidden_scripts
 

@@ -1,0 +1,87 @@
+#!/bin/sh
+# update-grub for Wild OS, in place of Debian's, which wildos-base diverts to
+# /usr/sbin/update-grub.debian.
+#
+# Debian's grub-mkconfig writes grub.cfg.new and then copies it over
+# grub.cfg in place. Wild OS runs it from many places: each Wild OS package
+# during an update, the restore point tidy after it, the driver check, the
+# reset copy, Settings. Two runs at once share grub.cfg.new, and the first
+# to finish copies the other's half-written file over grub.cfg: a menu with
+# nothing in it, so the PC stops at a bare grub> prompt (GitHub #180). Here:
+#
+# - only one run at a time;
+# - the menu is written beside grub.cfg and renamed over it only once it is
+#   complete, on the disk, and starts Linux;
+# - the menu it replaces stays as grub.cfg.wildos-prev, which the GRUB on
+#   the EFI partition opens when grub.cfg is missing or starts nothing.
+set -e
+
+cfg=/boot/grub/grub.cfg
+dir=${cfg%/*}
+new=$cfg.wildos-new
+prev=$cfg.wildos-prev
+
+starts_linux() {
+    grep -q '^[[:space:]]*linux[[:space:]]' "$1" 2>/dev/null
+}
+
+# grub-install writes a three-line grub.cfg to the EFI partition that finds
+# /boot by its ID and opens the menu there. GRUB comes back from configfile
+# when a menu is missing or has no entries, so a line after it opens the
+# previous menu instead of leaving a grub> prompt. Each GRUB update writes
+# the file afresh and runs update-grub after, which adds the line again.
+# Only files pointing at this /boot are touched: another Linux on the same
+# disk keeps its own.
+esp_fallback() {
+    uuid=$(grub-probe --target=fs_uuid "$dir" 2>/dev/null) || return 0
+    [ -n "$uuid" ] || return 0
+    for stub in /boot/efi/[Ee][Ff][Ii]/*/grub.cfg; do
+        [ -f "$stub" ] || continue
+        grep -q "^search\.fs_uuid $uuid root" "$stub" || continue
+        # shellcheck disable=SC2016 # $prefix is GRUB's, not the shell's
+        grep -qx 'configfile $prefix/grub.cfg' "$stub" || continue
+        ! grep -q 'grub\.cfg\.wildos-prev' "$stub" || continue
+        # shellcheck disable=SC2016
+        if { cat "$stub" && echo 'configfile $prefix/grub.cfg.wildos-prev'; } > "$stub.wildos-new" &&
+            sync "$stub.wildos-new" && mv -f "$stub.wildos-new" "$stub"; then
+            sync "${stub%/*}" || true
+        else
+            rm -f "$stub.wildos-new"
+        fi
+    done
+}
+
+lock=/run/lock/wildos-update-grub.lock
+[ -d /run/lock ] || lock=$dir/.wildos-update-grub.lock
+exec 9>"$lock"
+flock 9
+# The restore point tidy runs at idle disk priority. Holding the lock there
+# could keep an update waiting behind it for minutes on a busy disk.
+ionice -c 2 -n 7 -p $$ >/dev/null 2>&1 || true
+
+rm -f "$new" "$new.new"
+if ! grub-mkconfig -o "$new" "$@"; then
+    rm -f "$new" "$new.new"
+    exit 1
+fi
+# A menu that starts no Linux comes from a run that went wrong, such as one
+# made while /boot had no kernel. The menu in place is better than that.
+if ! starts_linux "$new"; then
+    echo "update-grub: the new start-up menu has nothing to start; keeping the current one" >&2
+    rm -f "$new"
+    exit 1
+fi
+if [ -e "$cfg" ]; then
+    chmod --reference="$cfg" "$new" || true
+fi
+sync "$new"
+if starts_linux "$cfg"; then
+    # A hard link costs nothing and keeps the old menu's blocks in use, so
+    # they can't be handed to another file. A /boot that can't link gets a
+    # copy.
+    ln -f "$cfg" "$prev" 2>/dev/null || cp -p "$cfg" "$prev" 2>/dev/null || true
+fi
+mv -f "$new" "$cfg"
+sync "$dir" || true
+
+esp_fallback || true

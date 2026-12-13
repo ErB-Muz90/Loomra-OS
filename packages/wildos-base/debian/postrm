@@ -28,6 +28,12 @@ if [ "$1" = "remove" ] || [ "$1" = "purge" ]; then
     dpkg-divert --package wildos-base --remove --rename \
         --divert /usr/lib/os-release.debian /usr/lib/os-release
 
+    if [ "$(readlink /usr/sbin/update-grub 2>/dev/null)" = ../libexec/wildos/update-grub ]; then
+        rm -f /usr/sbin/update-grub
+    fi
+    dpkg-divert --package wildos-base --remove --rename \
+        --divert /usr/sbin/update-grub.debian /usr/sbin/update-grub
+
     if [ -e /boot/grub/grub.cfg ] && command -v update-grub >/dev/null; then
         update-grub || echo "wildos-base: update-grub failed; run it again to restore the start-up menu" >&2
     fi

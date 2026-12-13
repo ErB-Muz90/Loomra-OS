@@ -1,3 +1,11 @@
+wildos-recovery (0.1.19) trixie; urgency=medium
+
+  * If the start-up menu is ever found missing or empty, Wild OS writes it
+    again at the next start, so the PC doesn't depend on the backup copy
+    GRUB fell back to.
+
+ -- Wild OS Developers <dev@wildos.io>  Sun, 13 Dec 2026 12:00:00 +0000
+
 wildos-recovery (0.1.18) trixie; urgency=medium
 
   * Rewind: Wild OS keeps earlier versions of your files on this PC,

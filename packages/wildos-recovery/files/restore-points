@@ -1114,16 +1114,25 @@ def drop_extra_swap(store):
 def refresh_menu():
     """Going back puts back the restore point's own start-up menu, which
     may predate start-up recovery or list other restore points. The first
-    start afterwards writes it afresh."""
+    start afterwards writes it afresh.
+
+    A menu that is missing or starts nothing means this start came through
+    the previous menu GRUB keeps beside it (GitHub #180), so that is
+    written afresh too, before the next start needs it."""
     cfg = "/boot/grub/grub.cfg"
     try:
         with open(cfg) as f:
             text = f.read()
+    except FileNotFoundError:
+        if not os.path.exists("/boot/grub/grubenv"):
+            return
+        text = ""
     except OSError:
         return
     stale = os.path.exists("/boot/wildos-recovery/vmlinuz") and "wildos-recovery" not in text
+    empty = not re.search(r"^\s*linux\s", text, re.M)
     flag = os.path.join(Store().dir, "refresh-menu")
-    if stale or os.path.exists(flag):
+    if stale or empty or os.path.exists(flag):
         run(["update-grub"], check=False, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         if os.path.exists(flag):
             os.unlink(flag)

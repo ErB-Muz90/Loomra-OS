@@ -11,5 +11,6 @@ execute_after_dh_fixperms:
 	chmod 0755 debian/wildos-base/usr/libexec/wildos/windows-clock
 	chmod 0755 debian/wildos-base/usr/libexec/wildos/memory-mode
 	chmod 0755 debian/wildos-base/usr/libexec/wildos/live-mode-apparmor-needed
+	chmod 0755 debian/wildos-base/usr/libexec/wildos/update-grub
 	chmod 0755 debian/wildos-base/usr/libexec/wildos/guest-account
 	chmod 0755 debian/wildos-base/usr/lib/wildos/advanced-protection.d/guest

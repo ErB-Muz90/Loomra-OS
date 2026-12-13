@@ -1,3 +1,13 @@
+wildos-base (0.1.33) trixie; urgency=medium
+
+  * The PC no longer stops at a bare grub> prompt after an update. Two
+    writes of the start-up menu at the same moment could leave it empty;
+    the menu is now written one at a time, and only replaces the old one
+    once it is complete. The menu before it is kept, and GRUB opens that
+    one if the current menu is ever missing or empty.
+
+ -- Wild OS Developers <dev@wildos.io>  Sun, 13 Dec 2026 12:00:00 +0000
+
 wildos-base (0.1.32) trixie; urgency=medium
 
   * Intel graphics skip IOMMU translation only on Intel processors, and not
