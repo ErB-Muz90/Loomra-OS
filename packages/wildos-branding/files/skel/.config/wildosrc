@@ -8,3 +8,10 @@ TopLeft=none
 TopRight=none
 BottomLeft=none
 BottomRight=none
+
+# A fresh install: once updates are found after the first sign-in and the
+# welcome has closed, the taskbar's updates flyout opens by itself, once, to
+# say updates came out after this copy of Wild OS was made. Nothing installs
+# until it is asked to. Accounts made before this never see it.
+[Updates]
+OfferAfterInstall=true

@@ -72,6 +72,15 @@ FocusScope {
             width: parent.width
             spacing: Metrics.sectionGap
 
+            // Opened by itself after a fresh install (main.qml, offered).
+            UI.Label {
+                visible: flyout.updates.offered
+                Layout.fillWidth: true
+                wrapMode: Text.WordWrap
+                text: qsTr("Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.")
+                size: 13
+            }
+
             // The status banner: the icon in a filled circle, the answer in
             // the design's 18 px title and one line of why underneath.
             Rectangle {

@@ -203,6 +203,48 @@ PlasmoidItem {
         onNewData: (source, data) => updates.receiveStatus(data.stdout)
     }
 
+    // After a fresh install (wildosrc [Updates] OfferAfterInstall, which new
+    // accounts get): the first time updates are ready, with the welcome
+    // closed, the flyout opens by itself to say so, once. offered marks that
+    // opening, for the flyout's note.
+    property bool offered: false
+    property bool offerChecked: false
+
+    P5Support.DataSource {
+        id: offer
+        engine: "executable"
+        onNewData: (source, data) => {
+            disconnectSource(source);
+            const out = String(data.stdout);
+            if (out.indexOf("welcome") >= 0) {
+                // The welcome is still open; ask again on a later check.
+                updates.offerChecked = false;
+                return;
+            }
+            if (out.indexOf("true") >= 0) {
+                updates.offered = true;
+                updates.expanded = true;
+                offer.connectSource("kwriteconfig6 --file wildosrc --group Updates --key OfferAfterInstall --delete #" + Date.now());
+            }
+        }
+    }
+
+    function considerOffer(): void {
+        if (offerChecked || !ready || count < 1) {
+            return;
+        }
+        offerChecked = true;
+        offer.connectSource("sh -c 'pgrep -x wildos-welcome >/dev/null && echo welcome; kreadconfig6 --file wildosrc --group Updates --key OfferAfterInstall' #" + Date.now());
+    }
+
+    onReadyChanged: considerOffer()
+    onCountChanged: considerOffer()
+    onExpandedChanged: {
+        if (!expanded) {
+            offered = false;
+        }
+    }
+
     function receiveStatus(stdout: string): void {
         const next = {};
         for (const line of String(stdout).trim().split("\n")) {
@@ -216,6 +258,7 @@ PlasmoidItem {
         }
         status = next;
         now = Date.now();
+        considerOffer();
     }
 
     property int readCount: 0

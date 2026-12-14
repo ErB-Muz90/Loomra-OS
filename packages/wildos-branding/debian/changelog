@@ -1,3 +1,11 @@
+wildos-branding (0.1.197) trixie; urgency=medium
+
+  * After a fresh install, once updates are ready and the welcome has
+    closed, the taskbar's updates flyout opens by itself, once, to say
+    updates came out after this copy of Wild OS was made.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 17:30:00 +0000
+
 wildos-branding (0.1.196) trixie; urgency=medium
 
   * The taskbar's arrange button sits the same distance from Wi-Fi as the
