@@ -454,7 +454,7 @@
         </message>
         <message>
             <source>People</source>
-            <translation>Contactpersonen</translation>
+            <translation>Contacten</translation>
         </message>
         <message>
             <source>Tasks</source>

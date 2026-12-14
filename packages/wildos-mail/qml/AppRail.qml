@@ -93,8 +93,14 @@ Rectangle {
                         size: 19
                         color: item.active ? UI.Style.iconInk : UI.Style.iconMuted
                     }
+                    // Longer names (Greek, Finnish, Dutch) are drawn smaller
+                    // to stay inside the button, and only cut short past that.
                     UI.Label {
                         anchors.horizontalCenter: parent.horizontalCenter
+                        width: item.width - 4
+                        horizontalAlignment: Text.AlignHCenter
+                        fontSizeMode: Text.HorizontalFit
+                        minimumPixelSize: UI.Style.px(8)
                         text: item.modelData.name
                         size: 10
                         font.weight: item.active ? UI.Style.weightSemiBold : UI.Style.weightRegular
