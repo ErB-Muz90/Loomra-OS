@@ -416,6 +416,26 @@ bool Rail::update(quint32 token, const QString &stage, const QString &reason, in
         w->setLoadingStage(LoadingView::Stage::AlmostReady);
     } else if (stage == QLatin1String("ended")) {
         qInfo("wildos-rdp: loading window %u: the app ended before it opened", token);
+        // A single-instance app (Signal, Teams) hands a second start to
+        // the copy already running and ends: that copy's window is the
+        // answer, so the loading window goes instead of staying beside it.
+        if (it != m_placeholders.cend()) {
+            const Placeholder p = *it;
+            for (RailWindow *o : std::as_const(m_windows)) {
+                if (o == w || o->loading() || o->isPopup() || !o->isVisible()) {
+                    continue;
+                }
+                const bool same = (!p.program.isEmpty() && m_processes.value(o->remoteId()) == p.program)
+                    || (p.appId != genericAppId && o->appId() == p.appId)
+                    || (!p.title.isEmpty() && o->title() == p.title);
+                if (same) {
+                    log(o->remoteId(), QStringLiteral("already open; loading window %1 closes").arg(token));
+                    cancel(token, QStringLiteral("window"));
+                    o->requestActivate();
+                    return true;
+                }
+            }
+        }
         w->setLoadingEnded();
         return true;
     }

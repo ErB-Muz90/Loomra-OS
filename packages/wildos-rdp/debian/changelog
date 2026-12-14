@@ -1,3 +1,17 @@
+wildos-rdp (0.1.30) trixie; urgency=medium
+
+  * Resizing or moving a Windows app on Wild OS now gives it the size and
+    place you chose. The invisible borders Windows keeps round each window
+    were left out of what was sent, so apps came back smaller by them,
+    landed a few pixels off, and apps that draw their own title bar (Signal,
+    Calculator and other Store and Electron apps) drew their content shifted
+    inside the window.
+  * Starting an app that is already open, such as Signal, no longer leaves
+    an empty loading window beside it. The loading window closes and the
+    open window comes forward.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 14:40:00 +0000
+
 wildos-rdp (0.1.29) trixie; urgency=medium
 
   * A Windows app window no longer stays at the wrong size when the app

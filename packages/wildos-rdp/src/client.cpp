@@ -491,6 +491,19 @@ struct ClientCallbacks {
         o.visibleOffset = QPoint(state->visibleOffsetX, state->visibleOffsetY);
         o.resizeMargins = QMargins(int(state->resizeMarginLeft), int(state->resizeMarginTop), int(state->resizeMarginRight),
                                    int(state->resizeMarginBottom));
+        if (info->fieldFlags & (WINDOW_ORDER_FIELD_RESIZE_MARGIN_X | WINDOW_ORDER_FIELD_RESIZE_MARGIN_Y)) {
+            Client *self = clientOf(context);
+            std::lock_guard lock(self->m_marginLock);
+            QMargins &m = self->m_margins[o.id];
+            if (info->fieldFlags & WINDOW_ORDER_FIELD_RESIZE_MARGIN_X) {
+                m.setLeft(int(state->resizeMarginLeft));
+                m.setRight(int(state->resizeMarginRight));
+            }
+            if (info->fieldFlags & WINDOW_ORDER_FIELD_RESIZE_MARGIN_Y) {
+                m.setTop(int(state->resizeMarginTop));
+                m.setBottom(int(state->resizeMarginBottom));
+            }
+        }
         if (info->fieldFlags & WINDOW_ORDER_FIELD_VISIBILITY) {
             for (UINT32 i = 0; i < state->numVisibilityRects; ++i) {
                 const RECTANGLE_16 &r = state->visibilityRects[i];
@@ -527,6 +540,11 @@ struct ClientCallbacks {
 
     static BOOL windowDelete(rdpContext *context, const WINDOW_ORDER_INFO *info)
     {
+        {
+            Client *self = clientOf(context);
+            std::lock_guard lock(self->m_marginLock);
+            self->m_margins.remove(info->windowId);
+        }
         Q_EMIT clientOf(context)->windowDeleted(info->windowId);
         return TRUE;
     }
@@ -1067,14 +1085,19 @@ void Client::sysCommand(quint32 id, quint16 command)
 
 void Client::moveWindow(quint32 id, const QRect &frame)
 {
+    QMargins margins;
+    {
+        std::lock_guard lock(m_marginLock);
+        margins = m_margins.value(id);
+    }
     std::lock_guard lock(m_channels);
     if (m_rail) {
         RAIL_WINDOW_MOVE_ORDER order = {};
         order.windowId = id;
-        order.left = INT16(frame.left());
-        order.top = INT16(frame.top());
-        order.right = INT16(frame.left() + frame.width());
-        order.bottom = INT16(frame.top() + frame.height());
+        order.left = INT16(frame.left() - margins.left());
+        order.top = INT16(frame.top() - margins.top());
+        order.right = INT16(frame.left() + frame.width() + margins.right());
+        order.bottom = INT16(frame.top() + frame.height() + margins.bottom());
         (void)m_rail->ClientWindowMove(m_rail, &order);
     }
 }

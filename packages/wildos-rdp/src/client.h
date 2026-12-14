@@ -195,6 +195,13 @@ private:
     };
     std::mutex m_damageLock;
     QHash<quint64, Damage> m_damage;
+    // Each window's invisible resize borders, as Windows last sent them. A
+    // window's offset and size in Windows' orders leave them out, but a
+    // move or size sent back to Windows is measured with them, as FreeRDP's
+    // own client does; without them every size sent came back smaller by
+    // the borders and every move landed off by one.
+    std::mutex m_marginLock;
+    QHash<quint32, QMargins> m_margins;
     QRegion m_primaryDamage;
     bool m_deliveryQueued = false;
 
