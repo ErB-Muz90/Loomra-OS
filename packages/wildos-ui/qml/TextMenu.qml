@@ -2,7 +2,8 @@ import QtQuick
 
 // The right-click menu for text you're typing (MenusApps.dc "Text you're
 // typing"): Undo, Cut, Copy, Paste, Select all and Emoji, with their
-// shortcuts. TextField and TextArea carry one; an app's own TextInput or
+// shortcuts. Editors that keep formatting (Mail's message and signatures)
+// also offer Paste as plain text, Ctrl+Shift+V, as Word and Teams do. TextField and TextArea carry one; an app's own TextInput or
 // TextEdit gets the same menu by declaring `UI.TextMenu {}` inside it, and
 // calls open() from its Menu key handler. A handler rather than an item, so
 // it receives the clicks on the field it is declared in.
@@ -30,6 +31,36 @@ TapHandler {
             }
         }
         return false;
+    }
+
+    // Text with formatting: a plain paste brings the clipboard's fonts,
+    // colours and sizes in with it.
+    function keepsFormatting(f): bool {
+        return f.textFormat === TextEdit.RichText || f.textFormat === TextEdit.MarkdownText;
+    }
+
+    // The clipboard's text alone, put where the caret is (over the
+    // selection). A plain TextEdit takes only the clipboard's text when it
+    // pastes, which is the clipboard's own plain version of what was copied.
+    function pastePlain(): void {
+        const f = field;
+        if (!f || f.readOnly || !f.canPaste) {
+            return;
+        }
+        const plain = plainComponent.createObject(f);
+        plain.paste();
+        const text = plain.text;
+        plain.destroy();
+        if (text.length === 0) {
+            return;
+        }
+        if (f.selectedText.length > 0) {
+            f.remove(f.selectionStart, f.selectionEnd);
+        }
+        // The editor reads what it is given as formatted text, so the
+        // text's own <, > and & are written out and its lines kept.
+        const escaped = text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/\r?\n/g, "<br>");
+        f.insert(f.cursorPosition, escaped);
     }
 
     // A field with an enabled SecretCopy in it (a password shown as text).
@@ -64,6 +95,9 @@ TapHandler {
         }
         if (editable && !pasteBlocked(f)) {
             entries.push({ text: qsTr("Paste"), icon: "menu-paste", shortcut: "Ctrl+V", enabled: f.canPaste, run: () => f.paste() });
+            if (keepsFormatting(f)) {
+                entries.push({ text: qsTr("Paste as plain text"), icon: "menu-paste", shortcut: "Ctrl+Shift+V", enabled: f.canPaste, run: () => handler.pastePlain() });
+            }
         }
         if (entries.length > 0 && !entries[entries.length - 1].separator) {
             entries.push({ separator: true });
@@ -109,6 +143,19 @@ TapHandler {
             } else {
                 handler.focusLeft();
             }
+        }
+    }
+
+    property Shortcut plainShortcut: Shortcut {
+        sequence: "Ctrl+Shift+V"
+        enabled: handler.field !== null && handler.field.activeFocus && !handler.field.readOnly && handler.keepsFormatting(handler.field)
+        onActivated: handler.pastePlain()
+    }
+
+    property Component plainComponent: Component {
+        TextEdit {
+            visible: false
+            textFormat: TextEdit.PlainText
         }
     }
 

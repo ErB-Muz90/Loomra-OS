@@ -1,3 +1,10 @@
+wildos-ui (0.1.51) trixie; urgency=medium
+
+  * Right-clicking text that keeps formatting, such as a Mail message,
+    offers Paste as plain text, also Ctrl+Shift+V.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 13:40:00 +0000
+
 wildos-ui (0.1.50) trixie; urgency=medium
 
   * A picture and line icon for the scrolling strip, and its full-width
