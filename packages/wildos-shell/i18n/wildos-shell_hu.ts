@@ -278,6 +278,65 @@
         </message>
     </context>
     <context>
+        <name>Tiling</name>
+        <message>
+            <source>Windows arranged by hand</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Arrange the desktop in the next layout</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Make the window the main one in the layout</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Go to the window on the left in the layout</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Go to the window on the right in the layout</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Make the main part of the layout wider</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Make the main part of the layout narrower</source>
+            <translation type="unfinished" />
+        </message>
+    </context>
+    <context>
         <name>WindowMenu</name>
         <message>
             <source>Minimise</source>

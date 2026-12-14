@@ -1,0 +1,8 @@
+{
+    "KPlugin": {
+        "Description": "Arrange windows automatically from Settings > Multitasking: each desktop on each screen can have a layout that its windows fill without overlapping",
+        "EnabledByDefault": true,
+        "License": "GPL",
+        "Name": "Wild OS arranged windows"
+    }
+}

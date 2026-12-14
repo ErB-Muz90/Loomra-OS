@@ -1,0 +1,1046 @@
+/*
+    SPDX-FileCopyrightText: 2026 Wild OS Developers <dev@wildos.io>
+
+    SPDX-License-Identifier: GPL-2.0-or-later
+*/
+
+#include "tiling.h"
+#include "tilingbus.h"
+
+#include <core/output.h>
+#include <effect/effecthandler.h>
+#include <input.h>
+#include <main.h>
+#include <pointer_input.h>
+#include <virtualdesktops.h>
+#include <window.h>
+#include <workspace.h>
+
+#include <KConfigGroup>
+#include <KGlobalAccel>
+#include <KSharedConfig>
+
+#include <QAction>
+#include <QCoreApplication>
+#include <QDBusConnection>
+#include <QDBusMessage>
+#include <QDBusPendingCall>
+#include <QLocale>
+#include <QTranslator>
+
+#include <algorithm>
+#include <cmath>
+
+namespace WildOS
+{
+
+namespace
+{
+
+const QString configGroup = QStringLiteral("WildOS Tiling");
+const QString layoutsGroup = QStringLiteral("WildOS Tiling Layouts");
+const QString ratiosGroup = QStringLiteral("WildOS Tiling Ratios");
+const QString busPath = QStringLiteral("/Tiling");
+
+constexpr double gapOn = 8;
+constexpr double gapOff = 2;
+// How much one press of the grow and shrink keys moves the main column.
+constexpr double ratioStep = 0.05;
+
+// The same surfaces Docked windows leaves alone: the shell, the sign-out
+// screen, password and permission prompts, the screenshot tool, the
+// clipboard panel and the edge widgets.
+bool shellApp(const QString &id)
+{
+    static const QStringList ids = {
+        QStringLiteral("plasmashell"),
+        QStringLiteral("org.kde.plasmashell"),
+        QStringLiteral("org.kde.krunner"),
+        QStringLiteral("krunner"),
+        QStringLiteral("ksmserver-logout-greeter"),
+        QStringLiteral("org.kde.ksmserver"),
+        QStringLiteral("org.kde.polkit-kde-authentication-agent-1"),
+        QStringLiteral("polkit-kde-authentication-agent-1"),
+        QStringLiteral("org.kde.kwin.killer"),
+        QStringLiteral("org.kde.xwaylandvideobridge"),
+        QStringLiteral("xwaylandvideobridge"),
+        QStringLiteral("org.wildos.security"),
+        QStringLiteral("wildos-dialogs"),
+        QStringLiteral("org.wildos.screenshot"),
+        QStringLiteral("org.wildos.clipboard"),
+        QStringLiteral("org.wildos.edgewidgets"),
+        QStringLiteral("org.wildos.portal"),
+    };
+    return ids.contains(id);
+}
+
+// Windows mode's apps are RemoteApp windows whose place and size Windows
+// sets and keeps sending again; arranging them would fight it.
+bool windowsModeApp(KWin::Window *window)
+{
+    const QString cls = window->resourceClass().toLower();
+    return cls.startsWith(QLatin1String("wildos-winmode-")) || cls.startsWith(QLatin1String("rail:"));
+}
+
+QString appIdOf(KWin::Window *window)
+{
+    const QString desktop = window->desktopFileName();
+    return desktop.isEmpty() ? window->resourceClass() : desktop;
+}
+
+}
+
+Tiling::Tiling()
+{
+    m_syncTimer.setSingleShot(true);
+    m_syncTimer.setInterval(0);
+    connect(&m_syncTimer, &QTimer::timeout, this, &Tiling::sync);
+
+    // KWin has Wild OS's translations only once something in it imports
+    // WildOS.UI, and the layout names show in the on-screen message.
+    auto *translator = new QTranslator(this);
+    if (translator->load(QLocale(), QStringLiteral("wildos-shell"), QStringLiteral("_"), QStringLiteral("/usr/share/wildos/translations"))) {
+        QCoreApplication::installTranslator(translator);
+    } else {
+        delete translator;
+    }
+
+    loadConfig();
+
+    KWin::Workspace *ws = KWin::workspace();
+    connect(ws, &KWin::Workspace::windowAdded, this, [this](KWin::Window *window) {
+        watch(window);
+        scheduleSync();
+    });
+    connect(ws, &KWin::Workspace::windowRemoved, this, [this](KWin::Window *window) {
+        forget(window);
+        scheduleSync();
+    });
+    connect(ws, &KWin::Workspace::outputsChanged, this, &Tiling::scheduleSync);
+    connect(ws, &KWin::Workspace::currentDesktopChanged, this, &Tiling::activeChanged);
+    connect(ws, &KWin::Workspace::windowActivated, this, &Tiling::activeChanged);
+    // The room a layout has changes with everything that reserves an edge
+    // (the taskbar's size, place and hiding, edge widgets windows stop at).
+    // KWin works it out in a rearrange and has no signal after one, so the
+    // windows are placed again just after one starts.
+    connect(ws, &KWin::Workspace::aboutToRearrange, this, [this] {
+        QTimer::singleShot(0, this, &Tiling::relayoutAll);
+    });
+    connect(ws, &KWin::Workspace::configChanged, this, [this] {
+        loadConfig();
+        scheduleSync();
+    });
+    // Docked windows arranges windows its own way; while it is on, this
+    // stands aside.
+    // effectsChanged is not public API in KWin 6.3, so it is joined by name.
+    if (KWin::effects) {
+        connect(KWin::effects, SIGNAL(effectsChanged()), this, SLOT(scheduleSync()));
+    }
+
+    m_bus = std::make_unique<TilingBus>(this);
+    QDBusConnection::sessionBus().registerObject(busPath, m_bus.get(),
+                                                 QDBusConnection::ExportScriptableSlots | QDBusConnection::ExportScriptableSignals);
+
+    addAction(QStringLiteral("Wild OS tiling next layout"), QCoreApplication::translate("Tiling", "Arrange the desktop in the next layout"),
+              Qt::META | Qt::SHIFT | Qt::Key_Space);
+    connect(m_actions.back().get(), &QAction::triggered, this, &Tiling::cycleLayout);
+    addAction(QStringLiteral("Wild OS tiling float"), QCoreApplication::translate("Tiling", "Take the window out of the layout, or put it back"),
+              Qt::META | Qt::SHIFT | Qt::Key_F);
+    connect(m_actions.back().get(), &QAction::triggered, this, &Tiling::toggleFloat);
+    addAction(QStringLiteral("Wild OS tiling make main"), QCoreApplication::translate("Tiling", "Make the window the main one in the layout"),
+              Qt::META | Qt::SHIFT | Qt::Key_Return);
+    connect(m_actions.back().get(), &QAction::triggered, this, &Tiling::makeMain);
+    addAction(QStringLiteral("Wild OS tiling focus left"), QCoreApplication::translate("Tiling", "Go to the window on the left in the layout"),
+              Qt::META | Qt::ALT | Qt::Key_Left);
+    connect(m_actions.back().get(), &QAction::triggered, this, [this] {
+        focusNeighbour(-1);
+    });
+    addAction(QStringLiteral("Wild OS tiling focus right"), QCoreApplication::translate("Tiling", "Go to the window on the right in the layout"),
+              Qt::META | Qt::ALT | Qt::Key_Right);
+    connect(m_actions.back().get(), &QAction::triggered, this, [this] {
+        focusNeighbour(1);
+    });
+    addAction(QStringLiteral("Wild OS tiling grow main"), QCoreApplication::translate("Tiling", "Make the main part of the layout wider"),
+              Qt::META | Qt::CTRL | Qt::SHIFT | Qt::Key_Right);
+    connect(m_actions.back().get(), &QAction::triggered, this, [this] {
+        growMain(ratioStep);
+    });
+    addAction(QStringLiteral("Wild OS tiling shrink main"), QCoreApplication::translate("Tiling", "Make the main part of the layout narrower"),
+              Qt::META | Qt::CTRL | Qt::SHIFT | Qt::Key_Left);
+    connect(m_actions.back().get(), &QAction::triggered, this, [this] {
+        growMain(-ratioStep);
+    });
+
+    for (KWin::Window *window : ws->windows()) {
+        watch(window);
+    }
+    sync();
+}
+
+Tiling::~Tiling()
+{
+    QDBusConnection::sessionBus().unregisterObject(busPath);
+    // Unloaded in a running session (not at sign-out): windows go back to
+    // where they were before they joined a layout.
+    const bool leaving = KWin::kwinApp()->isTerminating() || QCoreApplication::closingDown();
+    const auto windows = m_tracked.keys();
+    for (KWin::Window *window : windows) {
+        if (!leaving && !m_tracked[window].area.isEmpty()) {
+            leave(window, true);
+        }
+        for (const auto &c : std::as_const(m_tracked[window].connections)) {
+            disconnect(c);
+        }
+    }
+}
+
+QAction *Tiling::addAction(const QString &name, const QString &text, const QKeySequence &key)
+{
+    auto action = std::make_unique<QAction>();
+    action->setObjectName(name);
+    action->setText(text);
+    KGlobalAccel::self()->setDefaultShortcut(action.get(), {key});
+    KGlobalAccel::self()->setShortcut(action.get(), {key});
+    m_actions.push_back(std::move(action));
+    return m_actions.back().get();
+}
+
+void Tiling::loadConfig()
+{
+    KSharedConfigPtr config = KSharedConfig::openConfig(QStringLiteral("kwinrc"));
+    config->reparseConfiguration();
+    const KConfigGroup general = config->group(configGroup);
+    m_gaps = general.readEntry("Gaps", true);
+    m_floatApps = general.readEntry("FloatApps", QStringList());
+    const QList<Kind> previous = m_enabled;
+    m_enabled.clear();
+    for (const QString &name : general.readEntry("EnabledLayouts", QStringList())) {
+        bool ok = false;
+        const Kind kind = Arrange::kindFromName(name, &ok);
+        if (ok && kind != Kind::Off && !m_enabled.contains(kind)) {
+            m_enabled.append(kind);
+        }
+    }
+    if (m_enabled.isEmpty()) {
+        m_enabled = Arrange::layoutKinds();
+    }
+
+    const KConfigGroup layouts = config->group(layoutsGroup);
+    const KConfigGroup ratios = config->group(ratiosGroup);
+    const double gap = m_gaps ? gapOn : gapOff;
+    for (const QString &key : layouts.keyList()) {
+        area(key);
+    }
+    for (auto &[key, a] : m_areas) {
+        const Kind kind = Arrange::kindFromName(layouts.readEntry(key, QString()));
+        if (kind == Kind::Off && a.kind != Kind::Off) {
+            const auto order = a.order;
+            for (const auto &window : order) {
+                if (window) {
+                    leave(window, true);
+                }
+            }
+        }
+        a.kind = kind;
+    }
+    for (auto &[key, a] : m_areas) {
+        const QList<double> r = ratios.readEntry(key, QList<double>());
+        if (r.size() == 2) {
+            a.params.mainRatio = std::clamp(r[0], Arrange::minRatio, Arrange::maxRatio);
+            a.params.centreRatio = std::clamp(r[1], Arrange::minRatio, Arrange::maxRatio);
+        }
+        a.params.outerGap = gap;
+        a.params.innerGap = gap;
+    }
+    if (previous != m_enabled && m_bus) {
+        Q_EMIT enabledLayoutsChanged(enabledLayouts());
+    }
+}
+
+void Tiling::saveLayouts()
+{
+    KSharedConfigPtr config = KSharedConfig::openConfig(QStringLiteral("kwinrc"));
+    KConfigGroup layouts = config->group(layoutsGroup);
+    KConfigGroup ratios = config->group(ratiosGroup);
+    for (const auto &[key, a] : m_areas) {
+        if (a.kind == Kind::Off) {
+            layouts.deleteEntry(key);
+        } else {
+            layouts.writeEntry(key, Arrange::kindName(a.kind));
+        }
+        if (qFuzzyCompare(a.params.mainRatio, Arrange::Params().mainRatio) && qFuzzyCompare(a.params.centreRatio, Arrange::Params().centreRatio)) {
+            ratios.deleteEntry(key);
+        } else {
+            ratios.writeEntry(key, QList<double>{a.params.mainRatio, a.params.centreRatio});
+        }
+    }
+    config->sync();
+}
+
+void Tiling::watch(KWin::Window *window)
+{
+    if (!window || m_tracked.contains(window) || window->isDeleted() || window->isInternal() || window->isUnmanaged() || !window->isClient()) {
+        return;
+    }
+    Tracked &tracked = m_tracked[window];
+    auto changed = [this] {
+        scheduleSync();
+    };
+    auto &c = tracked.connections;
+    c << connect(window, &KWin::Window::desktopsChanged, this, changed);
+    c << connect(window, &KWin::Window::outputChanged, this, changed);
+    c << connect(window, &KWin::Window::minimizedChanged, this, changed);
+    c << connect(window, &KWin::Window::fullScreenChanged, this, changed);
+    c << connect(window, &KWin::Window::maximizedChanged, this, changed);
+    c << connect(window, &KWin::Window::keepAboveChanged, this, changed);
+    c << connect(window, &KWin::Window::keepBelowChanged, this, changed);
+    c << connect(window, &KWin::Window::skipTaskbarChanged, this, changed);
+    c << connect(window, &KWin::Window::transientChanged, this, changed);
+    c << connect(window, &KWin::Window::modalChanged, this, changed);
+    c << connect(window, &KWin::Window::desktopFileNameChanged, this, changed);
+    c << connect(window, &KWin::Window::windowClassChanged, this, changed);
+    c << connect(window, &KWin::Window::quickTileModeChanged, this, [this, window] {
+        quickTiled(window);
+    });
+    // Whether it is a move or a resize is read as it starts: by the time it
+    // finishes, KWin has already ended it.
+    c << connect(window, &KWin::Window::interactiveMoveResizeStarted, this, [this, window] {
+        m_tracked[window].moving = window->isInteractiveMove();
+    });
+    c << connect(window, &KWin::Window::interactiveMoveResizeFinished, this, [this, window] {
+        if (m_tracked[window].moving) {
+            moveFinished(window);
+        } else {
+            resizeFinished(window);
+        }
+    });
+    // Something other than a layout moved a window that has a place (KWin
+    // placing it again, an X11 app moving itself): it goes back. A change of
+    // size alone is the app keeping a size it needs, and is left.
+    c << connect(window, &KWin::Window::frameGeometryChanged, this, [this, window](const QRectF &old) {
+        if (m_applying || (window->isInteractiveMove() || window->isInteractiveResize()) || !takesPart(window)) {
+            return;
+        }
+        Tracked &t = m_tracked[window];
+        if (window->frameGeometry().topLeft() != old.topLeft() && window->frameGeometry().topLeft() != t.requested.topLeft()) {
+            t.requested = QRectF();
+            scheduleSync();
+        }
+    });
+}
+
+void Tiling::forget(KWin::Window *window)
+{
+    const auto it = m_tracked.find(window);
+    if (it == m_tracked.end()) {
+        return;
+    }
+    for (const auto &c : std::as_const(it->connections)) {
+        disconnect(c);
+    }
+    const QString key = it->area;
+    m_tracked.erase(it);
+    if (!key.isEmpty()) {
+        Area &a = area(key);
+        const int index = a.order.indexOf(window);
+        if (index >= 0) {
+            a.order.removeAt(index);
+            a.columns.removeAt(index);
+            a.columns = Arrange::compactColumns(a.columns);
+        }
+    }
+}
+
+// Joins a layout: normal, resizable windows that belong to one desktop.
+// Left out: dialogs and anything with a parent, pop-ups, fixed-size
+// windows, windows kept on top or below, ones on every desktop or left off
+// the taskbar, the desktop's own surfaces, Windows mode's apps and the apps
+// chosen to float in Settings.
+bool Tiling::tileable(KWin::Window *window) const
+{
+    if (!window || window->isDeleted() || window->isInternal() || window->isUnmanaged() || !window->isClient()) {
+        return false;
+    }
+    if (!window->isNormalWindow() || window->isTransient() || window->isModal() || window->isSpecialWindow() || window->isPopupWindow()) {
+        return false;
+    }
+    if (window->skipTaskbar() || window->isOnAllDesktops() || window->desktops().size() != 1 || window->keepAbove() || window->keepBelow()) {
+        return false;
+    }
+    if (!window->isResizable() || !window->output()) {
+        return false;
+    }
+    const QSizeF min = window->minSize();
+    const QSizeF max = window->maxSize();
+    if (max.width() > 0 && max.height() > 0 && max.width() < 32767 && min == max) {
+        return false;
+    }
+    const QString id = appIdOf(window);
+    if (shellApp(id) || shellApp(window->resourceName()) || windowsModeApp(window)) {
+        return false;
+    }
+    return !m_floatApps.contains(id, Qt::CaseInsensitive) && !m_floatApps.contains(window->resourceClass(), Qt::CaseInsensitive);
+}
+
+// A window in a layout keeps its place but takes no room while it is
+// minimised, maximised or full screen.
+bool Tiling::takesPart(KWin::Window *window) const
+{
+    const auto it = m_tracked.constFind(window);
+    if (it == m_tracked.constEnd() || it->area.isEmpty()) {
+        return false;
+    }
+    return !window->isMinimized() && !window->isFullScreen() && window->maximizeMode() != KWin::MaximizeFull && !window->isHiddenByShowDesktop();
+}
+
+QString Tiling::areaKey(const KWin::VirtualDesktop *desktop, const KWin::Output *output) const
+{
+    if (!desktop || !output) {
+        return {};
+    }
+    return desktop->id() + QLatin1Char('|') + output->name();
+}
+
+QString Tiling::areaKeyOf(KWin::Window *window) const
+{
+    if (window->desktops().size() != 1) {
+        return {};
+    }
+    return areaKey(window->desktops().first(), window->output());
+}
+
+QString Tiling::activeAreaKey() const
+{
+    return areaKey(KWin::VirtualDesktopManager::self()->currentDesktop(), KWin::workspace()->activeOutput());
+}
+
+Tiling::Area &Tiling::area(const QString &key)
+{
+    auto it = m_areas.find(key);
+    if (it == m_areas.end()) {
+        Area a;
+        a.key = key;
+        a.params.outerGap = m_gaps ? gapOn : gapOff;
+        a.params.innerGap = a.params.outerGap;
+        it = m_areas.emplace(key, a).first;
+    }
+    return it->second;
+}
+
+KWin::Output *Tiling::outputOf(const QString &key) const
+{
+    const QString name = key.section(QLatin1Char('|'), 1);
+    for (KWin::Output *output : KWin::workspace()->outputs()) {
+        if (output->name() == name) {
+            return output;
+        }
+    }
+    return nullptr;
+}
+
+KWin::VirtualDesktop *Tiling::desktopOf(const QString &key) const
+{
+    return KWin::VirtualDesktopManager::self()->desktopForId(key.section(QLatin1Char('|'), 0, 0));
+}
+
+QRectF Tiling::roomOf(const QString &key) const
+{
+    KWin::Output *output = outputOf(key);
+    KWin::VirtualDesktop *desktop = desktopOf(key);
+    if (!output || !desktop) {
+        return {};
+    }
+    return KWin::workspace()->clientArea(KWin::MaximizeArea, output, desktop);
+}
+
+bool Tiling::dockedOn() const
+{
+    return KWin::effects && KWin::effects->isEffectLoaded(QStringLiteral("wildos_docked"));
+}
+
+void Tiling::scheduleSync()
+{
+    m_syncTimer.start();
+}
+
+// Brings every window's membership up to date (which layout it is in, if
+// any) and places the windows of every layout.
+void Tiling::sync()
+{
+    if (dockedOn()) {
+        if (!m_wasDocked) {
+            m_wasDocked = true;
+            const auto windows = m_tracked.keys();
+            for (KWin::Window *window : windows) {
+                if (!m_tracked[window].area.isEmpty()) {
+                    leave(window, false);
+                }
+            }
+        }
+        return;
+    }
+    m_wasDocked = false;
+
+    for (KWin::Window *window : KWin::workspace()->windows()) {
+        const auto it = m_tracked.find(window);
+        if (it == m_tracked.end()) {
+            continue;
+        }
+        QString want;
+        if (!it->floated && tileable(window)) {
+            want = areaKeyOf(window);
+            if (!want.isEmpty() && area(want).kind == Kind::Off) {
+                want.clear();
+            }
+        }
+        if (it->area == want) {
+            continue;
+        }
+        if (!it->area.isEmpty()) {
+            leave(window, false);
+        }
+        if (!want.isEmpty()) {
+            join(window, want);
+        }
+    }
+    relayoutAll();
+}
+
+void Tiling::join(KWin::Window *window, const QString &key, int index)
+{
+    Tracked &t = m_tracked[window];
+    Area &a = area(key);
+    if (index < 0 || index > a.order.size()) {
+        index = a.order.size();
+    }
+    int focus = -1;
+    if (KWin::Window *active = KWin::workspace()->activeWindow(); active && active != window) {
+        focus = a.order.indexOf(active);
+    }
+    a.columns.insert(index, Arrange::columnForNew(a.columns, focus));
+    a.columns = Arrange::compactColumns(a.columns);
+    a.order.insert(index, window);
+    t.area = key;
+    t.requested = QRectF();
+    if (!window->isFullScreen() && window->maximizeMode() == KWin::MaximizeRestore) {
+        t.floating = window->moveResizeGeometry();
+    }
+    if (window->quickTileMode() != KWin::QuickTileMode(KWin::QuickTileFlag::None)) {
+        m_applying = true;
+        window->requestTile(nullptr);
+        m_applying = false;
+    }
+}
+
+void Tiling::leave(KWin::Window *window, bool restore)
+{
+    Tracked &t = m_tracked[window];
+    if (!t.area.isEmpty()) {
+        Area &a = area(t.area);
+        const int index = a.order.indexOf(window);
+        if (index >= 0) {
+            a.order.removeAt(index);
+            a.columns.removeAt(index);
+            a.columns = Arrange::compactColumns(a.columns);
+        }
+    }
+    t.area.clear();
+    t.requested = QRectF();
+    t.slot = QRectF();
+    if (restore && t.floating.isValid() && !window->isFullScreen() && window->maximizeMode() == KWin::MaximizeRestore && !window->isDeleted()) {
+        // Back to its old size, kept on the screen it is on now.
+        const QRectF room = KWin::workspace()->clientArea(KWin::MaximizeArea, window);
+        QRectF r = t.floating;
+        r.setSize(r.size().boundedTo(room.size()));
+        if (!room.contains(r)) {
+            r.moveCenter(room.center());
+        }
+        m_applying = true;
+        window->moveResize(r);
+        m_applying = false;
+    }
+}
+
+QList<KWin::Window *> Tiling::partakers(const Area &a) const
+{
+    QList<KWin::Window *> out;
+    for (const auto &window : a.order) {
+        if (window && takesPart(window)) {
+            out.append(window);
+        }
+    }
+    return out;
+}
+
+void Tiling::relayout(const QString &key)
+{
+    const auto it = m_areas.find(key);
+    if (it == m_areas.end() || it->second.kind == Kind::Off) {
+        return;
+    }
+    Area &a = it->second;
+    const QRectF room = roomOf(key);
+    if (room.isEmpty()) {
+        return;
+    }
+    QList<KWin::Window *> windows;
+    Arrange::Params params = a.params;
+    params.columns.clear();
+    for (int i = 0; i < a.order.size(); ++i) {
+        KWin::Window *window = a.order[i];
+        if (window && takesPart(window)) {
+            windows.append(window);
+            params.columns.append(a.columns.value(i));
+        }
+    }
+    const QList<QRectF> rects = Arrange::arrange(a.kind, room, windows.size(), params);
+    m_applying = true;
+    for (int i = 0; i < windows.size() && i < rects.size(); ++i) {
+        KWin::Window *window = windows[i];
+        Tracked &t = m_tracked[window];
+        if ((window->isInteractiveMove() || window->isInteractiveResize())) {
+            continue;
+        }
+        if (window->quickTileMode() != KWin::QuickTileMode(KWin::QuickTileFlag::None)) {
+            window->requestTile(nullptr);
+            t.requested = QRectF();
+        }
+        t.slot = rects[i];
+        if (rects[i] == t.requested) {
+            continue;
+        }
+        t.requested = rects[i];
+        window->moveResize(rects[i]);
+    }
+    m_applying = false;
+}
+
+void Tiling::relayoutAll()
+{
+    for (const auto &[key, a] : m_areas) {
+        if (a.kind != Kind::Off) {
+            relayout(key);
+        }
+    }
+}
+
+QRectF Tiling::slotOf(KWin::Window *window) const
+{
+    const auto it = m_tracked.constFind(window);
+    return it == m_tracked.constEnd() ? QRectF() : it->slot;
+}
+
+// The window in a layout under pos, the one on top where they overlap.
+KWin::Window *Tiling::partakerAt(const QPointF &pos, KWin::Window *except) const
+{
+    const QList<KWin::Window *> stack = KWin::workspace()->stackingOrder();
+    for (auto it = stack.crbegin(); it != stack.crend(); ++it) {
+        KWin::Window *window = *it;
+        if (window == except || !takesPart(window) || !window->isOnCurrentDesktop()) {
+            continue;
+        }
+        const QRectF slot = slotOf(window);
+        if ((slot.isValid() ? slot : window->frameGeometry()).contains(pos)) {
+            return window;
+        }
+    }
+    return nullptr;
+}
+
+// A window in a layout let go after a drag: dropped on another window in a
+// layout, the two change places (or it moves into that layout, at that
+// place); dropped on the empty part of a desktop with a layout, it joins it
+// at the end; dropped on one without, it stays there, floating. Anywhere
+// else it goes back to its place.
+void Tiling::moveFinished(KWin::Window *window)
+{
+    Tracked &t = m_tracked[window];
+    if (t.area.isEmpty()) {
+        return;
+    }
+    const QPointF pos = KWin::input()->pointer()->pos();
+    // KWin may snap a window dropped on a screen edge after this; that snap
+    // is undone, not taken as a move one place along.
+    m_dropped = window;
+    QTimer::singleShot(0, this, [this] {
+        m_dropped = nullptr;
+    });
+    if (window->quickTileMode() != KWin::QuickTileMode(KWin::QuickTileFlag::None)) {
+        m_applying = true;
+        window->requestTile(nullptr);
+        m_applying = false;
+    }
+    if (window->maximizeMode() != KWin::MaximizeRestore) {
+        window->setMaximize(false, false);
+    }
+    const QString from = t.area;
+    if (KWin::Window *target = partakerAt(pos, window)) {
+        const QString to = m_tracked[target].area;
+        Area &src = area(from);
+        Area &dst = area(to);
+        const int i = src.order.indexOf(window);
+        const int j = dst.order.indexOf(target);
+        if (from == to) {
+            src.order.swapItemsAt(i, j);
+            src.columns.swapItemsAt(i, j);
+        } else {
+            leave(window, false);
+            if (window->output() != outputOf(to)) {
+                window->sendToOutput(outputOf(to));
+            }
+            join(window, to, dst.order.indexOf(target));
+        }
+        t.requested = QRectF();
+        m_tracked[target].requested = QRectF();
+        relayout(from);
+        relayout(to);
+        return;
+    }
+    const QString here = areaKey(KWin::VirtualDesktopManager::self()->currentDesktop(), KWin::workspace()->outputAt(pos));
+    if (here != from) {
+        leave(window, false);
+        if (!here.isEmpty() && area(here).kind != Kind::Off) {
+            join(window, here);
+        }
+        relayout(from);
+        relayout(here);
+        return;
+    }
+    t.requested = QRectF();
+    relayout(from);
+}
+
+// Dragging an edge between the main column and the rest moves that edge;
+// any other resize goes back to the layout's size.
+void Tiling::resizeFinished(KWin::Window *window)
+{
+    Tracked &t = m_tracked[window];
+    if (t.area.isEmpty()) {
+        return;
+    }
+    Area &a = area(t.area);
+    const QRectF room = roomOf(t.area);
+    const QRectF frame = window->frameGeometry();
+    const QList<KWin::Window *> windows = partakers(a);
+    const int index = windows.indexOf(window);
+    if (room.width() > 0 && index >= 0 && windows.size() > 1) {
+        const bool main = index < a.params.mainCount;
+        if (a.kind == Kind::MasterStack) {
+            const double edge = main ? frame.right() : frame.left();
+            a.params.mainRatio = std::clamp((edge - room.left()) / room.width(), Arrange::minRatio, Arrange::maxRatio);
+            saveLayouts();
+        } else if (a.kind == Kind::CenterTile && main) {
+            a.params.centreRatio = std::clamp(frame.width() / room.width(), Arrange::minRatio, Arrange::maxRatio);
+            saveLayouts();
+        }
+    }
+    for (KWin::Window *w : windows) {
+        m_tracked[w].requested = QRectF();
+    }
+    relayout(t.area);
+}
+
+// Windows key with Left or Right, or a drag to a screen edge, asks KWin to
+// snap the window. In a layout that moves it one place that way instead.
+void Tiling::quickTiled(KWin::Window *window)
+{
+    if (m_applying || window->isInteractiveMove() || !takesPart(window)) {
+        return;
+    }
+    const KWin::QuickTileMode mode = window->quickTileMode();
+    if (mode == KWin::QuickTileMode(KWin::QuickTileFlag::None)) {
+        return;
+    }
+    m_applying = true;
+    window->requestTile(nullptr);
+    m_applying = false;
+    // swapWith measures from the window's place in the layout, which it
+    // still has: the snap has only moved it on screen.
+    if (window != m_dropped && (mode & KWin::QuickTileFlag::Left)) {
+        swapWith(window, -1);
+    } else if (window != m_dropped && (mode & KWin::QuickTileFlag::Right)) {
+        swapWith(window, 1);
+    } else {
+        m_tracked[window].requested = QRectF();
+        relayout(m_tracked[window].area);
+    }
+}
+
+// Swaps a window with its nearest neighbour to the left (-1) or right (1)
+// by where they are on the screen, which works the same in every layout.
+void Tiling::swapWith(KWin::Window *window, int direction)
+{
+    const QString key = m_tracked[window].area;
+    Area &a = area(key);
+    const QPointF here = slotOf(window).isValid() ? slotOf(window).center() : window->frameGeometry().center();
+    KWin::Window *best = nullptr;
+    double bestScore = 0;
+    for (KWin::Window *other : partakers(a)) {
+        if (other == window) {
+            continue;
+        }
+        const QPointF there = slotOf(other).isValid() ? slotOf(other).center() : other->frameGeometry().center();
+        const double dx = (there.x() - here.x()) * direction;
+        if (dx <= 1) {
+            continue;
+        }
+        const double score = dx + 2 * std::abs(there.y() - here.y());
+        if (!best || score < bestScore) {
+            best = other;
+            bestScore = score;
+        }
+    }
+    if (best) {
+        const int i = a.order.indexOf(window);
+        const int j = a.order.indexOf(best);
+        a.order.swapItemsAt(i, j);
+        a.columns.swapItemsAt(i, j);
+        m_tracked[best].requested = QRectF();
+    }
+    m_tracked[window].requested = QRectF();
+    relayout(key);
+}
+
+void Tiling::focusNeighbour(int direction)
+{
+    KWin::Window *active = KWin::workspace()->activeWindow();
+    if (!active || !takesPart(active)) {
+        return;
+    }
+    Area &a = area(m_tracked[active].area);
+    const QList<KWin::Window *> windows = partakers(a);
+    if (windows.size() < 2) {
+        return;
+    }
+    KWin::Window *next = nullptr;
+    if (a.kind == Kind::Monocle) {
+        // One at a time: the keys step through the windows in order.
+        next = windows[(windows.indexOf(active) + direction + windows.size()) % windows.size()];
+    } else {
+        const QPointF here = slotOf(active).center();
+        double bestScore = 0;
+        for (KWin::Window *other : windows) {
+            const QPointF there = slotOf(other).center();
+            const double dx = (there.x() - here.x()) * direction;
+            if (other == active || dx <= 1) {
+                continue;
+            }
+            const double score = dx + 2 * std::abs(there.y() - here.y());
+            if (!next || score < bestScore) {
+                next = other;
+                bestScore = score;
+            }
+        }
+    }
+    if (next) {
+        KWin::workspace()->activateWindow(next);
+        KWin::workspace()->raiseWindow(next);
+    }
+}
+
+void Tiling::makeMain()
+{
+    KWin::Window *active = KWin::workspace()->activeWindow();
+    if (!active || !takesPart(active)) {
+        return;
+    }
+    Area &a = area(m_tracked[active].area);
+    const int i = a.order.indexOf(active);
+    const int first = a.order.indexOf(partakers(a).value(0));
+    if (i < 0 || first < 0 || i == first) {
+        return;
+    }
+    a.order.swapItemsAt(i, first);
+    a.columns.swapItemsAt(i, first);
+    for (const auto &w : a.order) {
+        if (w) {
+            m_tracked[w].requested = QRectF();
+        }
+    }
+    relayout(a.key);
+}
+
+void Tiling::growMain(double step)
+{
+    Area &a = area(activeAreaKey());
+    if (a.kind == Kind::MasterStack) {
+        a.params.mainRatio = std::clamp(a.params.mainRatio + step, Arrange::minRatio, Arrange::maxRatio);
+    } else if (a.kind == Kind::CenterTile) {
+        a.params.centreRatio = std::clamp(a.params.centreRatio + step, Arrange::minRatio, Arrange::maxRatio);
+    } else {
+        return;
+    }
+    saveLayouts();
+    relayout(a.key);
+}
+
+void Tiling::toggleFloat()
+{
+    KWin::Window *window = KWin::workspace()->activeWindow();
+    if (!window || !m_tracked.contains(window)) {
+        return;
+    }
+    Tracked &t = m_tracked[window];
+    if (!t.area.isEmpty()) {
+        const QString key = t.area;
+        t.floated = true;
+        leave(window, true);
+        relayout(key);
+    } else if (t.floated) {
+        t.floated = false;
+        sync();
+    }
+}
+
+// Plasma's on-screen message, the one the volume and brightness keys show.
+void Tiling::announce(Kind kind)
+{
+    auto message = QDBusMessage::createMethodCall(QStringLiteral("org.kde.plasmashell"), QStringLiteral("/org/kde/osdService"),
+                                                  QStringLiteral("org.kde.osdService"), QStringLiteral("showText"));
+    message << (kind == Kind::Off ? QStringLiteral("window") : QStringLiteral("view-grid")) << Arrange::kindTitle(kind);
+    QDBusConnection::sessionBus().asyncCall(message);
+}
+
+void Tiling::activeChanged()
+{
+    const QString now = activeLayout();
+    if (now != m_lastActive) {
+        m_lastActive = now;
+        Q_EMIT layoutChanged(now);
+    }
+}
+
+QString Tiling::activeLayout() const
+{
+    const QString key = activeAreaKey();
+    const auto it = m_areas.find(key);
+    return Arrange::kindName(it == m_areas.end() || dockedOn() ? Kind::Off : it->second.kind);
+}
+
+QStringList Tiling::enabledLayouts() const
+{
+    QStringList out;
+    for (Kind kind : m_enabled) {
+        out.append(Arrange::kindName(kind));
+    }
+    return out;
+}
+
+QString Tiling::layoutFor(const QString &desktopId, const QString &outputName) const
+{
+    const auto it = m_areas.find(desktopId + QLatin1Char('|') + outputName);
+    return Arrange::kindName(it == m_areas.end() ? Kind::Off : it->second.kind);
+}
+
+void Tiling::setLayoutFor(const QString &desktopId, const QString &outputName, const QString &name)
+{
+    bool ok = false;
+    const Kind kind = Arrange::kindFromName(name, &ok);
+    if (!ok || desktopId.isEmpty() || outputName.isEmpty() || dockedOn()) {
+        return;
+    }
+    const QString key = desktopId + QLatin1Char('|') + outputName;
+    Area &a = area(key);
+    if (a.kind == kind) {
+        return;
+    }
+    if (kind == Kind::Off) {
+        const auto order = a.order;
+        for (const auto &window : order) {
+            if (window) {
+                leave(window, true);
+            }
+        }
+    }
+    a.kind = kind;
+    for (const auto &window : std::as_const(a.order)) {
+        if (window) {
+            m_tracked[window].requested = QRectF();
+        }
+    }
+    saveLayouts();
+    sync();
+    activeChanged();
+}
+
+void Tiling::setActiveLayout(const QString &name, bool show)
+{
+    KWin::VirtualDesktop *desktop = KWin::VirtualDesktopManager::self()->currentDesktop();
+    KWin::Output *output = KWin::workspace()->activeOutput();
+    if (!desktop || !output) {
+        return;
+    }
+    setLayoutFor(desktop->id(), output->name(), name);
+    if (show && !dockedOn()) {
+        announce(Arrange::kindFromName(name));
+    }
+}
+
+// Steps through the layouts chosen in Settings, then back to arranging by
+// hand.
+void Tiling::cycleLayout()
+{
+    if (dockedOn()) {
+        return;
+    }
+    const Kind current = Arrange::kindFromName(activeLayout());
+    const int index = m_enabled.indexOf(current);
+    Kind next = Kind::Off;
+    if (current == Kind::Off) {
+        next = m_enabled.value(0, Kind::Off);
+    } else if (index >= 0 && index + 1 < m_enabled.size()) {
+        next = m_enabled[index + 1];
+    }
+    setActiveLayout(Arrange::kindName(next), true);
+}
+
+TilingBus::TilingBus(Tiling *tiling)
+    : m_tiling(tiling)
+{
+    connect(tiling, &Tiling::layoutChanged, this, &TilingBus::layoutChanged);
+    connect(tiling, &Tiling::enabledLayoutsChanged, this, &TilingBus::enabledLayoutsChanged);
+}
+
+TilingBus::~TilingBus() = default;
+
+QString TilingBus::currentLayout() const
+{
+    return m_tiling->activeLayout();
+}
+
+QString TilingBus::currentLayoutDisplay() const
+{
+    return Arrange::kindTitle(Arrange::kindFromName(m_tiling->activeLayout()));
+}
+
+QStringList TilingBus::enabledLayouts() const
+{
+    return m_tiling->enabledLayouts();
+}
+
+void TilingBus::setLayout(const QString &kind)
+{
+    m_tiling->setActiveLayout(kind, false);
+}
+
+void TilingBus::cycleLayout()
+{
+    m_tiling->cycleLayout();
+}
+
+QString TilingBus::layoutFor(const QString &desktopId, const QString &outputName) const
+{
+    return m_tiling->layoutFor(desktopId, outputName);
+}
+
+void TilingBus::setLayoutFor(const QString &desktopId, const QString &outputName, const QString &kind)
+{
+    m_tiling->setLayoutFor(desktopId, outputName, kind);
+}
+
+void TilingBus::toggleFloat()
+{
+    m_tiling->toggleFloat();
+}
+
+}

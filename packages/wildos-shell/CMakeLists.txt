@@ -72,6 +72,7 @@ add_subdirectory(edgedoubleclick)
 add_subdirectory(autoscroll)
 add_subdirectory(hotcorners)
 add_subdirectory(docked)
+add_subdirectory(tiling)
 add_subdirectory(screensaver)
 
 # Translations: i18n/<package>_<lang>.ts, compiled to .qm and loaded by
