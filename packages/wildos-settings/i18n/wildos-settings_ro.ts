@@ -2902,32 +2902,24 @@
             <translation>Rotiță mouse</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>Direcția benzii derulante</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>Sus și jos se potrivește unui ecran înalt sau ferestrelor în plus pe un desktop pe care îl derulați deja lateral</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>După ecran</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>Lateral</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>Sus și jos</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>Parcurgere bandă derulantă cu touchpadul</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>Trei degete de-a lungul benzii</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>Cu rânduri de desktopuri, salt la desktopul de deasupra sau de dedesubt</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>Patru degete în sus sau în jos</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>Cu rânduri de desktopuri, mutare fereastră pe desktopul de deasupra sau de dedesubt</translation>
         </message>
     </context>
     <context>
@@ -3837,6 +3829,26 @@
         <message>
             <source>Cancel</source>
             <translation>Anulare</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>Rânduri de desktopuri</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>Desktopuri deasupra și dedesubt, nu doar alăturate. Patru degete pe touchpad trec la desktopul alăturat, de deasupra sau de dedesubt, iar fiecare desktop își păstrează aranjamentul.</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>Un rând</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>Două rânduri</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>Trei rânduri</translation>
         </message>
     </context>
     <context>
@@ -20472,8 +20484,12 @@
             <translation>Comutare între aplicații</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>Pe un desktop aranjat ca bandă derulantă, glisarea în direcția benzii (la stânga și la dreapta sau în sus și în jos) parcurge în schimb banda.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>Pe un desktop aranjat ca bandă derulantă, glisarea în direcția benzii parcurge în schimb banda.</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>Desktopurile sunt așezate pe rânduri, deci glisarea în sus sau în jos trece la desktopul de dedesubt sau de deasupra.</translation>
         </message>
     </context>
     <context>

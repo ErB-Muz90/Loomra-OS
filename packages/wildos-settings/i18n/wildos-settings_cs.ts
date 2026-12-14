@@ -2902,32 +2902,24 @@
             <translation>Kolečko myši</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>Směr posuvného pásu</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>Nahoru a dolů se hodí pro vysokou obrazovku nebo pro další okna na ploše, kterou už posouváte do stran</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>Podle obrazovky</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>Do stran</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>Nahoru a dolů</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>Pohybovat se po posuvném pásu na touchpadu</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>Tři prsty podél pásu</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>S řadami ploch přejít na plochu nad nebo pod aktuální</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>Čtyři prsty nahoru nebo dolů</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>S řadami ploch přesunout okno na plochu nad nebo pod aktuální</translation>
         </message>
     </context>
     <context>
@@ -3837,6 +3829,26 @@
         <message>
             <source>Cancel</source>
             <translation>Zrušit</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>Řady ploch</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>Plochy nad sebou i vedle sebe. Čtyři prsty na touchpadu přejdou na plochu vedle, nad nebo pod aktuální a každá plocha si ponechá vlastní rozložení.</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>Jedna řada</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>Dvě řady</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>Tři řady</translation>
         </message>
     </context>
     <context>
@@ -20472,8 +20484,12 @@
             <translation>Přepínat aplikace</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>Na ploše uspořádané jako posuvný pás se přejetím ve směru pásu (doleva a doprava nebo nahoru a dolů) místo toho pohybujete po pásu.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>Na ploše uspořádané jako posuvný pás se přejetím ve směru pásu místo toho pohybujete po pásu.</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>Vaše plochy jsou v řadách, takže přejetím nahoru nebo dolů přejdete na plochu pod nebo nad aktuální.</translation>
         </message>
     </context>
     <context>

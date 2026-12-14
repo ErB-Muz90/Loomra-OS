@@ -2900,32 +2900,24 @@
             <translation>মাউস হুইল</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>স্ক্রোলিং স্ট্রিপের দিক</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>উপর নিচ লম্বা স্ক্রিনের জন্য ভালো, অথবা এমন ডেস্কটপে বাড়তি উইন্ডোর জন্য যেখানে আপনি আগে থেকেই পাশাপাশি স্ক্রোল করেন</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>স্ক্রিন অনুযায়ী</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>পাশাপাশি</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>উপর নিচ</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>টাচপ্যাডে স্ক্রোলিং স্ট্রিপ বরাবর যান</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>স্ট্রিপ বরাবর তিন আঙুল</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>ডেস্কটপের সারি থাকলে উপরের বা নিচের ডেস্কটপে যান</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>চার আঙুল উপরে বা নিচে</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>ডেস্কটপের সারি থাকলে উইন্ডোটি উপরের বা নিচের ডেস্কটপে সরান</translation>
         </message>
     </context>
     <context>
@@ -3834,6 +3826,26 @@
         <message>
             <source>Cancel</source>
             <translation>বাতিল</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>ডেস্কটপের সারি</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>পাশাপাশি ছাড়াও উপরে ও নিচে ডেস্কটপ। টাচপ্যাডে চার আঙুল দিয়ে পাশের, উপরের বা নিচের ডেস্কটপে যাওয়া যায়, আর প্রতিটি ডেস্কটপ নিজের লেআউট রাখে।</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>এক সারি</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>দুই সারি</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>তিন সারি</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20471,12 @@
             <translation>অ্যাপ পাল্টান</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>স্ক্রোলিং স্ট্রিপ হিসেবে সাজানো ডেস্কটপে স্ট্রিপের দিকে সোয়াইপ করলে (বাঁ ও ডানে বা উপর নিচে) তার বদলে স্ট্রিপ বরাবর যাওয়া হয়।</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>স্ক্রোলিং স্ট্রিপ হিসেবে সাজানো ডেস্কটপে স্ট্রিপের দিকে সোয়াইপ করলে তার বদলে স্ট্রিপ বরাবর যাওয়া হয়।</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>আপনার ডেস্কটপগুলো সারিতে আছে, তাই উপরে বা নিচে সোয়াইপ করলে নিচের বা উপরের ডেস্কটপে যাওয়া হয়।</translation>
         </message>
     </context>
     <context>

@@ -2902,32 +2902,24 @@
             <translation>Точкић миша</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>Смер клизне траке</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>Горе и доле одговара високом екрану или додатним прозорима на радној површини коју већ померате у страну</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>Према екрану</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>У страну</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>Горе и доле</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>Крећи се по клизној траци на тачпеду</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>Три прста дуж траке</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>Са редовима радних површина иди на радну површину изнад или испод</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>Четири прста горе или доле</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>Са редовима радних површина премести прозор на радну површину изнад или испод</translation>
         </message>
     </context>
     <context>
@@ -3837,6 +3829,26 @@
         <message>
             <source>Cancel</source>
             <translation>Откажи</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>Редови радних површина</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>Радне површине изнад и испод, као и једна поред друге. Четири прста на тачпеду воде на радну површину поред, изнад или испод, а свака радна површина задржава свој распоред.</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>Један ред</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>Два реда</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>Три реда</translation>
         </message>
     </context>
     <context>
@@ -20472,8 +20484,12 @@
             <translation>Пребацивање између апликација</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>На радној површини распоређеној као клизна трака, превлачење у смеру траке (улево и удесно или горе и доле) уместо тога помера по траци.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>На радној површини распоређеној као клизна трака, превлачење у смеру траке уместо тога помера по траци.</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>Ваше радне површине су у редовима, па превлачење горе или доле води на радну површину испод или изнад.</translation>
         </message>
     </context>
     <context>

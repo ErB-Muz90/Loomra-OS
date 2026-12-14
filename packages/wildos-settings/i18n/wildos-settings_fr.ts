@@ -2900,32 +2900,24 @@
             <translation>Molette</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>Sens de la bande défilante</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>Haut et bas convient à un écran haut, ou à des fenêtres en plus sur un bureau que vous faites déjà défiler sur le côté</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>Selon l'écran</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>Sur le côté</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>Haut et bas</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>Se déplacer le long de la bande défilante avec le pavé tactile</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>Trois doigts le long de la bande</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>Avec des rangées de bureaux, aller au bureau du dessus ou du dessous</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>Quatre doigts vers le haut ou le bas</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>Avec des rangées de bureaux, déplacer la fenêtre vers le bureau du dessus ou du dessous</translation>
         </message>
     </context>
     <context>
@@ -3834,6 +3826,26 @@
         <message>
             <source>Cancel</source>
             <translation>Annuler</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>Rangées de bureaux</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>Des bureaux au-dessus et en dessous, en plus de côte à côte. Quatre doigts sur le pavé tactile vont au bureau voisin, au-dessus ou en dessous, et chaque bureau garde sa propre disposition.</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>Une rangée</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>Deux rangées</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>Trois rangées</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20471,12 @@
             <translation>Changer d'application</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>Sur un bureau organisé en bande défilante, balayer dans le sens de la bande (vers la gauche et la droite, ou vers le haut et le bas) fait plutôt avancer le long de celle-ci.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>Sur un bureau organisé en bande défilante, balayer dans le sens de la bande fait plutôt avancer le long de celle-ci.</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>Vos bureaux sont en rangées, donc balayer vers le haut ou le bas va au bureau du dessous ou du dessus.</translation>
         </message>
     </context>
     <context>

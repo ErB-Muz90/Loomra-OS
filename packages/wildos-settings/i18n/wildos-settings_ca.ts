@@ -2900,32 +2900,24 @@
             <translation>Roda del ratolí</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>Direcció de la tira desplaçable</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>Amunt i avall va bé per a una pantalla alta, o per a més finestres en un escriptori on ja et desplaces de costat</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>Segons la pantalla</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>De costat</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>Amunt i avall</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>Recorre la tira desplaçable amb el ratolí tàctil</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>Tres dits al llarg de la tira</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>Amb files d'escriptoris, ves a l'escriptori de dalt o de baix</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>Quatre dits amunt o avall</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>Amb files d'escriptoris, mou la finestra a l'escriptori de dalt o de baix</translation>
         </message>
     </context>
     <context>
@@ -3834,6 +3826,26 @@
         <message>
             <source>Cancel</source>
             <translation>Cancel·la</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>Files d'escriptoris</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>Escriptoris a dalt i a baix, a més de costat a costat. Quatre dits al ratolí tàctil van a l'escriptori del costat, de dalt o de baix, i cada escriptori manté la seva disposició.</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>Una fila</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>Dues files</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>Tres files</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20471,12 @@
             <translation>Canvia d'aplicació</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>En un escriptori organitzat com a tira desplaçable, lliscar en la direcció de la tira (a esquerra i dreta, o amunt i avall) la recorre.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>En un escriptori organitzat com a tira desplaçable, lliscar en la direcció de la tira la recorre.</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>Els teus escriptoris són en files, així que lliscar amunt o avall va a l'escriptori de baix o de dalt.</translation>
         </message>
     </context>
     <context>

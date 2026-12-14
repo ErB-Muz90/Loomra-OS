@@ -2900,32 +2900,24 @@
             <translation>माउस व्हील</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>स्क्रॉलिंग स्ट्रिप की दिशा</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>ऊपर नीचे लंबी स्क्रीन के लिए ठीक है, या ऐसे डेस्कटॉप पर अतिरिक्त विंडो के लिए जिसे आप पहले से बगल में स्क्रॉल करते हैं</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>स्क्रीन के अनुसार</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>बगल में</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>ऊपर नीचे</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>टचपैड से स्क्रॉलिंग स्ट्रिप पर आगे पीछे जाएँ</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>स्ट्रिप की दिशा में तीन उँगलियाँ</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>डेस्कटॉप की पंक्तियों में, ऊपर या नीचे वाले डेस्कटॉप पर जाएँ</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>चार उँगलियाँ ऊपर या नीचे</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>डेस्कटॉप की पंक्तियों में, विंडो को ऊपर या नीचे वाले डेस्कटॉप पर ले जाएँ</translation>
         </message>
     </context>
     <context>
@@ -3834,6 +3826,26 @@
         <message>
             <source>Cancel</source>
             <translation>रद्द करें</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>डेस्कटॉप की पंक्तियाँ</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>अगल बगल के साथ ऊपर और नीचे भी डेस्कटॉप। टचपैड पर चार उँगलियाँ बगल, ऊपर या नीचे वाले डेस्कटॉप पर ले जाती हैं, और हर डेस्कटॉप अपना लेआउट रखता है।</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>एक पंक्ति</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>दो पंक्तियाँ</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>तीन पंक्तियाँ</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20471,12 @@
             <translation>ऐप्स बदलें</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>स्क्रॉलिंग स्ट्रिप के रूप में व्यवस्थित डेस्कटॉप पर, स्ट्रिप की दिशा में स्वाइप करने से (बाएँ और दाएँ या ऊपर और नीचे) इसके बजाय स्ट्रिप पर आगे पीछे जाते हैं।</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>स्क्रॉलिंग स्ट्रिप के रूप में व्यवस्थित डेस्कटॉप पर, स्ट्रिप की दिशा में स्वाइप करने से इसके बजाय स्ट्रिप पर आगे पीछे जाते हैं।</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>आपके डेस्कटॉप पंक्तियों में हैं, इसलिए ऊपर या नीचे स्वाइप करने से नीचे या ऊपर वाले डेस्कटॉप पर जाते हैं।</translation>
         </message>
     </context>
     <context>

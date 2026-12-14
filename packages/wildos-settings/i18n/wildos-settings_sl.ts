@@ -2904,32 +2904,24 @@
             <translation>Kolesce miške</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>Smer drsnega traku</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>Gor in dol ustreza visokemu zaslonu ali dodatnim oknom na namizju, ki ga že pomikate vstran</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>Glede na zaslon</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>Vstran</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>Gor in dol</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>Premikaj se po drsnem traku s sledilno ploščico</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>Trije prsti vzdolž traku</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>Z vrsticami namizij pojdi na namizje zgoraj ali spodaj</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>Štirje prsti gor ali dol</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>Z vrsticami namizij premakni okno na namizje zgoraj ali spodaj</translation>
         </message>
     </context>
     <context>
@@ -3840,6 +3832,26 @@
         <message>
             <source>Cancel</source>
             <translation>Prekliči</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>Vrstice namizij</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>Namizja zgoraj in spodaj ter drugo ob drugem. Štirje prsti na sledilni ploščici preklopijo na namizje ob strani, zgoraj ali spodaj, in vsako namizje ohrani svojo postavitev.</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>Ena vrstica</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>Dve vrstici</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>Tri vrstice</translation>
         </message>
     </context>
     <context>
@@ -20485,8 +20497,12 @@
             <translation>Preklapljanje med aplikacijami</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>Na namizju, razporejenem kot drsni trak, podrsanje v smeri traku (levo in desno ali gor in dol) namesto tega premika po traku.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>Na namizju, razporejenem kot drsni trak, podrsanje v smeri traku namesto tega premika po traku.</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>Vaša namizja so v vrsticah, zato podrsanje gor ali dol preklopi na namizje spodaj ali zgoraj.</translation>
         </message>
     </context>
     <context>

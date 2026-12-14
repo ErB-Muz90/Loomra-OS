@@ -2902,32 +2902,24 @@
             <translation>Колесо мыши</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>Направление прокручиваемой ленты</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>Вверх и вниз подходит для высокого экрана или для дополнительных окон на рабочем столе, который вы уже прокручиваете вбок</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>Как экран</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>Вбок</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>Вверх и вниз</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>Перемещаться по прокручиваемой ленте с помощью сенсорной панели</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>Три пальца вдоль ленты</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>При рядах рабочих столов перейти на рабочий стол выше или ниже</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>Четыре пальца вверх или вниз</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>При рядах рабочих столов переместить окно на рабочий стол выше или ниже</translation>
         </message>
     </context>
     <context>
@@ -3837,6 +3829,26 @@
         <message>
             <source>Cancel</source>
             <translation>Отмена</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>Ряды рабочих столов</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>Рабочие столы выше и ниже, а также рядом. Четыре пальца на сенсорной панели переходят на рабочий стол сбоку, выше или ниже, и у каждого рабочего стола свой макет.</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>Один ряд</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>Два ряда</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>Три ряда</translation>
         </message>
     </context>
     <context>
@@ -20472,8 +20484,12 @@
             <translation>Переключение приложений</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>На рабочем столе, упорядоченном как прокручиваемая лента, смахивание вдоль ленты (влево и вправо или вверх и вниз) вместо этого перемещает по ней.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>На рабочем столе, упорядоченном как прокручиваемая лента, смахивание вдоль ленты вместо этого перемещает по ней.</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>Ваши рабочие столы расположены рядами, поэтому смахивание вверх или вниз переходит на рабочий стол ниже или выше.</translation>
         </message>
     </context>
     <context>

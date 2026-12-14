@@ -2900,32 +2900,24 @@
             <translation>Roda do rato</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>Direção da faixa deslizante</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>Para cima e para baixo adequa-se a um ecrã alto, ou a mais janelas num ambiente de trabalho que já desloca para o lado</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>Conforme o ecrã</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>Para o lado</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>Para cima e para baixo</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>Percorrer a faixa deslizante com o painel tátil</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>Três dedos ao longo da faixa</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>Com filas de ambientes de trabalho, ir para o ambiente de trabalho de cima ou de baixo</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>Quatro dedos para cima ou para baixo</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>Com filas de ambientes de trabalho, mover a janela para o ambiente de trabalho de cima ou de baixo</translation>
         </message>
     </context>
     <context>
@@ -3834,6 +3826,26 @@
         <message>
             <source>Cancel</source>
             <translation>Cancelar</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>Filas de ambientes de trabalho</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>Ambientes de trabalho acima e abaixo, além de lado a lado. Quatro dedos no painel tátil vão para o ambiente de trabalho ao lado, acima ou abaixo, e cada ambiente de trabalho mantém o seu próprio esquema.</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>Uma fila</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>Duas filas</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>Três filas</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20471,12 @@
             <translation>Mudar de aplicação</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>Num ambiente de trabalho organizado como faixa deslizante, deslizar na direção da faixa (para a esquerda e a direita, ou para cima e para baixo) percorre a faixa.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>Num ambiente de trabalho organizado como faixa deslizante, deslizar na direção da faixa percorre a faixa.</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>Os seus ambientes de trabalho estão em filas, por isso deslizar para cima ou para baixo vai para o ambiente de trabalho de baixo ou de cima.</translation>
         </message>
     </context>
     <context>

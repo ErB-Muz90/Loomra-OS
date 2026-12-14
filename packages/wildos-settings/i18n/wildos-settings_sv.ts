@@ -2900,32 +2900,24 @@
             <translation>Mushjul</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>Den rullande remsan går</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>Upp och ned passar en hög skärm, eller extra fönster på ett skrivbord som du redan rullar i sidled</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>Efter skärmen</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>I sidled</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>Upp och ned</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>Gå längs den rullande remsan på styrplattan</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>Tre fingrar längs remsan</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>Med rader av skrivbord, gå till skrivbordet ovanför eller nedanför</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>Fyra fingrar upp eller ned</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>Med rader av skrivbord, flytta fönstret till skrivbordet ovanför eller nedanför</translation>
         </message>
     </context>
     <context>
@@ -3834,6 +3826,26 @@
         <message>
             <source>Cancel</source>
             <translation>Avbryt</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>Rader av skrivbord</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>Skrivbord ovanför och nedanför samt sida vid sida. Fyra fingrar på styrplattan går till skrivbordet bredvid, ovanför eller nedanför, och varje skrivbord behåller sin egen layout.</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>En rad</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>Två rader</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>Tre rader</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20471,12 @@
             <translation>Växla appar</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>På ett skrivbord som är ordnat som en rullande remsa går du i stället längs remsan när du sveper i dess riktning (åt vänster och höger eller upp och ned).</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>På ett skrivbord som är ordnat som en rullande remsa går du i stället längs remsan när du sveper i dess riktning.</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>Dina skrivbord ligger i rader, så när du sveper upp eller ned går du till skrivbordet nedanför eller ovanför.</translation>
         </message>
     </context>
     <context>

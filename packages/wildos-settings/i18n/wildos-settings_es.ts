@@ -2900,32 +2900,24 @@
             <translation>Rueda del ratón</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>Dirección de la tira desplazable</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>Arriba y abajo va bien para una pantalla alta, o para más ventanas en un escritorio que ya desplazas de lado</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>Según la pantalla</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>De lado</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>Arriba y abajo</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>Moverse por la tira desplazable con el panel táctil</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>Tres dedos a lo largo de la tira</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>Con filas de escritorios, ir al escritorio de arriba o de abajo</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>Cuatro dedos arriba o abajo</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>Con filas de escritorios, mover la ventana al escritorio de arriba o de abajo</translation>
         </message>
     </context>
     <context>
@@ -3834,6 +3826,26 @@
         <message>
             <source>Cancel</source>
             <translation>Cancelar</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>Filas de escritorios</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>Escritorios arriba y abajo, además de uno al lado de otro. Cuatro dedos en el panel táctil van al escritorio de al lado, de arriba o de abajo, y cada escritorio mantiene su propio diseño.</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>Una fila</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>Dos filas</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>Tres filas</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20471,12 @@
             <translation>Cambiar de aplicación</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>En un escritorio organizado como tira desplazable, deslizar en la dirección de la tira (a izquierda y derecha, o arriba y abajo) la recorre.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>En un escritorio organizado como tira desplazable, deslizar en la dirección de la tira la recorre.</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>Tus escritorios están en filas, así que deslizar arriba o abajo va al escritorio de abajo o de arriba.</translation>
         </message>
     </context>
     <context>

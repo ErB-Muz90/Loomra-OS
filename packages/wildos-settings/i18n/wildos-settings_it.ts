@@ -2900,32 +2900,24 @@
             <translation>Rotellina del mouse</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>Direzione della striscia scorrevole</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>Su e giù è adatto a uno schermo alto, o a finestre in più su un desktop che scorri già di lato</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>Come lo schermo</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>Di lato</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>Su e giù</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>Spostati lungo la striscia scorrevole con il touchpad</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>Tre dita lungo la striscia</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>Con file di desktop, vai al desktop sopra o sotto</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>Quattro dita su o giù</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>Con file di desktop, sposta la finestra nel desktop sopra o sotto</translation>
         </message>
     </context>
     <context>
@@ -3834,6 +3826,26 @@
         <message>
             <source>Cancel</source>
             <translation>Annulla</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>File di desktop</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>Desktop sopra e sotto, oltre che affiancati. Quattro dita sul touchpad portano al desktop accanto, sopra o sotto, e ogni desktop mantiene il suo layout.</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>Una fila</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>Due file</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>Tre file</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20471,12 @@
             <translation>Cambia app</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>Su un desktop disposto come striscia scorrevole, scorrere nella direzione della striscia (a sinistra e a destra, o in su e in giù) si sposta invece lungo la striscia.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>Su un desktop disposto come striscia scorrevole, scorrere nella direzione della striscia si sposta invece lungo la striscia.</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>I tuoi desktop sono in file, quindi scorrere su o giù porta al desktop sotto o sopra.</translation>
         </message>
     </context>
     <context>

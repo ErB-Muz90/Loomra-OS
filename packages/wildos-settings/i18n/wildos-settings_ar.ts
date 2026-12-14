@@ -2908,32 +2908,24 @@
             <translation>عجلة الماوس</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>اتجاه الشريط المتمرر</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>يناسب الاتجاه العمودي الشاشة الطويلة، أو النوافذ الإضافية على سطح مكتب تتنقل فيه أفقيًا بالفعل</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>حسب الشاشة</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>أفقي</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>عمودي</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>التنقل على طول الشريط المتمرر بلوحة اللمس</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>ثلاثة أصابع على طول الشريط</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>مع صفوف أسطح المكتب، الانتقال إلى سطح المكتب بالأعلى أو بالأسفل</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>أربعة أصابع لأعلى أو لأسفل</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>مع صفوف أسطح المكتب، نقل النافذة إلى سطح المكتب بالأعلى أو بالأسفل</translation>
         </message>
     </context>
     <context>
@@ -3846,6 +3838,26 @@
         <message>
             <source>Cancel</source>
             <translation>إلغاء الأمر</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>صفوف أسطح المكتب</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>أسطح مكتب بالأعلى وبالأسفل إلى جانب الأسطح المتجاورة. تنتقل أربعة أصابع على لوحة اللمس إلى سطح المكتب المجاور أو الذي بالأعلى أو بالأسفل، ويحتفظ كل سطح مكتب بتخطيطه الخاص.</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>صف واحد</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>صفان</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>ثلاثة صفوف</translation>
         </message>
     </context>
     <context>
@@ -20511,8 +20523,12 @@
             <translation>التبديل بين التطبيقات</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>على سطح مكتب مرتب كشريط متمرر، يؤدي التمرير سريعًا في اتجاه الشريط (لليسار واليمين أو لأعلى وأسفل) إلى التنقل على طوله بدلًا من ذلك.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>على سطح مكتب مرتب كشريط متمرر، يؤدي التمرير سريعًا في اتجاه الشريط إلى التنقل على طوله بدلًا من ذلك.</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>أسطح المكتب لديك في صفوف، لذا يؤدي التمرير سريعًا لأعلى أو لأسفل إلى الانتقال إلى سطح المكتب بالأسفل أو بالأعلى.</translation>
         </message>
     </context>
     <context>

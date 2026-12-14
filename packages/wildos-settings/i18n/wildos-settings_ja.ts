@@ -2898,32 +2898,24 @@
             <translation>マウス ホイール</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>スクロール ストリップの方向</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>上下は縦長の画面や、すでに横にスクロールしているデスクトップにウィンドウを追加するときに便利です</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>画面に合わせる</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>横</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>上下</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>タッチパッドでスクロール ストリップに沿って移動</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>3 本指でストリップに沿って</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>デスクトップが複数行のとき、上または下のデスクトップに移動</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>4 本指で上下</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>デスクトップが複数行のとき、ウィンドウを上または下のデスクトップに移動</translation>
         </message>
     </context>
     <context>
@@ -3831,6 +3823,26 @@
         <message>
             <source>Cancel</source>
             <translation>キャンセル</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>デスクトップの行数</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>横に並べるだけでなく、上下にもデスクトップを配置します。タッチパッドの 4 本指で横、上、下のデスクトップに移動でき、各デスクトップは独自のレイアウトを保ちます。</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>1 行</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>2 行</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>3 行</translation>
         </message>
     </context>
     <context>
@@ -20446,8 +20458,12 @@
             <translation>アプリの切り替え</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>スクロール ストリップとして配置されたデスクトップでは、ストリップの方向 (左右または上下) にスワイプすると、ストリップに沿って移動します。</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>スクロール ストリップとして配置されたデスクトップでは、ストリップの方向にスワイプするとストリップに沿って移動します。</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>デスクトップが複数行に並んでいるため、上下にスワイプすると下または上のデスクトップに移動します。</translation>
         </message>
     </context>
     <context>

@@ -2900,32 +2900,24 @@
             <translation>Hiiren rulla</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>Vierivän nauhan suunta</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>Ylös ja alas sopii korkealle näytölle tai lisäikkunoille työpöydällä, jota vierität jo sivuttain</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>Näytön mukaan</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>Sivuttain</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>Ylös ja alas</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>Liiku vierivää nauhaa pitkin kosketuslevyllä</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>Kolme sormea nauhaa pitkin</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>Työpöytärivien kanssa siirry ylä- tai alapuolella olevalle työpöydälle</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>Neljä sormea ylös tai alas</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>Työpöytärivien kanssa siirrä ikkuna ylä- tai alapuolella olevalle työpöydälle</translation>
         </message>
     </context>
     <context>
@@ -3834,6 +3826,26 @@
         <message>
             <source>Cancel</source>
             <translation>Peruuta</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>Työpöytärivit</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>Työpöytiä ylä- ja alapuolella sekä vierekkäin. Neljä sormea kosketuslevyllä siirtää viereiselle, ylä- tai alapuolella olevalle työpöydälle, ja jokainen työpöytä säilyttää oman asettelunsa.</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>Yksi rivi</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>Kaksi riviä</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>Kolme riviä</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20471,12 @@
             <translation>Vaihda sovellusta</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>Vierivänä nauhana järjestetyllä työpöydällä pyyhkäisy nauhan suuntaan (vasemmalle ja oikealle tai ylös ja alas) liikkuu sen sijaan nauhaa pitkin.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>Vierivänä nauhana järjestetyllä työpöydällä pyyhkäisy nauhan suuntaan liikkuu sen sijaan nauhaa pitkin.</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>Työpöytäsi ovat riveissä, joten pyyhkäisy ylös tai alas siirtää ala- tai yläpuolella olevalle työpöydälle.</translation>
         </message>
     </context>
     <context>

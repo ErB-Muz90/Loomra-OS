@@ -2902,32 +2902,24 @@
             <translation>Pelės ratukas</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>Slenkančios juostos kryptis</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>Aukštyn ir žemyn tinka aukštam ekranui arba papildomiems langams darbalaukyje, kurį jau slenkate į šoną</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>Pagal ekraną</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>Į šoną</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>Aukštyn ir žemyn</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>Judėti slenkančia juosta jutikliniu kilimėliu</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>Trys pirštai išilgai juostos</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>Kai darbalaukiai eilėmis, pereiti į darbalaukį viršuje ar apačioje</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>Keturi pirštai aukštyn ar žemyn</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>Kai darbalaukiai eilėmis, perkelti langą į darbalaukį viršuje ar apačioje</translation>
         </message>
     </context>
     <context>
@@ -3837,6 +3829,26 @@
         <message>
             <source>Cancel</source>
             <translation>Atšaukti</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>Darbalaukių eilės</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>Darbalaukiai viršuje ir apačioje, ne tik greta. Keturi pirštai jutikliniame kilimėlyje pereina į darbalaukį šone, viršuje ar apačioje, o kiekvienas darbalaukis išlaiko savo maketą.</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>Viena eilė</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>Dvi eilės</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>Trys eilės</translation>
         </message>
     </context>
     <context>
@@ -20472,8 +20484,12 @@
             <translation>Perjungti programas</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>Darbalaukyje, išdėstytame kaip slenkanti juosta, perbraukus juostos kryptimi (kairėn ir dešinėn arba aukštyn ir žemyn) judama juosta.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>Darbalaukyje, išdėstytame kaip slenkanti juosta, perbraukus juostos kryptimi judama juosta.</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>Jūsų darbalaukiai išdėstyti eilėmis, todėl perbraukus aukštyn ar žemyn pereinama į darbalaukį apačioje ar viršuje.</translation>
         </message>
     </context>
     <context>

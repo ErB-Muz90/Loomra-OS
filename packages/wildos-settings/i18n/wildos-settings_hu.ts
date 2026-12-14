@@ -2898,32 +2898,24 @@
             <translation>Egérgörgő</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>A görgethető sáv iránya</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>A fel és le magas képernyőhöz illik, vagy további ablakokhoz egy olyan asztalon, amelyet már oldalirányban görget</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>A képernyő szerint</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>Oldalirányban</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>Fel és le</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>Mozgás a görgethető sávon az érintőpaddal</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>Három ujj a sáv mentén</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>Asztalsorok esetén ugrás a fenti vagy lenti asztalra</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>Négy ujj fel vagy le</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>Asztalsorok esetén az ablak áthelyezése a fenti vagy lenti asztalra</translation>
         </message>
     </context>
     <context>
@@ -3831,6 +3823,26 @@
         <message>
             <source>Cancel</source>
             <translation>Mégse</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>Asztalsorok</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>Asztalok egymás felett és alatt, valamint egymás mellett. Négy ujjal az érintőpadon a szomszédos, fenti vagy lenti asztalra válthat, és minden asztal megtartja saját elrendezését.</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>Egy sor</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>Két sor</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>Három sor</translation>
         </message>
     </context>
     <context>
@@ -20446,8 +20458,12 @@
             <translation>Alkalmazásváltás</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>Görgethető sávként elrendezett asztalon a sáv irányába történő pöccintés (balra és jobbra vagy fel és le) ehelyett a sávon mozog.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>Görgethető sávként elrendezett asztalon a sáv irányába történő pöccintés ehelyett a sávon mozog.</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>Az asztalai sorokban vannak, ezért a fel vagy le pöccintés a lenti vagy fenti asztalra vált.</translation>
         </message>
     </context>
     <context>

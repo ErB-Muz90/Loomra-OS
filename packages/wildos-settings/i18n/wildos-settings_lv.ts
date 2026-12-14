@@ -2902,32 +2902,24 @@
             <translation>Peles ritenītis</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>Ritināmās joslas virziens</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>Augšup un lejup der augstam ekrānam vai papildu logiem darbvirsmā, ko jau ritināt uz sāniem</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>Atbilstoši ekrānam</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>Uz sāniem</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>Augšup un lejup</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>Pārvietoties pa ritināmo joslu ar skārienpaliktni</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>Trīs pirksti gar joslu</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>Ar darbvirsmu rindām pāriet uz darbvirsmu augšā vai apakšā</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>Četri pirksti augšup vai lejup</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>Ar darbvirsmu rindām pārvietot logu uz darbvirsmu augšā vai apakšā</translation>
         </message>
     </context>
     <context>
@@ -3837,6 +3829,26 @@
         <message>
             <source>Cancel</source>
             <translation>Atcelt</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>Darbvirsmu rindas</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>Darbvirsmas augšā un apakšā, kā arī blakus. Četri pirksti uz skārienpaliktņa pāriet uz darbvirsmu blakus, augšā vai apakšā, un katra darbvirsma saglabā savu izkārtojumu.</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>Viena rinda</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>Divas rindas</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>Trīs rindas</translation>
         </message>
     </context>
     <context>
@@ -20472,8 +20484,12 @@
             <translation>Pārslēgt lietotnes</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>Darbvirsmā, kas sakārtota kā ritināma josla, velkot joslas virzienā (pa kreisi un pa labi vai augšup un lejup), jūs pārvietojaties pa joslu.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>Darbvirsmā, kas sakārtota kā ritināma josla, velkot joslas virzienā, jūs pārvietojaties pa joslu.</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>Jūsu darbvirsmas ir rindās, tāpēc, velkot augšup vai lejup, jūs pārejat uz darbvirsmu apakšā vai augšā.</translation>
         </message>
     </context>
     <context>

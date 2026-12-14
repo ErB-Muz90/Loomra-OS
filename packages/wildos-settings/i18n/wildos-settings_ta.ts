@@ -2900,32 +2900,24 @@
             <translation>மவுஸ் சக்கரம்</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>உருளும் பட்டையின் திசை</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>மேல் கீழ் என்பது உயரமான திரைக்கு, அல்லது ஏற்கெனவே பக்கவாட்டில் உருட்டும் டெஸ்க்டாப்பில் கூடுதல் சாளரங்களுக்குப் பொருந்தும்</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>திரைக்கு ஏற்ப</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>பக்கவாட்டில்</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>மேல் கீழ்</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>டச்பேடில் உருளும் பட்டை வழியாகச் செல்</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>பட்டை வழியாக மூன்று விரல்கள்</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>டெஸ்க்டாப் வரிசைகள் இருக்கும்போது மேலே அல்லது கீழே உள்ள டெஸ்க்டாப்புக்குச் செல்</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>நான்கு விரல்கள் மேல் அல்லது கீழ்</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>டெஸ்க்டாப் வரிசைகள் இருக்கும்போது சாளரத்தை மேலே அல்லது கீழே உள்ள டெஸ்க்டாப்புக்கு நகர்த்து</translation>
         </message>
     </context>
     <context>
@@ -3834,6 +3826,26 @@
         <message>
             <source>Cancel</source>
             <translation>ரத்துசெய்</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>டெஸ்க்டாப் வரிசைகள்</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>பக்கவாட்டில் மட்டுமின்றி மேலும் கீழும் டெஸ்க்டாப்புகள். டச்பேடில் நான்கு விரல்கள் பக்கத்தில், மேலே அல்லது கீழே உள்ள டெஸ்க்டாப்புக்குச் செல்லும், ஒவ்வொரு டெஸ்க்டாப்பும் தனது தளவமைப்பை வைத்திருக்கும்.</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>ஒரு வரிசை</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>இரண்டு வரிசைகள்</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>மூன்று வரிசைகள்</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20471,12 @@
             <translation>ஆப்ஸை மாற்று</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>உருளும் பட்டையாக அமைக்கப்பட்ட டெஸ்க்டாப்பில், பட்டையின் திசையில் (இடது வலது அல்லது மேல் கீழ்) ஸ்வைப் செய்தால் அதற்குப் பதிலாக பட்டை வழியாகச் செல்லும்.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>உருளும் பட்டையாக அமைக்கப்பட்ட டெஸ்க்டாப்பில், பட்டையின் திசையில் ஸ்வைப் செய்தால் அதற்குப் பதிலாக பட்டை வழியாகச் செல்லும்.</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>உங்கள் டெஸ்க்டாப்புகள் வரிசைகளில் உள்ளன, எனவே மேலே அல்லது கீழே ஸ்வைப் செய்தால் கீழே அல்லது மேலே உள்ள டெஸ்க்டாப்புக்குச் செல்லும்.</translation>
         </message>
     </context>
     <context>

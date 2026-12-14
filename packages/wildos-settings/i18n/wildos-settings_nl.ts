@@ -2900,32 +2900,24 @@
             <translation>Muiswiel</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>Richting van de schuivende strook</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>Op en neer past bij een hoog scherm, of bij extra vensters op een bureaublad dat je al zijwaarts schuift</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>Volgens het scherm</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>Zijwaarts</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>Op en neer</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>Met het touchpad langs de schuivende strook gaan</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>Drie vingers langs de strook</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>Met rijen bureaubladen naar het bureaublad erboven of eronder gaan</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>Vier vingers omhoog of omlaag</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>Met rijen bureaubladen het venster naar het bureaublad erboven of eronder verplaatsen</translation>
         </message>
     </context>
     <context>
@@ -3834,6 +3826,26 @@
         <message>
             <source>Cancel</source>
             <translation>Annuleren</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>Rijen bureaubladen</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>Bureaubladen boven en onder elkaar, en ook naast elkaar. Vier vingers op het touchpad gaan naar het bureaublad ernaast, erboven of eronder, en elk bureaublad houdt zijn eigen indeling.</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>Eén rij</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>Twee rijen</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>Drie rijen</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20471,12 @@
             <translation>Wisselen tussen apps</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>Op een bureaublad dat als schuivende strook is gerangschikt, ga je met vegen in de richting van de strook (naar links en rechts of naar boven en beneden) in plaats daarvan langs de strook.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>Op een bureaublad dat als schuivende strook is gerangschikt, ga je met vegen in de richting van de strook in plaats daarvan langs de strook.</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>Je bureaubladen staan in rijen, dus vegen omhoog of omlaag gaat naar het bureaublad eronder of erboven.</translation>
         </message>
     </context>
     <context>

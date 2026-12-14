@@ -2902,32 +2902,24 @@
             <translation>Kółko myszy</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>Kierunek przewijanego pasa</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>W górę i w dół pasuje do wysokiego ekranu albo do dodatkowych okien na pulpicie, który już przewijasz w bok</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>Zgodnie z ekranem</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>W bok</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>W górę i w dół</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>Przejdź wzdłuż przewijanego pasa na touchpadzie</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>Trzy palce wzdłuż pasa</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>Przy rzędach pulpitów przejdź do pulpitu powyżej lub poniżej</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>Cztery palce w górę lub w dół</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>Przy rzędach pulpitów przenieś okno na pulpit powyżej lub poniżej</translation>
         </message>
     </context>
     <context>
@@ -3837,6 +3829,26 @@
         <message>
             <source>Cancel</source>
             <translation>Anuluj</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>Rzędy pulpitów</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>Pulpity powyżej i poniżej, a także obok siebie. Cztery palce na touchpadzie przechodzą do pulpitu obok, powyżej lub poniżej, a każdy pulpit zachowuje własny układ.</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>Jeden rząd</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>Dwa rzędy</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>Trzy rzędy</translation>
         </message>
     </context>
     <context>
@@ -20472,8 +20484,12 @@
             <translation>Przełączanie aplikacji</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>Na pulpicie rozmieszczonym jako przewijany pas przesunięcie w kierunku pasa (w lewo i w prawo albo w górę i w dół) przenosi zamiast tego wzdłuż pasa.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>Na pulpicie rozmieszczonym jako przewijany pas przesunięcie w kierunku pasa przenosi zamiast tego wzdłuż pasa.</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>Twoje pulpity są ułożone w rzędach, więc przesunięcie w górę lub w dół przechodzi do pulpitu poniżej lub powyżej.</translation>
         </message>
     </context>
     <context>

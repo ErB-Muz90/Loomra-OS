@@ -2898,32 +2898,24 @@
             <translation>Con lăn chuột</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>Hướng của dải cuộn</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>Lên xuống phù hợp với màn hình cao, hoặc thêm cửa sổ trên màn hình nền mà bạn đã cuộn ngang</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>Theo màn hình</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>Ngang</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>Lên xuống</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>Di chuyển dọc theo dải cuộn trên bàn di chuột</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>Ba ngón tay dọc theo dải</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>Khi có các hàng màn hình nền, chuyển đến màn hình nền phía trên hoặc phía dưới</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>Bốn ngón tay lên hoặc xuống</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>Khi có các hàng màn hình nền, di chuyển cửa sổ đến màn hình nền phía trên hoặc phía dưới</translation>
         </message>
     </context>
     <context>
@@ -3831,6 +3823,26 @@
         <message>
             <source>Cancel</source>
             <translation>Hủy</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>Hàng màn hình nền</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>Màn hình nền ở phía trên và phía dưới, ngoài cạnh nhau. Bốn ngón tay trên bàn di chuột chuyển đến màn hình nền bên cạnh, phía trên hoặc phía dưới, và mỗi màn hình nền giữ bố cục riêng.</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>Một hàng</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>Hai hàng</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>Ba hàng</translation>
         </message>
     </context>
     <context>
@@ -20446,8 +20458,12 @@
             <translation>Chuyển ứng dụng</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>Trên màn hình nền được sắp xếp thành dải cuộn, vuốt theo hướng của dải (sang trái và phải, hoặc lên và xuống) sẽ di chuyển dọc theo dải thay vào đó.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>Trên màn hình nền được sắp xếp thành dải cuộn, vuốt theo hướng của dải sẽ di chuyển dọc theo dải.</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>Màn hình nền của bạn được xếp thành hàng, nên vuốt lên hoặc xuống sẽ chuyển đến màn hình nền phía dưới hoặc phía trên.</translation>
         </message>
     </context>
     <context>

@@ -2900,32 +2900,24 @@
             <translation>Mouse wheel</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>Direksyon ng scrolling strip</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>Bagay ang pataas at pababa sa matangkad na screen, o sa dagdag na window sa desktop na pinag-i-scroll mo na nang patagilid</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>Ayon sa screen</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>Patagilid</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>Pataas at pababa</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>Gumalaw sa kahabaan ng scrolling strip sa touchpad</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>Tatlong daliri sa kahabaan ng strip</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>Kapag may mga hilera ng desktop, pumunta sa desktop sa itaas o ibaba</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>Apat na daliri pataas o pababa</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>Kapag may mga hilera ng desktop, ilipat ang window sa desktop sa itaas o ibaba</translation>
         </message>
     </context>
     <context>
@@ -3834,6 +3826,26 @@
         <message>
             <source>Cancel</source>
             <translation>Kanselahin</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>Mga hilera ng desktop</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>Mga desktop sa itaas at ibaba pati na magkakatabi. Pumupunta ang apat na daliri sa touchpad sa desktop sa tabi, sa itaas o sa ibaba, at may sariling layout ang bawat desktop.</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>Isang hilera</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>Dalawang hilera</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>Tatlong hilera</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20471,12 @@
             <translation>Magpalit ng app</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>Sa desktop na nakaayos bilang scrolling strip, ang pag-swipe sa direksyon ng strip (pakaliwa at pakanan, o pataas at pababa) ay gumagalaw sa kahabaan nito sa halip.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>Sa desktop na nakaayos bilang scrolling strip, ang pag-swipe sa direksyon ng strip ay gumagalaw sa kahabaan nito sa halip.</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>Nasa mga hilera ang iyong mga desktop, kaya ang pag-swipe pataas o pababa ay pumupunta sa desktop sa ibaba o itaas.</translation>
         </message>
     </context>
     <context>

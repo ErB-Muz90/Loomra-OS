@@ -2898,32 +2898,24 @@
             <translation>Fare tekerleği</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>Kayan şerit yönü</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>Yukarı ve aşağı, uzun bir ekrana ya da zaten yana kaydırdığınız bir masaüstündeki ek pencerelere uyar</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>Ekrana göre</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>Yana</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>Yukarı ve aşağı</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>Dokunmatik yüzeyle kayan şerit boyunca git</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>Şerit boyunca üç parmak</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>Masaüstü satırları varken üstteki veya alttaki masaüstüne git</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>Dört parmak yukarı veya aşağı</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>Masaüstü satırları varken pencereyi üstteki veya alttaki masaüstüne taşı</translation>
         </message>
     </context>
     <context>
@@ -3831,6 +3823,26 @@
         <message>
             <source>Cancel</source>
             <translation>İptal</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>Masaüstü satırları</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>Yan yana olmanın yanı sıra üstte ve altta da masaüstleri. Dokunmatik yüzeyde dört parmak yandaki, üstteki veya alttaki masaüstüne gider ve her masaüstü kendi düzenini korur.</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>Tek satır</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>İki satır</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>Üç satır</translation>
         </message>
     </context>
     <context>
@@ -20446,8 +20458,12 @@
             <translation>Uygulamalar arasında geçiş</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>Kayan şerit olarak yerleştirilmiş bir masaüstünde şerit yönünde kaydırmak (sola ve sağa ya da yukarı ve aşağı) bunun yerine şerit boyunca ilerler.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>Kayan şerit olarak yerleştirilmiş bir masaüstünde şerit yönünde kaydırmak bunun yerine şerit boyunca ilerler.</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>Masaüstleriniz satırlar halinde, bu yüzden yukarı veya aşağı kaydırmak alttaki veya üstteki masaüstüne gider.</translation>
         </message>
     </context>
     <context>

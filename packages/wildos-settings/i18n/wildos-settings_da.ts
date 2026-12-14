@@ -2900,32 +2900,24 @@
             <translation>Musehjul</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>Den rullende strimmel kører</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>Op og ned passer til en høj skærm eller til ekstra vinduer på et skrivebord, du allerede ruller sidelæns på</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>Efter skærmen</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>Sidelæns</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>Op og ned</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>Gå langs den rullende strimmel på pegefeltet</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>Tre fingre langs strimlen</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>Med rækker af skriveborde, gå til skrivebordet over eller under</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>Fire fingre op eller ned</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>Med rækker af skriveborde, flyt vinduet til skrivebordet over eller under</translation>
         </message>
     </context>
     <context>
@@ -3834,6 +3826,26 @@
         <message>
             <source>Cancel</source>
             <translation>Annuller</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>Rækker af skriveborde</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>Skriveborde over og under hinanden såvel som side om side. Fire fingre på pegefeltet går til skrivebordet ved siden af, over eller under, og hvert skrivebord beholder sit eget layout.</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>Én række</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>To rækker</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>Tre rækker</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20471,12 @@
             <translation>Skift apps</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>På et skrivebord, der er arrangeret som en rullende strimmel, går du i stedet langs strimlen, når du stryger i dens retning (til venstre og højre eller op og ned).</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>På et skrivebord, der er arrangeret som en rullende strimmel, går du i stedet langs strimlen, når du stryger i dens retning.</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>Dine skriveborde er i rækker, så når du stryger op eller ned, går du til skrivebordet under eller over.</translation>
         </message>
     </context>
     <context>

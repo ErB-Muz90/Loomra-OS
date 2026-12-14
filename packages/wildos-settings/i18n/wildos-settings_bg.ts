@@ -2900,32 +2900,24 @@
             <translation>Колелце на мишката</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>Посока на плъзгащата се лента</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>Нагоре и надолу е удобно за висок екран или за още прозорци на работен плот, който вече превъртате настрани</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>Според екрана</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>Настрани</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>Нагоре и надолу</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>Придвижване по плъзгащата се лента със сензорния панел</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>Три пръста по лентата</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>При редове от работни плотове, преминаване към работния плот отгоре или отдолу</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>Четири пръста нагоре или надолу</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>При редове от работни плотове, преместване на прозореца на работния плот отгоре или отдолу</translation>
         </message>
     </context>
     <context>
@@ -3834,6 +3826,26 @@
         <message>
             <source>Cancel</source>
             <translation>Отказ</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>Редове от работни плотове</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>Работни плотове отгоре и отдолу, както и един до друг. Четири пръста върху сензорния панел преминават към работния плот отстрани, отгоре или отдолу, а всеки работен плот запазва своето оформление.</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>Един ред</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>Два реда</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>Три реда</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20471,12 @@
             <translation>Превключване между приложения</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>На работен плот, подреден като плъзгаща се лента, плъзването по посоката на лентата (наляво и надясно или нагоре и надолу) придвижва по нея вместо това.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>На работен плот, подреден като плъзгаща се лента, плъзването по посоката на лентата придвижва по нея вместо това.</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>Работните ви плотове са в редове, затова плъзването нагоре или надолу преминава към работния плот отдолу или отгоре.</translation>
         </message>
     </context>
     <context>

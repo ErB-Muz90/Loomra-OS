@@ -2898,32 +2898,24 @@
             <translation>ล้อเมาส์</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>ทิศทางของแถบหน้าต่างแบบเลื่อน</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>บนลงล่างเหมาะกับหน้าจอแนวตั้ง หรือหน้าต่างเพิ่มเติมบนเดสก์ท็อปที่คุณเลื่อนไปด้านข้างอยู่แล้ว</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>ตามหน้าจอ</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>ด้านข้าง</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>บนลงล่าง</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>เลื่อนไปตามแถบหน้าต่างแบบเลื่อนด้วยทัชแพด</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>สามนิ้วไปตามแถบ</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>เมื่อมีเดสก์ท็อปหลายแถว ไปที่เดสก์ท็อปด้านบนหรือด้านล่าง</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>สี่นิ้วขึ้นหรือลง</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>เมื่อมีเดสก์ท็อปหลายแถว ย้ายหน้าต่างไปยังเดสก์ท็อปด้านบนหรือด้านล่าง</translation>
         </message>
     </context>
     <context>
@@ -3831,6 +3823,26 @@
         <message>
             <source>Cancel</source>
             <translation>ยกเลิก</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>แถวของเดสก์ท็อป</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>มีเดสก์ท็อปด้านบนและด้านล่าง นอกเหนือจากเรียงข้างกัน สี่นิ้วบนทัชแพดจะไปยังเดสก์ท็อปด้านข้าง ด้านบน หรือด้านล่าง และแต่ละเดสก์ท็อปจะคงเลย์เอาต์ของตัวเอง</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>หนึ่งแถว</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>สองแถว</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>สามแถว</translation>
         </message>
     </context>
     <context>
@@ -20446,8 +20458,12 @@
             <translation>สลับแอป</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>บนเดสก์ท็อปที่จัดเรียงเป็นแถบหน้าต่างแบบเลื่อน การปัดไปตามทิศทางของแถบ (ซ้ายขวาหรือบนล่าง) จะเลื่อนไปตามแถบแทน</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>บนเดสก์ท็อปที่จัดเรียงเป็นแถบหน้าต่างแบบเลื่อน การปัดไปตามทิศทางของแถบจะเลื่อนไปตามแถบแทน</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>เดสก์ท็อปของคุณอยู่เป็นแถว การปัดขึ้นหรือลงจึงไปยังเดสก์ท็อปด้านล่างหรือด้านบน</translation>
         </message>
     </context>
     <context>

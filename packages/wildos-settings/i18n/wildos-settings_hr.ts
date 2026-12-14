@@ -2902,32 +2902,24 @@
             <translation>Kotačić miša</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>Smjer klizne trake</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>Gore i dolje odgovara visokom zaslonu ili dodatnim prozorima na radnoj površini koju već pomičete bočno</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>Prema zaslonu</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>Bočno</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>Gore i dolje</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>Kreći se po kliznoj traci na dodirnoj podlozi</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>Tri prsta duž trake</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>S redovima radnih površina idi na radnu površinu iznad ili ispod</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>Četiri prsta gore ili dolje</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>S redovima radnih površina premjesti prozor na radnu površinu iznad ili ispod</translation>
         </message>
     </context>
     <context>
@@ -3837,6 +3829,26 @@
         <message>
             <source>Cancel</source>
             <translation>Odustani</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>Redovi radnih površina</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>Radne površine iznad i ispod, kao i jedna uz drugu. Četiri prsta na dodirnoj podlozi vode na radnu površinu pokraj, iznad ili ispod, a svaka radna površina zadržava svoj raspored.</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>Jedan red</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>Dva reda</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>Tri reda</translation>
         </message>
     </context>
     <context>
@@ -20472,8 +20484,12 @@
             <translation>Prebacivanje aplikacija</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>Na radnoj površini raspoređenoj kao klizna traka povlačenje u smjeru trake (ulijevo i udesno ili gore i dolje) umjesto toga pomiče po traci.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>Na radnoj površini raspoređenoj kao klizna traka povlačenje u smjeru trake umjesto toga pomiče po traci.</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>Vaše su radne površine u redovima, pa povlačenje gore ili dolje vodi na radnu površinu ispod ili iznad.</translation>
         </message>
     </context>
     <context>

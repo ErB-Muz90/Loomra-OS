@@ -2900,32 +2900,24 @@
             <translation>Hiireratas</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>Keritava riba suund</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>Üles ja alla sobib kõrgele ekraanile või lisaakendele töölaual, mida juba külgsuunas kerid</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>Ekraani järgi</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>Külgsuunas</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>Üles ja alla</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>Liigu puuteplaadiga mööda keritavat riba</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>Kolm sõrme mööda riba</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>Töölauaridade korral mine ülemisele või alumisele töölauale</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>Neli sõrme üles või alla</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>Töölauaridade korral teisalda aken ülemisele või alumisele töölauale</translation>
         </message>
     </context>
     <context>
@@ -3834,6 +3826,26 @@
         <message>
             <source>Cancel</source>
             <translation>Loobu</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>Töölauaread</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>Töölauad üksteise kohal ja all ning kõrvuti. Neli sõrme puuteplaadil viivad kõrval, üleval või all olevale töölauale ja igal töölaual jääb oma paigutus.</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>Üks rida</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>Kaks rida</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>Kolm rida</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20471,12 @@
             <translation>Rakenduste vahetamine</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>Keritava ribana korraldatud töölaual liigub pühkimine riba suunas (vasakule ja paremale või üles ja alla) hoopis mööda riba.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>Keritava ribana korraldatud töölaual liigub pühkimine riba suunas hoopis mööda riba.</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>Sinu töölauad on ridades, seega pühkimine üles või alla viib alumisele või ülemisele töölauale.</translation>
         </message>
     </context>
     <context>

@@ -2902,32 +2902,24 @@
             <translation>Коліщатко миші</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>Напрямок прокручуваної стрічки</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>Угору й униз підходить для високого екрана або для додаткових вікон на робочому столі, який ви вже прокручуєте вбік</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>Як екран</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>Убік</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>Угору й униз</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>Переміщатися прокручуваною стрічкою за допомогою сенсорної панелі</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>Три пальці вздовж стрічки</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>З рядами робочих столів перейти на робочий стіл вище або нижче</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>Чотири пальці вгору чи вниз</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>З рядами робочих столів перемістити вікно на робочий стіл вище або нижче</translation>
         </message>
     </context>
     <context>
@@ -3837,6 +3829,26 @@
         <message>
             <source>Cancel</source>
             <translation>Скасувати</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>Ряди робочих столів</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>Робочі столи вище й нижче, а також поруч. Чотири пальці на сенсорній панелі переходять на робочий стіл збоку, вище або нижче, і кожен робочий стіл зберігає свій макет.</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>Один ряд</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>Два ряди</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>Три ряди</translation>
         </message>
     </context>
     <context>
@@ -20472,8 +20484,12 @@
             <translation>Перемикання програм</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>На робочому столі, упорядкованому як прокручувана стрічка, проведення вздовж стрічки (уліво й управо або вгору й униз) натомість переміщує нею.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>На робочому столі, упорядкованому як прокручувана стрічка, проведення вздовж стрічки натомість переміщує нею.</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>Ваші робочі столи розташовано рядами, тому проведення вгору чи вниз переходить на робочий стіл нижче або вище.</translation>
         </message>
     </context>
     <context>

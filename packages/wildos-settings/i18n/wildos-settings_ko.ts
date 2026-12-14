@@ -2898,32 +2898,24 @@
             <translation>마우스 휠</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>스크롤 스트립 방향</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>위아래는 세로로 긴 화면이나 이미 옆으로 스크롤하는 바탕 화면에 창을 더 둘 때 알맞습니다</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>화면에 맞춤</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>옆으로</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>위아래로</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>터치패드로 스크롤 스트립을 따라 이동</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>세 손가락으로 스트립을 따라</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>데스크톱이 여러 줄일 때 위 또는 아래 데스크톱으로 이동</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>네 손가락 위 또는 아래</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>데스크톱이 여러 줄일 때 창을 위 또는 아래 데스크톱으로 이동</translation>
         </message>
     </context>
     <context>
@@ -3831,6 +3823,26 @@
         <message>
             <source>Cancel</source>
             <translation>취소</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>데스크톱 줄 수</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>데스크톱을 나란히 둘 뿐 아니라 위아래로도 둡니다. 터치패드에서 네 손가락으로 옆, 위, 아래 데스크톱으로 이동하며, 각 데스크톱은 자체 레이아웃을 유지합니다.</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>한 줄</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>두 줄</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>세 줄</translation>
         </message>
     </context>
     <context>
@@ -20446,8 +20458,12 @@
             <translation>앱 전환</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>스크롤 스트립으로 정렬된 바탕 화면에서는 스트립 방향(왼쪽과 오른쪽 또는 위아래)으로 살짝 밀면 대신 스트립을 따라 이동합니다.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>스크롤 스트립으로 정렬된 바탕 화면에서는 스트립 방향으로 살짝 밀면 대신 스트립을 따라 이동합니다.</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>데스크톱이 여러 줄로 배치되어 있으므로 위나 아래로 살짝 밀면 아래 또는 위 데스크톱으로 이동합니다.</translation>
         </message>
     </context>
     <context>

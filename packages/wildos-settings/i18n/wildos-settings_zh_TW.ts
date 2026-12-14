@@ -2898,32 +2898,24 @@
             <translation>滑鼠滾輪</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>捲動長條方向</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>上下適合直式螢幕，或在已經左右捲動的桌面上放更多視窗</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>跟隨螢幕</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>左右</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>上下</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>在觸控板上沿著捲動長條移動</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>三指沿著長條</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>桌面有多列時，移至上方或下方的桌面</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>四指向上或向下</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>桌面有多列時，將視窗移到上方或下方的桌面</translation>
         </message>
     </context>
     <context>
@@ -3831,6 +3823,26 @@
         <message>
             <source>Cancel</source>
             <translation>取消</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>桌面列數</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>桌面不只可以並排，也可以上下排列。在觸控板上用四指可移至旁邊、上方或下方的桌面，每個桌面都會保留自己的版面配置。</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>一列</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>兩列</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>三列</translation>
         </message>
     </context>
     <context>
@@ -20446,8 +20458,12 @@
             <translation>切換應用程式</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>在排列為捲動長條的桌面上，沿著長條方向（左右或上下）滑動會改為沿著長條移動。</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>在排列為捲動長條的桌面上，沿著長條方向滑動會改為沿著長條移動。</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>您的桌面排成多列，因此向上或向下滑動會移至下方或上方的桌面。</translation>
         </message>
     </context>
     <context>

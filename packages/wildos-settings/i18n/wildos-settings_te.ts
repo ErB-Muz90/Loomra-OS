@@ -2900,32 +2900,24 @@
             <translation>మౌస్ వీల్</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>స్క్రోలింగ్ స్ట్రిప్ దిశ</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>పైకి కిందికి పొడవైన స్క్రీన్‌కు, లేదా మీరు ఇప్పటికే పక్కకు స్క్రోల్ చేసే డెస్క్‌టాప్‌లో అదనపు విండోలకు సరిపోతుంది</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>స్క్రీన్‌ను బట్టి</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>పక్కకు</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>పైకి కిందికి</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>టచ్‌ప్యాడ్‌తో స్క్రోలింగ్ స్ట్రిప్ వెంట వెళ్ళు</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>స్ట్రిప్ వెంట మూడు వేళ్లు</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>డెస్క్‌టాప్ వరుసలు ఉన్నప్పుడు పైన లేదా కింద ఉన్న డెస్క్‌టాప్‌కు వెళ్ళు</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>నాలుగు వేళ్లు పైకి లేదా కిందికి</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>డెస్క్‌టాప్ వరుసలు ఉన్నప్పుడు విండోను పైన లేదా కింద ఉన్న డెస్క్‌టాప్‌కు తరలించు</translation>
         </message>
     </context>
     <context>
@@ -3834,6 +3826,26 @@
         <message>
             <source>Cancel</source>
             <translation>రద్దు చేయి</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>డెస్క్‌టాప్ వరుసలు</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>పక్కపక్కనే కాకుండా పైన, కింద కూడా డెస్క్‌టాప్‌లు. టచ్‌ప్యాడ్‌పై నాలుగు వేళ్లు పక్కన, పైన లేదా కింద ఉన్న డెస్క్‌టాప్‌కు వెళ్తాయి, ప్రతి డెస్క్‌టాప్ దాని సొంత లేఅవుట్‌ను ఉంచుకుంటుంది.</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>ఒక వరుస</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>రెండు వరుసలు</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>మూడు వరుసలు</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20471,12 @@
             <translation>యాప్‌లను మార్చండి</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>స్క్రోలింగ్ స్ట్రిప్‌గా అమర్చిన డెస్క్‌టాప్‌లో, స్ట్రిప్ దిశలో (ఎడమ కుడి లేదా పైకి కిందికి) స్వైప్ చేస్తే దానికి బదులుగా స్ట్రిప్ వెంట వెళ్తుంది.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>స్క్రోలింగ్ స్ట్రిప్‌గా అమర్చిన డెస్క్‌టాప్‌లో, స్ట్రిప్ దిశలో స్వైప్ చేస్తే దానికి బదులుగా స్ట్రిప్ వెంట వెళ్తుంది.</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>మీ డెస్క్‌టాప్‌లు వరుసలలో ఉన్నాయి, కాబట్టి పైకి లేదా కిందికి స్వైప్ చేస్తే కింద లేదా పైన ఉన్న డెస్క్‌టాప్‌కు వెళ్తుంది.</translation>
         </message>
     </context>
     <context>

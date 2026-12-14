@@ -2898,32 +2898,24 @@
             <translation>Roda tetikus</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>Arah jalur tatal</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>Atas dan bawah sesuai untuk skrin yang tinggi, atau tetingkap tambahan pada desktop yang sudah anda tatal ke sisi</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>Ikut skrin</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>Ke sisi</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>Atas dan bawah</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>Bergerak di sepanjang jalur tatal dengan pad sentuh</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>Tiga jari di sepanjang jalur</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>Dengan baris desktop, pergi ke desktop di atas atau di bawah</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>Empat jari ke atas atau bawah</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>Dengan baris desktop, alih tetingkap ke desktop di atas atau di bawah</translation>
         </message>
     </context>
     <context>
@@ -3831,6 +3823,26 @@
         <message>
             <source>Cancel</source>
             <translation>Batal</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>Baris desktop</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>Desktop di atas dan di bawah, selain bersebelahan. Empat jari pada pad sentuh pergi ke desktop di sebelah, di atas atau di bawah, dan setiap desktop mengekalkan susun aturnya sendiri.</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>Satu baris</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>Dua baris</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>Tiga baris</translation>
         </message>
     </context>
     <context>
@@ -20446,8 +20458,12 @@
             <translation>Tukar apl</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>Pada desktop yang disusun sebagai jalur tatal, meleret mengikut arah jalur (ke kiri dan kanan, atau ke atas dan bawah) akan bergerak di sepanjang jalur.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>Pada desktop yang disusun sebagai jalur tatal, meleret mengikut arah jalur akan bergerak di sepanjang jalur.</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>Desktop anda disusun dalam baris, jadi meleret ke atas atau bawah pergi ke desktop di bawah atau di atas.</translation>
         </message>
     </context>
     <context>

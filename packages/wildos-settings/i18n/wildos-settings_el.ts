@@ -2900,32 +2900,24 @@
             <translation>Ροδέλα ποντικιού</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>Κατεύθυνση κυλιόμενης λωρίδας</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>Το πάνω κάτω ταιριάζει σε ψηλή οθόνη ή σε επιπλέον παράθυρα σε επιφάνεια εργασίας που ήδη κυλάτε στο πλάι</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>Ανάλογα με την οθόνη</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>Στο πλάι</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>Πάνω κάτω</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>Μετακίνηση κατά μήκος της κυλιόμενης λωρίδας με την επιφάνεια αφής</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>Τρία δάχτυλα κατά μήκος της λωρίδας</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>Με σειρές επιφανειών εργασίας, μετάβαση στην επιφάνεια εργασίας από πάνω ή από κάτω</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>Τέσσερα δάχτυλα πάνω ή κάτω</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>Με σειρές επιφανειών εργασίας, μετακίνηση του παραθύρου στην επιφάνεια εργασίας από πάνω ή από κάτω</translation>
         </message>
     </context>
     <context>
@@ -3834,6 +3826,26 @@
         <message>
             <source>Cancel</source>
             <translation>Άκυρο</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>Σειρές επιφανειών εργασίας</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>Επιφάνειες εργασίας από πάνω και από κάτω, καθώς και δίπλα δίπλα. Τέσσερα δάχτυλα στην επιφάνεια αφής μεταβαίνουν στην επιφάνεια εργασίας δίπλα, από πάνω ή από κάτω, και κάθε επιφάνεια εργασίας διατηρεί τη δική της διάταξη.</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>Μία σειρά</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>Δύο σειρές</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>Τρεις σειρές</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20471,12 @@
             <translation>Εναλλαγή εφαρμογών</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>Σε επιφάνεια εργασίας τακτοποιημένη ως κυλιόμενη λωρίδα, η σάρωση προς την κατεύθυνση της λωρίδας (αριστερά και δεξιά ή πάνω και κάτω) μετακινεί αντί γι' αυτό κατά μήκος της.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>Σε επιφάνεια εργασίας τακτοποιημένη ως κυλιόμενη λωρίδα, η σάρωση προς την κατεύθυνση της λωρίδας μετακινεί αντί γι' αυτό κατά μήκος της.</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>Οι επιφάνειες εργασίας σας είναι σε σειρές, οπότε η σάρωση πάνω ή κάτω μεταβαίνει στην επιφάνεια εργασίας από κάτω ή από πάνω.</translation>
         </message>
     </context>
     <context>

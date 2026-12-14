@@ -2900,32 +2900,24 @@
             <translation>Musehjul</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>Den rullende stripen går</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>Opp og ned passer for en høy skjerm, eller for flere vinduer på et skrivebord du allerede ruller sidelengs på</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>Etter skjermen</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>Sidelengs</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>Opp og ned</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>Gå langs den rullende stripen på styreflaten</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>Tre fingre langs stripen</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>Med rader av skrivebord, gå til skrivebordet over eller under</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>Fire fingre opp eller ned</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>Med rader av skrivebord, flytt vinduet til skrivebordet over eller under</translation>
         </message>
     </context>
     <context>
@@ -3834,6 +3826,26 @@
         <message>
             <source>Cancel</source>
             <translation>Avbryt</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>Rader av skrivebord</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>Skrivebord over og under i tillegg til side om side. Fire fingre på styreflaten går til skrivebordet ved siden av, over eller under, og hvert skrivebord beholder sitt eget oppsett.</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>Én rad</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>To rader</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>Tre rader</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20471,12 @@
             <translation>Bytt app</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>På et skrivebord som er ordnet som en rullende stripe, går du i stedet langs stripen når du sveiper i dens retning (til venstre og høyre eller opp og ned).</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>På et skrivebord som er ordnet som en rullende stripe, går du i stedet langs stripen når du sveiper i dens retning.</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>Skrivebordene dine er i rader, så når du sveiper opp eller ned, går du til skrivebordet under eller over.</translation>
         </message>
     </context>
     <context>

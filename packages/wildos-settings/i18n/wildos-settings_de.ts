@@ -2900,32 +2900,24 @@
             <translation>Mausrad</translation>
         </message>
         <message>
-            <source>Scrolling strip runs</source>
-            <translation>Richtung des Scrollbands</translation>
-        </message>
-        <message>
-            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
-            <translation>Auf und ab passt zu einem hohen Bildschirm oder zu weiteren Fenstern auf einem Desktop, den Sie schon seitwärts scrollen</translation>
-        </message>
-        <message>
-            <source>With the screen</source>
-            <translation>Wie der Bildschirm</translation>
-        </message>
-        <message>
-            <source>Sideways</source>
-            <translation>Seitwärts</translation>
-        </message>
-        <message>
-            <source>Up and down</source>
-            <translation>Auf und ab</translation>
-        </message>
-        <message>
             <source>Go along the scrolling strip on a touchpad</source>
             <translation>Am Scrollband mit dem Touchpad entlang bewegen</translation>
         </message>
         <message>
             <source>Three fingers along the strip</source>
             <translation>Drei Finger entlang des Bands</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, go to the desktop above or below</source>
+            <translation>Bei Desktopreihen zum Desktop darüber oder darunter wechseln</translation>
+        </message>
+        <message>
+            <source>Four fingers up or down</source>
+            <translation>Vier Finger nach oben oder unten</translation>
+        </message>
+        <message>
+            <source>With rows of desktops, move the window to the desktop above or below</source>
+            <translation>Bei Desktopreihen das Fenster auf den Desktop darüber oder darunter verschieben</translation>
         </message>
     </context>
     <context>
@@ -3834,6 +3826,26 @@
         <message>
             <source>Cancel</source>
             <translation>Abbrechen</translation>
+        </message>
+        <message>
+            <source>Rows of desktops</source>
+            <translation>Desktopreihen</translation>
+        </message>
+        <message>
+            <source>Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.</source>
+            <translation>Desktops übereinander und nebeneinander. Vier Finger auf dem Touchpad wechseln zum Desktop daneben, darüber oder darunter, und jeder Desktop behält sein eigenes Layout.</translation>
+        </message>
+        <message>
+            <source>One row</source>
+            <translation>Eine Reihe</translation>
+        </message>
+        <message>
+            <source>Two rows</source>
+            <translation>Zwei Reihen</translation>
+        </message>
+        <message>
+            <source>Three rows</source>
+            <translation>Drei Reihen</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20471,12 @@
             <translation>Apps wechseln</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
-            <translation>Auf einem Desktop, der als Scrollband angeordnet ist, bewegt Wischen in Richtung des Bands (nach links und rechts oder nach oben und unten) stattdessen am Band entlang.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.</source>
+            <translation>Auf einem Desktop, der als Scrollband angeordnet ist, bewegt Wischen in Richtung des Bands stattdessen am Band entlang.</translation>
+        </message>
+        <message>
+            <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
+            <translation>Ihre Desktops sind in Reihen angeordnet, daher wechselt Wischen nach oben oder unten zum Desktop darunter oder darüber.</translation>
         </message>
     </context>
     <context>
