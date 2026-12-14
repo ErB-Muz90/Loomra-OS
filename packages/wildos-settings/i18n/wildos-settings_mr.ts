@@ -2924,8 +2924,8 @@
             <translation>टचपॅडने स्क्रोलिंग पट्टीवरून पुढे मागे जा</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>तीन बोटे डावीकडे किंवा उजवीकडे</translation>
+            <source>Three fingers along the strip</source>
+            <translation>पट्टीच्या दिशेने तीन बोटे</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20459,8 @@
             <translation>ॲप्स बदला</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>स्क्रोलिंग पट्टी म्हणून मांडलेल्या डेस्कटॉपवर, डावीकडे किंवा उजवीकडे स्वाइप केल्यास त्याऐवजी पट्टीवरून पुढे मागे जाता येते.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>स्क्रोलिंग पट्टी म्हणून मांडलेल्या डेस्कटॉपवर, पट्टीच्या दिशेने स्वाइप केल्यास (डावीकडे आणि उजवीकडे किंवा वर आणि खाली) त्याऐवजी पट्टीवरून पुढे मागे जाता येते.</translation>
         </message>
     </context>
     <context>

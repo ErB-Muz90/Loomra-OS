@@ -2924,8 +2924,8 @@
             <translation>Придвижване по плъзгащата се лента със сензорния панел</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>Три пръста наляво или надясно</translation>
+            <source>Three fingers along the strip</source>
+            <translation>Три пръста по лентата</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20459,8 @@
             <translation>Превключване между приложения</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>На работен плот, подреден като плъзгаща се лента, плъзването наляво или надясно придвижва по лентата вместо това.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>На работен плот, подреден като плъзгаща се лента, плъзването по посоката на лентата (наляво и надясно или нагоре и надолу) придвижва по нея вместо това.</translation>
         </message>
     </context>
     <context>

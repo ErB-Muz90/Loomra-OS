@@ -2922,8 +2922,8 @@
             <translation>タッチパッドでスクロール ストリップに沿って移動</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>3 本指で左右</translation>
+            <source>Three fingers along the strip</source>
+            <translation>3 本指でストリップに沿って</translation>
         </message>
     </context>
     <context>
@@ -20446,8 +20446,8 @@
             <translation>アプリの切り替え</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>スクロール ストリップとして配置されたデスクトップでは、左右にスワイプするとストリップに沿って移動します。</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>スクロール ストリップとして配置されたデスクトップでは、ストリップの方向 (左右または上下) にスワイプすると、ストリップに沿って移動します。</translation>
         </message>
     </context>
     <context>

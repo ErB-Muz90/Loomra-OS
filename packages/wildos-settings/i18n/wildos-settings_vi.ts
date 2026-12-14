@@ -2922,8 +2922,8 @@
             <translation>Di chuyển dọc theo dải cuộn trên bàn di chuột</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>Ba ngón tay sang trái hoặc phải</translation>
+            <source>Three fingers along the strip</source>
+            <translation>Ba ngón tay dọc theo dải</translation>
         </message>
     </context>
     <context>
@@ -20446,8 +20446,8 @@
             <translation>Chuyển ứng dụng</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>Trên màn hình nền được sắp xếp thành dải cuộn, vuốt sang trái hoặc phải sẽ di chuyển dọc theo dải thay vào đó.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>Trên màn hình nền được sắp xếp thành dải cuộn, vuốt theo hướng của dải (sang trái và phải, hoặc lên và xuống) sẽ di chuyển dọc theo dải thay vào đó.</translation>
         </message>
     </context>
     <context>

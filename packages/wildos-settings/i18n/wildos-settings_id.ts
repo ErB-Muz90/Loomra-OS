@@ -2922,8 +2922,8 @@
             <translation>Bergerak di sepanjang strip gulir dengan touchpad</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>Tiga jari ke kiri atau kanan</translation>
+            <source>Three fingers along the strip</source>
+            <translation>Tiga jari di sepanjang strip</translation>
         </message>
     </context>
     <context>
@@ -20446,8 +20446,8 @@
             <translation>Beralih aplikasi</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>Di desktop yang disusun sebagai strip gulir, menggesek ke kiri atau kanan akan bergerak di sepanjang strip.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>Di desktop yang disusun sebagai strip gulir, menggesek searah strip (ke kiri dan kanan, atau ke atas dan bawah) akan bergerak di sepanjang strip.</translation>
         </message>
     </context>
     <context>

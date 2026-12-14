@@ -2924,8 +2924,8 @@
             <translation>Gumalaw sa kahabaan ng scrolling strip sa touchpad</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>Tatlong daliri pakaliwa o pakanan</translation>
+            <source>Three fingers along the strip</source>
+            <translation>Tatlong daliri sa kahabaan ng strip</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20459,8 @@
             <translation>Magpalit ng app</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>Sa desktop na nakaayos bilang scrolling strip, ang pag-swipe pakaliwa o pakanan ay gumagalaw sa kahabaan ng strip sa halip.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>Sa desktop na nakaayos bilang scrolling strip, ang pag-swipe sa direksyon ng strip (pakaliwa at pakanan, o pataas at pababa) ay gumagalaw sa kahabaan nito sa halip.</translation>
         </message>
     </context>
     <context>

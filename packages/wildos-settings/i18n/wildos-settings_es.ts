@@ -2924,8 +2924,8 @@
             <translation>Moverse por la tira desplazable con el panel táctil</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>Tres dedos a la izquierda o a la derecha</translation>
+            <source>Three fingers along the strip</source>
+            <translation>Tres dedos a lo largo de la tira</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20459,8 @@
             <translation>Cambiar de aplicación</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>En un escritorio organizado como tira desplazable, deslizar a la izquierda o a la derecha recorre la tira.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>En un escritorio organizado como tira desplazable, deslizar en la dirección de la tira (a izquierda y derecha, o arriba y abajo) la recorre.</translation>
         </message>
     </context>
     <context>

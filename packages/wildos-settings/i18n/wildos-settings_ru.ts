@@ -2926,8 +2926,8 @@
             <translation>Перемещаться по прокручиваемой ленте с помощью сенсорной панели</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>Три пальца влево или вправо</translation>
+            <source>Three fingers along the strip</source>
+            <translation>Три пальца вдоль ленты</translation>
         </message>
     </context>
     <context>
@@ -20472,8 +20472,8 @@
             <translation>Переключение приложений</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>На рабочем столе, упорядоченном как прокручиваемая лента, смахивание влево или вправо вместо этого перемещает по ленте.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>На рабочем столе, упорядоченном как прокручиваемая лента, смахивание вдоль ленты (влево и вправо или вверх и вниз) вместо этого перемещает по ней.</translation>
         </message>
     </context>
     <context>

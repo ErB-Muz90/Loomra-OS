@@ -2924,8 +2924,8 @@
             <translation>Spostati lungo la striscia scorrevole con il touchpad</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>Tre dita a sinistra o a destra</translation>
+            <source>Three fingers along the strip</source>
+            <translation>Tre dita lungo la striscia</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20459,8 @@
             <translation>Cambia app</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>Su un desktop disposto come striscia scorrevole, scorrere a sinistra o a destra si sposta invece lungo la striscia.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>Su un desktop disposto come striscia scorrevole, scorrere nella direzione della striscia (a sinistra e a destra, o in su e in giù) si sposta invece lungo la striscia.</translation>
         </message>
     </context>
     <context>

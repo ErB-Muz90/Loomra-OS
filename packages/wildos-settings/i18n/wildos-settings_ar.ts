@@ -2932,8 +2932,8 @@
             <translation>التنقل على طول الشريط المتمرر بلوحة اللمس</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>ثلاثة أصابع لليسار أو اليمين</translation>
+            <source>Three fingers along the strip</source>
+            <translation>ثلاثة أصابع على طول الشريط</translation>
         </message>
     </context>
     <context>
@@ -20511,8 +20511,8 @@
             <translation>التبديل بين التطبيقات</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>على سطح مكتب مرتب كشريط متمرر، يؤدي التمرير سريعًا لليسار أو اليمين إلى التنقل على طول الشريط بدلًا من ذلك.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>على سطح مكتب مرتب كشريط متمرر، يؤدي التمرير سريعًا في اتجاه الشريط (لليسار واليمين أو لأعلى وأسفل) إلى التنقل على طوله بدلًا من ذلك.</translation>
         </message>
     </context>
     <context>

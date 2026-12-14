@@ -2928,8 +2928,8 @@
             <translation>Premikaj se po drsnem traku s sledilno ploščico</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>Trije prsti levo ali desno</translation>
+            <source>Three fingers along the strip</source>
+            <translation>Trije prsti vzdolž traku</translation>
         </message>
     </context>
     <context>
@@ -20485,8 +20485,8 @@
             <translation>Preklapljanje med aplikacijami</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>Na namizju, razporejenem kot drsni trak, podrsanje levo ali desno namesto tega premika po traku.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>Na namizju, razporejenem kot drsni trak, podrsanje v smeri traku (levo in desno ali gor in dol) namesto tega premika po traku.</translation>
         </message>
     </context>
     <context>

@@ -2924,8 +2924,8 @@
             <translation>Am Scrollband mit dem Touchpad entlang bewegen</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>Drei Finger nach links oder rechts</translation>
+            <source>Three fingers along the strip</source>
+            <translation>Drei Finger entlang des Bands</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20459,8 @@
             <translation>Apps wechseln</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>Auf einem Desktop, der als Scrollband angeordnet ist, bewegt Wischen nach links oder rechts stattdessen am Band entlang.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>Auf einem Desktop, der als Scrollband angeordnet ist, bewegt Wischen in Richtung des Bands (nach links und rechts oder nach oben und unten) stattdessen am Band entlang.</translation>
         </message>
     </context>
     <context>

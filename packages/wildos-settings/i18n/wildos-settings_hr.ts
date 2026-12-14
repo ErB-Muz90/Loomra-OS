@@ -2926,8 +2926,8 @@
             <translation>Kreći se po kliznoj traci na dodirnoj podlozi</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>Tri prsta ulijevo ili udesno</translation>
+            <source>Three fingers along the strip</source>
+            <translation>Tri prsta duž trake</translation>
         </message>
     </context>
     <context>
@@ -20472,8 +20472,8 @@
             <translation>Prebacivanje aplikacija</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>Na radnoj površini raspoređenoj kao klizna traka povlačenje ulijevo ili udesno umjesto toga pomiče po traci.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>Na radnoj površini raspoređenoj kao klizna traka povlačenje u smjeru trake (ulijevo i udesno ili gore i dolje) umjesto toga pomiče po traci.</translation>
         </message>
     </context>
     <context>

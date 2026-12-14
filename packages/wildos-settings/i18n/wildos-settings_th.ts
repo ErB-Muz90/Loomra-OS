@@ -2922,8 +2922,8 @@
             <translation>เลื่อนไปตามแถบหน้าต่างแบบเลื่อนด้วยทัชแพด</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>สามนิ้วไปซ้ายหรือขวา</translation>
+            <source>Three fingers along the strip</source>
+            <translation>สามนิ้วไปตามแถบ</translation>
         </message>
     </context>
     <context>
@@ -20446,8 +20446,8 @@
             <translation>สลับแอป</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>บนเดสก์ท็อปที่จัดเรียงเป็นแถบหน้าต่างแบบเลื่อน การปัดซ้ายหรือขวาจะเลื่อนไปตามแถบแทน</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>บนเดสก์ท็อปที่จัดเรียงเป็นแถบหน้าต่างแบบเลื่อน การปัดไปตามทิศทางของแถบ (ซ้ายขวาหรือบนล่าง) จะเลื่อนไปตามแถบแทน</translation>
         </message>
     </context>
     <context>

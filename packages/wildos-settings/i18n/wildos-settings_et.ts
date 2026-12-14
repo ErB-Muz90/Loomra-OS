@@ -2924,8 +2924,8 @@
             <translation>Liigu puuteplaadiga mööda keritavat riba</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>Kolm sõrme vasakule või paremale</translation>
+            <source>Three fingers along the strip</source>
+            <translation>Kolm sõrme mööda riba</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20459,8 @@
             <translation>Rakenduste vahetamine</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>Keritava ribana korraldatud töölaual liigub pühkimine vasakule või paremale hoopis mööda riba.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>Keritava ribana korraldatud töölaual liigub pühkimine riba suunas (vasakule ja paremale või üles ja alla) hoopis mööda riba.</translation>
         </message>
     </context>
     <context>

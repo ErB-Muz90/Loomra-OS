@@ -2924,8 +2924,8 @@
             <translation>டச்பேடில் உருளும் பட்டை வழியாகச் செல்</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>மூன்று விரல்கள் இடது அல்லது வலது</translation>
+            <source>Three fingers along the strip</source>
+            <translation>பட்டை வழியாக மூன்று விரல்கள்</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20459,8 @@
             <translation>ஆப்ஸை மாற்று</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>உருளும் பட்டையாக அமைக்கப்பட்ட டெஸ்க்டாப்பில், இடது அல்லது வலதுபுறம் ஸ்வைப் செய்தால் அதற்குப் பதிலாக பட்டை வழியாகச் செல்லும்.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>உருளும் பட்டையாக அமைக்கப்பட்ட டெஸ்க்டாப்பில், பட்டையின் திசையில் (இடது வலது அல்லது மேல் கீழ்) ஸ்வைப் செய்தால் அதற்குப் பதிலாக பட்டை வழியாகச் செல்லும்.</translation>
         </message>
     </context>
     <context>

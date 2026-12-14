@@ -2926,8 +2926,8 @@
             <translation>Pohybovat se po posuvném pásu na touchpadu</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>Tři prsty doleva nebo doprava</translation>
+            <source>Three fingers along the strip</source>
+            <translation>Tři prsty podél pásu</translation>
         </message>
     </context>
     <context>
@@ -20472,8 +20472,8 @@
             <translation>Přepínat aplikace</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>Na ploše uspořádané jako posuvný pás se přejetím doleva nebo doprava místo toho pohybujete po pásu.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>Na ploše uspořádané jako posuvný pás se přejetím ve směru pásu (doleva a doprava nebo nahoru a dolů) místo toho pohybujete po pásu.</translation>
         </message>
     </context>
     <context>

@@ -2924,8 +2924,8 @@
             <translation>Recorre la tira desplaçable amb el ratolí tàctil</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>Tres dits a l'esquerra o a la dreta</translation>
+            <source>Three fingers along the strip</source>
+            <translation>Tres dits al llarg de la tira</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20459,8 @@
             <translation>Canvia d'aplicació</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>En un escriptori organitzat com a tira desplaçable, lliscar cap a l'esquerra o la dreta recorre la tira.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>En un escriptori organitzat com a tira desplaçable, lliscar en la direcció de la tira (a esquerra i dreta, o amunt i avall) la recorre.</translation>
         </message>
     </context>
     <context>

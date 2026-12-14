@@ -2922,8 +2922,8 @@
             <translation>터치패드로 스크롤 스트립을 따라 이동</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>세 손가락 왼쪽 또는 오른쪽</translation>
+            <source>Three fingers along the strip</source>
+            <translation>세 손가락으로 스트립을 따라</translation>
         </message>
     </context>
     <context>
@@ -20446,8 +20446,8 @@
             <translation>앱 전환</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>스크롤 스트립으로 정렬된 바탕 화면에서는 왼쪽이나 오른쪽으로 살짝 밀면 대신 스트립을 따라 이동합니다.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>스크롤 스트립으로 정렬된 바탕 화면에서는 스트립 방향(왼쪽과 오른쪽 또는 위아래)으로 살짝 밀면 대신 스트립을 따라 이동합니다.</translation>
         </message>
     </context>
     <context>

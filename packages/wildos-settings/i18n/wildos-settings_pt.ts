@@ -2924,8 +2924,8 @@
             <translation>Percorrer a faixa deslizante com o painel tátil</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>Três dedos para a esquerda ou para a direita</translation>
+            <source>Three fingers along the strip</source>
+            <translation>Três dedos ao longo da faixa</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20459,8 @@
             <translation>Mudar de aplicação</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>Num ambiente de trabalho organizado como faixa deslizante, deslizar para a esquerda ou para a direita percorre a faixa.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>Num ambiente de trabalho organizado como faixa deslizante, deslizar na direção da faixa (para a esquerda e a direita, ou para cima e para baixo) percorre a faixa.</translation>
         </message>
     </context>
     <context>

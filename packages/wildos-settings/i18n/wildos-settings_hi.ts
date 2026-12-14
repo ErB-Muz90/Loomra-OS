@@ -2924,8 +2924,8 @@
             <translation>टचपैड से स्क्रॉलिंग स्ट्रिप पर आगे पीछे जाएँ</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>तीन उँगलियाँ बाएँ या दाएँ</translation>
+            <source>Three fingers along the strip</source>
+            <translation>स्ट्रिप की दिशा में तीन उँगलियाँ</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20459,8 @@
             <translation>ऐप्स बदलें</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>स्क्रॉलिंग स्ट्रिप के रूप में व्यवस्थित डेस्कटॉप पर, बाएँ या दाएँ स्वाइप करने से इसके बजाय स्ट्रिप पर आगे पीछे जाते हैं।</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>स्क्रॉलिंग स्ट्रिप के रूप में व्यवस्थित डेस्कटॉप पर, स्ट्रिप की दिशा में स्वाइप करने से (बाएँ और दाएँ या ऊपर और नीचे) इसके बजाय स्ट्रिप पर आगे पीछे जाते हैं।</translation>
         </message>
     </context>
     <context>

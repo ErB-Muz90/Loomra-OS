@@ -2922,8 +2922,8 @@
             <translation>Dokunmatik yüzeyle kayan şerit boyunca git</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>Üç parmak sola veya sağa</translation>
+            <source>Three fingers along the strip</source>
+            <translation>Şerit boyunca üç parmak</translation>
         </message>
     </context>
     <context>
@@ -20446,8 +20446,8 @@
             <translation>Uygulamalar arasında geçiş</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>Kayan şerit olarak yerleştirilmiş bir masaüstünde sola veya sağa kaydırmak bunun yerine şerit boyunca ilerler.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>Kayan şerit olarak yerleştirilmiş bir masaüstünde şerit yönünde kaydırmak (sola ve sağa ya da yukarı ve aşağı) bunun yerine şerit boyunca ilerler.</translation>
         </message>
     </context>
     <context>

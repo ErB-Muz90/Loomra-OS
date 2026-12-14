@@ -2926,8 +2926,8 @@
             <translation>Judėti slenkančia juosta jutikliniu kilimėliu</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>Trys pirštai kairėn ar dešinėn</translation>
+            <source>Three fingers along the strip</source>
+            <translation>Trys pirštai išilgai juostos</translation>
         </message>
     </context>
     <context>
@@ -20472,8 +20472,8 @@
             <translation>Perjungti programas</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>Darbalaukyje, išdėstytame kaip slenkanti juosta, perbraukus kairėn ar dešinėn judama juosta.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>Darbalaukyje, išdėstytame kaip slenkanti juosta, perbraukus juostos kryptimi (kairėn ir dešinėn arba aukštyn ir žemyn) judama juosta.</translation>
         </message>
     </context>
     <context>

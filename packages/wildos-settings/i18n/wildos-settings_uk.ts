@@ -2926,8 +2926,8 @@
             <translation>Переміщатися прокручуваною стрічкою за допомогою сенсорної панелі</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>Три пальці вліво чи вправо</translation>
+            <source>Three fingers along the strip</source>
+            <translation>Три пальці вздовж стрічки</translation>
         </message>
     </context>
     <context>
@@ -20472,8 +20472,8 @@
             <translation>Перемикання програм</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>На робочому столі, упорядкованому як прокручувана стрічка, проведення вліво чи вправо натомість переміщує стрічкою.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>На робочому столі, упорядкованому як прокручувана стрічка, проведення вздовж стрічки (уліво й управо або вгору й униз) натомість переміщує нею.</translation>
         </message>
     </context>
     <context>

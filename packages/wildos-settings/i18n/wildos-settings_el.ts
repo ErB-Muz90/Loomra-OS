@@ -2924,8 +2924,8 @@
             <translation>Μετακίνηση κατά μήκος της κυλιόμενης λωρίδας με την επιφάνεια αφής</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>Τρία δάχτυλα αριστερά ή δεξιά</translation>
+            <source>Three fingers along the strip</source>
+            <translation>Τρία δάχτυλα κατά μήκος της λωρίδας</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20459,8 @@
             <translation>Εναλλαγή εφαρμογών</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>Σε επιφάνεια εργασίας τακτοποιημένη ως κυλιόμενη λωρίδα, η σάρωση αριστερά ή δεξιά μετακινεί αντί γι' αυτό κατά μήκος της λωρίδας.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>Σε επιφάνεια εργασίας τακτοποιημένη ως κυλιόμενη λωρίδα, η σάρωση προς την κατεύθυνση της λωρίδας (αριστερά και δεξιά ή πάνω και κάτω) μετακινεί αντί γι' αυτό κατά μήκος της.</translation>
         </message>
     </context>
     <context>

@@ -2924,8 +2924,8 @@
             <translation>Se déplacer le long de la bande défilante avec le pavé tactile</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>Trois doigts vers la gauche ou la droite</translation>
+            <source>Three fingers along the strip</source>
+            <translation>Trois doigts le long de la bande</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20459,8 @@
             <translation>Changer d'application</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>Sur un bureau organisé en bande défilante, balayer vers la gauche ou la droite fait plutôt avancer le long de la bande.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>Sur un bureau organisé en bande défilante, balayer dans le sens de la bande (vers la gauche et la droite, ou vers le haut et le bas) fait plutôt avancer le long de celle-ci.</translation>
         </message>
     </context>
     <context>

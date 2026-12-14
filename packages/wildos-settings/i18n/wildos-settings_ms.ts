@@ -2922,8 +2922,8 @@
             <translation>Bergerak di sepanjang jalur tatal dengan pad sentuh</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>Tiga jari ke kiri atau kanan</translation>
+            <source>Three fingers along the strip</source>
+            <translation>Tiga jari di sepanjang jalur</translation>
         </message>
     </context>
     <context>
@@ -20446,8 +20446,8 @@
             <translation>Tukar apl</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>Pada desktop yang disusun sebagai jalur tatal, meleret ke kiri atau kanan akan bergerak di sepanjang jalur.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>Pada desktop yang disusun sebagai jalur tatal, meleret mengikut arah jalur (ke kiri dan kanan, atau ke atas dan bawah) akan bergerak di sepanjang jalur.</translation>
         </message>
     </context>
     <context>

@@ -2924,8 +2924,8 @@
             <translation>Gå langs den rullende stripen på styreflaten</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>Tre fingre til venstre eller høyre</translation>
+            <source>Three fingers along the strip</source>
+            <translation>Tre fingre langs stripen</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20459,8 @@
             <translation>Bytt app</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>På et skrivebord som er ordnet som en rullende stripe, går du i stedet langs stripen når du sveiper til venstre eller høyre.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>På et skrivebord som er ordnet som en rullende stripe, går du i stedet langs stripen når du sveiper i dens retning (til venstre og høyre eller opp og ned).</translation>
         </message>
     </context>
     <context>

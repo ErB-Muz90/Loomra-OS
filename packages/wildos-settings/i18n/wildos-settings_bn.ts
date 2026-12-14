@@ -2924,8 +2924,8 @@
             <translation>টাচপ্যাডে স্ক্রোলিং স্ট্রিপ বরাবর যান</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>তিন আঙুল বাঁয়ে বা ডানে</translation>
+            <source>Three fingers along the strip</source>
+            <translation>স্ট্রিপ বরাবর তিন আঙুল</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20459,8 @@
             <translation>অ্যাপ পাল্টান</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>স্ক্রোলিং স্ট্রিপ হিসেবে সাজানো ডেস্কটপে বাঁ বা ডানে সোয়াইপ করলে তার বদলে স্ট্রিপ বরাবর যাওয়া হয়।</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>স্ক্রোলিং স্ট্রিপ হিসেবে সাজানো ডেস্কটপে স্ট্রিপের দিকে সোয়াইপ করলে (বাঁ ও ডানে বা উপর নিচে) তার বদলে স্ট্রিপ বরাবর যাওয়া হয়।</translation>
         </message>
     </context>
     <context>

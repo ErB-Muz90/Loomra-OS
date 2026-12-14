@@ -2926,8 +2926,8 @@
             <translation>Крећи се по клизној траци на тачпеду</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>Три прста улево или удесно</translation>
+            <source>Three fingers along the strip</source>
+            <translation>Три прста дуж траке</translation>
         </message>
     </context>
     <context>
@@ -20472,8 +20472,8 @@
             <translation>Пребацивање између апликација</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>На радној површини распоређеној као клизна трака, превлачење улево или удесно уместо тога помера по траци.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>На радној површини распоређеној као клизна трака, превлачење у смеру траке (улево и удесно или горе и доле) уместо тога помера по траци.</translation>
         </message>
     </context>
     <context>

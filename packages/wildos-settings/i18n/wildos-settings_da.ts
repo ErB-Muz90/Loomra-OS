@@ -2924,8 +2924,8 @@
             <translation>Gå langs den rullende strimmel på pegefeltet</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>Tre fingre til venstre eller højre</translation>
+            <source>Three fingers along the strip</source>
+            <translation>Tre fingre langs strimlen</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20459,8 @@
             <translation>Skift apps</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>På et skrivebord, der er arrangeret som en rullende strimmel, går du i stedet langs strimlen, når du stryger til venstre eller højre.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>På et skrivebord, der er arrangeret som en rullende strimmel, går du i stedet langs strimlen, når du stryger i dens retning (til venstre og højre eller op og ned).</translation>
         </message>
     </context>
     <context>

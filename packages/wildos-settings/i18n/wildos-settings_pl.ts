@@ -2926,8 +2926,8 @@
             <translation>Przejdź wzdłuż przewijanego pasa na touchpadzie</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>Trzy palce w lewo lub w prawo</translation>
+            <source>Three fingers along the strip</source>
+            <translation>Trzy palce wzdłuż pasa</translation>
         </message>
     </context>
     <context>
@@ -20472,8 +20472,8 @@
             <translation>Przełączanie aplikacji</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>Na pulpicie rozmieszczonym jako przewijany pas przesunięcie w lewo lub w prawo przenosi zamiast tego wzdłuż pasa.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>Na pulpicie rozmieszczonym jako przewijany pas przesunięcie w kierunku pasa (w lewo i w prawo albo w górę i w dół) przenosi zamiast tego wzdłuż pasa.</translation>
         </message>
     </context>
     <context>

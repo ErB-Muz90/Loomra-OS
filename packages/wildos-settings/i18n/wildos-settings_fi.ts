@@ -2924,8 +2924,8 @@
             <translation>Liiku vierivää nauhaa pitkin kosketuslevyllä</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>Kolme sormea vasemmalle tai oikealle</translation>
+            <source>Three fingers along the strip</source>
+            <translation>Kolme sormea nauhaa pitkin</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20459,8 @@
             <translation>Vaihda sovellusta</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>Vierivänä nauhana järjestetyllä työpöydällä pyyhkäisy vasemmalle tai oikealle liikkuu sen sijaan nauhaa pitkin.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>Vierivänä nauhana järjestetyllä työpöydällä pyyhkäisy nauhan suuntaan (vasemmalle ja oikealle tai ylös ja alas) liikkuu sen sijaan nauhaa pitkin.</translation>
         </message>
     </context>
     <context>

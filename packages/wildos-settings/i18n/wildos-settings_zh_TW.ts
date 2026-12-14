@@ -2922,8 +2922,8 @@
             <translation>在觸控板上沿著捲動長條移動</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>三指向左或向右</translation>
+            <source>Three fingers along the strip</source>
+            <translation>三指沿著長條</translation>
         </message>
     </context>
     <context>
@@ -20446,8 +20446,8 @@
             <translation>切換應用程式</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>在排列為捲動長條的桌面上，向左或向右滑動會改為沿著長條移動。</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>在排列為捲動長條的桌面上，沿著長條方向（左右或上下）滑動會改為沿著長條移動。</translation>
         </message>
     </context>
     <context>

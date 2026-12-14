@@ -2922,8 +2922,8 @@
             <translation>Mozgás a görgethető sávon az érintőpaddal</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>Három ujj balra vagy jobbra</translation>
+            <source>Three fingers along the strip</source>
+            <translation>Három ujj a sáv mentén</translation>
         </message>
     </context>
     <context>
@@ -20446,8 +20446,8 @@
             <translation>Alkalmazásváltás</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>Görgethető sávként elrendezett asztalon a balra vagy jobbra pöccintés ehelyett a sávon mozog.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>Görgethető sávként elrendezett asztalon a sáv irányába történő pöccintés (balra és jobbra vagy fel és le) ehelyett a sávon mozog.</translation>
         </message>
     </context>
     <context>

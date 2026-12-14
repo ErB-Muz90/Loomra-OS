@@ -2924,8 +2924,8 @@
             <translation>టచ్‌ప్యాడ్‌తో స్క్రోలింగ్ స్ట్రిప్ వెంట వెళ్ళు</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>మూడు వేళ్లు ఎడమ లేదా కుడికి</translation>
+            <source>Three fingers along the strip</source>
+            <translation>స్ట్రిప్ వెంట మూడు వేళ్లు</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20459,8 @@
             <translation>యాప్‌లను మార్చండి</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>స్క్రోలింగ్ స్ట్రిప్‌గా అమర్చిన డెస్క్‌టాప్‌లో, ఎడమ లేదా కుడికి స్వైప్ చేస్తే దానికి బదులుగా స్ట్రిప్ వెంట వెళ్తుంది.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>స్క్రోలింగ్ స్ట్రిప్‌గా అమర్చిన డెస్క్‌టాప్‌లో, స్ట్రిప్ దిశలో (ఎడమ కుడి లేదా పైకి కిందికి) స్వైప్ చేస్తే దానికి బదులుగా స్ట్రిప్ వెంట వెళ్తుంది.</translation>
         </message>
     </context>
     <context>

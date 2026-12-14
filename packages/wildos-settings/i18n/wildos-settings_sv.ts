@@ -2924,8 +2924,8 @@
             <translation>Gå längs den rullande remsan på styrplattan</translation>
         </message>
         <message>
-            <source>Three fingers left or right</source>
-            <translation>Tre fingrar åt vänster eller höger</translation>
+            <source>Three fingers along the strip</source>
+            <translation>Tre fingrar längs remsan</translation>
         </message>
     </context>
     <context>
@@ -20459,8 +20459,8 @@
             <translation>Växla appar</translation>
         </message>
         <message>
-            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
-            <translation>På ett skrivbord som är ordnat som en rullande remsa går du i stället längs remsan när du sveper åt vänster eller höger.</translation>
+            <source>On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.</source>
+            <translation>På ett skrivbord som är ordnat som en rullande remsa går du i stället längs remsan när du sveper i dess riktning (åt vänster och höger eller upp och ned).</translation>
         </message>
     </context>
     <context>
