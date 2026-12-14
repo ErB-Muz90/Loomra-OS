@@ -37,6 +37,9 @@ constexpr int handoffBlankMs = 4000;
 // An edge drag paused this long is taken as done: the compositor never says
 // when it lets go, and the pointer often ends off the window.
 constexpr int sizeSettleMs = 200;
+// How long Windows has to leave a window's size alone before the window
+// here is made to match it.
+constexpr int frameSettleMs = 800;
 // How long the loading window takes to fade into the app (board 9.11's
 // closing sequence, wlcomplete to wlapp).
 constexpr int finishMs = 1760;
@@ -119,6 +122,9 @@ RailWindow::RailWindow(Rail *rail, Client *client, const QString &appId)
     m_sizeSettle.setSingleShot(true);
     m_sizeSettle.setInterval(sizeSettleMs);
     connect(&m_sizeSettle, &QTimer::timeout, this, &RailWindow::sizeSettled);
+    m_frameSettle.setSingleShot(true);
+    m_frameSettle.setInterval(frameSettleMs);
+    connect(&m_frameSettle, &QTimer::timeout, this, &RailWindow::frameSettled);
 }
 
 RailWindow::~RailWindow()
@@ -281,6 +287,7 @@ void RailWindow::stopLoading()
     // The app is where its loading window was: Windows hears so, and the
     // app saves that place as its own.
     m_rail->syncPosition(this);
+    m_frameSettle.start();
 }
 
 QSize RailWindow::intendedSize() const
@@ -512,6 +519,9 @@ void RailWindow::setFrame(const QRect &frame)
 {
     const bool resized = frame.size() != m_frame.size();
     m_frame = frame;
+    if (resized) {
+        m_frameSettle.start();
+    }
     if (followFrame()) {
         // On its way to another monitor: the size here holds until the app
         // has rescaled for it.
@@ -1208,6 +1218,37 @@ void RailWindow::sizeSettled()
         && logicalSize(m_frame.size()) != size()) {
         resize(logicalSize(m_frame.size()));
     }
+}
+
+void RailWindow::frameSettled()
+{
+    if (!m_id || m_popup || m_fullScreen || !m_frame.isValid() || m_follow.monitor >= 0
+        || (windowStates() & (Qt::WindowMaximized | Qt::WindowFullScreen | Qt::WindowMinimized))) {
+        return;
+    }
+    if (m_loading || m_moveSize || m_sizeSettle.isActive()) {
+        // Still being handed over or sized here: looked at again after.
+        m_frameSettle.start();
+        return;
+    }
+    if (m_hasSurface && m_surfaceSize != m_frame.size()) {
+        // The last picture is from another size: Windows draws it again.
+        m_client->refresh(m_frame);
+    }
+    const QSize wanted = logicalSize(m_frame.size());
+    if (wanted == size()) {
+        return;
+    }
+    m_rail->log(m_id, QStringLiteral("size here %1x%2 caught up with Windows' %3x%4").arg(size().width()).arg(size().height())
+        .arg(m_frame.width()).arg(m_frame.height()));
+    if (wanted == intendedSize()) {
+        resize(wanted);
+    } else {
+        resizeAroundCentre(wanted);
+    }
+    m_damage = QRect(QPoint(0, 0), m_hasSurface ? m_surfaceSize : m_frame.size());
+    m_fullRepaint = true;
+    requestUpdate();
 }
 
 QImage RailWindow::snapshot() const

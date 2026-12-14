@@ -1,3 +1,12 @@
+wildos-rdp (0.1.29) trixie; urgency=medium
+
+  * A Windows app window no longer stays at the wrong size when the app
+    resizes itself while it opens, as Signal does when Windows is starting
+    up. Once Windows has left the size alone for a moment, the window takes
+    Windows' size and the app's picture fills it again.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 14:00:00 +0000
+
 wildos-rdp (0.1.28) trixie; urgency=medium
 
   * The Windows desktop window goes full screen and back with Ctrl+Alt+Break,

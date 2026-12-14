@@ -117,6 +117,9 @@ public:
     // A window's first picture is on screen.
     void windowDrawn(RailWindow *window);
 
+    // A line in the connection log about one window.
+    void log(quint32 id, const QString &what) const;
+
 Q_SIGNALS:
     // A Windows window appeared on screen, or went.
     void windowShown(quint32 id, const QString &title);
@@ -169,7 +172,6 @@ private:
     QScreen *screenOf(int monitor) const;
     // A window that went full screen in Windows, or left it.
     void updateFullScreen(RailWindow *window, const RailOrder &state);
-    void log(quint32 id, const QString &what) const;
     RailWindow *parentFor(quint32 id) const;
     RailWindow *takePlaceholder(quint32 id, const QString &title, bool early);
     QString appIdFor(quint32 id) const;

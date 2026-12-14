@@ -141,6 +141,7 @@ private:
     // release: Windows is still in its move loop and gets the button.
     void finishMoveSize(bool release = true);
     void sizeSettled();
+    void frameSettled();
     // The compositor maximised the window: Windows maximises the app.
     void sendMaximise();
     void maximiseTimeout();
@@ -217,6 +218,11 @@ private:
     // by each new size, and Windows' own frames wait until it runs out so
     // they don't pull the window back to a size it has already left.
     QTimer m_sizeSettle;
+    // Restarted by every size Windows gives the window. Once Windows has
+    // been quiet for a moment, a window left at another size (a size that
+    // came while the app was loading in, or while Windows was starting up
+    // and the app sized itself more than once) takes Windows' size.
+    QTimer m_frameSettle;
     // Maximised by the compositor at the end of a move Windows started:
     // Windows is asked to maximise once its move loop is over.
     bool m_maximiseAfterMove = false;
