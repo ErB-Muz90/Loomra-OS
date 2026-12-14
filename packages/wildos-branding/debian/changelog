@@ -1,3 +1,10 @@
+wildos-branding (0.1.196) trixie; urgency=medium
+
+  * The taskbar's arrange button sits the same distance from Wi-Fi as the
+    icons in quick settings are from each other, with their hover shape.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 15:10:00 +0000
+
 wildos-branding (0.1.195) trixie; urgency=medium
 
   * Snap assist leaves arranged desktops alone, where the layout already
