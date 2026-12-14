@@ -20,7 +20,7 @@ const QString layoutsGroup = QStringLiteral("WildOS Tiling Layouts");
 // The plugin's own order (wildos-shell tiling/arrange.cpp layoutKinds()).
 const QStringList kinds = {
     QStringLiteral("MasterStack"), QStringLiteral("Columns"), QStringLiteral("CenterTile"),
-    QStringLiteral("Stacked"),     QStringLiteral("Monocle"), QStringLiteral("AutoGrid"),
+    QStringLiteral("Stacked"),     QStringLiteral("Monocle"), QStringLiteral("AutoGrid"), QStringLiteral("Emerge"),
 };
 
 KSharedConfigPtr kwinrc()

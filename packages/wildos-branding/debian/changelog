@@ -1,3 +1,10 @@
+wildos-branding (0.1.194) trixie; urgency=medium
+
+  * The taskbar's arrange flyout, Quick Settings and snap layouts offer
+    the scrolling strip.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 13:15:00 +0000
+
 wildos-branding (0.1.193) trixie; urgency=medium
 
   * Arranged windows on the taskbar: a button left of Quick Settings shows

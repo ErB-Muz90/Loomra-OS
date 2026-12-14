@@ -16,7 +16,9 @@ ColumnLayout {
     // The layout picked, or "Off" for arranging by hand.
     signal chosen(string kind)
 
-    readonly property var kinds: ["MasterStack", "Columns", "CenterTile", "Stacked", "Monocle", "AutoGrid"]
+    // The scrolling strip takes a whole row under the other six, its
+    // picture as wide as the row, so the strip reads as a strip.
+    readonly property var kinds: ["MasterStack", "Columns", "CenterTile", "Stacked", "Monocle", "AutoGrid", "Emerge"]
     readonly property var titles: ({
         "MasterStack": qsTr("Main and side"),
         "Columns": qsTr("Columns"),
@@ -24,6 +26,7 @@ ColumnLayout {
         "Stacked": qsTr("Stacked"),
         "Monocle": qsTr("One at a time"),
         "AutoGrid": qsTr("Grid"),
+        "Emerge": qsTr("Scrolling strip"),
         "Off": qsTr("Arrange by hand")
     })
 
@@ -42,9 +45,11 @@ ColumnLayout {
                 id: tile
                 required property string modelData
                 readonly property bool on: chooser.current === modelData
+                readonly property bool wide: modelData === "Emerge"
 
                 Layout.fillWidth: true
-                Layout.preferredWidth: 1
+                Layout.preferredWidth: wide ? 3 : 1
+                Layout.columnSpan: wide ? 3 : 1
                 implicitHeight: column.implicitHeight + 19
                 hoverEnabled: true
                 Accessible.role: Accessible.RadioButton
@@ -77,7 +82,7 @@ ColumnLayout {
 
                     LayoutPicture {
                         Layout.alignment: Qt.AlignHCenter
-                        Layout.preferredWidth: 84
+                        Layout.preferredWidth: tile.wide ? 2 * 84 + 8 : 84
                         Layout.preferredHeight: 48
                         kind: tile.modelData
                         onAccent: tile.on

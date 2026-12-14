@@ -31,6 +31,7 @@ constexpr Names names[] = {
     {Kind::Stacked, "Stacked"},
     {Kind::Monocle, "Monocle"},
     {Kind::AutoGrid, "AutoGrid"},
+    {Kind::Emerge, "Emerge"},
 };
 
 // Cells are worked out as fractions of the room, then gaps go in: the outer
@@ -236,13 +237,15 @@ QString kindTitle(Kind kind)
         return QCoreApplication::translate("Tiling", "One at a time");
     case Kind::AutoGrid:
         return QCoreApplication::translate("Tiling", "Grid");
+    case Kind::Emerge:
+        return QCoreApplication::translate("Tiling", "Scrolling strip");
     }
     return {};
 }
 
 QList<Kind> layoutKinds()
 {
-    return {Kind::MasterStack, Kind::Columns, Kind::CenterTile, Kind::Stacked, Kind::Monocle, Kind::AutoGrid};
+    return {Kind::MasterStack, Kind::Columns, Kind::CenterTile, Kind::Stacked, Kind::Monocle, Kind::AutoGrid, Kind::Emerge};
 }
 
 QList<QRectF> arrange(Kind kind, const QRectF &area, int count, const Params &params)
@@ -272,6 +275,9 @@ QList<QRectF> arrange(Kind kind, const QRectF &area, int count, const Params &pa
     case Kind::AutoGrid:
         cells = autoGrid(count);
         break;
+    case Kind::Emerge:
+        // Placed by arrangeStrip, which needs the strip's own state.
+        return {};
     }
     return place(cells, area, params);
 }
@@ -310,6 +316,176 @@ QList<int> compactColumns(const QList<int> &columns)
         out.append(int(std::lower_bound(used.begin(), used.end(), c) - used.begin()));
     }
     return out;
+}
+
+}
+
+namespace WildOS::Arrange
+{
+
+QList<double> stripPresets()
+{
+    return {1.0 / 3, 0.5, 2.0 / 3, 1.0};
+}
+
+double stripStart(const Strip &strip, int column)
+{
+    double x = 0;
+    for (int c = 0; c < column && c < strip.widths.size(); ++c) {
+        x += strip.widths[c];
+    }
+    return x;
+}
+
+double stripShow(const Strip &strip, int column)
+{
+    if (column < 0 || column >= strip.widths.size()) {
+        return strip.offset;
+    }
+    const double left = stripStart(strip, column);
+    const double right = left + strip.widths[column];
+    double offset = strip.offset;
+    if (right - left >= 1 || left < offset) {
+        offset = left;
+    } else if (right > offset + 1) {
+        offset = right - 1;
+    }
+    return std::max(0.0, offset);
+}
+
+double stripCentre(const Strip &strip, int column)
+{
+    if (column < 0 || column >= strip.widths.size()) {
+        return strip.offset;
+    }
+    return std::max(0.0, stripStart(strip, column) + strip.widths[column] / 2 - 0.5);
+}
+
+QList<QRectF> arrangeStrip(const QRectF &area, const Strip &strip, double outerGap, double innerGap)
+{
+    const int count = strip.columns.size();
+    if (count == 0 || area.isEmpty()) {
+        return {};
+    }
+    // Every column keeps half the inner gap on both sides, so the view's
+    // edges get the outer gap whichever column is at them.
+    const double half = innerGap / 2;
+    const double side = std::max(0.0, outerGap - half);
+    const QRectF room = area.adjusted(side, outerGap, -side, -outerGap);
+    const int columnCount = strip.widths.size();
+    QList<int> inColumn(columnCount, 0);
+    for (int c : strip.columns) {
+        if (c >= 0 && c < columnCount) {
+            ++inColumn[c];
+        }
+    }
+    QList<int> seen(columnCount, 0);
+    QList<QRectF> out;
+    out.reserve(count);
+    for (int c : strip.columns) {
+        if (c < 0 || c >= columnCount) {
+            out.append(QRectF());
+            continue;
+        }
+        const double x = room.left() + (stripStart(strip, c) - strip.offset) * room.width();
+        const double w = strip.widths[c] * room.width();
+        const double h = room.height() / inColumn[c];
+        double left = x + half;
+        double right = x + w - half;
+        double top = room.top() + seen[c] * h + (seen[c] > 0 ? half : 0);
+        double bottom = room.top() + (seen[c] + 1) * h - (seen[c] < inColumn[c] - 1 ? half : 0);
+        ++seen[c];
+        left = std::round(left);
+        right = std::round(right);
+        top = std::round(top);
+        bottom = std::round(bottom);
+        out.append(QRectF(left, top, std::max(1.0, right - left), std::max(1.0, bottom - top)));
+    }
+    return out;
+}
+
+Strip stripAddColumn(const Strip &strip, int index, int column, double width)
+{
+    Strip out = strip;
+    column = std::clamp(column, 0, int(out.widths.size()));
+    for (int &c : out.columns) {
+        if (c >= column) {
+            ++c;
+        }
+    }
+    out.widths.insert(column, width);
+    out.columns.insert(std::clamp(index, 0, int(out.columns.size())), column);
+    return out;
+}
+
+Strip stripAddToColumn(const Strip &strip, int index, int column)
+{
+    if (column < 0 || column >= strip.widths.size()) {
+        return stripAddColumn(strip, index, strip.widths.size(), stripDefaultWidth);
+    }
+    Strip out = strip;
+    out.columns.insert(std::clamp(index, 0, int(out.columns.size())), column);
+    return out;
+}
+
+Strip stripRemove(const Strip &strip, int index)
+{
+    if (index < 0 || index >= strip.columns.size()) {
+        return strip;
+    }
+    Strip out = strip;
+    const int column = out.columns.takeAt(index);
+    if (!out.columns.contains(column) && column >= 0 && column < out.widths.size()) {
+        out.widths.removeAt(column);
+        for (int &c : out.columns) {
+            if (c > column) {
+                --c;
+            }
+        }
+        // The view stays where it was, short of showing empty strip.
+        double total = 0;
+        for (double w : out.widths) {
+            total += w;
+        }
+        out.offset = std::clamp(out.offset, 0.0, std::max(0.0, total - 1));
+    }
+    return out;
+}
+
+Strip stripSwapColumns(const Strip &strip, int a, int b)
+{
+    if (a < 0 || b < 0 || a >= strip.widths.size() || b >= strip.widths.size() || a == b) {
+        return strip;
+    }
+    Strip out = strip;
+    for (int &c : out.columns) {
+        if (c == a) {
+            c = b;
+        } else if (c == b) {
+            c = a;
+        }
+    }
+    out.widths.swapItemsAt(a, b);
+    return out;
+}
+
+double stripNextWidth(double width, int step)
+{
+    const QList<double> presets = stripPresets();
+    if (step > 0) {
+        for (double p : presets) {
+            if (p > width + 0.01) {
+                return p;
+            }
+        }
+        return presets.first();
+    }
+    for (int i = presets.size() - 1; i >= 0; --i) {
+        if (presets[i] < width - 0.01) {
+            return presets[i];
+        }
+    }
+    return presets.last();
 }
 
 }

@@ -8,6 +8,7 @@
 
 #include "arrange.h"
 
+#include <input.h>
 #include <plugin.h>
 
 #include <QHash>
@@ -40,7 +41,7 @@ class TilingBus;
 // A plugin rather than an effect: nothing here paints. Windows are placed
 // with KWin's ordinary moveResize, so the snap glide and rounded corners
 // treat them as they treat any window.
-class Tiling : public KWin::Plugin
+class Tiling : public KWin::Plugin, public KWin::InputEventFilter
 {
     Q_OBJECT
 
@@ -56,6 +57,8 @@ public:
     QString layoutFor(const QString &desktopId, const QString &outputName) const;
     void setLayoutFor(const QString &desktopId, const QString &outputName, const QString &kind);
     void toggleFloat();
+    // Windows key with the mouse wheel over a scrolling strip.
+    bool pointerAxis(KWin::PointerAxisEvent *event) override;
     void floatWindow(const QString &windowId);
     void arrangeWith(const QString &windowId, const QString &kind);
 
@@ -81,6 +84,10 @@ private:
         // Columns layout: the column of each place in order. Places keep
         // their columns when windows change places.
         QList<int> columns;
+        // The scrolling strip: its columns (one per place in order, kept the
+        // same way), their widths and where the view is. Kept up whatever
+        // the layout, so switching to the strip finds every window a column.
+        Arrange::Strip strip;
     };
 
     struct Tracked {
@@ -95,6 +102,8 @@ private:
         // Its place in the layout, kept while something else moves it.
         QRectF slot;
         bool moving = false;
+        // Off the view of a scrolling strip, parked below every screen.
+        bool parked = false;
         QList<QMetaObject::Connection> connections;
     };
 
@@ -132,6 +141,11 @@ private:
     void makeMain();
     void growMain(double step);
     void announce(Kind kind);
+    // The scrolling strip.
+    Arrange::Strip shownStrip(const Area &a, QList<KWin::Window *> *windows) const;
+    void placeStrip(Area &a, const QRectF &room);
+    void showInStrip(Area &a, KWin::Window *window, bool centre = false);
+    void dropInStrip(Area &a, KWin::Window *window, KWin::Window *target, const QPointF &pos);
     void activeChanged();
     QAction *addAction(const QString &name, const QString &text, const QKeySequence &key);
 
@@ -143,6 +157,8 @@ private:
     bool m_applying = false;
     bool m_wasDocked = false;
     QPointer<KWin::Window> m_dropped;
+    // Wheel steps not yet turned into a column (a touchpad sends small ones).
+    int m_wheel = 0;
     QString m_lastActive;
     QTimer m_syncTimer;
     std::unique_ptr<TilingBus> m_bus;

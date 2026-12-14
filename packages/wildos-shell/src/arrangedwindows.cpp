@@ -43,7 +43,8 @@ void ArrangedWindows::setScreenName(const QString &name)
 QStringList ArrangedWindows::layouts() const
 {
     return {QStringLiteral("MasterStack"), QStringLiteral("Columns"), QStringLiteral("CenterTile"),
-            QStringLiteral("Stacked"),     QStringLiteral("Monocle"), QStringLiteral("AutoGrid")};
+            QStringLiteral("Stacked"),     QStringLiteral("Monocle"), QStringLiteral("AutoGrid"),
+            QStringLiteral("Emerge")};
 }
 
 // The desktop in use and its name, then the layout it has on this screen.

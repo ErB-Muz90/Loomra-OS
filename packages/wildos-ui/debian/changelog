@@ -1,3 +1,10 @@
+wildos-ui (0.1.50) trixie; urgency=medium
+
+  * A picture and line icon for the scrolling strip, and its full-width
+    tile under the other layouts.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 13:15:00 +0000
+
 wildos-ui (0.1.49) trixie; urgency=medium
 
   * A picture of each layout for arranged windows, and a line icon for

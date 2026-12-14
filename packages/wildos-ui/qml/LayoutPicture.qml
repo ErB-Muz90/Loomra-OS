@@ -10,7 +10,8 @@ import QtQuick
 Item {
     id: picture
 
-    // MasterStack, Columns, CenterTile, Stacked, Monocle, AutoGrid or Off.
+    // MasterStack, Columns, CenterTile, Stacked, Monocle, AutoGrid, Emerge
+    // or Off.
     property string kind: "MasterStack"
     // The main window in the accent.
     property bool highlighted: false
@@ -27,6 +28,9 @@ Item {
         "Stacked": [[0, 0, 1, 1 / 3], [0, 1 / 3, 1, 1 / 3], [0, 2 / 3, 1, 1 / 3]],
         "Monocle": [[0.12, 0.12, 0.88, 0.88], [0.06, 0.06, 0.88, 0.88], [0, 0, 0.88, 0.88]],
         "AutoGrid": [[0, 0, 0.5, 0.5], [0.5, 0, 0.5, 0.5], [0.5, 0.5, 0.5, 0.5], [0, 0.5, 0.5, 0.5]],
+        // The window in use in view, with its neighbours running off both
+        // edges, as the strip does.
+        "Emerge": [[0.3, 0, 0.4, 1], [0.72, 0, 0.4, 1], [-0.12, 0, 0.4, 1]],
         "Off": [[0.34, 0.3, 0.6, 0.62], [0.06, 0.08, 0.56, 0.6]]
     })
     readonly property var windows: cells[kind] || cells.Off
@@ -49,6 +53,7 @@ Item {
         id: room
         anchors.fill: parent
         anchors.margins: picture.small ? 3 : 4
+        clip: true
 
         Repeater {
             // Last to first, so the main window is drawn on top, as the

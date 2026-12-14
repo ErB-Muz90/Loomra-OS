@@ -27,6 +27,11 @@ enum class Kind {
     Stacked,
     Monocle,
     AutoGrid,
+    // The scrolling strip (KineticWE's Emerge, after niri): every window a
+    // column on a strip that runs past the screen's edges, the screen a
+    // view that slides along it. Opening or closing a window never resizes
+    // another; only the view moves.
+    Emerge,
 };
 
 QString kindName(Kind kind);
@@ -48,6 +53,42 @@ struct Params {
     // across changes so adding a window never shuffles the others.
     QList<int> columns;
 };
+
+// The scrolling strip's state, kept by the caller.
+struct Strip {
+    // Each window's column, in window order, 0 the leftmost. Windows that
+    // share a column stack top to bottom in window order.
+    QList<int> columns;
+    // Each column's width as a share of the room's width.
+    QList<double> widths;
+    // How far the view has slid along the strip, in room widths.
+    double offset = 0;
+};
+
+// A new column's width, and the widths the width keys step through.
+constexpr double stripDefaultWidth = 0.5;
+QList<double> stripPresets();
+
+// The place of each window on the strip, on screen: places off the room's
+// left or right are outside it, and the caller decides what to do with them.
+QList<QRectF> arrangeStrip(const QRectF &area, const Strip &strip, double outerGap, double innerGap);
+// Where a column starts along the strip, in room widths.
+double stripStart(const Strip &strip, int column);
+// The view's offset after the least movement that shows all of a column.
+double stripShow(const Strip &strip, int column);
+// The view's offset that puts a column in the middle.
+double stripCentre(const Strip &strip, int column);
+// A window joining at index as a column of its own at position column
+// (the columns from there on move one right).
+Strip stripAddColumn(const Strip &strip, int index, int column, double width);
+// A window joining at index into an existing column.
+Strip stripAddToColumn(const Strip &strip, int index, int column);
+// The window at index leaving; a column it leaves empty goes.
+Strip stripRemove(const Strip &strip, int index);
+// Two columns changing places, with their windows and widths.
+Strip stripSwapColumns(const Strip &strip, int a, int b);
+// The next or previous preset width after width (step +1 or -1).
+double stripNextWidth(double width, int step);
 
 constexpr double minRatio = 0.15;
 constexpr double maxRatio = 0.85;

@@ -366,7 +366,8 @@ FocusScope {
         "CenterTile": qsTr("Centre focus"),
         "Stacked": qsTr("Stacked"),
         "Monocle": qsTr("One at a time"),
-        "AutoGrid": qsTr("Grid")
+        "AutoGrid": qsTr("Grid"),
+        "Emerge": qsTr("Scrolling strip")
     })
 
     function openTileMenu(id: string, item: Item, x: real, y: real): void {

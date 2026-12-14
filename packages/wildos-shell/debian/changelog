@@ -1,3 +1,14 @@
+wildos-shell (0.1.92) trixie; urgency=medium
+
+  * A seventh way to arrange windows, the scrolling strip: each window is a
+    column on a strip wider than the screen, and the view slides to the
+    window in use. Windows key with the mouse wheel goes along the strip;
+    the width keys step a column through a third, half, two thirds and the
+    whole screen. Dropping a window on the top or bottom of another stacks
+    the two in one column.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 13:15:00 +0000
+
 wildos-shell (0.1.91) trixie; urgency=medium
 
   * Windows key + Shift + Space shows the layout's picture and the desktop

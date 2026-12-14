@@ -25,14 +25,16 @@ ColumnLayout {
 
     signal chosen(string kind)
 
-    readonly property var kinds: ["MasterStack", "Columns", "CenterTile", "Stacked", "Monocle", "AutoGrid"]
+    // The scrolling strip takes the whole last row (see LayoutChooser).
+    readonly property var kinds: ["MasterStack", "Columns", "CenterTile", "Stacked", "Monocle", "AutoGrid", "Emerge"]
     readonly property var titles: ({
         "MasterStack": qsTr("Main and side"),
         "Columns": qsTr("Columns"),
         "CenterTile": qsTr("Centre focus"),
         "Stacked": qsTr("Stacked"),
         "Monocle": qsTr("One at a time"),
-        "AutoGrid": qsTr("Grid")
+        "AutoGrid": qsTr("Grid"),
+        "Emerge": qsTr("Scrolling strip")
     })
 
     spacing: 10
@@ -72,9 +74,11 @@ ColumnLayout {
                 id: tile
                 required property string modelData
                 readonly property bool lit: row.current === modelData || row.active === modelData || hover.hovered
+                readonly property bool wide: modelData === "Emerge"
 
                 Layout.fillWidth: true
-                Layout.preferredWidth: 1
+                Layout.preferredWidth: wide ? 3 : 1
+                Layout.columnSpan: wide ? 3 : 1
                 implicitHeight: 52
                 radius: 8
                 color: lit ? UI.Style.surfaceHover : UI.Style.surfaceRaised
@@ -100,7 +104,7 @@ ColumnLayout {
 
                 UI.LayoutPicture {
                     anchors.centerIn: parent
-                    width: 64
+                    width: tile.wide ? 2 * 64 + 8 : 64
                     height: 36
                     kind: tile.modelData
                     highlighted: row.current === tile.modelData || row.active === tile.modelData

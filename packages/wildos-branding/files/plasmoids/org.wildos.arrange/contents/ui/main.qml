@@ -23,6 +23,7 @@ PlasmoidItem {
         "Stacked": qsTr("Stacked"),
         "Monocle": qsTr("One at a time"),
         "AutoGrid": qsTr("Grid"),
+        "Emerge": qsTr("Scrolling strip"),
         "Off": qsTr("Arrange by hand")
     })
 

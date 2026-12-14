@@ -46,7 +46,7 @@ private Q_SLOTS:
             QVERIFY(ok);
         }
         bool ok = true;
-        QCOMPARE(kindFromName(QStringLiteral("Emerge"), &ok), Kind::Off);
+        QCOMPARE(kindFromName(QStringLiteral("Spiral"), &ok), Kind::Off);
         QVERIFY(!ok);
         QCOMPARE(kindFromName(QStringLiteral("masterstack")), Kind::MasterStack);
     }
@@ -56,7 +56,7 @@ private Q_SLOTS:
         QTest::addColumn<int>("kind");
         QTest::addColumn<int>("count");
         for (Kind kind : layoutKinds()) {
-            if (kind == Kind::Monocle) {
+            if (kind == Kind::Monocle || kind == Kind::Emerge) {
                 continue;
             }
             for (int n = 1; n <= 10; ++n) {
@@ -161,6 +161,79 @@ private Q_SLOTS:
         QCOMPARE(r[1], QRectF(300, 0, 300, 300));
         QCOMPARE(r[3], QRectF(300, 300, 300, 300));
         QCOMPARE(r[2], QRectF(600, 0, 300, 600));
+    }
+
+    void strip()
+    {
+        // Three windows, each a column half the room wide, view at the start.
+        Strip st;
+        st = stripAddColumn(st, 0, 0, 0.5);
+        st = stripAddColumn(st, 1, 1, 0.5);
+        st = stripAddColumn(st, 2, 2, 0.5);
+        QCOMPARE(st.columns, (QList<int>{0, 1, 2}));
+        const QRectF room(0, 0, 1000, 600);
+        QList<QRectF> r = arrangeStrip(room, st, 0, 0);
+        QCOMPARE(r[0], QRectF(0, 0, 500, 600));
+        QCOMPARE(r[1], QRectF(500, 0, 500, 600));
+        // The third runs off the right edge at its full width.
+        QCOMPARE(r[2], QRectF(1000, 0, 500, 600));
+
+        // Showing the third slides the view half a room; nothing resizes.
+        st.offset = stripShow(st, 2);
+        QCOMPARE(st.offset, 0.5);
+        r = arrangeStrip(room, st, 0, 0);
+        QCOMPARE(r[0], QRectF(-500, 0, 500, 600));
+        QCOMPARE(r[2], QRectF(500, 0, 500, 600));
+        // Showing the first slides it back; the middle one is in view already.
+        QCOMPARE(stripShow(st, 1), 0.5);
+        QCOMPARE(stripShow(st, 0), 0.0);
+        QCOMPARE(stripCentre(st, 1), 0.25);
+
+        // A window joining a column stacks under the one there.
+        st = stripAddToColumn(st, 3, 1);
+        r = arrangeStrip(room, st, 0, 0);
+        QCOMPARE(r[1], QRectF(0, 0, 500, 300));
+        QCOMPARE(r[3], QRectF(0, 300, 500, 300));
+
+        // A new column in the middle pushes the ones after it right.
+        st = stripAddColumn(st, 4, 1, 1.0 / 3);
+        QCOMPARE(st.columns, (QList<int>{0, 2, 3, 2, 1}));
+        QCOMPARE(st.widths.size(), 4);
+
+        // Leaving: the column goes only once it is empty.
+        st = stripRemove(st, 4);
+        QCOMPARE(st.columns, (QList<int>{0, 1, 2, 1}));
+        st = stripRemove(st, 1);
+        QCOMPARE(st.columns, (QList<int>{0, 2, 1}));
+        QCOMPARE(st.widths.size(), 3);
+
+        // Swapping two columns takes their windows and widths with them.
+        st.widths = {0.5, 1.0 / 3, 2.0 / 3};
+        st = stripSwapColumns(st, 0, 2);
+        QCOMPARE(st.columns, (QList<int>{2, 0, 1}));
+        QCOMPARE(st.widths.first(), 2.0 / 3);
+
+        QCOMPARE(stripNextWidth(0.5, 1), 2.0 / 3);
+        QCOMPARE(stripNextWidth(1.0, 1), 1.0 / 3);
+        QCOMPARE(stripNextWidth(0.5, -1), 1.0 / 3);
+    }
+
+    void stripGaps()
+    {
+        Strip st;
+        st = stripAddColumn(st, 0, 0, 0.5);
+        st = stripAddColumn(st, 1, 1, 0.5);
+        // Columns 504 wide (half of 1016 less 4 each side) and the outer
+        // gap at both edges of the view, whichever column is there.
+        QList<QRectF> r = arrangeStrip(QRectF(0, 0, 1016, 616), st, 8, 8);
+        QCOMPARE(r[0], QRectF(8, 8, 496, 600));
+        QCOMPARE(r[1], QRectF(512, 8, 496, 600));
+        QCOMPARE(r[1].left() - r[0].right(), 8.0);
+        st = stripAddColumn(st, 2, 2, 0.5);
+        st.offset = stripShow(st, 2);
+        r = arrangeStrip(QRectF(0, 0, 1016, 616), st, 8, 8);
+        QCOMPARE(r[2].right(), 1008.0);
+        QCOMPARE(r[1].left(), 8.0);
     }
 
     void nothingToArrange()

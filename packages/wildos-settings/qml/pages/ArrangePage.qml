@@ -19,7 +19,8 @@ PageScroll {
         "CenterTile": qsTr("Centre focus"),
         "Stacked": qsTr("Stacked"),
         "Monocle": qsTr("One at a time"),
-        "AutoGrid": qsTr("Grid")
+        "AutoGrid": qsTr("Grid"),
+        "Emerge": qsTr("Scrolling strip")
     })
     readonly property var explanations: ({
         "MasterStack": qsTr("One large window on the left, the rest stacked on the right"),
@@ -27,7 +28,8 @@ PageScroll {
         "CenterTile": qsTr("The main window in the middle, the rest at both sides"),
         "Stacked": qsTr("Full width windows one above another, for a tall screen"),
         "Monocle": qsTr("Every window fills the screen; switch between them with the keys"),
-        "AutoGrid": qsTr("Every window the same size, in a grid that grows as you open more")
+        "AutoGrid": qsTr("Every window the same size, in a grid that grows as you open more"),
+        "Emerge": qsTr("Each window a column on a strip wider than the screen. Opening one never squeezes the others. The view slides to the window you're in")
     })
 
     // Every desktop on every screen, as { desktopId, output, title }.
@@ -163,8 +165,11 @@ PageScroll {
                 UI.ChoiceCard {
                     id: layoutCard
                     required property string modelData
+                    // The scrolling strip takes a whole row, as everywhere.
+                    readonly property bool wide: modelData === "Emerge"
                     Layout.fillWidth: true
-                    Layout.preferredWidth: 1
+                    Layout.preferredWidth: wide ? 3 : 1
+                    Layout.columnSpan: wide ? parent.columns : 1
                     exclusive: false
                     showIndicator: true
                     checkable: false
@@ -175,6 +180,7 @@ PageScroll {
                     onClicked: Arranging.setLayoutEnabled(modelData, !checked)
 
                     UI.LayoutPicture {
+                        implicitWidth: layoutCard.wide ? 2 * 84 + 8 : 84
                         kind: layoutCard.modelData
                         highlighted: layoutCard.checked
                     }
@@ -334,7 +340,8 @@ PageScroll {
                     { title: qsTr("Go to the window on the left or right"), keys: ["Super", "Alt", "Left / Right"] },
                     { title: qsTr("Make the window the main one"), keys: ["Super", "Shift", "Enter"] },
                     { title: qsTr("Make the main part narrower or wider"), keys: ["Super", "Ctrl", "Shift", "Left / Right"] },
-                    { title: qsTr("Take the window out of the layout, or put it back"), keys: ["Super", "Shift", "F"] }
+                    { title: qsTr("Take the window out of the layout, or put it back"), keys: ["Super", "Shift", "F"] },
+                    { title: qsTr("Go along the scrolling strip"), keys: ["Super", qsTr("Mouse wheel")] }
                 ]
 
                 UI.SettingRow {
