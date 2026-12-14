@@ -1,4 +1,5 @@
 #include "rail.h"
+#include "pointer.h"
 #include "railwindow.h"
 
 #include <QDBusConnection>
@@ -204,9 +205,7 @@ void Rail::setPointer()
     // Windows draws the pointer for the monitor it is on there, which is
     // the monitor of the window it is over.
     const double scale = m_pointerScale > 0 ? m_pointerScale : m_scale;
-    QPixmap pixmap = QPixmap::fromImage(m_pointerImage);
-    pixmap.setDevicePixelRatio(scale);
-    setCursorAll(QCursor(pixmap, int(std::lround(m_pointerHotspot.x() / scale)), int(std::lround(m_pointerHotspot.y() / scale))));
+    setCursorAll(pointerCursor(m_pointerImage, m_pointerHotspot, scale));
 }
 
 void Rail::pointerOver(double scale)

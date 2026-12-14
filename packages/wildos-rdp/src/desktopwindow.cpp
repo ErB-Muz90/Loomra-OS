@@ -3,6 +3,7 @@
 #include "client.h"
 #include "desktop.h"
 #include "input.h"
+#include "pointer.h"
 
 #include <QCursor>
 #include <QFontMetricsF>
@@ -11,7 +12,6 @@
 #include <QKeyEvent>
 #include <QMouseEvent>
 #include <QPainter>
-#include <QPixmap>
 #include <QScreen>
 #include <QWheelEvent>
 
@@ -57,10 +57,7 @@ DesktopWindow::DesktopWindow(const QString &title)
     connect(m_session, &DesktopSession::pointerImage, this, [this](const QImage &image, const QPoint &hotspot) {
         // Windows sends the pointer at its own pixels; the screen's scale
         // makes it the right size here.
-        QPixmap pixmap = QPixmap::fromImage(image);
-        const qreal dpr = devicePixelRatio();
-        pixmap.setDevicePixelRatio(dpr);
-        setCursor(QCursor(pixmap, int(hotspot.x() / dpr), int(hotspot.y() / dpr)));
+        setCursor(pointerCursor(image, hotspot, devicePixelRatio()));
     });
     connect(m_session, &DesktopSession::pointerHidden, this, [this] { setCursor(Qt::BlankCursor); });
     connect(m_session, &DesktopSession::pointerDefault, this, [this] { setCursor(Qt::ArrowCursor); });

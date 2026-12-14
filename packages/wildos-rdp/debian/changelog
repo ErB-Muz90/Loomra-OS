@@ -1,3 +1,12 @@
+wildos-rdp (0.1.31) trixie; urgency=medium
+
+  * Windows apps open again when the screen scale is below 100%. The
+    first pointer Windows sent was handed on at a scale Wayland can't take,
+    and the desktop closed the app's window, so Word and Excel showed
+    their loading window and then went away.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 16:40:24 +0000
+
 wildos-rdp (0.1.30) trixie; urgency=medium
 
   * Resizing or moving a Windows app on Wild OS now gives it the size and

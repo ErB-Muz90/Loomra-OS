@@ -41,6 +41,7 @@ qt_add_executable(wildos-rdp
     src/rail.cpp src/rail.h
     src/loading.cpp src/loading.h
     src/style.cpp src/style.h
+    src/pointer.cpp src/pointer.h
     src/service.cpp src/service.h
     src/selftest.cpp src/selftest.h
     src/wayland.cpp src/wayland.h
