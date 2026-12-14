@@ -9,6 +9,37 @@
         </message>
     </context>
     <context>
+        <name>LayoutChooser</name>
+        <message>
+            <source>Main and side</source>
+            <translation>Galvenais un sānu</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Kolonnas</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Fokuss centrā</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Viens zem otra</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Pa vienam</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Režģis</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Manuāla kārtošana</translation>
+        </message>
+    </context>
+    <context>
         <name>SearchField</name>
         <message>
             <source>Clear</source>

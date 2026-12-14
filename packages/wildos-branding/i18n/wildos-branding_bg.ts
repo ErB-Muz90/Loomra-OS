@@ -242,6 +242,51 @@
         </message>
     </context>
     <context>
+        <name>ArrangeButton</name>
+        <message>
+            <source>Arrange windows, %1</source>
+            <translation>Подреждане на прозорци, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Подреждане на този работен плот</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangeRow</name>
+        <message>
+            <source>Main and side</source>
+            <translation>Основен и странични</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Колони</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Фокус в центъра</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Един под друг</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>По един наведнъж</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Решетка</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Подреждане на целия работен плот</translation>
+        </message>
+    </context>
+    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -1142,6 +1187,46 @@
         <message>
             <source>Updates are paused</source>
             <translation>Актуализациите са на пауза</translation>
+        </message>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Подреждане на този работен плот</translation>
+        </message>
+        <message>
+            <source>Arrange windows settings</source>
+            <translation>Настройки за подреждане на прозорци</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Подреждане на прозорци</translation>
+        </message>
+        <message>
+            <source>Show layouts</source>
+            <translation>Показване на оформленията</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Основен и странични</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Колони</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Фокус в центъра</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Един под друг</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>По един наведнъж</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Решетка</translation>
         </message>
     </context>
     <context>
@@ -4800,6 +4885,42 @@
         <message>
             <source>Wild OS updates install by themselves. You can keep working.</source>
             <translation>Актуализациите на Wild OS се инсталират сами. Можете да продължите да работите.</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Основен и странични</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Колони</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Фокус в центъра</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Един под друг</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>По един наведнъж</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Решетка</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Ръчно подреждане</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Подреждане на прозорци</translation>
+        </message>
+        <message>
+            <source>Click to change</source>
+            <translation>Щракнете, за да промените</translation>
         </message>
     </context>
     <context>

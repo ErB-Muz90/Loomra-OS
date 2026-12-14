@@ -242,6 +242,51 @@
         </message>
     </context>
     <context>
+        <name>ArrangeButton</name>
+        <message>
+            <source>Arrange windows, %1</source>
+            <translation>Ayusin ang mga window, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Ayusin ang desktop na ito</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangeRow</name>
+        <message>
+            <source>Main and side</source>
+            <translation>Pangunahin at gilid</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Mga column</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Pokus sa gitna</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Nakasalansan</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Isa-isa</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Grid</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Ayusin ang buong desktop na ito</translation>
+        </message>
+    </context>
+    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -1142,6 +1187,46 @@
         <message>
             <source>Updates are paused</source>
             <translation>Naka-pause ang mga update</translation>
+        </message>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Ayusin ang desktop na ito</translation>
+        </message>
+        <message>
+            <source>Arrange windows settings</source>
+            <translation>Mga setting ng pag-aayos ng mga window</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Ayusin ang mga window</translation>
+        </message>
+        <message>
+            <source>Show layouts</source>
+            <translation>Ipakita ang mga layout</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Pangunahin at gilid</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Mga column</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Pokus sa gitna</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Nakasalansan</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Isa-isa</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Grid</translation>
         </message>
     </context>
     <context>
@@ -4800,6 +4885,42 @@
         <message>
             <source>Wild OS updates install by themselves. You can keep working.</source>
             <translation>Kusang nag-i-install ang mga update ng Wild OS. Puwede kang magpatuloy sa pagtatrabaho.</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Pangunahin at gilid</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Mga column</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Pokus sa gitna</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Nakasalansan</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Isa-isa</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Grid</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Ayusin nang mano-mano</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Ayusin ang mga window</translation>
+        </message>
+        <message>
+            <source>Click to change</source>
+            <translation>I-click para baguhin</translation>
         </message>
     </context>
     <context>

@@ -9,6 +9,37 @@
         </message>
     </context>
     <context>
+        <name>LayoutChooser</name>
+        <message>
+            <source>Main and side</source>
+            <translation>Chính và bên cạnh</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Cột</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Tập trung ở giữa</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Xếp chồng</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Từng cửa sổ một</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Lưới</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Sắp xếp thủ công</translation>
+        </message>
+    </context>
+    <context>
         <name>SearchField</name>
         <message>
             <source>Clear</source>

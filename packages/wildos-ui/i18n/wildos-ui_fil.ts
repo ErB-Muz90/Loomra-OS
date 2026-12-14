@@ -9,6 +9,37 @@
         </message>
     </context>
     <context>
+        <name>LayoutChooser</name>
+        <message>
+            <source>Main and side</source>
+            <translation>Pangunahin at gilid</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Mga column</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Pokus sa gitna</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Nakasalansan</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Isa-isa</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Grid</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Ayusin nang mano-mano</translation>
+        </message>
+    </context>
+    <context>
         <name>SearchField</name>
         <message>
             <source>Clear</source>

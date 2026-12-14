@@ -242,6 +242,51 @@
         </message>
     </context>
     <context>
+        <name>ArrangeButton</name>
+        <message>
+            <source>Arrange windows, %1</source>
+            <translation>Langų išdėstymas, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Išdėstyti šį darbalaukį</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangeRow</name>
+        <message>
+            <source>Main and side</source>
+            <translation>Pagrindinis ir šoniniai</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Stulpeliai</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Centrinis fokusas</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Vienas po kitu</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Po vieną</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Tinklelis</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Išdėstyti visą šį darbalaukį</translation>
+        </message>
+    </context>
+    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -1142,6 +1187,46 @@
         <message>
             <source>Updates are paused</source>
             <translation>Naujinimai pristabdyti</translation>
+        </message>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Išdėstyti šį darbalaukį</translation>
+        </message>
+        <message>
+            <source>Arrange windows settings</source>
+            <translation>Langų išdėstymo nustatymai</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Langų išdėstymas</translation>
+        </message>
+        <message>
+            <source>Show layouts</source>
+            <translation>Rodyti maketus</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Pagrindinis ir šoniniai</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Stulpeliai</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Centrinis fokusas</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Vienas po kitu</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Po vieną</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Tinklelis</translation>
         </message>
     </context>
     <context>
@@ -4802,6 +4887,42 @@
         <message>
             <source>Wild OS updates install by themselves. You can keep working.</source>
             <translation>Wild OS naujinimai įdiegiami patys. Galite toliau dirbti.</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Pagrindinis ir šoniniai</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Stulpeliai</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Centrinis fokusas</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Vienas po kitu</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Po vieną</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Tinklelis</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Išdėstymas rankiniu būdu</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Langų išdėstymas</translation>
+        </message>
+        <message>
+            <source>Click to change</source>
+            <translation>Spustelėkite, kad pakeistumėte</translation>
         </message>
     </context>
     <context>

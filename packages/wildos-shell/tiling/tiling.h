@@ -78,7 +78,8 @@ private:
         // Every window that belongs, in layout order, including ones that
         // keep their place while minimised, maximised or full screen.
         QList<QPointer<KWin::Window>> order;
-        // Columns layout: each window's column, parallel to order.
+        // Columns layout: the column of each place in order. Places keep
+        // their columns when windows change places.
         QList<int> columns;
     };
 

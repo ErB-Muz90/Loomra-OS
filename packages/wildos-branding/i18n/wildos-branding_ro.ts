@@ -242,6 +242,51 @@
         </message>
     </context>
     <context>
+        <name>ArrangeButton</name>
+        <message>
+            <source>Arrange windows, %1</source>
+            <translation>Aranjare ferestre, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Aranjarea acestui desktop</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangeRow</name>
+        <message>
+            <source>Main and side</source>
+            <translation>Principală și laterale</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Coloane</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Focus central</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Stivuite</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Câte una</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Grilă</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Aranjarea întregului desktop</translation>
+        </message>
+    </context>
+    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -1142,6 +1187,46 @@
         <message>
             <source>Updates are paused</source>
             <translation>Actualizările sunt întrerupte</translation>
+        </message>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Aranjarea acestui desktop</translation>
+        </message>
+        <message>
+            <source>Arrange windows settings</source>
+            <translation>Setări aranjare ferestre</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Aranjare ferestre</translation>
+        </message>
+        <message>
+            <source>Show layouts</source>
+            <translation>Afișare aranjamente</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Principală și laterale</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Coloane</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Focus central</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Stivuite</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Câte una</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Grilă</translation>
         </message>
     </context>
     <context>
@@ -4802,6 +4887,42 @@
         <message>
             <source>Wild OS updates install by themselves. You can keep working.</source>
             <translation>Actualizările Wild OS se instalează singure. Puteți lucra în continuare.</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Principală și laterale</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Coloane</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Focus central</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Stivuite</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Câte una</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Grilă</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Aranjare manuală</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Aranjare ferestre</translation>
+        </message>
+        <message>
+            <source>Click to change</source>
+            <translation>Faceți clic pentru a schimba</translation>
         </message>
     </context>
     <context>

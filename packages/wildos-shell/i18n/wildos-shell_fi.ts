@@ -280,10 +280,6 @@
     <context>
         <name>Tiling</name>
         <message>
-            <source>Windows arranged by hand</source>
-            <translation>Ikkunat järjestetty käsin</translation>
-        </message>
-        <message>
             <source>Main and side</source>
             <translation>Pääikkuna ja sivu</translation>
         </message>
@@ -334,6 +330,10 @@
         <message>
             <source>Make the main part of the layout narrower</source>
             <translation>Kavenna asettelun pääosaa</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Järjestä käsin</translation>
         </message>
     </context>
     <context>

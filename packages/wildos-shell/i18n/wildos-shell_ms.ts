@@ -280,10 +280,6 @@
     <context>
         <name>Tiling</name>
         <message>
-            <source>Windows arranged by hand</source>
-            <translation>Tetingkap disusun secara manual</translation>
-        </message>
-        <message>
             <source>Main and side</source>
             <translation>Utama dan sisi</translation>
         </message>
@@ -334,6 +330,10 @@
         <message>
             <source>Make the main part of the layout narrower</source>
             <translation>Sempitkan bahagian utama susun atur</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Susun secara manual</translation>
         </message>
     </context>
     <context>

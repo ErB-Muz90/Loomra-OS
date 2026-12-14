@@ -9,6 +9,37 @@
         </message>
     </context>
     <context>
+        <name>LayoutChooser</name>
+        <message>
+            <source>Main and side</source>
+            <translation>Ana ve yan</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Sütunlar</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Ortada odak</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Alt alta</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Tek tek</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Izgara</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Elle yerleştirme</translation>
+        </message>
+    </context>
+    <context>
         <name>SearchField</name>
         <message>
             <source>Clear</source>

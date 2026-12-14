@@ -242,6 +242,51 @@
         </message>
     </context>
     <context>
+        <name>ArrangeButton</name>
+        <message>
+            <source>Arrange windows, %1</source>
+            <translation>Organitza les finestres, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Organitza aquest escriptori</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangeRow</name>
+        <message>
+            <source>Main and side</source>
+            <translation>Principal i laterals</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Columnes</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Focus al centre</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Apilades</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Una cada vegada</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Quadrícula</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Organitza tot aquest escriptori</translation>
+        </message>
+    </context>
+    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -1142,6 +1187,46 @@
         <message>
             <source>Updates are paused</source>
             <translation>Les actualitzacions estan en pausa</translation>
+        </message>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Organitza aquest escriptori</translation>
+        </message>
+        <message>
+            <source>Arrange windows settings</source>
+            <translation>Configuració de l'organització de finestres</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Organitza les finestres</translation>
+        </message>
+        <message>
+            <source>Show layouts</source>
+            <translation>Mostra les disposicions</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Principal i laterals</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Columnes</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Focus al centre</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Apilades</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Una cada vegada</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Quadrícula</translation>
         </message>
     </context>
     <context>
@@ -4800,6 +4885,42 @@
         <message>
             <source>Wild OS updates install by themselves. You can keep working.</source>
             <translation>Les actualitzacions de Wild OS s'instal·len soles. Pots continuar treballant.</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Principal i laterals</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Columnes</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Focus al centre</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Apilades</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Una cada vegada</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Quadrícula</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Organització a mà</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Organitza les finestres</translation>
+        </message>
+        <message>
+            <source>Click to change</source>
+            <translation>Fes clic per canviar</translation>
         </message>
     </context>
     <context>

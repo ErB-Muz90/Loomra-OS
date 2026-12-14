@@ -242,6 +242,51 @@
         </message>
     </context>
     <context>
+        <name>ArrangeButton</name>
+        <message>
+            <source>Arrange windows, %1</source>
+            <translation>Logu kārtošana, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Sakārtot šo darbvirsmu</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangeRow</name>
+        <message>
+            <source>Main and side</source>
+            <translation>Galvenais un sānu</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Kolonnas</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Fokuss centrā</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Viens zem otra</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Pa vienam</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Režģis</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Sakārtot visu šo darbvirsmu</translation>
+        </message>
+    </context>
+    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -1142,6 +1187,46 @@
         <message>
             <source>Updates are paused</source>
             <translation>Atjauninājumi ir apturēti</translation>
+        </message>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Sakārtot šo darbvirsmu</translation>
+        </message>
+        <message>
+            <source>Arrange windows settings</source>
+            <translation>Logu kārtošanas iestatījumi</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Logu kārtošana</translation>
+        </message>
+        <message>
+            <source>Show layouts</source>
+            <translation>Rādīt izkārtojumus</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Galvenais un sānu</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Kolonnas</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Fokuss centrā</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Viens zem otra</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Pa vienam</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Režģis</translation>
         </message>
     </context>
     <context>
@@ -4802,6 +4887,42 @@
         <message>
             <source>Wild OS updates install by themselves. You can keep working.</source>
             <translation>Wild OS atjauninājumi instalējas paši. Varat turpināt strādāt.</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Galvenais un sānu</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Kolonnas</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Fokuss centrā</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Viens zem otra</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Pa vienam</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Režģis</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Manuāla kārtošana</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Logu kārtošana</translation>
+        </message>
+        <message>
+            <source>Click to change</source>
+            <translation>Noklikšķiniet, lai mainītu</translation>
         </message>
     </context>
     <context>

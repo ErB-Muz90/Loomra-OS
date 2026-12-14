@@ -242,6 +242,51 @@
         </message>
     </context>
     <context>
+        <name>ArrangeButton</name>
+        <message>
+            <source>Arrange windows, %1</source>
+            <translation>উইন্ডো সাজানো, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>এই ডেস্কটপ সাজান</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangeRow</name>
+        <message>
+            <source>Main and side</source>
+            <translation>প্রধান ও পাশে</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>কলাম</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>মাঝখানে ফোকাস</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>একের নিচে এক</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>একবারে একটি</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>গ্রিড</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>পুরো ডেস্কটপ সাজান</translation>
+        </message>
+    </context>
+    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -1142,6 +1187,46 @@
         <message>
             <source>Updates are paused</source>
             <translation>আপডেট বিরতিতে আছে</translation>
+        </message>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>এই ডেস্কটপ সাজান</translation>
+        </message>
+        <message>
+            <source>Arrange windows settings</source>
+            <translation>উইন্ডো সাজানোর সেটিংস</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>উইন্ডো সাজানো</translation>
+        </message>
+        <message>
+            <source>Show layouts</source>
+            <translation>লেআউট দেখান</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>প্রধান ও পাশে</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>কলাম</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>মাঝখানে ফোকাস</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>একের নিচে এক</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>একবারে একটি</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>গ্রিড</translation>
         </message>
     </context>
     <context>
@@ -4800,6 +4885,42 @@
         <message>
             <source>Wild OS updates install by themselves. You can keep working.</source>
             <translation>Wild OS আপডেট নিজে থেকেই ইনস্টল হয়। আপনি কাজ চালিয়ে যেতে পারেন।</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>প্রধান ও পাশে</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>কলাম</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>মাঝখানে ফোকাস</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>একের নিচে এক</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>একবারে একটি</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>গ্রিড</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>হাতে সাজানো</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>উইন্ডো সাজানো</translation>
+        </message>
+        <message>
+            <source>Click to change</source>
+            <translation>বদলাতে ক্লিক করুন</translation>
         </message>
     </context>
     <context>

@@ -280,10 +280,6 @@
     <context>
         <name>Tiling</name>
         <message>
-            <source>Windows arranged by hand</source>
-            <translation>হাতে সাজানো উইন্ডো</translation>
-        </message>
-        <message>
             <source>Main and side</source>
             <translation>প্রধান ও পাশে</translation>
         </message>
@@ -334,6 +330,10 @@
         <message>
             <source>Make the main part of the layout narrower</source>
             <translation>লেআউটের প্রধান অংশ সরু করুন</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>হাতে সাজানো</translation>
         </message>
     </context>
     <context>

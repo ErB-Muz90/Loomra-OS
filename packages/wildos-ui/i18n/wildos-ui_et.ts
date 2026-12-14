@@ -9,6 +9,37 @@
         </message>
     </context>
     <context>
+        <name>LayoutChooser</name>
+        <message>
+            <source>Main and side</source>
+            <translation>Peamine ja kõrval</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Veerud</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Fookus keskel</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Üksteise all</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Üks korraga</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Ruudustik</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Käsitsi paigutamine</translation>
+        </message>
+    </context>
+    <context>
         <name>SearchField</name>
         <message>
             <source>Clear</source>

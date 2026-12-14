@@ -242,6 +242,51 @@
         </message>
     </context>
     <context>
+        <name>ArrangeButton</name>
+        <message>
+            <source>Arrange windows, %1</source>
+            <translation>विंडो व्यवस्थित करें, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>इस डेस्कटॉप को व्यवस्थित करें</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangeRow</name>
+        <message>
+            <source>Main and side</source>
+            <translation>मुख्य और साइड</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>कॉलम</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>बीच में फ़ोकस</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>एक के नीचे एक</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>एक बार में एक</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>ग्रिड</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>पूरे डेस्कटॉप को व्यवस्थित करें</translation>
+        </message>
+    </context>
+    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -1142,6 +1187,46 @@
         <message>
             <source>Updates are paused</source>
             <translation>अपडेट रोके गए हैं</translation>
+        </message>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>इस डेस्कटॉप को व्यवस्थित करें</translation>
+        </message>
+        <message>
+            <source>Arrange windows settings</source>
+            <translation>विंडो व्यवस्थित करने की सेटिंग</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>विंडो व्यवस्थित करें</translation>
+        </message>
+        <message>
+            <source>Show layouts</source>
+            <translation>लेआउट दिखाएँ</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>मुख्य और साइड</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>कॉलम</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>बीच में फ़ोकस</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>एक के नीचे एक</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>एक बार में एक</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>ग्रिड</translation>
         </message>
     </context>
     <context>
@@ -4800,6 +4885,42 @@
         <message>
             <source>Wild OS updates install by themselves. You can keep working.</source>
             <translation>Wild OS अपडेट अपने आप इंस्टॉल होते हैं। आप काम जारी रख सकते हैं।</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>मुख्य और साइड</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>कॉलम</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>बीच में फ़ोकस</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>एक के नीचे एक</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>एक बार में एक</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>ग्रिड</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>हाथ से व्यवस्थित करें</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>विंडो व्यवस्थित करें</translation>
+        </message>
+        <message>
+            <source>Click to change</source>
+            <translation>बदलने के लिए क्लिक करें</translation>
         </message>
     </context>
     <context>

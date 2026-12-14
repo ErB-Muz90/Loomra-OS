@@ -242,6 +242,51 @@
         </message>
     </context>
     <context>
+        <name>ArrangeButton</name>
+        <message>
+            <source>Arrange windows, %1</source>
+            <translation>Fenster anordnen, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Diesen Desktop anordnen</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangeRow</name>
+        <message>
+            <source>Main and side</source>
+            <translation>Hauptbereich und Seite</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Spalten</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Fokus in der Mitte</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Gestapelt</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Einzeln</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Raster</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Den ganzen Desktop anordnen</translation>
+        </message>
+    </context>
+    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -1142,6 +1187,46 @@
         <message>
             <source>Updates are paused</source>
             <translation>Updates sind angehalten</translation>
+        </message>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Diesen Desktop anordnen</translation>
+        </message>
+        <message>
+            <source>Arrange windows settings</source>
+            <translation>Einstellungen zum Anordnen von Fenstern</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Fenster anordnen</translation>
+        </message>
+        <message>
+            <source>Show layouts</source>
+            <translation>Layouts anzeigen</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Hauptbereich und Seite</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Spalten</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Fokus in der Mitte</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Gestapelt</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Einzeln</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Raster</translation>
         </message>
     </context>
     <context>
@@ -4800,6 +4885,42 @@
         <message>
             <source>Wild OS updates install by themselves. You can keep working.</source>
             <translation>Updates für Wild OS werden von selbst installiert. Sie können weiterarbeiten.</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Hauptbereich und Seite</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Spalten</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Fokus in der Mitte</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Gestapelt</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Einzeln</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Raster</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Manuell anordnen</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Fenster anordnen</translation>
+        </message>
+        <message>
+            <source>Click to change</source>
+            <translation>Zum Ändern klicken</translation>
         </message>
     </context>
     <context>

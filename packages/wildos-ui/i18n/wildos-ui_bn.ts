@@ -9,6 +9,37 @@
         </message>
     </context>
     <context>
+        <name>LayoutChooser</name>
+        <message>
+            <source>Main and side</source>
+            <translation>প্রধান ও পাশে</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>কলাম</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>মাঝখানে ফোকাস</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>একের নিচে এক</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>একবারে একটি</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>গ্রিড</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>হাতে সাজানো</translation>
+        </message>
+    </context>
+    <context>
         <name>SearchField</name>
         <message>
             <source>Clear</source>

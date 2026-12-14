@@ -9,6 +9,37 @@
         </message>
     </context>
     <context>
+        <name>LayoutChooser</name>
+        <message>
+            <source>Main and side</source>
+            <translation>Pagrindinis ir šoniniai</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Stulpeliai</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Centrinis fokusas</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Vienas po kitu</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Po vieną</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Tinklelis</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Išdėstymas rankiniu būdu</translation>
+        </message>
+    </context>
+    <context>
         <name>SearchField</name>
         <message>
             <source>Clear</source>

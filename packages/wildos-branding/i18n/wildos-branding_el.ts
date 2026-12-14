@@ -242,6 +242,51 @@
         </message>
     </context>
     <context>
+        <name>ArrangeButton</name>
+        <message>
+            <source>Arrange windows, %1</source>
+            <translation>Τακτοποίηση παραθύρων, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Τακτοποίηση αυτής της επιφάνειας εργασίας</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangeRow</name>
+        <message>
+            <source>Main and side</source>
+            <translation>Κύριο και πλάι</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Στήλες</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Εστίαση στο κέντρο</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Στοιβαγμένα</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Ένα κάθε φορά</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Πλέγμα</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Τακτοποίηση ολόκληρης της επιφάνειας εργασίας</translation>
+        </message>
+    </context>
+    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -1142,6 +1187,46 @@
         <message>
             <source>Updates are paused</source>
             <translation>Οι ενημερώσεις έχουν παυθεί</translation>
+        </message>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Τακτοποίηση αυτής της επιφάνειας εργασίας</translation>
+        </message>
+        <message>
+            <source>Arrange windows settings</source>
+            <translation>Ρυθμίσεις τακτοποίησης παραθύρων</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Τακτοποίηση παραθύρων</translation>
+        </message>
+        <message>
+            <source>Show layouts</source>
+            <translation>Εμφάνιση διατάξεων</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Κύριο και πλάι</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Στήλες</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Εστίαση στο κέντρο</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Στοιβαγμένα</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Ένα κάθε φορά</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Πλέγμα</translation>
         </message>
     </context>
     <context>
@@ -4800,6 +4885,42 @@
         <message>
             <source>Wild OS updates install by themselves. You can keep working.</source>
             <translation>Οι ενημερώσεις του Wild OS εγκαθίστανται μόνες τους. Μπορείτε να συνεχίσετε να εργάζεστε.</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Κύριο και πλάι</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Στήλες</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Εστίαση στο κέντρο</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Στοιβαγμένα</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Ένα κάθε φορά</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Πλέγμα</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Τακτοποίηση με το χέρι</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Τακτοποίηση παραθύρων</translation>
+        </message>
+        <message>
+            <source>Click to change</source>
+            <translation>Κάντε κλικ για αλλαγή</translation>
         </message>
     </context>
     <context>

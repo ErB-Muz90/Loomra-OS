@@ -242,6 +242,51 @@
         </message>
     </context>
     <context>
+        <name>ArrangeButton</name>
+        <message>
+            <source>Arrange windows, %1</source>
+            <translation>จัดเรียงหน้าต่าง, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>จัดเรียงเดสก์ท็อปนี้</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangeRow</name>
+        <message>
+            <source>Main and side</source>
+            <translation>หลักและด้านข้าง</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>คอลัมน์</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>โฟกัสตรงกลาง</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>ซ้อนจากบนลงล่าง</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>ทีละหน้าต่าง</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>ตาราง</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>จัดเรียงเดสก์ท็อปนี้ทั้งหมด</translation>
+        </message>
+    </context>
+    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -1142,6 +1187,46 @@
         <message>
             <source>Updates are paused</source>
             <translation>หยุดการอัปเดตชั่วคราวอยู่</translation>
+        </message>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>จัดเรียงเดสก์ท็อปนี้</translation>
+        </message>
+        <message>
+            <source>Arrange windows settings</source>
+            <translation>การตั้งค่าการจัดเรียงหน้าต่าง</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>จัดเรียงหน้าต่าง</translation>
+        </message>
+        <message>
+            <source>Show layouts</source>
+            <translation>แสดงเลย์เอาต์</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>หลักและด้านข้าง</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>คอลัมน์</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>โฟกัสตรงกลาง</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>ซ้อนจากบนลงล่าง</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>ทีละหน้าต่าง</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>ตาราง</translation>
         </message>
     </context>
     <context>
@@ -4798,6 +4883,42 @@
         <message>
             <source>Wild OS updates install by themselves. You can keep working.</source>
             <translation>การอัปเดต Wild OS จะติดตั้งเอง คุณทำงานต่อได้เลย</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>หลักและด้านข้าง</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>คอลัมน์</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>โฟกัสตรงกลาง</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>ซ้อนจากบนลงล่าง</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>ทีละหน้าต่าง</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>ตาราง</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>จัดด้วยตนเอง</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>จัดเรียงหน้าต่าง</translation>
+        </message>
+        <message>
+            <source>Click to change</source>
+            <translation>คลิกเพื่อเปลี่ยน</translation>
         </message>
     </context>
     <context>

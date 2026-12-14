@@ -242,6 +242,51 @@
         </message>
     </context>
     <context>
+        <name>ArrangeButton</name>
+        <message>
+            <source>Arrange windows, %1</source>
+            <translation>Susun tetingkap, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Susun desktop ini</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangeRow</name>
+        <message>
+            <source>Main and side</source>
+            <translation>Utama dan sisi</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Lajur</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Fokus tengah</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Bertindan</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Satu demi satu</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Grid</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Susun seluruh desktop ini</translation>
+        </message>
+    </context>
+    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -1142,6 +1187,46 @@
         <message>
             <source>Updates are paused</source>
             <translation>Kemas kini dijeda</translation>
+        </message>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Susun desktop ini</translation>
+        </message>
+        <message>
+            <source>Arrange windows settings</source>
+            <translation>Tetapan susun tetingkap</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Susun tetingkap</translation>
+        </message>
+        <message>
+            <source>Show layouts</source>
+            <translation>Tunjukkan susun atur</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Utama dan sisi</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Lajur</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Fokus tengah</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Bertindan</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Satu demi satu</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Grid</translation>
         </message>
     </context>
     <context>
@@ -4798,6 +4883,42 @@
         <message>
             <source>Wild OS updates install by themselves. You can keep working.</source>
             <translation>Kemas kini Wild OS dipasang dengan sendirinya. Anda boleh terus bekerja.</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Utama dan sisi</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Lajur</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Fokus tengah</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Bertindan</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Satu demi satu</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Grid</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Susun secara manual</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Susun tetingkap</translation>
+        </message>
+        <message>
+            <source>Click to change</source>
+            <translation>Klik untuk menukar</translation>
         </message>
     </context>
     <context>

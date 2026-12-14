@@ -9,6 +9,37 @@
         </message>
     </context>
     <context>
+        <name>LayoutChooser</name>
+        <message>
+            <source>Main and side</source>
+            <translation>முதன்மை மற்றும் பக்கம்</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>நெடுவரிசைகள்</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>மையக் கவனம்</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>ஒன்றன் கீழ் ஒன்று</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>ஒரு நேரத்தில் ஒன்று</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>கட்டம்</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>கைமுறை அமைப்பு</translation>
+        </message>
+    </context>
+    <context>
         <name>SearchField</name>
         <message>
             <source>Clear</source>

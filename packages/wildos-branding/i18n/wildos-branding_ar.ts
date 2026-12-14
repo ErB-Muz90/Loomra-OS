@@ -242,6 +242,51 @@
         </message>
     </context>
     <context>
+        <name>ArrangeButton</name>
+        <message>
+            <source>Arrange windows, %1</source>
+            <translation>ترتيب النوافذ, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>ترتيب سطح المكتب هذا</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangeRow</name>
+        <message>
+            <source>Main and side</source>
+            <translation>رئيسية وجانبية</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>أعمدة</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>تركيز في المنتصف</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>مكدسة</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>واحدة في كل مرة</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>شبكة</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>ترتيب سطح المكتب هذا بالكامل</translation>
+        </message>
+    </context>
+    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -1142,6 +1187,46 @@
         <message>
             <source>Updates are paused</source>
             <translation>التحديثات متوقفة مؤقتًا</translation>
+        </message>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>ترتيب سطح المكتب هذا</translation>
+        </message>
+        <message>
+            <source>Arrange windows settings</source>
+            <translation>إعدادات ترتيب النوافذ</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>ترتيب النوافذ</translation>
+        </message>
+        <message>
+            <source>Show layouts</source>
+            <translation>إظهار التخطيطات</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>رئيسية وجانبية</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>أعمدة</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>تركيز في المنتصف</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>مكدسة</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>واحدة في كل مرة</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>شبكة</translation>
         </message>
     </context>
     <context>
@@ -4808,6 +4893,42 @@
         <message>
             <source>Wild OS updates install by themselves. You can keep working.</source>
             <translation>تُثبَّت تحديثات Wild OS تلقائيًا. يمكنك مواصلة العمل.</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>رئيسية وجانبية</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>أعمدة</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>تركيز في المنتصف</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>مكدسة</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>واحدة في كل مرة</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>شبكة</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>ترتيب يدوي</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>ترتيب النوافذ</translation>
+        </message>
+        <message>
+            <source>Click to change</source>
+            <translation>انقر للتغيير</translation>
         </message>
     </context>
     <context>

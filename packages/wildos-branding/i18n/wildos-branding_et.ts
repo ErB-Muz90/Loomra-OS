@@ -242,6 +242,51 @@
         </message>
     </context>
     <context>
+        <name>ArrangeButton</name>
+        <message>
+            <source>Arrange windows, %1</source>
+            <translation>Akende korraldamine, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Korralda see töölaud</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangeRow</name>
+        <message>
+            <source>Main and side</source>
+            <translation>Peamine ja kõrval</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Veerud</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Fookus keskel</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Üksteise all</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Üks korraga</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Ruudustik</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Korralda kogu see töölaud</translation>
+        </message>
+    </context>
+    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -1142,6 +1187,46 @@
         <message>
             <source>Updates are paused</source>
             <translation>Värskendused on peatatud</translation>
+        </message>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Korralda see töölaud</translation>
+        </message>
+        <message>
+            <source>Arrange windows settings</source>
+            <translation>Akende korraldamise sätted</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Akende korraldamine</translation>
+        </message>
+        <message>
+            <source>Show layouts</source>
+            <translation>Näita paigutusi</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Peamine ja kõrval</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Veerud</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Fookus keskel</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Üksteise all</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Üks korraga</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Ruudustik</translation>
         </message>
     </context>
     <context>
@@ -4800,6 +4885,42 @@
         <message>
             <source>Wild OS updates install by themselves. You can keep working.</source>
             <translation>Wild OS-i värskendused installivad end ise. Võid edasi töötada.</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Peamine ja kõrval</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Veerud</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Fookus keskel</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Üksteise all</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Üks korraga</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Ruudustik</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Käsitsi paigutamine</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Akende korraldamine</translation>
+        </message>
+        <message>
+            <source>Click to change</source>
+            <translation>Klõpsa muutmiseks</translation>
         </message>
     </context>
     <context>

@@ -9,6 +9,37 @@
         </message>
     </context>
     <context>
+        <name>LayoutChooser</name>
+        <message>
+            <source>Main and side</source>
+            <translation>Κύριο και πλάι</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Στήλες</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Εστίαση στο κέντρο</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Στοιβαγμένα</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Ένα κάθε φορά</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Πλέγμα</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Τακτοποίηση με το χέρι</translation>
+        </message>
+    </context>
+    <context>
         <name>SearchField</name>
         <message>
             <source>Clear</source>

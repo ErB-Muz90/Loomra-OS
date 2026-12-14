@@ -242,6 +242,51 @@
         </message>
     </context>
     <context>
+        <name>ArrangeButton</name>
+        <message>
+            <source>Arrange windows, %1</source>
+            <translation>창 정렬, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>이 바탕 화면 정렬</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangeRow</name>
+        <message>
+            <source>Main and side</source>
+            <translation>기본 및 측면</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>열</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>가운데 집중</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>세로로 쌓기</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>한 번에 하나씩</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>그리드</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>이 바탕 화면 전체 정렬</translation>
+        </message>
+    </context>
+    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -1142,6 +1187,46 @@
         <message>
             <source>Updates are paused</source>
             <translation>업데이트가 일시 중지됨</translation>
+        </message>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>이 바탕 화면 정렬</translation>
+        </message>
+        <message>
+            <source>Arrange windows settings</source>
+            <translation>창 정렬 설정</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>창 정렬</translation>
+        </message>
+        <message>
+            <source>Show layouts</source>
+            <translation>레이아웃 표시</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>기본 및 측면</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>열</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>가운데 집중</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>세로로 쌓기</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>한 번에 하나씩</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>그리드</translation>
         </message>
     </context>
     <context>
@@ -4798,6 +4883,42 @@
         <message>
             <source>Wild OS updates install by themselves. You can keep working.</source>
             <translation>Wild OS 업데이트는 자동으로 설치됩니다. 계속 작업하셔도 됩니다.</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>기본 및 측면</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>열</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>가운데 집중</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>세로로 쌓기</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>한 번에 하나씩</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>그리드</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>수동 정렬</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>창 정렬</translation>
+        </message>
+        <message>
+            <source>Click to change</source>
+            <translation>클릭하여 변경</translation>
         </message>
     </context>
     <context>

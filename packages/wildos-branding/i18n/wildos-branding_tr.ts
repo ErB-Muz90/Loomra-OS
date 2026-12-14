@@ -242,6 +242,51 @@
         </message>
     </context>
     <context>
+        <name>ArrangeButton</name>
+        <message>
+            <source>Arrange windows, %1</source>
+            <translation>Pencereleri yerleştir, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Bu masaüstünü yerleştir</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangeRow</name>
+        <message>
+            <source>Main and side</source>
+            <translation>Ana ve yan</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Sütunlar</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Ortada odak</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Alt alta</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Tek tek</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Izgara</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Tüm masaüstünü yerleştir</translation>
+        </message>
+    </context>
+    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -1142,6 +1187,46 @@
         <message>
             <source>Updates are paused</source>
             <translation>Güncelleştirmeler duraklatıldı</translation>
+        </message>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Bu masaüstünü yerleştir</translation>
+        </message>
+        <message>
+            <source>Arrange windows settings</source>
+            <translation>Pencereleri yerleştirme ayarları</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Pencereleri yerleştir</translation>
+        </message>
+        <message>
+            <source>Show layouts</source>
+            <translation>Düzenleri göster</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Ana ve yan</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Sütunlar</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Ortada odak</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Alt alta</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Tek tek</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Izgara</translation>
         </message>
     </context>
     <context>
@@ -4798,6 +4883,42 @@
         <message>
             <source>Wild OS updates install by themselves. You can keep working.</source>
             <translation>Wild OS güncelleştirmeleri kendiliğinden yüklenir. Çalışmaya devam edebilirsiniz.</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Ana ve yan</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Sütunlar</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Ortada odak</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Alt alta</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Tek tek</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Izgara</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Elle yerleştirme</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Pencereleri yerleştir</translation>
+        </message>
+        <message>
+            <source>Click to change</source>
+            <translation>Değiştirmek için tıklayın</translation>
         </message>
     </context>
     <context>

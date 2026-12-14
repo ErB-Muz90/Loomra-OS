@@ -242,6 +242,51 @@
         </message>
     </context>
     <context>
+        <name>ArrangeButton</name>
+        <message>
+            <source>Arrange windows, %1</source>
+            <translation>Ablakok elrendezése, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Asztal elrendezése</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangeRow</name>
+        <message>
+            <source>Main and side</source>
+            <translation>Fő és oldalsó</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Oszlopok</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Középre fókuszált</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Egymás alatt</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Egyszerre egy</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Rács</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Az egész asztal elrendezése</translation>
+        </message>
+    </context>
+    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -1142,6 +1187,46 @@
         <message>
             <source>Updates are paused</source>
             <translation>A frissítések szüneteltetve</translation>
+        </message>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Asztal elrendezése</translation>
+        </message>
+        <message>
+            <source>Arrange windows settings</source>
+            <translation>Ablakelrendezési beállítások</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Ablakok elrendezése</translation>
+        </message>
+        <message>
+            <source>Show layouts</source>
+            <translation>Elrendezések megjelenítése</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Fő és oldalsó</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Oszlopok</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Középre fókuszált</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Egymás alatt</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Egyszerre egy</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Rács</translation>
         </message>
     </context>
     <context>
@@ -4798,6 +4883,42 @@
         <message>
             <source>Wild OS updates install by themselves. You can keep working.</source>
             <translation>A Wild OS-frissítések maguktól települnek. Nyugodtan dolgozhat tovább.</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Fő és oldalsó</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Oszlopok</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Középre fókuszált</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Egymás alatt</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Egyszerre egy</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Rács</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Kézi elrendezés</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Ablakok elrendezése</translation>
+        </message>
+        <message>
+            <source>Click to change</source>
+            <translation>Kattintson a módosításhoz</translation>
         </message>
     </context>
     <context>

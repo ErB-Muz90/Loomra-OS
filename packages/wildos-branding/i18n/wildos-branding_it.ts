@@ -242,6 +242,51 @@
         </message>
     </context>
     <context>
+        <name>ArrangeButton</name>
+        <message>
+            <source>Arrange windows, %1</source>
+            <translation>Disposizione finestre, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Disponi questo desktop</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangeRow</name>
+        <message>
+            <source>Main and side</source>
+            <translation>Principale e laterali</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Colonne</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Focus al centro</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Impilate</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Una alla volta</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Griglia</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Disponi tutto questo desktop</translation>
+        </message>
+    </context>
+    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -1142,6 +1187,46 @@
         <message>
             <source>Updates are paused</source>
             <translation>Aggiornamenti in pausa</translation>
+        </message>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Disponi questo desktop</translation>
+        </message>
+        <message>
+            <source>Arrange windows settings</source>
+            <translation>Impostazioni disposizione finestre</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Disposizione finestre</translation>
+        </message>
+        <message>
+            <source>Show layouts</source>
+            <translation>Mostra layout</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Principale e laterali</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Colonne</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Focus al centro</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Impilate</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Una alla volta</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Griglia</translation>
         </message>
     </context>
     <context>
@@ -4800,6 +4885,42 @@
         <message>
             <source>Wild OS updates install by themselves. You can keep working.</source>
             <translation>Gli aggiornamenti di Wild OS si installano da soli. Puoi continuare a lavorare.</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Principale e laterali</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Colonne</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Focus al centro</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Impilate</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Una alla volta</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Griglia</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Disposizione a mano</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Disposizione finestre</translation>
+        </message>
+        <message>
+            <source>Click to change</source>
+            <translation>Fai clic per cambiare</translation>
         </message>
     </context>
     <context>

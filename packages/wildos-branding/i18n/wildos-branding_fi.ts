@@ -242,6 +242,51 @@
         </message>
     </context>
     <context>
+        <name>ArrangeButton</name>
+        <message>
+            <source>Arrange windows, %1</source>
+            <translation>Ikkunoiden järjestäminen, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Järjestä tämä työpöytä</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangeRow</name>
+        <message>
+            <source>Main and side</source>
+            <translation>Pääikkuna ja sivu</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Sarakkeet</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Keskitetty</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Allekkain</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Yksi kerrallaan</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Ruudukko</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Järjestä koko tämä työpöytä</translation>
+        </message>
+    </context>
+    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -1142,6 +1187,46 @@
         <message>
             <source>Updates are paused</source>
             <translation>Päivitykset on keskeytetty</translation>
+        </message>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Järjestä tämä työpöytä</translation>
+        </message>
+        <message>
+            <source>Arrange windows settings</source>
+            <translation>Ikkunoiden järjestämisen asetukset</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Ikkunoiden järjestäminen</translation>
+        </message>
+        <message>
+            <source>Show layouts</source>
+            <translation>Näytä asettelut</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Pääikkuna ja sivu</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Sarakkeet</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Keskitetty</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Allekkain</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Yksi kerrallaan</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Ruudukko</translation>
         </message>
     </context>
     <context>
@@ -4800,6 +4885,42 @@
         <message>
             <source>Wild OS updates install by themselves. You can keep working.</source>
             <translation>Wild OS -päivitykset asentuvat itsestään. Voit jatkaa työskentelyä.</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Pääikkuna ja sivu</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Sarakkeet</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Keskitetty</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Allekkain</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Yksi kerrallaan</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Ruudukko</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Järjestä käsin</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Ikkunoiden järjestäminen</translation>
+        </message>
+        <message>
+            <source>Click to change</source>
+            <translation>Muuta napsauttamalla</translation>
         </message>
     </context>
     <context>

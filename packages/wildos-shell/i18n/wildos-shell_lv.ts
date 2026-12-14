@@ -280,10 +280,6 @@
     <context>
         <name>Tiling</name>
         <message>
-            <source>Windows arranged by hand</source>
-            <translation>Logi sakārtoti manuāli</translation>
-        </message>
-        <message>
             <source>Main and side</source>
             <translation>Galvenais un sānu</translation>
         </message>
@@ -334,6 +330,10 @@
         <message>
             <source>Make the main part of the layout narrower</source>
             <translation>Sašaurināt izkārtojuma galveno daļu</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Manuāla kārtošana</translation>
         </message>
     </context>
     <context>

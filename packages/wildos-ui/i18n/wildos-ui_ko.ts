@@ -9,6 +9,37 @@
         </message>
     </context>
     <context>
+        <name>LayoutChooser</name>
+        <message>
+            <source>Main and side</source>
+            <translation>기본 및 측면</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>열</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>가운데 집중</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>세로로 쌓기</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>한 번에 하나씩</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>그리드</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>수동 정렬</translation>
+        </message>
+    </context>
+    <context>
         <name>SearchField</name>
         <message>
             <source>Clear</source>

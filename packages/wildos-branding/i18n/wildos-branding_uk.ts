@@ -242,6 +242,51 @@
         </message>
     </context>
     <context>
+        <name>ArrangeButton</name>
+        <message>
+            <source>Arrange windows, %1</source>
+            <translation>Упорядкування вікон, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Упорядкувати цей робочий стіл</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangeRow</name>
+        <message>
+            <source>Main and side</source>
+            <translation>Головне й бічні</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Стовпці</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Фокус у центрі</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Одне під одним</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>По одному</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Сітка</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Упорядкувати весь робочий стіл</translation>
+        </message>
+    </context>
+    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -1142,6 +1187,46 @@
         <message>
             <source>Updates are paused</source>
             <translation>Оновлення призупинено</translation>
+        </message>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Упорядкувати цей робочий стіл</translation>
+        </message>
+        <message>
+            <source>Arrange windows settings</source>
+            <translation>Параметри впорядкування вікон</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Упорядкування вікон</translation>
+        </message>
+        <message>
+            <source>Show layouts</source>
+            <translation>Показати макети</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Головне й бічні</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Стовпці</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Фокус у центрі</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Одне під одним</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>По одному</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Сітка</translation>
         </message>
     </context>
     <context>
@@ -4802,6 +4887,42 @@
         <message>
             <source>Wild OS updates install by themselves. You can keep working.</source>
             <translation>Оновлення Wild OS встановлюються самі. Можете працювати далі.</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Головне й бічні</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Стовпці</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Фокус у центрі</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Одне під одним</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>По одному</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Сітка</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Ручна розстановка</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Упорядкування вікон</translation>
+        </message>
+        <message>
+            <source>Click to change</source>
+            <translation>Клацніть, щоб змінити</translation>
         </message>
     </context>
     <context>

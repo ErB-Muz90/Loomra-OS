@@ -242,6 +242,51 @@
         </message>
     </context>
     <context>
+        <name>ArrangeButton</name>
+        <message>
+            <source>Arrange windows, %1</source>
+            <translation>Razporejanje oken, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Razporedi to namizje</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangeRow</name>
+        <message>
+            <source>Main and side</source>
+            <translation>Glavno in stranska</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Stolpci</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Poudarek na sredini</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Eno pod drugim</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Eno naenkrat</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Mreža</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Razporedi celotno namizje</translation>
+        </message>
+    </context>
+    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -1142,6 +1187,46 @@
         <message>
             <source>Updates are paused</source>
             <translation>Posodobitve so začasno ustavljene</translation>
+        </message>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Razporedi to namizje</translation>
+        </message>
+        <message>
+            <source>Arrange windows settings</source>
+            <translation>Nastavitve razporejanja oken</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Razporejanje oken</translation>
+        </message>
+        <message>
+            <source>Show layouts</source>
+            <translation>Pokaži postavitve</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Glavno in stranska</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Stolpci</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Poudarek na sredini</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Eno pod drugim</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Eno naenkrat</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Mreža</translation>
         </message>
     </context>
     <context>
@@ -4804,6 +4889,42 @@
         <message>
             <source>Wild OS updates install by themselves. You can keep working.</source>
             <translation>Posodobitve sistema Wild OS se namestijo same. Lahko nadaljujete z delom.</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Glavno in stranska</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Stolpci</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Poudarek na sredini</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Eno pod drugim</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Eno naenkrat</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Mreža</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Ročna razporeditev</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Razporejanje oken</translation>
+        </message>
+        <message>
+            <source>Click to change</source>
+            <translation>Kliknite za spremembo</translation>
         </message>
     </context>
     <context>

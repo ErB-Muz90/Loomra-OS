@@ -280,10 +280,6 @@
     <context>
         <name>Tiling</name>
         <message>
-            <source>Windows arranged by hand</source>
-            <translation>Fenster manuell angeordnet</translation>
-        </message>
-        <message>
             <source>Main and side</source>
             <translation>Hauptbereich und Seite</translation>
         </message>
@@ -334,6 +330,10 @@
         <message>
             <source>Make the main part of the layout narrower</source>
             <translation>Hauptbereich des Layouts verschmälern</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Manuell anordnen</translation>
         </message>
     </context>
     <context>

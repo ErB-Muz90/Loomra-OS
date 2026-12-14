@@ -280,10 +280,6 @@
     <context>
         <name>Tiling</name>
         <message>
-            <source>Windows arranged by hand</source>
-            <translation>수동 창 정렬</translation>
-        </message>
-        <message>
             <source>Main and side</source>
             <translation>기본 및 측면</translation>
         </message>
@@ -334,6 +330,10 @@
         <message>
             <source>Make the main part of the layout narrower</source>
             <translation>레이아웃의 기본 영역 좁히기</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>수동 정렬</translation>
         </message>
     </context>
     <context>

@@ -9,6 +9,37 @@
         </message>
     </context>
     <context>
+        <name>LayoutChooser</name>
+        <message>
+            <source>Main and side</source>
+            <translation>رئيسية وجانبية</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>أعمدة</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>تركيز في المنتصف</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>مكدسة</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>واحدة في كل مرة</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>شبكة</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>ترتيب يدوي</translation>
+        </message>
+    </context>
+    <context>
         <name>SearchField</name>
         <message>
             <source>Clear</source>

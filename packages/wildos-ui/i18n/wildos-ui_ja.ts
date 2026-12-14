@@ -9,6 +9,37 @@
         </message>
     </context>
     <context>
+        <name>LayoutChooser</name>
+        <message>
+            <source>Main and side</source>
+            <translation>メインとサイド</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>列</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>中央フォーカス</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>縦に積み重ね</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>1 つずつ</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>グリッド</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>手動で配置</translation>
+        </message>
+    </context>
+    <context>
         <name>SearchField</name>
         <message>
             <source>Clear</source>

@@ -280,10 +280,6 @@
     <context>
         <name>Tiling</name>
         <message>
-            <source>Windows arranged by hand</source>
-            <translation>Vinduer ordnet manuelt</translation>
-        </message>
-        <message>
             <source>Main and side</source>
             <translation>Hovedvindu og side</translation>
         </message>
@@ -334,6 +330,10 @@
         <message>
             <source>Make the main part of the layout narrower</source>
             <translation>Gjør hoveddelen av oppsettet smalere</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Ordne manuelt</translation>
         </message>
     </context>
     <context>

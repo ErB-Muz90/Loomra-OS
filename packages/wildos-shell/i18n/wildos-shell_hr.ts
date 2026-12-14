@@ -280,10 +280,6 @@
     <context>
         <name>Tiling</name>
         <message>
-            <source>Windows arranged by hand</source>
-            <translation>Prozori raspoređeni ručno</translation>
-        </message>
-        <message>
             <source>Main and side</source>
             <translation>Glavni i bočni</translation>
         </message>
@@ -334,6 +330,10 @@
         <message>
             <source>Make the main part of the layout narrower</source>
             <translation>Suzi glavni dio rasporeda</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Ručno raspoređivanje</translation>
         </message>
     </context>
     <context>

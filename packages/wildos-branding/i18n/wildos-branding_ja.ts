@@ -242,6 +242,51 @@
         </message>
     </context>
     <context>
+        <name>ArrangeButton</name>
+        <message>
+            <source>Arrange windows, %1</source>
+            <translation>ウィンドウの配置、%1</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>このデスクトップを配置</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangeRow</name>
+        <message>
+            <source>Main and side</source>
+            <translation>メインとサイド</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>列</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>中央フォーカス</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>縦に積み重ね</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>1 つずつ</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>グリッド</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>このデスクトップ全体を配置</translation>
+        </message>
+    </context>
+    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -1142,6 +1187,46 @@
         <message>
             <source>Updates are paused</source>
             <translation>更新は一時停止中です</translation>
+        </message>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>このデスクトップを配置</translation>
+        </message>
+        <message>
+            <source>Arrange windows settings</source>
+            <translation>ウィンドウの配置の設定</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>ウィンドウの配置</translation>
+        </message>
+        <message>
+            <source>Show layouts</source>
+            <translation>レイアウトを表示</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>メインとサイド</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>列</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>中央フォーカス</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>縦に積み重ね</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>1 つずつ</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>グリッド</translation>
         </message>
     </context>
     <context>
@@ -4798,6 +4883,42 @@
         <message>
             <source>Wild OS updates install by themselves. You can keep working.</source>
             <translation>Wild OS の更新は自動でインストールされます。作業を続けられます。</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>メインとサイド</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>列</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>中央フォーカス</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>縦に積み重ね</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>1 つずつ</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>グリッド</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>手動で配置</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>ウィンドウの配置</translation>
+        </message>
+        <message>
+            <source>Click to change</source>
+            <translation>クリックして変更</translation>
         </message>
     </context>
     <context>

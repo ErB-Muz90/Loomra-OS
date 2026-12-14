@@ -242,6 +242,51 @@
         </message>
     </context>
     <context>
+        <name>ArrangeButton</name>
+        <message>
+            <source>Arrange windows, %1</source>
+            <translation>Sắp xếp cửa sổ, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Sắp xếp màn hình nền này</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangeRow</name>
+        <message>
+            <source>Main and side</source>
+            <translation>Chính và bên cạnh</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Cột</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Tập trung ở giữa</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Xếp chồng</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Từng cửa sổ một</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Lưới</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Sắp xếp toàn bộ màn hình nền này</translation>
+        </message>
+    </context>
+    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -1142,6 +1187,46 @@
         <message>
             <source>Updates are paused</source>
             <translation>Cập nhật đang tạm dừng</translation>
+        </message>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Sắp xếp màn hình nền này</translation>
+        </message>
+        <message>
+            <source>Arrange windows settings</source>
+            <translation>Cài đặt sắp xếp cửa sổ</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Sắp xếp cửa sổ</translation>
+        </message>
+        <message>
+            <source>Show layouts</source>
+            <translation>Hiện bố cục</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Chính và bên cạnh</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Cột</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Tập trung ở giữa</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Xếp chồng</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Từng cửa sổ một</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Lưới</translation>
         </message>
     </context>
     <context>
@@ -4798,6 +4883,42 @@
         <message>
             <source>Wild OS updates install by themselves. You can keep working.</source>
             <translation>Bản cập nhật của Wild OS tự cài đặt. Bạn có thể tiếp tục làm việc.</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Chính và bên cạnh</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Cột</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Tập trung ở giữa</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Xếp chồng</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Từng cửa sổ một</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Lưới</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Sắp xếp thủ công</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Sắp xếp cửa sổ</translation>
+        </message>
+        <message>
+            <source>Click to change</source>
+            <translation>Bấm để thay đổi</translation>
         </message>
     </context>
     <context>

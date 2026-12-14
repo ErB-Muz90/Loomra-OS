@@ -9,6 +9,37 @@
         </message>
     </context>
     <context>
+        <name>LayoutChooser</name>
+        <message>
+            <source>Main and side</source>
+            <translation>Hoofdvenster en zijkant</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Kolommen</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Focus in het midden</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Gestapeld</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Eén tegelijk</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Raster</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Handmatig rangschikken</translation>
+        </message>
+    </context>
+    <context>
         <name>SearchField</name>
         <message>
             <source>Clear</source>

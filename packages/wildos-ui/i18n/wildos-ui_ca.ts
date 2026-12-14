@@ -9,6 +9,37 @@
         </message>
     </context>
     <context>
+        <name>LayoutChooser</name>
+        <message>
+            <source>Main and side</source>
+            <translation>Principal i laterals</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Columnes</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Focus al centre</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Apilades</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Una cada vegada</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Quadrícula</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Organització a mà</translation>
+        </message>
+    </context>
+    <context>
         <name>SearchField</name>
         <message>
             <source>Clear</source>

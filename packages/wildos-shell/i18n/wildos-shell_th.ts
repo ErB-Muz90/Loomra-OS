@@ -280,10 +280,6 @@
     <context>
         <name>Tiling</name>
         <message>
-            <source>Windows arranged by hand</source>
-            <translation>จัดหน้าต่างด้วยตนเอง</translation>
-        </message>
-        <message>
             <source>Main and side</source>
             <translation>หลักและด้านข้าง</translation>
         </message>
@@ -334,6 +330,10 @@
         <message>
             <source>Make the main part of the layout narrower</source>
             <translation>ทำให้ส่วนหลักของเลย์เอาต์แคบลง</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>จัดด้วยตนเอง</translation>
         </message>
     </context>
     <context>

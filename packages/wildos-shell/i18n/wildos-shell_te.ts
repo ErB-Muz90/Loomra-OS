@@ -280,10 +280,6 @@
     <context>
         <name>Tiling</name>
         <message>
-            <source>Windows arranged by hand</source>
-            <translation>చేతితో అమర్చిన విండోలు</translation>
-        </message>
-        <message>
             <source>Main and side</source>
             <translation>ప్రధానం మరియు పక్క</translation>
         </message>
@@ -334,6 +330,10 @@
         <message>
             <source>Make the main part of the layout narrower</source>
             <translation>లేఅవుట్ ప్రధాన భాగాన్ని ఇరుకు చేయి</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>చేతితో అమరిక</translation>
         </message>
     </context>
     <context>

@@ -242,6 +242,51 @@
         </message>
     </context>
     <context>
+        <name>ArrangeButton</name>
+        <message>
+            <source>Arrange windows, %1</source>
+            <translation>Usporiadanie okien, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Usporiadať túto plochu</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangeRow</name>
+        <message>
+            <source>Main and side</source>
+            <translation>Hlavné a bočné</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Stĺpce</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Zameranie na stred</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Pod sebou</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Po jednom</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Mriežka</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Usporiadať celú túto plochu</translation>
+        </message>
+    </context>
+    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -1142,6 +1187,46 @@
         <message>
             <source>Updates are paused</source>
             <translation>Aktualizácie sú pozastavené</translation>
+        </message>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Usporiadať túto plochu</translation>
+        </message>
+        <message>
+            <source>Arrange windows settings</source>
+            <translation>Nastavenia usporiadania okien</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Usporiadanie okien</translation>
+        </message>
+        <message>
+            <source>Show layouts</source>
+            <translation>Zobraziť rozloženia</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Hlavné a bočné</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Stĺpce</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Zameranie na stred</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Pod sebou</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Po jednom</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Mriežka</translation>
         </message>
     </context>
     <context>
@@ -4802,6 +4887,42 @@
         <message>
             <source>Wild OS updates install by themselves. You can keep working.</source>
             <translation>Aktualizácie Wild OS sa inštalujú samy. Môžete ďalej pracovať.</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Hlavné a bočné</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Stĺpce</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Zameranie na stred</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Pod sebou</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Po jednom</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Mriežka</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Ručné usporiadanie</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Usporiadanie okien</translation>
+        </message>
+        <message>
+            <source>Click to change</source>
+            <translation>Kliknutím zmeníte</translation>
         </message>
     </context>
     <context>

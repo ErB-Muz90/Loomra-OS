@@ -9,6 +9,37 @@
         </message>
     </context>
     <context>
+        <name>LayoutChooser</name>
+        <message>
+            <source>Main and side</source>
+            <translation>Utama dan sisi</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Lajur</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Fokus tengah</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Bertindan</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Satu demi satu</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Grid</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Susun secara manual</translation>
+        </message>
+    </context>
+    <context>
         <name>SearchField</name>
         <message>
             <source>Clear</source>

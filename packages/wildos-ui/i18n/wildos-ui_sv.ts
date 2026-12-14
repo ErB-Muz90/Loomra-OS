@@ -9,6 +9,37 @@
         </message>
     </context>
     <context>
+        <name>LayoutChooser</name>
+        <message>
+            <source>Main and side</source>
+            <translation>Huvudfönster och sida</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Kolumner</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Fokus i mitten</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Staplade</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Ett i taget</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Rutnät</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Ordna manuellt</translation>
+        </message>
+    </context>
+    <context>
         <name>SearchField</name>
         <message>
             <source>Clear</source>

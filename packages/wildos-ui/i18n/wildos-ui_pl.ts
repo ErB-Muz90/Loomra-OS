@@ -9,6 +9,37 @@
         </message>
     </context>
     <context>
+        <name>LayoutChooser</name>
+        <message>
+            <source>Main and side</source>
+            <translation>Główne i boczne</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Kolumny</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Skupienie na środku</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Jedno pod drugim</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Jedno naraz</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Siatka</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Ręczne rozmieszczanie</translation>
+        </message>
+    </context>
+    <context>
         <name>SearchField</name>
         <message>
             <source>Clear</source>

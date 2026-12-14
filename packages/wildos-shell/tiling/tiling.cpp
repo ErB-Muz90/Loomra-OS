@@ -708,7 +708,6 @@ void Tiling::moveFinished(KWin::Window *window)
         const int j = dst.order.indexOf(target);
         if (from == to) {
             src.order.swapItemsAt(i, j);
-            src.columns.swapItemsAt(i, j);
         } else {
             leave(window, false);
             if (window->output() != outputOf(to)) {
@@ -820,7 +819,6 @@ void Tiling::swapWith(KWin::Window *window, int direction)
         const int i = a.order.indexOf(window);
         const int j = a.order.indexOf(best);
         a.order.swapItemsAt(i, j);
-        a.columns.swapItemsAt(i, j);
         m_tracked[best].requested = QRectF();
     }
     m_tracked[window].requested = QRectF();
@@ -877,7 +875,6 @@ void Tiling::makeMain()
         return;
     }
     a.order.swapItemsAt(i, first);
-    a.columns.swapItemsAt(i, first);
     for (const auto &w : a.order) {
         if (w) {
             m_tracked[w].requested = QRectF();
@@ -969,10 +966,10 @@ void Tiling::arrangeWith(const QString &windowId, const QString &kind)
         return;
     }
     Area &a = area(key);
+    // Changes places with the first window, as making it the main one does.
     const int i = a.order.indexOf(window);
     if (i > 0) {
-        a.order.move(i, 0);
-        a.columns.move(i, 0);
+        a.order.swapItemsAt(i, 0);
         for (const auto &w : std::as_const(a.order)) {
             if (w) {
                 m_tracked[w].requested = QRectF();

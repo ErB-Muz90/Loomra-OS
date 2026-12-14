@@ -242,6 +242,51 @@
         </message>
     </context>
     <context>
+        <name>ArrangeButton</name>
+        <message>
+            <source>Arrange windows, %1</source>
+            <translation>విండోలను అమర్చు, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>ఈ డెస్క్‌టాప్‌ను అమర్చు</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangeRow</name>
+        <message>
+            <source>Main and side</source>
+            <translation>ప్రధానం మరియు పక్క</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>నిలువు వరుసలు</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>మధ్యలో ఫోకస్</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>ఒకదాని కింద ఒకటి</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>ఒకసారి ఒకటి</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>గ్రిడ్</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>ఈ డెస్క్‌టాప్ మొత్తాన్ని అమర్చు</translation>
+        </message>
+    </context>
+    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -1142,6 +1187,46 @@
         <message>
             <source>Updates are paused</source>
             <translation>నవీకరణలు పాజ్ చేయబడ్డాయి</translation>
+        </message>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>ఈ డెస్క్‌టాప్‌ను అమర్చు</translation>
+        </message>
+        <message>
+            <source>Arrange windows settings</source>
+            <translation>విండోల అమరిక సెట్టింగ్‌లు</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>విండోలను అమర్చు</translation>
+        </message>
+        <message>
+            <source>Show layouts</source>
+            <translation>లేఅవుట్‌లను చూపించు</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>ప్రధానం మరియు పక్క</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>నిలువు వరుసలు</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>మధ్యలో ఫోకస్</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>ఒకదాని కింద ఒకటి</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>ఒకసారి ఒకటి</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>గ్రిడ్</translation>
         </message>
     </context>
     <context>
@@ -4800,6 +4885,42 @@
         <message>
             <source>Wild OS updates install by themselves. You can keep working.</source>
             <translation>Wild OS నవీకరణలు వాటంతట అవే ఇన్‌స్టాల్ అవుతాయి. మీరు పని కొనసాగించవచ్చు.</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>ప్రధానం మరియు పక్క</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>నిలువు వరుసలు</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>మధ్యలో ఫోకస్</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>ఒకదాని కింద ఒకటి</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>ఒకసారి ఒకటి</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>గ్రిడ్</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>చేతితో అమరిక</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>విండోలను అమర్చు</translation>
+        </message>
+        <message>
+            <source>Click to change</source>
+            <translation>మార్చడానికి క్లిక్ చేయండి</translation>
         </message>
     </context>
     <context>

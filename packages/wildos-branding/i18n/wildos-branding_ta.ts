@@ -242,6 +242,51 @@
         </message>
     </context>
     <context>
+        <name>ArrangeButton</name>
+        <message>
+            <source>Arrange windows, %1</source>
+            <translation>சாளரங்களை அமை, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>இந்த டெஸ்க்டாப்பை அமை</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangeRow</name>
+        <message>
+            <source>Main and side</source>
+            <translation>முதன்மை மற்றும் பக்கம்</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>நெடுவரிசைகள்</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>மையக் கவனம்</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>ஒன்றன் கீழ் ஒன்று</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>ஒரு நேரத்தில் ஒன்று</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>கட்டம்</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>இந்த முழு டெஸ்க்டாப்பையும் அமை</translation>
+        </message>
+    </context>
+    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -1142,6 +1187,46 @@
         <message>
             <source>Updates are paused</source>
             <translation>புதுப்பிப்புகள் இடைநிறுத்தப்பட்டுள்ளன</translation>
+        </message>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>இந்த டெஸ்க்டாப்பை அமை</translation>
+        </message>
+        <message>
+            <source>Arrange windows settings</source>
+            <translation>சாளரங்களை அமைக்கும் அமைப்புகள்</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>சாளரங்களை அமை</translation>
+        </message>
+        <message>
+            <source>Show layouts</source>
+            <translation>தளவமைப்புகளைக் காட்டு</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>முதன்மை மற்றும் பக்கம்</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>நெடுவரிசைகள்</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>மையக் கவனம்</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>ஒன்றன் கீழ் ஒன்று</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>ஒரு நேரத்தில் ஒன்று</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>கட்டம்</translation>
         </message>
     </context>
     <context>
@@ -4800,6 +4885,42 @@
         <message>
             <source>Wild OS updates install by themselves. You can keep working.</source>
             <translation>Wild OS புதுப்பிப்புகள் தானாக நிறுவப்படும். நீங்கள் தொடர்ந்து வேலை செய்யலாம்.</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>முதன்மை மற்றும் பக்கம்</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>நெடுவரிசைகள்</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>மையக் கவனம்</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>ஒன்றன் கீழ் ஒன்று</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>ஒரு நேரத்தில் ஒன்று</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>கட்டம்</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>கைமுறை அமைப்பு</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>சாளரங்களை அமை</translation>
+        </message>
+        <message>
+            <source>Click to change</source>
+            <translation>மாற்ற கிளிக் செய்யவும்</translation>
         </message>
     </context>
     <context>

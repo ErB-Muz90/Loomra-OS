@@ -280,10 +280,6 @@
     <context>
         <name>Tiling</name>
         <message>
-            <source>Windows arranged by hand</source>
-            <translation>Παράθυρα τακτοποιημένα με το χέρι</translation>
-        </message>
-        <message>
             <source>Main and side</source>
             <translation>Κύριο και πλάι</translation>
         </message>
@@ -334,6 +330,10 @@
         <message>
             <source>Make the main part of the layout narrower</source>
             <translation>Στένεμα του κύριου τμήματος της διάταξης</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Τακτοποίηση με το χέρι</translation>
         </message>
     </context>
     <context>

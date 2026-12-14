@@ -9,6 +9,37 @@
         </message>
     </context>
     <context>
+        <name>LayoutChooser</name>
+        <message>
+            <source>Main and side</source>
+            <translation>Основен и странични</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Колони</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Фокус в центъра</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Един под друг</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>По един наведнъж</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Решетка</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Ръчно подреждане</translation>
+        </message>
+    </context>
+    <context>
         <name>SearchField</name>
         <message>
             <source>Clear</source>

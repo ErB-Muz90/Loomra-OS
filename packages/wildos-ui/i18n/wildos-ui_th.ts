@@ -9,6 +9,37 @@
         </message>
     </context>
     <context>
+        <name>LayoutChooser</name>
+        <message>
+            <source>Main and side</source>
+            <translation>หลักและด้านข้าง</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>คอลัมน์</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>โฟกัสตรงกลาง</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>ซ้อนจากบนลงล่าง</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>ทีละหน้าต่าง</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>ตาราง</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>จัดด้วยตนเอง</translation>
+        </message>
+    </context>
+    <context>
         <name>SearchField</name>
         <message>
             <source>Clear</source>

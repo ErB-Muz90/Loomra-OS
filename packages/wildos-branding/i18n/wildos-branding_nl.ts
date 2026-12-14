@@ -242,6 +242,51 @@
         </message>
     </context>
     <context>
+        <name>ArrangeButton</name>
+        <message>
+            <source>Arrange windows, %1</source>
+            <translation>Vensters rangschikken, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Dit bureaublad rangschikken</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangeRow</name>
+        <message>
+            <source>Main and side</source>
+            <translation>Hoofdvenster en zijkant</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Kolommen</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Focus in het midden</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Gestapeld</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Eén tegelijk</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Raster</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Het hele bureaublad rangschikken</translation>
+        </message>
+    </context>
+    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -1142,6 +1187,46 @@
         <message>
             <source>Updates are paused</source>
             <translation>Updates zijn gepauzeerd</translation>
+        </message>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Dit bureaublad rangschikken</translation>
+        </message>
+        <message>
+            <source>Arrange windows settings</source>
+            <translation>Instellingen voor vensters rangschikken</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Vensters rangschikken</translation>
+        </message>
+        <message>
+            <source>Show layouts</source>
+            <translation>Indelingen weergeven</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Hoofdvenster en zijkant</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Kolommen</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Focus in het midden</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Gestapeld</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Eén tegelijk</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Raster</translation>
         </message>
     </context>
     <context>
@@ -4800,6 +4885,42 @@
         <message>
             <source>Wild OS updates install by themselves. You can keep working.</source>
             <translation>Updates van Wild OS installeren zichzelf. Je kunt gewoon doorwerken.</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Hoofdvenster en zijkant</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Kolommen</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Focus in het midden</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Gestapeld</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Eén tegelijk</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Raster</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Handmatig rangschikken</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Vensters rangschikken</translation>
+        </message>
+        <message>
+            <source>Click to change</source>
+            <translation>Klik om te wijzigen</translation>
         </message>
     </context>
     <context>

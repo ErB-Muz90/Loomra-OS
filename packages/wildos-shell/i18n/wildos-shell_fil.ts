@@ -280,10 +280,6 @@
     <context>
         <name>Tiling</name>
         <message>
-            <source>Windows arranged by hand</source>
-            <translation>Mga window na inayos nang mano-mano</translation>
-        </message>
-        <message>
             <source>Main and side</source>
             <translation>Pangunahin at gilid</translation>
         </message>
@@ -334,6 +330,10 @@
         <message>
             <source>Make the main part of the layout narrower</source>
             <translation>Paliitin ang pangunahing bahagi ng layout</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Ayusin nang mano-mano</translation>
         </message>
     </context>
     <context>

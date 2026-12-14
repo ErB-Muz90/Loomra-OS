@@ -9,6 +9,37 @@
         </message>
     </context>
     <context>
+        <name>LayoutChooser</name>
+        <message>
+            <source>Main and side</source>
+            <translation>ప్రధానం మరియు పక్క</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>నిలువు వరుసలు</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>మధ్యలో ఫోకస్</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>ఒకదాని కింద ఒకటి</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>ఒకసారి ఒకటి</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>గ్రిడ్</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>చేతితో అమరిక</translation>
+        </message>
+    </context>
+    <context>
         <name>SearchField</name>
         <message>
             <source>Clear</source>

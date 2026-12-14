@@ -9,6 +9,37 @@
         </message>
     </context>
     <context>
+        <name>LayoutChooser</name>
+        <message>
+            <source>Main and side</source>
+            <translation>主窗口和侧边</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>分栏</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>居中焦点</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>上下堆叠</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>一次一个</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>网格</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>手动排列</translation>
+        </message>
+    </context>
+    <context>
         <name>SearchField</name>
         <message>
             <source>Clear</source>

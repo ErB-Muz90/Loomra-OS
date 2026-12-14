@@ -9,6 +9,37 @@
         </message>
     </context>
     <context>
+        <name>LayoutChooser</name>
+        <message>
+            <source>Main and side</source>
+            <translation>Fő és oldalsó</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Oszlopok</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Középre fókuszált</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Egymás alatt</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Egyszerre egy</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Rács</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Kézi elrendezés</translation>
+        </message>
+    </context>
+    <context>
         <name>SearchField</name>
         <message>
             <source>Clear</source>

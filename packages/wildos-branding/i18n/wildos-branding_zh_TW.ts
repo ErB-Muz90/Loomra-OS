@@ -242,6 +242,51 @@
         </message>
     </context>
     <context>
+        <name>ArrangeButton</name>
+        <message>
+            <source>Arrange windows, %1</source>
+            <translation>排列視窗，%1</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>排列此桌面</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangeRow</name>
+        <message>
+            <source>Main and side</source>
+            <translation>主視窗和側邊</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>分欄</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>置中焦點</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>上下堆疊</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>一次一個</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>格線</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>排列整個桌面</translation>
+        </message>
+    </context>
+    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -1142,6 +1187,46 @@
         <message>
             <source>Updates are paused</source>
             <translation>更新已暫停</translation>
+        </message>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>排列此桌面</translation>
+        </message>
+        <message>
+            <source>Arrange windows settings</source>
+            <translation>排列視窗設定</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>排列視窗</translation>
+        </message>
+        <message>
+            <source>Show layouts</source>
+            <translation>顯示版面配置</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>主視窗和側邊</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>分欄</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>置中焦點</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>上下堆疊</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>一次一個</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>格線</translation>
         </message>
     </context>
     <context>
@@ -4798,6 +4883,42 @@
         <message>
             <source>Wild OS updates install by themselves. You can keep working.</source>
             <translation>Wild OS 更新會自動安裝。您可以繼續工作。</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>主視窗和側邊</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>分欄</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>置中焦點</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>上下堆疊</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>一次一個</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>格線</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>手動排列</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>排列視窗</translation>
+        </message>
+        <message>
+            <source>Click to change</source>
+            <translation>按一下以變更</translation>
         </message>
     </context>
     <context>

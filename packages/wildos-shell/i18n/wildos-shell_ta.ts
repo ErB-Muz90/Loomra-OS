@@ -280,10 +280,6 @@
     <context>
         <name>Tiling</name>
         <message>
-            <source>Windows arranged by hand</source>
-            <translation>கைமுறையாக அமைக்கப்பட்ட சாளரங்கள்</translation>
-        </message>
-        <message>
             <source>Main and side</source>
             <translation>முதன்மை மற்றும் பக்கம்</translation>
         </message>
@@ -334,6 +330,10 @@
         <message>
             <source>Make the main part of the layout narrower</source>
             <translation>தளவமைப்பின் முதன்மைப் பகுதியைக் குறுகலாக்கு</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>கைமுறை அமைப்பு</translation>
         </message>
     </context>
     <context>

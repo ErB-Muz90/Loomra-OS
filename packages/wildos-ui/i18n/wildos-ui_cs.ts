@@ -9,6 +9,37 @@
         </message>
     </context>
     <context>
+        <name>LayoutChooser</name>
+        <message>
+            <source>Main and side</source>
+            <translation>Hlavní a boční</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Sloupce</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Zaměření na střed</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Nad sebou</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Po jednom</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Mřížka</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Ruční uspořádání</translation>
+        </message>
+    </context>
+    <context>
         <name>SearchField</name>
         <message>
             <source>Clear</source>

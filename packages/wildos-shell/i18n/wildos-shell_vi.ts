@@ -280,10 +280,6 @@
     <context>
         <name>Tiling</name>
         <message>
-            <source>Windows arranged by hand</source>
-            <translation>Cửa sổ được sắp xếp thủ công</translation>
-        </message>
-        <message>
             <source>Main and side</source>
             <translation>Chính và bên cạnh</translation>
         </message>
@@ -334,6 +330,10 @@
         <message>
             <source>Make the main part of the layout narrower</source>
             <translation>Thu hẹp phần chính của bố cục</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Sắp xếp thủ công</translation>
         </message>
     </context>
     <context>

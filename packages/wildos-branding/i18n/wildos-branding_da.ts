@@ -242,6 +242,51 @@
         </message>
     </context>
     <context>
+        <name>ArrangeButton</name>
+        <message>
+            <source>Arrange windows, %1</source>
+            <translation>Arranger vinduer, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Arranger dette skrivebord</translation>
+        </message>
+    </context>
+    <context>
+        <name>ArrangeRow</name>
+        <message>
+            <source>Main and side</source>
+            <translation>Hovedvindue og side</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Kolonner</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Fokus i midten</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Stablet</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Ét ad gangen</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Gitter</translation>
+        </message>
+        <message>
+            <source>Arrange this whole desktop</source>
+            <translation>Arranger hele dette skrivebord</translation>
+        </message>
+    </context>
+    <context>
         <name>AssistLayer</name>
         <message>
             <source>Fill the %1</source>
@@ -1142,6 +1187,46 @@
         <message>
             <source>Updates are paused</source>
             <translation>Opdateringer er sat på pause</translation>
+        </message>
+        <message>
+            <source>Arrange this desktop</source>
+            <translation>Arranger dette skrivebord</translation>
+        </message>
+        <message>
+            <source>Arrange windows settings</source>
+            <translation>Indstillinger for arrangering af vinduer</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Arranger vinduer</translation>
+        </message>
+        <message>
+            <source>Show layouts</source>
+            <translation>Vis layouts</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Hovedvindue og side</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Kolonner</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Fokus i midten</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Stablet</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Ét ad gangen</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Gitter</translation>
         </message>
     </context>
     <context>
@@ -4800,6 +4885,42 @@
         <message>
             <source>Wild OS updates install by themselves. You can keep working.</source>
             <translation>Wild OS-opdateringer installeres af sig selv. Du kan arbejde videre.</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Hovedvindue og side</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Kolonner</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Fokus i midten</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Stablet</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Ét ad gangen</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Gitter</translation>
+        </message>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Manuel placering</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Arranger vinduer</translation>
+        </message>
+        <message>
+            <source>Click to change</source>
+            <translation>Klik for at ændre</translation>
         </message>
     </context>
     <context>
