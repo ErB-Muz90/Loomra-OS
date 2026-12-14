@@ -100,6 +100,7 @@ private:
         ShowWindows,
         SlideDesktops,
         SwitchApps,
+        ScrollStrip,
         AtEnd,
     };
 
@@ -140,6 +141,8 @@ private:
 
     bool startSwitchingApps();
     void stepApps(qreal travel);
+    bool onStrip() const;
+    void stepStrip(qreal travel);
     void slideDesktops(qreal offset);
     void endSlide(bool commit, qreal offset);
     void callShell(const QString &method);
@@ -164,6 +167,7 @@ private:
     // Switching apps: how many places the switcher has moved, right being
     // forwards.
     int m_appSteps = 0;
+    int m_stripSteps = 0;
 
     // Show desktop: the windows it minimised, bottom of the stack first,
     // and the one that was in use.

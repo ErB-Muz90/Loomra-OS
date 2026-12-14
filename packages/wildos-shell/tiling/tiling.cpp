@@ -45,6 +45,11 @@ const QString layoutsGroup = QStringLiteral("WildOS Tiling Layouts");
 const QString ratiosGroup = QStringLiteral("WildOS Tiling Ratios");
 const QString lastGroup = QStringLiteral("WildOS Tiling Last");
 const QString busPath = QStringLiteral("/Tiling");
+// Read by wildos-shell's gesture effect, also inside KWin: the scrolling
+// strips (desktop id|output name), and this object, whose stepStrip() three
+// fingers sideways call on them.
+const char *stripsProperty = "wildosStrips";
+const char *tilingProperty = "wildosTiling";
 
 constexpr double gapOn = 8;
 constexpr double gapOff = 2;
@@ -192,6 +197,7 @@ Tiling::Tiling()
     });
 
     KWin::input()->installInputEventFilter(this);
+    ws->setProperty(tilingProperty, QVariant::fromValue<QObject *>(this));
 
     for (KWin::Window *window : ws->windows()) {
         watch(window);
@@ -202,6 +208,10 @@ Tiling::Tiling()
 Tiling::~Tiling()
 {
     resumeEdgeSnap();
+    if (KWin::workspace()) {
+        KWin::workspace()->setProperty(tilingProperty, QVariant());
+        KWin::workspace()->setProperty(stripsProperty, QVariant());
+    }
     if (KWin::input()) {
         KWin::input()->uninstallInputEventFilter(this);
     }
@@ -538,6 +548,7 @@ void Tiling::sync()
                     leave(window, false);
                 }
             }
+            publishStrips();
         }
         return;
     }
@@ -898,8 +909,28 @@ bool Tiling::pointerAxis(KWin::PointerAxisEvent *event)
     return true;
 }
 
+void Tiling::publishStrips()
+{
+    QStringList strips;
+    if (!dockedOn()) {
+        for (const auto &[key, a] : m_areas) {
+            if (a.kind == Kind::Emerge) {
+                strips.append(key);
+            }
+        }
+    }
+    KWin::workspace()->setProperty(stripsProperty, strips);
+}
+
+// Three fingers sideways on a strip: one column along (1) or back (-1).
+void Tiling::stepStrip(int direction)
+{
+    focusNeighbour(direction);
+}
+
 void Tiling::relayoutAll()
 {
+    publishStrips();
     for (const auto &[key, a] : m_areas) {
         if (a.kind != Kind::Off) {
             relayout(key);

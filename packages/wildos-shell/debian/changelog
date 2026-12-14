@@ -1,3 +1,10 @@
+wildos-shell (0.1.94) trixie; urgency=medium
+
+  * Three fingers sideways on a touchpad go along a scrolling strip, one
+    column for each step, instead of switching apps there.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 15:00:00 +0000
+
 wildos-shell (0.1.93) trixie; urgency=medium
 
   * The scrolling strip can run up and down (Settings), and does on a

@@ -215,6 +215,15 @@ PageScroll {
                 size: 12
                 color: UI.Style.inkMuted
             }
+
+            UI.Label {
+                Layout.fillWidth: true
+                visible: page.fingers === 3 && !Gestures.threeFingerDrag
+                wrapMode: Text.WordWrap
+                text: qsTr("On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.")
+                size: 12
+                color: UI.Style.inkMuted
+            }
         }
 
         ColumnLayout {

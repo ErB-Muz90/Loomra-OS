@@ -57,6 +57,8 @@ public:
     QString layoutFor(const QString &desktopId, const QString &outputName) const;
     void setLayoutFor(const QString &desktopId, const QString &outputName, const QString &kind);
     void toggleFloat();
+    // For the gesture effect (see stripsProperty in tiling.cpp).
+    Q_INVOKABLE void stepStrip(int direction);
     // Windows key with the mouse wheel over a scrolling strip.
     bool pointerAxis(KWin::PointerAxisEvent *event) override;
     void floatWindow(const QString &windowId);
@@ -142,6 +144,7 @@ private:
     void growMain(double step);
     void announce(Kind kind);
     void resumeEdgeSnap();
+    void publishStrips();
     // The scrolling strip.
     Arrange::Strip shownStrip(const Area &a, QList<KWin::Window *> *windows) const;
     void placeStrip(Area &a, const QRectF &room);
