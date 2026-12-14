@@ -2720,6 +2720,169 @@
         </message>
     </context>
     <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>수동 정렬</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>기본 및 측면</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>열</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>가운데 집중</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>세로로 쌓기</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>한 번에 하나씩</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>그리드</translation>
+        </message>
+        <message>
+            <source>One large window on the left, the rest stacked on the right</source>
+            <translation>왼쪽에 큰 창 하나, 나머지는 오른쪽에 쌓기</translation>
+        </message>
+        <message>
+            <source>Up to three columns side by side, then windows share a column</source>
+            <translation>최대 세 열을 나란히 배치하고, 그다음에는 창이 열을 나눠 씀</translation>
+        </message>
+        <message>
+            <source>The main window in the middle, the rest at both sides</source>
+            <translation>가운데에 기본 창, 나머지는 양옆에</translation>
+        </message>
+        <message>
+            <source>Full width windows one above another, for a tall screen</source>
+            <translation>전체 너비 창을 위아래로 쌓기, 세로로 긴 화면용</translation>
+        </message>
+        <message>
+            <source>Every window fills the screen; switch between them with the keys</source>
+            <translation>각 창이 화면을 채우고, 키로 창을 전환</translation>
+        </message>
+        <message>
+            <source>Every window the same size, in a grid that grows as you open more</source>
+            <translation>모든 창이 같은 크기로, 창을 더 열수록 늘어나는 그리드에 배치</translation>
+        </message>
+        <message>
+            <source>%1 on %2</source>
+            <translation>%2의 %1</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>창 자동 정렬</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen side by side without overlapping, in the layout you pick. Each desktop can have its own layout.</source>
+            <translation>선택한 레이아웃으로 창이 겹치지 않고 나란히 화면을 채웁니다. 바탕 화면마다 레이아웃을 따로 지정할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>켬</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>꺼짐</translation>
+        </message>
+        <message>
+            <source>Sign out and back in once to start arranging windows. What you choose here is kept until then.</source>
+            <translation>창 정렬을 시작하려면 한 번 로그아웃했다가 다시 로그인하세요. 그때까지 여기서 선택한 내용이 유지됩니다.</translation>
+        </message>
+        <message>
+            <source>Turning this on turns Docked windows off.</source>
+            <translation>이 기능을 켜면 도킹된 창이 꺼집니다.</translation>
+        </message>
+        <message>
+            <source>Layout for each desktop</source>
+            <translation>바탕 화면별 레이아웃</translation>
+        </message>
+        <message>
+            <source>Layouts</source>
+            <translation>레이아웃</translation>
+        </message>
+        <message>
+            <source>Windows key + Shift + Space steps the desktop you're on through the ticked layouts, then back to arranging by hand.</source>
+            <translation>Windows 키 + Shift + Space 키를 누르면 현재 바탕 화면이 선택한 레이아웃을 차례로 거친 다음 수동 정렬로 돌아갑니다.</translation>
+        </message>
+        <message>
+            <source>Gaps between windows</source>
+            <translation>창 사이 간격</translation>
+        </message>
+        <message>
+            <source>Leave a little of the wallpaper showing between arranged windows.</source>
+            <translation>정렬된 창 사이로 배경 화면이 조금 보이게 합니다.</translation>
+        </message>
+        <message>
+            <source>Apps that always float</source>
+            <translation>항상 자유롭게 움직이는 앱</translation>
+        </message>
+        <message>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
+            <translation>이 앱은 정렬된 바탕 화면에서도 자체 크기와 위치를 유지합니다. 대화 상자, Windows 모드 앱, 항상 위에 표시되는 창은 항상 자유롭게 움직입니다.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>제거</translation>
+        </message>
+        <message>
+            <source>Add an app</source>
+            <translation>앱 추가</translation>
+        </message>
+        <message>
+            <source>Add an app that always floats</source>
+            <translation>항상 자유롭게 움직이는 앱 추가</translation>
+        </message>
+        <message>
+            <source>Search apps</source>
+            <translation>앱 검색</translation>
+        </message>
+        <message>
+            <source>No apps match</source>
+            <translation>일치하는 앱이 없습니다</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>취소</translation>
+        </message>
+        <message>
+            <source>Keys</source>
+            <translation>키</translation>
+        </message>
+        <message>
+            <source>Next layout, then back to arranging by hand</source>
+            <translation>다음 레이아웃, 그다음 수동 정렬로 돌아가기</translation>
+        </message>
+        <message>
+            <source>Move the window one place left or right</source>
+            <translation>창을 왼쪽이나 오른쪽으로 한 칸 이동</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left or right</source>
+            <translation>왼쪽이나 오른쪽 창으로 이동</translation>
+        </message>
+        <message>
+            <source>Make the window the main one</source>
+            <translation>창을 기본 창으로 설정</translation>
+        </message>
+        <message>
+            <source>Make the main part narrower or wider</source>
+            <translation>기본 영역 좁히기 또는 넓히기</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>레이아웃에서 창 빼기 또는 다시 넣기</translation>
+        </message>
+    </context>
+    <context>
         <name>AutoPlayPage</name>
         <message>
             <source>Use AutoPlay for all media and devices</source>
@@ -10492,6 +10655,14 @@
             <source>Windows side by side in tab rows and groups</source>
             <translation>탭 행과 그룹으로 창을 나란히 배치</translation>
         </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>창 자동 정렬</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout you pick, without overlapping</source>
+            <translation>선택한 레이아웃으로 창이 겹치지 않고 화면을 채움</translation>
+        </message>
     </context>
     <context>
         <name>NavPane</name>
@@ -12398,6 +12569,14 @@
         <message>
             <source>Folders kept the same on your linked devices</source>
             <translation>연결된 장치에서 똑같이 유지되는 폴더</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>창 정렬</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout, without overlapping</source>
+            <translation>레이아웃에 맞춰 창이 겹치지 않고 화면을 채움</translation>
         </message>
     </context>
     <context>
@@ -17892,6 +18071,34 @@
         <message>
             <source>Stop zooming the screen</source>
             <translation>화면 확대 중지</translation>
+        </message>
+        <message>
+            <source>Arrange the desktop in the next layout</source>
+            <translation>다음 레이아웃으로 바탕 화면 정렬</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>레이아웃에서 창 빼기 또는 다시 넣기</translation>
+        </message>
+        <message>
+            <source>Make the window the main one in the layout</source>
+            <translation>창을 레이아웃의 기본 창으로 설정</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left in the layout</source>
+            <translation>레이아웃에서 왼쪽 창으로 이동</translation>
+        </message>
+        <message>
+            <source>Go to the window on the right in the layout</source>
+            <translation>레이아웃에서 오른쪽 창으로 이동</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout narrower</source>
+            <translation>레이아웃의 기본 영역 좁히기</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout wider</source>
+            <translation>레이아웃의 기본 영역 넓히기</translation>
         </message>
     </context>
     <context>

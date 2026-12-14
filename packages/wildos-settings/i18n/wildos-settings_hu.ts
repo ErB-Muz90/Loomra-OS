@@ -2720,6 +2720,169 @@
         </message>
     </context>
     <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Kézi elrendezés</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Fő és oldalsó</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Oszlopok</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Középre fókuszált</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Egymás alatt</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Egyszerre egy</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Rács</translation>
+        </message>
+        <message>
+            <source>One large window on the left, the rest stacked on the right</source>
+            <translation>Egy nagy ablak bal oldalt, a többi egymás alatt jobb oldalt</translation>
+        </message>
+        <message>
+            <source>Up to three columns side by side, then windows share a column</source>
+            <translation>Legfeljebb három oszlop egymás mellett, utána az ablakok osztoznak egy oszlopon</translation>
+        </message>
+        <message>
+            <source>The main window in the middle, the rest at both sides</source>
+            <translation>A fő ablak középen, a többi mindkét oldalon</translation>
+        </message>
+        <message>
+            <source>Full width windows one above another, for a tall screen</source>
+            <translation>Teljes szélességű ablakok egymás alatt, magas képernyőhöz</translation>
+        </message>
+        <message>
+            <source>Every window fills the screen; switch between them with the keys</source>
+            <translation>Minden ablak kitölti a képernyőt; a billentyűkkel válthat közöttük</translation>
+        </message>
+        <message>
+            <source>Every window the same size, in a grid that grows as you open more</source>
+            <translation>Minden ablak azonos méretű, egy rácsban, amely bővül, ahogy többet nyit meg</translation>
+        </message>
+        <message>
+            <source>%1 on %2</source>
+            <translation>%1, a(z) %2 képernyőn</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Ablakok automatikus elrendezése</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen side by side without overlapping, in the layout you pick. Each desktop can have its own layout.</source>
+            <translation>Az ablakok átfedés nélkül, egymás mellett töltik ki a képernyőt, a választott elrendezésben. Minden asztalnak saját elrendezése lehet.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Be</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Ki</translation>
+        </message>
+        <message>
+            <source>Sign out and back in once to start arranging windows. What you choose here is kept until then.</source>
+            <translation>Az ablakok elrendezésének elindításához jelentkezzen ki, majd be egyszer. Az itt választottak addig megmaradnak.</translation>
+        </message>
+        <message>
+            <source>Turning this on turns Docked windows off.</source>
+            <translation>Ennek bekapcsolása kikapcsolja a Rögzített ablakokat.</translation>
+        </message>
+        <message>
+            <source>Layout for each desktop</source>
+            <translation>Elrendezés asztalonként</translation>
+        </message>
+        <message>
+            <source>Layouts</source>
+            <translation>Elrendezések</translation>
+        </message>
+        <message>
+            <source>Windows key + Shift + Space steps the desktop you're on through the ticked layouts, then back to arranging by hand.</source>
+            <translation>A Windows billentyű + Shift + Szóköz végiglépteti az aktuális asztalt a bejelölt elrendezéseken, majd visszavált kézi elrendezésre.</translation>
+        </message>
+        <message>
+            <source>Gaps between windows</source>
+            <translation>Hézag az ablakok között</translation>
+        </message>
+        <message>
+            <source>Leave a little of the wallpaper showing between arranged windows.</source>
+            <translation>A háttérkép egy kis része látszódjon az elrendezett ablakok között.</translation>
+        </message>
+        <message>
+            <source>Apps that always float</source>
+            <translation>Mindig szabadon mozgó alkalmazások</translation>
+        </message>
+        <message>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
+            <translation>Ezek az alkalmazások megtartják saját méretüket és helyüket az elrendezett asztalokon. A párbeszédpanelek, a Windows-mód alkalmazásai és a mindig felül tartott ablakok mindig szabadon mozognak.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Eltávolítás</translation>
+        </message>
+        <message>
+            <source>Add an app</source>
+            <translation>Alkalmazás hozzáadása</translation>
+        </message>
+        <message>
+            <source>Add an app that always floats</source>
+            <translation>Mindig szabadon mozgó alkalmazás hozzáadása</translation>
+        </message>
+        <message>
+            <source>Search apps</source>
+            <translation>Alkalmazások keresése</translation>
+        </message>
+        <message>
+            <source>No apps match</source>
+            <translation>Nincs egyező alkalmazás</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Mégse</translation>
+        </message>
+        <message>
+            <source>Keys</source>
+            <translation>Billentyűk</translation>
+        </message>
+        <message>
+            <source>Next layout, then back to arranging by hand</source>
+            <translation>Következő elrendezés, majd vissza a kézi elrendezésre</translation>
+        </message>
+        <message>
+            <source>Move the window one place left or right</source>
+            <translation>Az ablak mozgatása egy hellyel balra vagy jobbra</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left or right</source>
+            <translation>Ugrás a bal vagy jobb oldali ablakra</translation>
+        </message>
+        <message>
+            <source>Make the window the main one</source>
+            <translation>Az ablak beállítása fő ablakként</translation>
+        </message>
+        <message>
+            <source>Make the main part narrower or wider</source>
+            <translation>A fő rész keskenyítése vagy szélesítése</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Az ablak kivétele az elrendezésből vagy visszahelyezése</translation>
+        </message>
+    </context>
+    <context>
         <name>AutoPlayPage</name>
         <message>
             <source>Use AutoPlay for all media and devices</source>
@@ -10492,6 +10655,14 @@
             <source>Windows side by side in tab rows and groups</source>
             <translation>Egymás melletti ablakok lapsorokban és csoportokban</translation>
         </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Ablakok automatikus elrendezése</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout you pick, without overlapping</source>
+            <translation>Az ablakok átfedés nélkül töltik ki a képernyőt a választott elrendezésben</translation>
+        </message>
     </context>
     <context>
         <name>NavPane</name>
@@ -12398,6 +12569,14 @@
         <message>
             <source>Folders kept the same on your linked devices</source>
             <translation>A társított eszközein azonosan tartott mappák</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Ablakok elrendezése</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout, without overlapping</source>
+            <translation>Az ablakok átfedés nélkül töltik ki a képernyőt egy elrendezésben</translation>
         </message>
     </context>
     <context>
@@ -17892,6 +18071,34 @@
         <message>
             <source>Stop zooming the screen</source>
             <translation>Képernyőnagyítás befejezése</translation>
+        </message>
+        <message>
+            <source>Arrange the desktop in the next layout</source>
+            <translation>Váltás a következő elrendezésre az asztalon</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Az ablak kivétele az elrendezésből vagy visszahelyezése</translation>
+        </message>
+        <message>
+            <source>Make the window the main one in the layout</source>
+            <translation>Az ablak beállítása fő ablakként az elrendezésben</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left in the layout</source>
+            <translation>Ugrás a bal oldali ablakra az elrendezésben</translation>
+        </message>
+        <message>
+            <source>Go to the window on the right in the layout</source>
+            <translation>Ugrás a jobb oldali ablakra az elrendezésben</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout narrower</source>
+            <translation>Az elrendezés fő részének keskenyítése</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout wider</source>
+            <translation>Az elrendezés fő részének szélesítése</translation>
         </message>
     </context>
     <context>

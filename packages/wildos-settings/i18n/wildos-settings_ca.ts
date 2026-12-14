@@ -2722,6 +2722,169 @@
         </message>
     </context>
     <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Organització a mà</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Principal i laterals</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Columnes</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Focus al centre</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Apilades</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Una cada vegada</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Quadrícula</translation>
+        </message>
+        <message>
+            <source>One large window on the left, the rest stacked on the right</source>
+            <translation>Una finestra gran a l'esquerra i la resta apilades a la dreta</translation>
+        </message>
+        <message>
+            <source>Up to three columns side by side, then windows share a column</source>
+            <translation>Fins a tres columnes una al costat de l'altra; després les finestres comparteixen columna</translation>
+        </message>
+        <message>
+            <source>The main window in the middle, the rest at both sides</source>
+            <translation>La finestra principal al mig i la resta als dos costats</translation>
+        </message>
+        <message>
+            <source>Full width windows one above another, for a tall screen</source>
+            <translation>Finestres d'amplada completa una sobre l'altra, per a una pantalla alta</translation>
+        </message>
+        <message>
+            <source>Every window fills the screen; switch between them with the keys</source>
+            <translation>Cada finestra omple la pantalla; canvia entre elles amb les tecles</translation>
+        </message>
+        <message>
+            <source>Every window the same size, in a grid that grows as you open more</source>
+            <translation>Totes les finestres de la mateixa mida, en una quadrícula que creix com més n'obres</translation>
+        </message>
+        <message>
+            <source>%1 on %2</source>
+            <translation>%1 a %2</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Organitza les finestres automàticament</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen side by side without overlapping, in the layout you pick. Each desktop can have its own layout.</source>
+            <translation>Les finestres omplen la pantalla una al costat de l'altra sense superposar-se, amb la disposició que triïs. Cada escriptori pot tenir la seva pròpia disposició.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Activat</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Desactivat</translation>
+        </message>
+        <message>
+            <source>Sign out and back in once to start arranging windows. What you choose here is kept until then.</source>
+            <translation>Tanca la sessió i torna a iniciar-la un cop per començar a organitzar les finestres. El que triïs aquí es manté fins aleshores.</translation>
+        </message>
+        <message>
+            <source>Turning this on turns Docked windows off.</source>
+            <translation>Si actives això, es desactiven les Finestres acoblades.</translation>
+        </message>
+        <message>
+            <source>Layout for each desktop</source>
+            <translation>Disposició de cada escriptori</translation>
+        </message>
+        <message>
+            <source>Layouts</source>
+            <translation>Disposicions</translation>
+        </message>
+        <message>
+            <source>Windows key + Shift + Space steps the desktop you're on through the ticked layouts, then back to arranging by hand.</source>
+            <translation>Tecla Windows + Maj + Espai passa l'escriptori on ets per les disposicions marcades i després torna a l'organització a mà.</translation>
+        </message>
+        <message>
+            <source>Gaps between windows</source>
+            <translation>Espais entre finestres</translation>
+        </message>
+        <message>
+            <source>Leave a little of the wallpaper showing between arranged windows.</source>
+            <translation>Deixa veure una mica del fons de pantalla entre les finestres organitzades.</translation>
+        </message>
+        <message>
+            <source>Apps that always float</source>
+            <translation>Aplicacions que sempre floten</translation>
+        </message>
+        <message>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
+            <translation>Aquestes aplicacions mantenen la seva mida i posició als escriptoris organitzats. Els diàlegs, les aplicacions del mode Windows i les finestres que es mantenen sempre a sobre sempre floten.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Elimina</translation>
+        </message>
+        <message>
+            <source>Add an app</source>
+            <translation>Afegeix una aplicació</translation>
+        </message>
+        <message>
+            <source>Add an app that always floats</source>
+            <translation>Afegeix una aplicació que sempre flota</translation>
+        </message>
+        <message>
+            <source>Search apps</source>
+            <translation>Cerca aplicacions</translation>
+        </message>
+        <message>
+            <source>No apps match</source>
+            <translation>Cap aplicació coincideix</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancel·la</translation>
+        </message>
+        <message>
+            <source>Keys</source>
+            <translation>Tecles</translation>
+        </message>
+        <message>
+            <source>Next layout, then back to arranging by hand</source>
+            <translation>Disposició següent i després tornar a l'organització a mà</translation>
+        </message>
+        <message>
+            <source>Move the window one place left or right</source>
+            <translation>Mou la finestra una posició a l'esquerra o a la dreta</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left or right</source>
+            <translation>Ves a la finestra de l'esquerra o de la dreta</translation>
+        </message>
+        <message>
+            <source>Make the window the main one</source>
+            <translation>Fes que la finestra sigui la principal</translation>
+        </message>
+        <message>
+            <source>Make the main part narrower or wider</source>
+            <translation>Fes més estreta o més ampla la part principal</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Treu la finestra de la disposició o torna-la a posar</translation>
+        </message>
+    </context>
+    <context>
         <name>AutoPlayPage</name>
         <message>
             <source>Use AutoPlay for all media and devices</source>
@@ -10500,6 +10663,14 @@
             <source>Windows side by side in tab rows and groups</source>
             <translation>Finestres una al costat de l'altra en files de pestanyes i grups</translation>
         </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Organitza les finestres automàticament</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout you pick, without overlapping</source>
+            <translation>Les finestres omplen la pantalla amb la disposició que triïs, sense superposar-se</translation>
+        </message>
     </context>
     <context>
         <name>NavPane</name>
@@ -12406,6 +12577,14 @@
         <message>
             <source>Folders kept the same on your linked devices</source>
             <translation>Carpetes que es mantenen iguals als dispositius vinculats</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Organitza les finestres</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout, without overlapping</source>
+            <translation>Les finestres omplen la pantalla amb una disposició, sense superposar-se</translation>
         </message>
     </context>
     <context>
@@ -17905,6 +18084,34 @@
         <message>
             <source>Stop zooming the screen</source>
             <translation>Deixa d'ampliar la pantalla</translation>
+        </message>
+        <message>
+            <source>Arrange the desktop in the next layout</source>
+            <translation>Organitza l'escriptori amb la disposició següent</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Treu la finestra de la disposició o torna-la a posar</translation>
+        </message>
+        <message>
+            <source>Make the window the main one in the layout</source>
+            <translation>Fes que la finestra sigui la principal de la disposició</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left in the layout</source>
+            <translation>Ves a la finestra de l'esquerra de la disposició</translation>
+        </message>
+        <message>
+            <source>Go to the window on the right in the layout</source>
+            <translation>Ves a la finestra de la dreta de la disposició</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout narrower</source>
+            <translation>Fes més estreta la part principal de la disposició</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout wider</source>
+            <translation>Fes més ampla la part principal de la disposició</translation>
         </message>
     </context>
     <context>

@@ -2722,6 +2722,169 @@
         </message>
     </context>
     <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Ayusin nang mano-mano</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Pangunahin at gilid</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Mga column</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Pokus sa gitna</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Nakasalansan</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Isa-isa</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Grid</translation>
+        </message>
+        <message>
+            <source>One large window on the left, the rest stacked on the right</source>
+            <translation>Isang malaking window sa kaliwa, ang iba ay nakasalansan sa kanan</translation>
+        </message>
+        <message>
+            <source>Up to three columns side by side, then windows share a column</source>
+            <translation>Hanggang tatlong column na magkakatabi, pagkatapos ay maghahati ang mga window sa isang column</translation>
+        </message>
+        <message>
+            <source>The main window in the middle, the rest at both sides</source>
+            <translation>Ang pangunahing window sa gitna, ang iba ay sa magkabilang gilid</translation>
+        </message>
+        <message>
+            <source>Full width windows one above another, for a tall screen</source>
+            <translation>Mga full width na window na isa sa ibabaw ng isa, para sa matangkad na screen</translation>
+        </message>
+        <message>
+            <source>Every window fills the screen; switch between them with the keys</source>
+            <translation>Pinupuno ng bawat window ang screen; lumipat sa pagitan nila gamit ang mga key</translation>
+        </message>
+        <message>
+            <source>Every window the same size, in a grid that grows as you open more</source>
+            <translation>Pare-pareho ang laki ng bawat window, sa grid na lumalaki habang nagbubukas ka ng higit pa</translation>
+        </message>
+        <message>
+            <source>%1 on %2</source>
+            <translation>%1 sa %2</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Awtomatikong ayusin ang mga window</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen side by side without overlapping, in the layout you pick. Each desktop can have its own layout.</source>
+            <translation>Pinupuno ng mga window ang screen nang magkakatabi at hindi nagpapatong, sa layout na pipiliin mo. Puwedeng may sariling layout ang bawat desktop.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Naka-on</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Naka-off</translation>
+        </message>
+        <message>
+            <source>Sign out and back in once to start arranging windows. What you choose here is kept until then.</source>
+            <translation>Mag-sign out at mag-sign in ulit nang isang beses para magsimulang ayusin ang mga window. Itatago ang pinili mo rito hanggang doon.</translation>
+        </message>
+        <message>
+            <source>Turning this on turns Docked windows off.</source>
+            <translation>Kapag in-on ito, mao-off ang Mga naka-dock na window.</translation>
+        </message>
+        <message>
+            <source>Layout for each desktop</source>
+            <translation>Layout para sa bawat desktop</translation>
+        </message>
+        <message>
+            <source>Layouts</source>
+            <translation>Mga layout</translation>
+        </message>
+        <message>
+            <source>Windows key + Shift + Space steps the desktop you're on through the ticked layouts, then back to arranging by hand.</source>
+            <translation>Inililipat ng Windows key + Shift + Space ang desktop na kinaroroonan mo sa mga naka-tick na layout, pagkatapos ay pabalik sa pag-aayos nang mano-mano.</translation>
+        </message>
+        <message>
+            <source>Gaps between windows</source>
+            <translation>Puwang sa pagitan ng mga window</translation>
+        </message>
+        <message>
+            <source>Leave a little of the wallpaper showing between arranged windows.</source>
+            <translation>Mag-iwan ng kaunting wallpaper na nakikita sa pagitan ng mga inayos na window.</translation>
+        </message>
+        <message>
+            <source>Apps that always float</source>
+            <translation>Mga app na laging lumulutang</translation>
+        </message>
+        <message>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
+            <translation>Pinapanatili ng mga app na ito ang sarili nilang laki at puwesto sa mga inayos na desktop. Laging lumulutang ang mga dialog, mga app sa Windows mode, at mga window na laging nasa ibabaw.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Alisin</translation>
+        </message>
+        <message>
+            <source>Add an app</source>
+            <translation>Magdagdag ng app</translation>
+        </message>
+        <message>
+            <source>Add an app that always floats</source>
+            <translation>Magdagdag ng app na laging lumulutang</translation>
+        </message>
+        <message>
+            <source>Search apps</source>
+            <translation>Maghanap ng mga app</translation>
+        </message>
+        <message>
+            <source>No apps match</source>
+            <translation>Walang tumutugmang app</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Kanselahin</translation>
+        </message>
+        <message>
+            <source>Keys</source>
+            <translation>Mga key</translation>
+        </message>
+        <message>
+            <source>Next layout, then back to arranging by hand</source>
+            <translation>Susunod na layout, pagkatapos ay pabalik sa pag-aayos nang mano-mano</translation>
+        </message>
+        <message>
+            <source>Move the window one place left or right</source>
+            <translation>Ilipat ang window nang isang puwesto pakaliwa o pakanan</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left or right</source>
+            <translation>Pumunta sa window sa kaliwa o kanan</translation>
+        </message>
+        <message>
+            <source>Make the window the main one</source>
+            <translation>Gawing pangunahin ang window</translation>
+        </message>
+        <message>
+            <source>Make the main part narrower or wider</source>
+            <translation>Paliitin o palaparin ang pangunahing bahagi</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Alisin ang window sa layout, o ibalik ito</translation>
+        </message>
+    </context>
+    <context>
         <name>AutoPlayPage</name>
         <message>
             <source>Use AutoPlay for all media and devices</source>
@@ -10500,6 +10663,14 @@
             <source>Windows side by side in tab rows and groups</source>
             <translation>Magkatabing mga window sa mga hanay ng tab at grupo</translation>
         </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Awtomatikong ayusin ang mga window</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout you pick, without overlapping</source>
+            <translation>Pinupuno ng mga window ang screen sa layout na pipiliin mo, nang hindi nagpapatong</translation>
+        </message>
     </context>
     <context>
         <name>NavPane</name>
@@ -12406,6 +12577,14 @@
         <message>
             <source>Folders kept the same on your linked devices</source>
             <translation>Mga folder na pinapanatiling pareho sa mga naka-link mong device</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Ayusin ang mga window</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout, without overlapping</source>
+            <translation>Pinupuno ng mga window ang screen sa isang layout, nang hindi nagpapatong</translation>
         </message>
     </context>
     <context>
@@ -17905,6 +18084,34 @@
         <message>
             <source>Stop zooming the screen</source>
             <translation>Ihinto ang pag-zoom ng screen</translation>
+        </message>
+        <message>
+            <source>Arrange the desktop in the next layout</source>
+            <translation>Ayusin ang desktop sa susunod na layout</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Alisin ang window sa layout, o ibalik ito</translation>
+        </message>
+        <message>
+            <source>Make the window the main one in the layout</source>
+            <translation>Gawing pangunahin ang window sa layout</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left in the layout</source>
+            <translation>Pumunta sa window sa kaliwa sa layout</translation>
+        </message>
+        <message>
+            <source>Go to the window on the right in the layout</source>
+            <translation>Pumunta sa window sa kanan sa layout</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout narrower</source>
+            <translation>Paliitin ang pangunahing bahagi ng layout</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout wider</source>
+            <translation>Palaparin ang pangunahing bahagi ng layout</translation>
         </message>
     </context>
     <context>

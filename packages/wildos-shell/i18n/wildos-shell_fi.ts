@@ -297,7 +297,7 @@
         </message>
         <message>
             <source>Stacked</source>
-            <translation>Päällekkäin</translation>
+            <translation>Allekkain</translation>
         </message>
         <message>
             <source>One at a time</source>

@@ -2720,6 +2720,169 @@
         </message>
     </context>
     <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>จัดด้วยตนเอง</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>หลักและด้านข้าง</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>คอลัมน์</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>โฟกัสตรงกลาง</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>ซ้อนจากบนลงล่าง</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>ทีละหน้าต่าง</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>ตาราง</translation>
+        </message>
+        <message>
+            <source>One large window on the left, the rest stacked on the right</source>
+            <translation>หน้าต่างใหญ่หนึ่งบานทางซ้าย ที่เหลือซ้อนกันทางขวา</translation>
+        </message>
+        <message>
+            <source>Up to three columns side by side, then windows share a column</source>
+            <translation>สูงสุดสามคอลัมน์เรียงข้างกัน จากนั้นหน้าต่างจะใช้คอลัมน์ร่วมกัน</translation>
+        </message>
+        <message>
+            <source>The main window in the middle, the rest at both sides</source>
+            <translation>หน้าต่างหลักอยู่ตรงกลาง ที่เหลืออยู่ทั้งสองข้าง</translation>
+        </message>
+        <message>
+            <source>Full width windows one above another, for a tall screen</source>
+            <translation>หน้าต่างเต็มความกว้างเรียงจากบนลงล่าง สำหรับหน้าจอแนวตั้ง</translation>
+        </message>
+        <message>
+            <source>Every window fills the screen; switch between them with the keys</source>
+            <translation>แต่ละหน้าต่างเต็มหน้าจอ สลับระหว่างหน้าต่างด้วยปุ่ม</translation>
+        </message>
+        <message>
+            <source>Every window the same size, in a grid that grows as you open more</source>
+            <translation>ทุกหน้าต่างมีขนาดเท่ากัน ในตารางที่ขยายตามจำนวนหน้าต่างที่เปิด</translation>
+        </message>
+        <message>
+            <source>%1 on %2</source>
+            <translation>%1 บน %2</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>จัดเรียงหน้าต่างอัตโนมัติ</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen side by side without overlapping, in the layout you pick. Each desktop can have its own layout.</source>
+            <translation>หน้าต่างจะเต็มหน้าจอเรียงข้างกันโดยไม่ทับกัน ตามเลย์เอาต์ที่คุณเลือก แต่ละเดสก์ท็อปมีเลย์เอาต์ของตัวเองได้</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>เปิด</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>ปิด</translation>
+        </message>
+        <message>
+            <source>Sign out and back in once to start arranging windows. What you choose here is kept until then.</source>
+            <translation>ออกจากระบบแล้วลงชื่อเข้าใช้ใหม่หนึ่งครั้งเพื่อเริ่มจัดเรียงหน้าต่าง สิ่งที่คุณเลือกที่นี่จะถูกเก็บไว้จนถึงตอนนั้น</translation>
+        </message>
+        <message>
+            <source>Turning this on turns Docked windows off.</source>
+            <translation>การเปิดตัวเลือกนี้จะปิดหน้าต่างแบบยึดติด</translation>
+        </message>
+        <message>
+            <source>Layout for each desktop</source>
+            <translation>เลย์เอาต์ของแต่ละเดสก์ท็อป</translation>
+        </message>
+        <message>
+            <source>Layouts</source>
+            <translation>เลย์เอาต์</translation>
+        </message>
+        <message>
+            <source>Windows key + Shift + Space steps the desktop you're on through the ticked layouts, then back to arranging by hand.</source>
+            <translation>ปุ่ม Windows + Shift + Space จะสลับเดสก์ท็อปที่คุณอยู่ไปตามเลย์เอาต์ที่เลือกไว้ แล้วกลับไปเป็นการจัดด้วยตนเอง</translation>
+        </message>
+        <message>
+            <source>Gaps between windows</source>
+            <translation>ช่องว่างระหว่างหน้าต่าง</translation>
+        </message>
+        <message>
+            <source>Leave a little of the wallpaper showing between arranged windows.</source>
+            <translation>เว้นให้เห็นพื้นหลังเล็กน้อยระหว่างหน้าต่างที่จัดเรียง</translation>
+        </message>
+        <message>
+            <source>Apps that always float</source>
+            <translation>แอปที่ลอยอิสระเสมอ</translation>
+        </message>
+        <message>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
+            <translation>แอปเหล่านี้จะคงขนาดและตำแหน่งของตัวเองบนเดสก์ท็อปที่จัดเรียง กล่องโต้ตอบ แอปในโหมด Windows และหน้าต่างที่อยู่ด้านบนเสมอจะลอยอิสระเสมอ</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>เอาออก</translation>
+        </message>
+        <message>
+            <source>Add an app</source>
+            <translation>เพิ่มแอป</translation>
+        </message>
+        <message>
+            <source>Add an app that always floats</source>
+            <translation>เพิ่มแอปที่ลอยอิสระเสมอ</translation>
+        </message>
+        <message>
+            <source>Search apps</source>
+            <translation>ค้นหาแอป</translation>
+        </message>
+        <message>
+            <source>No apps match</source>
+            <translation>ไม่มีแอปที่ตรงกัน</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ยกเลิก</translation>
+        </message>
+        <message>
+            <source>Keys</source>
+            <translation>ปุ่ม</translation>
+        </message>
+        <message>
+            <source>Next layout, then back to arranging by hand</source>
+            <translation>เลย์เอาต์ถัดไป แล้วกลับไปจัดด้วยตนเอง</translation>
+        </message>
+        <message>
+            <source>Move the window one place left or right</source>
+            <translation>ย้ายหน้าต่างไปทางซ้ายหรือขวาหนึ่งตำแหน่ง</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left or right</source>
+            <translation>ไปที่หน้าต่างทางซ้ายหรือขวา</translation>
+        </message>
+        <message>
+            <source>Make the window the main one</source>
+            <translation>ทำให้หน้าต่างเป็นหน้าต่างหลัก</translation>
+        </message>
+        <message>
+            <source>Make the main part narrower or wider</source>
+            <translation>ทำให้ส่วนหลักแคบลงหรือกว้างขึ้น</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>นำหน้าต่างออกจากเลย์เอาต์ หรือใส่กลับเข้าไป</translation>
+        </message>
+    </context>
+    <context>
         <name>AutoPlayPage</name>
         <message>
             <source>Use AutoPlay for all media and devices</source>
@@ -10492,6 +10655,14 @@
             <source>Windows side by side in tab rows and groups</source>
             <translation>หน้าต่างเรียงข้างกันในแถวแท็บและกลุ่ม</translation>
         </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>จัดเรียงหน้าต่างอัตโนมัติ</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout you pick, without overlapping</source>
+            <translation>หน้าต่างจะเต็มหน้าจอตามเลย์เอาต์ที่คุณเลือก โดยไม่ทับกัน</translation>
+        </message>
     </context>
     <context>
         <name>NavPane</name>
@@ -12398,6 +12569,14 @@
         <message>
             <source>Folders kept the same on your linked devices</source>
             <translation>โฟลเดอร์ที่เหมือนกันในอุปกรณ์ที่เชื่อมโยงของคุณ</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>จัดเรียงหน้าต่าง</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout, without overlapping</source>
+            <translation>หน้าต่างจะเต็มหน้าจอตามเลย์เอาต์ โดยไม่ทับกัน</translation>
         </message>
     </context>
     <context>
@@ -17892,6 +18071,34 @@
         <message>
             <source>Stop zooming the screen</source>
             <translation>หยุดซูมหน้าจอ</translation>
+        </message>
+        <message>
+            <source>Arrange the desktop in the next layout</source>
+            <translation>จัดเดสก์ท็อปเป็นเลย์เอาต์ถัดไป</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>นำหน้าต่างออกจากเลย์เอาต์ หรือใส่กลับเข้าไป</translation>
+        </message>
+        <message>
+            <source>Make the window the main one in the layout</source>
+            <translation>ทำให้หน้าต่างเป็นหน้าต่างหลักในเลย์เอาต์</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left in the layout</source>
+            <translation>ไปที่หน้าต่างทางซ้ายในเลย์เอาต์</translation>
+        </message>
+        <message>
+            <source>Go to the window on the right in the layout</source>
+            <translation>ไปที่หน้าต่างทางขวาในเลย์เอาต์</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout narrower</source>
+            <translation>ทำให้ส่วนหลักของเลย์เอาต์แคบลง</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout wider</source>
+            <translation>ขยายส่วนหลักของเลย์เอาต์ให้กว้างขึ้น</translation>
         </message>
     </context>
     <context>

@@ -2724,6 +2724,169 @@
         </message>
     </context>
     <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Ręczne rozmieszczanie</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Główne i boczne</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Kolumny</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Skupienie na środku</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Jedno pod drugim</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Jedno naraz</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Siatka</translation>
+        </message>
+        <message>
+            <source>One large window on the left, the rest stacked on the right</source>
+            <translation>Jedno duże okno po lewej, pozostałe jedno pod drugim po prawej</translation>
+        </message>
+        <message>
+            <source>Up to three columns side by side, then windows share a column</source>
+            <translation>Do trzech kolumn obok siebie, potem okna dzielą kolumnę</translation>
+        </message>
+        <message>
+            <source>The main window in the middle, the rest at both sides</source>
+            <translation>Główne okno pośrodku, pozostałe po obu stronach</translation>
+        </message>
+        <message>
+            <source>Full width windows one above another, for a tall screen</source>
+            <translation>Okna na całą szerokość jedno pod drugim, dla wysokiego ekranu</translation>
+        </message>
+        <message>
+            <source>Every window fills the screen; switch between them with the keys</source>
+            <translation>Każde okno wypełnia ekran; przełączaj się między nimi klawiszami</translation>
+        </message>
+        <message>
+            <source>Every window the same size, in a grid that grows as you open more</source>
+            <translation>Wszystkie okna tej samej wielkości, w siatce, która rośnie, gdy otwierasz kolejne</translation>
+        </message>
+        <message>
+            <source>%1 on %2</source>
+            <translation>%1 na %2</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Rozmieszczaj okna automatycznie</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen side by side without overlapping, in the layout you pick. Each desktop can have its own layout.</source>
+            <translation>Okna wypełniają ekran obok siebie, nie nakładając się, w wybranym układzie. Każdy pulpit może mieć własny układ.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Włączone</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Wyłączone</translation>
+        </message>
+        <message>
+            <source>Sign out and back in once to start arranging windows. What you choose here is kept until then.</source>
+            <translation>Wyloguj się i zaloguj ponownie jeden raz, aby rozpocząć rozmieszczanie okien. To, co tu wybierzesz, zostanie zachowane do tego czasu.</translation>
+        </message>
+        <message>
+            <source>Turning this on turns Docked windows off.</source>
+            <translation>Włączenie tej opcji wyłącza Zadokowane okna.</translation>
+        </message>
+        <message>
+            <source>Layout for each desktop</source>
+            <translation>Układ każdego pulpitu</translation>
+        </message>
+        <message>
+            <source>Layouts</source>
+            <translation>Układy</translation>
+        </message>
+        <message>
+            <source>Windows key + Shift + Space steps the desktop you're on through the ticked layouts, then back to arranging by hand.</source>
+            <translation>Klawisz Windows + Shift + Spacja przełącza bieżący pulpit przez zaznaczone układy, a potem z powrotem na ręczne rozmieszczanie.</translation>
+        </message>
+        <message>
+            <source>Gaps between windows</source>
+            <translation>Odstępy między oknami</translation>
+        </message>
+        <message>
+            <source>Leave a little of the wallpaper showing between arranged windows.</source>
+            <translation>Zostaw trochę widocznej tapety między rozmieszczonymi oknami.</translation>
+        </message>
+        <message>
+            <source>Apps that always float</source>
+            <translation>Aplikacje, które zawsze swobodnie się przesuwają</translation>
+        </message>
+        <message>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
+            <translation>Te aplikacje zachowują własny rozmiar i miejsce na rozmieszczonych pulpitach. Okna dialogowe, aplikacje trybu Windows i okna zawsze na wierzchu zawsze swobodnie się przesuwają.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Usuń</translation>
+        </message>
+        <message>
+            <source>Add an app</source>
+            <translation>Dodaj aplikację</translation>
+        </message>
+        <message>
+            <source>Add an app that always floats</source>
+            <translation>Dodaj aplikację, która zawsze swobodnie się przesuwa</translation>
+        </message>
+        <message>
+            <source>Search apps</source>
+            <translation>Szukaj aplikacji</translation>
+        </message>
+        <message>
+            <source>No apps match</source>
+            <translation>Brak pasujących aplikacji</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Anuluj</translation>
+        </message>
+        <message>
+            <source>Keys</source>
+            <translation>Klawisze</translation>
+        </message>
+        <message>
+            <source>Next layout, then back to arranging by hand</source>
+            <translation>Następny układ, potem z powrotem ręczne rozmieszczanie</translation>
+        </message>
+        <message>
+            <source>Move the window one place left or right</source>
+            <translation>Przesuń okno o jedno miejsce w lewo lub w prawo</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left or right</source>
+            <translation>Przejdź do okna po lewej lub po prawej</translation>
+        </message>
+        <message>
+            <source>Make the window the main one</source>
+            <translation>Ustaw okno jako główne</translation>
+        </message>
+        <message>
+            <source>Make the main part narrower or wider</source>
+            <translation>Zwęź lub poszerz główną część</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Wyjmij okno z układu lub przywróć je</translation>
+        </message>
+    </context>
+    <context>
         <name>AutoPlayPage</name>
         <message>
             <source>Use AutoPlay for all media and devices</source>
@@ -10508,6 +10671,14 @@
             <source>Windows side by side in tab rows and groups</source>
             <translation>Okna obok siebie w rzędach kart i grupach</translation>
         </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Rozmieszczaj okna automatycznie</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout you pick, without overlapping</source>
+            <translation>Okna wypełniają ekran w wybranym układzie, nie nakładając się</translation>
+        </message>
     </context>
     <context>
         <name>NavPane</name>
@@ -12414,6 +12585,14 @@
         <message>
             <source>Folders kept the same on your linked devices</source>
             <translation>Foldery utrzymywane jako takie same na Twoich powiązanych urządzeniach</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Rozmieszczanie okien</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout, without overlapping</source>
+            <translation>Okna wypełniają ekran w układzie, nie nakładając się</translation>
         </message>
     </context>
     <context>
@@ -17918,6 +18097,34 @@
         <message>
             <source>Stop zooming the screen</source>
             <translation>Zakończ powiększanie ekranu</translation>
+        </message>
+        <message>
+            <source>Arrange the desktop in the next layout</source>
+            <translation>Rozmieść pulpit w następnym układzie</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Wyjmij okno z układu lub przywróć je</translation>
+        </message>
+        <message>
+            <source>Make the window the main one in the layout</source>
+            <translation>Ustaw okno jako główne w układzie</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left in the layout</source>
+            <translation>Przejdź do okna po lewej w układzie</translation>
+        </message>
+        <message>
+            <source>Go to the window on the right in the layout</source>
+            <translation>Przejdź do okna po prawej w układzie</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout narrower</source>
+            <translation>Zwęź główną część układu</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout wider</source>
+            <translation>Poszerz główną część układu</translation>
         </message>
     </context>
     <context>

@@ -2722,6 +2722,169 @@
         </message>
     </context>
     <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Ръчно подреждане</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Основен и странични</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Колони</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Фокус в центъра</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Един под друг</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>По един наведнъж</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Решетка</translation>
+        </message>
+        <message>
+            <source>One large window on the left, the rest stacked on the right</source>
+            <translation>Един голям прозорец отляво, останалите един под друг отдясно</translation>
+        </message>
+        <message>
+            <source>Up to three columns side by side, then windows share a column</source>
+            <translation>До три колони една до друга, след това прозорците си делят колона</translation>
+        </message>
+        <message>
+            <source>The main window in the middle, the rest at both sides</source>
+            <translation>Основният прозорец в средата, останалите от двете страни</translation>
+        </message>
+        <message>
+            <source>Full width windows one above another, for a tall screen</source>
+            <translation>Прозорци на цяла ширина един под друг, за висок екран</translation>
+        </message>
+        <message>
+            <source>Every window fills the screen; switch between them with the keys</source>
+            <translation>Всеки прозорец запълва екрана; превключвайте между тях с клавишите</translation>
+        </message>
+        <message>
+            <source>Every window the same size, in a grid that grows as you open more</source>
+            <translation>Всички прозорци с еднакъв размер, в решетка, която расте, докато отваряте още</translation>
+        </message>
+        <message>
+            <source>%1 on %2</source>
+            <translation>%1 на %2</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Автоматично подреждане на прозорците</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen side by side without overlapping, in the layout you pick. Each desktop can have its own layout.</source>
+            <translation>Прозорците запълват екрана един до друг, без да се припокриват, в избраното от вас оформление. Всеки работен плот може да има свое оформление.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Вкл.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Изкл.</translation>
+        </message>
+        <message>
+            <source>Sign out and back in once to start arranging windows. What you choose here is kept until then.</source>
+            <translation>Излезте и влезте отново веднъж, за да започне подреждането на прозорците. Избраното тук се запазва дотогава.</translation>
+        </message>
+        <message>
+            <source>Turning this on turns Docked windows off.</source>
+            <translation>Включването на това изключва Закрепени прозорци.</translation>
+        </message>
+        <message>
+            <source>Layout for each desktop</source>
+            <translation>Оформление за всеки работен плот</translation>
+        </message>
+        <message>
+            <source>Layouts</source>
+            <translation>Оформления</translation>
+        </message>
+        <message>
+            <source>Windows key + Shift + Space steps the desktop you're on through the ticked layouts, then back to arranging by hand.</source>
+            <translation>Клавиш Windows + Shift + интервал превключва текущия работен плот през отметнатите оформления и след това обратно към ръчно подреждане.</translation>
+        </message>
+        <message>
+            <source>Gaps between windows</source>
+            <translation>Разстояние между прозорците</translation>
+        </message>
+        <message>
+            <source>Leave a little of the wallpaper showing between arranged windows.</source>
+            <translation>Между подредените прозорци остава да се вижда малко от тапета.</translation>
+        </message>
+        <message>
+            <source>Apps that always float</source>
+            <translation>Приложения, които винаги се местят свободно</translation>
+        </message>
+        <message>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
+            <translation>Тези приложения запазват своя размер и място на подредените работни плотове. Диалоговите прозорци, приложенията в режим Windows и прозорците, винаги стоящи отгоре, винаги се местят свободно.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Премахване</translation>
+        </message>
+        <message>
+            <source>Add an app</source>
+            <translation>Добавяне на приложение</translation>
+        </message>
+        <message>
+            <source>Add an app that always floats</source>
+            <translation>Добавяне на приложение, което винаги се мести свободно</translation>
+        </message>
+        <message>
+            <source>Search apps</source>
+            <translation>Търсене на приложения</translation>
+        </message>
+        <message>
+            <source>No apps match</source>
+            <translation>Няма съвпадащи приложения</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Отказ</translation>
+        </message>
+        <message>
+            <source>Keys</source>
+            <translation>Клавиши</translation>
+        </message>
+        <message>
+            <source>Next layout, then back to arranging by hand</source>
+            <translation>Следващо оформление, след това обратно към ръчно подреждане</translation>
+        </message>
+        <message>
+            <source>Move the window one place left or right</source>
+            <translation>Преместване на прозореца с едно място наляво или надясно</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left or right</source>
+            <translation>Преминаване към прозореца отляво или отдясно</translation>
+        </message>
+        <message>
+            <source>Make the window the main one</source>
+            <translation>Задаване на прозореца като основен</translation>
+        </message>
+        <message>
+            <source>Make the main part narrower or wider</source>
+            <translation>Стесняване или разширяване на основната част</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Изваждане на прозореца от оформлението или връщането му</translation>
+        </message>
+    </context>
+    <context>
         <name>AutoPlayPage</name>
         <message>
             <source>Use AutoPlay for all media and devices</source>
@@ -10500,6 +10663,14 @@
             <source>Windows side by side in tab rows and groups</source>
             <translation>Прозорци един до друг в редове с раздели и групи</translation>
         </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Автоматично подреждане на прозорците</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout you pick, without overlapping</source>
+            <translation>Прозорците запълват екрана в избрано от вас оформление, без да се припокриват</translation>
+        </message>
     </context>
     <context>
         <name>NavPane</name>
@@ -12406,6 +12577,14 @@
         <message>
             <source>Folders kept the same on your linked devices</source>
             <translation>Папки, поддържани еднакви на свързаните ви устройства</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Подреждане на прозорци</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout, without overlapping</source>
+            <translation>Прозорците запълват екрана в оформление, без да се припокриват</translation>
         </message>
     </context>
     <context>
@@ -17905,6 +18084,34 @@
         <message>
             <source>Stop zooming the screen</source>
             <translation>Спиране на увеличението на екрана</translation>
+        </message>
+        <message>
+            <source>Arrange the desktop in the next layout</source>
+            <translation>Подреждане на работния плот в следващото оформление</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Изваждане на прозореца от оформлението или връщането му</translation>
+        </message>
+        <message>
+            <source>Make the window the main one in the layout</source>
+            <translation>Задаване на прозореца като основен в оформлението</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left in the layout</source>
+            <translation>Преминаване към прозореца отляво в оформлението</translation>
+        </message>
+        <message>
+            <source>Go to the window on the right in the layout</source>
+            <translation>Преминаване към прозореца отдясно в оформлението</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout narrower</source>
+            <translation>Стесняване на основната част от оформлението</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout wider</source>
+            <translation>Разширяване на основната част от оформлението</translation>
         </message>
     </context>
     <context>

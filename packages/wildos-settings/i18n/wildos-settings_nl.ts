@@ -2722,6 +2722,169 @@
         </message>
     </context>
     <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Handmatig rangschikken</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Hoofdvenster en zijkant</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Kolommen</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Focus in het midden</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Gestapeld</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Eén tegelijk</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Raster</translation>
+        </message>
+        <message>
+            <source>One large window on the left, the rest stacked on the right</source>
+            <translation>Eén groot venster links, de rest gestapeld rechts</translation>
+        </message>
+        <message>
+            <source>Up to three columns side by side, then windows share a column</source>
+            <translation>Tot drie kolommen naast elkaar, daarna delen vensters een kolom</translation>
+        </message>
+        <message>
+            <source>The main window in the middle, the rest at both sides</source>
+            <translation>Het hoofdvenster in het midden, de rest aan beide kanten</translation>
+        </message>
+        <message>
+            <source>Full width windows one above another, for a tall screen</source>
+            <translation>Vensters over de volle breedte onder elkaar, voor een hoog scherm</translation>
+        </message>
+        <message>
+            <source>Every window fills the screen; switch between them with the keys</source>
+            <translation>Elk venster vult het scherm; wissel ertussen met de toetsen</translation>
+        </message>
+        <message>
+            <source>Every window the same size, in a grid that grows as you open more</source>
+            <translation>Alle vensters even groot, in een raster dat groeit naarmate je er meer opent</translation>
+        </message>
+        <message>
+            <source>%1 on %2</source>
+            <translation>%1 op %2</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Vensters automatisch rangschikken</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen side by side without overlapping, in the layout you pick. Each desktop can have its own layout.</source>
+            <translation>Vensters vullen het scherm naast elkaar zonder te overlappen, in de indeling die je kiest. Elk bureaublad kan een eigen indeling hebben.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Aan</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Uit</translation>
+        </message>
+        <message>
+            <source>Sign out and back in once to start arranging windows. What you choose here is kept until then.</source>
+            <translation>Meld je één keer af en weer aan om vensters te laten rangschikken. Wat je hier kiest, blijft tot die tijd bewaard.</translation>
+        </message>
+        <message>
+            <source>Turning this on turns Docked windows off.</source>
+            <translation>Als je dit inschakelt, wordt Gedockte vensters uitgeschakeld.</translation>
+        </message>
+        <message>
+            <source>Layout for each desktop</source>
+            <translation>Indeling per bureaublad</translation>
+        </message>
+        <message>
+            <source>Layouts</source>
+            <translation>Indelingen</translation>
+        </message>
+        <message>
+            <source>Windows key + Shift + Space steps the desktop you're on through the ticked layouts, then back to arranging by hand.</source>
+            <translation>Windows-toets + Shift + spatiebalk schakelt het bureaublad waarop je bent door de aangevinkte indelingen en daarna terug naar handmatig rangschikken.</translation>
+        </message>
+        <message>
+            <source>Gaps between windows</source>
+            <translation>Ruimte tussen vensters</translation>
+        </message>
+        <message>
+            <source>Leave a little of the wallpaper showing between arranged windows.</source>
+            <translation>Laat tussen gerangschikte vensters een beetje van de bureaubladachtergrond zien.</translation>
+        </message>
+        <message>
+            <source>Apps that always float</source>
+            <translation>Apps die altijd zweven</translation>
+        </message>
+        <message>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
+            <translation>Deze apps houden hun eigen grootte en plek op gerangschikte bureaubladen. Dialoogvensters, apps in Windows-modus en vensters die altijd bovenaan blijven, zweven altijd.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Verwijderen</translation>
+        </message>
+        <message>
+            <source>Add an app</source>
+            <translation>Een app toevoegen</translation>
+        </message>
+        <message>
+            <source>Add an app that always floats</source>
+            <translation>Een app toevoegen die altijd zweeft</translation>
+        </message>
+        <message>
+            <source>Search apps</source>
+            <translation>Apps zoeken</translation>
+        </message>
+        <message>
+            <source>No apps match</source>
+            <translation>Geen overeenkomende apps</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuleren</translation>
+        </message>
+        <message>
+            <source>Keys</source>
+            <translation>Toetsen</translation>
+        </message>
+        <message>
+            <source>Next layout, then back to arranging by hand</source>
+            <translation>Volgende indeling, daarna terug naar handmatig rangschikken</translation>
+        </message>
+        <message>
+            <source>Move the window one place left or right</source>
+            <translation>Venster één plek naar links of rechts verplaatsen</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left or right</source>
+            <translation>Naar het venster links of rechts gaan</translation>
+        </message>
+        <message>
+            <source>Make the window the main one</source>
+            <translation>Venster het hoofdvenster maken</translation>
+        </message>
+        <message>
+            <source>Make the main part narrower or wider</source>
+            <translation>Hoofddeel smaller of breder maken</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Venster uit de indeling halen of terugzetten</translation>
+        </message>
+    </context>
+    <context>
         <name>AutoPlayPage</name>
         <message>
             <source>Use AutoPlay for all media and devices</source>
@@ -10500,6 +10663,14 @@
             <source>Windows side by side in tab rows and groups</source>
             <translation>Vensters naast elkaar in tabbladrijen en groepen</translation>
         </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Vensters automatisch rangschikken</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout you pick, without overlapping</source>
+            <translation>Vensters vullen het scherm in een indeling die je kiest, zonder te overlappen</translation>
+        </message>
     </context>
     <context>
         <name>NavPane</name>
@@ -12406,6 +12577,14 @@
         <message>
             <source>Folders kept the same on your linked devices</source>
             <translation>Mappen die gelijk blijven op je gekoppelde apparaten</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Vensters rangschikken</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout, without overlapping</source>
+            <translation>Vensters vullen het scherm in een indeling, zonder te overlappen</translation>
         </message>
     </context>
     <context>
@@ -17905,6 +18084,34 @@
         <message>
             <source>Stop zooming the screen</source>
             <translation>Stoppen met inzoomen op het scherm</translation>
+        </message>
+        <message>
+            <source>Arrange the desktop in the next layout</source>
+            <translation>Bureaublad in de volgende indeling rangschikken</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Venster uit de indeling halen of terugzetten</translation>
+        </message>
+        <message>
+            <source>Make the window the main one in the layout</source>
+            <translation>Venster het hoofdvenster in de indeling maken</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left in the layout</source>
+            <translation>Naar het venster links in de indeling gaan</translation>
+        </message>
+        <message>
+            <source>Go to the window on the right in the layout</source>
+            <translation>Naar het venster rechts in de indeling gaan</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout narrower</source>
+            <translation>Hoofddeel van de indeling smaller maken</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout wider</source>
+            <translation>Hoofddeel van de indeling breder maken</translation>
         </message>
     </context>
     <context>

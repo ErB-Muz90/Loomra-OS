@@ -2720,6 +2720,169 @@
         </message>
     </context>
     <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Susun secara manual</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Utama dan sisi</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Lajur</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Fokus tengah</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Bertindan</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Satu demi satu</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Grid</translation>
+        </message>
+        <message>
+            <source>One large window on the left, the rest stacked on the right</source>
+            <translation>Satu tetingkap besar di kiri, selebihnya bertindan di kanan</translation>
+        </message>
+        <message>
+            <source>Up to three columns side by side, then windows share a column</source>
+            <translation>Sehingga tiga lajur bersebelahan, kemudian tetingkap berkongsi lajur</translation>
+        </message>
+        <message>
+            <source>The main window in the middle, the rest at both sides</source>
+            <translation>Tetingkap utama di tengah, selebihnya di kedua sisi</translation>
+        </message>
+        <message>
+            <source>Full width windows one above another, for a tall screen</source>
+            <translation>Tetingkap selebar penuh bertindan dari atas ke bawah, untuk skrin yang tinggi</translation>
+        </message>
+        <message>
+            <source>Every window fills the screen; switch between them with the keys</source>
+            <translation>Setiap tetingkap memenuhi skrin; tukar antara tetingkap dengan kekunci</translation>
+        </message>
+        <message>
+            <source>Every window the same size, in a grid that grows as you open more</source>
+            <translation>Semua tetingkap sama saiz, dalam grid yang membesar apabila anda membuka lebih banyak</translation>
+        </message>
+        <message>
+            <source>%1 on %2</source>
+            <translation>%1 pada %2</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Susun tetingkap secara automatik</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen side by side without overlapping, in the layout you pick. Each desktop can have its own layout.</source>
+            <translation>Tetingkap memenuhi skrin bersebelahan tanpa bertindih, dalam susun atur yang anda pilih. Setiap desktop boleh mempunyai susun aturnya sendiri.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Hidup</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Mati</translation>
+        </message>
+        <message>
+            <source>Sign out and back in once to start arranging windows. What you choose here is kept until then.</source>
+            <translation>Daftar keluar dan daftar masuk semula sekali untuk mula menyusun tetingkap. Pilihan anda di sini disimpan sehingga itu.</translation>
+        </message>
+        <message>
+            <source>Turning this on turns Docked windows off.</source>
+            <translation>Menghidupkan ini akan mematikan Tetingkap berlabuh.</translation>
+        </message>
+        <message>
+            <source>Layout for each desktop</source>
+            <translation>Susun atur untuk setiap desktop</translation>
+        </message>
+        <message>
+            <source>Layouts</source>
+            <translation>Susun atur</translation>
+        </message>
+        <message>
+            <source>Windows key + Shift + Space steps the desktop you're on through the ticked layouts, then back to arranging by hand.</source>
+            <translation>Kekunci Windows + Shift + Space menukar desktop semasa melalui susun atur yang ditanda, kemudian kembali kepada susunan manual.</translation>
+        </message>
+        <message>
+            <source>Gaps between windows</source>
+            <translation>Ruang antara tetingkap</translation>
+        </message>
+        <message>
+            <source>Leave a little of the wallpaper showing between arranged windows.</source>
+            <translation>Biarkan sedikit kertas dinding kelihatan antara tetingkap yang tersusun.</translation>
+        </message>
+        <message>
+            <source>Apps that always float</source>
+            <translation>Apl yang sentiasa terapung</translation>
+        </message>
+        <message>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
+            <translation>Apl ini mengekalkan saiz dan tempatnya sendiri pada desktop yang tersusun. Dialog, apl Mod Windows dan tetingkap yang sentiasa di atas sentiasa terapung.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Alih keluar</translation>
+        </message>
+        <message>
+            <source>Add an app</source>
+            <translation>Tambah apl</translation>
+        </message>
+        <message>
+            <source>Add an app that always floats</source>
+            <translation>Tambah apl yang sentiasa terapung</translation>
+        </message>
+        <message>
+            <source>Search apps</source>
+            <translation>Cari apl</translation>
+        </message>
+        <message>
+            <source>No apps match</source>
+            <translation>Tiada apl sepadan</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Batal</translation>
+        </message>
+        <message>
+            <source>Keys</source>
+            <translation>Kekunci</translation>
+        </message>
+        <message>
+            <source>Next layout, then back to arranging by hand</source>
+            <translation>Susun atur seterusnya, kemudian kembali kepada susunan manual</translation>
+        </message>
+        <message>
+            <source>Move the window one place left or right</source>
+            <translation>Alih tetingkap satu tempat ke kiri atau kanan</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left or right</source>
+            <translation>Pergi ke tetingkap di kiri atau kanan</translation>
+        </message>
+        <message>
+            <source>Make the window the main one</source>
+            <translation>Jadikan tetingkap sebagai tetingkap utama</translation>
+        </message>
+        <message>
+            <source>Make the main part narrower or wider</source>
+            <translation>Sempitkan atau lebarkan bahagian utama</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Keluarkan tetingkap daripada susun atur, atau letakkan semula</translation>
+        </message>
+    </context>
+    <context>
         <name>AutoPlayPage</name>
         <message>
             <source>Use AutoPlay for all media and devices</source>
@@ -10492,6 +10655,14 @@
             <source>Windows side by side in tab rows and groups</source>
             <translation>Tetingkap sebelah-menyebelah dalam baris tab dan kumpulan</translation>
         </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Susun tetingkap secara automatik</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout you pick, without overlapping</source>
+            <translation>Tetingkap memenuhi skrin dalam susun atur yang anda pilih, tanpa bertindih</translation>
+        </message>
     </context>
     <context>
         <name>NavPane</name>
@@ -12398,6 +12569,14 @@
         <message>
             <source>Folders kept the same on your linked devices</source>
             <translation>Folder yang kekal sama pada peranti dipautkan anda</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Susun tetingkap</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout, without overlapping</source>
+            <translation>Tetingkap memenuhi skrin dalam susun atur, tanpa bertindih</translation>
         </message>
     </context>
     <context>
@@ -17892,6 +18071,34 @@
         <message>
             <source>Stop zooming the screen</source>
             <translation>Berhenti mengezum skrin</translation>
+        </message>
+        <message>
+            <source>Arrange the desktop in the next layout</source>
+            <translation>Susun desktop dalam susun atur seterusnya</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Keluarkan tetingkap daripada susun atur, atau letakkan semula</translation>
+        </message>
+        <message>
+            <source>Make the window the main one in the layout</source>
+            <translation>Jadikan tetingkap sebagai tetingkap utama dalam susun atur</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left in the layout</source>
+            <translation>Pergi ke tetingkap di sebelah kiri dalam susun atur</translation>
+        </message>
+        <message>
+            <source>Go to the window on the right in the layout</source>
+            <translation>Pergi ke tetingkap di sebelah kanan dalam susun atur</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout narrower</source>
+            <translation>Sempitkan bahagian utama susun atur</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout wider</source>
+            <translation>Lebarkan bahagian utama susun atur</translation>
         </message>
     </context>
     <context>

@@ -2724,6 +2724,169 @@
         </message>
     </context>
     <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Ručné usporiadanie</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Hlavné a bočné</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Stĺpce</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Zameranie na stred</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Pod sebou</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Po jednom</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Mriežka</translation>
+        </message>
+        <message>
+            <source>One large window on the left, the rest stacked on the right</source>
+            <translation>Jedno veľké okno vľavo, ostatné pod sebou vpravo</translation>
+        </message>
+        <message>
+            <source>Up to three columns side by side, then windows share a column</source>
+            <translation>Až tri stĺpce vedľa seba, potom okná zdieľajú stĺpec</translation>
+        </message>
+        <message>
+            <source>The main window in the middle, the rest at both sides</source>
+            <translation>Hlavné okno v strede, ostatné po oboch stranách</translation>
+        </message>
+        <message>
+            <source>Full width windows one above another, for a tall screen</source>
+            <translation>Okná na celú šírku pod sebou, pre vysokú obrazovku</translation>
+        </message>
+        <message>
+            <source>Every window fills the screen; switch between them with the keys</source>
+            <translation>Každé okno vyplní obrazovku; medzi oknami prepínate klávesmi</translation>
+        </message>
+        <message>
+            <source>Every window the same size, in a grid that grows as you open more</source>
+            <translation>Všetky okná rovnako veľké, v mriežke, ktorá rastie s každým ďalším oknom</translation>
+        </message>
+        <message>
+            <source>%1 on %2</source>
+            <translation>%1 na %2</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Usporiadať okná automaticky</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen side by side without overlapping, in the layout you pick. Each desktop can have its own layout.</source>
+            <translation>Okná vyplnia obrazovku vedľa seba bez prekrývania, v rozložení, ktoré si vyberiete. Každá plocha môže mať vlastné rozloženie.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Zapnuté</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Vypnuté</translation>
+        </message>
+        <message>
+            <source>Sign out and back in once to start arranging windows. What you choose here is kept until then.</source>
+            <translation>Raz sa odhláste a znova prihláste, aby sa okná začali usporadúvať. Čo tu vyberiete, zostane dovtedy uložené.</translation>
+        </message>
+        <message>
+            <source>Turning this on turns Docked windows off.</source>
+            <translation>Zapnutím sa vypnú Ukotvené okná.</translation>
+        </message>
+        <message>
+            <source>Layout for each desktop</source>
+            <translation>Rozloženie pre každú plochu</translation>
+        </message>
+        <message>
+            <source>Layouts</source>
+            <translation>Rozloženia</translation>
+        </message>
+        <message>
+            <source>Windows key + Shift + Space steps the desktop you're on through the ticked layouts, then back to arranging by hand.</source>
+            <translation>Kláves Windows + Shift + medzerník prepína aktuálnu plochu medzi začiarknutými rozloženiami a potom späť na ručné usporiadanie.</translation>
+        </message>
+        <message>
+            <source>Gaps between windows</source>
+            <translation>Medzery medzi oknami</translation>
+        </message>
+        <message>
+            <source>Leave a little of the wallpaper showing between arranged windows.</source>
+            <translation>Medzi usporiadanými oknami nechať vidieť kúsok tapety.</translation>
+        </message>
+        <message>
+            <source>Apps that always float</source>
+            <translation>Aplikácie, ktoré sa vždy voľne pohybujú</translation>
+        </message>
+        <message>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
+            <translation>Tieto aplikácie si na usporiadaných plochách zachovajú svoju veľkosť a miesto. Dialógové okná, aplikácie v režime Windows a okná vždy navrchu sa vždy voľne pohybujú.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Odstrániť</translation>
+        </message>
+        <message>
+            <source>Add an app</source>
+            <translation>Pridať aplikáciu</translation>
+        </message>
+        <message>
+            <source>Add an app that always floats</source>
+            <translation>Pridať aplikáciu, ktorá sa vždy voľne pohybuje</translation>
+        </message>
+        <message>
+            <source>Search apps</source>
+            <translation>Hľadať aplikácie</translation>
+        </message>
+        <message>
+            <source>No apps match</source>
+            <translation>Žiadna zhoda s aplikáciami</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Zrušiť</translation>
+        </message>
+        <message>
+            <source>Keys</source>
+            <translation>Klávesy</translation>
+        </message>
+        <message>
+            <source>Next layout, then back to arranging by hand</source>
+            <translation>Ďalšie rozloženie, potom späť na ručné usporiadanie</translation>
+        </message>
+        <message>
+            <source>Move the window one place left or right</source>
+            <translation>Posunúť okno o jedno miesto vľavo alebo vpravo</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left or right</source>
+            <translation>Prejsť na okno vľavo alebo vpravo</translation>
+        </message>
+        <message>
+            <source>Make the window the main one</source>
+            <translation>Nastaviť okno ako hlavné</translation>
+        </message>
+        <message>
+            <source>Make the main part narrower or wider</source>
+            <translation>Zúžiť alebo rozšíriť hlavnú časť</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Vybrať okno z rozloženia alebo ho vrátiť späť</translation>
+        </message>
+    </context>
+    <context>
         <name>AutoPlayPage</name>
         <message>
             <source>Use AutoPlay for all media and devices</source>
@@ -10508,6 +10671,14 @@
             <source>Windows side by side in tab rows and groups</source>
             <translation>Okná vedľa seba v radoch kariet a skupinách</translation>
         </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Usporiadať okná automaticky</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout you pick, without overlapping</source>
+            <translation>Okná vyplnia obrazovku v rozložení, ktoré si vyberiete, bez prekrývania</translation>
+        </message>
     </context>
     <context>
         <name>NavPane</name>
@@ -12414,6 +12585,14 @@
         <message>
             <source>Folders kept the same on your linked devices</source>
             <translation>Priečinky udržiavané rovnaké na vašich prepojených zariadeniach</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Usporiadanie okien</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout, without overlapping</source>
+            <translation>Okná vyplnia obrazovku v rozložení, bez prekrývania</translation>
         </message>
     </context>
     <context>
@@ -17918,6 +18097,34 @@
         <message>
             <source>Stop zooming the screen</source>
             <translation>Ukončiť zväčšenie obrazovky</translation>
+        </message>
+        <message>
+            <source>Arrange the desktop in the next layout</source>
+            <translation>Usporiadať pracovnú plochu do ďalšieho rozloženia</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Vybrať okno z rozloženia alebo ho vrátiť späť</translation>
+        </message>
+        <message>
+            <source>Make the window the main one in the layout</source>
+            <translation>Nastaviť okno ako hlavné v rozložení</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left in the layout</source>
+            <translation>Prejsť na okno vľavo v rozložení</translation>
+        </message>
+        <message>
+            <source>Go to the window on the right in the layout</source>
+            <translation>Prejsť na okno vpravo v rozložení</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout narrower</source>
+            <translation>Zúžiť hlavnú časť rozloženia</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout wider</source>
+            <translation>Rozšíriť hlavnú časť rozloženia</translation>
         </message>
     </context>
     <context>

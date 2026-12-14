@@ -2724,6 +2724,169 @@
         </message>
     </context>
     <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Manuāla kārtošana</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Galvenais un sānu</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Kolonnas</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Fokuss centrā</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Viens zem otra</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Pa vienam</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Režģis</translation>
+        </message>
+        <message>
+            <source>One large window on the left, the rest stacked on the right</source>
+            <translation>Viens liels logs pa kreisi, pārējie viens zem otra pa labi</translation>
+        </message>
+        <message>
+            <source>Up to three columns side by side, then windows share a column</source>
+            <translation>Līdz trim kolonnām blakus, pēc tam logi dala kolonnu</translation>
+        </message>
+        <message>
+            <source>The main window in the middle, the rest at both sides</source>
+            <translation>Galvenais logs vidū, pārējie abās pusēs</translation>
+        </message>
+        <message>
+            <source>Full width windows one above another, for a tall screen</source>
+            <translation>Pilna platuma logi viens zem otra, augstam ekrānam</translation>
+        </message>
+        <message>
+            <source>Every window fills the screen; switch between them with the keys</source>
+            <translation>Katrs logs aizpilda ekrānu; pārslēdzieties starp tiem ar taustiņiem</translation>
+        </message>
+        <message>
+            <source>Every window the same size, in a grid that grows as you open more</source>
+            <translation>Visi logi vienādā izmērā, režģī, kas aug, atverot vairāk</translation>
+        </message>
+        <message>
+            <source>%1 on %2</source>
+            <translation>%1 ekrānā %2</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Automātiski kārtot logus</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen side by side without overlapping, in the layout you pick. Each desktop can have its own layout.</source>
+            <translation>Logi aizpilda ekrānu blakus cits citam, nepārklājoties, jūsu izvēlētajā izkārtojumā. Katrai darbvirsmai var būt savs izkārtojums.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Ieslēgts</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Izslēgts</translation>
+        </message>
+        <message>
+            <source>Sign out and back in once to start arranging windows. What you choose here is kept until then.</source>
+            <translation>Lai sāktu kārtot logus, vienreiz izrakstieties un atkal pierakstieties. Šeit izvēlētais tiek saglabāts līdz tam.</translation>
+        </message>
+        <message>
+            <source>Turning this on turns Docked windows off.</source>
+            <translation>To ieslēdzot, tiek izslēgti Piestiprināti logi.</translation>
+        </message>
+        <message>
+            <source>Layout for each desktop</source>
+            <translation>Izkārtojums katrai darbvirsmai</translation>
+        </message>
+        <message>
+            <source>Layouts</source>
+            <translation>Izkārtojumi</translation>
+        </message>
+        <message>
+            <source>Windows key + Shift + Space steps the desktop you're on through the ticked layouts, then back to arranging by hand.</source>
+            <translation>Windows taustiņš + Shift + Atstarpe pārslēdz pašreizējo darbvirsmu cauri atzīmētajiem izkārtojumiem un pēc tam atpakaļ uz manuālu kārtošanu.</translation>
+        </message>
+        <message>
+            <source>Gaps between windows</source>
+            <translation>Atstarpes starp logiem</translation>
+        </message>
+        <message>
+            <source>Leave a little of the wallpaper showing between arranged windows.</source>
+            <translation>Atstāt starp sakārtotajiem logiem nedaudz redzamu darbvirsmas fonu.</translation>
+        </message>
+        <message>
+            <source>Apps that always float</source>
+            <translation>Lietotnes, kas vienmēr pārvietojas brīvi</translation>
+        </message>
+        <message>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
+            <translation>Šīs lietotnes saglabā savu izmēru un vietu sakārtotajās darbvirsmās. Dialoglodziņi, Windows režīma lietotnes un logi, kas vienmēr ir virspusē, vienmēr pārvietojas brīvi.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Noņemt</translation>
+        </message>
+        <message>
+            <source>Add an app</source>
+            <translation>Pievienot lietotni</translation>
+        </message>
+        <message>
+            <source>Add an app that always floats</source>
+            <translation>Pievienot lietotni, kas vienmēr pārvietojas brīvi</translation>
+        </message>
+        <message>
+            <source>Search apps</source>
+            <translation>Meklēt lietotnes</translation>
+        </message>
+        <message>
+            <source>No apps match</source>
+            <translation>Neviena lietotne neatbilst</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atcelt</translation>
+        </message>
+        <message>
+            <source>Keys</source>
+            <translation>Taustiņi</translation>
+        </message>
+        <message>
+            <source>Next layout, then back to arranging by hand</source>
+            <translation>Nākamais izkārtojums, pēc tam atpakaļ uz manuālu kārtošanu</translation>
+        </message>
+        <message>
+            <source>Move the window one place left or right</source>
+            <translation>Pārvietot logu par vienu vietu pa kreisi vai pa labi</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left or right</source>
+            <translation>Pāriet uz logu pa kreisi vai pa labi</translation>
+        </message>
+        <message>
+            <source>Make the window the main one</source>
+            <translation>Padarīt logu par galveno</translation>
+        </message>
+        <message>
+            <source>Make the main part narrower or wider</source>
+            <translation>Sašaurināt vai paplašināt galveno daļu</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Izņemt logu no izkārtojuma vai ievietot to atpakaļ</translation>
+        </message>
+    </context>
+    <context>
         <name>AutoPlayPage</name>
         <message>
             <source>Use AutoPlay for all media and devices</source>
@@ -10508,6 +10671,14 @@
             <source>Windows side by side in tab rows and groups</source>
             <translation>Logi blakus cits citam ciļņu rindās un grupās</translation>
         </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Automātiski kārtot logus</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout you pick, without overlapping</source>
+            <translation>Logi aizpilda ekrānu jūsu izvēlētajā izkārtojumā, nepārklājoties</translation>
+        </message>
     </context>
     <context>
         <name>NavPane</name>
@@ -12414,6 +12585,14 @@
         <message>
             <source>Folders kept the same on your linked devices</source>
             <translation>Mapes, kas tiek uzturētas vienādas jūsu saistītajās ierīcēs</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Logu kārtošana</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout, without overlapping</source>
+            <translation>Logi aizpilda ekrānu izkārtojumā, nepārklājoties</translation>
         </message>
     </context>
     <context>
@@ -17918,6 +18097,34 @@
         <message>
             <source>Stop zooming the screen</source>
             <translation>Beigt ekrāna tālummaiņu</translation>
+        </message>
+        <message>
+            <source>Arrange the desktop in the next layout</source>
+            <translation>Sakārtot darbvirsmu nākamajā izkārtojumā</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Izņemt logu no izkārtojuma vai ievietot to atpakaļ</translation>
+        </message>
+        <message>
+            <source>Make the window the main one in the layout</source>
+            <translation>Padarīt logu par galveno izkārtojumā</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left in the layout</source>
+            <translation>Pāriet uz logu pa kreisi izkārtojumā</translation>
+        </message>
+        <message>
+            <source>Go to the window on the right in the layout</source>
+            <translation>Pāriet uz logu pa labi izkārtojumā</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout narrower</source>
+            <translation>Sašaurināt izkārtojuma galveno daļu</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout wider</source>
+            <translation>Paplašināt izkārtojuma galveno daļu</translation>
         </message>
     </context>
     <context>

@@ -2722,6 +2722,169 @@
         </message>
     </context>
     <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Ordna manuellt</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Huvudfönster och sida</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Kolumner</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Fokus i mitten</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Staplade</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Ett i taget</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Rutnät</translation>
+        </message>
+        <message>
+            <source>One large window on the left, the rest stacked on the right</source>
+            <translation>Ett stort fönster till vänster, resten staplade till höger</translation>
+        </message>
+        <message>
+            <source>Up to three columns side by side, then windows share a column</source>
+            <translation>Upp till tre kolumner sida vid sida, sedan delar fönster på en kolumn</translation>
+        </message>
+        <message>
+            <source>The main window in the middle, the rest at both sides</source>
+            <translation>Huvudfönstret i mitten, resten på båda sidor</translation>
+        </message>
+        <message>
+            <source>Full width windows one above another, for a tall screen</source>
+            <translation>Fönster i full bredd ovanför varandra, för en hög skärm</translation>
+        </message>
+        <message>
+            <source>Every window fills the screen; switch between them with the keys</source>
+            <translation>Varje fönster fyller skärmen; växla mellan dem med tangenterna</translation>
+        </message>
+        <message>
+            <source>Every window the same size, in a grid that grows as you open more</source>
+            <translation>Alla fönster lika stora, i ett rutnät som växer när du öppnar fler</translation>
+        </message>
+        <message>
+            <source>%1 on %2</source>
+            <translation>%1 på %2</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Ordna fönster automatiskt</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen side by side without overlapping, in the layout you pick. Each desktop can have its own layout.</source>
+            <translation>Fönster fyller skärmen sida vid sida utan att överlappa, i den layout du väljer. Varje skrivbord kan ha sin egen layout.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>På</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Av</translation>
+        </message>
+        <message>
+            <source>Sign out and back in once to start arranging windows. What you choose here is kept until then.</source>
+            <translation>Logga ut och in igen en gång för att börja ordna fönster. Det du väljer här sparas tills dess.</translation>
+        </message>
+        <message>
+            <source>Turning this on turns Docked windows off.</source>
+            <translation>När du aktiverar detta stängs Förankrade fönster av.</translation>
+        </message>
+        <message>
+            <source>Layout for each desktop</source>
+            <translation>Layout för varje skrivbord</translation>
+        </message>
+        <message>
+            <source>Layouts</source>
+            <translation>Layouter</translation>
+        </message>
+        <message>
+            <source>Windows key + Shift + Space steps the desktop you're on through the ticked layouts, then back to arranging by hand.</source>
+            <translation>Windows-tangenten + Skift + Mellanslag stegar skrivbordet du är på genom de markerade layouterna och sedan tillbaka till manuell ordning.</translation>
+        </message>
+        <message>
+            <source>Gaps between windows</source>
+            <translation>Mellanrum mellan fönster</translation>
+        </message>
+        <message>
+            <source>Leave a little of the wallpaper showing between arranged windows.</source>
+            <translation>Låt lite av bakgrundsbilden synas mellan ordnade fönster.</translation>
+        </message>
+        <message>
+            <source>Apps that always float</source>
+            <translation>Appar som alltid flyter fritt</translation>
+        </message>
+        <message>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
+            <translation>De här apparna behåller sin egen storlek och plats på ordnade skrivbord. Dialogrutor, appar i Windows-läge och fönster som alltid ligger överst flyter alltid fritt.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Ta bort</translation>
+        </message>
+        <message>
+            <source>Add an app</source>
+            <translation>Lägg till en app</translation>
+        </message>
+        <message>
+            <source>Add an app that always floats</source>
+            <translation>Lägg till en app som alltid flyter fritt</translation>
+        </message>
+        <message>
+            <source>Search apps</source>
+            <translation>Sök efter appar</translation>
+        </message>
+        <message>
+            <source>No apps match</source>
+            <translation>Inga appar matchar</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Avbryt</translation>
+        </message>
+        <message>
+            <source>Keys</source>
+            <translation>Tangenter</translation>
+        </message>
+        <message>
+            <source>Next layout, then back to arranging by hand</source>
+            <translation>Nästa layout, sedan tillbaka till manuell ordning</translation>
+        </message>
+        <message>
+            <source>Move the window one place left or right</source>
+            <translation>Flytta fönstret ett steg åt vänster eller höger</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left or right</source>
+            <translation>Gå till fönstret till vänster eller höger</translation>
+        </message>
+        <message>
+            <source>Make the window the main one</source>
+            <translation>Gör fönstret till huvudfönstret</translation>
+        </message>
+        <message>
+            <source>Make the main part narrower or wider</source>
+            <translation>Gör huvuddelen smalare eller bredare</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Ta ut fönstret ur layouten, eller lägg tillbaka det</translation>
+        </message>
+    </context>
+    <context>
         <name>AutoPlayPage</name>
         <message>
             <source>Use AutoPlay for all media and devices</source>
@@ -10500,6 +10663,14 @@
             <source>Windows side by side in tab rows and groups</source>
             <translation>Fönster sida vid sida i flikrader och grupper</translation>
         </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Ordna fönster automatiskt</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout you pick, without overlapping</source>
+            <translation>Fönster fyller skärmen i en layout du väljer, utan att överlappa</translation>
+        </message>
     </context>
     <context>
         <name>NavPane</name>
@@ -12406,6 +12577,14 @@
         <message>
             <source>Folders kept the same on your linked devices</source>
             <translation>Mappar som hålls likadana på dina länkade enheter</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Ordna fönster</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout, without overlapping</source>
+            <translation>Fönster fyller skärmen i en layout, utan att överlappa</translation>
         </message>
     </context>
     <context>
@@ -17905,6 +18084,34 @@
         <message>
             <source>Stop zooming the screen</source>
             <translation>Sluta zooma skärmen</translation>
+        </message>
+        <message>
+            <source>Arrange the desktop in the next layout</source>
+            <translation>Ordna skrivbordet i nästa layout</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Ta ut fönstret ur layouten, eller lägg tillbaka det</translation>
+        </message>
+        <message>
+            <source>Make the window the main one in the layout</source>
+            <translation>Gör fönstret till huvudfönstret i layouten</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left in the layout</source>
+            <translation>Gå till fönstret till vänster i layouten</translation>
+        </message>
+        <message>
+            <source>Go to the window on the right in the layout</source>
+            <translation>Gå till fönstret till höger i layouten</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout narrower</source>
+            <translation>Gör huvuddelen av layouten smalare</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout wider</source>
+            <translation>Gör huvuddelen av layouten bredare</translation>
         </message>
     </context>
     <context>

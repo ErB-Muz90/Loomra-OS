@@ -2722,6 +2722,169 @@
         </message>
     </context>
     <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>చేతితో అమరిక</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>ప్రధానం మరియు పక్క</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>నిలువు వరుసలు</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>మధ్యలో ఫోకస్</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>ఒకదాని కింద ఒకటి</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>ఒకసారి ఒకటి</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>గ్రిడ్</translation>
+        </message>
+        <message>
+            <source>One large window on the left, the rest stacked on the right</source>
+            <translation>ఎడమ వైపు ఒక పెద్ద విండో, మిగిలినవి కుడి వైపు ఒకదాని కింద ఒకటి</translation>
+        </message>
+        <message>
+            <source>Up to three columns side by side, then windows share a column</source>
+            <translation>పక్కపక్కనే మూడు నిలువు వరుసల వరకు, ఆ తర్వాత విండోలు ఒక నిలువు వరుసను పంచుకుంటాయి</translation>
+        </message>
+        <message>
+            <source>The main window in the middle, the rest at both sides</source>
+            <translation>ప్రధాన విండో మధ్యలో, మిగిలినవి రెండు వైపులా</translation>
+        </message>
+        <message>
+            <source>Full width windows one above another, for a tall screen</source>
+            <translation>పూర్తి వెడల్పు విండోలు ఒకదాని కింద ఒకటి, పొడవైన స్క్రీన్ కోసం</translation>
+        </message>
+        <message>
+            <source>Every window fills the screen; switch between them with the keys</source>
+            <translation>ప్రతి విండో స్క్రీన్‌ను నింపుతుంది; కీలతో వాటి మధ్య మారండి</translation>
+        </message>
+        <message>
+            <source>Every window the same size, in a grid that grows as you open more</source>
+            <translation>అన్ని విండోలు ఒకే పరిమాణంలో, మీరు మరిన్ని తెరిచే కొద్దీ పెరిగే గ్రిడ్‌లో</translation>
+        </message>
+        <message>
+            <source>%1 on %2</source>
+            <translation>%2 లో %1</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>విండోలను స్వయంచాలకంగా అమర్చు</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen side by side without overlapping, in the layout you pick. Each desktop can have its own layout.</source>
+            <translation>మీరు ఎంచుకున్న లేఅవుట్‌లో, విండోలు ఒకదానిపై ఒకటి పడకుండా పక్కపక్కనే స్క్రీన్‌ను నింపుతాయి. ప్రతి డెస్క్‌టాప్‌కు దాని సొంత లేఅవుట్ ఉండవచ్చు.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>ఆన్</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>ఆఫ్</translation>
+        </message>
+        <message>
+            <source>Sign out and back in once to start arranging windows. What you choose here is kept until then.</source>
+            <translation>విండోలను అమర్చడం ప్రారంభించడానికి ఒకసారి సైన్ అవుట్ చేసి తిరిగి సైన్ ఇన్ చేయండి. అప్పటివరకు మీరు ఇక్కడ ఎంచుకున్నది ఉంచబడుతుంది.</translation>
+        </message>
+        <message>
+            <source>Turning this on turns Docked windows off.</source>
+            <translation>దీన్ని ఆన్ చేస్తే డాక్ చేసిన విండోలు ఆఫ్ అవుతాయి.</translation>
+        </message>
+        <message>
+            <source>Layout for each desktop</source>
+            <translation>ప్రతి డెస్క్‌టాప్ కోసం లేఅవుట్</translation>
+        </message>
+        <message>
+            <source>Layouts</source>
+            <translation>లేఅవుట్‌లు</translation>
+        </message>
+        <message>
+            <source>Windows key + Shift + Space steps the desktop you're on through the ticked layouts, then back to arranging by hand.</source>
+            <translation>Windows కీ + Shift + Space మీరు ఉన్న డెస్క్‌టాప్‌ను టిక్ చేసిన లేఅవుట్‌ల గుండా మారుస్తుంది, ఆ తర్వాత తిరిగి చేతితో అమరికకు తెస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Gaps between windows</source>
+            <translation>విండోల మధ్య ఖాళీలు</translation>
+        </message>
+        <message>
+            <source>Leave a little of the wallpaper showing between arranged windows.</source>
+            <translation>అమర్చిన విండోల మధ్య కొంచెం వాల్‌పేపర్ కనిపించేలా ఉంచు.</translation>
+        </message>
+        <message>
+            <source>Apps that always float</source>
+            <translation>ఎల్లప్పుడూ స్వేచ్ఛగా కదిలే యాప్‌లు</translation>
+        </message>
+        <message>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
+            <translation>ఈ యాప్‌లు అమర్చిన డెస్క్‌టాప్‌లలో తమ సొంత పరిమాణం, స్థానం ఉంచుకుంటాయి. డైలాగ్‌లు, Windows మోడ్ యాప్‌లు, ఎల్లప్పుడూ పైన ఉంచిన విండోలు ఎల్లప్పుడూ స్వేచ్ఛగా కదులుతాయి.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>తీసివేయి</translation>
+        </message>
+        <message>
+            <source>Add an app</source>
+            <translation>యాప్‌ను జోడించు</translation>
+        </message>
+        <message>
+            <source>Add an app that always floats</source>
+            <translation>ఎల్లప్పుడూ స్వేచ్ఛగా కదిలే యాప్‌ను జోడించు</translation>
+        </message>
+        <message>
+            <source>Search apps</source>
+            <translation>యాప్‌లను శోధించు</translation>
+        </message>
+        <message>
+            <source>No apps match</source>
+            <translation>సరిపోలే యాప్‌లు లేవు</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>రద్దు చేయి</translation>
+        </message>
+        <message>
+            <source>Keys</source>
+            <translation>కీలు</translation>
+        </message>
+        <message>
+            <source>Next layout, then back to arranging by hand</source>
+            <translation>తదుపరి లేఅవుట్, ఆ తర్వాత తిరిగి చేతితో అమరిక</translation>
+        </message>
+        <message>
+            <source>Move the window one place left or right</source>
+            <translation>విండోను ఒక స్థానం ఎడమకు లేదా కుడికి తరలించు</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left or right</source>
+            <translation>ఎడమ లేదా కుడి వైపు విండోకు వెళ్ళు</translation>
+        </message>
+        <message>
+            <source>Make the window the main one</source>
+            <translation>విండోను ప్రధాన విండోగా చేయి</translation>
+        </message>
+        <message>
+            <source>Make the main part narrower or wider</source>
+            <translation>ప్రధాన భాగాన్ని ఇరుకు లేదా వెడల్పు చేయి</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>విండోను లేఅవుట్ నుండి తీసివేయి లేదా తిరిగి ఉంచు</translation>
+        </message>
+    </context>
+    <context>
         <name>AutoPlayPage</name>
         <message>
             <source>Use AutoPlay for all media and devices</source>
@@ -10500,6 +10663,14 @@
             <source>Windows side by side in tab rows and groups</source>
             <translation>ట్యాబ్ వరుసలు మరియు సమూహాలలో పక్కపక్కనే విండోలు</translation>
         </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>విండోలను స్వయంచాలకంగా అమర్చు</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout you pick, without overlapping</source>
+            <translation>మీరు ఎంచుకున్న లేఅవుట్‌లో విండోలు ఒకదానిపై ఒకటి పడకుండా స్క్రీన్‌ను నింపుతాయి</translation>
+        </message>
     </context>
     <context>
         <name>NavPane</name>
@@ -12406,6 +12577,14 @@
         <message>
             <source>Folders kept the same on your linked devices</source>
             <translation>మీ లింక్ చేసిన పరికరాలలో ఒకేలా ఉంచబడే ఫోల్డర్‌లు</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>విండోలను అమర్చు</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout, without overlapping</source>
+            <translation>లేఅవుట్‌లో విండోలు ఒకదానిపై ఒకటి పడకుండా స్క్రీన్‌ను నింపుతాయి</translation>
         </message>
     </context>
     <context>
@@ -17905,6 +18084,34 @@
         <message>
             <source>Stop zooming the screen</source>
             <translation>స్క్రీన్ జూమ్ చేయడం ఆపండి</translation>
+        </message>
+        <message>
+            <source>Arrange the desktop in the next layout</source>
+            <translation>డెస్క్‌టాప్‌ను తదుపరి లేఅవుట్‌లో అమర్చు</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>విండోను లేఅవుట్ నుండి తీసివేయి లేదా తిరిగి ఉంచు</translation>
+        </message>
+        <message>
+            <source>Make the window the main one in the layout</source>
+            <translation>విండోను లేఅవుట్‌లో ప్రధాన విండోగా చేయి</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left in the layout</source>
+            <translation>లేఅవుట్‌లో ఎడమ వైపు విండోకు వెళ్ళు</translation>
+        </message>
+        <message>
+            <source>Go to the window on the right in the layout</source>
+            <translation>లేఅవుట్‌లో కుడి వైపు విండోకు వెళ్ళు</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout narrower</source>
+            <translation>లేఅవుట్ ప్రధాన భాగాన్ని ఇరుకు చేయి</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout wider</source>
+            <translation>లేఅవుట్ ప్రధాన భాగాన్ని వెడల్పు చేయి</translation>
         </message>
     </context>
     <context>

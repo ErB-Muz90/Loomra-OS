@@ -281,7 +281,7 @@
         <name>Tiling</name>
         <message>
             <source>Windows arranged by hand</source>
-            <translation>Fenêtres disposées à la main</translation>
+            <translation>Fenêtres organisées à la main</translation>
         </message>
         <message>
             <source>Main and side</source>

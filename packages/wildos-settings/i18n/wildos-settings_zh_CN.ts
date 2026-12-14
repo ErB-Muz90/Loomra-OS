@@ -2720,6 +2720,169 @@
         </message>
     </context>
     <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>手动排列</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>主窗口和侧边</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>分栏</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>居中焦点</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>上下堆叠</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>一次一个</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>网格</translation>
+        </message>
+        <message>
+            <source>One large window on the left, the rest stacked on the right</source>
+            <translation>左侧一个大窗口，其余窗口在右侧堆叠</translation>
+        </message>
+        <message>
+            <source>Up to three columns side by side, then windows share a column</source>
+            <translation>最多三栏并排，之后窗口共用一栏</translation>
+        </message>
+        <message>
+            <source>The main window in the middle, the rest at both sides</source>
+            <translation>主窗口在中间，其余在两侧</translation>
+        </message>
+        <message>
+            <source>Full width windows one above another, for a tall screen</source>
+            <translation>全宽窗口上下排列，适合竖屏</translation>
+        </message>
+        <message>
+            <source>Every window fills the screen; switch between them with the keys</source>
+            <translation>每个窗口都填满屏幕，用按键在窗口间切换</translation>
+        </message>
+        <message>
+            <source>Every window the same size, in a grid that grows as you open more</source>
+            <translation>所有窗口大小相同，网格随打开的窗口增多而扩展</translation>
+        </message>
+        <message>
+            <source>%1 on %2</source>
+            <translation>%2 上的 %1</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>自动排列窗口</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen side by side without overlapping, in the layout you pick. Each desktop can have its own layout.</source>
+            <translation>窗口按你选择的布局并排填满屏幕，互不重叠。每个桌面可以有自己的布局。</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>开</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>关</translation>
+        </message>
+        <message>
+            <source>Sign out and back in once to start arranging windows. What you choose here is kept until then.</source>
+            <translation>注销并重新登录一次即可开始排列窗口。在此之前，你在这里的选择会被保留。</translation>
+        </message>
+        <message>
+            <source>Turning this on turns Docked windows off.</source>
+            <translation>打开此项会关闭“停靠窗口”。</translation>
+        </message>
+        <message>
+            <source>Layout for each desktop</source>
+            <translation>每个桌面的布局</translation>
+        </message>
+        <message>
+            <source>Layouts</source>
+            <translation>布局</translation>
+        </message>
+        <message>
+            <source>Windows key + Shift + Space steps the desktop you're on through the ticked layouts, then back to arranging by hand.</source>
+            <translation>Windows 徽标键 + Shift + 空格可让当前桌面依次切换已勾选的布局，然后回到手动排列。</translation>
+        </message>
+        <message>
+            <source>Gaps between windows</source>
+            <translation>窗口间距</translation>
+        </message>
+        <message>
+            <source>Leave a little of the wallpaper showing between arranged windows.</source>
+            <translation>在已排列的窗口之间露出少许壁纸。</translation>
+        </message>
+        <message>
+            <source>Apps that always float</source>
+            <translation>始终浮动的应用</translation>
+        </message>
+        <message>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
+            <translation>这些应用在已排列的桌面上保持自己的大小和位置。对话框、Windows 模式应用和置顶窗口始终浮动。</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>移除</translation>
+        </message>
+        <message>
+            <source>Add an app</source>
+            <translation>添加应用</translation>
+        </message>
+        <message>
+            <source>Add an app that always floats</source>
+            <translation>添加始终浮动的应用</translation>
+        </message>
+        <message>
+            <source>Search apps</source>
+            <translation>搜索应用</translation>
+        </message>
+        <message>
+            <source>No apps match</source>
+            <translation>没有匹配的应用</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>取消</translation>
+        </message>
+        <message>
+            <source>Keys</source>
+            <translation>按键</translation>
+        </message>
+        <message>
+            <source>Next layout, then back to arranging by hand</source>
+            <translation>下一个布局，然后回到手动排列</translation>
+        </message>
+        <message>
+            <source>Move the window one place left or right</source>
+            <translation>将窗口向左或向右移动一个位置</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left or right</source>
+            <translation>转到左侧或右侧的窗口</translation>
+        </message>
+        <message>
+            <source>Make the window the main one</source>
+            <translation>将窗口设为主窗口</translation>
+        </message>
+        <message>
+            <source>Make the main part narrower or wider</source>
+            <translation>缩窄或加宽主区域</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>将窗口移出布局或放回布局</translation>
+        </message>
+    </context>
+    <context>
         <name>AutoPlayPage</name>
         <message>
             <source>Use AutoPlay for all media and devices</source>
@@ -10492,6 +10655,14 @@
             <source>Windows side by side in tab rows and groups</source>
             <translation>窗口以选项卡行和组并排显示</translation>
         </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>自动排列窗口</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout you pick, without overlapping</source>
+            <translation>窗口按你选择的布局填满屏幕，互不重叠</translation>
+        </message>
     </context>
     <context>
         <name>NavPane</name>
@@ -12398,6 +12569,14 @@
         <message>
             <source>Folders kept the same on your linked devices</source>
             <translation>在已关联的设备上保持一致的文件夹</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>排列窗口</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout, without overlapping</source>
+            <translation>窗口按布局填满屏幕，互不重叠</translation>
         </message>
     </context>
     <context>
@@ -17892,6 +18071,34 @@
         <message>
             <source>Stop zooming the screen</source>
             <translation>停止放大屏幕</translation>
+        </message>
+        <message>
+            <source>Arrange the desktop in the next layout</source>
+            <translation>按下一个布局排列桌面</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>将窗口移出布局或放回布局</translation>
+        </message>
+        <message>
+            <source>Make the window the main one in the layout</source>
+            <translation>将窗口设为布局中的主窗口</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left in the layout</source>
+            <translation>转到布局中左侧的窗口</translation>
+        </message>
+        <message>
+            <source>Go to the window on the right in the layout</source>
+            <translation>转到布局中右侧的窗口</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout narrower</source>
+            <translation>缩窄布局的主区域</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout wider</source>
+            <translation>加宽布局的主区域</translation>
         </message>
     </context>
     <context>

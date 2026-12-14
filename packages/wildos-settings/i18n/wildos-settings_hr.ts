@@ -2724,6 +2724,169 @@
         </message>
     </context>
     <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Ručno raspoređivanje</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Glavni i bočni</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Stupci</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Fokus u sredini</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Jedan ispod drugog</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Jedan po jedan</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Rešetka</translation>
+        </message>
+        <message>
+            <source>One large window on the left, the rest stacked on the right</source>
+            <translation>Jedan veliki prozor lijevo, ostali jedan ispod drugog desno</translation>
+        </message>
+        <message>
+            <source>Up to three columns side by side, then windows share a column</source>
+            <translation>Do tri stupca jedan uz drugi, zatim prozori dijele stupac</translation>
+        </message>
+        <message>
+            <source>The main window in the middle, the rest at both sides</source>
+            <translation>Glavni prozor u sredini, ostali s obje strane</translation>
+        </message>
+        <message>
+            <source>Full width windows one above another, for a tall screen</source>
+            <translation>Prozori pune širine jedan ispod drugog, za visok zaslon</translation>
+        </message>
+        <message>
+            <source>Every window fills the screen; switch between them with the keys</source>
+            <translation>Svaki prozor ispunjava zaslon; između njih se prebacujete tipkama</translation>
+        </message>
+        <message>
+            <source>Every window the same size, in a grid that grows as you open more</source>
+            <translation>Svi prozori iste veličine, u rešetki koja raste kako otvarate nove</translation>
+        </message>
+        <message>
+            <source>%1 on %2</source>
+            <translation>%1 na %2</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Automatski rasporedi prozore</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen side by side without overlapping, in the layout you pick. Each desktop can have its own layout.</source>
+            <translation>Prozori ispunjavaju zaslon jedan uz drugi bez preklapanja, u rasporedu koji odaberete. Svaka radna površina može imati vlastiti raspored.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Uključeno</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Isključeno</translation>
+        </message>
+        <message>
+            <source>Sign out and back in once to start arranging windows. What you choose here is kept until then.</source>
+            <translation>Jednom se odjavite i ponovno prijavite da bi se prozori počeli raspoređivati. Ono što ovdje odaberete čuva se do tada.</translation>
+        </message>
+        <message>
+            <source>Turning this on turns Docked windows off.</source>
+            <translation>Uključivanjem ovoga isključuju se Usidreni prozori.</translation>
+        </message>
+        <message>
+            <source>Layout for each desktop</source>
+            <translation>Raspored za svaku radnu površinu</translation>
+        </message>
+        <message>
+            <source>Layouts</source>
+            <translation>Rasporedi</translation>
+        </message>
+        <message>
+            <source>Windows key + Shift + Space steps the desktop you're on through the ticked layouts, then back to arranging by hand.</source>
+            <translation>Tipka Windows + Shift + razmaknica prebacuje trenutačnu radnu površinu kroz označene rasporede, a zatim natrag na ručno raspoređivanje.</translation>
+        </message>
+        <message>
+            <source>Gaps between windows</source>
+            <translation>Razmaci između prozora</translation>
+        </message>
+        <message>
+            <source>Leave a little of the wallpaper showing between arranged windows.</source>
+            <translation>Ostavi malo pozadine vidljivo između raspoređenih prozora.</translation>
+        </message>
+        <message>
+            <source>Apps that always float</source>
+            <translation>Aplikacije koje se uvijek slobodno pomiču</translation>
+        </message>
+        <message>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
+            <translation>Ove aplikacije zadržavaju vlastitu veličinu i mjesto na raspoređenim radnim površinama. Dijaloški okviri, aplikacije u Windows načinu rada i prozori uvijek na vrhu uvijek se slobodno pomiču.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Ukloni</translation>
+        </message>
+        <message>
+            <source>Add an app</source>
+            <translation>Dodaj aplikaciju</translation>
+        </message>
+        <message>
+            <source>Add an app that always floats</source>
+            <translation>Dodaj aplikaciju koja se uvijek slobodno pomiče</translation>
+        </message>
+        <message>
+            <source>Search apps</source>
+            <translation>Traži aplikacije</translation>
+        </message>
+        <message>
+            <source>No apps match</source>
+            <translation>Nema odgovarajućih aplikacija</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Odustani</translation>
+        </message>
+        <message>
+            <source>Keys</source>
+            <translation>Tipke</translation>
+        </message>
+        <message>
+            <source>Next layout, then back to arranging by hand</source>
+            <translation>Sljedeći raspored, zatim natrag na ručno raspoređivanje</translation>
+        </message>
+        <message>
+            <source>Move the window one place left or right</source>
+            <translation>Pomakni prozor za jedno mjesto lijevo ili desno</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left or right</source>
+            <translation>Idi na prozor lijevo ili desno</translation>
+        </message>
+        <message>
+            <source>Make the window the main one</source>
+            <translation>Postavi prozor kao glavni</translation>
+        </message>
+        <message>
+            <source>Make the main part narrower or wider</source>
+            <translation>Suzi ili proširi glavni dio</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Izvadi prozor iz rasporeda ili ga vrati</translation>
+        </message>
+    </context>
+    <context>
         <name>AutoPlayPage</name>
         <message>
             <source>Use AutoPlay for all media and devices</source>
@@ -10508,6 +10671,14 @@
             <source>Windows side by side in tab rows and groups</source>
             <translation>Prozori jedan uz drugi u redovima kartica i grupama</translation>
         </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Automatski rasporedi prozore</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout you pick, without overlapping</source>
+            <translation>Prozori ispunjavaju zaslon u rasporedu koji odaberete, bez preklapanja</translation>
+        </message>
     </context>
     <context>
         <name>NavPane</name>
@@ -12414,6 +12585,14 @@
         <message>
             <source>Folders kept the same on your linked devices</source>
             <translation>Mape koje se održavaju istima na vašim povezanim uređajima</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Raspoređivanje prozora</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout, without overlapping</source>
+            <translation>Prozori ispunjavaju zaslon u rasporedu, bez preklapanja</translation>
         </message>
     </context>
     <context>
@@ -17918,6 +18097,34 @@
         <message>
             <source>Stop zooming the screen</source>
             <translation>Prestani zumirati zaslon</translation>
+        </message>
+        <message>
+            <source>Arrange the desktop in the next layout</source>
+            <translation>Rasporedi radnu površinu u sljedeći raspored</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Izvadi prozor iz rasporeda ili ga vrati</translation>
+        </message>
+        <message>
+            <source>Make the window the main one in the layout</source>
+            <translation>Postavi prozor kao glavni u rasporedu</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left in the layout</source>
+            <translation>Idi na prozor lijevo u rasporedu</translation>
+        </message>
+        <message>
+            <source>Go to the window on the right in the layout</source>
+            <translation>Idi na prozor desno u rasporedu</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout narrower</source>
+            <translation>Suzi glavni dio rasporeda</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout wider</source>
+            <translation>Proširi glavni dio rasporeda</translation>
         </message>
     </context>
     <context>

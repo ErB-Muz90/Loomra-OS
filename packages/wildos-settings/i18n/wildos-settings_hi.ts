@@ -2722,6 +2722,169 @@
         </message>
     </context>
     <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>हाथ से व्यवस्थित करें</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>मुख्य और साइड</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>कॉलम</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>बीच में फ़ोकस</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>एक के नीचे एक</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>एक बार में एक</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>ग्रिड</translation>
+        </message>
+        <message>
+            <source>One large window on the left, the rest stacked on the right</source>
+            <translation>बाईं ओर एक बड़ी विंडो, बाकी दाईं ओर एक के नीचे एक</translation>
+        </message>
+        <message>
+            <source>Up to three columns side by side, then windows share a column</source>
+            <translation>अगल बगल तीन कॉलम तक, फिर विंडो एक कॉलम साझा करती हैं</translation>
+        </message>
+        <message>
+            <source>The main window in the middle, the rest at both sides</source>
+            <translation>मुख्य विंडो बीच में, बाकी दोनों ओर</translation>
+        </message>
+        <message>
+            <source>Full width windows one above another, for a tall screen</source>
+            <translation>पूरी चौड़ाई वाली विंडो एक के नीचे एक, लंबी स्क्रीन के लिए</translation>
+        </message>
+        <message>
+            <source>Every window fills the screen; switch between them with the keys</source>
+            <translation>हर विंडो स्क्रीन भरती है; कुंजियों से उनके बीच स्विच करें</translation>
+        </message>
+        <message>
+            <source>Every window the same size, in a grid that grows as you open more</source>
+            <translation>हर विंडो एक ही आकार की, ऐसे ग्रिड में जो और खोलने पर बढ़ता है</translation>
+        </message>
+        <message>
+            <source>%1 on %2</source>
+            <translation>%2 पर %1</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>विंडो को अपने आप व्यवस्थित करें</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen side by side without overlapping, in the layout you pick. Each desktop can have its own layout.</source>
+            <translation>विंडो आपके चुने लेआउट में, एक दूसरे पर चढ़े बिना, अगल बगल स्क्रीन भरती हैं। हर डेस्कटॉप का अपना लेआउट हो सकता है।</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>चालू</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>बंद</translation>
+        </message>
+        <message>
+            <source>Sign out and back in once to start arranging windows. What you choose here is kept until then.</source>
+            <translation>विंडो व्यवस्थित करना शुरू करने के लिए एक बार साइन आउट करके दोबारा साइन इन करें। तब तक आपकी यहाँ की गई पसंद सहेजी रहती है।</translation>
+        </message>
+        <message>
+            <source>Turning this on turns Docked windows off.</source>
+            <translation>इसे चालू करने से डॉक की गई विंडो बंद हो जाती है।</translation>
+        </message>
+        <message>
+            <source>Layout for each desktop</source>
+            <translation>हर डेस्कटॉप के लिए लेआउट</translation>
+        </message>
+        <message>
+            <source>Layouts</source>
+            <translation>लेआउट</translation>
+        </message>
+        <message>
+            <source>Windows key + Shift + Space steps the desktop you're on through the ticked layouts, then back to arranging by hand.</source>
+            <translation>Windows कुंजी + Shift + Space आपके मौजूदा डेस्कटॉप को चुने गए लेआउट से होकर ले जाती है, फिर वापस हाथ से व्यवस्थित करने पर लाती है।</translation>
+        </message>
+        <message>
+            <source>Gaps between windows</source>
+            <translation>विंडो के बीच खाली जगह</translation>
+        </message>
+        <message>
+            <source>Leave a little of the wallpaper showing between arranged windows.</source>
+            <translation>व्यवस्थित विंडो के बीच वॉलपेपर का थोड़ा हिस्सा दिखने दें।</translation>
+        </message>
+        <message>
+            <source>Apps that always float</source>
+            <translation>हमेशा लेआउट से बाहर रहने वाली ऐप्स</translation>
+        </message>
+        <message>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
+            <translation>ये ऐप्स व्यवस्थित डेस्कटॉप पर अपना आकार और जगह बनाए रखती हैं। डायलॉग, Windows मोड की ऐप्स और सबसे ऊपर रखी गई विंडो हमेशा लेआउट से बाहर रहती हैं।</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>हटाएँ</translation>
+        </message>
+        <message>
+            <source>Add an app</source>
+            <translation>ऐप जोड़ें</translation>
+        </message>
+        <message>
+            <source>Add an app that always floats</source>
+            <translation>हमेशा लेआउट से बाहर रहने वाली ऐप जोड़ें</translation>
+        </message>
+        <message>
+            <source>Search apps</source>
+            <translation>ऐप्स खोजें</translation>
+        </message>
+        <message>
+            <source>No apps match</source>
+            <translation>कोई ऐप मेल नहीं खाता</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>रद्द करें</translation>
+        </message>
+        <message>
+            <source>Keys</source>
+            <translation>कुंजियाँ</translation>
+        </message>
+        <message>
+            <source>Next layout, then back to arranging by hand</source>
+            <translation>अगला लेआउट, फिर वापस हाथ से व्यवस्थित करना</translation>
+        </message>
+        <message>
+            <source>Move the window one place left or right</source>
+            <translation>विंडो को एक जगह बाएँ या दाएँ ले जाएँ</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left or right</source>
+            <translation>बाईं या दाईं ओर की विंडो पर जाएँ</translation>
+        </message>
+        <message>
+            <source>Make the window the main one</source>
+            <translation>विंडो को मुख्य विंडो बनाएँ</translation>
+        </message>
+        <message>
+            <source>Make the main part narrower or wider</source>
+            <translation>मुख्य हिस्सा संकरा या चौड़ा करें</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>विंडो को लेआउट से बाहर निकालें या वापस रखें</translation>
+        </message>
+    </context>
+    <context>
         <name>AutoPlayPage</name>
         <message>
             <source>Use AutoPlay for all media and devices</source>
@@ -10500,6 +10663,14 @@
             <source>Windows side by side in tab rows and groups</source>
             <translation>टैब पंक्तियों और समूहों में अगल-बगल विंडो</translation>
         </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>विंडो को अपने आप व्यवस्थित करें</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout you pick, without overlapping</source>
+            <translation>विंडो आपके चुने लेआउट में स्क्रीन भरती हैं, एक दूसरे पर चढ़े बिना</translation>
+        </message>
     </context>
     <context>
         <name>NavPane</name>
@@ -12406,6 +12577,14 @@
         <message>
             <source>Folders kept the same on your linked devices</source>
             <translation>आपके लिंक किए गए डिवाइस पर एक जैसे रखे गए फ़ोल्डर</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>विंडो व्यवस्थित करें</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout, without overlapping</source>
+            <translation>विंडो एक लेआउट में स्क्रीन भरती हैं, एक दूसरे पर चढ़े बिना</translation>
         </message>
     </context>
     <context>
@@ -17905,6 +18084,34 @@
         <message>
             <source>Stop zooming the screen</source>
             <translation>स्क्रीन ज़ूम करना बंद करें</translation>
+        </message>
+        <message>
+            <source>Arrange the desktop in the next layout</source>
+            <translation>डेस्कटॉप को अगले लेआउट में व्यवस्थित करें</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>विंडो को लेआउट से बाहर निकालें या वापस रखें</translation>
+        </message>
+        <message>
+            <source>Make the window the main one in the layout</source>
+            <translation>विंडो को लेआउट में मुख्य विंडो बनाएँ</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left in the layout</source>
+            <translation>लेआउट में बाईं ओर की विंडो पर जाएँ</translation>
+        </message>
+        <message>
+            <source>Go to the window on the right in the layout</source>
+            <translation>लेआउट में दाईं ओर की विंडो पर जाएँ</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout narrower</source>
+            <translation>लेआउट का मुख्य हिस्सा संकरा करें</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout wider</source>
+            <translation>लेआउट का मुख्य हिस्सा चौड़ा करें</translation>
         </message>
     </context>
     <context>

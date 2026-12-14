@@ -2724,6 +2724,169 @@
         </message>
     </context>
     <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Ручная расстановка</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Главное и боковые</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Столбцы</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Фокус в центре</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Друг под другом</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>По одному</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Сетка</translation>
+        </message>
+        <message>
+            <source>One large window on the left, the rest stacked on the right</source>
+            <translation>Одно большое окно слева, остальные друг под другом справа</translation>
+        </message>
+        <message>
+            <source>Up to three columns side by side, then windows share a column</source>
+            <translation>До трёх столбцов рядом, затем окна делят столбец</translation>
+        </message>
+        <message>
+            <source>The main window in the middle, the rest at both sides</source>
+            <translation>Главное окно посередине, остальные по обеим сторонам</translation>
+        </message>
+        <message>
+            <source>Full width windows one above another, for a tall screen</source>
+            <translation>Окна во всю ширину друг под другом, для высокого экрана</translation>
+        </message>
+        <message>
+            <source>Every window fills the screen; switch between them with the keys</source>
+            <translation>Каждое окно заполняет экран; переключайтесь между ними клавишами</translation>
+        </message>
+        <message>
+            <source>Every window the same size, in a grid that grows as you open more</source>
+            <translation>Все окна одного размера, в сетке, которая растёт по мере открытия новых</translation>
+        </message>
+        <message>
+            <source>%1 on %2</source>
+            <translation>%1 на %2</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Упорядочивать окна автоматически</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen side by side without overlapping, in the layout you pick. Each desktop can have its own layout.</source>
+            <translation>Окна заполняют экран рядом друг с другом без перекрытия, по выбранному макету. У каждого рабочего стола может быть свой макет.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Вкл.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Откл.</translation>
+        </message>
+        <message>
+            <source>Sign out and back in once to start arranging windows. What you choose here is kept until then.</source>
+            <translation>Чтобы начать упорядочивать окна, один раз выйдите из системы и войдите снова. Выбранное здесь сохранится до этого момента.</translation>
+        </message>
+        <message>
+            <source>Turning this on turns Docked windows off.</source>
+            <translation>Если включить этот параметр, Закреплённые окна отключатся.</translation>
+        </message>
+        <message>
+            <source>Layout for each desktop</source>
+            <translation>Макет для каждого рабочего стола</translation>
+        </message>
+        <message>
+            <source>Layouts</source>
+            <translation>Макеты</translation>
+        </message>
+        <message>
+            <source>Windows key + Shift + Space steps the desktop you're on through the ticked layouts, then back to arranging by hand.</source>
+            <translation>Клавиша Windows + Shift + Space переключает текущий рабочий стол по отмеченным макетам, а затем возвращает к ручной расстановке.</translation>
+        </message>
+        <message>
+            <source>Gaps between windows</source>
+            <translation>Промежутки между окнами</translation>
+        </message>
+        <message>
+            <source>Leave a little of the wallpaper showing between arranged windows.</source>
+            <translation>Оставлять немного обоев видимыми между упорядоченными окнами.</translation>
+        </message>
+        <message>
+            <source>Apps that always float</source>
+            <translation>Приложения, которые всегда свободно перемещаются</translation>
+        </message>
+        <message>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
+            <translation>Эти приложения сохраняют свой размер и место на упорядоченных рабочих столах. Диалоговые окна, приложения в режиме Windows и окна поверх остальных всегда свободно перемещаются.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Удалить</translation>
+        </message>
+        <message>
+            <source>Add an app</source>
+            <translation>Добавить приложение</translation>
+        </message>
+        <message>
+            <source>Add an app that always floats</source>
+            <translation>Добавить приложение, которое всегда свободно перемещается</translation>
+        </message>
+        <message>
+            <source>Search apps</source>
+            <translation>Поиск приложений</translation>
+        </message>
+        <message>
+            <source>No apps match</source>
+            <translation>Подходящих приложений нет</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Отмена</translation>
+        </message>
+        <message>
+            <source>Keys</source>
+            <translation>Клавиши</translation>
+        </message>
+        <message>
+            <source>Next layout, then back to arranging by hand</source>
+            <translation>Следующий макет, затем снова ручная расстановка</translation>
+        </message>
+        <message>
+            <source>Move the window one place left or right</source>
+            <translation>Переместить окно на одно место влево или вправо</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left or right</source>
+            <translation>Перейти к окну слева или справа</translation>
+        </message>
+        <message>
+            <source>Make the window the main one</source>
+            <translation>Сделать окно главным</translation>
+        </message>
+        <message>
+            <source>Make the main part narrower or wider</source>
+            <translation>Сузить или расширить главную часть</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Убрать окно из макета или вернуть его</translation>
+        </message>
+    </context>
+    <context>
         <name>AutoPlayPage</name>
         <message>
             <source>Use AutoPlay for all media and devices</source>
@@ -10508,6 +10671,14 @@
             <source>Windows side by side in tab rows and groups</source>
             <translation>Окна рядом, в рядах вкладок и группах</translation>
         </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Упорядочивать окна автоматически</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout you pick, without overlapping</source>
+            <translation>Окна заполняют экран по выбранному макету без перекрытия</translation>
+        </message>
     </context>
     <context>
         <name>NavPane</name>
@@ -12414,6 +12585,14 @@
         <message>
             <source>Folders kept the same on your linked devices</source>
             <translation>Папки, которые остаются одинаковыми на ваших связанных устройствах</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Упорядочивание окон</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout, without overlapping</source>
+            <translation>Окна заполняют экран по макету без перекрытия</translation>
         </message>
     </context>
     <context>
@@ -17918,6 +18097,34 @@
         <message>
             <source>Stop zooming the screen</source>
             <translation>Прекратить увеличение экрана</translation>
+        </message>
+        <message>
+            <source>Arrange the desktop in the next layout</source>
+            <translation>Упорядочить рабочий стол по следующему макету</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Убрать окно из макета или вернуть его</translation>
+        </message>
+        <message>
+            <source>Make the window the main one in the layout</source>
+            <translation>Сделать окно главным в макете</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left in the layout</source>
+            <translation>Перейти к окну слева в макете</translation>
+        </message>
+        <message>
+            <source>Go to the window on the right in the layout</source>
+            <translation>Перейти к окну справа в макете</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout narrower</source>
+            <translation>Сузить главную часть макета</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout wider</source>
+            <translation>Расширить главную часть макета</translation>
         </message>
     </context>
     <context>

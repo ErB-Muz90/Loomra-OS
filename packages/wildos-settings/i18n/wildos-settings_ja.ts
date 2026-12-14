@@ -2720,6 +2720,169 @@
         </message>
     </context>
     <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>手動で配置</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>メインとサイド</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>列</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>中央フォーカス</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>縦に積み重ね</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>1 つずつ</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>グリッド</translation>
+        </message>
+        <message>
+            <source>One large window on the left, the rest stacked on the right</source>
+            <translation>左に大きなウィンドウを 1 つ、残りは右に積み重ね</translation>
+        </message>
+        <message>
+            <source>Up to three columns side by side, then windows share a column</source>
+            <translation>最大 3 列を横に並べ、それ以上は同じ列にウィンドウを並べる</translation>
+        </message>
+        <message>
+            <source>The main window in the middle, the rest at both sides</source>
+            <translation>メイン ウィンドウを中央に、残りを両側に</translation>
+        </message>
+        <message>
+            <source>Full width windows one above another, for a tall screen</source>
+            <translation>画面幅いっぱいのウィンドウを縦に積み重ね、縦長の画面向け</translation>
+        </message>
+        <message>
+            <source>Every window fills the screen; switch between them with the keys</source>
+            <translation>各ウィンドウが画面いっぱいに表示され、キーで切り替え</translation>
+        </message>
+        <message>
+            <source>Every window the same size, in a grid that grows as you open more</source>
+            <translation>すべてのウィンドウが同じサイズで、開くほど広がるグリッドに並ぶ</translation>
+        </message>
+        <message>
+            <source>%1 on %2</source>
+            <translation>%2 の %1</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>ウィンドウを自動的に配置</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen side by side without overlapping, in the layout you pick. Each desktop can have its own layout.</source>
+            <translation>ウィンドウは選んだレイアウトで、重ならずに並んで画面を埋めます。デスクトップごとに別のレイアウトを使えます。</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>オン</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>オフ</translation>
+        </message>
+        <message>
+            <source>Sign out and back in once to start arranging windows. What you choose here is kept until then.</source>
+            <translation>ウィンドウの自動配置を始めるには、一度サインアウトしてサインインし直してください。それまでここで選んだ内容は保持されます。</translation>
+        </message>
+        <message>
+            <source>Turning this on turns Docked windows off.</source>
+            <translation>これをオンにすると、ドッキング ウィンドウはオフになります。</translation>
+        </message>
+        <message>
+            <source>Layout for each desktop</source>
+            <translation>デスクトップごとのレイアウト</translation>
+        </message>
+        <message>
+            <source>Layouts</source>
+            <translation>レイアウト</translation>
+        </message>
+        <message>
+            <source>Windows key + Shift + Space steps the desktop you're on through the ticked layouts, then back to arranging by hand.</source>
+            <translation>Windows キー + Shift + Space キーを押すと、今のデスクトップがチェックしたレイアウトを順に切り替わり、最後に手動配置に戻ります。</translation>
+        </message>
+        <message>
+            <source>Gaps between windows</source>
+            <translation>ウィンドウ間のすき間</translation>
+        </message>
+        <message>
+            <source>Leave a little of the wallpaper showing between arranged windows.</source>
+            <translation>配置したウィンドウの間に壁紙を少し見せます。</translation>
+        </message>
+        <message>
+            <source>Apps that always float</source>
+            <translation>常に自由に動かせるアプリ</translation>
+        </message>
+        <message>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
+            <translation>これらのアプリは、自動配置されたデスクトップでも独自のサイズと位置を保ちます。ダイアログ、Windows モードのアプリ、常に手前に表示されるウィンドウは常に自由に動かせます。</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>削除</translation>
+        </message>
+        <message>
+            <source>Add an app</source>
+            <translation>アプリを追加</translation>
+        </message>
+        <message>
+            <source>Add an app that always floats</source>
+            <translation>常に自由に動かせるアプリを追加</translation>
+        </message>
+        <message>
+            <source>Search apps</source>
+            <translation>アプリを検索</translation>
+        </message>
+        <message>
+            <source>No apps match</source>
+            <translation>一致するアプリがありません</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>キャンセル</translation>
+        </message>
+        <message>
+            <source>Keys</source>
+            <translation>キー</translation>
+        </message>
+        <message>
+            <source>Next layout, then back to arranging by hand</source>
+            <translation>次のレイアウト、最後に手動配置に戻る</translation>
+        </message>
+        <message>
+            <source>Move the window one place left or right</source>
+            <translation>ウィンドウを 1 つ左または右に移動</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left or right</source>
+            <translation>左または右のウィンドウに移動</translation>
+        </message>
+        <message>
+            <source>Make the window the main one</source>
+            <translation>ウィンドウをメインにする</translation>
+        </message>
+        <message>
+            <source>Make the main part narrower or wider</source>
+            <translation>メイン部分を狭くまたは広くする</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>ウィンドウをレイアウトから外す、または戻す</translation>
+        </message>
+    </context>
+    <context>
         <name>AutoPlayPage</name>
         <message>
             <source>Use AutoPlay for all media and devices</source>
@@ -10492,6 +10655,14 @@
             <source>Windows side by side in tab rows and groups</source>
             <translation>タブの列とグループでウィンドウを並べて表示</translation>
         </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>ウィンドウを自動的に配置</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout you pick, without overlapping</source>
+            <translation>ウィンドウが選んだレイアウトで、重ならずに画面を埋めます</translation>
+        </message>
     </context>
     <context>
         <name>NavPane</name>
@@ -12398,6 +12569,14 @@
         <message>
             <source>Folders kept the same on your linked devices</source>
             <translation>リンクされたデバイス間で同じ状態に保たれるフォルダー</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>ウィンドウの配置</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout, without overlapping</source>
+            <translation>ウィンドウがレイアウトに沿って、重ならずに画面を埋めます</translation>
         </message>
     </context>
     <context>
@@ -17892,6 +18071,34 @@
         <message>
             <source>Stop zooming the screen</source>
             <translation>画面の拡大を終了</translation>
+        </message>
+        <message>
+            <source>Arrange the desktop in the next layout</source>
+            <translation>デスクトップを次のレイアウトで配置</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>ウィンドウをレイアウトから外す、または戻す</translation>
+        </message>
+        <message>
+            <source>Make the window the main one in the layout</source>
+            <translation>ウィンドウをレイアウトのメインにする</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left in the layout</source>
+            <translation>レイアウト内の左のウィンドウに移動</translation>
+        </message>
+        <message>
+            <source>Go to the window on the right in the layout</source>
+            <translation>レイアウト内の右のウィンドウに移動</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout narrower</source>
+            <translation>レイアウトのメイン部分を狭くする</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout wider</source>
+            <translation>レイアウトのメイン部分を広くする</translation>
         </message>
     </context>
     <context>

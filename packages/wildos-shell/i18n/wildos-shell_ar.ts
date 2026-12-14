@@ -317,7 +317,7 @@
         </message>
         <message>
             <source>Make the window the main one in the layout</source>
-            <translation>جعل النافذة الرئيسية في التخطيط</translation>
+            <translation>جعل النافذة هي الرئيسية في التخطيط</translation>
         </message>
         <message>
             <source>Go to the window on the left in the layout</source>

@@ -2722,6 +2722,169 @@
         </message>
     </context>
     <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Käsitsi paigutamine</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Peamine ja kõrval</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Veerud</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Fookus keskel</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Üksteise all</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Üks korraga</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Ruudustik</translation>
+        </message>
+        <message>
+            <source>One large window on the left, the rest stacked on the right</source>
+            <translation>Üks suur aken vasakul, ülejäänud paremal üksteise all</translation>
+        </message>
+        <message>
+            <source>Up to three columns side by side, then windows share a column</source>
+            <translation>Kuni kolm veergu kõrvuti, seejärel jagavad aknad veergu</translation>
+        </message>
+        <message>
+            <source>The main window in the middle, the rest at both sides</source>
+            <translation>Peamine aken keskel, ülejäänud mõlemal küljel</translation>
+        </message>
+        <message>
+            <source>Full width windows one above another, for a tall screen</source>
+            <translation>Täislaiuses aknad üksteise all, kõrge ekraani jaoks</translation>
+        </message>
+        <message>
+            <source>Every window fills the screen; switch between them with the keys</source>
+            <translation>Iga aken täidab ekraani; vaheta nende vahel klahvidega</translation>
+        </message>
+        <message>
+            <source>Every window the same size, in a grid that grows as you open more</source>
+            <translation>Kõik aknad ühesuurused, ruudustikus, mis kasvab, kui avad rohkem</translation>
+        </message>
+        <message>
+            <source>%1 on %2</source>
+            <translation>%1 ekraanil %2</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Korralda aknad automaatselt</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen side by side without overlapping, in the layout you pick. Each desktop can have its own layout.</source>
+            <translation>Aknad täidavad ekraani kõrvuti ega kattu, valitud paigutuse järgi. Igal töölaual võib olla oma paigutus.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Sees</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Väljas</translation>
+        </message>
+        <message>
+            <source>Sign out and back in once to start arranging windows. What you choose here is kept until then.</source>
+            <translation>Akende korraldamise alustamiseks logi üks kord välja ja uuesti sisse. Siin tehtud valik jääb seniks alles.</translation>
+        </message>
+        <message>
+            <source>Turning this on turns Docked windows off.</source>
+            <translation>Selle sisselülitamine lülitab Dokitud aknad välja.</translation>
+        </message>
+        <message>
+            <source>Layout for each desktop</source>
+            <translation>Iga töölaua paigutus</translation>
+        </message>
+        <message>
+            <source>Layouts</source>
+            <translation>Paigutused</translation>
+        </message>
+        <message>
+            <source>Windows key + Shift + Space steps the desktop you're on through the ticked layouts, then back to arranging by hand.</source>
+            <translation>Windowsi klahv + Tõstuklahv + tühik viib praeguse töölaua läbi märgitud paigutuste ja seejärel tagasi käsitsi paigutamise juurde.</translation>
+        </message>
+        <message>
+            <source>Gaps between windows</source>
+            <translation>Vahed akende vahel</translation>
+        </message>
+        <message>
+            <source>Leave a little of the wallpaper showing between arranged windows.</source>
+            <translation>Jäta korraldatud akende vahele veidi taustapilti näha.</translation>
+        </message>
+        <message>
+            <source>Apps that always float</source>
+            <translation>Alati vabalt liikuvad rakendused</translation>
+        </message>
+        <message>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
+            <translation>Need rakendused säilitavad korraldatud töölaudadel oma suuruse ja koha. Dialoogid, Windowsi režiimi rakendused ja alati pealmised aknad liiguvad alati vabalt.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Eemalda</translation>
+        </message>
+        <message>
+            <source>Add an app</source>
+            <translation>Lisa rakendus</translation>
+        </message>
+        <message>
+            <source>Add an app that always floats</source>
+            <translation>Lisa alati vabalt liikuv rakendus</translation>
+        </message>
+        <message>
+            <source>Search apps</source>
+            <translation>Otsi rakendusi</translation>
+        </message>
+        <message>
+            <source>No apps match</source>
+            <translation>Ühtegi rakendust ei leitud</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Loobu</translation>
+        </message>
+        <message>
+            <source>Keys</source>
+            <translation>Klahvid</translation>
+        </message>
+        <message>
+            <source>Next layout, then back to arranging by hand</source>
+            <translation>Järgmine paigutus, seejärel tagasi käsitsi paigutamise juurde</translation>
+        </message>
+        <message>
+            <source>Move the window one place left or right</source>
+            <translation>Teisalda aken ühe koha võrra vasakule või paremale</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left or right</source>
+            <translation>Mine vasakul või paremal olevale aknale</translation>
+        </message>
+        <message>
+            <source>Make the window the main one</source>
+            <translation>Tee aken peamiseks</translation>
+        </message>
+        <message>
+            <source>Make the main part narrower or wider</source>
+            <translation>Tee põhiosa kitsamaks või laiemaks</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Võta aken paigutusest välja või pane see tagasi</translation>
+        </message>
+    </context>
+    <context>
         <name>AutoPlayPage</name>
         <message>
             <source>Use AutoPlay for all media and devices</source>
@@ -10500,6 +10663,14 @@
             <source>Windows side by side in tab rows and groups</source>
             <translation>Aknad kõrvuti vahekaardiridades ja rühmades</translation>
         </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Korralda aknad automaatselt</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout you pick, without overlapping</source>
+            <translation>Aknad täidavad ekraani valitud paigutuse järgi ega kattu</translation>
+        </message>
     </context>
     <context>
         <name>NavPane</name>
@@ -12406,6 +12577,14 @@
         <message>
             <source>Folders kept the same on your linked devices</source>
             <translation>Kaustad, mis on sinu lingitud seadmetes ühesugused</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Akende korraldamine</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout, without overlapping</source>
+            <translation>Aknad täidavad ekraani paigutuse järgi ega kattu</translation>
         </message>
     </context>
     <context>
@@ -17905,6 +18084,34 @@
         <message>
             <source>Stop zooming the screen</source>
             <translation>Lõpeta ekraani suurendamine</translation>
+        </message>
+        <message>
+            <source>Arrange the desktop in the next layout</source>
+            <translation>Korralda töölaud järgmise paigutuse järgi</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Võta aken paigutusest välja või pane see tagasi</translation>
+        </message>
+        <message>
+            <source>Make the window the main one in the layout</source>
+            <translation>Tee aken paigutuses peamiseks</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left in the layout</source>
+            <translation>Mine paigutuses vasakul olevale aknale</translation>
+        </message>
+        <message>
+            <source>Go to the window on the right in the layout</source>
+            <translation>Mine paigutuses paremal olevale aknale</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout narrower</source>
+            <translation>Tee paigutuse põhiosa kitsamaks</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout wider</source>
+            <translation>Tee paigutuse põhiosa laiemaks</translation>
         </message>
     </context>
     <context>

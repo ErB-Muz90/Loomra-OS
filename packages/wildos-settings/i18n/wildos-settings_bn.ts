@@ -2722,6 +2722,169 @@
         </message>
     </context>
     <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>হাতে সাজানো</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>প্রধান ও পাশে</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>কলাম</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>মাঝখানে ফোকাস</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>একের নিচে এক</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>একবারে একটি</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>গ্রিড</translation>
+        </message>
+        <message>
+            <source>One large window on the left, the rest stacked on the right</source>
+            <translation>বাঁ দিকে একটি বড় উইন্ডো, বাকিগুলো ডান দিকে একের নিচে এক</translation>
+        </message>
+        <message>
+            <source>Up to three columns side by side, then windows share a column</source>
+            <translation>পাশাপাশি তিনটি পর্যন্ত কলাম, তারপর উইন্ডোগুলো একটি কলাম ভাগ করে নেয়</translation>
+        </message>
+        <message>
+            <source>The main window in the middle, the rest at both sides</source>
+            <translation>প্রধান উইন্ডো মাঝখানে, বাকিগুলো দুই পাশে</translation>
+        </message>
+        <message>
+            <source>Full width windows one above another, for a tall screen</source>
+            <translation>পুরো চওড়া উইন্ডো একের নিচে এক, লম্বা স্ক্রিনের জন্য</translation>
+        </message>
+        <message>
+            <source>Every window fills the screen; switch between them with the keys</source>
+            <translation>প্রতিটি উইন্ডো স্ক্রিন ভরায়; কী দিয়ে এগুলোর মধ্যে বদলান</translation>
+        </message>
+        <message>
+            <source>Every window the same size, in a grid that grows as you open more</source>
+            <translation>সব উইন্ডো একই আকারের, এমন গ্রিডে যা আরও খুললে বড় হয়</translation>
+        </message>
+        <message>
+            <source>%1 on %2</source>
+            <translation>%1, %2 স্ক্রিনে</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>স্বয়ংক্রিয়ভাবে উইন্ডো সাজান</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen side by side without overlapping, in the layout you pick. Each desktop can have its own layout.</source>
+            <translation>উইন্ডোগুলো একটির ওপর আরেকটি না পড়ে পাশাপাশি স্ক্রিন ভরায়, আপনার বেছে নেওয়া লেআউটে। প্রতিটি ডেস্কটপের নিজস্ব লেআউট থাকতে পারে।</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>চালু</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>বন্ধ</translation>
+        </message>
+        <message>
+            <source>Sign out and back in once to start arranging windows. What you choose here is kept until then.</source>
+            <translation>উইন্ডো সাজানো শুরু করতে একবার সাইন আউট করে আবার সাইন ইন করুন। ততক্ষণ এখানে যা বেছে নেবেন তা রাখা থাকবে।</translation>
+        </message>
+        <message>
+            <source>Turning this on turns Docked windows off.</source>
+            <translation>এটি চালু করলে আটকানো উইন্ডো বন্ধ হয়ে যায়।</translation>
+        </message>
+        <message>
+            <source>Layout for each desktop</source>
+            <translation>প্রতিটি ডেস্কটপের লেআউট</translation>
+        </message>
+        <message>
+            <source>Layouts</source>
+            <translation>লেআউট</translation>
+        </message>
+        <message>
+            <source>Windows key + Shift + Space steps the desktop you're on through the ticked layouts, then back to arranging by hand.</source>
+            <translation>Windows কী + Shift + Space আপনার বর্তমান ডেস্কটপকে টিক দেওয়া লেআউটগুলোর মধ্য দিয়ে নিয়ে যায়, তারপর আবার হাতে সাজানোতে ফেরে।</translation>
+        </message>
+        <message>
+            <source>Gaps between windows</source>
+            <translation>উইন্ডোর মাঝে ফাঁক</translation>
+        </message>
+        <message>
+            <source>Leave a little of the wallpaper showing between arranged windows.</source>
+            <translation>সাজানো উইন্ডোগুলোর মাঝে ওয়ালপেপারের একটু অংশ দেখা যাবে।</translation>
+        </message>
+        <message>
+            <source>Apps that always float</source>
+            <translation>যে অ্যাপগুলো সবসময় ভাসে</translation>
+        </message>
+        <message>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
+            <translation>এই অ্যাপগুলো সাজানো ডেস্কটপে নিজের আকার ও জায়গা ধরে রাখে। ডায়ালগ, Windows মোডের অ্যাপ এবং সবার ওপরে রাখা উইন্ডো সবসময় ভাসে।</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>সরান</translation>
+        </message>
+        <message>
+            <source>Add an app</source>
+            <translation>একটি অ্যাপ যোগ করুন</translation>
+        </message>
+        <message>
+            <source>Add an app that always floats</source>
+            <translation>সবসময় ভাসে এমন একটি অ্যাপ যোগ করুন</translation>
+        </message>
+        <message>
+            <source>Search apps</source>
+            <translation>অ্যাপ অনুসন্ধান করুন</translation>
+        </message>
+        <message>
+            <source>No apps match</source>
+            <translation>কোনো অ্যাপ মেলেনি</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>বাতিল</translation>
+        </message>
+        <message>
+            <source>Keys</source>
+            <translation>কী</translation>
+        </message>
+        <message>
+            <source>Next layout, then back to arranging by hand</source>
+            <translation>পরের লেআউট, তারপর আবার হাতে সাজানো</translation>
+        </message>
+        <message>
+            <source>Move the window one place left or right</source>
+            <translation>উইন্ডোটি এক ঘর বাঁয়ে বা ডানে সরান</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left or right</source>
+            <translation>বাঁ বা ডান দিকের উইন্ডোতে যান</translation>
+        </message>
+        <message>
+            <source>Make the window the main one</source>
+            <translation>উইন্ডোটিকে প্রধান উইন্ডো করুন</translation>
+        </message>
+        <message>
+            <source>Make the main part narrower or wider</source>
+            <translation>প্রধান অংশ সরু বা চওড়া করুন</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>উইন্ডোটি লেআউট থেকে বের করুন বা ফিরিয়ে আনুন</translation>
+        </message>
+    </context>
+    <context>
         <name>AutoPlayPage</name>
         <message>
             <source>Use AutoPlay for all media and devices</source>
@@ -10500,6 +10663,14 @@
             <source>Windows side by side in tab rows and groups</source>
             <translation>ট্যাবের সারি ও গ্রুপে পাশাপাশি উইন্ডো</translation>
         </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>স্বয়ংক্রিয়ভাবে উইন্ডো সাজান</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout you pick, without overlapping</source>
+            <translation>আপনার বেছে নেওয়া লেআউটে উইন্ডোগুলো স্ক্রিন ভরায়, একটির ওপর আরেকটি না পড়ে</translation>
+        </message>
     </context>
     <context>
         <name>NavPane</name>
@@ -12406,6 +12577,14 @@
         <message>
             <source>Folders kept the same on your linked devices</source>
             <translation>আপনার লিঙ্ক করা ডিভাইসে একই রাখা ফোল্ডার</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>উইন্ডো সাজানো</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout, without overlapping</source>
+            <translation>উইন্ডোগুলো লেআউটে স্ক্রিন ভরায়, একটির ওপর আরেকটি না পড়ে</translation>
         </message>
     </context>
     <context>
@@ -17905,6 +18084,34 @@
         <message>
             <source>Stop zooming the screen</source>
             <translation>স্ক্রিন জুম করা বন্ধ করুন</translation>
+        </message>
+        <message>
+            <source>Arrange the desktop in the next layout</source>
+            <translation>ডেস্কটপ পরের লেআউটে সাজান</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>উইন্ডোটি লেআউট থেকে বের করুন বা ফিরিয়ে আনুন</translation>
+        </message>
+        <message>
+            <source>Make the window the main one in the layout</source>
+            <translation>উইন্ডোটিকে লেআউটের প্রধান উইন্ডো করুন</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left in the layout</source>
+            <translation>লেআউটে বাঁ দিকের উইন্ডোতে যান</translation>
+        </message>
+        <message>
+            <source>Go to the window on the right in the layout</source>
+            <translation>লেআউটে ডান দিকের উইন্ডোতে যান</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout narrower</source>
+            <translation>লেআউটের প্রধান অংশ সরু করুন</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout wider</source>
+            <translation>লেআউটের প্রধান অংশ চওড়া করুন</translation>
         </message>
     </context>
     <context>

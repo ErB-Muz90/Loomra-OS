@@ -2720,6 +2720,169 @@
         </message>
     </context>
     <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Elle yerleştirme</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Ana ve yan</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Sütunlar</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Ortada odak</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Alt alta</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Tek tek</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Izgara</translation>
+        </message>
+        <message>
+            <source>One large window on the left, the rest stacked on the right</source>
+            <translation>Solda bir büyük pencere, diğerleri sağda alt alta</translation>
+        </message>
+        <message>
+            <source>Up to three columns side by side, then windows share a column</source>
+            <translation>Yan yana en fazla üç sütun, sonra pencereler bir sütunu paylaşır</translation>
+        </message>
+        <message>
+            <source>The main window in the middle, the rest at both sides</source>
+            <translation>Ana pencere ortada, diğerleri iki yanda</translation>
+        </message>
+        <message>
+            <source>Full width windows one above another, for a tall screen</source>
+            <translation>Tam genişlikte pencereler alt alta, uzun bir ekran için</translation>
+        </message>
+        <message>
+            <source>Every window fills the screen; switch between them with the keys</source>
+            <translation>Her pencere ekranı doldurur; aralarında tuşlarla geçiş yapın</translation>
+        </message>
+        <message>
+            <source>Every window the same size, in a grid that grows as you open more</source>
+            <translation>Tüm pencereler aynı boyutta, daha fazla açtıkça büyüyen bir ızgarada</translation>
+        </message>
+        <message>
+            <source>%1 on %2</source>
+            <translation>%2 üzerinde %1</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Pencereleri otomatik yerleştir</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen side by side without overlapping, in the layout you pick. Each desktop can have its own layout.</source>
+            <translation>Pencereler, seçtiğiniz düzende üst üste binmeden yan yana ekranı doldurur. Her masaüstünün kendi düzeni olabilir.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Açık</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Kapalı</translation>
+        </message>
+        <message>
+            <source>Sign out and back in once to start arranging windows. What you choose here is kept until then.</source>
+            <translation>Pencereleri yerleştirmeye başlamak için bir kez oturumu kapatıp yeniden açın. Burada seçtikleriniz o zamana kadar saklanır.</translation>
+        </message>
+        <message>
+            <source>Turning this on turns Docked windows off.</source>
+            <translation>Bunu açmak Sabit pencereler özelliğini kapatır.</translation>
+        </message>
+        <message>
+            <source>Layout for each desktop</source>
+            <translation>Her masaüstü için düzen</translation>
+        </message>
+        <message>
+            <source>Layouts</source>
+            <translation>Düzenler</translation>
+        </message>
+        <message>
+            <source>Windows key + Shift + Space steps the desktop you're on through the ticked layouts, then back to arranging by hand.</source>
+            <translation>Windows tuşu + Shift + Boşluk, bulunduğunuz masaüstünü işaretli düzenler arasında dolaştırır, ardından elle yerleştirmeye döner.</translation>
+        </message>
+        <message>
+            <source>Gaps between windows</source>
+            <translation>Pencereler arasında boşluk</translation>
+        </message>
+        <message>
+            <source>Leave a little of the wallpaper showing between arranged windows.</source>
+            <translation>Yerleştirilmiş pencerelerin arasında duvar kağıdı biraz görünsün.</translation>
+        </message>
+        <message>
+            <source>Apps that always float</source>
+            <translation>Her zaman serbest kalan uygulamalar</translation>
+        </message>
+        <message>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
+            <translation>Bu uygulamalar, yerleştirilmiş masaüstlerinde kendi boyutlarını ve yerlerini korur. İletişim kutuları, Windows modu uygulamaları ve her zaman üstte tutulan pencereler her zaman serbest kalır.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Kaldır</translation>
+        </message>
+        <message>
+            <source>Add an app</source>
+            <translation>Uygulama ekle</translation>
+        </message>
+        <message>
+            <source>Add an app that always floats</source>
+            <translation>Her zaman serbest kalan bir uygulama ekle</translation>
+        </message>
+        <message>
+            <source>Search apps</source>
+            <translation>Uygulamalarda ara</translation>
+        </message>
+        <message>
+            <source>No apps match</source>
+            <translation>Eşleşen uygulama yok</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>İptal</translation>
+        </message>
+        <message>
+            <source>Keys</source>
+            <translation>Tuşlar</translation>
+        </message>
+        <message>
+            <source>Next layout, then back to arranging by hand</source>
+            <translation>Sonraki düzen, ardından elle yerleştirmeye dön</translation>
+        </message>
+        <message>
+            <source>Move the window one place left or right</source>
+            <translation>Pencereyi bir konum sola veya sağa taşı</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left or right</source>
+            <translation>Soldaki veya sağdaki pencereye git</translation>
+        </message>
+        <message>
+            <source>Make the window the main one</source>
+            <translation>Pencereyi ana pencere yap</translation>
+        </message>
+        <message>
+            <source>Make the main part narrower or wider</source>
+            <translation>Ana bölümü daralt veya genişlet</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Pencereyi düzenden çıkar veya geri koy</translation>
+        </message>
+    </context>
+    <context>
         <name>AutoPlayPage</name>
         <message>
             <source>Use AutoPlay for all media and devices</source>
@@ -10492,6 +10655,14 @@
             <source>Windows side by side in tab rows and groups</source>
             <translation>Sekme satırlarında ve gruplarda yan yana pencereler</translation>
         </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Pencereleri otomatik yerleştir</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout you pick, without overlapping</source>
+            <translation>Pencereler, seçtiğiniz düzende üst üste binmeden ekranı doldurur</translation>
+        </message>
     </context>
     <context>
         <name>NavPane</name>
@@ -12398,6 +12569,14 @@
         <message>
             <source>Folders kept the same on your linked devices</source>
             <translation>Bağlantılı cihazlarınızda aynı tutulan klasörler</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Pencereleri yerleştir</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout, without overlapping</source>
+            <translation>Pencereler bir düzende, üst üste binmeden ekranı doldurur</translation>
         </message>
     </context>
     <context>
@@ -17892,6 +18071,34 @@
         <message>
             <source>Stop zooming the screen</source>
             <translation>Ekran yakınlaştırmayı durdur</translation>
+        </message>
+        <message>
+            <source>Arrange the desktop in the next layout</source>
+            <translation>Masaüstünü sonraki düzende yerleştir</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Pencereyi düzenden çıkar veya geri koy</translation>
+        </message>
+        <message>
+            <source>Make the window the main one in the layout</source>
+            <translation>Pencereyi düzende ana pencere yap</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left in the layout</source>
+            <translation>Düzende soldaki pencereye git</translation>
+        </message>
+        <message>
+            <source>Go to the window on the right in the layout</source>
+            <translation>Düzende sağdaki pencereye git</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout narrower</source>
+            <translation>Düzenin ana bölümünü daralt</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout wider</source>
+            <translation>Düzenin ana bölümünü genişlet</translation>
         </message>
     </context>
     <context>

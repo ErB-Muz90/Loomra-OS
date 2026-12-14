@@ -2720,6 +2720,169 @@
         </message>
     </context>
     <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Susun manual</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Utama dan samping</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Kolom</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Fokus tengah</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Bertumpuk</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Satu per satu</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Kisi</translation>
+        </message>
+        <message>
+            <source>One large window on the left, the rest stacked on the right</source>
+            <translation>Satu jendela besar di kiri, sisanya bertumpuk di kanan</translation>
+        </message>
+        <message>
+            <source>Up to three columns side by side, then windows share a column</source>
+            <translation>Hingga tiga kolom berdampingan, lalu jendela berbagi kolom</translation>
+        </message>
+        <message>
+            <source>The main window in the middle, the rest at both sides</source>
+            <translation>Jendela utama di tengah, sisanya di kedua sisi</translation>
+        </message>
+        <message>
+            <source>Full width windows one above another, for a tall screen</source>
+            <translation>Jendela selebar layar bertumpuk dari atas ke bawah, untuk layar yang tinggi</translation>
+        </message>
+        <message>
+            <source>Every window fills the screen; switch between them with the keys</source>
+            <translation>Setiap jendela memenuhi layar; beralih antarjendela dengan tombol</translation>
+        </message>
+        <message>
+            <source>Every window the same size, in a grid that grows as you open more</source>
+            <translation>Semua jendela berukuran sama, dalam kisi yang bertambah saat Anda membuka lebih banyak</translation>
+        </message>
+        <message>
+            <source>%1 on %2</source>
+            <translation>%1 di %2</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Susun jendela secara otomatis</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen side by side without overlapping, in the layout you pick. Each desktop can have its own layout.</source>
+            <translation>Jendela memenuhi layar secara berdampingan tanpa tumpang tindih, dalam tata letak yang Anda pilih. Setiap desktop dapat memiliki tata letaknya sendiri.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Aktif</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Nonaktif</translation>
+        </message>
+        <message>
+            <source>Sign out and back in once to start arranging windows. What you choose here is kept until then.</source>
+            <translation>Keluar lalu masuk kembali sekali untuk mulai menyusun jendela. Pilihan Anda di sini disimpan sampai saat itu.</translation>
+        </message>
+        <message>
+            <source>Turning this on turns Docked windows off.</source>
+            <translation>Mengaktifkan ini akan menonaktifkan Jendela tertambat.</translation>
+        </message>
+        <message>
+            <source>Layout for each desktop</source>
+            <translation>Tata letak untuk setiap desktop</translation>
+        </message>
+        <message>
+            <source>Layouts</source>
+            <translation>Tata letak</translation>
+        </message>
+        <message>
+            <source>Windows key + Shift + Space steps the desktop you're on through the ticked layouts, then back to arranging by hand.</source>
+            <translation>Tombol Windows + Shift + Space mengganti desktop yang sedang Anda gunakan melalui tata letak yang dicentang, lalu kembali ke susunan manual.</translation>
+        </message>
+        <message>
+            <source>Gaps between windows</source>
+            <translation>Jarak antarjendela</translation>
+        </message>
+        <message>
+            <source>Leave a little of the wallpaper showing between arranged windows.</source>
+            <translation>Biarkan sedikit wallpaper terlihat di antara jendela yang tersusun.</translation>
+        </message>
+        <message>
+            <source>Apps that always float</source>
+            <translation>Aplikasi yang selalu mengambang</translation>
+        </message>
+        <message>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
+            <translation>Aplikasi ini mempertahankan ukuran dan posisinya sendiri di desktop yang tersusun. Dialog, aplikasi Mode Windows, dan jendela yang selalu di atas selalu mengambang.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Hapus</translation>
+        </message>
+        <message>
+            <source>Add an app</source>
+            <translation>Tambahkan aplikasi</translation>
+        </message>
+        <message>
+            <source>Add an app that always floats</source>
+            <translation>Tambahkan aplikasi yang selalu mengambang</translation>
+        </message>
+        <message>
+            <source>Search apps</source>
+            <translation>Cari aplikasi</translation>
+        </message>
+        <message>
+            <source>No apps match</source>
+            <translation>Tidak ada aplikasi yang cocok</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Batal</translation>
+        </message>
+        <message>
+            <source>Keys</source>
+            <translation>Tombol</translation>
+        </message>
+        <message>
+            <source>Next layout, then back to arranging by hand</source>
+            <translation>Tata letak berikutnya, lalu kembali ke susunan manual</translation>
+        </message>
+        <message>
+            <source>Move the window one place left or right</source>
+            <translation>Pindahkan jendela satu tempat ke kiri atau kanan</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left or right</source>
+            <translation>Pindah ke jendela di kiri atau kanan</translation>
+        </message>
+        <message>
+            <source>Make the window the main one</source>
+            <translation>Jadikan jendela sebagai jendela utama</translation>
+        </message>
+        <message>
+            <source>Make the main part narrower or wider</source>
+            <translation>Sempitkan atau lebarkan bagian utama</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Keluarkan jendela dari tata letak, atau kembalikan</translation>
+        </message>
+    </context>
+    <context>
         <name>AutoPlayPage</name>
         <message>
             <source>Use AutoPlay for all media and devices</source>
@@ -10492,6 +10655,14 @@
             <source>Windows side by side in tab rows and groups</source>
             <translation>Jendela berdampingan dalam baris tab dan grup</translation>
         </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Susun jendela secara otomatis</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout you pick, without overlapping</source>
+            <translation>Jendela memenuhi layar dalam tata letak yang Anda pilih, tanpa tumpang tindih</translation>
+        </message>
     </context>
     <context>
         <name>NavPane</name>
@@ -12398,6 +12569,14 @@
         <message>
             <source>Folders kept the same on your linked devices</source>
             <translation>Folder yang dijaga tetap sama di perangkat tertaut Anda</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Susun jendela</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout, without overlapping</source>
+            <translation>Jendela memenuhi layar dalam tata letak, tanpa tumpang tindih</translation>
         </message>
     </context>
     <context>
@@ -17892,6 +18071,34 @@
         <message>
             <source>Stop zooming the screen</source>
             <translation>Berhenti memperbesar layar</translation>
+        </message>
+        <message>
+            <source>Arrange the desktop in the next layout</source>
+            <translation>Susun desktop dengan tata letak berikutnya</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Keluarkan jendela dari tata letak, atau kembalikan</translation>
+        </message>
+        <message>
+            <source>Make the window the main one in the layout</source>
+            <translation>Jadikan jendela sebagai jendela utama di tata letak</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left in the layout</source>
+            <translation>Pindah ke jendela di sebelah kiri dalam tata letak</translation>
+        </message>
+        <message>
+            <source>Go to the window on the right in the layout</source>
+            <translation>Pindah ke jendela di sebelah kanan dalam tata letak</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout narrower</source>
+            <translation>Sempitkan bagian utama tata letak</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout wider</source>
+            <translation>Lebarkan bagian utama tata letak</translation>
         </message>
     </context>
     <context>

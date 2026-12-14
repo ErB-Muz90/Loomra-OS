@@ -2720,6 +2720,169 @@
         </message>
     </context>
     <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Sắp xếp thủ công</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Chính và bên cạnh</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Cột</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Tập trung ở giữa</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Xếp chồng</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Từng cửa sổ một</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Lưới</translation>
+        </message>
+        <message>
+            <source>One large window on the left, the rest stacked on the right</source>
+            <translation>Một cửa sổ lớn bên trái, các cửa sổ còn lại xếp chồng bên phải</translation>
+        </message>
+        <message>
+            <source>Up to three columns side by side, then windows share a column</source>
+            <translation>Tối đa ba cột cạnh nhau, sau đó các cửa sổ dùng chung một cột</translation>
+        </message>
+        <message>
+            <source>The main window in the middle, the rest at both sides</source>
+            <translation>Cửa sổ chính ở giữa, các cửa sổ còn lại ở hai bên</translation>
+        </message>
+        <message>
+            <source>Full width windows one above another, for a tall screen</source>
+            <translation>Các cửa sổ rộng toàn màn hình xếp từ trên xuống, cho màn hình cao</translation>
+        </message>
+        <message>
+            <source>Every window fills the screen; switch between them with the keys</source>
+            <translation>Mỗi cửa sổ lấp đầy màn hình; chuyển giữa chúng bằng phím</translation>
+        </message>
+        <message>
+            <source>Every window the same size, in a grid that grows as you open more</source>
+            <translation>Mọi cửa sổ cùng kích thước, trong một lưới lớn dần khi bạn mở thêm</translation>
+        </message>
+        <message>
+            <source>%1 on %2</source>
+            <translation>%1 trên %2</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Tự động sắp xếp cửa sổ</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen side by side without overlapping, in the layout you pick. Each desktop can have its own layout.</source>
+            <translation>Các cửa sổ lấp đầy màn hình cạnh nhau mà không chồng lên nhau, theo bố cục bạn chọn. Mỗi màn hình nền có thể có bố cục riêng.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Bật</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Tắt</translation>
+        </message>
+        <message>
+            <source>Sign out and back in once to start arranging windows. What you choose here is kept until then.</source>
+            <translation>Đăng xuất rồi đăng nhập lại một lần để bắt đầu sắp xếp cửa sổ. Lựa chọn của bạn ở đây được giữ đến lúc đó.</translation>
+        </message>
+        <message>
+            <source>Turning this on turns Docked windows off.</source>
+            <translation>Bật tùy chọn này sẽ tắt Cửa sổ gắn cố định.</translation>
+        </message>
+        <message>
+            <source>Layout for each desktop</source>
+            <translation>Bố cục cho từng màn hình nền</translation>
+        </message>
+        <message>
+            <source>Layouts</source>
+            <translation>Bố cục</translation>
+        </message>
+        <message>
+            <source>Windows key + Shift + Space steps the desktop you're on through the ticked layouts, then back to arranging by hand.</source>
+            <translation>Phím Windows + Shift + Space chuyển màn hình nền bạn đang dùng qua các bố cục đã đánh dấu, rồi trở lại sắp xếp thủ công.</translation>
+        </message>
+        <message>
+            <source>Gaps between windows</source>
+            <translation>Khoảng cách giữa các cửa sổ</translation>
+        </message>
+        <message>
+            <source>Leave a little of the wallpaper showing between arranged windows.</source>
+            <translation>Để lộ một chút hình nền giữa các cửa sổ được sắp xếp.</translation>
+        </message>
+        <message>
+            <source>Apps that always float</source>
+            <translation>Ứng dụng luôn thả nổi</translation>
+        </message>
+        <message>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
+            <translation>Các ứng dụng này giữ kích thước và vị trí riêng trên màn hình nền được sắp xếp. Hộp thoại, ứng dụng chế độ Windows và cửa sổ luôn ở trên cùng luôn thả nổi.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Xóa</translation>
+        </message>
+        <message>
+            <source>Add an app</source>
+            <translation>Thêm ứng dụng</translation>
+        </message>
+        <message>
+            <source>Add an app that always floats</source>
+            <translation>Thêm ứng dụng luôn thả nổi</translation>
+        </message>
+        <message>
+            <source>Search apps</source>
+            <translation>Tìm ứng dụng</translation>
+        </message>
+        <message>
+            <source>No apps match</source>
+            <translation>Không có ứng dụng nào khớp</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Hủy</translation>
+        </message>
+        <message>
+            <source>Keys</source>
+            <translation>Phím</translation>
+        </message>
+        <message>
+            <source>Next layout, then back to arranging by hand</source>
+            <translation>Bố cục tiếp theo, rồi trở lại sắp xếp thủ công</translation>
+        </message>
+        <message>
+            <source>Move the window one place left or right</source>
+            <translation>Di chuyển cửa sổ sang trái hoặc phải một vị trí</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left or right</source>
+            <translation>Chuyển đến cửa sổ bên trái hoặc bên phải</translation>
+        </message>
+        <message>
+            <source>Make the window the main one</source>
+            <translation>Đặt cửa sổ làm cửa sổ chính</translation>
+        </message>
+        <message>
+            <source>Make the main part narrower or wider</source>
+            <translation>Thu hẹp hoặc mở rộng phần chính</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Đưa cửa sổ ra khỏi bố cục hoặc đưa lại vào</translation>
+        </message>
+    </context>
+    <context>
         <name>AutoPlayPage</name>
         <message>
             <source>Use AutoPlay for all media and devices</source>
@@ -10492,6 +10655,14 @@
             <source>Windows side by side in tab rows and groups</source>
             <translation>Cửa sổ cạnh nhau theo hàng tab và nhóm</translation>
         </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Tự động sắp xếp cửa sổ</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout you pick, without overlapping</source>
+            <translation>Các cửa sổ lấp đầy màn hình theo bố cục bạn chọn, không chồng lên nhau</translation>
+        </message>
     </context>
     <context>
         <name>NavPane</name>
@@ -12398,6 +12569,14 @@
         <message>
             <source>Folders kept the same on your linked devices</source>
             <translation>Thư mục được giữ giống nhau trên các thiết bị đã liên kết</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Sắp xếp cửa sổ</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout, without overlapping</source>
+            <translation>Các cửa sổ lấp đầy màn hình theo bố cục, không chồng lên nhau</translation>
         </message>
     </context>
     <context>
@@ -17892,6 +18071,34 @@
         <message>
             <source>Stop zooming the screen</source>
             <translation>Dừng phóng to màn hình</translation>
+        </message>
+        <message>
+            <source>Arrange the desktop in the next layout</source>
+            <translation>Sắp xếp màn hình nền theo bố cục tiếp theo</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Đưa cửa sổ ra khỏi bố cục hoặc đưa lại vào</translation>
+        </message>
+        <message>
+            <source>Make the window the main one in the layout</source>
+            <translation>Đặt cửa sổ làm cửa sổ chính trong bố cục</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left in the layout</source>
+            <translation>Chuyển đến cửa sổ bên trái trong bố cục</translation>
+        </message>
+        <message>
+            <source>Go to the window on the right in the layout</source>
+            <translation>Chuyển đến cửa sổ bên phải trong bố cục</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout narrower</source>
+            <translation>Thu hẹp phần chính của bố cục</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout wider</source>
+            <translation>Mở rộng phần chính của bố cục</translation>
         </message>
     </context>
     <context>

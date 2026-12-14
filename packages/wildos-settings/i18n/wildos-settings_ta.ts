@@ -2722,6 +2722,169 @@
         </message>
     </context>
     <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>கைமுறை அமைப்பு</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>முதன்மை மற்றும் பக்கம்</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>நெடுவரிசைகள்</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>மையக் கவனம்</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>ஒன்றன் கீழ் ஒன்று</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>ஒரு நேரத்தில் ஒன்று</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>கட்டம்</translation>
+        </message>
+        <message>
+            <source>One large window on the left, the rest stacked on the right</source>
+            <translation>இடதுபுறம் ஒரு பெரிய சாளரம், மற்றவை வலதுபுறம் ஒன்றன் கீழ் ஒன்றாக</translation>
+        </message>
+        <message>
+            <source>Up to three columns side by side, then windows share a column</source>
+            <translation>அருகருகே மூன்று நெடுவரிசைகள் வரை, பிறகு சாளரங்கள் ஒரு நெடுவரிசையைப் பகிரும்</translation>
+        </message>
+        <message>
+            <source>The main window in the middle, the rest at both sides</source>
+            <translation>முதன்மைச் சாளரம் நடுவில், மற்றவை இரு பக்கங்களிலும்</translation>
+        </message>
+        <message>
+            <source>Full width windows one above another, for a tall screen</source>
+            <translation>முழு அகலச் சாளரங்கள் ஒன்றன் கீழ் ஒன்றாக, உயரமான திரைக்கு</translation>
+        </message>
+        <message>
+            <source>Every window fills the screen; switch between them with the keys</source>
+            <translation>ஒவ்வொரு சாளரமும் திரையை நிரப்பும்; விசைகள் மூலம் அவற்றுக்கிடையே மாறலாம்</translation>
+        </message>
+        <message>
+            <source>Every window the same size, in a grid that grows as you open more</source>
+            <translation>எல்லாச் சாளரங்களும் ஒரே அளவில், மேலும் திறக்கும்போது வளரும் கட்டத்தில்</translation>
+        </message>
+        <message>
+            <source>%1 on %2</source>
+            <translation>%2 இல் %1</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>சாளரங்களைத் தானாக அமை</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen side by side without overlapping, in the layout you pick. Each desktop can have its own layout.</source>
+            <translation>நீங்கள் தேர்ந்தெடுக்கும் தளவமைப்பில், சாளரங்கள் ஒன்றின் மேல் ஒன்று விழாமல் அருகருகே திரையை நிரப்பும். ஒவ்வொரு டெஸ்க்டாப்புக்கும் தனி தளவமைப்பு இருக்கலாம்.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>இயக்கத்தில்</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>முடக்கத்தில்</translation>
+        </message>
+        <message>
+            <source>Sign out and back in once to start arranging windows. What you choose here is kept until then.</source>
+            <translation>சாளரங்களை அமைக்கத் தொடங்க ஒருமுறை வெளியேறி மீண்டும் உள்நுழையவும். அதுவரை நீங்கள் இங்கே தேர்ந்தெடுப்பது சேமிக்கப்பட்டிருக்கும்.</translation>
+        </message>
+        <message>
+            <source>Turning this on turns Docked windows off.</source>
+            <translation>இதை இயக்கினால் பொருத்தப்பட்ட சாளரங்கள் முடக்கப்படும்.</translation>
+        </message>
+        <message>
+            <source>Layout for each desktop</source>
+            <translation>ஒவ்வொரு டெஸ்க்டாப்புக்குமான தளவமைப்பு</translation>
+        </message>
+        <message>
+            <source>Layouts</source>
+            <translation>தளவமைப்புகள்</translation>
+        </message>
+        <message>
+            <source>Windows key + Shift + Space steps the desktop you're on through the ticked layouts, then back to arranging by hand.</source>
+            <translation>Windows விசை + Shift + Space நீங்கள் இருக்கும் டெஸ்க்டாப்பைத் தேர்வுசெய்த தளவமைப்புகள் வழியாக மாற்றி, பிறகு கைமுறை அமைப்புக்குத் திருப்பும்.</translation>
+        </message>
+        <message>
+            <source>Gaps between windows</source>
+            <translation>சாளரங்களுக்கு இடையே இடைவெளி</translation>
+        </message>
+        <message>
+            <source>Leave a little of the wallpaper showing between arranged windows.</source>
+            <translation>அமைக்கப்பட்ட சாளரங்களுக்கு இடையே வால்பேப்பர் சிறிது தெரியட்டும்.</translation>
+        </message>
+        <message>
+            <source>Apps that always float</source>
+            <translation>எப்போதும் சுதந்திரமாக நகரும் பயன்பாடுகள்</translation>
+        </message>
+        <message>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
+            <translation>இந்தப் பயன்பாடுகள் அமைக்கப்பட்ட டெஸ்க்டாப்புகளில் தங்கள் சொந்த அளவையும் இடத்தையும் வைத்திருக்கும். உரையாடல்கள், Windows பயன்முறைப் பயன்பாடுகள், எப்போதும் மேலே வைக்கப்பட்ட சாளரங்கள் எப்போதும் சுதந்திரமாக நகரும்.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>அகற்று</translation>
+        </message>
+        <message>
+            <source>Add an app</source>
+            <translation>பயன்பாட்டைச் சேர்</translation>
+        </message>
+        <message>
+            <source>Add an app that always floats</source>
+            <translation>எப்போதும் சுதந்திரமாக நகரும் பயன்பாட்டைச் சேர்</translation>
+        </message>
+        <message>
+            <source>Search apps</source>
+            <translation>பயன்பாடுகளைத் தேடு</translation>
+        </message>
+        <message>
+            <source>No apps match</source>
+            <translation>பொருந்தும் பயன்பாடுகள் இல்லை</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ரத்துசெய்</translation>
+        </message>
+        <message>
+            <source>Keys</source>
+            <translation>விசைகள்</translation>
+        </message>
+        <message>
+            <source>Next layout, then back to arranging by hand</source>
+            <translation>அடுத்த தளவமைப்பு, பிறகு கைமுறை அமைப்புக்குத் திரும்பு</translation>
+        </message>
+        <message>
+            <source>Move the window one place left or right</source>
+            <translation>சாளரத்தை ஓர் இடம் இடது அல்லது வலதுபுறம் நகர்த்து</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left or right</source>
+            <translation>இடது அல்லது வலதுபுறச் சாளரத்துக்குச் செல்</translation>
+        </message>
+        <message>
+            <source>Make the window the main one</source>
+            <translation>சாளரத்தை முதன்மைச் சாளரமாக்கு</translation>
+        </message>
+        <message>
+            <source>Make the main part narrower or wider</source>
+            <translation>முதன்மைப் பகுதியைக் குறுகலாக்கு அல்லது அகலமாக்கு</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>சாளரத்தைத் தளவமைப்பிலிருந்து வெளியே எடு அல்லது திரும்ப வை</translation>
+        </message>
+    </context>
+    <context>
         <name>AutoPlayPage</name>
         <message>
             <source>Use AutoPlay for all media and devices</source>
@@ -10500,6 +10663,14 @@
             <source>Windows side by side in tab rows and groups</source>
             <translation>தாவல் வரிசைகளிலும் குழுக்களிலும் பக்கவாட்டில் சாளரங்கள்</translation>
         </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>சாளரங்களைத் தானாக அமை</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout you pick, without overlapping</source>
+            <translation>நீங்கள் தேர்ந்தெடுக்கும் தளவமைப்பில் சாளரங்கள் ஒன்றின் மேல் ஒன்று விழாமல் திரையை நிரப்பும்</translation>
+        </message>
     </context>
     <context>
         <name>NavPane</name>
@@ -12406,6 +12577,14 @@
         <message>
             <source>Folders kept the same on your linked devices</source>
             <translation>உங்கள் இணைக்கப்பட்ட சாதனங்களில் ஒரே மாதிரியாக வைக்கப்படும் கோப்புறைகள்</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>சாளரங்களை அமை</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout, without overlapping</source>
+            <translation>ஒரு தளவமைப்பில் சாளரங்கள் ஒன்றின் மேல் ஒன்று விழாமல் திரையை நிரப்பும்</translation>
         </message>
     </context>
     <context>
@@ -17905,6 +18084,34 @@
         <message>
             <source>Stop zooming the screen</source>
             <translation>திரையைப் பெரிதாக்குவதை நிறுத்து</translation>
+        </message>
+        <message>
+            <source>Arrange the desktop in the next layout</source>
+            <translation>அடுத்த தளவமைப்பில் டெஸ்க்டாப்பை ஒழுங்கமை</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>சாளரத்தைத் தளவமைப்பிலிருந்து வெளியே எடு அல்லது திரும்ப வை</translation>
+        </message>
+        <message>
+            <source>Make the window the main one in the layout</source>
+            <translation>சாளரத்தைத் தளவமைப்பின் முதன்மைச் சாளரமாக்கு</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left in the layout</source>
+            <translation>தளவமைப்பில் இடதுபுறச் சாளரத்துக்குச் செல்</translation>
+        </message>
+        <message>
+            <source>Go to the window on the right in the layout</source>
+            <translation>தளவமைப்பில் வலதுபுறச் சாளரத்துக்குச் செல்</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout narrower</source>
+            <translation>தளவமைப்பின் முதன்மைப் பகுதியைக் குறுகலாக்கு</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout wider</source>
+            <translation>தளவமைப்பின் முதன்மைப் பகுதியை அகலமாக்கு</translation>
         </message>
     </context>
     <context>

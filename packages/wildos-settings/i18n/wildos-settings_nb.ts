@@ -2722,6 +2722,169 @@
         </message>
     </context>
     <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Ordne manuelt</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Hovedvindu og side</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Kolonner</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Fokus i midten</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Stablet</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Ett om gangen</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Rutenett</translation>
+        </message>
+        <message>
+            <source>One large window on the left, the rest stacked on the right</source>
+            <translation>Ett stort vindu til venstre, resten stablet til høyre</translation>
+        </message>
+        <message>
+            <source>Up to three columns side by side, then windows share a column</source>
+            <translation>Opptil tre kolonner side om side, deretter deler vinduer en kolonne</translation>
+        </message>
+        <message>
+            <source>The main window in the middle, the rest at both sides</source>
+            <translation>Hovedvinduet i midten, resten på begge sider</translation>
+        </message>
+        <message>
+            <source>Full width windows one above another, for a tall screen</source>
+            <translation>Vinduer i full bredde over hverandre, for en høy skjerm</translation>
+        </message>
+        <message>
+            <source>Every window fills the screen; switch between them with the keys</source>
+            <translation>Hvert vindu fyller skjermen; bytt mellom dem med tastene</translation>
+        </message>
+        <message>
+            <source>Every window the same size, in a grid that grows as you open more</source>
+            <translation>Alle vinduer like store, i et rutenett som vokser når du åpner flere</translation>
+        </message>
+        <message>
+            <source>%1 on %2</source>
+            <translation>%1 på %2</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Ordne vinduer automatisk</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen side by side without overlapping, in the layout you pick. Each desktop can have its own layout.</source>
+            <translation>Vinduer fyller skjermen side om side uten å overlappe, i oppsettet du velger. Hvert skrivebord kan ha sitt eget oppsett.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>På</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Av</translation>
+        </message>
+        <message>
+            <source>Sign out and back in once to start arranging windows. What you choose here is kept until then.</source>
+            <translation>Logg av og på igjen én gang for å begynne å ordne vinduer. Det du velger her, beholdes til da.</translation>
+        </message>
+        <message>
+            <source>Turning this on turns Docked windows off.</source>
+            <translation>Når dette slås på, slås Forankrede vinduer av.</translation>
+        </message>
+        <message>
+            <source>Layout for each desktop</source>
+            <translation>Oppsett for hvert skrivebord</translation>
+        </message>
+        <message>
+            <source>Layouts</source>
+            <translation>Oppsett</translation>
+        </message>
+        <message>
+            <source>Windows key + Shift + Space steps the desktop you're on through the ticked layouts, then back to arranging by hand.</source>
+            <translation>Windows-tast + Skift + Mellomrom går gjennom de avmerkede oppsettene på skrivebordet du er på, og deretter tilbake til manuell ordning.</translation>
+        </message>
+        <message>
+            <source>Gaps between windows</source>
+            <translation>Mellomrom mellom vinduer</translation>
+        </message>
+        <message>
+            <source>Leave a little of the wallpaper showing between arranged windows.</source>
+            <translation>La litt av bakgrunnsbildet vises mellom ordnede vinduer.</translation>
+        </message>
+        <message>
+            <source>Apps that always float</source>
+            <translation>Apper som alltid flyter fritt</translation>
+        </message>
+        <message>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
+            <translation>Disse appene beholder sin egen størrelse og plassering på ordnede skrivebord. Dialogbokser, apper i Windows-modus og vinduer som alltid ligger øverst, flyter alltid fritt.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Fjern</translation>
+        </message>
+        <message>
+            <source>Add an app</source>
+            <translation>Legg til en app</translation>
+        </message>
+        <message>
+            <source>Add an app that always floats</source>
+            <translation>Legg til en app som alltid flyter fritt</translation>
+        </message>
+        <message>
+            <source>Search apps</source>
+            <translation>Søk i apper</translation>
+        </message>
+        <message>
+            <source>No apps match</source>
+            <translation>Ingen apper samsvarer</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Avbryt</translation>
+        </message>
+        <message>
+            <source>Keys</source>
+            <translation>Taster</translation>
+        </message>
+        <message>
+            <source>Next layout, then back to arranging by hand</source>
+            <translation>Neste oppsett, deretter tilbake til manuell ordning</translation>
+        </message>
+        <message>
+            <source>Move the window one place left or right</source>
+            <translation>Flytt vinduet én plass til venstre eller høyre</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left or right</source>
+            <translation>Gå til vinduet til venstre eller høyre</translation>
+        </message>
+        <message>
+            <source>Make the window the main one</source>
+            <translation>Gjør vinduet til hovedvinduet</translation>
+        </message>
+        <message>
+            <source>Make the main part narrower or wider</source>
+            <translation>Gjør hoveddelen smalere eller bredere</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Ta vinduet ut av oppsettet, eller sett det tilbake</translation>
+        </message>
+    </context>
+    <context>
         <name>AutoPlayPage</name>
         <message>
             <source>Use AutoPlay for all media and devices</source>
@@ -10500,6 +10663,14 @@
             <source>Windows side by side in tab rows and groups</source>
             <translation>Vinduer side om side i fanerader og grupper</translation>
         </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Ordne vinduer automatisk</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout you pick, without overlapping</source>
+            <translation>Vinduer fyller skjermen i et oppsett du velger, uten å overlappe</translation>
+        </message>
     </context>
     <context>
         <name>NavPane</name>
@@ -12406,6 +12577,14 @@
         <message>
             <source>Folders kept the same on your linked devices</source>
             <translation>Mapper som holdes like på de koblede enhetene dine</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Ordne vinduer</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout, without overlapping</source>
+            <translation>Vinduer fyller skjermen i et oppsett, uten å overlappe</translation>
         </message>
     </context>
     <context>
@@ -17905,6 +18084,34 @@
         <message>
             <source>Stop zooming the screen</source>
             <translation>Slutt å zoome skjermen</translation>
+        </message>
+        <message>
+            <source>Arrange the desktop in the next layout</source>
+            <translation>Ordne skrivebordet i neste oppsett</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Ta vinduet ut av oppsettet, eller sett det tilbake</translation>
+        </message>
+        <message>
+            <source>Make the window the main one in the layout</source>
+            <translation>Gjør vinduet til hovedvinduet i oppsettet</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left in the layout</source>
+            <translation>Gå til vinduet til venstre i oppsettet</translation>
+        </message>
+        <message>
+            <source>Go to the window on the right in the layout</source>
+            <translation>Gå til vinduet til høyre i oppsettet</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout narrower</source>
+            <translation>Gjør hoveddelen av oppsettet smalere</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout wider</source>
+            <translation>Gjør hoveddelen av oppsettet bredere</translation>
         </message>
     </context>
     <context>

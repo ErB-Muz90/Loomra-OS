@@ -2722,6 +2722,169 @@
         </message>
     </context>
     <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Järjestä käsin</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Pääikkuna ja sivu</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Sarakkeet</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Keskitetty</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Allekkain</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Yksi kerrallaan</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Ruudukko</translation>
+        </message>
+        <message>
+            <source>One large window on the left, the rest stacked on the right</source>
+            <translation>Yksi suuri ikkuna vasemmalla, muut allekkain oikealla</translation>
+        </message>
+        <message>
+            <source>Up to three columns side by side, then windows share a column</source>
+            <translation>Enintään kolme saraketta rinnakkain, sitten ikkunat jakavat sarakkeen</translation>
+        </message>
+        <message>
+            <source>The main window in the middle, the rest at both sides</source>
+            <translation>Pääikkuna keskellä, muut molemmilla puolilla</translation>
+        </message>
+        <message>
+            <source>Full width windows one above another, for a tall screen</source>
+            <translation>Täysleveät ikkunat allekkain, korkealle näytölle</translation>
+        </message>
+        <message>
+            <source>Every window fills the screen; switch between them with the keys</source>
+            <translation>Jokainen ikkuna täyttää näytön; vaihda niiden välillä näppäimillä</translation>
+        </message>
+        <message>
+            <source>Every window the same size, in a grid that grows as you open more</source>
+            <translation>Kaikki ikkunat samankokoisia, ruudukossa, joka kasvaa, kun avaat lisää</translation>
+        </message>
+        <message>
+            <source>%1 on %2</source>
+            <translation>%1 näytöllä %2</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Järjestä ikkunat automaattisesti</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen side by side without overlapping, in the layout you pick. Each desktop can have its own layout.</source>
+            <translation>Ikkunat täyttävät näytön rinnakkain menemättä päällekkäin, valitsemassasi asettelussa. Jokaisella työpöydällä voi olla oma asettelunsa.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Käytössä</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Ei käytössä</translation>
+        </message>
+        <message>
+            <source>Sign out and back in once to start arranging windows. What you choose here is kept until then.</source>
+            <translation>Kirjaudu kerran ulos ja takaisin sisään, niin ikkunoiden järjestäminen alkaa. Täällä tekemäsi valinnat säilyvät siihen asti.</translation>
+        </message>
+        <message>
+            <source>Turning this on turns Docked windows off.</source>
+            <translation>Tämän ottaminen käyttöön poistaa Telakoidut ikkunat käytöstä.</translation>
+        </message>
+        <message>
+            <source>Layout for each desktop</source>
+            <translation>Asettelu kullekin työpöydälle</translation>
+        </message>
+        <message>
+            <source>Layouts</source>
+            <translation>Asettelut</translation>
+        </message>
+        <message>
+            <source>Windows key + Shift + Space steps the desktop you're on through the ticked layouts, then back to arranging by hand.</source>
+            <translation>Windows-näppäin + Vaihto + välilyönti vaihtaa nykyisen työpöydän valittujen asettelujen läpi ja sitten takaisin käsin järjestämiseen.</translation>
+        </message>
+        <message>
+            <source>Gaps between windows</source>
+            <translation>Raot ikkunoiden välissä</translation>
+        </message>
+        <message>
+            <source>Leave a little of the wallpaper showing between arranged windows.</source>
+            <translation>Jätä järjestettyjen ikkunoiden väliin näkyviin hieman taustakuvaa.</translation>
+        </message>
+        <message>
+            <source>Apps that always float</source>
+            <translation>Aina vapaasti liikkuvat sovellukset</translation>
+        </message>
+        <message>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
+            <translation>Nämä sovellukset säilyttävät oman kokonsa ja paikkansa järjestetyillä työpöydillä. Valintaikkunat, Windows-tilan sovellukset ja aina päällimmäisinä pidettävät ikkunat liikkuvat aina vapaasti.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Poista</translation>
+        </message>
+        <message>
+            <source>Add an app</source>
+            <translation>Lisää sovellus</translation>
+        </message>
+        <message>
+            <source>Add an app that always floats</source>
+            <translation>Lisää aina vapaasti liikkuva sovellus</translation>
+        </message>
+        <message>
+            <source>Search apps</source>
+            <translation>Hae sovelluksia</translation>
+        </message>
+        <message>
+            <source>No apps match</source>
+            <translation>Ei vastaavia sovelluksia</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Peruuta</translation>
+        </message>
+        <message>
+            <source>Keys</source>
+            <translation>Näppäimet</translation>
+        </message>
+        <message>
+            <source>Next layout, then back to arranging by hand</source>
+            <translation>Seuraava asettelu, sitten takaisin käsin järjestämiseen</translation>
+        </message>
+        <message>
+            <source>Move the window one place left or right</source>
+            <translation>Siirrä ikkunaa yksi paikka vasemmalle tai oikealle</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left or right</source>
+            <translation>Siirry vasemmalla tai oikealla olevaan ikkunaan</translation>
+        </message>
+        <message>
+            <source>Make the window the main one</source>
+            <translation>Tee ikkunasta pääikkuna</translation>
+        </message>
+        <message>
+            <source>Make the main part narrower or wider</source>
+            <translation>Kavenna tai levennä pääosaa</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Ota ikkuna pois asettelusta tai palauta se</translation>
+        </message>
+    </context>
+    <context>
         <name>AutoPlayPage</name>
         <message>
             <source>Use AutoPlay for all media and devices</source>
@@ -10500,6 +10663,14 @@
             <source>Windows side by side in tab rows and groups</source>
             <translation>Ikkunat vierekkäin välilehtiriveissä ja ryhmissä</translation>
         </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Järjestä ikkunat automaattisesti</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout you pick, without overlapping</source>
+            <translation>Ikkunat täyttävät näytön valitsemassasi asettelussa menemättä päällekkäin</translation>
+        </message>
     </context>
     <context>
         <name>NavPane</name>
@@ -12406,6 +12577,14 @@
         <message>
             <source>Folders kept the same on your linked devices</source>
             <translation>Linkitetyissä laitteissasi samanlaisina pidettävät kansiot</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Ikkunoiden järjestäminen</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout, without overlapping</source>
+            <translation>Ikkunat täyttävät näytön asettelussa menemättä päällekkäin</translation>
         </message>
     </context>
     <context>
@@ -17905,6 +18084,34 @@
         <message>
             <source>Stop zooming the screen</source>
             <translation>Lopeta näytön suurennus</translation>
+        </message>
+        <message>
+            <source>Arrange the desktop in the next layout</source>
+            <translation>Järjestä työpöytä seuraavaan asetteluun</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Ota ikkuna pois asettelusta tai palauta se</translation>
+        </message>
+        <message>
+            <source>Make the window the main one in the layout</source>
+            <translation>Tee ikkunasta asettelun pääikkuna</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left in the layout</source>
+            <translation>Siirry asettelussa vasemmalla olevaan ikkunaan</translation>
+        </message>
+        <message>
+            <source>Go to the window on the right in the layout</source>
+            <translation>Siirry asettelussa oikealla olevaan ikkunaan</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout narrower</source>
+            <translation>Kavenna asettelun pääosaa</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout wider</source>
+            <translation>Levennä asettelun pääosaa</translation>
         </message>
     </context>
     <context>

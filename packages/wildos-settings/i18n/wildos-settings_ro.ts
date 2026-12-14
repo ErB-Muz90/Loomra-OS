@@ -2724,6 +2724,169 @@
         </message>
     </context>
     <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Aranjare manuală</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Principală și laterale</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Coloane</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Focus central</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Stivuite</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Câte una</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Grilă</translation>
+        </message>
+        <message>
+            <source>One large window on the left, the rest stacked on the right</source>
+            <translation>O fereastră mare în stânga, restul stivuite în dreapta</translation>
+        </message>
+        <message>
+            <source>Up to three columns side by side, then windows share a column</source>
+            <translation>Până la trei coloane alăturate, apoi ferestrele împart o coloană</translation>
+        </message>
+        <message>
+            <source>The main window in the middle, the rest at both sides</source>
+            <translation>Fereastra principală la mijloc, restul de ambele părți</translation>
+        </message>
+        <message>
+            <source>Full width windows one above another, for a tall screen</source>
+            <translation>Ferestre pe toată lățimea una sub alta, pentru un ecran înalt</translation>
+        </message>
+        <message>
+            <source>Every window fills the screen; switch between them with the keys</source>
+            <translation>Fiecare fereastră umple ecranul; comutați între ele cu tastele</translation>
+        </message>
+        <message>
+            <source>Every window the same size, in a grid that grows as you open more</source>
+            <translation>Toate ferestrele de aceeași mărime, aranjate în grilă, care crește pe măsură ce deschideți mai multe</translation>
+        </message>
+        <message>
+            <source>%1 on %2</source>
+            <translation>%1 pe %2</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Aranjare automată a ferestrelor</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen side by side without overlapping, in the layout you pick. Each desktop can have its own layout.</source>
+            <translation>Ferestrele umplu ecranul alăturate, fără să se suprapună, în aranjamentul ales. Fiecare desktop poate avea propriul aranjament.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Activat</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Dezactivat</translation>
+        </message>
+        <message>
+            <source>Sign out and back in once to start arranging windows. What you choose here is kept until then.</source>
+            <translation>Este nevoie de o deconectare și o reconectare pentru a începe aranjarea ferestrelor. Ce alegeți aici se păstrează până atunci.</translation>
+        </message>
+        <message>
+            <source>Turning this on turns Docked windows off.</source>
+            <translation>Activarea acestei opțiuni dezactivează Ferestre andocate.</translation>
+        </message>
+        <message>
+            <source>Layout for each desktop</source>
+            <translation>Aranjament pentru fiecare desktop</translation>
+        </message>
+        <message>
+            <source>Layouts</source>
+            <translation>Aranjamente</translation>
+        </message>
+        <message>
+            <source>Windows key + Shift + Space steps the desktop you're on through the ticked layouts, then back to arranging by hand.</source>
+            <translation>Tasta Windows + Shift + Spațiu trece desktopul curent prin aranjamentele bifate, apoi revine la aranjarea manuală.</translation>
+        </message>
+        <message>
+            <source>Gaps between windows</source>
+            <translation>Spații între ferestre</translation>
+        </message>
+        <message>
+            <source>Leave a little of the wallpaper showing between arranged windows.</source>
+            <translation>Lăsați să se vadă puțin din fundal între ferestrele aranjate.</translation>
+        </message>
+        <message>
+            <source>Apps that always float</source>
+            <translation>Aplicații care se mișcă mereu liber</translation>
+        </message>
+        <message>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
+            <translation>Aceste aplicații își păstrează dimensiunea și locul pe desktopurile aranjate. Casetele de dialog, aplicațiile din modul Windows și ferestrele ținute mereu deasupra se mișcă mereu liber.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Eliminare</translation>
+        </message>
+        <message>
+            <source>Add an app</source>
+            <translation>Adăugare aplicație</translation>
+        </message>
+        <message>
+            <source>Add an app that always floats</source>
+            <translation>Adăugare aplicație care se mișcă mereu liber</translation>
+        </message>
+        <message>
+            <source>Search apps</source>
+            <translation>Căutare aplicații</translation>
+        </message>
+        <message>
+            <source>No apps match</source>
+            <translation>Nicio aplicație nu se potrivește</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Anulare</translation>
+        </message>
+        <message>
+            <source>Keys</source>
+            <translation>Taste</translation>
+        </message>
+        <message>
+            <source>Next layout, then back to arranging by hand</source>
+            <translation>Aranjamentul următor, apoi înapoi la aranjarea manuală</translation>
+        </message>
+        <message>
+            <source>Move the window one place left or right</source>
+            <translation>Mutare fereastră cu o poziție la stânga sau la dreapta</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left or right</source>
+            <translation>Salt la fereastra din stânga sau din dreapta</translation>
+        </message>
+        <message>
+            <source>Make the window the main one</source>
+            <translation>Setare fereastră ca principală</translation>
+        </message>
+        <message>
+            <source>Make the main part narrower or wider</source>
+            <translation>Îngustare sau lărgire parte principală</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Scoatere fereastră din aranjament sau readucere în el</translation>
+        </message>
+    </context>
+    <context>
         <name>AutoPlayPage</name>
         <message>
             <source>Use AutoPlay for all media and devices</source>
@@ -10508,6 +10671,14 @@
             <source>Windows side by side in tab rows and groups</source>
             <translation>Ferestre alăturate în rânduri de file și grupuri</translation>
         </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Aranjare automată a ferestrelor</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout you pick, without overlapping</source>
+            <translation>Ferestrele umplu ecranul în aranjamentul ales, fără să se suprapună</translation>
+        </message>
     </context>
     <context>
         <name>NavPane</name>
@@ -12414,6 +12585,14 @@
         <message>
             <source>Folders kept the same on your linked devices</source>
             <translation>Foldere păstrate la fel pe dispozitivele legate</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Aranjare ferestre</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout, without overlapping</source>
+            <translation>Ferestrele umplu ecranul după un aranjament, fără să se suprapună</translation>
         </message>
     </context>
     <context>
@@ -17918,6 +18097,34 @@
         <message>
             <source>Stop zooming the screen</source>
             <translation>Oprește mărirea ecranului</translation>
+        </message>
+        <message>
+            <source>Arrange the desktop in the next layout</source>
+            <translation>Aranjare desktop după următorul aranjament</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Scoatere fereastră din aranjament sau readucere în el</translation>
+        </message>
+        <message>
+            <source>Make the window the main one in the layout</source>
+            <translation>Setare fereastră ca principală în aranjament</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left in the layout</source>
+            <translation>Salt la fereastra din stânga în aranjament</translation>
+        </message>
+        <message>
+            <source>Go to the window on the right in the layout</source>
+            <translation>Salt la fereastra din dreapta în aranjament</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout narrower</source>
+            <translation>Îngustare parte principală din aranjament</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout wider</source>
+            <translation>Lărgire parte principală din aranjament</translation>
         </message>
     </context>
     <context>

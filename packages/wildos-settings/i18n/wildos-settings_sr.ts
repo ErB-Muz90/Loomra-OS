@@ -2724,6 +2724,169 @@
         </message>
     </context>
     <context>
+        <name>ArrangePage</name>
+        <message>
+            <source>Arrange by hand</source>
+            <translation>Ручно распоређивање</translation>
+        </message>
+        <message>
+            <source>Main and side</source>
+            <translation>Главни и бочни</translation>
+        </message>
+        <message>
+            <source>Columns</source>
+            <translation>Колоне</translation>
+        </message>
+        <message>
+            <source>Centre focus</source>
+            <translation>Фокус у средини</translation>
+        </message>
+        <message>
+            <source>Stacked</source>
+            <translation>Један испод другог</translation>
+        </message>
+        <message>
+            <source>One at a time</source>
+            <translation>Један по један</translation>
+        </message>
+        <message>
+            <source>Grid</source>
+            <translation>Мрежа</translation>
+        </message>
+        <message>
+            <source>One large window on the left, the rest stacked on the right</source>
+            <translation>Један велики прозор лево, остали један испод другог десно</translation>
+        </message>
+        <message>
+            <source>Up to three columns side by side, then windows share a column</source>
+            <translation>До три колоне једна поред друге, затим прозори деле колону</translation>
+        </message>
+        <message>
+            <source>The main window in the middle, the rest at both sides</source>
+            <translation>Главни прозор у средини, остали са обе стране</translation>
+        </message>
+        <message>
+            <source>Full width windows one above another, for a tall screen</source>
+            <translation>Прозори пуне ширине један испод другог, за висок екран</translation>
+        </message>
+        <message>
+            <source>Every window fills the screen; switch between them with the keys</source>
+            <translation>Сваки прозор попуњава екран; између њих се пребацујете тастерима</translation>
+        </message>
+        <message>
+            <source>Every window the same size, in a grid that grows as you open more</source>
+            <translation>Сви прозори исте величине, у мрежи која расте како отварате нове</translation>
+        </message>
+        <message>
+            <source>%1 on %2</source>
+            <translation>%1 на %2</translation>
+        </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Аутоматски распореди прозоре</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen side by side without overlapping, in the layout you pick. Each desktop can have its own layout.</source>
+            <translation>Прозори попуњавају екран један поред другог без преклапања, у распореду који изаберете. Свака радна површина може имати свој распоред.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Укључено</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Искључено</translation>
+        </message>
+        <message>
+            <source>Sign out and back in once to start arranging windows. What you choose here is kept until then.</source>
+            <translation>Једном се одјавите и поново пријавите да би прозори почели да се распоређују. Оно што овде изаберете чува се до тада.</translation>
+        </message>
+        <message>
+            <source>Turning this on turns Docked windows off.</source>
+            <translation>Укључивањем овога искључују се Усидрени прозори.</translation>
+        </message>
+        <message>
+            <source>Layout for each desktop</source>
+            <translation>Распоред за сваку радну површину</translation>
+        </message>
+        <message>
+            <source>Layouts</source>
+            <translation>Распореди</translation>
+        </message>
+        <message>
+            <source>Windows key + Shift + Space steps the desktop you're on through the ticked layouts, then back to arranging by hand.</source>
+            <translation>Windows тастер + Shift + Space пребацује тренутну радну површину кроз означене распореде, а затим назад на ручно распоређивање.</translation>
+        </message>
+        <message>
+            <source>Gaps between windows</source>
+            <translation>Размаци између прозора</translation>
+        </message>
+        <message>
+            <source>Leave a little of the wallpaper showing between arranged windows.</source>
+            <translation>Нека се између распоређених прозора види мало позадине.</translation>
+        </message>
+        <message>
+            <source>Apps that always float</source>
+            <translation>Апликације које се увек слободно померају</translation>
+        </message>
+        <message>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
+            <translation>Ове апликације задржавају своју величину и место на распоређеним радним површинама. Дијалози, апликације у Windows режиму и прозори увек на врху увек се слободно померају.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Уклони</translation>
+        </message>
+        <message>
+            <source>Add an app</source>
+            <translation>Додај апликацију</translation>
+        </message>
+        <message>
+            <source>Add an app that always floats</source>
+            <translation>Додај апликацију која се увек слободно помера</translation>
+        </message>
+        <message>
+            <source>Search apps</source>
+            <translation>Претражи апликације</translation>
+        </message>
+        <message>
+            <source>No apps match</source>
+            <translation>Нема одговарајућих апликација</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Откажи</translation>
+        </message>
+        <message>
+            <source>Keys</source>
+            <translation>Тастери</translation>
+        </message>
+        <message>
+            <source>Next layout, then back to arranging by hand</source>
+            <translation>Следећи распоред, затим назад на ручно распоређивање</translation>
+        </message>
+        <message>
+            <source>Move the window one place left or right</source>
+            <translation>Помери прозор за једно место лево или десно</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left or right</source>
+            <translation>Иди на прозор лево или десно</translation>
+        </message>
+        <message>
+            <source>Make the window the main one</source>
+            <translation>Постави прозор као главни</translation>
+        </message>
+        <message>
+            <source>Make the main part narrower or wider</source>
+            <translation>Сузи или прошири главни део</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Извади прозор из распореда или га врати</translation>
+        </message>
+    </context>
+    <context>
         <name>AutoPlayPage</name>
         <message>
             <source>Use AutoPlay for all media and devices</source>
@@ -10508,6 +10671,14 @@
             <source>Windows side by side in tab rows and groups</source>
             <translation>Прозори један поред другог у редовима картица и групама</translation>
         </message>
+        <message>
+            <source>Arrange windows automatically</source>
+            <translation>Аутоматски распореди прозоре</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout you pick, without overlapping</source>
+            <translation>Прозори попуњавају екран у распореду који изаберете, без преклапања</translation>
+        </message>
     </context>
     <context>
         <name>NavPane</name>
@@ -12414,6 +12585,14 @@
         <message>
             <source>Folders kept the same on your linked devices</source>
             <translation>Фасцикле које се одржавају истим на вашим повезаним уређајима</translation>
+        </message>
+        <message>
+            <source>Arrange windows</source>
+            <translation>Распоређивање прозора</translation>
+        </message>
+        <message>
+            <source>Windows fill the screen in a layout, without overlapping</source>
+            <translation>Прозори попуњавају екран у распореду, без преклапања</translation>
         </message>
     </context>
     <context>
@@ -17918,6 +18097,34 @@
         <message>
             <source>Stop zooming the screen</source>
             <translation>Заустави зумирање екрана</translation>
+        </message>
+        <message>
+            <source>Arrange the desktop in the next layout</source>
+            <translation>Распореди радну површину по следећем распореду</translation>
+        </message>
+        <message>
+            <source>Take the window out of the layout, or put it back</source>
+            <translation>Извади прозор из распореда или га врати</translation>
+        </message>
+        <message>
+            <source>Make the window the main one in the layout</source>
+            <translation>Постави прозор као главни у распореду</translation>
+        </message>
+        <message>
+            <source>Go to the window on the left in the layout</source>
+            <translation>Иди на прозор лево у распореду</translation>
+        </message>
+        <message>
+            <source>Go to the window on the right in the layout</source>
+            <translation>Иди на прозор десно у распореду</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout narrower</source>
+            <translation>Сузи главни део распореда</translation>
+        </message>
+        <message>
+            <source>Make the main part of the layout wider</source>
+            <translation>Прошири главни део распореда</translation>
         </message>
     </context>
     <context>
