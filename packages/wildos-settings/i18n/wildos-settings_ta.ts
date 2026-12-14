@@ -19643,6 +19643,22 @@
             <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
             <translation>ஒன்றுக்கு மேற்பட்டவை இருக்கும்போது Wi-Fi, ஒலிக்கு அருகில் விசைப்பலகை மொழி</translation>
         </message>
+        <message>
+            <source>Show Task view</source>
+            <translation>பணிக் காட்சியைக் காட்டு</translation>
+        </message>
+        <message>
+            <source>The button beside Start that shows all your windows and desktops, as Win+Tab does</source>
+            <translation>Win+Tab போல உங்கள் எல்லாச் சாளரங்களையும் டெஸ்க்டாப்புகளையும் காட்டும், தொடக்கத்தின் அருகில் உள்ள பொத்தான்</translation>
+        </message>
+        <message>
+            <source>Show the line before your apps</source>
+            <translation>ஆப்ஸுக்கு முன் உள்ள கோட்டைக் காட்டு</translation>
+        </message>
+        <message>
+            <source>The divider between Start and the app icons</source>
+            <translation>தொடக்கத்துக்கும் ஆப்ஸ் ஐகான்களுக்கும் இடையிலான பிரிப்பான்</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

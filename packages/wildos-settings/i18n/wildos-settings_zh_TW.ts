@@ -19630,6 +19630,22 @@
             <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
             <translation>有多個鍵盤時，在 Wi-Fi 和音效旁顯示鍵盤語言</translation>
         </message>
+        <message>
+            <source>Show Task view</source>
+            <translation>顯示工作檢視</translation>
+        </message>
+        <message>
+            <source>The button beside Start that shows all your windows and desktops, as Win+Tab does</source>
+            <translation>「開始」旁邊的按鈕，像 Win+Tab 一樣顯示所有視窗和桌面</translation>
+        </message>
+        <message>
+            <source>Show the line before your apps</source>
+            <translation>顯示應用程式前的分隔線</translation>
+        </message>
+        <message>
+            <source>The divider between Start and the app icons</source>
+            <translation>「開始」和應用程式圖示之間的分隔線</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

@@ -14,6 +14,10 @@ import org.wildos.shell as WildOS
 PlasmoidItem {
     Plasmoid.backgroundHints: PlasmaCore.Types.NoBackground
     preferredRepresentation: fullRepresentation
+    // Only the apps divider (the 28 px one) can be turned off, in Settings >
+    // Personalisation > Taskbar; the status pill keeps its line.
+    Plasmoid.status: Plasmoid.configuration.lineHeight > 24 && WildOS.TaskbarStyle.appsDivider === false
+        ? PlasmaCore.Types.HiddenStatus : PlasmaCore.Types.ActiveStatus
 
     // The taskbar's size: the line and its margins scale with it.
     readonly property real s: WildOS.TaskbarStyle.scale

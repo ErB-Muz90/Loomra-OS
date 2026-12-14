@@ -19643,6 +19643,22 @@
             <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
             <translation>Näppäimistön kieli Wi-Fin ja äänen vieressä, kun niitä on useampi kuin yksi</translation>
         </message>
+        <message>
+            <source>Show Task view</source>
+            <translation>Näytä Tehtävänäkymä</translation>
+        </message>
+        <message>
+            <source>The button beside Start that shows all your windows and desktops, as Win+Tab does</source>
+            <translation>Käynnistä-painikkeen vieressä oleva painike, joka näyttää kaikki ikkunat ja työpöydät kuten Win+Tab</translation>
+        </message>
+        <message>
+            <source>Show the line before your apps</source>
+            <translation>Näytä viiva ennen sovelluksia</translation>
+        </message>
+        <message>
+            <source>The divider between Start and the app icons</source>
+            <translation>Erotin Käynnistä-painikkeen ja sovelluskuvakkeiden välissä</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

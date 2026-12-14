@@ -19656,6 +19656,22 @@
             <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
             <translation>Tastatūras valoda blakus Wi-Fi un skaņai, ja jums ir vairāk nekā viena</translation>
         </message>
+        <message>
+            <source>Show Task view</source>
+            <translation>Rādīt uzdevumu skatu</translation>
+        </message>
+        <message>
+            <source>The button beside Start that shows all your windows and desktops, as Win+Tab does</source>
+            <translation>Poga blakus Sākt, kas parāda visus logus un darbvirsmas, tāpat kā Win+Tab</translation>
+        </message>
+        <message>
+            <source>Show the line before your apps</source>
+            <translation>Rādīt līniju pirms programmām</translation>
+        </message>
+        <message>
+            <source>The divider between Start and the app icons</source>
+            <translation>Atdalītājs starp Sākt un programmu ikonām</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

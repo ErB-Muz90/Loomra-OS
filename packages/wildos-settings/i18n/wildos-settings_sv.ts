@@ -19643,6 +19643,22 @@
             <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
             <translation>Tangentbordsspråket bredvid Wi-Fi och ljud, när du har fler än ett</translation>
         </message>
+        <message>
+            <source>Show Task view</source>
+            <translation>Visa Aktivitetsvy</translation>
+        </message>
+        <message>
+            <source>The button beside Start that shows all your windows and desktops, as Win+Tab does</source>
+            <translation>Knappen bredvid Start som visar alla fönster och skrivbord, som Win+Tab gör</translation>
+        </message>
+        <message>
+            <source>Show the line before your apps</source>
+            <translation>Visa linjen före apparna</translation>
+        </message>
+        <message>
+            <source>The divider between Start and the app icons</source>
+            <translation>Avdelaren mellan Start och appikonerna</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

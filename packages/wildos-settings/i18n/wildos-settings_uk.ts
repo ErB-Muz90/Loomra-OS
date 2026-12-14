@@ -19656,6 +19656,22 @@
             <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
             <translation>Мова клавіатури поруч із Wi-Fi і звуком, якщо їх у вас кілька</translation>
         </message>
+        <message>
+            <source>Show Task view</source>
+            <translation>Показувати подання завдань</translation>
+        </message>
+        <message>
+            <source>The button beside Start that shows all your windows and desktops, as Win+Tab does</source>
+            <translation>Кнопка поруч із «Пуском», яка показує всі вікна й робочі столи, як Win+Tab</translation>
+        </message>
+        <message>
+            <source>Show the line before your apps</source>
+            <translation>Показувати лінію перед застосунками</translation>
+        </message>
+        <message>
+            <source>The divider between Start and the app icons</source>
+            <translation>Роздільник між «Пуском» і значками застосунків</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

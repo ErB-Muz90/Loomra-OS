@@ -43,14 +43,20 @@ PageScroll {
     // Clock, battery, input indicator and End task choices live in wildosrc
     // [Taskbar]; the taskbar watches the file and follows straight away.
     property int revision: 0
-    function taskbarOption(key) {
+    function taskbarOption(key, fallback) {
         revision;
-        return System.config("wildosrc", "Taskbar", key, false);
+        return System.config("wildosrc", "Taskbar", key, fallback === true);
     }
     function setTaskbarOption(key, on) {
         System.setConfig("wildosrc", "Taskbar", key, on);
         revision++;
     }
+
+    // On unless turned off, as Windows 11 lets Task view be hidden.
+    readonly property var buttonOptions: [
+        { key: "TaskView", title: qsTr("Show Task view"), description: qsTr("The button beside Start that shows all your windows and desktops, as Win+Tab does") },
+        { key: "AppsDivider", title: qsTr("Show the line before your apps"), description: qsTr("The divider between Start and the app icons") }
+    ]
 
     readonly property var clockOptions: [
         { key: "ClockSeconds", title: qsTr("Show seconds in the clock") },
@@ -475,6 +481,25 @@ PageScroll {
 
             Column {
                 width: parent.width
+
+                Repeater {
+                    model: page.buttonOptions
+
+                    UI.SettingRow {
+                        id: buttonRow
+                        required property var modelData
+                        title: modelData.title
+                        description: modelData.description
+                        status: page.taskbarOption(modelData.key, true) ? qsTr("On") : qsTr("Off")
+
+                        UI.Toggle {
+                            anchors.verticalCenter: parent.verticalCenter
+                            checked: page.taskbarOption(buttonRow.modelData.key, true)
+                            Accessible.name: buttonRow.modelData.title
+                            onToggled: page.setTaskbarOption(buttonRow.modelData.key, checked)
+                        }
+                    }
+                }
 
                 UI.SettingRow {
                     iconName: "windowsapps"

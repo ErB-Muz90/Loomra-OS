@@ -19630,6 +19630,22 @@
             <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
             <translation>키보드가 두 개 이상일 때 Wi-Fi와 소리 옆에 표시되는 키보드 언어</translation>
         </message>
+        <message>
+            <source>Show Task view</source>
+            <translation>작업 보기 표시</translation>
+        </message>
+        <message>
+            <source>The button beside Start that shows all your windows and desktops, as Win+Tab does</source>
+            <translation>시작 옆의 단추로, Win+Tab처럼 모든 창과 데스크톱을 보여 줍니다</translation>
+        </message>
+        <message>
+            <source>Show the line before your apps</source>
+            <translation>앱 앞의 선 표시</translation>
+        </message>
+        <message>
+            <source>The divider between Start and the app icons</source>
+            <translation>시작과 앱 아이콘 사이의 구분선</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

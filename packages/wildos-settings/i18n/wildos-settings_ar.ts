@@ -19695,6 +19695,22 @@
             <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
             <translation>لغة لوحة المفاتيح بجانب Wi-Fi والصوت، عندما يكون لديك أكثر من لغة</translation>
         </message>
+        <message>
+            <source>Show Task view</source>
+            <translation>إظهار عرض المهام</translation>
+        </message>
+        <message>
+            <source>The button beside Start that shows all your windows and desktops, as Win+Tab does</source>
+            <translation>الزر بجانب ابدأ الذي يعرض كل النوافذ وأسطح المكتب، كما يفعل Win+Tab</translation>
+        </message>
+        <message>
+            <source>Show the line before your apps</source>
+            <translation>إظهار الخط قبل التطبيقات</translation>
+        </message>
+        <message>
+            <source>The divider between Start and the app icons</source>
+            <translation>الفاصل بين ابدأ وأيقونات التطبيقات</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

@@ -19656,6 +19656,22 @@
             <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
             <translation>Језик тастатуре поред Wi-Fi мреже и звука, када их имате више</translation>
         </message>
+        <message>
+            <source>Show Task view</source>
+            <translation>Прикажи приказ задатака</translation>
+        </message>
+        <message>
+            <source>The button beside Start that shows all your windows and desktops, as Win+Tab does</source>
+            <translation>Дугме поред Старта које приказује све прозоре и радне површине, као Win+Tab</translation>
+        </message>
+        <message>
+            <source>Show the line before your apps</source>
+            <translation>Прикажи линију испред апликација</translation>
+        </message>
+        <message>
+            <source>The divider between Start and the app icons</source>
+            <translation>Разделник између Старта и икона апликација</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

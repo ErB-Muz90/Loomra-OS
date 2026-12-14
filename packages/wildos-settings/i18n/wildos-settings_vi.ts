@@ -19630,6 +19630,22 @@
             <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
             <translation>Ngôn ngữ bàn phím cạnh Wi-Fi và âm thanh, khi bạn có nhiều hơn một</translation>
         </message>
+        <message>
+            <source>Show Task view</source>
+            <translation>Hiện Chế độ xem tác vụ</translation>
+        </message>
+        <message>
+            <source>The button beside Start that shows all your windows and desktops, as Win+Tab does</source>
+            <translation>Nút cạnh Bắt đầu, hiện mọi cửa sổ và màn hình nền của bạn như Win+Tab</translation>
+        </message>
+        <message>
+            <source>Show the line before your apps</source>
+            <translation>Hiện đường kẻ trước các ứng dụng</translation>
+        </message>
+        <message>
+            <source>The divider between Start and the app icons</source>
+            <translation>Đường phân cách giữa Bắt đầu và biểu tượng ứng dụng</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

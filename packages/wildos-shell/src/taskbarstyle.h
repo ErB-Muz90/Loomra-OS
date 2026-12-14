@@ -17,7 +17,9 @@
 // bar's right end (ShowDesktop) and whether hovering it peeks (PeekDesktop),
 // the clock and battery choices (ClockSeconds, ClockLongDate,
 // BatteryPercent), the input indicator (InputIndicator, off unless turned
-// on, as it is an option on Windows 11 too), and whether an app's taskbar menu offers End task
+// on, as it is an option on Windows 11 too), the Task view button and the
+// line between it and the apps (TaskView, AppsDivider, both on unless turned
+// off, as Windows 11 lets Task view be hidden), and whether an app's taskbar menu offers End task
 // (EndTask, off by default as on Windows 11, where it sits in the developer
 // settings: ending an app loses whatever it had unsaved).
 //
@@ -37,6 +39,8 @@ class TaskbarStyle : public QObject
     Q_PROPERTY(bool clockLongDate READ clockLongDate NOTIFY itemsChanged)
     Q_PROPERTY(bool batteryPercent READ batteryPercent NOTIFY itemsChanged)
     Q_PROPERTY(bool inputIndicator READ inputIndicator NOTIFY itemsChanged)
+    Q_PROPERTY(bool taskView READ taskView NOTIFY itemsChanged)
+    Q_PROPERTY(bool appsDivider READ appsDivider NOTIFY itemsChanged)
     Q_PROPERTY(bool endTask READ endTask NOTIFY endTaskChanged)
     Q_PROPERTY(int size READ size NOTIFY sizeChanged)
     Q_PROPERTY(int shownSize READ shownSize NOTIFY sizeChanged)
@@ -70,6 +74,8 @@ public:
     bool clockLongDate() const { return m_clockLongDate; }
     bool batteryPercent() const { return m_batteryPercent; }
     bool inputIndicator() const { return m_inputIndicator; }
+    bool taskView() const { return m_taskView; }
+    bool appsDivider() const { return m_appsDivider; }
     bool endTask() const { return m_endTask; }
     int size() const { return m_size; }
     int shownSize() const { return m_shown; }
@@ -131,6 +137,8 @@ private:
     bool m_clockLongDate = false;
     bool m_batteryPercent = false;
     bool m_inputIndicator = false;
+    bool m_taskView = true;
+    bool m_appsDivider = true;
     bool m_endTask = false;
     int m_size = Standard;
     int m_shown = Standard;

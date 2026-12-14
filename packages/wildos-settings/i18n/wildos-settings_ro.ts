@@ -19656,6 +19656,22 @@
             <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
             <translation>Limba tastaturii lângă Wi-Fi și sunet, când aveți mai multe</translation>
         </message>
+        <message>
+            <source>Show Task view</source>
+            <translation>Afișează Vizualizare activități</translation>
+        </message>
+        <message>
+            <source>The button beside Start that shows all your windows and desktops, as Win+Tab does</source>
+            <translation>Butonul de lângă Start care arată toate ferestrele și desktopurile, ca Win+Tab</translation>
+        </message>
+        <message>
+            <source>Show the line before your apps</source>
+            <translation>Afișează linia dinaintea aplicațiilor</translation>
+        </message>
+        <message>
+            <source>The divider between Start and the app icons</source>
+            <translation>Separatorul dintre Start și pictogramele aplicațiilor</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

@@ -19643,6 +19643,22 @@
             <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
             <translation>একাধিক থাকলে Wi-Fi ও সাউন্ডের পাশে কীবোর্ডের ভাষা</translation>
         </message>
+        <message>
+            <source>Show Task view</source>
+            <translation>টাস্ক ভিউ দেখান</translation>
+        </message>
+        <message>
+            <source>The button beside Start that shows all your windows and desktops, as Win+Tab does</source>
+            <translation>স্টার্টের পাশের বোতাম, যা Win+Tab এর মতো আপনার সব উইন্ডো আর ডেস্কটপ দেখায়</translation>
+        </message>
+        <message>
+            <source>Show the line before your apps</source>
+            <translation>অ্যাপের আগের লাইনটি দেখান</translation>
+        </message>
+        <message>
+            <source>The divider between Start and the app icons</source>
+            <translation>স্টার্ট আর অ্যাপ আইকনের মাঝের বিভাজক</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

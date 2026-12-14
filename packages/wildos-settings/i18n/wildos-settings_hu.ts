@@ -19630,6 +19630,22 @@
             <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
             <translation>A billentyűzet nyelve a Wi-Fi és a hang mellett, ha egynél több van</translation>
         </message>
+        <message>
+            <source>Show Task view</source>
+            <translation>Feladatnézet megjelenítése</translation>
+        </message>
+        <message>
+            <source>The button beside Start that shows all your windows and desktops, as Win+Tab does</source>
+            <translation>A Start melletti gomb, amely az összes ablakot és asztalt megmutatja, ahogy a Win+Tab</translation>
+        </message>
+        <message>
+            <source>Show the line before your apps</source>
+            <translation>Vonal megjelenítése az alkalmazások előtt</translation>
+        </message>
+        <message>
+            <source>The divider between Start and the app icons</source>
+            <translation>Az elválasztó a Start és az alkalmazásikonok között</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

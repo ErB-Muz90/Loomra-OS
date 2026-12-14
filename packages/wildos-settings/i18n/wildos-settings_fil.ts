@@ -19643,6 +19643,22 @@
             <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
             <translation>Ang wika ng keyboard sa tabi ng Wi-Fi at tunog, kapag higit sa isa ang mayroon ka</translation>
         </message>
+        <message>
+            <source>Show Task view</source>
+            <translation>Ipakita ang Task view</translation>
+        </message>
+        <message>
+            <source>The button beside Start that shows all your windows and desktops, as Win+Tab does</source>
+            <translation>Ang button sa tabi ng Start na nagpapakita ng lahat ng window at desktop mo, gaya ng Win+Tab</translation>
+        </message>
+        <message>
+            <source>Show the line before your apps</source>
+            <translation>Ipakita ang linya bago ang mga app</translation>
+        </message>
+        <message>
+            <source>The divider between Start and the app icons</source>
+            <translation>Ang divider sa pagitan ng Start at ng mga icon ng app</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

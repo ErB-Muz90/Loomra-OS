@@ -19656,6 +19656,22 @@
             <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
             <translation>Jazyk klávesnice vedle Wi-Fi a zvuku, pokud jich máte víc</translation>
         </message>
+        <message>
+            <source>Show Task view</source>
+            <translation>Zobrazit Zobrazení úloh</translation>
+        </message>
+        <message>
+            <source>The button beside Start that shows all your windows and desktops, as Win+Tab does</source>
+            <translation>Tlačítko vedle Start, které ukáže všechna okna a plochy, stejně jako Win+Tab</translation>
+        </message>
+        <message>
+            <source>Show the line before your apps</source>
+            <translation>Zobrazit čáru před aplikacemi</translation>
+        </message>
+        <message>
+            <source>The divider between Start and the app icons</source>
+            <translation>Oddělovač mezi Start a ikonami aplikací</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

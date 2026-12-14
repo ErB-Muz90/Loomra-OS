@@ -19630,6 +19630,22 @@
             <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
             <translation>Bahasa keyboard di samping Wi-Fi dan suara, jika Anda punya lebih dari satu</translation>
         </message>
+        <message>
+            <source>Show Task view</source>
+            <translation>Tampilkan Tampilan tugas</translation>
+        </message>
+        <message>
+            <source>The button beside Start that shows all your windows and desktops, as Win+Tab does</source>
+            <translation>Tombol di samping Mulai yang menampilkan semua jendela dan desktop Anda, seperti Win+Tab</translation>
+        </message>
+        <message>
+            <source>Show the line before your apps</source>
+            <translation>Tampilkan garis sebelum aplikasi</translation>
+        </message>
+        <message>
+            <source>The divider between Start and the app icons</source>
+            <translation>Pemisah antara Mulai dan ikon aplikasi</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

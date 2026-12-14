@@ -15,6 +15,9 @@ PlasmoidItem {
     id: root
 
     Plasmoid.backgroundHints: PlasmaCore.Types.NoBackground
+    // Hidden from Settings > Personalisation > Taskbar. Compared with false
+    // so a shell from before the switch existed still shows it.
+    Plasmoid.status: WildOS.TaskbarStyle.taskView === false ? PlasmaCore.Types.HiddenStatus : PlasmaCore.Types.ActiveStatus
     Plasmoid.icon: UI.Style.dark ? "wildos-task-view" : "wildos-task-view-light"
     preferredRepresentation: fullRepresentation
     toolTipMainText: qsTr("Task view")

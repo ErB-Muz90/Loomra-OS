@@ -19643,6 +19643,22 @@
             <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
             <translation>Η γλώσσα του πληκτρολογίου δίπλα στο Wi-Fi και τον ήχο, όταν έχετε περισσότερες από μία</translation>
         </message>
+        <message>
+            <source>Show Task view</source>
+            <translation>Εμφάνιση της Προβολής εργασιών</translation>
+        </message>
+        <message>
+            <source>The button beside Start that shows all your windows and desktops, as Win+Tab does</source>
+            <translation>Το κουμπί δίπλα στην Έναρξη που δείχνει όλα τα παράθυρα και τις επιφάνειες εργασίας, όπως το Win+Tab</translation>
+        </message>
+        <message>
+            <source>Show the line before your apps</source>
+            <translation>Εμφάνιση της γραμμής πριν από τις εφαρμογές</translation>
+        </message>
+        <message>
+            <source>The divider between Start and the app icons</source>
+            <translation>Το διαχωριστικό ανάμεσα στην Έναρξη και τα εικονίδια των εφαρμογών</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

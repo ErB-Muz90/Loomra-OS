@@ -19643,6 +19643,22 @@
             <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
             <translation>Klaviatuuri keel Wi-Fi ja heli kõrval, kui teil on neid rohkem kui üks</translation>
         </message>
+        <message>
+            <source>Show Task view</source>
+            <translation>Kuva tegumivaade</translation>
+        </message>
+        <message>
+            <source>The button beside Start that shows all your windows and desktops, as Win+Tab does</source>
+            <translation>Start-nupu kõrval olev nupp, mis näitab kõiki aknaid ja töölaudu, nagu Win+Tab</translation>
+        </message>
+        <message>
+            <source>Show the line before your apps</source>
+            <translation>Kuva rakenduste ees olev joon</translation>
+        </message>
+        <message>
+            <source>The divider between Start and the app icons</source>
+            <translation>Eraldusjoon Start-nupu ja rakenduste ikoonide vahel</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

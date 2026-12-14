@@ -19630,6 +19630,22 @@
             <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
             <translation>Birden fazla klavyeniz olduğunda Wi-Fi ve sesin yanında klavye dili</translation>
         </message>
+        <message>
+            <source>Show Task view</source>
+            <translation>Görev görünümünü göster</translation>
+        </message>
+        <message>
+            <source>The button beside Start that shows all your windows and desktops, as Win+Tab does</source>
+            <translation>Başlat'ın yanındaki, Win+Tab gibi tüm pencerelerinizi ve masaüstlerinizi gösteren düğme</translation>
+        </message>
+        <message>
+            <source>Show the line before your apps</source>
+            <translation>Uygulamalardan önceki çizgiyi göster</translation>
+        </message>
+        <message>
+            <source>The divider between Start and the app icons</source>
+            <translation>Başlat ile uygulama simgeleri arasındaki ayırıcı</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

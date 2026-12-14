@@ -1,3 +1,10 @@
+wildos-branding (0.1.192) trixie; urgency=medium
+
+  * Task view and the line between it and the apps can be taken off the
+    taskbar, in Settings > Personalisation > Taskbar.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 10:30:00 +0000
+
 wildos-branding (0.1.191) trixie; urgency=medium
 
   * Read aloud (Win+Ctrl+U, and in Write, Tables and Slides) reads each

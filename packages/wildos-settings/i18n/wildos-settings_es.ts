@@ -19643,6 +19643,22 @@
             <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
             <translation>El idioma del teclado junto al Wi-Fi y el sonido, cuando tienes más de uno</translation>
         </message>
+        <message>
+            <source>Show Task view</source>
+            <translation>Mostrar Vista de tareas</translation>
+        </message>
+        <message>
+            <source>The button beside Start that shows all your windows and desktops, as Win+Tab does</source>
+            <translation>El botón junto a Inicio que muestra todas las ventanas y escritorios, como Win+Tab</translation>
+        </message>
+        <message>
+            <source>Show the line before your apps</source>
+            <translation>Mostrar la línea antes de las aplicaciones</translation>
+        </message>
+        <message>
+            <source>The divider between Start and the app icons</source>
+            <translation>El separador entre Inicio y los iconos de las aplicaciones</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

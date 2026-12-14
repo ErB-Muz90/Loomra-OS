@@ -1,3 +1,10 @@
+wildos-shell (0.1.88) trixie; urgency=medium
+
+  * The taskbar follows two new switches in Settings > Personalisation >
+    Taskbar: Show Task view and Show the line before your apps.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 10:30:00 +0000
+
 wildos-shell (0.1.87) trixie; urgency=medium
 
   * With Start at the left end of the taskbar, clicking the gap between it

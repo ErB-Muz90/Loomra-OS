@@ -19630,6 +19630,22 @@
             <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
             <translation>キーボードが複数あるとき、Wi-Fi とサウンドの横にキーボードの言語を表示します</translation>
         </message>
+        <message>
+            <source>Show Task view</source>
+            <translation>タスク ビューを表示する</translation>
+        </message>
+        <message>
+            <source>The button beside Start that shows all your windows and desktops, as Win+Tab does</source>
+            <translation>スタートの横にあるボタンです。Win+Tab と同じく、すべてのウィンドウとデスクトップを表示します</translation>
+        </message>
+        <message>
+            <source>Show the line before your apps</source>
+            <translation>アプリの前の線を表示する</translation>
+        </message>
+        <message>
+            <source>The divider between Start and the app icons</source>
+            <translation>スタートとアプリのアイコンの間の区切り線</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

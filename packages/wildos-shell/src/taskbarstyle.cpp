@@ -84,11 +84,16 @@ void TaskbarStyle::read()
     const bool longDate = taskbar.readEntry("ClockLongDate", false);
     const bool battery = taskbar.readEntry("BatteryPercent", false);
     const bool input = taskbar.readEntry("InputIndicator", false);
-    if (seconds != m_clockSeconds || longDate != m_clockLongDate || battery != m_batteryPercent || input != m_inputIndicator) {
+    const bool taskView = taskbar.readEntry("TaskView", true);
+    const bool appsDivider = taskbar.readEntry("AppsDivider", true);
+    if (seconds != m_clockSeconds || longDate != m_clockLongDate || battery != m_batteryPercent || input != m_inputIndicator
+        || taskView != m_taskView || appsDivider != m_appsDivider) {
         m_clockSeconds = seconds;
         m_clockLongDate = longDate;
         m_batteryPercent = battery;
         m_inputIndicator = input;
+        m_taskView = taskView;
+        m_appsDivider = appsDivider;
         Q_EMIT itemsChanged();
     }
     const bool endTask = taskbar.readEntry("EndTask", false);

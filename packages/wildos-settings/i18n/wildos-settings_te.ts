@@ -19643,6 +19643,22 @@
             <source>The keyboard language beside Wi-Fi and sound, when you have more than one</source>
             <translation>ఒకటి కంటే ఎక్కువ ఉన్నప్పుడు Wi-Fi, ధ్వని పక్కన కీబోర్డ్ భాష</translation>
         </message>
+        <message>
+            <source>Show Task view</source>
+            <translation>టాస్క్ వ్యూను చూపించు</translation>
+        </message>
+        <message>
+            <source>The button beside Start that shows all your windows and desktops, as Win+Tab does</source>
+            <translation>Win+Tab లాగా మీ అన్ని విండోలు, డెస్క్‌టాప్‌లను చూపించే, స్టార్ట్ పక్కన ఉన్న బటన్</translation>
+        </message>
+        <message>
+            <source>Show the line before your apps</source>
+            <translation>యాప్‌ల ముందున్న గీతను చూపించు</translation>
+        </message>
+        <message>
+            <source>The divider between Start and the app icons</source>
+            <translation>స్టార్ట్, యాప్ చిహ్నాల మధ్య ఉన్న విభాజకం</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>

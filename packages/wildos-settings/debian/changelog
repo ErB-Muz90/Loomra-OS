@@ -1,3 +1,11 @@
+wildos-settings (0.1.202) trixie; urgency=medium
+
+  * Settings > Personalisation > Taskbar has switches for the Task view
+    button and the line before the apps, as Windows 11 lets Task view be
+    hidden.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 10:30:00 +0000
+
 wildos-settings (0.1.201) trixie; urgency=medium
 
   * Display scale can go down to 75%.
