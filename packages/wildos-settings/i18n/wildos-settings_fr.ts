@@ -2919,6 +2919,10 @@
             <source>With rows of desktops, move the window to the desktop above or below</source>
             <translation>Avec des rangées de bureaux, déplacer la fenêtre vers le bureau du dessus ou du dessous</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>En savoir plus</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

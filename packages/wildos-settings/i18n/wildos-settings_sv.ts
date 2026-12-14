@@ -2919,6 +2919,10 @@
             <source>With rows of desktops, move the window to the desktop above or below</source>
             <translation>Med rader av skrivbord, flytta fönstret till skrivbordet ovanför eller nedanför</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Läs mer</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

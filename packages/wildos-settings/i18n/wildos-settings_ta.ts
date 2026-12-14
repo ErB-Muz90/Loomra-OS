@@ -2919,6 +2919,10 @@
             <source>With rows of desktops, move the window to the desktop above or below</source>
             <translation>டெஸ்க்டாப் வரிசைகள் இருக்கும்போது சாளரத்தை மேலே அல்லது கீழே உள்ள டெஸ்க்டாப்புக்கு நகர்த்து</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>மேலும் அறிக</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

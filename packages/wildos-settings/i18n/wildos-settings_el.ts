@@ -2919,6 +2919,10 @@
             <source>With rows of desktops, move the window to the desktop above or below</source>
             <translation>Με σειρές επιφανειών εργασίας, μετακίνηση του παραθύρου στην επιφάνεια εργασίας από πάνω ή από κάτω</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Μάθετε περισσότερα</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

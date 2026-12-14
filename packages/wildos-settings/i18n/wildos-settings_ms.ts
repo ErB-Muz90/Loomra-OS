@@ -2917,6 +2917,10 @@
             <source>With rows of desktops, move the window to the desktop above or below</source>
             <translation>Dengan baris desktop, alih tetingkap ke desktop di atas atau di bawah</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Ketahui lebih lanjut</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

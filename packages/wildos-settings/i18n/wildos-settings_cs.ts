@@ -2921,6 +2921,10 @@
             <source>With rows of desktops, move the window to the desktop above or below</source>
             <translation>S řadami ploch přesunout okno na plochu nad nebo pod aktuální</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Další informace</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

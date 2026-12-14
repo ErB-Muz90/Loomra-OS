@@ -2919,6 +2919,10 @@
             <source>With rows of desktops, move the window to the desktop above or below</source>
             <translation>ডেস্কটপের সারি থাকলে উইন্ডোটি উপরের বা নিচের ডেস্কটপে সরান</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>আরও জানুন</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

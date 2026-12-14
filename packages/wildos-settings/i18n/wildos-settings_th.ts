@@ -2917,6 +2917,10 @@
             <source>With rows of desktops, move the window to the desktop above or below</source>
             <translation>เมื่อมีเดสก์ท็อปหลายแถว ย้ายหน้าต่างไปยังเดสก์ท็อปด้านบนหรือด้านล่าง</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>เรียนรู้เพิ่มเติม</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

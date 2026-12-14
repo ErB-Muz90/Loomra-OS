@@ -2921,6 +2921,10 @@
             <source>With rows of desktops, move the window to the desktop above or below</source>
             <translation>S redovima radnih površina premjesti prozor na radnu površinu iznad ili ispod</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Saznajte više</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

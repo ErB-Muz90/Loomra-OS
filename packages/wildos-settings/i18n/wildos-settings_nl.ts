@@ -2919,6 +2919,10 @@
             <source>With rows of desktops, move the window to the desktop above or below</source>
             <translation>Met rijen bureaubladen het venster naar het bureaublad erboven of eronder verplaatsen</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Meer informatie</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

@@ -2919,6 +2919,10 @@
             <source>With rows of desktops, move the window to the desktop above or below</source>
             <translation>డెస్క్‌టాప్ వరుసలు ఉన్నప్పుడు విండోను పైన లేదా కింద ఉన్న డెస్క్‌టాప్‌కు తరలించు</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>మరింత తెలుసుకోండి</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

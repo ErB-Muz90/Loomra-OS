@@ -2917,6 +2917,10 @@
             <source>With rows of desktops, move the window to the desktop above or below</source>
             <translation>Asztalsorok esetén az ablak áthelyezése a fenti vagy lenti asztalra</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>További információ</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

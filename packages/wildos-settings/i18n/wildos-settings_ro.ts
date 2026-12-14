@@ -2921,6 +2921,10 @@
             <source>With rows of desktops, move the window to the desktop above or below</source>
             <translation>Cu rânduri de desktopuri, mutare fereastră pe desktopul de deasupra sau de dedesubt</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Aflați mai multe</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

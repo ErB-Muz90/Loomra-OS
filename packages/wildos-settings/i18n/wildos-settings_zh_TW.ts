@@ -2917,6 +2917,10 @@
             <source>With rows of desktops, move the window to the desktop above or below</source>
             <translation>桌面有多列時，將視窗移到上方或下方的桌面</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>深入了解</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

@@ -2919,6 +2919,10 @@
             <source>With rows of desktops, move the window to the desktop above or below</source>
             <translation>Amb files d'escriptoris, mou la finestra a l'escriptori de dalt o de baix</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Més informació</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

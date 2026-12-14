@@ -2919,6 +2919,10 @@
             <source>With rows of desktops, move the window to the desktop above or below</source>
             <translation>डेस्कटॉपच्या ओळी असताना विंडो वरच्या किंवा खालच्या डेस्कटॉपवर हलवा</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>अधिक जाणून घ्या</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

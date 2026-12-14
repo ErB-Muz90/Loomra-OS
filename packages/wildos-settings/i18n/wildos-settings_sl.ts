@@ -2923,6 +2923,10 @@
             <source>With rows of desktops, move the window to the desktop above or below</source>
             <translation>Z vrsticami namizij premakni okno na namizje zgoraj ali spodaj</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Več informacij</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

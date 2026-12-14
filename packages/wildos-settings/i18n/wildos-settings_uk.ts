@@ -2921,6 +2921,10 @@
             <source>With rows of desktops, move the window to the desktop above or below</source>
             <translation>З рядами робочих столів перемістити вікно на робочий стіл вище або нижче</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Докладніше</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

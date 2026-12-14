@@ -2917,6 +2917,10 @@
             <source>With rows of desktops, move the window to the desktop above or below</source>
             <translation>デスクトップが複数行のとき、ウィンドウを上または下のデスクトップに移動</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>詳細情報</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

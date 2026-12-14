@@ -2919,6 +2919,10 @@
             <source>With rows of desktops, move the window to the desktop above or below</source>
             <translation>Con file di desktop, sposta la finestra nel desktop sopra o sotto</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Altre informazioni</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

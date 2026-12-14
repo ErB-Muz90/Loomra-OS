@@ -2919,6 +2919,10 @@
             <source>With rows of desktops, move the window to the desktop above or below</source>
             <translation>Com fileiras de áreas de trabalho, mover a janela para a área de trabalho de cima ou de baixo</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Saiba mais</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

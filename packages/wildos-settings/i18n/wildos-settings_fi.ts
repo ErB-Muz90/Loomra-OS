@@ -2919,6 +2919,10 @@
             <source>With rows of desktops, move the window to the desktop above or below</source>
             <translation>Työpöytärivien kanssa siirrä ikkuna ylä- tai alapuolella olevalle työpöydälle</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Lisätietoja</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

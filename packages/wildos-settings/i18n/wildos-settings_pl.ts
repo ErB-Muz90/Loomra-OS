@@ -2921,6 +2921,10 @@
             <source>With rows of desktops, move the window to the desktop above or below</source>
             <translation>Przy rzędach pulpitów przenieś okno na pulpit powyżej lub poniżej</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Dowiedz się więcej</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

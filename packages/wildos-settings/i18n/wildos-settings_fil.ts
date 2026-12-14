@@ -2919,6 +2919,10 @@
             <source>With rows of desktops, move the window to the desktop above or below</source>
             <translation>Kapag may mga hilera ng desktop, ilipat ang window sa desktop sa itaas o ibaba</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Matuto pa</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

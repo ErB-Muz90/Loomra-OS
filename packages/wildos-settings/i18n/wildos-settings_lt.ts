@@ -2921,6 +2921,10 @@
             <source>With rows of desktops, move the window to the desktop above or below</source>
             <translation>Kai darbalaukiai eilėmis, perkelti langą į darbalaukį viršuje ar apačioje</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Sužinoti daugiau</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

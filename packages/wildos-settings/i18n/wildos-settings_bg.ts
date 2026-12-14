@@ -2919,6 +2919,10 @@
             <source>With rows of desktops, move the window to the desktop above or below</source>
             <translation>При редове от работни плотове, преместване на прозореца на работния плот отгоре или отдолу</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Научете повече</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

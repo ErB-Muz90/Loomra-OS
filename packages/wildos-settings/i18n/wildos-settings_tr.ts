@@ -2917,6 +2917,10 @@
             <source>With rows of desktops, move the window to the desktop above or below</source>
             <translation>Masaüstü satırları varken pencereyi üstteki veya alttaki masaüstüne taşı</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Daha fazla bilgi</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

@@ -2919,6 +2919,10 @@
             <source>With rows of desktops, move the window to the desktop above or below</source>
             <translation>Töölauaridade korral teisalda aken ülemisele või alumisele töölauale</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>Lisateave</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

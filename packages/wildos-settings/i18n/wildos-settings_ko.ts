@@ -2917,6 +2917,10 @@
             <source>With rows of desktops, move the window to the desktop above or below</source>
             <translation>데스크톱이 여러 줄일 때 창을 위 또는 아래 데스크톱으로 이동</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>자세히 알아보기</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

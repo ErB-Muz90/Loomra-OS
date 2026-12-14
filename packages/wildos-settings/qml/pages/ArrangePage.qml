@@ -140,9 +140,18 @@ PageScroll {
         Layout.fillWidth: true
         spacing: 10
 
-        SectionTitle {
+        RowLayout {
             Layout.fillWidth: true
-            text: qsTr("Layouts")
+
+            SectionTitle {
+                Layout.fillWidth: true
+                text: qsTr("Layouts")
+            }
+
+            UI.LinkButton {
+                text: qsTr("Learn more")
+                onClicked: Qt.openUrlExternally("https://help.wildos.io/using/arranged-windows/")
+            }
         }
 
         UI.Label {

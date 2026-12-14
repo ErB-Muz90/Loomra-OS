@@ -2927,6 +2927,10 @@
             <source>With rows of desktops, move the window to the desktop above or below</source>
             <translation>مع صفوف أسطح المكتب، نقل النافذة إلى سطح المكتب بالأعلى أو بالأسفل</translation>
         </message>
+        <message>
+            <source>Learn more</source>
+            <translation>مزيد من المعلومات</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>
