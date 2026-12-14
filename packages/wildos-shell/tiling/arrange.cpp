@@ -367,6 +367,19 @@ QList<QRectF> arrangeStrip(const QRectF &area, const Strip &strip, double outerG
     if (count == 0 || area.isEmpty()) {
         return {};
     }
+    // A vertical strip is a sideways one with the axes swapped.
+    if (strip.vertical) {
+        Strip sideways = strip;
+        sideways.vertical = false;
+        const auto swap = [](const QRectF &r) {
+            return QRectF(r.y(), r.x(), r.height(), r.width());
+        };
+        QList<QRectF> rects = arrangeStrip(swap(area), sideways, outerGap, innerGap);
+        for (QRectF &r : rects) {
+            r = swap(r);
+        }
+        return rects;
+    }
     // Every column keeps half the inner gap on both sides, so the view's
     // edges get the outer gap whichever column is at them.
     const double half = innerGap / 2;

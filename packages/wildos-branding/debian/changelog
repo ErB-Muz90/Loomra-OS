@@ -1,3 +1,10 @@
+wildos-branding (0.1.195) trixie; urgency=medium
+
+  * Snap assist leaves arranged desktops alone, where the layout already
+    places the other windows.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 14:40:00 +0000
+
 wildos-branding (0.1.194) trixie; urgency=medium
 
   * The taskbar's arrange flyout, Quick Settings and snap layouts offer

@@ -196,6 +196,23 @@ PageScroll {
             width: parent.width
 
             UI.SettingRow {
+                title: qsTr("Scrolling strip runs")
+                description: qsTr("Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between")
+
+                UI.ComboBox {
+                    anchors.verticalCenter: parent.verticalCenter
+                    Accessible.name: qsTr("Scrolling strip runs")
+                    model: [
+                        { value: "Auto", text: qsTr("With the screen") },
+                        { value: "Sideways", text: qsTr("Sideways") },
+                        { value: "UpAndDown", text: qsTr("Up and down") }
+                    ]
+                    currentIndex: Math.max(0, model.findIndex(o => o.value === Arranging.stripDirection))
+                    onActivated: index => Arranging.stripDirection = model[index].value
+                }
+            }
+
+            UI.SettingRow {
                 title: qsTr("Gaps between windows")
                 description: qsTr("Leave a little of the wallpaper showing between arranged windows.")
 

@@ -141,6 +141,7 @@ private:
     void makeMain();
     void growMain(double step);
     void announce(Kind kind);
+    void resumeEdgeSnap();
     // The scrolling strip.
     Arrange::Strip shownStrip(const Area &a, QList<KWin::Window *> *windows) const;
     void placeStrip(Area &a, const QRectF &room);
@@ -156,6 +157,8 @@ private:
     bool m_gaps = true;
     bool m_applying = false;
     bool m_wasDocked = false;
+    bool m_edgeSnapPaused = false;
+    QString m_stripDirection = QStringLiteral("Auto");
     QPointer<KWin::Window> m_dropped;
     // Wheel steps not yet turned into a column (a touchpad sends small ones).
     int m_wheel = 0;

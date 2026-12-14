@@ -236,6 +236,23 @@ private Q_SLOTS:
         QCOMPARE(r[1].left(), 8.0);
     }
 
+    void stripVertical()
+    {
+        // Two rows half the room tall; the second has two windows side by side.
+        Strip st;
+        st.vertical = true;
+        st = stripAddColumn(st, 0, 0, 0.5);
+        st = stripAddColumn(st, 1, 1, 0.5);
+        st = stripAddToColumn(st, 2, 1);
+        const QList<QRectF> r = arrangeStrip(QRectF(0, 0, 1000, 600), st, 0, 0);
+        QCOMPARE(r[0], QRectF(0, 0, 1000, 300));
+        QCOMPARE(r[1], QRectF(0, 300, 500, 300));
+        QCOMPARE(r[2], QRectF(500, 300, 500, 300));
+        // Sliding the view down half a room.
+        st.offset = 0.5;
+        QCOMPARE(arrangeStrip(QRectF(0, 0, 1000, 600), st, 0, 0)[0], QRectF(0, -300, 1000, 300));
+    }
+
     void nothingToArrange()
     {
         QVERIFY(arrange(Kind::Off, QRectF(0, 0, 100, 100), 3, Params()).isEmpty());

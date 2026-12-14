@@ -61,8 +61,12 @@ struct Strip {
     QList<int> columns;
     // Each column's width as a share of the room's width.
     QList<double> widths;
-    // How far the view has slid along the strip, in room widths.
+    // How far the view has slid along the strip, in room widths (room
+    // heights on a vertical strip).
     double offset = 0;
+    // Runs top to bottom: columns become rows as wide as the room, and the
+    // windows sharing one sit side by side.
+    bool vertical = false;
 };
 
 // A new column's width, and the widths the width keys step through.

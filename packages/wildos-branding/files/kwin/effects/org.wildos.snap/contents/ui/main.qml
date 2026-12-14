@@ -277,11 +277,24 @@ KWin.SceneEffect {
     }
 
     function offerAssist(window: var, layoutIndex: int, zoneIndex: int, output: var): void {
-        if (!assistEnabled || visible) {
+        if (!assistEnabled || visible || !window || !output) {
             return;
         }
-        pendingAssist = { window: window, layout: layoutIndex, zone: zoneIndex, output: output };
-        assistTimer.restart();
+        const offer = () => {
+            pendingAssist = { window: window, layout: layoutIndex, zone: zoneIndex, output: output };
+            assistTimer.restart();
+        };
+        // On an arranged desktop the layout places the other windows, so
+        // assist has nothing to offer there.
+        if (window.desktops.length !== 1) {
+            offer();
+            return;
+        }
+        tiling("layoutFor", [window.desktops[0].id, output.name], layout => {
+            if (!layout || layout === "Off") {
+                offer();
+            }
+        }, offer);
     }
 
     function startAssist(): void {

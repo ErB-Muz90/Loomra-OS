@@ -12,6 +12,7 @@
 #include <input.h>
 #include <input_event.h>
 #include <main.h>
+#include <options.h>
 #include <pointer_input.h>
 #include <virtualdesktops.h>
 #include <window.h>
@@ -200,6 +201,7 @@ Tiling::Tiling()
 
 Tiling::~Tiling()
 {
+    resumeEdgeSnap();
     if (KWin::input()) {
         KWin::input()->uninstallInputEventFilter(this);
     }
@@ -235,6 +237,9 @@ void Tiling::loadConfig()
     config->reparseConfiguration();
     const KConfigGroup general = config->group(configGroup);
     m_gaps = general.readEntry("Gaps", true);
+    // The scrolling strip's direction: Auto (sideways, up and down on a
+    // screen turned upright), Sideways or UpAndDown.
+    m_stripDirection = general.readEntry("StripDirection", QStringLiteral("Auto"));
     m_floatApps = general.readEntry("FloatApps", QStringList());
     const QList<Kind> previous = m_enabled;
     m_enabled.clear();
@@ -340,9 +345,18 @@ void Tiling::watch(KWin::Window *window)
     // Whether it is a move or a resize is read as it starts: by the time it
     // finishes, KWin has already ended it.
     c << connect(window, &KWin::Window::interactiveMoveResizeStarted, this, [this, window] {
-        m_tracked[window].moving = window->isInteractiveMove();
+        Tracked &t = m_tracked[window];
+        t.moving = window->isInteractiveMove();
+        // A window of a layout dragged to a screen edge goes to that end of
+        // the layout when it is let go, so KWin's own edge snap (and its
+        // outline) waits until the drag ends.
+        if (t.moving && !t.area.isEmpty() && KWin::options->electricBorderTiling()) {
+            KWin::options->setElectricBorderTiling(false);
+            m_edgeSnapPaused = true;
+        }
     });
     c << connect(window, &KWin::Window::interactiveMoveResizeFinished, this, [this, window] {
+        resumeEdgeSnap();
         if (m_tracked[window].moving) {
             moveFinished(window);
         } else {
@@ -364,11 +378,23 @@ void Tiling::watch(KWin::Window *window)
     });
 }
 
+void Tiling::resumeEdgeSnap()
+{
+    if (m_edgeSnapPaused) {
+        m_edgeSnapPaused = false;
+        KWin::options->setElectricBorderTiling(true);
+    }
+}
+
 void Tiling::forget(KWin::Window *window)
 {
     const auto it = m_tracked.find(window);
     if (it == m_tracked.end()) {
         return;
+    }
+    // Closed while being dragged.
+    if (it->moving && (window->isInteractiveMove() || window->isInteractiveResize())) {
+        resumeEdgeSnap();
     }
     for (const auto &c : std::as_const(it->connections)) {
         disconnect(c);
@@ -639,6 +665,8 @@ void Tiling::relayout(const QString &key)
         return;
     }
     if (a.kind == Kind::Emerge) {
+        a.strip.vertical = m_stripDirection == QLatin1String("UpAndDown")
+            || (m_stripDirection != QLatin1String("Sideways") && room.height() > room.width());
         placeStrip(a, room);
         return;
     }
@@ -681,6 +709,7 @@ Arrange::Strip Tiling::shownStrip(const Area &a, QList<KWin::Window *> *windows)
 {
     Arrange::Strip shown;
     shown.offset = a.strip.offset;
+    shown.vertical = a.strip.vertical;
     QList<int> map(a.strip.widths.size(), -1);
     QList<int> used;
     for (int i = 0; i < a.order.size(); ++i) {
@@ -733,14 +762,22 @@ void Tiling::placeStrip(Area &a, const QRectF &room)
     const QList<QRectF> rects = Arrange::arrangeStrip(room, shown, a.params.outerGap, a.params.innerGap);
 
     double bottom = room.bottom();
-    bool screenLeft = false;
-    bool screenRight = false;
+    // Screens touching the strip's ends: left and right, or above and below
+    // on a vertical strip.
+    bool screenBefore = false;
+    bool screenAfter = false;
     for (KWin::Output *output : KWin::workspace()->outputs()) {
         const QRectF g = output->geometryF();
         bottom = std::max(bottom, g.bottom());
-        const bool beside = g.top() < room.bottom() && g.bottom() > room.top();
-        screenLeft = screenLeft || (beside && g.right() <= room.left() + 1 && g.right() >= room.left() - 1);
-        screenRight = screenRight || (beside && g.left() >= room.right() - 1 && g.left() <= room.right() + 1);
+        if (shown.vertical) {
+            const bool over = g.left() < room.right() && g.right() > room.left();
+            screenBefore = screenBefore || (over && std::abs(g.bottom() - room.top()) <= 1);
+            screenAfter = screenAfter || (over && std::abs(g.top() - room.bottom()) <= 1);
+        } else {
+            const bool beside = g.top() < room.bottom() && g.bottom() > room.top();
+            screenBefore = screenBefore || (beside && std::abs(g.right() - room.left()) <= 1);
+            screenAfter = screenAfter || (beside && std::abs(g.left() - room.right()) <= 1);
+        }
     }
 
     m_applying = true;
@@ -758,14 +795,22 @@ void Tiling::placeStrip(Area &a, const QRectF &room)
         t.slot = r;
         // Within the outer gap of the edge counts as out of view.
         const double gap = a.params.outerGap;
-        const bool off = r.right() <= room.left() + gap || r.left() >= room.right() - gap;
+        const bool off = shown.vertical ? (r.bottom() <= room.top() + gap || r.top() >= room.bottom() - gap)
+                                        : (r.right() <= room.left() + gap || r.left() >= room.right() - gap);
         if (off) {
             r.moveTopLeft(QPointF(room.left(), std::round(bottom) + 16));
+        } else if (shown.vertical) {
+            if (screenBefore && r.top() < room.top()) {
+                r.setTop(room.top());
+            }
+            if (screenAfter && r.bottom() > room.bottom()) {
+                r.setBottom(room.bottom());
+            }
         } else {
-            if (screenLeft && r.left() < room.left()) {
+            if (screenBefore && r.left() < room.left()) {
                 r.setLeft(room.left());
             }
-            if (screenRight && r.right() > room.right()) {
+            if (screenAfter && r.right() > room.right()) {
                 r.setRight(room.right());
             }
         }
@@ -790,8 +835,13 @@ void Tiling::dropInStrip(Area &a, KWin::Window *window, KWin::Window *target, co
     if (i < 0 || slot.isEmpty()) {
         return;
     }
-    const double fx = (pos.x() - slot.left()) / slot.width();
-    const double fy = (pos.y() - slot.top()) / slot.height();
+    // Along the strip and across it: across stacks into the column, along
+    // makes a column of its own.
+    double fx = (pos.x() - slot.left()) / slot.width();
+    double fy = (pos.y() - slot.top()) / slot.height();
+    if (a.strip.vertical) {
+        std::swap(fx, fy);
+    }
     const bool stack = fy < 0.25 || fy > 0.75;
     const bool beside = !stack && (fx < 0.25 || fx > 0.75);
     if (!stack && !beside) {
@@ -920,6 +970,45 @@ void Tiling::moveFinished(KWin::Window *window)
             return;
         }
     }
+    // Let go at the left or right edge of the screen (KWin's edge snap
+    // waits during the drag): to that end of the layout.
+    if (KWin::Output *output = KWin::workspace()->outputAt(pos)) {
+        const QRectF g = output->geometryF();
+        const bool atLeft = pos.x() <= g.left() + 2;
+        const bool atRight = pos.x() >= g.right() - 2;
+        if ((atLeft || atRight) && areaKey(KWin::VirtualDesktopManager::self()->currentDesktop(), output) == from) {
+            Area &a = area(from);
+            const int i = a.order.indexOf(window);
+            if (a.kind == Kind::Emerge) {
+                const double width = a.strip.widths.value(a.strip.columns.value(i), Arrange::stripDefaultWidth);
+                const int column = a.strip.columns.value(i);
+                const bool alone = a.strip.columns.count(column) == 1;
+                if (!(alone && column == (atLeft ? 0 : a.strip.widths.size() - 1))) {
+                    a.strip = Arrange::stripRemove(a.strip, i);
+                    a.order.removeAt(i);
+                    a.columns.removeAt(i);
+                    const int at = atLeft ? 0 : a.order.size();
+                    a.strip = Arrange::stripAddColumn(a.strip, at, atLeft ? 0 : a.strip.widths.size(), width);
+                    a.order.insert(at, window);
+                    a.columns.insert(at, a.columns.value(atLeft ? 0 : a.columns.size() - 1));
+                }
+                showInStrip(a, window);
+            } else {
+                const QList<KWin::Window *> windows = partakers(a);
+                KWin::Window *end = atLeft ? windows.value(0) : windows.value(windows.size() - 1);
+                if (end && end != window) {
+                    a.order.swapItemsAt(i, a.order.indexOf(end));
+                }
+            }
+            for (const auto &w : std::as_const(a.order)) {
+                if (w) {
+                    m_tracked[w].requested = QRectF();
+                }
+            }
+            relayout(from);
+            return;
+        }
+    }
     if (KWin::Window *target = partakerAt(pos, window)) {
         const QString to = m_tracked[target].area;
         Area &src = area(from);
@@ -988,7 +1077,8 @@ void Tiling::resizeFinished(KWin::Window *window)
         const int i = a.order.indexOf(window);
         const int c = a.strip.columns.value(i, -1);
         if (c >= 0 && c < a.strip.widths.size()) {
-            a.strip.widths[c] = std::clamp(frame.width() / (room.width() - 2 * a.params.outerGap), 0.1, 1.0);
+            a.strip.widths[c] = a.strip.vertical ? std::clamp(frame.height() / (room.height() - 2 * a.params.outerGap), 0.1, 1.0)
+                                                 : std::clamp(frame.width() / (room.width() - 2 * a.params.outerGap), 0.1, 1.0);
             showInStrip(a, window);
         }
     }
@@ -1014,7 +1104,12 @@ void Tiling::quickTiled(KWin::Window *window)
     m_applying = false;
     // swapWith measures from the window's place in the layout, which it
     // still has: the snap has only moved it on screen.
-    if (window != m_dropped && (mode & KWin::QuickTileFlag::Left)) {
+    const bool vertical = area(m_tracked[window].area).kind == Kind::Emerge && area(m_tracked[window].area).strip.vertical;
+    if (window != m_dropped && vertical && (mode & KWin::QuickTileFlag::Top)) {
+        swapWith(window, -1);
+    } else if (window != m_dropped && vertical && (mode & KWin::QuickTileFlag::Bottom)) {
+        swapWith(window, 1);
+    } else if (window != m_dropped && (mode & KWin::QuickTileFlag::Left)) {
         swapWith(window, -1);
     } else if (window != m_dropped && (mode & KWin::QuickTileFlag::Right)) {
         swapWith(window, 1);
@@ -1089,7 +1184,20 @@ void Tiling::focusNeighbour(int direction)
         return;
     }
     KWin::Window *next = nullptr;
-    if (a.kind == Kind::Monocle) {
+    if (a.kind == Kind::Emerge) {
+        // The next column along the strip, either direction it runs: its
+        // window nearest the top of the stack.
+        QList<KWin::Window *> shownWindows;
+        const Arrange::Strip shown = shownStrip(a, &shownWindows);
+        const int c = shown.columns.value(shownWindows.indexOf(active), -1) + direction;
+        const QList<KWin::Window *> stack = KWin::workspace()->stackingOrder();
+        for (auto it = stack.crbegin(); it != stack.crend() && !next; ++it) {
+            const int j = shownWindows.indexOf(*it);
+            if (j >= 0 && shown.columns[j] == c) {
+                next = *it;
+            }
+        }
+    } else if (a.kind == Kind::Monocle) {
         // One at a time: the keys step through the windows in order.
         next = windows[(windows.indexOf(active) + direction + windows.size()) % windows.size()];
     } else {

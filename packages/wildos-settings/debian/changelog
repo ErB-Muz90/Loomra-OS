@@ -1,3 +1,10 @@
+wildos-settings (0.1.206) trixie; urgency=medium
+
+  * Settings > Multitasking > Arrange windows can set the scrolling strip
+    to run sideways or up and down.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 14:40:00 +0000
+
 wildos-settings (0.1.205) trixie; urgency=medium
 
   * Settings > Multitasking > Arrange windows has the scrolling strip.

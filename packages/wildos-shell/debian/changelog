@@ -1,3 +1,12 @@
+wildos-shell (0.1.93) trixie; urgency=medium
+
+  * The scrolling strip can run up and down (Settings), and does on a
+    screen turned upright. Windows key + Alt + Up or Down moves a row.
+  * On an arranged desktop, dragging a window to the left or right edge of
+    the screen puts it at that end of the layout instead of snapping it.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 14:40:00 +0000
+
 wildos-shell (0.1.92) trixie; urgency=medium
 
   * A seventh way to arrange windows, the scrolling strip: each window is a
