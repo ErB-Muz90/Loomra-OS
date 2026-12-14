@@ -2919,6 +2919,14 @@
             <source>Up and down</source>
             <translation>Üles ja alla</translation>
         </message>
+        <message>
+            <source>Go along the scrolling strip on a touchpad</source>
+            <translation>Liigu puuteplaadiga mööda keritavat riba</translation>
+        </message>
+        <message>
+            <source>Three fingers left or right</source>
+            <translation>Kolm sõrme vasakule või paremale</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>
@@ -20449,6 +20457,10 @@
         <message>
             <source>Switch apps</source>
             <translation>Rakenduste vahetamine</translation>
+        </message>
+        <message>
+            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
+            <translation>Keritava ribana korraldatud töölaual liigub pühkimine vasakule või paremale hoopis mööda riba.</translation>
         </message>
     </context>
     <context>

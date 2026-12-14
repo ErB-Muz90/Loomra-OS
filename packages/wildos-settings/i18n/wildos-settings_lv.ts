@@ -2921,6 +2921,14 @@
             <source>Up and down</source>
             <translation>Augšup un lejup</translation>
         </message>
+        <message>
+            <source>Go along the scrolling strip on a touchpad</source>
+            <translation>Pārvietoties pa ritināmo joslu ar skārienpaliktni</translation>
+        </message>
+        <message>
+            <source>Three fingers left or right</source>
+            <translation>Trīs pirksti pa kreisi vai pa labi</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>
@@ -20462,6 +20470,10 @@
         <message>
             <source>Switch apps</source>
             <translation>Pārslēgt lietotnes</translation>
+        </message>
+        <message>
+            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
+            <translation>Darbvirsmā, kas sakārtota kā ritināma josla, velkot pa kreisi vai pa labi, jūs pārvietojaties pa joslu.</translation>
         </message>
     </context>
     <context>

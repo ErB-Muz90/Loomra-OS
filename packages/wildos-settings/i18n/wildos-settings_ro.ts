@@ -2921,6 +2921,14 @@
             <source>Up and down</source>
             <translation>Sus și jos</translation>
         </message>
+        <message>
+            <source>Go along the scrolling strip on a touchpad</source>
+            <translation>Parcurgere bandă derulantă cu touchpadul</translation>
+        </message>
+        <message>
+            <source>Three fingers left or right</source>
+            <translation>Trei degete la stânga sau la dreapta</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>
@@ -20462,6 +20470,10 @@
         <message>
             <source>Switch apps</source>
             <translation>Comutare între aplicații</translation>
+        </message>
+        <message>
+            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
+            <translation>Pe un desktop aranjat ca bandă derulantă, glisarea la stânga sau la dreapta parcurge în schimb banda.</translation>
         </message>
     </context>
     <context>

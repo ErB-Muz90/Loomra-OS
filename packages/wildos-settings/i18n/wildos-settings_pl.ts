@@ -2921,6 +2921,14 @@
             <source>Up and down</source>
             <translation>W górę i w dół</translation>
         </message>
+        <message>
+            <source>Go along the scrolling strip on a touchpad</source>
+            <translation>Przejdź wzdłuż przewijanego pasa na touchpadzie</translation>
+        </message>
+        <message>
+            <source>Three fingers left or right</source>
+            <translation>Trzy palce w lewo lub w prawo</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>
@@ -20462,6 +20470,10 @@
         <message>
             <source>Switch apps</source>
             <translation>Przełączanie aplikacji</translation>
+        </message>
+        <message>
+            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
+            <translation>Na pulpicie rozmieszczonym jako przewijany pas przesunięcie w lewo lub w prawo przenosi zamiast tego wzdłuż pasa.</translation>
         </message>
     </context>
     <context>

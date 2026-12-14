@@ -2919,6 +2919,14 @@
             <source>Up and down</source>
             <translation>Su e giù</translation>
         </message>
+        <message>
+            <source>Go along the scrolling strip on a touchpad</source>
+            <translation>Spostati lungo la striscia scorrevole con il touchpad</translation>
+        </message>
+        <message>
+            <source>Three fingers left or right</source>
+            <translation>Tre dita a sinistra o a destra</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>
@@ -20449,6 +20457,10 @@
         <message>
             <source>Switch apps</source>
             <translation>Cambia app</translation>
+        </message>
+        <message>
+            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
+            <translation>Su un desktop disposto come striscia scorrevole, scorrere a sinistra o a destra si sposta invece lungo la striscia.</translation>
         </message>
     </context>
     <context>

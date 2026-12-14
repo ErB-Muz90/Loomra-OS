@@ -2917,6 +2917,14 @@
             <source>Up and down</source>
             <translation>Atas dan bawah</translation>
         </message>
+        <message>
+            <source>Go along the scrolling strip on a touchpad</source>
+            <translation>Bergerak di sepanjang jalur tatal dengan pad sentuh</translation>
+        </message>
+        <message>
+            <source>Three fingers left or right</source>
+            <translation>Tiga jari ke kiri atau kanan</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>
@@ -20436,6 +20444,10 @@
         <message>
             <source>Switch apps</source>
             <translation>Tukar apl</translation>
+        </message>
+        <message>
+            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
+            <translation>Pada desktop yang disusun sebagai jalur tatal, meleret ke kiri atau kanan akan bergerak di sepanjang jalur.</translation>
         </message>
     </context>
     <context>

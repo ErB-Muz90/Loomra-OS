@@ -2921,6 +2921,14 @@
             <source>Up and down</source>
             <translation>Вверх и вниз</translation>
         </message>
+        <message>
+            <source>Go along the scrolling strip on a touchpad</source>
+            <translation>Перемещаться по прокручиваемой ленте с помощью сенсорной панели</translation>
+        </message>
+        <message>
+            <source>Three fingers left or right</source>
+            <translation>Три пальца влево или вправо</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>
@@ -20462,6 +20470,10 @@
         <message>
             <source>Switch apps</source>
             <translation>Переключение приложений</translation>
+        </message>
+        <message>
+            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
+            <translation>На рабочем столе, упорядоченном как прокручиваемая лента, смахивание влево или вправо вместо этого перемещает по ленте.</translation>
         </message>
     </context>
     <context>

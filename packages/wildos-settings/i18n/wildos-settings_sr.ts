@@ -2921,6 +2921,14 @@
             <source>Up and down</source>
             <translation>Горе и доле</translation>
         </message>
+        <message>
+            <source>Go along the scrolling strip on a touchpad</source>
+            <translation>Крећи се по клизној траци на тачпеду</translation>
+        </message>
+        <message>
+            <source>Three fingers left or right</source>
+            <translation>Три прста улево или удесно</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>
@@ -20462,6 +20470,10 @@
         <message>
             <source>Switch apps</source>
             <translation>Пребацивање између апликација</translation>
+        </message>
+        <message>
+            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
+            <translation>На радној површини распоређеној као клизна трака, превлачење улево или удесно уместо тога помера по траци.</translation>
         </message>
     </context>
     <context>

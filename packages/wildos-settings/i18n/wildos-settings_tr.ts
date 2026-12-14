@@ -2917,6 +2917,14 @@
             <source>Up and down</source>
             <translation>Yukarı ve aşağı</translation>
         </message>
+        <message>
+            <source>Go along the scrolling strip on a touchpad</source>
+            <translation>Dokunmatik yüzeyle kayan şerit boyunca git</translation>
+        </message>
+        <message>
+            <source>Three fingers left or right</source>
+            <translation>Üç parmak sola veya sağa</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>
@@ -20436,6 +20444,10 @@
         <message>
             <source>Switch apps</source>
             <translation>Uygulamalar arasında geçiş</translation>
+        </message>
+        <message>
+            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
+            <translation>Kayan şerit olarak yerleştirilmiş bir masaüstünde sola veya sağa kaydırmak bunun yerine şerit boyunca ilerler.</translation>
         </message>
     </context>
     <context>

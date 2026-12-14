@@ -2919,6 +2919,14 @@
             <source>Up and down</source>
             <translation>மேல் கீழ்</translation>
         </message>
+        <message>
+            <source>Go along the scrolling strip on a touchpad</source>
+            <translation>டச்பேடில் உருளும் பட்டை வழியாகச் செல்</translation>
+        </message>
+        <message>
+            <source>Three fingers left or right</source>
+            <translation>மூன்று விரல்கள் இடது அல்லது வலது</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>
@@ -20449,6 +20457,10 @@
         <message>
             <source>Switch apps</source>
             <translation>ஆப்ஸை மாற்று</translation>
+        </message>
+        <message>
+            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
+            <translation>உருளும் பட்டையாக அமைக்கப்பட்ட டெஸ்க்டாப்பில், இடது அல்லது வலதுபுறம் ஸ்வைப் செய்தால் அதற்குப் பதிலாக பட்டை வழியாகச் செல்லும்.</translation>
         </message>
     </context>
     <context>

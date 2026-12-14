@@ -2919,6 +2919,14 @@
             <source>Up and down</source>
             <translation>పైకి కిందికి</translation>
         </message>
+        <message>
+            <source>Go along the scrolling strip on a touchpad</source>
+            <translation>టచ్‌ప్యాడ్‌తో స్క్రోలింగ్ స్ట్రిప్ వెంట వెళ్ళు</translation>
+        </message>
+        <message>
+            <source>Three fingers left or right</source>
+            <translation>మూడు వేళ్లు ఎడమ లేదా కుడికి</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>
@@ -20449,6 +20457,10 @@
         <message>
             <source>Switch apps</source>
             <translation>యాప్‌లను మార్చండి</translation>
+        </message>
+        <message>
+            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
+            <translation>స్క్రోలింగ్ స్ట్రిప్‌గా అమర్చిన డెస్క్‌టాప్‌లో, ఎడమ లేదా కుడికి స్వైప్ చేస్తే దానికి బదులుగా స్ట్రిప్ వెంట వెళ్తుంది.</translation>
         </message>
     </context>
     <context>

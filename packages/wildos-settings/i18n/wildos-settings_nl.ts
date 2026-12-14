@@ -2919,6 +2919,14 @@
             <source>Up and down</source>
             <translation>Op en neer</translation>
         </message>
+        <message>
+            <source>Go along the scrolling strip on a touchpad</source>
+            <translation>Met het touchpad langs de schuivende strook gaan</translation>
+        </message>
+        <message>
+            <source>Three fingers left or right</source>
+            <translation>Drie vingers naar links of rechts</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>
@@ -20449,6 +20457,10 @@
         <message>
             <source>Switch apps</source>
             <translation>Wisselen tussen apps</translation>
+        </message>
+        <message>
+            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
+            <translation>Op een bureaublad dat als schuivende strook is gerangschikt, ga je met vegen naar links of rechts in plaats daarvan langs de strook.</translation>
         </message>
     </context>
     <context>

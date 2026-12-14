@@ -2919,6 +2919,14 @@
             <source>Up and down</source>
             <translation>Pataas at pababa</translation>
         </message>
+        <message>
+            <source>Go along the scrolling strip on a touchpad</source>
+            <translation>Gumalaw sa kahabaan ng scrolling strip sa touchpad</translation>
+        </message>
+        <message>
+            <source>Three fingers left or right</source>
+            <translation>Tatlong daliri pakaliwa o pakanan</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>
@@ -20449,6 +20457,10 @@
         <message>
             <source>Switch apps</source>
             <translation>Magpalit ng app</translation>
+        </message>
+        <message>
+            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
+            <translation>Sa desktop na nakaayos bilang scrolling strip, ang pag-swipe pakaliwa o pakanan ay gumagalaw sa kahabaan ng strip sa halip.</translation>
         </message>
     </context>
     <context>

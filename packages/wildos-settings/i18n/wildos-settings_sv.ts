@@ -2919,6 +2919,14 @@
             <source>Up and down</source>
             <translation>Upp och ned</translation>
         </message>
+        <message>
+            <source>Go along the scrolling strip on a touchpad</source>
+            <translation>Gå längs den rullande remsan på styrplattan</translation>
+        </message>
+        <message>
+            <source>Three fingers left or right</source>
+            <translation>Tre fingrar åt vänster eller höger</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>
@@ -20449,6 +20457,10 @@
         <message>
             <source>Switch apps</source>
             <translation>Växla appar</translation>
+        </message>
+        <message>
+            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
+            <translation>På ett skrivbord som är ordnat som en rullande remsa går du i stället längs remsan när du sveper åt vänster eller höger.</translation>
         </message>
     </context>
     <context>

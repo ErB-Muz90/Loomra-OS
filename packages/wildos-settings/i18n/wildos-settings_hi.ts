@@ -2919,6 +2919,14 @@
             <source>Up and down</source>
             <translation>ऊपर नीचे</translation>
         </message>
+        <message>
+            <source>Go along the scrolling strip on a touchpad</source>
+            <translation>टचपैड से स्क्रॉलिंग स्ट्रिप पर आगे पीछे जाएँ</translation>
+        </message>
+        <message>
+            <source>Three fingers left or right</source>
+            <translation>तीन उँगलियाँ बाएँ या दाएँ</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>
@@ -20449,6 +20457,10 @@
         <message>
             <source>Switch apps</source>
             <translation>ऐप्स बदलें</translation>
+        </message>
+        <message>
+            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
+            <translation>स्क्रॉलिंग स्ट्रिप के रूप में व्यवस्थित डेस्कटॉप पर, बाएँ या दाएँ स्वाइप करने से इसके बजाय स्ट्रिप पर आगे पीछे जाते हैं।</translation>
         </message>
     </context>
     <context>

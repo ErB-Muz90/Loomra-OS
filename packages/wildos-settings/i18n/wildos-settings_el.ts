@@ -2919,6 +2919,14 @@
             <source>Up and down</source>
             <translation>Πάνω κάτω</translation>
         </message>
+        <message>
+            <source>Go along the scrolling strip on a touchpad</source>
+            <translation>Μετακίνηση κατά μήκος της κυλιόμενης λωρίδας με την επιφάνεια αφής</translation>
+        </message>
+        <message>
+            <source>Three fingers left or right</source>
+            <translation>Τρία δάχτυλα αριστερά ή δεξιά</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>
@@ -20449,6 +20457,10 @@
         <message>
             <source>Switch apps</source>
             <translation>Εναλλαγή εφαρμογών</translation>
+        </message>
+        <message>
+            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
+            <translation>Σε επιφάνεια εργασίας τακτοποιημένη ως κυλιόμενη λωρίδα, η σάρωση αριστερά ή δεξιά μετακινεί αντί γι' αυτό κατά μήκος της λωρίδας.</translation>
         </message>
     </context>
     <context>

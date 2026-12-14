@@ -2917,6 +2917,14 @@
             <source>Up and down</source>
             <translation>บนลงล่าง</translation>
         </message>
+        <message>
+            <source>Go along the scrolling strip on a touchpad</source>
+            <translation>เลื่อนไปตามแถบหน้าต่างแบบเลื่อนด้วยทัชแพด</translation>
+        </message>
+        <message>
+            <source>Three fingers left or right</source>
+            <translation>สามนิ้วไปซ้ายหรือขวา</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>
@@ -20436,6 +20444,10 @@
         <message>
             <source>Switch apps</source>
             <translation>สลับแอป</translation>
+        </message>
+        <message>
+            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
+            <translation>บนเดสก์ท็อปที่จัดเรียงเป็นแถบหน้าต่างแบบเลื่อน การปัดซ้ายหรือขวาจะเลื่อนไปตามแถบแทน</translation>
         </message>
     </context>
     <context>

@@ -2917,6 +2917,14 @@
             <source>Up and down</source>
             <translation>Lên xuống</translation>
         </message>
+        <message>
+            <source>Go along the scrolling strip on a touchpad</source>
+            <translation>Di chuyển dọc theo dải cuộn trên bàn di chuột</translation>
+        </message>
+        <message>
+            <source>Three fingers left or right</source>
+            <translation>Ba ngón tay sang trái hoặc phải</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>
@@ -20436,6 +20444,10 @@
         <message>
             <source>Switch apps</source>
             <translation>Chuyển ứng dụng</translation>
+        </message>
+        <message>
+            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
+            <translation>Trên màn hình nền được sắp xếp thành dải cuộn, vuốt sang trái hoặc phải sẽ di chuyển dọc theo dải thay vào đó.</translation>
         </message>
     </context>
     <context>

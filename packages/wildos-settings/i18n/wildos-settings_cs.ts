@@ -2921,6 +2921,14 @@
             <source>Up and down</source>
             <translation>Nahoru a dolů</translation>
         </message>
+        <message>
+            <source>Go along the scrolling strip on a touchpad</source>
+            <translation>Pohybovat se po posuvném pásu na touchpadu</translation>
+        </message>
+        <message>
+            <source>Three fingers left or right</source>
+            <translation>Tři prsty doleva nebo doprava</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>
@@ -20462,6 +20470,10 @@
         <message>
             <source>Switch apps</source>
             <translation>Přepínat aplikace</translation>
+        </message>
+        <message>
+            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
+            <translation>Na ploše uspořádané jako posuvný pás se přejetím doleva nebo doprava místo toho pohybujete po pásu.</translation>
         </message>
     </context>
     <context>

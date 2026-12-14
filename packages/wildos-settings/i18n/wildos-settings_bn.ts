@@ -2919,6 +2919,14 @@
             <source>Up and down</source>
             <translation>উপর নিচ</translation>
         </message>
+        <message>
+            <source>Go along the scrolling strip on a touchpad</source>
+            <translation>টাচপ্যাডে স্ক্রোলিং স্ট্রিপ বরাবর যান</translation>
+        </message>
+        <message>
+            <source>Three fingers left or right</source>
+            <translation>তিন আঙুল বাঁয়ে বা ডানে</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>
@@ -20449,6 +20457,10 @@
         <message>
             <source>Switch apps</source>
             <translation>অ্যাপ পাল্টান</translation>
+        </message>
+        <message>
+            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
+            <translation>স্ক্রোলিং স্ট্রিপ হিসেবে সাজানো ডেস্কটপে বাঁ বা ডানে সোয়াইপ করলে তার বদলে স্ট্রিপ বরাবর যাওয়া হয়।</translation>
         </message>
     </context>
     <context>

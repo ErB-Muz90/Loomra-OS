@@ -2917,6 +2917,14 @@
             <source>Up and down</source>
             <translation>上下</translation>
         </message>
+        <message>
+            <source>Go along the scrolling strip on a touchpad</source>
+            <translation>在觸控板上沿著捲動長條移動</translation>
+        </message>
+        <message>
+            <source>Three fingers left or right</source>
+            <translation>三指向左或向右</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>
@@ -20436,6 +20444,10 @@
         <message>
             <source>Switch apps</source>
             <translation>切換應用程式</translation>
+        </message>
+        <message>
+            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
+            <translation>在排列為捲動長條的桌面上，向左或向右滑動會改為沿著長條移動。</translation>
         </message>
     </context>
     <context>

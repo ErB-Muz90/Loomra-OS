@@ -2917,6 +2917,14 @@
             <source>Up and down</source>
             <translation>上下</translation>
         </message>
+        <message>
+            <source>Go along the scrolling strip on a touchpad</source>
+            <translation>タッチパッドでスクロール ストリップに沿って移動</translation>
+        </message>
+        <message>
+            <source>Three fingers left or right</source>
+            <translation>3 本指で左右</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>
@@ -20436,6 +20444,10 @@
         <message>
             <source>Switch apps</source>
             <translation>アプリの切り替え</translation>
+        </message>
+        <message>
+            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
+            <translation>スクロール ストリップとして配置されたデスクトップでは、左右にスワイプするとストリップに沿って移動します。</translation>
         </message>
     </context>
     <context>

@@ -2917,6 +2917,14 @@
             <source>Up and down</source>
             <translation>Fel és le</translation>
         </message>
+        <message>
+            <source>Go along the scrolling strip on a touchpad</source>
+            <translation>Mozgás a görgethető sávon az érintőpaddal</translation>
+        </message>
+        <message>
+            <source>Three fingers left or right</source>
+            <translation>Három ujj balra vagy jobbra</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>
@@ -20436,6 +20444,10 @@
         <message>
             <source>Switch apps</source>
             <translation>Alkalmazásváltás</translation>
+        </message>
+        <message>
+            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
+            <translation>Görgethető sávként elrendezett asztalon a balra vagy jobbra pöccintés ehelyett a sávon mozog.</translation>
         </message>
     </context>
     <context>

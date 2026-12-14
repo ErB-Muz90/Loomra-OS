@@ -2919,6 +2919,14 @@
             <source>Up and down</source>
             <translation>Amunt i avall</translation>
         </message>
+        <message>
+            <source>Go along the scrolling strip on a touchpad</source>
+            <translation>Recorre la tira desplaçable amb el ratolí tàctil</translation>
+        </message>
+        <message>
+            <source>Three fingers left or right</source>
+            <translation>Tres dits a l'esquerra o a la dreta</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>
@@ -20449,6 +20457,10 @@
         <message>
             <source>Switch apps</source>
             <translation>Canvia d'aplicació</translation>
+        </message>
+        <message>
+            <source>On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.</source>
+            <translation>En un escriptori organitzat com a tira desplaçable, lliscar cap a l'esquerra o la dreta recorre la tira.</translation>
         </message>
     </context>
     <context>
