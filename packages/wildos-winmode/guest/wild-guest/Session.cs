@@ -54,6 +54,7 @@ namespace WildOS.Guest
             Log.Write("session helper connected");
             Send(Message("session-hello", "pid", (long)Process.GetCurrentProcess().Id));
             try { Theme.Apply(Theme.Load()); } catch (Exception e) { Log.Write("theme: " + e.Message); }
+            ConsoleDefault();
             pool = new WarmPool();
             new Thread(Watch) { IsBackground = true, Name = "windows" }.Start();
             try
@@ -72,6 +73,34 @@ namespace WildOS.Guest
                 Log.Write("pipe closed: " + e.Message);
             }
             return 0;
+        }
+
+        const string Conhost = "{B23D10C0-E52E-411E-9D5B-C09FDF709C7D}";
+
+        // In the Windows Wild OS installed, a console a program opens itself
+        // (an installer's script, a launcher's command line) shows in
+        // Windows' own console window, as on Windows 10, rather than being
+        // handed to Windows Terminal, which RemoteApp can lose. Only while
+        // the account hasn't chosen: a choice made in Terminal's settings
+        // stays, and a PC's own Windows keeps whatever it had.
+        static void ConsoleDefault()
+        {
+            try
+            {
+                var settings = Json.ParseObject(File.ReadAllText(@"C:\ProgramData\WildOS\settings.json"));
+                if (settings == null || Json.Bool(settings, "existing", false)) return;
+                using (var k = Microsoft.Win32.Registry.CurrentUser.CreateSubKey(@"Console\%%Startup"))
+                {
+                    if (k.GetValue("DelegationConsole") != null || k.GetValue("DelegationTerminal") != null) return;
+                    k.SetValue("DelegationConsole", Conhost, Microsoft.Win32.RegistryValueKind.String);
+                    k.SetValue("DelegationTerminal", Conhost, Microsoft.Win32.RegistryValueKind.String);
+                    Log.Write("console: programs' own consoles open in Windows' console window");
+                }
+            }
+            catch (Exception e)
+            {
+                Log.Write("console: " + e.Message);
+            }
         }
 
         static Dictionary<string, object> Message(string type, params object[] pairs)
@@ -562,16 +591,119 @@ namespace WildOS.Guest
             return sb.ToString().Trim(new[] { '.' });
         }
 
-        static void Started(string path)
+        // "ticks pid": when, and the process it started (0 when unknown).
+        static void Started(string path, uint pid)
         {
-            try { File.WriteAllText(StartedFile(path), DateTime.UtcNow.Ticks.ToString()); }
+            try { File.WriteAllText(StartedFile(path), DateTime.UtcNow.Ticks.ToString() + " " + ((long)pid).ToString()); }
             catch (Exception) { }
         }
 
         static bool StartedSince(string path, DateTime since)
         {
-            try { return new DateTime(long.Parse(File.ReadAllText(StartedFile(path))), DateTimeKind.Utc) >= since; }
-            catch (Exception) { return false; }
+            return StartedPid(path, since) >= 0;
+        }
+
+        // The process the last start since a moment began with: 0 when it
+        // isn't known, -1 when nothing started since.
+        static long StartedPid(string path, DateTime since)
+        {
+            try
+            {
+                string[] parts = File.ReadAllText(StartedFile(path)).Trim().Split(new[] { ' ' });
+                if (new DateTime(long.Parse(parts[0]), DateTimeKind.Utc) < since) return -1;
+                return parts.Length > 1 ? long.Parse(parts[1]) : 0;
+            }
+            catch (Exception) { return -1; }
+        }
+
+        // Every process seen descending from a start, by its file's key: pid
+        // and creation time, the first being the start's own (time 0). A
+        // program that hands over to another and ends (an installer's first
+        // stage relaunching itself as administrator from Temp, a setup.exe
+        // starting Update.exe) is still running as far as Wild OS is
+        // concerned, or it said the app closed before it opened while the
+        // installer was still coming. Kept between asks, since a middle
+        // stage can be gone by the time its child is seen.
+        static readonly Dictionary<string, Dictionary<long, long>> families = new Dictionary<string, Dictionary<long, long>>();
+
+        // FILETIME counts from 1601, DateTime ticks from year 1.
+        const long FileTimeOrigin = 504911232000000000L;
+
+        static long DescendantsRunning(string path, DateTime since)
+        {
+            long root = StartedPid(path, since);
+            if (root <= 0) return 0;
+            uint session = (uint)Process.GetCurrentProcess().SessionId;
+            long after = since.Ticks - FileTimeOrigin;
+            string key = Key(path);
+            lock (families)
+            {
+                Dictionary<long, long> family;
+                if (!families.TryGetValue(key, out family) || !family.ContainsKey(root) || family[root] != 0)
+                {
+                    family = new Dictionary<long, long>();
+                    family[root] = 0;
+                    families[key] = family;
+                }
+                var parents = Snapshot();
+                bool grew = true;
+                while (grew)
+                {
+                    grew = false;
+                    foreach (var p in parents)
+                    {
+                        long parentCreated;
+                        if (family.ContainsKey(p.Key) || !family.TryGetValue(p.Value, out parentCreated)) continue;
+                        uint s;
+                        if (!Native.ProcessIdToSessionId((uint)p.Key, out s) || s != session) continue;
+                        // A child is younger than the start and than its
+                        // parent: an older process holding a number again
+                        // isn't one.
+                        long created = Created((uint)p.Key);
+                        if (created == 0 || created < after || created < parentCreated) continue;
+                        family[p.Key] = created;
+                        grew = true;
+                    }
+                }
+                long count = 0;
+                foreach (var p in parents)
+                {
+                    long created;
+                    if (p.Key != root && family.TryGetValue(p.Key, out created) && Created((uint)p.Key) == created) count++;
+                }
+                return count;
+            }
+        }
+
+        // Every process now: pid to parent pid.
+        static Dictionary<long, long> Snapshot()
+        {
+            var list = new Dictionary<long, long>();
+            IntPtr snap = Native.CreateToolhelp32Snapshot(Native.TH32CS_SNAPPROCESS, 0);
+            if (snap == IntPtr.Zero || snap == new IntPtr(-1)) return list;
+            try
+            {
+                var e = new Native.PROCESSENTRY32 { dwSize = Marshal.SizeOf(typeof(Native.PROCESSENTRY32)) };
+                for (bool ok = Native.Process32First(snap, ref e); ok; ok = Native.Process32Next(snap, ref e))
+                    list[e.th32ProcessID] = e.th32ParentProcessID;
+            }
+            finally { Native.CloseHandle(snap); }
+            return list;
+        }
+
+        static uint StartConhost(string conhost, string client, string title, string folder)
+        {
+            var startup = new Native.STARTUPINFO { cb = Marshal.SizeOf(typeof(Native.STARTUPINFO)), lpTitle = title };
+            Native.PROCESS_INFORMATION info;
+            if (!Native.CreateProcess(conhost, new StringBuilder(Quote(conhost) + " " + client), IntPtr.Zero, IntPtr.Zero, false, 0,
+                IntPtr.Zero, string.IsNullOrEmpty(folder) ? null : folder, ref startup, out info))
+            {
+                Log.Write("console: conhost didn't start, error " + Marshal.GetLastWin32Error());
+                return 0;
+            }
+            Native.CloseHandle(info.hThread);
+            Native.CloseHandle(info.hProcess);
+            return (uint)info.dwProcessId;
         }
 
         // Whether a program started since a moment (milliseconds since 1970,
@@ -603,6 +735,11 @@ namespace WildOS.Guest
                     }
                     catch (Exception) { }
                 }
+                if (count == 0)
+                {
+                    try { count = DescendantsRunning(path, since); }
+                    catch (Exception e) { Log.Write("running: " + e.Message); }
+                }
             }
             return Message("running", "running", count > 0, "count", count, "started", StartedSince(Json.Str(m, "path"), since));
         }
@@ -631,7 +768,7 @@ namespace WildOS.Guest
                 try
                 {
                     uint pid = Packages.Activate(app, args.ToString());
-                    Started(path);
+                    Started(path, 0);
                     return Message("launched", "pid", (long)pid, "warm", false);
                 }
                 catch (Exception e)
@@ -649,6 +786,22 @@ namespace WildOS.Guest
                 return Message("error", "error", "not a program Windows mode starts");
             string cwd = Json.Str(m, "cwd");
             if (cwd != null && (cwd = Paths.Local(cwd)) == null) return Message("error", "error", "not a folder Windows mode starts programs in");
+            string target = program ?? Consoles.Resolve(path);
+            string[] conhost = target == null ? null : Consoles.ThroughConhost(target, args.ToString());
+            if (conhost != null)
+            {
+                // A bare name ("cmd") opens where Run would open it, in the
+                // account's own folder.
+                string folder = cwd ?? (program == null
+                    ? Environment.GetFolderPath(Environment.SpecialFolder.UserProfile)
+                    : Path.GetDirectoryName(program));
+                uint pid = StartConhost(conhost[0], conhost[1], target, folder);
+                if (pid != 0)
+                {
+                    Started(path, pid);
+                    return Message("launched", "pid", (long)pid, "warm", false);
+                }
+            }
             var start = new ProcessStartInfo(program ?? path, args.ToString())
             {
                 UseShellExecute = true,
@@ -657,7 +810,7 @@ namespace WildOS.Guest
             try
             {
                 var p = Process.Start(start);
-                Started(path);
+                Started(path, p == null ? 0 : (uint)p.Id);
                 return Message("launched", "pid", p == null ? 0L : (long)p.Id, "warm", false);
             }
             catch (Win32Exception e)

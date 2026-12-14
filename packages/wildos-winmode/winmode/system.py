@@ -79,6 +79,9 @@ XML = """
     <method name="ConnectionChanged">
       <arg name="open" type="b" direction="in"/>
     </method>
+    <method name="KeepRunning">
+      <arg name="seconds" type="u" direction="in"/>
+    </method>
     <method name="Credentials"><arg type="s" direction="out"/></method>
     <method name="InstallGuestHelper"><arg type="s" direction="out"/></method>
     <method name="SetupStart">
@@ -122,6 +125,13 @@ XML = """
 """
 
 LAUNCH_HOLD = "launch"
+# An installer Wild OS started is still at work in Windows, perhaps with no
+# window on screen (an online installer fetching the rest, the moment
+# between its stages): Windows is not paused, saved or shut down under it.
+# The agent renews it while the installer runs; a hold it stops renewing
+# ends by itself.
+INSTALLER_HOLD = "installer"
+INSTALLER_HOLD_MAX = 120
 # A product key going in: Windows has to stay running until it is done.
 LICENCE_HOLD = "licence"
 # How long to wait before trying again to restart Windows for a new memory
@@ -348,6 +358,7 @@ class Service:
         self.update_checked = -UPDATE_CHECK_EVERY
         self.guest_update_tried = -3600.0
         self.idle_timer = None
+        self.installer_timer = None
         self.window_list_timer = None
         self.upkeep_running = False
         self.office_checking = False
@@ -373,6 +384,7 @@ class Service:
             "SetOption": (self.m_set_option, "s", True),
             "SetWarm": (self.m_set_warm, "s", True),
             "ConnectionChanged": (self.m_connection, None, True),
+            "KeepRunning": (self.m_keep_running, None, True),
             "Credentials": (self.m_credentials, "s", True),
             "InstallGuestHelper": (self.m_install_guest, "s", True),
             "GuestRequest": (self.m_guest_request, "s", True),
@@ -2119,6 +2131,23 @@ class Service:
         self.save_state()
         self.changed()
         return ""
+
+    def m_keep_running(self, sender, seconds):
+        """Keeps Windows running for an installer for this long (0 ends it)."""
+        seconds = max(0, min(int(seconds), INSTALLER_HOLD_MAX))
+        if self.installer_timer:
+            GLib.source_remove(self.installer_timer)
+            self.installer_timer = None
+        if seconds:
+            self.installer_timer = GLib.timeout_add_seconds(seconds, self.installer_hold_ended)
+        self.life.hold(time.monotonic(), INSTALLER_HOLD, bool(seconds))
+        self.schedule_idle()
+
+    def installer_hold_ended(self):
+        self.installer_timer = None
+        self.life.hold(time.monotonic(), INSTALLER_HOLD, False)
+        self.schedule_idle()
+        return False
 
     def m_connection(self, sender, is_open):
         self.life.update(time.monotonic(), connection=bool(is_open))

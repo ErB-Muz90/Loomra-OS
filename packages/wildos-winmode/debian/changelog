@@ -1,3 +1,21 @@
+wildos-winmode (0.3.47) trixie; urgency=medium
+
+  * cmd, PowerShell, .bat files and other command-line programs open in
+    Windows' own console window in Windows mode, whatever Windows' default
+    terminal is set to. Handing them to Windows Terminal could leave them
+    with no window, and the window it did show wasn't grouped with the
+    program.
+  * In the Windows Wild OS installs, consoles that programs open by
+    themselves (an installer's script, say) use that console window too,
+    until Windows Terminal is chosen in its own settings.
+  * An installer that hands over to a second copy of itself, or to another
+    program, and closes is no longer reported as closed before it opened,
+    and its loading window becomes whichever installer window comes first.
+  * Windows isn't paused, saved or shut down while an installer is still
+    at work with no window on screen.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 11:00:00 +0000
+
 wildos-winmode (0.3.46) trixie; urgency=medium
 
   * Every program started in Windows mode waits for the shared Z: drive

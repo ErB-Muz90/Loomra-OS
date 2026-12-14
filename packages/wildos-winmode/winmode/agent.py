@@ -123,6 +123,13 @@ LEAVE_SAVE_TIMEOUT = 75
 LAUNCH_WATCH_MS = 1500
 LAUNCH_WATCH_POLLS = 80
 LAUNCH_GONE_POLLS = 3
+# An installer is asked after every 20 s whether it, or a program it started,
+# is still running; each yes keeps Windows running for a minute more, so an
+# installer working with no window on screen isn't paused or shut down
+# halfway. Two noes in a row, or an hour, end the watch.
+INSTALLER_POLL_S = 20
+INSTALLER_KEEP_S = 60
+INSTALLER_WATCH_S = 3600
 SECRET_ATTRS = ["service", "org.wildos.WindowsMode1", "account"]
 # The Office apps a setup with Office brings, as boards 9.13 and 9.14 name
 # them, by their Start entries' ids.
@@ -734,7 +741,11 @@ class Agent:
             return
         started = time.monotonic()
         self.end_preparing()
-        window = self.open_app_window(app_id, name, path)
+        # An installer's window often belongs to another program than the
+        # one started (a first stage that relaunches itself from Temp as
+        # administrator, msiexec's own), so its loading window takes the
+        # first window that comes, not only one of that program's.
+        window = self.open_app_window(app_id, name, "" if app_id == "installer" else path)
         if not window:
             self.show_starting(name, app_id)
         finish = done
@@ -749,6 +760,32 @@ class Agent:
         self.wake_then_launch()
         if window:
             self.watch_launch(window, path, args, name, app_id)
+        if app_id == "installer":
+            self.watch_installer(path)
+
+    def watch_installer(self, path):
+        """Keeps Windows running while an installer it started is at work
+        (wild-guest's running follows the programs an installer hands over
+        to). Until the installer has been seen running, a no is the launch
+        still on its way, which the launch's own hold covers."""
+        w = {"since_ms": int(time.time() * 1000), "started": time.monotonic(), "seen": False, "noes": 0}
+
+        def answered(reply):
+            running = isinstance(reply, dict) and reply.get("type") == "running" and reply.get("running")
+            if running:
+                w["seen"], w["noes"] = True, 0
+                self.call("KeepRunning", (INSTALLER_KEEP_S,), "(u)")
+            elif w["seen"] or time.monotonic() - w["started"] > 3 * INSTALLER_POLL_S:
+                w["noes"] += 1
+            if w["noes"] >= 2 or time.monotonic() - w["started"] > INSTALLER_WATCH_S:
+                return
+            GLib.timeout_add_seconds(INSTALLER_POLL_S, poll)
+
+        def poll():
+            self.call_json("GuestRequest", (json.dumps({"type": "running", "path": path, "since": w["since_ms"]}),), "(s)",
+                           answered, timeout=10)
+            return False
+        GLib.timeout_add_seconds(INSTALLER_POLL_S, poll)
 
     def watch_launch(self, window, path, args, name, app_id):
         """A program that ends before it shows a window (it crashed, or gave

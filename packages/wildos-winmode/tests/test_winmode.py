@@ -1359,6 +1359,79 @@ class Setup(unittest.TestCase):
         self.assertTrue(st["left"].startswith("About "))
 
 
+class LaunchLoadingWindow(unittest.TestCase):
+    """Which program a launch's loading window waits for."""
+
+    def opened(self, app_id, path):
+        from winmode import agent
+        a = agent.Agent.__new__(agent.Agent)
+        a.removing, a.activation, a.queue, a.watched = False, None, [], []
+        a.end_preparing = lambda: None
+        a.show_starting = lambda name, app: None
+        a.wake_then_launch = lambda: None
+        a.watch_launch = lambda *args: None
+        a.watch_installer = lambda path: None
+        seen = []
+        a.open_app_window = lambda app, name, program="": seen.append(program) or {"token": 0, "closed": False}
+        a.launch(path, [], "Setup", app_id, lambda message: None)
+        return seen[0]
+
+    def test_an_installer_takes_whichever_window_comes_first(self):
+        # A first stage that relaunches itself from Temp, or msiexec's own
+        # window, isn't the program that was started.
+        self.assertEqual(self.opened("installer", r"Z:\Downloads\DiscordSetup.exe"), "")
+
+    def test_an_app_waits_for_its_own_program(self):
+        self.assertEqual(self.opened("word", r"C:\Program Files\Microsoft Office\root\Office16\WINWORD.EXE"),
+                         r"C:\Program Files\Microsoft Office\root\Office16\WINWORD.EXE")
+
+
+class InstallerKeepsWindowsRunning(unittest.TestCase):
+    """An installer working with no window on screen isn't paused under it."""
+
+    def watch(self, answers):
+        from unittest import mock
+        from winmode import agent
+        a = agent.Agent.__new__(agent.Agent)
+        kept, timers = [], []
+        a.call = lambda method, args=None, signature=None, done=None, timeout=600: kept.append((method, args))
+        a.call_json = lambda method, args, signature, done, timeout=600: done(answers.pop(0))
+        with mock.patch.object(agent.GLib, "timeout_add_seconds", lambda s, fn: timers.append(fn)):
+            a.watch_installer(r"Z:\Downloads\setup.exe")
+            while timers and answers:
+                timers.pop(0)()
+        return kept, timers
+
+    def test_each_yes_keeps_windows_running_and_two_noes_end_it(self):
+        yes, no = {"type": "running", "running": True}, {"type": "running", "running": False}
+        kept, timers = self.watch([yes, yes, no, yes, no, no])
+        self.assertEqual(kept, [("KeepRunning", (60,))] * 3)
+        self.assertEqual(timers, [])
+
+    def test_an_installer_not_yet_started_is_waited_for(self):
+        no, yes = {"type": "running", "running": False}, {"type": "running", "running": True}
+        kept, _ = self.watch([no, no, yes])
+        self.assertEqual(kept, [("KeepRunning", (60,))])
+
+    def test_the_service_hold_ends_by_itself(self):
+        from unittest import mock
+        from winmode import lifecycle, system
+        svc = system.Service.__new__(system.Service)
+        svc.life, svc.installer_timer = lifecycle.Lifecycle(60), None
+        svc.schedule_idle = lambda: None
+        timers = []
+        with mock.patch.object(system.GLib, "timeout_add_seconds", lambda s, fn: timers.append((s, fn)) or len(timers)), \
+                mock.patch.object(system.GLib, "source_remove", lambda t: None):
+            svc.m_keep_running(None, 600)
+            self.assertTrue(svc.life.busy())
+            self.assertEqual(timers[0][0], system.INSTALLER_HOLD_MAX)
+            timers[0][1]()
+            self.assertFalse(svc.life.busy())
+            svc.m_keep_running(None, 60)
+            svc.m_keep_running(None, 0)
+            self.assertFalse(svc.life.busy())
+
+
 class UninstallApp(unittest.TestCase):
     """Settings' Uninstall for a Windows app (wild-guest's Uninstall.cs)."""
 
