@@ -205,6 +205,8 @@ QtObject {
         "font": "M3 19l5.5-14 5.5 14M5.2 14h6.6" + c(18, 16.2, 2.8) + "M20.8 13v6",
         "taskbar": r(3, 4, 18, 16, 2) + "M3 16h18M10 18h4",
         "multitasking": r(3, 4, 8, 16, 2) + r(13, 4, 8, 7, 2) + r(13, 13, 8, 7, 2),
+        // Arrange windows: one screen filled by a main window and two beside it.
+        "arrange": r(3, 4, 18, 16, 2) + "M11 4v16M11 12h10",
         "desktops": r(3, 6, 13, 10, 2) + "M8 19.5h11a2 2 0 0 0 2-2V9",
         "windowsapps": r(3, 4, 18, 16, 2) + "M3 9h18M14 13.5l2 1v1.6c0 1.2-.8 2-2 2.4-1.2-.4-2-1.2-2-2.4v-1.6z",
         "default-apps": r(3, 3, 18, 18, 3) + "M8 12l3 3 5-6",

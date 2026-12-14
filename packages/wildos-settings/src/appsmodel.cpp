@@ -399,6 +399,16 @@ QString AppsModel::nameOf(const QString &id) const
     return {};
 }
 
+QString AppsModel::iconOf(const QString &id) const
+{
+    for (const App &app : m_all) {
+        if (app.id == id || app.id + QStringLiteral(".desktop") == id) {
+            return app.icon;
+        }
+    }
+    return {};
+}
+
 bool AppsModel::canUninstall(const QString &id) const
 {
     for (const App &app : m_all) {

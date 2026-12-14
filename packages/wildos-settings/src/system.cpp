@@ -1252,6 +1252,20 @@ void System::setDockedWindows(bool on)
             setSnapEdges(true);
         }
     }
+    // Docked windows and arranged windows are two ways of filling the
+    // screen; docking turns arranging off, and the windows of arranged
+    // desktops go back where they were before docking starts. Calls on one
+    // connection arrive in order, so this lands before the effect loads.
+    if (on) {
+        KConfigGroup arranged = config->group(QStringLiteral("WildOS Tiling Layouts"));
+        for (const QString &key : arranged.keyList()) {
+            auto off = QDBusMessage::createMethodCall(QStringLiteral("org.kde.KWin"), QStringLiteral("/Tiling"), QStringLiteral("org.kde.KWin.Tiling"),
+                                                      QStringLiteral("setLayoutFor"));
+            off << key.section(QLatin1Char('|'), 0, 0) << key.section(QLatin1Char('|'), 1) << QStringLiteral("Off");
+            QDBusConnection::sessionBus().asyncCall(off);
+        }
+        arranged.deleteGroup();
+    }
     config->group(QStringLiteral("Plugins")).writeEntry("wildos_dockedEnabled", on, KConfig::Notify);
     config->sync();
     auto message = QDBusMessage::createMethodCall(QStringLiteral("org.kde.KWin"), QStringLiteral("/Effects"), QStringLiteral("org.kde.kwin.Effects"),

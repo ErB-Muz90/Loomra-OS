@@ -55,6 +55,7 @@ public:
     Q_INVOKABLE QStringList homeFiles(const QString &id) const;
     Q_INVOKABLE QStringList homeData(const QString &id) const;
     Q_INVOKABLE QString nameOf(const QString &id) const;
+    Q_INVOKABLE QString iconOf(const QString &id) const;
     Q_INVOKABLE bool isWindowsApp(const QString &id) const;
     Q_INVOKABLE bool canUninstall(const QString &id) const;
 

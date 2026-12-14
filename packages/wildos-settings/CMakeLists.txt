@@ -79,6 +79,7 @@ qt_add_qml_module(wildos-settings
         src/poweroptions.cpp src/poweroptions.h
         src/appnotifications.cpp src/appnotifications.h
         src/desktops.cpp src/desktops.h
+        src/arranging.cpp src/arranging.h
         src/edgewidgets.cpp src/edgewidgets.h
         src/gestures.cpp src/gestures.h
         src/shortcuts.cpp src/shortcuts.h

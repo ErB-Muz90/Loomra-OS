@@ -1,3 +1,12 @@
+wildos-settings (0.1.203) trixie; urgency=medium
+
+  * Settings > Multitasking > Arrange windows: turn automatic arranging on,
+    pick a layout for each desktop, choose the layouts Windows key + Shift
+    + Space steps through, gaps, and apps that always float. Turning on
+    Docked windows turns arranging off, and the other way round.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 11:20:00 +0000
+
 wildos-settings (0.1.202) trixie; urgency=medium
 
   * Settings > Personalisation > Taskbar has switches for the Task view

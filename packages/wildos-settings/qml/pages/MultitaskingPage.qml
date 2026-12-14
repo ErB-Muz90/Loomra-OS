@@ -52,6 +52,15 @@ PageScroll {
             }
 
             UI.SettingRow {
+                iconName: "arrange"
+                title: qsTr("Arrange windows automatically")
+                description: qsTr("Windows fill the screen in a layout you pick, without overlapping")
+                status: Arranging.on ? qsTr("On") : qsTr("Off")
+                chevron: true
+                onClicked: Navigator.open("arrange")
+            }
+
+            UI.SettingRow {
                 iconName: "multitasking"
                 title: qsTr("Snap windows")
                 description: qsTr("Drag a window to the side of the screen to fill half of it, or to the top to maximise it")
