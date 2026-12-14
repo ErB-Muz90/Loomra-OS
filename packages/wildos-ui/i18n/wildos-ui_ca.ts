@@ -139,6 +139,10 @@
             <source>Emoji</source>
             <translation>Emojis</translation>
         </message>
+        <message>
+            <source>Paste as plain text</source>
+            <translation>Enganxa com a text sense format</translation>
+        </message>
     </context>
     <context>
         <name>TitleBar</name>

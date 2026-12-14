@@ -139,6 +139,10 @@
             <source>Emoji</source>
             <translation>이모지</translation>
         </message>
+        <message>
+            <source>Paste as plain text</source>
+            <translation>일반 텍스트로 붙여넣기</translation>
+        </message>
     </context>
     <context>
         <name>TitleBar</name>

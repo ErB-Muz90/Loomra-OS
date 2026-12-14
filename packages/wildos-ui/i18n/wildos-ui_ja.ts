@@ -139,6 +139,10 @@
             <source>Emoji</source>
             <translation>絵文字</translation>
         </message>
+        <message>
+            <source>Paste as plain text</source>
+            <translation>プレーン テキストとして貼り付け</translation>
+        </message>
     </context>
     <context>
         <name>TitleBar</name>

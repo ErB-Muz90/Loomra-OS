@@ -139,6 +139,10 @@
             <source>Emoji</source>
             <translation>Biểu tượng cảm xúc</translation>
         </message>
+        <message>
+            <source>Paste as plain text</source>
+            <translation>Dán dưới dạng văn bản thuần</translation>
+        </message>
     </context>
     <context>
         <name>TitleBar</name>

@@ -139,6 +139,10 @@
             <source>Emoji</source>
             <translation>ইমোজি</translation>
         </message>
+        <message>
+            <source>Paste as plain text</source>
+            <translation>সাধারণ টেক্সট হিসেবে পেস্ট করুন</translation>
+        </message>
     </context>
     <context>
         <name>TitleBar</name>

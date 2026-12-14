@@ -139,6 +139,10 @@
             <source>Emoji</source>
             <translation>Emoji</translation>
         </message>
+        <message>
+            <source>Paste as plain text</source>
+            <translation>Liitä pelkkänä tekstinä</translation>
+        </message>
     </context>
     <context>
         <name>TitleBar</name>

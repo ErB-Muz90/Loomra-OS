@@ -139,6 +139,10 @@
             <source>Emoji</source>
             <translation>Emotikonid</translation>
         </message>
+        <message>
+            <source>Paste as plain text</source>
+            <translation>Kleebi lihttekstina</translation>
+        </message>
     </context>
     <context>
         <name>TitleBar</name>

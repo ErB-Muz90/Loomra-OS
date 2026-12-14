@@ -139,6 +139,10 @@
             <source>Emoji</source>
             <translation>ஈமோஜி</translation>
         </message>
+        <message>
+            <source>Paste as plain text</source>
+            <translation>எளிய உரையாக ஒட்டு</translation>
+        </message>
     </context>
     <context>
         <name>TitleBar</name>

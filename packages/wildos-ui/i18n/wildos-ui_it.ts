@@ -139,6 +139,10 @@
             <source>Emoji</source>
             <translation>Emoji</translation>
         </message>
+        <message>
+            <source>Paste as plain text</source>
+            <translation>Incolla come testo normale</translation>
+        </message>
     </context>
     <context>
         <name>TitleBar</name>

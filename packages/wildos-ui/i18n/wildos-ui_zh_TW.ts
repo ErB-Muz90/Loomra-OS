@@ -139,6 +139,10 @@
             <source>Emoji</source>
             <translation>表情符號</translation>
         </message>
+        <message>
+            <source>Paste as plain text</source>
+            <translation>貼上為純文字</translation>
+        </message>
     </context>
     <context>
         <name>TitleBar</name>

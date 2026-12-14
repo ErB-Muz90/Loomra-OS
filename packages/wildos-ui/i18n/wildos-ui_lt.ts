@@ -139,6 +139,10 @@
             <source>Emoji</source>
             <translation>Jaustukai</translation>
         </message>
+        <message>
+            <source>Paste as plain text</source>
+            <translation>Įklijuoti kaip paprastą tekstą</translation>
+        </message>
     </context>
     <context>
         <name>TitleBar</name>

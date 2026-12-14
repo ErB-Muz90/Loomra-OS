@@ -139,6 +139,10 @@
             <source>Emoji</source>
             <translation>इमोजी</translation>
         </message>
+        <message>
+            <source>Paste as plain text</source>
+            <translation>साध्या मजकुराच्या रूपात पेस्ट करा</translation>
+        </message>
     </context>
     <context>
         <name>TitleBar</name>

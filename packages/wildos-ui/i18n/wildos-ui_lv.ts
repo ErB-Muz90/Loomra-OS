@@ -139,6 +139,10 @@
             <source>Emoji</source>
             <translation>Emocijzīmes</translation>
         </message>
+        <message>
+            <source>Paste as plain text</source>
+            <translation>Ielīmēt kā vienkāršu tekstu</translation>
+        </message>
     </context>
     <context>
         <name>TitleBar</name>

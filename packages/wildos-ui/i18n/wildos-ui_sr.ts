@@ -139,6 +139,10 @@
             <source>Emoji</source>
             <translation>Емоџи</translation>
         </message>
+        <message>
+            <source>Paste as plain text</source>
+            <translation>Налепи као обичан текст</translation>
+        </message>
     </context>
     <context>
         <name>TitleBar</name>

@@ -139,6 +139,10 @@
             <source>Emoji</source>
             <translation>الرموز التعبيرية</translation>
         </message>
+        <message>
+            <source>Paste as plain text</source>
+            <translation>لصق كنص عادي</translation>
+        </message>
     </context>
     <context>
         <name>TitleBar</name>

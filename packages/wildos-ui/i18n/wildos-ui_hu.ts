@@ -139,6 +139,10 @@
             <source>Emoji</source>
             <translation>Hangulatjelek</translation>
         </message>
+        <message>
+            <source>Paste as plain text</source>
+            <translation>Beillesztés egyszerű szövegként</translation>
+        </message>
     </context>
     <context>
         <name>TitleBar</name>

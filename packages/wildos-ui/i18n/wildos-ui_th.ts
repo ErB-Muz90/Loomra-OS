@@ -139,6 +139,10 @@
             <source>Emoji</source>
             <translation>อีโมจิ</translation>
         </message>
+        <message>
+            <source>Paste as plain text</source>
+            <translation>วางเป็นข้อความธรรมดา</translation>
+        </message>
     </context>
     <context>
         <name>TitleBar</name>
