@@ -1236,6 +1236,10 @@
             <source>Scrolling strip</source>
             <translation>Slenkanti juosta</translation>
         </message>
+        <message>
+            <source>Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
+            <translation>Sveiki atvykę į Wild OS. Sukūrus šią kopiją buvo išleista naujinimų, todėl verta juos įdiegti dabar. Tai galite padaryti ir vėliau per šią piktogramą.</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>

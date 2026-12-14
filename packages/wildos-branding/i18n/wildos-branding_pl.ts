@@ -1236,6 +1236,10 @@
             <source>Scrolling strip</source>
             <translation>Przewijany pas</translation>
         </message>
+        <message>
+            <source>Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
+            <translation>Witamy w Wild OS. Po utworzeniu tej kopii pojawiły się aktualizacje, więc warto zainstalować je teraz. Możesz to zrobić także później z tej ikony.</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>

@@ -1236,6 +1236,10 @@
             <source>Scrolling strip</source>
             <translation>Tira desplaçable</translation>
         </message>
+        <message>
+            <source>Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
+            <translation>Et donem la benvinguda a Wild OS. Han sortit actualitzacions després de fer aquesta còpia, així que val la pena instal·lar-les ara. També ho pots fer més tard des d'aquesta icona.</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>

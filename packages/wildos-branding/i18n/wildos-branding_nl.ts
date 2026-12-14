@@ -1236,6 +1236,10 @@
             <source>Scrolling strip</source>
             <translation>Schuivende strook</translation>
         </message>
+        <message>
+            <source>Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
+            <translation>Welkom bij Wild OS. Er zijn updates verschenen nadat deze kopie is gemaakt, dus het is de moeite waard ze nu te installeren. Je kunt het ook later doen via dit pictogram.</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>

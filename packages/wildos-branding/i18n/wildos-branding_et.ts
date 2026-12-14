@@ -1236,6 +1236,10 @@
             <source>Scrolling strip</source>
             <translation>Keritav riba</translation>
         </message>
+        <message>
+            <source>Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
+            <translation>Tere tulemast Wild OS-i. Pärast selle koopia tegemist on ilmunud värskendusi, seega tasub need kohe installida. Saad seda teha ka hiljem selle ikooni kaudu.</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>

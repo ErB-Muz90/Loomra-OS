@@ -1236,6 +1236,10 @@
             <source>Scrolling strip</source>
             <translation>Rullande remsa</translation>
         </message>
+        <message>
+            <source>Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
+            <translation>Välkommen till Wild OS. Det har kommit uppdateringar sedan den här kopian gjordes, så det lönar sig att installera dem nu. Du kan också göra det senare via den här ikonen.</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>

@@ -1236,6 +1236,10 @@
             <source>Scrolling strip</source>
             <translation>捲動長條</translation>
         </message>
+        <message>
+            <source>Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
+            <translation>歡迎使用 Wild OS。此副本製作後又發布了更新，建議現在就安裝。您也可以稍後透過此圖示安裝。</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>

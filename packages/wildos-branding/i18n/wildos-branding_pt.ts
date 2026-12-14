@@ -1236,6 +1236,10 @@
             <source>Scrolling strip</source>
             <translation>Faixa deslizante</translation>
         </message>
+        <message>
+            <source>Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
+            <translation>Bem-vindo ao Wild OS. Saíram atualizações depois de esta cópia ter sido feita, por isso vale a pena instalá-las agora. Também pode fazê-lo mais tarde a partir deste ícone.</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>

@@ -1236,6 +1236,10 @@
             <source>Scrolling strip</source>
             <translation>স্ক্রোলিং স্ট্রিপ</translation>
         </message>
+        <message>
+            <source>Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
+            <translation>Wild OS-এ স্বাগতম। এই কপিটি তৈরির পরে আপডেট বেরিয়েছে, তাই এখনই সেগুলো ইনস্টল করে নেওয়া ভালো। চাইলে পরে এই আইকন থেকেও করতে পারেন।</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>

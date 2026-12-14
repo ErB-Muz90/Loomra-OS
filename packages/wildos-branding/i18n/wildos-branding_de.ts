@@ -1236,6 +1236,10 @@
             <source>Scrolling strip</source>
             <translation>Scrollband</translation>
         </message>
+        <message>
+            <source>Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
+            <translation>Willkommen bei Wild OS. Seit diese Kopie erstellt wurde, sind Updates erschienen, daher lohnt es sich, sie jetzt zu installieren. Sie können das auch später über dieses Symbol erledigen.</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>

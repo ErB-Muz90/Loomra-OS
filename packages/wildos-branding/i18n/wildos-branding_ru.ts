@@ -1236,6 +1236,10 @@
             <source>Scrolling strip</source>
             <translation>Прокручиваемая лента</translation>
         </message>
+        <message>
+            <source>Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
+            <translation>Добро пожаловать в Wild OS. После создания этой копии вышли обновления, поэтому их стоит установить сейчас. Это можно сделать и позже с помощью этого значка.</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>

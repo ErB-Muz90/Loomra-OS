@@ -1236,6 +1236,10 @@
             <source>Scrolling strip</source>
             <translation>Kayan şerit</translation>
         </message>
+        <message>
+            <source>Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
+            <translation>Wild OS'e hoş geldiniz. Bu kopya oluşturulduktan sonra güncelleştirmeler çıktı, bu yüzden bunları şimdi yüklemeniz iyi olur. Bunu daha sonra bu simgeden de yapabilirsiniz.</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>

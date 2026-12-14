@@ -1236,6 +1236,10 @@
             <source>Scrolling strip</source>
             <translation>Κυλιόμενη λωρίδα</translation>
         </message>
+        <message>
+            <source>Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
+            <translation>Καλώς ορίσατε στο Wild OS. Κυκλοφόρησαν ενημερώσεις μετά τη δημιουργία αυτού του αντιγράφου, οπότε αξίζει να τις εγκαταστήσετε τώρα. Μπορείτε να το κάνετε και αργότερα από αυτό το εικονίδιο.</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>

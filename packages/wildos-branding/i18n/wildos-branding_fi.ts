@@ -1236,6 +1236,10 @@
             <source>Scrolling strip</source>
             <translation>Vierivä nauha</translation>
         </message>
+        <message>
+            <source>Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
+            <translation>Tervetuloa Wild OS:ään. Tämän kopion tekemisen jälkeen on julkaistu päivityksiä, joten ne kannattaa asentaa nyt. Voit tehdä sen myös myöhemmin tästä kuvakkeesta.</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>

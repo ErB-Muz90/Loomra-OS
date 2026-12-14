@@ -1236,6 +1236,10 @@
             <source>Scrolling strip</source>
             <translation>Drsni trak</translation>
         </message>
+        <message>
+            <source>Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
+            <translation>Dobrodošli v Wild OS. Po izdelavi te kopije so izšle posodobitve, zato jih je vredno namestiti zdaj. To lahko storite tudi pozneje prek te ikone.</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>
