@@ -8,9 +8,20 @@
 set -u
 
 state=${XDG_STATE_HOME:-$HOME/.local/state}/wildos
+changes="winmode-added:taskbar-winmode.js winmode-left:taskbar-winmode-left.js updates-added:taskbar-updates.js lights-added:taskbar-lights.js phone-added:taskbar-phone.js phone-moved:taskbar-phone-moved.js installs-added:taskbar-installs.js input-added:taskbar-input.js arrange-added:taskbar-arrange.js"
+
+# The widget each change puts on the bar.
+widget() {
+    case $1 in
+        winmode-*) echo org.wildos.winmode ;;
+        phone-*) echo org.wildos.phone ;;
+        input-*) echo org.wildos.inputindicator ;;
+        *) echo "org.wildos.${1%-*}" ;;
+    esac
+}
 # Each change: its marker and its script.
 pending=""
-for change in winmode-added:taskbar-winmode.js winmode-left:taskbar-winmode-left.js updates-added:taskbar-updates.js lights-added:taskbar-lights.js phone-added:taskbar-phone.js phone-moved:taskbar-phone-moved.js installs-added:taskbar-installs.js input-added:taskbar-input.js arrange-added:taskbar-arrange.js; do
+for change in $changes; do
     [ -e "$state/taskbar-${change%%:*}" ] || pending="$pending $change"
 done
 
@@ -24,8 +35,19 @@ sleep 5
 
 busctl --user call org.kde.plasmashell /PlasmaShell org.kde.PlasmaShell evaluateScript s "$(cat /usr/libexec/wildos/taskbar-main.js)" >/dev/null 2>&1
 
+# A widget whose package went is taken off (taskbar-missing.js), and its
+# change is forgotten so it is made again once the package is back.
+missing=$(busctl --user --json=short call org.kde.plasmashell /PlasmaShell org.kde.PlasmaShell evaluateScript s "$(cat /usr/libexec/wildos/taskbar-missing.js)" 2>/dev/null | sed -n 's/.*"data":\["\(.*\)"\].*/\1/p' | sed 's/\\n/ /g')
+for change in $changes; do
+    case " $missing " in
+        *" $(widget "${change%%:*}") "*) rm -f "$state/taskbar-${change%%:*}" ;;
+    esac
+done
+
 if [ -n "$pending" ] && mkdir -p "$state"; then
     for change in $pending; do
+        # Not installed (Stable can be behind Beta): left for a later sign-in.
+        [ -d "/usr/share/plasma/plasmoids/$(widget "${change%%:*}")" ] || continue
         # The phone scripts share the code that places the icon.
         case $change in
             phone-*) script=$(cat /usr/libexec/wildos/taskbar-phone-place.js "/usr/libexec/wildos/${change#*:}") || continue ;;
