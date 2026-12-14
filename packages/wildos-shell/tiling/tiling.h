@@ -145,6 +145,7 @@ private:
     void announce(Kind kind);
     void resumeEdgeSnap();
     void publishStrips();
+    bool stripVertical(const QRectF &room) const;
     // The scrolling strip.
     Arrange::Strip shownStrip(const Area &a, QList<KWin::Window *> *windows) const;
     void placeStrip(Area &a, const QRectF &room);

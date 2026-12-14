@@ -141,7 +141,7 @@ private:
 
     bool startSwitchingApps();
     void stepApps(qreal travel);
-    bool onStrip() const;
+    int onStrip() const;
     void stepStrip(qreal travel);
     void slideDesktops(qreal offset);
     void endSlide(bool commit, qreal offset);
@@ -168,6 +168,7 @@ private:
     // forwards.
     int m_appSteps = 0;
     int m_stripSteps = 0;
+    bool m_stripVertical = false;
 
     // Show desktop: the windows it minimised, bottom of the stack first,
     // and the one that was in use.

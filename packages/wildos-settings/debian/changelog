@@ -1,3 +1,10 @@
+wildos-settings (0.1.208) trixie; urgency=medium
+
+  * Settings describes the touchpad swipe for strips that run up and
+    down.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 15:20:00 +0000
+
 wildos-settings (0.1.207) trixie; urgency=medium
 
   * Settings mentions the touchpad swipe for the scrolling strip.

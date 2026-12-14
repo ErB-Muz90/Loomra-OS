@@ -220,7 +220,7 @@ PageScroll {
                 Layout.fillWidth: true
                 visible: page.fingers === 3 && !Gestures.threeFingerDrag
                 wrapMode: Text.WordWrap
-                text: qsTr("On a desktop arranged as a scrolling strip, swiping left or right goes along the strip instead.")
+                text: qsTr("On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.")
                 size: 12
                 color: UI.Style.inkMuted
             }

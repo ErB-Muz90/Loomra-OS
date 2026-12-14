@@ -359,7 +359,7 @@ PageScroll {
                     { title: qsTr("Make the main part narrower or wider"), keys: ["Super", "Ctrl", "Shift", "Left / Right"] },
                     { title: qsTr("Take the window out of the layout, or put it back"), keys: ["Super", "Shift", "F"] },
                     { title: qsTr("Go along the scrolling strip"), keys: ["Super", qsTr("Mouse wheel")] },
-                    { title: qsTr("Go along the scrolling strip on a touchpad"), keys: [qsTr("Three fingers left or right")] }
+                    { title: qsTr("Go along the scrolling strip on a touchpad"), keys: [qsTr("Three fingers along the strip")] }
                 ]
 
                 UI.SettingRow {

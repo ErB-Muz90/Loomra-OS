@@ -379,11 +379,19 @@ void GesturesEffect::decide(Gesture gesture)
     }
 
     // On a scrolling strip (Settings > Multitasking > Arrange windows) three
-    // fingers sideways go along the strip, whatever they do elsewhere.
-    if (gesture == Gesture::SwipeSideways && m_fingerCount == 3 && onStrip()) {
-        m_mode = Mode::ScrollStrip;
-        m_stripSteps = 0;
-        return;
+    // fingers along it go along the strip, whatever they do elsewhere:
+    // sideways on a sideways strip, up and down on one that runs up and
+    // down, where four fingers still open Task view and show the desktop.
+    if (m_fingerCount == 3) {
+        const int strip = onStrip();
+        const bool along = (strip == 1 && gesture == Gesture::SwipeSideways)
+            || (strip == 2 && (gesture == Gesture::SwipeUp || gesture == Gesture::SwipeDown));
+        if (along) {
+            m_mode = Mode::ScrollStrip;
+            m_stripVertical = strip == 2;
+            m_stripSteps = 0;
+            return;
+        }
     }
 
     m_action = actionFor(gesture);
@@ -472,7 +480,7 @@ void GesturesEffect::update(qreal amount, std::chrono::microseconds time)
         stepApps(m_delta.x());
         break;
     case Mode::ScrollStrip:
-        stepStrip(m_delta.x());
+        stepStrip(m_stripVertical ? m_delta.y() : m_delta.x());
         break;
     case Mode::Ignore:
     case Mode::AtEnd:
@@ -615,22 +623,28 @@ void GesturesEffect::stepApps(qreal travel)
     }
 }
 
-// The desktop in use on the active screen is a scrolling strip: the
+// Whether the desktop in use on the active screen is a scrolling strip: 0
+// not, 1 one running sideways, 2 one running up and down. The
 // wildos_tiling plugin lists them on the workspace (tiling.cpp).
-bool GesturesEffect::onStrip() const
+int GesturesEffect::onStrip() const
 {
     KWin::Workspace *ws = KWin::workspace();
     KWin::VirtualDesktop *desktop = KWin::VirtualDesktopManager::self()->currentDesktop();
     KWin::Output *output = ws->activeOutput();
     if (!desktop || !output) {
-        return false;
+        return 0;
     }
-    return ws->property("wildosStrips").toStringList().contains(desktop->id() + QLatin1Char('|') + output->name());
+    const QString key = desktop->id() + QLatin1Char('|') + output->name();
+    if (!ws->property("wildosStrips").toStringList().contains(key)) {
+        return 0;
+    }
+    return ws->property("wildosVerticalStrips").toStringList().contains(key) ? 2 : 1;
 }
 
 // One column along for every step the fingers go, as switching apps steps
-// one app: fingers to the left bring in the column on the right, the way a
-// page follows the fingers, and back as they return.
+// one app: fingers to the left (or up) bring in the column on the right (or
+// the row below), the way a page follows the fingers, and back as they
+// return.
 void GesturesEffect::stepStrip(qreal travel)
 {
     QObject *tiling = KWin::workspace()->property("wildosTiling").value<QObject *>();

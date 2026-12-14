@@ -49,6 +49,9 @@ const QString busPath = QStringLiteral("/Tiling");
 // strips (desktop id|output name), and this object, whose stepStrip() three
 // fingers sideways call on them.
 const char *stripsProperty = "wildosStrips";
+// The strips among them that run up and down, which three fingers up and
+// down go along instead.
+const char *verticalStripsProperty = "wildosVerticalStrips";
 const char *tilingProperty = "wildosTiling";
 
 constexpr double gapOn = 8;
@@ -211,6 +214,7 @@ Tiling::~Tiling()
     if (KWin::workspace()) {
         KWin::workspace()->setProperty(tilingProperty, QVariant());
         KWin::workspace()->setProperty(stripsProperty, QVariant());
+        KWin::workspace()->setProperty(verticalStripsProperty, QVariant());
     }
     if (KWin::input()) {
         KWin::input()->uninstallInputEventFilter(this);
@@ -676,8 +680,7 @@ void Tiling::relayout(const QString &key)
         return;
     }
     if (a.kind == Kind::Emerge) {
-        a.strip.vertical = m_stripDirection == QLatin1String("UpAndDown")
-            || (m_stripDirection != QLatin1String("Sideways") && room.height() > room.width());
+        a.strip.vertical = stripVertical(room);
         placeStrip(a, room);
         return;
     }
@@ -909,17 +912,28 @@ bool Tiling::pointerAxis(KWin::PointerAxisEvent *event)
     return true;
 }
 
+// Up and down when set so, or by itself on a screen turned upright.
+bool Tiling::stripVertical(const QRectF &room) const
+{
+    return m_stripDirection == QLatin1String("UpAndDown") || (m_stripDirection != QLatin1String("Sideways") && room.height() > room.width());
+}
+
 void Tiling::publishStrips()
 {
     QStringList strips;
+    QStringList vertical;
     if (!dockedOn()) {
         for (const auto &[key, a] : m_areas) {
             if (a.kind == Kind::Emerge) {
                 strips.append(key);
+                if (stripVertical(roomOf(key))) {
+                    vertical.append(key);
+                }
             }
         }
     }
     KWin::workspace()->setProperty(stripsProperty, strips);
+    KWin::workspace()->setProperty(verticalStripsProperty, vertical);
 }
 
 // Three fingers sideways on a strip: one column along (1) or back (-1).
