@@ -1,3 +1,11 @@
+wildos-ui (0.1.53) trixie; urgency=medium
+
+  * The Settings rows in the Start button and taskbar menus, and the
+    other settings rows in right-click menus, show a gear instead of a
+    picture that looked like the brightness sun.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 16:40:24 +0000
+
 wildos-ui (0.1.52) trixie; urgency=medium
 
   * Apps' opening splash stays in the middle of the screen on a desktop
