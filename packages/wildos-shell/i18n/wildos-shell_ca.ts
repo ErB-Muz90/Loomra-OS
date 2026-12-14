@@ -281,59 +281,59 @@
         <name>Tiling</name>
         <message>
             <source>Windows arranged by hand</source>
-            <translation type="unfinished" />
+            <translation>Finestres organitzades a mà</translation>
         </message>
         <message>
             <source>Main and side</source>
-            <translation type="unfinished" />
+            <translation>Principal i laterals</translation>
         </message>
         <message>
             <source>Columns</source>
-            <translation type="unfinished" />
+            <translation>Columnes</translation>
         </message>
         <message>
             <source>Centre focus</source>
-            <translation type="unfinished" />
+            <translation>Focus al centre</translation>
         </message>
         <message>
             <source>Stacked</source>
-            <translation type="unfinished" />
+            <translation>Apilades</translation>
         </message>
         <message>
             <source>One at a time</source>
-            <translation type="unfinished" />
+            <translation>Una cada vegada</translation>
         </message>
         <message>
             <source>Grid</source>
-            <translation type="unfinished" />
+            <translation>Quadrícula</translation>
         </message>
         <message>
             <source>Arrange the desktop in the next layout</source>
-            <translation type="unfinished" />
+            <translation>Organitza l'escriptori amb la disposició següent</translation>
         </message>
         <message>
             <source>Take the window out of the layout, or put it back</source>
-            <translation type="unfinished" />
+            <translation>Treu la finestra de la disposició o torna-la a posar</translation>
         </message>
         <message>
             <source>Make the window the main one in the layout</source>
-            <translation type="unfinished" />
+            <translation>Fes que la finestra sigui la principal de la disposició</translation>
         </message>
         <message>
             <source>Go to the window on the left in the layout</source>
-            <translation type="unfinished" />
+            <translation>Ves a la finestra de l'esquerra de la disposició</translation>
         </message>
         <message>
             <source>Go to the window on the right in the layout</source>
-            <translation type="unfinished" />
+            <translation>Ves a la finestra de la dreta de la disposició</translation>
         </message>
         <message>
             <source>Make the main part of the layout wider</source>
-            <translation type="unfinished" />
+            <translation>Fes més ampla la part principal de la disposició</translation>
         </message>
         <message>
             <source>Make the main part of the layout narrower</source>
-            <translation type="unfinished" />
+            <translation>Fes més estreta la part principal de la disposició</translation>
         </message>
     </context>
     <context>

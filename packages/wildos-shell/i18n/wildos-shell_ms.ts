@@ -281,59 +281,59 @@
         <name>Tiling</name>
         <message>
             <source>Windows arranged by hand</source>
-            <translation type="unfinished" />
+            <translation>Tetingkap disusun secara manual</translation>
         </message>
         <message>
             <source>Main and side</source>
-            <translation type="unfinished" />
+            <translation>Utama dan sisi</translation>
         </message>
         <message>
             <source>Columns</source>
-            <translation type="unfinished" />
+            <translation>Lajur</translation>
         </message>
         <message>
             <source>Centre focus</source>
-            <translation type="unfinished" />
+            <translation>Fokus tengah</translation>
         </message>
         <message>
             <source>Stacked</source>
-            <translation type="unfinished" />
+            <translation>Bertindan</translation>
         </message>
         <message>
             <source>One at a time</source>
-            <translation type="unfinished" />
+            <translation>Satu demi satu</translation>
         </message>
         <message>
             <source>Grid</source>
-            <translation type="unfinished" />
+            <translation>Grid</translation>
         </message>
         <message>
             <source>Arrange the desktop in the next layout</source>
-            <translation type="unfinished" />
+            <translation>Susun desktop dalam susun atur seterusnya</translation>
         </message>
         <message>
             <source>Take the window out of the layout, or put it back</source>
-            <translation type="unfinished" />
+            <translation>Keluarkan tetingkap daripada susun atur, atau letakkan semula</translation>
         </message>
         <message>
             <source>Make the window the main one in the layout</source>
-            <translation type="unfinished" />
+            <translation>Jadikan tetingkap sebagai tetingkap utama dalam susun atur</translation>
         </message>
         <message>
             <source>Go to the window on the left in the layout</source>
-            <translation type="unfinished" />
+            <translation>Pergi ke tetingkap di sebelah kiri dalam susun atur</translation>
         </message>
         <message>
             <source>Go to the window on the right in the layout</source>
-            <translation type="unfinished" />
+            <translation>Pergi ke tetingkap di sebelah kanan dalam susun atur</translation>
         </message>
         <message>
             <source>Make the main part of the layout wider</source>
-            <translation type="unfinished" />
+            <translation>Lebarkan bahagian utama susun atur</translation>
         </message>
         <message>
             <source>Make the main part of the layout narrower</source>
-            <translation type="unfinished" />
+            <translation>Sempitkan bahagian utama susun atur</translation>
         </message>
     </context>
     <context>

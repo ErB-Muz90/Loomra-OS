@@ -281,59 +281,59 @@
         <name>Tiling</name>
         <message>
             <source>Windows arranged by hand</source>
-            <translation type="unfinished" />
+            <translation>Прозори распоређени ручно</translation>
         </message>
         <message>
             <source>Main and side</source>
-            <translation type="unfinished" />
+            <translation>Главни и бочни</translation>
         </message>
         <message>
             <source>Columns</source>
-            <translation type="unfinished" />
+            <translation>Колоне</translation>
         </message>
         <message>
             <source>Centre focus</source>
-            <translation type="unfinished" />
+            <translation>Фокус у средини</translation>
         </message>
         <message>
             <source>Stacked</source>
-            <translation type="unfinished" />
+            <translation>Један испод другог</translation>
         </message>
         <message>
             <source>One at a time</source>
-            <translation type="unfinished" />
+            <translation>Један по један</translation>
         </message>
         <message>
             <source>Grid</source>
-            <translation type="unfinished" />
+            <translation>Мрежа</translation>
         </message>
         <message>
             <source>Arrange the desktop in the next layout</source>
-            <translation type="unfinished" />
+            <translation>Распореди радну површину по следећем распореду</translation>
         </message>
         <message>
             <source>Take the window out of the layout, or put it back</source>
-            <translation type="unfinished" />
+            <translation>Извади прозор из распореда или га врати</translation>
         </message>
         <message>
             <source>Make the window the main one in the layout</source>
-            <translation type="unfinished" />
+            <translation>Постави прозор као главни у распореду</translation>
         </message>
         <message>
             <source>Go to the window on the left in the layout</source>
-            <translation type="unfinished" />
+            <translation>Иди на прозор лево у распореду</translation>
         </message>
         <message>
             <source>Go to the window on the right in the layout</source>
-            <translation type="unfinished" />
+            <translation>Иди на прозор десно у распореду</translation>
         </message>
         <message>
             <source>Make the main part of the layout wider</source>
-            <translation type="unfinished" />
+            <translation>Прошири главни део распореда</translation>
         </message>
         <message>
             <source>Make the main part of the layout narrower</source>
-            <translation type="unfinished" />
+            <translation>Сузи главни део распореда</translation>
         </message>
     </context>
     <context>

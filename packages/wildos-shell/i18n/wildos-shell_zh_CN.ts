@@ -281,59 +281,59 @@
         <name>Tiling</name>
         <message>
             <source>Windows arranged by hand</source>
-            <translation type="unfinished" />
+            <translation>手动排列窗口</translation>
         </message>
         <message>
             <source>Main and side</source>
-            <translation type="unfinished" />
+            <translation>主窗口和侧边</translation>
         </message>
         <message>
             <source>Columns</source>
-            <translation type="unfinished" />
+            <translation>分栏</translation>
         </message>
         <message>
             <source>Centre focus</source>
-            <translation type="unfinished" />
+            <translation>居中焦点</translation>
         </message>
         <message>
             <source>Stacked</source>
-            <translation type="unfinished" />
+            <translation>上下堆叠</translation>
         </message>
         <message>
             <source>One at a time</source>
-            <translation type="unfinished" />
+            <translation>一次一个</translation>
         </message>
         <message>
             <source>Grid</source>
-            <translation type="unfinished" />
+            <translation>网格</translation>
         </message>
         <message>
             <source>Arrange the desktop in the next layout</source>
-            <translation type="unfinished" />
+            <translation>按下一个布局排列桌面</translation>
         </message>
         <message>
             <source>Take the window out of the layout, or put it back</source>
-            <translation type="unfinished" />
+            <translation>将窗口移出布局或放回布局</translation>
         </message>
         <message>
             <source>Make the window the main one in the layout</source>
-            <translation type="unfinished" />
+            <translation>将窗口设为布局中的主窗口</translation>
         </message>
         <message>
             <source>Go to the window on the left in the layout</source>
-            <translation type="unfinished" />
+            <translation>转到布局中左侧的窗口</translation>
         </message>
         <message>
             <source>Go to the window on the right in the layout</source>
-            <translation type="unfinished" />
+            <translation>转到布局中右侧的窗口</translation>
         </message>
         <message>
             <source>Make the main part of the layout wider</source>
-            <translation type="unfinished" />
+            <translation>加宽布局的主区域</translation>
         </message>
         <message>
             <source>Make the main part of the layout narrower</source>
-            <translation type="unfinished" />
+            <translation>缩窄布局的主区域</translation>
         </message>
     </context>
     <context>

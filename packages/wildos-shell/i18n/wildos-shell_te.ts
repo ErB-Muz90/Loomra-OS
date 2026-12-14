@@ -281,59 +281,59 @@
         <name>Tiling</name>
         <message>
             <source>Windows arranged by hand</source>
-            <translation type="unfinished" />
+            <translation>చేతితో అమర్చిన విండోలు</translation>
         </message>
         <message>
             <source>Main and side</source>
-            <translation type="unfinished" />
+            <translation>ప్రధానం మరియు పక్క</translation>
         </message>
         <message>
             <source>Columns</source>
-            <translation type="unfinished" />
+            <translation>నిలువు వరుసలు</translation>
         </message>
         <message>
             <source>Centre focus</source>
-            <translation type="unfinished" />
+            <translation>మధ్యలో ఫోకస్</translation>
         </message>
         <message>
             <source>Stacked</source>
-            <translation type="unfinished" />
+            <translation>ఒకదాని కింద ఒకటి</translation>
         </message>
         <message>
             <source>One at a time</source>
-            <translation type="unfinished" />
+            <translation>ఒకసారి ఒకటి</translation>
         </message>
         <message>
             <source>Grid</source>
-            <translation type="unfinished" />
+            <translation>గ్రిడ్</translation>
         </message>
         <message>
             <source>Arrange the desktop in the next layout</source>
-            <translation type="unfinished" />
+            <translation>డెస్క్‌టాప్‌ను తదుపరి లేఅవుట్‌లో అమర్చు</translation>
         </message>
         <message>
             <source>Take the window out of the layout, or put it back</source>
-            <translation type="unfinished" />
+            <translation>విండోను లేఅవుట్ నుండి తీసివేయి లేదా తిరిగి ఉంచు</translation>
         </message>
         <message>
             <source>Make the window the main one in the layout</source>
-            <translation type="unfinished" />
+            <translation>విండోను లేఅవుట్‌లో ప్రధాన విండోగా చేయి</translation>
         </message>
         <message>
             <source>Go to the window on the left in the layout</source>
-            <translation type="unfinished" />
+            <translation>లేఅవుట్‌లో ఎడమ వైపు విండోకు వెళ్ళు</translation>
         </message>
         <message>
             <source>Go to the window on the right in the layout</source>
-            <translation type="unfinished" />
+            <translation>లేఅవుట్‌లో కుడి వైపు విండోకు వెళ్ళు</translation>
         </message>
         <message>
             <source>Make the main part of the layout wider</source>
-            <translation type="unfinished" />
+            <translation>లేఅవుట్ ప్రధాన భాగాన్ని వెడల్పు చేయి</translation>
         </message>
         <message>
             <source>Make the main part of the layout narrower</source>
-            <translation type="unfinished" />
+            <translation>లేఅవుట్ ప్రధాన భాగాన్ని ఇరుకు చేయి</translation>
         </message>
     </context>
     <context>

@@ -281,59 +281,59 @@
         <name>Tiling</name>
         <message>
             <source>Windows arranged by hand</source>
-            <translation type="unfinished" />
+            <translation>கைமுறையாக அமைக்கப்பட்ட சாளரங்கள்</translation>
         </message>
         <message>
             <source>Main and side</source>
-            <translation type="unfinished" />
+            <translation>முதன்மை மற்றும் பக்கம்</translation>
         </message>
         <message>
             <source>Columns</source>
-            <translation type="unfinished" />
+            <translation>நெடுவரிசைகள்</translation>
         </message>
         <message>
             <source>Centre focus</source>
-            <translation type="unfinished" />
+            <translation>மையக் கவனம்</translation>
         </message>
         <message>
             <source>Stacked</source>
-            <translation type="unfinished" />
+            <translation>ஒன்றன் கீழ் ஒன்று</translation>
         </message>
         <message>
             <source>One at a time</source>
-            <translation type="unfinished" />
+            <translation>ஒரு நேரத்தில் ஒன்று</translation>
         </message>
         <message>
             <source>Grid</source>
-            <translation type="unfinished" />
+            <translation>கட்டம்</translation>
         </message>
         <message>
             <source>Arrange the desktop in the next layout</source>
-            <translation type="unfinished" />
+            <translation>அடுத்த தளவமைப்பில் டெஸ்க்டாப்பை ஒழுங்கமை</translation>
         </message>
         <message>
             <source>Take the window out of the layout, or put it back</source>
-            <translation type="unfinished" />
+            <translation>சாளரத்தைத் தளவமைப்பிலிருந்து வெளியே எடு அல்லது திரும்ப வை</translation>
         </message>
         <message>
             <source>Make the window the main one in the layout</source>
-            <translation type="unfinished" />
+            <translation>சாளரத்தைத் தளவமைப்பின் முதன்மைச் சாளரமாக்கு</translation>
         </message>
         <message>
             <source>Go to the window on the left in the layout</source>
-            <translation type="unfinished" />
+            <translation>தளவமைப்பில் இடதுபுறச் சாளரத்துக்குச் செல்</translation>
         </message>
         <message>
             <source>Go to the window on the right in the layout</source>
-            <translation type="unfinished" />
+            <translation>தளவமைப்பில் வலதுபுறச் சாளரத்துக்குச் செல்</translation>
         </message>
         <message>
             <source>Make the main part of the layout wider</source>
-            <translation type="unfinished" />
+            <translation>தளவமைப்பின் முதன்மைப் பகுதியை அகலமாக்கு</translation>
         </message>
         <message>
             <source>Make the main part of the layout narrower</source>
-            <translation type="unfinished" />
+            <translation>தளவமைப்பின் முதன்மைப் பகுதியைக் குறுகலாக்கு</translation>
         </message>
     </context>
     <context>

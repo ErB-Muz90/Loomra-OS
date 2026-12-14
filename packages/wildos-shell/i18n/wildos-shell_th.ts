@@ -281,59 +281,59 @@
         <name>Tiling</name>
         <message>
             <source>Windows arranged by hand</source>
-            <translation type="unfinished" />
+            <translation>จัดหน้าต่างด้วยตนเอง</translation>
         </message>
         <message>
             <source>Main and side</source>
-            <translation type="unfinished" />
+            <translation>หลักและด้านข้าง</translation>
         </message>
         <message>
             <source>Columns</source>
-            <translation type="unfinished" />
+            <translation>คอลัมน์</translation>
         </message>
         <message>
             <source>Centre focus</source>
-            <translation type="unfinished" />
+            <translation>โฟกัสตรงกลาง</translation>
         </message>
         <message>
             <source>Stacked</source>
-            <translation type="unfinished" />
+            <translation>ซ้อนจากบนลงล่าง</translation>
         </message>
         <message>
             <source>One at a time</source>
-            <translation type="unfinished" />
+            <translation>ทีละหน้าต่าง</translation>
         </message>
         <message>
             <source>Grid</source>
-            <translation type="unfinished" />
+            <translation>ตาราง</translation>
         </message>
         <message>
             <source>Arrange the desktop in the next layout</source>
-            <translation type="unfinished" />
+            <translation>จัดเดสก์ท็อปเป็นเลย์เอาต์ถัดไป</translation>
         </message>
         <message>
             <source>Take the window out of the layout, or put it back</source>
-            <translation type="unfinished" />
+            <translation>นำหน้าต่างออกจากเลย์เอาต์ หรือใส่กลับเข้าไป</translation>
         </message>
         <message>
             <source>Make the window the main one in the layout</source>
-            <translation type="unfinished" />
+            <translation>ทำให้หน้าต่างเป็นหน้าต่างหลักในเลย์เอาต์</translation>
         </message>
         <message>
             <source>Go to the window on the left in the layout</source>
-            <translation type="unfinished" />
+            <translation>ไปที่หน้าต่างทางซ้ายในเลย์เอาต์</translation>
         </message>
         <message>
             <source>Go to the window on the right in the layout</source>
-            <translation type="unfinished" />
+            <translation>ไปที่หน้าต่างทางขวาในเลย์เอาต์</translation>
         </message>
         <message>
             <source>Make the main part of the layout wider</source>
-            <translation type="unfinished" />
+            <translation>ขยายส่วนหลักของเลย์เอาต์ให้กว้างขึ้น</translation>
         </message>
         <message>
             <source>Make the main part of the layout narrower</source>
-            <translation type="unfinished" />
+            <translation>ทำให้ส่วนหลักของเลย์เอาต์แคบลง</translation>
         </message>
     </context>
     <context>
