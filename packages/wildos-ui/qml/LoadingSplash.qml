@@ -53,6 +53,13 @@ Window {
 
     width: 600
     height: 320
+    // A fixed size tells the window manager it is not a window to arrange:
+    // KWin centres it, and arranged and docked desktops leave it out of
+    // their layouts, as they leave out every window that cannot resize.
+    minimumWidth: 600
+    maximumWidth: 600
+    minimumHeight: 320
+    maximumHeight: 320
     flags: Qt.FramelessWindowHint | Qt.Window
     color: "transparent"
     title: appName
