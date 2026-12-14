@@ -96,24 +96,6 @@ void Arranging::setGaps(bool on)
     bump();
 }
 
-QString Arranging::stripDirection() const
-{
-    return kwinrc()->group(configGroup).readEntry("StripDirection", QStringLiteral("Auto"));
-}
-
-void Arranging::setStripDirection(const QString &direction)
-{
-    if (direction == stripDirection()
-        || !QStringList{QStringLiteral("Auto"), QStringLiteral("Sideways"), QStringLiteral("UpAndDown")}.contains(direction)) {
-        return;
-    }
-    KSharedConfigPtr config = kwinrc();
-    config->group(configGroup).writeEntry("StripDirection", direction);
-    config->sync();
-    reconfigure();
-    bump();
-}
-
 QStringList Arranging::allLayouts() const
 {
     return kinds;

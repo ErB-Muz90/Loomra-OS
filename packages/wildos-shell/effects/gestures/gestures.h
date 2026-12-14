@@ -101,6 +101,7 @@ private:
         SlideDesktops,
         SwitchApps,
         ScrollStrip,
+        SwitchRow,
         AtEnd,
     };
 

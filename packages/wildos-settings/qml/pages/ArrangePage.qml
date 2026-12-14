@@ -196,23 +196,6 @@ PageScroll {
             width: parent.width
 
             UI.SettingRow {
-                title: qsTr("Scrolling strip runs")
-                description: qsTr("Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between")
-
-                UI.ComboBox {
-                    anchors.verticalCenter: parent.verticalCenter
-                    Accessible.name: qsTr("Scrolling strip runs")
-                    model: [
-                        { value: "Auto", text: qsTr("With the screen") },
-                        { value: "Sideways", text: qsTr("Sideways") },
-                        { value: "UpAndDown", text: qsTr("Up and down") }
-                    ]
-                    currentIndex: Math.max(0, model.findIndex(o => o.value === Arranging.stripDirection))
-                    onActivated: index => Arranging.stripDirection = model[index].value
-                }
-            }
-
-            UI.SettingRow {
                 title: qsTr("Gaps between windows")
                 description: qsTr("Leave a little of the wallpaper showing between arranged windows.")
 
@@ -359,7 +342,9 @@ PageScroll {
                     { title: qsTr("Make the main part narrower or wider"), keys: ["Super", "Ctrl", "Shift", "Left / Right"] },
                     { title: qsTr("Take the window out of the layout, or put it back"), keys: ["Super", "Shift", "F"] },
                     { title: qsTr("Go along the scrolling strip"), keys: ["Super", qsTr("Mouse wheel")] },
-                    { title: qsTr("Go along the scrolling strip on a touchpad"), keys: [qsTr("Three fingers along the strip")] }
+                    { title: qsTr("Go along the scrolling strip on a touchpad"), keys: [qsTr("Three fingers along the strip")] },
+                    { title: qsTr("With rows of desktops, go to the desktop above or below"), keys: [qsTr("Four fingers up or down")] },
+                    { title: qsTr("With rows of desktops, move the window to the desktop above or below"), keys: ["Super", "Alt", "Up / Down"] }
                 ]
 
                 UI.SettingRow {

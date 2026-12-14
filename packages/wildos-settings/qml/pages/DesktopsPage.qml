@@ -80,6 +80,30 @@ PageScroll {
             }
         }
 
+        UI.Card {
+            Layout.fillWidth: true
+            visible: Desktops.available
+
+            UI.SettingRow {
+                width: parent.width
+                iconName: "desktops"
+                title: qsTr("Rows of desktops")
+                description: qsTr("Desktops above and below as well as side by side. Four fingers on a touchpad go to the desktop beside, above or below, and each desktop keeps its own layout.")
+
+                UI.ComboBox {
+                    anchors.verticalCenter: parent.verticalCenter
+                    Accessible.name: qsTr("Rows of desktops")
+                    model: [
+                        { value: 1, text: qsTr("One row") },
+                        { value: 2, text: qsTr("Two rows") },
+                        { value: 3, text: qsTr("Three rows") }
+                    ]
+                    currentIndex: Math.max(0, model.findIndex(o => o.value === Desktops.rows))
+                    onActivated: index => Desktops.setRows(model[index].value)
+                }
+            }
+        }
+
         UI.Label {
             Layout.fillWidth: true
             text: qsTr("Removing a desktop moves its windows to the desktop next to it.")

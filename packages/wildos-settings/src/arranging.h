@@ -21,9 +21,6 @@ class Arranging : public QObject
     // Any desktop on any screen has a layout.
     Q_PROPERTY(bool on READ on NOTIFY changed)
     Q_PROPERTY(bool gaps READ gaps WRITE setGaps NOTIFY changed)
-    // The scrolling strip's direction: Auto (sideways, up and down on a
-    // screen turned upright), Sideways or UpAndDown.
-    Q_PROPERTY(QString stripDirection READ stripDirection WRITE setStripDirection NOTIFY changed)
     // In the order the key steps through them: MasterStack, Columns, ...
     Q_PROPERTY(QStringList enabledLayouts READ enabledLayouts NOTIFY changed)
     Q_PROPERTY(QStringList floatApps READ floatApps NOTIFY changed)
@@ -37,8 +34,6 @@ public:
     bool on() const;
     bool gaps() const;
     void setGaps(bool on);
-    QString stripDirection() const;
-    void setStripDirection(const QString &direction);
     QStringList enabledLayouts() const;
     QStringList floatApps() const;
     int revision() const { return m_revision; }

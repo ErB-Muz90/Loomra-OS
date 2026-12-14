@@ -70,6 +70,7 @@ void Desktops::reload()
         m_available = true;
         m_desktops = list;
         m_current = values.value(QStringLiteral("current")).toString();
+        m_rows = std::max(1, int(values.value(QStringLiteral("rows")).toUInt()));
         Q_EMIT changed();
     });
 }
@@ -89,10 +90,42 @@ void Desktops::call(const QString &method, const QVariantList &arguments)
 // session's language.
 void Desktops::add()
 {
-    if (m_desktops.size() >= maximum()) {
+    // With desktops in rows a whole column comes, one desktop for each row,
+    // so the grid stays even.
+    const int adding = std::max(1, m_rows);
+    if (m_desktops.size() + adding > maximum()) {
         return;
     }
-    call(QStringLiteral("createDesktop"), {QVariant::fromValue(uint(m_desktops.size())), QString()});
+    for (int i = 0; i < adding; ++i) {
+        call(QStringLiteral("createDesktop"), {QVariant::fromValue(uint(m_desktops.size() + i)), QString()});
+    }
+}
+
+// More rows add desktops under the ones there are, a row at a time; fewer
+// take the last rows away, their windows moving to the desktops left. Calls
+// on one connection arrive in order, so KWin has the desktops before it
+// lays them out in the new rows.
+void Desktops::setRows(int rows)
+{
+    rows = std::clamp(rows, 1, 3);
+    if (rows == m_rows || m_desktops.isEmpty()) {
+        return;
+    }
+    const int columns = (m_desktops.size() + m_rows - 1) / m_rows;
+    const int wanted = std::min(int(maximum()), columns * rows);
+    for (int i = m_desktops.size(); i < wanted; ++i) {
+        call(QStringLiteral("createDesktop"), {QVariant::fromValue(uint(i)), QString()});
+    }
+    for (int i = m_desktops.size() - 1; i >= wanted; --i) {
+        call(QStringLiteral("removeDesktop"), {m_desktops[i].toMap().value(QStringLiteral("id")).toString()});
+    }
+    auto message = QDBusMessage::createMethodCall(service, path, properties, QStringLiteral("Set"));
+    message << interface << QStringLiteral("rows") << QVariant::fromValue(QDBusVariant(QVariant::fromValue(uint(rows))));
+    auto watcher = new QDBusPendingCallWatcher(QDBusConnection::sessionBus().asyncCall(message), this);
+    connect(watcher, &QDBusPendingCallWatcher::finished, this, [this, watcher] {
+        watcher->deleteLater();
+        reload();
+    });
 }
 
 void Desktops::rename(const QString &id, const QString &name)

@@ -220,7 +220,16 @@ PageScroll {
                 Layout.fillWidth: true
                 visible: page.fingers === 3 && !Gestures.threeFingerDrag
                 wrapMode: Text.WordWrap
-                text: qsTr("On a desktop arranged as a scrolling strip, swiping along the strip, left and right or up and down, goes along it instead.")
+                text: qsTr("On a desktop arranged as a scrolling strip, swiping along the strip goes along it instead.")
+                size: 12
+                color: UI.Style.inkMuted
+            }
+
+            UI.Label {
+                Layout.fillWidth: true
+                visible: page.fingers === 4 && Desktops.rows > 1
+                wrapMode: Text.WordWrap
+                text: qsTr("Your desktops are in rows, so swiping up or down goes to the desktop below or above.")
                 size: 12
                 color: UI.Style.inkMuted
             }

@@ -1,3 +1,15 @@
+wildos-shell (0.1.96) trixie; urgency=medium
+
+  * Desktops can sit in rows: four fingers up and down on a touchpad go to
+    the desktop below or above, as four fingers sideways go along a row.
+    Windows key with the mouse wheel does the same, and on an arranged
+    desktop Windows key + Alt + Up or Down takes the window to the desktop
+    above or below.
+  * The scrolling strip runs sideways again, up and down only on a screen
+    turned upright.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 16:20:00 +0000
+
 wildos-shell (0.1.95) trixie; urgency=medium
 
   * On a scrolling strip that runs up and down, three fingers up and down

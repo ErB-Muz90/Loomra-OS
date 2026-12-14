@@ -393,6 +393,15 @@ void GesturesEffect::decide(Gesture gesture)
             return;
         }
     }
+    // Desktops in more than one row (Settings > Multitasking > Desktops):
+    // four fingers up and down go to the desktop below or above, as four
+    // fingers sideways go along the row, so desktops are four fingers every
+    // way. Three fingers keep Task view and show the desktop.
+    if (m_fingerCount == 4 && (gesture == Gesture::SwipeUp || gesture == Gesture::SwipeDown)
+        && KWin::VirtualDesktopManager::self()->rows() > 1) {
+        m_mode = Mode::SwitchRow;
+        return;
+    }
 
     m_action = actionFor(gesture);
     switch (m_action) {
@@ -482,6 +491,8 @@ void GesturesEffect::update(qreal amount, std::chrono::microseconds time)
     case Mode::ScrollStrip:
         stepStrip(m_stripVertical ? m_delta.y() : m_delta.x());
         break;
+    case Mode::SwitchRow:
+        break;
     case Mode::Ignore:
     case Mode::AtEnd:
         break;
@@ -557,6 +568,18 @@ void GesturesEffect::end(bool cancelled, std::chrono::microseconds time)
         break;
     case Mode::ScrollStrip:
         // Each step has already moved; lifting the fingers just stops.
+        break;
+    case Mode::SwitchRow:
+        // Fingers going up bring in the desktop below, as fingers going left
+        // bring in the one on the right; KWin's desktop slide shows it.
+        if (commit) {
+            KWin::VirtualDesktopManager *desktops = KWin::VirtualDesktopManager::self();
+            const auto direction = m_gesture == Gesture::SwipeUp ? KWin::VirtualDesktopManager::Direction::Down
+                                                                 : KWin::VirtualDesktopManager::Direction::Up;
+            if (KWin::VirtualDesktop *next = desktops->inDirection(desktops->currentDesktop(), direction, false)) {
+                desktops->setCurrent(next);
+            }
+        }
         break;
     case Mode::SwitchApps:
         // Lifting the fingers picks the app, as letting go of Alt does.

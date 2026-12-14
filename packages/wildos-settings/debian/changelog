@@ -1,3 +1,11 @@
+wildos-settings (0.1.209) trixie; urgency=medium
+
+  * Settings > Multitasking > Desktops can put desktops in rows. The
+    scrolling strip's direction setting is gone; desktops in rows take its
+    place.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 16:20:00 +0000
+
 wildos-settings (0.1.208) trixie; urgency=medium
 
   * Settings describes the touchpad swipe for strips that run up and

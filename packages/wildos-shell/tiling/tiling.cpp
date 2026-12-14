@@ -251,9 +251,7 @@ void Tiling::loadConfig()
     config->reparseConfiguration();
     const KConfigGroup general = config->group(configGroup);
     m_gaps = general.readEntry("Gaps", true);
-    // The scrolling strip's direction: Auto (sideways, up and down on a
-    // screen turned upright), Sideways or UpAndDown.
-    m_stripDirection = general.readEntry("StripDirection", QStringLiteral("Auto"));
+
     m_floatApps = general.readEntry("FloatApps", QStringList());
     const QList<Kind> previous = m_enabled;
     m_enabled.clear();
@@ -881,8 +879,31 @@ void Tiling::dropInStrip(Area &a, KWin::Window *window, KWin::Window *target, co
     }
 }
 
-// Windows key with the mouse wheel over a scrolling strip goes to the next
-// column along, which slides the view to it.
+// Desktops in more than one row (Settings > Multitasking > Desktops): the
+// window goes to the desktop above (-1) or below (1), and the screen goes
+// with it, as Windows key + Alt + Up or Down on an arranged desktop. False
+// when there is no desktop that way.
+bool Tiling::toRow(KWin::Window *window, int direction)
+{
+    KWin::VirtualDesktopManager *desktops = KWin::VirtualDesktopManager::self();
+    if (desktops->rows() < 2 || window->desktops().size() != 1) {
+        return false;
+    }
+    KWin::VirtualDesktop *next = desktops->inDirection(window->desktops().first(), direction < 0 ? KWin::VirtualDesktopManager::Direction::Up
+                                                                                                   : KWin::VirtualDesktopManager::Direction::Down, false);
+    if (!next || next == window->desktops().first()) {
+        return false;
+    }
+    window->setDesktops({next});
+    desktops->setCurrent(next);
+    KWin::workspace()->activateWindow(window);
+    scheduleSync();
+    return true;
+}
+
+// Windows key with the mouse wheel: over a scrolling strip it goes to the
+// next column along, which slides the view to it; elsewhere, with desktops
+// in more than one row, to the desktop below or above.
 bool Tiling::pointerAxis(KWin::PointerAxisEvent *event)
 {
     if (event->modifiersRelevantForGlobalShortcuts != Qt::MetaModifier) {
@@ -891,7 +912,22 @@ bool Tiling::pointerAxis(KWin::PointerAxisEvent *event)
     const QString key = areaKey(KWin::VirtualDesktopManager::self()->currentDesktop(), KWin::workspace()->outputAt(event->position));
     const auto it = m_areas.find(key);
     if (it == m_areas.end() || it->second.kind != Kind::Emerge) {
-        return false;
+        KWin::VirtualDesktopManager *desktops = KWin::VirtualDesktopManager::self();
+        if (desktops->rows() < 2 || event->orientation != Qt::Vertical) {
+            return false;
+        }
+        m_wheel += event->deltaV120 != 0 ? event->deltaV120 : (event->delta > 0 ? 120 : -120);
+        if (std::abs(m_wheel) >= 120) {
+            const bool down = (m_wheel > 0) != event->inverted;
+            m_wheel = 0;
+            if (KWin::VirtualDesktop *next = desktops->inDirection(desktops->currentDesktop(),
+                                                                   down ? KWin::VirtualDesktopManager::Direction::Down
+                                                                        : KWin::VirtualDesktopManager::Direction::Up,
+                                                                   false)) {
+                desktops->setCurrent(next);
+            }
+        }
+        return true;
     }
     m_wheel += event->deltaV120 != 0 ? event->deltaV120 : (event->delta > 0 ? 120 : -120);
     if (std::abs(m_wheel) >= 120) {
@@ -912,10 +948,10 @@ bool Tiling::pointerAxis(KWin::PointerAxisEvent *event)
     return true;
 }
 
-// Up and down when set so, or by itself on a screen turned upright.
+// The strip runs up and down on a screen turned upright.
 bool Tiling::stripVertical(const QRectF &room) const
 {
-    return m_stripDirection == QLatin1String("UpAndDown") || (m_stripDirection != QLatin1String("Sideways") && room.height() > room.width());
+    return room.height() > room.width();
 }
 
 void Tiling::publishStrips()
@@ -1150,6 +1186,12 @@ void Tiling::quickTiled(KWin::Window *window)
     // swapWith measures from the window's place in the layout, which it
     // still has: the snap has only moved it on screen.
     const bool vertical = area(m_tracked[window].area).kind == Kind::Emerge && area(m_tracked[window].area).strip.vertical;
+    // Windows key + Alt + Up or Down with desktops in more than one row:
+    // the window goes to the desktop above or below.
+    const bool upOrDown = (mode & KWin::QuickTileFlag::Top) || (mode & KWin::QuickTileFlag::Bottom);
+    if (window != m_dropped && !vertical && upOrDown && toRow(window, (mode & KWin::QuickTileFlag::Top) ? -1 : 1)) {
+        return;
+    }
     if (window != m_dropped && vertical && (mode & KWin::QuickTileFlag::Top)) {
         swapWith(window, -1);
     } else if (window != m_dropped && vertical && (mode & KWin::QuickTileFlag::Bottom)) {
