@@ -335,6 +335,10 @@
             <source>Arrange by hand</source>
             <translation>ترتيب يدوي</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>شريط متمرر</translation>
+        </message>
     </context>
     <context>
         <name>WindowMenu</name>

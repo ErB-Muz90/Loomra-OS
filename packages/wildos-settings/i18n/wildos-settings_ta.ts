@@ -2883,6 +2883,22 @@
             <source>Take the window out of the layout, or put it back</source>
             <translation>சாளரத்தைத் தளவமைப்பிலிருந்து வெளியே எடு அல்லது திரும்ப வை</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>உருளும் பட்டை</translation>
+        </message>
+        <message>
+            <source>Each window a column on a strip wider than the screen. Opening one never squeezes the others. The view slides to the window you're in</source>
+            <translation>ஒவ்வொரு சாளரமும் திரையை விட அகலமான பட்டையில் ஒரு நெடுவரிசை. புதியதைத் திறப்பது மற்றவற்றை ஒருபோதும் நெருக்காது. நீங்கள் இருக்கும் சாளரத்துக்குக் காட்சி நகரும்</translation>
+        </message>
+        <message>
+            <source>Go along the scrolling strip</source>
+            <translation>உருளும் பட்டை வழியாகச் செல்</translation>
+        </message>
+        <message>
+            <source>Mouse wheel</source>
+            <translation>மவுஸ் சக்கரம்</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

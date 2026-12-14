@@ -335,6 +335,10 @@
             <source>Arrange by hand</source>
             <translation>Τακτοποίηση με το χέρι</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Κυλιόμενη λωρίδα</translation>
+        </message>
     </context>
     <context>
         <name>WindowMenu</name>

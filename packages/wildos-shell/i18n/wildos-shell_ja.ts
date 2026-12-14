@@ -335,6 +335,10 @@
             <source>Arrange by hand</source>
             <translation>手動で配置</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>スクロール ストリップ</translation>
+        </message>
     </context>
     <context>
         <name>WindowMenu</name>

@@ -335,6 +335,10 @@
             <source>Arrange by hand</source>
             <translation>Ročna razporeditev</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Drsni trak</translation>
+        </message>
     </context>
     <context>
         <name>WindowMenu</name>

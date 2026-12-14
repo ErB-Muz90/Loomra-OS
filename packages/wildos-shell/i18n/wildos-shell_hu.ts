@@ -335,6 +335,10 @@
             <source>Arrange by hand</source>
             <translation>Kézi elrendezés</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Görgethető sáv</translation>
+        </message>
     </context>
     <context>
         <name>WindowMenu</name>

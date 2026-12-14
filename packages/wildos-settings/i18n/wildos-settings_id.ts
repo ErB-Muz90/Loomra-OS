@@ -2881,6 +2881,22 @@
             <source>Take the window out of the layout, or put it back</source>
             <translation>Keluarkan jendela dari tata letak, atau kembalikan</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Strip gulir</translation>
+        </message>
+        <message>
+            <source>Each window a column on a strip wider than the screen. Opening one never squeezes the others. The view slides to the window you're in</source>
+            <translation>Setiap jendela adalah kolom pada strip yang lebih lebar dari layar. Membuka jendela baru tidak pernah menghimpit yang lain. Tampilan bergeser ke jendela yang sedang Anda gunakan</translation>
+        </message>
+        <message>
+            <source>Go along the scrolling strip</source>
+            <translation>Bergerak di sepanjang strip gulir</translation>
+        </message>
+        <message>
+            <source>Mouse wheel</source>
+            <translation>Roda mouse</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

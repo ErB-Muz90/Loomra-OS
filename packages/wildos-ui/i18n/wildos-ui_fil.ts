@@ -38,6 +38,10 @@
             <source>Arrange by hand</source>
             <translation>Ayusin nang mano-mano</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Scrolling strip</translation>
+        </message>
     </context>
     <context>
         <name>SearchField</name>

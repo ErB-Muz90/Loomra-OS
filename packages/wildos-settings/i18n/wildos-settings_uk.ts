@@ -2885,6 +2885,22 @@
             <source>Take the window out of the layout, or put it back</source>
             <translation>Вийняти вікно з макета або повернути його</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Прокручувана стрічка</translation>
+        </message>
+        <message>
+            <source>Each window a column on a strip wider than the screen. Opening one never squeezes the others. The view slides to the window you're in</source>
+            <translation>Кожне вікно стає стовпцем на стрічці, ширшій за екран. Відкриття нового ніколи не стискає інші. Вигляд зсувається до вікна, у якому ви працюєте</translation>
+        </message>
+        <message>
+            <source>Go along the scrolling strip</source>
+            <translation>Переміщатися прокручуваною стрічкою</translation>
+        </message>
+        <message>
+            <source>Mouse wheel</source>
+            <translation>Коліщатко миші</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

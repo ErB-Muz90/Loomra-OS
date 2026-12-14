@@ -2885,6 +2885,22 @@
             <source>Take the window out of the layout, or put it back</source>
             <translation>Vyjmout okno z rozložení nebo ho vrátit zpět</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Posuvný pás</translation>
+        </message>
+        <message>
+            <source>Each window a column on a strip wider than the screen. Opening one never squeezes the others. The view slides to the window you're in</source>
+            <translation>Každé okno je sloupec na pásu širším než obrazovka. Otevření dalšího nikdy nezmenší ostatní. Pohled se posune k oknu, ve kterém jste</translation>
+        </message>
+        <message>
+            <source>Go along the scrolling strip</source>
+            <translation>Pohybovat se po posuvném pásu</translation>
+        </message>
+        <message>
+            <source>Mouse wheel</source>
+            <translation>Kolečko myši</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

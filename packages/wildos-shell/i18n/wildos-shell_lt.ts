@@ -335,6 +335,10 @@
             <source>Arrange by hand</source>
             <translation>Išdėstymas rankiniu būdu</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Slenkanti juosta</translation>
+        </message>
     </context>
     <context>
         <name>WindowMenu</name>

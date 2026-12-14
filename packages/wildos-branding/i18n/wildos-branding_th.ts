@@ -285,6 +285,10 @@
             <source>Arrange this whole desktop</source>
             <translation>จัดเรียงเดสก์ท็อปนี้ทั้งหมด</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>แถบหน้าต่างแบบเลื่อน</translation>
+        </message>
     </context>
     <context>
         <name>AssistLayer</name>
@@ -1227,6 +1231,10 @@
         <message>
             <source>Grid</source>
             <translation>ตาราง</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>แถบหน้าต่างแบบเลื่อน</translation>
         </message>
     </context>
     <context>
@@ -4919,6 +4927,10 @@
         <message>
             <source>Click to change</source>
             <translation>คลิกเพื่อเปลี่ยน</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>แถบหน้าต่างแบบเลื่อน</translation>
         </message>
     </context>
     <context>

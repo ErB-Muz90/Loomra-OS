@@ -335,6 +335,10 @@
             <source>Arrange by hand</source>
             <translation>Ruční uspořádání</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Posuvný pás</translation>
+        </message>
     </context>
     <context>
         <name>WindowMenu</name>

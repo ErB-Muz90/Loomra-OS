@@ -2883,6 +2883,22 @@
             <source>Take the window out of the layout, or put it back</source>
             <translation>Treu la finestra de la disposició o torna-la a posar</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Tira desplaçable</translation>
+        </message>
+        <message>
+            <source>Each window a column on a strip wider than the screen. Opening one never squeezes the others. The view slides to the window you're in</source>
+            <translation>Cada finestra és una columna en una tira més ampla que la pantalla. Obrir-ne una mai no estreny les altres. La vista es desplaça fins a la finestra on ets</translation>
+        </message>
+        <message>
+            <source>Go along the scrolling strip</source>
+            <translation>Recorre la tira desplaçable</translation>
+        </message>
+        <message>
+            <source>Mouse wheel</source>
+            <translation>Roda del ratolí</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

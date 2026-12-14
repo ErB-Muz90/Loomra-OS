@@ -285,6 +285,10 @@
             <source>Arrange this whole desktop</source>
             <translation>Az egész asztal elrendezése</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Görgethető sáv</translation>
+        </message>
     </context>
     <context>
         <name>AssistLayer</name>
@@ -1227,6 +1231,10 @@
         <message>
             <source>Grid</source>
             <translation>Rács</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Görgethető sáv</translation>
         </message>
     </context>
     <context>
@@ -4919,6 +4927,10 @@
         <message>
             <source>Click to change</source>
             <translation>Kattintson a módosításhoz</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Görgethető sáv</translation>
         </message>
     </context>
     <context>

@@ -38,6 +38,10 @@
             <source>Arrange by hand</source>
             <translation>Manuel placering</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Rullende strimmel</translation>
+        </message>
     </context>
     <context>
         <name>SearchField</name>

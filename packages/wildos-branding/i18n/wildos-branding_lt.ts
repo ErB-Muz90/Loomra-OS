@@ -285,6 +285,10 @@
             <source>Arrange this whole desktop</source>
             <translation>Išdėstyti visą šį darbalaukį</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Slenkanti juosta</translation>
+        </message>
     </context>
     <context>
         <name>AssistLayer</name>
@@ -1227,6 +1231,10 @@
         <message>
             <source>Grid</source>
             <translation>Tinklelis</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Slenkanti juosta</translation>
         </message>
     </context>
     <context>
@@ -4923,6 +4931,10 @@
         <message>
             <source>Click to change</source>
             <translation>Spustelėkite, kad pakeistumėte</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Slenkanti juosta</translation>
         </message>
     </context>
     <context>

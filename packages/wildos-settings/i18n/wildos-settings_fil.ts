@@ -2883,6 +2883,22 @@
             <source>Take the window out of the layout, or put it back</source>
             <translation>Alisin ang window sa layout, o ibalik ito</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Scrolling strip</translation>
+        </message>
+        <message>
+            <source>Each window a column on a strip wider than the screen. Opening one never squeezes the others. The view slides to the window you're in</source>
+            <translation>Bawat window ay isang column sa isang strip na mas malapad kaysa sa screen. Hindi kailanman naiipit ang iba kapag nagbukas ka ng bago. Dumudulas ang view sa window na kinaroroonan mo</translation>
+        </message>
+        <message>
+            <source>Go along the scrolling strip</source>
+            <translation>Gumalaw sa kahabaan ng scrolling strip</translation>
+        </message>
+        <message>
+            <source>Mouse wheel</source>
+            <translation>Mouse wheel</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

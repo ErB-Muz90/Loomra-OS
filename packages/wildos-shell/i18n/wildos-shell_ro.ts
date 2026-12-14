@@ -335,6 +335,10 @@
             <source>Arrange by hand</source>
             <translation>Aranjare manuală</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Bandă derulantă</translation>
+        </message>
     </context>
     <context>
         <name>WindowMenu</name>

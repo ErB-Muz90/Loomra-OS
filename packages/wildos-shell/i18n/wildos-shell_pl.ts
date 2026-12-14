@@ -335,6 +335,10 @@
             <source>Arrange by hand</source>
             <translation>Ręczne rozmieszczanie</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Przewijany pas</translation>
+        </message>
     </context>
     <context>
         <name>WindowMenu</name>

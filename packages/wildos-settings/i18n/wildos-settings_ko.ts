@@ -2881,6 +2881,22 @@
             <source>Take the window out of the layout, or put it back</source>
             <translation>레이아웃에서 창 빼기 또는 다시 넣기</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>스크롤 스트립</translation>
+        </message>
+        <message>
+            <source>Each window a column on a strip wider than the screen. Opening one never squeezes the others. The view slides to the window you're in</source>
+            <translation>각 창이 화면보다 넓은 스트립의 한 열이 됩니다. 창을 열어도 다른 창이 좁아지지 않습니다. 보기가 현재 창으로 밀려 이동합니다</translation>
+        </message>
+        <message>
+            <source>Go along the scrolling strip</source>
+            <translation>스크롤 스트립을 따라 이동</translation>
+        </message>
+        <message>
+            <source>Mouse wheel</source>
+            <translation>마우스 휠</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

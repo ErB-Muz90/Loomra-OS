@@ -285,6 +285,10 @@
             <source>Arrange this whole desktop</source>
             <translation>Τακτοποίηση ολόκληρης της επιφάνειας εργασίας</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Κυλιόμενη λωρίδα</translation>
+        </message>
     </context>
     <context>
         <name>AssistLayer</name>
@@ -1227,6 +1231,10 @@
         <message>
             <source>Grid</source>
             <translation>Πλέγμα</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Κυλιόμενη λωρίδα</translation>
         </message>
     </context>
     <context>
@@ -4921,6 +4929,10 @@
         <message>
             <source>Click to change</source>
             <translation>Κάντε κλικ για αλλαγή</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Κυλιόμενη λωρίδα</translation>
         </message>
     </context>
     <context>

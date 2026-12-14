@@ -38,6 +38,10 @@
             <source>Arrange by hand</source>
             <translation>Ручная расстановка</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Прокручиваемая лента</translation>
+        </message>
     </context>
     <context>
         <name>SearchField</name>

@@ -285,6 +285,10 @@
             <source>Arrange this whole desktop</source>
             <translation>পুরো ডেস্কটপ সাজান</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>স্ক্রোলিং স্ট্রিপ</translation>
+        </message>
     </context>
     <context>
         <name>AssistLayer</name>
@@ -1227,6 +1231,10 @@
         <message>
             <source>Grid</source>
             <translation>গ্রিড</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>স্ক্রোলিং স্ট্রিপ</translation>
         </message>
     </context>
     <context>
@@ -4921,6 +4929,10 @@
         <message>
             <source>Click to change</source>
             <translation>বদলাতে ক্লিক করুন</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>স্ক্রোলিং স্ট্রিপ</translation>
         </message>
     </context>
     <context>

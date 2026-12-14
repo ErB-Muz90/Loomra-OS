@@ -2883,6 +2883,22 @@
             <source>Take the window out of the layout, or put it back</source>
             <translation>Fenster aus dem Layout nehmen oder wieder einfügen</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Scrollband</translation>
+        </message>
+        <message>
+            <source>Each window a column on a strip wider than the screen. Opening one never squeezes the others. The view slides to the window you're in</source>
+            <translation>Jedes Fenster ist eine Spalte auf einem Band, das breiter ist als der Bildschirm. Ein neues Fenster drückt die anderen nie zusammen. Die Ansicht gleitet zum Fenster, in dem Sie sind</translation>
+        </message>
+        <message>
+            <source>Go along the scrolling strip</source>
+            <translation>Am Scrollband entlang bewegen</translation>
+        </message>
+        <message>
+            <source>Mouse wheel</source>
+            <translation>Mausrad</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

@@ -285,6 +285,10 @@
             <source>Arrange this whole desktop</source>
             <translation>Razporedi celotno namizje</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Drsni trak</translation>
+        </message>
     </context>
     <context>
         <name>AssistLayer</name>
@@ -1227,6 +1231,10 @@
         <message>
             <source>Grid</source>
             <translation>Mreža</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Drsni trak</translation>
         </message>
     </context>
     <context>
@@ -4925,6 +4933,10 @@
         <message>
             <source>Click to change</source>
             <translation>Kliknite za spremembo</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Drsni trak</translation>
         </message>
     </context>
     <context>

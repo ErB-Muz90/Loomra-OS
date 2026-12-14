@@ -2883,6 +2883,22 @@
             <source>Take the window out of the layout, or put it back</source>
             <translation>Ta ut fönstret ur layouten, eller lägg tillbaka det</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Rullande remsa</translation>
+        </message>
+        <message>
+            <source>Each window a column on a strip wider than the screen. Opening one never squeezes the others. The view slides to the window you're in</source>
+            <translation>Varje fönster är en kolumn på en remsa som är bredare än skärmen. Att öppna ett nytt klämmer aldrig ihop de andra. Vyn glider till fönstret du är i</translation>
+        </message>
+        <message>
+            <source>Go along the scrolling strip</source>
+            <translation>Gå längs den rullande remsan</translation>
+        </message>
+        <message>
+            <source>Mouse wheel</source>
+            <translation>Mushjul</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

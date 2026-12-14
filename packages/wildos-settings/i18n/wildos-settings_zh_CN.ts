@@ -2881,6 +2881,22 @@
             <source>Take the window out of the layout, or put it back</source>
             <translation>将窗口移出布局或放回布局</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>滚动长条</translation>
+        </message>
+        <message>
+            <source>Each window a column on a strip wider than the screen. Opening one never squeezes the others. The view slides to the window you're in</source>
+            <translation>每个窗口都是比屏幕更宽的长条上的一列。打开新窗口绝不会挤压其他窗口。视图会滑到你所在的窗口</translation>
+        </message>
+        <message>
+            <source>Go along the scrolling strip</source>
+            <translation>沿滚动长条移动</translation>
+        </message>
+        <message>
+            <source>Mouse wheel</source>
+            <translation>鼠标滚轮</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

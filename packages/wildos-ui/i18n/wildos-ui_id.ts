@@ -38,6 +38,10 @@
             <source>Arrange by hand</source>
             <translation>Susun manual</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Strip gulir</translation>
+        </message>
     </context>
     <context>
         <name>SearchField</name>

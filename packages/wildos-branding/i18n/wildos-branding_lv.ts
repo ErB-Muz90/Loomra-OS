@@ -285,6 +285,10 @@
             <source>Arrange this whole desktop</source>
             <translation>Sakārtot visu šo darbvirsmu</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Ritināma josla</translation>
+        </message>
     </context>
     <context>
         <name>AssistLayer</name>
@@ -1227,6 +1231,10 @@
         <message>
             <source>Grid</source>
             <translation>Režģis</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Ritināma josla</translation>
         </message>
     </context>
     <context>
@@ -4923,6 +4931,10 @@
         <message>
             <source>Click to change</source>
             <translation>Noklikšķiniet, lai mainītu</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Ritināma josla</translation>
         </message>
     </context>
     <context>

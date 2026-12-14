@@ -285,6 +285,10 @@
             <source>Arrange this whole desktop</source>
             <translation>Het hele bureaublad rangschikken</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Schuivende strook</translation>
+        </message>
     </context>
     <context>
         <name>AssistLayer</name>
@@ -1227,6 +1231,10 @@
         <message>
             <source>Grid</source>
             <translation>Raster</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Schuivende strook</translation>
         </message>
     </context>
     <context>
@@ -4921,6 +4929,10 @@
         <message>
             <source>Click to change</source>
             <translation>Klik om te wijzigen</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Schuivende strook</translation>
         </message>
     </context>
     <context>

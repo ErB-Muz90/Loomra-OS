@@ -335,6 +335,10 @@
             <source>Arrange by hand</source>
             <translation>হাতে সাজানো</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>স্ক্রোলিং স্ট্রিপ</translation>
+        </message>
     </context>
     <context>
         <name>WindowMenu</name>

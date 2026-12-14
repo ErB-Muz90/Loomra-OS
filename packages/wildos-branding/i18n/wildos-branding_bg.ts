@@ -285,6 +285,10 @@
             <source>Arrange this whole desktop</source>
             <translation>Подреждане на целия работен плот</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Плъзгаща се лента</translation>
+        </message>
     </context>
     <context>
         <name>AssistLayer</name>
@@ -1227,6 +1231,10 @@
         <message>
             <source>Grid</source>
             <translation>Решетка</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Плъзгаща се лента</translation>
         </message>
     </context>
     <context>
@@ -4921,6 +4929,10 @@
         <message>
             <source>Click to change</source>
             <translation>Щракнете, за да промените</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Плъзгаща се лента</translation>
         </message>
     </context>
     <context>

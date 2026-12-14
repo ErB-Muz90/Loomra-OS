@@ -285,6 +285,10 @@
             <source>Arrange this whole desktop</source>
             <translation>Organizar todo este ambiente de trabalho</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Faixa deslizante</translation>
+        </message>
     </context>
     <context>
         <name>AssistLayer</name>
@@ -1227,6 +1231,10 @@
         <message>
             <source>Grid</source>
             <translation>Grelha</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Faixa deslizante</translation>
         </message>
     </context>
     <context>
@@ -4921,6 +4929,10 @@
         <message>
             <source>Click to change</source>
             <translation>Clique para alterar</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Faixa deslizante</translation>
         </message>
     </context>
     <context>

@@ -335,6 +335,10 @@
             <source>Arrange by hand</source>
             <translation>手动排列</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>滚动长条</translation>
+        </message>
     </context>
     <context>
         <name>WindowMenu</name>

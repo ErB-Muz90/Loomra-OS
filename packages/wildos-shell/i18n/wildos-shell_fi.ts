@@ -335,6 +335,10 @@
             <source>Arrange by hand</source>
             <translation>Järjestä käsin</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Vierivä nauha</translation>
+        </message>
     </context>
     <context>
         <name>WindowMenu</name>

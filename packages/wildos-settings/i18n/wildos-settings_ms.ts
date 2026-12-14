@@ -2881,6 +2881,22 @@
             <source>Take the window out of the layout, or put it back</source>
             <translation>Keluarkan tetingkap daripada susun atur, atau letakkan semula</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Jalur tatal</translation>
+        </message>
+        <message>
+            <source>Each window a column on a strip wider than the screen. Opening one never squeezes the others. The view slides to the window you're in</source>
+            <translation>Setiap tetingkap ialah lajur pada jalur yang lebih lebar daripada skrin. Membuka tetingkap baharu tidak pernah menghimpit yang lain. Paparan menggelongsor ke tetingkap yang anda gunakan</translation>
+        </message>
+        <message>
+            <source>Go along the scrolling strip</source>
+            <translation>Bergerak di sepanjang jalur tatal</translation>
+        </message>
+        <message>
+            <source>Mouse wheel</source>
+            <translation>Roda tetikus</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

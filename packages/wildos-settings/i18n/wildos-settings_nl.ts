@@ -2883,6 +2883,22 @@
             <source>Take the window out of the layout, or put it back</source>
             <translation>Venster uit de indeling halen of terugzetten</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Schuivende strook</translation>
+        </message>
+        <message>
+            <source>Each window a column on a strip wider than the screen. Opening one never squeezes the others. The view slides to the window you're in</source>
+            <translation>Elk venster is een kolom op een strook die breder is dan het scherm. Een nieuw venster drukt de andere nooit samen. De weergave schuift naar het venster waarin je bent</translation>
+        </message>
+        <message>
+            <source>Go along the scrolling strip</source>
+            <translation>Langs de schuivende strook gaan</translation>
+        </message>
+        <message>
+            <source>Mouse wheel</source>
+            <translation>Muiswiel</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

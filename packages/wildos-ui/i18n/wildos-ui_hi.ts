@@ -38,6 +38,10 @@
             <source>Arrange by hand</source>
             <translation>हाथ से व्यवस्थित करें</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>स्क्रॉलिंग स्ट्रिप</translation>
+        </message>
     </context>
     <context>
         <name>SearchField</name>

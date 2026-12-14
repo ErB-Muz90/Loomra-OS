@@ -38,6 +38,10 @@
             <source>Arrange by hand</source>
             <translation>จัดด้วยตนเอง</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>แถบหน้าต่างแบบเลื่อน</translation>
+        </message>
     </context>
     <context>
         <name>SearchField</name>

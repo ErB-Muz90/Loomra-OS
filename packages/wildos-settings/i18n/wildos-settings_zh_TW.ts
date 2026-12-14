@@ -2881,6 +2881,22 @@
             <source>Take the window out of the layout, or put it back</source>
             <translation>將視窗移出版面配置或放回</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>捲動長條</translation>
+        </message>
+        <message>
+            <source>Each window a column on a strip wider than the screen. Opening one never squeezes the others. The view slides to the window you're in</source>
+            <translation>每個視窗都是比螢幕更寬的長條上的一欄。開啟新視窗絕不會擠壓其他視窗。檢視會滑到您所在的視窗</translation>
+        </message>
+        <message>
+            <source>Go along the scrolling strip</source>
+            <translation>沿著捲動長條移動</translation>
+        </message>
+        <message>
+            <source>Mouse wheel</source>
+            <translation>滑鼠滾輪</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

@@ -2885,6 +2885,22 @@
             <source>Take the window out of the layout, or put it back</source>
             <translation>Wyjmij okno z układu lub przywróć je</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Przewijany pas</translation>
+        </message>
+        <message>
+            <source>Each window a column on a strip wider than the screen. Opening one never squeezes the others. The view slides to the window you're in</source>
+            <translation>Każde okno to kolumna na pasie szerszym niż ekran. Otwarcie nowego nigdy nie ściska pozostałych. Widok przesuwa się do okna, w którym jesteś</translation>
+        </message>
+        <message>
+            <source>Go along the scrolling strip</source>
+            <translation>Przejdź wzdłuż przewijanego pasa</translation>
+        </message>
+        <message>
+            <source>Mouse wheel</source>
+            <translation>Kółko myszy</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

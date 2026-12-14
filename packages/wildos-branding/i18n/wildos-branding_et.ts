@@ -285,6 +285,10 @@
             <source>Arrange this whole desktop</source>
             <translation>Korralda kogu see töölaud</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Keritav riba</translation>
+        </message>
     </context>
     <context>
         <name>AssistLayer</name>
@@ -1227,6 +1231,10 @@
         <message>
             <source>Grid</source>
             <translation>Ruudustik</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Keritav riba</translation>
         </message>
     </context>
     <context>
@@ -4921,6 +4929,10 @@
         <message>
             <source>Click to change</source>
             <translation>Klõpsa muutmiseks</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Keritav riba</translation>
         </message>
     </context>
     <context>

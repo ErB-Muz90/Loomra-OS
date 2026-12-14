@@ -285,6 +285,10 @@
             <source>Arrange this whole desktop</source>
             <translation>Ordna hela skrivbordet</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Rullande remsa</translation>
+        </message>
     </context>
     <context>
         <name>AssistLayer</name>
@@ -1227,6 +1231,10 @@
         <message>
             <source>Grid</source>
             <translation>Rutnät</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Rullande remsa</translation>
         </message>
     </context>
     <context>
@@ -4921,6 +4929,10 @@
         <message>
             <source>Click to change</source>
             <translation>Klicka för att ändra</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Rullande remsa</translation>
         </message>
     </context>
     <context>

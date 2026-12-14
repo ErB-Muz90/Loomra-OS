@@ -2885,6 +2885,22 @@
             <source>Take the window out of the layout, or put it back</source>
             <translation>Scoatere fereastră din aranjament sau readucere în el</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Bandă derulantă</translation>
+        </message>
+        <message>
+            <source>Each window a column on a strip wider than the screen. Opening one never squeezes the others. The view slides to the window you're in</source>
+            <translation>Fiecare fereastră este o coloană pe o bandă mai lată decât ecranul. Deschiderea uneia noi nu le strânge niciodată pe celelalte. Vizualizarea alunecă la fereastra în care vă aflați</translation>
+        </message>
+        <message>
+            <source>Go along the scrolling strip</source>
+            <translation>Parcurgere bandă derulantă</translation>
+        </message>
+        <message>
+            <source>Mouse wheel</source>
+            <translation>Rotiță mouse</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

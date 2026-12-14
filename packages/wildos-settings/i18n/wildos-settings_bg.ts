@@ -2883,6 +2883,22 @@
             <source>Take the window out of the layout, or put it back</source>
             <translation>Изваждане на прозореца от оформлението или връщането му</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Плъзгаща се лента</translation>
+        </message>
+        <message>
+            <source>Each window a column on a strip wider than the screen. Opening one never squeezes the others. The view slides to the window you're in</source>
+            <translation>Всеки прозорец е колона в лента, по-широка от екрана. Отварянето на нов прозорец никога не свива останалите. Изгледът се плъзга до прозореца, в който сте</translation>
+        </message>
+        <message>
+            <source>Go along the scrolling strip</source>
+            <translation>Придвижване по плъзгащата се лента</translation>
+        </message>
+        <message>
+            <source>Mouse wheel</source>
+            <translation>Колелце на мишката</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

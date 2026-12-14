@@ -285,6 +285,10 @@
             <source>Arrange this whole desktop</source>
             <translation>Aranjarea întregului desktop</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Bandă derulantă</translation>
+        </message>
     </context>
     <context>
         <name>AssistLayer</name>
@@ -1227,6 +1231,10 @@
         <message>
             <source>Grid</source>
             <translation>Grilă</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Bandă derulantă</translation>
         </message>
     </context>
     <context>
@@ -4923,6 +4931,10 @@
         <message>
             <source>Click to change</source>
             <translation>Faceți clic pentru a schimba</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Bandă derulantă</translation>
         </message>
     </context>
     <context>

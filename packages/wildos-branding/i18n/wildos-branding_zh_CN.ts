@@ -285,6 +285,10 @@
             <source>Arrange this whole desktop</source>
             <translation>排列整个桌面</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>滚动长条</translation>
+        </message>
     </context>
     <context>
         <name>AssistLayer</name>
@@ -1227,6 +1231,10 @@
         <message>
             <source>Grid</source>
             <translation>网格</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>滚动长条</translation>
         </message>
     </context>
     <context>
@@ -4919,6 +4927,10 @@
         <message>
             <source>Click to change</source>
             <translation>单击以更改</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>滚动长条</translation>
         </message>
     </context>
     <context>

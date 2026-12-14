@@ -2883,6 +2883,22 @@
             <source>Take the window out of the layout, or put it back</source>
             <translation>Retirer la fenêtre de la disposition ou l'y remettre</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Bande défilante</translation>
+        </message>
+        <message>
+            <source>Each window a column on a strip wider than the screen. Opening one never squeezes the others. The view slides to the window you're in</source>
+            <translation>Chaque fenêtre est une colonne sur une bande plus large que l'écran. En ouvrir une ne réduit jamais les autres. La vue glisse jusqu'à la fenêtre où vous êtes</translation>
+        </message>
+        <message>
+            <source>Go along the scrolling strip</source>
+            <translation>Se déplacer le long de la bande défilante</translation>
+        </message>
+        <message>
+            <source>Mouse wheel</source>
+            <translation>Molette</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

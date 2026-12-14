@@ -2881,6 +2881,22 @@
             <source>Take the window out of the layout, or put it back</source>
             <translation>Pencereyi düzenden çıkar veya geri koy</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Kayan şerit</translation>
+        </message>
+        <message>
+            <source>Each window a column on a strip wider than the screen. Opening one never squeezes the others. The view slides to the window you're in</source>
+            <translation>Her pencere, ekrandan geniş bir şeritte bir sütundur. Yeni bir pencere açmak diğerlerini asla sıkıştırmaz. Görünüm, içinde olduğunuz pencereye kayar</translation>
+        </message>
+        <message>
+            <source>Go along the scrolling strip</source>
+            <translation>Kayan şerit boyunca git</translation>
+        </message>
+        <message>
+            <source>Mouse wheel</source>
+            <translation>Fare tekerleği</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

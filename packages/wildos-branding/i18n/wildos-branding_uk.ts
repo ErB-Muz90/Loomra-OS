@@ -285,6 +285,10 @@
             <source>Arrange this whole desktop</source>
             <translation>Упорядкувати весь робочий стіл</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Прокручувана стрічка</translation>
+        </message>
     </context>
     <context>
         <name>AssistLayer</name>
@@ -1227,6 +1231,10 @@
         <message>
             <source>Grid</source>
             <translation>Сітка</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Прокручувана стрічка</translation>
         </message>
     </context>
     <context>
@@ -4923,6 +4931,10 @@
         <message>
             <source>Click to change</source>
             <translation>Клацніть, щоб змінити</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Прокручувана стрічка</translation>
         </message>
     </context>
     <context>

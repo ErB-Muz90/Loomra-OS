@@ -335,6 +335,10 @@
             <source>Arrange by hand</source>
             <translation>கைமுறை அமைப்பு</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>உருளும் பட்டை</translation>
+        </message>
     </context>
     <context>
         <name>WindowMenu</name>

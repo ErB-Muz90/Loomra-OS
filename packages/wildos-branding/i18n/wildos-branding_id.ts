@@ -285,6 +285,10 @@
             <source>Arrange this whole desktop</source>
             <translation>Susun seluruh desktop ini</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Strip gulir</translation>
+        </message>
     </context>
     <context>
         <name>AssistLayer</name>
@@ -1227,6 +1231,10 @@
         <message>
             <source>Grid</source>
             <translation>Kisi</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Strip gulir</translation>
         </message>
     </context>
     <context>
@@ -4919,6 +4927,10 @@
         <message>
             <source>Click to change</source>
             <translation>Klik untuk mengubah</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Strip gulir</translation>
         </message>
     </context>
     <context>

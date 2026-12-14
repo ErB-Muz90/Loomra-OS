@@ -285,6 +285,10 @@
             <source>Arrange this whole desktop</source>
             <translation>Rozmieść cały ten pulpit</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Przewijany pas</translation>
+        </message>
     </context>
     <context>
         <name>AssistLayer</name>
@@ -1227,6 +1231,10 @@
         <message>
             <source>Grid</source>
             <translation>Siatka</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Przewijany pas</translation>
         </message>
     </context>
     <context>
@@ -4923,6 +4931,10 @@
         <message>
             <source>Click to change</source>
             <translation>Kliknij, aby zmienić</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Przewijany pas</translation>
         </message>
     </context>
     <context>

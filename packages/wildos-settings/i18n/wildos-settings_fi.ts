@@ -2883,6 +2883,22 @@
             <source>Take the window out of the layout, or put it back</source>
             <translation>Ota ikkuna pois asettelusta tai palauta se</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Vierivä nauha</translation>
+        </message>
+        <message>
+            <source>Each window a column on a strip wider than the screen. Opening one never squeezes the others. The view slides to the window you're in</source>
+            <translation>Jokainen ikkuna on sarake näyttöä leveämmällä nauhalla. Uuden avaaminen ei koskaan purista muita. Näkymä liukuu ikkunaan, jossa olet</translation>
+        </message>
+        <message>
+            <source>Go along the scrolling strip</source>
+            <translation>Liiku vierivää nauhaa pitkin</translation>
+        </message>
+        <message>
+            <source>Mouse wheel</source>
+            <translation>Hiiren rulla</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

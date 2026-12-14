@@ -285,6 +285,10 @@
             <source>Arrange this whole desktop</source>
             <translation>ఈ డెస్క్‌టాప్ మొత్తాన్ని అమర్చు</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>స్క్రోలింగ్ స్ట్రిప్</translation>
+        </message>
     </context>
     <context>
         <name>AssistLayer</name>
@@ -1227,6 +1231,10 @@
         <message>
             <source>Grid</source>
             <translation>గ్రిడ్</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>స్క్రోలింగ్ స్ట్రిప్</translation>
         </message>
     </context>
     <context>
@@ -4921,6 +4929,10 @@
         <message>
             <source>Click to change</source>
             <translation>మార్చడానికి క్లిక్ చేయండి</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>స్క్రోలింగ్ స్ట్రిప్</translation>
         </message>
     </context>
     <context>

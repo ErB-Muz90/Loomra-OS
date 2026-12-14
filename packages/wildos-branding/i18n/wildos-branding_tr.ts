@@ -285,6 +285,10 @@
             <source>Arrange this whole desktop</source>
             <translation>Tüm masaüstünü yerleştir</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Kayan şerit</translation>
+        </message>
     </context>
     <context>
         <name>AssistLayer</name>
@@ -1227,6 +1231,10 @@
         <message>
             <source>Grid</source>
             <translation>Izgara</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Kayan şerit</translation>
         </message>
     </context>
     <context>
@@ -4919,6 +4927,10 @@
         <message>
             <source>Click to change</source>
             <translation>Değiştirmek için tıklayın</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Kayan şerit</translation>
         </message>
     </context>
     <context>

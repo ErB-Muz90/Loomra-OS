@@ -2883,6 +2883,22 @@
             <source>Take the window out of the layout, or put it back</source>
             <translation>विंडो को लेआउट से बाहर निकालें या वापस रखें</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>स्क्रॉलिंग स्ट्रिप</translation>
+        </message>
+        <message>
+            <source>Each window a column on a strip wider than the screen. Opening one never squeezes the others. The view slides to the window you're in</source>
+            <translation>हर विंडो स्क्रीन से चौड़ी एक स्ट्रिप पर एक कॉलम है। नई विंडो खोलने से बाकी कभी नहीं सिकुड़तीं। व्यू उस विंडो तक खिसक जाता है जिसमें आप हैं</translation>
+        </message>
+        <message>
+            <source>Go along the scrolling strip</source>
+            <translation>स्क्रॉलिंग स्ट्रिप पर आगे पीछे जाएँ</translation>
+        </message>
+        <message>
+            <source>Mouse wheel</source>
+            <translation>माउस व्हील</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

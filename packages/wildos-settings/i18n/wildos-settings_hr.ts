@@ -2885,6 +2885,22 @@
             <source>Take the window out of the layout, or put it back</source>
             <translation>Izvadi prozor iz rasporeda ili ga vrati</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Klizna traka</translation>
+        </message>
+        <message>
+            <source>Each window a column on a strip wider than the screen. Opening one never squeezes the others. The view slides to the window you're in</source>
+            <translation>Svaki prozor je stupac na traci široj od zaslona. Otvaranje novog nikad ne sabija ostale. Prikaz klizi do prozora u kojem ste</translation>
+        </message>
+        <message>
+            <source>Go along the scrolling strip</source>
+            <translation>Kreći se po kliznoj traci</translation>
+        </message>
+        <message>
+            <source>Mouse wheel</source>
+            <translation>Kotačić miša</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

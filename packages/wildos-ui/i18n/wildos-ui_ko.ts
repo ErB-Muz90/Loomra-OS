@@ -38,6 +38,10 @@
             <source>Arrange by hand</source>
             <translation>수동 정렬</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>스크롤 스트립</translation>
+        </message>
     </context>
     <context>
         <name>SearchField</name>

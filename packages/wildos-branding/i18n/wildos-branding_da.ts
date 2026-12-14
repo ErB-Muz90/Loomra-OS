@@ -285,6 +285,10 @@
             <source>Arrange this whole desktop</source>
             <translation>Arranger hele dette skrivebord</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Rullende strimmel</translation>
+        </message>
     </context>
     <context>
         <name>AssistLayer</name>
@@ -1227,6 +1231,10 @@
         <message>
             <source>Grid</source>
             <translation>Gitter</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Rullende strimmel</translation>
         </message>
     </context>
     <context>
@@ -4921,6 +4929,10 @@
         <message>
             <source>Click to change</source>
             <translation>Klik for at ændre</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Rullende strimmel</translation>
         </message>
     </context>
     <context>

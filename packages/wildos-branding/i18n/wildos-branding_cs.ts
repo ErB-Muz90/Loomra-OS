@@ -285,6 +285,10 @@
             <source>Arrange this whole desktop</source>
             <translation>Uspořádat celou tuto plochu</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Posuvný pás</translation>
+        </message>
     </context>
     <context>
         <name>AssistLayer</name>
@@ -1227,6 +1231,10 @@
         <message>
             <source>Grid</source>
             <translation>Mřížka</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Posuvný pás</translation>
         </message>
     </context>
     <context>
@@ -4923,6 +4931,10 @@
         <message>
             <source>Click to change</source>
             <translation>Kliknutím změníte</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Posuvný pás</translation>
         </message>
     </context>
     <context>

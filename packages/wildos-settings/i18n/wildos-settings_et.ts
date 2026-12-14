@@ -2883,6 +2883,22 @@
             <source>Take the window out of the layout, or put it back</source>
             <translation>Võta aken paigutusest välja või pane see tagasi</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Keritav riba</translation>
+        </message>
+        <message>
+            <source>Each window a column on a strip wider than the screen. Opening one never squeezes the others. The view slides to the window you're in</source>
+            <translation>Iga aken on veerg ekraanist laiemal ribal. Uue avamine ei suru teisi kunagi kokku. Vaade libiseb aknani, milles oled</translation>
+        </message>
+        <message>
+            <source>Go along the scrolling strip</source>
+            <translation>Liigu mööda keritavat riba</translation>
+        </message>
+        <message>
+            <source>Mouse wheel</source>
+            <translation>Hiireratas</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

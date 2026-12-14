@@ -2883,6 +2883,22 @@
             <source>Take the window out of the layout, or put it back</source>
             <translation>উইন্ডোটি লেআউট থেকে বের করুন বা ফিরিয়ে আনুন</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>স্ক্রোলিং স্ট্রিপ</translation>
+        </message>
+        <message>
+            <source>Each window a column on a strip wider than the screen. Opening one never squeezes the others. The view slides to the window you're in</source>
+            <translation>প্রতিটি উইন্ডো স্ক্রিনের চেয়ে চওড়া একটি স্ট্রিপে একটি কলাম। নতুন উইন্ডো খুললে অন্যগুলো কখনো চেপে যায় না। আপনি যে উইন্ডোতে আছেন ভিউ সেখানে সরে যায়</translation>
+        </message>
+        <message>
+            <source>Go along the scrolling strip</source>
+            <translation>স্ক্রোলিং স্ট্রিপ বরাবর যান</translation>
+        </message>
+        <message>
+            <source>Mouse wheel</source>
+            <translation>মাউস হুইল</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

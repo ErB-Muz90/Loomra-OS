@@ -285,6 +285,10 @@
             <source>Arrange this whole desktop</source>
             <translation>このデスクトップ全体を配置</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>スクロール ストリップ</translation>
+        </message>
     </context>
     <context>
         <name>AssistLayer</name>
@@ -1227,6 +1231,10 @@
         <message>
             <source>Grid</source>
             <translation>グリッド</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>スクロール ストリップ</translation>
         </message>
     </context>
     <context>
@@ -4919,6 +4927,10 @@
         <message>
             <source>Click to change</source>
             <translation>クリックして変更</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>スクロール ストリップ</translation>
         </message>
     </context>
     <context>

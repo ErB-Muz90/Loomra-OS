@@ -285,6 +285,10 @@
             <source>Arrange this whole desktop</source>
             <translation>Organitza tot aquest escriptori</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Tira desplaçable</translation>
+        </message>
     </context>
     <context>
         <name>AssistLayer</name>
@@ -1227,6 +1231,10 @@
         <message>
             <source>Grid</source>
             <translation>Quadrícula</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Tira desplaçable</translation>
         </message>
     </context>
     <context>
@@ -4921,6 +4929,10 @@
         <message>
             <source>Click to change</source>
             <translation>Fes clic per canviar</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Tira desplaçable</translation>
         </message>
     </context>
     <context>

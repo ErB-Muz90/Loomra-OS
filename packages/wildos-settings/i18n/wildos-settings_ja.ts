@@ -2881,6 +2881,22 @@
             <source>Take the window out of the layout, or put it back</source>
             <translation>ウィンドウをレイアウトから外す、または戻す</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>スクロール ストリップ</translation>
+        </message>
+        <message>
+            <source>Each window a column on a strip wider than the screen. Opening one never squeezes the others. The view slides to the window you're in</source>
+            <translation>各ウィンドウが画面より幅の広いストリップ上の 1 列になります。ウィンドウを開いても他のウィンドウが狭くなることはありません。表示は今いるウィンドウまでスライドします</translation>
+        </message>
+        <message>
+            <source>Go along the scrolling strip</source>
+            <translation>スクロール ストリップに沿って移動</translation>
+        </message>
+        <message>
+            <source>Mouse wheel</source>
+            <translation>マウス ホイール</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

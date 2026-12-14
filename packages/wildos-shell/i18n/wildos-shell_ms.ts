@@ -335,6 +335,10 @@
             <source>Arrange by hand</source>
             <translation>Susun secara manual</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Jalur tatal</translation>
+        </message>
     </context>
     <context>
         <name>WindowMenu</name>

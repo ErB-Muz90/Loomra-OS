@@ -2881,6 +2881,22 @@
             <source>Take the window out of the layout, or put it back</source>
             <translation>นำหน้าต่างออกจากเลย์เอาต์ หรือใส่กลับเข้าไป</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>แถบหน้าต่างแบบเลื่อน</translation>
+        </message>
+        <message>
+            <source>Each window a column on a strip wider than the screen. Opening one never squeezes the others. The view slides to the window you're in</source>
+            <translation>แต่ละหน้าต่างเป็นคอลัมน์บนแถบที่กว้างกว่าหน้าจอ การเปิดหน้าต่างใหม่จะไม่บีบหน้าต่างอื่น มุมมองจะเลื่อนไปยังหน้าต่างที่คุณอยู่</translation>
+        </message>
+        <message>
+            <source>Go along the scrolling strip</source>
+            <translation>เลื่อนไปตามแถบหน้าต่างแบบเลื่อน</translation>
+        </message>
+        <message>
+            <source>Mouse wheel</source>
+            <translation>ล้อเมาส์</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

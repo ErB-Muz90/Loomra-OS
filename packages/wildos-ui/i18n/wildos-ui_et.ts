@@ -38,6 +38,10 @@
             <source>Arrange by hand</source>
             <translation>Käsitsi paigutamine</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Keritav riba</translation>
+        </message>
     </context>
     <context>
         <name>SearchField</name>

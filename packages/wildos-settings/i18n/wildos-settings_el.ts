@@ -2883,6 +2883,22 @@
             <source>Take the window out of the layout, or put it back</source>
             <translation>Αφαίρεση του παραθύρου από τη διάταξη ή επαναφορά του</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Κυλιόμενη λωρίδα</translation>
+        </message>
+        <message>
+            <source>Each window a column on a strip wider than the screen. Opening one never squeezes the others. The view slides to the window you're in</source>
+            <translation>Κάθε παράθυρο είναι μια στήλη σε μια λωρίδα πλατύτερη από την οθόνη. Ένα νέο παράθυρο δεν στριμώχνει ποτέ τα άλλα. Η προβολή γλιστρά στο παράθυρο όπου βρίσκεστε</translation>
+        </message>
+        <message>
+            <source>Go along the scrolling strip</source>
+            <translation>Μετακίνηση κατά μήκος της κυλιόμενης λωρίδας</translation>
+        </message>
+        <message>
+            <source>Mouse wheel</source>
+            <translation>Ροδέλα ποντικιού</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

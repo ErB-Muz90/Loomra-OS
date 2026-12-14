@@ -285,6 +285,10 @@
             <source>Arrange this whole desktop</source>
             <translation>இந்த முழு டெஸ்க்டாப்பையும் அமை</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>உருளும் பட்டை</translation>
+        </message>
     </context>
     <context>
         <name>AssistLayer</name>
@@ -1227,6 +1231,10 @@
         <message>
             <source>Grid</source>
             <translation>கட்டம்</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>உருளும் பட்டை</translation>
         </message>
     </context>
     <context>
@@ -4921,6 +4929,10 @@
         <message>
             <source>Click to change</source>
             <translation>மாற்ற கிளிக் செய்யவும்</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>உருளும் பட்டை</translation>
         </message>
     </context>
     <context>

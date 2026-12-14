@@ -2881,6 +2881,22 @@
             <source>Take the window out of the layout, or put it back</source>
             <translation>Đưa cửa sổ ra khỏi bố cục hoặc đưa lại vào</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Dải cuộn</translation>
+        </message>
+        <message>
+            <source>Each window a column on a strip wider than the screen. Opening one never squeezes the others. The view slides to the window you're in</source>
+            <translation>Mỗi cửa sổ là một cột trên một dải rộng hơn màn hình. Mở thêm cửa sổ không bao giờ làm chật các cửa sổ khác. Khung nhìn trượt đến cửa sổ bạn đang dùng</translation>
+        </message>
+        <message>
+            <source>Go along the scrolling strip</source>
+            <translation>Di chuyển dọc theo dải cuộn</translation>
+        </message>
+        <message>
+            <source>Mouse wheel</source>
+            <translation>Con lăn chuột</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

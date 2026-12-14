@@ -38,6 +38,10 @@
             <source>Arrange by hand</source>
             <translation>Sắp xếp thủ công</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Dải cuộn</translation>
+        </message>
     </context>
     <context>
         <name>SearchField</name>

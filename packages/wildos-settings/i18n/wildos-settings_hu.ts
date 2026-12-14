@@ -2881,6 +2881,22 @@
             <source>Take the window out of the layout, or put it back</source>
             <translation>Az ablak kivétele az elrendezésből vagy visszahelyezése</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Görgethető sáv</translation>
+        </message>
+        <message>
+            <source>Each window a column on a strip wider than the screen. Opening one never squeezes the others. The view slides to the window you're in</source>
+            <translation>Minden ablak egy oszlop a képernyőnél szélesebb sávon. Egy új megnyitása sosem nyomja össze a többit. A nézet odacsúszik ahhoz az ablakhoz, amelyikben éppen van</translation>
+        </message>
+        <message>
+            <source>Go along the scrolling strip</source>
+            <translation>Mozgás a görgethető sávon</translation>
+        </message>
+        <message>
+            <source>Mouse wheel</source>
+            <translation>Egérgörgő</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

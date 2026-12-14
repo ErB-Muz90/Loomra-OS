@@ -285,6 +285,10 @@
             <source>Arrange this whole desktop</source>
             <translation>이 바탕 화면 전체 정렬</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>스크롤 스트립</translation>
+        </message>
     </context>
     <context>
         <name>AssistLayer</name>
@@ -1227,6 +1231,10 @@
         <message>
             <source>Grid</source>
             <translation>그리드</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>스크롤 스트립</translation>
         </message>
     </context>
     <context>
@@ -4919,6 +4927,10 @@
         <message>
             <source>Click to change</source>
             <translation>클릭하여 변경</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>스크롤 스트립</translation>
         </message>
     </context>
     <context>

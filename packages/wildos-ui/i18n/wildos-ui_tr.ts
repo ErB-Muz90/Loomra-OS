@@ -38,6 +38,10 @@
             <source>Arrange by hand</source>
             <translation>Elle yerleştirme</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Kayan şerit</translation>
+        </message>
     </context>
     <context>
         <name>SearchField</name>

@@ -285,6 +285,10 @@
             <source>Arrange this whole desktop</source>
             <translation>Disponi tutto questo desktop</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Striscia scorrevole</translation>
+        </message>
     </context>
     <context>
         <name>AssistLayer</name>
@@ -1227,6 +1231,10 @@
         <message>
             <source>Grid</source>
             <translation>Griglia</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Striscia scorrevole</translation>
         </message>
     </context>
     <context>
@@ -4921,6 +4929,10 @@
         <message>
             <source>Click to change</source>
             <translation>Fai clic per cambiare</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Striscia scorrevole</translation>
         </message>
     </context>
     <context>

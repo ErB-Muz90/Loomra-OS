@@ -2885,6 +2885,22 @@
             <source>Take the window out of the layout, or put it back</source>
             <translation>Išimti langą iš maketo arba grąžinti jį</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Slenkanti juosta</translation>
+        </message>
+        <message>
+            <source>Each window a column on a strip wider than the screen. Opening one never squeezes the others. The view slides to the window you're in</source>
+            <translation>Kiekvienas langas yra stulpelis už ekraną platesnėje juostoje. Atidarius naują, kiti niekada nesuspaudžiami. Vaizdas nuslenka į langą, kuriame esate</translation>
+        </message>
+        <message>
+            <source>Go along the scrolling strip</source>
+            <translation>Judėti slenkančia juosta</translation>
+        </message>
+        <message>
+            <source>Mouse wheel</source>
+            <translation>Pelės ratukas</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

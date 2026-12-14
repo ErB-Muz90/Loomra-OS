@@ -335,6 +335,10 @@
             <source>Arrange by hand</source>
             <translation>చేతితో అమరిక</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>స్క్రోలింగ్ స్ట్రిప్</translation>
+        </message>
     </context>
     <context>
         <name>WindowMenu</name>

@@ -2883,6 +2883,22 @@
             <source>Take the window out of the layout, or put it back</source>
             <translation>విండోను లేఅవుట్ నుండి తీసివేయి లేదా తిరిగి ఉంచు</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>స్క్రోలింగ్ స్ట్రిప్</translation>
+        </message>
+        <message>
+            <source>Each window a column on a strip wider than the screen. Opening one never squeezes the others. The view slides to the window you're in</source>
+            <translation>ప్రతి విండో స్క్రీన్ కంటే వెడల్పైన స్ట్రిప్‌పై ఒక నిలువు వరుస. కొత్తది తెరిస్తే మిగిలినవి ఎప్పుడూ ఇరుకవ్వవు. మీరు ఉన్న విండో వైపు వీక్షణ జారుతుంది</translation>
+        </message>
+        <message>
+            <source>Go along the scrolling strip</source>
+            <translation>స్క్రోలింగ్ స్ట్రిప్ వెంట వెళ్ళు</translation>
+        </message>
+        <message>
+            <source>Mouse wheel</source>
+            <translation>మౌస్ వీల్</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

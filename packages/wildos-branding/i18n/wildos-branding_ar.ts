@@ -285,6 +285,10 @@
             <source>Arrange this whole desktop</source>
             <translation>ترتيب سطح المكتب هذا بالكامل</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>شريط متمرر</translation>
+        </message>
     </context>
     <context>
         <name>AssistLayer</name>
@@ -1227,6 +1231,10 @@
         <message>
             <source>Grid</source>
             <translation>شبكة</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>شريط متمرر</translation>
         </message>
     </context>
     <context>
@@ -4929,6 +4937,10 @@
         <message>
             <source>Click to change</source>
             <translation>انقر للتغيير</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>شريط متمرر</translation>
         </message>
     </context>
     <context>

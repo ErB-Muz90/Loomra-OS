@@ -285,6 +285,10 @@
             <source>Arrange this whole desktop</source>
             <translation>Järjestä koko tämä työpöytä</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Vierivä nauha</translation>
+        </message>
     </context>
     <context>
         <name>AssistLayer</name>
@@ -1227,6 +1231,10 @@
         <message>
             <source>Grid</source>
             <translation>Ruudukko</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Vierivä nauha</translation>
         </message>
     </context>
     <context>
@@ -4921,6 +4929,10 @@
         <message>
             <source>Click to change</source>
             <translation>Muuta napsauttamalla</translation>
+        </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Vierivä nauha</translation>
         </message>
     </context>
     <context>

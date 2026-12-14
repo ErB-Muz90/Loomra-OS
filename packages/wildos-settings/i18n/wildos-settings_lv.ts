@@ -2885,6 +2885,22 @@
             <source>Take the window out of the layout, or put it back</source>
             <translation>Izņemt logu no izkārtojuma vai ievietot to atpakaļ</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Ritināma josla</translation>
+        </message>
+        <message>
+            <source>Each window a column on a strip wider than the screen. Opening one never squeezes the others. The view slides to the window you're in</source>
+            <translation>Katrs logs ir kolonna joslā, kas ir platāka par ekrānu. Jauna loga atvēršana nekad nesaspiež pārējos. Skats aizslīd līdz logam, kurā esat</translation>
+        </message>
+        <message>
+            <source>Go along the scrolling strip</source>
+            <translation>Pārvietoties pa ritināmo joslu</translation>
+        </message>
+        <message>
+            <source>Mouse wheel</source>
+            <translation>Peles ritenītis</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

@@ -335,6 +335,10 @@
             <source>Arrange by hand</source>
             <translation>Organització a mà</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Tira desplaçable</translation>
+        </message>
     </context>
     <context>
         <name>WindowMenu</name>

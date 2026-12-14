@@ -38,6 +38,10 @@
             <source>Arrange by hand</source>
             <translation>Organizar manualmente</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>Faixa deslizante</translation>
+        </message>
     </context>
     <context>
         <name>SearchField</name>

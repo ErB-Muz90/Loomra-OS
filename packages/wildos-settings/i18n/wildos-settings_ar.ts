@@ -2891,6 +2891,22 @@
             <source>Take the window out of the layout, or put it back</source>
             <translation>إخراج النافذة من التخطيط أو إعادتها إليه</translation>
         </message>
+        <message>
+            <source>Scrolling strip</source>
+            <translation>شريط متمرر</translation>
+        </message>
+        <message>
+            <source>Each window a column on a strip wider than the screen. Opening one never squeezes the others. The view slides to the window you're in</source>
+            <translation>كل نافذة عمود على شريط أعرض من الشاشة. فتح نافذة لا يضغط النوافذ الأخرى أبدًا. ينزلق العرض إلى النافذة التي تعمل فيها</translation>
+        </message>
+        <message>
+            <source>Go along the scrolling strip</source>
+            <translation>التنقل على طول الشريط المتمرر</translation>
+        </message>
+        <message>
+            <source>Mouse wheel</source>
+            <translation>عجلة الماوس</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>
