@@ -2897,6 +2897,26 @@
             <source>Mouse wheel</source>
             <translation>Fare tekerleği</translation>
         </message>
+        <message>
+            <source>Scrolling strip runs</source>
+            <translation>Kayan şerit yönü</translation>
+        </message>
+        <message>
+            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
+            <translation>Yukarı ve aşağı, uzun bir ekrana ya da zaten yana kaydırdığınız bir masaüstündeki ek pencerelere uyar</translation>
+        </message>
+        <message>
+            <source>With the screen</source>
+            <translation>Ekrana göre</translation>
+        </message>
+        <message>
+            <source>Sideways</source>
+            <translation>Yana</translation>
+        </message>
+        <message>
+            <source>Up and down</source>
+            <translation>Yukarı ve aşağı</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

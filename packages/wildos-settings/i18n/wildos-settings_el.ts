@@ -2899,6 +2899,26 @@
             <source>Mouse wheel</source>
             <translation>Ροδέλα ποντικιού</translation>
         </message>
+        <message>
+            <source>Scrolling strip runs</source>
+            <translation>Κατεύθυνση κυλιόμενης λωρίδας</translation>
+        </message>
+        <message>
+            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
+            <translation>Το πάνω κάτω ταιριάζει σε ψηλή οθόνη ή σε επιπλέον παράθυρα σε επιφάνεια εργασίας που ήδη κυλάτε στο πλάι</translation>
+        </message>
+        <message>
+            <source>With the screen</source>
+            <translation>Ανάλογα με την οθόνη</translation>
+        </message>
+        <message>
+            <source>Sideways</source>
+            <translation>Στο πλάι</translation>
+        </message>
+        <message>
+            <source>Up and down</source>
+            <translation>Πάνω κάτω</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

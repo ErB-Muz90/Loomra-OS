@@ -2901,6 +2901,26 @@
             <source>Mouse wheel</source>
             <translation>Koliesko myši</translation>
         </message>
+        <message>
+            <source>Scrolling strip runs</source>
+            <translation>Smer posuvného pásu</translation>
+        </message>
+        <message>
+            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
+            <translation>Hore a dole sa hodí pre vysokú obrazovku alebo pre ďalšie okná na ploche, ktorú už posúvate do strán</translation>
+        </message>
+        <message>
+            <source>With the screen</source>
+            <translation>Podľa obrazovky</translation>
+        </message>
+        <message>
+            <source>Sideways</source>
+            <translation>Do strán</translation>
+        </message>
+        <message>
+            <source>Up and down</source>
+            <translation>Hore a dole</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

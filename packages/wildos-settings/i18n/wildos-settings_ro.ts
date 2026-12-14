@@ -2901,6 +2901,26 @@
             <source>Mouse wheel</source>
             <translation>Rotiță mouse</translation>
         </message>
+        <message>
+            <source>Scrolling strip runs</source>
+            <translation>Direcția benzii derulante</translation>
+        </message>
+        <message>
+            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
+            <translation>Sus și jos se potrivește unui ecran înalt sau ferestrelor în plus pe un desktop pe care îl derulați deja lateral</translation>
+        </message>
+        <message>
+            <source>With the screen</source>
+            <translation>După ecran</translation>
+        </message>
+        <message>
+            <source>Sideways</source>
+            <translation>Lateral</translation>
+        </message>
+        <message>
+            <source>Up and down</source>
+            <translation>Sus și jos</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

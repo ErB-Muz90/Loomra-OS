@@ -2901,6 +2901,26 @@
             <source>Mouse wheel</source>
             <translation>Pelės ratukas</translation>
         </message>
+        <message>
+            <source>Scrolling strip runs</source>
+            <translation>Slenkančios juostos kryptis</translation>
+        </message>
+        <message>
+            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
+            <translation>Aukštyn ir žemyn tinka aukštam ekranui arba papildomiems langams darbalaukyje, kurį jau slenkate į šoną</translation>
+        </message>
+        <message>
+            <source>With the screen</source>
+            <translation>Pagal ekraną</translation>
+        </message>
+        <message>
+            <source>Sideways</source>
+            <translation>Į šoną</translation>
+        </message>
+        <message>
+            <source>Up and down</source>
+            <translation>Aukštyn ir žemyn</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

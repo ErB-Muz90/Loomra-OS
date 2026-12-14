@@ -2897,6 +2897,26 @@
             <source>Mouse wheel</source>
             <translation>Egérgörgő</translation>
         </message>
+        <message>
+            <source>Scrolling strip runs</source>
+            <translation>A görgethető sáv iránya</translation>
+        </message>
+        <message>
+            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
+            <translation>A fel és le magas képernyőhöz illik, vagy további ablakokhoz egy olyan asztalon, amelyet már oldalirányban görget</translation>
+        </message>
+        <message>
+            <source>With the screen</source>
+            <translation>A képernyő szerint</translation>
+        </message>
+        <message>
+            <source>Sideways</source>
+            <translation>Oldalirányban</translation>
+        </message>
+        <message>
+            <source>Up and down</source>
+            <translation>Fel és le</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

@@ -2899,6 +2899,26 @@
             <source>Mouse wheel</source>
             <translation>Roda del ratolí</translation>
         </message>
+        <message>
+            <source>Scrolling strip runs</source>
+            <translation>Direcció de la tira desplaçable</translation>
+        </message>
+        <message>
+            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
+            <translation>Amunt i avall va bé per a una pantalla alta, o per a més finestres en un escriptori on ja et desplaces de costat</translation>
+        </message>
+        <message>
+            <source>With the screen</source>
+            <translation>Segons la pantalla</translation>
+        </message>
+        <message>
+            <source>Sideways</source>
+            <translation>De costat</translation>
+        </message>
+        <message>
+            <source>Up and down</source>
+            <translation>Amunt i avall</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

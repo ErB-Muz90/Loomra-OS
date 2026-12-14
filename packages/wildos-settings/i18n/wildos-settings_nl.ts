@@ -2899,6 +2899,26 @@
             <source>Mouse wheel</source>
             <translation>Muiswiel</translation>
         </message>
+        <message>
+            <source>Scrolling strip runs</source>
+            <translation>Richting van de schuivende strook</translation>
+        </message>
+        <message>
+            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
+            <translation>Op en neer past bij een hoog scherm, of bij extra vensters op een bureaublad dat je al zijwaarts schuift</translation>
+        </message>
+        <message>
+            <source>With the screen</source>
+            <translation>Volgens het scherm</translation>
+        </message>
+        <message>
+            <source>Sideways</source>
+            <translation>Zijwaarts</translation>
+        </message>
+        <message>
+            <source>Up and down</source>
+            <translation>Op en neer</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

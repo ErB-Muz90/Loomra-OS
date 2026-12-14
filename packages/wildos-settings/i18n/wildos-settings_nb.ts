@@ -2899,6 +2899,26 @@
             <source>Mouse wheel</source>
             <translation>Musehjul</translation>
         </message>
+        <message>
+            <source>Scrolling strip runs</source>
+            <translation>Den rullende stripen går</translation>
+        </message>
+        <message>
+            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
+            <translation>Opp og ned passer for en høy skjerm, eller for flere vinduer på et skrivebord du allerede ruller sidelengs på</translation>
+        </message>
+        <message>
+            <source>With the screen</source>
+            <translation>Etter skjermen</translation>
+        </message>
+        <message>
+            <source>Sideways</source>
+            <translation>Sidelengs</translation>
+        </message>
+        <message>
+            <source>Up and down</source>
+            <translation>Opp og ned</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

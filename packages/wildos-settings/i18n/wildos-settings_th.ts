@@ -2897,6 +2897,26 @@
             <source>Mouse wheel</source>
             <translation>ล้อเมาส์</translation>
         </message>
+        <message>
+            <source>Scrolling strip runs</source>
+            <translation>ทิศทางของแถบหน้าต่างแบบเลื่อน</translation>
+        </message>
+        <message>
+            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
+            <translation>บนลงล่างเหมาะกับหน้าจอแนวตั้ง หรือหน้าต่างเพิ่มเติมบนเดสก์ท็อปที่คุณเลื่อนไปด้านข้างอยู่แล้ว</translation>
+        </message>
+        <message>
+            <source>With the screen</source>
+            <translation>ตามหน้าจอ</translation>
+        </message>
+        <message>
+            <source>Sideways</source>
+            <translation>ด้านข้าง</translation>
+        </message>
+        <message>
+            <source>Up and down</source>
+            <translation>บนลงล่าง</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

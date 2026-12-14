@@ -2899,6 +2899,26 @@
             <source>Mouse wheel</source>
             <translation>மவுஸ் சக்கரம்</translation>
         </message>
+        <message>
+            <source>Scrolling strip runs</source>
+            <translation>உருளும் பட்டையின் திசை</translation>
+        </message>
+        <message>
+            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
+            <translation>மேல் கீழ் என்பது உயரமான திரைக்கு, அல்லது ஏற்கெனவே பக்கவாட்டில் உருட்டும் டெஸ்க்டாப்பில் கூடுதல் சாளரங்களுக்குப் பொருந்தும்</translation>
+        </message>
+        <message>
+            <source>With the screen</source>
+            <translation>திரைக்கு ஏற்ப</translation>
+        </message>
+        <message>
+            <source>Sideways</source>
+            <translation>பக்கவாட்டில்</translation>
+        </message>
+        <message>
+            <source>Up and down</source>
+            <translation>மேல் கீழ்</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

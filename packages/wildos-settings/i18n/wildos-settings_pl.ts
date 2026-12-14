@@ -2901,6 +2901,26 @@
             <source>Mouse wheel</source>
             <translation>Kółko myszy</translation>
         </message>
+        <message>
+            <source>Scrolling strip runs</source>
+            <translation>Kierunek przewijanego pasa</translation>
+        </message>
+        <message>
+            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
+            <translation>W górę i w dół pasuje do wysokiego ekranu albo do dodatkowych okien na pulpicie, który już przewijasz w bok</translation>
+        </message>
+        <message>
+            <source>With the screen</source>
+            <translation>Zgodnie z ekranem</translation>
+        </message>
+        <message>
+            <source>Sideways</source>
+            <translation>W bok</translation>
+        </message>
+        <message>
+            <source>Up and down</source>
+            <translation>W górę i w dół</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

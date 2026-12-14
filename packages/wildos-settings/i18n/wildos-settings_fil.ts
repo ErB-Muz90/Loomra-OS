@@ -2899,6 +2899,26 @@
             <source>Mouse wheel</source>
             <translation>Mouse wheel</translation>
         </message>
+        <message>
+            <source>Scrolling strip runs</source>
+            <translation>Direksyon ng scrolling strip</translation>
+        </message>
+        <message>
+            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
+            <translation>Bagay ang pataas at pababa sa matangkad na screen, o sa dagdag na window sa desktop na pinag-i-scroll mo na nang patagilid</translation>
+        </message>
+        <message>
+            <source>With the screen</source>
+            <translation>Ayon sa screen</translation>
+        </message>
+        <message>
+            <source>Sideways</source>
+            <translation>Patagilid</translation>
+        </message>
+        <message>
+            <source>Up and down</source>
+            <translation>Pataas at pababa</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

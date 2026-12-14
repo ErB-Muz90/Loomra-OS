@@ -2901,6 +2901,26 @@
             <source>Mouse wheel</source>
             <translation>Колесо мыши</translation>
         </message>
+        <message>
+            <source>Scrolling strip runs</source>
+            <translation>Направление прокручиваемой ленты</translation>
+        </message>
+        <message>
+            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
+            <translation>Вверх и вниз подходит для высокого экрана или для дополнительных окон на рабочем столе, который вы уже прокручиваете вбок</translation>
+        </message>
+        <message>
+            <source>With the screen</source>
+            <translation>Как экран</translation>
+        </message>
+        <message>
+            <source>Sideways</source>
+            <translation>Вбок</translation>
+        </message>
+        <message>
+            <source>Up and down</source>
+            <translation>Вверх и вниз</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

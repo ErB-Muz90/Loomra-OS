@@ -2897,6 +2897,26 @@
             <source>Mouse wheel</source>
             <translation>マウス ホイール</translation>
         </message>
+        <message>
+            <source>Scrolling strip runs</source>
+            <translation>スクロール ストリップの方向</translation>
+        </message>
+        <message>
+            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
+            <translation>上下は縦長の画面や、すでに横にスクロールしているデスクトップにウィンドウを追加するときに便利です</translation>
+        </message>
+        <message>
+            <source>With the screen</source>
+            <translation>画面に合わせる</translation>
+        </message>
+        <message>
+            <source>Sideways</source>
+            <translation>横</translation>
+        </message>
+        <message>
+            <source>Up and down</source>
+            <translation>上下</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

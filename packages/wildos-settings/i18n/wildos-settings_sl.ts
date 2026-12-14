@@ -2903,6 +2903,26 @@
             <source>Mouse wheel</source>
             <translation>Kolesce miške</translation>
         </message>
+        <message>
+            <source>Scrolling strip runs</source>
+            <translation>Smer drsnega traku</translation>
+        </message>
+        <message>
+            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
+            <translation>Gor in dol ustreza visokemu zaslonu ali dodatnim oknom na namizju, ki ga že pomikate vstran</translation>
+        </message>
+        <message>
+            <source>With the screen</source>
+            <translation>Glede na zaslon</translation>
+        </message>
+        <message>
+            <source>Sideways</source>
+            <translation>Vstran</translation>
+        </message>
+        <message>
+            <source>Up and down</source>
+            <translation>Gor in dol</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

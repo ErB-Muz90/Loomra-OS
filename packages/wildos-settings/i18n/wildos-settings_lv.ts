@@ -2901,6 +2901,26 @@
             <source>Mouse wheel</source>
             <translation>Peles ritenītis</translation>
         </message>
+        <message>
+            <source>Scrolling strip runs</source>
+            <translation>Ritināmās joslas virziens</translation>
+        </message>
+        <message>
+            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
+            <translation>Augšup un lejup der augstam ekrānam vai papildu logiem darbvirsmā, ko jau ritināt uz sāniem</translation>
+        </message>
+        <message>
+            <source>With the screen</source>
+            <translation>Atbilstoši ekrānam</translation>
+        </message>
+        <message>
+            <source>Sideways</source>
+            <translation>Uz sāniem</translation>
+        </message>
+        <message>
+            <source>Up and down</source>
+            <translation>Augšup un lejup</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

@@ -2897,6 +2897,26 @@
             <source>Mouse wheel</source>
             <translation>滑鼠滾輪</translation>
         </message>
+        <message>
+            <source>Scrolling strip runs</source>
+            <translation>捲動長條方向</translation>
+        </message>
+        <message>
+            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
+            <translation>上下適合直式螢幕，或在已經左右捲動的桌面上放更多視窗</translation>
+        </message>
+        <message>
+            <source>With the screen</source>
+            <translation>跟隨螢幕</translation>
+        </message>
+        <message>
+            <source>Sideways</source>
+            <translation>左右</translation>
+        </message>
+        <message>
+            <source>Up and down</source>
+            <translation>上下</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

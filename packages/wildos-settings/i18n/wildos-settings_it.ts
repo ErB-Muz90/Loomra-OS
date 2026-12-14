@@ -2899,6 +2899,26 @@
             <source>Mouse wheel</source>
             <translation>Rotellina del mouse</translation>
         </message>
+        <message>
+            <source>Scrolling strip runs</source>
+            <translation>Direzione della striscia scorrevole</translation>
+        </message>
+        <message>
+            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
+            <translation>Su e giù è adatto a uno schermo alto, o a finestre in più su un desktop che scorri già di lato</translation>
+        </message>
+        <message>
+            <source>With the screen</source>
+            <translation>Come lo schermo</translation>
+        </message>
+        <message>
+            <source>Sideways</source>
+            <translation>Di lato</translation>
+        </message>
+        <message>
+            <source>Up and down</source>
+            <translation>Su e giù</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

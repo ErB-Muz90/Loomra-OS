@@ -2899,6 +2899,26 @@
             <source>Mouse wheel</source>
             <translation>Hiiren rulla</translation>
         </message>
+        <message>
+            <source>Scrolling strip runs</source>
+            <translation>Vierivän nauhan suunta</translation>
+        </message>
+        <message>
+            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
+            <translation>Ylös ja alas sopii korkealle näytölle tai lisäikkunoille työpöydällä, jota vierität jo sivuttain</translation>
+        </message>
+        <message>
+            <source>With the screen</source>
+            <translation>Näytön mukaan</translation>
+        </message>
+        <message>
+            <source>Sideways</source>
+            <translation>Sivuttain</translation>
+        </message>
+        <message>
+            <source>Up and down</source>
+            <translation>Ylös ja alas</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

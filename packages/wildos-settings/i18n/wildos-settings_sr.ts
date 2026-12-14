@@ -2901,6 +2901,26 @@
             <source>Mouse wheel</source>
             <translation>Точкић миша</translation>
         </message>
+        <message>
+            <source>Scrolling strip runs</source>
+            <translation>Смер клизне траке</translation>
+        </message>
+        <message>
+            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
+            <translation>Горе и доле одговара високом екрану или додатним прозорима на радној површини коју већ померате у страну</translation>
+        </message>
+        <message>
+            <source>With the screen</source>
+            <translation>Према екрану</translation>
+        </message>
+        <message>
+            <source>Sideways</source>
+            <translation>У страну</translation>
+        </message>
+        <message>
+            <source>Up and down</source>
+            <translation>Горе и доле</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

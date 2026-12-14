@@ -2897,6 +2897,26 @@
             <source>Mouse wheel</source>
             <translation>Con lăn chuột</translation>
         </message>
+        <message>
+            <source>Scrolling strip runs</source>
+            <translation>Hướng của dải cuộn</translation>
+        </message>
+        <message>
+            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
+            <translation>Lên xuống phù hợp với màn hình cao, hoặc thêm cửa sổ trên màn hình nền mà bạn đã cuộn ngang</translation>
+        </message>
+        <message>
+            <source>With the screen</source>
+            <translation>Theo màn hình</translation>
+        </message>
+        <message>
+            <source>Sideways</source>
+            <translation>Ngang</translation>
+        </message>
+        <message>
+            <source>Up and down</source>
+            <translation>Lên xuống</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

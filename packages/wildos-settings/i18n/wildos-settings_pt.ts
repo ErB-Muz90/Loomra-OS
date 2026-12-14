@@ -2899,6 +2899,26 @@
             <source>Mouse wheel</source>
             <translation>Roda do rato</translation>
         </message>
+        <message>
+            <source>Scrolling strip runs</source>
+            <translation>Direção da faixa deslizante</translation>
+        </message>
+        <message>
+            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
+            <translation>Para cima e para baixo adequa-se a um ecrã alto, ou a mais janelas num ambiente de trabalho que já desloca para o lado</translation>
+        </message>
+        <message>
+            <source>With the screen</source>
+            <translation>Conforme o ecrã</translation>
+        </message>
+        <message>
+            <source>Sideways</source>
+            <translation>Para o lado</translation>
+        </message>
+        <message>
+            <source>Up and down</source>
+            <translation>Para cima e para baixo</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

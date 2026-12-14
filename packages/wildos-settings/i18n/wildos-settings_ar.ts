@@ -2907,6 +2907,26 @@
             <source>Mouse wheel</source>
             <translation>عجلة الماوس</translation>
         </message>
+        <message>
+            <source>Scrolling strip runs</source>
+            <translation>اتجاه الشريط المتمرر</translation>
+        </message>
+        <message>
+            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
+            <translation>يناسب الاتجاه العمودي الشاشة الطويلة، أو النوافذ الإضافية على سطح مكتب تتنقل فيه أفقيًا بالفعل</translation>
+        </message>
+        <message>
+            <source>With the screen</source>
+            <translation>حسب الشاشة</translation>
+        </message>
+        <message>
+            <source>Sideways</source>
+            <translation>أفقي</translation>
+        </message>
+        <message>
+            <source>Up and down</source>
+            <translation>عمودي</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

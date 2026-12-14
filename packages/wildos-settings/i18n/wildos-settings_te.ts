@@ -2899,6 +2899,26 @@
             <source>Mouse wheel</source>
             <translation>మౌస్ వీల్</translation>
         </message>
+        <message>
+            <source>Scrolling strip runs</source>
+            <translation>స్క్రోలింగ్ స్ట్రిప్ దిశ</translation>
+        </message>
+        <message>
+            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
+            <translation>పైకి కిందికి పొడవైన స్క్రీన్‌కు, లేదా మీరు ఇప్పటికే పక్కకు స్క్రోల్ చేసే డెస్క్‌టాప్‌లో అదనపు విండోలకు సరిపోతుంది</translation>
+        </message>
+        <message>
+            <source>With the screen</source>
+            <translation>స్క్రీన్‌ను బట్టి</translation>
+        </message>
+        <message>
+            <source>Sideways</source>
+            <translation>పక్కకు</translation>
+        </message>
+        <message>
+            <source>Up and down</source>
+            <translation>పైకి కిందికి</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

@@ -2899,6 +2899,26 @@
             <source>Mouse wheel</source>
             <translation>Mausrad</translation>
         </message>
+        <message>
+            <source>Scrolling strip runs</source>
+            <translation>Richtung des Scrollbands</translation>
+        </message>
+        <message>
+            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
+            <translation>Auf und ab passt zu einem hohen Bildschirm oder zu weiteren Fenstern auf einem Desktop, den Sie schon seitwärts scrollen</translation>
+        </message>
+        <message>
+            <source>With the screen</source>
+            <translation>Wie der Bildschirm</translation>
+        </message>
+        <message>
+            <source>Sideways</source>
+            <translation>Seitwärts</translation>
+        </message>
+        <message>
+            <source>Up and down</source>
+            <translation>Auf und ab</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

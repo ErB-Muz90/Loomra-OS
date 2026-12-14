@@ -2897,6 +2897,26 @@
             <source>Mouse wheel</source>
             <translation>마우스 휠</translation>
         </message>
+        <message>
+            <source>Scrolling strip runs</source>
+            <translation>스크롤 스트립 방향</translation>
+        </message>
+        <message>
+            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
+            <translation>위아래는 세로로 긴 화면이나 이미 옆으로 스크롤하는 바탕 화면에 창을 더 둘 때 알맞습니다</translation>
+        </message>
+        <message>
+            <source>With the screen</source>
+            <translation>화면에 맞춤</translation>
+        </message>
+        <message>
+            <source>Sideways</source>
+            <translation>옆으로</translation>
+        </message>
+        <message>
+            <source>Up and down</source>
+            <translation>위아래로</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

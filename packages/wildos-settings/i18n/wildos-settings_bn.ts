@@ -2899,6 +2899,26 @@
             <source>Mouse wheel</source>
             <translation>মাউস হুইল</translation>
         </message>
+        <message>
+            <source>Scrolling strip runs</source>
+            <translation>স্ক্রোলিং স্ট্রিপের দিক</translation>
+        </message>
+        <message>
+            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
+            <translation>উপর নিচ লম্বা স্ক্রিনের জন্য ভালো, অথবা এমন ডেস্কটপে বাড়তি উইন্ডোর জন্য যেখানে আপনি আগে থেকেই পাশাপাশি স্ক্রোল করেন</translation>
+        </message>
+        <message>
+            <source>With the screen</source>
+            <translation>স্ক্রিন অনুযায়ী</translation>
+        </message>
+        <message>
+            <source>Sideways</source>
+            <translation>পাশাপাশি</translation>
+        </message>
+        <message>
+            <source>Up and down</source>
+            <translation>উপর নিচ</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

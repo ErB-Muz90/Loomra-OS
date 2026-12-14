@@ -2897,6 +2897,26 @@
             <source>Mouse wheel</source>
             <translation>Roda tetikus</translation>
         </message>
+        <message>
+            <source>Scrolling strip runs</source>
+            <translation>Arah jalur tatal</translation>
+        </message>
+        <message>
+            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
+            <translation>Atas dan bawah sesuai untuk skrin yang tinggi, atau tetingkap tambahan pada desktop yang sudah anda tatal ke sisi</translation>
+        </message>
+        <message>
+            <source>With the screen</source>
+            <translation>Ikut skrin</translation>
+        </message>
+        <message>
+            <source>Sideways</source>
+            <translation>Ke sisi</translation>
+        </message>
+        <message>
+            <source>Up and down</source>
+            <translation>Atas dan bawah</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

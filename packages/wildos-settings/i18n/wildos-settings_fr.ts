@@ -2899,6 +2899,26 @@
             <source>Mouse wheel</source>
             <translation>Molette</translation>
         </message>
+        <message>
+            <source>Scrolling strip runs</source>
+            <translation>Sens de la bande défilante</translation>
+        </message>
+        <message>
+            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
+            <translation>Haut et bas convient à un écran haut, ou à des fenêtres en plus sur un bureau que vous faites déjà défiler sur le côté</translation>
+        </message>
+        <message>
+            <source>With the screen</source>
+            <translation>Selon l'écran</translation>
+        </message>
+        <message>
+            <source>Sideways</source>
+            <translation>Sur le côté</translation>
+        </message>
+        <message>
+            <source>Up and down</source>
+            <translation>Haut et bas</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>

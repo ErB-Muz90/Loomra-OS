@@ -2899,6 +2899,26 @@
             <source>Mouse wheel</source>
             <translation>माउस व्हील</translation>
         </message>
+        <message>
+            <source>Scrolling strip runs</source>
+            <translation>स्क्रॉलिंग स्ट्रिप की दिशा</translation>
+        </message>
+        <message>
+            <source>Up and down suits a tall screen, or extra windows on a desktop you already scroll sideways between</source>
+            <translation>ऊपर नीचे लंबी स्क्रीन के लिए ठीक है, या ऐसे डेस्कटॉप पर अतिरिक्त विंडो के लिए जिसे आप पहले से बगल में स्क्रॉल करते हैं</translation>
+        </message>
+        <message>
+            <source>With the screen</source>
+            <translation>स्क्रीन के अनुसार</translation>
+        </message>
+        <message>
+            <source>Sideways</source>
+            <translation>बगल में</translation>
+        </message>
+        <message>
+            <source>Up and down</source>
+            <translation>ऊपर नीचे</translation>
+        </message>
     </context>
     <context>
         <name>AutoPlayPage</name>
