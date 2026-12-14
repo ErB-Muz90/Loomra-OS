@@ -27,6 +27,7 @@
 #include <QDBusPendingCall>
 #include <QLocale>
 #include <QTranslator>
+#include <QUuid>
 
 #include <algorithm>
 #include <cmath>
@@ -40,6 +41,7 @@ namespace
 const QString configGroup = QStringLiteral("WildOS Tiling");
 const QString layoutsGroup = QStringLiteral("WildOS Tiling Layouts");
 const QString ratiosGroup = QStringLiteral("WildOS Tiling Ratios");
+const QString lastGroup = QStringLiteral("WildOS Tiling Last");
 const QString busPath = QStringLiteral("/Tiling");
 
 constexpr double gapOn = 8;
@@ -228,11 +230,15 @@ void Tiling::loadConfig()
     const KConfigGroup layouts = config->group(layoutsGroup);
     const KConfigGroup ratios = config->group(ratiosGroup);
     const double gap = m_gaps ? gapOn : gapOff;
-    for (const QString &key : layouts.keyList()) {
+    const KConfigGroup last = config->group(lastGroup);
+    for (const QString &key : layouts.keyList() + last.keyList()) {
         area(key);
     }
+    bool kindsChanged = false;
     for (auto &[key, a] : m_areas) {
+        a.last = Arrange::kindFromName(last.readEntry(key, QString()));
         const Kind kind = Arrange::kindFromName(layouts.readEntry(key, QString()));
+        kindsChanged = kindsChanged || kind != a.kind;
         if (kind == Kind::Off && a.kind != Kind::Off) {
             const auto order = a.order;
             for (const auto &window : order) {
@@ -255,6 +261,9 @@ void Tiling::loadConfig()
     if (previous != m_enabled && m_bus) {
         Q_EMIT enabledLayoutsChanged(enabledLayouts());
     }
+    if (kindsChanged && m_bus) {
+        Q_EMIT layoutsChanged();
+    }
 }
 
 void Tiling::saveLayouts()
@@ -262,7 +271,11 @@ void Tiling::saveLayouts()
     KSharedConfigPtr config = KSharedConfig::openConfig(QStringLiteral("kwinrc"));
     KConfigGroup layouts = config->group(layoutsGroup);
     KConfigGroup ratios = config->group(ratiosGroup);
+    KConfigGroup last = config->group(lastGroup);
     for (const auto &[key, a] : m_areas) {
+        if (a.last != Kind::Off) {
+            last.writeEntry(key, Arrange::kindName(a.last));
+        }
         if (a.kind == Kind::Off) {
             layouts.deleteEntry(key);
         } else {
@@ -674,6 +687,19 @@ void Tiling::moveFinished(KWin::Window *window)
         window->setMaximize(false, false);
     }
     const QString from = t.area;
+    // Dropped on one of the desktop's own pop-ups: the snap layouts picker
+    // at the top of the screen takes the window from here (it takes it out
+    // of the layout to snap it, or arranges the desktop with it). Anything
+    // it leaves in the layout goes back to its place once it has finished.
+    for (KWin::Window *w : KWin::workspace()->windows()) {
+        if (w->isInternal() && w->isShown() && w->frameGeometry().contains(pos)) {
+            t.requested = QRectF();
+            QTimer::singleShot(400, this, [this, from] {
+                relayout(from);
+            });
+            return;
+        }
+    }
     if (KWin::Window *target = partakerAt(pos, window)) {
         const QString to = m_tracked[target].area;
         Area &src = area(from);
@@ -892,13 +918,69 @@ void Tiling::toggleFloat()
     }
 }
 
-// Plasma's on-screen message, the one the volume and brightness keys show.
+// The on-screen message the volume and keyboard keys show. Wild OS's
+// Osd.qml draws an icon named wildos-arrange-<layout> as that layout's
+// picture, with the text's two parts, the layout and the desktop, split by a
+// tab. A Plasma without it shows the words.
 void Tiling::announce(Kind kind)
 {
+    KWin::VirtualDesktop *desktop = KWin::VirtualDesktopManager::self()->currentDesktop();
     auto message = QDBusMessage::createMethodCall(QStringLiteral("org.kde.plasmashell"), QStringLiteral("/org/kde/osdService"),
                                                   QStringLiteral("org.kde.osdService"), QStringLiteral("showText"));
-    message << (kind == Kind::Off ? QStringLiteral("window") : QStringLiteral("view-grid")) << Arrange::kindTitle(kind);
+    message << QStringLiteral("wildos-arrange-") + Arrange::kindName(kind)
+            << Arrange::kindTitle(kind) + QLatin1Char('\t') + (desktop ? desktop->name() : QString());
     QDBusConnection::sessionBus().asyncCall(message);
+}
+
+// From the snap layouts flyout: a snap zone chosen for a window on an
+// arranged desktop takes it out of the layout first, so the snap holds.
+void Tiling::floatWindow(const QString &windowId)
+{
+    KWin::Window *window = KWin::workspace()->findWindow(QUuid(windowId));
+    if (!window || !m_tracked.contains(window)) {
+        return;
+    }
+    Tracked &t = m_tracked[window];
+    if (t.area.isEmpty()) {
+        return;
+    }
+    const QString key = t.area;
+    t.floated = true;
+    leave(window, false);
+    relayout(key);
+}
+
+// From the snap layouts flyout: arranges the window's desktop in a layout,
+// with that window as the main one.
+void Tiling::arrangeWith(const QString &windowId, const QString &kind)
+{
+    KWin::Window *window = KWin::workspace()->findWindow(QUuid(windowId));
+    if (!window || !m_tracked.contains(window) || window->desktops().size() != 1 || !window->output()) {
+        return;
+    }
+    if (window->maximizeMode() != KWin::MaximizeRestore) {
+        window->setMaximize(false, false);
+    }
+    m_tracked[window].floated = false;
+    setLayoutFor(window->desktops().first()->id(), window->output()->name(), kind);
+    sync();
+    const QString key = m_tracked[window].area;
+    if (key.isEmpty()) {
+        return;
+    }
+    Area &a = area(key);
+    const int i = a.order.indexOf(window);
+    if (i > 0) {
+        a.order.move(i, 0);
+        a.columns.move(i, 0);
+        for (const auto &w : std::as_const(a.order)) {
+            if (w) {
+                m_tracked[w].requested = QRectF();
+            }
+        }
+        relayout(key);
+    }
+    KWin::workspace()->activateWindow(window);
 }
 
 void Tiling::activeChanged()
@@ -934,13 +1016,21 @@ QString Tiling::layoutFor(const QString &desktopId, const QString &outputName) c
 
 void Tiling::setLayoutFor(const QString &desktopId, const QString &outputName, const QString &name)
 {
-    bool ok = false;
-    const Kind kind = Arrange::kindFromName(name, &ok);
-    if (!ok || desktopId.isEmpty() || outputName.isEmpty() || dockedOn()) {
+    if (desktopId.isEmpty() || outputName.isEmpty() || dockedOn()) {
         return;
     }
     const QString key = desktopId + QLatin1Char('|') + outputName;
     Area &a = area(key);
+    bool ok = false;
+    Kind kind = Arrange::kindFromName(name, &ok);
+    // Resume: the layout this desktop had last (Quick Settings' tile).
+    if (name == QLatin1String("Resume")) {
+        kind = a.last != Kind::Off ? a.last : m_enabled.value(0, Kind::MasterStack);
+        ok = true;
+    }
+    if (!ok) {
+        return;
+    }
     if (a.kind == kind) {
         return;
     }
@@ -953,6 +1043,9 @@ void Tiling::setLayoutFor(const QString &desktopId, const QString &outputName, c
         }
     }
     a.kind = kind;
+    if (kind != Kind::Off) {
+        a.last = kind;
+    }
     for (const auto &window : std::as_const(a.order)) {
         if (window) {
             m_tracked[window].requested = QRectF();
@@ -961,6 +1054,7 @@ void Tiling::setLayoutFor(const QString &desktopId, const QString &outputName, c
     saveLayouts();
     sync();
     activeChanged();
+    Q_EMIT layoutsChanged();
 }
 
 void Tiling::setActiveLayout(const QString &name, bool show)
@@ -999,6 +1093,7 @@ TilingBus::TilingBus(Tiling *tiling)
 {
     connect(tiling, &Tiling::layoutChanged, this, &TilingBus::layoutChanged);
     connect(tiling, &Tiling::enabledLayoutsChanged, this, &TilingBus::enabledLayoutsChanged);
+    connect(tiling, &Tiling::layoutsChanged, this, &TilingBus::layoutsChanged);
 }
 
 TilingBus::~TilingBus() = default;
@@ -1041,6 +1136,16 @@ void TilingBus::setLayoutFor(const QString &desktopId, const QString &outputName
 void TilingBus::toggleFloat()
 {
     m_tiling->toggleFloat();
+}
+
+void TilingBus::floatWindow(const QString &windowId)
+{
+    m_tiling->floatWindow(windowId);
+}
+
+void TilingBus::arrangeWith(const QString &windowId, const QString &kind)
+{
+    m_tiling->arrangeWith(windowId, kind);
 }
 
 }

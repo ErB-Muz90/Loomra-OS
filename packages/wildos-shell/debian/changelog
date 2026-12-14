@@ -1,3 +1,12 @@
+wildos-shell (0.1.91) trixie; urgency=medium
+
+  * Windows key + Shift + Space shows the layout's picture and the desktop
+    in the Wild OS message. The taskbar and Quick Settings can follow and
+    change each desktop's layout, and the snap layouts flyout can arrange
+    the whole desktop.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 12:30:00 +0000
+
 wildos-shell (0.1.90) trixie; urgency=medium
 
   * Better Finnish, French and Arabic wording for arranged windows.

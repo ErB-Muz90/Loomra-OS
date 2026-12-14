@@ -223,7 +223,7 @@ QString kindTitle(Kind kind)
 {
     switch (kind) {
     case Kind::Off:
-        return QCoreApplication::translate("Tiling", "Windows arranged by hand");
+        return QCoreApplication::translate("Tiling", "Arrange by hand");
     case Kind::MasterStack:
         return QCoreApplication::translate("Tiling", "Main and side");
     case Kind::Columns:

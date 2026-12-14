@@ -102,6 +102,8 @@ bar.addWidget("org.wildos.phone");
 // The keyboard language, as on Windows 11. It takes no room unless turned
 // on in Settings > Personalisation > Taskbar with more than one keyboard.
 bar.addWidget("org.wildos.inputindicator");
+// Arranged windows: shows only while the desktop in use is arranged.
+bar.addWidget("org.wildos.arrange");
 bar.addWidget("org.wildos.quicksettings");
 bar.addWidget("org.wildos.clock");
 

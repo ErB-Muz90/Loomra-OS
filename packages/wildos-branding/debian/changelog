@@ -1,3 +1,13 @@
+wildos-branding (0.1.193) trixie; urgency=medium
+
+  * Arranged windows on the taskbar: a button left of Quick Settings shows
+    the desktop's layout and opens a flyout to change it. Quick Settings
+    has an Arrange windows tile, the snap layouts flyout can arrange the
+    whole desktop, and Windows key + Shift + Space shows the layout in the
+    Wild OS message.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 12:30:00 +0000
+
 wildos-branding (0.1.192) trixie; urgency=medium
 
   * Task view and the line between it and the apps can be taken off the

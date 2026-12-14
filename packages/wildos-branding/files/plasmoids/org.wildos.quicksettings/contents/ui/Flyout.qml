@@ -60,14 +60,14 @@ FocusScope {
     // does, rather than shown greyed out (EmptyStates.dc): on a desktop PC
     // Ethernet moves up to the first slot. Cast and Accessibility fill the
     // free slots of a six-tile grid, or stay once someone adds them.
-    readonly property var builtInTiles: ["wifi", "ethernet", "bluetooth", "flight", "dnd", "nightlight", "vpn", "cast", "accessibility", "awake"]
+    readonly property var builtInTiles: ["wifi", "ethernet", "bluetooth", "flight", "dnd", "nightlight", "vpn", "cast", "accessibility", "awake", "arrange"]
     // In the order they were dragged into in edit mode, with any tile that
     // order does not name after them.
     readonly property var allTiles: {
         const saved = Array.from(quick.tileOrder || []).filter(id => builtInTiles.indexOf(id) >= 0);
         return saved.concat(builtInTiles.filter(id => saved.indexOf(id) < 0));
     }
-    readonly property var fillers: ["cast", "accessibility", "awake"]
+    readonly property var fillers: ["cast", "accessibility", "awake", "arrange"]
     readonly property var presentTiles: allTiles.filter(id => tileApplies(id))
 
     // Edit mode: the tile being dragged and the one whose place it would take.
@@ -142,6 +142,8 @@ FocusScope {
             return quick.access !== null;
         case "awake":
             return power !== null;
+        case "arrange":
+            return quick.arrange !== null && quick.arrange.running;
         }
         return false;
     }
@@ -265,6 +267,23 @@ FocusScope {
                 pageName: "",
                 description: quick.access.anyOn ? qsTr("Some accessibility features are on. Opens the list") : qsTr("Opens magnifier and colour settings")
             };
+        // Arranged windows (ArrangeWindows.dc, board 4). A tile has one line
+        // of text, so when it is on the layout's name is the text, as the
+        // Wi-Fi tile shows the network's name.
+        case "arrange": {
+            const arranged = quick.arrange.arranged;
+            const name = flyout.arrangeTitles[quick.arrange.layout] || "";
+            return {
+                label: arranged ? name : qsTr("Arrange windows"),
+                status: "",
+                icon: UI.Icons.paths["arrange-" + (arranged ? quick.arrange.layout : "MasterStack")] || "",
+                fill: "",
+                checked: arranged,
+                hasPage: true,
+                pageName: qsTr("Show layouts"),
+                description: arranged ? name : qsTr("Off")
+            };
+        }
         case "awake": {
             const until = quick.keepAwakeUntil > 0
                 ? qsTr("Until %1").arg(Qt.locale().toString(new Date(quick.keepAwakeUntil), UI.TimeFormat.shortFormat)) : "";
@@ -320,6 +339,10 @@ FocusScope {
         case "awake":
             quick.keepAwake(quick.keepingAwake ? -1 : 0);
             break;
+        case "arrange":
+            // On: the layout this desktop had last.
+            quick.arrange.setLayout(quick.arrange.arranged ? "Off" : "Resume");
+            break;
         }
     }
 
@@ -333,7 +356,17 @@ FocusScope {
         "bluetooth": [qsTr("Bluetooth settings"), "bluetooth"],
         "dnd": [qsTr("Notification settings"), "notifications"],
         "nightlight": [qsTr("Night light settings"), "nightlight"],
-        "cast": [qsTr("Display settings"), "display"]
+        "cast": [qsTr("Display settings"), "display"],
+        "arrange": [qsTr("Arrange windows settings"), "arrange"]
+    })
+
+    readonly property var arrangeTitles: ({
+        "MasterStack": qsTr("Main and side"),
+        "Columns": qsTr("Columns"),
+        "CenterTile": qsTr("Centre focus"),
+        "Stacked": qsTr("Stacked"),
+        "Monocle": qsTr("One at a time"),
+        "AutoGrid": qsTr("Grid")
     })
 
     function openTileMenu(id: string, item: Item, x: real, y: real): void {
@@ -650,7 +683,28 @@ FocusScope {
                 : flyout.page === "bluetooth" ? bluetoothPage
                 : flyout.page === "vpn" ? vpnPage
                 : flyout.page === "output" ? outputPage
-                : flyout.page === "accessibility" ? accessibilityPage : null
+                : flyout.page === "accessibility" ? accessibilityPage
+                : flyout.page === "arrange" ? arrangePage : null
+        }
+    }
+
+    // By file name: see ArrangePage.qml.
+    Component {
+        id: arrangePage
+        Item {
+            function focusFirst(): void {
+                if (inner.item) {
+                    inner.item.focusFirst();
+                }
+            }
+
+            Loader {
+                id: inner
+                anchors.fill: parent
+                // The page's quick is required, so it is given as it is made.
+                Component.onCompleted: setSource("ArrangePage.qml", { quick: flyout.quick })
+                onLoaded: item.back.connect(flyout.showMain)
+            }
         }
     }
 

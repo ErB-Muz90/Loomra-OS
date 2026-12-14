@@ -21,7 +21,14 @@ Window {
     readonly property int panelWidth: panel.width
     readonly property int panelHeight: panel.height
 
+    // Arranged windows: the desktop's layout ("Off" by hand), set before the
+    // picker shows; showArrange is false while the plugin is not running.
+    property bool showArrange: false
+    property string arrangeLayout: "Off"
+    property string arrangeActive: ""
+
     signal zoneChosen(int layoutIndex, int zoneIndex)
+    signal arrangeChosen(string kind)
     // A press in the shadow around the panel, which closes it as a press
     // outside any popup does.
     signal dismissed()
@@ -49,6 +56,16 @@ Window {
         return panel.grid.zoneAt(gx - flyout.x - origin.x, gy - flyout.y - origin.y);
     }
 
+    // The arrange tile under a global point, or "", for a drag.
+    function arrangeAtGlobal(gx: real, gy: real): string {
+        const row = panel.arrangeRow;
+        if (!row) {
+            return "";
+        }
+        const origin = row.mapToItem(null, 0, 0);
+        return row.kindAt(gx - flyout.x - origin.x, gy - flyout.y - origin.y);
+    }
+
     // The panel itself, without the shadow room around it.
     function globalRect(): rect {
         return Qt.rect(flyout.x + sideMargin, flyout.y + topMargin, panel.width, panel.height);
@@ -65,6 +82,11 @@ Window {
         y: flyout.topMargin
         hint: flyout.mode === "hover" ? qsTr("Or drag a window to a screen edge.") : ""
         grid.interactive: flyout.mode === "hover"
+        showArrange: flyout.showArrange
+        arrangeLayout: flyout.arrangeLayout
+        arrangeActive: flyout.arrangeActive
+        arrangeInteractive: flyout.mode === "hover"
+        onArrangeChosen: kind => flyout.arrangeChosen(kind)
     }
 
     Connections {

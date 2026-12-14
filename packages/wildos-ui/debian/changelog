@@ -1,3 +1,11 @@
+wildos-ui (0.1.49) trixie; urgency=medium
+
+  * A picture of each layout for arranged windows, and a line icon for
+    each, shared by Settings, the taskbar, Quick Settings and snap
+    layouts.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 12:00:00 +0000
+
 wildos-ui (0.1.48) trixie; urgency=medium
 
   * A new line icon for arranged windows.

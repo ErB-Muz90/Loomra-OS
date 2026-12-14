@@ -10,6 +10,16 @@ UI.Glass {
 
     property alias grid: grid
     property string hint: ""
+    // Arranged windows: the row of layouts under the snap layouts, for the
+    // hover and drag pickers. arrangeLayout is the desktop's layout or
+    // "Off"; the row is left out while the plugin is not running.
+    property bool showArrange: false
+    property string arrangeLayout: "Off"
+    property string arrangeActive: ""
+    property bool arrangeInteractive: true
+    readonly property var arrangeRow: arrangeLoader.item
+
+    signal arrangeChosen(string kind)
 
     level: "menu"
     width: 300
@@ -41,10 +51,53 @@ UI.Glass {
             height: implicitHeight
         }
 
-        UI.Label {
-            visible: panel.hint.length > 0
+        Loader {
+            id: arrangeLoader
+            active: panel.showArrange
+            visible: status === Loader.Ready
             width: parent.width
-            text: panel.hint
+            height: item ? item.implicitHeight : 0
+            source: "ArrangeRow.qml"
+
+            Binding {
+                target: arrangeLoader.item
+                property: "current"
+                value: panel.arrangeLayout
+                when: arrangeLoader.item !== null
+            }
+            Binding {
+                target: arrangeLoader.item
+                property: "active"
+                value: panel.arrangeActive
+                when: arrangeLoader.item !== null
+            }
+            Binding {
+                target: arrangeLoader.item
+                property: "interactive"
+                value: panel.arrangeInteractive
+                when: arrangeLoader.item !== null
+            }
+            Connections {
+                target: arrangeLoader.item
+                function onChosen(kind: string): void {
+                    panel.arrangeChosen(kind);
+                }
+            }
+        }
+
+        // The arrange tile's name while the pointer (or a drag) is on it.
+        UI.Label {
+            readonly property string arrangeName: {
+                const row = arrangeLoader.item;
+                if (!row) {
+                    return "";
+                }
+                const kind = row.hovered || panel.arrangeActive;
+                return kind.length > 0 ? row.titles[kind] : "";
+            }
+            visible: text.length > 0
+            width: parent.width
+            text: arrangeName.length > 0 ? arrangeName : panel.hint
             size: 12
             wrapMode: Text.Wrap
             color: UI.Style.inkMuted

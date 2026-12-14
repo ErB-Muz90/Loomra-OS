@@ -1,5 +1,6 @@
 import QtQuick
 import QtQuick.Window
+import QtQuick.Layouts
 import WildOS.UI as UI
 import org.wildos.overlays
 import org.wildos.shell as WildOS
@@ -38,13 +39,18 @@ Window {
     // taskbar's right end, out of the way of what is being typed, so the
     // keyboard switch sits there rather than in the middle.
     readonly property bool layoutSwitch: icon === "keyboard-layout"
+    // Windows key + Shift + Space (wildos-shell's wildos_tiling plugin):
+    // the icon names the layout, the text is its name and the desktop's,
+    // split by a tab (ArrangeWindows.dc, board 2).
+    readonly property bool arrange: icon.indexOf("wildos-arrange-") === 0
+    readonly property var arrangeWords: String(osdValue || "").split("\t")
 
-    width: Math.max(300, words.visible ? words.implicitWidth + 70 : 300)
+    width: Math.max(300, arrange ? arrangeRow.implicitWidth + 36 : words.visible ? words.implicitWidth + 70 : 300)
     height: 52
     color: "transparent"
     flags: Qt.FramelessWindowHint | Qt.WindowStaysOnTopHint | Qt.WindowDoesNotAcceptFocus | Qt.WindowTransparentForInput
         | (placement.wayland ? 0 : Qt.ToolTip)
-    title: words.visible ? words.text : qsTr("Level %1").arg(level)
+    title: arrange ? arrangeWords.join(", ") : words.visible ? words.text : qsTr("Level %1").arg(level)
     visible: false
 
     OverlayPlacement {
@@ -248,8 +254,64 @@ Window {
         border.width: 1
         border.color: UI.Style.borderGlass
 
+        RowLayout {
+            id: arrangeRow
+            visible: osd.arrange
+            anchors.left: parent.left
+            anchors.right: parent.right
+            anchors.leftMargin: 14
+            anchors.rightMargin: 22
+            anchors.verticalCenter: parent.verticalCenter
+            spacing: 14
+
+            // Made at run time: a shell still running from before an update
+            // has the older WildOS.UI without LayoutPicture, and a type it
+            // cannot find would stop the whole display from loading.
+            Item {
+                id: pictureSlot
+                Layout.preferredWidth: 48
+                Layout.preferredHeight: 28
+                property var picture: null
+
+                Component.onCompleted: {
+                    try {
+                        picture = Qt.createQmlObject("import WildOS.UI as UI; UI.LayoutPicture { anchors.fill: parent; highlighted: true }",
+                            pictureSlot, "LayoutPicture");
+                    } catch (error) {
+                        console.warn("wildos-osd: no layout picture:", error);
+                    }
+                }
+
+                Binding {
+                    target: pictureSlot.picture
+                    property: "kind"
+                    value: osd.icon.substring(15)
+                    when: pictureSlot.picture !== null
+                }
+            }
+
+            UI.Label {
+                text: osd.arrangeWords[0] || ""
+                size: 15
+                font.weight: UI.Style.weightMedium
+            }
+
+            Item {
+                Layout.fillWidth: true
+                Layout.minimumWidth: 18
+            }
+
+            UI.Label {
+                visible: text.length > 0
+                text: osd.arrangeWords[1] || ""
+                size: 13
+                color: UI.Style.inkMuted
+            }
+        }
+
         Row {
             id: row
+            visible: !osd.arrange
             x: 18
             width: parent.width - 36
             height: parent.height

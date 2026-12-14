@@ -10,7 +10,7 @@ set -u
 state=${XDG_STATE_HOME:-$HOME/.local/state}/wildos
 # Each change: its marker and its script.
 pending=""
-for change in winmode-added:taskbar-winmode.js winmode-left:taskbar-winmode-left.js updates-added:taskbar-updates.js lights-added:taskbar-lights.js phone-added:taskbar-phone.js phone-moved:taskbar-phone-moved.js installs-added:taskbar-installs.js input-added:taskbar-input.js; do
+for change in winmode-added:taskbar-winmode.js winmode-left:taskbar-winmode-left.js updates-added:taskbar-updates.js lights-added:taskbar-lights.js phone-added:taskbar-phone.js phone-moved:taskbar-phone-moved.js installs-added:taskbar-installs.js input-added:taskbar-input.js arrange-added:taskbar-arrange.js; do
     [ -e "$state/taskbar-${change%%:*}" ] || pending="$pending $change"
 done
 

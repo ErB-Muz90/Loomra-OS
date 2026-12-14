@@ -1,0 +1,15 @@
+{
+    "KPlugin": {
+        "Authors": [{ "Email": "dev@wildos.io", "Name": "Wild OS" }],
+        "Category": "Windows and Tasks",
+        "Description": "The layout this desktop's windows are arranged in, and a flyout to change it",
+        "Icon": "view-grid",
+        "Id": "org.wildos.arrange",
+        "License": "GPL-3.0-or-later",
+        "Name": "Arrange windows",
+        "Version": "0.1.0",
+        "Website": "https://wildos.io"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

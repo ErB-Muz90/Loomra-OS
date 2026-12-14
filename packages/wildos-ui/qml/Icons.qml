@@ -205,8 +205,16 @@ QtObject {
         "font": "M3 19l5.5-14 5.5 14M5.2 14h6.6" + c(18, 16.2, 2.8) + "M20.8 13v6",
         "taskbar": r(3, 4, 18, 16, 2) + "M3 16h18M10 18h4",
         "multitasking": r(3, 4, 8, 16, 2) + r(13, 4, 8, 7, 2) + r(13, 13, 8, 7, 2),
-        // Arrange windows: one screen filled by a main window and two beside it.
-        "arrange": r(3, 4, 18, 16, 2) + "M11 4v16M11 12h10",
+        // Arrange windows: a screen and how its windows share it, one glyph
+        // per layout (ArrangeWindows.dc); "arrange" is Main and side.
+        "arrange": r(3, 5, 18, 14, 3) + "M12 5v14M12 12h9",
+        "arrange-MasterStack": r(3, 5, 18, 14, 3) + "M12 5v14M12 12h9",
+        "arrange-Columns": r(3, 5, 18, 14, 3) + "M9 5v14M15 5v14",
+        "arrange-CenterTile": r(3, 5, 18, 14, 3) + "M8 5v14M16 5v14",
+        "arrange-Stacked": r(3, 5, 18, 14, 3) + "M3 9.7h18M3 14.3h18",
+        "arrange-Monocle": r(3, 5, 18, 14, 3) + "M7 9h10",
+        "arrange-AutoGrid": r(3, 5, 18, 14, 3) + "M12 5v14M3 12h18",
+        "arrange-Off": r(3, 4, 12, 10, 2.5) + r(9, 10, 12, 10, 2.5),
         "desktops": r(3, 6, 13, 10, 2) + "M8 19.5h11a2 2 0 0 0 2-2V9",
         "windowsapps": r(3, 4, 18, 16, 2) + "M3 9h18M14 13.5l2 1v1.6c0 1.2-.8 2-2 2.4-1.2-.4-2-1.2-2-2.4v-1.6z",
         "default-apps": r(3, 3, 18, 18, 3) + "M8 12l3 3 5-6",

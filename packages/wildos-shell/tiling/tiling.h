@@ -56,10 +56,14 @@ public:
     QString layoutFor(const QString &desktopId, const QString &outputName) const;
     void setLayoutFor(const QString &desktopId, const QString &outputName, const QString &kind);
     void toggleFloat();
+    void floatWindow(const QString &windowId);
+    void arrangeWith(const QString &windowId, const QString &kind);
 
 Q_SIGNALS:
     void layoutChanged(const QString &kind);
     void enabledLayoutsChanged(const QStringList &kinds);
+    // Any desktop on any screen changed layout.
+    void layoutsChanged();
 
 private Q_SLOTS:
     void scheduleSync();
@@ -68,6 +72,8 @@ private:
     struct Area {
         QString key;
         Arrange::Kind kind = Arrange::Kind::Off;
+        // The layout it had last, for turning it back on.
+        Arrange::Kind last = Arrange::Kind::Off;
         Arrange::Params params;
         // Every window that belongs, in layout order, including ones that
         // keep their place while minimised, maximised or full screen.

@@ -1,3 +1,10 @@
+wildos-settings (0.1.204) trixie; urgency=medium
+
+  * The layout pictures in Settings > Multitasking > Arrange windows are the
+    same ones the taskbar and Quick Settings use.
+
+ -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 12:30:00 +0000
+
 wildos-settings (0.1.203) trixie; urgency=medium
 
   * Settings > Multitasking > Arrange windows: turn automatic arranging on,

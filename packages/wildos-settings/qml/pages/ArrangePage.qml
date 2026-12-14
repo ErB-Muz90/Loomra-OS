@@ -174,7 +174,7 @@ PageScroll {
                     Accessible.name: page.titles[modelData]
                     onClicked: Arranging.setLayoutEnabled(modelData, !checked)
 
-                    LayoutPicture {
+                    UI.LayoutPicture {
                         kind: layoutCard.modelData
                         highlighted: layoutCard.checked
                     }

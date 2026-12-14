@@ -35,10 +35,16 @@ public Q_SLOTS:
     Q_SCRIPTABLE QString layoutFor(const QString &desktopId, const QString &outputName) const;
     Q_SCRIPTABLE void setLayoutFor(const QString &desktopId, const QString &outputName, const QString &kind);
     Q_SCRIPTABLE void toggleFloat();
+    // Windows by KWin's internal id (Window::internalId).
+    Q_SCRIPTABLE void floatWindow(const QString &windowId);
+    // kind may also be "Resume" in setLayout(For) and here: the layout the
+    // desktop had last.
+    Q_SCRIPTABLE void arrangeWith(const QString &windowId, const QString &kind);
 
 Q_SIGNALS:
     Q_SCRIPTABLE void layoutChanged(const QString &kind);
     Q_SCRIPTABLE void enabledLayoutsChanged(const QStringList &kinds);
+    Q_SCRIPTABLE void layoutsChanged();
 
 private:
     Tiling *m_tiling;
