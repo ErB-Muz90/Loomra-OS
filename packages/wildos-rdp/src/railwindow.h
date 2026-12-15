@@ -122,6 +122,7 @@ protected:
     void focusOutEvent(QFocusEvent *event) override;
 
 private:
+    void applyMinMax();
     void render();
     void renderLoading();
     void paintLoading(QPainter &p) const;
@@ -176,6 +177,13 @@ private:
     bool m_alpha = false;
     bool m_alphaChecked = false;
     QRect m_frame;
+    // The smallest and largest sizes Windows last gave, in its pixels, and
+    // the scale they were turned into sizes here at: a window that goes to
+    // a screen at another scale has them worked out again.
+    QSize m_minTrack;
+    QSize m_maxTrack;
+    double m_trackScale = 0;
+    int m_trackMonitor = -1;
 
     // Pixels: the window's surface in the graphics pipeline, or its part
     // of the whole desktop picture when the server draws without one.

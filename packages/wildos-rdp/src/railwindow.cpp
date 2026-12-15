@@ -26,6 +26,8 @@ namespace
 {
 constexpr quint32 stateMinimized = 0x02;
 constexpr quint32 stateMaximized = 0x03;
+// The largest size a window can have, Qt's own limit for "none".
+constexpr int sizeLimit = (1 << 24) - 1;
 constexpr quint32 stateHidden = 0x00;
 constexpr qreal cornerRadius = 12;
 // Once the app has drawn, how long it may take to come to the loading
@@ -519,6 +521,10 @@ void RailWindow::setFrame(const QRect &frame)
 {
     const bool resized = frame.size() != m_frame.size();
     m_frame = frame;
+    if ((m_minTrack.isValid() || m_maxTrack.isValid())
+        && (std::abs(scale() - m_trackScale) > 0.001 || monitors::at(m_rail->layout(), m_frame) != m_trackMonitor)) {
+        applyMinMax();
+    }
     if (resized) {
         m_frameSettle.start();
     }
@@ -620,11 +626,36 @@ void RailWindow::setAppId(const QString &appId)
 void RailWindow::setMinMax(const QSize &minTrack, const QSize &maxTrack)
 {
     if (minTrack.isValid() && minTrack.width() > 0) {
-        setMinimumSize(logicalSize(minTrack));
+        m_minTrack = minTrack;
     }
     if (maxTrack.isValid() && maxTrack.width() > 0 && maxTrack.width() < 30000) {
-        setMaximumSize(logicalSize(maxTrack));
+        m_maxTrack = maxTrack;
     }
+    applyMinMax();
+}
+
+void RailWindow::applyMinMax()
+{
+    m_trackScale = scale();
+    m_trackMonitor = m_frame.isValid() ? monitors::at(m_rail->layout(), m_frame) : -1;
+    if (m_minTrack.isValid()) {
+        setMinimumSize(logicalSize(m_minTrack));
+    }
+    if (!m_maxTrack.isValid()) {
+        return;
+    }
+    // Windows' own largest size for a window that has none of its own is
+    // its monitor and the borders round it. That is no limit here: the
+    // window may be on a screen at another scale by now, where the same
+    // pixels are a smaller part of it, and maximising would stop short
+    // (#188).
+    const QList<Monitor> &layout = m_rail->layout();
+    const int monitor = m_trackMonitor;
+    if (monitor >= 0 && m_maxTrack.width() >= layout[monitor].rect.width() && m_maxTrack.height() >= layout[monitor].rect.height()) {
+        setMaximumSize(QSize(sizeLimit, sizeLimit));
+        return;
+    }
+    setMaximumSize(logicalSize(m_maxTrack));
 }
 
 void RailWindow::surfaceDamaged(quint16 surfaceId, const QRegion &damage, const QSize &size)
