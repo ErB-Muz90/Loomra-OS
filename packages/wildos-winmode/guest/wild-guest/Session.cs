@@ -526,7 +526,7 @@ namespace WildOS.Guest
             return true;
         }
 
-        static long Created(uint pid)
+        internal static long Created(uint pid)
         {
             IntPtr h = Native.OpenProcess(Native.PROCESS_QUERY_LIMITED_INFORMATION, false, pid);
             if (h == IntPtr.Zero) return 0;
@@ -676,7 +676,7 @@ namespace WildOS.Guest
         }
 
         // Every process now: pid to parent pid.
-        static Dictionary<long, long> Snapshot()
+        internal static Dictionary<long, long> Snapshot()
         {
             var list = new Dictionary<long, long>();
             IntPtr snap = Native.CreateToolhelp32Snapshot(Native.TH32CS_SNAPPROCESS, 0);
@@ -807,10 +807,12 @@ namespace WildOS.Guest
                 UseShellExecute = true,
                 WorkingDirectory = cwd ?? (program == null ? "" : Path.GetDirectoryName(program) ?? ""),
             };
+            var leftovers = program == null ? new Dictionary<long, long>() : Leftovers.Find(program);
             try
             {
                 var p = Process.Start(start);
                 Started(path, p == null ? 0 : (uint)p.Id);
+                Leftovers.Watch(program, leftovers, start);
                 return Message("launched", "pid", p == null ? 0L : (long)p.Id, "warm", false);
             }
             catch (Win32Exception e)
