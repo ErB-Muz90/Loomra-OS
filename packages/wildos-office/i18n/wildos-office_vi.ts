@@ -60,15 +60,15 @@
         </message>
         <message>
             <source>An empty workbook in Carlito 11, ready for anything.</source>
-            <translation>Một sổ làm việc trống dùng phông Carlito 11, sẵn sàng cho mọi việc.</translation>
+            <translation>Sổ làm việc trống dùng phông Carlito 11, sẵn sàng cho mọi nhu cầu.</translation>
         </message>
         <message>
             <source>An empty widescreen slide, ready for a title.</source>
-            <translation>Một trang chiếu màn hình rộng trống, sẵn sàng cho tiêu đề.</translation>
+            <translation>Trang chiếu màn hình rộng trống, sẵn sàng để thêm tiêu đề.</translation>
         </message>
         <message>
             <source>An empty A4 page with the Wild OS styles.</source>
-            <translation>Một trang A4 trống với kiểu của Wild OS.</translation>
+            <translation>Trang A4 trống với bộ kiểu định dạng của Wild OS.</translation>
         </message>
         <message>
             <source>Home</source>
@@ -84,7 +84,7 @@
         </message>
         <message>
             <source>Start something new</source>
-            <translation>Bắt đầu một việc mới</translation>
+            <translation>Tạo mới</translation>
         </message>
         <message>
             <source>Search spreadsheets</source>
@@ -120,7 +120,7 @@
         </message>
         <message>
             <source>Nothing called “%1” in Documents, Desktop or Downloads.</source>
-            <translation>Không có gì tên “%1” trong Tài liệu, Màn hình nền hoặc Tải xuống.</translation>
+            <translation>Không tìm thấy “%1” trong Tài liệu, Màn hình nền hoặc Tải xuống.</translation>
         </message>
         <message>
             <source>Pin a spreadsheet from its … menu to keep it here.</source>
@@ -151,8 +151,8 @@
             <translation>Mỗi mẫu mở ra như một sổ làm việc mới có số liệu ví dụ. Hãy gõ đè lên; các phép tính sẽ tự cập nhật.</translation>
         </message>
         <message>
-            <source>Start from a blank presentation, or from one you saved as a template.</source>
-            <translation>Hãy bắt đầu từ một bản trình bày trống, hoặc từ bản bạn đã lưu làm mẫu.</translation>
+            <source>Each one opens as a new presentation with example slides in it. Type over them; new slides you add follow the same design.</source>
+            <translation>Mỗi mẫu mở ra như một bản trình bày mới có sẵn các trang chiếu ví dụ. Gõ đè lên nội dung mẫu; các trang chiếu mới bạn thêm sẽ giữ nguyên thiết kế.</translation>
         </message>
         <message>
             <source>Each one opens as a new document with example text in it. Type over it and save it as your own.</source>
@@ -222,6 +222,46 @@
             <translation>Tất cả tệp</translation>
         </message>
         <message>
+            <source>Pitch</source>
+            <translation>Thuyết trình ý tưởng</translation>
+        </message>
+        <message>
+            <source>The problem, your idea, the numbers behind it and what you are asking for.</source>
+            <translation>Vấn đề, ý tưởng của bạn, các số liệu chứng minh và đề xuất cụ thể.</translation>
+        </message>
+        <message>
+            <source>Project update</source>
+            <translation>Cập nhật dự án</translation>
+        </message>
+        <message>
+            <source>Where things stand, the milestones, what is next and what needs a decision.</source>
+            <translation>Tiến độ hiện tại, các cột mốc, bước tiếp theo và những điểm cần quyết định.</translation>
+        </message>
+        <message>
+            <source>Lesson</source>
+            <translation>Bài giảng</translation>
+        </message>
+        <message>
+            <source>Learning aims, key words, a diagram to talk through and a task for the class.</source>
+            <translation>Mục tiêu bài học, từ khóa chính, sơ đồ minh họa và bài tập cho lớp.</translation>
+        </message>
+        <message>
+            <source>Event</source>
+            <translation>Sự kiện</translation>
+        </message>
+        <message>
+            <source>What is on, when and where, the programme and how people can help.</source>
+            <translation>Nội dung, thời gian, địa điểm, lịch trình và cách mọi người có thể tham gia.</translation>
+        </message>
+        <message>
+            <source>Quarterly review</source>
+            <translation>Tổng kết quý</translation>
+        </message>
+        <message>
+            <source>The quarter's figures in a table and chart, what went well and the plan for next.</source>
+            <translation>Số liệu trong quý bằng bảng và biểu đồ, điểm làm tốt và kế hoạch sắp tới.</translation>
+        </message>
+        <message>
             <source>Budget</source>
             <translation>Ngân sách</translation>
         </message>
@@ -283,7 +323,7 @@
         </message>
         <message>
             <source>A cover band, summary, findings with a table, and recommendations.</source>
-            <translation>Một trang bìa, tóm tắt, phát hiện kèm bảng, và đề xuất.</translation>
+            <translation>Bìa đầu trang, tóm tắt, kết quả kèm bảng biểu và đề xuất.</translation>
         </message>
         <message>
             <source>Newsletter</source>
@@ -291,7 +331,7 @@
         </message>
         <message>
             <source>A masthead and two columns of news for a club or group.</source>
-            <translation>Phần đầu trang và hai cột tin tức cho một câu lạc bộ hoặc nhóm.</translation>
+            <translation>Tiêu đề báo và hai cột tin tức cho câu lạc bộ hoặc nhóm.</translation>
         </message>
         <message>
             <source>Meeting notes</source>
@@ -299,7 +339,7 @@
         </message>
         <message>
             <source>Who came, the agenda, what was said and who does what next.</source>
-            <translation>Ai đã đến, chương trình họp, những gì đã nói và ai làm gì tiếp theo.</translation>
+            <translation>Thành phần tham dự, nội dung họp, các điểm đã thảo luận và việc cần làm tiếp theo.</translation>
         </message>
         <message>
             <source>Today, %1</source>
