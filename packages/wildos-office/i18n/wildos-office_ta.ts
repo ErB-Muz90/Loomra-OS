@@ -151,10 +151,6 @@
             <translation>ஒவ்வொன்றும் எடுத்துக்காட்டு எண்களுடன் புதிய பணிப்புத்தகமாகத் திறக்கும். அவற்றின் மேல் தட்டச்சு செய்யவும்; கூட்டல்கள் அதற்கேற்ப மாறும்.</translation>
         </message>
         <message>
-            <source>Start from a blank presentation, or from one you saved as a template.</source>
-            <translation>வெற்று விளக்கக்காட்சியிலிருந்து, அல்லது நீங்கள் வார்ப்புருவாகச் சேமித்த ஒன்றிலிருந்து தொடங்கவும்.</translation>
-        </message>
-        <message>
             <source>Each one opens as a new document with example text in it. Type over it and save it as your own.</source>
             <translation>ஒவ்வொன்றும் எடுத்துக்காட்டு உரையுடன் புதிய ஆவணமாகத் திறக்கும். அதன் மேல் தட்டச்சு செய்து உங்களுடையதாகச் சேமிக்கவும்.</translation>
         </message>
@@ -165,6 +161,10 @@
         <message>
             <source>Opening %1</source>
             <translation>%1 ஐத் திறக்கிறது</translation>
+        </message>
+        <message>
+            <source>Each one opens as a new presentation with example slides in it. Type over them; new slides you add follow the same design.</source>
+            <translation>ஒவ்வொன்றும் எடுத்துக்காட்டு ஸ்லைடுகளுடன் புதிய விளக்கக்காட்சியாகத் திறக்கும். அவற்றின் மேல் தட்டச்சு செய்யவும்; நீங்கள் சேர்க்கும் புதிய ஸ்லைடுகளும் அதே வடிவமைப்பைப் பின்பற்றும்.</translation>
         </message>
     </context>
     <context>
@@ -320,6 +320,46 @@
         <message>
             <source>%1 has been moved or deleted.</source>
             <translation>%1 நகர்த்தப்பட்டது அல்லது நீக்கப்பட்டது.</translation>
+        </message>
+        <message>
+            <source>Pitch</source>
+            <translation>யோசனை விளக்கம்</translation>
+        </message>
+        <message>
+            <source>The problem, your idea, the numbers behind it and what you are asking for.</source>
+            <translation>சிக்கல், உங்கள் யோசனை, அதன் பின்னணி எண்கள், நீங்கள் கேட்பது.</translation>
+        </message>
+        <message>
+            <source>Project update</source>
+            <translation>திட்ட நிலவரம்</translation>
+        </message>
+        <message>
+            <source>Where things stand, the milestones, what is next and what needs a decision.</source>
+            <translation>இப்போதைய நிலை, முக்கிய கட்டங்கள், அடுத்து என்ன, எதற்கு முடிவு தேவை.</translation>
+        </message>
+        <message>
+            <source>Lesson</source>
+            <translation>பாடம்</translation>
+        </message>
+        <message>
+            <source>Learning aims, key words, a diagram to talk through and a task for the class.</source>
+            <translation>கற்றல் நோக்கங்கள், முக்கியச் சொற்கள், விளக்குவதற்கு ஒரு வரைபடம், வகுப்புக்கு ஒரு பணி.</translation>
+        </message>
+        <message>
+            <source>Event</source>
+            <translation>நிகழ்வு</translation>
+        </message>
+        <message>
+            <source>What is on, when and where, the programme and how people can help.</source>
+            <translation>என்ன நடக்கிறது, எப்போது, எங்கே, நிகழ்ச்சி நிரல், மக்கள் எப்படி உதவலாம்.</translation>
+        </message>
+        <message>
+            <source>Quarterly review</source>
+            <translation>காலாண்டு மதிப்பாய்வு</translation>
+        </message>
+        <message>
+            <source>The quarter's figures in a table and chart, what went well and the plan for next.</source>
+            <translation>அட்டவணை மற்றும் விளக்கப்படத்தில் காலாண்டின் எண்கள், எது நன்றாக நடந்தது, அடுத்த திட்டம்.</translation>
         </message>
     </context>
     <context>

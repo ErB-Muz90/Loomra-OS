@@ -1,3 +1,11 @@
+wildos-office (0.1.17) trixie; urgency=medium
+
+  * A search in Write, Tables or Slides stops as soon as a newer one
+    starts, instead of running on in the background.
+  * The Slides templates are translated into every language.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 15 Dec 2026 16:16:46 +0000
+
 wildos-office (0.1.16) trixie; urgency=medium
 
   * Slides has five templates to start from: Pitch, Project update,

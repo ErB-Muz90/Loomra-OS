@@ -151,10 +151,6 @@
             <translation>ప్రతిదీ ఉదాహరణ గణాంకాలతో కొత్త వర్క్‌బుక్‌గా తెరుచుకుంటుంది. వాటిపై టైప్ చేయండి; మొత్తాలు తోడుగా మారతాయి.</translation>
         </message>
         <message>
-            <source>Start from a blank presentation, or from one you saved as a template.</source>
-            <translation>ఖాళీ ప్రెజెంటేషన్ నుండి, లేదా మీరు టెంప్లేట్‌గా సేవ్ చేసినదాని నుండి ప్రారంభించండి.</translation>
-        </message>
-        <message>
             <source>Each one opens as a new document with example text in it. Type over it and save it as your own.</source>
             <translation>ప్రతిదీ ఉదాహరణ వచనంతో కొత్త పత్రంగా తెరుచుకుంటుంది. దానిపై టైప్ చేసి మీ సొంతంగా సేవ్ చేయండి.</translation>
         </message>
@@ -165,6 +161,10 @@
         <message>
             <source>Opening %1</source>
             <translation>%1 తెరవబడుతోంది</translation>
+        </message>
+        <message>
+            <source>Each one opens as a new presentation with example slides in it. Type over them; new slides you add follow the same design.</source>
+            <translation>ప్రతిదీ ఉదాహరణ స్లైడ్‌లతో కొత్త ప్రెజెంటేషన్‌గా తెరుచుకుంటుంది. వాటిపై టైప్ చేయండి; మీరు జోడించే కొత్త స్లైడ్‌లు కూడా అదే డిజైన్‌ను అనుసరిస్తాయి.</translation>
         </message>
     </context>
     <context>
@@ -320,6 +320,46 @@
         <message>
             <source>%1 has been moved or deleted.</source>
             <translation>%1 తరలించబడింది లేదా తొలగించబడింది.</translation>
+        </message>
+        <message>
+            <source>Pitch</source>
+            <translation>పిచ్</translation>
+        </message>
+        <message>
+            <source>The problem, your idea, the numbers behind it and what you are asking for.</source>
+            <translation>సమస్య, మీ ఆలోచన, దాని వెనుక ఉన్న సంఖ్యలు మరియు మీరు ఏమి అడుగుతున్నారు.</translation>
+        </message>
+        <message>
+            <source>Project update</source>
+            <translation>ప్రాజెక్ట్ అప్‌డేట్</translation>
+        </message>
+        <message>
+            <source>Where things stand, the milestones, what is next and what needs a decision.</source>
+            <translation>పని ఎక్కడ ఉంది, మైలురాళ్లు, తర్వాత ఏమిటి మరియు దేనిపై నిర్ణయం కావాలి.</translation>
+        </message>
+        <message>
+            <source>Lesson</source>
+            <translation>పాఠం</translation>
+        </message>
+        <message>
+            <source>Learning aims, key words, a diagram to talk through and a task for the class.</source>
+            <translation>అభ్యాస లక్ష్యాలు, ముఖ్య పదాలు, వివరించడానికి ఒక రేఖాచిత్రం మరియు తరగతికి ఒక పని.</translation>
+        </message>
+        <message>
+            <source>Event</source>
+            <translation>ఈవెంట్</translation>
+        </message>
+        <message>
+            <source>What is on, when and where, the programme and how people can help.</source>
+            <translation>ఏమి జరుగుతోంది, ఎప్పుడు, ఎక్కడ, కార్యక్రమ వివరాలు మరియు ప్రజలు ఎలా సహాయపడవచ్చు.</translation>
+        </message>
+        <message>
+            <source>Quarterly review</source>
+            <translation>త్రైమాసిక సమీక్ష</translation>
+        </message>
+        <message>
+            <source>The quarter's figures in a table and chart, what went well and the plan for next.</source>
+            <translation>పట్టిక మరియు చార్ట్‌లో త్రైమాసిక గణాంకాలు, ఏది బాగా జరిగింది మరియు తదుపరి ప్రణాళిక.</translation>
         </message>
     </context>
     <context>

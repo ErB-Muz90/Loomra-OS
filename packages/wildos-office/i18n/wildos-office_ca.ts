@@ -151,10 +151,6 @@
             <translation>Cadascun s'obre com a llibre nou amb xifres d'exemple. Escriu-hi a sobre; els càlculs s'adapten.</translation>
         </message>
         <message>
-            <source>Start from a blank presentation, or from one you saved as a template.</source>
-            <translation>Comença amb una presentació en blanc o amb una que hagis desat com a plantilla.</translation>
-        </message>
-        <message>
             <source>Each one opens as a new document with example text in it. Type over it and save it as your own.</source>
             <translation>Cadascun s'obre com a document nou amb text d'exemple. Escriu-hi a sobre i desa'l com a teu.</translation>
         </message>
@@ -165,6 +161,10 @@
         <message>
             <source>Opening %1</source>
             <translation>S'està obrint %1</translation>
+        </message>
+        <message>
+            <source>Each one opens as a new presentation with example slides in it. Type over them; new slides you add follow the same design.</source>
+            <translation>Cadascun s'obre com a presentació nova amb diapositives d'exemple. Escriu-hi a sobre; les diapositives noves que afegeixis seguiran el mateix disseny.</translation>
         </message>
     </context>
     <context>
@@ -320,6 +320,46 @@
         <message>
             <source>%1 has been moved or deleted.</source>
             <translation>%1 s'ha mogut o suprimit.</translation>
+        </message>
+        <message>
+            <source>Pitch</source>
+            <translation>Proposta</translation>
+        </message>
+        <message>
+            <source>The problem, your idea, the numbers behind it and what you are asking for.</source>
+            <translation>El problema, la teva idea, les xifres que la sostenen i què demanes.</translation>
+        </message>
+        <message>
+            <source>Project update</source>
+            <translation>Estat del projecte</translation>
+        </message>
+        <message>
+            <source>Where things stand, the milestones, what is next and what needs a decision.</source>
+            <translation>Com estan les coses, les fites, què ve ara i què cal decidir.</translation>
+        </message>
+        <message>
+            <source>Lesson</source>
+            <translation>Lliçó</translation>
+        </message>
+        <message>
+            <source>Learning aims, key words, a diagram to talk through and a task for the class.</source>
+            <translation>Objectius d'aprenentatge, paraules clau, un diagrama per comentar i una tasca per a la classe.</translation>
+        </message>
+        <message>
+            <source>Event</source>
+            <translation>Esdeveniment</translation>
+        </message>
+        <message>
+            <source>What is on, when and where, the programme and how people can help.</source>
+            <translation>Què es fa, quan i on, el programa i com hi pot ajudar la gent.</translation>
+        </message>
+        <message>
+            <source>Quarterly review</source>
+            <translation>Revisió trimestral</translation>
+        </message>
+        <message>
+            <source>The quarter's figures in a table and chart, what went well and the plan for next.</source>
+            <translation>Les xifres del trimestre en una taula i un gràfic, què ha anat bé i el pla per al següent.</translation>
         </message>
     </context>
     <context>

@@ -151,10 +151,6 @@
             <translation>Iga avaneb uue tööraamatuna, milles on näidisarvud. Kirjuta nende peale; summad püsivad kaasas.</translation>
         </message>
         <message>
-            <source>Start from a blank presentation, or from one you saved as a template.</source>
-            <translation>Alusta tühjast esitlusest või esitlusest, mille salvestasid mallina.</translation>
-        </message>
-        <message>
             <source>Each one opens as a new document with example text in it. Type over it and save it as your own.</source>
             <translation>Iga avaneb uue dokumendina, milles on näidistekst. Kirjuta selle peale ja salvesta oma nimega.</translation>
         </message>
@@ -165,6 +161,10 @@
         <message>
             <source>Opening %1</source>
             <translation>%1 avamine</translation>
+        </message>
+        <message>
+            <source>Each one opens as a new presentation with example slides in it. Type over them; new slides you add follow the same design.</source>
+            <translation>Iga avaneb uue esitlusena, milles on näidisslaidid. Kirjuta nende peale; uued slaidid, mille lisad, järgivad sama kujundust.</translation>
         </message>
     </context>
     <context>
@@ -320,6 +320,46 @@
         <message>
             <source>%1 has been moved or deleted.</source>
             <translation>%1 on teisaldatud või kustutatud.</translation>
+        </message>
+        <message>
+            <source>Pitch</source>
+            <translation>Ideetutvustus</translation>
+        </message>
+        <message>
+            <source>The problem, your idea, the numbers behind it and what you are asking for.</source>
+            <translation>Probleem, sinu idee, seda toetavad numbrid ja see, mida sa palud.</translation>
+        </message>
+        <message>
+            <source>Project update</source>
+            <translation>Projekti seis</translation>
+        </message>
+        <message>
+            <source>Where things stand, the milestones, what is next and what needs a decision.</source>
+            <translation>Kus asjad praegu on, verstapostid, mis tuleb järgmisena ja mis vajab otsust.</translation>
+        </message>
+        <message>
+            <source>Lesson</source>
+            <translation>Tund</translation>
+        </message>
+        <message>
+            <source>Learning aims, key words, a diagram to talk through and a task for the class.</source>
+            <translation>Õpieesmärgid, võtmesõnad, läbiarutamiseks diagramm ja ülesanne klassile.</translation>
+        </message>
+        <message>
+            <source>Event</source>
+            <translation>Üritus</translation>
+        </message>
+        <message>
+            <source>What is on, when and where, the programme and how people can help.</source>
+            <translation>Mis toimub, millal ja kus, kava ja kuidas inimesed saavad aidata.</translation>
+        </message>
+        <message>
+            <source>Quarterly review</source>
+            <translation>Kvartaliülevaade</translation>
+        </message>
+        <message>
+            <source>The quarter's figures in a table and chart, what went well and the plan for next.</source>
+            <translation>Kvartali numbrid tabelis ja diagrammil, mis läks hästi ja järgmise kvartali plaan.</translation>
         </message>
     </context>
     <context>

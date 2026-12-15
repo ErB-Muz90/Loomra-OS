@@ -151,10 +151,6 @@
             <translation>يُفتح كل منها كمصنف جديد فيه أرقام نموذجية. اكتب فوقها؛ وستتحدث المجاميع تلقائيًا.</translation>
         </message>
         <message>
-            <source>Start from a blank presentation, or from one you saved as a template.</source>
-            <translation>ابدأ من عرض تقديمي فارغ، أو من عرض حفظته كقالب.</translation>
-        </message>
-        <message>
             <source>Each one opens as a new document with example text in it. Type over it and save it as your own.</source>
             <translation>يُفتح كل منها كمستند جديد فيه نص نموذجي. اكتب فوقه واحفظه كملفك الخاص.</translation>
         </message>
@@ -165,6 +161,10 @@
         <message>
             <source>Opening %1</source>
             <translation>جارٍ فتح %1</translation>
+        </message>
+        <message>
+            <source>Each one opens as a new presentation with example slides in it. Type over them; new slides you add follow the same design.</source>
+            <translation>يُفتح كل منها كعرض تقديمي جديد فيه شرائح نموذجية. اكتب فوقها، وستتبع الشرائح الجديدة التي تضيفها التصميم نفسه.</translation>
         </message>
     </context>
     <context>
@@ -320,6 +320,46 @@
         <message>
             <source>%1 has been moved or deleted.</source>
             <translation>تم نقل %1 أو حذفه.</translation>
+        </message>
+        <message>
+            <source>Pitch</source>
+            <translation>عرض فكرة</translation>
+        </message>
+        <message>
+            <source>The problem, your idea, the numbers behind it and what you are asking for.</source>
+            <translation>المشكلة، وفكرتك، والأرقام التي تدعمها، وما تطلبه.</translation>
+        </message>
+        <message>
+            <source>Project update</source>
+            <translation>تحديث المشروع</translation>
+        </message>
+        <message>
+            <source>Where things stand, the milestones, what is next and what needs a decision.</source>
+            <translation>أين وصلت الأمور، والمراحل الرئيسية، وما التالي، وما يحتاج إلى قرار.</translation>
+        </message>
+        <message>
+            <source>Lesson</source>
+            <translation>درس</translation>
+        </message>
+        <message>
+            <source>Learning aims, key words, a diagram to talk through and a task for the class.</source>
+            <translation>أهداف التعلم، والكلمات الرئيسية، ومخطط للشرح، ومهمة للصف.</translation>
+        </message>
+        <message>
+            <source>Event</source>
+            <translation>فعالية</translation>
+        </message>
+        <message>
+            <source>What is on, when and where, the programme and how people can help.</source>
+            <translation>ما الذي سيقام، ومتى وأين، والبرنامج، وكيف يمكن للناس المساعدة.</translation>
+        </message>
+        <message>
+            <source>Quarterly review</source>
+            <translation>مراجعة ربع سنوية</translation>
+        </message>
+        <message>
+            <source>The quarter's figures in a table and chart, what went well and the plan for next.</source>
+            <translation>أرقام الربع في جدول ومخطط، وما سار بشكل جيد، وخطة الربع القادم.</translation>
         </message>
     </context>
     <context>

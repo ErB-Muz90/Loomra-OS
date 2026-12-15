@@ -151,10 +151,6 @@
             <translation>Каждый шаблон открывается как новая книга с примерами данных. Печатайте поверх них, суммы пересчитываются.</translation>
         </message>
         <message>
-            <source>Start from a blank presentation, or from one you saved as a template.</source>
-            <translation>Начните с пустой презентации или с той, которую вы сохранили как шаблон.</translation>
-        </message>
-        <message>
             <source>Each one opens as a new document with example text in it. Type over it and save it as your own.</source>
             <translation>Каждый шаблон открывается как новый документ с примером текста. Печатайте поверх него и сохраните как свой.</translation>
         </message>
@@ -165,6 +161,10 @@
         <message>
             <source>Opening %1</source>
             <translation>Открытие %1</translation>
+        </message>
+        <message>
+            <source>Each one opens as a new presentation with example slides in it. Type over them; new slides you add follow the same design.</source>
+            <translation>Каждый шаблон открывается как новая презентация с примерами слайдов. Печатайте поверх них; новые слайды, которые вы добавите, будут в том же оформлении.</translation>
         </message>
     </context>
     <context>
@@ -320,6 +320,46 @@
         <message>
             <source>%1 has been moved or deleted.</source>
             <translation>%1 перемещён или удалён.</translation>
+        </message>
+        <message>
+            <source>Pitch</source>
+            <translation>Презентация идеи</translation>
+        </message>
+        <message>
+            <source>The problem, your idea, the numbers behind it and what you are asking for.</source>
+            <translation>Проблема, ваша идея, цифры, которые за ней стоят, и что вы просите.</translation>
+        </message>
+        <message>
+            <source>Project update</source>
+            <translation>Ход проекта</translation>
+        </message>
+        <message>
+            <source>Where things stand, the milestones, what is next and what needs a decision.</source>
+            <translation>Как обстоят дела, ключевые этапы, что дальше и что требует решения.</translation>
+        </message>
+        <message>
+            <source>Lesson</source>
+            <translation>Урок</translation>
+        </message>
+        <message>
+            <source>Learning aims, key words, a diagram to talk through and a task for the class.</source>
+            <translation>Цели урока, ключевые слова, схема для разбора и задание для класса.</translation>
+        </message>
+        <message>
+            <source>Event</source>
+            <translation>Мероприятие</translation>
+        </message>
+        <message>
+            <source>What is on, when and where, the programme and how people can help.</source>
+            <translation>Что, когда и где, программа и как можно помочь.</translation>
+        </message>
+        <message>
+            <source>Quarterly review</source>
+            <translation>Квартальный обзор</translation>
+        </message>
+        <message>
+            <source>The quarter's figures in a table and chart, what went well and the plan for next.</source>
+            <translation>Показатели квартала в таблице и на диаграмме, что получилось и план на следующий.</translation>
         </message>
     </context>
     <context>

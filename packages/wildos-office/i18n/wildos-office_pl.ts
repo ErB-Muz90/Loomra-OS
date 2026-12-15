@@ -151,10 +151,6 @@
             <translation>Każdy otwiera się jako nowy skoroszyt z przykładowymi liczbami. Wpisz własne; sumy będą się aktualizować.</translation>
         </message>
         <message>
-            <source>Start from a blank presentation, or from one you saved as a template.</source>
-            <translation>Zacznij od pustej prezentacji albo od zapisanej jako szablon.</translation>
-        </message>
-        <message>
             <source>Each one opens as a new document with example text in it. Type over it and save it as your own.</source>
             <translation>Każdy otwiera się jako nowy dokument z przykładowym tekstem. Wpisz własny i zapisz go jako swój.</translation>
         </message>
@@ -165,6 +161,10 @@
         <message>
             <source>Opening %1</source>
             <translation>Otwieranie %1</translation>
+        </message>
+        <message>
+            <source>Each one opens as a new presentation with example slides in it. Type over them; new slides you add follow the same design.</source>
+            <translation>Każdy otwiera się jako nowa prezentacja z przykładowymi slajdami. Wpisz własną treść; nowe slajdy, które dodasz, będą miały ten sam wygląd.</translation>
         </message>
     </context>
     <context>
@@ -320,6 +320,46 @@
         <message>
             <source>%1 has been moved or deleted.</source>
             <translation>Element %1 został przeniesiony lub usunięty.</translation>
+        </message>
+        <message>
+            <source>Pitch</source>
+            <translation>Pitch</translation>
+        </message>
+        <message>
+            <source>The problem, your idea, the numbers behind it and what you are asking for.</source>
+            <translation>Problem, twój pomysł, liczby, które za nim stoją, i o co prosisz.</translation>
+        </message>
+        <message>
+            <source>Project update</source>
+            <translation>Stan projektu</translation>
+        </message>
+        <message>
+            <source>Where things stand, the milestones, what is next and what needs a decision.</source>
+            <translation>Na jakim etapie są prace, kamienie milowe, co dalej i co wymaga decyzji.</translation>
+        </message>
+        <message>
+            <source>Lesson</source>
+            <translation>Lekcja</translation>
+        </message>
+        <message>
+            <source>Learning aims, key words, a diagram to talk through and a task for the class.</source>
+            <translation>Cele nauki, słowa kluczowe, diagram do omówienia i zadanie dla klasy.</translation>
+        </message>
+        <message>
+            <source>Event</source>
+            <translation>Wydarzenie</translation>
+        </message>
+        <message>
+            <source>What is on, when and where, the programme and how people can help.</source>
+            <translation>Co się dzieje, kiedy i gdzie, program i jak można pomóc.</translation>
+        </message>
+        <message>
+            <source>Quarterly review</source>
+            <translation>Przegląd kwartalny</translation>
+        </message>
+        <message>
+            <source>The quarter's figures in a table and chart, what went well and the plan for next.</source>
+            <translation>Dane za kwartał w tabeli i na wykresie, co poszło dobrze i plan na następny.</translation>
         </message>
     </context>
     <context>

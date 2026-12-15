@@ -151,10 +151,6 @@
             <translation>Καθένα ανοίγει ως νέο βιβλίο εργασίας με παραδείγματα αριθμών. Πληκτρολογήστε πάνω τους. Τα αθροίσματα ακολουθούν.</translation>
         </message>
         <message>
-            <source>Start from a blank presentation, or from one you saved as a template.</source>
-            <translation>Ξεκινήστε από μια κενή παρουσίαση ή από μία που αποθηκεύσατε ως πρότυπο.</translation>
-        </message>
-        <message>
             <source>Each one opens as a new document with example text in it. Type over it and save it as your own.</source>
             <translation>Καθένα ανοίγει ως νέο έγγραφο με δείγμα κειμένου. Πληκτρολογήστε πάνω του και αποθηκεύστε το ως δικό σας.</translation>
         </message>
@@ -165,6 +161,10 @@
         <message>
             <source>Opening %1</source>
             <translation>Άνοιγμα του %1</translation>
+        </message>
+        <message>
+            <source>Each one opens as a new presentation with example slides in it. Type over them; new slides you add follow the same design.</source>
+            <translation>Καθένα ανοίγει ως νέα παρουσίαση με δείγματα διαφανειών. Πληκτρολογήστε πάνω τους. Οι νέες διαφάνειες που προσθέτετε ακολουθούν την ίδια σχεδίαση.</translation>
         </message>
     </context>
     <context>
@@ -320,6 +320,46 @@
         <message>
             <source>%1 has been moved or deleted.</source>
             <translation>Το %1 έχει μετακινηθεί ή διαγραφεί.</translation>
+        </message>
+        <message>
+            <source>Pitch</source>
+            <translation>Παρουσίαση ιδέας</translation>
+        </message>
+        <message>
+            <source>The problem, your idea, the numbers behind it and what you are asking for.</source>
+            <translation>Το πρόβλημα, η ιδέα σας, τα νούμερα πίσω από αυτή και τι ζητάτε.</translation>
+        </message>
+        <message>
+            <source>Project update</source>
+            <translation>Ενημέρωση έργου</translation>
+        </message>
+        <message>
+            <source>Where things stand, the milestones, what is next and what needs a decision.</source>
+            <translation>Πού βρίσκονται τα πράγματα, τα ορόσημα, τι ακολουθεί και τι χρειάζεται απόφαση.</translation>
+        </message>
+        <message>
+            <source>Lesson</source>
+            <translation>Μάθημα</translation>
+        </message>
+        <message>
+            <source>Learning aims, key words, a diagram to talk through and a task for the class.</source>
+            <translation>Μαθησιακοί στόχοι, λέξεις-κλειδιά, ένα διάγραμμα για συζήτηση και μια εργασία για την τάξη.</translation>
+        </message>
+        <message>
+            <source>Event</source>
+            <translation>Εκδήλωση</translation>
+        </message>
+        <message>
+            <source>What is on, when and where, the programme and how people can help.</source>
+            <translation>Τι γίνεται, πότε και πού, το πρόγραμμα και πώς μπορεί να βοηθήσει ο κόσμος.</translation>
+        </message>
+        <message>
+            <source>Quarterly review</source>
+            <translation>Τριμηνιαία ανασκόπηση</translation>
+        </message>
+        <message>
+            <source>The quarter's figures in a table and chart, what went well and the plan for next.</source>
+            <translation>Τα στοιχεία του τριμήνου σε πίνακα και γράφημα, τι πήγε καλά και το σχέδιο για το επόμενο.</translation>
         </message>
     </context>
     <context>

@@ -151,10 +151,6 @@
             <translation>Всеки се отваря като нова работна книга с примерни числа в нея. Пишете върху тях; сборовете следват.</translation>
         </message>
         <message>
-            <source>Start from a blank presentation, or from one you saved as a template.</source>
-            <translation>Започнете от празна презентация или от такава, която сте запазили като шаблон.</translation>
-        </message>
-        <message>
             <source>Each one opens as a new document with example text in it. Type over it and save it as your own.</source>
             <translation>Всеки се отваря като нов документ с примерен текст в него. Пишете върху него и го запазете като свой.</translation>
         </message>
@@ -165,6 +161,10 @@
         <message>
             <source>Opening %1</source>
             <translation>Отваряне на %1</translation>
+        </message>
+        <message>
+            <source>Each one opens as a new presentation with example slides in it. Type over them; new slides you add follow the same design.</source>
+            <translation>Всеки се отваря като нова презентация с примерни слайдове в нея. Пишете върху тях; новите слайдове, които добавите, следват същия дизайн.</translation>
         </message>
     </context>
     <context>
@@ -320,6 +320,46 @@
         <message>
             <source>%1 has been moved or deleted.</source>
             <translation>%1 е преместен или изтрит.</translation>
+        </message>
+        <message>
+            <source>Pitch</source>
+            <translation>Представяне на идея</translation>
+        </message>
+        <message>
+            <source>The problem, your idea, the numbers behind it and what you are asking for.</source>
+            <translation>Проблемът, вашата идея, числата зад нея и какво искате.</translation>
+        </message>
+        <message>
+            <source>Project update</source>
+            <translation>Напредък по проекта</translation>
+        </message>
+        <message>
+            <source>Where things stand, the milestones, what is next and what needs a decision.</source>
+            <translation>Докъде сте стигнали, ключовите етапи, какво следва и какво изисква решение.</translation>
+        </message>
+        <message>
+            <source>Lesson</source>
+            <translation>Урок</translation>
+        </message>
+        <message>
+            <source>Learning aims, key words, a diagram to talk through and a task for the class.</source>
+            <translation>Учебни цели, ключови думи, диаграма за обсъждане и задача за класа.</translation>
+        </message>
+        <message>
+            <source>Event</source>
+            <translation>Събитие</translation>
+        </message>
+        <message>
+            <source>What is on, when and where, the programme and how people can help.</source>
+            <translation>Какво предстои, кога и къде, програмата и как хората могат да помогнат.</translation>
+        </message>
+        <message>
+            <source>Quarterly review</source>
+            <translation>Тримесечен преглед</translation>
+        </message>
+        <message>
+            <source>The quarter's figures in a table and chart, what went well and the plan for next.</source>
+            <translation>Резултатите за тримесечието в таблица и диаграма, какво мина добре и планът за следващото.</translation>
         </message>
     </context>
     <context>

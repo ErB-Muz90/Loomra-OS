@@ -151,10 +151,6 @@
             <translation>Elk sjabloon opent als een nieuwe werkmap met voorbeeldcijfers erin. Typ erover; de sommen rekenen mee.</translation>
         </message>
         <message>
-            <source>Start from a blank presentation, or from one you saved as a template.</source>
-            <translation>Begin met een lege presentatie, of met een presentatie die je als sjabloon hebt opgeslagen.</translation>
-        </message>
-        <message>
             <source>Each one opens as a new document with example text in it. Type over it and save it as your own.</source>
             <translation>Elk sjabloon opent als een nieuw document met voorbeeldtekst erin. Typ erover en sla het op als je eigen document.</translation>
         </message>
@@ -165,6 +161,10 @@
         <message>
             <source>Opening %1</source>
             <translation>%1 openen</translation>
+        </message>
+        <message>
+            <source>Each one opens as a new presentation with example slides in it. Type over them; new slides you add follow the same design.</source>
+            <translation>Elk sjabloon opent als een nieuwe presentatie met voorbeelddia's erin. Typ erover; nieuwe dia's die je toevoegt, krijgen hetzelfde ontwerp.</translation>
         </message>
     </context>
     <context>
@@ -320,6 +320,46 @@
         <message>
             <source>%1 has been moved or deleted.</source>
             <translation>%1 is verplaatst of verwijderd.</translation>
+        </message>
+        <message>
+            <source>Pitch</source>
+            <translation>Pitch</translation>
+        </message>
+        <message>
+            <source>The problem, your idea, the numbers behind it and what you are asking for.</source>
+            <translation>Het probleem, je idee, de cijfers erachter en waar je om vraagt.</translation>
+        </message>
+        <message>
+            <source>Project update</source>
+            <translation>Projectupdate</translation>
+        </message>
+        <message>
+            <source>Where things stand, the milestones, what is next and what needs a decision.</source>
+            <translation>Hoe het ervoor staat, de mijlpalen, wat er nu komt en waarover een besluit nodig is.</translation>
+        </message>
+        <message>
+            <source>Lesson</source>
+            <translation>Les</translation>
+        </message>
+        <message>
+            <source>Learning aims, key words, a diagram to talk through and a task for the class.</source>
+            <translation>Leerdoelen, kernwoorden, een diagram om te bespreken en een opdracht voor de klas.</translation>
+        </message>
+        <message>
+            <source>Event</source>
+            <translation>Evenement</translation>
+        </message>
+        <message>
+            <source>What is on, when and where, the programme and how people can help.</source>
+            <translation>Wat er te doen is, wanneer en waar, het programma en hoe mensen kunnen helpen.</translation>
+        </message>
+        <message>
+            <source>Quarterly review</source>
+            <translation>Kwartaaloverzicht</translation>
+        </message>
+        <message>
+            <source>The quarter's figures in a table and chart, what went well and the plan for next.</source>
+            <translation>De cijfers van het kwartaal in een tabel en grafiek, wat goed ging en het plan voor het volgende.</translation>
         </message>
     </context>
     <context>

@@ -151,10 +151,6 @@
             <translation>Jokainen avautuu uutena työkirjana, jossa on esimerkkilukuja. Kirjoita niiden päälle, summat pysyvät mukana.</translation>
         </message>
         <message>
-            <source>Start from a blank presentation, or from one you saved as a template.</source>
-            <translation>Aloita tyhjästä esityksestä tai mallina tallentamastasi.</translation>
-        </message>
-        <message>
             <source>Each one opens as a new document with example text in it. Type over it and save it as your own.</source>
             <translation>Jokainen avautuu uutena asiakirjana, jossa on esimerkkitekstiä. Kirjoita sen päälle ja tallenna omanasi.</translation>
         </message>
@@ -165,6 +161,10 @@
         <message>
             <source>Opening %1</source>
             <translation>Avataan %1</translation>
+        </message>
+        <message>
+            <source>Each one opens as a new presentation with example slides in it. Type over them; new slides you add follow the same design.</source>
+            <translation>Jokainen avautuu uutena esityksenä, jossa on esimerkkidioja. Kirjoita niiden päälle. Uudet diat, jotka lisäät, noudattavat samaa ulkoasua.</translation>
         </message>
     </context>
     <context>
@@ -320,6 +320,46 @@
         <message>
             <source>%1 has been moved or deleted.</source>
             <translation>%1 on siirretty tai poistettu.</translation>
+        </message>
+        <message>
+            <source>Pitch</source>
+            <translation>Idean esittely</translation>
+        </message>
+        <message>
+            <source>The problem, your idea, the numbers behind it and what you are asking for.</source>
+            <translation>Ongelma, ideasi, sen taustalla olevat luvut ja mitä pyydät.</translation>
+        </message>
+        <message>
+            <source>Project update</source>
+            <translation>Projektin tilanne</translation>
+        </message>
+        <message>
+            <source>Where things stand, the milestones, what is next and what needs a decision.</source>
+            <translation>Missä mennään, välitavoitteet, mitä seuraavaksi ja mikä vaatii päätöksen.</translation>
+        </message>
+        <message>
+            <source>Lesson</source>
+            <translation>Oppitunti</translation>
+        </message>
+        <message>
+            <source>Learning aims, key words, a diagram to talk through and a task for the class.</source>
+            <translation>Oppimistavoitteet, avainsanat, läpikäytävä kaavio ja tehtävä luokalle.</translation>
+        </message>
+        <message>
+            <source>Event</source>
+            <translation>Tapahtuma</translation>
+        </message>
+        <message>
+            <source>What is on, when and where, the programme and how people can help.</source>
+            <translation>Mitä on tulossa, milloin ja missä, ohjelma ja miten muut voivat auttaa.</translation>
+        </message>
+        <message>
+            <source>Quarterly review</source>
+            <translation>Neljännesvuosikatsaus</translation>
+        </message>
+        <message>
+            <source>The quarter's figures in a table and chart, what went well and the plan for next.</source>
+            <translation>Neljänneksen luvut taulukossa ja kaaviossa, mikä meni hyvin ja suunnitelma seuraavalle.</translation>
         </message>
     </context>
     <context>

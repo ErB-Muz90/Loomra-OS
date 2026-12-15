@@ -151,10 +151,6 @@
             <translation>每個範本都會以含範例數字的新活頁簿開啟。直接輸入覆寫即可，加總會自動更新。</translation>
         </message>
         <message>
-            <source>Start from a blank presentation, or from one you saved as a template.</source>
-            <translation>從空白簡報開始，或從您儲存為範本的簡報開始。</translation>
-        </message>
-        <message>
             <source>Each one opens as a new document with example text in it. Type over it and save it as your own.</source>
             <translation>每個範本都會以含範例文字的新文件開啟。直接輸入覆寫，並儲存為您自己的文件。</translation>
         </message>
@@ -165,6 +161,10 @@
         <message>
             <source>Opening %1</source>
             <translation>正在開啟 %1</translation>
+        </message>
+        <message>
+            <source>Each one opens as a new presentation with example slides in it. Type over them; new slides you add follow the same design.</source>
+            <translation>每個範本都會以含範例投影片的新簡報開啟。直接輸入覆寫即可；您新增的投影片也會套用相同的設計。</translation>
         </message>
     </context>
     <context>
@@ -320,6 +320,46 @@
         <message>
             <source>%1 has been moved or deleted.</source>
             <translation>%1 已被移動或刪除。</translation>
+        </message>
+        <message>
+            <source>Pitch</source>
+            <translation>提案簡報</translation>
+        </message>
+        <message>
+            <source>The problem, your idea, the numbers behind it and what you are asking for.</source>
+            <translation>問題、您的構想、背後的數據，以及您的需求。</translation>
+        </message>
+        <message>
+            <source>Project update</source>
+            <translation>專案進度</translation>
+        </message>
+        <message>
+            <source>Where things stand, the milestones, what is next and what needs a decision.</source>
+            <translation>目前進度、里程碑、下一步，以及需要決定的事項。</translation>
+        </message>
+        <message>
+            <source>Lesson</source>
+            <translation>課程</translation>
+        </message>
+        <message>
+            <source>Learning aims, key words, a diagram to talk through and a task for the class.</source>
+            <translation>學習目標、關鍵字、一張用來講解的圖表，以及一項課堂作業。</translation>
+        </message>
+        <message>
+            <source>Event</source>
+            <translation>活動</translation>
+        </message>
+        <message>
+            <source>What is on, when and where, the programme and how people can help.</source>
+            <translation>活動內容、時間地點、流程，以及大家可以怎麼幫忙。</translation>
+        </message>
+        <message>
+            <source>Quarterly review</source>
+            <translation>季度檢討</translation>
+        </message>
+        <message>
+            <source>The quarter's figures in a table and chart, what went well and the plan for next.</source>
+            <translation>以表格和圖表呈現本季數據、做得好的地方，以及下一季的計畫。</translation>
         </message>
     </context>
     <context>

@@ -151,10 +151,6 @@
             <translation>Fiecare se deschide ca registru nou cu cifre de exemplu. Tastați peste ele; sumele țin pasul.</translation>
         </message>
         <message>
-            <source>Start from a blank presentation, or from one you saved as a template.</source>
-            <translation>Porniți de la o prezentare goală sau de la una salvată ca șablon.</translation>
-        </message>
-        <message>
             <source>Each one opens as a new document with example text in it. Type over it and save it as your own.</source>
             <translation>Fiecare se deschide ca document nou cu text de exemplu. Tastați peste el și salvați-l ca al dvs.</translation>
         </message>
@@ -165,6 +161,10 @@
         <message>
             <source>Opening %1</source>
             <translation>Se deschide %1</translation>
+        </message>
+        <message>
+            <source>Each one opens as a new presentation with example slides in it. Type over them; new slides you add follow the same design.</source>
+            <translation>Fiecare se deschide ca prezentare nouă cu diapozitive de exemplu. Tastați peste ele; diapozitivele noi pe care le adăugați urmează același design.</translation>
         </message>
     </context>
     <context>
@@ -320,6 +320,46 @@
         <message>
             <source>%1 has been moved or deleted.</source>
             <translation>%1 a fost mutat sau șters.</translation>
+        </message>
+        <message>
+            <source>Pitch</source>
+            <translation>Pitch</translation>
+        </message>
+        <message>
+            <source>The problem, your idea, the numbers behind it and what you are asking for.</source>
+            <translation>Problema, ideea dvs., cifrele din spatele ei și ce cereți.</translation>
+        </message>
+        <message>
+            <source>Project update</source>
+            <translation>Stadiul proiectului</translation>
+        </message>
+        <message>
+            <source>Where things stand, the milestones, what is next and what needs a decision.</source>
+            <translation>Unde se află lucrurile, etapele importante, ce urmează și ce necesită o decizie.</translation>
+        </message>
+        <message>
+            <source>Lesson</source>
+            <translation>Lecție</translation>
+        </message>
+        <message>
+            <source>Learning aims, key words, a diagram to talk through and a task for the class.</source>
+            <translation>Obiective de învățare, cuvinte cheie, o diagramă de discutat și o sarcină pentru clasă.</translation>
+        </message>
+        <message>
+            <source>Event</source>
+            <translation>Eveniment</translation>
+        </message>
+        <message>
+            <source>What is on, when and where, the programme and how people can help.</source>
+            <translation>Ce are loc, când și unde, programul și cum pot ajuta oamenii.</translation>
+        </message>
+        <message>
+            <source>Quarterly review</source>
+            <translation>Analiză trimestrială</translation>
+        </message>
+        <message>
+            <source>The quarter's figures in a table and chart, what went well and the plan for next.</source>
+            <translation>Cifrele trimestrului într-un tabel și o diagramă, ce a mers bine și planul pentru următorul.</translation>
         </message>
     </context>
     <context>

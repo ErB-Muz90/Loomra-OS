@@ -151,10 +151,6 @@
             <translation>Bumubukas ang bawat isa bilang bagong workbook na may mga halimbawang numero. I-type ang sa iyo sa ibabaw ng mga ito; susunod ang mga kabuuan.</translation>
         </message>
         <message>
-            <source>Start from a blank presentation, or from one you saved as a template.</source>
-            <translation>Magsimula sa blangkong presentasyon, o sa isang na-save mo bilang template.</translation>
-        </message>
-        <message>
             <source>Each one opens as a new document with example text in it. Type over it and save it as your own.</source>
             <translation>Bumubukas ang bawat isa bilang bagong dokumento na may halimbawang text. I-type ang sa iyo sa ibabaw nito at i-save bilang sarili mo.</translation>
         </message>
@@ -165,6 +161,10 @@
         <message>
             <source>Opening %1</source>
             <translation>Binubuksan ang %1</translation>
+        </message>
+        <message>
+            <source>Each one opens as a new presentation with example slides in it. Type over them; new slides you add follow the same design.</source>
+            <translation>Bumubukas ang bawat isa bilang bagong presentasyon na may mga halimbawang slide. I-type ang sa iyo sa ibabaw ng mga ito; susunod sa parehong disenyo ang mga bagong slide na idaragdag mo.</translation>
         </message>
     </context>
     <context>
@@ -320,6 +320,46 @@
         <message>
             <source>%1 has been moved or deleted.</source>
             <translation>Inilipat o tinanggal ang %1.</translation>
+        </message>
+        <message>
+            <source>Pitch</source>
+            <translation>Pitch</translation>
+        </message>
+        <message>
+            <source>The problem, your idea, the numbers behind it and what you are asking for.</source>
+            <translation>Ang problema, ang ideya mo, ang mga numerong sumusuporta rito at ang hinihingi mo.</translation>
+        </message>
+        <message>
+            <source>Project update</source>
+            <translation>Update sa proyekto</translation>
+        </message>
+        <message>
+            <source>Where things stand, the milestones, what is next and what needs a decision.</source>
+            <translation>Kung nasaan na ang mga bagay, ang mga milestone, ang susunod at ang kailangang pagpasyahan.</translation>
+        </message>
+        <message>
+            <source>Lesson</source>
+            <translation>Aralin</translation>
+        </message>
+        <message>
+            <source>Learning aims, key words, a diagram to talk through and a task for the class.</source>
+            <translation>Mga layunin sa pag-aaral, mga pangunahing salita, isang diagram na tatalakayin at isang gawain para sa klase.</translation>
+        </message>
+        <message>
+            <source>Event</source>
+            <translation>Event</translation>
+        </message>
+        <message>
+            <source>What is on, when and where, the programme and how people can help.</source>
+            <translation>Ano ang meron, kailan at saan, ang programa at kung paano makakatulong ang mga tao.</translation>
+        </message>
+        <message>
+            <source>Quarterly review</source>
+            <translation>Quarterly na review</translation>
+        </message>
+        <message>
+            <source>The quarter's figures in a table and chart, what went well and the plan for next.</source>
+            <translation>Ang mga numero ng quarter sa table at chart, ang mga naging maayos at ang plano para sa susunod.</translation>
         </message>
     </context>
     <context>

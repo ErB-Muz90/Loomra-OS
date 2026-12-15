@@ -151,10 +151,6 @@
             <translation>Mindegyik új munkafüzetként nyílik meg példaadatokkal. Írjon rájuk; az összegek követik.</translation>
         </message>
         <message>
-            <source>Start from a blank presentation, or from one you saved as a template.</source>
-            <translation>Kezdjen üres prezentációval, vagy sablonként mentett prezentációval.</translation>
-        </message>
-        <message>
             <source>Each one opens as a new document with example text in it. Type over it and save it as your own.</source>
             <translation>Mindegyik új dokumentumként nyílik meg példaszöveggel. Írjon rá, és mentse saját néven.</translation>
         </message>
@@ -165,6 +161,10 @@
         <message>
             <source>Opening %1</source>
             <translation>%1 megnyitása</translation>
+        </message>
+        <message>
+            <source>Each one opens as a new presentation with example slides in it. Type over them; new slides you add follow the same design.</source>
+            <translation>Mindegyik új prezentációként nyílik meg példadiákkal. Írjon rájuk; az újonnan hozzáadott diák is ugyanazt a megjelenést kapják.</translation>
         </message>
     </context>
     <context>
@@ -320,6 +320,46 @@
         <message>
             <source>%1 has been moved or deleted.</source>
             <translation>A(z) %1 át lett helyezve vagy törölve lett.</translation>
+        </message>
+        <message>
+            <source>Pitch</source>
+            <translation>Ötletbemutató</translation>
+        </message>
+        <message>
+            <source>The problem, your idea, the numbers behind it and what you are asking for.</source>
+            <translation>A probléma, az Ön ötlete, a mögötte álló számok és az, amit kér.</translation>
+        </message>
+        <message>
+            <source>Project update</source>
+            <translation>Projektállapot</translation>
+        </message>
+        <message>
+            <source>Where things stand, the milestones, what is next and what needs a decision.</source>
+            <translation>Hol tartanak a dolgok, a mérföldkövek, mi következik és miről kell dönteni.</translation>
+        </message>
+        <message>
+            <source>Lesson</source>
+            <translation>Tanóra</translation>
+        </message>
+        <message>
+            <source>Learning aims, key words, a diagram to talk through and a task for the class.</source>
+            <translation>Tanulási célok, kulcsszavak, egy megbeszélendő ábra és egy feladat az osztálynak.</translation>
+        </message>
+        <message>
+            <source>Event</source>
+            <translation>Esemény</translation>
+        </message>
+        <message>
+            <source>What is on, when and where, the programme and how people can help.</source>
+            <translation>Mi lesz, mikor és hol, a program és hogyan segíthetnek mások.</translation>
+        </message>
+        <message>
+            <source>Quarterly review</source>
+            <translation>Negyedéves áttekintés</translation>
+        </message>
+        <message>
+            <source>The quarter's figures in a table and chart, what went well and the plan for next.</source>
+            <translation>A negyedév számai táblázatban és diagramon, mi ment jól és a terv a következőre.</translation>
         </message>
     </context>
     <context>

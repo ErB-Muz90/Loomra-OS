@@ -151,10 +151,6 @@
             <translation>แต่ละอันเปิดเป็นเวิร์กบุ๊กใหม่ที่มีตัวเลขตัวอย่าง พิมพ์ทับได้เลย ผลรวมจะคำนวณตาม</translation>
         </message>
         <message>
-            <source>Start from a blank presentation, or from one you saved as a template.</source>
-            <translation>เริ่มจากงานนำเสนอเปล่า หรือจากงานนำเสนอที่คุณบันทึกเป็นแม่แบบ</translation>
-        </message>
-        <message>
             <source>Each one opens as a new document with example text in it. Type over it and save it as your own.</source>
             <translation>แต่ละอันเปิดเป็นเอกสารใหม่ที่มีข้อความตัวอย่าง พิมพ์ทับแล้วบันทึกเป็นของคุณเอง</translation>
         </message>
@@ -165,6 +161,10 @@
         <message>
             <source>Opening %1</source>
             <translation>กำลังเปิด %1</translation>
+        </message>
+        <message>
+            <source>Each one opens as a new presentation with example slides in it. Type over them; new slides you add follow the same design.</source>
+            <translation>แต่ละอันเปิดเป็นงานนำเสนอใหม่ที่มีสไลด์ตัวอย่าง พิมพ์ทับได้เลย สไลด์ใหม่ที่คุณเพิ่มจะใช้ดีไซน์เดียวกัน</translation>
         </message>
     </context>
     <context>
@@ -320,6 +320,46 @@
         <message>
             <source>%1 has been moved or deleted.</source>
             <translation>%1 ถูกย้ายหรือลบไปแล้ว</translation>
+        </message>
+        <message>
+            <source>Pitch</source>
+            <translation>นำเสนอไอเดีย</translation>
+        </message>
+        <message>
+            <source>The problem, your idea, the numbers behind it and what you are asking for.</source>
+            <translation>ปัญหา ไอเดียของคุณ ตัวเลขที่สนับสนุน และสิ่งที่คุณต้องการขอ</translation>
+        </message>
+        <message>
+            <source>Project update</source>
+            <translation>อัปเดตโครงการ</translation>
+        </message>
+        <message>
+            <source>Where things stand, the milestones, what is next and what needs a decision.</source>
+            <translation>สถานะตอนนี้ เป้าหมายสำคัญ ขั้นต่อไป และเรื่องที่ต้องตัดสินใจ</translation>
+        </message>
+        <message>
+            <source>Lesson</source>
+            <translation>บทเรียน</translation>
+        </message>
+        <message>
+            <source>Learning aims, key words, a diagram to talk through and a task for the class.</source>
+            <translation>จุดประสงค์การเรียนรู้ คำสำคัญ แผนภาพสำหรับอธิบาย และงานสำหรับนักเรียน</translation>
+        </message>
+        <message>
+            <source>Event</source>
+            <translation>กิจกรรม</translation>
+        </message>
+        <message>
+            <source>What is on, when and where, the programme and how people can help.</source>
+            <translation>มีอะไร เมื่อไหร่และที่ไหน กำหนดการ และผู้คนช่วยได้อย่างไร</translation>
+        </message>
+        <message>
+            <source>Quarterly review</source>
+            <translation>ทบทวนรายไตรมาส</translation>
+        </message>
+        <message>
+            <source>The quarter's figures in a table and chart, what went well and the plan for next.</source>
+            <translation>ตัวเลขของไตรมาสในตารางและแผนภูมิ สิ่งที่ไปได้ดี และแผนสำหรับไตรมาสหน้า</translation>
         </message>
     </context>
     <context>

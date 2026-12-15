@@ -151,10 +151,6 @@
             <translation>हर एक उदाहरण के आँकड़ों वाली नई वर्कबुक के रूप में खुलता है। उनके ऊपर टाइप करें; योग साथ-साथ बदलते रहते हैं।</translation>
         </message>
         <message>
-            <source>Start from a blank presentation, or from one you saved as a template.</source>
-            <translation>खाली प्रस्तुति से शुरू करें, या टेम्पलेट के रूप में सहेजी गई प्रस्तुति से।</translation>
-        </message>
-        <message>
             <source>Each one opens as a new document with example text in it. Type over it and save it as your own.</source>
             <translation>हर एक उदाहरण के टेक्स्ट वाले नए दस्तावेज़ के रूप में खुलता है। उसके ऊपर टाइप करें और उसे अपने नाम से सहेजें।</translation>
         </message>
@@ -165,6 +161,10 @@
         <message>
             <source>Opening %1</source>
             <translation>%1 खोला जा रहा है</translation>
+        </message>
+        <message>
+            <source>Each one opens as a new presentation with example slides in it. Type over them; new slides you add follow the same design.</source>
+            <translation>हर एक उदाहरण स्लाइड वाली नई प्रस्तुति के रूप में खुलता है। उनके ऊपर टाइप करें; आप जो नई स्लाइड जोड़ेंगे, वे भी उसी डिज़ाइन में होंगी।</translation>
         </message>
     </context>
     <context>
@@ -320,6 +320,46 @@
         <message>
             <source>%1 has been moved or deleted.</source>
             <translation>%1 को ले जाया गया है या हटा दिया गया है।</translation>
+        </message>
+        <message>
+            <source>Pitch</source>
+            <translation>पिच</translation>
+        </message>
+        <message>
+            <source>The problem, your idea, the numbers behind it and what you are asking for.</source>
+            <translation>समस्या, आपका आइडिया, उसके पीछे के आँकड़े और आप क्या माँग रहे हैं।</translation>
+        </message>
+        <message>
+            <source>Project update</source>
+            <translation>प्रोजेक्ट अपडेट</translation>
+        </message>
+        <message>
+            <source>Where things stand, the milestones, what is next and what needs a decision.</source>
+            <translation>काम कहाँ तक पहुँचा, माइलस्टोन, आगे क्या है और किस पर फ़ैसला चाहिए।</translation>
+        </message>
+        <message>
+            <source>Lesson</source>
+            <translation>पाठ</translation>
+        </message>
+        <message>
+            <source>Learning aims, key words, a diagram to talk through and a task for the class.</source>
+            <translation>सीखने के लक्ष्य, मुख्य शब्द, समझाने के लिए एक आरेख और कक्षा के लिए एक काम।</translation>
+        </message>
+        <message>
+            <source>Event</source>
+            <translation>इवेंट</translation>
+        </message>
+        <message>
+            <source>What is on, when and where, the programme and how people can help.</source>
+            <translation>क्या हो रहा है, कब और कहाँ, कार्यक्रम और लोग कैसे मदद कर सकते हैं।</translation>
+        </message>
+        <message>
+            <source>Quarterly review</source>
+            <translation>तिमाही समीक्षा</translation>
+        </message>
+        <message>
+            <source>The quarter's figures in a table and chart, what went well and the plan for next.</source>
+            <translation>तालिका और चार्ट में तिमाही के आँकड़े, क्या अच्छा रहा और अगली तिमाही की योजना।</translation>
         </message>
     </context>
     <context>

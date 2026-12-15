@@ -151,10 +151,6 @@
             <translation>Her biri içinde örnek rakamlar olan yeni bir çalışma kitabı olarak açılır. Üzerine yazın; toplamlar uyum sağlar.</translation>
         </message>
         <message>
-            <source>Start from a blank presentation, or from one you saved as a template.</source>
-            <translation>Boş bir sunuyla ya da şablon olarak kaydettiğiniz bir sunuyla başlayın.</translation>
-        </message>
-        <message>
             <source>Each one opens as a new document with example text in it. Type over it and save it as your own.</source>
             <translation>Her biri içinde örnek metin olan yeni bir belge olarak açılır. Üzerine yazın ve kendi belgeniz olarak kaydedin.</translation>
         </message>
@@ -165,6 +161,10 @@
         <message>
             <source>Opening %1</source>
             <translation>%1 açılıyor</translation>
+        </message>
+        <message>
+            <source>Each one opens as a new presentation with example slides in it. Type over them; new slides you add follow the same design.</source>
+            <translation>Her biri içinde örnek slaytlar olan yeni bir sunu olarak açılır. Üzerine yazın; eklediğiniz yeni slaytlar da aynı tasarımı izler.</translation>
         </message>
     </context>
     <context>
@@ -320,6 +320,46 @@
         <message>
             <source>%1 has been moved or deleted.</source>
             <translation>%1 taşınmış ya da silinmiş.</translation>
+        </message>
+        <message>
+            <source>Pitch</source>
+            <translation>Fikir sunumu</translation>
+        </message>
+        <message>
+            <source>The problem, your idea, the numbers behind it and what you are asking for.</source>
+            <translation>Sorun, fikriniz, arkasındaki rakamlar ve ne istediğiniz.</translation>
+        </message>
+        <message>
+            <source>Project update</source>
+            <translation>Proje durumu</translation>
+        </message>
+        <message>
+            <source>Where things stand, the milestones, what is next and what needs a decision.</source>
+            <translation>İşlerin geldiği nokta, kilometre taşları, sırada ne olduğu ve neyin karar beklediği.</translation>
+        </message>
+        <message>
+            <source>Lesson</source>
+            <translation>Ders</translation>
+        </message>
+        <message>
+            <source>Learning aims, key words, a diagram to talk through and a task for the class.</source>
+            <translation>Öğrenme hedefleri, anahtar kelimeler, üzerinde konuşulacak bir diyagram ve sınıf için bir görev.</translation>
+        </message>
+        <message>
+            <source>Event</source>
+            <translation>Etkinlik</translation>
+        </message>
+        <message>
+            <source>What is on, when and where, the programme and how people can help.</source>
+            <translation>Ne olacağı, ne zaman ve nerede, program ve insanların nasıl yardım edebileceği.</translation>
+        </message>
+        <message>
+            <source>Quarterly review</source>
+            <translation>Çeyrek değerlendirmesi</translation>
+        </message>
+        <message>
+            <source>The quarter's figures in a table and chart, what went well and the plan for next.</source>
+            <translation>Çeyreğin rakamları tablo ve grafikte, neyin iyi gittiği ve sonraki çeyreğin planı.</translation>
         </message>
     </context>
     <context>

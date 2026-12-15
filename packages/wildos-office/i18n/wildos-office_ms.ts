@@ -151,10 +151,6 @@
             <translation>Setiap satu dibuka sebagai buku kerja baharu dengan angka contoh di dalamnya. Taip di atasnya; jumlah mengikut.</translation>
         </message>
         <message>
-            <source>Start from a blank presentation, or from one you saved as a template.</source>
-            <translation>Mulakan daripada pembentangan kosong, atau daripada yang anda simpan sebagai templat.</translation>
-        </message>
-        <message>
             <source>Each one opens as a new document with example text in it. Type over it and save it as your own.</source>
             <translation>Setiap satu dibuka sebagai dokumen baharu dengan teks contoh di dalamnya. Taip di atasnya dan simpan sebagai milik anda.</translation>
         </message>
@@ -165,6 +161,10 @@
         <message>
             <source>Opening %1</source>
             <translation>Membuka %1</translation>
+        </message>
+        <message>
+            <source>Each one opens as a new presentation with example slides in it. Type over them; new slides you add follow the same design.</source>
+            <translation>Setiap satu dibuka sebagai pembentangan baharu dengan slaid contoh di dalamnya. Taip di atasnya; slaid baharu yang anda tambah akan mengikut reka bentuk yang sama.</translation>
         </message>
     </context>
     <context>
@@ -320,6 +320,46 @@
         <message>
             <source>%1 has been moved or deleted.</source>
             <translation>%1 telah dialihkan atau dipadam.</translation>
+        </message>
+        <message>
+            <source>Pitch</source>
+            <translation>Pitch</translation>
+        </message>
+        <message>
+            <source>The problem, your idea, the numbers behind it and what you are asking for.</source>
+            <translation>Masalahnya, idea anda, angka di sebaliknya dan apa yang anda minta.</translation>
+        </message>
+        <message>
+            <source>Project update</source>
+            <translation>Kemas kini projek</translation>
+        </message>
+        <message>
+            <source>Where things stand, the milestones, what is next and what needs a decision.</source>
+            <translation>Kedudukan semasa, pencapaian penting, langkah seterusnya dan perkara yang perlu diputuskan.</translation>
+        </message>
+        <message>
+            <source>Lesson</source>
+            <translation>Pelajaran</translation>
+        </message>
+        <message>
+            <source>Learning aims, key words, a diagram to talk through and a task for the class.</source>
+            <translation>Objektif pembelajaran, kata kunci, rajah untuk dibincangkan dan tugasan untuk kelas.</translation>
+        </message>
+        <message>
+            <source>Event</source>
+            <translation>Acara</translation>
+        </message>
+        <message>
+            <source>What is on, when and where, the programme and how people can help.</source>
+            <translation>Apa yang berlangsung, bila dan di mana, aturcara dan cara orang boleh membantu.</translation>
+        </message>
+        <message>
+            <source>Quarterly review</source>
+            <translation>Semakan suku tahunan</translation>
+        </message>
+        <message>
+            <source>The quarter's figures in a table and chart, what went well and the plan for next.</source>
+            <translation>Angka suku tahun dalam jadual dan carta, apa yang berjalan lancar dan rancangan seterusnya.</translation>
         </message>
     </context>
     <context>

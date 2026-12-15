@@ -151,10 +151,6 @@
             <translation>Kiekvienas atsidaro kaip naujas sąsiuvinis su pavyzdiniais skaičiais. Rašykite per juos; sumos pasispės.</translation>
         </message>
         <message>
-            <source>Start from a blank presentation, or from one you saved as a template.</source>
-            <translation>Pradėkite nuo tuščios pateikties arba nuo tokios, kurią įrašėte kaip šabloną.</translation>
-        </message>
-        <message>
             <source>Each one opens as a new document with example text in it. Type over it and save it as your own.</source>
             <translation>Kiekvienas atsidaro kaip naujas dokumentas su pavyzdiniu tekstu. Rašykite per jį ir įrašykite kaip savo.</translation>
         </message>
@@ -165,6 +161,10 @@
         <message>
             <source>Opening %1</source>
             <translation>Atidaroma %1</translation>
+        </message>
+        <message>
+            <source>Each one opens as a new presentation with example slides in it. Type over them; new slides you add follow the same design.</source>
+            <translation>Kiekvienas atsidaro kaip nauja pateiktis su pavyzdinėmis skaidrėmis. Rašykite ant jų; jūsų pridėtos naujos skaidrės bus to paties dizaino.</translation>
         </message>
     </context>
     <context>
@@ -320,6 +320,46 @@
         <message>
             <source>%1 has been moved or deleted.</source>
             <translation>%1 perkeltas arba ištrintas.</translation>
+        </message>
+        <message>
+            <source>Pitch</source>
+            <translation>Idėjos pristatymas</translation>
+        </message>
+        <message>
+            <source>The problem, your idea, the numbers behind it and what you are asking for.</source>
+            <translation>Problema, jūsų idėja, ją pagrindžiantys skaičiai ir ko prašote.</translation>
+        </message>
+        <message>
+            <source>Project update</source>
+            <translation>Projekto eiga</translation>
+        </message>
+        <message>
+            <source>Where things stand, the milestones, what is next and what needs a decision.</source>
+            <translation>Kokia padėtis, svarbiausi etapai, kas toliau ir dėl ko reikia sprendimo.</translation>
+        </message>
+        <message>
+            <source>Lesson</source>
+            <translation>Pamoka</translation>
+        </message>
+        <message>
+            <source>Learning aims, key words, a diagram to talk through and a task for the class.</source>
+            <translation>Mokymosi tikslai, pagrindiniai žodžiai, aptariama diagrama ir užduotis klasei.</translation>
+        </message>
+        <message>
+            <source>Event</source>
+            <translation>Renginys</translation>
+        </message>
+        <message>
+            <source>What is on, when and where, the programme and how people can help.</source>
+            <translation>Kas vyksta, kada ir kur, programa ir kaip žmonės gali padėti.</translation>
+        </message>
+        <message>
+            <source>Quarterly review</source>
+            <translation>Ketvirčio apžvalga</translation>
+        </message>
+        <message>
+            <source>The quarter's figures in a table and chart, what went well and the plan for next.</source>
+            <translation>Ketvirčio skaičiai lentelėje ir diagramoje, kas pavyko ir kito ketvirčio planas.</translation>
         </message>
     </context>
     <context>

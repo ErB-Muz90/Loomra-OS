@@ -151,10 +151,6 @@
             <translation>每个模板都会作为带示例数字的新工作簿打开。直接改写即可，合计会自动更新。</translation>
         </message>
         <message>
-            <source>Start from a blank presentation, or from one you saved as a template.</source>
-            <translation>从空白演示文稿开始，或从你另存为模板的演示文稿开始。</translation>
-        </message>
-        <message>
             <source>Each one opens as a new document with example text in it. Type over it and save it as your own.</source>
             <translation>每个模板都会作为带示例文本的新文档打开。直接改写，然后另存为你自己的文档。</translation>
         </message>
@@ -165,6 +161,10 @@
         <message>
             <source>Opening %1</source>
             <translation>正在打开 %1</translation>
+        </message>
+        <message>
+            <source>Each one opens as a new presentation with example slides in it. Type over them; new slides you add follow the same design.</source>
+            <translation>每个模板都会作为带示例幻灯片的新演示文稿打开。直接改写即可；你新添加的幻灯片也会沿用相同的设计。</translation>
         </message>
     </context>
     <context>
@@ -320,6 +320,46 @@
         <message>
             <source>%1 has been moved or deleted.</source>
             <translation>%1 已被移动或删除。</translation>
+        </message>
+        <message>
+            <source>Pitch</source>
+            <translation>项目路演</translation>
+        </message>
+        <message>
+            <source>The problem, your idea, the numbers behind it and what you are asking for.</source>
+            <translation>问题、你的想法、背后的数据，以及你的诉求。</translation>
+        </message>
+        <message>
+            <source>Project update</source>
+            <translation>项目进展</translation>
+        </message>
+        <message>
+            <source>Where things stand, the milestones, what is next and what needs a decision.</source>
+            <translation>当前进展、里程碑、下一步计划，以及需要决定的事项。</translation>
+        </message>
+        <message>
+            <source>Lesson</source>
+            <translation>课程</translation>
+        </message>
+        <message>
+            <source>Learning aims, key words, a diagram to talk through and a task for the class.</source>
+            <translation>学习目标、关键词、一张用于讲解的图表，以及一项课堂任务。</translation>
+        </message>
+        <message>
+            <source>Event</source>
+            <translation>活动</translation>
+        </message>
+        <message>
+            <source>What is on, when and where, the programme and how people can help.</source>
+            <translation>活动内容、时间地点、日程安排，以及大家可以如何帮忙。</translation>
+        </message>
+        <message>
+            <source>Quarterly review</source>
+            <translation>季度回顾</translation>
+        </message>
+        <message>
+            <source>The quarter's figures in a table and chart, what went well and the plan for next.</source>
+            <translation>用表格和图表呈现本季度的数据、做得好的地方，以及下季度的计划。</translation>
         </message>
     </context>
     <context>

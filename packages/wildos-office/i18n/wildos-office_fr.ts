@@ -163,8 +163,8 @@
             <translation>Les présentations que vous ouvrez dans Slides apparaissent ici.</translation>
         </message>
         <message>
-            <source>Start from a blank presentation, or from one you saved as a template.</source>
-            <translation>Partez d’une présentation vierge, ou d’une présentation que vous avez enregistrée comme modèle.</translation>
+            <source>Each one opens as a new presentation with example slides in it. Type over them; new slides you add follow the same design.</source>
+            <translation>Chacun s'ouvre comme une nouvelle présentation avec des diapositives d'exemple. Tapez par-dessus. Les nouvelles diapositives que vous ajoutez reprennent le même design.</translation>
         </message>
     </context>
     <context>
@@ -320,6 +320,46 @@
         <message>
             <source>Presentations</source>
             <translation>Présentations</translation>
+        </message>
+        <message>
+            <source>Pitch</source>
+            <translation>Pitch</translation>
+        </message>
+        <message>
+            <source>The problem, your idea, the numbers behind it and what you are asking for.</source>
+            <translation>Le problème, votre idée, les chiffres qui la soutiennent et ce que vous demandez.</translation>
+        </message>
+        <message>
+            <source>Project update</source>
+            <translation>Point d'avancement</translation>
+        </message>
+        <message>
+            <source>Where things stand, the milestones, what is next and what needs a decision.</source>
+            <translation>Où en sont les choses, les jalons, la suite et ce qui doit être décidé.</translation>
+        </message>
+        <message>
+            <source>Lesson</source>
+            <translation>Cours</translation>
+        </message>
+        <message>
+            <source>Learning aims, key words, a diagram to talk through and a task for the class.</source>
+            <translation>Objectifs d'apprentissage, mots clés, un schéma à commenter et une activité pour la classe.</translation>
+        </message>
+        <message>
+            <source>Event</source>
+            <translation>Événement</translation>
+        </message>
+        <message>
+            <source>What is on, when and where, the programme and how people can help.</source>
+            <translation>Ce qui se passe, quand et où, le programme et comment chacun peut aider.</translation>
+        </message>
+        <message>
+            <source>Quarterly review</source>
+            <translation>Bilan trimestriel</translation>
+        </message>
+        <message>
+            <source>The quarter's figures in a table and chart, what went well and the plan for next.</source>
+            <translation>Les chiffres du trimestre dans un tableau et un graphique, ce qui a bien marché et le plan pour le suivant.</translation>
         </message>
     </context>
     <context>

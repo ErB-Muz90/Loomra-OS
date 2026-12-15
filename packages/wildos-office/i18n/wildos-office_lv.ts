@@ -151,10 +151,6 @@
             <translation>Katra tiek atvērta kā jauna darbgrāmata ar paraugskaitļiem. Rakstiet pāri tiem; summas seko.</translation>
         </message>
         <message>
-            <source>Start from a blank presentation, or from one you saved as a template.</source>
-            <translation>Sāciet ar tukšu prezentāciju vai ar tādu, ko saglabājāt kā veidni.</translation>
-        </message>
-        <message>
             <source>Each one opens as a new document with example text in it. Type over it and save it as your own.</source>
             <translation>Katrs tiek atvērts kā jauns dokuments ar parauga tekstu. Rakstiet pāri tam un saglabājiet kā savu.</translation>
         </message>
@@ -165,6 +161,10 @@
         <message>
             <source>Opening %1</source>
             <translation>Notiek %1 atvēršana</translation>
+        </message>
+        <message>
+            <source>Each one opens as a new presentation with example slides in it. Type over them; new slides you add follow the same design.</source>
+            <translation>Katra tiek atvērta kā jauna prezentācija ar parauga slaidiem. Rakstiet pāri tiem; jaunie slaidi, ko pievienosiet, sekos tam pašam dizainam.</translation>
         </message>
     </context>
     <context>
@@ -320,6 +320,46 @@
         <message>
             <source>%1 has been moved or deleted.</source>
             <translation>%1 ir pārvietots vai izdzēsts.</translation>
+        </message>
+        <message>
+            <source>Pitch</source>
+            <translation>Idejas prezentācija</translation>
+        </message>
+        <message>
+            <source>The problem, your idea, the numbers behind it and what you are asking for.</source>
+            <translation>Problēma, jūsu ideja, skaitļi, kas to pamato, un tas, ko jūs lūdzat.</translation>
+        </message>
+        <message>
+            <source>Project update</source>
+            <translation>Projekta gaita</translation>
+        </message>
+        <message>
+            <source>Where things stand, the milestones, what is next and what needs a decision.</source>
+            <translation>Kā lietas virzās, atskaites punkti, kas sekos un kam vajadzīgs lēmums.</translation>
+        </message>
+        <message>
+            <source>Lesson</source>
+            <translation>Mācību stunda</translation>
+        </message>
+        <message>
+            <source>Learning aims, key words, a diagram to talk through and a task for the class.</source>
+            <translation>Mācību mērķi, atslēgvārdi, diagramma pārrunāšanai un uzdevums klasei.</translation>
+        </message>
+        <message>
+            <source>Event</source>
+            <translation>Pasākums</translation>
+        </message>
+        <message>
+            <source>What is on, when and where, the programme and how people can help.</source>
+            <translation>Kas notiks, kad un kur, programma un kā cilvēki var palīdzēt.</translation>
+        </message>
+        <message>
+            <source>Quarterly review</source>
+            <translation>Ceturkšņa pārskats</translation>
+        </message>
+        <message>
+            <source>The quarter's figures in a table and chart, what went well and the plan for next.</source>
+            <translation>Ceturkšņa skaitļi tabulā un diagrammā, kas izdevās un plāns nākamajam.</translation>
         </message>
     </context>
     <context>

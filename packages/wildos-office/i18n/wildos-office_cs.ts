@@ -151,10 +151,6 @@
             <translation>Každá se otevře jako nový sešit s ukázkovými čísly. Přepište je; součty se přepočítají.</translation>
         </message>
         <message>
-            <source>Start from a blank presentation, or from one you saved as a template.</source>
-            <translation>Začněte od prázdné prezentace nebo od té, kterou jste uložili jako šablonu.</translation>
-        </message>
-        <message>
             <source>Each one opens as a new document with example text in it. Type over it and save it as your own.</source>
             <translation>Každá se otevře jako nový dokument s ukázkovým textem. Přepište ho a uložte jako svůj vlastní.</translation>
         </message>
@@ -165,6 +161,10 @@
         <message>
             <source>Opening %1</source>
             <translation>Otevírání %1</translation>
+        </message>
+        <message>
+            <source>Each one opens as a new presentation with example slides in it. Type over them; new slides you add follow the same design.</source>
+            <translation>Každá se otevře jako nová prezentace s ukázkovými snímky. Přepište je; nové snímky, které přidáte, budou mít stejný vzhled.</translation>
         </message>
     </context>
     <context>
@@ -320,6 +320,46 @@
         <message>
             <source>%1 has been moved or deleted.</source>
             <translation>%1 bylo přesunuto nebo odstraněno.</translation>
+        </message>
+        <message>
+            <source>Pitch</source>
+            <translation>Představení nápadu</translation>
+        </message>
+        <message>
+            <source>The problem, your idea, the numbers behind it and what you are asking for.</source>
+            <translation>Problém, váš nápad, čísla, která za ním stojí, a co žádáte.</translation>
+        </message>
+        <message>
+            <source>Project update</source>
+            <translation>Stav projektu</translation>
+        </message>
+        <message>
+            <source>Where things stand, the milestones, what is next and what needs a decision.</source>
+            <translation>Jak na tom jste, milníky, co následuje a o čem je potřeba rozhodnout.</translation>
+        </message>
+        <message>
+            <source>Lesson</source>
+            <translation>Lekce</translation>
+        </message>
+        <message>
+            <source>Learning aims, key words, a diagram to talk through and a task for the class.</source>
+            <translation>Výukové cíle, klíčová slova, diagram k probrání a úkol pro třídu.</translation>
+        </message>
+        <message>
+            <source>Event</source>
+            <translation>Akce</translation>
+        </message>
+        <message>
+            <source>What is on, when and where, the programme and how people can help.</source>
+            <translation>Co se koná, kdy a kde, program a jak mohou lidé pomoci.</translation>
+        </message>
+        <message>
+            <source>Quarterly review</source>
+            <translation>Čtvrtletní přehled</translation>
+        </message>
+        <message>
+            <source>The quarter's figures in a table and chart, what went well and the plan for next.</source>
+            <translation>Čísla za čtvrtletí v tabulce a grafu, co se povedlo a plán na další.</translation>
         </message>
     </context>
     <context>

@@ -151,10 +151,6 @@
             <translation>প্রতিটি উদাহরণ সংখ্যা সহ একটি নতুন ওয়ার্কবুক হিসেবে খোলে। সেগুলোর উপর টাইপ করুন; যোগফল সঙ্গে সঙ্গে মিলে যায়।</translation>
         </message>
         <message>
-            <source>Start from a blank presentation, or from one you saved as a template.</source>
-            <translation>একটি খালি প্রেজেন্টেশন থেকে শুরু করুন, অথবা টেমপ্লেট হিসেবে সংরক্ষণ করা একটি থেকে।</translation>
-        </message>
-        <message>
             <source>Each one opens as a new document with example text in it. Type over it and save it as your own.</source>
             <translation>প্রতিটি উদাহরণ টেক্সট সহ একটি নতুন ডকুমেন্ট হিসেবে খোলে। এর উপর টাইপ করে নিজের হিসেবে সংরক্ষণ করুন।</translation>
         </message>
@@ -165,6 +161,10 @@
         <message>
             <source>Opening %1</source>
             <translation>%1 খোলা হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Each one opens as a new presentation with example slides in it. Type over them; new slides you add follow the same design.</source>
+            <translation>প্রতিটি উদাহরণ স্লাইড সহ একটি নতুন প্রেজেন্টেশন হিসেবে খোলে। সেগুলোর উপর টাইপ করুন; আপনি যে নতুন স্লাইড যোগ করবেন সেগুলোও একই ডিজাইন মেনে চলবে।</translation>
         </message>
     </context>
     <context>
@@ -320,6 +320,46 @@
         <message>
             <source>%1 has been moved or deleted.</source>
             <translation>%1 সরানো বা মুছে ফেলা হয়েছে।</translation>
+        </message>
+        <message>
+            <source>Pitch</source>
+            <translation>পিচ</translation>
+        </message>
+        <message>
+            <source>The problem, your idea, the numbers behind it and what you are asking for.</source>
+            <translation>সমস্যা, আপনার আইডিয়া, এর পেছনের সংখ্যা এবং আপনি কী চাইছেন।</translation>
+        </message>
+        <message>
+            <source>Project update</source>
+            <translation>প্রজেক্ট আপডেট</translation>
+        </message>
+        <message>
+            <source>Where things stand, the milestones, what is next and what needs a decision.</source>
+            <translation>কাজ কোথায় দাঁড়িয়ে, মাইলফলক, এরপর কী এবং কোন বিষয়ে সিদ্ধান্ত দরকার।</translation>
+        </message>
+        <message>
+            <source>Lesson</source>
+            <translation>পাঠ</translation>
+        </message>
+        <message>
+            <source>Learning aims, key words, a diagram to talk through and a task for the class.</source>
+            <translation>শেখার লক্ষ্য, মূল শব্দ, আলোচনার জন্য একটি ডায়াগ্রাম এবং ক্লাসের জন্য একটি কাজ।</translation>
+        </message>
+        <message>
+            <source>Event</source>
+            <translation>ইভেন্ট</translation>
+        </message>
+        <message>
+            <source>What is on, when and where, the programme and how people can help.</source>
+            <translation>কী হচ্ছে, কখন ও কোথায়, অনুষ্ঠানসূচি এবং লোকজন কীভাবে সাহায্য করতে পারেন।</translation>
+        </message>
+        <message>
+            <source>Quarterly review</source>
+            <translation>ত্রৈমাসিক পর্যালোচনা</translation>
+        </message>
+        <message>
+            <source>The quarter's figures in a table and chart, what went well and the plan for next.</source>
+            <translation>টেবিল ও চার্টে ত্রৈমাসিকের পরিসংখ্যান, কী ভালো হয়েছে এবং পরের পরিকল্পনা।</translation>
         </message>
     </context>
     <context>

@@ -151,10 +151,6 @@
             <translation>Свака се отвара као нова радна свеска са примерима бројева. Пишите преко њих; збирови прате.</translation>
         </message>
         <message>
-            <source>Start from a blank presentation, or from one you saved as a template.</source>
-            <translation>Почните од празне презентације или од оне коју сте сачували као шаблон.</translation>
-        </message>
-        <message>
             <source>Each one opens as a new document with example text in it. Type over it and save it as your own.</source>
             <translation>Сваки се отвара као нов документ са примером текста. Пишите преко њега и сачувајте као своје.</translation>
         </message>
@@ -165,6 +161,10 @@
         <message>
             <source>Opening %1</source>
             <translation>Отварање %1</translation>
+        </message>
+        <message>
+            <source>Each one opens as a new presentation with example slides in it. Type over them; new slides you add follow the same design.</source>
+            <translation>Сваки се отвара као нова презентација са примерима слајдова. Пишите преко њих; нови слајдови које додате имаће исти дизајн.</translation>
         </message>
     </context>
     <context>
@@ -320,6 +320,46 @@
         <message>
             <source>%1 has been moved or deleted.</source>
             <translation>%1 је премештен или избрисан.</translation>
+        </message>
+        <message>
+            <source>Pitch</source>
+            <translation>Представљање идеје</translation>
+        </message>
+        <message>
+            <source>The problem, your idea, the numbers behind it and what you are asking for.</source>
+            <translation>Проблем, ваша идеја, бројке иза ње и шта тражите.</translation>
+        </message>
+        <message>
+            <source>Project update</source>
+            <translation>Стање пројекта</translation>
+        </message>
+        <message>
+            <source>Where things stand, the milestones, what is next and what needs a decision.</source>
+            <translation>Докле се стигло, кључне етапе, шта следи и о чему треба одлучити.</translation>
+        </message>
+        <message>
+            <source>Lesson</source>
+            <translation>Час</translation>
+        </message>
+        <message>
+            <source>Learning aims, key words, a diagram to talk through and a task for the class.</source>
+            <translation>Циљеви учења, кључне речи, дијаграм за разговор и задатак за одељење.</translation>
+        </message>
+        <message>
+            <source>Event</source>
+            <translation>Догађај</translation>
+        </message>
+        <message>
+            <source>What is on, when and where, the programme and how people can help.</source>
+            <translation>Шта се дешава, када и где, програм и како људи могу да помогну.</translation>
+        </message>
+        <message>
+            <source>Quarterly review</source>
+            <translation>Тромесечни преглед</translation>
+        </message>
+        <message>
+            <source>The quarter's figures in a table and chart, what went well and the plan for next.</source>
+            <translation>Бројке за тромесечје у табели и графикону, шта је прошло добро и план за следеће.</translation>
         </message>
     </context>
     <context>

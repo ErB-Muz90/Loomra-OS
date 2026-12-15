@@ -151,10 +151,6 @@
             <translation>각 템플릿은 예제 수치가 들어 있는 새 통합 문서로 열립니다. 그 위에 입력하면 합계가 따라서 바뀝니다.</translation>
         </message>
         <message>
-            <source>Start from a blank presentation, or from one you saved as a template.</source>
-            <translation>빈 프레젠테이션이나 템플릿으로 저장한 프레젠테이션에서 시작하세요.</translation>
-        </message>
-        <message>
             <source>Each one opens as a new document with example text in it. Type over it and save it as your own.</source>
             <translation>각 템플릿은 예제 텍스트가 들어 있는 새 문서로 열립니다. 그 위에 입력하고 내 문서로 저장하세요.</translation>
         </message>
@@ -165,6 +161,10 @@
         <message>
             <source>Opening %1</source>
             <translation>%1 여는 중</translation>
+        </message>
+        <message>
+            <source>Each one opens as a new presentation with example slides in it. Type over them; new slides you add follow the same design.</source>
+            <translation>각 템플릿은 예제 슬라이드가 들어 있는 새 프레젠테이션으로 열립니다. 그 위에 입력하세요. 새로 추가하는 슬라이드도 같은 디자인을 따릅니다.</translation>
         </message>
     </context>
     <context>
@@ -320,6 +320,46 @@
         <message>
             <source>%1 has been moved or deleted.</source>
             <translation>%1이(가) 이동되었거나 삭제되었습니다.</translation>
+        </message>
+        <message>
+            <source>Pitch</source>
+            <translation>제안 발표</translation>
+        </message>
+        <message>
+            <source>The problem, your idea, the numbers behind it and what you are asking for.</source>
+            <translation>문제, 아이디어, 이를 뒷받침하는 수치, 요청 사항을 담습니다.</translation>
+        </message>
+        <message>
+            <source>Project update</source>
+            <translation>프로젝트 진행 상황</translation>
+        </message>
+        <message>
+            <source>Where things stand, the milestones, what is next and what needs a decision.</source>
+            <translation>현재 상황, 주요 일정, 다음 할 일, 결정이 필요한 사항을 정리합니다.</translation>
+        </message>
+        <message>
+            <source>Lesson</source>
+            <translation>수업</translation>
+        </message>
+        <message>
+            <source>Learning aims, key words, a diagram to talk through and a task for the class.</source>
+            <translation>학습 목표, 핵심 단어, 함께 설명할 도표, 학급 과제를 담습니다.</translation>
+        </message>
+        <message>
+            <source>Event</source>
+            <translation>행사</translation>
+        </message>
+        <message>
+            <source>What is on, when and where, the programme and how people can help.</source>
+            <translation>행사 내용, 일시와 장소, 프로그램, 도울 수 있는 방법을 안내합니다.</translation>
+        </message>
+        <message>
+            <source>Quarterly review</source>
+            <translation>분기 검토</translation>
+        </message>
+        <message>
+            <source>The quarter's figures in a table and chart, what went well and the plan for next.</source>
+            <translation>분기 수치를 표와 차트로 보여 주고, 잘된 점과 다음 계획을 정리합니다.</translation>
         </message>
     </context>
     <context>

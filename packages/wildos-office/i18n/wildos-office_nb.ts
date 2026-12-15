@@ -151,10 +151,6 @@
             <translation>Hvert av dem åpnes som en ny arbeidsbok med eksempeltall i. Skriv over dem, så følger summene med.</translation>
         </message>
         <message>
-            <source>Start from a blank presentation, or from one you saved as a template.</source>
-            <translation>Begynn med en tom presentasjon, eller med en du har lagret som mal.</translation>
-        </message>
-        <message>
             <source>Each one opens as a new document with example text in it. Type over it and save it as your own.</source>
             <translation>Hvert av dem åpnes som et nytt dokument med eksempeltekst i. Skriv over den, og lagre det som ditt eget.</translation>
         </message>
@@ -165,6 +161,10 @@
         <message>
             <source>Opening %1</source>
             <translation>Åpner %1</translation>
+        </message>
+        <message>
+            <source>Each one opens as a new presentation with example slides in it. Type over them; new slides you add follow the same design.</source>
+            <translation>Hvert av dem åpnes som en ny presentasjon med eksempellysbilder i. Skriv over dem. Nye lysbilder du legger til, får samme design.</translation>
         </message>
     </context>
     <context>
@@ -320,6 +320,46 @@
         <message>
             <source>%1 has been moved or deleted.</source>
             <translation>%1 er flyttet eller slettet.</translation>
+        </message>
+        <message>
+            <source>Pitch</source>
+            <translation>Pitch</translation>
+        </message>
+        <message>
+            <source>The problem, your idea, the numbers behind it and what you are asking for.</source>
+            <translation>Problemet, ideen din, tallene bak den og hva du ber om.</translation>
+        </message>
+        <message>
+            <source>Project update</source>
+            <translation>Prosjektstatus</translation>
+        </message>
+        <message>
+            <source>Where things stand, the milestones, what is next and what needs a decision.</source>
+            <translation>Hvor ting står, milepælene, hva som kommer nå og hva som trenger en beslutning.</translation>
+        </message>
+        <message>
+            <source>Lesson</source>
+            <translation>Undervisningstime</translation>
+        </message>
+        <message>
+            <source>Learning aims, key words, a diagram to talk through and a task for the class.</source>
+            <translation>Læringsmål, nøkkelord, et diagram å snakke rundt og en oppgave til klassen.</translation>
+        </message>
+        <message>
+            <source>Event</source>
+            <translation>Arrangement</translation>
+        </message>
+        <message>
+            <source>What is on, when and where, the programme and how people can help.</source>
+            <translation>Hva som skjer, når og hvor, programmet og hvordan folk kan hjelpe.</translation>
+        </message>
+        <message>
+            <source>Quarterly review</source>
+            <translation>Kvartalsgjennomgang</translation>
+        </message>
+        <message>
+            <source>The quarter's figures in a table and chart, what went well and the plan for next.</source>
+            <translation>Kvartalets tall i en tabell og et diagram, hva som gikk bra og planen for neste.</translation>
         </message>
     </context>
     <context>

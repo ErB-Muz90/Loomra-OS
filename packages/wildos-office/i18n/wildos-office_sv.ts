@@ -151,10 +151,6 @@
             <translation>Var och en öppnas som en ny arbetsbok med exempelsiffror. Skriv över dem, så följer summorna med.</translation>
         </message>
         <message>
-            <source>Start from a blank presentation, or from one you saved as a template.</source>
-            <translation>Börja med en tom presentation, eller med en som du sparat som mall.</translation>
-        </message>
-        <message>
             <source>Each one opens as a new document with example text in it. Type over it and save it as your own.</source>
             <translation>Var och en öppnas som ett nytt dokument med exempeltext. Skriv över den och spara den som din egen.</translation>
         </message>
@@ -165,6 +161,10 @@
         <message>
             <source>Opening %1</source>
             <translation>Öppnar %1</translation>
+        </message>
+        <message>
+            <source>Each one opens as a new presentation with example slides in it. Type over them; new slides you add follow the same design.</source>
+            <translation>Var och en öppnas som en ny presentation med exempelbilder. Skriv över dem. Nya bilder du lägger till får samma design.</translation>
         </message>
     </context>
     <context>
@@ -320,6 +320,46 @@
         <message>
             <source>%1 has been moved or deleted.</source>
             <translation>%1 har flyttats eller tagits bort.</translation>
+        </message>
+        <message>
+            <source>Pitch</source>
+            <translation>Pitch</translation>
+        </message>
+        <message>
+            <source>The problem, your idea, the numbers behind it and what you are asking for.</source>
+            <translation>Problemet, din idé, siffrorna bakom den och vad du ber om.</translation>
+        </message>
+        <message>
+            <source>Project update</source>
+            <translation>Projektstatus</translation>
+        </message>
+        <message>
+            <source>Where things stand, the milestones, what is next and what needs a decision.</source>
+            <translation>Läget just nu, milstolparna, vad som händer härnäst och vad som behöver beslutas.</translation>
+        </message>
+        <message>
+            <source>Lesson</source>
+            <translation>Lektion</translation>
+        </message>
+        <message>
+            <source>Learning aims, key words, a diagram to talk through and a task for the class.</source>
+            <translation>Lärandemål, nyckelord, ett diagram att gå igenom och en uppgift för klassen.</translation>
+        </message>
+        <message>
+            <source>Event</source>
+            <translation>Evenemang</translation>
+        </message>
+        <message>
+            <source>What is on, when and where, the programme and how people can help.</source>
+            <translation>Vad som händer, när och var, programmet och hur folk kan hjälpa till.</translation>
+        </message>
+        <message>
+            <source>Quarterly review</source>
+            <translation>Kvartalsgenomgång</translation>
+        </message>
+        <message>
+            <source>The quarter's figures in a table and chart, what went well and the plan for next.</source>
+            <translation>Kvartalets siffror i en tabell och ett diagram, vad som gick bra och planen för nästa.</translation>
         </message>
     </context>
     <context>

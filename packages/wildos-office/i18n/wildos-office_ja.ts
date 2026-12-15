@@ -151,10 +151,6 @@
             <translation>どれも、サンプルの数値が入った新しいブックとして開きます。上書き入力すると、合計も追従します。</translation>
         </message>
         <message>
-            <source>Start from a blank presentation, or from one you saved as a template.</source>
-            <translation>白紙のプレゼンテーション、またはテンプレートとして保存したものから始めます。</translation>
-        </message>
-        <message>
             <source>Each one opens as a new document with example text in it. Type over it and save it as your own.</source>
             <translation>どれも、サンプルのテキストが入った新しいドキュメントとして開きます。上書き入力して、自分のものとして保存してください。</translation>
         </message>
@@ -165,6 +161,10 @@
         <message>
             <source>Opening %1</source>
             <translation>%1 を開いています</translation>
+        </message>
+        <message>
+            <source>Each one opens as a new presentation with example slides in it. Type over them; new slides you add follow the same design.</source>
+            <translation>どれも、サンプルのスライドが入った新しいプレゼンテーションとして開きます。上書き入力してください。追加した新しいスライドも同じデザインになります。</translation>
         </message>
     </context>
     <context>
@@ -320,6 +320,46 @@
         <message>
             <source>%1 has been moved or deleted.</source>
             <translation>%1 は移動または削除されました。</translation>
+        </message>
+        <message>
+            <source>Pitch</source>
+            <translation>ピッチ</translation>
+        </message>
+        <message>
+            <source>The problem, your idea, the numbers behind it and what you are asking for.</source>
+            <translation>課題、アイデア、それを裏付ける数字、そして求めることをまとめます。</translation>
+        </message>
+        <message>
+            <source>Project update</source>
+            <translation>プロジェクトの進捗</translation>
+        </message>
+        <message>
+            <source>Where things stand, the milestones, what is next and what needs a decision.</source>
+            <translation>現状、マイルストーン、次の作業、判断が必要な事項をまとめます。</translation>
+        </message>
+        <message>
+            <source>Lesson</source>
+            <translation>授業</translation>
+        </message>
+        <message>
+            <source>Learning aims, key words, a diagram to talk through and a task for the class.</source>
+            <translation>学習目標、キーワード、説明用の図、クラスへの課題を含みます。</translation>
+        </message>
+        <message>
+            <source>Event</source>
+            <translation>イベント</translation>
+        </message>
+        <message>
+            <source>What is on, when and where, the programme and how people can help.</source>
+            <translation>内容、日時と場所、プログラム、協力のお願いをまとめます。</translation>
+        </message>
+        <message>
+            <source>Quarterly review</source>
+            <translation>四半期レビュー</translation>
+        </message>
+        <message>
+            <source>The quarter's figures in a table and chart, what went well and the plan for next.</source>
+            <translation>四半期の数値を表とグラフで示し、うまくいった点と次の計画をまとめます。</translation>
         </message>
     </context>
     <context>

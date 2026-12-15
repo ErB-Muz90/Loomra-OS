@@ -151,10 +151,6 @@
             <translation>Vsaka se odpre kot nov delovni zvezek z vzorčnimi številkami. Pišite čez njih; vsote se sproti posodabljajo.</translation>
         </message>
         <message>
-            <source>Start from a blank presentation, or from one you saved as a template.</source>
-            <translation>Začnite s prazno predstavitvijo ali s tisto, ki ste jo shranili kot predlogo.</translation>
-        </message>
-        <message>
             <source>Each one opens as a new document with example text in it. Type over it and save it as your own.</source>
             <translation>Vsak se odpre kot nov dokument z vzorčnim besedilom. Pišite čez njega in ga shranite kot svojega.</translation>
         </message>
@@ -165,6 +161,10 @@
         <message>
             <source>Opening %1</source>
             <translation>Odpiranje %1</translation>
+        </message>
+        <message>
+            <source>Each one opens as a new presentation with example slides in it. Type over them; new slides you add follow the same design.</source>
+            <translation>Vsaka se odpre kot nova predstavitev z vzorčnimi diapozitivi. Pišite čeznje; novi diapozitivi, ki jih dodate, bodo imeli enak videz.</translation>
         </message>
     </context>
     <context>
@@ -320,6 +320,46 @@
         <message>
             <source>%1 has been moved or deleted.</source>
             <translation>%1 je bil premaknjen ali izbrisan.</translation>
+        </message>
+        <message>
+            <source>Pitch</source>
+            <translation>Predstavitev ideje</translation>
+        </message>
+        <message>
+            <source>The problem, your idea, the numbers behind it and what you are asking for.</source>
+            <translation>Težava, vaša ideja, številke za njo in kaj prosite.</translation>
+        </message>
+        <message>
+            <source>Project update</source>
+            <translation>Stanje projekta</translation>
+        </message>
+        <message>
+            <source>Where things stand, the milestones, what is next and what needs a decision.</source>
+            <translation>Kje smo, mejniki, kaj sledi in o čem je treba odločiti.</translation>
+        </message>
+        <message>
+            <source>Lesson</source>
+            <translation>Učna ura</translation>
+        </message>
+        <message>
+            <source>Learning aims, key words, a diagram to talk through and a task for the class.</source>
+            <translation>Učni cilji, ključne besede, diagram za pogovor in naloga za razred.</translation>
+        </message>
+        <message>
+            <source>Event</source>
+            <translation>Dogodek</translation>
+        </message>
+        <message>
+            <source>What is on, when and where, the programme and how people can help.</source>
+            <translation>Kaj se dogaja, kdaj in kje, program in kako lahko ljudje pomagajo.</translation>
+        </message>
+        <message>
+            <source>Quarterly review</source>
+            <translation>Četrtletni pregled</translation>
+        </message>
+        <message>
+            <source>The quarter's figures in a table and chart, what went well and the plan for next.</source>
+            <translation>Številke četrtletja v tabeli in grafikonu, kaj je šlo dobro in načrt za naslednje.</translation>
         </message>
     </context>
     <context>
