@@ -113,6 +113,29 @@ namespace WildOS.Guest
                 }
             }
             if (moved > 0) Log.Write("folders: Desktop, Documents, Downloads and Pictures point at " + Share);
+            TrustShare();
+        }
+
+        // Windows takes a network share it doesn't know for the internet,
+        // so every program started from Z: first got "Open File - Security
+        // Warning". The shared folders are the user's own Wild OS files:
+        // listed as Local intranet, they open like files on C:.
+        static void TrustShare()
+        {
+            try
+            {
+                using (RegistryKey key = Registry.CurrentUser.CreateSubKey(@"Software\Microsoft\Windows\CurrentVersion\Internet Settings\ZoneMap\Domains\tsclient"))
+                {
+                    object value = key.GetValue("file");
+                    if (value is int && (int)value == 1) return;
+                    key.SetValue("file", 1, RegistryValueKind.DWord);
+                    Log.Write("folders: " + Share + " is a trusted local place");
+                }
+            }
+            catch (Exception e)
+            {
+                Log.Write("folders: couldn't trust " + Share + ": " + e.Message);
+            }
         }
     }
 }

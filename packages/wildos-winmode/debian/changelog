@@ -1,3 +1,10 @@
+wildos-winmode (0.3.50) trixie; urgency=medium
+
+  * Programs started from Z: open without Windows' "Open File - Security
+    Warning" first.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 15 Dec 2026 17:05:59 +0000
+
 wildos-winmode (0.3.49) trixie; urgency=medium
 
   * Installers run as administrator find the shared folders: they are
