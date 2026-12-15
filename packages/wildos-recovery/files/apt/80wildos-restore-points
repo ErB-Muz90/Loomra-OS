@@ -9,3 +9,6 @@ DPkg::Pre-Install-Pkgs { "if [ -x /usr/libexec/wildos/restore-points ]; then /us
 DPkg::Tools::Options::"if [ -x /usr/libexec/wildos/restore-points ]; then /usr/libexec/wildos/restore-points apt-pkgs; else cat >/dev/null; fi"::Version "3";
 // What changed goes into the restore point's summary afterwards.
 DPkg::Post-Invoke { "if [ -x /usr/libexec/wildos/restore-points ]; then /usr/libexec/wildos/restore-points apt-post; fi"; };
+// After the update lists are fetched: a hold left by going back to a
+// restore point is lifted once a newer Wild OS build is out.
+APT::Update::Post-Invoke-Success { "if [ -x /usr/libexec/wildos/restore-points ]; then /usr/libexec/wildos/restore-points expire-holds || true; fi"; };

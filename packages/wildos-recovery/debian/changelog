@@ -1,3 +1,10 @@
+wildos-recovery (0.1.20) trixie; urgency=medium
+
+  * After going back to a restore point, updates install again as soon as
+    a newer Wild OS build is out, instead of failing for two weeks.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 15 Dec 2026 19:09:07 +0000
+
 wildos-recovery (0.1.19) trixie; urgency=medium
 
   * If the start-up menu is ever found missing or empty, Wild OS writes it

@@ -855,12 +855,47 @@ def write_hold(root, info, days=14):
 
 def expire_holds(root="/"):
     path = root.rstrip("/") + HOLD_FILE
+    held = 0
     for line in read_lines(path):
         m = re.match(r"# Expires: (\d+)", line)
         if m and int(m.group(1)) < time.time():
             os.unlink(path)
             log("hold back expired")
             return
+        m = re.match(r"Pin: version \S*\+r(\d+)$", line)
+        if m:
+            held = max(held, int(m.group(1)))
+    # The hold keeps the update that was gone back from away, and only it.
+    # A Wild OS package that later builds left alone keeps that build's
+    # version, so the hold also blocked it in every newer build: each
+    # update then failed as a whole for two weeks. Once a newer build is
+    # out, the hold has done its job.
+    newest = newest_build(root)
+    if held and newest > held:
+        os.unlink(path)
+        log(f"hold back lifted: build {newest} is out")
+
+
+def newest_build(root="/"):
+    """The newest Wild OS build the update lists offer."""
+    lists = root.rstrip("/") + "/var/lib/apt/lists"
+    newest = 0
+    try:
+        names = os.listdir(lists)
+    except OSError:
+        return 0
+    for name in names:
+        if "wildos" not in name or not name.endswith("_Packages"):
+            continue
+        package = None
+        for line in read_lines(os.path.join(lists, name)):
+            if line.startswith("Package: "):
+                package = line[9:].strip()
+            elif line.startswith("Version: ") and package and package.startswith("wildos-"):
+                m = BUILD.search(line[9:].strip())
+                if m:
+                    newest = max(newest, int(m.group(1)))
+    return newest
 
 
 # ---------------------------------------------------------------- going back
