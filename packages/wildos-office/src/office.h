@@ -7,6 +7,9 @@
 #include <QVariantList>
 #include <QtQml/qqmlregistration.h>
 
+#include <atomic>
+#include <memory>
+
 // Everything the start screen knows: which app it is (Write, Tables or
 // Slides),
 // the templates, the documents LibreOffice opened lately and the ones the
@@ -45,6 +48,7 @@ public:
     static void followSpellingLanguage();
 
     explicit Office(QObject *parent = nullptr);
+    ~Office() override;
 
     bool tables() const { return s_app == Tables; }
     bool slides() const { return s_app == Slides; }
@@ -105,7 +109,7 @@ private:
     QStringList m_pins;
     QHash<QString, qint64> m_hidden;
     bool m_searching = false;
-    int m_searchGeneration = 0;
+    std::shared_ptr<std::atomic<int>> m_searchGeneration = std::make_shared<std::atomic<int>>(0);
     QString m_query;
 
     static App s_app;

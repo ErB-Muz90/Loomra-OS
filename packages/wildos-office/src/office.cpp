@@ -211,6 +211,11 @@ Office::Office(QObject *parent)
     reload();
 }
 
+Office::~Office()
+{
+    m_searchGeneration->fetch_add(1, std::memory_order_relaxed);
+}
+
 QString Office::appName() const
 {
     return pick(tr("Write"), tr("Tables"), tr("Slides"));
@@ -631,7 +636,8 @@ void Office::removeFromPickList(const QString &url) const
 void Office::search(const QString &text)
 {
     m_query = text.trimmed();
-    const int generation = ++m_searchGeneration;
+    const auto searchGeneration = m_searchGeneration;
+    const int generation = searchGeneration->fetch_add(1, std::memory_order_relaxed) + 1;
     if (m_query.isEmpty()) {
         m_results.clear();
         m_searching = false;
@@ -662,7 +668,10 @@ void Office::search(const QString &text)
 
     const QStringList types = pick(writeTypes, tablesTypes, slidesTypes);
     QPointer<Office> self(this);
-    QThread *thread = QThread::create([self, generation, words, types, known, matches]() {
+    QThread *thread = QThread::create([self, generation, searchGeneration, types, known, matches]() {
+        auto cancelled = [&]() {
+            return searchGeneration->load(std::memory_order_relaxed) != generation;
+        };
         QStringList found;
         const QString home = QDir::homePath();
         QStringList roots;
@@ -673,11 +682,17 @@ void Office::search(const QString &text)
         QSet<QString> visited;
         int scanned = 0;
         for (const QString &root : std::as_const(roots)) {
+            if (cancelled()) {
+                return;
+            }
             // Home itself is only searched at the top; its usual folders
             // are searched in full above, and hidden folders never.
             const bool shallow = root == home;
             QDirIterator it(root, QDir::Files | QDir::NoDotAndDotDot, shallow ? QDirIterator::NoIteratorFlags : QDirIterator::Subdirectories);
             while (it.hasNext() && scanned < 40000 && found.size() < 60) {
+                if (cancelled()) {
+                    return;
+                }
                 const QString path = it.next();
                 ++scanned;
                 const QFileInfo info = it.fileInfo();
@@ -689,11 +704,16 @@ void Office::search(const QString &text)
                 found << path;
             }
         }
-        QMetaObject::invokeMethod(qApp, [self, generation, found]() {
-            if (self) {
-                self->finishSearch(generation, found);
-            }
-        });
+        if (cancelled()) {
+            return;
+        }
+        if (QCoreApplication *app = QCoreApplication::instance()) {
+            QMetaObject::invokeMethod(app, [self, generation, found]() {
+                if (self) {
+                    self->finishSearch(generation, found);
+                }
+            });
+        }
     });
     connect(thread, &QThread::finished, thread, &QObject::deleteLater);
     thread->start();
@@ -701,7 +721,7 @@ void Office::search(const QString &text)
 
 void Office::finishSearch(int generation, const QStringList &found)
 {
-    if (generation != m_searchGeneration) {
+    if (generation != m_searchGeneration->load(std::memory_order_relaxed)) {
         return;
     }
     QStringList sorted = found;
