@@ -1,3 +1,14 @@
+wildos-winmode (0.3.49) trixie; urgency=medium
+
+  * Installers run as administrator find the shared folders: they are
+    started from Z: by its share name, and Desktop, Documents, Downloads
+    and Pictures point there too, so setups such as ShareX and FL Studio
+    no longer stop with "path does not exist" or "userdesktop".
+  * Setups that need administrator rights but do not ask for them, such
+    as FL Studio, start with the administrator prompt.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 15 Dec 2026 17:00:10 +0000
+
 wildos-winmode (0.3.48) trixie; urgency=medium
 
   * A Windows program that left processes running after its windows

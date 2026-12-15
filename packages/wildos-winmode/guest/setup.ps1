@@ -234,9 +234,11 @@ Step 'updates' $false {
 }
 
 # 6. Known folders point at the shared folders, so Save in any Windows app
-# lands on Wild OS. These are the values Explorer's own Location tab writes.
-# The drive only exists while a RemoteApp connection is open (wild-guest maps
-# it on connect), and none is open during setup, so nothing here may touch it.
+# lands on Wild OS. These are the values Explorer's own Location tab writes,
+# by the folders' share name rather than the drive letter: a program run as
+# administrator (an installer) doesn't see the letter. The share only exists
+# while a RemoteApp connection is open, and none is open during setup, so
+# nothing here may touch it.
 Step 'known-folders' $true {
     if ($existing) { return }
     $usf = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders'
@@ -247,7 +249,7 @@ Step 'known-folders' $true {
         'Desktop'   = @('Desktop', '{754AC886-DF64-4CBA-86B5-F7FBF4FBCEF5}')
     }
     foreach ($folder in $settings.folders) {
-        $target = "$($drive):\$folder"
+        $target = "\\tsclient\wildos\$folder"
         foreach ($value in $map[$folder]) { Set-Value $usf $value $target 'ExpandString' }
     }
 }

@@ -85,7 +85,7 @@ namespace WildOS.Guest
 
         // A program that asks to run as administrator can't be started by
         // conhost, which has no way to ask for it, so it starts as before.
-        static bool WantsAdmin(string program)
+        internal static bool WantsAdmin(string program)
         {
             foreach (var root in new[] { Registry.CurrentUser, Registry.LocalMachine })
             {
@@ -107,7 +107,7 @@ namespace WildOS.Guest
 
         static readonly IntPtr RT_MANIFEST = new IntPtr(24);
 
-        static string Manifest(string program)
+        internal static string Manifest(string program)
         {
             IntPtr module = Native.LoadLibraryEx(program, IntPtr.Zero, Native.LOAD_LIBRARY_AS_DATAFILE | Native.LOAD_LIBRARY_AS_IMAGE_RESOURCE);
             if (module == IntPtr.Zero) return null;

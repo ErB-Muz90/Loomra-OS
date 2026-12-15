@@ -55,6 +55,7 @@ namespace WildOS.Guest
             Send(Message("session-hello", "pid", (long)Process.GetCurrentProcess().Id));
             try { Theme.Apply(Theme.Load()); } catch (Exception e) { Log.Write("theme: " + e.Message); }
             ConsoleDefault();
+            Elevation.FoldersByShare(SharedDrive());
             pool = new WarmPool();
             new Thread(Watch) { IsBackground = true, Name = "windows" }.Start();
             try
@@ -802,11 +803,27 @@ namespace WildOS.Guest
                     return Message("launched", "pid", (long)pid, "warm", false);
                 }
             }
-            var start = new ProcessStartInfo(program ?? path, args.ToString())
+            string folderToRun = cwd ?? (program == null ? "" : Path.GetDirectoryName(program) ?? "");
+            string argsToRun = args.ToString();
+            // A program that runs as administrator can't see the shared
+            // drive's letter (see Elevation), so it is given the drive by its
+            // share name: an installer that asks for the rights itself
+            // finds its own file again, and one that needs them but doesn't
+            // ask gets Windows' prompt.
+            bool installer = program != null && Elevation.LooksLikeInstaller(program);
+            if (installer || (program != null && Consoles.WantsAdmin(program)))
+            {
+                string drive = SharedDrive();
+                program = Elevation.ByShare(program, drive);
+                folderToRun = Elevation.ByShare(folderToRun, drive);
+                argsToRun = Elevation.CommandLineByShare(argsToRun, drive);
+            }
+            var start = new ProcessStartInfo(program ?? path, argsToRun)
             {
                 UseShellExecute = true,
-                WorkingDirectory = cwd ?? (program == null ? "" : Path.GetDirectoryName(program) ?? ""),
+                WorkingDirectory = folderToRun,
             };
+            if (installer) start.Verb = "runas";
             var leftovers = program == null ? new Dictionary<long, long>() : Leftovers.Find(program);
             try
             {

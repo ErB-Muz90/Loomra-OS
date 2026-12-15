@@ -42,6 +42,7 @@ member [System]System.Diagnostics.Process.set_PriorityClass :: instance void(val
 member [System]System.Diagnostics.ProcessStartInfo..ctor :: instance void(string, string)
 member [System]System.Diagnostics.ProcessStartInfo.set_CreateNoWindow :: instance void(bool)
 member [System]System.Diagnostics.ProcessStartInfo.set_UseShellExecute :: instance void(bool)
+member [System]System.Diagnostics.ProcessStartInfo.set_Verb :: instance void(string)
 member [System]System.Diagnostics.ProcessStartInfo.set_WorkingDirectory :: instance void(string)
 member [System]System.Text.RegularExpressions.Capture.get_Value :: instance string()
 member [System]System.Text.RegularExpressions.Group.get_Success :: instance bool()
