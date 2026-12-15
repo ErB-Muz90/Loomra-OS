@@ -1,3 +1,10 @@
+wildos-edgewidgets (0.1.19) trixie; urgency=medium
+
+  * Searching for a weather place finishes after ten seconds with what
+    was found, instead of searching for ever.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 15 Dec 2026 19:51:15 +0000
+
 wildos-edgewidgets (0.1.18) trixie; urgency=medium
 
   * Desktop widgets' cards draw their shadow and Overclock glow directly

@@ -90,6 +90,35 @@ Item {
         }
         providersSearching = true;
         places.searchLocations(query, providers);
+        searchLimit.restart();
+    }
+
+    // What the providers found for searchString, best match first.
+    function takeResults(searchString: string): void {
+        const list = [];
+        for (let i = 0; i < places.rowCount(); ++i) {
+            const source = places.valueForListIndex(i);
+            if (source) {
+                list.push({ name: places.nameForListIndex(i), source: source });
+            }
+        }
+        const scored = list.map((place, i) => ({ place: place, score: locator.rank(place, searchString), i: i }));
+        scored.sort((a, b) => b.score - a.score || a.i - b.i);
+        locator.providerResults = scored.map(s => s.place);
+        locator.providersSearching = false;
+    }
+
+    // The search only reports done once every provider has answered, and
+    // one that never does (seen from Brazil, #206) left it searching for
+    // ever. After a while it shows what the others found.
+    Timer {
+        id: searchLimit
+        interval: 10000
+        onTriggered: {
+            if (locator.providersSearching) {
+                locator.takeResults(locator.searchedFor);
+            }
+        }
     }
 
     VietnamPlaces {
@@ -114,17 +143,8 @@ Item {
             if (searchString !== locator.searchedFor) {
                 return;
             }
-            const list = [];
-            for (let i = 0; i < places.rowCount(); ++i) {
-                const source = places.valueForListIndex(i);
-                if (source) {
-                    list.push({ name: places.nameForListIndex(i), source: source });
-                }
-            }
-            const scored = list.map((place, i) => ({ place: place, score: locator.rank(place, searchString), i: i }));
-            scored.sort((a, b) => b.score - a.score || a.i - b.i);
-            locator.providerResults = scored.map(s => s.place);
-            locator.providersSearching = false;
+            searchLimit.stop();
+            locator.takeResults(searchString);
         }
     }
 }

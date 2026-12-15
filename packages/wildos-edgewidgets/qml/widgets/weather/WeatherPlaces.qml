@@ -69,6 +69,35 @@ Item {
         }
         providersSearching = true;
         locations.searchLocations(query, providers);
+        searchLimit.restart();
+    }
+
+    // What the providers found for searchString, best match first.
+    function takeResults(searchString: string): void {
+        const list = [];
+        for (let i = 0; i < locations.rowCount(); ++i) {
+            const source = locations.valueForListIndex(i);
+            if (source) {
+                list.push({ name: locations.nameForListIndex(i), source: source });
+            }
+        }
+        const scored = list.map((place, i) => ({ place: place, score: places.rank(place, searchString), i: i }));
+        scored.sort((a, b) => b.score - a.score || a.i - b.i);
+        places.providerResults = scored.map(s => s.place);
+        places.providersSearching = false;
+    }
+
+    // The search only reports done once every provider has answered, and
+    // one that never does (seen from Brazil, #206) left it searching for
+    // ever. After a while it shows what the others found.
+    Timer {
+        id: searchLimit
+        interval: 10000
+        onTriggered: {
+            if (places.providersSearching) {
+                places.takeResults(places.searchedFor);
+            }
+        }
     }
 
     VietnamPlaces {
@@ -87,17 +116,8 @@ Item {
             if (searchString !== places.searchedFor) {
                 return;
             }
-            const list = [];
-            for (let i = 0; i < locations.rowCount(); ++i) {
-                const source = locations.valueForListIndex(i);
-                if (source) {
-                    list.push({ name: locations.nameForListIndex(i), source: source });
-                }
-            }
-            const scored = list.map((place, i) => ({ place: place, score: places.rank(place, searchString), i: i }));
-            scored.sort((a, b) => b.score - a.score || a.i - b.i);
-            places.providerResults = scored.map(s => s.place);
-            places.providersSearching = false;
+            searchLimit.stop();
+            places.takeResults(searchString);
         }
     }
 }
