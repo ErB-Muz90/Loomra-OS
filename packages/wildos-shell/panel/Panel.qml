@@ -1124,11 +1124,23 @@ Item {
         Accessible.ignored: true
 
         // As on the button itself: a click that closes Start takes its focus
-        // first, so the state at press time decides.
+        // first, so the state at press time decides. With no window open the
+        // popup can already have shut on that same press (the panel takes
+        // focus before the press reaches here), so a close just before it
+        // counts as open.
         property bool wasExpanded: false
+        property double closedAt: 0
+        Connections {
+            target: startCorner.start
+            function onExpandedChanged(): void {
+                if (!startCorner.start.expanded) {
+                    startCorner.closedAt = Date.now();
+                }
+            }
+        }
         onPressed: mouse => {
             if (mouse.button === Qt.LeftButton) {
-                wasExpanded = start.expanded;
+                wasExpanded = start.expanded || Date.now() - closedAt < 250;
             }
         }
         onClicked: mouse => {

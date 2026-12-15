@@ -1,3 +1,10 @@
+wildos-shell (0.1.98) trixie; urgency=medium
+
+  * Clicking the corner left of Start closes Start again when no window
+    is open, instead of opening it a second time.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 15 Dec 2026 14:34:49 +0000
+
 wildos-shell (0.1.97) trixie; urgency=medium
 
   * Windows mode apps join arranged desktops like any other app.
