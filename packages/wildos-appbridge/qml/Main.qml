@@ -35,15 +35,40 @@ Window {
     // A file that is not a Windows program has no other way to run either.
     readonly property bool notWindows: root.state === "failed" && Bridge.notWindows
 
-    width: preview ? 1440 : dialogWidth + margin * 2
-    height: preview ? 900 : dialog.height + margin * 2 + 40
-    // A fixed size, as a dialog has: on an arranged desktop it would
-    // otherwise be stretched into the layout, and its card, cut out of the
-    // window by a mask drawn for this size, stops taking clicks and drags.
-    minimumWidth: width
-    maximumWidth: width
-    minimumHeight: height
-    maximumHeight: height
+    // The size the card needs. The window is held to it, as a dialog is:
+    // on an arranged desktop it would otherwise be stretched into the
+    // layout, and its card, cut out of the window by a mask drawn for this
+    // size, stops taking clicks and drags. The limits follow the size the
+    // card needs, not the window's own, so the window still grows with it.
+    readonly property int wantedWidth: preview ? 1440 : dialogWidth + margin * 2
+    readonly property int wantedHeight: preview ? 900 : dialog.height + margin * 2 + 40
+    width: wantedWidth
+    height: wantedHeight
+    onWantedWidthChanged: holdSize()
+    onWantedHeightChanged: holdSize()
+
+    // The limit in the way moves first, so the new size is never clamped
+    // to the old one.
+    function holdSize(): void {
+        if (wantedWidth >= maximumWidth) {
+            maximumWidth = wantedWidth;
+            width = wantedWidth;
+            minimumWidth = wantedWidth;
+        } else {
+            minimumWidth = wantedWidth;
+            width = wantedWidth;
+            maximumWidth = wantedWidth;
+        }
+        if (wantedHeight >= maximumHeight) {
+            maximumHeight = wantedHeight;
+            height = wantedHeight;
+            minimumHeight = wantedHeight;
+        } else {
+            minimumHeight = wantedHeight;
+            height = wantedHeight;
+            maximumHeight = wantedHeight;
+        }
+    }
     visible: true
     color: preview ? UI.Style.lakeNavy : "transparent"
     flags: Qt.Window | Qt.FramelessWindowHint
@@ -55,7 +80,10 @@ Window {
         }
     }
 
-    Component.onCompleted: updateRegion()
+    Component.onCompleted: {
+        holdSize();
+        updateRegion();
+    }
 
     Shortcut {
         sequence: "Escape"
