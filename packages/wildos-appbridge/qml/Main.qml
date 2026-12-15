@@ -37,6 +37,13 @@ Window {
 
     width: preview ? 1440 : dialogWidth + margin * 2
     height: preview ? 900 : dialog.height + margin * 2 + 40
+    // A fixed size, as a dialog has: on an arranged desktop it would
+    // otherwise be stretched into the layout, and its card, cut out of the
+    // window by a mask drawn for this size, stops taking clicks and drags.
+    minimumWidth: width
+    maximumWidth: width
+    minimumHeight: height
+    maximumHeight: height
     visible: true
     color: preview ? UI.Style.lakeNavy : "transparent"
     flags: Qt.Window | Qt.FramelessWindowHint
