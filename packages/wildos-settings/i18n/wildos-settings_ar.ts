@@ -2836,8 +2836,8 @@
             <translation>تطبيقات عائمة دائمًا</translation>
         </message>
         <message>
-            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
-            <translation>تحتفظ هذه التطبيقات بحجمها ومكانها على أسطح المكتب المرتبة. تبقى مربعات الحوار وتطبيقات وضع Windows والنوافذ التي تبقى فوق غيرها عائمة دائمًا.</translation>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs and windows kept on top always float.</source>
+            <translation>تحتفظ هذه التطبيقات بحجمها ومكانها على أسطح المكتب المرتبة. تبقى مربعات الحوار والنوافذ التي تبقى فوق غيرها عائمة دائمًا.</translation>
         </message>
         <message>
             <source>Remove</source>

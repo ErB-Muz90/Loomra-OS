@@ -2826,8 +2826,8 @@
             <translation>Aplikasi yang selalu mengambang</translation>
         </message>
         <message>
-            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
-            <translation>Aplikasi ini mempertahankan ukuran dan posisinya sendiri di desktop yang tersusun. Dialog, aplikasi Mode Windows, dan jendela yang selalu di atas selalu mengambang.</translation>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs and windows kept on top always float.</source>
+            <translation>Aplikasi ini mempertahankan ukuran dan posisinya sendiri di desktop yang tersusun. Dialog dan jendela yang selalu di atas selalu mengambang.</translation>
         </message>
         <message>
             <source>Remove</source>

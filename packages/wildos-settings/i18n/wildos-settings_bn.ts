@@ -2828,8 +2828,8 @@
             <translation>যে অ্যাপগুলো সবসময় ভাসে</translation>
         </message>
         <message>
-            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
-            <translation>এই অ্যাপগুলো সাজানো ডেস্কটপে নিজের আকার ও জায়গা ধরে রাখে। ডায়ালগ, Windows মোডের অ্যাপ এবং সবার ওপরে রাখা উইন্ডো সবসময় ভাসে।</translation>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs and windows kept on top always float.</source>
+            <translation>এই অ্যাপগুলো সাজানো ডেস্কটপে নিজের আকার ও জায়গা ধরে রাখে। ডায়ালগ এবং সবার ওপরে রাখা উইন্ডো সবসময় ভাসে।</translation>
         </message>
         <message>
             <source>Remove</source>

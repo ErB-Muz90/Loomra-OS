@@ -2830,8 +2830,8 @@
             <translation>Aplikacije koje se uvijek slobodno pomiču</translation>
         </message>
         <message>
-            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
-            <translation>Ove aplikacije zadržavaju vlastitu veličinu i mjesto na raspoređenim radnim površinama. Dijaloški okviri, aplikacije u Windows načinu rada i prozori uvijek na vrhu uvijek se slobodno pomiču.</translation>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs and windows kept on top always float.</source>
+            <translation>Ove aplikacije zadržavaju vlastitu veličinu i mjesto na raspoređenim radnim površinama. Dijaloški okviri i prozori uvijek na vrhu uvijek se slobodno pomiču.</translation>
         </message>
         <message>
             <source>Remove</source>

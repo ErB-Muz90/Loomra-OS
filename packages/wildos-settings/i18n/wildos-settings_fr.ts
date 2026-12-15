@@ -2828,8 +2828,8 @@
             <translation>Applications toujours libres</translation>
         </message>
         <message>
-            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
-            <translation>Ces applications gardent leur propre taille et leur place sur les bureaux organisés. Les boîtes de dialogue, les applications du mode Windows et les fenêtres toujours au premier plan restent toujours libres.</translation>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs and windows kept on top always float.</source>
+            <translation>Ces applications gardent leur propre taille et leur place sur les bureaux organisés. Les boîtes de dialogue et les fenêtres toujours au premier plan restent toujours libres.</translation>
         </message>
         <message>
             <source>Remove</source>

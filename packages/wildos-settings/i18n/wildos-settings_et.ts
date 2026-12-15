@@ -2828,8 +2828,8 @@
             <translation>Alati vabalt liikuvad rakendused</translation>
         </message>
         <message>
-            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
-            <translation>Need rakendused säilitavad korraldatud töölaudadel oma suuruse ja koha. Dialoogid, Windowsi režiimi rakendused ja alati pealmised aknad liiguvad alati vabalt.</translation>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs and windows kept on top always float.</source>
+            <translation>Need rakendused säilitavad korraldatud töölaudadel oma suuruse ja koha. Dialoogid ja alati pealmised aknad liiguvad alati vabalt.</translation>
         </message>
         <message>
             <source>Remove</source>

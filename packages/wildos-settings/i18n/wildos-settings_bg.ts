@@ -2828,8 +2828,8 @@
             <translation>Приложения, които винаги се местят свободно</translation>
         </message>
         <message>
-            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
-            <translation>Тези приложения запазват своя размер и място на подредените работни плотове. Диалоговите прозорци, приложенията в режим Windows и прозорците, винаги стоящи отгоре, винаги се местят свободно.</translation>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs and windows kept on top always float.</source>
+            <translation>Тези приложения запазват своя размер и място на подредените работни плотове. Диалоговите прозорци и прозорците, винаги стоящи отгоре, винаги се местят свободно.</translation>
         </message>
         <message>
             <source>Remove</source>

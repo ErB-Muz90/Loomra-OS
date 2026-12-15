@@ -2828,8 +2828,8 @@
             <translation>Apps die altijd zweven</translation>
         </message>
         <message>
-            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
-            <translation>Deze apps houden hun eigen grootte en plek op gerangschikte bureaubladen. Dialoogvensters, apps in Windows-modus en vensters die altijd bovenaan blijven, zweven altijd.</translation>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs and windows kept on top always float.</source>
+            <translation>Deze apps houden hun eigen grootte en plek op gerangschikte bureaubladen. Dialoogvensters en vensters die altijd bovenaan blijven, zweven altijd.</translation>
         </message>
         <message>
             <source>Remove</source>

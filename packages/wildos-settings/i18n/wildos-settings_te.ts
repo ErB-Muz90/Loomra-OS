@@ -2828,8 +2828,8 @@
             <translation>ఎల్లప్పుడూ స్వేచ్ఛగా కదిలే యాప్‌లు</translation>
         </message>
         <message>
-            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
-            <translation>ఈ యాప్‌లు అమర్చిన డెస్క్‌టాప్‌లలో తమ సొంత పరిమాణం, స్థానం ఉంచుకుంటాయి. డైలాగ్‌లు, Windows మోడ్ యాప్‌లు, ఎల్లప్పుడూ పైన ఉంచిన విండోలు ఎల్లప్పుడూ స్వేచ్ఛగా కదులుతాయి.</translation>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs and windows kept on top always float.</source>
+            <translation>ఈ యాప్‌లు అమర్చిన డెస్క్‌టాప్‌లలో తమ సొంత పరిమాణం, స్థానం ఉంచుకుంటాయి. డైలాగ్‌లు, ఎల్లప్పుడూ పైన ఉంచిన విండోలు ఎల్లప్పుడూ స్వేచ్ఛగా కదులుతాయి.</translation>
         </message>
         <message>
             <source>Remove</source>

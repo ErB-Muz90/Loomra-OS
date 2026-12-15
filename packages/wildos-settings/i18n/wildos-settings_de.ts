@@ -2828,8 +2828,8 @@
             <translation>Apps, die immer frei beweglich bleiben</translation>
         </message>
         <message>
-            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
-            <translation>Diese Apps behalten auf angeordneten Desktops ihre eigene Größe und Position. Dialogfelder, Apps im Windows-Modus und Fenster, die immer im Vordergrund sind, bleiben immer frei beweglich.</translation>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs and windows kept on top always float.</source>
+            <translation>Diese Apps behalten auf angeordneten Desktops ihre eigene Größe und Position. Dialogfelder und Fenster, die immer im Vordergrund sind, bleiben immer frei beweglich.</translation>
         </message>
         <message>
             <source>Remove</source>

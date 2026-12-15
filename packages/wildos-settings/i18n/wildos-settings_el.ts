@@ -2828,8 +2828,8 @@
             <translation>Εφαρμογές που μετακινούνται πάντα ελεύθερα</translation>
         </message>
         <message>
-            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
-            <translation>Αυτές οι εφαρμογές διατηρούν το δικό τους μέγεθος και θέση στις τακτοποιημένες επιφάνειες εργασίας. Τα παράθυρα διαλόγου, οι εφαρμογές της λειτουργίας Windows και τα παράθυρα που μένουν πάντα από πάνω μετακινούνται πάντα ελεύθερα.</translation>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs and windows kept on top always float.</source>
+            <translation>Αυτές οι εφαρμογές διατηρούν το δικό τους μέγεθος και θέση στις τακτοποιημένες επιφάνειες εργασίας. Τα παράθυρα διαλόγου και τα παράθυρα που μένουν πάντα από πάνω μετακινούνται πάντα ελεύθερα.</translation>
         </message>
         <message>
             <source>Remove</source>

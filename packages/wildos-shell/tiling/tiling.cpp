@@ -86,14 +86,6 @@ bool shellApp(const QString &id)
     return ids.contains(id);
 }
 
-// Windows mode's apps are RemoteApp windows whose place and size Windows
-// sets and keeps sending again; arranging them would fight it.
-bool windowsModeApp(KWin::Window *window)
-{
-    const QString cls = window->resourceClass().toLower();
-    return cls.startsWith(QLatin1String("wildos-winmode-")) || cls.startsWith(QLatin1String("rail:"));
-}
-
 QString appIdOf(KWin::Window *window)
 {
     const QString desktop = window->desktopFileName();
@@ -428,8 +420,10 @@ void Tiling::forget(KWin::Window *window)
 // Joins a layout: normal, resizable windows that belong to one desktop.
 // Left out: dialogs and anything with a parent, pop-ups, fixed-size
 // windows, windows kept on top or below, ones on every desktop or left off
-// the taskbar, the desktop's own surfaces, Windows mode's apps and the apps
-// chosen to float in Settings.
+// the taskbar, the desktop's own surfaces and the apps chosen to float in
+// Settings. Windows mode's apps join too: wildos-rdp hands the size KWin
+// gives them on to Windows, as it does for a snap, and one whose size
+// Windows keeps fixed just keeps it in its place.
 bool Tiling::tileable(KWin::Window *window) const
 {
     if (!window || window->isDeleted() || window->isInternal() || window->isUnmanaged() || !window->isClient()) {
@@ -450,7 +444,7 @@ bool Tiling::tileable(KWin::Window *window) const
         return false;
     }
     const QString id = appIdOf(window);
-    if (shellApp(id) || shellApp(window->resourceName()) || windowsModeApp(window)) {
+    if (shellApp(id) || shellApp(window->resourceName())) {
         return false;
     }
     return !m_floatApps.contains(id, Qt::CaseInsensitive) && !m_floatApps.contains(window->resourceClass(), Qt::CaseInsensitive);

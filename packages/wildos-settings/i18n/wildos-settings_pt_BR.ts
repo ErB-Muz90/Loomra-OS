@@ -2828,8 +2828,8 @@
             <translation>Aplicativos que sempre flutuam</translation>
         </message>
         <message>
-            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
-            <translation>Esses aplicativos mantêm o próprio tamanho e posição nas áreas de trabalho organizadas. Caixas de diálogo, aplicativos do Modo Windows e janelas mantidas sempre em cima sempre flutuam.</translation>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs and windows kept on top always float.</source>
+            <translation>Esses aplicativos mantêm o próprio tamanho e posição nas áreas de trabalho organizadas. Caixas de diálogo e janelas mantidas sempre em cima sempre flutuam.</translation>
         </message>
         <message>
             <source>Remove</source>

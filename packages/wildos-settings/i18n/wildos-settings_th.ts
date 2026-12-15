@@ -2826,8 +2826,8 @@
             <translation>แอปที่ลอยอิสระเสมอ</translation>
         </message>
         <message>
-            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
-            <translation>แอปเหล่านี้จะคงขนาดและตำแหน่งของตัวเองบนเดสก์ท็อปที่จัดเรียง กล่องโต้ตอบ แอปในโหมด Windows และหน้าต่างที่อยู่ด้านบนเสมอจะลอยอิสระเสมอ</translation>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs and windows kept on top always float.</source>
+            <translation>แอปเหล่านี้จะคงขนาดและตำแหน่งของตัวเองบนเดสก์ท็อปที่จัดเรียง กล่องโต้ตอบและหน้าต่างที่อยู่ด้านบนเสมอจะลอยอิสระเสมอ</translation>
         </message>
         <message>
             <source>Remove</source>

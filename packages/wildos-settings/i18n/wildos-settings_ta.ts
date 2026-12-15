@@ -2828,8 +2828,8 @@
             <translation>எப்போதும் சுதந்திரமாக நகரும் பயன்பாடுகள்</translation>
         </message>
         <message>
-            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
-            <translation>இந்தப் பயன்பாடுகள் அமைக்கப்பட்ட டெஸ்க்டாப்புகளில் தங்கள் சொந்த அளவையும் இடத்தையும் வைத்திருக்கும். உரையாடல்கள், Windows பயன்முறைப் பயன்பாடுகள், எப்போதும் மேலே வைக்கப்பட்ட சாளரங்கள் எப்போதும் சுதந்திரமாக நகரும்.</translation>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs and windows kept on top always float.</source>
+            <translation>இந்தப் பயன்பாடுகள் அமைக்கப்பட்ட டெஸ்க்டாப்புகளில் தங்கள் சொந்த அளவையும் இடத்தையும் வைத்திருக்கும். உரையாடல்களும் எப்போதும் மேலே வைக்கப்பட்ட சாளரங்களும் எப்போதும் சுதந்திரமாக நகரும்.</translation>
         </message>
         <message>
             <source>Remove</source>

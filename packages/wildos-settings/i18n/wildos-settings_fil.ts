@@ -2828,8 +2828,8 @@
             <translation>Mga app na laging lumulutang</translation>
         </message>
         <message>
-            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
-            <translation>Pinapanatili ng mga app na ito ang sarili nilang laki at puwesto sa mga inayos na desktop. Laging lumulutang ang mga dialog, mga app sa Windows mode, at mga window na laging nasa ibabaw.</translation>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs and windows kept on top always float.</source>
+            <translation>Pinapanatili ng mga app na ito ang sarili nilang laki at puwesto sa mga inayos na desktop. Laging lumulutang ang mga dialog at mga window na laging nasa ibabaw.</translation>
         </message>
         <message>
             <source>Remove</source>

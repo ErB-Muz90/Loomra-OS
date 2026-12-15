@@ -2830,8 +2830,8 @@
             <translation>Програми, які завжди вільно переміщуються</translation>
         </message>
         <message>
-            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
-            <translation>Ці програми зберігають свій розмір і місце на впорядкованих робочих столах. Діалогові вікна, програми в режимі Windows і вікна поверх інших завжди вільно переміщуються.</translation>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs and windows kept on top always float.</source>
+            <translation>Ці програми зберігають свій розмір і місце на впорядкованих робочих столах. Діалогові вікна і вікна поверх інших завжди вільно переміщуються.</translation>
         </message>
         <message>
             <source>Remove</source>

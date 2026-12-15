@@ -2830,8 +2830,8 @@
             <translation>Aplikace, které se vždy volně pohybují</translation>
         </message>
         <message>
-            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
-            <translation>Tyto aplikace si na uspořádaných plochách zachovají svou velikost i místo. Dialogy, aplikace v režimu Windows a okna vždy navrchu se vždy volně pohybují.</translation>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs and windows kept on top always float.</source>
+            <translation>Tyto aplikace si na uspořádaných plochách zachovají svou velikost i místo. Dialogy a okna vždy navrchu se vždy volně pohybují.</translation>
         </message>
         <message>
             <source>Remove</source>

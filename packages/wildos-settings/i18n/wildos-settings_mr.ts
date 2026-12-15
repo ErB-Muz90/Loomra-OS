@@ -2828,8 +2828,8 @@
             <translation>नेहमी मोकळी राहणारी ॲप्स</translation>
         </message>
         <message>
-            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
-            <translation>ही ॲप्स मांडलेल्या डेस्कटॉपवर स्वतःचा आकार आणि जागा ठेवतात. डायलॉग, Windows मोडची ॲप्स आणि नेहमी वर ठेवलेल्या विंडो नेहमी मोकळ्या राहतात.</translation>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs and windows kept on top always float.</source>
+            <translation>ही ॲप्स मांडलेल्या डेस्कटॉपवर स्वतःचा आकार आणि जागा ठेवतात. डायलॉग आणि नेहमी वर ठेवलेल्या विंडो नेहमी मोकळ्या राहतात.</translation>
         </message>
         <message>
             <source>Remove</source>

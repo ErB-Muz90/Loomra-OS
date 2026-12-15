@@ -2832,8 +2832,8 @@
             <translation>Aplikacije, ki se vedno prosto premikajo</translation>
         </message>
         <message>
-            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
-            <translation>Te aplikacije na razporejenih namizjih ohranijo svojo velikost in mesto. Pogovorna okna, aplikacije v načinu Windows in okna, ki so vedno na vrhu, se vedno prosto premikajo.</translation>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs and windows kept on top always float.</source>
+            <translation>Te aplikacije na razporejenih namizjih ohranijo svojo velikost in mesto. Pogovorna okna in okna, ki so vedno na vrhu, se vedno prosto premikajo.</translation>
         </message>
         <message>
             <source>Remove</source>

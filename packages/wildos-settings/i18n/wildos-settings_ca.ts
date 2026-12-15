@@ -2828,8 +2828,8 @@
             <translation>Aplicacions que sempre floten</translation>
         </message>
         <message>
-            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
-            <translation>Aquestes aplicacions mantenen la seva mida i posició als escriptoris organitzats. Els diàlegs, les aplicacions del mode Windows i les finestres que es mantenen sempre a sobre sempre floten.</translation>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs and windows kept on top always float.</source>
+            <translation>Aquestes aplicacions mantenen la seva mida i posició als escriptoris organitzats. Els diàlegs i les finestres que es mantenen sempre a sobre sempre floten.</translation>
         </message>
         <message>
             <source>Remove</source>

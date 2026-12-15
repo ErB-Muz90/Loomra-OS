@@ -2826,8 +2826,8 @@
             <translation>Mindig szabadon mozgó alkalmazások</translation>
         </message>
         <message>
-            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
-            <translation>Ezek az alkalmazások megtartják saját méretüket és helyüket az elrendezett asztalokon. A párbeszédpanelek, a Windows-mód alkalmazásai és a mindig felül tartott ablakok mindig szabadon mozognak.</translation>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs and windows kept on top always float.</source>
+            <translation>Ezek az alkalmazások megtartják saját méretüket és helyüket az elrendezett asztalokon. A párbeszédpanelek és a mindig felül tartott ablakok mindig szabadon mozognak.</translation>
         </message>
         <message>
             <source>Remove</source>

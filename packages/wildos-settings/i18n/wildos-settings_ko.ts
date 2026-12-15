@@ -2826,8 +2826,8 @@
             <translation>항상 자유롭게 움직이는 앱</translation>
         </message>
         <message>
-            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
-            <translation>이 앱은 정렬된 바탕 화면에서도 자체 크기와 위치를 유지합니다. 대화 상자, Windows 모드 앱, 항상 위에 표시되는 창은 항상 자유롭게 움직입니다.</translation>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs and windows kept on top always float.</source>
+            <translation>이 앱은 정렬된 바탕 화면에서도 자체 크기와 위치를 유지합니다. 대화 상자와 항상 위에 표시되는 창은 항상 자유롭게 움직입니다.</translation>
         </message>
         <message>
             <source>Remove</source>

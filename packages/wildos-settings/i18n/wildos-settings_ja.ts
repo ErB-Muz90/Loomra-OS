@@ -2826,8 +2826,8 @@
             <translation>常に自由に動かせるアプリ</translation>
         </message>
         <message>
-            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
-            <translation>これらのアプリは、自動配置されたデスクトップでも独自のサイズと位置を保ちます。ダイアログ、Windows モードのアプリ、常に手前に表示されるウィンドウは常に自由に動かせます。</translation>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs and windows kept on top always float.</source>
+            <translation>これらのアプリは、自動配置されたデスクトップでも独自のサイズと位置を保ちます。ダイアログと常に手前に表示されるウィンドウは常に自由に動かせます。</translation>
         </message>
         <message>
             <source>Remove</source>

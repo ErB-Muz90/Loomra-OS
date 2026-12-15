@@ -1,3 +1,9 @@
+wildos-settings (0.1.211) trixie; urgency=medium
+
+  * Arrange windows no longer says Windows mode apps always float.
+
+ -- Wild OS Developers <dev@wildos.io>  Tue, 15 Dec 2026 10:22:45 +0000
+
 wildos-settings (0.1.210) trixie; urgency=medium
 
   * Settings > Multitasking > Arrange windows links to its help article.

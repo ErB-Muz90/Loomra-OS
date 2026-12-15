@@ -2830,8 +2830,8 @@
             <translation>Visada laisvai judančios programos</translation>
         </message>
         <message>
-            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
-            <translation>Šios programos išlaiko savo dydį ir vietą išdėstytuose darbalaukiuose. Dialogo langai, „Windows“ režimo programos ir visada viršuje laikomi langai visada juda laisvai.</translation>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs and windows kept on top always float.</source>
+            <translation>Šios programos išlaiko savo dydį ir vietą išdėstytuose darbalaukiuose. Dialogo langai ir visada viršuje laikomi langai visada juda laisvai.</translation>
         </message>
         <message>
             <source>Remove</source>

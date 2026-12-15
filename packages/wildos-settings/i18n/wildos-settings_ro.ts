@@ -2830,8 +2830,8 @@
             <translation>Aplicații care se mișcă mereu liber</translation>
         </message>
         <message>
-            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
-            <translation>Aceste aplicații își păstrează dimensiunea și locul pe desktopurile aranjate. Casetele de dialog, aplicațiile din modul Windows și ferestrele ținute mereu deasupra se mișcă mereu liber.</translation>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs and windows kept on top always float.</source>
+            <translation>Aceste aplicații își păstrează dimensiunea și locul pe desktopurile aranjate. Casetele de dialog și ferestrele ținute mereu deasupra se mișcă mereu liber.</translation>
         </message>
         <message>
             <source>Remove</source>

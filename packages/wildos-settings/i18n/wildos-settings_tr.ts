@@ -2826,8 +2826,8 @@
             <translation>Her zaman serbest kalan uygulamalar</translation>
         </message>
         <message>
-            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
-            <translation>Bu uygulamalar, yerleştirilmiş masaüstlerinde kendi boyutlarını ve yerlerini korur. İletişim kutuları, Windows modu uygulamaları ve her zaman üstte tutulan pencereler her zaman serbest kalır.</translation>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs and windows kept on top always float.</source>
+            <translation>Bu uygulamalar, yerleştirilmiş masaüstlerinde kendi boyutlarını ve yerlerini korur. İletişim kutuları ve her zaman üstte tutulan pencereler her zaman serbest kalır.</translation>
         </message>
         <message>
             <source>Remove</source>

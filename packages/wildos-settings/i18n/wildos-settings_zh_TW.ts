@@ -2826,8 +2826,8 @@
             <translation>一律浮動的應用程式</translation>
         </message>
         <message>
-            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
-            <translation>這些應用程式在已排列的桌面上會保持自己的大小和位置。對話方塊、Windows 模式應用程式和最上層視窗一律浮動。</translation>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs and windows kept on top always float.</source>
+            <translation>這些應用程式在已排列的桌面上會保持自己的大小和位置。對話方塊和最上層視窗一律浮動。</translation>
         </message>
         <message>
             <source>Remove</source>

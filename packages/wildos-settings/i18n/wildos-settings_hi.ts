@@ -2828,8 +2828,8 @@
             <translation>हमेशा लेआउट से बाहर रहने वाली ऐप्स</translation>
         </message>
         <message>
-            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
-            <translation>ये ऐप्स व्यवस्थित डेस्कटॉप पर अपना आकार और जगह बनाए रखती हैं। डायलॉग, Windows मोड की ऐप्स और सबसे ऊपर रखी गई विंडो हमेशा लेआउट से बाहर रहती हैं।</translation>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs and windows kept on top always float.</source>
+            <translation>ये ऐप्स व्यवस्थित डेस्कटॉप पर अपना आकार और जगह बनाए रखती हैं। डायलॉग और सबसे ऊपर रखी गई विंडो हमेशा लेआउट से बाहर रहती हैं।</translation>
         </message>
         <message>
             <source>Remove</source>

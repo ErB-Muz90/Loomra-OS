@@ -2826,8 +2826,8 @@
             <translation>Apl yang sentiasa terapung</translation>
         </message>
         <message>
-            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
-            <translation>Apl ini mengekalkan saiz dan tempatnya sendiri pada desktop yang tersusun. Dialog, apl Mod Windows dan tetingkap yang sentiasa di atas sentiasa terapung.</translation>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs and windows kept on top always float.</source>
+            <translation>Apl ini mengekalkan saiz dan tempatnya sendiri pada desktop yang tersusun. Dialog dan tetingkap yang sentiasa di atas sentiasa terapung.</translation>
         </message>
         <message>
             <source>Remove</source>

@@ -2828,8 +2828,8 @@
             <translation>Apps, der altid flyder frit</translation>
         </message>
         <message>
-            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
-            <translation>Disse apps beholder deres egen størrelse og placering på arrangerede skriveborde. Dialogbokse, apps i Windows-tilstand og vinduer, der altid er øverst, flyder altid frit.</translation>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs and windows kept on top always float.</source>
+            <translation>Disse apps beholder deres egen størrelse og placering på arrangerede skriveborde. Dialogbokse og vinduer, der altid er øverst, flyder altid frit.</translation>
         </message>
         <message>
             <source>Remove</source>

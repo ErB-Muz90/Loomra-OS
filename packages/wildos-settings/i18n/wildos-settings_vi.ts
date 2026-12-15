@@ -2826,8 +2826,8 @@
             <translation>Ứng dụng luôn thả nổi</translation>
         </message>
         <message>
-            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
-            <translation>Các ứng dụng này giữ kích thước và vị trí riêng trên màn hình nền được sắp xếp. Hộp thoại, ứng dụng chế độ Windows và cửa sổ luôn ở trên cùng luôn thả nổi.</translation>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs and windows kept on top always float.</source>
+            <translation>Các ứng dụng này giữ kích thước và vị trí riêng trên màn hình nền được sắp xếp. Hộp thoại và cửa sổ luôn ở trên cùng luôn thả nổi.</translation>
         </message>
         <message>
             <source>Remove</source>

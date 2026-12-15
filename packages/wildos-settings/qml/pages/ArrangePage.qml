@@ -230,7 +230,7 @@ PageScroll {
         UI.Label {
             Layout.fillWidth: true
             wrapMode: Text.WordWrap
-            text: qsTr("These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.")
+            text: qsTr("These apps keep their own size and place on arranged desktops. Dialogs and windows kept on top always float.")
             color: UI.Style.inkMuted
             size: 12
         }

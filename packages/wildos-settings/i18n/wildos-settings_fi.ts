@@ -2828,8 +2828,8 @@
             <translation>Aina vapaasti liikkuvat sovellukset</translation>
         </message>
         <message>
-            <source>These apps keep their own size and place on arranged desktops. Dialogs, Windows mode apps and windows kept on top always float.</source>
-            <translation>Nämä sovellukset säilyttävät oman kokonsa ja paikkansa järjestetyillä työpöydillä. Valintaikkunat, Windows-tilan sovellukset ja aina päällimmäisinä pidettävät ikkunat liikkuvat aina vapaasti.</translation>
+            <source>These apps keep their own size and place on arranged desktops. Dialogs and windows kept on top always float.</source>
+            <translation>Nämä sovellukset säilyttävät oman kokonsa ja paikkansa järjestetyillä työpöydillä. Valintaikkunat ja aina päällimmäisinä pidettävät ikkunat liikkuvat aina vapaasti.</translation>
         </message>
         <message>
             <source>Remove</source>
