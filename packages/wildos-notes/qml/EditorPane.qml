@@ -21,8 +21,13 @@ Item {
     signal said(string message)
 
     property bool syncing: false
-    // The line the cursor is on, for the lit formatting buttons.
+    // The line the cursor is on and the emphasis around it, for the lit
+    // formatting buttons.
     property string lineKind: ""
+    property var formats: []
+    // Counts notes shown, so the page fades in for each, but not when the
+    // open note is only renamed.
+    property int shownCount: 0
     // Typing in the note or in its find bar, where Ctrl+F means this note.
     readonly property bool editing: titleEdit.activeFocus || body.textEdit.activeFocus || findBar.searching
 
@@ -52,6 +57,10 @@ Item {
         titleEdit.text = doc.title;
         syncing = false;
     }
+    function updateFormatting() {
+        lineKind = body.current();
+        formats = body.formats();
+    }
 
     Connections {
         target: pane.doc
@@ -60,6 +69,7 @@ Item {
             pane.syncTitle();
             body.load(pane.doc.body());
             scroller.contentY = 0;
+            pane.shownCount++;
         }
         function onTitleChanged() {
             if (!titleEdit.activeFocus) {
@@ -77,8 +87,16 @@ Item {
     Connections {
         target: body.textEdit
         function onCursorPositionChanged() {
-            pane.lineKind = body.current();
+            pane.updateFormatting();
         }
+        function onTextChanged() {
+            Qt.callLater(pane.updateFormatting);
+        }
+    }
+    Binding {
+        target: pane.doc
+        property: "editor"
+        value: body.markdown
     }
 
     ColumnLayout {
@@ -97,73 +115,133 @@ Item {
                 color: UI.Style.borderSubtle
             }
 
-            Row {
+            // Clipped rather than run under the save state when the window
+            // is narrow.
+            Item {
                 anchors.left: parent.left
                 anchors.leftMargin: 14
-                anchors.verticalCenter: parent.verticalCenter
-                spacing: 2
-                enabled: pane.doc.open && !pane.doc.readOnly
+                anchors.right: rightTools.left
+                anchors.rightMargin: 8
+                height: parent.height
+                clip: tools.width > width
 
-                ToolButton {
-                    side: 30
-                    iconName: "heading"
-                    tip: qsTr("Heading")
-                    active: pane.lineKind === "heading"
-                    onClicked: body.heading()
-                }
-                ToolButton {
-                    side: 30
-                    iconName: "bold"
-                    tip: qsTr("Bold (Ctrl+B)")
-                    onClicked: body.wrapWith("**", "**")
-                }
-                ToolButton {
-                    side: 30
-                    iconName: "italic"
-                    tip: qsTr("Italic (Ctrl+I)")
-                    onClicked: body.wrapWith("*", "*")
-                }
-                ToolButton {
-                    side: 30
-                    iconName: "underline"
-                    tip: qsTr("Underline (Ctrl+U)")
-                    onClicked: body.wrapWith("<u>", "</u>")
-                }
-                ToolButton {
-                    side: 30
-                    iconName: "bullets"
-                    tip: qsTr("Bulleted list")
-                    active: pane.lineKind === "bullet"
-                    onClicked: body.list("bullet")
-                }
-                ToolButton {
-                    side: 30
-                    iconName: "checklist"
-                    tip: qsTr("Checklist (Ctrl+Shift+L)")
-                    active: pane.lineKind === "check"
-                    onClicked: body.list("check")
-                }
-                ToolButton {
-                    side: 30
-                    iconName: "link"
-                    tip: qsTr("Link (Ctrl+K)")
-                    onClicked: body.link()
-                }
-                ToolButton {
-                    side: 30
-                    iconName: "image"
-                    tip: qsTr("Picture")
-                    onClicked: pictureDialog.open()
-                }
-                ToolButton {
-                    side: 30
-                    iconName: "table"
-                    tip: qsTr("Table")
-                    onClicked: body.table()
+                Row {
+                    id: tools
+                    anchors.verticalCenter: parent.verticalCenter
+                    spacing: 2
+                    enabled: pane.doc.open && !pane.doc.readOnly
+
+                    ToolButton {
+                        side: 30
+                        iconName: "undo"
+                        tip: qsTr("Undo (Ctrl+Z)")
+                        enabled: body.textEdit.canUndo
+                        onClicked: body.undo()
+                    }
+                    ToolButton {
+                        side: 30
+                        iconName: "redo"
+                        tip: qsTr("Redo (Ctrl+Y)")
+                        enabled: body.textEdit.canRedo
+                        onClicked: body.redo()
+                    }
+                    Item {
+                        width: 9
+                        height: 30
+
+                        Rectangle {
+                            anchors.centerIn: parent
+                            width: 1
+                            height: 16
+                            color: UI.Style.borderSubtle
+                        }
+                    }
+                    ToolButton {
+                        side: 30
+                        iconName: "heading"
+                        tip: qsTr("Heading")
+                        active: pane.lineKind === "heading"
+                        onClicked: body.heading()
+                    }
+                    ToolButton {
+                        side: 30
+                        iconName: "bold"
+                        tip: qsTr("Bold (Ctrl+B)")
+                        active: pane.formats.indexOf("bold") >= 0
+                        onClicked: body.wrapWith("**", "**")
+                    }
+                    ToolButton {
+                        side: 30
+                        iconName: "italic"
+                        tip: qsTr("Italic (Ctrl+I)")
+                        active: pane.formats.indexOf("italic") >= 0
+                        onClicked: body.wrapWith("*", "*")
+                    }
+                    ToolButton {
+                        side: 30
+                        iconName: "underline"
+                        tip: qsTr("Underline (Ctrl+U)")
+                        active: pane.formats.indexOf("underline") >= 0
+                        onClicked: body.wrapWith("<u>", "</u>")
+                    }
+                    ToolButton {
+                        side: 30
+                        iconName: "strikethrough"
+                        tip: qsTr("Strikethrough (Ctrl+-)")
+                        active: pane.formats.indexOf("strike") >= 0
+                        onClicked: body.wrapWith("~~", "~~")
+                    }
+                    ToolButton {
+                        side: 30
+                        iconName: "highlight"
+                        tip: qsTr("Highlight (Ctrl+Alt+H)")
+                        active: pane.formats.indexOf("highlight") >= 0
+                        onClicked: body.wrapWith("==", "==")
+                    }
+                    ToolButton {
+                        side: 30
+                        iconName: "bullets"
+                        tip: qsTr("Bulleted list")
+                        active: pane.lineKind === "bullet"
+                        onClicked: body.list("bullet")
+                    }
+                    ToolButton {
+                        side: 30
+                        iconName: "numbered"
+                        tip: qsTr("Numbered list")
+                        active: pane.lineKind === "ordered"
+                        onClicked: body.list("ordered")
+                    }
+                    ToolButton {
+                        side: 30
+                        iconName: "checklist"
+                        tip: qsTr("Checklist (Ctrl+Shift+L)")
+                        active: pane.lineKind === "check"
+                        onClicked: body.list("check")
+                    }
+                    ToolButton {
+                        side: 30
+                        iconName: "link"
+                        tip: qsTr("Link (Ctrl+K)")
+                        onClicked: body.link()
+                    }
+                    ToolButton {
+                        side: 30
+                        iconName: "image"
+                        tip: qsTr("Picture")
+                        onClicked: pictureDialog.open()
+                    }
+                    ToolButton {
+                        side: 30
+                        iconName: "table"
+                        tip: qsTr("Table")
+                        onClicked: body.table()
+                    }
                 }
             }
 
             Row {
+                id: rightTools
                 anchors.right: parent.right
                 anchors.rightMargin: 14
                 anchors.verticalCenter: parent.verticalCenter
@@ -173,7 +251,9 @@ Item {
                 UI.Label {
                     anchors.verticalCenter: parent.verticalCenter
                     rightPadding: 8
-                    text: pane.doc.readOnly ? qsTr("Read only") : pane.doc.saved ? qsTr("Saved on this PC") : qsTr("Saving")
+                    // "Saving" only for a save that is taking its time, so
+                    // typing doesn't make the label flicker.
+                    text: pane.doc.readOnly ? qsTr("Read only") : pane.doc.saving ? qsTr("Saving") : qsTr("Saved on this PC")
                     size: 12
                     color: UI.Style.inkSubtle
                 }
@@ -259,6 +339,13 @@ Item {
                 y: 28
                 width: Math.min(680, scroller.width - 96)
                 spacing: 10
+                // Another note fades in, rising a little, as a OneNote page
+                // does; the swap itself stays instant.
+                transform: UI.Reveal {
+                    item: page
+                    dy: UI.Style.travelSmall
+                    key: pane.shownCount
+                }
 
                 Flow {
                     Layout.fillWidth: true
@@ -371,7 +458,7 @@ Item {
                     baseDir: pane.doc.noteDir
                     readOnly: pane.doc.readOnly
                     placeholderText: qsTr("Start writing. Notes saves as you type.")
-                    onEdited: text => pane.doc.setBody(text)
+                    onEdited: pane.doc.bodyEdited()
                 }
             }
         }
@@ -396,6 +483,7 @@ Item {
         anchors.rightMargin: 20
         z: 5
         edit: body.textEdit
+        markdown: body.markdown
         flickable: scroller
     }
 

@@ -1,14 +1,23 @@
 #include "markdowneditor.h"
 
+#include <QClipboard>
+#include <QCoreApplication>
+#include <QDateTime>
 #include <QDir>
 #include <QFile>
 #include <QFileInfo>
 #include <QFontMetricsF>
+#include <QGuiApplication>
+#include <QImage>
 #include <QImageReader>
+#include <QMimeData>
 #include <QRegularExpression>
+#include <QSet>
 #include <QTextBlock>
 #include <QTextCursor>
 #include <QTextDocument>
+#include <QTextList>
+#include <QTextTable>
 #include <QUrl>
 
 namespace
@@ -102,6 +111,11 @@ int listReserve(int depth, MarkdownLine::Kind kind)
 
 bool applySpacing(QTextDocument *doc, qreal scale, bool join)
 {
+    return applySpacing(doc, scale, join, doc->begin(), doc->lastBlock());
+}
+
+bool applySpacing(QTextDocument *doc, qreal scale, bool join, const QTextBlock &first, const QTextBlock &last)
+{
     // A blank line under a heading closes up to the list or text below
     // (about 14px heading to item); any other blank line leaves about 22px
     // between a paragraph and what follows.
@@ -109,8 +123,12 @@ bool applySpacing(QTextDocument *doc, qreal scale, bool join)
     const qreal between = std::round(12 * scale);
     QTextCursor cursor(doc);
     bool started = false;
-    QTextBlock previous;
-    for (QTextBlock block = doc->begin(); block.isValid(); previous = block, block = block.next()) {
+    if (!first.isValid()) {
+        return false;
+    }
+    QTextBlock previous = first.previous();
+    const int lastNumber = last.isValid() ? last.blockNumber() : doc->blockCount() - 1;
+    for (QTextBlock block = first; block.isValid() && block.blockNumber() <= lastNumber; previous = block, block = block.next()) {
         const int before = previous.isValid() && previous.userState() >= 0 ? previous.userState() : kNormal;
         const bool blank = before != kFence && leadingWhite(block.text()) == block.text().size() && block.next().isValid();
         int type = QTextBlockFormat::ProportionalHeight;
@@ -240,10 +258,33 @@ void MarkdownHighlighter::highlightBlock(const QString &text)
     int next = kNormal;
     const MarkdownLine line = MarkdownState::analyse(text, previous, &next);
     setCurrentBlockState(next);
+    auto *data = static_cast<MarkdownBlockData *>(currentBlockUserData());
+    if (!data) {
+        data = new MarkdownBlockData;
+        setCurrentBlockUserData(data);
+    }
+    data->kind = line.kind;
+    data->indent = line.indent;
+    data->checked = line.checked;
+    data->imagePath.clear();
+    data->imageWidth = 0;
+    data->imageHeight = 0;
+    data->spans.clear();
+    data->shown.clear();
     if (text.isEmpty()) {
         return;
     }
-    const bool editing = currentBlock().blockNumber() == editingBlock;
+    // Marks show only while the caret is in what they mark, so moving
+    // through the text never shifts it sideways.
+    const bool caretLine = currentBlock().blockNumber() == editingBlock;
+    auto addSpan = [&](qsizetype from, qsizetype to, qsizetype open, qsizetype close, MarkdownBlockData::SpanKind kind) {
+        data->spans.append({int(from), int(to), int(open), int(close), kind});
+        const bool on = caretLine && editingOffset >= from && editingOffset <= to;
+        if (on) {
+            data->shown.append(int(data->spans.size()) - 1);
+        }
+        return on;
+    };
     const qsizetype n = text.size();
 
     QTextCharFormat base;
@@ -303,7 +344,9 @@ void MarkdownHighlighter::highlightBlock(const QString &text)
         break;
     }
     case MarkdownLine::Heading: {
-        if (editing) {
+        // Only with the caret among the marks themselves (Home, or Left
+        // from the first word), so moving along the heading keeps it still.
+        if (addSpan(0, line.contentStart - 1, line.contentStart, 0, MarkdownBlockData::HeadingMarks)) {
             merge(0, line.contentStart, colour(inkSubtle));
         } else {
             hide(0, line.contentStart, 0);
@@ -356,19 +399,17 @@ void MarkdownHighlighter::highlightBlock(const QString &text)
         }
         // The line is made as tall as the picture with one large, clear
         // character, and the editor draws the picture over it. The link
-        // shows only while the cursor is on the line.
+        // stays hidden even with the caret on the line; the editor shows
+        // it under the picture instead, so the picture never gives way.
         // Every line is set at one and a half times its height, so the
         // character is a third smaller than the picture is tall.
+        data->imagePath = image.path;
+        data->imageWidth = image.width;
+        data->imageHeight = image.height;
         QFont probe(fontFamily);
         probe.setPixelSize(100);
         const qreal ratio = QFontMetricsF(probe).height() / 100.0 * 1.5;
-        if (editing) {
-            QTextCharFormat link = sized(kSmall);
-            link.setForeground(inkSubtle);
-            merge(0, n, link);
-        } else {
-            hide(0, n, 0);
-        }
+        hide(0, n, 0);
         QTextCharFormat tall;
         tall.setProperty(QTextFormat::FontPixelSize, int(std::ceil((image.height + 12) / ratio)));
         tall.setForeground(Qt::transparent);
@@ -401,14 +442,15 @@ void MarkdownHighlighter::highlightBlock(const QString &text)
     if (inline_) {
         const qsizetype from = line.contentStart;
         QList<bool> code(n, false);
-        auto marks = [&](qsizetype a, qsizetype b) {
-            if (editing) {
+        auto marks = [&](qsizetype a, qsizetype b, bool on) {
+            if (on) {
                 merge(a, b, colour(inkSubtle));
             } else {
                 hide(a, b, 0);
             }
         };
-        auto spans = [&](const char *pattern, int markLength, const QTextCharFormat &style, bool isCode = false) {
+        auto spans = [&](const char *pattern, int markLength, const QTextCharFormat &style, MarkdownBlockData::SpanKind kind) {
+            const bool isCode = kind == MarkdownBlockData::Code;
             auto it = re(pattern).globalMatch(text, from);
             while (it.hasNext()) {
                 const auto m = it.next();
@@ -418,8 +460,9 @@ void MarkdownHighlighter::highlightBlock(const QString &text)
                     continue;
                 }
                 merge(a + markLength, b - markLength, style);
-                marks(a, a + markLength);
-                marks(b - markLength, b);
+                const bool on = addSpan(a, b, markLength, markLength, kind);
+                marks(a, a + markLength, on);
+                marks(b - markLength, b, on);
                 if (isCode) {
                     for (qsizetype i = a; i < b; ++i) {
                         code[i] = true;
@@ -429,30 +472,37 @@ void MarkdownHighlighter::highlightBlock(const QString &text)
         };
         QTextCharFormat codeStyle = mono;
         codeStyle.setBackground(codeFill);
-        spans(R"(`[^`]+`)", 1, codeStyle, true);
+        spans(R"(`[^`]+`)", 1, codeStyle, MarkdownBlockData::Code);
         QTextCharFormat bold;
         bold.setFontWeight(600);
-        spans(R"(\*\*(?=\S)(?:.+?)(?<=\S)\*\*)", 2, bold);
-        spans(R"((?<![\w_])__(?=\S)(?:.+?)(?<=\S)__(?![\w_]))", 2, bold);
+        spans(R"(\*\*(?=\S)(?:.+?)(?<=\S)\*\*)", 2, bold, MarkdownBlockData::Bold);
+        spans(R"((?<![\w_])__(?=\S)(?:.+?)(?<=\S)__(?![\w_]))", 2, bold, MarkdownBlockData::Bold);
         QTextCharFormat italic;
         italic.setFontItalic(true);
-        spans(R"((?<![*\w])\*(?=[^\s*])(?:[^*]+?)(?<=[^\s*])\*(?![*\w]))", 1, italic);
-        spans(R"((?<![_\w])_(?=[^\s_])(?:[^_]+?)(?<=[^\s_])_(?![_\w]))", 1, italic);
+        spans(R"((?<![*\w])\*(?=[^\s*])(?:[^*]+?)(?<=[^\s*])\*(?![*\w]))", 1, italic, MarkdownBlockData::Italic);
+        spans(R"((?<![_\w])_(?=[^\s_])(?:[^_]+?)(?<=[^\s_])_(?![_\w]))", 1, italic, MarkdownBlockData::Italic);
         QTextCharFormat strike;
         strike.setFontStrikeOut(true);
-        spans(R"(~~(?=\S)(?:.+?)(?<=\S)~~)", 2, strike);
+        spans(R"(~~(?=\S)(?:.+?)(?<=\S)~~)", 2, strike, MarkdownBlockData::Strike);
+        // Highlight, as Obsidian and Typora write it.
+        QTextCharFormat highlight;
+        if (highlightFill.isValid()) {
+            highlight.setBackground(highlightFill);
+        }
+        spans(R"((?<!=)==(?=[^\s=])(?:.+?)(?<=[^\s=])==(?!=))", 2, highlight, MarkdownBlockData::Highlight);
         QTextCharFormat underline;
         underline.setFontUnderline(true);
         auto it = re(R"(<u>(.+?)</u>)").globalMatch(text, from);
         while (it.hasNext()) {
             const auto m = it.next();
             merge(m.capturedStart(1), m.capturedEnd(1), underline);
-            marks(m.capturedStart(0), m.capturedStart(1));
-            marks(m.capturedEnd(1), m.capturedEnd(0));
+            const bool on = addSpan(m.capturedStart(0), m.capturedEnd(0), 3, 4, MarkdownBlockData::Underline);
+            marks(m.capturedStart(0), m.capturedStart(1), on);
+            marks(m.capturedEnd(1), m.capturedEnd(0), on);
         }
 
         // Links: the words in the link colour, the brackets and address
-        // tucked away unless the line is being edited.
+        // tucked away unless the caret is in the link.
         it = re(R"((!?)\[([^\]]*)\]\(([^)]*)\))").globalMatch(text, from);
         while (it.hasNext()) {
             const auto m = it.next();
@@ -464,8 +514,9 @@ void MarkdownHighlighter::highlightBlock(const QString &text)
                 continue;
             }
             merge(m.capturedStart(2), m.capturedEnd(2), colour(link));
-            marks(m.capturedStart(0), m.capturedStart(2));
-            marks(m.capturedEnd(2), m.capturedEnd(0));
+            const bool on = addSpan(m.capturedStart(0), m.capturedEnd(0), 1, m.capturedEnd(0) - m.capturedEnd(2), MarkdownBlockData::Link);
+            marks(m.capturedStart(0), m.capturedStart(2), on);
+            marks(m.capturedEnd(2), m.capturedEnd(0), on);
         }
         it = re(R"((?<![(<\w])https?://[^\s<>()]+)").globalMatch(text, from);
         while (it.hasNext()) {
@@ -485,6 +536,18 @@ void MarkdownHighlighter::highlightBlock(const QString &text)
         }
     }
 
+    if (!findText.isEmpty() && findFill.isValid() && findCurrentFill.isValid()) {
+        const int at = currentBlock().position();
+        for (qsizetype i = text.indexOf(findText, 0, Qt::CaseInsensitive); i >= 0; i = text.indexOf(findText, i + findText.size(), Qt::CaseInsensitive)) {
+            const QColor &fill = at + i == findCurrent ? findCurrentFill : findFill;
+            for (qsizetype k = i; k < std::min(n, i + findText.size()); ++k) {
+                if (!fixed[k]) {
+                    f[k].setBackground(fill);
+                }
+            }
+        }
+    }
+
     qsizetype start = 0;
     for (qsizetype i = 1; i <= n; ++i) {
         if (i == n || !(f[i] == f[start])) {
@@ -494,21 +557,188 @@ void MarkdownHighlighter::highlightBlock(const QString &text)
     }
 }
 
+MarkdownBlockData::MarkdownBlockData()
+    : key([] {
+        static quint64 next = 0;
+        return ++next;
+    }())
+{
+}
+
+QList<int> MarkdownBlockData::revealedAt(int offset) const
+{
+    QList<int> on;
+    for (int i = 0; i < spans.size(); ++i) {
+        if (offset >= spans[i].from && offset <= spans[i].to) {
+            on.append(i);
+        }
+    }
+    return on;
+}
+
+MarkdownBlockData *MarkdownBlockData::of(const QTextBlock &block)
+{
+    return block.isValid() ? static_cast<MarkdownBlockData *>(block.userData()) : nullptr;
+}
+
+int MarkerModel::rowCount(const QModelIndex &parent) const
+{
+    return parent.isValid() ? 0 : int(m_rows.size());
+}
+
+QVariant MarkerModel::data(const QModelIndex &index, int role) const
+{
+    if (!index.isValid() || index.row() >= m_rows.size()) {
+        return {};
+    }
+    const Entry &e = m_rows[index.row()];
+    switch (role) {
+    case KindRole:
+        return e.kind;
+    case PosRole:
+        return e.pos;
+    case CheckedRole:
+        return e.checked;
+    case BlockRole:
+        return e.block;
+    case SourceRole:
+        return e.source;
+    case ImageWidthRole:
+        return e.imageWidth;
+    case ImageHeightRole:
+        return e.imageHeight;
+    case LineRole:
+        return e.line;
+    }
+    return {};
+}
+
+QHash<int, QByteArray> MarkerModel::roleNames() const
+{
+    return {
+        {KindRole, "kind"},
+        {PosRole, "pos"},
+        {CheckedRole, "checked"},
+        {BlockRole, "block"},
+        {SourceRole, "source"},
+        {ImageWidthRole, "imageWidth"},
+        {ImageHeightRole, "imageHeight"},
+        {LineRole, "line"},
+    };
+}
+
+bool MarkerModel::update(const QList<Entry> &next)
+{
+    QHash<quint64, int> wanted;
+    for (int i = 0; i < next.size(); ++i) {
+        wanted.insert(next[i].key, i);
+    }
+    int kept = 0;
+    for (const Entry &e : std::as_const(m_rows)) {
+        kept += wanted.contains(e.key) ? 1 : 0;
+    }
+    // A note just loaded shares no line with the one before.
+    auto reset = [&]() {
+        beginResetModel();
+        m_rows = next;
+        endResetModel();
+        return true;
+    };
+    if (kept == 0) {
+        if (m_rows.isEmpty() && next.isEmpty()) {
+            return false;
+        }
+        return reset();
+    }
+    bool any = false;
+    for (int i = int(m_rows.size()) - 1; i >= 0; --i) {
+        if (!wanted.contains(m_rows[i].key)) {
+            beginRemoveRows({}, i, i);
+            m_rows.removeAt(i);
+            endRemoveRows();
+            any = true;
+        }
+    }
+    QSet<quint64> have;
+    for (const Entry &e : std::as_const(m_rows)) {
+        have.insert(e.key);
+    }
+    int changedFrom = -1;
+    QList<int> changedRoles;
+    auto flush = [&](int end) {
+        if (changedFrom >= 0) {
+            Q_EMIT dataChanged(index(changedFrom), index(end), changedRoles);
+            changedFrom = -1;
+            changedRoles.clear();
+        }
+    };
+    for (int i = 0; i < next.size(); ++i) {
+        const Entry &e = next[i];
+        if (i < m_rows.size() && m_rows[i].key == e.key) {
+            Entry &row = m_rows[i];
+            QList<int> roles;
+            if (row.kind != e.kind) {
+                roles << KindRole;
+            }
+            if (row.pos != e.pos) {
+                roles << PosRole;
+            }
+            if (row.checked != e.checked) {
+                roles << CheckedRole;
+            }
+            if (row.block != e.block) {
+                roles << BlockRole;
+            }
+            if (row.source != e.source) {
+                roles << SourceRole;
+            }
+            if (row.imageWidth != e.imageWidth || row.imageHeight != e.imageHeight) {
+                roles << ImageWidthRole << ImageHeightRole;
+            }
+            if (row.line != e.line) {
+                roles << LineRole;
+            }
+            if (roles.isEmpty()) {
+                flush(i - 1);
+                continue;
+            }
+            row = e;
+            any = true;
+            if (changedFrom < 0) {
+                changedFrom = i;
+            }
+            for (int r : std::as_const(roles)) {
+                if (!changedRoles.contains(r)) {
+                    changedRoles.append(r);
+                }
+            }
+            continue;
+        }
+        flush(i - 1);
+        if (have.contains(e.key)) {
+            // Lines never change order, so this would be a bug; start over
+            // rather than show the wrong marks.
+            return reset();
+        }
+        beginInsertRows({}, i, i);
+        m_rows.insert(i, e);
+        endInsertRows();
+        any = true;
+    }
+    flush(int(m_rows.size()) - 1);
+    return any;
+}
+
 MarkdownEditor::MarkdownEditor(QObject *parent)
     : QObject(parent)
+    , m_markers(new MarkerModel(this))
 {
     m_markerTimer.setSingleShot(true);
     m_markerTimer.setInterval(0);
     connect(&m_markerTimer, &QTimer::timeout, this, &MarkdownEditor::rebuildMarkers);
     m_spacingTimer.setSingleShot(true);
     m_spacingTimer.setInterval(0);
-    connect(&m_spacingTimer, &QTimer::timeout, this, [this]() {
-        if (QTextDocument *doc = textDocument()) {
-            m_spacing = true;
-            MarkdownState::applySpacing(doc, m_scale, true);
-            m_spacing = false;
-        }
-    });
+    connect(&m_spacingTimer, &QTimer::timeout, this, &MarkdownEditor::applyPendingSpacing);
     m_styleTimer.setSingleShot(true);
     m_styleTimer.setInterval(0);
     connect(&m_styleTimer, &QTimer::timeout, this, &MarkdownEditor::applyStyle);
@@ -530,15 +760,36 @@ void MarkdownEditor::setDocument(QQuickTextDocument *document)
         m_highlighter = nullptr;
     }
     m_document = document;
+    m_hasDirty = false;
+    m_dirtyFrom = QTextCursor();
+    m_dirtyTo = QTextCursor();
+    m_caretLine = QTextCursor();
     if (QTextDocument *doc = textDocument()) {
         m_highlighter = new MarkdownHighlighter(doc);
+        m_dirtyFrom = QTextCursor(doc);
+        m_dirtyTo = QTextCursor(doc);
+        m_caretLine = QTextCursor(doc);
         connect(doc, &QTextDocument::contentsChanged, &m_markerTimer, qOverload<>(&QTimer::start));
-        // Restyling reports a change too; the pass then finds every line
+        // Restyling reports a change too; the pass then finds those lines
         // already right and changes nothing.
-        connect(doc, &QTextDocument::contentsChange, this, [this]() {
-            if (!m_spacing) {
-                m_spacingTimer.start();
+        connect(doc, &QTextDocument::contentsChange, this, [this, doc](int position, int, int added) {
+            if (m_spacing) {
+                return;
             }
+            const int end = std::min(position + added, doc->characterCount() - 1);
+            if (!m_hasDirty) {
+                m_dirtyFrom.setPosition(position);
+                m_dirtyTo.setPosition(end);
+                m_hasDirty = true;
+            } else {
+                if (position < m_dirtyFrom.position()) {
+                    m_dirtyFrom.setPosition(position);
+                }
+                if (end > m_dirtyTo.position()) {
+                    m_dirtyTo.setPosition(end);
+                }
+            }
+            m_spacingTimer.start();
         });
         applyStyle();
     }
@@ -561,22 +812,57 @@ void MarkdownEditor::setCursorPosition(int position)
         return;
     }
     m_cursorPosition = position;
+    syncCaretMarks();
+    Q_EMIT cursorPositionChanged();
+}
+
+void MarkdownEditor::syncCaretMarks()
+{
     QTextDocument *doc = textDocument();
-    if (doc && m_highlighter) {
-        const QTextBlock block = doc->findBlock(position);
-        const int number = block.isValid() ? block.blockNumber() : -1;
-        if (number != m_highlighter->editingBlock) {
-            const QTextBlock old = doc->findBlockByNumber(m_highlighter->editingBlock);
-            m_highlighter->editingBlock = number;
-            if (old.isValid()) {
-                m_highlighter->rehighlightBlock(old);
-            }
-            if (block.isValid()) {
-                m_highlighter->rehighlightBlock(block);
-            }
+    if (!doc || !m_highlighter) {
+        return;
+    }
+    const QTextBlock block = doc->findBlock(m_cursorPosition);
+    const int offset = block.isValid() ? m_cursorPosition - block.position() : -1;
+    m_highlighter->editingBlock = block.isValid() ? block.blockNumber() : -1;
+    m_highlighter->editingOffset = offset;
+    // Only a line whose uncovered marks change is drawn again: most caret
+    // moves change nothing at all.
+    const QTextBlock old = m_caretLine.isNull() ? QTextBlock() : m_caretLine.block();
+    if (old.isValid() && old != block) {
+        const MarkdownBlockData *data = MarkdownBlockData::of(old);
+        if (data && !data->shown.isEmpty()) {
+            m_highlighter->rehighlightBlock(old);
         }
     }
-    Q_EMIT cursorPositionChanged();
+    if (block.isValid()) {
+        const MarkdownBlockData *data = MarkdownBlockData::of(block);
+        if (!data || data->revealedAt(offset) != data->shown) {
+            m_highlighter->rehighlightBlock(block);
+        }
+        if (!m_caretLine.isNull()) {
+            m_caretLine.setPosition(block.position());
+        }
+    }
+}
+
+void MarkdownEditor::applyPendingSpacing()
+{
+    QTextDocument *doc = textDocument();
+    if (!doc || !m_hasDirty) {
+        return;
+    }
+    m_hasDirty = false;
+    // A line's height depends on itself and the line above, so the pass
+    // runs from the first changed line to the one after the last.
+    const QTextBlock first = doc->findBlock(std::min(m_dirtyFrom.position(), m_dirtyTo.position()));
+    QTextBlock last = doc->findBlock(std::max(m_dirtyFrom.position(), m_dirtyTo.position()));
+    if (last.next().isValid()) {
+        last = last.next();
+    }
+    m_spacing = true;
+    MarkdownState::applySpacing(doc, m_scale, true, first, last);
+    m_spacing = false;
 }
 
 QString MarkdownEditor::baseDir() const
@@ -674,6 +960,83 @@ void MarkdownEditor::setMaxImageWidth(int value)
     m_styleTimer.start();
 }
 
+void MarkdownEditor::setHighlightFill(const QColor &value)
+{
+    if (m_highlightFill == value) {
+        return;
+    }
+    m_highlightFill = value;
+    Q_EMIT styleChanged();
+    m_styleTimer.start();
+}
+
+void MarkdownEditor::setFindFill(const QColor &value)
+{
+    if (m_findFill == value) {
+        return;
+    }
+    m_findFill = value;
+    Q_EMIT styleChanged();
+    m_styleTimer.start();
+}
+
+void MarkdownEditor::setFindCurrentFill(const QColor &value)
+{
+    if (m_findCurrentFill == value) {
+        return;
+    }
+    m_findCurrentFill = value;
+    Q_EMIT styleChanged();
+    m_styleTimer.start();
+}
+
+QString MarkdownEditor::findText() const
+{
+    return m_findText;
+}
+
+void MarkdownEditor::setFindText(const QString &text)
+{
+    if (text == m_findText) {
+        return;
+    }
+    m_findText = text;
+    if (m_highlighter) {
+        m_highlighter->findText = text;
+        m_highlighter->rehighlight();
+    }
+    Q_EMIT findChanged();
+}
+
+int MarkdownEditor::findCurrent() const
+{
+    return m_findCurrent;
+}
+
+void MarkdownEditor::setFindCurrent(int position)
+{
+    if (position == m_findCurrent) {
+        return;
+    }
+    const int before = m_findCurrent;
+    m_findCurrent = position;
+    QTextDocument *doc = textDocument();
+    if (m_highlighter && doc) {
+        m_highlighter->findCurrent = position;
+        if (!m_findText.isEmpty()) {
+            const QTextBlock was = before >= 0 ? doc->findBlock(before) : QTextBlock();
+            const QTextBlock now = position >= 0 ? doc->findBlock(position) : QTextBlock();
+            if (was.isValid()) {
+                m_highlighter->rehighlightBlock(was);
+            }
+            if (now.isValid() && now != was) {
+                m_highlighter->rehighlightBlock(now);
+            }
+        }
+    }
+    Q_EMIT findChanged();
+}
+
 void MarkdownEditor::applyStyle()
 {
     if (!m_highlighter) {
@@ -689,11 +1052,16 @@ void MarkdownEditor::applyStyle()
     m_highlighter->scale = m_scale;
     m_highlighter->baseDir = m_baseDir;
     m_highlighter->maxImageWidth = m_maxImageWidth;
+    m_highlighter->highlightFill = m_highlightFill;
+    m_highlighter->findFill = m_findFill;
+    m_highlighter->findCurrentFill = m_findCurrentFill;
+    m_highlighter->findText = m_findText;
+    m_highlighter->findCurrent = m_findCurrent;
     m_highlighter->rehighlight();
     rebuildMarkers();
 }
 
-QVariantList MarkdownEditor::markers() const
+MarkerModel *MarkdownEditor::markers() const
 {
     return m_markers;
 }
@@ -708,35 +1076,43 @@ MarkdownLine MarkdownEditor::lineAt(const QTextBlock &block) const
 
 void MarkdownEditor::rebuildMarkers()
 {
-    QVariantList markers;
+    // What each line holds was found when it was drawn, so this only reads
+    // it back; the model then reports just the rows that changed.
+    QList<MarkerModel::Entry> entries;
     QTextDocument *doc = textDocument();
     if (doc && m_highlighter) {
         for (QTextBlock block = doc->begin(); block.isValid(); block = block.next()) {
-            const MarkdownLine line = lineAt(block);
-            const int at = block.position() + line.indent;
-            if (line.kind == MarkdownLine::Check) {
-                markers.append(QVariantMap{{QStringLiteral("kind"), QStringLiteral("check")}, {QStringLiteral("pos"), at}, {QStringLiteral("checked"), line.checked}});
-            } else if (line.kind == MarkdownLine::Bullet) {
-                markers.append(QVariantMap{{QStringLiteral("kind"), QStringLiteral("bullet")}, {QStringLiteral("pos"), at}});
-            } else if (line.kind == MarkdownLine::Image) {
-                const auto image = m_highlighter->imageFor(line.image);
-                if (image.height > 0) {
-                    markers.append(QVariantMap{
-                        {QStringLiteral("kind"), QStringLiteral("image")},
-                        {QStringLiteral("pos"), at},
-                        {QStringLiteral("block"), block.blockNumber()},
-                        {QStringLiteral("source"), QUrl::fromLocalFile(image.path).toString()},
-                        {QStringLiteral("width"), image.width},
-                        {QStringLiteral("height"), image.height},
-                    });
-                }
+            const MarkdownBlockData *data = MarkdownBlockData::of(block);
+            if (!data) {
+                continue;
             }
+            MarkerModel::Entry e;
+            e.key = data->key;
+            e.pos = block.position() + data->indent;
+            e.block = block.blockNumber();
+            if (data->kind == MarkdownLine::Check) {
+                e.kind = QStringLiteral("check");
+                e.checked = data->checked;
+            } else if (data->kind == MarkdownLine::Bullet) {
+                e.kind = QStringLiteral("bullet");
+            } else if (data->kind == MarkdownLine::Image && data->imageHeight > 0) {
+                e.kind = QStringLiteral("image");
+                e.source = QUrl::fromLocalFile(data->imagePath).toString();
+                e.imageWidth = data->imageWidth;
+                e.imageHeight = data->imageHeight;
+                e.line = block.text().trimmed();
+            } else {
+                continue;
+            }
+            entries.append(e);
         }
     }
-    if (markers != m_markers) {
-        m_markers = markers;
+    if (m_markers->update(entries)) {
         Q_EMIT markersChanged();
     }
+    // An edit that left the caret where it was may still have moved the
+    // marks around it.
+    syncCaretMarks();
 }
 
 QString MarkdownEditor::text() const
@@ -758,11 +1134,13 @@ void MarkdownEditor::setText(const QString &text)
     }
     if (m_highlighter) {
         m_highlighter->editingBlock = -1;
+        m_highlighter->editingOffset = -1;
     }
     m_spacing = true;
     doc->setPlainText(text);
     MarkdownState::applySpacing(doc, m_scale, false);
     m_spacing = false;
+    m_hasDirty = false;
     m_spacingTimer.stop();
     doc->clearUndoRedoStacks();
     rebuildMarkers();
@@ -872,6 +1250,14 @@ int MarkdownEditor::handleBackspace(int position)
         cursor.removeSelectedText();
         return cursor.position();
     }
+    if (line.kind == MarkdownLine::Heading) {
+        // The marks are hidden, so Backspace before the first word makes
+        // the heading plain text rather than eating a space nobody sees.
+        cursor.setPosition(block.position());
+        cursor.setPosition(contentStart, QTextCursor::KeepAnchor);
+        cursor.removeSelectedText();
+        return cursor.position();
+    }
     if (line.kind == MarkdownLine::Continuation && block.previous().isValid()) {
         cursor.setPosition(block.previous().position() + block.previous().length() - 1);
         cursor.setPosition(contentStart, QTextCursor::KeepAnchor);
@@ -973,6 +1359,8 @@ QVariantMap MarkdownEditor::toggleList(int start, int end, const QString &kind)
         return {};
     }
     const bool check = kind == u"check";
+    const bool ordered = kind == u"ordered";
+    const MarkdownLine::Kind want = check ? MarkdownLine::Check : ordered ? MarkdownLine::Ordered : MarkdownLine::Bullet;
     QTextBlock first = doc->findBlock(std::min(start, end));
     const QTextBlock last = doc->findBlock(std::max(start, end));
     const bool single = first == last;
@@ -980,7 +1368,7 @@ QVariantMap MarkdownEditor::toggleList(int start, int end, const QString &kind)
     for (QTextBlock b = first; b.isValid(); b = b.next()) {
         const MarkdownLine line = lineAt(b);
         if (line.kind != MarkdownLine::Blank || single) {
-            all = all && line.kind == (check ? MarkdownLine::Check : MarkdownLine::Bullet);
+            all = all && line.kind == want;
         }
         if (b == last) {
             break;
@@ -990,6 +1378,11 @@ QVariantMap MarkdownEditor::toggleList(int start, int end, const QString &kind)
     cursor.beginEditBlock();
     int delta = 0;
     int firstDelta = 0;
+    // A numbered list goes on from the item just above it, as Word's does.
+    int number = 1;
+    if (ordered && first.previous().isValid() && lineAt(first.previous()).kind == MarkdownLine::Ordered) {
+        number = lineAt(first.previous()).level + 1;
+    }
     for (QTextBlock b = first; b.isValid(); b = b.next()) {
         const MarkdownLine line = lineAt(b);
         const bool isLast = b == last;
@@ -1003,7 +1396,7 @@ QVariantMap MarkdownEditor::toggleList(int start, int end, const QString &kind)
         if (line.kind == MarkdownLine::Check || line.kind == MarkdownLine::Bullet || line.kind == MarkdownLine::Ordered) {
             strip = line.contentStart - line.indent;
         }
-        const QString marker = all ? QString() : check ? QStringLiteral("- [ ] ") : QStringLiteral("- ");
+        const QString marker = all ? QString() : check ? QStringLiteral("- [ ] ") : ordered ? QString::number(number++) + QStringLiteral(". ") : QStringLiteral("- ");
         cursor.setPosition(b.position() + line.indent);
         cursor.setPosition(b.position() + line.indent + strip, QTextCursor::KeepAnchor);
         cursor.insertText(marker);
@@ -1029,8 +1422,38 @@ QVariantMap MarkdownEditor::wrap(int start, int end, const QString &open, const 
     }
     const int a = std::min(start, end);
     const int b = std::max(start, end);
-    const QString all = text();
     QTextCursor cursor(doc);
+    if (a == b) {
+        static const QHash<QString, MarkdownBlockData::SpanKind> kinds{
+            {QStringLiteral("**"), MarkdownBlockData::Bold},
+            {QStringLiteral("*"), MarkdownBlockData::Italic},
+            {QStringLiteral("~~"), MarkdownBlockData::Strike},
+            {QStringLiteral("=="), MarkdownBlockData::Highlight},
+            {QStringLiteral("<u>"), MarkdownBlockData::Underline},
+        };
+        const QTextBlock block = doc->findBlock(a);
+        const MarkdownBlockData *data = MarkdownBlockData::of(block);
+        const auto kind = kinds.constFind(open);
+        const int offset = a - block.position();
+        if (data && kind != kinds.constEnd()) {
+            for (const MarkdownBlockData::Span &span : data->spans) {
+                if (span.kind != *kind || offset < span.from + span.open || offset > span.to - span.close) {
+                    continue;
+                }
+                const int at = block.position();
+                cursor.beginEditBlock();
+                cursor.setPosition(at + span.to - span.close);
+                cursor.setPosition(at + span.to, QTextCursor::KeepAnchor);
+                cursor.removeSelectedText();
+                cursor.setPosition(at + span.from);
+                cursor.setPosition(at + span.from + span.open, QTextCursor::KeepAnchor);
+                cursor.removeSelectedText();
+                cursor.endEditBlock();
+                return {{QStringLiteral("start"), a - span.open}, {QStringLiteral("end"), a - span.open}};
+            }
+        }
+    }
+    const QString all = text();
     cursor.beginEditBlock();
     QVariantMap result;
     if (a >= open.size() && all.mid(a - open.size(), open.size()) == open && all.mid(b, close.size()) == close) {
@@ -1097,13 +1520,8 @@ int MarkdownEditor::insertTable(int position)
     return start + int(table.lastIndexOf(QStringLiteral("|  |"))) + 2;
 }
 
-int MarkdownEditor::insertImage(int position, const QUrl &file)
+QString MarkdownEditor::copyIntoNote(const QString &source) const
 {
-    QTextDocument *doc = textDocument();
-    const QString source = file.toLocalFile();
-    if (!doc || m_baseDir.isEmpty() || !QFileInfo(source).isFile()) {
-        return -1;
-    }
     const QFileInfo from(source);
     const QDir folder(m_baseDir + QStringLiteral("/Images"));
     folder.mkpath(QStringLiteral("."));
@@ -1119,11 +1537,17 @@ int MarkdownEditor::insertImage(int position, const QUrl &file)
         target = folder.filePath(from.completeBaseName() + u' ' + QString::number(i) + u'.' + from.suffix());
     }
     if (!QFileInfo::exists(target) && !QFile::copy(source, target)) {
-        return -1;
+        return {};
     }
+    return target;
+}
+
+int MarkdownEditor::insertImageLine(int position, const QString &target, const QString &alt)
+{
+    QTextDocument *doc = textDocument();
     const QString name = QFileInfo(target).fileName();
     const QString link = QStringLiteral("Images/") + QString::fromUtf8(QUrl::toPercentEncoding(name));
-    const QString line = QStringLiteral("![") + from.completeBaseName() + QStringLiteral("](") + link + u')';
+    const QString line = QStringLiteral("![") + alt + QStringLiteral("](") + link + u')';
     const QTextBlock block = doc->findBlock(position);
     QTextCursor cursor(doc);
     if (block.text().trimmed().isEmpty()) {
@@ -1135,6 +1559,95 @@ int MarkdownEditor::insertImage(int position, const QUrl &file)
         cursor.insertText(u'\n' + line + u'\n');
     }
     return cursor.position();
+}
+
+int MarkdownEditor::insertImage(int position, const QUrl &file)
+{
+    QTextDocument *doc = textDocument();
+    const QString source = file.toLocalFile();
+    if (!doc || m_baseDir.isEmpty() || !QFileInfo(source).isFile()) {
+        return -1;
+    }
+    const QString target = copyIntoNote(source);
+    if (target.isEmpty()) {
+        return -1;
+    }
+    return insertImageLine(position, target, QFileInfo(source).completeBaseName());
+}
+
+namespace
+{
+QString markdownFromHtml(const QString &html);
+}
+
+bool MarkdownEditor::clipboardHasFormatting() const
+{
+    const QMimeData *mime = QGuiApplication::clipboard()->mimeData();
+    return mime && (mime->hasHtml() || mime->hasImage() || mime->hasUrls());
+}
+
+int MarkdownEditor::paste(int start, int end, bool plain)
+{
+    QTextDocument *doc = textDocument();
+    const QMimeData *mime = QGuiApplication::clipboard()->mimeData();
+    if (!doc || !mime) {
+        return -1;
+    }
+    const int a = std::min(start, end);
+    const int b = std::max(start, end);
+    QTextCursor cursor(doc);
+    cursor.beginEditBlock();
+    cursor.setPosition(a);
+    cursor.setPosition(b, QTextCursor::KeepAnchor);
+    cursor.removeSelectedText();
+    int to = -1;
+    const QString html = !plain && mime->hasHtml() ? markdownFromHtml(mime->html()) : QString();
+    if (!plain && html.trimmed().isEmpty() && !m_baseDir.isEmpty()) {
+        // Pictures copied in Files come as their files.
+        QList<QUrl> pictures;
+        for (const QUrl &url : mime->urls()) {
+            if (url.isLocalFile() && re(R"(\.(png|jpe?g|gif|webp|bmp|svg)$)").match(url.toLocalFile().toLower()).hasMatch()) {
+                pictures.append(url);
+            }
+        }
+        if (!pictures.isEmpty()) {
+            int at = a;
+            for (const QUrl &url : std::as_const(pictures)) {
+                const int next = insertImage(at, url);
+                if (next >= 0) {
+                    at = to = next;
+                }
+            }
+        } else if (mime->hasImage()) {
+            // A copied picture (Copy image in a browser, a screenshot) is
+            // saved beside the note, named by when it was pasted.
+            const QImage image = qvariant_cast<QImage>(mime->imageData());
+            if (!image.isNull()) {
+                const QDir folder(m_baseDir + QStringLiteral("/Images"));
+                folder.mkpath(QStringLiteral("."));
+                // The Picture button's own word, already translated.
+                const QString stem = QCoreApplication::translate("EditorPane", "Picture") + u' ' + QDateTime::currentDateTime().toString(QStringLiteral("yyyy-MM-dd HH.mm.ss"));
+                QString target = folder.filePath(stem + QStringLiteral(".png"));
+                for (int i = 2; QFileInfo::exists(target); ++i) {
+                    target = folder.filePath(stem + u' ' + QString::number(i) + QStringLiteral(".png"));
+                }
+                if (image.save(target, "PNG")) {
+                    to = insertImageLine(a, target, QFileInfo(target).completeBaseName());
+                }
+            }
+        }
+    }
+    if (to < 0) {
+        QString insert = html.trimmed().isEmpty() ? mime->text() : html;
+        insert.replace(QStringLiteral("\r\n"), QStringLiteral("\n")).replace(u'\r', u'\n');
+        if (!insert.isEmpty()) {
+            cursor.setPosition(a);
+            cursor.insertText(insert);
+            to = cursor.position();
+        }
+    }
+    cursor.endEditBlock();
+    return to < 0 && a != b ? a : to;
 }
 
 QString MarkdownEditor::linkAt(int position) const
@@ -1176,9 +1689,55 @@ QString MarkdownEditor::lineKind(int position) const
         return QStringLiteral("bullet");
     case MarkdownLine::Check:
         return QStringLiteral("check");
+    case MarkdownLine::Ordered:
+        return QStringLiteral("ordered");
     default:
         return {};
     }
+}
+
+QStringList MarkdownEditor::formatsAt(int position) const
+{
+    QTextDocument *doc = textDocument();
+    if (!doc) {
+        return {};
+    }
+    const QTextBlock block = doc->findBlock(position);
+    const MarkdownBlockData *data = MarkdownBlockData::of(block);
+    if (!data) {
+        return {};
+    }
+    const int offset = position - block.position();
+    QStringList on;
+    for (const MarkdownBlockData::Span &span : data->spans) {
+        if (offset < span.from + span.open || offset > span.to - span.close) {
+            continue;
+        }
+        QString name;
+        switch (span.kind) {
+        case MarkdownBlockData::Bold:
+            name = QStringLiteral("bold");
+            break;
+        case MarkdownBlockData::Italic:
+            name = QStringLiteral("italic");
+            break;
+        case MarkdownBlockData::Underline:
+            name = QStringLiteral("underline");
+            break;
+        case MarkdownBlockData::Strike:
+            name = QStringLiteral("strike");
+            break;
+        case MarkdownBlockData::Highlight:
+            name = QStringLiteral("highlight");
+            break;
+        default:
+            continue;
+        }
+        if (!on.contains(name)) {
+            on.append(name);
+        }
+    }
+    return on;
 }
 
 void MarkdownEditor::undo()
@@ -1187,6 +1746,7 @@ void MarkdownEditor::undo()
         m_spacing = true;
         doc->undo();
         m_spacing = false;
+        m_hasDirty = false;
         m_spacingTimer.stop();
     }
 }
@@ -1197,6 +1757,170 @@ void MarkdownEditor::redo()
         m_spacing = true;
         doc->redo();
         m_spacing = false;
+        m_hasDirty = false;
         m_spacingTimer.stop();
     }
+}
+
+namespace
+{
+// Inline text of one block as Notes writes it: **bold**, *italic*,
+// <u>underline</u>, ~~strike~~, `code` and [links](address). Spaces stay
+// outside the marks, where Markdown needs them.
+QString inlineMarkdown(const QTextBlock &block, bool *formatted)
+{
+    QString out;
+    for (QTextBlock::iterator it = block.begin(); !it.atEnd(); ++it) {
+        const QTextFragment fragment = it.fragment();
+        if (!fragment.isValid()) {
+            continue;
+        }
+        const QTextCharFormat format = fragment.charFormat();
+        QString text = fragment.text();
+        text.remove(QChar::ObjectReplacementCharacter);
+        text.replace(QChar::LineSeparator, u'\n').replace(QChar::Nbsp, u' ');
+        if (text.isEmpty()) {
+            continue;
+        }
+        qsizetype lead = 0;
+        while (lead < text.size() && text[lead].isSpace()) {
+            ++lead;
+        }
+        qsizetype tail = text.size();
+        while (tail > lead && text[tail - 1].isSpace()) {
+            --tail;
+        }
+        if (tail <= lead) {
+            out += text;
+            continue;
+        }
+        QString core = text.mid(lead, tail - lead);
+        const bool link = format.isAnchor() && !format.anchorHref().isEmpty() && !format.anchorHref().startsWith(u'#');
+        if (format.fontFixedPitch() || format.fontFamilies().toStringList().contains(QStringLiteral("monospace"))) {
+            core = u'`' + core + u'`';
+        } else {
+            if (format.fontStrikeOut()) {
+                core = QStringLiteral("~~") + core + QStringLiteral("~~");
+            }
+            if (format.fontUnderline() && !link) {
+                core = QStringLiteral("<u>") + core + QStringLiteral("</u>");
+            }
+            if (format.fontItalic()) {
+                core = u'*' + core + u'*';
+            }
+            if (format.fontWeight() >= QFont::DemiBold) {
+                core = QStringLiteral("**") + core + QStringLiteral("**");
+            }
+        }
+        if (link) {
+            core = u'[' + core + QStringLiteral("](") + format.anchorHref() + u')';
+        }
+        if (core.size() != tail - lead) {
+            *formatted = true;
+        }
+        out += text.left(lead) + core + text.mid(tail);
+    }
+    // Two runs of the same emphasis side by side read as one.
+    for (const char *mark : {"**", "~~"}) {
+        const QString pair = QString::fromLatin1(mark) + QString::fromLatin1(mark);
+        out.remove(pair);
+    }
+    return out;
+}
+
+// Formatted text from the clipboard (a web page, Word, Mail) as Notes'
+// own Markdown: headings, lists, quotes, tables and inline emphasis. Qt's
+// toMarkdown wraps lines at 80 columns, which would break every pasted
+// paragraph into short lines here, so the document is walked instead.
+// Empty when there is no formatting to keep: text copied in Notes itself
+// comes with HTML too, and its plain text keeps its lines exactly.
+QString markdownFromHtml(const QString &html)
+{
+    QTextDocument doc;
+    doc.setHtml(html);
+    bool formatted = false;
+    QStringList lines;
+    bool lastWasItem = false;
+    QSet<QTextTable *> tablesDone;
+    auto separate = [&](bool item) {
+        if (!lines.isEmpty() && !(item && lastWasItem) && !lines.last().isEmpty()) {
+            lines.append(QString());
+        }
+        lastWasItem = item;
+    };
+    for (QTextBlock block = doc.begin(); block.isValid(); block = block.next()) {
+        QTextCursor at(block);
+        if (QTextTable *table = at.currentTable()) {
+            if (tablesDone.contains(table)) {
+                continue;
+            }
+            tablesDone.insert(table);
+            formatted = true;
+            separate(false);
+            for (int r = 0; r < table->rows(); ++r) {
+                QStringList cells;
+                for (int c = 0; c < table->columns(); ++c) {
+                    const QTextTableCell cell = table->cellAt(r, c);
+                    QStringList parts;
+                    for (QTextFrame::iterator it = cell.begin(); !it.atEnd(); ++it) {
+                        if (it.currentBlock().isValid()) {
+                            parts.append(inlineMarkdown(it.currentBlock(), &formatted).simplified());
+                        }
+                    }
+                    cells.append(parts.join(u' ').replace(u'|', QStringLiteral("\\|")));
+                }
+                lines.append(QStringLiteral("| ") + cells.join(QStringLiteral(" | ")) + QStringLiteral(" |"));
+                if (r == 0) {
+                    lines.append(QStringLiteral("|") + QStringLiteral(" --- |").repeated(table->columns()));
+                }
+            }
+            continue;
+        }
+        const QString text = inlineMarkdown(block, &formatted);
+        if (text.trimmed().isEmpty()) {
+            continue;
+        }
+        const QTextBlockFormat format = block.blockFormat();
+        if (QTextList *list = block.textList()) {
+            formatted = true;
+            separate(true);
+            const QTextListFormat lf = list->format();
+            const QString indent(std::max(0, lf.indent() - 1) * 2, u' ');
+            const bool numbered = lf.style() == QTextListFormat::ListDecimal || lf.style() == QTextListFormat::ListLowerAlpha || lf.style() == QTextListFormat::ListUpperAlpha
+                || lf.style() == QTextListFormat::ListLowerRoman || lf.style() == QTextListFormat::ListUpperRoman;
+            QString marker = numbered ? QString::number(list->itemNumber(block) + 1) + QStringLiteral(". ") : QStringLiteral("- ");
+            if (format.marker() == QTextBlockFormat::MarkerType::Checked) {
+                marker = QStringLiteral("- [x] ");
+            } else if (format.marker() == QTextBlockFormat::MarkerType::Unchecked) {
+                marker = QStringLiteral("- [ ] ");
+            }
+            const QStringList parts = text.split(u'\n');
+            lines.append(indent + marker + parts.first().trimmed());
+            for (qsizetype i = 1; i < parts.size(); ++i) {
+                lines.append(indent + QStringLiteral("  ") + parts[i].trimmed());
+            }
+            continue;
+        }
+        separate(false);
+        QString prefix;
+        if (format.headingLevel() > 0) {
+            prefix = QString(std::min(format.headingLevel(), 6), u'#') + u' ';
+        } else if (format.hasProperty(QTextFormat::BlockQuoteLevel) && format.intProperty(QTextFormat::BlockQuoteLevel) > 0) {
+            prefix = QStringLiteral("> ");
+        }
+        formatted = formatted || !prefix.isEmpty();
+        const QStringList parts = text.split(u'\n');
+        for (const QString &part : parts) {
+            QString line = part;
+            if (format.headingLevel() > 0) {
+                // A heading's own weight is not emphasis.
+                line.remove(QStringLiteral("**"));
+            }
+            lines.append(prefix + line.trimmed());
+        }
+    }
+    // A single fragment (a few words from a page) goes in where the caret
+    // is, without lines of its own.
+    return formatted ? lines.join(u'\n') : QString();
+}
 }

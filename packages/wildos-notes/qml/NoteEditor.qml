@@ -19,7 +19,9 @@ Item {
     readonly property alias textEdit: edit
     readonly property alias markdown: editor
 
-    signal edited(string text)
+    // The text changed; the note reads it from the editor after a pause,
+    // so a key press costs no more than the key.
+    signal edited()
 
     implicitHeight: Math.max(edit.contentHeight, metrics.height * 1.5)
 
@@ -83,6 +85,23 @@ Item {
     function current() {
         return editor.lineKind(edit.cursorPosition);
     }
+    function formats() {
+        return editor.formatsAt(edit.cursorPosition);
+    }
+    function undo() {
+        editor.undo();
+        edit.forceActiveFocus();
+    }
+    function redo() {
+        editor.redo();
+        edit.forceActiveFocus();
+    }
+    function paste(plain) {
+        const to = editor.paste(edit.selectionStart, edit.selectionEnd, plain);
+        if (to >= 0) {
+            edit.cursorPosition = to;
+        }
+    }
 
     FontMetrics {
         id: metrics
@@ -102,6 +121,10 @@ Item {
         fontFamily: UI.Style.fontFamily
         scale: UI.Style.textScale
         maxImageWidth: Math.max(120, Math.min(480, Math.round(edit.width)))
+        // A highlighter pen's yellow, softer on dark.
+        highlightFill: UI.Style.dark ? Qt.rgba(0.98, 0.82, 0.25, 0.32) : Qt.rgba(1, 0.86, 0.1, 0.5)
+        findFill: Qt.rgba(UI.Style.warning.r, UI.Style.warning.g, UI.Style.warning.b, UI.Style.dark ? 0.2 : 0.16)
+        findCurrentFill: Qt.rgba(UI.Style.warning.r, UI.Style.warning.g, UI.Style.warning.b, UI.Style.dark ? 0.55 : 0.42)
         onMarkersChanged: root.layoutTick++
     }
 
@@ -124,7 +147,7 @@ Item {
 
         onTextChanged: {
             if (!root.loading) {
-                root.edited(editor.text());
+                root.edited();
             }
         }
         onContentHeightChanged: root.layoutTick++
@@ -193,6 +216,11 @@ Item {
                     cursorPosition = to;
                     event.accepted = true;
                 }
+            } else if ((control && event.key === Qt.Key_V) || (shift && !control && event.key === Qt.Key_Insert)) {
+                // Formatted text comes in as Markdown and pictures are
+                // saved with the note; Ctrl+Shift+V keeps only the text.
+                root.paste(control && shift);
+                event.accepted = true;
             } else if (control && event.key === Qt.Key_Z) {
                 shift ? editor.redo() : editor.undo();
                 event.accepted = true;
@@ -207,6 +235,13 @@ Item {
                 event.accepted = true;
             } else if (control && !shift && event.key === Qt.Key_U) {
                 root.wrapWith("<u>", "</u>");
+                event.accepted = true;
+            } else if (control && !shift && event.key === Qt.Key_Minus) {
+                // OneNote's strikethrough key.
+                root.wrapWith("~~", "~~");
+                event.accepted = true;
+            } else if (control && (event.modifiers & Qt.AltModifier) && event.key === Qt.Key_H) {
+                root.wrapWith("==", "==");
                 event.accepted = true;
             } else if (control && !shift && event.key === Qt.Key_K) {
                 root.link();
@@ -249,76 +284,130 @@ Item {
     Repeater {
         model: editor.markers
 
+        // Rows stay put while typing (MarkerModel), so a box or picture is
+        // only moved, never made again.
         delegate: Item {
             id: marker
 
-            required property var modelData
+            required property string kind
+            required property int pos
+            required property bool checked
+            required property int block
+            required property string source
+            required property int imageWidth
+            required property int imageHeight
+            required property string line
+
             readonly property rect at: {
                 root.layoutTick;
                 // Marks from the text before a new note was loaded may point
                 // past its end for a moment.
-                return modelData.pos <= edit.length ? edit.positionToRectangle(modelData.pos) : Qt.rect(0, 0, 0, 0);
+                return pos <= edit.length ? edit.positionToRectangle(pos) : Qt.rect(0, 0, 0, 0);
             }
             // The text line the mark sits on, not the extra line spacing.
             readonly property real lineMiddle: at.y + Math.min(at.height, metrics.height) / 2
+            readonly property bool caretHere: edit.activeFocus && editor.cursorBlock === block
 
-            Rectangle {
-                id: box
-                visible: marker.modelData.kind === "check"
-                x: marker.at.x
-                y: Math.round(marker.lineMiddle - height / 2)
-                width: 18
-                height: 18
-                radius: 5
-                color: marker.modelData.checked ? (boxMouse.containsMouse ? UI.Style.accentHover : UI.Style.accent) : boxMouse.containsMouse ? UI.Style.surfaceHover : "transparent"
-                border.width: marker.modelData.checked ? 0 : 1.5
-                border.color: UI.Style.toggleOffBorder
-                Accessible.role: Accessible.CheckBox
-                Accessible.checkable: true
-                Accessible.checked: marker.modelData.checked === true
+            Loader {
+                sourceComponent: marker.kind === "check" ? checkBox : marker.kind === "bullet" ? bullet : picture
+            }
 
-                UI.Icon {
-                    visible: marker.modelData.checked === true
-                    anchors.centerIn: parent
-                    name: "checkmark"
-                    size: 12
-                    strokeWidth: 3
-                    color: UI.Style.textOnAccent
-                }
-                MouseArea {
-                    id: boxMouse
-                    anchors.fill: parent
-                    anchors.margins: -3
-                    enabled: !root.readOnly
-                    hoverEnabled: true
-                    cursorShape: Qt.PointingHandCursor
-                    onClicked: editor.toggleCheck(marker.modelData.pos)
+            Component {
+                id: checkBox
+
+                // The system check box, so a ticked item draws its tick in
+                // as a ticked box does everywhere else.
+                UI.CheckBox {
+                    x: marker.at.x - 1
+                    y: Math.round(marker.lineMiddle - height / 2)
+                    width: 20
+                    height: 20
+                    checkable: false
+                    checked: marker.checked
+                    focusPolicy: Qt.NoFocus
+                    hoverEnabled: !root.readOnly
+                    onClicked: {
+                        if (!root.readOnly) {
+                            editor.toggleCheck(marker.pos);
+                        }
+                    }
+
+                    HoverHandler {
+                        enabled: !root.readOnly
+                        cursorShape: Qt.PointingHandCursor
+                    }
                 }
             }
 
-            Rectangle {
-                visible: marker.modelData.kind === "bullet"
-                x: marker.at.x + 7
-                y: Math.round(marker.lineMiddle - height / 2)
-                width: 5
-                height: 5
-                radius: 2.5
-                color: UI.Style.ink
+            Component {
+                id: bullet
+
+                Rectangle {
+                    x: marker.at.x + 7
+                    y: Math.round(marker.lineMiddle - height / 2)
+                    width: 5
+                    height: 5
+                    radius: 2.5
+                    color: UI.Style.ink
+                }
             }
 
-            Image {
-                visible: marker.modelData.kind === "image" && !(edit.activeFocus && editor.cursorBlock === marker.modelData.block)
-                x: marker.at.x
-                y: marker.at.y + 4
-                width: marker.modelData.width ?? 0
-                height: marker.modelData.height ?? 0
-                source: marker.modelData.kind === "image" ? marker.modelData.source : ""
-                sourceSize.width: width * 2
-                sourceSize.height: height * 2
-                fillMode: Image.PreserveAspectFit
-                asynchronous: true
-                smooth: true
-                mipmap: true
+            Component {
+                id: picture
+
+                Item {
+                    x: marker.at.x
+                    y: marker.at.y + 4
+                    width: marker.imageWidth
+                    height: marker.imageHeight
+
+                    Image {
+                        anchors.fill: parent
+                        source: marker.source
+                        sourceSize.width: width * 2
+                        sourceSize.height: height * 2
+                        fillMode: Image.PreserveAspectFit
+                        asynchronous: true
+                        smooth: true
+                        mipmap: true
+                    }
+
+                    // With the caret on the picture's line it is outlined,
+                    // as a picture picked in Word is, and its link shows in
+                    // a small tag on it rather than in place of it.
+                    Rectangle {
+                        visible: marker.caretHere
+                        anchors.fill: parent
+                        anchors.margins: -3
+                        radius: UI.Style.radiusSm
+                        color: "transparent"
+                        border.width: 2
+                        border.color: UI.Style.accent
+                    }
+                    Rectangle {
+                        visible: marker.caretHere
+                        x: 6
+                        y: parent.height - height - 6
+                        width: Math.min(parent.width - 12, linkLabel.implicitWidth + 12)
+                        height: linkLabel.implicitHeight + 6
+                        radius: UI.Style.radiusSm
+                        color: UI.Style.glassMenu
+                        border.width: 1
+                        border.color: UI.Style.borderMenu
+
+                        UI.Label {
+                            id: linkLabel
+                            anchors.fill: parent
+                            anchors.leftMargin: 6
+                            anchors.rightMargin: 6
+                            verticalAlignment: Text.AlignVCenter
+                            text: marker.line
+                            size: 11.5
+                            color: UI.Style.inkMuted
+                            elide: Text.ElideMiddle
+                        }
+                    }
+                }
             }
         }
     }

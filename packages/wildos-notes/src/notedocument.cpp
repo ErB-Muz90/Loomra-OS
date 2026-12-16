@@ -1,4 +1,5 @@
 #include "notedocument.h"
+#include "markdowneditor.h"
 #include "notestore.h"
 
 #include <QCoreApplication>
@@ -11,6 +12,7 @@
 #include <QPdfWriter>
 #include <QPrintDialog>
 #include <QPrinter>
+#include <QRegularExpression>
 #include <QSaveFile>
 #include <QStandardPaths>
 #include <QTextBlock>
@@ -30,6 +32,15 @@ void fillPrintable(QTextDocument &out, const QString &markdown, const QString &d
     font.setPointSizeF(11);
     out.setDefaultFont(font);
     out.setMarkdown(markdown);
+
+    // Qt's Markdown has no highlight; Notes writes it ==like this==.
+    static const QRegularExpression highlight(QStringLiteral(R"((?<!=)==(?=[^\s=])(.+?)(?<=[^\s=])==(?!=))"));
+    for (QTextCursor found = out.find(highlight); !found.isNull(); found = out.find(highlight, found.position())) {
+        const QString marked = found.selectedText();
+        QTextCharFormat format = found.charFormat();
+        format.setBackground(QColor(255, 236, 120));
+        found.insertText(marked.mid(2, marked.size() - 4), format);
+    }
 
     struct Picture {
         int position;
@@ -67,6 +78,19 @@ NoteDocument::NoteDocument(QObject *parent)
     m_timer.setSingleShot(true);
     m_timer.setInterval(600);
     connect(&m_timer, &QTimer::timeout, this, &NoteDocument::save);
+    // Reading the whole text out of the editor and looking for tags in it
+    // waits for a pause in typing, not every key.
+    m_pullTimer.setSingleShot(true);
+    m_pullTimer.setInterval(300);
+    connect(&m_pullTimer, &QTimer::timeout, this, &NoteDocument::pullBody);
+    m_slowTimer.setSingleShot(true);
+    m_slowTimer.setInterval(1000);
+    connect(&m_slowTimer, &QTimer::timeout, this, [this]() {
+        if (m_dirty) {
+            m_slow = true;
+            Q_EMIT savedChanged();
+        }
+    });
     NoteStore *store = NoteStore::instance();
     connect(store, &NoteStore::fileChanged, this, &NoteDocument::reloadFromDisk);
     connect(store, &NoteStore::pathMoved, this, [this](const QString &from, const QString &to) {
@@ -175,7 +199,27 @@ QStringList NoteDocument::tags() const
 
 bool NoteDocument::saved() const
 {
-    return !m_dirty;
+    return !m_dirty && !m_bodyStale;
+}
+
+bool NoteDocument::saving() const
+{
+    return m_slow;
+}
+
+MarkdownEditor *NoteDocument::editor() const
+{
+    return m_editor;
+}
+
+void NoteDocument::setEditor(MarkdownEditor *editor)
+{
+    if (editor == m_editor) {
+        return;
+    }
+    pullBody();
+    m_editor = editor;
+    Q_EMIT editorChanged();
 }
 
 QString NoteDocument::editedText() const
@@ -228,9 +272,39 @@ bool NoteDocument::create(const QString &notebook)
     return true;
 }
 
-QString NoteDocument::body() const
+QString NoteDocument::body()
 {
+    pullBody();
     return m_parts.body;
+}
+
+void NoteDocument::bodyEdited()
+{
+    if (m_path.isEmpty() || readOnly()) {
+        return;
+    }
+    const bool was = saved();
+    m_bodyStale = true;
+    m_pullTimer.start();
+    if (was) {
+        Q_EMIT savedChanged();
+    }
+}
+
+void NoteDocument::pullBody()
+{
+    m_pullTimer.stop();
+    if (!m_bodyStale) {
+        return;
+    }
+    m_bodyStale = false;
+    if (m_editor) {
+        setBody(m_editor->text());
+    }
+    if (!m_dirty) {
+        // Only the styling changed, or typing was undone.
+        Q_EMIT savedChanged();
+    }
 }
 
 void NoteDocument::setBody(const QString &body)
@@ -271,10 +345,22 @@ void NoteDocument::updateTags()
 void NoteDocument::save()
 {
     m_timer.stop();
+    pullBody();
     if (!m_dirty || m_path.isEmpty() || readOnly()) {
         return;
     }
     const QByteArray bytes = NoteFile::serialize(m_parts);
+    if (bytes == m_written && !m_renamePending) {
+        // Typed and taken back: the file already says this.
+        m_dirty = false;
+        m_slowTimer.stop();
+        m_slow = false;
+        Q_EMIT savedChanged();
+        return;
+    }
+    if (!m_slowTimer.isActive() && !m_slow) {
+        m_slowTimer.start();
+    }
     QSaveFile file(m_path);
     if (!file.open(QIODevice::WriteOnly) || file.write(bytes) != bytes.size() || !file.commit()) {
         // Kept as changed, so the next pause tries again.
@@ -283,6 +369,8 @@ void NoteDocument::save()
     }
     m_written = bytes;
     m_dirty = false;
+    m_slowTimer.stop();
+    m_slow = false;
 
     const QString oldPath = m_path;
     if (m_renamePending) {
@@ -325,6 +413,9 @@ void NoteDocument::close()
     m_fresh = false;
     m_createdHere = false;
     m_dirty = false;
+    m_bodyStale = false;
+    m_slow = false;
+    m_slowTimer.stop();
     m_tags.clear();
     if (empty && QFileInfo(path).size() == 0) {
         // Only a note made here a moment ago and never typed in.
@@ -338,8 +429,9 @@ void NoteDocument::close()
     Q_EMIT savedChanged();
 }
 
-QString NoteDocument::markdown() const
+QString NoteDocument::markdown()
 {
+    pullBody();
     NoteParts plain = m_parts;
     plain.frontMatter.clear();
     plain.bom.clear();
@@ -347,7 +439,7 @@ QString NoteDocument::markdown() const
     return QString::fromUtf8(NoteFile::serialize(plain));
 }
 
-QString NoteDocument::printable() const
+QString NoteDocument::printable()
 {
     QString text = markdown();
     // A note titled by its file name has no heading of its own to print.
@@ -409,7 +501,7 @@ QUrl NoteDocument::pdfUrl() const
 
 void NoteDocument::reloadFromDisk(const QString &path)
 {
-    if (path != m_path || m_dirty) {
+    if (path != m_path || m_dirty || m_bodyStale) {
         return;
     }
     QFile file(path);
