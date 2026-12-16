@@ -39,6 +39,7 @@ qt_add_qml_module(wildos-files
         src/formatsafety.cpp src/formatsafety.h
         src/foldermodel.cpp src/foldermodel.h
         src/placesmodel.cpp src/placesmodel.h
+        src/foldertree.cpp src/foldertree.h
         src/home.cpp src/home.h
         src/fileops.cpp src/fileops.h src/desktopexec.h
         src/safetransfer.cpp src/safetransfer.h

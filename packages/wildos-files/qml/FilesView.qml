@@ -580,7 +580,11 @@ Item {
             { text: qsTr("Hidden items"), icon: "hidden", shortcut: "Ctrl+H", checked: Settings.showHidden, run: () => Settings.showHidden = !Settings.showHidden },
             // In Folder Options on Windows; Files has no such dialog, so it
             // sits with the other things that can be shown.
-            { text: qsTr("Status bar"), icon: "taskbar", checked: Settings.statusBar, run: () => Settings.statusBar = !Settings.statusBar }
+            { text: qsTr("Status bar"), icon: "taskbar", checked: Settings.statusBar, run: () => Settings.statusBar = !Settings.statusBar },
+            { separator: true },
+            // Windows' navigation pane options.
+            { text: qsTr("Expand to open folder"), checked: NavigationPane.expandToOpen, run: () => NavigationPane.expandToOpen = !NavigationPane.expandToOpen },
+            { text: qsTr("Show all folders"), checked: NavigationPane.showAll, run: () => NavigationPane.showAll = !NavigationPane.showAll }
         ];
     }
 
@@ -1180,9 +1184,17 @@ Item {
     // a folder you pinned yourself has "Unpin from sidebar"; the Home
     // folders stay. The Recycle Bin has no Properties of its own.
     function openPlaceMenu(item, x, y, place) {
+        if (place.kind === "folder") {
+            openTreeFolderMenu(item, x, y, place);
+            return;
+        }
         const entries = [];
         const hasUrl = place.url.toString().length > 0;
         entries.push({ text: qsTr("Open"), icon: "open", bold: true, run: () => sidebar.open(place, false) });
+        if (place.expandable) {
+            const row = place.index;
+            entries.push({ text: place.expanded ? qsTr("Collapse") : qsTr("Expand"), icon: place.expanded ? "chevron-up" : "chevron-down", run: () => sidebar.toggleRow(row) });
+        }
         if (place.kind === "bin") {
             entries.push({ separator: true });
             entries.push({ text: qsTr("Empty Recycle Bin"), icon: "menu-uninstall", danger: true, enabled: FileOps.binCount > 0, run: () => FileOps.emptyBin() });
@@ -1228,6 +1240,45 @@ Item {
             entries.push({ text: qsTr("Properties"), icon: "properties", run: () => root.properties([target]) });
         }
         openMenu(entries, item, false, x, y, 280);
+    }
+
+    // A folder opened under a place in the sidebar: the folder's own menu
+    // from the file view, with Expand or Collapse as on Windows.
+    function openTreeFolderMenu(item, x, y, place) {
+        const url = place.url;
+        const urls = [url];
+        const row = place.index;
+        const local = url.toString().startsWith("file:");
+        const target = { kind: place.kind, url: url, udi: place.udi };
+        const entries = [
+            { text: qsTr("Open"), icon: "open", bold: true, run: () => sidebar.open(target, false) }
+        ];
+        if (place.expandable) {
+            entries.push({ text: place.expanded ? qsTr("Collapse") : qsTr("Expand"), icon: place.expanded ? "chevron-up" : "chevron-down", run: () => sidebar.toggleRow(row) });
+        }
+        entries.push({ text: qsTr("Open in new tab"), icon: "new-tab", run: () => root.newTab(url, false) });
+        entries.push({ text: qsTr("Open in new window"), icon: "new-window", run: () => App.openWindow(urls) });
+        entries.push({ separator: true });
+        entries.push({ text: qsTr("Copy as path"), icon: "link", shortcut: qsTr("Ctrl+Shift+C"), run: () => FileOps.copyPaths(urls) });
+        if (PlacesModel.isPinned(url)) {
+            entries.push({ text: qsTr("Unpin from sidebar"), icon: "unpin", run: () => PlacesModel.unpin(url) });
+        } else if (PlacesModel.canPin(url)) {
+            entries.push({ text: qsTr("Pin to sidebar"), icon: "pin", run: () => PlacesModel.pin(url) });
+        }
+        if (local) {
+            entries.push({ text: qsTr("Open in Terminal"), icon: "terminal", run: () => FileOps.openTerminal(url) });
+        }
+        if (local && Rewind.available && Rewind.covers(url)) {
+            entries.push({ text: qsTr("Rewind"), icon: "restore", run: () => root.startRewind(url) });
+        }
+        entries.push({ separator: true });
+        entries.push({ text: qsTr("Properties"), icon: "properties", shortcut: qsTr("Alt+Enter"), run: () => root.properties(urls) });
+        const quick = [
+            { icon: "cut", tip: qsTr("Cut (Ctrl+X)"), run: () => FileOps.cut(urls) },
+            { icon: "copy", tip: qsTr("Copy (Ctrl+C)"), run: () => FileOps.copy(urls) },
+            { icon: "delete", tip: qsTr("Delete (Delete)"), run: () => FileOps.trash(urls) }
+        ];
+        openMenu(entries, item, false, x, y, 270, quick);
     }
 
     function showScope(anchorItem) {

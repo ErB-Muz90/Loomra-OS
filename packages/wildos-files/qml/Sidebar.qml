@@ -7,13 +7,14 @@ import WildOS.Files
 import WildOS.UI as UI
 
 // The places column from FilesDetails.dc.html: the Home folders, then
-// This computer and the drives, then the Recycle Bin.
+// This computer and the drives, then the Recycle Bin. Each opens to its
+// folders underneath, as File Explorer's navigation pane does.
 Item {
     id: sidebar
 
     required property var folder
     required property var view
-    readonly property int currentRow: folder && PlacesModel.revision >= 0 ? PlacesModel.rowFor(folder.url) : -1
+    readonly property int currentRow: folder && tree.revision >= 0 ? tree.rowFor(folder.url) : -1
     readonly property bool focused: list.activeFocus
     // The width while its edge is being dragged; 0 otherwise.
     property int dragWidth: 0
@@ -32,6 +33,45 @@ Item {
     readonly property int firstPin: PlacesModel.revision >= 0 ? PlacesModel.firstPinRow() : -1
     readonly property int pinCount: PlacesModel.revision >= 0 ? PlacesModel.pinCount() : 0
 
+    FolderTree {
+        id: tree
+        onRevealed: row => {
+            if (row >= 0) {
+                list.positionViewAtIndex(row, ListView.Contain);
+            }
+        }
+    }
+
+    // Expand to open folder: the tree follows the folder that is open.
+    function follow() {
+        if (NavigationPane.expandToOpen && folder) {
+            tree.reveal(folder.url);
+        }
+    }
+
+    onFolderChanged: follow()
+
+    Connections {
+        target: sidebar.folder
+        function onUrlChanged() {
+            sidebar.follow();
+        }
+        function onSortChanged() {
+            tree.resort(sidebar.folder.url);
+        }
+    }
+
+    Connections {
+        target: NavigationPane
+        function onChanged() {
+            sidebar.follow();
+        }
+    }
+
+    function toggleRow(row) {
+        tree.toggle(row);
+    }
+
     function takeFocus() {
         view.keyboardUsed = true;
         list.forceActiveFocus(Qt.TabFocusReason);
@@ -40,7 +80,7 @@ Item {
     // The next place up or down from a row, stepping over the dividers.
     function stepFrom(row, by) {
         for (let i = row + by; i >= 0 && i < list.count; i += by) {
-            if (PlacesModel.get(i).kind !== "separator") {
+            if (tree.get(i).kind !== "separator") {
                 return i;
             }
         }
@@ -56,6 +96,26 @@ Item {
         case Qt.Key_Down:
             list.currentIndex = stepFrom(row, 1);
             break;
+        case Qt.Key_Right:
+            // Opens a folder, then steps into it, as in File Explorer.
+            if (row >= 0) {
+                const place = tree.get(row);
+                if (place.expanded) {
+                    list.currentIndex = stepFrom(row, 1);
+                } else if (place.expandable) {
+                    tree.expand(row);
+                }
+            }
+            break;
+        case Qt.Key_Left:
+            if (row >= 0) {
+                if (tree.get(row).expanded) {
+                    tree.collapse(row);
+                } else if (tree.parentRow(row) >= 0) {
+                    list.currentIndex = tree.parentRow(row);
+                }
+            }
+            break;
         case Qt.Key_Home:
             list.currentIndex = stepFrom(-1, 1);
             break;
@@ -66,7 +126,7 @@ Item {
         case Qt.Key_Enter:
         case Qt.Key_Space:
             if (row >= 0) {
-                open(PlacesModel.get(row), (event.modifiers & Qt.ControlModifier) !== 0);
+                open(tree.get(row), (event.modifiers & Qt.ControlModifier) !== 0);
             }
             break;
         case Qt.Key_Menu:
@@ -90,8 +150,13 @@ Item {
     // The gap a folder dropped at y on a row would be pinned in, or -1 to
     // drop it into the place as before. Only a row's top and bottom edges
     // are gaps, so the middle of a pin still takes files, as on Windows.
-    function dropGap(row, y, h, urls) {
+    // Rows count as places here; folders opened under one are never gaps.
+    function dropGap(treeRow, y, h, urls) {
         const edge = Math.max(6, Math.round(h / 4));
+        const row = tree.placeAt(treeRow);
+        if (row < 0) {
+            return treeRow === tree.rowForPlace(firstPin) - 1 && y >= h - edge && PlacesModel.canPinAll(urls) ? 0 : -1;
+        }
         let gap = -1;
         if (row >= firstPin && row < firstPin + pinCount) {
             if (y < edge) {
@@ -99,7 +164,7 @@ Item {
             } else if (y >= h - edge) {
                 gap = row - firstPin + 1;
             }
-        } else if (row === firstPin - 1 && y >= h - edge) {
+        } else if (treeRow === tree.rowForPlace(firstPin) - 1 && y >= h - edge) {
             gap = 0;
         } else if (row === firstPin + pinCount) {
             // The divider under the pins.
@@ -112,7 +177,7 @@ Item {
     // coordinates; anywhere above the pins is the top, below them the end.
     function reorderGap(y) {
         for (let i = 0; i < pinCount; ++i) {
-            const item = list.itemAtIndex(firstPin + i);
+            const item = list.itemAtIndex(tree.rowForPlace(firstPin + i));
             if (item && y < item.y + item.height / 2) {
                 return i;
             }
@@ -149,7 +214,7 @@ Item {
         const item = list.itemAtIndex(row);
         if (item) {
             view.keyboardUsed = true;
-            view.openPlaceMenu(item, 24, item.height / 2, PlacesModel.get(row));
+            view.openPlaceMenu(item, 24, item.height / 2, tree.get(row));
         }
     }
 
@@ -174,7 +239,7 @@ Item {
         spacing: 1
         clip: true
         boundsBehavior: Flickable.StopAtBounds
-        model: PlacesModel
+        model: tree
         ScrollBar.vertical: UI.ScrollBar {}
         Accessible.role: Accessible.List
         Accessible.name: qsTr("Places")
@@ -203,7 +268,7 @@ Item {
         // In the list's content, so it scrolls with the places.
         Rectangle {
             id: insertLine
-            readonly property Item below: sidebar.insertGap >= 0 ? list.itemAtIndex(sidebar.firstPin + sidebar.insertGap) : null
+            readonly property Item below: sidebar.insertGap >= 0 && tree.revision >= 0 ? list.itemAtIndex(tree.rowForPlace(sidebar.firstPin + sidebar.insertGap)) : null
             visible: below !== null
             z: 10
             x: 4
@@ -223,10 +288,14 @@ Item {
             required property string kind
             required property string udi
             required property bool removable
+            required property int depth
+            required property bool expandable
+            required property bool expanded
+            required property int placeRow
             required property int index
             readonly property bool current: index === sidebar.currentRow
             readonly property bool focusMarked: list.activeFocus && index === list.currentIndex
-            readonly property bool moving: kind === "pinned" && sidebar.movingPin === index - sidebar.firstPin
+            readonly property bool moving: kind === "pinned" && sidebar.movingPin === placeRow - sidebar.firstPin
 
             width: ListView.view.width
             height: kind === "separator" ? 17 : Metrics.placeHeight
@@ -239,7 +308,7 @@ Item {
                 readonly property bool into: containsDrag && gap < 0
                 readonly property bool takesFiles: place.kind !== "separator" && place.kind !== "computer" && place.kind !== "home" && place.url.toString().length > 0
                 anchors.fill: parent
-                enabled: place.kind !== "separator" || place.index === sidebar.firstPin + sidebar.pinCount
+                enabled: place.kind !== "separator" || place.placeRow === sidebar.firstPin + sidebar.pinCount
 
                 function track(drag) {
                     gap = sidebar.dropGap(place.index, drag.y, place.height, drag.urls);
@@ -292,6 +361,7 @@ Item {
                 Accessible.role: Accessible.Button
                 Accessible.name: place.name
                 Accessible.focused: place.focusMarked
+                Accessible.description: place.expandable ? (place.expanded ? qsTr("Expanded") : qsTr("Collapsed")) : ""
                 onClicked: sidebar.open(place, false)
 
                 background: Rectangle {
@@ -327,9 +397,28 @@ Item {
                     }
                 }
 
+                // Opens the folders underneath without opening the place.
+                MouseArea {
+                    id: chevron
+                    x: 2 + place.depth * 14
+                    width: 18
+                    height: parent.height
+                    visible: place.expandable
+                    hoverEnabled: true
+                    onClicked: tree.toggle(place.index)
+
+                    UI.Icon {
+                        anchors.centerIn: parent
+                        name: place.expanded ? "chevron-down" : "chevron-right"
+                        size: 10
+                        strokeWidth: 2.2
+                        color: chevron.containsMouse ? UI.Style.ink : UI.Style.inkMuted
+                    }
+                }
+
                 UI.Icon {
                     id: icon
-                    x: 10
+                    x: 20 + place.depth * 14
                     anchors.verticalCenter: parent.verticalCenter
                     name: place.iconName
                     size: 16
@@ -374,7 +463,7 @@ Item {
                     grabPermissions: PointerHandler.CanTakeOverFromAnything
                     onActiveChanged: {
                         if (active) {
-                            sidebar.movingPin = place.index - sidebar.firstPin;
+                            sidebar.movingPin = place.placeRow - sidebar.firstPin;
                             sidebar.trackPin(centroid.scenePosition);
                         } else {
                             sidebar.dropPin();
