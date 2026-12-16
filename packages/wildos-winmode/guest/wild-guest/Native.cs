@@ -74,6 +74,11 @@ namespace WildOS.Guest
         [DllImport("user32.dll")]
         public static extern bool IsWindow(IntPtr hwnd);
 
+        public const int SW_SHOW = 5;
+
+        [DllImport("user32.dll")]
+        public static extern bool ShowWindow(IntPtr hwnd, int cmd);
+
         [DllImport("user32.dll", CharSet = CharSet.Unicode)]
         public static extern int GetWindowTextLength(IntPtr hwnd);
 

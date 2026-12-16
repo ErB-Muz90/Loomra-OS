@@ -4,6 +4,8 @@ wildos-winmode (0.3.52) trixie; urgency=medium
     happens: starting, getting ready, signing in, opening the app. How long
     is left comes from how long each step usually takes on this PC, and
     "taking longer than usual" only appears when a step really is.
+  * An app whose main window Windows kept hidden is shown once its loading
+    window has waited for it long enough.
   * An app counts as opened only once its window is on screen and takes
     input. One that Windows kept hidden, or that closed first, is no longer
     recorded as a fast success.

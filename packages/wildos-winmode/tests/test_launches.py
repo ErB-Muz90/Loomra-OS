@@ -192,6 +192,16 @@ class AgentLaunches(unittest.TestCase):
         a.asked[0][2]({"ok": False, "unanswered": True, "error": "GDBus.Error:org.freedesktop.DBus.Error.UnknownMethod: WakeLaunch"})
         self.assertEqual(a.asked[1][0], "Wake")
 
+    def test_a_hidden_main_window_is_shown_by_wild_guest(self):
+        a = self.agent("Running", Conn(True, True))
+        a.launch(r"C:\Program Files\Mozilla Firefox\firefox.exe", [], "Firefox", "firefox", lambda m: None)
+        (lid, _), = a.pending.items()
+        a.remote_result(lid, "failed", "hidden", 0x8004e, 20.0)
+        method, args, _ = a.asked[-1]
+        self.assertEqual(method, "GuestRequest")
+        self.assertEqual(json.loads(args[0]), {"type": "show", "hwnd": 0x8004e,
+                                               "program": r"C:\Program Files\Mozilla Firefox\firefox.exe"})
+
     def test_try_again_is_a_new_launch(self):
         a = self.agent()
         a.launch(r"C:\firefox.exe", ["-x"], "Firefox", "firefox", lambda m: None)

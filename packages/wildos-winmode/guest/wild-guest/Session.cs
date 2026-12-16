@@ -362,6 +362,9 @@ namespace WildOS.Guest
                         Theme.Apply(m);
                         reply = Message("theme", "ok", true, "applied", true);
                         break;
+                    case "show":
+                        reply = Show(m);
+                        break;
                     default:
                         reply = Message("error", "error", "unknown type " + type);
                         break;
@@ -711,6 +714,39 @@ namespace WildOS.Guest
         // UTC) is still running in this session: by its file name, so a
         // launcher that hands over to the real program of the same name
         // (System32's notepad.exe, an app alias) still counts.
+        // An app's main window that Windows keeps hidden while nothing else
+        // of the app is on screen (Firefox's real window, 16 Dec 2026, after
+        // its first one went): wildos-rdp names it once its launch has
+        // waited long enough, and it is shown. Only a window that exists, is
+        // hidden, has no owner, belongs to this session and is the named
+        // program's, so nothing of Windows' own or another app's appears.
+        static Dictionary<string, object> Show(Dictionary<string, object> m)
+        {
+            var hwnd = new IntPtr(Json.Num(m, "hwnd", 0));
+            if (hwnd == IntPtr.Zero || !Native.IsWindow(hwnd)) return Message("show", "shown", false, "why", "gone");
+            if (Native.IsWindowVisible(hwnd)) return Message("show", "shown", false, "why", "visible");
+            if (Native.GetWindow(hwnd, Native.GW_OWNER) != IntPtr.Zero) return Message("show", "shown", false, "why", "owned");
+            uint pid;
+            Native.GetWindowThreadProcessId(hwnd, out pid);
+            uint session;
+            if (!Native.ProcessIdToSessionId(pid, out session) || (int)session != Process.GetCurrentProcess().SessionId)
+                return Message("show", "shown", false, "why", "session");
+            string image = Windows.ImagePath(pid) ?? "";
+            string want = Json.Str(m, "program") ?? "";
+            string stem = "", wantStem = "";
+            try
+            {
+                stem = Path.GetFileNameWithoutExtension(image);
+                wantStem = Path.GetFileNameWithoutExtension(want);
+            }
+            catch (ArgumentException) { }
+            if (wantStem.Length == 0 || !string.Equals(stem, wantStem, StringComparison.OrdinalIgnoreCase))
+                return Message("show", "shown", false, "why", "program");
+            Native.ShowWindow(hwnd, Native.SW_SHOW);
+            Log.Write("show: " + stem + ": a hidden window shown, " + hwnd.ToInt64().ToString(CultureInfo.InvariantCulture));
+            return Message("show", "shown", Native.IsWindowVisible(hwnd));
+        }
+
         static Dictionary<string, object> Running(Dictionary<string, object> m)
         {
             string path = Json.Str(m, "path") ?? "";

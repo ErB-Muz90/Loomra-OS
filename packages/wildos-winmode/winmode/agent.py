@@ -809,6 +809,17 @@ class Agent:
             log(f"launch={lid} {result} {reason} from wildos-rdp, for a launch this agent doesn't know")
             return
         self.finish_launch(launch, result, reason, window_id, seconds)
+        if result == "failed" and reason == "hidden" and window_id:
+            self.show_hidden(launch, window_id)
+
+    def show_hidden(self, launch, window_id):
+        """The app's main window exists in Windows but Windows keeps it
+        hidden (Firefox, 16 Dec): wild-guest shows it, if it is that app's
+        own window. wildos-rdp then takes it and says visible."""
+        def answered(reply):
+            self.launch_log(launch, f"asked Windows to show hidden window {int(window_id):08x}:", json.dumps(reply))
+        self.call_json("GuestRequest", (json.dumps({"type": "show", "hwnd": int(window_id), "program": launch["path"]}),),
+                       "(s)", answered, timeout=10)
 
     def finish_launch(self, launch, result, reason="", window_id=0, seconds=None, message=""):
         """The launch's result, recorded. A later one (failed, then the app
@@ -819,7 +830,7 @@ class Agent:
         # (the cancel that follows a failed start, say) says nothing new.
         if again and (launch["result"] == result or result != "visible"):
             return
-        launch["result"], launch["done_at"] = result, now
+        launch["result"], launch["done_at"], launch["reason"] = result, now, reason
         out = dict(launch["info"], launch=launch["id"], app=launch["app_id"], name=launch["name"], **{"from": launch["from"]},
                    via=launch["via"], result=result, stages=dict(launch["stages"]), at=time.strftime("%Y-%m-%dT%H:%M:%S"))
         if result == "visible":

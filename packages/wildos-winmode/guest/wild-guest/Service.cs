@@ -305,6 +305,7 @@ namespace WildOS.Guest
                 case "launch":
                 case "warm-list":
                 case "documents":
+                case "show":
                     var target = Target(m);
                     if (target != null)
                     {
